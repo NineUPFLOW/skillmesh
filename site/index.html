@@ -402,6 +402,10 @@ select{width:100%; background:var(--panel-2); color:var(--ink); border:1px solid
     }
   };
 
+  const store = {
+    get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+    set(k, v) { try { localStorage.setItem(k, v); } catch (e) { /* storage blocked */ } },
+  };
   const state = {
     all: [], cats: [], bySlug: new Map(),
     q: "", cat: "", tier: "", sort: "q", shown: PAGE,
@@ -586,7 +590,7 @@ select{width:100%; background:var(--panel-2); color:var(--ink); border:1px solid
     });
     $("lang").textContent = lang.toUpperCase();
     $("foot-note").textContent = t("foot");
-    localStorage.setItem("sm-lang", lang);
+    store.set("sm-lang", lang);
     buildCats();
     apply();
     if (state.current) openDrawer(state.current, false);
@@ -595,7 +599,7 @@ select{width:100%; background:var(--panel-2); color:var(--ink); border:1px solid
   function setTheme(mode) {
     state.theme = mode;
     document.documentElement.dataset.theme = mode;
-    localStorage.setItem("sm-theme", mode);
+    store.set("sm-theme", mode);
   }
 
   function bind() {
@@ -656,8 +660,8 @@ select{width:100%; background:var(--panel-2); color:var(--ink); border:1px solid
   }
 
   async function start() {
-    state.lang = localStorage.getItem("sm-lang") || "en";
-    state.theme = localStorage.getItem("sm-theme") || "auto";
+    state.lang = store.get("sm-lang") || "en";
+    state.theme = store.get("sm-theme") || "auto";
     document.documentElement.dataset.theme = state.theme;
     bind();
     let data;
