@@ -1,7 +1,7 @@
 {
   "generated_at": "2026-12-01T00:00:00Z",
   "repo": "https://github.com/NineUPFLOW/skillmesh",
-  "count": 3749,
+  "count": 3722,
   "categories": [
     {
       "slug": "agents-orchestration",
@@ -692,7 +692,7 @@
       ],
       "tier": "core",
       "quality": 82,
-      "license": "Complete terms in LICENSE.txt",
+      "license": "Apache-2.0",
       "risk": "unknown",
       "origin": "upstream",
       "source": "anthropics/skills",
@@ -2361,99 +2361,6 @@
       "path": "skills/agent-orchestrator/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/agent-orchestrator/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/agent-orchestrator",
-      "files": [
-        "SKILL.md"
-      ],
-      "updated": "2026-12-01"
-    },
-    {
-      "name": "agent-qa-authoring",
-      "description": "Create, edit, validate, and run Agent QA tests, suites, and hooks through MCP or CLI while preserving canonical IDs and schema contracts.",
-      "category": "testing-debugging",
-      "tags": [
-        "testing",
-        "qa",
-        "mcp",
-        "web-testing",
-        "mobile-testing",
-        "agent",
-        "schema",
-        "authoring",
-        "create",
-        "edit"
-      ],
-      "tier": "bulk",
-      "quality": 54,
-      "license": "FSL-1.1-ALv2",
-      "risk": "critical",
-      "origin": "upstream",
-      "source": "sickn33/agentic-awesome-skills",
-      "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/agent-qa-authoring",
-      "path": "skills/agent-qa-authoring/SKILL.md",
-      "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/agent-qa-authoring/SKILL.md",
-      "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/agent-qa-authoring",
-      "files": [
-        "SKILL.md"
-      ],
-      "updated": "2026-12-01"
-    },
-    {
-      "name": "agent-qa-debug-fix",
-      "description": "Debug, patch, and verify failed Agent QA runs from MCP evidence, artifacts, logs, and local code without hiding product or infrastructure defects.",
-      "category": "testing-debugging",
-      "tags": [
-        "testing",
-        "qa",
-        "debugging",
-        "mcp",
-        "self-healing",
-        "agent",
-        "debug",
-        "fix",
-        "patch",
-        "verify"
-      ],
-      "tier": "bulk",
-      "quality": 54,
-      "license": "FSL-1.1-ALv2",
-      "risk": "critical",
-      "origin": "upstream",
-      "source": "sickn33/agentic-awesome-skills",
-      "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/agent-qa-debug-fix",
-      "path": "skills/agent-qa-debug-fix/SKILL.md",
-      "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/agent-qa-debug-fix/SKILL.md",
-      "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/agent-qa-debug-fix",
-      "files": [
-        "SKILL.md"
-      ],
-      "updated": "2026-12-01"
-    },
-    {
-      "name": "agent-qa-result-triage",
-      "description": "Triage failed Agent QA runs with MCP evidence, artifacts, logs, fixed failure categories, confidence, and actionable next steps.",
-      "category": "testing-debugging",
-      "tags": [
-        "testing",
-        "qa",
-        "triage",
-        "mcp",
-        "debugging",
-        "agent",
-        "result",
-        "failed",
-        "evidence",
-        "artifacts"
-      ],
-      "tier": "bulk",
-      "quality": 54,
-      "license": "FSL-1.1-ALv2",
-      "risk": "safe",
-      "origin": "upstream",
-      "source": "sickn33/agentic-awesome-skills",
-      "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/agent-qa-result-triage",
-      "path": "skills/agent-qa-result-triage/SKILL.md",
-      "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/agent-qa-result-triage/SKILL.md",
-      "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/agent-qa-result-triage",
       "files": [
         "SKILL.md"
       ],
@@ -5114,7 +5021,7 @@
       ],
       "tier": "core",
       "quality": 93,
-      "license": "Complete terms in LICENSE.txt",
+      "license": "Apache-2.0",
       "risk": "unknown",
       "origin": "upstream",
       "source": "anthropics/skills",
@@ -5280,37 +5187,6 @@
       "path": "skills/alternatives-pages/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/alternatives-pages/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/alternatives-pages",
-      "files": [
-        "SKILL.md"
-      ],
-      "updated": "2026-12-01"
-    },
-    {
-      "name": "altorank",
-      "description": "Run AltoRank through its hosted MCP server: readiness audits, Search Console, keyword research, and SEO drafts into a review queue.",
-      "category": "marketing-seo",
-      "tags": [
-        "seo",
-        "geo",
-        "mcp",
-        "content",
-        "search-console",
-        "keyword-research",
-        "server",
-        "queue",
-        "review",
-        "keyword"
-      ],
-      "tier": "bulk",
-      "quality": 52,
-      "license": "AGPL-3.0",
-      "risk": "safe",
-      "origin": "upstream",
-      "source": "sickn33/agentic-awesome-skills",
-      "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/altorank",
-      "path": "skills/altorank/SKILL.md",
-      "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/altorank/SKILL.md",
-      "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/altorank",
       "files": [
         "SKILL.md"
       ],
@@ -8376,37 +8252,6 @@
       "updated": "2026-12-01"
     },
     {
-      "name": "architecture-review",
-      "description": "Review repository architecture using Ontoly Software Graph and MCP capabilities. Use when asked to explain architecture, module boundaries, package topology, service ownership, or architectural risk.",
-      "category": "code-quality",
-      "tags": [
-        "mcp",
-        "review",
-        "explain",
-        "architecture",
-        "repository",
-        "ontoly",
-        "software",
-        "graph",
-        "capabilities",
-        "asked"
-      ],
-      "tier": "bulk",
-      "quality": 64,
-      "license": "AGPL-3.0-only",
-      "risk": "unknown",
-      "origin": "upstream",
-      "source": "sickn33/agentic-awesome-skills",
-      "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/architecture-review",
-      "path": "skills/architecture-review/SKILL.md",
-      "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/architecture-review/SKILL.md",
-      "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/architecture-review",
-      "files": [
-        "SKILL.md"
-      ],
-      "updated": "2026-12-01"
-    },
-    {
       "name": "arcmira-find-quotes",
       "description": "Search indexed YouTube and podcast transcripts for quotes, speakers and clip boundaries with timestamped source links using Arcmira.",
       "category": "research-analysis",
@@ -8637,7 +8482,7 @@
       ],
       "tier": "community",
       "quality": 76,
-      "license": "Complete terms in LICENSE.txt",
+      "license": "MIT",
       "risk": "unknown",
       "origin": "upstream",
       "source": "davila7/claude-code-templates",
@@ -10589,37 +10434,6 @@
       "path": "skills/awt-e2e-testing/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/awt-e2e-testing/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/awt-e2e-testing",
-      "files": [
-        "SKILL.md"
-      ],
-      "updated": "2026-12-01"
-    },
-    {
-      "name": "ax-extract-workflow",
-      "description": "Reconstruct workflow behind a past coding-agent artifact using local ax sessions/commits/skills/tool traces. Use when asked how X was built.",
-      "category": "llm-ops",
-      "tags": [
-        "ai-coding",
-        "workflow-reconstruction",
-        "session-analysis",
-        "observability",
-        "agent",
-        "extract",
-        "workflow",
-        "reconstruct",
-        "behind",
-        "past"
-      ],
-      "tier": "bulk",
-      "quality": 70,
-      "license": "AGPL-3.0-only",
-      "risk": "safe",
-      "origin": "upstream",
-      "source": "sickn33/agentic-awesome-skills",
-      "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/ax-extract-workflow",
-      "path": "skills/ax-extract-workflow/SKILL.md",
-      "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/ax-extract-workflow/SKILL.md",
-      "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/ax-extract-workflow",
       "files": [
         "SKILL.md"
       ],
@@ -18099,7 +17913,7 @@
       ],
       "tier": "core",
       "quality": 85,
-      "license": "Complete terms in LICENSE.txt",
+      "license": "Apache-2.0",
       "risk": "unknown",
       "origin": "upstream",
       "source": "anthropics/skills",
@@ -18131,7 +17945,7 @@
       ],
       "tier": "community",
       "quality": 67,
-      "license": "Complete terms in LICENSE.txt",
+      "license": "MIT",
       "risk": "unknown",
       "origin": "upstream",
       "source": "davila7/claude-code-templates",
@@ -18162,7 +17976,7 @@
       ],
       "tier": "community",
       "quality": 67,
-      "license": "Complete terms in LICENSE.txt",
+      "license": "MIT",
       "risk": "unknown",
       "origin": "upstream",
       "source": "davila7/claude-code-templates",
@@ -20435,7 +20249,7 @@
       ],
       "tier": "core",
       "quality": 85,
-      "license": "Complete terms in LICENSE.txt",
+      "license": "Apache-2.0",
       "risk": "unknown",
       "origin": "upstream",
       "source": "anthropics/skills",
@@ -22137,7 +21951,7 @@
       ],
       "tier": "core",
       "quality": 84,
-      "license": "Complete terms in LICENSE.txt",
+      "license": "Apache-2.0",
       "risk": "unknown",
       "origin": "upstream",
       "source": "anthropics/skills",
@@ -24698,37 +24512,6 @@
       "updated": "2026-12-01"
     },
     {
-      "name": "codebase-onboarding",
-      "description": "Onboard a developer to a repository using Ontoly graph summaries. Use when asked to explain a new codebase, identify entrypoints, map packages, or suggest first files to inspect.",
-      "category": "hr-recruiting",
-      "tags": [
-        "onboarding",
-        "explain",
-        "codebase",
-        "onboard",
-        "developer",
-        "repository",
-        "ontoly",
-        "graph",
-        "summaries",
-        "asked"
-      ],
-      "tier": "bulk",
-      "quality": 64,
-      "license": "AGPL-3.0-only",
-      "risk": "unknown",
-      "origin": "upstream",
-      "source": "sickn33/agentic-awesome-skills",
-      "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/codebase-onboarding",
-      "path": "skills/codebase-onboarding/SKILL.md",
-      "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/codebase-onboarding/SKILL.md",
-      "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/codebase-onboarding",
-      "files": [
-        "SKILL.md"
-      ],
-      "updated": "2026-12-01"
-    },
-    {
       "name": "codebase-to-wordpress-converter",
       "description": "Expert skill for converting any codebase (React/HTML/Next.js) into a pixel-perfect, SEO-optimized, and dynamic WordPress theme.",
       "category": "frontend-web",
@@ -24847,37 +24630,6 @@
       "path": "skills/codex-delegate/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/codex-delegate/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/codex-delegate",
-      "files": [
-        "SKILL.md"
-      ],
-      "updated": "2026-12-01"
-    },
-    {
-      "name": "codex-fable5",
-      "description": "Apply Fable-inspired discipline to Codex work: inspect first, track goals and findings, ground conclusions in evidence, verify before completion, and adapt Claude/Fable prompt guidance without identity or provider claims.",
-      "category": "prompt-engineering",
-      "tags": [
-        "codex",
-        "fable-style",
-        "agent-workflow",
-        "verification",
-        "prompt-adaptation",
-        "prompt",
-        "identity",
-        "fable5",
-        "apply",
-        "fable-inspired"
-      ],
-      "tier": "bulk",
-      "quality": 60,
-      "license": "AGPL-3.0-or-later",
-      "risk": "critical",
-      "origin": "upstream",
-      "source": "sickn33/agentic-awesome-skills",
-      "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/codex-fable5",
-      "path": "skills/codex-fable5/SKILL.md",
-      "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/codex-fable5/SKILL.md",
-      "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/codex-fable5",
       "files": [
         "SKILL.md"
       ],
@@ -29777,37 +29529,6 @@
       "updated": "2026-12-01"
     },
     {
-      "name": "darkmoon-pentest",
-      "description": "Start, follow and triage authorized autonomous AI pentest runs on a self-hosted Darkmoon Pro instance through its MCP server.",
-      "category": "security",
-      "tags": [
-        "pentest",
-        "security",
-        "mcp",
-        "vulnerability-triage",
-        "darkmoon",
-        "server",
-        "start",
-        "follow",
-        "triage",
-        "authorized"
-      ],
-      "tier": "bulk",
-      "quality": 54,
-      "license": "GPL-3.0-only",
-      "risk": "offensive",
-      "origin": "upstream",
-      "source": "sickn33/agentic-awesome-skills",
-      "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/darkmoon-pentest",
-      "path": "skills/darkmoon-pentest/SKILL.md",
-      "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/darkmoon-pentest/SKILL.md",
-      "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/darkmoon-pentest",
-      "files": [
-        "SKILL.md"
-      ],
-      "updated": "2026-12-01"
-    },
-    {
       "name": "darpa-audit",
       "description": "Stress-test a startup or product idea against the Heilmeier Catechism before you build: 5 forcing prompts, assumption labels, and a SURVIVES or DOES NOT SURVIVE verdict.",
       "category": "business-ops",
@@ -32166,37 +31887,6 @@
       "path": "skills/dependabot-review/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/dependabot-review/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/dependabot-review",
-      "files": [
-        "SKILL.md"
-      ],
-      "updated": "2026-12-01"
-    },
-    {
-      "name": "dependency-analysis",
-      "description": "Analyze internal and package dependencies using Ontoly graph traversal. Use when asked which modules, packages, services, or files depend on each other.",
-      "category": "research-analysis",
-      "tags": [
-        "analysis",
-        "dependency",
-        "analyze",
-        "internal",
-        "package",
-        "dependencies",
-        "ontoly",
-        "graph",
-        "traversal",
-        "asked"
-      ],
-      "tier": "bulk",
-      "quality": 64,
-      "license": "AGPL-3.0-only",
-      "risk": "unknown",
-      "origin": "upstream",
-      "source": "sickn33/agentic-awesome-skills",
-      "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/dependency-analysis",
-      "path": "skills/dependency-analysis/SKILL.md",
-      "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/dependency-analysis/SKILL.md",
-      "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/dependency-analysis",
       "files": [
         "SKILL.md"
       ],
@@ -34650,7 +34340,7 @@
       ],
       "tier": "core",
       "quality": 76,
-      "license": "Complete terms in LICENSE.txt",
+      "license": "Apache-2.0",
       "risk": "unknown",
       "origin": "upstream",
       "source": "anthropics/skills",
@@ -35891,7 +35581,7 @@
       ],
       "tier": "core",
       "quality": 90,
-      "license": "Complete terms in LICENSE.txt",
+      "license": "Apache-2.0",
       "risk": "unknown",
       "origin": "upstream",
       "source": "anthropics/skills",
@@ -35913,37 +35603,6 @@
         "scripts/templates/commentsExtensible.xml",
         "scripts/templates/commentsIds.xml",
         "scripts/templates/people.xml"
-      ],
-      "updated": "2026-12-01"
-    },
-    {
-      "name": "docx-official",
-      "description": "Use this skill whenever the user wants to create, read, edit, or manipulate Word documents (.docx files). Triggers include: any mention of 'Word doc', 'word document', '.docx', or requests to produce professional documents with formatting like tables of contents, headings, page numbers, or letterheads. Also use when extracting or reorganizing content from .docx files, inserting or replacing images in documents, performing find-and-replace in Word files, working with tracked changes or comments, or converting content into a polished Word document. If the user asks for a 'report', 'memo', 'letter', 'template', or similar deliverable as a Word or .docx file, use this skill. Do NOT use for PDFs, spreadsheets, Google Docs, or general coding tasks unrelated to document generation.",
-      "category": "productivity",
-      "tags": [
-        "skill",
-        "formatting",
-        "docs",
-        "template",
-        "report",
-        "docx",
-        "content",
-        "official",
-        "user",
-        "create"
-      ],
-      "tier": "community",
-      "quality": 75,
-      "license": "Proprietary. LICENSE.txt has complete terms",
-      "risk": "unknown",
-      "origin": "upstream",
-      "source": "davila7/claude-code-templates",
-      "source_url": "https://github.com/davila7/claude-code-templates/tree/c7f288da88abab61042c9f583fb232f039dca877/cli-tool/components/skills/document-processing/docx-official",
-      "path": "skills/docx-official/SKILL.md",
-      "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/docx-official/SKILL.md",
-      "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/docx-official",
-      "files": [
-        "SKILL.md"
       ],
       "updated": "2026-12-01"
     },
@@ -44469,7 +44128,7 @@
       ],
       "tier": "core",
       "quality": 81,
-      "license": "Complete terms in LICENSE.txt",
+      "license": "MIT",
       "risk": "unknown",
       "origin": "upstream",
       "source": "OpenHands/extensions",
@@ -49059,37 +48718,6 @@
       "path": "skills/google-cloud-waf-security/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/google-cloud-waf-security/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/google-cloud-waf-security",
-      "files": [
-        "SKILL.md"
-      ],
-      "updated": "2026-12-01"
-    },
-    {
-      "name": "google-code-review",
-      "description": "Review code or prepare a change for review using Google's engineering practices: reviewer and author modes, severity labels, CL descriptions, review speed and pushback.",
-      "category": "code-quality",
-      "tags": [
-        "code-review",
-        "pull-request",
-        "changelist",
-        "engineering-practices",
-        "communication",
-        "review-etiquette",
-        "review",
-        "google",
-        "prepare",
-        "change"
-      ],
-      "tier": "bulk",
-      "quality": 54,
-      "license": "CC-BY-3.0",
-      "risk": "none",
-      "origin": "upstream",
-      "source": "sickn33/agentic-awesome-skills",
-      "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/google-code-review",
-      "path": "skills/google-code-review/SKILL.md",
-      "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/google-code-review/SKILL.md",
-      "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/google-code-review",
       "files": [
         "SKILL.md"
       ],
@@ -56364,7 +55992,7 @@
       ],
       "tier": "core",
       "quality": 82,
-      "license": "Complete terms in LICENSE.txt",
+      "license": "Apache-2.0",
       "risk": "unknown",
       "origin": "upstream",
       "source": "anthropics/skills",
@@ -56400,7 +56028,7 @@
       ],
       "tier": "community",
       "quality": 64,
-      "license": "Complete terms in LICENSE.txt",
+      "license": "MIT",
       "risk": "unknown",
       "origin": "upstream",
       "source": "davila7/claude-code-templates",
@@ -56431,7 +56059,7 @@
       ],
       "tier": "community",
       "quality": 64,
-      "license": "Complete terms in LICENSE.txt",
+      "license": "MIT",
       "risk": "unknown",
       "origin": "upstream",
       "source": "davila7/claude-code-templates",
@@ -57708,37 +57336,6 @@
       "path": "skills/jet-browser/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/jet-browser/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/jet-browser",
-      "files": [
-        "SKILL.md"
-      ],
-      "updated": "2026-12-01"
-    },
-    {
-      "name": "jev-memory",
-      "description": "Set up an explicitly requested Claude Code memory mod using Treg and Jev, with informed consent for prompt transmission, recurring charges and local preference storage.",
-      "category": "prompt-engineering",
-      "tags": [
-        "prompt",
-        "jev",
-        "memory",
-        "explicitly",
-        "requested",
-        "claude",
-        "mod",
-        "treg",
-        "informed",
-        "consent"
-      ],
-      "tier": "bulk",
-      "quality": 51,
-      "license": "LicenseRef-Treg",
-      "risk": "critical",
-      "origin": "upstream",
-      "source": "sickn33/agentic-awesome-skills",
-      "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/jev-memory",
-      "path": "skills/jev-memory/SKILL.md",
-      "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/jev-memory/SKILL.md",
-      "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/jev-memory",
       "files": [
         "SKILL.md"
       ],
@@ -60019,37 +59616,6 @@
       "path": "skills/lead-research-assistant/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/lead-research-assistant/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/lead-research-assistant",
-      "files": [
-        "SKILL.md"
-      ],
-      "updated": "2026-12-01"
-    },
-    {
-      "name": "lead-signals",
-      "description": "Find and qualify public buying signals through Treg, rank fitting business accounts and optionally enrich authorized business contact information.",
-      "category": "marketing-seo",
-      "tags": [
-        "lead",
-        "signals",
-        "find",
-        "qualify",
-        "public",
-        "buying",
-        "treg",
-        "rank",
-        "fitting",
-        "business"
-      ],
-      "tier": "bulk",
-      "quality": 52,
-      "license": "LicenseRef-Treg",
-      "risk": "critical",
-      "origin": "upstream",
-      "source": "sickn33/agentic-awesome-skills",
-      "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/lead-signals",
-      "path": "skills/lead-signals/SKILL.md",
-      "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/lead-signals/SKILL.md",
-      "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/lead-signals",
       "files": [
         "SKILL.md"
       ],
@@ -64071,37 +63637,6 @@
       "updated": "2026-12-01"
     },
     {
-      "name": "make-ugc",
-      "description": "Create original AI UGC-style product videos through Treg: research hooks, approve a licensed presenter and voice, generate clips, add captions and report costs.",
-      "category": "marketing-seo",
-      "tags": [
-        "research",
-        "report",
-        "ugc",
-        "create",
-        "original",
-        "ugc-style",
-        "product",
-        "videos",
-        "treg",
-        "hooks"
-      ],
-      "tier": "bulk",
-      "quality": 49,
-      "license": "LicenseRef-Treg",
-      "risk": "critical",
-      "origin": "upstream",
-      "source": "sickn33/agentic-awesome-skills",
-      "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/make-ugc",
-      "path": "skills/make-ugc/SKILL.md",
-      "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/make-ugc/SKILL.md",
-      "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/make-ugc",
-      "files": [
-        "SKILL.md"
-      ],
-      "updated": "2026-12-01"
-    },
-    {
       "name": "makepad-2-0-animation",
       "description": "Makepad 2.0 guidance for animation; use when building or debugging Makepad UI code.",
       "category": "image-video",
@@ -65862,7 +65397,7 @@
       ],
       "tier": "core",
       "quality": 87,
-      "license": "Complete terms in LICENSE.txt",
+      "license": "Apache-2.0",
       "risk": "unknown",
       "origin": "upstream",
       "source": "anthropics/skills",
@@ -77323,7 +76858,7 @@
       ],
       "tier": "core",
       "quality": 98,
-      "license": "Complete terms in LICENSE.txt",
+      "license": "Apache-2.0",
       "risk": "unknown",
       "origin": "upstream",
       "source": "anthropics/skills",
@@ -77344,37 +76879,6 @@
         "scripts/extract_form_structure.py",
         "scripts/fill_fillable_fields.py",
         "scripts/fill_pdf_form_with_annotations.py"
-      ],
-      "updated": "2026-12-01"
-    },
-    {
-      "name": "pdf-anthropic",
-      "description": "Use this skill whenever the user wants to do anything with PDF files. This includes reading or extracting text/tables from PDFs, combining or merging multiple PDFs into one, splitting PDFs apart, rotating pages, adding watermarks, creating new PDFs, filling PDF forms, encrypting/decrypting PDFs, extracting images, and OCR on scanned PDFs to make them searchable. If the user mentions a .pdf file or asks to produce one, use this skill.",
-      "category": "productivity",
-      "tags": [
-        "skill",
-        "pdf",
-        "anthropic",
-        "user",
-        "reading",
-        "extracting",
-        "text",
-        "tables",
-        "pdfs",
-        "combining"
-      ],
-      "tier": "community",
-      "quality": 80,
-      "license": "Proprietary. LICENSE.txt has complete terms",
-      "risk": "unknown",
-      "origin": "upstream",
-      "source": "davila7/claude-code-templates",
-      "source_url": "https://github.com/davila7/claude-code-templates/tree/c7f288da88abab61042c9f583fb232f039dca877/cli-tool/components/skills/document-processing/pdf-anthropic",
-      "path": "skills/pdf-anthropic/SKILL.md",
-      "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/pdf-anthropic/SKILL.md",
-      "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/pdf-anthropic",
-      "files": [
-        "SKILL.md"
       ],
       "updated": "2026-12-01"
     },
@@ -77435,68 +76939,6 @@
       "path": "skills/pdf-fill-studio/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/pdf-fill-studio/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/pdf-fill-studio",
-      "files": [
-        "SKILL.md"
-      ],
-      "updated": "2026-12-01"
-    },
-    {
-      "name": "pdf-official",
-      "description": "Use this skill whenever the user wants to do anything with PDF files. This includes reading or extracting text/tables from PDFs, combining or merging multiple PDFs into one, splitting PDFs apart, rotating pages, adding watermarks, creating new PDFs, filling PDF forms, encrypting/decrypting PDFs, extracting images, and OCR on scanned PDFs to make them searchable. If the user mentions a .pdf file or asks to produce one, use this skill.",
-      "category": "productivity",
-      "tags": [
-        "skill",
-        "pdf",
-        "official",
-        "user",
-        "reading",
-        "extracting",
-        "text",
-        "tables",
-        "pdfs",
-        "combining"
-      ],
-      "tier": "community",
-      "quality": 80,
-      "license": "Proprietary. LICENSE.txt has complete terms",
-      "risk": "unknown",
-      "origin": "upstream",
-      "source": "davila7/claude-code-templates",
-      "source_url": "https://github.com/davila7/claude-code-templates/tree/c7f288da88abab61042c9f583fb232f039dca877/cli-tool/components/skills/document-processing/pdf-official",
-      "path": "skills/pdf-official/SKILL.md",
-      "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/pdf-official/SKILL.md",
-      "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/pdf-official",
-      "files": [
-        "SKILL.md"
-      ],
-      "updated": "2026-12-01"
-    },
-    {
-      "name": "pdf-processing",
-      "description": "Use this skill whenever the user wants to do anything with PDF files. This includes reading or extracting text/tables from PDFs, combining or merging multiple PDFs into one, splitting PDFs apart, rotating pages, adding watermarks, creating new PDFs, filling PDF forms, encrypting/decrypting PDFs, extracting images, and OCR on scanned PDFs to make them searchable. If the user mentions a .pdf file or asks to produce one, use this skill.",
-      "category": "productivity",
-      "tags": [
-        "skill",
-        "pdf",
-        "processing",
-        "user",
-        "reading",
-        "extracting",
-        "text",
-        "tables",
-        "pdfs",
-        "combining"
-      ],
-      "tier": "community",
-      "quality": 80,
-      "license": "Proprietary. LICENSE.txt has complete terms",
-      "risk": "unknown",
-      "origin": "upstream",
-      "source": "davila7/claude-code-templates",
-      "source_url": "https://github.com/davila7/claude-code-templates/tree/c7f288da88abab61042c9f583fb232f039dca877/cli-tool/components/skills/document-processing/pdf-processing",
-      "path": "skills/pdf-processing/SKILL.md",
-      "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/pdf-processing/SKILL.md",
-      "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/pdf-processing",
       "files": [
         "SKILL.md"
       ],
@@ -78546,37 +77988,6 @@
       "path": "skills/pick-ui-library/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/pick-ui-library/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/pick-ui-library",
-      "files": [
-        "SKILL.md"
-      ],
-      "updated": "2026-12-01"
-    },
-    {
-      "name": "pilot-protocol",
-      "description": "Give an AI agent a permanent network address, encrypted P2P messaging, and an installable app store via Pilot Protocol",
-      "category": "agents-orchestration",
-      "tags": [
-        "agent-networking",
-        "p2p",
-        "nat-traversal",
-        "overlay-network",
-        "agent-apps",
-        "agent",
-        "app-store",
-        "pilot",
-        "protocol",
-        "give"
-      ],
-      "tier": "bulk",
-      "quality": 60,
-      "license": "AGPL-3.0",
-      "risk": "critical",
-      "origin": "upstream",
-      "source": "sickn33/agentic-awesome-skills",
-      "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/pilot-protocol",
-      "path": "skills/pilot-protocol/SKILL.md",
-      "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/pilot-protocol/SKILL.md",
-      "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/pilot-protocol",
       "files": [
         "SKILL.md"
       ],
@@ -80823,7 +80234,7 @@
       ],
       "tier": "core",
       "quality": 93,
-      "license": "Complete terms in LICENSE.txt",
+      "license": "Apache-2.0",
       "risk": "unknown",
       "origin": "upstream",
       "source": "anthropics/skills",
@@ -80900,37 +80311,6 @@
       "path": "skills/pptx-deck-creation/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/pptx-deck-creation/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/pptx-deck-creation",
-      "files": [
-        "SKILL.md"
-      ],
-      "updated": "2026-12-01"
-    },
-    {
-      "name": "pptx-official",
-      "description": "Use this skill any time a .pptx file is involved in any way — as input, output, or both. This includes: creating slide decks, pitch decks, or presentations; reading, parsing, or extracting text from any .pptx file (even if the extracted content will be used elsewhere, like in an email or summary); editing, modifying, or updating existing presentations; combining or splitting slide files; working with templates, layouts, speaker notes, or comments. Trigger whenever the user mentions \"deck,\" \"slides,\" \"presentation,\" or references a .pptx filename, regardless of what they plan to do with the content afterward. If a .pptx file needs to be opened, created, or touched, use this skill.",
-      "category": "productivity",
-      "tags": [
-        "skill",
-        "notes",
-        "pptx",
-        "content",
-        "editing",
-        "official",
-        "time",
-        "involved",
-        "input",
-        "output"
-      ],
-      "tier": "community",
-      "quality": 75,
-      "license": "Proprietary. LICENSE.txt has complete terms",
-      "risk": "unknown",
-      "origin": "upstream",
-      "source": "davila7/claude-code-templates",
-      "source_url": "https://github.com/davila7/claude-code-templates/tree/c7f288da88abab61042c9f583fb232f039dca877/cli-tool/components/skills/document-processing/pptx-official",
-      "path": "skills/pptx-official/SKILL.md",
-      "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/pptx-official/SKILL.md",
-      "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/pptx-official",
       "files": [
         "SKILL.md"
       ],
@@ -86506,37 +85886,6 @@
       "updated": "2026-12-01"
     },
     {
-      "name": "rea-growth",
-      "description": "Analyze a company’s public growth and content through Treg, distinguish observations from hypotheses, and produce an evidence-linked playbook within an approved budget.",
-      "category": "marketing-seo",
-      "tags": [
-        "growth",
-        "budget",
-        "content",
-        "rea",
-        "analyze",
-        "company",
-        "public",
-        "treg",
-        "distinguish",
-        "observations"
-      ],
-      "tier": "bulk",
-      "quality": 52,
-      "license": "LicenseRef-Treg",
-      "risk": "critical",
-      "origin": "upstream",
-      "source": "sickn33/agentic-awesome-skills",
-      "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/rea-growth",
-      "path": "skills/rea-growth/SKILL.md",
-      "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/rea-growth/SKILL.md",
-      "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/rea-growth",
-      "files": [
-        "SKILL.md"
-      ],
-      "updated": "2026-12-01"
-    },
-    {
       "name": "react-best-practices",
       "description": "React and Next.js performance optimization guidelines from Vercel Engineering. This skill should be used when writing, reviewing, or refactoring React/Next.js code to ensure optimal performance patterns. Triggers on tasks involving React components, Next.js pages, data fetching, bundle optimization, or performance improvements.",
       "category": "frontend-web",
@@ -87489,37 +86838,6 @@
       "path": "skills/recon-scope-triage/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/recon-scope-triage/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/recon-scope-triage",
-      "files": [
-        "SKILL.md"
-      ],
-      "updated": "2026-12-01"
-    },
-    {
-      "name": "recruit",
-      "description": "Turn a job description into an evidence-linked candidate shortlist through Treg, with job-related ranking and optional authorized business contact enrichment.",
-      "category": "business-ops",
-      "tags": [
-        "job-description",
-        "recruit",
-        "turn",
-        "job",
-        "description",
-        "evidence-linked",
-        "candidate",
-        "shortlist",
-        "treg",
-        "job-related"
-      ],
-      "tier": "bulk",
-      "quality": 54,
-      "license": "LicenseRef-Treg",
-      "risk": "critical",
-      "origin": "upstream",
-      "source": "sickn33/agentic-awesome-skills",
-      "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/recruit",
-      "path": "skills/recruit/SKILL.md",
-      "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/recruit/SKILL.md",
-      "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/recruit",
       "files": [
         "SKILL.md"
       ],
@@ -97162,7 +96480,7 @@
       ],
       "tier": "community",
       "quality": 70,
-      "license": "Complete terms in LICENSE.txt",
+      "license": "MIT",
       "risk": "unknown",
       "origin": "upstream",
       "source": "davila7/claude-code-templates",
@@ -97724,7 +97042,7 @@
       ],
       "tier": "community",
       "quality": 64,
-      "license": "Complete terms in LICENSE.txt",
+      "license": "MIT",
       "risk": "unknown",
       "origin": "upstream",
       "source": "davila7/claude-code-templates",
@@ -97862,37 +97180,6 @@
       "updated": "2026-12-01"
     },
     {
-      "name": "skyvern-browser-automation",
-      "description": "AI-powered browser automation — navigate sites, fill forms, extract structured data, log in with stored credentials, and build reusable workflows.",
-      "category": "workflow-automation",
-      "tags": [
-        "browser-automation",
-        "mcp",
-        "web-scraping",
-        "form-filling",
-        "ai-agents",
-        "workflow-automation",
-        "browser",
-        "automation",
-        "skyvern",
-        "ai-powered"
-      ],
-      "tier": "bulk",
-      "quality": 55,
-      "license": "AGPL-3.0",
-      "risk": "safe",
-      "origin": "upstream",
-      "source": "sickn33/agentic-awesome-skills",
-      "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/skyvern-browser-automation",
-      "path": "skills/skyvern-browser-automation/SKILL.md",
-      "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/skyvern-browser-automation/SKILL.md",
-      "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/skyvern-browser-automation",
-      "files": [
-        "SKILL.md"
-      ],
-      "updated": "2026-12-01"
-    },
-    {
       "name": "slack-automation",
       "description": "Automate Slack workspace operations including messaging, search, channel management, and reaction workflows through Composio's Slack toolkit.",
       "category": "workflow-automation",
@@ -98010,7 +97297,7 @@
       ],
       "tier": "core",
       "quality": 93,
-      "license": "Complete terms in LICENSE.txt",
+      "license": "Apache-2.0",
       "risk": "unknown",
       "origin": "upstream",
       "source": "anthropics/skills",
@@ -102192,37 +101479,6 @@
       "updated": "2026-12-01"
     },
     {
-      "name": "system-prompt-lookup",
-      "description": "Checks what a shipped AI product's system prompt and tool schema actually say, by reading a dated archive of captured prompts instead of recalling them. Use before asserting or accepting any claim about an agent's instructions.",
-      "category": "research-analysis",
-      "tags": [
-        "system-prompts",
-        "tool-schemas",
-        "provenance",
-        "verification",
-        "agent-behaviour",
-        "agent",
-        "prompt",
-        "schema",
-        "system",
-        "lookup"
-      ],
-      "tier": "bulk",
-      "quality": 60,
-      "license": "AGPL-3.0",
-      "risk": "safe",
-      "origin": "upstream",
-      "source": "sickn33/agentic-awesome-skills",
-      "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/system-prompt-lookup",
-      "path": "skills/system-prompt-lookup/SKILL.md",
-      "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/system-prompt-lookup/SKILL.md",
-      "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/system-prompt-lookup",
-      "files": [
-        "SKILL.md"
-      ],
-      "updated": "2026-12-01"
-    },
-    {
       "name": "systematic-debugging",
       "description": "Use when encountering any bug, test failure, or unexpected behavior, before proposing fixes",
       "category": "testing-debugging",
@@ -104544,7 +103800,7 @@
       ],
       "tier": "core",
       "quality": 80,
-      "license": "Complete terms in LICENSE.txt",
+      "license": "MIT",
       "risk": "unknown",
       "origin": "upstream",
       "source": "OpenHands/extensions",
@@ -106481,37 +105737,6 @@
       "path": "skills/tree-ring-memory/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/tree-ring-memory/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/tree-ring-memory",
-      "files": [
-        "SKILL.md"
-      ],
-      "updated": "2026-12-01"
-    },
-    {
-      "name": "treg",
-      "description": "Use the Treg CLI or MCP catalog to discover, price and call authorized external tools with team-scoped credentials and a user-approved budget.",
-      "category": "agents-orchestration",
-      "tags": [
-        "mcp",
-        "budget",
-        "treg",
-        "cli",
-        "catalog",
-        "discover",
-        "price",
-        "call",
-        "authorized",
-        "external"
-      ],
-      "tier": "bulk",
-      "quality": 48,
-      "license": "LicenseRef-Treg",
-      "risk": "critical",
-      "origin": "upstream",
-      "source": "sickn33/agentic-awesome-skills",
-      "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/treg",
-      "path": "skills/treg/SKILL.md",
-      "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/treg/SKILL.md",
-      "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/treg",
       "files": [
         "SKILL.md"
       ],
@@ -112106,37 +111331,6 @@
       "updated": "2026-12-01"
     },
     {
-      "name": "web-access",
-      "description": "Use Treg for public web or platform data only when existing search, browser and connected tools cannot cover the task, with explicit cost and data boundaries.",
-      "category": "frontend-web",
-      "tags": [
-        "browser",
-        "web",
-        "access",
-        "treg",
-        "public",
-        "platform",
-        "data",
-        "existing",
-        "search",
-        "connected"
-      ],
-      "tier": "bulk",
-      "quality": 51,
-      "license": "LicenseRef-Treg",
-      "risk": "critical",
-      "origin": "upstream",
-      "source": "sickn33/agentic-awesome-skills",
-      "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/web-access",
-      "path": "skills/web-access/SKILL.md",
-      "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/web-access/SKILL.md",
-      "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/web-access",
-      "files": [
-        "SKILL.md"
-      ],
-      "updated": "2026-12-01"
-    },
-    {
       "name": "web-artifacts-builder",
       "description": "Suite of tools for creating elaborate, multi-component claude.ai HTML artifacts using modern frontend web technologies (React, Tailwind CSS, shadcn/ui). Use for complex artifacts requiring state management, routing, or shadcn/ui components - not for simple single-file HTML/JSX artifacts.",
       "category": "frontend-web",
@@ -112154,7 +111348,7 @@
       ],
       "tier": "core",
       "quality": 94,
-      "license": "Complete terms in LICENSE.txt",
+      "license": "Apache-2.0",
       "risk": "unknown",
       "origin": "upstream",
       "source": "anthropics/skills",
@@ -112684,7 +111878,7 @@
       ],
       "tier": "core",
       "quality": 88,
-      "license": "Complete terms in LICENSE.txt",
+      "license": "Apache-2.0",
       "risk": "unknown",
       "origin": "upstream",
       "source": "anthropics/skills",
@@ -114846,7 +114040,7 @@
       ],
       "tier": "core",
       "quality": 87,
-      "license": "Complete terms in LICENSE.txt",
+      "license": "Apache-2.0",
       "risk": "unknown",
       "origin": "upstream",
       "source": "anthropics/skills",
@@ -114860,37 +114054,6 @@
         "scripts/office/soffice.py",
         "scripts/office/validate.py",
         "scripts/recalc.py"
-      ],
-      "updated": "2026-12-01"
-    },
-    {
-      "name": "xlsx-official",
-      "description": "Use this skill any time a spreadsheet file is the primary input or output. This means any task where the user wants to: open, read, edit, or fix an existing .xlsx, .xlsm, .csv, or .tsv file (e.g., adding columns, computing formulas, formatting, charting, cleaning messy data); create a new spreadsheet from scratch or from other data sources; or convert between tabular file formats. Trigger especially when the user references a spreadsheet file by name or path — even casually (like \"the xlsx in my downloads\") — and wants something done to it or produced from it. Also trigger for cleaning or restructuring messy tabular data files (malformed rows, misplaced headers, junk data) into proper spreadsheets. The deliverable must be a spreadsheet file. Do NOT trigger when the primary deliverable is a Word document, HTML report, standalone Python script, database pipeline, or Google Sheets API integration, even if tabular data is involved.",
-      "category": "productivity",
-      "tags": [
-        "skill",
-        "html",
-        "api",
-        "formatting",
-        "database",
-        "pipeline",
-        "report",
-        "integration",
-        "xlsx",
-        "spreadsheet"
-      ],
-      "tier": "community",
-      "quality": 75,
-      "license": "Proprietary. LICENSE.txt has complete terms",
-      "risk": "unknown",
-      "origin": "upstream",
-      "source": "davila7/claude-code-templates",
-      "source_url": "https://github.com/davila7/claude-code-templates/tree/c7f288da88abab61042c9f583fb232f039dca877/cli-tool/components/skills/document-processing/xlsx-official",
-      "path": "skills/xlsx-official/SKILL.md",
-      "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/xlsx-official/SKILL.md",
-      "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/xlsx-official",
-      "files": [
-        "SKILL.md"
       ],
       "updated": "2026-12-01"
     },

@@ -2,7 +2,7 @@
 
 > Multi-agent systems, delegation, handoffs, subagents, MCP servers and agent runtimes.
 
-[Back to the catalog](../README.md) · 306 skills
+[Back to the catalog](../README.md) · 304 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -19,7 +19,7 @@
 | [`grounded-vault`](../skills/grounded-vault/SKILL.md) | Use when maintaining a durable Markdown knowledge store that agents compile from sources, when every number or quote in a wiki page must trace back to an immutable source, or when | core | 91 | MIT |
 | [`review-agent-setup`](../skills/review-agent-setup/SKILL.md) | Configure human-in-the-loop gating for AI agent review actions in Claude Code. Use when setting up a project where an agent may post PR reviews, comments, merges, or edit CI config | core | 90 | MIT |
 | [`subagent-driven-development`](../skills/subagent-driven-development/SKILL.md) | Use when executing implementation plans with independent tasks in the current session | core | 89 | MIT |
-| [`mcp-builder`](../skills/mcp-builder/SKILL.md) | Guide for creating high-quality MCP (Model Context Protocol) servers that enable LLMs to interact with external services through well-designed tools. Use when building MCP servers | core | 87 | Complete terms in LICENSE.txt |
+| [`mcp-builder`](../skills/mcp-builder/SKILL.md) | Guide for creating high-quality MCP (Model Context Protocol) servers that enable LLMs to interact with external services through well-designed tools. Use when building MCP servers | core | 87 | Apache-2.0 |
 | [`on-call-handoff-patterns`](../skills/on-call-handoff-patterns/SKILL.md) | Master on-call shift handoffs with context transfer, escalation procedures, and documentation. Use this skill when transitioning on-call responsibilities between engineers and ensu | core | 87 | MIT |
 | [`saga-orchestration`](../skills/saga-orchestration/SKILL.md) | Implement saga patterns for distributed transactions and cross-aggregate workflows. Use this skill when implementing distributed transactions across microservices where 2PC is unav | core | 87 | MIT |
 | [`setup-agents-md`](../skills/setup-agents-md/SKILL.md) | Generate a high-quality, repo-specific AGENTS.md file that tells AI agents how to work effectively in a repository. Reads the actual repo to extract commands, structure, convention | core | 87 | MIT |
@@ -28,7 +28,7 @@
 | [`block-no-verify-hook`](../skills/block-no-verify-hook/SKILL.md) | Configure a PreToolUse hook to prevent AI agents from skipping git pre-commit hooks with --no-verify and other bypass flags. Use when setting up Claude Code projects that enforce c | core | 85 | MIT |
 | [`dispatching-parallel-agents`](../skills/dispatching-parallel-agents/SKILL.md) | Use when facing 2+ independent tasks that can be worked on without shared state or sequential dependencies | core | 85 | MIT |
 | [`workflow-orchestration-patterns`](../skills/workflow-orchestration-patterns/SKILL.md) | Design durable workflows with Temporal for distributed systems. Covers workflow vs activity separation, saga patterns, state management, and determinism constraints. Use when build | core | 85 | MIT |
-| [`claude-api`](../skills/claude-api/SKILL.md) | Reference for the Claude API / Anthropic SDK — model ids, pricing, params, streaming, tool use, MCP, agents, caching, token counting, model migration. TRIGGER — read BEFORE opening | core | 84 | Complete terms in LICENSE.txt |
+| [`claude-api`](../skills/claude-api/SKILL.md) | Reference for the Claude API / Anthropic SDK — model ids, pricing, params, streaming, tool use, MCP, agents, caching, token counting, model migration. TRIGGER — read BEFORE opening | core | 84 | Apache-2.0 |
 | [`setup-openhands`](../skills/setup-openhands/SKILL.md) | Set up a repository for effective use with OpenHands. Creates AGENTS.md, setup and pre-commit scripts, and a PR review workflow. Designed to run automatically with minimal user int | core | 84 | MIT |
 | [`agent-canvas-environment`](../skills/agent-canvas-environment/SKILL.md) | Work effectively inside a local Agent Canvas environment, including local agent-server auth, frontend/backend port discovery, safe workspace hygiene, and delegating work to a new l | core | 83 | MIT |
 | [`before-you-build`](../skills/before-you-build/SKILL.md) | Pre-build product and feature risk review for founders, product managers, and AI-assisted builders. Use this skill when the user is about to build a landing page, MVP, SaaS product | core | 83 | MIT |
@@ -145,7 +145,6 @@
 | [`multi-agent-task-orchestrator`](../skills/multi-agent-task-orchestrator/SKILL.md) | Route tasks to specialized AI agents with anti-duplication, quality gates, and 30-minute heartbeat monitoring | bulk | 60 | MIT |
 | [`not-human-search-mcp`](../skills/not-human-search-mcp/SKILL.md) | Search AI-ready websites, inspect indexed site details, verify MCP endpoints, and discover tools and APIs using the Not Human Search MCP server | bulk | 60 | MIT |
 | [`orchestrate`](../skills/orchestrate/SKILL.md) | Coordinate focused subagents on substantial work, keep their ownership non-overlapping, and integrate verified results. Use for large-scope Codex tasks; keep trivial work with the | bulk | 60 | MIT |
-| [`pilot-protocol`](../skills/pilot-protocol/SKILL.md) | Give an AI agent a permanent network address, encrypted P2P messaging, and an installable app store via Pilot Protocol | bulk | 60 | AGPL-3.0 |
 | [`polis-protocol`](../skills/polis-protocol/SKILL.md) | Coordinate multi-vendor AI agents as a self-improving team — a learning router assigns work by track record and citizens can amend the protocol's own rules. | bulk | 60 | MIT |
 | [`project-development`](../skills/project-development/SKILL.md) | This skill covers the principles for identifying tasks suited to LLM processing, designing effective project architectures, and iterating rapidly using agent-assisted development. | bulk | 60 | MIT |
 | [`protect-mcp-governance`](../skills/protect-mcp-governance/SKILL.md) | Agent governance skill for MCP tool calls — Cedar policy authoring, shadow-to-enforce rollout, and Ed25519 receipt verification. | bulk | 60 | MIT |
@@ -305,7 +304,6 @@
 | [`warp-delegate`](../skills/warp-delegate/SKILL.md) | Delegate coding tasks to the Warp Agent CLI (`oz`) only when the user explicitly requests it, while the orchestrator retains review and landing responsibility. | bulk | 49 | MIT |
 | [`zcode-delegate`](../skills/zcode-delegate/SKILL.md) | Delegate coding tasks to the Z.AI ZCode CLI only when the user explicitly requests it, while the orchestrator retains review and landing responsibility. | bulk | 49 | MIT |
 | [`infinite-gratitude`](../skills/infinite-gratitude/SKILL.md) | Plan and synthesize multi-perspective research; use parallel agents only when authorized and verify findings against sources. | bulk | 48 | MIT |
-| [`treg`](../skills/treg/SKILL.md) | Use the Treg CLI or MCP catalog to discover, price and call authorized external tools with team-scoped credentials and a user-approved budget. | bulk | 48 | LicenseRef-Treg |
 | [`delegation`](../skills/delegation/SKILL.md) | Before spawning a subagent or dispatching a build, review or research, and before trusting its report: the brief, the delegate, parallel runs, the handoff. | bulk | 47 | MIT |
 | [`embedded-agents-agent-sdk`](../skills/embedded-agents-agent-sdk/SKILL.md) | Only when the Agent SDK is asked for, an agent needs Claude Code's own tools, or the app already runs it: embed Claude agents in a Next.js app with the Agent SDK. | bulk | 47 | MIT |
 | [`improve-codebase-architecture`](../skills/improve-codebase-architecture/SKILL.md) | Scan a codebase for deepening opportunities, present them as a visual HTML report, then grill through whichever one you pick. | bulk | 47 | MIT |

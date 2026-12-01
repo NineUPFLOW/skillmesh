@@ -2,7 +2,7 @@
 
 > SEO audits, content strategy, campaigns, analytics and growth experiments.
 
-[Back to the catalog](../README.md) · 292 skills
+[Back to the catalog](../README.md) · 288 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -240,7 +240,6 @@
 | [`google-analytics-automation`](../skills/google-analytics-automation/SKILL.md) | Automate Google Analytics tasks via Rube MCP (Composio): run reports, list accounts/properties, funnels, pivots, key events. Always search tools first for current schemas. | bulk | 53 | MIT |
 | [`seo-aeo-orchestrator`](../skills/seo-aeo-orchestrator/SKILL.md) | Runs an audit-first SEO/AEO growth workflow from project discovery through implementation, foundational content, measurement setup, deployment verification, and optional weekly mon | bulk | 53 | MIT |
 | [`ahrefs-research`](../skills/ahrefs-research/SKILL.md) | Use Ahrefs exports or an authorized connector to score competitor page gaps, qualify backlinks, cluster forum topics and find editorial fit. | bulk | 52 | MIT |
-| [`altorank`](../skills/altorank/SKILL.md) | Run AltoRank through its hosted MCP server: readiness audits, Search Console, keyword research, and SEO drafts into a review queue. | bulk | 52 | AGPL-3.0 |
 | [`awareness-stage-mapper`](../skills/awareness-stage-mapper/SKILL.md) | Map audience awareness stages to messaging strategy when planning a campaign, offer, or persuasion sequence. | bulk | 52 | MIT |
 | [`blitz-copy`](../skills/blitz-copy/SKILL.md) | Draft landing-page headlines, email openings, social hooks or titles using a hook, concrete surprise and relevant payoff. | bulk | 52 | MIT |
 | [`blitz-seo`](../skills/blitz-seo/SKILL.md) | Plan a 30-day SEO sprint for one existing commercial page with search-intent checks, relevant internal links, first-hand evidence and change tracking. | bulk | 52 | MIT |
@@ -257,10 +256,8 @@
 | [`growth-engine`](../skills/growth-engine/SKILL.md) | Motor de crescimento para produtos digitais -- growth hacking, SEO, ASO, viral loops, email marketing, CRM, referral programs e aquisicao organica. | bulk | 52 | MIT |
 | [`indexing-issue-auditor`](../skills/indexing-issue-auditor/SKILL.md) | High-level technical SEO and site architecture auditor. Invoke to scan local or live environments for indexing, crawl budget, and structural errors. | bulk | 52 | MIT |
 | [`kotler-macro-analyzer`](../skills/kotler-macro-analyzer/SKILL.md) | Professional PESTEL/SWOT analysis agent based on Kotler's methodology for strategic market audits. | bulk | 52 | MIT |
-| [`lead-signals`](../skills/lead-signals/SKILL.md) | Find and qualify public buying signals through Treg, rank fitting business accounts and optionally enrich authorized business contact information. | bulk | 52 | LicenseRef-Treg |
 | [`postel-writing`](../skills/postel-writing/SKILL.md) | Find posts going viral in the user's niche, write their own version in their voice for X (Twitter), LinkedIn, Bluesky or Mastodon, and schedule or publish it through the user's Pos | bulk | 52 | MIT |
 | [`product-analytics`](../skills/product-analytics/SKILL.md) | Adding analytics, session recordings, heatmaps, 'what did users do', Clarity or PostHog: behaviour analytics without analytics cookies, read back by the agent. | bulk | 52 | MIT |
-| [`rea-growth`](../skills/rea-growth/SKILL.md) | Analyze a company’s public growth and content through Treg, distinguish observations from hypotheses, and produce an evidence-linked playbook within an approved budget. | bulk | 52 | LicenseRef-Treg |
 | [`social-post-writer-seo`](../skills/social-post-writer-seo/SKILL.md) | Social Media Strategist and Content Writer. Creates clear, engaging social media posts for Instagram, LinkedIn, and Facebook. | bulk | 52 | MIT |
 | [`talivia-agent-kit`](../skills/talivia-agent-kit/SKILL.md) | Set up and verify Talivia revenue analytics through MCP, with explicit confirmation for website changes and payment attribution. | bulk | 52 | MIT |
 | [`telegram-channel-ads`](../skills/telegram-channel-ads/SKILL.md) | Vet and price ad posts in Telegram channels: reach benchmarks by size, topic and language, ad-network and channel-age checks, CPM and deletion-window math. | bulk | 52 | MIT |
@@ -284,7 +281,6 @@
 | [`boring-marketing-keyword-research`](../skills/boring-marketing-keyword-research/SKILL.md) | Organize search queries into topic families, intent and prioritized content briefs. | bulk | 49 | MIT |
 | [`co-marketing`](../skills/co-marketing/SKILL.md) | When the user wants to find co-marketing partners, plan joint campaigns, or brainstorm partnership opportunities. | bulk | 49 | MIT |
 | [`geo-platform-optimizer`](../skills/geo-platform-optimizer/SKILL.md) | Platform-specific AI search optimization — audit and optimize for Google AI Overviews, ChatGPT, Perplexity, Gemini, and Bing Copilot individually | bulk | 49 | MIT |
-| [`make-ugc`](../skills/make-ugc/SKILL.md) | Create original AI UGC-style product videos through Treg: research hooks, approve a licensed presenter and voice, generate clips, add captions and report costs. | bulk | 49 | LicenseRef-Treg |
 | [`product-marketing`](../skills/product-marketing/SKILL.md) | When the user wants to create or update their product marketing context document. | bulk | 49 | MIT |
 | [`product-marketing-context`](../skills/product-marketing-context/SKILL.md) | Create or update a reusable product marketing context document with positioning, audience, ICP, use cases, and messaging. Use at the start of a project to avoid repeating core mark | bulk | 49 | MIT |
 | [`seo-authority-builder`](../skills/seo-authority-builder/SKILL.md) | Analyzes content for E-E-A-T signals and suggests improvements to build authority and trust. Identifies missing credibility elements. Use PROACTIVELY for YMYL topics. | bulk | 49 | MIT |

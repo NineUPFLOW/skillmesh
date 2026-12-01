@@ -91,6 +91,33 @@ def clean_description(value: str) -> str:
     return truncate(text, 1024)
 
 
+PLACEHOLDER_LICENSES = {
+    "",
+    "complete terms in license.txt",
+    "see license",
+    "see license.txt",
+    "license",
+}
+
+ALLOWED_LICENSES = {
+    "mit", "mit-0", "apache-2.0", "bsd-2-clause", "bsd-3-clause", "isc",
+    "cc0-1.0", "cc-by-4.0", "cc-by-sa-4.0", "unlicense", "0bsd",
+}
+
+
+def license_allowed(name: str, fallback: str) -> tuple[bool, str]:
+    """Resolve a skill license and say whether it can be redistributed."""
+    text = (name or "").strip().lower()
+    if text in PLACEHOLDER_LICENSES:
+        text = (fallback or "").strip().lower()
+    if text in PLACEHOLDER_LICENSES:
+        return False, "unknown license"
+    parts = [p.strip() for p in text.replace("/", " or ").split(" or ")]
+    if parts and all(p in ALLOWED_LICENSES for p in parts):
+        return True, ""
+    return False, f"license not allowed: {name or fallback}"
+
+
 def build_skill(source: dict, path: str, raw: str, sha: str, license_ok: bool):
     """Return (skill_dict, None) or (None, reason)."""
     if len(raw) > 128 * 1024:
@@ -122,6 +149,11 @@ def build_skill(source: dict, path: str, raw: str, sha: str, license_ok: bool):
     license_name = str(meta.get("license") or source["license"]).strip()
     if not license_ok:
         return None, "no per-skill license file"
+    allowed, why = license_allowed(license_name, source["license"])
+    if not allowed:
+        return None, why
+    if license_name.strip().lower() in PLACEHOLDER_LICENSES:
+        license_name = source["license"]
 
     out_meta: dict = {"name": slug, "description": description, "license": license_name}
     for key in PRESERVED_KEYS:

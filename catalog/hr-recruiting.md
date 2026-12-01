@@ -2,7 +2,7 @@
 
 > Hiring pipelines, interviews, onboarding, performance and people ops.
 
-[Back to the catalog](../README.md) · 17 skills
+[Back to the catalog](../README.md) · 16 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -12,7 +12,6 @@
 | [`job-description-analyzer`](../skills/job-description-analyzer/SKILL.md) | Analyze job postings, calculate match scores, identify gaps, and create an application strategy. Use when the user shares a job description or asks to evaluate fit, match score, or | community | 71 | MIT |
 | [`onboarding-cro`](../skills/onboarding-cro/SKILL.md) | When the user wants to optimize post-signup onboarding, user activation, first-run experience, or time-to-value. Also use when the user mentions "onboarding flow," "activation rate | community | 71 | MIT |
 | [`workorai`](../skills/workorai/SKILL.md) | WorkorAI talent marketplace skill: candidate job search and employer hiring with white-box match explanations via the WorkorAI MCP server (https://workorai.com/mcp). Use when the u | community | 67 | MIT |
-| [`codebase-onboarding`](../skills/codebase-onboarding/SKILL.md) | Onboard a developer to a repository using Ontoly graph summaries. Use when asked to explain a new codebase, identify entrypoints, map packages, or suggest first files to inspect. | bulk | 64 | AGPL-3.0-only |
 | [`jobs-to-be-done-analyst`](../skills/jobs-to-be-done-analyst/SKILL.md) | Uncover the functional, emotional and social jobs a customer hires a product to do: progress state, hiring trigger, alternatives, success criteria, JTBD map. Use when you need to u | bulk | 62 | MIT |
 | [`onboarding-psychologist`](../skills/onboarding-psychologist/SKILL.md) | Design first-use and onboarding experiences that bring an early win, cut setup friction, build ownership and form habits through stable cues. Use when onboarding loses users early, | bulk | 62 | MIT |
 | [`wiki-onboarding`](../skills/wiki-onboarding/SKILL.md) | Generate two complementary onboarding documents that together give any engineer — from newcomer to principal — a complete understanding of a codebase. Use when user asks for onboar | bulk | 62 | MIT |

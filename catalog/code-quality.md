@@ -2,7 +2,7 @@
 
 > Code review, refactoring, linting, static analysis and maintainability.
 
-[Back to the catalog](../README.md) · 116 skills
+[Back to the catalog](../README.md) · 114 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -47,7 +47,6 @@
 | [`commit-work`](../skills/commit-work/SKILL.md) | Create high-quality git commits: review/stage intended changes, split into logical commits, and write clear commit messages (including Conventional Commits). Use when the user asks | community | 65 | MIT |
 | [`medchem`](../skills/medchem/SKILL.md) | Medicinal chemistry filters. Apply drug-likeness rules (Lipinski, Veber), PAINS filters, structural alerts, complexity metrics, for compound prioritization and library filtering. | community | 65 | MIT |
 | [`peer-review`](../skills/peer-review/SKILL.md) | Systematic peer review toolkit. Evaluate methodology, statistics, design, reproducibility, ethics, figure integrity, reporting standards, for manuscript and grant review across dis | community | 65 | MIT |
-| [`architecture-review`](../skills/architecture-review/SKILL.md) | Review repository architecture using Ontoly Software Graph and MCP capabilities. Use when asked to explain architecture, module boundaries, package topology, service ownership, or | bulk | 64 | AGPL-3.0-only |
 | [`codex-review`](../skills/codex-review/SKILL.md) | Professional code review with auto CHANGELOG generation, integrated with Codex AI | community | 64 | MIT |
 | [`review-response-generator`](../skills/review-response-generator/SKILL.md) | Review Response Generator. Use when working with review text and verified business context. | bulk | 64 | MIT |
 | [`closed-loop-delivery`](../skills/closed-loop-delivery/SKILL.md) | Use when a coding task must be completed against explicit acceptance criteria with minimal user re-intervention across implementation, review feedback, deployment, and runtime veri | bulk | 62 | MIT |
@@ -85,7 +84,6 @@
 | [`sharp-edges`](../skills/sharp-edges/SKILL.md) | Review misuse-prone security APIs, configuration defaults, cryptographic interfaces and authentication ergonomics; verify concrete failure paths and version assumptions. | bulk | 55 | MIT |
 | [`thick-client`](../skills/thick-client/SKILL.md) | Authorized security testing of desktop thick clients: local storage, update channels, IPC, traffic interception, and client-side trust-boundary review. | bulk | 55 | MIT |
 | [`ui-lint`](../skills/ui-lint/SKILL.md) | Quick automated lint — detects common design system violations in seconds | bulk | 55 | MIT |
-| [`google-code-review`](../skills/google-code-review/SKILL.md) | Review code or prepare a change for review using Google's engineering practices: reviewer and author modes, severity labels, CL descriptions, review speed and pushback. | bulk | 54 | CC-BY-3.0 |
 | [`complexity-cuts`](../skills/complexity-cuts/SKILL.md) | Lower Big-O on existing code via a one-transformation-at-a-time playbook with verify-revert-stop. For new code use lemmaly; for math-level wins escalate to mathguard. | bulk | 53 | Apache-2.0 |
 | [`macos-menubar-tuist-app`](../skills/macos-menubar-tuist-app/SKILL.md) | Build, refactor, or review SwiftUI macOS menubar apps that use Tuist. | bulk | 53 | MIT |
 | [`maintain-codex-wiki`](../skills/maintain-codex-wiki/SKILL.md) | Maintain a review-first engineering wiki with provenance, citation-aware queries, explicit capture and promotion, and deterministic checks. | bulk | 53 | MIT |

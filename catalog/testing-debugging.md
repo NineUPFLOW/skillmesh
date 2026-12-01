@@ -2,7 +2,7 @@
 
 > Unit, integration and e2e tests, TDD, flaky tests, debugging and profiling.
 
-[Back to the catalog](../README.md) · 130 skills
+[Back to the catalog](../README.md) · 127 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -104,9 +104,6 @@
 | [`os-scripting`](../skills/os-scripting/SKILL.md) | Operating system and shell scripting troubleshooting workflow for Linux, macOS, and Windows. Covers bash scripting, system administration, debugging, and automation. | bulk | 55 | MIT |
 | [`testing-qa`](../skills/testing-qa/SKILL.md) | Comprehensive testing and QA workflow covering unit testing, integration testing, E2E testing, browser automation, and quality assurance. | bulk | 55 | MIT |
 | [`unit-testing-test-generate`](../skills/unit-testing-test-generate/SKILL.md) | Generate comprehensive, maintainable unit tests across languages with strong coverage and edge case focus. | bulk | 55 | MIT |
-| [`agent-qa-authoring`](../skills/agent-qa-authoring/SKILL.md) | Create, edit, validate, and run Agent QA tests, suites, and hooks through MCP or CLI while preserving canonical IDs and schema contracts. | bulk | 54 | FSL-1.1-ALv2 |
-| [`agent-qa-debug-fix`](../skills/agent-qa-debug-fix/SKILL.md) | Debug, patch, and verify failed Agent QA runs from MCP evidence, artifacts, logs, and local code without hiding product or infrastructure defects. | bulk | 54 | FSL-1.1-ALv2 |
-| [`agent-qa-result-triage`](../skills/agent-qa-result-triage/SKILL.md) | Triage failed Agent QA runs with MCP evidence, artifacts, logs, fixed failure categories, confidence, and actionable next steps. | bulk | 54 | FSL-1.1-ALv2 |
 | [`debugger`](../skills/debugger/SKILL.md) | Debugging specialist for errors, test failures, and unexpected behavior. Use proactively when encountering any issues. | community | 54 | MIT |
 | [`debugging-toolkit-smart-debug`](../skills/debugging-toolkit-smart-debug/SKILL.md) | Diagnose failures from reproduction steps, traces, logs and code; test hypotheses and verify a scoped fix without inventing production evidence. | bulk | 54 | MIT |
 | [`error-diagnostics-smart-debug`](../skills/error-diagnostics-smart-debug/SKILL.md) | Diagnose failures from reproduction steps, traces, logs and code; test hypotheses and verify a scoped fix without inventing production evidence. | bulk | 54 | MIT |

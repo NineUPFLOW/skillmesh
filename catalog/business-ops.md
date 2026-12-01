@@ -2,7 +2,7 @@
 
 > Process design, SOPs, vendor management, support and internal tooling.
 
-[Back to the catalog](../README.md) · 125 skills
+[Back to the catalog](../README.md) · 124 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -123,7 +123,6 @@
 | [`darpa-audit`](../skills/darpa-audit/SKILL.md) | Stress-test a startup or product idea against the Heilmeier Catechism before you build: 5 forcing prompts, assumption labels, and a SURVIVES or DOES NOT SURVIVE verdict. | bulk | 54 | MIT |
 | [`harvey-specter`](../skills/harvey-specter/SKILL.md) | Prepare negotiations, difficult conversations, and leadership replies with evidence, clear boundaries, relationship-aware tone, and Harvey Specter-inspired composure. | bulk | 54 | MIT |
 | [`master-pitcher`](../skills/master-pitcher/SKILL.md) | Audit, draft or roast a pitch deck against a VC's 3-minute scan: 18 checks across 6 dimensions, a score out of 18, ranked fixes and placement violations. | bulk | 54 | MIT |
-| [`recruit`](../skills/recruit/SKILL.md) | Turn a job description into an evidence-linked candidate shortlist through Treg, with job-related ranking and optional authorized business contact enrichment. | bulk | 54 | LicenseRef-Treg |
 | [`second-deposit-igaming`](../skills/second-deposit-igaming/SKILL.md) | Explore local casino deposit exports with heuristic signals and descriptive comparisons. Sensitive player data; contact lists and country-rule use require separate operator verific | bulk | 54 | MIT |
 | [`outreachgenie-list-audit`](../skills/outreachgenie-list-audit/SKILL.md) | Audit saved OutreachGenie prospect lists against an outreach flow for missing template values, text limits and incomplete collection, using read-only MCP snapshots and local report | bulk | 53 | MIT |
 | [`customer-support`](../skills/customer-support/SKILL.md) | Elite AI-powered customer support specialist mastering conversational AI, automated ticketing, sentiment analysis, and omnichannel support experiences. | bulk | 52 | MIT |

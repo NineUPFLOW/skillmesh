@@ -2,7 +2,7 @@
 
 > Literature review, competitive analysis, data analysis and evidence gathering.
 
-[Back to the catalog](../README.md) · 161 skills
+[Back to the catalog](../README.md) · 159 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -74,7 +74,6 @@
 | [`scikit-bio`](../skills/scikit-bio/SKILL.md) | Biological data toolkit. Sequence analysis, alignments, phylogenetic trees, diversity metrics (alpha/beta, UniFrac), ordination (PCoA), PERMANOVA, FASTA/Newick I/O, for microbiome | community | 65 | MIT |
 | [`competitor-summary-report-creator`](../skills/competitor-summary-report-creator/SKILL.md) | Competitor Summary Report Creator. Use when working with competitor names or URLs and evidence to summarize. | bulk | 64 | MIT |
 | [`context7-auto-research`](../skills/context7-auto-research/SKILL.md) | Automatically fetch latest library/framework documentation for Claude Code via Context7 API | community | 64 | MIT |
-| [`dependency-analysis`](../skills/dependency-analysis/SKILL.md) | Analyze internal and package dependencies using Ontoly graph traversal. Use when asked which modules, packages, services, or files depend on each other. | bulk | 64 | AGPL-3.0-only |
 | [`domain-comparison-report-tool`](../skills/domain-comparison-report-tool/SKILL.md) | Domain Comparison Report Tool. Use when working with two or more domains with dated comparable metrics. | bulk | 64 | MIT |
 | [`local-citation-finder`](../skills/local-citation-finder/SKILL.md) | Local Citation Finder. Use when working with business category and service location. | bulk | 64 | MIT |
 | [`product-strategist`](../skills/product-strategist/SKILL.md) | Strategic product leadership toolkit for Head of Product including OKR cascade generation, market analysis, vision setting, and team scaling. Use for strategic planning, goal align | community | 64 | MIT |
@@ -94,7 +93,6 @@
 | [`jev-social`](../skills/jev-social/SKILL.md) | Run read-only, browser-grounded Instagram, TikTok, or LinkedIn research through Jev routing and socai CLI, returning source-linked evidence and reports. | bulk | 60 | MIT |
 | [`linkdigest-social-link-reader`](../skills/linkdigest-social-link-reader/SKILL.md) | Read one public Xiaohongshu, Douyin, TikTok, YouTube, X or WeChat article link into text an agent can use (transcript, image text, key points) via the LinkDigest API or MCP server. | bulk | 60 | MIT |
 | [`papers-skill`](../skills/papers-skill/SKILL.md) | Skill for academic research workflows: search Semantic Scholar (200M+ papers), inspect citations, download arXiv PDFs, and extract PDF text. Bundles a self-contained Python CLI. | bulk | 60 | MIT |
-| [`system-prompt-lookup`](../skills/system-prompt-lookup/SKILL.md) | Checks what a shipped AI product's system prompt and tool schema actually say, by reading a dated archive of captured prompts instead of recalling them. Use before asserting or acc | bulk | 60 | AGPL-3.0 |
 | [`deep-research-framework`](../skills/deep-research-framework/SKILL.md) | Framework for deep research reports: define the question and tier sources first, cross-verify, then write conclusion-first reports with explicit uncertainty statements. Use when th | bulk | 59 | MIT |
 | [`performance-profiling`](../skills/performance-profiling/SKILL.md) | Performance profiling principles. Measurement, analysis, and optimization techniques. | community | 59 | MIT |
 | [`scientific-critical-thinking`](../skills/scientific-critical-thinking/SKILL.md) | Evaluate research rigor. Assess methodology, experimental design, statistical validity, biases, confounding, evidence quality (GRADE, Cochrane ROB), for critical analysis of scient | community | 59 | MIT |

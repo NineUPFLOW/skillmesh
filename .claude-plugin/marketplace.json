@@ -10,7 +10,7 @@
   "plugins": [
     {
       "name": "skillmesh-agents-orchestration",
-      "description": "Agents & Orchestration: 306 skills. Multi-agent systems, delegation, handoffs, subagents, MCP servers and agent runtimes.",
+      "description": "Agents & Orchestration: 304 skills. Multi-agent systems, delegation, handoffs, subagents, MCP servers and agent runtimes.",
       "source": "./",
       "strict": false,
       "skills": [
@@ -240,7 +240,6 @@
         "./skills/parallel-feature-development",
         "./skills/parallel-search-mcp",
         "./skills/pi-delegate",
-        "./skills/pilot-protocol",
         "./skills/piloterr-mcp",
         "./skills/pipecat-friday-agent",
         "./skills/plugin-forge",
@@ -300,7 +299,6 @@
         "./skills/tool-design",
         "./skills/tool-use-guardian",
         "./skills/tree-ring-memory",
-        "./skills/treg",
         "./skills/triage",
         "./skills/unified-ai-gateway",
         "./skills/unship",
@@ -324,7 +322,7 @@
     },
     {
       "name": "skillmesh-prompt-engineering",
-      "description": "Prompt & Skill Engineering: 144 skills. Writing prompts, designing skills, evaluation of instructions, context engineering.",
+      "description": "Prompt & Skill Engineering: 142 skills. Writing prompts, designing skills, evaluation of instructions, context engineering.",
       "source": "./",
       "strict": false,
       "skills": [
@@ -349,7 +347,6 @@
         "./skills/claude-ally-health",
         "./skills/claude-d3js-skill",
         "./skills/claude-win11-speckit-update-skill",
-        "./skills/codex-fable5",
         "./skills/command-development",
         "./skills/context-engineering",
         "./skills/context-manager",
@@ -379,7 +376,6 @@
         "./skills/internal-comms",
         "./skills/internal-comms-anthropic",
         "./skills/internal-comms-community",
-        "./skills/jev-memory",
         "./skills/junit-5-skill",
         "./skills/kpi-dashboard-design",
         "./skills/lamindb",
@@ -476,7 +472,7 @@
     },
     {
       "name": "skillmesh-llm-ops",
-      "description": "LLM Ops: 136 skills. Model serving, fine-tuning, inference cost, evals, observability and guardrails.",
+      "description": "LLM Ops: 135 skills. Model serving, fine-tuning, inference cost, evals, observability and guardrails.",
       "source": "./",
       "strict": false,
       "skills": [
@@ -486,7 +482,6 @@
         "./skills/ai-ml",
         "./skills/ai-release-hunter",
         "./skills/application-performance-performance-optimization",
-        "./skills/ax-extract-workflow",
         "./skills/azure-ai-openai-dotnet",
         "./skills/bifrost-gateway",
         "./skills/clarity-gate",
@@ -620,7 +615,7 @@
     },
     {
       "name": "skillmesh-frontend-web",
-      "description": "Frontend & Web Apps: 159 skills. React, Vue, Svelte, Next.js, CSS, accessibility and browser performance.",
+      "description": "Frontend & Web Apps: 158 skills. React, Vue, Svelte, Next.js, CSS, accessibility and browser performance.",
       "source": "./",
       "strict": false,
       "skills": [
@@ -772,7 +767,6 @@
         "./skills/vercel-react-view-transitions",
         "./skills/vibe-code-cleanup",
         "./skills/visual-edit-precision",
-        "./skills/web-access",
         "./skills/web-artifacts-builder",
         "./skills/web-component-design",
         "./skills/web-design-system",
@@ -1073,7 +1067,7 @@
     },
     {
       "name": "skillmesh-code-quality",
-      "description": "Code Quality & Review: 116 skills. Code review, refactoring, linting, static analysis and maintainability.",
+      "description": "Code Quality & Review: 114 skills. Code review, refactoring, linting, static analysis and maintainability.",
       "source": "./",
       "strict": false,
       "skills": [
@@ -1084,7 +1078,6 @@
         "./skills/andrej-karpathy",
         "./skills/apify-actor-development",
         "./skills/architect-review",
-        "./skills/architecture-review",
         "./skills/ask-copilot",
         "./skills/babysit-pr",
         "./skills/behavioral-modes",
@@ -1137,7 +1130,6 @@
         "./skills/github-pr-review",
         "./skills/github-pr-reviewer",
         "./skills/gitlab-mr-reviewer",
-        "./skills/google-code-review",
         "./skills/hig-components-controls",
         "./skills/independent-review",
         "./skills/iterate",
@@ -1197,16 +1189,13 @@
     },
     {
       "name": "skillmesh-testing-debugging",
-      "description": "Testing & Debugging: 130 skills. Unit, integration and e2e tests, TDD, flaky tests, debugging and profiling.",
+      "description": "Testing & Debugging: 127 skills. Unit, integration and e2e tests, TDD, flaky tests, debugging and profiling.",
       "source": "./",
       "strict": false,
       "skills": [
         "./skills/ab-test-setup",
         "./skills/ab-testing",
         "./skills/adaptyv",
-        "./skills/agent-qa-authoring",
-        "./skills/agent-qa-debug-fix",
-        "./skills/agent-qa-result-triage",
         "./skills/agentic-test-audit",
         "./skills/agentic-verify",
         "./skills/ai-prompt-regression-testing",
@@ -1866,7 +1855,7 @@
     },
     {
       "name": "skillmesh-security",
-      "description": "Security: 264 skills. AppSec, threat modeling, pentesting, secrets, supply chain and compliance hardening.",
+      "description": "Security: 263 skills. AppSec, threat modeling, pentesting, secrets, supply chain and compliance hardening.",
       "source": "./",
       "strict": false,
       "skills": [
@@ -1923,7 +1912,6 @@
         "./skills/cross-chain-relayer-audit",
         "./skills/cve-remediation-factory",
         "./skills/cyber-audit",
-        "./skills/darkmoon-pentest",
         "./skills/dast-scanning",
         "./skills/dependency-management-deps-audit",
         "./skills/dependency-scanning",
@@ -2206,7 +2194,7 @@
     },
     {
       "name": "skillmesh-marketing-seo",
-      "description": "Marketing & SEO: 292 skills. SEO audits, content strategy, campaigns, analytics and growth experiments.",
+      "description": "Marketing & SEO: 288 skills. SEO audits, content strategy, campaigns, analytics and growth experiments.",
       "source": "./",
       "strict": false,
       "skills": [
@@ -2220,7 +2208,6 @@
         "./skills/ai-seo-report",
         "./skills/ai-snippet-generator",
         "./skills/aiseotracker",
-        "./skills/altorank",
         "./skills/analytics",
         "./skills/analytics-product",
         "./skills/analytics-tracking",
@@ -2359,7 +2346,6 @@
         "./skills/kotler-macro-analyzer",
         "./skills/landing-page-design",
         "./skills/landing-page-generator",
-        "./skills/lead-signals",
         "./skills/link-relevance-evaluator",
         "./skills/link-source-categorizer",
         "./skills/link-toxicity-checker",
@@ -2371,7 +2357,6 @@
         "./skills/lognorm",
         "./skills/long-tail-keyword-generator",
         "./skills/lurkapi-ad-research",
-        "./skills/make-ugc",
         "./skills/marketing-demand-acquisition",
         "./skills/marketing-ideas",
         "./skills/marketing-mindset",
@@ -2414,7 +2399,6 @@
         "./skills/pymatgen",
         "./skills/ranking-opportunity-finder",
         "./skills/ranking-progress-tracker",
-        "./skills/rea-growth",
         "./skills/readability-enhancer",
         "./skills/readability-score-calculator",
         "./skills/reddit-serp",
@@ -2635,7 +2619,7 @@
     },
     {
       "name": "skillmesh-research-analysis",
-      "description": "Research & Analysis: 161 skills. Literature review, competitive analysis, data analysis and evidence gathering.",
+      "description": "Research & Analysis: 159 skills. Literature review, competitive analysis, data analysis and evidence gathering.",
       "source": "./",
       "strict": false,
       "skills": [
@@ -2670,7 +2654,6 @@
         "./skills/deep-research-notebooklm",
         "./skills/deepapi",
         "./skills/denario",
-        "./skills/dependency-analysis",
         "./skills/detect-ai-text",
         "./skills/domain-comparison-report-tool",
         "./skills/dotnet-reverse",
@@ -2784,7 +2767,6 @@
         "./skills/stride-analysis-patterns",
         "./skills/survey-generator",
         "./skills/sybil-glm53-offload-setup",
-        "./skills/system-prompt-lookup",
         "./skills/team-composition-analysis",
         "./skills/tradeoff-analysis",
         "./skills/variant-analysis",
@@ -2804,7 +2786,7 @@
     },
     {
       "name": "skillmesh-business-ops",
-      "description": "Business & Operations: 125 skills. Process design, SOPs, vendor management, support and internal tooling.",
+      "description": "Business & Operations: 124 skills. Process design, SOPs, vendor management, support and internal tooling.",
       "source": "./",
       "strict": false,
       "skills": [
@@ -2910,7 +2892,6 @@
         "./skills/purchase-accounting",
         "./skills/receipt-accounting",
         "./skills/recognition-rewards",
-        "./skills/recruit",
         "./skills/recruitment-pipeline",
         "./skills/remote-work-tracker",
         "./skills/reports-analytics",
@@ -2980,7 +2961,7 @@
     },
     {
       "name": "skillmesh-workflow-automation",
-      "description": "Workflow Automation: 130 skills. n8n, Zapier, Make, cron jobs, webhooks and glue code between services.",
+      "description": "Workflow Automation: 129 skills. n8n, Zapier, Make, cron jobs, webhooks and glue code between services.",
       "source": "./",
       "strict": false,
       "skills": [
@@ -3089,7 +3070,6 @@
         "./skills/sendgrid-automation",
         "./skills/sentry-automation",
         "./skills/skeleton-first",
-        "./skills/skyvern-browser-automation",
         "./skills/slack-automation",
         "./skills/slack-channel-monitor",
         "./skills/slack-standup-digest",
@@ -3118,7 +3098,7 @@
     },
     {
       "name": "skillmesh-productivity",
-      "description": "Productivity: 357 skills. Note-taking, task management, personal knowledge and focus systems.",
+      "description": "Productivity: 351 skills. Note-taking, task management, personal knowledge and focus systems.",
       "source": "./",
       "strict": false,
       "skills": [
@@ -3193,7 +3173,6 @@
         "./skills/doc",
         "./skills/doc2math",
         "./skills/docx",
-        "./skills/docx-official",
         "./skills/domain-driven-design",
         "./skills/domain-name-brainstormer",
         "./skills/dx-optimizer",
@@ -3348,11 +3327,8 @@
         "./skills/outlook-calendar-automation",
         "./skills/party-planning",
         "./skills/pdf",
-        "./skills/pdf-anthropic",
         "./skills/pdf-conversion-router",
         "./skills/pdf-fill-studio",
-        "./skills/pdf-official",
-        "./skills/pdf-processing",
         "./skills/pdf-processing-pro",
         "./skills/performance-optimizer",
         "./skills/personal-tool-builder",
@@ -3371,7 +3347,6 @@
         "./skills/pptx",
         "./skills/pptx-deck-context",
         "./skills/pptx-deck-creation",
-        "./skills/pptx-official",
         "./skills/pptx-posters",
         "./skills/pptx-quality-gates",
         "./skills/pptx-reference-deck-analysis",
@@ -3476,7 +3451,6 @@
         "./skills/windows-shell-reliability",
         "./skills/workflow-yylo",
         "./skills/xlsx",
-        "./skills/xlsx-official",
         "./skills/yeet",
         "./skills/zustand-store-ts"
       ]
@@ -3585,11 +3559,10 @@
     },
     {
       "name": "skillmesh-hr-recruiting",
-      "description": "HR & Recruiting: 17 skills. Hiring pipelines, interviews, onboarding, performance and people ops.",
+      "description": "HR & Recruiting: 16 skills. Hiring pipelines, interviews, onboarding, performance and people ops.",
       "source": "./",
       "strict": false,
       "skills": [
-        "./skills/codebase-onboarding",
         "./skills/cover-letter-generator",
         "./skills/developer-onboarding",
         "./skills/event-sourcing-architect",

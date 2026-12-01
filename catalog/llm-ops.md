@@ -2,7 +2,7 @@
 
 > Model serving, fine-tuning, inference cost, evals, observability and guardrails.
 
-[Back to the catalog](../README.md) · 136 skills
+[Back to the catalog](../README.md) · 135 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -74,7 +74,6 @@
 | [`openai-docs`](../skills/openai-docs/SKILL.md) | Use when the user asks how to build with OpenAI products or APIs and needs up-to-date official documentation with citations (for example: Codex, Responses API, Chat Completions, Ap | community | 72 | MIT |
 | [`rag-milvus`](../skills/rag-milvus/SKILL.md) | Builds and evaluates persistent document retrieval with Milvus and Milvus Lite. Use when implementing semantic search, metadata-filtered RAG, repeatable ingestion, or moving a loca | community | 71 | MIT |
 | [`advanced-evaluation`](../skills/advanced-evaluation/SKILL.md) | Design LLM-as-judge rubrics, direct scores and pairwise comparisons. Use for judge models, evals, position bias and calibration against human labels. | bulk | 70 | MIT |
-| [`ax-extract-workflow`](../skills/ax-extract-workflow/SKILL.md) | Reconstruct workflow behind a past coding-agent artifact using local ax sessions/commits/skills/tool traces. Use when asked how X was built. | bulk | 70 | AGPL-3.0-only |
 | [`fine-tuning-axolotl`](../skills/fine-tuning-axolotl/SKILL.md) | Expert guidance for fine-tuning LLMs with Axolotl - YAML configs, 100+ models, LoRA/QLoRA, DPO/KTO/ORPO/GRPO, multimodal support | community | 70 | MIT |
 | [`model-architecture-mamba`](../skills/model-architecture-mamba/SKILL.md) | State-space model with O(n) complexity vs Transformers' O(n²). 5× faster inference, million-token sequences, no KV cache. Selective SSM with hardware-aware design. Mamba-1 (d_state | community | 70 | MIT |
 | [`model-architecture-rwkv`](../skills/model-architecture-rwkv/SKILL.md) | RNN+Transformer hybrid with O(n) inference. Linear time, infinite context, no KV cache. Train like GPT (parallel), infer like RNN (sequential). Linux Foundation AI project. Product | community | 70 | MIT |

@@ -6,7 +6,7 @@
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
-| [`slack-gif-creator`](../skills/slack-gif-creator/SKILL.md) | Knowledge and utilities for creating animated GIFs optimized for Slack. Provides constraints, validation tools, and animation concepts. Use when users request animated GIFs for Sla | core | 93 | Complete terms in LICENSE.txt |
+| [`slack-gif-creator`](../skills/slack-gif-creator/SKILL.md) | Knowledge and utilities for creating animated GIFs optimized for Slack. Provides constraints, validation tools, and animation concepts. Use when users request animated GIFs for Sla | core | 93 | Apache-2.0 |
 | [`data-processing-nemo-curator`](../skills/data-processing-nemo-curator/SKILL.md) | GPU-accelerated data curation for LLM training. Supports text/image/video/audio. Features fuzzy deduplication (16× faster), quality filtering (30+ heuristics), semantic deduplicati | community | 80 | MIT |
 | [`generate-image`](../skills/generate-image/SKILL.md) | Generate or edit images using AI models (FLUX, Gemini). Use for general-purpose image generation including photos, illustrations, artwork, visual assets, concept art, and any image | community | 80 | MIT |
 | [`histolab`](../skills/histolab/SKILL.md) | Digital pathology image processing toolkit for whole slide images (WSI). Use this skill when working with histopathology slides, processing H&E or IHC stained tissue images, extrac | community | 80 | MIT |

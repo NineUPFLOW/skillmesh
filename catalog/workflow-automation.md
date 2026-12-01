@@ -2,7 +2,7 @@
 
 > n8n, Zapier, Make, cron jobs, webhooks and glue code between services.
 
-[Back to the catalog](../README.md) · 130 skills
+[Back to the catalog](../README.md) · 129 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -71,7 +71,6 @@
 | [`postman-newman-automation`](../skills/postman-newman-automation/SKILL.md) | Generate Newman CLI commands, configuration files, Jenkins pipeline scripts, and shell automation for running Postman collections in CI/CD or local environments. | bulk | 55 | MIT |
 | [`reverse-browser-automation`](../skills/reverse-browser-automation/SKILL.md) | Automate browsers (Playwright) and Windows desktop applications (UI automation) for reverse-engineering evidence collection, UI-driven workflows, and network observation during ana | bulk | 55 | MIT |
 | [`runapi-cli`](../skills/runapi-cli/SKILL.md) | Generate AI images, videos, and music/audio from agents using the RunAPI CLI. | bulk | 55 | Apache-2.0 |
-| [`skyvern-browser-automation`](../skills/skyvern-browser-automation/SKILL.md) | AI-powered browser automation — navigate sites, fill forms, extract structured data, log in with stored credentials, and build reusable workflows. | bulk | 55 | AGPL-3.0 |
 | [`tmux`](../skills/tmux/SKILL.md) | Expert tmux session, window, and pane management for terminal multiplexing, persistent remote workflows, and shell scripting automation. | bulk | 55 | MIT |
 | [`ddd-context-mapping`](../skills/ddd-context-mapping/SKILL.md) | Map relationships between bounded contexts and define integration contracts using DDD context mapping patterns. | bulk | 54 | MIT |
 | [`skeleton-first`](../skills/skeleton-first/SKILL.md) | Prove a data/AI/agent workflow end to end on a tiny sample, find cheap wins, then scale in cost-gated steps within budget. | bulk | 54 | MIT |

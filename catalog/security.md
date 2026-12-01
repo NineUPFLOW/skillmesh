@@ -2,7 +2,7 @@
 
 > AppSec, threat modeling, pentesting, secrets, supply chain and compliance hardening.
 
-[Back to the catalog](../README.md) · 264 skills
+[Back to the catalog](../README.md) · 263 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -223,7 +223,6 @@
 | [`vibe-code-auditor`](../skills/vibe-code-auditor/SKILL.md) | Audit rapidly generated or AI-produced code for structural flaws, fragility, and production risks. | bulk | 55 | MIT |
 | [`bug-bounty`](../skills/bug-bounty/SKILL.md) | Complete bug bounty workflow | bulk | 54 | MIT |
 | [`cloudflare-security-audit`](../skills/cloudflare-security-audit/SKILL.md) | Audit authorized codebases for exploitable vulnerabilities using scoped reconnaissance, adversarial review, validation, and structured reporting. | bulk | 54 | MIT |
-| [`darkmoon-pentest`](../skills/darkmoon-pentest/SKILL.md) | Start, follow and triage authorized autonomous AI pentest runs on a self-hosted Darkmoon Pro instance through its MCP server. | bulk | 54 | GPL-3.0-only |
 | [`fsi-compliance-checker`](../skills/fsi-compliance-checker/SKILL.md) | Maps code, architecture, and infrastructure changes to specific control IDs in PCI-DSS v4.0.1 and MAS TRM (Singapore financial regulator), producing an audit-traceable findings rep | bulk | 54 | MIT |
 | [`hunt-brute-force`](../skills/hunt-brute-force/SKILL.md) | Hunt Missing/Weak Rate Limiting | bulk | 54 | MIT |
 | [`hunt-forgot-password`](../skills/hunt-forgot-password/SKILL.md) | Hunt Forgot Password / Account Recovery Authentication Flaws | bulk | 54 | MIT |

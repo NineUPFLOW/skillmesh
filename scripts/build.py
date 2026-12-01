@@ -126,6 +126,18 @@ def entry(skill: dict) -> dict:
     }
 
 
+def license_cell(counts: dict[str, int], keep: int = 2) -> str:
+    ranked = sorted(counts.items(), key=lambda kv: -kv[1])
+    shown = ", ".join(name for name, _ in ranked[:keep])
+    rest = len(ranked) - keep
+    return f"{shown} +{rest}" if rest > 0 else shown
+
+
+def bar(value: int, peak: int, width: int = 14) -> str:
+    filled = max(1, round(value / peak * width)) if peak else 0
+    return "█" * filled + "░" * (width - filled)
+
+
 def render_readme(skills: list[dict], stats: dict, cfg: dict, featured: list[dict], lang: str = "en") -> str:
     name = "README.template.md" if lang == "en" else f"README.{lang}.template.md"
     tpl = (CONFIG_DIR / name).read_text(encoding="utf-8")
@@ -139,19 +151,21 @@ def render_readme(skills: list[dict], stats: dict, cfg: dict, featured: list[dic
     for s in skills:
         counts[s["category"]] = counts.get(s["category"], 0) + 1
 
+    peak = max(counts.values()) if counts else 0
     cat_rows = []
-    for slug, cat in cats.items():
+    for slug, cat in sorted(cats.items(), key=lambda kv: -counts.get(kv[0], 0)):
         if not counts.get(slug):
             continue
         cat_rows.append(
-            f"| {cat['emoji']} [{tr(cat, 'title')}](catalog/{slug}.md) | {counts[slug]} | {tr(cat, 'blurb')} |"
+            f"| {cat['emoji']} [{tr(cat, 'title')}](catalog/{slug}.md) | `{bar(counts[slug], peak)}` {counts[slug]} "
+            f"| {tr(cat, 'blurb')} |"
         )
 
     feat_rows = []
     for s in featured:
         feat_rows.append(
-            f"| [`{s['name']}`](skills/{s['name']}/SKILL.md) | {clip(s['description'], 150)} | "
-            f"{cats[s['category']]['emoji']} {tr(cats[s['category']], 'title')} | {s['tier']} |"
+            f"| [`{s['name']}`](skills/{s['name']}/SKILL.md) | {clip(s['description'], 160)} | "
+            f"{cats[s['category']]['emoji']} {tr(cats[s['category']], 'title')} | {s['quality']} |"
         )
 
     recent = sorted(skills, key=lambda s: (s["updated"], s["quality"]), reverse=True)[:12]
@@ -164,13 +178,16 @@ def render_readme(skills: list[dict], stats: dict, cfg: dict, featured: list[dic
     for s in skills:
         if not s["source"]:
             continue
-        row = sources.setdefault(s["source"], {"count": 0, "license": set(), "tier": s["tier"]})
+        row = sources.setdefault(s["source"], {"count": 0, "license": {}, "tier": s["tier"]})
         row["count"] += 1
-        row["license"].add(s["license"] or "—")
+        name = s["license"] or "—"
+        row["license"][name] = row["license"].get(name, 0) + 1
+    src_peak = max((r["count"] for r in sources.values()), default=0)
     src_rows = []
     for repo, row in sorted(sources.items(), key=lambda kv: -kv[1]["count"]):
         src_rows.append(
-            f"| [{repo}](https://github.com/{repo}) | {row['count']} | {', '.join(sorted(row['license']))} | {row['tier']} |"
+            f"| [{repo}](https://github.com/{repo}) | `{bar(row['count'], src_peak)}` {row['count']} "
+            f"| {license_cell(row['license'])} | {row['tier']} |"
         )
 
     values = {
@@ -179,7 +196,8 @@ def render_readme(skills: list[dict], stats: dict, cfg: dict, featured: list[dic
         "FEATURED_TABLE": "\n".join(feat_rows),
         "NEW_TABLE": "\n".join(new_rows),
         "SOURCE_TABLE": "\n".join(src_rows),
-        "TOTAL": str(len(skills)),
+        "TOTAL": f"{len(skills):,}",
+        "SOURCES": str(len(sources)),
         "CATEGORIES": str(len(counts)),
         "UPDATED": GEN[:10],
         "REPO": REPO,
@@ -390,6 +408,7 @@ def compute_stats(skills: list[dict], previous: dict) -> dict:
         "generated_at": GEN,
         "skills": len(skills),
         "categories": len({s["category"] for s in skills}),
+        "sources": len({s["source"] for s in skills if s["source"]}),
         "by_tier": count("tier"),
         "by_category": count("category"),
         "by_license": count("license"),

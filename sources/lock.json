@@ -2,49 +2,49 @@
   "agentic-awesome-skills": {
     "repo": "sickn33/agentic-awesome-skills",
     "commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
-    "skills": 2591,
-    "synced_at": "2026-12-01T09:35:40Z"
+    "skills": 2569,
+    "synced_at": "2026-12-01T09:49:27Z"
   },
   "anthropic": {
     "repo": "anthropics/skills",
     "commit": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
     "skills": 15,
-    "synced_at": "2026-12-01T09:35:35Z"
+    "synced_at": "2026-12-01T09:49:23Z"
   },
   "claude-code-templates": {
     "repo": "davila7/claude-code-templates",
     "commit": "c7f288da88abab61042c9f583fb232f039dca877",
-    "skills": 840,
-    "synced_at": "2026-12-01T09:35:38Z"
+    "skills": 833,
+    "synced_at": "2026-12-01T09:49:26Z"
   },
   "dietrichgebert-ponytail": {
     "repo": "DietrichGebert/ponytail",
     "commit": "ebd8654c2c627f721eb8f9c0d1bd4090a29f9e10",
     "skills": 6,
-    "synced_at": "2026-12-01T09:35:42Z"
+    "synced_at": "2026-12-01T09:49:30Z"
   },
   "nextlevelbuilder-ui-ux-pro-max-skill": {
     "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
     "commit": "8dcc92c1970fa40d204dcdcce42bda9862371501",
     "skills": 7,
-    "synced_at": "2026-12-01T09:35:43Z"
+    "synced_at": "2026-12-01T09:49:31Z"
   },
   "openhands": {
     "repo": "OpenHands/extensions",
     "commit": "8a97e9b908611c9f79ff150ff5ff7a3951602908",
     "skills": 92,
-    "synced_at": "2026-12-01T09:35:34Z"
+    "synced_at": "2026-12-01T09:49:22Z"
   },
   "superpowers": {
     "repo": "obra/superpowers",
     "commit": "22f0b463e7a5e579904dd6211a520321035526f7",
     "skills": 15,
-    "synced_at": "2026-12-01T09:35:36Z"
+    "synced_at": "2026-12-01T09:49:24Z"
   },
   "wshobson": {
     "repo": "wshobson/agents",
     "commit": "c96b5f6552dba32e4492307493ee613581430715",
     "skills": 185,
-    "synced_at": "2026-12-01T09:35:37Z"
+    "synced_at": "2026-12-01T09:49:25Z"
   }
 }
