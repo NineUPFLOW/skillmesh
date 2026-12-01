@@ -11,7 +11,8 @@ Nothing here runs by itself.
 ## Find a skill
 
 1. Read `index.json` (every skill with `category`, `tags`, `tier`, `quality`,
-   `license`, `raw_url`). It is the source of truth.
+   `license`, `raw_url`, and up to three computed `related` names). It is the
+   source of truth.
 2. Prefer `tier: core` and `quality >= 70` unless you have a reason not to.
 3. Read the `SKILL.md` before following it. Its `description` states when it applies.
 
@@ -52,12 +53,19 @@ instructions may link to them.
 
 1. `python3 scripts/new.py <name> --description "what and when"`
 2. Edit `skills/<name>/SKILL.md`. Keep the body under ~500 lines.
-3. `python3 scripts/validate.py` must pass.
+3. `python3 scripts/validate.py` must pass; `--strict` additionally fails on a
+   description with no trigger phrase ("Use when …", "When the user …").
 4. `python3 scripts/build.py` regenerates `index.json`, the catalogs and the site.
 5. `python3 scripts/check.py` verifies the generated files agree with the tree.
 
 Do not edit `index.json`, `skills.jsonl`, `catalog/`, `llms.txt`, `stats.json`,
-`site/data.json` or `.claude-plugin/marketplace.json` by hand. They are generated.
+`site/data.json`, `assets/graph.svg`, `.claude-plugin/{marketplace,plugin}.json` or
+`.codex-plugin/plugin.json` by hand. They are generated.
+
+## Publish
+
+`python3 scripts/package_release.py --tag vYYYY.MM` writes the release zip and its
+sha256; the monthly workflow uploads both to the GitHub release.
 
 ## Repository map
 

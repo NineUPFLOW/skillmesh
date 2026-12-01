@@ -3,21 +3,43 @@
   "$id": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/schema/index.schema.json",
   "title": "skillmesh index",
   "type": "object",
-  "required": ["generated_at", "count", "skills"],
+  "required": [
+    "generated_at",
+    "count",
+    "skills"
+  ],
   "properties": {
-    "generated_at": {"type": "string"},
-    "repo": {"type": "string"},
-    "count": {"type": "integer", "minimum": 0},
+    "generated_at": {
+      "type": "string"
+    },
+    "repo": {
+      "type": "string"
+    },
+    "count": {
+      "type": "integer",
+      "minimum": 0
+    },
     "categories": {
       "type": "array",
       "items": {
         "type": "object",
-        "required": ["slug", "title"],
+        "required": [
+          "slug",
+          "title"
+        ],
         "properties": {
-          "slug": {"type": "string"},
-          "title": {"type": "string"},
-          "emoji": {"type": "string"},
-          "blurb": {"type": "string"}
+          "slug": {
+            "type": "string"
+          },
+          "title": {
+            "type": "string"
+          },
+          "emoji": {
+            "type": "string"
+          },
+          "blurb": {
+            "type": "string"
+          }
         }
       }
     },
@@ -25,24 +47,90 @@
       "type": "array",
       "items": {
         "type": "object",
-        "required": ["name", "description", "category", "path", "raw_url", "license", "tier", "quality"],
+        "required": [
+          "name",
+          "description",
+          "category",
+          "path",
+          "raw_url",
+          "license",
+          "tier",
+          "quality"
+        ],
         "properties": {
-          "name": {"type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"},
-          "description": {"type": "string", "maxLength": 1024},
-          "category": {"type": "string"},
-          "tags": {"type": "array", "items": {"type": "string"}},
-          "tier": {"enum": ["core", "community", "bulk", "auto"]},
-          "quality": {"type": "integer", "minimum": 0, "maximum": 100},
-          "license": {"type": "string"},
-          "risk": {"type": "string"},
-          "origin": {"enum": ["upstream", "skillmesh"]},
-          "source": {"type": "string"},
-          "source_url": {"type": "string"},
-          "path": {"type": "string"},
-          "raw_url": {"type": "string"},
-          "repo_url": {"type": "string"},
-          "files": {"type": "array", "items": {"type": "string"}},
-          "updated": {"type": "string"}
+          "name": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+          },
+          "description": {
+            "type": "string",
+            "maxLength": 1024
+          },
+          "category": {
+            "type": "string"
+          },
+          "tags": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "tier": {
+            "enum": [
+              "core",
+              "community",
+              "bulk",
+              "auto"
+            ]
+          },
+          "quality": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 100
+          },
+          "license": {
+            "type": "string"
+          },
+          "risk": {
+            "type": "string"
+          },
+          "origin": {
+            "enum": [
+              "upstream",
+              "skillmesh"
+            ]
+          },
+          "source": {
+            "type": "string"
+          },
+          "source_url": {
+            "type": "string"
+          },
+          "path": {
+            "type": "string"
+          },
+          "raw_url": {
+            "type": "string"
+          },
+          "repo_url": {
+            "type": "string"
+          },
+          "files": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "updated": {
+            "type": "string"
+          },
+          "related": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "maxItems": 3
+          }
         }
       }
     }

@@ -84,3 +84,12 @@ Conventional commits: `feat(skill):`, `fix(skill):`, `chore(sync):`,
 - [ ] description states both what and when
 - [ ] no secrets, no absolute paths
 - [ ] license and provenance are correct
+
+## What gets rejected
+
+- a folder name that does not match `name:` in the frontmatter, or capitals and
+  double hyphens in the name;
+- a description under 20 characters, over 1024, or with no sense of when the skill
+  applies — start it with "Use when …" or "When the user …";
+- secrets, absolute local paths and relative links that point outside the skill;
+- a licence outside the permissive set in `THIRD_PARTY_NOTICES.md`.
