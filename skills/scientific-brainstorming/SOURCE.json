@@ -1,0 +1,16 @@
+{
+  "id": "scientific-brainstorming",
+  "origin": "upstream",
+  "source_id": "claude-code-templates",
+  "source": "davila7/claude-code-templates",
+  "source_path": "cli-tool/components/skills/scientific/scientific-brainstorming/SKILL.md",
+  "source_commit": "c7f288da88abab61042c9f583fb232f039dca877",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/c7f288da88abab61042c9f583fb232f039dca877/cli-tool/components/skills/scientific/scientific-brainstorming",
+  "license": "MIT",
+  "attribution": "davila7",
+  "tier": "community",
+  "upstream_name": "scientific-brainstorming",
+  "digest": "775a44b7f8fc3ea3b0e652c222f3f37e28d93f375228df2e59e4a18dd66d502d",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:41:32Z"
+}

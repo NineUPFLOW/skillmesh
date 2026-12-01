@@ -1,0 +1,20 @@
+{
+  "id": "upstream-fork-sync",
+  "origin": "upstream",
+  "source_id": "openhands",
+  "source": "OpenHands/extensions",
+  "source_path": "skills/upstream-fork-sync/SKILL.md",
+  "source_commit": "8a97e9b908611c9f79ff150ff5ff7a3951602908",
+  "source_url": "https://github.com/OpenHands/extensions/tree/8a97e9b908611c9f79ff150ff5ff7a3951602908/skills/upstream-fork-sync",
+  "license": "MIT",
+  "attribution": "OpenHands",
+  "tier": "core",
+  "upstream_name": "upstream-fork-sync",
+  "digest": "383c7d19ee7c541746b441a8a09efe2d818e07591fd20b4155658361331beedb",
+  "support_files": [
+    ".plugin/plugin.json",
+    "README.md",
+    "commands/upstream-fork-sync-setup.md"
+  ],
+  "synced_at": "2026-12-01T08:41:38Z"
+}

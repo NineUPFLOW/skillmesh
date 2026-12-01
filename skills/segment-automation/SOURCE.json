@@ -1,0 +1,16 @@
+{
+  "id": "segment-automation",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/segment-automation/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/segment-automation",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "segment-automation",
+  "digest": "bc0ddeb481eb0d0451f91d52536374f07608f26ef63b8705afee320a9933ab0c",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:41:32Z"
+}

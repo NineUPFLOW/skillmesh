@@ -1,0 +1,16 @@
+{
+  "id": "skill-rails-upgrade",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/skill-rails-upgrade/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/skill-rails-upgrade",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "skill-rails-upgrade",
+  "digest": "d57b5f25446ad24978ccd1903cf1756e069cc1593eca809efa86040e71e35d06",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:41:33Z"
+}

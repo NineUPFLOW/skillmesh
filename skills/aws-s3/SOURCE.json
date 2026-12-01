@@ -1,0 +1,16 @@
+{
+  "id": "aws-s3",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/aws-s3/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/aws-s3",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "aws-s3",
+  "digest": "a9ca999e4e6a7ee01040b4d62ef5db52f193f4a3589673fe92597463171b060e",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:40:25Z"
+}

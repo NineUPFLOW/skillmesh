@@ -1,0 +1,16 @@
+{
+  "id": "planetscale",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/planetscale/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/planetscale",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "planetscale",
+  "digest": "3dc0e8cc6bf32568a4090c77b5f2ca4c20d48b57d39475b2d0bfe10b452f4779",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:41:27Z"
+}

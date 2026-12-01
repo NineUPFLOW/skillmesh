@@ -1,0 +1,16 @@
+{
+  "id": "azure-keyvault-keys-ts",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/azure-keyvault-keys-ts/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/azure-keyvault-keys-ts",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "azure-keyvault-keys-ts",
+  "digest": "75b933d57ab7cd99179de84dafe8905ab5544432b4da69e2d058b5527fe17abf",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:40:25Z"
+}

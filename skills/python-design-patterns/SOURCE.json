@@ -1,0 +1,18 @@
+{
+  "id": "python-design-patterns",
+  "origin": "upstream",
+  "source_id": "wshobson",
+  "source": "wshobson/agents",
+  "source_path": "plugins/python-development/skills/python-design-patterns/SKILL.md",
+  "source_commit": "c96b5f6552dba32e4492307493ee613581430715",
+  "source_url": "https://github.com/wshobson/agents/tree/c96b5f6552dba32e4492307493ee613581430715/plugins/python-development/skills/python-design-patterns",
+  "license": "MIT",
+  "attribution": "wshobson",
+  "tier": "core",
+  "upstream_name": "python-design-patterns",
+  "digest": "35296750d81e886857369fb69b984ea997540763ef556b2e8e817d83af894577",
+  "support_files": [
+    "references/details.md"
+  ],
+  "synced_at": "2026-12-01T08:41:29Z"
+}

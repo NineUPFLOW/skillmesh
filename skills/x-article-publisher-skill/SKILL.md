@@ -1,0 +1,45 @@
+---
+name: x-article-publisher-skill
+description: Publish articles to X/Twitter
+license: MIT
+risk: critical
+date_added: 2026-02-27
+metadata:
+  origin: upstream
+  source: sickn33/agentic-awesome-skills
+  source_path: skills/x-article-publisher-skill/SKILL.md
+  source_commit: 4223c6e5b549aa7a424d3859bdfd65d26e026b31
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/x-article-publisher-skill"
+  upstream_name: x-article-publisher-skill
+  upstream_license: MIT
+  attribution: sickn33 / AAS contributors
+  tier: bulk
+  synced_at: "2026-12-01T08:40:22Z"
+---
+
+# X Article Publisher Skill
+
+## Overview
+
+Publish articles to X/Twitter
+
+## When to Use This Skill
+
+Use this skill when you need to work with publish articles to x/twitter.
+
+## Procedure
+
+This entrypoint does not bundle an X publishing client. Resolve the target account, article text, media rights, visibility and timing. Prepare a draft and inspect it before publication. Use only a configured integration whose current schema supports articles; do not substitute a post or invent an endpoint. Publish only the exact content and destination authorized by the user. Record the returned article identity and verify its state before reporting success; reconcile an ambiguous timeout before retrying. Keep credentials out of text and logs.
+
+The [source repository](https://github.com/wshuyi/x-article-publisher-skill) is an external prerequisite; inspect its complete content and license before installation.
+
+## Example
+
+**User request:**
+
+> Publish articles to X/Twitter.
+
+## Limitations
+- Use this skill only when the task clearly matches the scope described above.
+- Do not treat the output as a substitute for environment-specific validation, testing, or expert review.
+- Stop and ask for clarification if required inputs, permissions, safety boundaries, or success criteria are missing.

@@ -1,0 +1,16 @@
+{
+  "id": "twitter-automation",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/twitter-automation/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/twitter-automation",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "twitter-automation",
+  "digest": "e03ca2896bc138e74cbe40858788f6b5a534cef43f9b87924648f478523df6b4",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:41:38Z"
+}

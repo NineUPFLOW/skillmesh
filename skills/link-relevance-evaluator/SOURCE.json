@@ -1,0 +1,16 @@
+{
+  "id": "link-relevance-evaluator",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/link-relevance-evaluator/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/link-relevance-evaluator",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "link-relevance-evaluator",
+  "digest": "29349e6a08f8d4f7e61b5c5ffffb24b0c158bd363824615ca6b9f206688ce319",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:41:23Z"
+}

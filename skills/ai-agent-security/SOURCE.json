@@ -1,0 +1,16 @@
+{
+  "id": "ai-agent-security",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/ai-agent-security/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/ai-agent-security",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "ai-agent-security",
+  "digest": "9f6d7cd38540e36a8c4242d5a21911493c0a8af803d8adc07f720ce84896f0ed",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:40:23Z"
+}

@@ -1,0 +1,16 @@
+{
+  "id": "context-management-context-restore",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/context-management-context-restore/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/context-management-context-restore",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "context-management-context-restore",
+  "digest": "9736ce458a8fc6855b5b339559ea0679c0abb7c86ae78ffb63b696d37802e515",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:40:29Z"
+}

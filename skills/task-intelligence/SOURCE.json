@@ -1,0 +1,16 @@
+{
+  "id": "task-intelligence",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/task-intelligence/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/task-intelligence",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "task-intelligence",
+  "digest": "7885f4475d0af2abff8c0bdc7ced32d94c56daa28702ac7a011551c81d61107b",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:41:37Z"
+}

@@ -1,0 +1,16 @@
+{
+  "id": "invoice-organizer",
+  "origin": "upstream",
+  "source_id": "claude-code-templates",
+  "source": "davila7/claude-code-templates",
+  "source_path": "cli-tool/components/skills/productivity/invoice-organizer/SKILL.md",
+  "source_commit": "c7f288da88abab61042c9f583fb232f039dca877",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/c7f288da88abab61042c9f583fb232f039dca877/cli-tool/components/skills/productivity/invoice-organizer",
+  "license": "MIT",
+  "attribution": "davila7",
+  "tier": "community",
+  "upstream_name": "invoice-organizer",
+  "digest": "b6bfa68899bdb36eac3f40cca6373b83539e6b8bcf2ce5aeae6efb474fb3bfd4",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:41:21Z"
+}

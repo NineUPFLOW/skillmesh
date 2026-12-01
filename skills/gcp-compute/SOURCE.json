@@ -1,0 +1,16 @@
+{
+  "id": "gcp-compute",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/gcp-compute/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/gcp-compute",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "gcp-compute",
+  "digest": "122cd4975b67f2e6e7ec7bde429a943716582b3ac8cbb3cebf226e91c541dc15",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:41:18Z"
+}

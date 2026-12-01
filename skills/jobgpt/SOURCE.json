@@ -1,0 +1,16 @@
+{
+  "id": "jobgpt",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/jobgpt/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/jobgpt",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "jobgpt",
+  "digest": "b86d67f8eb511fdc0322ab086775b81fc75ee795c382974edee5046c832713d6",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:41:22Z"
+}

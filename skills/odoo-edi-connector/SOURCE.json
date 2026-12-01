@@ -1,0 +1,16 @@
+{
+  "id": "odoo-edi-connector",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/odoo-edi-connector/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/odoo-edi-connector",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "odoo-edi-connector",
+  "digest": "887b606b5feb5a03f6ee79c2fbc83bb103ae3311735000bb63028c1875134320",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:41:25Z"
+}

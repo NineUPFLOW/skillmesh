@@ -1,0 +1,16 @@
+{
+  "id": "veille-mcp",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/veille-mcp/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/veille-mcp",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "veille-mcp",
+  "digest": "08df32fc903befb90af183e2933da85e1d9c82f0c99a85cc2ad772c527088bb5",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:41:39Z"
+}

@@ -1,0 +1,16 @@
+{
+  "id": "earllm-build",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/earllm-build/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/earllm-build",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "earllm-build",
+  "digest": "2f117ba0d9b1c5b9426b9ea5525f7c647c49571f932d4d26564152ecb95c8a15",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:40:32Z"
+}

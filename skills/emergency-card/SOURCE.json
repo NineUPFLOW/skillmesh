@@ -1,0 +1,16 @@
+{
+  "id": "emergency-card",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/emergency-card/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/emergency-card",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "emergency-card",
+  "digest": "e66d9e787811fdc28f22312e29586b60b3da1bbd67753010f04c59409a289189",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:40:32Z"
+}

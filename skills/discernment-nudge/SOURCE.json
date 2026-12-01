@@ -1,0 +1,18 @@
+{
+  "id": "discernment-nudge",
+  "origin": "upstream",
+  "source_id": "anthropic",
+  "source": "anthropics/skills",
+  "source_path": "skills/discernment-nudge/SKILL.md",
+  "source_commit": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
+  "source_url": "https://github.com/anthropics/skills/tree/e4bb5d960d87126ff3b3a8af1a104b7db67560ba/skills/discernment-nudge",
+  "license": "Complete terms in LICENSE.txt",
+  "attribution": "Anthropic",
+  "tier": "core",
+  "upstream_name": "discernment-nudge",
+  "digest": "f5f7dc11ba3a3817ded6067f9945a30c8c1569d701ce2bab22b0f42aa5fff6d2",
+  "support_files": [
+    "LICENSE.txt"
+  ],
+  "synced_at": "2026-12-01T08:40:31Z"
+}

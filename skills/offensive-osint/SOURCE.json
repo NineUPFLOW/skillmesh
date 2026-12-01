@@ -1,0 +1,16 @@
+{
+  "id": "offensive-osint",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/offensive-osint/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/offensive-osint",
+  "license": "CC-BY-4.0",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "offensive-osint",
+  "digest": "9fa72538c0e9ad842e74dd1927d8b98f2dbf50be740d209759190382ada5cb34",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:41:25Z"
+}

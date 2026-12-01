@@ -1,0 +1,16 @@
+{
+  "id": "gitlab-ci",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/gitlab-ci/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/gitlab-ci",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "gitlab-ci",
+  "digest": "b05cfe55ee88f75fb404e41269ec03157fff4a2aa02ca1565f3c45f1eb66b0f1",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:41:20Z"
+}

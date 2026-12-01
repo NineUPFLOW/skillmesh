@@ -1,0 +1,16 @@
+{
+  "id": "anywrite",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/anywrite/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/anywrite",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "anywrite",
+  "digest": "65b5e2ff94078da19678475142b6a3d62f119aaa39b42168d365c7f8d21e23b8",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:40:24Z"
+}

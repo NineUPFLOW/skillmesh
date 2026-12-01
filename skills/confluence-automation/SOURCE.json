@@ -1,0 +1,16 @@
+{
+  "id": "confluence-automation",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/confluence-automation/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/confluence-automation",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "confluence-automation",
+  "digest": "0509874adcbd0cefc6563604beb9107dd5bceb2e71820c98b327abfe240e0c43",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:40:29Z"
+}

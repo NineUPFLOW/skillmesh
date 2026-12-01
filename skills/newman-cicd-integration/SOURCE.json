@@ -1,0 +1,16 @@
+{
+  "id": "newman-cicd-integration",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/newman-cicd-integration/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/newman-cicd-integration",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "newman-cicd-integration",
+  "digest": "a4659257d36d18bfa1afb2c80b5997a396708312e7b21913b20b9c90a3181468",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:41:24Z"
+}

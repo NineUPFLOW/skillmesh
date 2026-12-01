@@ -1,0 +1,67 @@
+# 📱 Mobile Development
+
+> iOS, Android, React Native, Flutter and mobile release workflows.
+
+[Back to the catalog](../README.md) · 55 skills
+
+| Skill | What it does | Tier | Quality | License |
+| --- | --- | --- | --- | --- |
+| [`mobile-ios-design`](../skills/mobile-ios-design/SKILL.md) | Master iOS Human Interface Guidelines and SwiftUI patterns for building native iOS apps. Use when designing iOS interfaces, implementing SwiftUI views, or ensuring apps follow Appl | core | 98 | MIT |
+| [`react-native-architecture`](../skills/react-native-architecture/SKILL.md) | Build production React Native apps with Expo, navigation, native modules, offline sync, and cross-platform patterns. Use when developing mobile apps, implementing native integratio | core | 96 | MIT |
+| [`mobile-android-design`](../skills/mobile-android-design/SKILL.md) | Master Material Design 3 and Jetpack Compose patterns for building native Android apps. Use when designing Android interfaces, implementing Compose UI, or following Google's Materi | core | 91 | MIT |
+| [`react-native-design`](../skills/react-native-design/SKILL.md) | Master React Native styling, navigation, and Reanimated animations for cross-platform mobile development. Use when building React Native apps, implementing navigation patterns, or | core | 91 | MIT |
+| [`swift-linux`](../skills/swift-linux/SKILL.md) | Install and configure Swift programming language on Debian Linux for server-side development. Use when building Swift applications on Linux or setting up a Swift development enviro | core | 90 | MIT |
+| [`senior-architect`](../skills/senior-architect/SKILL.md) | Comprehensive software architecture skill for designing scalable, maintainable systems using ReactJS, NextJS, NodeJS, Express, React Native, Swift, Kotlin, Flutter, Postgres, Graph | community | 80 | MIT |
+| [`mobile-design`](../skills/mobile-design/SKILL.md) | Mobile-first design thinking and decision-making for iOS and Android apps. Touch interaction, performance patterns, platform conventions. Teaches principles, not fixed values. Use | community | 75 | MIT |
+| [`android-cicd`](../skills/android-cicd/SKILL.md) | Automated Android CI/CD pipeline to Google Play — supports TWA, React Native, Flutter, and native Android. Run npx android-cicd to set up keystore generation, GitHub Secrets, and a | community | 70 | MIT |
+| [`expo-animation`](../skills/expo-animation/SKILL.md) | Curated upstream guidance for Expo Animation; use when the workflow matches the user goal. | bulk | 70 | MIT |
+| [`kotlin-coroutines-expert`](../skills/kotlin-coroutines-expert/SKILL.md) | Expert patterns for Kotlin Coroutines and Flow, covering structured concurrency, error handling, and testing. | community | 70 | MIT |
+| [`swift-concurrency-expert`](../skills/swift-concurrency-expert/SKILL.md) | Review and fix Swift concurrency issues such as actor isolation and Sendable violations. | community | 68 | MIT |
+| [`add-app-clip`](../skills/add-app-clip/SKILL.md) | Add an iOS App Clip target to an Expo app. Use when the user mentions App Clip, AASA, apple-app-site-association, appclips, smart app banner, or wants to ship a lightweight iOS Cli | bulk | 65 | MIT |
+| [`app-store-optimization`](../skills/app-store-optimization/SKILL.md) | Complete App Store Optimization (ASO) toolkit for researching, optimizing, and tracking mobile app performance on Apple App Store and Google Play Store | community | 65 | MIT |
+| [`eas-workflows`](../skills/eas-workflows/SKILL.md) | Use when writing or reviewing Expo EAS workflow YAML: inspect current schema and job syntax, validate configuration, and separate draft edits from launching builds or submissions. | bulk | 65 | MIT |
+| [`makepad-platform`](../skills/makepad-platform/SKILL.md) | CRITICAL: Use for Makepad cross-platform support. Triggers on: makepad platform, makepad os, makepad macos, makepad windows, makepad linux, makepad android, makepad ios, makepad we | bulk | 65 | MIT |
+| [`mobile-friendly-test`](../skills/mobile-friendly-test/SKILL.md) | Mobile-Friendly Test. Use when working with accessible page or supplied screenshots and HTML. | bulk | 64 | MIT |
+| [`flutter-expert`](../skills/flutter-expert/SKILL.md) | Master Flutter development with Dart 3, advanced widgets, and multi-platform deployment. | community | 62 | MIT |
+| [`expo-cicd-workflows`](../skills/expo-cicd-workflows/SKILL.md) | Helps understand and write EAS workflow YAML files for Expo projects. Use this skill when the user asks about CI/CD or workflows in an Expo or EAS context, mentions .eas/workflows/ | bulk | 61 | MIT |
+| [`android-jetpack-compose-expert`](../skills/android-jetpack-compose-expert/SKILL.md) | Expert guidance for building modern Android UIs with Jetpack Compose, covering state management, navigation, performance, and Material Design 3. | bulk | 60 | MIT |
+| [`expo-module`](../skills/expo-module/SKILL.md) | Guide for creating and writing Expo native modules and views using the Expo Modules API (Swift, Kotlin, TypeScript). Covers module definition DSL, native views, shared objects, con | bulk | 60 | MIT |
+| [`expo-brownfield`](../skills/expo-brownfield/SKILL.md) | Integrate Expo and React Native into an existing native iOS or Android app. Use when the user mentions brownfield, embedding React Native in a native app, AAR/XCFramework, or addin | bulk | 59 | MIT |
+| [`firebase-basics`](../skills/firebase-basics/SKILL.md) | Sets up and develops projects using Firebase products and services, especially for mobile or web apps. Covers Firebase CLI setup, project configuration, and integration with Fireba | community | 59 | MIT |
+| [`expo-deployment`](../skills/expo-deployment/SKILL.md) | Deploy Expo apps to production | community | 57 | MIT |
+| [`android-ui-verification`](../skills/android-ui-verification/SKILL.md) | Automated end-to-end UI testing and verification on an Android Emulator using ADB. | bulk | 55 | MIT |
+| [`apk-reverse`](../skills/apk-reverse/SKILL.md) | Android APK reverse engineering: unpacking, Java decompilation, smali modification, repacking and signing, Frida dynamic hooking, and native .so analysis with jadx, apktool, adb, a | bulk | 55 | MIT |
+| [`development`](../skills/development/SKILL.md) | Comprehensive web, mobile, and backend development workflow bundling frontend, backend, full-stack, and mobile development skills for end-to-end application delivery. | bulk | 55 | MIT |
+| [`earllm-build`](../skills/earllm-build/SKILL.md) | Build, maintain, and extend the EarLLM One Android project — a Kotlin/Compose app that connects Bluetooth earbuds to an LLM via voice pipeline. | bulk | 55 | MIT |
+| [`expo-api-routes`](../skills/expo-api-routes/SKILL.md) | Guidelines for creating API routes in Expo Router with EAS Hosting | bulk | 55 | MIT |
+| [`expo-dev-client`](../skills/expo-dev-client/SKILL.md) | Build Expo app for development | bulk | 55 | MIT |
+| [`expo-examples`](../skills/expo-examples/SKILL.md) | Expo's official example projects — the expo/examples repo of ~70 `with-*` integrations (Stripe, Clerk, Supabase, OpenAI, maps, Reanimated, SQLite, Skia, NativeWind, and more). | bulk | 55 | MIT |
+| [`macos-spm-app-packaging`](../skills/macos-spm-app-packaging/SKILL.md) | Scaffold, build, sign, and package SwiftPM macOS apps without Xcode projects. | bulk | 55 | MIT |
+| [`mobile-reverse`](../skills/mobile-reverse/SKILL.md) | Authorized Android/iOS application reverse engineering and security testing: APK/IPA analysis, runtime instrumentation (Frida/Objection), SSL-pinning and jailbreak/root-detection b | bulk | 55 | MIT |
+| [`swiftui-view-refactor`](../skills/swiftui-view-refactor/SKILL.md) | Refactor SwiftUI views into smaller components with stable, explicit data flow. | bulk | 55 | MIT |
+| [`upgrading-expo`](../skills/upgrading-expo/SKILL.md) | Guidelines for upgrading Expo SDK versions and fixing dependency issues | bulk | 55 | MIT |
+| [`app-store-changelog`](../skills/app-store-changelog/SKILL.md) | Generate user-facing App Store release notes from git history since the last tag. | bulk | 54 | MIT |
+| [`ios-appstore-preflight`](../skills/ios-appstore-preflight/SKILL.md) | Run a 12-rule pre-submission App Store Review audit on Swift/SwiftUI and Info.plist files to catch common Guideline 2.1, 3.1.1, and 5.1.1 rejections. | bulk | 54 | MIT |
+| [`sybil-local-studio-test-t3-mobile`](../skills/sybil-local-studio-test-t3-mobile/SKILL.md) | Verify the native T3 Code client through its Device panel, an isolated backend and the returned target-specific controls. | bulk | 54 | MIT |
+| [`android-cli`](../skills/android-cli/SKILL.md) | Orchestrates Android development tasks including project creation, deployment, SDK management, and environment diagnostics using the `android` command-line tool. | bulk | 53 | MIT |
+| [`macos-reverse`](../skills/macos-reverse/SKILL.md) | Authorized macOS and Mach-O reverse engineering: codesign inspection, Objective-C/Swift recovery, endpoint-security surfaces, and Apple-platform malware analysis. | bulk | 53 | MIT |
+| [`swiftui-liquid-glass`](../skills/swiftui-liquid-glass/SKILL.md) | Implement or review SwiftUI Liquid Glass APIs with correct fallbacks and modifier order. | bulk | 53 | MIT |
+| [`ios-debugger-agent`](../skills/ios-debugger-agent/SKILL.md) | Debug the current iOS project on a booted simulator with XcodeBuildMCP. | bulk | 52 | MIT |
+| [`ios-developer`](../skills/ios-developer/SKILL.md) | Develop native iOS applications with Swift/SwiftUI. Masters iOS 18, SwiftUI, UIKit integration, Core Data, networking, and App Store optimization. | bulk | 52 | MIT |
+| [`mobile-developer`](../skills/mobile-developer/SKILL.md) | Develop React Native, Flutter, or native mobile apps with modern architecture patterns. Masters cross-platform development, native integrations, offline sync, and app store optimiz | bulk | 52 | MIT |
+| [`mobile-security-coder`](../skills/mobile-security-coder/SKILL.md) | Expert in secure mobile coding practices specializing in input validation, WebView security, and mobile-specific security patterns. | bulk | 52 | MIT |
+| [`multi-platform-apps-multi-platform`](../skills/multi-platform-apps-multi-platform/SKILL.md) | Build and deploy the same feature consistently across web, mobile, and desktop platforms using API-first architecture and parallel implementation strategies. | bulk | 52 | MIT |
+| [`swiftui-performance-audit`](../skills/swiftui-performance-audit/SKILL.md) | Audit SwiftUI performance issues from code review and profiling evidence. | bulk | 52 | MIT |
+| [`swiftui-ui-patterns`](../skills/swiftui-ui-patterns/SKILL.md) | Apply proven SwiftUI UI patterns for navigation, sheets, async state, and reusable screens. | bulk | 52 | MIT |
+| [`update-swiftui-apis`](../skills/update-swiftui-apis/SKILL.md) | Scan Apple's SwiftUI documentation for deprecated APIs and update the SwiftUI Expert Skill with modern replacements. | bulk | 51 | MIT |
+| [`expo-ui`](../skills/expo-ui/SKILL.md) | Build native UI with the @expo/ui package: real SwiftUI on iOS and Jetpack Compose on Android rendered from React in an Expo or React Native app. | bulk | 50 | MIT |
+| [`expo-ui-jetpack-compose`](../skills/expo-ui-jetpack-compose/SKILL.md) | Build Android-native Expo SDK 55 UI with Jetpack Compose views/modifiers, Host sizing and platform-specific integration. | bulk | 50 | MIT |
+| [`expo-ui-swift-ui`](../skills/expo-ui-swift-ui/SKILL.md) | Build iOS-native Expo SDK 55 UI with SwiftUI views/modifiers, Host/RNHostView embedding and native rebuild prerequisites. | bulk | 49 | MIT |
+| [`react-native-skills`](../skills/react-native-skills/SKILL.md) | Review React Native and Expo rendering, lists, animations, navigation and native UI against project versions and measured behavior. | bulk | 49 | MIT |
+| [`swiftui-expert-skill`](../skills/swiftui-expert-skill/SKILL.md) | Write, review, and refactor SwiftUI for iOS or macOS, covering data flow, view composition, performance, identity, environment, localization, animation, API migration, and Instrume | bulk | 47 | MIT |
+| [`expo-observe`](../skills/expo-observe/SKILL.md) | Set up and query EAS Observe for Expo apps, including root integration, interactive markers, route metrics, CLI summaries, traces, logs, and performance diagnosis. | bulk | 45 | MIT |
+| [`android-dev`](../skills/android-dev/SKILL.md) | Production-grade Android app development guide covering native (Kotlin/Java), cross-platform (Flutter, RN, KMM), and hybrid architectures. | bulk | 44 | MIT |
+
+```bash
+curl -sL https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/<name>/SKILL.md
+```

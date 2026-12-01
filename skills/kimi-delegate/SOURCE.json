@@ -1,0 +1,16 @@
+{
+  "id": "kimi-delegate",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/kimi-delegate/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/kimi-delegate",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "kimi-delegate",
+  "digest": "0b0e7880e30a0b09000e3a875f891ed64fc43223b902c6d2cf77d1325ed0dcf0",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:41:22Z"
+}

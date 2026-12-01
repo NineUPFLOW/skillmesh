@@ -1,0 +1,16 @@
+{
+  "id": "pdf-conversion-router",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/pdf-conversion-router/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/pdf-conversion-router",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "pdf-conversion-router",
+  "digest": "fcb85a918e9ebffde101251a365cb0dd8c65f1dc800b2759cff818658a8491ae",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:41:27Z"
+}

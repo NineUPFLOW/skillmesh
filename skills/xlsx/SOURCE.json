@@ -1,0 +1,21 @@
+{
+  "id": "xlsx",
+  "origin": "upstream",
+  "source_id": "anthropic",
+  "source": "anthropics/skills",
+  "source_path": "skills/xlsx/SKILL.md",
+  "source_commit": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
+  "source_url": "https://github.com/anthropics/skills/tree/e4bb5d960d87126ff3b3a8af1a104b7db67560ba/skills/xlsx",
+  "license": "Complete terms in LICENSE.txt",
+  "attribution": "Anthropic",
+  "tier": "core",
+  "upstream_name": "xlsx",
+  "digest": "31a8a75e99cab4aff5e4eada3faabcb779a2d31f985d67596fb81045f3da800a",
+  "support_files": [
+    "LICENSE.txt",
+    "scripts/office/soffice.py",
+    "scripts/office/validate.py",
+    "scripts/recalc.py"
+  ],
+  "synced_at": "2026-12-01T08:41:40Z"
+}

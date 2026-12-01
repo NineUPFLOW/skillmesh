@@ -1,0 +1,16 @@
+{
+  "id": "nitrosend-email-platform-migration",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/nitrosend-email-platform-migration/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/nitrosend-email-platform-migration",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "nitrosend-email-platform-migration",
+  "digest": "fb61f77d99b06b513ea799a8b2286ed138505c52057ec89ea1174fa454d41ea1",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:41:25Z"
+}

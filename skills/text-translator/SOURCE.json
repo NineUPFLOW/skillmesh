@@ -1,0 +1,16 @@
+{
+  "id": "text-translator",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/text-translator/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/text-translator",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "text-translator",
+  "digest": "bd914523b6c324b25f713e9309e8727d626ef859f3cf42ada0da3743203ec9d6",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:41:37Z"
+}

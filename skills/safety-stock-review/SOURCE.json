@@ -1,0 +1,16 @@
+{
+  "id": "safety-stock-review",
+  "origin": "upstream",
+  "source_id": "claude-code-templates",
+  "source": "davila7/claude-code-templates",
+  "source_path": "cli-tool/components/skills/operations/safety-stock-review/SKILL.md",
+  "source_commit": "c7f288da88abab61042c9f583fb232f039dca877",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/c7f288da88abab61042c9f583fb232f039dca877/cli-tool/components/skills/operations/safety-stock-review",
+  "license": "MIT",
+  "attribution": "davila7",
+  "tier": "community",
+  "upstream_name": "safety-stock-review",
+  "digest": "7641cf45c00e47beacbda8585b18507858ac25e25b97c8079605a4c44e23d7d5",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:41:31Z"
+}

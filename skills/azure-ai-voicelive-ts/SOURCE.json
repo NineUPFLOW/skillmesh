@@ -1,0 +1,16 @@
+{
+  "id": "azure-ai-voicelive-ts",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/azure-ai-voicelive-ts/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/azure-ai-voicelive-ts",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "azure-ai-voicelive-ts",
+  "digest": "574da37604d9d1184f5bd0899d76b29a19b4a2073bb9c6ecf780dc4bfe3974cf",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:40:25Z"
+}

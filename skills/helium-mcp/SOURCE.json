@@ -1,0 +1,16 @@
+{
+  "id": "helium-mcp",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/helium-mcp/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/helium-mcp",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "helium-mcp",
+  "digest": "58570c3a4ae087f99dc08483ced44456990070db5a111f782d2ae0aae99fdb6f",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:41:20Z"
+}

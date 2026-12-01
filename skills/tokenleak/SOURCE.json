@@ -1,0 +1,16 @@
+{
+  "id": "tokenleak",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/tokenleak/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/tokenleak",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "tokenleak",
+  "digest": "d8fa8ed17f0291dee0ad22078fe1a161e60c1a639a9ea50902d23cd8cc695ea8",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:41:38Z"
+}

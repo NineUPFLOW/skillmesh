@@ -1,0 +1,16 @@
+{
+  "id": "guardrail-hooks",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/guardrail-hooks/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/guardrail-hooks",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "guardrail-hooks",
+  "digest": "74ac7297838594ea7e6736011d7ae655e6607add13cf04e7e8865285d0ef3d91",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:41:20Z"
+}

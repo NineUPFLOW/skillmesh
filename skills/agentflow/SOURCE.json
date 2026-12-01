@@ -1,0 +1,16 @@
+{
+  "id": "agentflow",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/agentflow/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/agentflow",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "agentflow",
+  "digest": "586e448f68ea87ef747f2f47fcff1ea79b812e4f5308e52d85e6528dde50f75c",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:40:23Z"
+}

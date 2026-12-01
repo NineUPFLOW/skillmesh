@@ -1,0 +1,16 @@
+{
+  "id": "ai-image-realism",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/ai-image-realism/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/ai-image-realism",
+  "license": "MIT-0",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "ai-image-realism",
+  "digest": "e14fc030c4e00f679a898f3587cbd8e9e0a5c0d1070a2513f4de6591ee7b86fe",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:40:23Z"
+}

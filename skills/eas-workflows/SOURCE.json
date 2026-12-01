@@ -1,0 +1,16 @@
+{
+  "id": "eas-workflows",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/eas-workflows/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/eas-workflows",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "eas-workflows",
+  "digest": "e70b48bda9c257f92c767636555d81e72a549d519caa9a70c4d140b56572b477",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:40:32Z"
+}

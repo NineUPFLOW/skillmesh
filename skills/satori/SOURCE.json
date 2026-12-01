@@ -1,0 +1,16 @@
+{
+  "id": "satori",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/satori/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/satori",
+  "license": "Apache-2.0",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "satori",
+  "digest": "f55b0f394dc29f18b45bb27749c50351da53692e95f7d3da00933b9181de6404",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:41:31Z"
+}

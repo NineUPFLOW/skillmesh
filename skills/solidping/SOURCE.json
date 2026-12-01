@@ -1,0 +1,16 @@
+{
+  "id": "solidping",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/solidping/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/solidping",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "solidping",
+  "digest": "e3b384e5468e64c85374823169afed1414569c592cd54713b98d4727ae6f64d8",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:41:34Z"
+}

@@ -1,0 +1,16 @@
+{
+  "id": "auri-core",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/auri-core/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/auri-core",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "auri-core",
+  "digest": "15359a9e6e01f32bc7f9ec69020a834567ba6c68e8d4a27d98e7dc70fca2fe77",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:40:24Z"
+}

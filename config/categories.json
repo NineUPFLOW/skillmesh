@@ -1,0 +1,960 @@
+{
+  "version": 1,
+  "default": "productivity",
+  "categories": [
+    {
+      "slug": "agents-orchestration",
+      "title": "Agents & Orchestration",
+      "emoji": "🧠",
+      "blurb": "Multi-agent systems, delegation, handoffs, subagents, MCP servers and agent runtimes.",
+      "keywords": [
+        "agent",
+        "agents",
+        "orchestration",
+        "orchestrator",
+        "subagent",
+        "multi-agent",
+        "handoff",
+        "delegation",
+        "mcp",
+        "tool-use",
+        "workflow-engine",
+        "swarm",
+        "crew",
+        "langgraph",
+        "autogen",
+        "router"
+      ],
+      "aliases": [
+        "agents",
+        "ai-agents",
+        "agent-frameworks"
+      ]
+    },
+    {
+      "slug": "prompt-engineering",
+      "title": "Prompt & Skill Engineering",
+      "emoji": "✍️",
+      "blurb": "Writing prompts, designing skills, evaluation of instructions, context engineering.",
+      "keywords": [
+        "prompt",
+        "prompting",
+        "skill-authoring",
+        "skill",
+        "instruction",
+        "system-message",
+        "context-engineering",
+        "few-shot",
+        "chain-of-thought",
+        "jailbreak"
+      ],
+      "aliases": [
+        "prompt",
+        "skill-engineering",
+        "prompting"
+      ]
+    },
+    {
+      "slug": "llm-ops",
+      "title": "LLM Ops",
+      "emoji": "⚙️",
+      "blurb": "Model serving, fine-tuning, inference cost, evals, observability and guardrails.",
+      "keywords": [
+        "llm",
+        "fine-tune",
+        "finetuning",
+        "inference",
+        "embedding",
+        "rag",
+        "vector",
+        "eval",
+        "evaluation",
+        "observability",
+        "tracing",
+        "token",
+        "quantization",
+        "vllm",
+        "openai",
+        "anthropic-api",
+        "guardrail"
+      ],
+      "aliases": [
+        "llm",
+        "mlops",
+        "ai-ops"
+      ]
+    },
+    {
+      "slug": "frontend-web",
+      "title": "Frontend & Web Apps",
+      "emoji": "🖥️",
+      "blurb": "React, Vue, Svelte, Next.js, CSS, accessibility and browser performance.",
+      "keywords": [
+        "react",
+        "vue",
+        "svelte",
+        "nextjs",
+        "next.js",
+        "angular",
+        "frontend",
+        "css",
+        "tailwind",
+        "html",
+        "browser",
+        "web-app",
+        "spa",
+        "vite",
+        "webpack",
+        "component",
+        "responsive",
+        "dom"
+      ],
+      "aliases": [
+        "frontend",
+        "web",
+        "web-development",
+        "frontend-development"
+      ]
+    },
+    {
+      "slug": "mobile",
+      "title": "Mobile Development",
+      "emoji": "📱",
+      "blurb": "iOS, Android, React Native, Flutter and mobile release workflows.",
+      "keywords": [
+        "ios",
+        "android",
+        "swift",
+        "swiftui",
+        "kotlin",
+        "flutter",
+        "react-native",
+        "expo",
+        "mobile",
+        "app-store",
+        "play-store",
+        "xcode",
+        "gradle"
+      ],
+      "aliases": [
+        "mobile-development",
+        "ios",
+        "android"
+      ]
+    },
+    {
+      "slug": "apis-backend",
+      "title": "APIs & Backend",
+      "emoji": "🔌",
+      "blurb": "REST, GraphQL, gRPC, auth, queues, microservices and server-side architecture.",
+      "keywords": [
+        "api",
+        "backend",
+        "rest",
+        "graphql",
+        "grpc",
+        "microservice",
+        "server",
+        "endpoint",
+        "auth",
+        "oauth",
+        "jwt",
+        "queue",
+        "kafka",
+        "redis",
+        "django",
+        "flask",
+        "fastapi",
+        "express",
+        "spring",
+        "rails",
+        "laravel",
+        "node",
+        "go",
+        "rust",
+        "asyncio",
+        "concurrency",
+        "background-jobs",
+        "worker",
+        "celery",
+        "webhook-handler"
+      ],
+      "aliases": [
+        "backend",
+        "api",
+        "backend-development",
+        "apis"
+      ]
+    },
+    {
+      "slug": "code-quality",
+      "title": "Code Quality & Review",
+      "emoji": "🔍",
+      "blurb": "Code review, refactoring, linting, static analysis and maintainability.",
+      "keywords": [
+        "code-review",
+        "review",
+        "refactor",
+        "refactoring",
+        "lint",
+        "linting",
+        "static-analysis",
+        "code-quality",
+        "clean-code",
+        "solid",
+        "technical-debt",
+        "dead-code",
+        "complexity",
+        "formatting",
+        "eslint",
+        "ruff"
+      ],
+      "aliases": [
+        "code-quality",
+        "review",
+        "refactoring"
+      ]
+    },
+    {
+      "slug": "testing-debugging",
+      "title": "Testing & Debugging",
+      "emoji": "🧪",
+      "blurb": "Unit, integration and e2e tests, TDD, flaky tests, debugging and profiling.",
+      "keywords": [
+        "test",
+        "testing",
+        "tdd",
+        "unit-test",
+        "integration-test",
+        "e2e",
+        "playwright",
+        "cypress",
+        "jest",
+        "pytest",
+        "vitest",
+        "debug",
+        "debugging",
+        "profiler",
+        "flaky",
+        "coverage",
+        "regression"
+      ],
+      "aliases": [
+        "testing",
+        "debugging",
+        "qa"
+      ]
+    },
+    {
+      "slug": "devops-cloud",
+      "title": "DevOps & Cloud",
+      "emoji": "☁️",
+      "blurb": "CI/CD, containers, Kubernetes, Terraform, observability and incident response.",
+      "keywords": [
+        "devops",
+        "ci",
+        "cd",
+        "github-actions",
+        "gitlab-ci",
+        "docker",
+        "container",
+        "kubernetes",
+        "k8s",
+        "helm",
+        "terraform",
+        "aws",
+        "azure",
+        "gcp",
+        "cloudflare",
+        "nginx",
+        "deploy",
+        "deployment",
+        "monitoring",
+        "prometheus",
+        "grafana",
+        "incident",
+        "sre",
+        "serverless"
+      ],
+      "aliases": [
+        "devops",
+        "cloud",
+        "infrastructure",
+        "devops-cloud"
+      ]
+    },
+    {
+      "slug": "data-databases",
+      "title": "Data & Databases",
+      "emoji": "🗄️",
+      "blurb": "SQL, schema design, migrations, analytics engineering and data pipelines.",
+      "keywords": [
+        "sql",
+        "database",
+        "postgres",
+        "postgresql",
+        "mysql",
+        "sqlite",
+        "mongodb",
+        "schema",
+        "migration",
+        "orm",
+        "query",
+        "etl",
+        "elt",
+        "dbt",
+        "pandas",
+        "spark",
+        "airflow",
+        "data-pipeline",
+        "warehouse",
+        "duckdb",
+        "bigquery",
+        "snowflake"
+      ],
+      "aliases": [
+        "data",
+        "database",
+        "data-engineering"
+      ]
+    },
+    {
+      "slug": "web3",
+      "title": "Web3 & Crypto",
+      "emoji": "⛓️",
+      "blurb": "Smart contracts, wallets, DeFi protocols and on-chain tooling.",
+      "keywords": [
+        "web3",
+        "blockchain",
+        "solidity",
+        "ethereum",
+        "evm",
+        "smart-contract",
+        "defi",
+        "nft",
+        "wallet",
+        "solana",
+        "hardhat",
+        "foundry",
+        "viem",
+        "ethers"
+      ],
+      "aliases": [
+        "web3",
+        "blockchain",
+        "crypto"
+      ]
+    },
+    {
+      "slug": "security",
+      "title": "Security",
+      "emoji": "🛡️",
+      "blurb": "AppSec, threat modeling, pentesting, secrets, supply chain and compliance hardening.",
+      "keywords": [
+        "security",
+        "appsec",
+        "owasp",
+        "vulnerability",
+        "cve",
+        "pentest",
+        "penetration",
+        "threat-model",
+        "threat-modeling",
+        "audit",
+        "hardening",
+        "encryption",
+        "secrets",
+        "sast",
+        "dast",
+        "xss",
+        "sql-injection",
+        "csrf",
+        "zero-trust",
+        "supply-chain"
+      ],
+      "aliases": [
+        "security",
+        "appsec",
+        "cybersecurity"
+      ]
+    },
+    {
+      "slug": "technical-docs",
+      "title": "Technical Documentation",
+      "emoji": "📚",
+      "blurb": "READMEs, API references, architecture decision records and docs sites.",
+      "keywords": [
+        "documentation",
+        "docs",
+        "readme",
+        "api-docs",
+        "openapi",
+        "swagger",
+        "adr",
+        "architecture-decision",
+        "changelog",
+        "release-notes",
+        "jsdoc",
+        "javadoc",
+        "docstring",
+        "tutorial",
+        "docusaurus",
+        "mkdocs"
+      ],
+      "aliases": [
+        "documentation",
+        "docs",
+        "technical-writing"
+      ]
+    },
+    {
+      "slug": "marketing-seo",
+      "title": "Marketing & SEO",
+      "emoji": "📈",
+      "blurb": "SEO audits, content strategy, campaigns, analytics and growth experiments.",
+      "keywords": [
+        "seo",
+        "marketing",
+        "campaign",
+        "ads",
+        "advertising",
+        "content-marketing",
+        "keyword",
+        "backlink",
+        "analytics",
+        "ga4",
+        "conversion",
+        "cro",
+        "email-marketing",
+        "newsletter",
+        "growth",
+        "landing-page"
+      ],
+      "aliases": [
+        "marketing",
+        "seo",
+        "growth"
+      ]
+    },
+    {
+      "slug": "sales-leadgen",
+      "title": "Sales & Lead Gen",
+      "emoji": "🤝",
+      "blurb": "Outbound, prospecting, CRM hygiene, discovery calls and sales collateral.",
+      "keywords": [
+        "sales",
+        "lead",
+        "leadgen",
+        "outbound",
+        "prospect",
+        "prospecting",
+        "crm",
+        "hubspot",
+        "salesforce",
+        "pipeline",
+        "cold-email",
+        "discovery-call",
+        "objection",
+        "quota"
+      ],
+      "aliases": [
+        "sales",
+        "lead-generation"
+      ]
+    },
+    {
+      "slug": "social-media",
+      "title": "Social Media",
+      "emoji": "💬",
+      "blurb": "Posts, threads, scheduling, community management and platform playbooks.",
+      "keywords": [
+        "social-media",
+        "twitter",
+        "x-post",
+        "linkedin",
+        "instagram",
+        "tiktok",
+        "youtube",
+        "reddit",
+        "thread",
+        "hashtag",
+        "community-management",
+        "scheduling",
+        "engagement"
+      ],
+      "aliases": [
+        "social",
+        "social-media"
+      ]
+    },
+    {
+      "slug": "ecommerce",
+      "title": "E-commerce",
+      "emoji": "🛒",
+      "blurb": "Shopify, product pages, checkout, pricing and marketplace operations.",
+      "keywords": [
+        "ecommerce",
+        "e-commerce",
+        "shopify",
+        "woocommerce",
+        "product-listing",
+        "checkout",
+        "cart",
+        "stripe",
+        "payment",
+        "amazon-seller",
+        "dropshipping",
+        "sku",
+        "inventory"
+      ],
+      "aliases": [
+        "ecommerce",
+        "commerce"
+      ]
+    },
+    {
+      "slug": "digital-products",
+      "title": "Digital Products",
+      "emoji": "📦",
+      "blurb": "Info products, templates, licensing, launches and productized services.",
+      "keywords": [
+        "digital-product",
+        "infoproduct",
+        "course",
+        "template",
+        "ebook",
+        "gumroad",
+        "licensing",
+        "launch",
+        "productized",
+        "membership"
+      ],
+      "aliases": [
+        "digital-products",
+        "products"
+      ]
+    },
+    {
+      "slug": "research-analysis",
+      "title": "Research & Analysis",
+      "emoji": "🔬",
+      "blurb": "Literature review, competitive analysis, data analysis and evidence gathering.",
+      "keywords": [
+        "research",
+        "analysis",
+        "competitive",
+        "market-research",
+        "literature",
+        "survey",
+        "insight",
+        "report",
+        "benchmark",
+        "statistics",
+        "scientific",
+        "paper",
+        "citation"
+      ],
+      "aliases": [
+        "research",
+        "analysis",
+        "data-analysis"
+      ]
+    },
+    {
+      "slug": "business-ops",
+      "title": "Business & Operations",
+      "emoji": "🏢",
+      "blurb": "Process design, SOPs, vendor management, support and internal tooling.",
+      "keywords": [
+        "business-ops",
+        "operations-management",
+        "sop",
+        "process-design",
+        "vendor-management",
+        "customer-support",
+        "support-tickets",
+        "okr",
+        "runbook",
+        "back-office",
+        "procurement",
+        "workflow-design",
+        "org-design",
+        "consulting-engagement",
+        "stakeholder"
+      ],
+      "aliases": [
+        "business",
+        "operations",
+        "business-operations"
+      ]
+    },
+    {
+      "slug": "product-management",
+      "title": "Product Management",
+      "emoji": "🗺️",
+      "blurb": "PRDs, roadmaps, user stories, prioritisation and product discovery.",
+      "keywords": [
+        "product-management",
+        "prd",
+        "roadmap",
+        "user-story",
+        "backlog",
+        "prioritization",
+        "prioritisation",
+        "rice",
+        "moscow",
+        "product-discovery",
+        "feature-spec",
+        "requirements",
+        "acceptance-criteria"
+      ],
+      "aliases": [
+        "product",
+        "product-management",
+        "pm"
+      ]
+    },
+    {
+      "slug": "workflow-automation",
+      "title": "Workflow Automation",
+      "emoji": "🔁",
+      "blurb": "n8n, Zapier, Make, cron jobs, webhooks and glue code between services.",
+      "keywords": [
+        "automation",
+        "automate",
+        "n8n",
+        "zapier",
+        "make.com",
+        "webhook",
+        "cron",
+        "scheduler",
+        "integration",
+        "rpa",
+        "no-code",
+        "low-code",
+        "pipeline-automation"
+      ],
+      "aliases": [
+        "automation",
+        "workflow",
+        "integrations"
+      ]
+    },
+    {
+      "slug": "productivity",
+      "title": "Productivity",
+      "emoji": "⚡",
+      "blurb": "Note-taking, task management, personal knowledge and focus systems.",
+      "keywords": [
+        "productivity",
+        "notes",
+        "notion",
+        "obsidian",
+        "todo",
+        "task-management",
+        "gtd",
+        "calendar",
+        "meeting",
+        "inbox",
+        "focus",
+        "time-management",
+        "knowledge-base",
+        "second-brain",
+        "pdf",
+        "docx",
+        "xlsx",
+        "pptx",
+        "spreadsheet",
+        "document-processing",
+        "notes-app"
+      ],
+      "aliases": [
+        "productivity",
+        "personal"
+      ]
+    },
+    {
+      "slug": "finance-accounting",
+      "title": "Finance & Accounting",
+      "emoji": "💰",
+      "blurb": "Bookkeeping, invoicing, budgeting, forecasting and financial modelling.",
+      "keywords": [
+        "finance",
+        "accounting",
+        "bookkeeping",
+        "invoice",
+        "budget",
+        "forecast",
+        "cash-flow",
+        "p&l",
+        "excel-finance",
+        "quickbooks",
+        "xero",
+        "tax",
+        "payroll",
+        "valuation"
+      ],
+      "aliases": [
+        "finance",
+        "accounting",
+        "finops"
+      ]
+    },
+    {
+      "slug": "legal-compliance",
+      "title": "Legal & Compliance",
+      "emoji": "⚖️",
+      "blurb": "Contracts, privacy, GDPR, policy drafting and regulatory mapping.",
+      "keywords": [
+        "legal",
+        "compliance",
+        "contract",
+        "gdpr",
+        "privacy",
+        "policy",
+        "terms-of-service",
+        "license",
+        "regulatory",
+        "soc2",
+        "hipaa",
+        "nda",
+        "disclaimer"
+      ],
+      "aliases": [
+        "legal",
+        "compliance"
+      ]
+    },
+    {
+      "slug": "trading-investing",
+      "title": "Trading & Investing",
+      "emoji": "📊",
+      "blurb": "Market analysis, backtesting, portfolio construction and risk management.",
+      "keywords": [
+        "trading",
+        "investing",
+        "stock",
+        "crypto-trading",
+        "portfolio",
+        "backtest",
+        "backtesting",
+        "quant",
+        "technical-analysis",
+        "fundamental",
+        "risk-management",
+        "options",
+        "forex",
+        "strategy-trading"
+      ],
+      "aliases": [
+        "trading",
+        "investing",
+        "finance-trading"
+      ]
+    },
+    {
+      "slug": "hr-recruiting",
+      "title": "HR & Recruiting",
+      "emoji": "👥",
+      "blurb": "Hiring pipelines, interviews, onboarding, performance and people ops.",
+      "keywords": [
+        "hr",
+        "recruiting",
+        "recruitment",
+        "hiring",
+        "interview",
+        "onboarding",
+        "performance-review",
+        "job-description",
+        "sourcing",
+        "talent",
+        "people-ops",
+        "feedback-360"
+      ],
+      "aliases": [
+        "hr",
+        "recruiting",
+        "people"
+      ]
+    },
+    {
+      "slug": "writing-content",
+      "title": "Writing & Content",
+      "emoji": "✒️",
+      "blurb": "Long-form writing, editing, storytelling, copy and content repurposing.",
+      "keywords": [
+        "writing",
+        "content",
+        "copywriting",
+        "copy",
+        "editing",
+        "editor",
+        "blog",
+        "article",
+        "storytelling",
+        "ghostwriting",
+        "proofreading",
+        "tone-of-voice",
+        "repurpose"
+      ],
+      "aliases": [
+        "writing",
+        "content",
+        "copywriting"
+      ]
+    },
+    {
+      "slug": "branding-design",
+      "title": "Branding & Design",
+      "emoji": "🎨",
+      "blurb": "Brand identity, visual systems, typography, illustration and design ops.",
+      "keywords": [
+        "branding",
+        "brand",
+        "identity",
+        "logo",
+        "design-system",
+        "typography",
+        "color",
+        "palette",
+        "illustration",
+        "graphic-design",
+        "poster",
+        "visual-identity"
+      ],
+      "aliases": [
+        "branding",
+        "design",
+        "brand"
+      ]
+    },
+    {
+      "slug": "ux-ui-design",
+      "title": "UX & UI Design",
+      "emoji": "🧩",
+      "blurb": "User research, wireframes, interaction design, usability and design critique.",
+      "keywords": [
+        "ux",
+        "ui",
+        "usability",
+        "wireframe",
+        "prototype",
+        "figma",
+        "user-research",
+        "persona",
+        "journey-map",
+        "interaction-design",
+        "accessibility",
+        "heuristic",
+        "design-critique"
+      ],
+      "aliases": [
+        "ux",
+        "ui",
+        "ux-ui"
+      ]
+    },
+    {
+      "slug": "image-video",
+      "title": "Image & Video",
+      "emoji": "🎬",
+      "blurb": "Image generation, editing, video production, animation and audio.",
+      "keywords": [
+        "image",
+        "video",
+        "photo",
+        "photography",
+        "animation",
+        "motion",
+        "ffmpeg",
+        "audio",
+        "music",
+        "podcast",
+        "thumbnail",
+        "storyboard",
+        "render",
+        "midjourney",
+        "dalle",
+        "stable-diffusion"
+      ],
+      "aliases": [
+        "image",
+        "video",
+        "media"
+      ]
+    },
+    {
+      "slug": "education",
+      "title": "Education & Learning",
+      "emoji": "🎓",
+      "blurb": "Curriculum design, explanations, quizzes, tutoring and study systems.",
+      "keywords": [
+        "education",
+        "learning",
+        "teaching",
+        "curriculum",
+        "lesson",
+        "quiz",
+        "flashcard",
+        "study",
+        "tutor",
+        "explain",
+        "course-design",
+        "assessment"
+      ],
+      "aliases": [
+        "education",
+        "learning"
+      ]
+    },
+    {
+      "slug": "translation",
+      "title": "Translation & Localization",
+      "emoji": "🌍",
+      "blurb": "Translation, localisation, i18n, terminology and transcreation.",
+      "keywords": [
+        "translation",
+        "translate",
+        "localization",
+        "localisation",
+        "i18n",
+        "l10n",
+        "locale",
+        "transcreation",
+        "glossary",
+        "subtitle"
+      ],
+      "aliases": [
+        "translation",
+        "localization",
+        "i18n"
+      ]
+    },
+    {
+      "slug": "game-development",
+      "title": "Game Development",
+      "emoji": "🎮",
+      "blurb": "Gameplay systems, engines, level design, shaders and game art pipelines.",
+      "keywords": [
+        "game",
+        "gamedev",
+        "unity",
+        "unreal",
+        "godot",
+        "roblox",
+        "shader",
+        "gameplay",
+        "level-design",
+        "game-art",
+        "physics",
+        "multiplayer",
+        "steam"
+      ],
+      "aliases": [
+        "game",
+        "gamedev",
+        "games"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "android-cli",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/android-cli/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/android-cli",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "android-cli",
+  "digest": "d42229f76ea83b6cfa24c3ad310233bbefa8eb23db3a70286db5feca0803fb92",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:40:23Z"
+}

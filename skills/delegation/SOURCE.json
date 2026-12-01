@@ -1,0 +1,16 @@
+{
+  "id": "delegation",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/delegation/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/delegation",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "delegation",
+  "digest": "3dea1cdc092000759615e8c699a9bc7ef0ecee99ce656b3e07c010c253ba9d27",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:40:30Z"
+}

@@ -1,0 +1,16 @@
+{
+  "id": "wjttc-builder",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/wjttc-builder/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/wjttc-builder",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "wjttc-builder",
+  "digest": "2e07a89fe41e03dfebcf6c298fab01e9e66cb8ae6e208fe9a060f9f72dc7ab0a",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:41:40Z"
+}

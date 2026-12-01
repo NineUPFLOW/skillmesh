@@ -1,0 +1,16 @@
+{
+  "id": "de-ai-writer",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/de-ai-writer/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/de-ai-writer",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "de-ai-writer",
+  "digest": "fa03c8c842f187df68c2a40351b10ae290af47380e3f4d99e66da53d7b6665c0",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:40:30Z"
+}

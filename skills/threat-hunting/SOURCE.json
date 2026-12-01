@@ -1,0 +1,16 @@
+{
+  "id": "threat-hunting",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/threat-hunting/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/threat-hunting",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "threat-hunting",
+  "digest": "fcb28ee9fa5ec9ffa0f0accf03869095db8527f121e0761895de55253f75724d",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:41:37Z"
+}

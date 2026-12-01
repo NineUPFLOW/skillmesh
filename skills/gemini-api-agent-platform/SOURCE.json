@@ -1,0 +1,16 @@
+{
+  "id": "gemini-api-agent-platform",
+  "origin": "upstream",
+  "source_id": "claude-code-templates",
+  "source": "davila7/claude-code-templates",
+  "source_path": "cli-tool/components/skills/ai-research/gemini-api-agent-platform/SKILL.md",
+  "source_commit": "c7f288da88abab61042c9f583fb232f039dca877",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/c7f288da88abab61042c9f583fb232f039dca877/cli-tool/components/skills/ai-research/gemini-api-agent-platform",
+  "license": "MIT",
+  "attribution": "davila7",
+  "tier": "community",
+  "upstream_name": "gemini-api-agent-platform",
+  "digest": "f4c717841aea5109de14f7d9bc973ad1c47a01c4999dc614a6ec4971009196c8",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:41:18Z"
+}

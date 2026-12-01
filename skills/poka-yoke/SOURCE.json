@@ -1,0 +1,16 @@
+{
+  "id": "poka-yoke",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/poka-yoke/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/poka-yoke",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "poka-yoke",
+  "digest": "d3482208a8d0593e012a5e2c1842b466dc1c75e5228943bf066817344d1ae80c",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:41:27Z"
+}

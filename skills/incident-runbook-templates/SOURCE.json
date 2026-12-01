@@ -1,0 +1,18 @@
+{
+  "id": "incident-runbook-templates",
+  "origin": "upstream",
+  "source_id": "wshobson",
+  "source": "wshobson/agents",
+  "source_path": "plugins/incident-response/skills/incident-runbook-templates/SKILL.md",
+  "source_commit": "c96b5f6552dba32e4492307493ee613581430715",
+  "source_url": "https://github.com/wshobson/agents/tree/c96b5f6552dba32e4492307493ee613581430715/plugins/incident-response/skills/incident-runbook-templates",
+  "license": "MIT",
+  "attribution": "wshobson",
+  "tier": "core",
+  "upstream_name": "incident-runbook-templates",
+  "digest": "b90bfed2873c5dd1a706f0452d41bb47b64c05f3901d5bf9450039d6248f47c3",
+  "support_files": [
+    "references/details.md"
+  ],
+  "synced_at": "2026-12-01T08:41:21Z"
+}

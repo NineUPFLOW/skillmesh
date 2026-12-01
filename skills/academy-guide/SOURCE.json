@@ -1,0 +1,18 @@
+{
+  "id": "academy-guide",
+  "origin": "upstream",
+  "source_id": "anthropic",
+  "source": "anthropics/skills",
+  "source_path": "skills/academy-guide/SKILL.md",
+  "source_commit": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
+  "source_url": "https://github.com/anthropics/skills/tree/e4bb5d960d87126ff3b3a8af1a104b7db67560ba/skills/academy-guide",
+  "license": "Complete terms in LICENSE.txt",
+  "attribution": "Anthropic",
+  "tier": "core",
+  "upstream_name": "academy-guide",
+  "digest": "8d4793d0fc060f22b6c5d4faf29e90ac3e140a0d2dba95166a9dc2bdcd903830",
+  "support_files": [
+    "LICENSE.txt"
+  ],
+  "synced_at": "2026-12-01T08:40:22Z"
+}

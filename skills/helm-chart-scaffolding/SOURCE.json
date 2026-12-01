@@ -1,0 +1,20 @@
+{
+  "id": "helm-chart-scaffolding",
+  "origin": "upstream",
+  "source_id": "wshobson",
+  "source": "wshobson/agents",
+  "source_path": "plugins/kubernetes-operations/skills/helm-chart-scaffolding/SKILL.md",
+  "source_commit": "c96b5f6552dba32e4492307493ee613581430715",
+  "source_url": "https://github.com/wshobson/agents/tree/c96b5f6552dba32e4492307493ee613581430715/plugins/kubernetes-operations/skills/helm-chart-scaffolding",
+  "license": "MIT",
+  "attribution": "wshobson",
+  "tier": "core",
+  "upstream_name": "helm-chart-scaffolding",
+  "digest": "a61881ef8b0409ab81645e01c77edcf6885a7a53e86be6528ac6511af1ddd33a",
+  "support_files": [
+    "references/chart-structure.md",
+    "references/details.md",
+    "scripts/validate-chart.sh"
+  ],
+  "synced_at": "2026-12-01T08:41:20Z"
+}

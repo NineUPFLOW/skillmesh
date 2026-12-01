@@ -1,0 +1,16 @@
+{
+  "id": "supercov",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/supercov/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/supercov",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "supercov",
+  "digest": "b412e2cbeb84c3a7683701c5bac46d7cabeaaae9782c1f4d7acd12776cd8791a",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:41:36Z"
+}

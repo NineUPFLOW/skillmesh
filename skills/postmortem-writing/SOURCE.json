@@ -1,0 +1,18 @@
+{
+  "id": "postmortem-writing",
+  "origin": "upstream",
+  "source_id": "wshobson",
+  "source": "wshobson/agents",
+  "source_path": "plugins/incident-response/skills/postmortem-writing/SKILL.md",
+  "source_commit": "c96b5f6552dba32e4492307493ee613581430715",
+  "source_url": "https://github.com/wshobson/agents/tree/c96b5f6552dba32e4492307493ee613581430715/plugins/incident-response/skills/postmortem-writing",
+  "license": "MIT",
+  "attribution": "wshobson",
+  "tier": "core",
+  "upstream_name": "postmortem-writing",
+  "digest": "fd2f99f0a4edfcab478982dfe6d192e7e46315962c3de358faa5796b0a17cd89",
+  "support_files": [
+    "references/details.md"
+  ],
+  "synced_at": "2026-12-01T08:41:27Z"
+}

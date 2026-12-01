@@ -1,0 +1,16 @@
+{
+  "id": "agent-evaluation-reporting",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/agent-evaluation-reporting/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/agent-evaluation-reporting",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "agent-evaluation-reporting",
+  "digest": "9f7fd1e9d65edff6fdc2bd459c8fd51c8aca61509d6f6286ffaf5e85953d7b2c",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:40:23Z"
+}

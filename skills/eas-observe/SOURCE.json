@@ -1,0 +1,16 @@
+{
+  "id": "eas-observe",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/eas-observe/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/eas-observe",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "eas-observe",
+  "digest": "c1e307703140a3d07d79e2c6f7acea6f34dd28ddea1842640ce019c98a7a409f",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:40:32Z"
+}

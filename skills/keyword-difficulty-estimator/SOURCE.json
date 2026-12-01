@@ -1,0 +1,16 @@
+{
+  "id": "keyword-difficulty-estimator",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/keyword-difficulty-estimator/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/keyword-difficulty-estimator",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "keyword-difficulty-estimator",
+  "digest": "6953e68ebc60448421e558ee9d674b9b6f37b438677916149fa2646269406ab4",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:41:22Z"
+}

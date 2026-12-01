@@ -1,0 +1,16 @@
+{
+  "id": "bitbucket-automation",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/bitbucket-automation/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/bitbucket-automation",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "bitbucket-automation",
+  "digest": "01ff4308cad5b5e393f6870c9bdb8733a30d2169aecba43bc6c50117e4748f54",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:40:26Z"
+}

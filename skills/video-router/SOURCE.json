@@ -1,0 +1,16 @@
+{
+  "id": "video-router",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/video-router/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/video-router",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "video-router",
+  "digest": "cbc20ba83bc611ca2c80edfa31fd4d3a5eb425612d7f9137c408d073df50f5b3",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:41:39Z"
+}

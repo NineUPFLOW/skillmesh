@@ -1,0 +1,16 @@
+{
+  "id": "people-directory",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/people-directory/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/people-directory",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "people-directory",
+  "digest": "c95d050eab14295cc86cf1930c6f1c209cd2aa224da5e73c5c4ce61b6699f9c9",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:41:27Z"
+}

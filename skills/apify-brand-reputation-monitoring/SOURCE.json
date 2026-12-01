@@ -1,0 +1,16 @@
+{
+  "id": "apify-brand-reputation-monitoring",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/apify-brand-reputation-monitoring/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/apify-brand-reputation-monitoring",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "apify-brand-reputation-monitoring",
+  "digest": "c6f85d15a47e80b251f7944a27f9960764ace8786635c1bac1d2ebe8f30fd726",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:40:24Z"
+}

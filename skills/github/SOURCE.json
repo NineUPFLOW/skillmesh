@@ -1,0 +1,22 @@
+{
+  "id": "github",
+  "origin": "upstream",
+  "source_id": "openhands",
+  "source": "OpenHands/extensions",
+  "source_path": "skills/github/SKILL.md",
+  "source_commit": "8a97e9b908611c9f79ff150ff5ff7a3951602908",
+  "source_url": "https://github.com/OpenHands/extensions/tree/8a97e9b908611c9f79ff150ff5ff7a3951602908/skills/github",
+  "license": "MIT",
+  "attribution": "OpenHands",
+  "tier": "core",
+  "upstream_name": "github",
+  "digest": "65be4f0130573cdfc5e1055011e366421b430cf592ca9a8187c675d24eac0c62",
+  "support_files": [
+    ".plugin/plugin.json",
+    "README.md",
+    "references/windows.md",
+    "scripts/agent_conversation.py",
+    "scripts/github_client.py"
+  ],
+  "synced_at": "2026-12-01T08:41:18Z"
+}

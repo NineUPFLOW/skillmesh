@@ -1,0 +1,16 @@
+{
+  "id": "ai-coding-agent-guardrails",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/ai-coding-agent-guardrails/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/ai-coding-agent-guardrails",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "ai-coding-agent-guardrails",
+  "digest": "996f978230ef5aec1b469553e8fc4445ae5d7b8e8c663b3cbaa134b2e13d9d81",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:40:23Z"
+}

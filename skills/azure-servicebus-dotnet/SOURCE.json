@@ -1,0 +1,16 @@
+{
+  "id": "azure-servicebus-dotnet",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/azure-servicebus-dotnet/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/azure-servicebus-dotnet",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "azure-servicebus-dotnet",
+  "digest": "e547f4827704f00867a1c3980d8ad820f35323ca555d58beb235f04b355409ce",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:40:25Z"
+}

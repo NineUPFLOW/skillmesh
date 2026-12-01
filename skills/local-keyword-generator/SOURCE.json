@@ -1,0 +1,16 @@
+{
+  "id": "local-keyword-generator",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/local-keyword-generator/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/local-keyword-generator",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "local-keyword-generator",
+  "digest": "88e3739932e9375d0b39d7202529720d964f1df2d759a1264f24ee0d09fd1795",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:41:23Z"
+}

@@ -1,0 +1,18 @@
+{
+  "id": "test-driven-development",
+  "origin": "upstream",
+  "source_id": "superpowers",
+  "source": "obra/superpowers",
+  "source_path": "skills/test-driven-development/SKILL.md",
+  "source_commit": "22f0b463e7a5e579904dd6211a520321035526f7",
+  "source_url": "https://github.com/obra/superpowers/tree/22f0b463e7a5e579904dd6211a520321035526f7/skills/test-driven-development",
+  "license": "MIT",
+  "attribution": "Jesse Vincent (obra)",
+  "tier": "core",
+  "upstream_name": "test-driven-development",
+  "digest": "db9dbc49d85c3bb49b77a6a1ffa2e8ac5935696e7fe84fdc5befe425397a19a6",
+  "support_files": [
+    "writing-good-tests.md"
+  ],
+  "synced_at": "2026-12-01T08:41:37Z"
+}

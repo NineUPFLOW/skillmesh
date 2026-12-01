@@ -1,0 +1,16 @@
+{
+  "id": "varlock-claude-skill",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/varlock-claude-skill/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/varlock-claude-skill",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "varlock-claude-skill",
+  "digest": "38d82585835c947d7cce16ed109d69f2891007efe7a71027a266c55d92155bf5",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:41:39Z"
+}

@@ -1,0 +1,16 @@
+{
+  "id": "teach",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/teach/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/teach",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "teach",
+  "digest": "980becb84a7d745788c89d486892b28608358fc88805574226a7c1f966bc7cf6",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:41:37Z"
+}

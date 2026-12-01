@@ -1,0 +1,16 @@
+{
+  "id": "testng-skill",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/testng-skill/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/testng-skill",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "testng-skill",
+  "digest": "8eececac595fac493536640bc26529f0a25919eeaa1a1696dfbd7671425774ed",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:41:37Z"
+}

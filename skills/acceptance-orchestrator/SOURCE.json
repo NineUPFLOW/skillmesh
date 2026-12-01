@@ -1,0 +1,16 @@
+{
+  "id": "acceptance-orchestrator",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/acceptance-orchestrator/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/acceptance-orchestrator",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "acceptance-orchestrator",
+  "digest": "43d29a03e66abec26edfa5b0248f7b7b06806f5d4289a8e04544888618db4735",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:40:22Z"
+}

@@ -1,0 +1,16 @@
+{
+  "id": "gemini-api-integration",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/gemini-api-integration/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/gemini-api-integration",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "gemini-api-integration",
+  "digest": "f592df574eed4b6c6b26accd500428a3b48fc0bfb44537073712b65cf37e4746",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:41:18Z"
+}

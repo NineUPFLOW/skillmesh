@@ -1,0 +1,16 @@
+{
+  "id": "multimodal-whisper",
+  "origin": "upstream",
+  "source_id": "claude-code-templates",
+  "source": "davila7/claude-code-templates",
+  "source_path": "cli-tool/components/skills/ai-research/multimodal-whisper/SKILL.md",
+  "source_commit": "c7f288da88abab61042c9f583fb232f039dca877",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/c7f288da88abab61042c9f583fb232f039dca877/cli-tool/components/skills/ai-research/multimodal-whisper",
+  "license": "MIT",
+  "attribution": "davila7",
+  "tier": "community",
+  "upstream_name": "multimodal-whisper",
+  "digest": "47ced062240776533e9520b69760c6fba391db4994c1c35e9acfdb615d1e0f1e",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:41:24Z"
+}

@@ -1,0 +1,16 @@
+{
+  "id": "feature-design-assistant",
+  "origin": "upstream",
+  "source_id": "claude-code-templates",
+  "source": "davila7/claude-code-templates",
+  "source_path": "cli-tool/components/skills/development/feature-design-assistant/SKILL.md",
+  "source_commit": "c7f288da88abab61042c9f583fb232f039dca877",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/c7f288da88abab61042c9f583fb232f039dca877/cli-tool/components/skills/development/feature-design-assistant",
+  "license": "MIT",
+  "attribution": "davila7",
+  "tier": "community",
+  "upstream_name": "feature-design-assistant",
+  "digest": "6995198505cea6e005e393c42a79df3da7b9dfe8225a48af778e8a2434fe2cb4",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:40:32Z"
+}

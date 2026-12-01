@@ -1,0 +1,20 @@
+{
+  "id": "frontend-design",
+  "origin": "upstream",
+  "source_id": "openhands",
+  "source": "OpenHands/extensions",
+  "source_path": "skills/frontend-design/SKILL.md",
+  "source_commit": "8a97e9b908611c9f79ff150ff5ff7a3951602908",
+  "source_url": "https://github.com/OpenHands/extensions/tree/8a97e9b908611c9f79ff150ff5ff7a3951602908/skills/frontend-design",
+  "license": "Complete terms in LICENSE.txt",
+  "attribution": "OpenHands",
+  "tier": "core",
+  "upstream_name": "frontend-design",
+  "digest": "4a18c38251a36116b85921fef1e15ebb43d484703a3e7023059dc1c259f2cab8",
+  "support_files": [
+    ".plugin/plugin.json",
+    "LICENSE.txt",
+    "README.md"
+  ],
+  "synced_at": "2026-12-01T08:41:18Z"
+}

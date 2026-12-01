@@ -1,0 +1,16 @@
+{
+  "id": "mathguard",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/mathguard/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/mathguard",
+  "license": "Apache-2.0",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "mathguard",
+  "digest": "1bfad383d99aecee1bc5cf97d6bba91860fba6b6bcb5e4cea9a077c91c38e862",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:41:23Z"
+}

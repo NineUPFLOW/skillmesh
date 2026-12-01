@@ -1,0 +1,16 @@
+{
+  "id": "clinvar-database",
+  "origin": "upstream",
+  "source_id": "claude-code-templates",
+  "source": "davila7/claude-code-templates",
+  "source_path": "cli-tool/components/skills/scientific/clinvar-database/SKILL.md",
+  "source_commit": "c7f288da88abab61042c9f583fb232f039dca877",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/c7f288da88abab61042c9f583fb232f039dca877/cli-tool/components/skills/scientific/clinvar-database",
+  "license": "MIT",
+  "attribution": "davila7",
+  "tier": "community",
+  "upstream_name": "clinvar-database",
+  "digest": "2e58b416178db6a6e8934a82d3fdcfe3b858b2d6813dde1e7950e6adb98e38b4",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:40:27Z"
+}

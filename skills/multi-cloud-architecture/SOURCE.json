@@ -1,0 +1,19 @@
+{
+  "id": "multi-cloud-architecture",
+  "origin": "upstream",
+  "source_id": "wshobson",
+  "source": "wshobson/agents",
+  "source_path": "plugins/cloud-infrastructure/skills/multi-cloud-architecture/SKILL.md",
+  "source_commit": "c96b5f6552dba32e4492307493ee613581430715",
+  "source_url": "https://github.com/wshobson/agents/tree/c96b5f6552dba32e4492307493ee613581430715/plugins/cloud-infrastructure/skills/multi-cloud-architecture",
+  "license": "MIT",
+  "attribution": "wshobson",
+  "tier": "core",
+  "upstream_name": "multi-cloud-architecture",
+  "digest": "a2b3f3282b8585bde5327c82ae9ab91cec120d63bc0e60ed2334c8ec8b190357",
+  "support_files": [
+    "references/multi-cloud-patterns.md",
+    "references/service-comparison.md"
+  ],
+  "synced_at": "2026-12-01T08:41:24Z"
+}

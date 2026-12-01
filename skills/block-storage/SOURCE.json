@@ -1,0 +1,16 @@
+{
+  "id": "block-storage",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/block-storage/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/block-storage",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "block-storage",
+  "digest": "cb048fcde4fa21253ca9757e36c1031dee6008433f1c33619fc64111fbc84dbb",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:40:26Z"
+}

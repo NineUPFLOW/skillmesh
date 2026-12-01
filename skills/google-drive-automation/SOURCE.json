@@ -1,0 +1,16 @@
+{
+  "id": "google-drive-automation",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/google-drive-automation/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/google-drive-automation",
+  "license": "Apache-2.0",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "google-drive-automation",
+  "digest": "954f36fc458e644b66bf3d39113e8a22061167143d7c6bea03ae23df0e3cdd48",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:41:20Z"
+}

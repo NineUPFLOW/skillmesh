@@ -1,0 +1,16 @@
+{
+  "id": "ai-native-cli",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/ai-native-cli/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/ai-native-cli",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "ai-native-cli",
+  "digest": "73ecf2f1043af6207ea2aa02bdcbfc97a6b84b4b1de84fc641b0f11e61db6b20",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:40:23Z"
+}

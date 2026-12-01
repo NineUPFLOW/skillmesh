@@ -1,0 +1,16 @@
+{
+  "id": "podcast-generation",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/podcast-generation/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/podcast-generation",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "podcast-generation",
+  "digest": "00257d758ce2f3ae6f8f334d493950cec707100605e2ce1c0aea63a2ece9e243",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:41:27Z"
+}

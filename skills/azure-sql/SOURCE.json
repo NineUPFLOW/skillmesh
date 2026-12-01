@@ -1,0 +1,16 @@
+{
+  "id": "azure-sql",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/azure-sql/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/azure-sql",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "azure-sql",
+  "digest": "84aaea5cdbe595a065755f59ec080a9ce719fc2073621dadf9e0fd9e035420dd",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:40:25Z"
+}

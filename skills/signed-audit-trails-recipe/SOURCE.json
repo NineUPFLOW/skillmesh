@@ -1,0 +1,21 @@
+{
+  "id": "signed-audit-trails-recipe",
+  "origin": "upstream",
+  "source_id": "wshobson",
+  "source": "wshobson/agents",
+  "source_path": "plugins/signed-audit-trails/skills/signed-audit-trails-recipe/SKILL.md",
+  "source_commit": "c96b5f6552dba32e4492307493ee613581430715",
+  "source_url": "https://github.com/wshobson/agents/tree/c96b5f6552dba32e4492307493ee613581430715/plugins/signed-audit-trails/skills/signed-audit-trails-recipe",
+  "license": "MIT",
+  "attribution": "wshobson",
+  "tier": "core",
+  "upstream_name": "signed-audit-trails-recipe",
+  "digest": "937f5f5ade63eba52d8c89fb566bd0a0a0c35f4d601eb720389f714f9b32d77a",
+  "support_files": [
+    "references/cedar-policy.md",
+    "references/ci-cd.md",
+    "references/hook-wiring.md",
+    "references/receipt-format.md"
+  ],
+  "synced_at": "2026-12-01T08:41:33Z"
+}

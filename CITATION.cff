@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+title: "skillmesh: an open catalog of Agent Skills"
+message: "If you use this catalog in research or tooling, cite it as below."
+type: software
+authors:
+  - name: NineUPFLOW
+    website: "https://github.com/NineUPFLOW"
+repository-code: "https://github.com/NineUPFLOW/skillmesh"
+url: "https://nineupflow.github.io/skillmesh"
+license: MIT
+abstract: >-
+  A machine-first, self-updating catalog of SKILL.md files for AI agents, with
+  per-skill provenance and validation.
+keywords:
+  - agent-skills
+  - ai-agents
+  - llm
+  - skill-md

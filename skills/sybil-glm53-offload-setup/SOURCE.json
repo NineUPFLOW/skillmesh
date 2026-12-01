@@ -1,0 +1,16 @@
+{
+  "id": "sybil-glm53-offload-setup",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/sybil-glm53-offload-setup/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/sybil-glm53-offload-setup",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "sybil-glm53-offload-setup",
+  "digest": "6c4f2fbb1d8cb329acd82528e296e33258012c5204c18f4af3febd2f33d2131c",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:41:36Z"
+}

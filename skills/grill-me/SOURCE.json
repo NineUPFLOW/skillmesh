@@ -1,0 +1,16 @@
+{
+  "id": "grill-me",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/grill-me/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/grill-me",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "grill-me",
+  "digest": "40f9bef5b0fb079cebeaef1e362d4b84c8a7ad0714e695b739dac936dcb47f6c",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:41:20Z"
+}

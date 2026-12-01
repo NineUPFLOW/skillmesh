@@ -1,0 +1,16 @@
+{
+  "id": "hunt-cors",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/hunt-cors/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/hunt-cors",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "hunt-cors",
+  "digest": "3566461a691f9a2d46183e4f0e74f836cf9546bc06592a35eb86a142deb705b1",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:41:21Z"
+}

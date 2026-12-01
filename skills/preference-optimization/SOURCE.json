@@ -1,0 +1,18 @@
+{
+  "id": "preference-optimization",
+  "origin": "upstream",
+  "source_id": "wshobson",
+  "source": "wshobson/agents",
+  "source_path": "plugins/llm-finetuning/skills/preference-optimization/SKILL.md",
+  "source_commit": "c96b5f6552dba32e4492307493ee613581430715",
+  "source_url": "https://github.com/wshobson/agents/tree/c96b5f6552dba32e4492307493ee613581430715/plugins/llm-finetuning/skills/preference-optimization",
+  "license": "MIT",
+  "attribution": "wshobson",
+  "tier": "core",
+  "upstream_name": "preference-optimization",
+  "digest": "78edfa98cfb9f2c605e48a4a5d1c34ea9678cd14e6f6a06d26bea24b027ef15b",
+  "support_files": [
+    "references/method-configs.md"
+  ],
+  "synced_at": "2026-12-01T08:41:28Z"
+}

@@ -1,0 +1,16 @@
+{
+  "id": "music-generation-studio",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/music-generation-studio/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/music-generation-studio",
+  "license": "MIT-0",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "music-generation-studio",
+  "digest": "bb93ea3280d00dff3b0e8ad6d222c650ee9eca1a826d02b38adfc4a17c70be0e",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:41:24Z"
+}

@@ -1,0 +1,16 @@
+{
+  "id": "postgresql-devsec",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/postgresql-devsec/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/postgresql-devsec",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "postgresql-devsec",
+  "digest": "a1b0b1f86aaceb94df9676733bee16c406e2a29d4656107c0162a5059a336a85",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:41:27Z"
+}

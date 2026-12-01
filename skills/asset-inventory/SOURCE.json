@@ -1,0 +1,16 @@
+{
+  "id": "asset-inventory",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/asset-inventory/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/asset-inventory",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "asset-inventory",
+  "digest": "2e5298e577cef94715e4f09c51f050c78e0fdc4b82b244726b7651e13f5593f8",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:40:24Z"
+}

@@ -1,0 +1,16 @@
+{
+  "id": "context-guardian",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/context-guardian/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/context-guardian",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "context-guardian",
+  "digest": "8fc4ad9b6a11bb26fe8a17593b330b02355748be39167440421d914433121e4a",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:40:29Z"
+}

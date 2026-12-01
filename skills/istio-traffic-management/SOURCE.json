@@ -1,0 +1,16 @@
+{
+  "id": "istio-traffic-management",
+  "origin": "upstream",
+  "source_id": "wshobson",
+  "source": "wshobson/agents",
+  "source_path": "plugins/cloud-infrastructure/skills/istio-traffic-management/SKILL.md",
+  "source_commit": "c96b5f6552dba32e4492307493ee613581430715",
+  "source_url": "https://github.com/wshobson/agents/tree/c96b5f6552dba32e4492307493ee613581430715/plugins/cloud-infrastructure/skills/istio-traffic-management",
+  "license": "MIT",
+  "attribution": "wshobson",
+  "tier": "core",
+  "upstream_name": "istio-traffic-management",
+  "digest": "0a58004fcbd03c2bee5c561780b3e6bc5c5eed18d3cb92311580c9fc43876369",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:41:21Z"
+}

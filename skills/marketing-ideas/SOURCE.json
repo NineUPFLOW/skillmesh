@@ -1,0 +1,16 @@
+{
+  "id": "marketing-ideas",
+  "origin": "upstream",
+  "source_id": "claude-code-templates",
+  "source": "davila7/claude-code-templates",
+  "source_path": "cli-tool/components/skills/business-marketing/marketing-ideas/SKILL.md",
+  "source_commit": "c7f288da88abab61042c9f583fb232f039dca877",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/c7f288da88abab61042c9f583fb232f039dca877/cli-tool/components/skills/business-marketing/marketing-ideas",
+  "license": "MIT",
+  "attribution": "davila7",
+  "tier": "community",
+  "upstream_name": "marketing-ideas",
+  "digest": "8f95fb0a23f689af73f5a9686852058015a9dfab40e3f5dc23ac5d689c540f51",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:41:23Z"
+}

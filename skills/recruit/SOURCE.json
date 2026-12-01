@@ -1,0 +1,16 @@
+{
+  "id": "recruit",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/recruit/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/recruit",
+  "license": "LicenseRef-Treg",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "recruit",
+  "digest": "d9556ad623fcf81582e7304061c59f882fd7a35ae965d43e3c1a3fbc5fc3cf31",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:41:31Z"
+}

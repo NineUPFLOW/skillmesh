@@ -1,0 +1,16 @@
+{
+  "id": "m365-agents-py",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/m365-agents-py/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/m365-agents-py",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "m365-agents-py",
+  "digest": "d87cf2b2f7877c17448353c3e1f40aae6eca77158593e8195e9a32ec9439576a",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:41:23Z"
+}

@@ -1,0 +1,16 @@
+{
+  "id": "hunt-ssti",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/hunt-ssti/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/hunt-ssti",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "hunt-ssti",
+  "digest": "a2d8bd332b418e8c114287e58be56ff048ddcf0b3b84238a2d7087be75f2e955",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:41:21Z"
+}

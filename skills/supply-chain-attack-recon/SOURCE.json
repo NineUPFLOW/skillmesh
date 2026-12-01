@@ -1,0 +1,16 @@
+{
+  "id": "supply-chain-attack-recon",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/supply-chain-attack-recon/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/supply-chain-attack-recon",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "supply-chain-attack-recon",
+  "digest": "983a84f9e7acef9909e3071393b2cc7703daee77b26446c11469d7933154a3fa",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:41:36Z"
+}

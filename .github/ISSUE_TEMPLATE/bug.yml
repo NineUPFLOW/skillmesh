@@ -1,0 +1,33 @@
+name: Bug or broken skill
+description: Report a broken link, invalid frontmatter, secret leak or bad instruction.
+title: "fix: "
+labels: ["bug"]
+body:
+  - type: input
+    id: skill
+    attributes:
+      label: Skill name or path
+      placeholder: skills/systematic-debugging/SKILL.md
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What is wrong?
+      description: What did you expect, what happened, and how can it be reproduced?
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Kind of problem
+      options:
+        - Invalid or missing frontmatter
+        - Broken relative link
+        - Outdated or wrong instructions
+        - Secret or personal data
+        - License or attribution problem
+        - Site or tooling
+        - Other
+    validations:
+      required: true

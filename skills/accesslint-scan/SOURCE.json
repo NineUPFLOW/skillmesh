@@ -1,0 +1,16 @@
+{
+  "id": "accesslint-scan",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/accesslint-scan/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/accesslint-scan",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "accesslint-scan",
+  "digest": "6a3eba27a5d752c57b0eb6c28ad9bed182e3205213aabb54271f4f15a97725e1",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:40:22Z"
+}

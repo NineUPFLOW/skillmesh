@@ -1,0 +1,7 @@
+* text=auto eol=lf
+skills/** linguist-documentation
+catalog/** linguist-documentation
+*.md linguist-documentation
+site/data.json linguist-generated
+index.json linguist-generated
+skills.jsonl linguist-generated

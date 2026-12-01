@@ -1,0 +1,16 @@
+{
+  "id": "biopython",
+  "origin": "upstream",
+  "source_id": "claude-code-templates",
+  "source": "davila7/claude-code-templates",
+  "source_path": "cli-tool/components/skills/scientific/biopython/SKILL.md",
+  "source_commit": "c7f288da88abab61042c9f583fb232f039dca877",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/c7f288da88abab61042c9f583fb232f039dca877/cli-tool/components/skills/scientific/biopython",
+  "license": "MIT",
+  "attribution": "davila7",
+  "tier": "community",
+  "upstream_name": "biopython",
+  "digest": "6c16f28a0e2a573d04ff4035f3f6ed06d9ee14035e8c92b9d3de2fc484425615",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:40:25Z"
+}

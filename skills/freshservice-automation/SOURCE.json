@@ -1,0 +1,16 @@
+{
+  "id": "freshservice-automation",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/freshservice-automation/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/freshservice-automation",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "freshservice-automation",
+  "digest": "5a7db9a5a590ad10fb2af8c4a12908529dfc94a89eac6aaa6a6536c630919588",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:41:18Z"
+}

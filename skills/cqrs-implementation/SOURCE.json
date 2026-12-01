@@ -1,0 +1,18 @@
+{
+  "id": "cqrs-implementation",
+  "origin": "upstream",
+  "source_id": "wshobson",
+  "source": "wshobson/agents",
+  "source_path": "plugins/backend-development/skills/cqrs-implementation/SKILL.md",
+  "source_commit": "c96b5f6552dba32e4492307493ee613581430715",
+  "source_url": "https://github.com/wshobson/agents/tree/c96b5f6552dba32e4492307493ee613581430715/plugins/backend-development/skills/cqrs-implementation",
+  "license": "MIT",
+  "attribution": "wshobson",
+  "tier": "core",
+  "upstream_name": "cqrs-implementation",
+  "digest": "47b16ba8e30da13adb20a4d8d2aba8673ae212ebf6eb04313270344efa6b179e",
+  "support_files": [
+    "references/details.md"
+  ],
+  "synced_at": "2026-12-01T08:40:29Z"
+}

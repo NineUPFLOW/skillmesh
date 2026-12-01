@@ -1,0 +1,16 @@
+{
+  "id": "alpha-vantage",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/alpha-vantage/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/alpha-vantage",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "alpha-vantage",
+  "digest": "a29e15a16993397f8009f207cc954a4ce76b4e12689505b27ee3b9223f08a8b7",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:40:23Z"
+}

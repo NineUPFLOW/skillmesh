@@ -1,0 +1,16 @@
+{
+  "id": "agents-v2-py",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/agents-v2-py/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/agents-v2-py",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "agents-v2-py",
+  "digest": "6d58966611a35cab741782cadf0aab7d9e99dbf6dc1896cb067fb64ce2a57aad",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:40:23Z"
+}

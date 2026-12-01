@@ -1,0 +1,16 @@
+{
+  "id": "claude-speed-reader",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/claude-speed-reader/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/claude-speed-reader",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "claude-speed-reader",
+  "digest": "69607bde7d7e610ab4b185af3dbea2cdeba9b2fea0d1d9f3b9c28388c1f21065",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:40:27Z"
+}

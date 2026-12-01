@@ -1,0 +1,16 @@
+{
+  "id": "iso27001-compliance",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/iso27001-compliance/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/iso27001-compliance",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "iso27001-compliance",
+  "digest": "67aa1717439fb4a7abad392a25211f0680a82c4682e85bc557c24953000c8818",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:41:21Z"
+}

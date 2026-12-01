@@ -1,0 +1,29 @@
+{
+  "id": "github-pr-reviewer",
+  "origin": "upstream",
+  "source_id": "openhands",
+  "source": "OpenHands/extensions",
+  "source_path": "skills/github-pr-reviewer/SKILL.md",
+  "source_commit": "8a97e9b908611c9f79ff150ff5ff7a3951602908",
+  "source_url": "https://github.com/OpenHands/extensions/tree/8a97e9b908611c9f79ff150ff5ff7a3951602908/skills/github-pr-reviewer",
+  "license": "MIT",
+  "attribution": "OpenHands",
+  "tier": "core",
+  "upstream_name": "github-pr-reviewer",
+  "digest": "57e1ed9501cf3b7716655640fe39ececab1b782b0f4c23f83dc368db0823b247",
+  "support_files": [
+    ".plugin/plugin.json",
+    "README.md",
+    "commands/pr-reviewer-setup.md",
+    "references/state-schema.md",
+    "references/windows.md",
+    "scripts/agent_conversation.py",
+    "scripts/github_client.py",
+    "scripts/main.py",
+    "scripts/maintainer_handoff.py",
+    "scripts/publication.py",
+    "scripts/worker.py",
+    "tests/test_main.py"
+  ],
+  "synced_at": "2026-12-01T08:41:19Z"
+}

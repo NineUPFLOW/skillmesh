@@ -1,0 +1,16 @@
+{
+  "id": "vercel-automation",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/vercel-automation/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/vercel-automation",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "vercel-automation",
+  "digest": "693cb68e70728ac43fcc608a51247b961380f3604fdc0aaeb667508eb70c1df4",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:41:39Z"
+}

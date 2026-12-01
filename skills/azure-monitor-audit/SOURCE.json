@@ -1,0 +1,16 @@
+{
+  "id": "azure-monitor-audit",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/azure-monitor-audit/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/azure-monitor-audit",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "azure-monitor-audit",
+  "digest": "875b0e4db377987f4ae05c1ee47339538b52f4ef34960224d6edf0235e7f0cae",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:40:25Z"
+}

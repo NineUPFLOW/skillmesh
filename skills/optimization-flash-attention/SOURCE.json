@@ -1,0 +1,16 @@
+{
+  "id": "optimization-flash-attention",
+  "origin": "upstream",
+  "source_id": "claude-code-templates",
+  "source": "davila7/claude-code-templates",
+  "source_path": "cli-tool/components/skills/ai-research/optimization-flash-attention/SKILL.md",
+  "source_commit": "c7f288da88abab61042c9f583fb232f039dca877",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/c7f288da88abab61042c9f583fb232f039dca877/cli-tool/components/skills/ai-research/optimization-flash-attention",
+  "license": "MIT",
+  "attribution": "davila7",
+  "tier": "community",
+  "upstream_name": "optimization-flash-attention",
+  "digest": "47f80d3a181553beb37ce83f4869983f0b49ead49c1333aa21fbb5469e398c9a",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:41:26Z"
+}

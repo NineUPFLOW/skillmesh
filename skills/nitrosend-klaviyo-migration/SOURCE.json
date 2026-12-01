@@ -1,0 +1,16 @@
+{
+  "id": "nitrosend-klaviyo-migration",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/nitrosend-klaviyo-migration/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/nitrosend-klaviyo-migration",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "nitrosend-klaviyo-migration",
+  "digest": "11f98738dd5e64a52bc37e7fc13dd814ed1fdd41d8926f4c9cf9b5a3037b946e",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:41:25Z"
+}

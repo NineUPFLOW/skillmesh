@@ -1,0 +1,16 @@
+{
+  "id": "observability-phoenix",
+  "origin": "upstream",
+  "source_id": "claude-code-templates",
+  "source": "davila7/claude-code-templates",
+  "source_path": "cli-tool/components/skills/ai-research/observability-phoenix/SKILL.md",
+  "source_commit": "c7f288da88abab61042c9f583fb232f039dca877",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/c7f288da88abab61042c9f583fb232f039dca877/cli-tool/components/skills/ai-research/observability-phoenix",
+  "license": "MIT",
+  "attribution": "davila7",
+  "tier": "community",
+  "upstream_name": "observability-phoenix",
+  "digest": "07470caa9f49962a8b9abdd1c839d9bda4402d3d9489d3b4040fce6c46d6b312",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:41:25Z"
+}

@@ -1,0 +1,16 @@
+{
+  "id": "hf-mcp",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/hf-mcp/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/hf-mcp",
+  "license": "Apache-2.0",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "hf-mcp",
+  "digest": "33f0283953fa3d6eccbef6faa80592e7fbc4ef5a95a44942b835b1491062179c",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:41:21Z"
+}

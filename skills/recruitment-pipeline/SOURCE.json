@@ -1,0 +1,16 @@
+{
+  "id": "recruitment-pipeline",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/recruitment-pipeline/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/recruitment-pipeline",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "recruitment-pipeline",
+  "digest": "3164f30516ae874eb71de4fd56519a1081ad0761ec9023b07d11926eab064ba2",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:41:31Z"
+}

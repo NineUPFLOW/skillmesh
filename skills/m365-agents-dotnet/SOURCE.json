@@ -1,0 +1,16 @@
+{
+  "id": "m365-agents-dotnet",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/m365-agents-dotnet/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/m365-agents-dotnet",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "m365-agents-dotnet",
+  "digest": "7d075b3a1b6c89bf9e34114e977de2684dbe9cc3bc769146ceb64468503c1e6b",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:41:23Z"
+}

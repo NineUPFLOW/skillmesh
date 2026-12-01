@@ -1,0 +1,16 @@
+{
+  "id": "transactional-email",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/transactional-email/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/transactional-email",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "transactional-email",
+  "digest": "5e8663215b8c7d8578c4212ad082d8b5702c069b2d601c5c7010f2a8746bc2d4",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:41:38Z"
+}

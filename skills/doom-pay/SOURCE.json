@@ -1,0 +1,16 @@
+{
+  "id": "doom-pay",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/doom-pay/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/doom-pay",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "doom-pay",
+  "digest": "da7b6b11060c793c5b469bd3e0127fb530e28cfc75b0bcdac53d7ecb10d85213",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:40:31Z"
+}

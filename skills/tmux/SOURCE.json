@@ -1,0 +1,16 @@
+{
+  "id": "tmux",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/tmux/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/tmux",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "tmux",
+  "digest": "45248e516537556041869cbeba430eaca657c0e309f275c66c7ff3103bc62979",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:41:38Z"
+}

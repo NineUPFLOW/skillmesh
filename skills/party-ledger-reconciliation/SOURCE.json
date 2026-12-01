@@ -1,0 +1,16 @@
+{
+  "id": "party-ledger-reconciliation",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/party-ledger-reconciliation/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/party-ledger-reconciliation",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "party-ledger-reconciliation",
+  "digest": "12aa43d38f6c31243b6a2ed9607a03b6228c3f1f175a3042c1ce4dd835793a80",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:41:26Z"
+}

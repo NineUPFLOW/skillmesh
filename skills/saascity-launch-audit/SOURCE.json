@@ -1,0 +1,16 @@
+{
+  "id": "saascity-launch-audit",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/saascity-launch-audit/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/saascity-launch-audit",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "saascity-launch-audit",
+  "digest": "39f48ea71e814cf03ef7c6d46cf57185fad868e08a278b2c18c882d730d6c59b",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:41:31Z"
+}

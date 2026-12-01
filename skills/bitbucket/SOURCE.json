@@ -1,0 +1,19 @@
+{
+  "id": "bitbucket",
+  "origin": "upstream",
+  "source_id": "openhands",
+  "source": "OpenHands/extensions",
+  "source_path": "skills/bitbucket/SKILL.md",
+  "source_commit": "8a97e9b908611c9f79ff150ff5ff7a3951602908",
+  "source_url": "https://github.com/OpenHands/extensions/tree/8a97e9b908611c9f79ff150ff5ff7a3951602908/skills/bitbucket",
+  "license": "MIT",
+  "attribution": "OpenHands",
+  "tier": "core",
+  "upstream_name": "bitbucket",
+  "digest": "6c6bc6cd9bc3cfef1bece8a826ebbd9bff0eed5a4073a1bfc60ed2ce94190a52",
+  "support_files": [
+    ".plugin/plugin.json",
+    "README.md"
+  ],
+  "synced_at": "2026-12-01T08:40:26Z"
+}

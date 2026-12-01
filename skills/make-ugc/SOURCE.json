@@ -1,0 +1,16 @@
+{
+  "id": "make-ugc",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/make-ugc/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/make-ugc",
+  "license": "LicenseRef-Treg",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "make-ugc",
+  "digest": "d181b1de6ee9260c07b97aafb9953c7e6e6c516af430b872900bd407f5be9bd5",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:41:23Z"
+}

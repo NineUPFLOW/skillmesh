@@ -1,0 +1,16 @@
+{
+  "id": "mental-health-analyzer",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/mental-health-analyzer/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/mental-health-analyzer",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "mental-health-analyzer",
+  "digest": "924b3a6435e573ac8b51f0f853c54d6703eee5df6291c966421245d79447ee70",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:41:24Z"
+}

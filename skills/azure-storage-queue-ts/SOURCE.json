@@ -1,0 +1,16 @@
+{
+  "id": "azure-storage-queue-ts",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/azure-storage-queue-ts/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/azure-storage-queue-ts",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "azure-storage-queue-ts",
+  "digest": "ea7abb7dc328c58ec55d02a850a6a9568473a30cc9d3d2ce6e0c7460ea8ca449",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:40:25Z"
+}

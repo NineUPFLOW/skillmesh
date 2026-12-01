@@ -1,0 +1,16 @@
+{
+  "id": "gget",
+  "origin": "upstream",
+  "source_id": "claude-code-templates",
+  "source": "davila7/claude-code-templates",
+  "source_path": "cli-tool/components/skills/scientific/gget/SKILL.md",
+  "source_commit": "c7f288da88abab61042c9f583fb232f039dca877",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/c7f288da88abab61042c9f583fb232f039dca877/cli-tool/components/skills/scientific/gget",
+  "license": "MIT",
+  "attribution": "davila7",
+  "tier": "community",
+  "upstream_name": "gget",
+  "digest": "58f313c7843b469218ca0401b5431dcf180e12b7642de1817b3a437902c7f310",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:41:18Z"
+}

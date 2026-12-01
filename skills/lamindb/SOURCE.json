@@ -1,0 +1,16 @@
+{
+  "id": "lamindb",
+  "origin": "upstream",
+  "source_id": "claude-code-templates",
+  "source": "davila7/claude-code-templates",
+  "source_path": "cli-tool/components/skills/scientific/lamindb/SKILL.md",
+  "source_commit": "c7f288da88abab61042c9f583fb232f039dca877",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/c7f288da88abab61042c9f583fb232f039dca877/cli-tool/components/skills/scientific/lamindb",
+  "license": "MIT",
+  "attribution": "davila7",
+  "tier": "community",
+  "upstream_name": "lamindb",
+  "digest": "ac38090b0ac01894ba571c4014ac68c451f22aa34d3665201f07bd7707240519",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:41:22Z"
+}

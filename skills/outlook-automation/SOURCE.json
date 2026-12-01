@@ -1,0 +1,16 @@
+{
+  "id": "outlook-automation",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/outlook-automation/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/outlook-automation",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "outlook-automation",
+  "digest": "13d6627de37408a89a30b7b0d1a67d839444597c64d7b8e6fde28748228a73f4",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:41:26Z"
+}

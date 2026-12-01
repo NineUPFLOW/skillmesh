@@ -1,0 +1,16 @@
+{
+  "id": "hunt-ntlm-info",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/hunt-ntlm-info/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/hunt-ntlm-info",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "hunt-ntlm-info",
+  "digest": "98eff40696fb6a3466f158281303b4a5df3e71ebce78e1057bfa489a36a43d73",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:41:21Z"
+}

@@ -1,0 +1,16 @@
+{
+  "id": "policy-library",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/policy-library/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/policy-library",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "policy-library",
+  "digest": "eed3569ec7bdc032c1218add0e3c17f7cb50131eea77dce1c44f7a8def32aaa8",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:41:27Z"
+}

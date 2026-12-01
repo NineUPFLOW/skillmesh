@@ -1,0 +1,16 @@
+{
+  "id": "azure-identity-py",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/azure-identity-py/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/azure-identity-py",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "azure-identity-py",
+  "digest": "c1f8ac258c247bf50f932b9fe635b0bc20a96cb931375d68b29fe1e16b2954b4",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:40:25Z"
+}

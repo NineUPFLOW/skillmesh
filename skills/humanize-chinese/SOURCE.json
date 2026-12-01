@@ -1,0 +1,16 @@
+{
+  "id": "humanize-chinese",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/humanize-chinese/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/humanize-chinese",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "humanize-chinese",
+  "digest": "735552d1baeb3a0f1e52fdbfb78a4a2e7cda2ea86867e9edb8cb3bdbfa22e60a",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:41:21Z"
+}

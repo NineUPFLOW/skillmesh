@@ -1,0 +1,16 @@
+{
+  "id": "emerging-techniques-moe-training",
+  "origin": "upstream",
+  "source_id": "claude-code-templates",
+  "source": "davila7/claude-code-templates",
+  "source_path": "cli-tool/components/skills/ai-research/emerging-techniques-moe-training/SKILL.md",
+  "source_commit": "c7f288da88abab61042c9f583fb232f039dca877",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/c7f288da88abab61042c9f583fb232f039dca877/cli-tool/components/skills/ai-research/emerging-techniques-moe-training",
+  "license": "MIT",
+  "attribution": "davila7",
+  "tier": "community",
+  "upstream_name": "emerging-techniques-moe-training",
+  "digest": "6f89b3cd51d1eba44fe51f80bc23f9138b2c085c5155767fd4ce0857c8cc2e6a",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:40:32Z"
+}

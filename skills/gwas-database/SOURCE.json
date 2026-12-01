@@ -1,0 +1,16 @@
+{
+  "id": "gwas-database",
+  "origin": "upstream",
+  "source_id": "claude-code-templates",
+  "source": "davila7/claude-code-templates",
+  "source_path": "cli-tool/components/skills/scientific/gwas-database/SKILL.md",
+  "source_commit": "c7f288da88abab61042c9f583fb232f039dca877",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/c7f288da88abab61042c9f583fb232f039dca877/cli-tool/components/skills/scientific/gwas-database",
+  "license": "MIT",
+  "attribution": "davila7",
+  "tier": "community",
+  "upstream_name": "gwas-database",
+  "digest": "f99e4c0e432b605b8aee9bbbcf4941ed4d683e0f611b53737652e0ffe32ac104",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:41:20Z"
+}

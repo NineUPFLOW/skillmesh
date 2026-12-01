@@ -1,0 +1,16 @@
+{
+  "id": "privacy-mask",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/privacy-mask/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/privacy-mask",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "privacy-mask",
+  "digest": "d71008f24f47b180dc4e0c6045f8343c2ac2efc9ad47cf05bba6919199e99553",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:41:28Z"
+}

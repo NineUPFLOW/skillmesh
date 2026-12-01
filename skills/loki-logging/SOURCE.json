@@ -1,0 +1,16 @@
+{
+  "id": "loki-logging",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/loki-logging/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/loki-logging",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "loki-logging",
+  "digest": "c8016b062886aaed532c22244aa20ec3cf6703d9ad7f3c64366d80052ff8df6c",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:41:23Z"
+}

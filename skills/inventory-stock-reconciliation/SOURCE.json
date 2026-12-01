@@ -1,0 +1,16 @@
+{
+  "id": "inventory-stock-reconciliation",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/inventory-stock-reconciliation/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/inventory-stock-reconciliation",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "inventory-stock-reconciliation",
+  "digest": "45cbe5a5e0d464d36ef2c32c4bf096102d5f51a128697008c72ae31aa10d535a",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:41:21Z"
+}

@@ -1,0 +1,16 @@
+{
+  "id": "progressive-web-app",
+  "origin": "upstream",
+  "source_id": "claude-code-templates",
+  "source": "davila7/claude-code-templates",
+  "source_path": "cli-tool/components/skills/web-development/progressive-web-app/SKILL.md",
+  "source_commit": "c7f288da88abab61042c9f583fb232f039dca877",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/c7f288da88abab61042c9f583fb232f039dca877/cli-tool/components/skills/web-development/progressive-web-app",
+  "license": "MIT",
+  "attribution": "davila7",
+  "tier": "community",
+  "upstream_name": "progressive-web-app",
+  "digest": "a3ac2aec44a2a45e9798ff8a5656bc5062869360c5829f13aa1b942b948caa2a",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:41:28Z"
+}

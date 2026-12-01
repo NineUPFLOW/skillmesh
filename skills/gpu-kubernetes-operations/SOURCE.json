@@ -1,0 +1,16 @@
+{
+  "id": "gpu-kubernetes-operations",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/gpu-kubernetes-operations/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/gpu-kubernetes-operations",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "gpu-kubernetes-operations",
+  "digest": "e9d2db63276e79e96d5a7e13af601012560f5a5e30c89346386f6f6ddf885bbf",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:41:20Z"
+}

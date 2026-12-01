@@ -1,0 +1,18 @@
+{
+  "id": "vision-sft",
+  "origin": "upstream",
+  "source_id": "wshobson",
+  "source": "wshobson/agents",
+  "source_path": "plugins/llm-finetuning/skills/vision-sft/SKILL.md",
+  "source_commit": "c96b5f6552dba32e4492307493ee613581430715",
+  "source_url": "https://github.com/wshobson/agents/tree/c96b5f6552dba32e4492307493ee613581430715/plugins/llm-finetuning/skills/vision-sft",
+  "license": "MIT",
+  "attribution": "wshobson",
+  "tier": "core",
+  "upstream_name": "vision-sft",
+  "digest": "6d7850eff56017a17618c8bf1669938d5ed437f35519505abd980a7f19be27b2",
+  "support_files": [
+    "references/collators-and-pitfalls.md"
+  ],
+  "synced_at": "2026-12-01T08:41:39Z"
+}

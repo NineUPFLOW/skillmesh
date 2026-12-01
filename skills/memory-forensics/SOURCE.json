@@ -1,0 +1,18 @@
+{
+  "id": "memory-forensics",
+  "origin": "upstream",
+  "source_id": "wshobson",
+  "source": "wshobson/agents",
+  "source_path": "plugins/reverse-engineering/skills/memory-forensics/SKILL.md",
+  "source_commit": "c96b5f6552dba32e4492307493ee613581430715",
+  "source_url": "https://github.com/wshobson/agents/tree/c96b5f6552dba32e4492307493ee613581430715/plugins/reverse-engineering/skills/memory-forensics",
+  "license": "MIT",
+  "attribution": "wshobson",
+  "tier": "core",
+  "upstream_name": "memory-forensics",
+  "digest": "c178d7ceab507b768d51a35dfdbe68a26bd12303d2b6c3327a0fe260861ba2f2",
+  "support_files": [
+    "references/details.md"
+  ],
+  "synced_at": "2026-12-01T08:41:23Z"
+}

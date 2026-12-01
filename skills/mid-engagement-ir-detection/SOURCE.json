@@ -1,0 +1,16 @@
+{
+  "id": "mid-engagement-ir-detection",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/mid-engagement-ir-detection/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/mid-engagement-ir-detection",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "mid-engagement-ir-detection",
+  "digest": "13141beabfb3c6a5d3ff3101363b579eec5320266b41541956804d4c7f7474b8",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:41:24Z"
+}

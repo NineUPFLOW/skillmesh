@@ -1,0 +1,18 @@
+{
+  "id": "stripe-integration",
+  "origin": "upstream",
+  "source_id": "wshobson",
+  "source": "wshobson/agents",
+  "source_path": "plugins/payment-processing/skills/stripe-integration/SKILL.md",
+  "source_commit": "c96b5f6552dba32e4492307493ee613581430715",
+  "source_url": "https://github.com/wshobson/agents/tree/c96b5f6552dba32e4492307493ee613581430715/plugins/payment-processing/skills/stripe-integration",
+  "license": "MIT",
+  "attribution": "wshobson",
+  "tier": "core",
+  "upstream_name": "stripe-integration",
+  "digest": "a84b8eea479b72fb1397bdcfae33a137f6a79b00d0c35102df8b1f199991732b",
+  "support_files": [
+    "references/details.md"
+  ],
+  "synced_at": "2026-12-01T08:41:35Z"
+}

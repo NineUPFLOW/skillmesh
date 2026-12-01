@@ -1,0 +1,16 @@
+{
+  "id": "ask-questions-if-underspecified",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/ask-questions-if-underspecified/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/ask-questions-if-underspecified",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "ask-questions-if-underspecified",
+  "digest": "d2761259177b2e6cc778ae0aa7d0d1174cc710ebb9e2345b94d170271183b0c4",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:40:24Z"
+}

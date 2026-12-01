@@ -1,0 +1,16 @@
+{
+  "id": "pagerduty-automation",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/pagerduty-automation/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/pagerduty-automation",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "pagerduty-automation",
+  "digest": "9a11630cd959f03853cef6cbb5449a899e84f916e6eaf7942f87afc25466c939",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:41:26Z"
+}

@@ -1,0 +1,25 @@
+{
+  "id": "writing-skills",
+  "origin": "upstream",
+  "source_id": "superpowers",
+  "source": "obra/superpowers",
+  "source_path": "skills/writing-skills/SKILL.md",
+  "source_commit": "22f0b463e7a5e579904dd6211a520321035526f7",
+  "source_url": "https://github.com/obra/superpowers/tree/22f0b463e7a5e579904dd6211a520321035526f7/skills/writing-skills",
+  "license": "MIT",
+  "attribution": "Jesse Vincent (obra)",
+  "tier": "core",
+  "upstream_name": "writing-skills",
+  "digest": "46f5542e6103fef67aa885cf4341765a7bfeac7fd0a046560bc6d1ab8bbc50c1",
+  "support_files": [
+    "references/CLAUDE_MD_TESTING.md",
+    "references/anthropic-best-practices.md",
+    "references/bulletproofing.md",
+    "references/discovery.md",
+    "references/flowcharts.md",
+    "references/persuasion-principles.md",
+    "references/testing-skills-with-subagents.md",
+    "render-graphs.js"
+  ],
+  "synced_at": "2026-12-01T08:41:40Z"
+}

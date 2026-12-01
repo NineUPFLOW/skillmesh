@@ -1,0 +1,19 @@
+{
+  "id": "lora-qlora-recipes",
+  "origin": "upstream",
+  "source_id": "wshobson",
+  "source": "wshobson/agents",
+  "source_path": "plugins/llm-finetuning/skills/lora-qlora-recipes/SKILL.md",
+  "source_commit": "c96b5f6552dba32e4492307493ee613581430715",
+  "source_url": "https://github.com/wshobson/agents/tree/c96b5f6552dba32e4492307493ee613581430715/plugins/llm-finetuning/skills/lora-qlora-recipes",
+  "license": "MIT",
+  "attribution": "wshobson",
+  "tier": "core",
+  "upstream_name": "lora-qlora-recipes",
+  "digest": "53c9469481cc8f2f39b85b5dad1acdc2c0d87b3334705c71acb39a7afff2f37c",
+  "support_files": [
+    "references/hyperparameters.md",
+    "references/unsloth-trl-mapping.md"
+  ],
+  "synced_at": "2026-12-01T08:41:23Z"
+}

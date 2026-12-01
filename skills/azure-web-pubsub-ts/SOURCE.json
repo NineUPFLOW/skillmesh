@@ -1,0 +1,16 @@
+{
+  "id": "azure-web-pubsub-ts",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/azure-web-pubsub-ts/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/azure-web-pubsub-ts",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "azure-web-pubsub-ts",
+  "digest": "951fc4f2e440d77c4643cebc0f71815c6e0ac23184cddd2373a83eaf1aedc74e",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:40:25Z"
+}

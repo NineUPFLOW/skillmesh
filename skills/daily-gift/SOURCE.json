@@ -1,0 +1,16 @@
+{
+  "id": "daily-gift",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/daily-gift/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/daily-gift",
+  "license": "MIT-0",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "daily-gift",
+  "digest": "70b320ff408453a35df52396705fc14707487a2fbdd32dd27a9d2b70d2781dcb",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:40:30Z"
+}

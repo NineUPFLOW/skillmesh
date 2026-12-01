@@ -1,0 +1,18 @@
+{
+  "id": "pptx-slide-specification",
+  "origin": "upstream",
+  "source_id": "wshobson",
+  "source": "wshobson/agents",
+  "source_path": "plugins/pptx-deck-creation/skills/pptx-slide-specification/SKILL.md",
+  "source_commit": "c96b5f6552dba32e4492307493ee613581430715",
+  "source_url": "https://github.com/wshobson/agents/tree/c96b5f6552dba32e4492307493ee613581430715/plugins/pptx-deck-creation/skills/pptx-slide-specification",
+  "license": "MIT",
+  "attribution": "wshobson",
+  "tier": "core",
+  "upstream_name": "pptx-slide-specification",
+  "digest": "e8d4bc901cda3add951749f513017f4a63ec4f3681bf54c80a19e16bf5b8b32a",
+  "support_files": [
+    "references/layout-contract.md"
+  ],
+  "synced_at": "2026-12-01T08:41:28Z"
+}

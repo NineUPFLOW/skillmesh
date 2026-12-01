@@ -1,0 +1,16 @@
+{
+  "id": "openclaw-local-mac-mini",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/openclaw-local-mac-mini/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/openclaw-local-mac-mini",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "openclaw-local-mac-mini",
+  "digest": "b377075bb0bca8cb5a934af7d081add6c32db5179b4a3fef73110be5ba7060e1",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:41:26Z"
+}

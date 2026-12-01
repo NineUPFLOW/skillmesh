@@ -1,0 +1,24 @@
+{
+  "id": "github-issue-triage",
+  "origin": "upstream",
+  "source_id": "openhands",
+  "source": "OpenHands/extensions",
+  "source_path": "skills/github-issue-triage/SKILL.md",
+  "source_commit": "8a97e9b908611c9f79ff150ff5ff7a3951602908",
+  "source_url": "https://github.com/OpenHands/extensions/tree/8a97e9b908611c9f79ff150ff5ff7a3951602908/skills/github-issue-triage",
+  "license": "MIT",
+  "attribution": "OpenHands",
+  "tier": "core",
+  "upstream_name": "github-issue-triage",
+  "digest": "b83bed7535564227bbbb4801c9b3ae8e19f609f57526366a69c025e7a872df68",
+  "support_files": [
+    ".plugin/plugin.json",
+    "README.md",
+    "commands/github-issue-triage.md",
+    "scripts/agent_conversation.py",
+    "scripts/github_client.py",
+    "scripts/triage_publication.py",
+    "scripts/worker.py"
+  ],
+  "synced_at": "2026-12-01T08:41:19Z"
+}

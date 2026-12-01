@@ -1,0 +1,16 @@
+{
+  "id": "roier-seo",
+  "origin": "upstream",
+  "source_id": "claude-code-templates",
+  "source": "davila7/claude-code-templates",
+  "source_path": "cli-tool/components/skills/web-development/roier-seo/SKILL.md",
+  "source_commit": "c7f288da88abab61042c9f583fb232f039dca877",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/c7f288da88abab61042c9f583fb232f039dca877/cli-tool/components/skills/web-development/roier-seo",
+  "license": "MIT",
+  "attribution": "davila7",
+  "tier": "community",
+  "upstream_name": "roier-seo",
+  "digest": "7779a79867ee4f6bdff8ba1d05954a19e0597f97e5ea979b0377bf02fe19922b",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:41:31Z"
+}

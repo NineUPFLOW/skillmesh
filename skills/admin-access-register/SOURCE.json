@@ -1,0 +1,16 @@
+{
+  "id": "admin-access-register",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/admin-access-register/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/admin-access-register",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "admin-access-register",
+  "digest": "76c226fcc88141bfc79cf1b190fb95123ef468a078e390f84f782e0ee790ef49",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:40:23Z"
+}

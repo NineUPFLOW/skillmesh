@@ -1,0 +1,16 @@
+{
+  "id": "customer-psychographic-profiler",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/customer-psychographic-profiler/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/customer-psychographic-profiler",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "customer-psychographic-profiler",
+  "digest": "2579e8b88a2d9e24151792beb05db3c07570a3c7b27ce7406d9e3874134e7b59",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:40:29Z"
+}

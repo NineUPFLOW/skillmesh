@@ -1,0 +1,16 @@
+{
+  "id": "hunt-file-upload",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/hunt-file-upload/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/hunt-file-upload",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "hunt-file-upload",
+  "digest": "f1dc076de0f34c7ff4613b9c429c6816b67f691ff7e35c866a7ed4aaa5b9928f",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:41:21Z"
+}

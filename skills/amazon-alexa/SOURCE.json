@@ -1,0 +1,16 @@
+{
+  "id": "amazon-alexa",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/amazon-alexa/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/amazon-alexa",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "amazon-alexa",
+  "digest": "88172567f188dc817e22c5f01579d6f9a7889b2808ff1a2b48f31b77b35f293e",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:40:23Z"
+}

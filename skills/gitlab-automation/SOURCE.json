@@ -1,0 +1,16 @@
+{
+  "id": "gitlab-automation",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/gitlab-automation/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/gitlab-automation",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "gitlab-automation",
+  "digest": "acc4dc0abe204ac644d495db38963d457e04c5dc20ebb3d20666009ce68c2043",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:41:20Z"
+}

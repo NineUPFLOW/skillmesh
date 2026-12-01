@@ -1,0 +1,16 @@
+{
+  "id": "sales-automator",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/sales-automator/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/sales-automator",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "sales-automator",
+  "digest": "53c1eca6a09b52a5c5f413d6355344d09881c3575e89da4969f1806c5657a9cc",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:41:31Z"
+}

@@ -1,0 +1,16 @@
+{
+  "id": "odoo-automated-tests",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/odoo-automated-tests/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/odoo-automated-tests",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "odoo-automated-tests",
+  "digest": "87a620eb0888579bc2038019b9bc2c11fa11d488ebe6b468997a492e1cc8f13f",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:41:25Z"
+}

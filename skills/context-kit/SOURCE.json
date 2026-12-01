@@ -1,0 +1,16 @@
+{
+  "id": "context-kit",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/context-kit/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/context-kit",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "context-kit",
+  "digest": "efbfe88f68ee2dc5d7da72868e4ff240763db69462c07b4b5144070012c6a23b",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:40:29Z"
+}

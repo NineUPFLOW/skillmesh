@@ -1,0 +1,16 @@
+{
+  "id": "firecrawl-scraper",
+  "origin": "upstream",
+  "source_id": "claude-code-templates",
+  "source": "davila7/claude-code-templates",
+  "source_path": "cli-tool/components/skills/web-development/firecrawl-scraper/SKILL.md",
+  "source_commit": "c7f288da88abab61042c9f583fb232f039dca877",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/c7f288da88abab61042c9f583fb232f039dca877/cli-tool/components/skills/web-development/firecrawl-scraper",
+  "license": "MIT",
+  "attribution": "davila7",
+  "tier": "community",
+  "upstream_name": "firecrawl-scraper",
+  "digest": "578ae6e3cd2220c1b1e174239ee3a286e5d14e6103d7fab87efe1622c8120d3f",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:40:33Z"
+}

@@ -1,0 +1,16 @@
+{
+  "id": "scikit-learn",
+  "origin": "upstream",
+  "source_id": "claude-code-templates",
+  "source": "davila7/claude-code-templates",
+  "source_path": "cli-tool/components/skills/scientific/scikit-learn/SKILL.md",
+  "source_commit": "c7f288da88abab61042c9f583fb232f039dca877",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/c7f288da88abab61042c9f583fb232f039dca877/cli-tool/components/skills/scientific/scikit-learn",
+  "license": "MIT",
+  "attribution": "davila7",
+  "tier": "community",
+  "upstream_name": "scikit-learn",
+  "digest": "bcf6af4144b67bcc40bd1500e6ec7c9bd4fa28720c92be60c89b7ad521104ffb",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:41:32Z"
+}

@@ -1,0 +1,16 @@
+{
+  "id": "azure-mgmt-apicenter-py",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/azure-mgmt-apicenter-py/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/azure-mgmt-apicenter-py",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "azure-mgmt-apicenter-py",
+  "digest": "6da08704daba6e201d0c5fdb37bb54d9f328e1402b4369d30c34c623b3049cc0",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:40:25Z"
+}

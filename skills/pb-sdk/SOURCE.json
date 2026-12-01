@@ -1,0 +1,16 @@
+{
+  "id": "pb-sdk",
+  "origin": "upstream",
+  "source_id": "claude-code-templates",
+  "source": "davila7/claude-code-templates",
+  "source_path": "cli-tool/components/skills/pocketbase/pb-sdk/SKILL.md",
+  "source_commit": "c7f288da88abab61042c9f583fb232f039dca877",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/c7f288da88abab61042c9f583fb232f039dca877/cli-tool/components/skills/pocketbase/pb-sdk",
+  "license": "MIT",
+  "attribution": "davila7",
+  "tier": "community",
+  "upstream_name": "pb-sdk",
+  "digest": "3414c506d3534bb8e4953eb2def62bc7b58788435e35a0cd6b57ddbe1f05a3ed",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:41:26Z"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "gitlab-prd-refiner",
+  "origin": "upstream",
+  "source_id": "openhands",
+  "source": "OpenHands/extensions",
+  "source_path": "skills/gitlab-prd-refiner/SKILL.md",
+  "source_commit": "8a97e9b908611c9f79ff150ff5ff7a3951602908",
+  "source_url": "https://github.com/OpenHands/extensions/tree/8a97e9b908611c9f79ff150ff5ff7a3951602908/skills/gitlab-prd-refiner",
+  "license": "MIT",
+  "attribution": "OpenHands",
+  "tier": "core",
+  "upstream_name": "gitlab-prd-refiner",
+  "digest": "bcc3ecd4c49705b535f81bf4e6f2ce285429377c38bc44a52a42b6ca7d15cec2",
+  "support_files": [
+    ".plugin/plugin.json",
+    "README.md",
+    "commands/gitlab-prd-refiner-setup.md",
+    "scripts/main.py"
+  ],
+  "synced_at": "2026-12-01T08:41:20Z"
+}
