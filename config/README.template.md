@@ -1,43 +1,39 @@
-<div align="center">
+<p align="center">
+  <a href="{{PAGES}}"><img src="assets/banner.svg" alt="skillmesh — a self-updating index of skills for AI agents" width="100%"></a>
+</p>
 
-<a href="{{PAGES}}"><img src="assets/logo.svg" width="72" height="72" alt="skillmesh"></a>
+<h1 align="center">skillmesh</h1>
 
-# skillmesh
-
-<p>A self-updating mesh of skills for AI agents.<br>
+<p align="center">A self-updating mesh of skills for AI agents.<br>
 <sub>{{TOTAL}} skills · {{CATEGORIES}} categories · {{SOURCES}} upstream repositories · rebuilt every night</sub></p>
 
-[![skills](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FNineUPFLOW%2Fskillmesh%2Fmain%2Fstats.json&query=%24.skills&label=skills&style=flat-square&color=c8421d)](index.json)
-[![categories](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FNineUPFLOW%2Fskillmesh%2Fmain%2Fstats.json&query=%24.categories&label=categories&style=flat-square&color=2f2a25)](catalog)
-[![sources](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FNineUPFLOW%2Fskillmesh%2Fmain%2Fstats.json&query=%24.sources&label=sources&style=flat-square&color=8a8177)](sources/lock.json)
-[![validate](https://github.com/NineUPFLOW/skillmesh/actions/workflows/ci.yml/badge.svg?style=flat-square)](https://github.com/NineUPFLOW/skillmesh/actions/workflows/ci.yml)
-[![sync](https://github.com/NineUPFLOW/skillmesh/actions/workflows/sync.yml/badge.svg?style=flat-square)](https://github.com/NineUPFLOW/skillmesh/actions/workflows/sync.yml)
-[![license](https://img.shields.io/badge/license-MIT%20%2B%20upstream-8a8177?style=flat-square)](LICENSE)
+<p align="center">
+  <a href="stats.json"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FNineUPFLOW%2Fskillmesh%2Fmain%2Fstats.json&query=%24.skills&label=skills&style=flat-square&color=c6f24e&labelColor=0a0b09" alt="skills"></a>
+  <a href="stats.json"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FNineUPFLOW%2Fskillmesh%2Fmain%2Fstats.json&query=%24.categories&label=categories&style=flat-square&color=8b9184&labelColor=0a0b09" alt="categories"></a>
+  <a href="stats.json"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FNineUPFLOW%2Fskillmesh%2Fmain%2Fstats.json&query=%24.sources&label=sources&style=flat-square&color=8b9184&labelColor=0a0b09" alt="sources"></a>
+  <a href="https://github.com/NineUPFLOW/skillmesh/actions/workflows/ci.yml"><img src="https://github.com/NineUPFLOW/skillmesh/actions/workflows/ci.yml/badge.svg?style=flat-square" alt="CI"></a>
+  <a href="https://github.com/NineUPFLOW/skillmesh/actions/workflows/sync.yml"><img src="https://github.com/NineUPFLOW/skillmesh/actions/workflows/sync.yml/badge.svg?style=flat-square" alt="Sync"></a>
+</p>
 
-[**Open the catalog**]({{PAGES}}) · [Machine index](index.json) · [llms.txt](llms.txt) · [Add a skill](#add-a-skill) · [Contributing](CONTRIBUTING.md)
+<p align="center">
+  <b><a href="{{PAGES}}">Open the catalogue</a></b> ·
+  <a href="index.json">index.json</a> ·
+  <a href="llms.txt">llms.txt</a> ·
+  <a href="#use-it">Use it</a> ·
+  <a href="CONTRIBUTING.md">Contributing</a>
+</p>
 
-**English** · [Русский](README.ru.md)
+<p align="center"><b>English</b> · <a href="README.ru.md">Русский</a></p>
 
-</div>
+A skill is a folder with a `SKILL.md` inside: YAML frontmatter plus instructions an agent
+loads when a task matches. No SDK, no server, no vendor lock-in. Any agent that can read a
+file can use one.
 
-A skill is a folder with a `SKILL.md` file: YAML frontmatter plus instructions an agent
-loads when a task matches. No SDK, no server, no vendor lock-in.
+skillmesh keeps {{TOTAL}} of them in {{CATEGORIES}} categories, pulled from {{SOURCES}}
+upstream repositories. Every skill carries the commit it came from, a licence record and a
+validation result, so you can trust what you copy.
 
-skillmesh collects {{TOTAL}} of them across {{CATEGORIES}} categories from {{SOURCES}} upstream
-repositories. Every skill keeps the commit it came from, a license record and a passing
-validation run. The repository syncs, validates and rebuilds itself without anyone watching.
-
-```markdown
----
-name: systematic-debugging
-description: Find the cause of a bug before changing code. Use when a test fails or behaviour surprises you.
----
-
-# Systematic debugging
-
-1. Reproduce the failure with the smallest input you can.
-2. Read the error, then the code path that produced it.
-```
+<p align="center"><img src="assets/anatomy.svg" width="100%" alt="A skill folder: SKILL.md with YAML frontmatter, next to a SOURCE.json provenance record"></p>
 
 ## Use it
 
@@ -47,7 +43,7 @@ Install the whole catalog into the agent you already run:
 npx skills add NineUPFLOW/skillmesh
 ```
 
-Take one skill and keep the rest out of the way:
+Take one skill and leave the rest alone:
 
 ```bash
 mkdir -p .agents/skills/systematic-debugging
@@ -55,135 +51,95 @@ curl -sL https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/syst
   -o .agents/skills/systematic-debugging/SKILL.md
 ```
 
-Find a skill by tag, without cloning anything:
+Or query the index without cloning anything:
 
 ```bash
-curl -sL https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/index.json \
-  | jq -r '.skills[] | select(.tags | index("security")) | "\(.name)\t\(.raw_url)"' | head
+curl -sL https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills.jsonl \
+  | grep -i "postgres" | head -5
 ```
 
-Give a whole agent the catalog by pointing it at [`llms.txt`](llms.txt) or
-[`index.json`](index.json) and saying:
+## The catalogue
 
-> Search the skillmesh index for a skill that matches the task. Fetch its `raw_url`,
-> follow the instructions, and cite the skill name in your final answer.
+<p align="center"><a href="{{PAGES}}"><img src="assets/preview.svg" width="100%" alt="The skillmesh catalogue: a category rail on the left, a searchable list of skills with score meters on the right"></a></p>
 
-The layout is the [Agent Skills](https://agentskills.io) format, so the same folder works
-in Claude Code, OpenHands, Codex CLI, Cursor, Gemini CLI, Copilot and your own loops.
+Search by name, tag or description. Filter by category and tier, sort by score, name or
+date. Open any row for the install command, the licence, the tags and a link to the source
+file. Light and dark, English and Russian, keyboard first: `/` focuses search, `Esc` closes
+the panel.
+
+| | |
+| --- | --- |
+| **Skills** | {{TOTAL}} |
+| **Categories** | {{CATEGORIES}} |
+| **Sources** | {{SOURCES}} |
+| **Rebuilt** | {{UPDATED}} |
+
+**Every skill is also a plain file.** `index.json` holds the full catalog, `skills.jsonl`
+holds one record per line, and `llms.txt` is a compact map for agents that prefer prose.
 
 ## Featured skills
 
-| Skill | What it does | Category | Score |
-| --- | --- | --- | ---: |
+| Skill | What it does | Category |
+| --- | --- | --- |
 {{FEATURED_TABLE}}
 
-## Catalog
+## How it stays current
 
-Bars are relative to the largest category.
+<p align="center"><img src="assets/pipeline.svg" width="100%" alt="Pipeline: eight upstream repositories feed sync, validation, build, and publishing"></p>
+
+Nothing here is maintained by hand. Scheduled workflows do the work and commit the result:
+
+- **Sync** runs every night, pulls the upstream repositories, drops duplicates, and refuses
+  any skill whose licence does not allow redistribution.
+- **Discover** looks for new upstream repositories once a week and adds the good ones.
+- **Grow** writes one new skill from the public backlog each week and validates it.
+- **Stats** refreshes the counters and rebuilds every derived file.
+- **Release** tags a monthly snapshot.
+- **Pages** rebuilds the site from the same data on every push.
+
+If a run finds nothing to change it exits without a commit. If validation fails, nothing is
+published. The full history of what changed and when is in `sync-report.json` and the
+commit log.
+
+## Where skills come from
+
+| Upstream | Skills | Licence |
+| --- | --- | --- |
+{{SOURCE_TABLE}}
+
+A skill is redistributed only when its licence allows it: MIT, MIT-0, Apache-2.0, BSD, ISC,
+CC0 or CC-BY. Copyleft, source-available, proprietary and unknown licences are skipped, as
+are skills that ship no licence file where the source requires one. Nothing is copied from
+paid marketplaces or from sites that disallow crawling.
+
+## Categories
+
+<details>
+<summary><b>All {{CATEGORIES}} categories</b> — click to expand</summary>
 
 | Category | Skills | What lives here |
 | --- | --- | --- |
 {{CATEGORY_TABLE}}
 
-The machine-readable list is [`index.json`](index.json). For streaming, use
-[`skills.jsonl`](skills.jsonl), one JSON object per line.
-
-## Where skills come from
-
-| Upstream | Skills | License | Tier |
-| --- | --- | --- | --- |
-{{SOURCE_TABLE}}
-
-Tiers:
-
-- `core` — hand-picked sources with permissive licenses and steady maintenance.
-- `community` — large community registries, validated but less curated.
-- `bulk` — high-volume aggregators. Good for coverage; score a skill before you trust it.
-- `auto` — found by the discovery workflow and promoted to `community` after review.
-- `skillmesh` — original skills written for this repository.
-
-A skill is synced only when its license allows redistribution: MIT, MIT-0, Apache-2.0,
-BSD, ISC, CC0, CC-BY. Copyleft, source-available, proprietary and unknown licenses are
-skipped, as are skills that ship no license file where the source requires one. Nothing is
-copied from paid marketplaces or from sites that disallow crawling.
-
-## How it stays fresh
-
-```mermaid
-flowchart LR
-  D[Discovery] -->|new repositories| S[(config/sources.json)]
-  S -->|sync, nightly| K[skills/ + SOURCE.json]
-  G[Backlog writer] -->|new original skill| K
-  K -->|build| I[index.json · llms.txt · catalog]
-  I -->|deploy| P[GitHub Pages]
-```
-
-| Workflow | Schedule | What it does |
-| --- | --- | --- |
-| `sync.yml` | daily, 03:17 UTC | Pulls new and updated skills from every source, prunes deleted ones, rebuilds the index and commits. |
-| `ci.yml` | every push and pull request | Validates every `SKILL.md` against the spec and checks that generated files are current. |
-| `discover.yml` | weekly | Searches GitHub for repositories that publish `SKILL.md` files under a permissive license and adds them as sources. |
-| `grow.yml` | weekly | Picks an idea from the backlog and writes a new original skill with GitHub Models. |
-| `stats.yml` | daily | Refreshes repository stats and badge data. |
-| `release.yml` | monthly | Tags a release with the month's changelog. |
-
-No human is in the loop. Upstream skills arrive nightly, new sources are found
-automatically, and original skills are written from the backlog when a model endpoint is
-available. If the writer cannot reach a model it records the skip and the catalog keeps
-growing through discovery and sync.
-
-## Freshly synced
-
-| Skill | What it does | Updated |
-| --- | --- | --- |
-{{NEW_TABLE}}
-
-Subscribe with [`feed.xml`](feed.xml).
+</details>
 
 ## Add a skill
 
-Fast path: open an issue with the *Skill request* template. An agent writes the skill,
-validates it and opens a pull request.
-
-Manual path:
+Put a folder under `skills/` with a `SKILL.md` that has `name` and `description` in its
+frontmatter, then run:
 
 ```bash
-git clone https://github.com/NineUPFLOW/skillmesh && cd skillmesh
-python3 scripts/new.py my-skill-name --description "What it does and when to use it."
-$EDITOR skills/my-skill-name/SKILL.md
-python3 scripts/validate.py
-python3 scripts/build.py
+python3 scripts/validate.py && python3 scripts/build.py
 ```
 
-Rules:
+Or open an issue with the `skill request` template and an agent will draft it for you.
 
-1. `name` matches the folder, lowercase, hyphen-separated, up to 64 characters.
-2. `description` says what it does and when to use it, between 20 and 1024 characters.
-3. Body under about 500 lines; move detail into `references/` and code into `scripts/`.
-4. Original work, or an upstream with a permissive license recorded in `SOURCE.json`.
-5. No secrets, no absolute local paths, no broken relative links.
+## Licence
 
-See [CONTRIBUTING.md](CONTRIBUTING.md) and the [skill schema](schema/skill.schema.json).
+The catalog structure, scripts and site are MIT. Each skill keeps the licence of the
+repository it came from; the full list is in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)
+and `LICENSES.csv`.
 
-## Repository layout
-
-```
-skills/<name>/SKILL.md      the skill itself
-skills/<name>/SOURCE.json   provenance: repository, path, commit, license
-index.json                  every skill with tags, category and quality score
-catalog/<category>.md       readable category pages
-sources/                    lockfile, health and duplicate report
-scripts/                    sync, validate, build, discover, new
-site/                       static search UI published to GitHub Pages
-assets/                     logo and static images
-```
-
-## License
-
-The catalog structure, the scripts and the original skills are MIT licensed. Synced skills
-keep their upstream license, recorded in each `SOURCE.json` and listed in
-[THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). Attribution is never stripped.
-
-<div align="center">
-<sub>Updated {{UPDATED}} · built by <a href="https://github.com/NineUPFLOW/skillmesh/actions">GitHub Actions</a></sub>
-</div>
+<p align="center">
+  <sub>Built by <a href="https://github.com/NineUPFLOW">NineUPFLOW</a> · skills stay with their authors</sub>
+</p>

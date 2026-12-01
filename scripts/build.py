@@ -164,13 +164,13 @@ def render_readme(skills: list[dict], stats: dict, cfg: dict, featured: list[dic
     feat_rows = []
     for s in featured:
         feat_rows.append(
-            f"| [`{s['name']}`](skills/{s['name']}/SKILL.md) | {clip(s['description'], 160)} | "
-            f"{cats[s['category']]['emoji']} {tr(cats[s['category']], 'title')} | {s['quality']} |"
+            f"| [`{s['name']}`](skills/{s['name']}/SKILL.md) | {clip(s['description'], 120)} | "
+            f"{cats[s['category']]['emoji']} {tr(cats[s['category']], 'title')} |"
         )
 
     recent = sorted(skills, key=lambda s: (s["updated"], s["quality"]), reverse=True)[:12]
     new_rows = [
-        f"| [`{s['name']}`](skills/{s['name']}/SKILL.md) | {clip(s['description'], 130)} | {s['updated'] or '—'} |"
+        f"| [`{s['name']}`](skills/{s['name']}/SKILL.md) | {clip(s['description'], 110)} | {s['updated'] or '—'} |"
         for s in recent
     ]
 
@@ -186,8 +186,8 @@ def render_readme(skills: list[dict], stats: dict, cfg: dict, featured: list[dic
     src_rows = []
     for repo, row in sorted(sources.items(), key=lambda kv: -kv[1]["count"]):
         src_rows.append(
-            f"| [{repo}](https://github.com/{repo}) | `{bar(row['count'], src_peak)}` {row['count']} "
-            f"| {license_cell(row['license'])} | {row['tier']} |"
+            f"| [{repo}](https://github.com/{repo}) | `{bar(row['count'], src_peak, 10)}` {row['count']} "
+            f"| {license_cell(row['license'])} |"
         )
 
     values = {
@@ -473,6 +473,7 @@ def main() -> int:
         "</urlset>\n"
     )
     outputs[SITE_DIR / "robots.txt"] = f"User-agent: *\nAllow: /\nSitemap: {PAGES}/sitemap.xml\n"
+    outputs[SITE_DIR / "logo.svg"] = (ROOT / "assets" / "logo.svg").read_text(encoding="utf-8")
 
     by_cat: dict[str, list[dict]] = {}
     for s in skills:

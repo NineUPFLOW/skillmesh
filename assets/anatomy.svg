@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 380" width="1000" height="380" role="img" aria-label="Anatomy of a skill folder: SKILL.md with YAML frontmatter and a SOURCE.json provenance record">
+  <rect width="1000" height="380" rx="4" fill="#0d0f0c"/>
+  <text x="28" y="34" font-family="ui-monospace, Menlo, monospace" font-size="11" fill="#6f766a" letter-spacing="2">ANATOMY OF ONE SKILL</text>
+
+  <g font-family="ui-monospace, Menlo, monospace" font-size="13" fill="#a4ab98">
+    <text x="28" y="78" fill="#e7edd9">skills/systematic-debugging/</text>
+    <text x="28" y="108">├── SKILL.md</text>
+    <text x="28" y="134">└── SOURCE.json</text>
+  </g>
+  <g font-family="ui-monospace, Menlo, monospace" font-size="11.5" fill="#6f766a">
+    <text x="28" y="176">frontmatter the agent reads</text>
+    <text x="28" y="196">commit, licence, source path</text>
+    <text x="28" y="216">kept next to the file</text>
+  </g>
+
+  <rect x="300" y="56" width="672" height="296" rx="3" fill="#101210" stroke="#22261f"/>
+  <g font-family="ui-monospace, Menlo, monospace" font-size="12.5">
+    <text x="320" y="84" fill="#6f766a">---</text>
+    <text x="320" y="106" fill="#a4ab98">name: <tspan fill="#c6f24e">systematic-debugging</tspan></text>
+    <text x="320" y="128" fill="#a4ab98">description: <tspan fill="#8b9184">Find the cause before changing</tspan></text>
+    <text x="320" y="148" fill="#8b9184">  code. Use when a test fails.</text>
+    <text x="320" y="170" fill="#a4ab98">license: <tspan fill="#e7edd9">MIT</tspan></text>
+    <text x="320" y="192" fill="#6f766a">---</text>
+    <text x="320" y="220" fill="#e7edd9"># Systematic debugging</text>
+    <text x="320" y="246" fill="#a4ab98">1. Reproduce with the smallest input.</text>
+    <text x="320" y="266" fill="#a4ab98">2. Read the error, then the code path.</text>
+    <text x="320" y="286" fill="#a4ab98">3. Change one thing, run it again.</text>
+  </g>
+  <path d="M300 320h672" stroke="#22261f"/>
+  <text x="320" y="340" font-family="ui-monospace, Menlo, monospace" font-size="11" fill="#c6f24e">VALIDATED ON EVERY PUSH · 0 ERRORS REQUIRED</text>
+</svg>
