@@ -1,0 +1,12 @@
+{
+  "name": "skillmesh",
+  "description": "Open, auto-synced catalog of AI agent skills with per-skill provenance",
+  "version": "1.34.3722",
+  "author": {
+    "name": "NineUPFLOW"
+  },
+  "homepage": "https://nineupflow.github.io/skillmesh",
+  "repository": "https://github.com/NineUPFLOW/skillmesh",
+  "license": "MIT",
+  "skills": "./skills/"
+}

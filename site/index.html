@@ -342,6 +342,10 @@ select{width:100%; background:var(--panel-2); color:var(--ink); border:1px solid
       <h3 data-i18n="install">install</h3>
       <div class="code"><code id="d-cmd"></code><button class="btn" type="button" id="d-copy" data-i18n="copy">Copy</button></div>
     </div>
+    <div class="block" id="d-rel-block">
+      <h3 data-i18n="related">related</h3>
+      <div class="links" id="d-rel"></div>
+    </div>
     <div class="block">
       <h3 data-i18n="links">links</h3>
       <div class="links" id="d-links"></div>
@@ -378,7 +382,7 @@ select{width:100%; background:var(--panel-2); color:var(--ink); border:1px solid
       categories: "categories", all: "all", tier: "tier", sort: "sort",
       "tier-all": "All tiers", "tier-core": "Core", "tier-community": "Community", "tier-bulk": "Bulk", "tier-auto": "Auto",
       "sort-q": "Best score", "sort-az": "Name A-Z", "sort-new": "Recently synced",
-      search: "search skills", install: "install", links: "links",
+      search: "search skills", install: "install", links: "links", related: "related",
       countLabel: "skills", more: "load more",
       emptyTitle: "nothing matches", emptyBody: "Try a shorter query or reset the filters.", reset: "reset",
       score: "score", license: "license", updated: "synced",
@@ -394,7 +398,7 @@ select{width:100%; background:var(--panel-2); color:var(--ink); border:1px solid
       categories: "категории", all: "все", tier: "уровень", sort: "сортировка",
       "tier-all": "Все уровни", "tier-core": "Основные", "tier-community": "Сообщество", "tier-bulk": "Массив", "tier-auto": "Авто",
       "sort-q": "По качеству", "sort-az": "По имени А-Я", "sort-new": "Недавно обновлённые",
-      search: "поиск по навыкам", install: "установка", links: "ссылки",
+      search: "поиск по навыкам", install: "установка", links: "ссылки", related: "похожие навыки",
       countLabel: "навыков", more: "показать ещё",
       emptyTitle: "ничего не найдено", emptyBody: "Попробуйте короткий запрос или сбросьте фильтры.", reset: "сбросить",
       score: "оценка", license: "лицензия", updated: "синхронизирован",
@@ -557,6 +561,10 @@ select{width:100%; background:var(--panel-2); color:var(--ink); border:1px solid
       "<dt>" + esc(t("license")) + "</dt><dd>" + esc(s.l || "—") + "</dd>" +
       "<dt>" + esc(t("updated")) + "</dt><dd>" + esc(s.u || "—") + "</dd>";
     $("d-tags").innerHTML = (s.t || []).slice(0, 12).map((tag) => "<li>" + esc(tag) + "</li>").join("");
+    const neighbours = (s.r || []);
+    $("d-rel-block").hidden = neighbours.length === 0;
+    $("d-rel").innerHTML = neighbours.map((n) =>
+      '<button class="btn" type="button" data-rel="' + esc(n) + '">' + esc(n) + "</button>").join("");
     $("d-cmd").textContent = installCmd(s.n);
     $("d-links").innerHTML =
       '<a class="btn" href="' + esc(rawUrl(s.n)) + '" target="_blank" rel="noopener">' + esc(t("raw")) + "</a>" +
@@ -627,6 +635,8 @@ select{width:100%; background:var(--panel-2); color:var(--ink); border:1px solid
     });
 
     document.addEventListener("click", (e) => {
+    const rel = e.target.closest("[data-rel]");
+    if (rel) { openDrawer(rel.dataset.rel); return; }
       const chip = e.target.closest("[data-chip]");
       if (chip) { state.cat = chip.dataset.chip; state.shown = PAGE; buildCats(); apply(); return; }
       const cat = e.target.closest("[data-cat]");

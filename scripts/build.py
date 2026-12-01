@@ -5,6 +5,7 @@ from __future__ import annotations
 import argparse
 import datetime as dt
 import json
+import math
 import re
 import shutil
 import sys
@@ -105,7 +106,90 @@ def load_skills() -> list[dict]:
     return skills
 
 
-def entry(skill: dict) -> dict:
+STOPWORDS = {
+    "the", "and", "for", "with", "when", "use", "using", "this", "that", "you", "your",
+    "from", "into", "their", "they", "them", "are", "was", "were", "will", "can", "not",
+    "any", "all", "but", "has", "have", "its", "our", "out", "how", "who", "why", "via",
+    "than", "then", "there", "these", "those", "which", "while", "also", "such", "each",
+    "should", "would", "could", "must", "may", "might", "does", "did", "doing", "been",
+}
+
+
+def _tokens(text: str) -> set[str]:
+    return {w for w in re.findall(r"[a-z0-9]+", text.lower())
+            if len(w) >= 3 and w not in STOPWORDS}
+
+
+def compute_related(skills: list[dict], limit: int = 3) -> dict[str, list[str]]:
+    """Neighbours by shared tags, same category and description overlap.
+
+    Tag weight falls with how common the tag is, so `python` counts for less than
+    `pgvector`. Candidates come from quality-capped buckets to stay fast.
+    """
+    generic = {"skill", "skills", "user", "users", "implement", "implementing", "encounter",
+               "encountering", "use", "using", "used", "help", "based", "ensure", "add"}
+    ranked = sorted(skills, key=lambda s: (-s["quality"], s["name"]))
+    by_tag: dict[str, list[str]] = {}
+    for skill in ranked:
+        for tag in skill["tags"]:
+            bucket = by_tag.setdefault(tag, [])
+            if len(bucket) < 60:
+                bucket.append(skill["name"])
+    by_cat: dict[str, list[str]] = {}
+    for skill in ranked:
+        bucket = by_cat.setdefault(skill["category"], [])
+        if len(bucket) < 80:
+            bucket.append(skill["name"])
+
+    weight = {tag: max(0.6, 3.0 - 0.75 * math.log10(max(1, len(names))))
+              for tag, names in by_tag.items()}
+    tokens = {s["name"]: _tokens(s["description"]) for s in skills}
+    quality = {s["name"]: s["quality"] for s in skills}
+    related: dict[str, list[str]] = {}
+
+    for skill in skills:
+        name = skill["name"]
+        score: dict[str, float] = {}
+        for tag in skill["tags"]:
+            if tag in generic:
+                continue
+            for other in by_tag.get(tag, []):
+                if other != name:
+                    score[other] = score.get(other, 0) + weight[tag]
+        for other in by_cat.get(skill["category"], []):
+            if other != name:
+                score[other] = score.get(other, 0) + 1.5
+        mine = tokens[name]
+        if mine:
+            for other in list(score):
+                theirs = tokens.get(other) or set()
+                if theirs:
+                    score[other] += 6 * len(mine & theirs) / len(mine | theirs)
+        best = sorted(score.items(), key=lambda kv: (-kv[1], -quality.get(kv[0], 0), kv[0]))
+        related[name] = [n for n, value in best[:limit] if value >= 3.0]
+
+    return related
+
+
+def catalog_version(cfg: dict, skills: list[dict]) -> str:
+    return f"1.{len(cfg['categories'])}.{len(skills)}"
+
+
+def render_plugin(cfg: dict, version: str, codex: bool) -> str:
+    payload = {
+        "name": "skillmesh",
+        "description": "Open, auto-synced catalog of AI agent skills with per-skill provenance",
+        "version": version,
+        "author": {"name": "NineUPFLOW"},
+        "homepage": PAGES,
+        "repository": f"https://github.com/{REPO}",
+        "license": "MIT",
+        "skills": "./skills/" if codex else "./skills",
+    }
+    return json.dumps(payload, ensure_ascii=False, indent=2) + "\n"
+
+
+def entry(skill: dict, related: dict[str, list[str]] | None = None) -> dict:
     name = skill["name"]
     return {
         "name": name,
@@ -124,6 +208,7 @@ def entry(skill: dict) -> dict:
         "repo_url": f"{TREE}/skills/{name}",
         "files": skill["files"],
         "updated": skill["updated"],
+        "related": (related or {}).get(name, []),
     }
 
 
@@ -203,6 +288,7 @@ def render_readme(skills: list[dict], stats: dict, cfg: dict, featured: list[dic
         "UPDATED": GEN[:10],
         "REPO": REPO,
         "PAGES": PAGES,
+        "VERSION": catalog_version(cfg, skills),
     }
     for key, value in values.items():
         tpl = tpl.replace("{{" + key + "}}", str(value))
@@ -271,7 +357,8 @@ def render_llms(skills: list[dict], cfg: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
-def render_site_data(skills: list[dict], cfg: dict, stats: dict) -> str:
+def render_site_data(skills: list[dict], cfg: dict, stats: dict,
+                     related: dict[str, list[str]]) -> str:
     cats = [
         {
             "slug": c["slug"],
@@ -299,6 +386,7 @@ def render_site_data(skills: list[dict], cfg: dict, stats: dict) -> str:
                 "l": s["license"],
                 "ti": s["tier"],
                 "u": s["updated"],
+                "r": related.get(s["name"], []),
             }
             for s in sorted(skills, key=lambda x: (-x["quality"], x["name"]))
         ],
@@ -369,30 +457,23 @@ def render_notices(skills: list[dict]) -> str:
     return "\n".join(lines)
 
 
-def render_marketplace(skills: list[dict], cfg: dict) -> str:
-    by_cat: dict[str, list[str]] = {}
-    for s in skills:
-        by_cat.setdefault(s["category"], []).append(s["name"])
-    plugins = []
-    for cat in cfg["categories"]:
-        names = sorted(by_cat.get(cat["slug"], []))
-        if not names:
-            continue
-        plugins.append({
-            "name": f"skillmesh-{cat['slug']}",
-            "description": f"{cat['title']}: {len(names)} skills. {cat['blurb']}",
-            "source": "./",
-            "strict": False,
-            "skills": [f"./skills/{n}" for n in names],
-        })
+def render_marketplace(skills: list[dict], cfg: dict, version: str) -> str:
     payload = {
         "name": "skillmesh",
-        "owner": {"name": "skillmesh"},
+        "owner": {"name": "NineUPFLOW", "url": f"https://github.com/{REPO}"},
         "metadata": {
             "description": "Open, auto-synced catalog of AI agent skills",
-            "version": "1.0.0",
+            "version": version,
+            "repository": f"https://github.com/{REPO}",
         },
-        "plugins": plugins,
+        "plugins": [{
+            "name": "skillmesh",
+            "description": (f"{len(skills):,} skills across {len(cfg['categories'])} categories: "
+                            "engineering, security, data, marketing, design, operations and more. "
+                            "Synced nightly from public repositories with per-skill provenance."),
+            "source": "./",
+            "strict": False,
+        }],
     }
     return json.dumps(payload, ensure_ascii=False, indent=2) + "\n"
 
@@ -449,8 +530,11 @@ def main() -> int:
                  if s["tier"] == "core" and s["name"] not in chosen]
         featured += extra[: 12 - len(featured)]
 
+    related = compute_related(skills)
+    version = catalog_version(cfg, skills)
+    stats["version"] = version
     outputs: dict[Path, str] = {}
-    entries = [entry(s) for s in skills]
+    entries = [entry(s, related) for s in skills]
     outputs[ROOT / "index.json"] = json.dumps({
         "generated_at": stats["generated_at"],
         "repo": f"https://github.com/{REPO}",
@@ -465,8 +549,10 @@ def main() -> int:
     outputs[ROOT / "feed.xml"] = render_feed(skills)
     outputs[ROOT / "THIRD_PARTY_NOTICES.md"] = render_notices(skills)
     outputs[ROOT / "stats.json"] = json.dumps(stats, ensure_ascii=False, indent=2) + "\n"
-    outputs[ROOT / ".claude-plugin" / "marketplace.json"] = render_marketplace(skills, cfg)
-    outputs[SITE_DIR / "data.json"] = render_site_data(skills, cfg, stats)
+    outputs[ROOT / ".claude-plugin" / "marketplace.json"] = render_marketplace(skills, cfg, version)
+    outputs[ROOT / ".claude-plugin" / "plugin.json"] = render_plugin(cfg, version, codex=False)
+    outputs[ROOT / ".codex-plugin" / "plugin.json"] = render_plugin(cfg, version, codex=True)
+    outputs[SITE_DIR / "data.json"] = render_site_data(skills, cfg, stats, related)
     outputs[SITE_DIR / "sitemap.xml"] = (
         '<?xml version="1.0" encoding="UTF-8"?>\n'
         '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'

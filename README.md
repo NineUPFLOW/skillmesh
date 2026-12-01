@@ -58,6 +58,18 @@ curl -sL https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills.json
   | grep -i "postgres" | head -5
 ```
 
+### Install as a plugin
+
+Claude Code can take the whole catalog from this repository:
+
+```bash
+/plugin marketplace add NineUPFLOW/skillmesh
+/plugin install skillmesh@skillmesh
+```
+
+Codex and other agents that read a `plugin.json` can point at `.codex-plugin/plugin.json`.
+The catalog version is `1.34.3722` and it moves as the catalog grows.
+
 ## The catalogue
 
 <p align="center"><a href="https://nineupflow.github.io/skillmesh"><img src="assets/preview.svg" width="100%" alt="The skillmesh catalogue: a category rail on the left, a searchable list of skills with score meters on the right"></a></p>
@@ -111,6 +123,16 @@ Nothing here is maintained by hand. Scheduled workflows do the work and commit t
 If a run finds nothing to change it exits without a commit. If validation fails, nothing is
 published. The full history of what changed and when is in `sync-report.json` and the
 commit log.
+
+## How skills connect
+
+Every skill is scored against the rest of the catalog — shared tags, shared category and
+description overlap — and the three closest ones are written into `index.json` as
+`related`. The catalog page shows them under **related**, so a request for a Postgres
+schema can lead to migrations, indexing and query tuning without you knowing the names.
+
+Nothing is hand-curated: the graph is recomputed on every build, which is why it covers
+all 3,722 skills rather than the ones somebody remembered to cross-link.
 
 ## Where skills come from
 
@@ -184,6 +206,21 @@ python3 scripts/validate.py && python3 scripts/build.py
 ```
 
 Or open an issue with the `skill request` template and an agent will draft it for you.
+
+## Quality gates
+
+Every skill has to pass these before it lands, and CI re-runs them on every push:
+
+| Gate | Rule |
+| --- | --- |
+| Name | equals the folder name, lowercase letters, digits and single hyphens, ≤ 64 chars |
+| Description | 20–1024 characters; the good ones open with a trigger ("Use when …") |
+| Body | at least one heading, short enough to load into context |
+| Secrets | GitHub, OpenAI, AWS, Slack and Google key shapes and PEM headers are rejected |
+| Licence | permissive only — MIT, Apache-2.0, BSD, ISC, CC0, CC-BY |
+| Links | relative links must resolve inside the skill folder |
+
+`python3 scripts/validate.py --strict` also fails on descriptions with no trigger phrase.
 
 ## Licence
 

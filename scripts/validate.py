@@ -47,7 +47,10 @@ def scan_secrets(text: str) -> list[str]:
 LOCAL_PATH_RE = re.compile(r"(/Users/[A-Za-z0-9._-]+|/home/[A-Za-z0-9._-]+|[A-Za-z]:\\\\?Users\\\\?[A-Za-z0-9._-]+)")
 LINK_RE = re.compile(r"\[[^\]]*\]\((?!https?://|mailto:|#)([^)\s]+)\)")
 MAX_BYTES = 128 * 1024
-MAX_LINES = 800
+MAX_LINES = 500
+TRIGGER_RE = re.compile(r"\b(use when|use this|use for|when the user|when a user|when you|when working|"
+                        r"when asked|when implementing|when building|when debugging|when reviewing|"
+                        r"trigger|reach for this)\b", re.I)
 
 
 def validate_skill(skill_dir: Path) -> tuple[list[str], list[str]]:
@@ -82,6 +85,8 @@ def validate_skill(skill_dir: Path) -> tuple[list[str], list[str]]:
 
     if not meta.get("license"):
         warnings.append(f"{skill_dir.name}: no license field")
+    elif isinstance(desc, str) and not TRIGGER_RE.search(desc):
+        warnings.append(f"trigger: {skill_dir.name}: description has no trigger cue (\"Use when …\" / \"When the user …\")")
 
     body_text = body.strip()
     if len(body_text) < 120:
@@ -94,7 +99,7 @@ def validate_skill(skill_dir: Path) -> tuple[list[str], list[str]]:
         errors.append(f"{skill_dir.name}: SKILL.md is {size} bytes (max {MAX_BYTES})")
     lines = raw.count("\n") + 1
     if lines > MAX_LINES:
-        warnings.append(f"{skill_dir.name}: SKILL.md has {lines} lines (recommended < {MAX_LINES})")
+        warnings.append(f"lines: {skill_dir.name}: SKILL.md has {lines} lines (spec recommends < {MAX_LINES})")
 
     for label in scan_secrets(raw):
         errors.append(f"{skill_dir.name}: possible {label} committed")
@@ -149,6 +154,8 @@ def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--quiet", action="store_true")
     ap.add_argument("--json", action="store_true", help="emit a machine-readable report")
+    ap.add_argument("--verbose", action="store_true", help="also list every trigger-cue warning")
+    ap.add_argument("--strict", action="store_true", help="fail when a description has no trigger cue")
     args = ap.parse_args()
 
     all_errors = validate_sources()
@@ -159,14 +166,26 @@ def main() -> int:
         all_errors.extend(errors)
         all_warnings.extend(warnings)
 
+    trigger = [w for w in all_warnings if w.startswith("trigger: ")]
+    long_body = [w for w in all_warnings if w.startswith("lines: ")]
+    listed = [w for w in all_warnings if not w.startswith(("trigger: ", "lines: "))]
+
     if args.json:
-        print(json.dumps({"skills": len(dirs), "errors": all_errors, "warnings": all_warnings}, ensure_ascii=False))
+        print(json.dumps({"skills": len(dirs), "errors": all_errors,
+                          "warnings": all_warnings, "trigger_warnings": trigger}, ensure_ascii=False))
     else:
-        for warning in all_warnings:
+        if args.verbose:
+            for warning in trigger + long_body:
+                log(f"warning: {warning.split(': ', 1)[1]}")
+        for warning in listed:
             log(f"warning: {warning}")
         for error in all_errors:
             log(f"error: {error}")
-        print(f"validated {len(dirs)} skills: {len(all_errors)} errors, {len(all_warnings)} warnings")
+        print(f"validated {len(dirs)} skills: {len(all_errors)} errors, {len(listed)} warnings"
+              f" ({len(trigger)} descriptions without a trigger cue, "
+              f"{len(long_body)} bodies over {MAX_LINES} lines; see --verbose)")
+    if trigger and args.strict:
+        return 1
     return 1 if all_errors else 0
 
 

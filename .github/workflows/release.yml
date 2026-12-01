@@ -36,3 +36,5 @@ jobs:
             echo "$NOTES"
           } > /tmp/notes.md
           gh release create "$TAG" --title "skillmesh $TAG" --notes-file /tmp/notes.md
+          python3 scripts/package_release.py --tag "$TAG"
+          gh release upload "$TAG" "skillmesh-$TAG.zip" SHA256SUMS
