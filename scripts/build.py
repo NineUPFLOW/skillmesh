@@ -30,7 +30,20 @@ REPO = "NineUPFLOW/skillmesh"
 RAW = f"https://raw.githubusercontent.com/{REPO}/main"
 BLOB = f"https://github.com/{REPO}/blob/main"
 TREE = f"https://github.com/{REPO}/tree/main"
-PAGES = "https://nineupflow.github.io/skillmesh"
+DEFAULT_PAGES = "https://nineupflow.github.io/skillmesh"
+
+
+def pages_url() -> str:
+    """Custom domain from config/domain.txt wins; the GitHub Pages URL is the default."""
+    custom = CONFIG_DIR / "domain.txt"
+    if custom.exists():
+        host = custom.read_text(encoding="utf-8").strip().splitlines()[0].strip()
+        if host:
+            return f"https://{host}"
+    return DEFAULT_PAGES
+
+
+PAGES = pages_url()
 
 
 GEN = "1970-01-01T00:00:00Z"
@@ -654,6 +667,8 @@ def main() -> int:
         "</urlset>\n"
     )
     outputs[SITE_DIR / "robots.txt"] = f"User-agent: *\nAllow: /\nSitemap: {PAGES}/sitemap.xml\n"
+    if PAGES != DEFAULT_PAGES:
+        outputs[SITE_DIR / "CNAME"] = PAGES.removeprefix("https://") + "\n"
     outputs[SITE_DIR / "logo.svg"] = (ROOT / "assets" / "logo.svg").read_text(encoding="utf-8")
     shutil.copyfile(ROOT / "assets" / "social.png", SITE_DIR / "social.png")
 
