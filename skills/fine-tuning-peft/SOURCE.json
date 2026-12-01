@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/ai-research/fine-tuning-peft/SKILL.md",
-  "source_commit": "c7f288da88abab61042c9f583fb232f039dca877",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/c7f288da88abab61042c9f583fb232f039dca877/cli-tool/components/skills/ai-research/fine-tuning-peft",
+  "source_commit": "95bddad8c25fd48d88797b6d14956fd42f2c3406",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/95bddad8c25fd48d88797b6d14956fd42f2c3406/cli-tool/components/skills/ai-research/fine-tuning-peft",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "fine-tuning-peft",
-  "digest": "ece4d6523eb51cdf566b8bcfa4701c1261332a1fd709070740b2ea3e19ce8f58",
+  "digest": "9fb19a3b47fef2dfc5305c28781f33374fa58678f502d55ce40587a21c475e90",
   "support_files": [],
-  "synced_at": "2026-12-01T11:26:44Z"
+  "synced_at": "2026-12-01T15:20:23Z"
 }

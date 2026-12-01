@@ -4,13 +4,13 @@
   "source_id": "agentic-awesome-skills",
   "source": "sickn33/agentic-awesome-skills",
   "source_path": "skills/azure-data-tables-py/SKILL.md",
-  "source_commit": "ce9700f6985d971ae9e0c96c56ddb89f13cb9945",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/ce9700f6985d971ae9e0c96c56ddb89f13cb9945/skills/azure-data-tables-py",
+  "source_commit": "e4dcf3977b6d1e18a2539f630bd82c2433d283e2",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/e4dcf3977b6d1e18a2539f630bd82c2433d283e2/skills/azure-data-tables-py",
   "license": "MIT",
   "attribution": "sickn33 / AAS contributors",
   "tier": "bulk",
   "upstream_name": "azure-data-tables-py",
-  "digest": "1b8e391901727d6b7adfdbb3e48243325dc4aa735475c33919496e0895d330c2",
+  "digest": "1192feb01bc8b97fff6d3488d3f3514d25daf8209ed55644a45b326bfe577bb1",
   "support_files": [],
-  "synced_at": "2026-12-01T11:31:22Z"
+  "synced_at": "2026-12-01T15:20:23Z"
 }

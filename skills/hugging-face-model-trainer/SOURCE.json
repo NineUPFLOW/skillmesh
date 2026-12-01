@@ -4,13 +4,13 @@
   "source_id": "agentic-awesome-skills",
   "source": "sickn33/agentic-awesome-skills",
   "source_path": "skills/hugging-face-model-trainer/SKILL.md",
-  "source_commit": "ce9700f6985d971ae9e0c96c56ddb89f13cb9945",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/ce9700f6985d971ae9e0c96c56ddb89f13cb9945/skills/hugging-face-model-trainer",
+  "source_commit": "e4dcf3977b6d1e18a2539f630bd82c2433d283e2",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/e4dcf3977b6d1e18a2539f630bd82c2433d283e2/skills/hugging-face-model-trainer",
   "license": "Apache-2.0",
   "attribution": "sickn33 / AAS contributors",
   "tier": "bulk",
   "upstream_name": "hugging-face-model-trainer",
-  "digest": "7afd2271101b06f298378c9a33c2b298b0c4c6ca698d17012523aa416c050baa",
+  "digest": "0f52ff4cd755940658d075f32b1b2bce922c4e18bd970ed5072632f906ed56b7",
   "support_files": [],
-  "synced_at": "2026-12-01T11:31:23Z"
+  "synced_at": "2026-12-01T15:20:23Z"
 }

@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: davila7/claude-code-templates
   source_path: cli-tool/components/skills/development/agent-md-refactor/SKILL.md
-  source_commit: c7f288da88abab61042c9f583fb232f039dca877
-  source_url: "https://github.com/davila7/claude-code-templates/tree/c7f288da88abab61042c9f583fb232f039dca877/cli-tool/components/skills/development/agent-md-refactor"
+  source_commit: 95bddad8c25fd48d88797b6d14956fd42f2c3406
+  source_url: "https://github.com/davila7/claude-code-templates/tree/95bddad8c25fd48d88797b6d14956fd42f2c3406/cli-tool/components/skills/development/agent-md-refactor"
   upstream_name: agent-md-refactor
   upstream_license: MIT
   attribution: davila7
   tier: community
-  synced_at: "2026-12-01T11:26:43Z"
+  synced_at: "2026-12-01T15:19:59Z"
 ---
 
 # Agent MD Refactor
@@ -148,11 +148,11 @@ One-sentence description of the project.
 ## Detailed Instructions
 
 For specific guidelines, see:
-- [TypeScript Conventions](.claude/typescript.md)
-- [Testing Guidelines](.claude/testing.md)
-- [Code Style](.claude/code-style.md)
-- [Git Workflow](.claude/git-workflow.md)
-- [Architecture Patterns](.claude/architecture.md)
+- [TypeScript Conventions](https://github.com/davila7/claude-code-templates/blob/95bddad8c25fd48d88797b6d14956fd42f2c3406/cli-tool/components/skills/development/agent-md-refactor/.claude/typescript.md)
+- [Testing Guidelines](https://github.com/davila7/claude-code-templates/blob/95bddad8c25fd48d88797b6d14956fd42f2c3406/cli-tool/components/skills/development/agent-md-refactor/.claude/testing.md)
+- [Code Style](https://github.com/davila7/claude-code-templates/blob/95bddad8c25fd48d88797b6d14956fd42f2c3406/cli-tool/components/skills/development/agent-md-refactor/.claude/code-style.md)
+- [Git Workflow](https://github.com/davila7/claude-code-templates/blob/95bddad8c25fd48d88797b6d14956fd42f2c3406/cli-tool/components/skills/development/agent-md-refactor/.claude/git-workflow.md)
+- [Architecture Patterns](https://github.com/davila7/claude-code-templates/blob/95bddad8c25fd48d88797b6d14956fd42f2c3406/cli-tool/components/skills/development/agent-md-refactor/.claude/architecture.md)
 ```
 
 **Each linked file template:**
@@ -277,9 +277,9 @@ React dashboard for real-time analytics visualization.
 - `pnpm build` - Production build
 
 ## Guidelines
-- [Code Style](.claude/code-style.md)
-- [Testing](.claude/testing.md)
-- [TypeScript](.claude/typescript.md)
+- [Code Style](https://github.com/davila7/claude-code-templates/blob/95bddad8c25fd48d88797b6d14956fd42f2c3406/cli-tool/components/skills/development/agent-md-refactor/.claude/code-style.md)
+- [Testing](https://github.com/davila7/claude-code-templates/blob/95bddad8c25fd48d88797b6d14956fd42f2c3406/cli-tool/components/skills/development/agent-md-refactor/.claude/testing.md)
+- [TypeScript](https://github.com/davila7/claude-code-templates/blob/95bddad8c25fd48d88797b6d14956fd42f2c3406/cli-tool/components/skills/development/agent-md-refactor/.claude/typescript.md)
 ```
 
 ---

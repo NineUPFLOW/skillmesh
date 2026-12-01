@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: davila7/claude-code-templates
   source_path: cli-tool/components/skills/ai-research/model-architecture-torchtitan/SKILL.md
-  source_commit: c7f288da88abab61042c9f583fb232f039dca877
-  source_url: "https://github.com/davila7/claude-code-templates/tree/c7f288da88abab61042c9f583fb232f039dca877/cli-tool/components/skills/ai-research/model-architecture-torchtitan"
+  source_commit: 95bddad8c25fd48d88797b6d14956fd42f2c3406
+  source_url: "https://github.com/davila7/claude-code-templates/tree/95bddad8c25fd48d88797b6d14956fd42f2c3406/cli-tool/components/skills/ai-research/model-architecture-torchtitan"
   upstream_name: model-architecture-torchtitan
   upstream_license: MIT
   attribution: davila7
   tier: community
-  synced_at: "2026-12-01T11:26:43Z"
+  synced_at: "2026-12-01T15:19:59Z"
 ---
 
 # TorchTitan - PyTorch Native Distributed LLM Pretraining
@@ -348,13 +348,13 @@ Create seed checkpoint first (see Workflow 4, Step 1).
 
 ## Advanced topics
 
-**FSDP2 configuration**: See [references/fsdp.md](references/fsdp.md) for detailed FSDP2 vs FSDP1 comparison and ZeRO equivalents.
+**FSDP2 configuration**: See [references/fsdp.md](https://github.com/davila7/claude-code-templates/blob/95bddad8c25fd48d88797b6d14956fd42f2c3406/cli-tool/components/skills/ai-research/model-architecture-torchtitan/references/fsdp.md) for detailed FSDP2 vs FSDP1 comparison and ZeRO equivalents.
 
-**Float8 training**: See [references/float8.md](references/float8.md) for tensorwise vs rowwise scaling recipes.
+**Float8 training**: See [references/float8.md](https://github.com/davila7/claude-code-templates/blob/95bddad8c25fd48d88797b6d14956fd42f2c3406/cli-tool/components/skills/ai-research/model-architecture-torchtitan/references/float8.md) for tensorwise vs rowwise scaling recipes.
 
-**Checkpointing**: See [references/checkpoint.md](references/checkpoint.md) for HuggingFace conversion and async checkpointing.
+**Checkpointing**: See [references/checkpoint.md](https://github.com/davila7/claude-code-templates/blob/95bddad8c25fd48d88797b6d14956fd42f2c3406/cli-tool/components/skills/ai-research/model-architecture-torchtitan/references/checkpoint.md) for HuggingFace conversion and async checkpointing.
 
-**Adding custom models**: See [references/custom-models.md](references/custom-models.md) for TrainSpec protocol.
+**Adding custom models**: See [references/custom-models.md](https://github.com/davila7/claude-code-templates/blob/95bddad8c25fd48d88797b6d14956fd42f2c3406/cli-tool/components/skills/ai-research/model-architecture-torchtitan/references/custom-models.md) for TrainSpec protocol.
 
 ## Resources
 

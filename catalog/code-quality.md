@@ -2,7 +2,7 @@
 
 > Code review, refactoring, linting, static analysis and maintainability.
 
-[Back to the catalog](../README.md) · 129 skills
+[Back to the catalog](../README.md) · 131 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -102,6 +102,8 @@
 | [`ship-check`](../skills/ship-check/SKILL.md) | Assemble a ship-readiness review from existing evidence, with bounded static findings, test gaps, sign-off decisions and release artifacts. | bulk | 53 | MIT |
 | [`ai-code-review-triage`](../skills/ai-code-review-triage/SKILL.md) | Review AI-authored pull requests when line-by-line reading no longer scales; separate defect detection, product-context checks, and scoped human sign-off. | bulk | 52 | MIT |
 | [`architect-review`](../skills/architect-review/SKILL.md) | Master software architect specializing in modern architecture | bulk | 52 | MIT |
+| [`ast-grep-codemods`](../skills/ast-grep-codemods/SKILL.md) | Search and refactor code structurally with ast-grep (Tree-sitter AST rules). Replace multi-line call sites without corrupting comments or strings, preview diffs first, and verify Y | bulk | 52 | MIT |
+| [`biome-toolchain`](../skills/biome-toolchain/SKILL.md) | Configure, run, and migrate JS/TS projects to Biome v2 formatting and linting. Separate safe from unsafe fixes, scope overrides, run biome ci, and pair with tsc for type-aware chec | bulk | 52 | MIT |
 | [`clean-code-guard`](../skills/clean-code-guard/SKILL.md) | Review generated or changed production code with Clean Code, SOLID, DRY, KISS, YAGNI, and LLM-specific failure-mode checks. | bulk | 52 | MIT |
 | [`code-refactoring-context-restore`](../skills/code-refactoring-context-restore/SKILL.md) | Resume interrupted project work from a handoff and current checkout evidence; reconcile completed work, pending changes and existing user constraints. | bulk | 52 | MIT |
 | [`edr-bypass-re`](../skills/edr-bypass-re/SKILL.md) | Review EDR telemetry and known defense-evasion classes using offline evidence and controlled defensive coverage assessments. | bulk | 52 | MIT |

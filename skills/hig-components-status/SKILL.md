@@ -8,13 +8,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/hig-components-status/SKILL.md
-  source_commit: ce9700f6985d971ae9e0c96c56ddb89f13cb9945
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/ce9700f6985d971ae9e0c96c56ddb89f13cb9945/skills/hig-components-status"
+  source_commit: e4dcf3977b6d1e18a2539f630bd82c2433d283e2
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/e4dcf3977b6d1e18a2539f630bd82c2433d283e2/skills/hig-components-status"
   upstream_name: hig-components-status
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-01T11:31:19Z"
+  synced_at: "2026-12-01T15:20:17Z"
 ---
 
 # Apple HIG: Status Components
@@ -61,9 +61,9 @@ Check for `.claude/apple-design-context.md` before asking questions. Use existin
 
 | Reference | Topic | Key content |
 |---|---|---|
-| [progress-indicators.md](https://github.com/sickn33/agentic-awesome-skills/blob/ce9700f6985d971ae9e0c96c56ddb89f13cb9945/skills/hig-components-status/references/progress-indicators.md) | Progress bars and spinners | Determinate, indeterminate, inline placement, duration |
-| [status-bars.md](https://github.com/sickn33/agentic-awesome-skills/blob/ce9700f6985d971ae9e0c96c56ddb89f13cb9945/skills/hig-components-status/references/status-bars.md) | iOS/iPadOS status bar | System info, visibility, style, safe areas |
-| [activity-rings.md](https://github.com/sickn33/agentic-awesome-skills/blob/ce9700f6985d971ae9e0c96c56ddb89f13cb9945/skills/hig-components-status/references/activity-rings.md) | watchOS activity rings | Move/Exercise/Stand, HealthKit, fitness tracking, color |
+| [progress-indicators.md](https://github.com/sickn33/agentic-awesome-skills/blob/e4dcf3977b6d1e18a2539f630bd82c2433d283e2/skills/hig-components-status/references/progress-indicators.md) | Progress bars and spinners | Determinate, indeterminate, inline placement, duration |
+| [status-bars.md](https://github.com/sickn33/agentic-awesome-skills/blob/e4dcf3977b6d1e18a2539f630bd82c2433d283e2/skills/hig-components-status/references/status-bars.md) | iOS/iPadOS status bar | System info, visibility, style, safe areas |
+| [activity-rings.md](https://github.com/sickn33/agentic-awesome-skills/blob/e4dcf3977b6d1e18a2539f630bd82c2433d283e2/skills/hig-components-status/references/activity-rings.md) | watchOS activity rings | Move/Exercise/Stand, HealthKit, fitness tracking, color |
 
 ## Output Format
 

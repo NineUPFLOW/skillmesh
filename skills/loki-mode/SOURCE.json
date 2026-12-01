@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/ai-research/loki-mode/SKILL.md",
-  "source_commit": "c7f288da88abab61042c9f583fb232f039dca877",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/c7f288da88abab61042c9f583fb232f039dca877/cli-tool/components/skills/ai-research/loki-mode",
+  "source_commit": "95bddad8c25fd48d88797b6d14956fd42f2c3406",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/95bddad8c25fd48d88797b6d14956fd42f2c3406/cli-tool/components/skills/ai-research/loki-mode",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "loki-mode",
-  "digest": "95a9bb0a278dfdd515c78d0ebcd3e095c5744515ef4349453020a30efc0225ed",
+  "digest": "21a905f638bd4d248610beed5192ef2db7b9e944c299f651d84f70c22ea4e3b6",
   "support_files": [],
-  "synced_at": "2026-12-01T11:26:44Z"
+  "synced_at": "2026-12-01T15:20:23Z"
 }

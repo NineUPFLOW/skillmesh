@@ -2,7 +2,7 @@
 
 > SQL, schema design, migrations, analytics engineering and data pipelines.
 
-[Back to the catalog](../README.md) · 167 skills
+[Back to the catalog](../README.md) · 170 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -149,9 +149,12 @@
 | [`xarray-coordinate-alignment`](../skills/xarray-coordinate-alignment/SKILL.md) | Diagnose xarray coordinate mismatches and choose explicit alignment before comparing or merging labeled scientific datasets, including weather and climate grids. | bulk | 54 | MIT |
 | [`weather-model-run-discovery`](../skills/weather-model-run-discovery/SKILL.md) | Resolve the newest complete numerical weather prediction cycle and forecast objects across provider mirrors without downloading full payloads. | bulk | 53 | MIT |
 | [`database-admin`](../skills/database-admin/SKILL.md) | Expert database administrator specializing in modern cloud databases, automation, and reliability engineering. | bulk | 52 | MIT |
+| [`duckdb-analytics`](../skills/duckdb-analytics/SKILL.md) | Query, aggregate, and transform Parquet, Arrow, and Polars datasets with DuckDB. Verify Hive partition pruning, tune memory spill limits, and isolate worker cursors. | bulk | 52 | MIT |
 | [`effect-smol-changesets`](../skills/effect-smol-changesets/SKILL.md) | Audit Effect package changes for consumer-visible impacts and record the appropriate changeset and migration notes. | bulk | 52 | MIT |
 | [`effect-smol-migration-guidance`](../skills/effect-smol-migration-guidance/SKILL.md) | Keep Effect v3-to-v4 migration annotations and generated guidance aligned with verified public API replacements. | bulk | 52 | MIT |
 | [`framework-migration-legacy-modernize`](../skills/framework-migration-legacy-modernize/SKILL.md) | Orchestrate a comprehensive legacy system modernization using the strangler fig pattern, enabling gradual replacement of outdated components while maintaining continuous business o | bulk | 52 | MIT |
+| [`sqlalchemy-alembic`](../skills/sqlalchemy-alembic/SKILL.md) | Build typed SQLAlchemy 2.x models, async sessions, and safe Alembic migrations. Prevent async MissingGreenlet lazy loads, enforce constraint naming conventions, and audit autogener | bulk | 52 | MIT |
+| [`sqlite-development`](../skills/sqlite-development/SKILL.md) | Design, debug, and migrate production SQLite databases. Configure WAL concurrency, enforce foreign keys and STRICT tables, sync FTS5 indexes, and rebuild schemas safely. | bulk | 52 | MIT |
 | [`drizzle-migration-conflict`](../skills/drizzle-migration-conflict/SKILL.md) | Diagnose, repair, and prevent Drizzle Kit migration conflicts involving generated SQL, snapshots, journals, merge queues, and team workflows. | bulk | 51 | Apache-2.0 |
 | [`monte-carlo-monitor-creation`](../skills/monte-carlo-monitor-creation/SKILL.md) | Guides creation of Monte Carlo monitors via MCP tools, producing monitors-as-code YAML for CI/CD deployment. | bulk | 51 | MIT |
 | [`noaa-radar-satellite-fetching`](../skills/noaa-radar-satellite-fetching/SKILL.md) | Retrieve NOAA NEXRAD and GOES products from public cloud archives using verified site, product, channel, sector, and scan-time selection. | bulk | 51 | MIT |

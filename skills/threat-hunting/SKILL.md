@@ -8,13 +8,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/threat-hunting/SKILL.md
-  source_commit: ce9700f6985d971ae9e0c96c56ddb89f13cb9945
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/ce9700f6985d971ae9e0c96c56ddb89f13cb9945/skills/threat-hunting"
+  source_commit: e4dcf3977b6d1e18a2539f630bd82c2433d283e2
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/e4dcf3977b6d1e18a2539f630bd82c2433d283e2/skills/threat-hunting"
   upstream_name: threat-hunting
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-01T11:31:20Z"
+  synced_at: "2026-12-01T15:20:18Z"
 ---
 
 # Threat Hunting & Detection Engineering

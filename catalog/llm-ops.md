@@ -2,7 +2,7 @@
 
 > Model serving, fine-tuning, inference cost, evals, observability and guardrails.
 
-[Back to the catalog](../README.md) · 137 skills
+[Back to the catalog](../README.md) · 138 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -102,7 +102,7 @@
 | [`gke-basics`](../skills/gke-basics/SKILL.md) | Plans, creates, and configures production-ready Google Kubernetes Engine (GKE) clusters using the golden path Autopilot configuration. Covers networking, security, observability, s | community | 60 | MIT |
 | [`hf-mem`](../skills/hf-mem/SKILL.md) | Hugging Face CLI to estimate the required memory to load Safetensors or GGUF model weights for inference from the Hugging Face Hub | bulk | 60 | Apache-2.0 |
 | [`huggingface-local-models`](../skills/huggingface-local-models/SKILL.md) | Use to select models to run locally with llama.cpp and GGUF on CPU, Mac Metal, CUDA, or ROCm. Covers finding GGUFs, quant selection, running servers, exact GGUF file lookup, conver | bulk | 60 | Apache-2.0 |
-| [`pixeltable`](../skills/pixeltable/SKILL.md) | Build Pixeltable apps for multimodal RAG, video and image search, audio transcription, agent memory, embeddings stored with the data, incremental pipelines, dataset versioning, and | bulk | 60 | Apache-2.0 |
+| [`pixeltable`](../skills/pixeltable/SKILL.md) | Build Pixeltable apps from a spec: multimodal RAG, media search, embeddings, pipelines, and tool-calling agents. | bulk | 60 | Apache-2.0 |
 | [`routerbase-model-gateway`](../skills/routerbase-model-gateway/SKILL.md) | Integrate RouterBase as an OpenAI-compatible model gateway for routing GPT, Claude, Gemini, media, audio, and embedding requests. | bulk | 60 | MIT-0 |
 | [`soroban-token-minter`](../skills/soroban-token-minter/SKILL.md) | Soroban SEP-41 token contract architecture register: admin control, supply caps, metadata standard, and transfer event emissions on Stellar. | bulk | 60 | MIT |
 | [`unsloth-finetuning`](../skills/unsloth-finetuning/SKILL.md) | Fine-tune and post-train LLMs with Unsloth Core on a single consumer GPU: VRAM sizing, LoRA/QLoRA, GRPO/DPO, chat-template correctness, and GGUF export. | bulk | 60 | Apache-2.0 |
@@ -120,6 +120,7 @@
 | [`finetune-llm`](../skills/finetune-llm/SKILL.md) | Fine-tune or post-train an LLM against measured VRAM budgets: probe the GPU, pick the engine, hash the data, smoke test, train instrumented, verify with a neutral evaluator. | bulk | 54 | MIT |
 | [`geminiignore-finops`](../skills/geminiignore-finops/SKILL.md) | Configure and optimize .geminiignore files for AI context window efficiency and token cost reduction (FinOps). | bulk | 54 | MIT |
 | [`computer-vision-expert`](../skills/computer-vision-expert/SKILL.md) | Computer vision pipeline design and evaluation. Specialized in YOLO26, Segment Anything 3 (SAM 3), Vision Language Models, and real-time spatial analysis. | bulk | 52 | MIT |
+| [`geospatial-python`](../skills/geospatial-python/SKILL.md) | Process vector and raster geospatial data with GeoPandas, Shapely, PyProj, and Rasterio. Prevent CRS/unit errors, lon-lat flips, invalid geometries, and misaligned raster-vector cl | bulk | 52 | MIT |
 | [`local-llm-expert`](../skills/local-llm-expert/SKILL.md) | Master local LLM inference, model selection, VRAM optimization, and local deployment using Ollama, llama.cpp, vLLM, and LM Studio. Expert in quantization formats (GGUF, EXL2) and l | bulk | 52 | MIT |
 | [`monte-carlo-performance-diagnosis`](../skills/monte-carlo-performance-diagnosis/SKILL.md) | Diagnoses pipeline performance issues -- slow jobs, expensive queries, latency trends -- using Monte Carlo's cross-platform observability. Uses a tiered investigation approach: dis | bulk | 52 | Apache-2.0 |
 | [`performance-engineer`](../skills/performance-engineer/SKILL.md) | Diagnose performance bottlenecks using profiling, traces, load tests, and observability; verify latency and capacity improvements. | bulk | 52 | MIT |

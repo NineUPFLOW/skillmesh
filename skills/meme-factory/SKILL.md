@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: davila7/claude-code-templates
   source_path: cli-tool/components/skills/creative-design/meme-factory/SKILL.md
-  source_commit: c7f288da88abab61042c9f583fb232f039dca877
-  source_url: "https://github.com/davila7/claude-code-templates/tree/c7f288da88abab61042c9f583fb232f039dca877/cli-tool/components/skills/creative-design/meme-factory"
+  source_commit: 95bddad8c25fd48d88797b6d14956fd42f2c3406
+  source_url: "https://github.com/davila7/claude-code-templates/tree/95bddad8c25fd48d88797b6d14956fd42f2c3406/cli-tool/components/skills/creative-design/meme-factory"
   upstream_name: meme-factory
   upstream_license: MIT
   attribution: davila7
   tier: community
-  synced_at: "2026-12-01T11:26:43Z"
+  synced_at: "2026-12-01T15:19:59Z"
 ---
 
 # Meme Factory
@@ -42,9 +42,9 @@ Create memes using the free memegen.link API and textual meme formats.
 | Interactive docs | https://api.memegen.link/docs/ |
 
 **Additional Resources:**
-- [Markdown Memes Guide](references/markdown-memes-guide.md) - 15+ textual meme formats
-- [Examples](references/examples.md) - Practical usage examples
-- [meme_generator.py](scripts/meme_generator.py) - Python helper script
+- [Markdown Memes Guide](https://github.com/davila7/claude-code-templates/blob/95bddad8c25fd48d88797b6d14956fd42f2c3406/cli-tool/components/skills/creative-design/meme-factory/references/markdown-memes-guide.md) - 15+ textual meme formats
+- [Examples](https://github.com/davila7/claude-code-templates/blob/95bddad8c25fd48d88797b6d14956fd42f2c3406/cli-tool/components/skills/creative-design/meme-factory/references/examples.md) - Practical usage examples
+- [meme_generator.py](https://github.com/davila7/claude-code-templates/blob/95bddad8c25fd48d88797b6d14956fd42f2c3406/cli-tool/components/skills/creative-design/meme-factory/scripts/meme_generator.py) - Python helper script
 
 ---
 
@@ -321,14 +321,14 @@ print(url)
 
 | Document | Content |
 |----------|---------|
-| [markdown-memes-guide.md](references/markdown-memes-guide.md) | 15+ textual meme formats (greentext, copypasta, ASCII, etc.) |
-| [examples.md](references/examples.md) | Practical usage examples |
+| [markdown-memes-guide.md](https://github.com/davila7/claude-code-templates/blob/95bddad8c25fd48d88797b6d14956fd42f2c3406/cli-tool/components/skills/creative-design/meme-factory/references/markdown-memes-guide.md) | 15+ textual meme formats (greentext, copypasta, ASCII, etc.) |
+| [examples.md](https://github.com/davila7/claude-code-templates/blob/95bddad8c25fd48d88797b6d14956fd42f2c3406/cli-tool/components/skills/creative-design/meme-factory/references/examples.md) | Practical usage examples |
 
 ### Scripts
 
 | Script | Purpose |
 |--------|---------|
-| [meme_generator.py](scripts/meme_generator.py) | Python helper for meme generation |
+| [meme_generator.py](https://github.com/davila7/claude-code-templates/blob/95bddad8c25fd48d88797b6d14956fd42f2c3406/cli-tool/components/skills/creative-design/meme-factory/scripts/meme_generator.py) | Python helper for meme generation |
 
 ---
 

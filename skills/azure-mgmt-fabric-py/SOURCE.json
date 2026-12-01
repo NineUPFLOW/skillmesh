@@ -4,13 +4,13 @@
   "source_id": "agentic-awesome-skills",
   "source": "sickn33/agentic-awesome-skills",
   "source_path": "skills/azure-mgmt-fabric-py/SKILL.md",
-  "source_commit": "ce9700f6985d971ae9e0c96c56ddb89f13cb9945",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/ce9700f6985d971ae9e0c96c56ddb89f13cb9945/skills/azure-mgmt-fabric-py",
+  "source_commit": "e4dcf3977b6d1e18a2539f630bd82c2433d283e2",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/e4dcf3977b6d1e18a2539f630bd82c2433d283e2/skills/azure-mgmt-fabric-py",
   "license": "MIT",
   "attribution": "sickn33 / AAS contributors",
   "tier": "bulk",
   "upstream_name": "azure-mgmt-fabric-py",
-  "digest": "a480ef0834e13e220c314f8c071d2a3d338c3ba52d09c68dfe0196e784491349",
+  "digest": "4ce5f4c735f31da4b9f140a2ee8ec0dbe32c7173865985dbaf9026d364ab93b7",
   "support_files": [],
-  "synced_at": "2026-12-01T11:31:22Z"
+  "synced_at": "2026-12-01T15:20:23Z"
 }

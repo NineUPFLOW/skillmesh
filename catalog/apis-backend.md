@@ -2,7 +2,7 @@
 
 > REST, GraphQL, gRPC, auth, queues, microservices and server-side architecture.
 
-[Back to the catalog](../README.md) · 216 skills
+[Back to the catalog](../README.md) · 220 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -64,6 +64,7 @@
 | [`hono`](../skills/hono/SKILL.md) | Build ultra-fast web APIs and full-stack apps with Hono — runs on Cloudflare Workers, Deno, Bun, Node.js, and any WinterCG-compatible runtime. | community | 70 | MIT |
 | [`scrape`](../skills/scrape/SKILL.md) | Scrape any webpage as clean markdown via Bright Data Web Unlocker API. Bypasses bot detection and CAPTCHA. Requires BRIGHTDATA_API_KEY and BRIGHTDATA_UNLOCKER_ZONE environment vari | community | 70 | MIT |
 | [`sveltekit`](../skills/sveltekit/SKILL.md) | Build full-stack web applications with SvelteKit — file-based routing, SSR, SSG, API routes, and form actions in one framework. | community | 70 | MIT |
+| [`tapline-search-api`](../skills/tapline-search-api/SKILL.md) | Get Brave web search results, Google Maps places and YouTube search results or subtitles as JSON through the Tapline REST API. Use when the user chooses Tapline and TAPLINE_API_KEY | bulk | 70 | MIT |
 | [`telegram-bot-builder`](../skills/telegram-bot-builder/SKILL.md) | This skill should be used when the user asks to "create a Telegram bot", "build a Telegram chatbot", "set up a Telegram webhook", "add inline keyboards to a bot", "handle Telegram | community | 70 | MIT |
 | [`torch-geometric`](../skills/torch-geometric/SKILL.md) | Graph Neural Networks (PyG). Node/graph classification, link prediction, GCN, GAT, GraphSAGE, heterogeneous graphs, molecular property prediction, for geometric deep learning. | community | 70 | MIT |
 | [`usage-based-pricing`](../skills/usage-based-pricing/SKILL.md) | Design pricing models that developers understand, accept, and can predict. Trigger phrases: usage-based pricing, API pricing, metered billing, developer pricing, pricing page, cost | bulk | 70 | MIT |
@@ -198,13 +199,16 @@
 | [`runaway-guard`](../skills/runaway-guard/SKILL.md) | Cost-safety discipline for paid AI / inference APIs: treat $-cost as a third complexity dimension alongside time and space. Forces a written per-run $-cap, per-day $-cap, max-itera | bulk | 53 | Apache-2.0 |
 | [`sred-work-summary`](../skills/sred-work-summary/SKILL.md) | Go back through the previous year of work and create a Notion doc that groups relevant links into projects that can then be documented as SRED projects. | bulk | 53 | MIT |
 | [`api-documenter`](../skills/api-documenter/SKILL.md) | Master API documentation with OpenAPI 3.1, AI-powered tools, and modern developer experience practices. Create interactive docs, generate SDKs, and build comprehensive developer po | bulk | 52 | MIT |
+| [`axum-development`](../skills/axum-development/SKILL.md) | Build, structure, and test Rust HTTP services with Axum and Tower. Handle extractor ordering, typed AppState sub-states, IntoResponse errors, middleware layer order, and portless o | bulk | 52 | MIT |
 | [`backend-security-coder`](../skills/backend-security-coder/SKILL.md) | Expert in secure backend coding practices specializing in input validation, authentication, and API security. Use PROACTIVELY for backend security implementations or security code | bulk | 52 | MIT |
 | [`comfyui-gateway`](../skills/comfyui-gateway/SKILL.md) | REST API gateway for ComfyUI servers. Workflow management, job queuing, webhooks, caching, auth, rate limiting, and image delivery (URL + base64). | bulk | 52 | MIT |
 | [`go-rod-master`](../skills/go-rod-master/SKILL.md) | Comprehensive guide for browser automation and web scraping with go-rod (Chrome DevTools Protocol) including stealth anti-bot-detection patterns. | bulk | 52 | MIT |
 | [`mcp-server`](../skills/mcp-server/SKILL.md) | Before adding a remote MCP server or tool to a web product, adding OAuth to it, or listing it in a directory: ship it right the first time, tests included. | bulk | 52 | MIT |
 | [`minecraft-bukkit-pro`](../skills/minecraft-bukkit-pro/SKILL.md) | Master Minecraft server plugin development with Bukkit, Spigot, and Paper APIs. | bulk | 52 | MIT |
 | [`python-development`](../skills/python-development/SKILL.md) | You are a Python project architecture expert specializing in scaffolding production-ready Python applications. Generate complete project structures with modern tooling (uv, FastAPI | bulk | 52 | MIT |
+| [`rust-migration`](../skills/rust-migration/SKILL.md) | Plan, implement, or audit a port to Rust. Compare behavior with the original and verify compatibility, shipped artifacts, performance, and rollback. | bulk | 52 | MIT |
 | [`saas-authorization`](../skills/saas-authorization/SKILL.md) | Adding sign-in, a role, a route that touches data, API tokens, a webhook or job, or 'is this secure': who may do what in a multi-tenant SaaS. | bulk | 52 | MIT |
+| [`tauri-development`](../skills/tauri-development/SKILL.md) | Build, debug, or package Tauri v2 desktop apps. Trace frontend calls through Rust commands, scope window permissions, and verify the packaged app. | bulk | 52 | MIT |
 | [`effect-smol-effect-development`](../skills/effect-smol-effect-development/SKILL.md) | Implement or review Effect integrations using targeted repository API guidance and version-matched runtime or type checks. | bulk | 51 | MIT |
 | [`makepad-skills`](../skills/makepad-skills/SKILL.md) | Makepad UI development skills for Rust apps: setup, patterns, shaders, packaging, and troubleshooting. | bulk | 51 | MIT |
 | [`x402-express-wrapper`](../skills/x402-express-wrapper/SKILL.md) | Wrapper oficial de M2MCent (Node.js) para inyectar muros de pago x402 en APIs o servidores Model Context Protocol (MCP). Usar al construir nuevos servicios que requieran monetizaci | bulk | 51 | MIT |

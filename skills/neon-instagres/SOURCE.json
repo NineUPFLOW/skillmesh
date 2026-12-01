@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/database/neon-instagres/SKILL.md",
-  "source_commit": "c7f288da88abab61042c9f583fb232f039dca877",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/c7f288da88abab61042c9f583fb232f039dca877/cli-tool/components/skills/database/neon-instagres",
+  "source_commit": "95bddad8c25fd48d88797b6d14956fd42f2c3406",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/95bddad8c25fd48d88797b6d14956fd42f2c3406/cli-tool/components/skills/database/neon-instagres",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "neon-instagres",
-  "digest": "4007ba541fa2344adb3bcbdbe272409a4153a2b69098188633c40a948a8a47ca",
+  "digest": "3573337efbac438d62f90347fc19551804f567da9bad120d3fb2fb3e9da11742",
   "support_files": [],
-  "synced_at": "2026-12-01T11:26:44Z"
+  "synced_at": "2026-12-01T15:20:24Z"
 }

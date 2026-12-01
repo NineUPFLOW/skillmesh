@@ -2,7 +2,7 @@
 
 > Long-form writing, editing, storytelling, copy and content repurposing.
 
-[Back to the catalog](../README.md) · 104 skills
+[Back to the catalog](../README.md) · 105 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -81,6 +81,7 @@
 | [`audio-transcriber`](../skills/audio-transcriber/SKILL.md) | Transform audio recordings into professional Markdown documentation with intelligent summaries using LLM integration | bulk | 54 | MIT |
 | [`crossframe-critical`](../skills/crossframe-critical/SKILL.md) | Use only when the user explicitly names crossframe-critical for a Chinese structural critique dossier, article plan, or long-form critical essay. | bulk | 54 | MIT |
 | [`hyperframes-registry`](../skills/hyperframes-registry/SKILL.md) | Find and integrate editable HyperFrames blocks and components for video scenes, transitions and effects. | bulk | 54 | Apache-2.0 |
+| [`korean-text-qa`](../skills/korean-text-qa/SKILL.md) | Self-check Korean UI strings, errors, emails or docs written or translated by AI for politeness, spacing, particles, loanwords and formats. | bulk | 54 | MIT |
 | [`media-use`](../skills/media-use/SKILL.md) | Resolve and prepare licensed media, voice, music, captions and sound for HyperFrames with explicit provider and cost boundaries. | bulk | 54 | Apache-2.0 |
 | [`slideshow`](../skills/slideshow/SKILL.md) | Build live HyperFrames slide decks with fragments, branching hotspots and presenter notes. | bulk | 54 | Apache-2.0 |
 | [`threejs-shaders`](../skills/threejs-shaders/SKILL.md) | Three.js shaders - GLSL, ShaderMaterial, uniforms, custom effects. Use when creating custom visual effects, modifying vertices, writing fragment shaders, or extending built-in mate | bulk | 54 | MIT |

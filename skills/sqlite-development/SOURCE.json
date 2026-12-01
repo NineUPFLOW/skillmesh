@@ -1,0 +1,16 @@
+{
+  "id": "sqlite-development",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/sqlite-development/SKILL.md",
+  "source_commit": "e4dcf3977b6d1e18a2539f630bd82c2433d283e2",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/e4dcf3977b6d1e18a2539f630bd82c2433d283e2/skills/sqlite-development",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "sqlite-development",
+  "digest": "b838a150a3a9cf54635b187093fcad0b3b8867a101a180590ffeeec279aff4ee",
+  "support_files": [],
+  "synced_at": "2026-12-01T15:20:24Z"
+}

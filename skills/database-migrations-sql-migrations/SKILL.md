@@ -8,13 +8,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/database-migrations-sql-migrations/SKILL.md
-  source_commit: ce9700f6985d971ae9e0c96c56ddb89f13cb9945
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/ce9700f6985d971ae9e0c96c56ddb89f13cb9945/skills/database-migrations-sql-migrations"
+  source_commit: e4dcf3977b6d1e18a2539f630bd82c2433d283e2
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/e4dcf3977b6d1e18a2539f630bd82c2433d283e2/skills/database-migrations-sql-migrations"
   upstream_name: database-migrations-sql-migrations
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-01T11:31:19Z"
+  synced_at: "2026-12-01T15:20:17Z"
 ---
 
 # SQL Database Migration Strategy and Implementation
@@ -58,6 +58,7 @@ The user needs SQL database migrations that ensure data integrity, minimize down
 ## Resources
 
 - Focus on production-ready SQL migrations with zero-downtime deployment strategies, comprehensive validation, and enterprise-grade safety mechanisms.
+- For SQLite WAL concurrency, foreign-key enforcement, and 12-step table-rebuild migrations, see [SQLite Development](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/sqlite-development/SKILL.md).
 
 ## Limitations
 - Use this skill only when the task clearly matches the scope described above.

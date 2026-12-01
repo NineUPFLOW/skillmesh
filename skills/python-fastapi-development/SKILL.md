@@ -8,13 +8,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/python-fastapi-development/SKILL.md
-  source_commit: ce9700f6985d971ae9e0c96c56ddb89f13cb9945
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/ce9700f6985d971ae9e0c96c56ddb89f13cb9945/skills/python-fastapi-development"
+  source_commit: e4dcf3977b6d1e18a2539f630bd82c2433d283e2
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/e4dcf3977b6d1e18a2539f630bd82c2433d283e2/skills/python-fastapi-development"
   upstream_name: python-fastapi-development
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-01T11:31:19Z"
+  synced_at: "2026-12-01T15:20:17Z"
   upstream_category: granular-workflow-bundle
 ---
 
@@ -221,7 +221,7 @@ Use @docker-expert to containerize FastAPI application
 ## Related Workflow Bundles
 
 - `development` - General development
-- `database` - Database operations
+- `database` - Database operations (for SQLAlchemy 2.x models, async sessions, and Alembic migrations, see [SQLAlchemy 2.0 and Alembic](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/sqlalchemy-alembic/SKILL.md))
 - `security-audit` - Security testing
 - `api-development` - API patterns
 

@@ -2,7 +2,7 @@
 
 > Multi-agent systems, delegation, handoffs, subagents, MCP servers and agent runtimes.
 
-[Back to the catalog](../README.md) · 309 skills
+[Back to the catalog](../README.md) · 310 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -233,6 +233,7 @@
 | [`falsify`](../skills/falsify/SKILL.md) | The scientific thinking protocol for AI agents. Use when facing complex, ambiguous, or high-stakes questions where guessing is costly: hypothesis → attempt to break it → evidence → | bulk | 54 | MIT |
 | [`recallmax`](../skills/recallmax/SKILL.md) | Prepare source-linked conversation handoffs and bounded document summaries, preserving decisions, uncertainty and task state within the host context limit. | bulk | 54 | MIT |
 | [`shipvela-publish`](../skills/shipvela-publish/SKILL.md) | Publish an explicitly selected website through the user's connected Shipvela MCP account, track the exact deployment, and return its live HTTPS URL after success. | bulk | 54 | MIT |
+| [`socialmediascraper-request-planning`](../skills/socialmediascraper-request-planning/SKILL.md) | Plan a public social-data request with an existing SocialMediaScraper local MCP adapter: discover operations, check required inputs and preview a request without spending API credi | bulk | 54 | MIT |
 | [`using-n8n-mcp-skills`](../skills/using-n8n-mcp-skills/SKILL.md) | Route n8n MCP workflow design, editing, validation, testing, deployment, credential, execution, and debugging tasks to specialist guidance. | bulk | 54 | MIT |
 | [`agent-self-scheduling`](../skills/agent-self-scheduling/SKILL.md) | Schedule AI agent runs with cron, loops, or external clocks while avoiding unsafe tight autonomous timers. | bulk | 53 | MIT |
 | [`bdistill-behavioral-xray`](../skills/bdistill-behavioral-xray/SKILL.md) | X-ray any AI model's behavioral patterns — refusal boundaries, hallucination tendencies, reasoning style, formatting defaults. No API key needed. | bulk | 53 | MIT |

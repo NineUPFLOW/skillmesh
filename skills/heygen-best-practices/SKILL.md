@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: davila7/claude-code-templates
   source_path: cli-tool/components/skills/development/heygen-best-practices/SKILL.md
-  source_commit: c7f288da88abab61042c9f583fb232f039dca877
-  source_url: "https://github.com/davila7/claude-code-templates/tree/c7f288da88abab61042c9f583fb232f039dca877/cli-tool/components/skills/development/heygen-best-practices"
+  source_commit: 95bddad8c25fd48d88797b6d14956fd42f2c3406
+  source_url: "https://github.com/davila7/claude-code-templates/tree/95bddad8c25fd48d88797b6d14956fd42f2c3406/cli-tool/components/skills/development/heygen-best-practices"
   upstream_name: heygen-best-practices
   upstream_license: MIT
   attribution: davila7
   tier: community
-  synced_at: "2026-12-01T11:26:43Z"
+  synced_at: "2026-12-01T15:19:59Z"
 ---
 
 ## When to use
@@ -24,30 +24,30 @@ Use this skill whenever you are dealing with HeyGen API code to obtain domain-sp
 Read individual rule files for detailed explanations and code examples:
 
 ### Foundation
-- [rules/authentication.md](rules/authentication.md) - API key setup, X-Api-Key header, and authentication patterns
-- [rules/quota.md](rules/quota.md) - Credit system, usage limits, and checking remaining quota
-- [rules/video-status.md](rules/video-status.md) - Polling patterns, status types, and retrieving download URLs
-- [rules/assets.md](rules/assets.md) - Uploading images, videos, and audio for use in video generation
+- [rules/authentication.md](https://github.com/davila7/claude-code-templates/blob/95bddad8c25fd48d88797b6d14956fd42f2c3406/cli-tool/components/skills/development/heygen-best-practices/rules/authentication.md) - API key setup, X-Api-Key header, and authentication patterns
+- [rules/quota.md](https://github.com/davila7/claude-code-templates/blob/95bddad8c25fd48d88797b6d14956fd42f2c3406/cli-tool/components/skills/development/heygen-best-practices/rules/quota.md) - Credit system, usage limits, and checking remaining quota
+- [rules/video-status.md](https://github.com/davila7/claude-code-templates/blob/95bddad8c25fd48d88797b6d14956fd42f2c3406/cli-tool/components/skills/development/heygen-best-practices/rules/video-status.md) - Polling patterns, status types, and retrieving download URLs
+- [rules/assets.md](https://github.com/davila7/claude-code-templates/blob/95bddad8c25fd48d88797b6d14956fd42f2c3406/cli-tool/components/skills/development/heygen-best-practices/rules/assets.md) - Uploading images, videos, and audio for use in video generation
 
 ### Core Video Creation
-- [rules/avatars.md](rules/avatars.md) - Listing avatars, avatar styles, and avatar_id selection
-- [rules/voices.md](rules/voices.md) - Listing voices, locales, speed/pitch configuration
-- [rules/scripts.md](rules/scripts.md) - Writing scripts, pauses/breaks, pacing, and structure templates
-- [rules/video-generation.md](rules/video-generation.md) - POST /v2/video/generate workflow and multi-scene videos
-- [rules/video-agent.md](rules/video-agent.md) - One-shot prompt video generation with Video Agent API
-- [rules/dimensions.md](rules/dimensions.md) - Resolution options (720p/1080p) and aspect ratios
+- [rules/avatars.md](https://github.com/davila7/claude-code-templates/blob/95bddad8c25fd48d88797b6d14956fd42f2c3406/cli-tool/components/skills/development/heygen-best-practices/rules/avatars.md) - Listing avatars, avatar styles, and avatar_id selection
+- [rules/voices.md](https://github.com/davila7/claude-code-templates/blob/95bddad8c25fd48d88797b6d14956fd42f2c3406/cli-tool/components/skills/development/heygen-best-practices/rules/voices.md) - Listing voices, locales, speed/pitch configuration
+- [rules/scripts.md](https://github.com/davila7/claude-code-templates/blob/95bddad8c25fd48d88797b6d14956fd42f2c3406/cli-tool/components/skills/development/heygen-best-practices/rules/scripts.md) - Writing scripts, pauses/breaks, pacing, and structure templates
+- [rules/video-generation.md](https://github.com/davila7/claude-code-templates/blob/95bddad8c25fd48d88797b6d14956fd42f2c3406/cli-tool/components/skills/development/heygen-best-practices/rules/video-generation.md) - POST /v2/video/generate workflow and multi-scene videos
+- [rules/video-agent.md](https://github.com/davila7/claude-code-templates/blob/95bddad8c25fd48d88797b6d14956fd42f2c3406/cli-tool/components/skills/development/heygen-best-practices/rules/video-agent.md) - One-shot prompt video generation with Video Agent API
+- [rules/dimensions.md](https://github.com/davila7/claude-code-templates/blob/95bddad8c25fd48d88797b6d14956fd42f2c3406/cli-tool/components/skills/development/heygen-best-practices/rules/dimensions.md) - Resolution options (720p/1080p) and aspect ratios
 
 ### Video Customization
-- [rules/backgrounds.md](rules/backgrounds.md) - Solid colors, images, and video backgrounds
-- [rules/text-overlays.md](rules/text-overlays.md) - Adding text with fonts and positioning
-- [rules/captions.md](rules/captions.md) - Auto-generated captions and subtitle options
+- [rules/backgrounds.md](https://github.com/davila7/claude-code-templates/blob/95bddad8c25fd48d88797b6d14956fd42f2c3406/cli-tool/components/skills/development/heygen-best-practices/rules/backgrounds.md) - Solid colors, images, and video backgrounds
+- [rules/text-overlays.md](https://github.com/davila7/claude-code-templates/blob/95bddad8c25fd48d88797b6d14956fd42f2c3406/cli-tool/components/skills/development/heygen-best-practices/rules/text-overlays.md) - Adding text with fonts and positioning
+- [rules/captions.md](https://github.com/davila7/claude-code-templates/blob/95bddad8c25fd48d88797b6d14956fd42f2c3406/cli-tool/components/skills/development/heygen-best-practices/rules/captions.md) - Auto-generated captions and subtitle options
 
 ### Advanced Features
-- [rules/templates.md](rules/templates.md) - Template listing and variable replacement
-- [rules/video-translation.md](rules/video-translation.md) - Translating videos, quality/fast modes, and dubbing
-- [rules/streaming-avatars.md](rules/streaming-avatars.md) - Real-time interactive avatar sessions
-- [rules/photo-avatars.md](rules/photo-avatars.md) - Creating avatars from photos (talking photos)
-- [rules/webhooks.md](rules/webhooks.md) - Registering webhook endpoints and event types
+- [rules/templates.md](https://github.com/davila7/claude-code-templates/blob/95bddad8c25fd48d88797b6d14956fd42f2c3406/cli-tool/components/skills/development/heygen-best-practices/rules/templates.md) - Template listing and variable replacement
+- [rules/video-translation.md](https://github.com/davila7/claude-code-templates/blob/95bddad8c25fd48d88797b6d14956fd42f2c3406/cli-tool/components/skills/development/heygen-best-practices/rules/video-translation.md) - Translating videos, quality/fast modes, and dubbing
+- [rules/streaming-avatars.md](https://github.com/davila7/claude-code-templates/blob/95bddad8c25fd48d88797b6d14956fd42f2c3406/cli-tool/components/skills/development/heygen-best-practices/rules/streaming-avatars.md) - Real-time interactive avatar sessions
+- [rules/photo-avatars.md](https://github.com/davila7/claude-code-templates/blob/95bddad8c25fd48d88797b6d14956fd42f2c3406/cli-tool/components/skills/development/heygen-best-practices/rules/photo-avatars.md) - Creating avatars from photos (talking photos)
+- [rules/webhooks.md](https://github.com/davila7/claude-code-templates/blob/95bddad8c25fd48d88797b6d14956fd42f2c3406/cli-tool/components/skills/development/heygen-best-practices/rules/webhooks.md) - Registering webhook endpoints and event types
 
 ### Integration
-- [rules/remotion-integration.md](rules/remotion-integration.md) - Using HeyGen avatar videos in Remotion compositions
+- [rules/remotion-integration.md](https://github.com/davila7/claude-code-templates/blob/95bddad8c25fd48d88797b6d14956fd42f2c3406/cli-tool/components/skills/development/heygen-best-practices/rules/remotion-integration.md) - Using HeyGen avatar videos in Remotion compositions

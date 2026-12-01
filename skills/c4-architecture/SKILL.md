@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: davila7/claude-code-templates
   source_path: cli-tool/components/skills/creative-design/c4-architecture/SKILL.md
-  source_commit: c7f288da88abab61042c9f583fb232f039dca877
-  source_url: "https://github.com/davila7/claude-code-templates/tree/c7f288da88abab61042c9f583fb232f039dca877/cli-tool/components/skills/creative-design/c4-architecture"
+  source_commit: 95bddad8c25fd48d88797b6d14956fd42f2c3406
+  source_url: "https://github.com/davila7/claude-code-templates/tree/95bddad8c25fd48d88797b6d14956fd42f2c3406/cli-tool/components/skills/creative-design/c4-architecture"
   upstream_name: c4-architecture
   upstream_license: MIT
   attribution: davila7
   tier: community
-  synced_at: "2026-12-01T11:26:43Z"
+  synced_at: "2026-12-01T15:19:59Z"
 ---
 
 # C4 Architecture Documentation
@@ -225,7 +225,7 @@ Use `$offsetX` and `$offsetY` to fix overlapping relationship labels.
 
 ### What to Avoid
 
-See [references/common-mistakes.md](references/common-mistakes.md) for detailed anti-patterns:
+See [references/common-mistakes.md](https://github.com/davila7/claude-code-templates/blob/95bddad8c25fd48d88797b6d14956fd42f2c3406/cli-tool/components/skills/creative-design/c4-architecture/references/common-mistakes.md) for detailed anti-patterns:
 - Confusing containers (deployable) vs components (non-deployable)
 - Modeling shared libraries as containers
 - Showing message brokers as single containers instead of individual topics
@@ -302,6 +302,6 @@ Write architecture documentation to `docs/architecture/` with naming convention:
 
 ## References
 
-- [references/c4-syntax.md](references/c4-syntax.md) - Complete Mermaid C4 syntax
-- [references/common-mistakes.md](references/common-mistakes.md) - Anti-patterns to avoid
-- [references/advanced-patterns.md](references/advanced-patterns.md) - Microservices, event-driven, deployment
+- [references/c4-syntax.md](https://github.com/davila7/claude-code-templates/blob/95bddad8c25fd48d88797b6d14956fd42f2c3406/cli-tool/components/skills/creative-design/c4-architecture/references/c4-syntax.md) - Complete Mermaid C4 syntax
+- [references/common-mistakes.md](https://github.com/davila7/claude-code-templates/blob/95bddad8c25fd48d88797b6d14956fd42f2c3406/cli-tool/components/skills/creative-design/c4-architecture/references/common-mistakes.md) - Anti-patterns to avoid
+- [references/advanced-patterns.md](https://github.com/davila7/claude-code-templates/blob/95bddad8c25fd48d88797b6d14956fd42f2c3406/cli-tool/components/skills/creative-design/c4-architecture/references/advanced-patterns.md) - Microservices, event-driven, deployment

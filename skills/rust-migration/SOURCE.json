@@ -1,0 +1,16 @@
+{
+  "id": "rust-migration",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/rust-migration/SKILL.md",
+  "source_commit": "e4dcf3977b6d1e18a2539f630bd82c2433d283e2",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/e4dcf3977b6d1e18a2539f630bd82c2433d283e2/skills/rust-migration",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "rust-migration",
+  "digest": "4022da57903ac5d503a0cc968740fc8a06ca96ee3ede25ce56eff99547d1a65b",
+  "support_files": [],
+  "synced_at": "2026-12-01T15:20:24Z"
+}

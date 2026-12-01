@@ -1,0 +1,16 @@
+{
+  "id": "korean-text-qa",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/korean-text-qa/SKILL.md",
+  "source_commit": "e4dcf3977b6d1e18a2539f630bd82c2433d283e2",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/e4dcf3977b6d1e18a2539f630bd82c2433d283e2/skills/korean-text-qa",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "korean-text-qa",
+  "digest": "208bf22f94bc1f1d18153db40cf28ab60fa8d31fc4e739c9d4b6f5f1ff4dc8b0",
+  "support_files": [],
+  "synced_at": "2026-12-01T15:20:23Z"
+}

@@ -8,13 +8,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/hasdata/SKILL.md
-  source_commit: ce9700f6985d971ae9e0c96c56ddb89f13cb9945
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/ce9700f6985d971ae9e0c96c56ddb89f13cb9945/skills/hasdata"
+  source_commit: e4dcf3977b6d1e18a2539f630bd82c2433d283e2
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/e4dcf3977b6d1e18a2539f630bd82c2433d283e2/skills/hasdata"
   upstream_name: hasdata
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-01T11:31:19Z"
+  synced_at: "2026-12-01T15:20:17Z"
 ---
 
 # HasData
@@ -91,16 +91,16 @@ See `references/code-recipes.md` for ready-to-paste Python and TypeScript client
 
 ## References
 
-- [`references/web-scraping.md`](https://github.com/sickn33/agentic-awesome-skills/blob/ce9700f6985d971ae9e0c96c56ddb89f13cb9945/skills/hasdata/references/web-scraping.md) — `POST /scrape/web` parameters, JS scenarios, AI extraction, cookie auth.
-- [`references/search.md`](https://github.com/sickn33/agentic-awesome-skills/blob/ce9700f6985d971ae9e0c96c56ddb89f13cb9945/skills/hasdata/references/search.md) — Google SERP / Light / AI Mode / News / Shopping / Bing / Trends + pagination.
-- [`references/ecommerce.md`](https://github.com/sickn33/agentic-awesome-skills/blob/ce9700f6985d971ae9e0c96c56ddb89f13cb9945/skills/hasdata/references/ecommerce.md) — Amazon (product, search, seller, seller-products) and Shopify.
-- [`references/real-estate.md`](https://github.com/sickn33/agentic-awesome-skills/blob/ce9700f6985d971ae9e0c96c56ddb89f13cb9945/skills/hasdata/references/real-estate.md) — Zillow, Redfin (bracketed filters).
-- [`references/travel.md`](https://github.com/sickn33/agentic-awesome-skills/blob/ce9700f6985d971ae9e0c96c56ddb89f13cb9945/skills/hasdata/references/travel.md) — Airbnb, Booking, Google Flights (occupancy rules, token pagination, IATA codes).
-- [`references/local-business.md`](https://github.com/sickn33/agentic-awesome-skills/blob/ce9700f6985d971ae9e0c96c56ddb89f13cb9945/skills/hasdata/references/local-business.md) — Maps (search/place/reviews/photos/posts), Yelp, YellowPages.
-- [`references/jobs.md`](https://github.com/sickn33/agentic-awesome-skills/blob/ce9700f6985d971ae9e0c96c56ddb89f13cb9945/skills/hasdata/references/jobs.md) — Indeed and Glassdoor.
-- [`references/youtube.md`](https://github.com/sickn33/agentic-awesome-skills/blob/ce9700f6985d971ae9e0c96c56ddb89f13cb9945/skills/hasdata/references/youtube.md) — YouTube search / video / channel / transcript.
-- [`references/scraper-jobs.md`](https://github.com/sickn33/agentic-awesome-skills/blob/ce9700f6985d971ae9e0c96c56ddb89f13cb9945/skills/hasdata/references/scraper-jobs.md) — async submit/poll/results, Crawler, Contacts, SEC EDGAR, webhook receiver.
-- [`references/code-recipes.md`](https://github.com/sickn33/agentic-awesome-skills/blob/ce9700f6985d971ae9e0c96c56ddb89f13cb9945/skills/hasdata/references/code-recipes.md) — Python / TypeScript clients with retry, backoff, concurrency, polling.
+- [`references/web-scraping.md`](https://github.com/sickn33/agentic-awesome-skills/blob/e4dcf3977b6d1e18a2539f630bd82c2433d283e2/skills/hasdata/references/web-scraping.md) — `POST /scrape/web` parameters, JS scenarios, AI extraction, cookie auth.
+- [`references/search.md`](https://github.com/sickn33/agentic-awesome-skills/blob/e4dcf3977b6d1e18a2539f630bd82c2433d283e2/skills/hasdata/references/search.md) — Google SERP / Light / AI Mode / News / Shopping / Bing / Trends + pagination.
+- [`references/ecommerce.md`](https://github.com/sickn33/agentic-awesome-skills/blob/e4dcf3977b6d1e18a2539f630bd82c2433d283e2/skills/hasdata/references/ecommerce.md) — Amazon (product, search, seller, seller-products) and Shopify.
+- [`references/real-estate.md`](https://github.com/sickn33/agentic-awesome-skills/blob/e4dcf3977b6d1e18a2539f630bd82c2433d283e2/skills/hasdata/references/real-estate.md) — Zillow, Redfin (bracketed filters).
+- [`references/travel.md`](https://github.com/sickn33/agentic-awesome-skills/blob/e4dcf3977b6d1e18a2539f630bd82c2433d283e2/skills/hasdata/references/travel.md) — Airbnb, Booking, Google Flights (occupancy rules, token pagination, IATA codes).
+- [`references/local-business.md`](https://github.com/sickn33/agentic-awesome-skills/blob/e4dcf3977b6d1e18a2539f630bd82c2433d283e2/skills/hasdata/references/local-business.md) — Maps (search/place/reviews/photos/posts), Yelp, YellowPages.
+- [`references/jobs.md`](https://github.com/sickn33/agentic-awesome-skills/blob/e4dcf3977b6d1e18a2539f630bd82c2433d283e2/skills/hasdata/references/jobs.md) — Indeed and Glassdoor.
+- [`references/youtube.md`](https://github.com/sickn33/agentic-awesome-skills/blob/e4dcf3977b6d1e18a2539f630bd82c2433d283e2/skills/hasdata/references/youtube.md) — YouTube search / video / channel / transcript.
+- [`references/scraper-jobs.md`](https://github.com/sickn33/agentic-awesome-skills/blob/e4dcf3977b6d1e18a2539f630bd82c2433d283e2/skills/hasdata/references/scraper-jobs.md) — async submit/poll/results, Crawler, Contacts, SEC EDGAR, webhook receiver.
+- [`references/code-recipes.md`](https://github.com/sickn33/agentic-awesome-skills/blob/e4dcf3977b6d1e18a2539f630bd82c2433d283e2/skills/hasdata/references/code-recipes.md) — Python / TypeScript clients with retry, backoff, concurrency, polling.
 
 ## Resources
 

@@ -2,7 +2,7 @@
 
 > iOS, Android, React Native, Flutter and mobile release workflows.
 
-[Back to the catalog](../README.md) · 60 skills
+[Back to the catalog](../README.md) · 61 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -56,6 +56,7 @@
 | [`mobile-developer`](../skills/mobile-developer/SKILL.md) | Develop React Native, Flutter, or native mobile apps with modern architecture patterns. Masters cross-platform development, native integrations, offline sync, and app store optimiz | bulk | 52 | MIT |
 | [`mobile-security-coder`](../skills/mobile-security-coder/SKILL.md) | Expert in secure mobile coding practices specializing in input validation, WebView security, and mobile-specific security patterns. | bulk | 52 | MIT |
 | [`multi-platform-apps-multi-platform`](../skills/multi-platform-apps-multi-platform/SKILL.md) | Build and deploy the same feature consistently across web, mobile, and desktop platforms using API-first architecture and parallel implementation strategies. | bulk | 52 | MIT |
+| [`safari-extension-expert`](../skills/safari-extension-expert/SKILL.md) | Build, port, and debug Safari Web Extensions (Manifest V3) and native Swift app bridges for macOS and iOS. Scope host permissions, handle non-persistent backgrounds, and test nativ | bulk | 52 | MIT |
 | [`swiftui-performance-audit`](../skills/swiftui-performance-audit/SKILL.md) | Audit SwiftUI performance issues from code review and profiling evidence. | bulk | 52 | MIT |
 | [`swiftui-ui-patterns`](../skills/swiftui-ui-patterns/SKILL.md) | Apply proven SwiftUI UI patterns for navigation, sheets, async state, and reusable screens. | bulk | 52 | MIT |
 | [`update-swiftui-apis`](../skills/update-swiftui-apis/SKILL.md) | Scan Apple's SwiftUI documentation for deprecated APIs and update the SwiftUI Expert Skill with modern replacements. | bulk | 51 | MIT |

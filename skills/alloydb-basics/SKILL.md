@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: davila7/claude-code-templates
   source_path: cli-tool/components/skills/database/alloydb-basics/SKILL.md
-  source_commit: c7f288da88abab61042c9f583fb232f039dca877
-  source_url: "https://github.com/davila7/claude-code-templates/tree/c7f288da88abab61042c9f583fb232f039dca877/cli-tool/components/skills/database/alloydb-basics"
+  source_commit: 95bddad8c25fd48d88797b6d14956fd42f2c3406
+  source_url: "https://github.com/davila7/claude-code-templates/tree/95bddad8c25fd48d88797b6d14956fd42f2c3406/cli-tool/components/skills/database/alloydb-basics"
   upstream_name: alloydb-basics
   upstream_license: MIT
   attribution: davila7
   tier: community
-  synced_at: "2026-12-01T11:26:43Z"
+  synced_at: "2026-12-01T15:19:59Z"
 ---
 
 # AlloyDB Basics
@@ -56,22 +56,22 @@ endpoint management to help developers build AI apps faster.
 
 ## Reference Directory
 
--   [Core Concepts](references/core-concepts.md): Architecture, disaggregated
+-   [Core Concepts](https://github.com/davila7/claude-code-templates/blob/95bddad8c25fd48d88797b6d14956fd42f2c3406/cli-tool/components/skills/database/alloydb-basics/references/core-concepts.md): Architecture, disaggregated
     storage, and performance features.
 
--   [CLI Usage](references/cli-usage.md): Essential `gcloud alloydb` commands
+-   [CLI Usage](https://github.com/davila7/claude-code-templates/blob/95bddad8c25fd48d88797b6d14956fd42f2c3406/cli-tool/components/skills/database/alloydb-basics/references/cli-usage.md): Essential `gcloud alloydb` commands
     for cluster and instance management.
 
--   [Client Libraries & Connectors](references/client-library-usage.md):
+-   [Client Libraries & Connectors](https://github.com/davila7/claude-code-templates/blob/95bddad8c25fd48d88797b6d14956fd42f2c3406/cli-tool/components/skills/database/alloydb-basics/references/client-library-usage.md):
     Connecting to AlloyDB using Python, Java, Node.js, and Go.
 
--   [MCP Usage](references/mcp-usage.md): Using the AlloyDB remote MCP server
+-   [MCP Usage](https://github.com/davila7/claude-code-templates/blob/95bddad8c25fd48d88797b6d14956fd42f2c3406/cli-tool/components/skills/database/alloydb-basics/references/mcp-usage.md): Using the AlloyDB remote MCP server
     and Gemini CLI extension.
 
--   [Infrastructure as Code](references/iac-usage.md): Terraform
+-   [Infrastructure as Code](https://github.com/davila7/claude-code-templates/blob/95bddad8c25fd48d88797b6d14956fd42f2c3406/cli-tool/components/skills/database/alloydb-basics/references/iac-usage.md): Terraform
     configuration and deployment examples.
 
--   [IAM & Security](references/iam-security.md): Predefined roles, service
+-   [IAM & Security](https://github.com/davila7/claude-code-templates/blob/95bddad8c25fd48d88797b6d14956fd42f2c3406/cli-tool/components/skills/database/alloydb-basics/references/iam-security.md): Predefined roles, service
     agents, and database authentication.
 
 *If you need product information not found in these references, use the

@@ -1,10 +1,10 @@
 {
   "generated_at": "2026-12-01T00:00:00Z",
-  "skills": 3789,
+  "skills": 3804,
   "categories": 34,
   "sources": 10,
   "by_tier": {
-    "bulk": 2570,
+    "bulk": 2585,
     "community": 834,
     "core": 307,
     "auto": 78
@@ -12,29 +12,29 @@
   "by_category": {
     "productivity": 367,
     "devops-cloud": 327,
-    "agents-orchestration": 309,
+    "agents-orchestration": 310,
     "marketing-seo": 288,
     "security": 263,
-    "apis-backend": 216,
-    "data-databases": 167,
+    "apis-backend": 220,
+    "data-databases": 170,
     "frontend-web": 162,
     "research-analysis": 162,
     "prompt-engineering": 144,
-    "llm-ops": 137,
-    "testing-debugging": 130,
-    "code-quality": 129,
+    "llm-ops": 138,
+    "code-quality": 131,
+    "testing-debugging": 131,
     "workflow-automation": 129,
     "business-ops": 124,
-    "writing-content": 104,
+    "writing-content": 105,
     "image-video": 100,
     "ux-ui-design": 66,
     "technical-docs": 62,
-    "mobile": 60,
+    "mobile": 61,
     "branding-design": 55,
     "social-media": 37,
     "product-management": 36,
     "legal-compliance": 35,
-    "finance-accounting": 28,
+    "finance-accounting": 29,
     "ecommerce": 27,
     "education": 26,
     "sales-leadgen": 22,
@@ -46,7 +46,7 @@
     "translation": 6
   },
   "by_license": {
-    "MIT": 3616,
+    "MIT": 3631,
     "Apache-2.0": 127,
     "MIT-0": 29,
     "CC-BY-4.0": 9,
@@ -56,7 +56,7 @@
     "Apache-2.0 OR MIT": 1
   },
   "by_source": {
-    "sickn33/agentic-awesome-skills": 2570,
+    "sickn33/agentic-awesome-skills": 2585,
     "davila7/claude-code-templates": 834,
     "wshobson/agents": 185,
     "OpenHands/extensions": 92,
@@ -67,7 +67,7 @@
     "nextlevelbuilder/ui-ux-pro-max-skill": 5,
     "addyosmani/agent-skills": 1
   },
-  "total_skill_bytes": 34608914,
+  "total_skill_bytes": 34794066,
   "github": {
     "repo": "NineUPFLOW/skillmesh",
     "stars": 0,
@@ -79,5 +79,5 @@
     "pushed_at": "2026-12-01T10:54:51Z",
     "checked_at": "2026-12-01T11:10:49Z"
   },
-  "version": "1.34.3789"
+  "version": "1.34.3804"
 }

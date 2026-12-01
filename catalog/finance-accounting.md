@@ -2,7 +2,7 @@
 
 > Bookkeeping, invoicing, budgeting, forecasting and financial modelling.
 
-[Back to the catalog](../README.md) · 28 skills
+[Back to the catalog](../README.md) · 29 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -14,6 +14,7 @@
 | [`traderspy-smart-money`](../skills/traderspy-smart-money/SKILL.md) | Track what top crypto futures traders hold on Binance, Hyperliquid, Bybit and OKX with TraderSpy: elite leaderboard, positions, trader profiles and history. Use for "what are whale | bulk | 64 | MIT |
 | [`traderspy-technical-analysis`](../skills/traderspy-technical-analysis/SKILL.md) | Read one crypto futures pair with TraderSpy: 19 indicators on up to 3 timeframes in one call, key levels, funding, open interest and positioning. Use for "analyse BTC" or "is SOL o | bulk | 64 | MIT |
 | [`traderspy-trading-signals`](../skills/traderspy-trading-signals/SKILL.md) | Fetch and explain TraderSpy's AI crypto futures signals: entry, take-profit ladder, stop, triggers, status against the live price, and how recent signals resolved. Use for "latest | bulk | 64 | MIT |
+| [`edgrapi`](../skills/edgrapi/SKILL.md) | Query US government and SEC data through the Edgrapi MCP server or REST API: SAM.gov contracts, USAspending, Grants.gov, Congress trades, lobbying and EDGAR filings. | bulk | 60 | MIT |
 | [`equibles`](../skills/equibles/SKILL.md) | Query Equibles for US stock market data: SEC filing search, XBRL financial statements, earnings call transcripts, insider and 13F holdings, and daily prices. | bulk | 60 | MIT |
 | [`feraterra-arena-trading`](../skills/feraterra-arena-trading/SKILL.md) | Inspect FeraTerra / Arena Exchange L2/L3 orderbooks, markets, leaderboard, ledger-tip signatures, and dry-run order margin previews via Remote MCP or feraterra-sdk. | bulk | 60 | MIT |
 | [`fxmacrodata`](../skills/fxmacrodata/SKILL.md) | Query FXMacroData for official-source macro indicators, release calendars, central-bank policy rates, FX rates and CFTC positioning across 22 currencies. | bulk | 60 | MIT |

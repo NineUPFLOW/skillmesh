@@ -2,7 +2,7 @@
 
 > Unit, integration and e2e tests, TDD, flaky tests, debugging and profiling.
 
-[Back to the catalog](../README.md) · 130 skills
+[Back to the catalog](../README.md) · 131 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -118,6 +118,7 @@
 | [`effect-smol-test-development`](../skills/effect-smol-test-development/SKILL.md) | Add focused Vitest and Tstyche coverage for Effect runtime behavior and public type inference. | bulk | 52 | MIT |
 | [`ghost-qa`](../skills/ghost-qa/SKILL.md) | Run autonomous headless Playwright browser QA across Desktop, Tablet, and Mobile viewports to catch hydration, layout, overflow, and a11y bugs. | bulk | 52 | MIT |
 | [`mailtrap-testing-with-sandbox`](../skills/mailtrap-testing-with-sandbox/SKILL.md) | Capture outbound email in Mailtrap Email Sandbox for development, staging, CI, HTML inspection, spam checks, and fake inbox tests. | bulk | 52 | MIT |
+| [`property-based-testing`](../skills/property-based-testing/SKILL.md) | Write property-based tests with Hypothesis, proptest, or fast-check. Design non-tautological invariants, avoid filtered generator starvation, shrink counterexamples, and pin CI see | bulk | 52 | MIT |
 | [`sybil-local-studio-test-t3-app`](../skills/sybil-local-studio-test-t3-app/SKILL.md) | Verify a T3 Code web or desktop flow through its Browser panel against isolated checkout state. | bulk | 52 | MIT |
 | [`test-automator`](../skills/test-automator/SKILL.md) | Master AI-powered test automation with modern frameworks, self-healing tests, and comprehensive quality engineering. Build scalable testing strategies with advanced CI/CD integrati | bulk | 52 | MIT |
 | [`test-framework-migration-skill`](../skills/test-framework-migration-skill/SKILL.md) | Migrates and converts test automation scripts between Selenium, Playwright, Puppeteer, and Cypress. | bulk | 52 | MIT |

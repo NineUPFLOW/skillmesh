@@ -17,13 +17,13 @@ metadata:
   origin: upstream
   source: garrytan/gstack
   source_path: write-skill/SKILL.md
-  source_commit: 889eb5f8ea5639c947c35c2ead03906da516666e
-  source_url: "https://github.com/garrytan/gstack/tree/889eb5f8ea5639c947c35c2ead03906da516666e/write-skill"
+  source_commit: 58d4ae65dba8b333de5f3f4201115afcf0af4fbb
+  source_url: "https://github.com/garrytan/gstack/tree/58d4ae65dba8b333de5f3f4201115afcf0af4fbb/write-skill"
   upstream_name: write-skill
   upstream_license: MIT
   attribution: garrytan
   tier: auto
-  synced_at: "2026-12-01T11:21:43Z"
+  synced_at: "2026-12-01T15:20:22Z"
   upstream_tags: write a skill, improve this skill, add this lesson to the skill, put this skill on a diet
 ---
 

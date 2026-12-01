@@ -8,13 +8,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/systems-programming-rust-project/SKILL.md
-  source_commit: ce9700f6985d971ae9e0c96c56ddb89f13cb9945
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/ce9700f6985d971ae9e0c96c56ddb89f13cb9945/skills/systems-programming-rust-project"
+  source_commit: e4dcf3977b6d1e18a2539f630bd82c2433d283e2
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/e4dcf3977b6d1e18a2539f630bd82c2433d283e2/skills/systems-programming-rust-project"
   upstream_name: systems-programming-rust-project
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-01T11:31:20Z"
+  synced_at: "2026-12-01T15:20:18Z"
 ---
 
 # Rust Project Scaffolding
@@ -454,7 +454,7 @@ cognitive-complexity-threshold = 30
 5. **Documentation**: README and code documentation
 6. **Development Tools**: Makefile, clippy/rustfmt configs
 
-Focus on creating idiomatic Rust projects with strong type safety, proper error handling, and comprehensive testing setup.
+Focus on creating idiomatic Rust projects with strong type safety, proper error handling, and comprehensive testing setup. For Axum HTTP routing, extractor ordering, and Tower middleware testing, see [Axum Development](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/axum-development/SKILL.md).
 
 ## Limitations
 - Use this skill only when the task clearly matches the scope described above.

@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/sybil-inference-optimisation/SKILL.md
-  source_commit: ce9700f6985d971ae9e0c96c56ddb89f13cb9945
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/ce9700f6985d971ae9e0c96c56ddb89f13cb9945/skills/sybil-inference-optimisation"
+  source_commit: e4dcf3977b6d1e18a2539f630bd82c2433d283e2
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/e4dcf3977b6d1e18a2539f630bd82c2433d283e2/skills/sybil-inference-optimisation"
   upstream_name: sybil-inference-optimisation
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-01T11:31:20Z"
+  synced_at: "2026-12-01T15:20:18Z"
   upstream_category: ai-ml
 ---
 
@@ -47,9 +47,9 @@ Results depend on the tested model, accelerator and load. Use fixed timeouts and
 Resolve `SKILL_DIR` to the directory of this installed skill, independent of the project working directory.
 
 - Calculate throughput and memory estimates locally with `python3 "$SKILL_DIR/scripts/ceiling.py" "$SKILL_DIR/examples/ceiling-ornith-b390.json"`. These values describe the included example.
-- Copy [the existing-server fixture](https://github.com/sickn33/agentic-awesome-skills/blob/ce9700f6985d971ae9e0c96c56ddb89f13cb9945/skills/sybil-inference-optimisation/examples/config-existing-server.json) into the experiment directory, set a project-owned loopback URL and the model, then use `python3 "$SKILL_DIR/scripts/bench.py" run config.json`. You can run `bash "$SKILL_DIR/scripts/queue.sh" ctl-a cand ctl-b` on Linux with `flock` from a run directory containing the corresponding configs.
-- The [Docker example](https://github.com/sickn33/agentic-awesome-skills/blob/ce9700f6985d971ae9e0c96c56ddb89f13cb9945/skills/sybil-inference-optimisation/examples/config-sglang-docker.json) is a template. Substitute reviewed launch and stop arguments and a disposable unique container before use. The harness executes those arrays. Use explicit `["bash", "/absolute/installed/skill/scripts/mem.sh", "your-container"]` for an authorized memory probe. Do not elevate permissions or touch an unrelated server.
-- Use the included [ceilings](https://github.com/sickn33/agentic-awesome-skills/blob/ce9700f6985d971ae9e0c96c56ddb89f13cb9945/skills/sybil-inference-optimisation/references/ceilings.md), [method](https://github.com/sickn33/agentic-awesome-skills/blob/ce9700f6985d971ae9e0c96c56ddb89f13cb9945/skills/sybil-inference-optimisation/references/methodology.md), [levers](https://github.com/sickn33/agentic-awesome-skills/blob/ce9700f6985d971ae9e0c96c56ddb89f13cb9945/skills/sybil-inference-optimisation/references/levers.md), [platform notes](https://github.com/sickn33/agentic-awesome-skills/blob/ce9700f6985d971ae9e0c96c56ddb89f13cb9945/skills/sybil-inference-optimisation/references/gotchas.md), and [qualification](https://github.com/sickn33/agentic-awesome-skills/blob/ce9700f6985d971ae9e0c96c56ddb89f13cb9945/skills/sybil-inference-optimisation/references/publishing.md).
+- Copy [the existing-server fixture](https://github.com/sickn33/agentic-awesome-skills/blob/e4dcf3977b6d1e18a2539f630bd82c2433d283e2/skills/sybil-inference-optimisation/examples/config-existing-server.json) into the experiment directory, set a project-owned loopback URL and the model, then use `python3 "$SKILL_DIR/scripts/bench.py" run config.json`. You can run `bash "$SKILL_DIR/scripts/queue.sh" ctl-a cand ctl-b` on Linux with `flock` from a run directory containing the corresponding configs.
+- The [Docker example](https://github.com/sickn33/agentic-awesome-skills/blob/e4dcf3977b6d1e18a2539f630bd82c2433d283e2/skills/sybil-inference-optimisation/examples/config-sglang-docker.json) is a template. Substitute reviewed launch and stop arguments and a disposable unique container before use. The harness executes those arrays. Use explicit `["bash", "/absolute/installed/skill/scripts/mem.sh", "your-container"]` for an authorized memory probe. Do not elevate permissions or touch an unrelated server.
+- Use the included [ceilings](https://github.com/sickn33/agentic-awesome-skills/blob/e4dcf3977b6d1e18a2539f630bd82c2433d283e2/skills/sybil-inference-optimisation/references/ceilings.md), [method](https://github.com/sickn33/agentic-awesome-skills/blob/e4dcf3977b6d1e18a2539f630bd82c2433d283e2/skills/sybil-inference-optimisation/references/methodology.md), [levers](https://github.com/sickn33/agentic-awesome-skills/blob/e4dcf3977b6d1e18a2539f630bd82c2433d283e2/skills/sybil-inference-optimisation/references/levers.md), [platform notes](https://github.com/sickn33/agentic-awesome-skills/blob/e4dcf3977b6d1e18a2539f630bd82c2433d283e2/skills/sybil-inference-optimisation/references/gotchas.md), and [qualification](https://github.com/sickn33/agentic-awesome-skills/blob/e4dcf3977b6d1e18a2539f630bd82c2433d283e2/skills/sybil-inference-optimisation/references/publishing.md).
 
 ## Source
 
