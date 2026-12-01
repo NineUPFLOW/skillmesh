@@ -420,7 +420,7 @@ select{width:100%; background:var(--panel-2); color:var(--ink); border:1px solid
   const state = {
     all: [], cats: [], bySlug: new Map(),
     q: "", cat: "", tier: "", sort: "q", shown: PAGE,
-    lang: "en", theme: "auto", filtered: [], current: null
+    lang: "en", theme: "auto", filtered: [], current: null, ru: null
   };
 
   const t = (k) => (I18N[state.lang] && I18N[state.lang][k]) || I18N.en[k] || k;
@@ -494,13 +494,28 @@ select{width:100%; background:var(--panel-2); color:var(--ink); border:1px solid
     }).join("");
   }
 
+  function descOf(s) {
+    return (state.lang === "ru" && state.ru && state.ru[s.n]) || s.d;
+  }
+
+  async function loadRu() {
+    if (state.ru) return;
+    try {
+      const res = await fetch("data.ru.json", { cache: "no-cache" });
+      if (res.ok) state.ru = (await res.json()).skills || {};
+    } catch (err) {
+      state.ru = null; // English stays readable; never block the catalogue on a translation
+    }
+  }
+
   function apply() {
     const terms = state.q.trim().toLowerCase().split(/\s+/).filter(Boolean);
     let out = state.all.filter((s) => {
       if (state.cat && s.c !== state.cat) return false;
       if (state.tier && s.ti !== state.tier) return false;
       if (!terms.length) return true;
-      const hay = (s.n + " " + s.d + " " + (s.t || []).join(" ") + " " + catName(s.c)).toLowerCase();
+      const ru = (state.ru && state.ru[s.n]) || "";
+      const hay = (s.n + " " + s.d + " " + ru + " " + (s.t || []).join(" ") + " " + catName(s.c)).toLowerCase();
       return terms.every((w) => hay.includes(w));
     });
     if (state.sort === "az") out.sort((a, b) => a.n.localeCompare(b.n));
@@ -534,7 +549,7 @@ select{width:100%; background:var(--panel-2); color:var(--ink); border:1px solid
         '<span class="idx">' + String(i + 1).padStart(2, "0") + "</span>" +
         "<span><h3>" + esc(s.n) + "</h3>" +
         '<span class="catname">' + esc(catEmoji(s.c) + " " + catName(s.c)) + "</span></span>" +
-        '<p class="what">' + esc(s.d) + "</p>" +
+        '<p class="what">' + esc(descOf(s)) + "</p>" +
         '<span class="tier" data-t="' + esc(s.ti) + '">' + esc(s.ti || "—") + "</span>" +
         '<span class="meter">' + meter + "<b>" + score + "</b></span>" +
         "</button>";
@@ -561,7 +576,7 @@ select{width:100%; background:var(--panel-2); color:var(--ink); border:1px solid
     state.current = name;
     $("d-cat").textContent = catEmoji(s.c) + " " + catName(s.c);
     $("d-title").textContent = s.n;
-    $("d-desc").textContent = s.d;
+    $("d-desc").textContent = descOf(s);
     $("d-kv").innerHTML =
       "<dt>" + esc(t("tier")) + "</dt><dd>" + esc(s.ti || "—") + "</dd>" +
       "<dt>" + esc(t("score")) + "</dt><dd>" + esc(s.q) + " / 100</dd>" +
@@ -592,8 +607,9 @@ select{width:100%; background:var(--panel-2); color:var(--ink); border:1px solid
     history.replaceState(null, "", location.pathname + location.search);
   }
 
-  function setLang(lang) {
+  async function setLang(lang) {
     state.lang = lang;
+    if (lang === "ru") await loadRu();
     document.documentElement.lang = lang;
     document.querySelectorAll("[data-i18n]").forEach((el) => {
       const key = el.dataset.i18n;

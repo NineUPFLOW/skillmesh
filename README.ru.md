@@ -93,18 +93,18 @@ Codex и другие агенты, которые читают `plugin.json`, �
 
 | Навык | Что делает | Категория |
 | --- | --- | --- |
-| [`systematic-debugging`](skills/systematic-debugging/SKILL.md) | Use when encountering any bug, test failure, or unexpected behavior, before proposing fixes | 🧪 Тесты и отладка |
-| [`test-driven-development`](skills/test-driven-development/SKILL.md) | Use when implementing any feature or bugfix, before writing implementation code | 🧪 Тесты и отладка |
-| [`frontend-design`](skills/frontend-design/SKILL.md) | Create distinctive, production-grade frontend interfaces with high design quality. Use this skill when the user asks… | 🖥️ Фронтенд и веб |
-| [`brainstorming`](skills/brainstorming/SKILL.md) | You MUST use this before any creative work - creating features, building components, adding functionality, modifying… | ⚡ Продуктивность |
-| [`code-review`](skills/code-review/SKILL.md) | Review code changes for material correctness, security, compatibility, and maintainability risks, grounded in the… | 🔍 Качество кода |
-| [`mcp-builder`](skills/mcp-builder/SKILL.md) | Guide for creating high-quality MCP (Model Context Protocol) servers that enable LLMs to interact with external… | 🧠 Агенты и оркестрация |
-| [`skill-creator`](skills/skill-creator/SKILL.md) | This skill should be used when the user wants to "add a skill", "create a skill", "make a new skill", "write a new… | ✍️ Промпты и навыки |
-| [`dependency-upgrade`](skills/dependency-upgrade/SKILL.md) | Manage major dependency version upgrades with compatibility analysis, staged rollout, and comprehensive testing. Use… | 🧪 Тесты и отладка |
-| [`async-python-patterns`](skills/async-python-patterns/SKILL.md) | Master Python asyncio, concurrent programming, and async/await patterns for high-performance applications. Use when… | 🔌 API и бэкенд |
-| [`hermes-tweet`](skills/hermes-tweet/SKILL.md) | Install and operate Hermes Tweet, a Hermes Agent plugin for X/Twitter research, timeline reading, tweet analysis, and… | 💬 Соцсети |
-| [`interaction-design`](skills/interaction-design/SKILL.md) | Design and implement microinteractions, motion design, transitions, and user feedback patterns. Use when adding polish… | 🧩 UX/UI-дизайн |
-| [`langchain-architecture`](skills/langchain-architecture/SKILL.md) | Design LLM applications using LangChain 1.x and LangGraph for agents, memory, and tool integration. Use when building… | 🧠 Агенты и оркестрация |
+| [`systematic-debugging`](skills/systematic-debugging/SKILL.md) | Используйте при обнаружении какой-либо ошибки, сбоя теста или неожиданного поведения, прежде чем предлагать исправления. | 🧪 Тесты и отладка |
+| [`test-driven-development`](skills/test-driven-development/SKILL.md) | Используйте при реализации какой-либо функции или исправления ошибок перед написанием кода реализации. | 🧪 Тесты и отладка |
+| [`frontend-design`](skills/frontend-design/SKILL.md) | Создавайте уникальные интерфейсы промышленного уровня с высоким качеством дизайна. Используйте этот навык, когда… | 🖥️ Фронтенд и веб |
+| [`brainstorming`](skills/brainstorming/SKILL.md) | Вы ДОЛЖНЫ использовать это перед любой творческой работой — созданием функций, созданием компонентов, добавлением… | ⚡ Продуктивность |
+| [`code-review`](skills/code-review/SKILL.md) | Просмотрите изменения кода на предмет существенных рисков корректности, безопасности, совместимости и удобства… | 🔍 Качество кода |
+| [`mcp-builder`](skills/mcp-builder/SKILL.md) | Руководство по созданию высококачественных серверов MCP (Model Context Protocol), которые позволяют LLM… | 🧠 Агенты и оркестрация |
+| [`skill-creator`](skills/skill-creator/SKILL.md) | Этот навык следует использовать, когда пользователь хочет «добавить навык», «создать навык», «создать новый навык»,… | ✍️ Промпты и навыки |
+| [`dependency-upgrade`](skills/dependency-upgrade/SKILL.md) | Управляйте обновлениями основных версий зависимостей с помощью анализа совместимости, поэтапного развертывания и… | 🧪 Тесты и отладка |
+| [`async-python-patterns`](skills/async-python-patterns/SKILL.md) | Освойте асинхронное программирование Python, параллельное программирование и шаблоны асинхронности/ожидания для… | 🔌 API и бэкенд |
+| [`hermes-tweet`](skills/hermes-tweet/SKILL.md) | Установите и используйте Hermes Tweet, плагин Hermes Agent для исследования X/Twitter, чтения временной шкалы, анализа… | 💬 Соцсети |
+| [`interaction-design`](skills/interaction-design/SKILL.md) | Создавайте и реализуйте микровзаимодействия, дизайн движений, переходы и шаблоны обратной связи с пользователем.… | 🧩 UX/UI-дизайн |
+| [`langchain-architecture`](skills/langchain-architecture/SKILL.md) | Разрабатывайте приложения LLM с помощью LangChain 1.x и LangGraph для интеграции агентов, памяти и инструментов.… | 🧠 Агенты и оркестрация |
 
 ## Как каталог остаётся свежим
 
@@ -119,6 +119,11 @@ Codex и другие агенты, которые читают `plugin.json`, �
 - **Stats** обновляет счётчики и пересобирает производные файлы.
 - **Release** ставит тег на месячный срез.
 - **Pages** пересобирает сайт из тех же данных на каждый пуш.
+
+Описания ещё и переводятся. `scripts/translate.py` держит `i18n/ru.json` в согласии с
+английским текстом — заново отправляются только изменившиеся строки — а сайт отдаёт
+`data.ru.json`, когда вы переключаетесь на русский. Если перевода ещё нет, описание
+показывается по-английски, а не пропадает.
 
 Если менять нечего, запуск завершается без коммита. Если проверка не прошла, ничего не
 публикуется. История изменений — в `sync-report.json` и в логе коммитов.

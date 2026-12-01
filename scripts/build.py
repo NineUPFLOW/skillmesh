@@ -47,6 +47,13 @@ PAGES = pages_url()
 
 
 GEN = "1970-01-01T00:00:00Z"
+RU_CACHE = CONFIG_DIR.parent / "i18n" / "ru.json"
+
+
+def load_translations(lang: str = "ru") -> dict[str, str]:
+    data = read_json(RU_CACHE, {}) or {}
+    entries = data.get("entries") or {}
+    return {slug: row.get("text", "") for slug, row in entries.items() if isinstance(row, dict)}
 
 
 def clip(text: str, limit: int) -> str:
@@ -341,6 +348,11 @@ def render_readme(skills: list[dict], stats: dict, cfg: dict, featured: list[dic
     for s in skills:
         counts[s["category"]] = counts.get(s["category"], 0) + 1
 
+    translated = load_translations(lang) if lang != "en" else {}
+
+    def desc(skill: dict) -> str:
+        return translated.get(skill["name"]) or skill["description"]
+
     peak = max(counts.values()) if counts else 0
     cat_rows = []
     for slug, cat in sorted(cats.items(), key=lambda kv: -counts.get(kv[0], 0)):
@@ -354,13 +366,13 @@ def render_readme(skills: list[dict], stats: dict, cfg: dict, featured: list[dic
     feat_rows = []
     for s in featured:
         feat_rows.append(
-            f"| [`{s['name']}`](skills/{s['name']}/SKILL.md) | {clip(s['description'], 120)} | "
+            f"| [`{s['name']}`](skills/{s['name']}/SKILL.md) | {clip(desc(s), 120)} | "
             f"{cats[s['category']]['emoji']} {tr(cats[s['category']], 'title')} |"
         )
 
     recent = sorted(skills, key=lambda s: (s["updated"], s["quality"]), reverse=True)[:12]
     new_rows = [
-        f"| [`{s['name']}`](skills/{s['name']}/SKILL.md) | {clip(s['description'], 110)} | {s['updated'] or '—'} |"
+        f"| [`{s['name']}`](skills/{s['name']}/SKILL.md) | {clip(desc(s), 110)} | {s['updated'] or '—'} |"
         for s in recent
     ]
 
@@ -660,6 +672,12 @@ def main() -> int:
     outputs[ROOT / ".claude-plugin" / "plugin.json"] = render_plugin(cfg, version, codex=False)
     outputs[ROOT / ".codex-plugin" / "plugin.json"] = render_plugin(cfg, version, codex=True)
     outputs[SITE_DIR / "data.json"] = render_site_data(skills, cfg, stats, related)
+    ru = load_translations("ru")
+    outputs[SITE_DIR / "data.ru.json"] = json.dumps({
+        "generated_at": GEN,
+        "count": len(ru),
+        "skills": {s["name"]: ru[s["name"]] for s in skills if ru.get(s["name"])},
+    }, ensure_ascii=False, separators=(",", ":")) + "\n"
     outputs[SITE_DIR / "sitemap.xml"] = (
         '<?xml version="1.0" encoding="UTF-8"?>\n'
         '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'

@@ -42,6 +42,9 @@ jobs:
             python3 scripts/sync.py
           fi
 
+      - name: Translate new descriptions
+        run: python3 scripts/translate.py --limit 600
+
       - name: Rebuild generated artifacts
         run: python3 scripts/build.py
 

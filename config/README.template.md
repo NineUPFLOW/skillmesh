@@ -109,6 +109,11 @@ Nothing here is maintained by hand. Scheduled workflows do the work and commit t
 - **Release** tags a monthly snapshot.
 - **Pages** rebuilds the site from the same data on every push.
 
+Descriptions are also translated. `scripts/translate.py` keeps `i18n/ru.json` in step with
+the English text — only changed lines are re-sent — and the site serves `data.ru.json` when
+you switch to Russian. A description with no translation yet is shown in English rather
+than hidden.
+
 If a run finds nothing to change it exits without a commit. If validation fails, nothing is
 published. The full history of what changed and when is in `sync-report.json` and the
 commit log.

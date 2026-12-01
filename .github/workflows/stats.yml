@@ -24,6 +24,8 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python3 scripts/stats.py
+      - name: Translate new descriptions
+        run: python3 scripts/translate.py --limit 600
       - name: Rebuild artifacts
         run: python3 scripts/build.py
       - name: Commit
