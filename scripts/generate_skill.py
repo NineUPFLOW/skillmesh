@@ -26,7 +26,11 @@ from common import (  # noqa: E402
 from skillmd import FrontmatterError, parse_yaml, render_skill, split_frontmatter  # noqa: E402
 from validate import validate_skill  # noqa: E402
 
-API = "https://models.github.ai/inference/chat/completions"
+ENDPOINTS = (
+    "https://models.github.ai/inference/chat/completions",
+    "https://models.inference.ai.azure.com/chat/completions",
+)
+API = ENDPOINTS[0]
 DEFAULT_MODEL = "openai/gpt-4.1"
 
 SYSTEM = """You write Agent Skills: folders that teach an AI coding agent one job.
@@ -50,14 +54,14 @@ Format rules (hard):
 FALLBACK_MODELS = ("openai/gpt-4.1", "openai/gpt-4o", "openai/gpt-4o-mini")
 
 
-def _post(token: str, model: str, messages: list[dict], temperature: float) -> str:
+def _post(token: str, url: str, model: str, messages: list[dict], temperature: float) -> str:
     body = json.dumps({
         "model": model,
         "messages": messages,
         "temperature": temperature,
         "max_tokens": 6000,
     }).encode("utf-8")
-    req = urllib.request.Request(API, data=body, method="POST", headers={
+    req = urllib.request.Request(url, data=body, method="POST", headers={
         "Authorization": f"Bearer {token}",
         "Content-Type": "application/json",
         "Accept": "application/vnd.github+json",
@@ -71,29 +75,32 @@ def _post(token: str, model: str, messages: list[dict], temperature: float) -> s
             ctype = resp.headers.get("Content-Type", "")
     except urllib.error.HTTPError as exc:
         detail = exc.read().decode("utf-8", "replace")[:400]
-        raise RuntimeError(f"{model}: HTTP {exc.code} {detail}") from exc
+        raise RuntimeError(f"{url} {model}: HTTP {exc.code} {detail}") from exc
+    except OSError as exc:
+        raise RuntimeError(f"{url} {model}: connection failed: {exc}") from exc
     if not raw.strip():
-        raise RuntimeError(f"{model}: empty response (HTTP {status}, {ctype})")
+        raise RuntimeError(f"{url} {model}: empty response (HTTP {status}, {ctype})")
     try:
         payload = json.loads(raw)
     except json.JSONDecodeError:
-        raise RuntimeError(f"{model}: non-JSON response (HTTP {status}, {ctype}): {raw[:200]}")
+        raise RuntimeError(f"{url} {model}: non-JSON response (HTTP {status}, {ctype}): {raw[:200]}")
     choices = payload.get("choices") or []
     if not choices:
-        raise RuntimeError(f"{model}: no choices in response: {raw[:200]}")
+        raise RuntimeError(f"{url} {model}: no choices in response: {raw[:200]}")
     return choices[0]["message"]["content"]
 
 
 def call_model(token: str, model: str, messages: list[dict], temperature: float = 0.4) -> str:
-    order = [model] + [m for m in FALLBACK_MODELS if m != model]
+    models = [model] + [m for m in FALLBACK_MODELS if m != model]
     errors = []
-    for candidate in order:
-        try:
-            return _post(token, candidate, messages, temperature)
-        except RuntimeError as exc:
-            errors.append(str(exc))
-            print(f"model {candidate} failed: {exc}", file=sys.stderr)
-    raise RuntimeError("all models failed: " + " | ".join(errors))
+    for url in ENDPOINTS:
+        for candidate in models:
+            try:
+                return _post(token, url, candidate, messages, temperature)
+            except RuntimeError as exc:
+                errors.append(str(exc))
+                print(f"model call failed: {exc}", file=sys.stderr)
+    raise RuntimeError("no model endpoint answered: " + " | ".join(errors))
 
 
 def strip_fences(text: str) -> str:

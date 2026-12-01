@@ -16,6 +16,13 @@ STOPWORDS = {
     "most", "other", "some", "what", "which", "how", "who", "why", "where",
     "about", "over", "under", "between", "within", "without", "through",
     "run", "runs", "set", "get", "new", "one", "two", "way", "well", "like",
+    "master", "building", "build", "builds", "applications", "application",
+    "comprehensive", "production", "including", "includes", "ensure", "ensures",
+    "provides", "provide", "based", "various", "across", "every", "each",
+    "both", "only", "just", "very", "simple", "easily", "quickly", "correctly",
+    "properly", "proper", "common", "multiple", "specific", "different",
+    "whenever", "wants", "want", "anything", "something", "everything",
+    "before", "after", "adding", "instead", "within", "around",
 }
 
 

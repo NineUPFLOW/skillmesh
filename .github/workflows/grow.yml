@@ -35,40 +35,70 @@ jobs:
 
       - name: Pick an idea
         id: pick
+        continue-on-error: true
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           IDEA="${{ inputs.idea }}"
+          next_open() {
+            python3 -c "import json,os;d=json.load(open('backlog/ideas.json'));print(next((i['id'] for i in d['ideas'] if i.get('status')=='open' and not os.path.isdir('skills/'+i['name'])),''))"
+          }
           if [ -z "$IDEA" ]; then
-            IDEA=$(python3 -c "import json,os;d=json.load(open('backlog/ideas.json'));print(next((i['id'] for i in d['ideas'] if i.get('status')=='open' and not os.path.isdir('skills/'+i['name'])),''))")
+            IDEA=$(next_open)
           fi
           if [ -z "$IDEA" ]; then
-            echo "Backlog is empty, refilling from the model."
-            GITHUB_TOKEN="${{ secrets.GITHUB_TOKEN }}" python3 scripts/refill_backlog.py --count 12
-            IDEA=$(python3 -c "import json,os;d=json.load(open('backlog/ideas.json'));print(next((i['id'] for i in d['ideas'] if i.get('status')=='open' and not os.path.isdir('skills/'+i['name'])),''))")
+            echo "Backlog is empty, asking the model for new ideas."
+            python3 scripts/refill_backlog.py --count 12 || echo "::warning::Could not refill the backlog"
+            IDEA=$(next_open)
           fi
           echo "idea=$IDEA" >> "$GITHUB_OUTPUT"
-          echo "Using idea: $IDEA"
+          echo "Using idea: ${IDEA:-none}"
 
       - name: Generate the skill
         id: generate
+        if: steps.pick.outputs.idea != ''
+        continue-on-error: true
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           SKILLMESH_MODEL: openai/gpt-4.1
         run: |
-          python3 scripts/generate_skill.py --idea "${{ steps.pick.outputs.idea }}" | tee /tmp/generate.json
+          python3 scripts/generate_skill.py --idea "${{ steps.pick.outputs.idea }}" > /tmp/generate.json
           SKILL=$(python3 -c "import json;print(json.load(open('/tmp/generate.json'))['skill'])")
           echo "skill=$SKILL" >> "$GITHUB_OUTPUT"
+          echo "Generated $SKILL"
+
+      - name: Record a skipped run
+        if: steps.generate.outcome != 'success'
+        run: |
+          python3 -c "
+          import json, os
+          from datetime import datetime, timezone
+          path = 'backlog/last-run.json'
+          data = {'status': 'skipped', 'reason': 'no model endpoint answered', 'idea': os.environ.get('IDEA', ''), 'at': datetime.now(timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ')}
+          json.dump(data, open(path, 'w'), indent=2)
+          open(path, 'a').write('\n')
+          "
+          echo "::warning::Growth run skipped: no inference endpoint answered. The catalog still grows through upstream sync and discovery."
+          echo "### Growth run skipped" >> "$GITHUB_STEP_SUMMARY"
+          echo "The inference endpoint did not answer, so no skill was written. Scheduled sync and discovery are unaffected." >> "$GITHUB_STEP_SUMMARY"
 
       - name: Validate and rebuild
+        if: steps.generate.outcome == 'success'
         run: |
           python3 scripts/validate.py
           python3 scripts/build.py
           python3 scripts/check.py
 
       - name: Commit and push
+        if: steps.generate.outcome == 'success'
         run: |
           git config user.name "NineUPFLOW"
           git config user.email "71975429+NineUPFLOW@users.noreply.github.com"
           git add -A
+          if git diff --cached --quiet; then
+            echo "Nothing to commit"
+            exit 0
+          fi
           git commit -m "feat(skill): add ${{ steps.generate.outputs.skill }}" -m "Co-authored-by: openhands <openhands@all-hands.dev>"
           git push origin HEAD:main
           echo "Added skill ${{ steps.generate.outputs.skill }}" >> "$GITHUB_STEP_SUMMARY"

@@ -117,8 +117,10 @@ copied from paid marketplaces or scraped from sites that disallow crawling.
 | `release.yml` | monthly | Tags a release with the month's changelog. |
 
 Nothing here needs a human in the loop. The repository is designed to grow on its own:
-new upstream skills arrive nightly, new original skills are generated from the backlog,
-and new sources are discovered automatically.
+new upstream skills arrive nightly, new sources are discovered automatically, and original
+skills are written from the backlog whenever the model endpoint is available. Growth never
+depends on a single path: if the writer cannot reach a model it records the skip and the
+catalog keeps expanding through discovery and sync.
 
 ## Add a skill
 
