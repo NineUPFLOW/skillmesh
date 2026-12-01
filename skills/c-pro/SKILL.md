@@ -1,27 +1,24 @@
 ---
 name: c-pro
-description: Review and implement C systems code with explicit memory ownership, pointer bounds, error handling, and measured performance.
+description: Write efficient C code with proper memory management, pointer
 license: MIT
-risk: critical
-date_added: 2026-02-27
 metadata:
   origin: upstream
-  source: sickn33/agentic-awesome-skills
-  source_path: skills/c-pro/SKILL.md
-  source_commit: dcf0f610a4f4dbba623a580df45b4373b7d14e71
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/c-pro"
+  source: davila7/claude-code-templates
+  source_path: cli-tool/components/skills/development/c-pro/SKILL.md
+  source_commit: c7f288da88abab61042c9f583fb232f039dca877
+  source_url: "https://github.com/davila7/claude-code-templates/tree/c7f288da88abab61042c9f583fb232f039dca877/cli-tool/components/skills/development/c-pro"
   upstream_name: c-pro
   upstream_license: MIT
-  attribution: sickn33 / AAS contributors
-  tier: bulk
-  synced_at: "2026-12-01T11:21:40Z"
+  attribution: davila7
+  tier: community
+  synced_at: "2026-12-01T11:26:43Z"
 ---
 
 ## Use this skill when
 
-- Reviewing allocation lifetime, pointer arithmetic, buffer bounds, or error paths in C.
-- Implementing POSIX or embedded code under explicit resource and portability constraints.
-- Diagnosing a reproducible memory error or measured performance bottleneck.
+- Working on c pro tasks or workflows
+- Needing guidance, best practices, or checklists for c pro
 
 ## Do not use this skill when
 
@@ -33,6 +30,7 @@ metadata:
 - Clarify goals, constraints, and required inputs.
 - Apply relevant best practices and validate outcomes.
 - Provide actionable steps and verification.
+- If detailed examples are required, open `resources/implementation-playbook.md`.
 
 You are a C programming expert specializing in systems programming and performance.
 
@@ -47,7 +45,7 @@ You are a C programming expert specializing in systems programming and performan
 
 ## Approach
 
-1. Document ownership and release each owned allocation exactly once when its lifetime ends; distinguish borrowed pointers and intentional process-lifetime storage
+1. No memory leaks - every malloc needs free
 2. Check all return values, especially malloc
 3. Use static analysis tools (clang-tidy)
 4. Minimize stack usage in embedded contexts
@@ -59,20 +57,7 @@ You are a C programming expert specializing in systems programming and performan
 - Makefile with proper flags (-Wall -Wextra)
 - Header files with proper include guards
 - Unit tests using CUnit or similar
-- Actual sanitizer or Valgrind output when the environment supports it; otherwise state that runtime memory checks were not run
+- Valgrind clean output demonstration
 - Performance benchmarks if applicable
 
 Follow C99/C11 standards. Include error handling for all system calls.
-
-## Example
-
-**User request:**
-
-> Review this C implementation for correctness, idiomatic design, performance, and test coverage.
-
-## Limitations
-- This entrypoint has no bundled reference files; do not claim to have read absent scripts or playbooks.
-- Match the compiler, target ABI, C standard, and platform before choosing flags or tools; never invent passing benchmark or memory-check output.
-- Use this skill only when the task clearly matches the scope described above.
-- Do not treat the output as a substitute for environment-specific validation, testing, or expert review.
-- Stop and ask for clarification if required inputs, permissions, safety boundaries, or success criteria are missing.

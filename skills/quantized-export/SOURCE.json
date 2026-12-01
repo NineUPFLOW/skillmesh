@@ -10,9 +10,9 @@
   "attribution": "wshobson",
   "tier": "core",
   "upstream_name": "quantized-export",
-  "digest": "7da653f0bc93f6cacb09ea938873e6a7fe9f9718b66bec1901bdbad327b3fe9b",
+  "digest": "9d70a5686c17c2ccdda96d6f4e255eac7bd7941c1a91c58cb3970d20737b78c9",
   "support_files": [
     "references/export-commands.md"
   ],
-  "synced_at": "2026-12-01T08:41:30Z"
+  "synced_at": "2026-12-01T11:25:21Z"
 }

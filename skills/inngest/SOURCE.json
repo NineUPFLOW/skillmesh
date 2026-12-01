@@ -1,16 +1,16 @@
 {
   "id": "inngest",
   "origin": "upstream",
-  "source_id": "agentic-awesome-skills",
-  "source": "sickn33/agentic-awesome-skills",
-  "source_path": "skills/inngest/SKILL.md",
-  "source_commit": "dcf0f610a4f4dbba623a580df45b4373b7d14e71",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/inngest",
+  "source_id": "claude-code-templates",
+  "source": "davila7/claude-code-templates",
+  "source_path": "cli-tool/components/skills/workflow-automation/inngest/SKILL.md",
+  "source_commit": "c7f288da88abab61042c9f583fb232f039dca877",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/c7f288da88abab61042c9f583fb232f039dca877/cli-tool/components/skills/workflow-automation/inngest",
   "license": "MIT",
-  "attribution": "sickn33 / AAS contributors",
-  "tier": "bulk",
+  "attribution": "davila7",
+  "tier": "community",
   "upstream_name": "inngest",
-  "digest": "de3c0271143e66543a9a97c04aaa93f693f11c8b8e2e4cef2500d7fae567d871",
+  "digest": "b8a90a890e3e0d97ab3e6dc20440f10c71e2b4e636faa7de3bd06d017b00eb0b",
   "support_files": [],
-  "synced_at": "2026-12-01T11:21:44Z"
+  "synced_at": "2026-12-01T11:26:44Z"
 }

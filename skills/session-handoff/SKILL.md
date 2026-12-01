@@ -1,119 +1,201 @@
 ---
 name: session-handoff
-description: "Use when context approaches capacity, before /clear or /compact, when switching tasks, or when ending a coding session: produces a structured handoff artifact for the next session."
+description: "Creates comprehensive handoff documents for seamless AI agent session transfers. Triggered when: (1) user requests handoff/memory/context save, (2) context window approaches capacity, (3) major task milestone completed, (4) work session ending, (5) user says 'save state', 'create handoff', 'I need to pause', 'context is getting full', (6) resuming work with 'load handoff', 'resume from', 'continue where we left off'. Proactively suggests handoffs after substantial work (multiple file edits, complex debugging, architecture decisions). Solves long-running agent context exhaustion by enabling fresh agents to continue with zero ambiguity."
 license: MIT
-tools: [claude, cursor, codex]
-risk: safe
-author: alapha888
-date_added: 2026-10-05
 metadata:
   origin: upstream
-  source: sickn33/agentic-awesome-skills
-  source_path: skills/session-handoff/SKILL.md
-  source_commit: dcf0f610a4f4dbba623a580df45b4373b7d14e71
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/session-handoff"
+  source: davila7/claude-code-templates
+  source_path: cli-tool/components/skills/enterprise-communication/session-handoff/SKILL.md
+  source_commit: c7f288da88abab61042c9f583fb232f039dca877
+  source_url: "https://github.com/davila7/claude-code-templates/tree/c7f288da88abab61042c9f583fb232f039dca877/cli-tool/components/skills/enterprise-communication/session-handoff"
   upstream_name: session-handoff
   upstream_license: MIT
-  attribution: sickn33 / AAS contributors
-  tier: bulk
-  synced_at: "2026-12-01T11:21:40Z"
-  upstream_category: productivity
-  upstream_tags: context-management, session-handoff, coding-agents, workflow
+  attribution: davila7
+  tier: community
+  synced_at: "2026-12-01T11:26:43Z"
 ---
 
-# Session Handoff Skill
+# Handoff
 
-## Purpose
-Large context windows degrade in instruction adherence, reasoning precision, and tool accuracy as token counts accumulate. Long sessions fill with superseded plans, aborted scratchpads, and repetitive error traces. Resetting to a fresh session restores performance, but discarding context blindly introduces state loss, hallucinated progress, and repeated mistakes. 
+Creates comprehensive handoff documents that enable fresh AI agents to seamlessly continue work with zero ambiguity. Solves the long-running agent context exhaustion problem.
 
-The `session-handoff` skill standardizes how an agent snapshots active state. It translates ephemeral working memory into an actionable, verifiable bridge document for the next session.
+## Mode Selection
 
-## When to Use This Skill
+Determine which mode applies:
 
-- Context usage approaches capacity (roughly >60%) and a reset is coming.
-- Before running `/clear` or `/compact` in Claude Code, Cursor, or Codex.
-- When switching tasks mid-session, or ending a coding session that another session (or agent) will continue.
+**Creating a handoff?** User wants to save current state, pause work, or context is getting full.
+- Follow: CREATE Workflow below
 
----
+**Resuming from a handoff?** User wants to continue previous work, load context, or mentions an existing handoff.
+- Follow: RESUME Workflow below
 
-## Workflow: Ending a Session (6 Steps)
+**Proactive suggestion?** After substantial work (5+ file edits, complex debugging, major decisions), suggest:
+> "We've made significant progress. Consider creating a handoff document to preserve this context for future sessions. Say 'create handoff' when ready."
 
-Run this sequence when an agent session reaches operational limits or when halting work:
+## CREATE Workflow
 
-1. **Audit Git and Workspace State**
-   Run `git status -s` and `git diff --stat` to establish grounded reality. Never rely on chat memory for what was modified. Identify modified, untracked, and staged files.
+### Step 1: Generate Scaffold
 
-2. **Capture Goal State vs. Implemented Reality**
-   Define the original objective in one sentence. Document precisely what has been verified as working (with passing test commands or runtime checks) versus what remains partial or unverified.
+Run the smart scaffold script to create a pre-filled handoff document:
 
-3. **Record Decisions Made and Discarded Paths**
-   List architectural and design choices committed during the session, along with the concrete rationale. Explicitly record negative decisions (approaches tried and discarded) to prevent the next agent from re-attempting failed solutions.
-
-4. **Catalog Files Touched and Relevant Symbols**
-   List key file paths, functions, classes, and schema definitions modified or referenced. Include line references where relevant.
-
-5. **Isolate Open Loops with Owners and Checks**
-   List all unaddressed edge cases, failing tests, deferred tasks, and environment constraints. Every open loop must specify who resolves it (Human or Agent) and how completion is verified.
-
-6. **Specify the Immediate Next Action**
-   Draft a single, atomic, unambiguous instruction for the next agent to execute on turn one. Do not provide a broad list; specify the exact command to run or file to edit first.
-
----
-
-## Operating Rules
-
-- **Separate Facts from Speculation**: A test that passed is a fact; assuming code works because it compiled is speculation. Label untested assumptions explicitly as `[UNVERIFIED]`.
-- **Mandate Owners and Verifications for Open Loops**: Every open loop must state an owner (`Human` or `Agent`) and a deterministic verification criteria (e.g., `pytest tests/auth/test_token.py:test_refresh_rotation passes`).
-- **Ban Vague Continuations**: Never write "continue working on auth" or "finish frontend components." State the exact symbol, file, and failure mode.
-- **Reference Real Workspace Identifiers**: All references to code must use exact file paths and symbol names. Do not use generalized pseudocode descriptions.
-
----
-
-## Worked Example: Session Handoff Note
-
-```markdown
-# Session Handoff: JWT Rotation Implementation
-
-### Goal & Current State
-- **Target Goal**: Implement refresh token rotation and revocation in the FastAPI auth service.
-- **Current State**: Refresh token database migration applied and rotation endpoint created. Token generation and database persistence work. Revocation blacklist cache is not yet wired into the dependency validator.
-- **Verification**: `pytest tests/test_auth_tokens.py` passes (4/4 tests).
-
-### Decisions Made (With Reasons)
-- **Used Redis for Token Revocation List**: Selected Redis over Postgres lookups for revoked JTI tokens to keep latency under 5ms on protected routes.
-- **Rejected Stateless Refresh Tokens**: We initially evaluated sliding expiration in JWT claims without persistence, but discarded it because compromised tokens could not be revoked before natural expiry.
-- **Token Format**: Chose UUIDv4 for `jti` claim to maintain compatibility with existing session storage schemas.
-
-### Files Changed
-- `src/services/auth.py`: Added `rotate_refresh_token(old_token: str)` function and Redis invalidation call.
-- `src/models/tokens.py`: Added `RefreshTokenRecord` SQLModel table for tracking token families.
-- `alembic/versions/20261005_add_token_families.py`: Migration creating `token_records` table.
-- `tests/test_auth_tokens.py`: Added unit tests for token family generation and rotation.
-
-### Open Loops
-- [Agent] Wire `verify_token_not_revoked` into `src/api/deps.py` -> Verify by checking `tests/test_auth_deps.py` fails on blacklisted token.
-- [Agent] Handle database rollback if Redis is unreachable during rotation -> Verify by mocking Redis connection failure in unit test.
-- [Human] Set `REDIS_AUTH_URL` secret in `.env.test` for CI execution.
-
-### Next Action
-Open `src/api/deps.py` and import `is_token_blacklisted` from `src.services.auth`. Insert the check into `get_current_user` directly after JWT decode verification.
-
-### Watch-outs
-- Do not modify the existing `access_token` expiration time (currently 15 minutes) in `src/core/config.py`.
-- Alembic migration `20261005_add_token_families.py` must run before starting the API server locally (`alembic upgrade head`).
+```bash
+python scripts/create_handoff.py [task-slug]
 ```
 
----
+Example: `python scripts/create_handoff.py implementing-user-auth`
 
-## Anti-Patterns
+**For continuation handoffs** (linking to previous work):
+```bash
+python scripts/create_handoff.py "auth-part-2" --continues-from 2024-01-15-auth.md
+```
 
-- **The Chat Transcript Dump**: Pasting raw conversation logs into the handoff note. The next session's context window is immediately polluted with the very conversational noise you intended to escape.
-- **The Phantom Pass**: Marking a module "completed" when it has only been written, not executed or tested.
-- **The Omitted Dead-End**: Leaving out solutions that failed. The next agent will read the codebase, see the same apparent path, and re-implement the failed approach.
-- **The Abstract Next Step**: Ending with "Next: Implement remaining tests." The new agent spends 3-5 unnecessary turns discovering what needs testing.
+The script will:
+- Create `.claude/handoffs/` directory if needed
+- Generate timestamped filename
+- Pre-fill: timestamp, project path, git branch, recent commits, modified files
+- Add handoff chain links if continuing from previous
+- Output file path for editing
 
-## Limitations
+### Step 2: Complete the Handoff Document
 
-- This skill produces a written handoff only; it cannot preserve live state such as running processes, uncommitted terminal output, or in-memory debugging context — record anything that matters explicitly in the note.
-- Handoff quality is bounded by what the outgoing session records: decisions, dead-ends, or file changes that are not written down cannot be recovered by the next session.
-- It does not replace version control or issue tracking; commit work first and reference commits or tickets in the note instead of duplicating them.
+Open the generated file and fill in all `[TODO: ...]` sections. Prioritize these sections:
+
+1. **Current State Summary** - What's happening right now
+2. **Important Context** - Critical info the next agent MUST know
+3. **Immediate Next Steps** - Clear, actionable first steps
+4. **Decisions Made** - Choices with rationale (not just outcomes)
+
+Use the template structure in [references/handoff-template.md](references/handoff-template.md) for guidance.
+
+### Step 3: Validate the Handoff
+
+Run the validation script to check completeness and security:
+
+```bash
+python scripts/validate_handoff.py <handoff-file>
+```
+
+The validator checks:
+- [ ] No `[TODO: ...]` placeholders remaining
+- [ ] Required sections present and populated
+- [ ] No potential secrets detected (API keys, passwords, tokens)
+- [ ] Referenced files exist
+- [ ] Quality score (0-100)
+
+**Do not finalize a handoff with secrets detected or score below 70.**
+
+### Step 4: Confirm Handoff
+
+Report to user:
+- Handoff file location
+- Validation score and any warnings
+- Summary of captured context
+- First action item for next session
+
+## RESUME Workflow
+
+### Step 1: Find Available Handoffs
+
+List handoffs in the current project:
+
+```bash
+python scripts/list_handoffs.py
+```
+
+This shows all handoffs with dates, titles, and completion status.
+
+### Step 2: Check Staleness
+
+Before loading, check how current the handoff is:
+
+```bash
+python scripts/check_staleness.py <handoff-file>
+```
+
+Staleness levels:
+- **FRESH**: Safe to resume - minimal changes since handoff
+- **SLIGHTLY_STALE**: Review changes, then resume
+- **STALE**: Verify context carefully before resuming
+- **VERY_STALE**: Consider creating a fresh handoff
+
+The script checks:
+- Time since handoff was created
+- Git commits since handoff
+- Files changed since handoff
+- Branch divergence
+- Missing referenced files
+
+### Step 3: Load the Handoff
+
+Read the relevant handoff document completely before taking any action.
+
+If handoff is part of a chain (has "Continues from" link), also read the linked previous handoff for full context.
+
+### Step 4: Verify Context
+
+Follow the checklist in [references/resume-checklist.md](references/resume-checklist.md):
+
+1. Verify project directory and git branch match
+2. Check if blockers have been resolved
+3. Validate assumptions still hold
+4. Review modified files for conflicts
+5. Check environment state
+
+### Step 5: Begin Work
+
+Start with "Immediate Next Steps" item #1 from the handoff document.
+
+Reference these sections as you work:
+- "Critical Files" for important locations
+- "Key Patterns Discovered" for conventions to follow
+- "Potential Gotchas" to avoid known issues
+
+### Step 6: Update or Chain Handoffs
+
+As you work:
+- Mark completed items in "Pending Work"
+- Add new discoveries to relevant sections
+- For long sessions: create a new handoff with `--continues-from` to chain them
+
+## Handoff Chaining
+
+For long-running projects, chain handoffs together to maintain context lineage:
+
+```
+handoff-1.md (initial work)
+    ↓
+handoff-2.md --continues-from handoff-1.md
+    ↓
+handoff-3.md --continues-from handoff-2.md
+```
+
+Each handoff in the chain:
+- Links to its predecessor
+- Can mark older handoffs as superseded
+- Provides context breadcrumbs for new agents
+
+When resuming from a chain, read the most recent handoff first, then reference predecessors as needed.
+
+## Storage Location
+
+Handoffs are stored in: `.claude/handoffs/`
+
+Naming convention: `YYYY-MM-DD-HHMMSS-[slug].md`
+
+Example: `2024-01-15-143022-implementing-auth.md`
+
+## Resources
+
+### scripts/
+
+| Script | Purpose |
+|--------|---------|
+| `create_handoff.py [slug] [--continues-from <file>]` | Generate new handoff with smart scaffolding |
+| `list_handoffs.py [path]` | List available handoffs in a project |
+| `validate_handoff.py <file>` | Check completeness, quality, and security |
+| `check_staleness.py <file>` | Assess if handoff context is still current |
+
+### references/
+
+- [handoff-template.md](references/handoff-template.md) - Complete template structure with guidance
+- [resume-checklist.md](references/resume-checklist.md) - Verification checklist for resuming agents

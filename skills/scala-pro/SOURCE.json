@@ -1,16 +1,16 @@
 {
   "id": "scala-pro",
   "origin": "upstream",
-  "source_id": "agentic-awesome-skills",
-  "source": "sickn33/agentic-awesome-skills",
-  "source_path": "skills/scala-pro/SKILL.md",
-  "source_commit": "dcf0f610a4f4dbba623a580df45b4373b7d14e71",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/scala-pro",
+  "source_id": "claude-code-templates",
+  "source": "davila7/claude-code-templates",
+  "source_path": "cli-tool/components/skills/development/scala-pro/SKILL.md",
+  "source_commit": "c7f288da88abab61042c9f583fb232f039dca877",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/c7f288da88abab61042c9f583fb232f039dca877/cli-tool/components/skills/development/scala-pro",
   "license": "MIT",
-  "attribution": "sickn33 / AAS contributors",
-  "tier": "bulk",
+  "attribution": "davila7",
+  "tier": "community",
   "upstream_name": "scala-pro",
-  "digest": "f22af4a5e0058a316e6072f31cad27900ced24805b9079f8c51f4b9a40c3a467",
+  "digest": "e6762a367e0b5accc15b6979cb0cb6d9156f35c893d163423a128a7c814174a2",
   "support_files": [],
-  "synced_at": "2026-12-01T11:21:44Z"
+  "synced_at": "2026-12-01T11:26:44Z"
 }

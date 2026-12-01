@@ -1,16 +1,16 @@
 {
   "id": "code-reviewer",
   "origin": "upstream",
-  "source_id": "agentic-awesome-skills",
-  "source": "sickn33/agentic-awesome-skills",
-  "source_path": "skills/code-reviewer/SKILL.md",
-  "source_commit": "dcf0f610a4f4dbba623a580df45b4373b7d14e71",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/code-reviewer",
+  "source_id": "claude-code-templates",
+  "source": "davila7/claude-code-templates",
+  "source_path": "cli-tool/components/skills/development/code-reviewer/SKILL.md",
+  "source_commit": "c7f288da88abab61042c9f583fb232f039dca877",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/c7f288da88abab61042c9f583fb232f039dca877/cli-tool/components/skills/development/code-reviewer",
   "license": "MIT",
-  "attribution": "sickn33 / AAS contributors",
-  "tier": "bulk",
+  "attribution": "davila7",
+  "tier": "community",
   "upstream_name": "code-reviewer",
-  "digest": "a78e8862788173c133b14d7f4b6e4ee158e0e924db8bc9519e3fa969f274119c",
+  "digest": "775ae29f968f6b76826e16c1de1f3a1c5d8f37fce68131bbdec529c912f28823",
   "support_files": [],
-  "synced_at": "2026-12-01T11:21:44Z"
+  "synced_at": "2026-12-01T11:26:44Z"
 }

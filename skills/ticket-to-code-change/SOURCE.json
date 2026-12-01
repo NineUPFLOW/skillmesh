@@ -10,11 +10,11 @@
   "attribution": "OpenHands",
   "tier": "core",
   "upstream_name": "ticket-to-code-change",
-  "digest": "d3fc83b2ea6d67f4fda7fe673e04efb3444efd6439980ce4c3882022e5761a71",
+  "digest": "c50883d0f6e1561af2726275443b84beaffb17a97f5237608205334961750377",
   "support_files": [
     ".plugin/plugin.json",
     "README.md",
     "commands/ticket-to-code-change-setup.md"
   ],
-  "synced_at": "2026-12-01T08:41:38Z"
+  "synced_at": "2026-12-01T11:25:29Z"
 }

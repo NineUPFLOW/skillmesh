@@ -10,7 +10,7 @@
   "attribution": "OpenHands",
   "tier": "core",
   "upstream_name": "jira-issue-to-pr",
-  "digest": "399764a50f9b15b560102153eac79170f2526c65d2dc4841a15bed836fe578e2",
+  "digest": "40a290104d40d47b3df9a094c990b52bd0f88276d070e278a18c42922aeb77cd",
   "support_files": [
     ".plugin/plugin.json",
     "README.md",
@@ -18,5 +18,5 @@
     "scripts/main.py",
     "scripts/setup_webhook.py"
   ],
-  "synced_at": "2026-12-01T08:41:22Z"
+  "synced_at": "2026-12-01T11:25:11Z"
 }

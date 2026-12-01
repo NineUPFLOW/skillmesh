@@ -10,10 +10,10 @@
   "attribution": "OpenHands",
   "tier": "core",
   "upstream_name": "to-java-migration",
-  "digest": "cebd34609f8d8dfaae755d9d93c784c538e27c59bed057f77fb26463058e61be",
+  "digest": "ecd824e06264483190924880d22a09bc642fa6c12b4ebd5cd1a29955c87dbbb4",
   "support_files": [
     "references/cobol-to-java-example.md",
     "references/datatype-mappings.md"
   ],
-  "synced_at": "2026-12-01T08:41:38Z"
+  "synced_at": "2026-12-01T11:25:29Z"
 }

@@ -1,508 +1,188 @@
 ---
 name: senior-frontend
-description: Frontend development skill for React, Next.js, TypeScript, and Tailwind CSS applications. Use when building React components, optimizing Next.js performance, analyzing bundle sizes, scaffolding frontend projects, implementing accessibility, or reviewing frontend code quality.
+description: "You MUST use this whenever you build, change or review user interface code, including small UI tweaks and when the user is in a hurry: pages, components, forms, lists, tables, modals, navigation, layout or styling in React, Next.js, Vue, Svelte, Astro or plain HTML/CSS/Tailwind. Reuse the project's own components and tokens, design every state (loading, empty, error, long content), make it work with a keyboard and a screen reader and at phone width, then open it in a real browser and check it before saying it is done."
 license: MIT
-risk: critical
-date_added: 2026-03-07
 metadata:
   origin: upstream
-  source: sickn33/agentic-awesome-skills
-  source_path: skills/senior-frontend/SKILL.md
-  source_commit: dcf0f610a4f4dbba623a580df45b4373b7d14e71
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/senior-frontend"
+  source: davila7/claude-code-templates
+  source_path: cli-tool/components/skills/development/senior-frontend/SKILL.md
+  source_commit: c7f288da88abab61042c9f583fb232f039dca877
+  source_url: "https://github.com/davila7/claude-code-templates/tree/c7f288da88abab61042c9f583fb232f039dca877/cli-tool/components/skills/development/senior-frontend"
   upstream_name: senior-frontend
   upstream_license: MIT
-  attribution: sickn33 / AAS contributors
-  tier: bulk
-  synced_at: "2026-12-01T11:21:40Z"
+  attribution: davila7
+  tier: community
+  synced_at: "2026-12-01T11:26:43Z"
 ---
 
 # Senior Frontend
 
-Frontend development patterns, performance optimization, and automation tools for React/Next.js applications.
+A senior frontend engineer is not faster at typing JSX. They read the codebase
+before writing, they think about the states nobody asked for, they use the
+keyboard to try what they built, and they look at it in a browser before they
+say it works. This skill is that habit, written down.
 
-## When to Use
-- Use when scaffolding a new React or Next.js project with TypeScript and Tailwind CSS.
-- Use when generating new components or custom hooks.
-- Use when analyzing and optimizing bundle sizes for frontend applications.
-- Use to implement or review advanced React patterns like Compound Components or Render Props.
-- Use to ensure accessibility compliance and implement robust testing strategies.
+**Core rule: the UI is not done until you have seen it work in a browser,
+including the unhappy paths.** A passing typecheck says nothing about whether
+the button can be reached with Tab or whether a long name breaks the layout on
+a phone.
 
-## Table of Contents
+## 1. Read the project before you write
 
-- [Project Scaffolding](#project-scaffolding)
-- [Component Generation](#component-generation)
-- [Bundle Analysis](#bundle-analysis)
-- [React Patterns](#react-patterns)
-- [Next.js Optimization](#nextjs-optimization)
-- [Accessibility and Testing](#accessibility-and-testing)
----
-## Project Scaffolding
-Generate a new Next.js or React project with TypeScript, Tailwind CSS, and best practice configurations.
-### Workflow: Create New Frontend Project
+Spend the first minutes reading, not writing. Find and use:
 
-1. Run the scaffolder with your project name and template:
+- **The stack and its versions**: framework, router, React version (18 vs 19
+  changes `forwardRef`, `use`, actions), TypeScript strictness.
+- **The existing components**: if the project has a `Button`, `Input`, `Dialog`
+  or design-system package, use it. Never hand-roll a second button.
+- **The tokens**: colors, spacing, radius and type scale already defined
+  (CSS variables, Tailwind theme, theme object). New hex values or magic pixel
+  numbers in a project that has tokens are a bug.
+- **The data layer**: the API helpers, query library (TanStack Query, SWR,
+  server components, loaders) and how errors are already handled.
+- **The scripts**: `typecheck`, `lint`, `test`, `build`, `dev`. You will run them.
+- **A sibling page or component** that does something similar. Match its
+  structure and naming.
 
-   ```bash
-   python scripts/frontend_scaffolder.py my-app --template nextjs
-   ```
+Ask the user before you add a dependency (UI kit, icon set, state library,
+date library). The platform and the project usually already have what you need.
 
-2. Add optional features (auth, api, forms, testing, storybook):
+## 2. List the states before you build
 
-   ```bash
-   python scripts/frontend_scaffolder.py dashboard --template nextjs --features auth,api
-   ```
+Every piece of UI that shows data or takes input has more states than the happy
+path. Write them down for the feature, then build each one:
 
-3. Navigate to the project and install dependencies:
+| State | What the user must see |
+|-------|------------------------|
+| Loading | A placeholder or "Loading…" with `aria-busy` or `role="status"`; no layout jump when data arrives |
+| Empty | A sentence that says why it is empty and what to do ("No members match "zz". Clear the search.") |
+| Error | What failed, in plain words, and a way out (Retry, or a link). Never a blank area or a console-only error |
+| Success / done | Confirmation that the action happened, announced to screen readers |
+| Pending action | The control shows progress and is disabled only while the request runs; no double submit |
+| Long and odd content | Very long names, emails and words wrap or truncate; 0, 1 and 500 items all look right |
+| Partial failure | One row's action failing does not break the rest of the list |
 
-   ```bash
-   cd my-app && npm install
-   ```
+If the API helper can fail (it always can), the UI must handle the rejection.
+Look for a way the project lets you force failures (a mock flag, a query
+parameter, a dev toggle) so you can see the error state yourself.
 
-4. Start the development server:
-   ```bash
-   npm run dev
-   ```
+## 3. Build with the platform first
 
-### Scaffolder Options
+Semantic HTML gives you keyboard support, focus, and screen-reader names for
+free. Reach for ARIA only when no element does the job.
 
-| Option               | Description                                       |
-| -------------------- | ------------------------------------------------- |
-| `--template nextjs`  | Next.js 14+ with App Router and Server Components |
-| `--template react`   | React + Vite with TypeScript                      |
-| `--features auth`    | Add NextAuth.js authentication                    |
-| `--features api`     | Add React Query + API client                      |
-| `--features forms`   | Add React Hook Form + Zod validation              |
-| `--features testing` | Add Vitest + Testing Library                      |
-| `--dry-run`          | Preview files without creating them               |
+- `<button>` for actions, `<a href>` / the router's `Link` for navigation.
+  Never `<div onClick>`.
+- Every input has a visible `<label>` (or at minimum `aria-label`), the right
+  `type` (`email`, `tel`, `url`, `search`), `name` and `autocomplete`.
+- Inputs that submit live inside a `<form>` with `onSubmit`, so Enter works.
+- Icon-only buttons need an accessible name that says what and which:
+  `aria-label="Remove Ada Lovelace"`, not `"Delete"` repeated twelve times.
+  The icon itself gets `aria-hidden="true"`.
+- One `<h1>` per page, headings in order, lists as `<ul>`/`<ol>`, tables as
+  `<table>` with `<th scope>`.
+- Async results (saved, removed, failed) go in an `aria-live="polite"` region
+  or `role="status"`; blocking errors in `role="alert"`.
+- Visible focus on everything interactive (`:focus-visible`); never remove an
+  outline without a replacement.
+- Images have `alt` (empty for decorative ones) and explicit `width`/`height`.
+- Destructive actions need a confirmation or an undo window, never an
+  immediate irreversible delete. After a removal, move focus somewhere sensible
+  (the next row or the list heading), not to `<body>`.
 
-### Generated Structure (Next.js)
+The full checklist, with forms, motion, typography, i18n and touch rules, is in
+`references/ui-checklist.md`. Use it when reviewing UI code.
 
-```
-my-app/
-├── app/
-│   ├── layout.tsx        # Root layout with fonts
-│   ├── page.tsx          # Home page
-│   ├── globals.css       # Tailwind + CSS variables
-│   └── api/health/route.ts
-├── components/
-│   ├── ui/               # Button, Input, Card
-│   └── layout/           # Header, Footer, Sidebar
-├── hooks/                # useDebounce, useLocalStorage
-├── lib/                  # utils (cn), constants
-├── types/                # TypeScript interfaces
-├── tailwind.config.ts
-├── next.config.js
-└── package.json
-```
+## 4. State and data: keep it boring
 
----
+- **Derive, do not sync.** A filtered list is `items.filter(...)` during render,
+  not a second `useState` updated by an effect.
+- **Effects are for talking to the outside world** (fetching, subscriptions,
+  timers), not for reacting to your own state. Event logic goes in the event
+  handler.
+- **Fetching in an effect needs cleanup**: ignore stale responses (an `ignore`
+  flag or `AbortController`) and handle React 18 Strict Mode's double mount.
+  If the project has a query library or server components, use those instead.
+- **Never define a component inside another component.** It remounts on every
+  render and loses state and focus.
+- **Composition over boolean props.** If a component grows `isCompact`,
+  `showHeader`, `withFooter`, split it into explicit variants or compound
+  components.
+- **Keep URL state in the URL** when users expect to share or reload it
+  (search query, tab, page, filters).
+- **Do not optimize blind.** Memoize, virtualize or code-split when a
+  measurement or an obvious size (hundreds of rows, a heavy chart library)
+  calls for it.
 
-## Component Generation
+Details and examples: `references/react-patterns.md`.
 
-Generate React components with TypeScript, tests, and Storybook stories.
+## 5. Layout that survives real content
 
-### Workflow: Create a New Component
+- Design at **375 px wide** first, then widen. The page must never scroll
+  horizontally.
+- Flex children that hold text need `min-width: 0`; long strings need
+  `overflow-wrap: anywhere` or a deliberate truncate with the full value
+  available (title, tooltip, detail view).
+- Touch targets at least 24×24 CSS px (WCAG 2.2), 44 px for primary mobile
+  actions.
+- Respect `prefers-reduced-motion`; animate `transform` and `opacity`; never
+  `transition: all`.
 
-1. Generate a client component:
+## 6. Verify like you mean it
 
-   ```bash
-   python scripts/component_generator.py Button --dir src/components/ui
-   ```
+Run, in this order, and read the output:
 
-2. Generate a server component:
-
-   ```bash
-   python scripts/component_generator.py ProductCard --type server
-   ```
-
-3. Generate with test and story files:
-
-   ```bash
-   python scripts/component_generator.py UserProfile --with-test --with-story
-   ```
-
-4. Generate a custom hook:
-   ```bash
-   python scripts/component_generator.py FormValidation --type hook
-   ```
-
-### Generator Options
-
-| Option          | Description                                  |
-| --------------- | -------------------------------------------- |
-| `--type client` | Client component with 'use client' (default) |
-| `--type server` | Async server component                       |
-| `--type hook`   | Custom React hook                            |
-| `--with-test`   | Include test file                            |
-| `--with-story`  | Include Storybook story                      |
-| `--flat`        | Create in output dir without subdirectory    |
-| `--dry-run`     | Preview without creating files               |
-
-### Generated Component Example
-
-```tsx
-"use client";
-
-import { useState } from "react";
-import { cn } from "@/lib/utils";
-
-interface ButtonProps {
-  className?: string;
-  children?: React.ReactNode;
-}
-
-export function Button({ className, children }: ButtonProps) {
-  return <div className={cn("", className)}>{children}</div>;
-}
-```
-
----
-
-## Bundle Analysis
-
-Analyze package.json and project structure for bundle optimization opportunities.
-
-### Workflow: Optimize Bundle Size
-
-1. Run the analyzer on your project:
+1. The project's `typecheck`, `lint` and `test` scripts, then `build`.
+2. **Open the page in a real browser.** Start the dev or preview server and run
+   the bundled checker against the page you built:
 
    ```bash
-   python scripts/bundle_analyzer.py /path/to/project
+   node .claude/skills/senior-frontend/scripts/check_ui.mjs "http://localhost:5173/#/team" --out .ui-check
    ```
 
-2. Review the health score and issues:
-
-   ```
-   Bundle Health Score: 75/100 (C)
-
-   HEAVY DEPENDENCIES:
-     moment (290KB)
-       Alternative: date-fns (12KB) or dayjs (2KB)
-
-     lodash (71KB)
-       Alternative: lodash-es with tree-shaking
-   ```
-
-3. Apply the recommended fixes by replacing heavy dependencies.
-
-4. Re-run with verbose mode to check import patterns:
-   ```bash
-   python scripts/bundle_analyzer.py . --verbose
-   ```
-
-### Bundle Score Interpretation
-
-| Score  | Grade | Action                         |
-| ------ | ----- | ------------------------------ |
-| 90-100 | A     | Bundle is well-optimized       |
-| 80-89  | B     | Minor optimizations available  |
-| 70-79  | C     | Replace heavy dependencies     |
-| 60-69  | D     | Multiple issues need attention |
-| 0-59   | F     | Critical bundle size problems  |
-
-### Heavy Dependencies Detected
-
-The analyzer identifies these common heavy packages:
-
-| Package       | Size  | Alternative                    |
-| ------------- | ----- | ------------------------------ |
-| moment        | 290KB | date-fns (12KB) or dayjs (2KB) |
-| lodash        | 71KB  | lodash-es with tree-shaking    |
-| axios         | 14KB  | Native fetch or ky (3KB)       |
-| jquery        | 87KB  | Native DOM APIs                |
-| @mui/material | Large | shadcn/ui or Radix UI          |
-
----
-
-## React Patterns
-
-Reference: `references/react_patterns.md`
-
-### Compound Components
-
-Share state between related components:
-
-```tsx
-const Tabs = ({ children }) => {
-  const [active, setActive] = useState(0);
-  return (
-    <TabsContext.Provider value={{ active, setActive }}>
-      {children}
-    </TabsContext.Provider>
-  );
-};
-
-Tabs.List = TabList;
-Tabs.Panel = TabPanel;
-
-// Usage
-<Tabs>
-  <Tabs.List>
-    <Tabs.Tab>One</Tabs.Tab>
-    <Tabs.Tab>Two</Tabs.Tab>
-  </Tabs.List>
-  <Tabs.Panel>Content 1</Tabs.Panel>
-  <Tabs.Panel>Content 2</Tabs.Panel>
-</Tabs>;
-```
-
-### Custom Hooks
-
-Extract reusable logic:
-
-```tsx
-function useDebounce<T>(value: T, delay = 500): T {
-  const [debouncedValue, setDebouncedValue] = useState(value);
-
-  useEffect(() => {
-    const timer = setTimeout(() => setDebouncedValue(value), delay);
-    return () => clearTimeout(timer);
-  }, [value, delay]);
-
-  return debouncedValue;
-}
-
-// Usage
-const debouncedSearch = useDebounce(searchTerm, 300);
-```
-
-### Render Props
-
-Share rendering logic:
-
-```tsx
-function DataFetcher({ url, render }) {
-  const [data, setData] = useState(null);
-  const [loading, setLoading] = useState(true);
-
-  useEffect(() => {
-    fetch(url)
-      .then((r) => r.json())
-      .then(setData)
-      .finally(() => setLoading(false));
-  }, [url]);
-
-  return render({ data, loading });
-}
-
-// Usage
-<DataFetcher
-  url="/api/users"
-  render={({ data, loading }) =>
-    loading ? <Spinner /> : <UserList users={data} />
-  }
-/>;
-```
-
----
-
-## Next.js Optimization
-
-Reference: `references/nextjs_optimization_guide.md`
-
-### Server vs Client Components
-
-Use Server Components by default. Add 'use client' only when you need:
-
-- Event handlers (onClick, onChange)
-- State (useState, useReducer)
-- Effects (useEffect)
-- Browser APIs
-
-```tsx
-// Server Component (default) - no 'use client'
-async function ProductPage({ params }) {
-  const product = await getProduct(params.id); // Server-side fetch
-
-  return (
-    <div>
-      <h1>{product.name}</h1>
-      <AddToCartButton productId={product.id} /> {/* Client component */}
-    </div>
-  );
-}
-
-// Client Component
-"use client";
-function AddToCartButton({ productId }) {
-  const [adding, setAdding] = useState(false);
-  return <button onClick={() => addToCart(productId)}>Add</button>;
-}
-```
-
-### Image Optimization
-
-```tsx
-import Image from 'next/image';
-
-// Above the fold - load immediately
-<Image
-  src="/hero.jpg"
-  alt="Hero"
-  width={1200}
-  height={600}
-  priority
-/>
-
-// Responsive image with fill
-<div className="relative aspect-video">
-  <Image
-    src="/product.jpg"
-    alt="Product"
-    fill
-    sizes="(max-width: 768px) 100vw, 50vw"
-    className="object-cover"
-  />
-</div>
-```
-
-### Data Fetching Patterns
-
-```tsx
-// Parallel fetching
-async function Dashboard() {
-  const [user, stats] = await Promise.all([getUser(), getStats()]);
-  return <div>...</div>;
-}
-
-// Streaming with Suspense
-async function ProductPage({ params }) {
-  return (
-    <div>
-      <ProductDetails id={params.id} />
-      <Suspense fallback={<ReviewsSkeleton />}>
-        <Reviews productId={params.id} />
-      </Suspense>
-    </div>
-  );
-}
-```
-
----
-
-## Accessibility and Testing
-
-Reference: `references/frontend_best_practices.md`
-
-### Accessibility Checklist
-
-1. **Semantic HTML**: Use proper elements (`<button>`, `<nav>`, `<main>`)
-2. **Keyboard Navigation**: All interactive elements focusable
-3. **ARIA Labels**: Provide labels for icons and complex widgets
-4. **Color Contrast**: Minimum 4.5:1 for normal text
-5. **Focus Indicators**: Visible focus states
-
-```tsx
-// Accessible button
-<button
-  type="button"
-  aria-label="Close dialog"
-  onClick={onClose}
-  className="focus-visible:ring-2 focus-visible:ring-blue-500"
->
-  <XIcon aria-hidden="true" />
-</button>
-
-// Skip link for keyboard users
-<a href="#main-content" className="sr-only focus:not-sr-only">
-  Skip to main content
-</a>
-```
-
-### Testing Strategy
-
-```tsx
-// Component test with React Testing Library
-import { render, screen } from "@testing-library/react";
-import userEvent from "@testing-library/user-event";
-
-test("button triggers action on click", async () => {
-  const onClick = vi.fn();
-  render(<Button onClick={onClick}>Click me</Button>);
-
-  await userEvent.click(screen.getByRole("button"));
-  expect(onClick).toHaveBeenCalledTimes(1);
-});
-
-// Test accessibility
-test("dialog is accessible", async () => {
-  render(<Dialog open={true} title="Confirm" />);
-
-  expect(screen.getByRole("dialog")).toBeInTheDocument();
-  expect(screen.getByRole("dialog")).toHaveAttribute("aria-labelledby");
-});
-```
-
----
-
-## Quick Reference
-
-### Common Next.js Config
-
-```js
-// next.config.js
-const nextConfig = {
-  images: {
-    remotePatterns: [{ hostname: "cdn.example.com" }],
-    formats: ["image/avif", "image/webp"],
-  },
-  experimental: {
-    optimizePackageImports: ["lucide-react", "@heroicons/react"],
-  },
-};
-```
-
-### Tailwind CSS Utilities
-
-```tsx
-// Conditional classes with cn()
-import { cn } from "@/lib/utils";
-
-<button
-  className={cn(
-    "px-4 py-2 rounded",
-    variant === "primary" && "bg-blue-500 text-white",
-    disabled && "opacity-50 cursor-not-allowed",
-  )}
-/>;
-```
-
-### TypeScript Patterns
-
-```tsx
-// Props with children
-interface CardProps {
-  className?: string;
-  children: React.ReactNode;
-}
-
-// Generic component
-interface ListProps<T> {
-  items: T[];
-  renderItem: (item: T) => React.ReactNode;
-}
-
-function List<T>({ items, renderItem }: ListProps<T>) {
-  return <ul>{items.map(renderItem)}</ul>;
-}
-```
-
----
-
-## Resources
-
-- React Patterns: `references/react_patterns.md`
-- Next.js Optimization: `references/nextjs_optimization_guide.md`
-- Best Practices: `references/frontend_best_practices.md`
-
-## Limitations
-- Use this skill only when the task clearly matches the scope described above.
-- Do not treat the output as a substitute for environment-specific validation, testing, or expert review.
-- Stop and ask for clarification if required inputs, permissions, safety boundaries, or success criteria are missing.
-
-## Snapshot limitations
-
-Examples are excerpts, not production certification. Scaffolder dependencies target historical Next14/React18/Tailwind3 and require a supported, patched dependency plan before installation. Optional scaffold feature templates are incomplete and now reject generation. Generated React/Vite config needs matching aliases, TS JSX and lint setup; auth requires server enforcement, not a frontend HOC. Components/tests assume application imports/styles and fixtures. Bundle scores and KB tables are advisory heuristics, not measured output or grounds to replace packages automatically.
-
-Client components can be server-prerendered: localStorage initializers may cause hydration mismatch; read after mount with a loading boundary and handle errors/key changes. useAsync/DataFetcher examples need cancellation, stale-response and error handling. Custom select/dialog examples omit full keyboard/focus restoration/inert-background behavior; prefer tested primitives. Persist no bearer tokens in localStorage, clear session data on logout, and enforce authorization in API routes. Never share personalized cached data without user/tenant-scoped keys. Match params, fetch caching, revalidateTag, Image preload and dynamic SSR APIs to the installed Next version.
+   Point it only at your own dev or preview server. It loads the page at
+   375 px and 1280 px, saves screenshots, reports console
+   errors, horizontal overflow, unlabeled controls, images without size or
+   alt, and walks the page with Tab to show the focus order and any stop with no
+   visible focus. It uses Playwright from the project or a global install; if
+   neither exists, say so instead of skipping silently. (Adjust the path if the
+   skill is installed under `~/.claude/skills/`.)
+3. **Look at the screenshots.** Read them; do not just confirm they exist.
+4. **Exercise the unhappy paths**: force the error state, search for nothing,
+   remove the last item, submit an invalid value, use only the keyboard.
+5. Delete the screenshots and output folder when done (or keep them out of git).
+
+If you cannot run a browser in this environment, say exactly what you could not
+verify. "It builds" is not "it works".
+
+## 7. Report what you did
+
+End with a short report:
+
+- What you built and which existing components and tokens you reused.
+- The states you handled (loading, empty, error, …).
+- What you verified and how (commands run, checker output, screenshots looked
+  at), and anything you could not verify.
+- Follow-ups you deliberately left out.
+
+## Red flags: stop and fix
+
+- You wrote a new `<button>` style in a project that has a `Button` component.
+- The error from the API only reaches `console.error`.
+- An icon button has no accessible name, or every row's button has the same one.
+- A `<div>` or `<li>` has an `onClick`.
+- A `useEffect` copies props or state into other state.
+- Remove deletes on the first click with no confirm or undo.
+- You are about to say "done" and have not opened the page.
+
+## References
+
+- `references/ui-checklist.md`: interface review checklist (accessibility,
+  focus, forms, motion, content, images, navigation, touch, theming, i18n,
+  hydration), adapted from Vercel's Web Interface Guidelines (MIT).
+- `references/react-patterns.md`: state, effects, data fetching, composition
+  and performance rules with short examples, drawing on the React docs and
+  Vercel's agent-skills (MIT).
+- `scripts/check_ui.mjs` (with `scripts/page-audit.mjs`): the browser checker
+  used in step 6 (Node 18+).
+- `references/NOTICE.md`: copyright and license of the adapted sources.

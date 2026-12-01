@@ -2,19 +2,17 @@
 name: slack-automation
 description: Automate Slack workspace operations including messaging, search, channel management, and reaction workflows through Composio's Slack toolkit.
 license: MIT
-risk: critical
-date_added: 2026-02-27
 metadata:
   origin: upstream
-  source: sickn33/agentic-awesome-skills
-  source_path: skills/slack-automation/SKILL.md
-  source_commit: dcf0f610a4f4dbba623a580df45b4373b7d14e71
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/slack-automation"
+  source: davila7/claude-code-templates
+  source_path: cli-tool/components/skills/workflow-automation/slack-automation/SKILL.md
+  source_commit: c7f288da88abab61042c9f583fb232f039dca877
+  source_url: "https://github.com/davila7/claude-code-templates/tree/c7f288da88abab61042c9f583fb232f039dca877/cli-tool/components/skills/workflow-automation/slack-automation"
   upstream_name: slack-automation
   upstream_license: MIT
-  attribution: sickn33 / AAS contributors
-  tier: bulk
-  synced_at: "2026-12-01T11:21:40Z"
+  attribution: davila7
+  tier: community
+  synced_at: "2026-12-01T11:26:44Z"
 ---
 
 # Slack Automation via Rube MCP
@@ -29,16 +27,12 @@ Automate Slack workspace operations including messaging, search, channel managem
 
 ## Setup
 
-**Get Rube MCP**: Add `https://rube.app/mcp` as an MCP server in your client configuration. The target account must still authenticate through the returned connection flow and grant the required scopes.
+**Get Rube MCP**: Add `https://rube.app/mcp` as an MCP server in your client configuration. No API keys needed — just add the endpoint and it works.
 
 1. Verify Rube MCP is available by confirming `RUBE_SEARCH_TOOLS` responds
 2. Call `RUBE_MANAGE_CONNECTIONS` with toolkit `slack`
 3. If connection is not ACTIVE, follow the returned auth link to complete Slack OAuth
 4. Confirm connection status shows ACTIVE before running any workflows
-
-## Workspace and communication boundaries
-
-Resolve the exact workspace/channel/user and current discovered tool schema. Reading/searching does not authorize posts, DMs, mentions, reactions, edits or schedules; perform them only under the matching user instruction and visibility scope. Preview mass mentions and cross-workspace/shared-channel exposure. Keep timestamps as strings, paginate within a bounded window, redact private content and reconcile message history after uncertain sends before retrying. Wrapper-specific `markdown_text` support does not deprecate Slack's `text`/`blocks`; include accessible fallback text for block content. See [chat.postMessage](https://api.slack.com/methods/chat.postMessage).
 
 ## Core Workflows
 
@@ -57,9 +51,9 @@ Resolve the exact workspace/channel/user and current discovered tool schema. Rea
 **Key parameters**:
 - `channel`: Channel ID or name (without '#' prefix)
 - `markdown_text`: Preferred field for formatted messages (supports headers, bold, italic, code blocks)
-- `text`: Slack fallback/accessibility text; verify the adapter schema rather than assuming deprecation
+- `text`: Raw text fallback (deprecated in favor of markdown_text)
 - `thread_ts`: Timestamp of parent message to reply in a thread
-- `blocks`: Block Kit layout blocks where supported; not generally deprecated by Slack
+- `blocks`: Block Kit layout blocks (deprecated, use markdown_text)
 
 **Pitfalls**:
 - `SLACK_FIND_CHANNELS` requires `query` param; missing it errors with "Invalid request data provided"
@@ -205,14 +199,3 @@ Most list endpoints use cursor-based pagination:
 
 ## When to Use
 This skill is applicable to execute the workflow or actions described in the overview.
-
-## Example
-
-**User request:**
-
-> Automate Slack workspace operations including messaging, search, channel management, and reaction workflows through Composio's Slack toolkit.
-
-## Limitations
-- Use this skill only when the task clearly matches the scope described above.
-- Do not treat the output as a substitute for environment-specific validation, testing, or expert review.
-- Stop and ask for clarification if required inputs, permissions, safety boundaries, or success criteria are missing.

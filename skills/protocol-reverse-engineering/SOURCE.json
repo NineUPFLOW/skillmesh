@@ -1,16 +1,19 @@
 {
   "id": "protocol-reverse-engineering",
   "origin": "upstream",
-  "source_id": "agentic-awesome-skills",
-  "source": "sickn33/agentic-awesome-skills",
-  "source_path": "skills/protocol-reverse-engineering/SKILL.md",
-  "source_commit": "dcf0f610a4f4dbba623a580df45b4373b7d14e71",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/protocol-reverse-engineering",
+  "source_id": "wshobson",
+  "source": "wshobson/agents",
+  "source_path": "plugins/reverse-engineering/skills/protocol-reverse-engineering/SKILL.md",
+  "source_commit": "c96b5f6552dba32e4492307493ee613581430715",
+  "source_url": "https://github.com/wshobson/agents/tree/c96b5f6552dba32e4492307493ee613581430715/plugins/reverse-engineering/skills/protocol-reverse-engineering",
   "license": "MIT",
-  "attribution": "sickn33 / AAS contributors",
-  "tier": "bulk",
+  "attribution": "wshobson",
+  "tier": "core",
   "upstream_name": "protocol-reverse-engineering",
-  "digest": "5bfcc95ca7db31219aa9f951ea4191427ba7686ad051afdc910997004e649b79",
-  "support_files": [],
-  "synced_at": "2026-12-01T11:21:44Z"
+  "digest": "9942503e97fb5b168fc6dc633bd657c8aaf862784ef7bd279676d0b09a0d0d04",
+  "support_files": [
+    "references/binary-encryption-analysis.md",
+    "references/protocol-documentation.md"
+  ],
+  "synced_at": "2026-12-01T11:25:19Z"
 }

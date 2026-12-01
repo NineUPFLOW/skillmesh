@@ -1,16 +1,18 @@
 {
   "id": "memory-safety-patterns",
   "origin": "upstream",
-  "source_id": "agentic-awesome-skills",
-  "source": "sickn33/agentic-awesome-skills",
-  "source_path": "skills/memory-safety-patterns/SKILL.md",
-  "source_commit": "dcf0f610a4f4dbba623a580df45b4373b7d14e71",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/memory-safety-patterns",
+  "source_id": "wshobson",
+  "source": "wshobson/agents",
+  "source_path": "plugins/systems-programming/skills/memory-safety-patterns/SKILL.md",
+  "source_commit": "c96b5f6552dba32e4492307493ee613581430715",
+  "source_url": "https://github.com/wshobson/agents/tree/c96b5f6552dba32e4492307493ee613581430715/plugins/systems-programming/skills/memory-safety-patterns",
   "license": "MIT",
-  "attribution": "sickn33 / AAS contributors",
-  "tier": "bulk",
+  "attribution": "wshobson",
+  "tier": "core",
   "upstream_name": "memory-safety-patterns",
-  "digest": "fd1a5ce09fb2cda83863c3df06211756b64b2e56bd4e192d69ad2999f80a711a",
-  "support_files": [],
-  "synced_at": "2026-12-01T11:21:44Z"
+  "digest": "264adae146952df90b59cfafcc0cf1fa7ca4b6bc1bcb4761eb895976e0907f62",
+  "support_files": [
+    "references/details.md"
+  ],
+  "synced_at": "2026-12-01T11:25:14Z"
 }

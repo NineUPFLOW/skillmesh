@@ -1,16 +1,16 @@
 {
   "id": "remotion-best-practices",
   "origin": "upstream",
-  "source_id": "agentic-awesome-skills",
-  "source": "sickn33/agentic-awesome-skills",
-  "source_path": "skills/remotion-best-practices/SKILL.md",
-  "source_commit": "dcf0f610a4f4dbba623a580df45b4373b7d14e71",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/remotion-best-practices",
+  "source_id": "claude-code-templates",
+  "source": "davila7/claude-code-templates",
+  "source_path": "cli-tool/components/skills/creative-design/remotion-best-practices/SKILL.md",
+  "source_commit": "c7f288da88abab61042c9f583fb232f039dca877",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/c7f288da88abab61042c9f583fb232f039dca877/cli-tool/components/skills/creative-design/remotion-best-practices",
   "license": "MIT",
-  "attribution": "sickn33 / AAS contributors",
-  "tier": "bulk",
+  "attribution": "davila7",
+  "tier": "community",
   "upstream_name": "remotion-best-practices",
-  "digest": "bdbe9ccb36612c1db21b861c960bf3f3418e4d678729d74b6b0a4b8cd2682fe4",
+  "digest": "25726cf8768c29a69c776057a2550462df5a98871788b6a9dc25582d470e64c2",
   "support_files": [],
-  "synced_at": "2026-12-01T11:21:44Z"
+  "synced_at": "2026-12-01T11:26:44Z"
 }

@@ -1,173 +1,171 @@
 ---
 name: game-development
-description: Game development orchestrator. Routes by platform, dimension, and engine fit (web 2D/3D, hybrid DOM+canvas, narrative tools). Use when starting or structuring a game project, choosing frameworks, or picking among Phaser, PixiJS, Kaplay, Canvas/WebGL, Three.js, Babylon.js, Godot, Unity, or Ink/Twine.
+description: Use when building, fixing or tuning any video game. Invoke it before writing or changing game code (game loop, movement, physics, input, enemies, levels), in any engine (Godot, Unity, Unreal, Phaser, PixiJS, Three.js, Babylon.js, raw Canvas/WebGL) or platform (web, mobile, PC/console, VR/AR). Covers the game loop, fixed timestep, input mapping, frame budgets, AI, collision and game feel, and points to reference guides for 2D, 3D, game design, multiplayer, art and audio.
 license: MIT
-risk: none
-date_added: 2026-02-27
 metadata:
   origin: upstream
-  source: sickn33/agentic-awesome-skills
-  source_path: skills/game-development/SKILL.md
-  source_commit: dcf0f610a4f4dbba623a580df45b4373b7d14e71
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/game-development"
+  source: davila7/claude-code-templates
+  source_path: cli-tool/components/skills/creative-design/game-development/SKILL.md
+  source_commit: c7f288da88abab61042c9f583fb232f039dca877
+  source_url: "https://github.com/davila7/claude-code-templates/tree/c7f288da88abab61042c9f583fb232f039dca877/cli-tool/components/skills/creative-design/game-development"
   upstream_name: game-development
   upstream_license: MIT
-  attribution: sickn33 / AAS contributors
-  tier: bulk
-  synced_at: "2026-12-01T11:21:40Z"
+  attribution: davila7
+  tier: community
+  synced_at: "2026-12-01T11:26:43Z"
 ---
 
 # Game Development
 
-> **Orchestrator skill** — principles plus routing to specialized sub-skills.
+Core principles that hold in every engine, plus a map of the reference guides in `references/`. Read this file first, then open only the references the task needs.
 
----
+## Workflow
 
-## When to Use This Skill
+1. **Find out what already exists.** Before suggesting an engine or architecture, look for project files:
 
-You are working on a game development project. This skill teaches PRINCIPLES and directs you to the right sub-skill based on context.
+   | File in the project | Engine / stack |
+   |---------------------|----------------|
+   | `project.godot`, `*.gd`, `*.tscn` | Godot |
+   | `ProjectSettings/ProjectVersion.txt`, `Assets/`, `*.unity` | Unity |
+   | `*.uproject`, `Source/`, `Config/DefaultEngine.ini` | Unreal |
+   | `package.json` with `phaser`, `pixi.js`, `three`, `@babylonjs/core` | Web framework |
+   | `<canvas>` + `requestAnimationFrame` with no framework | Raw Canvas/WebGL |
 
----
+   Match the engine's conventions and version already in use. Never migrate engines or frameworks unless asked.
+2. **Read the matching references** (table below). One platform guide plus one dimension guide covers most tasks.
+3. **Get the core loop playable first.** Placeholder shapes and sounds are fine. Fun is found by playing, not by planning: polish, menus and content come after the 30-second loop feels good.
+4. **Keep game logic separate from rendering and input**, so it can be tested and reasoned about without a frame running (see Core principles).
+5. **Measure before optimizing.** Use the engine profiler or the browser Performance panel, find the slowest system, fix that, measure again.
+6. **Verify by running it.** Launch the game (or its tests) after each change; a game that compiles can still be unplayable. For browser games, open the page and check the console for errors.
 
-## Sub-Skill Routing
+## Reference guides
 
-### Platform Selection
+Each file is self-contained. Load it with the Read tool when the task touches its topic.
 
-| If the game targets... | Use Sub-Skill |
-|------------------------|---------------|
-| Web browsers (HTML5, WebGL, WebGPU) | `game-development/web-games` |
-| Mobile (iOS, Android) | `game-development/mobile-games` |
-| PC (Steam, Desktop) | `game-development/pc-games` |
-| VR/AR headsets | `game-development/vr-ar` |
+| When the task involves... | Read |
+|---------------------------|------|
+| Browser games: framework choice, WebGPU/WebGL, asset loading, audio unlock, PWA | [references/web-games.md](references/web-games.md) |
+| iOS/Android: touch input, battery, thermals, store rules | [references/mobile-games.md](references/mobile-games.md) |
+| PC/console: engine choice (Unity, Godot, Unreal), Steam, controllers, certification | [references/pc-games.md](references/pc-games.md) |
+| VR/AR: comfort, frame rate, interaction, world scale | [references/vr-ar.md](references/vr-ar.md) |
+| 2D: sprites, tilemaps, 2D physics, cameras, platformer feel | [references/2d-games.md](references/2d-games.md) |
+| 3D: rendering, shaders, lighting, LOD, 3D cameras | [references/3d-games.md](references/3d-games.md) |
+| Design: core loop, GDD, difficulty, progression, rewards | [references/game-design.md](references/game-design.md) |
+| Online play: architecture, netcode, lag compensation, anti-cheat | [references/multiplayer.md](references/multiplayer.md) |
+| Visual style, asset pipeline, animation, naming | [references/game-art.md](references/game-art.md) |
+| Sound design, music systems, mixing, spatial audio | [references/game-audio.md](references/game-audio.md) |
 
-### Dimension Selection
+Examples:
+- "Browser 2D platformer": `web-games.md`, then `2d-games.md`; `game-design.md` for level pacing.
+- "Mobile puzzle game": `mobile-games.md`, then `game-design.md` for difficulty curves.
+- "Multiplayer VR shooter": `vr-ar.md`, `3d-games.md`, `multiplayer.md`.
 
-| If the game is... | Use Sub-Skill |
-|-------------------|---------------|
-| 2D (sprites, tilemaps) | `game-development/2d-games` |
-| 3D (meshes, shaders) | `game-development/3d-games` |
+## Core principles
 
-### Architecture / tooling
+### 1. Game loop with a fixed timestep
 
-| If you need... | Use Sub-Skill |
-|----------------|---------------|
-| Engine / framework choice, shell vs guest, fit tiers | `game-development/engine-selection` |
-| GDD, balancing, player psychology | `game-development/game-design` |
-| Multiplayer, networking | `game-development/multiplayer` |
-| Visual style, asset pipeline, animation | `game-development/game-art` |
-| Sound design, music, adaptive audio | `game-development/game-audio` |
+Run simulation (physics, gameplay) at a fixed rate and render as often as the display allows, interpolating between the last two simulation states. A variable `dt` in physics makes jumps, collisions and replays depend on frame rate.
 
----
+```js
+const STEP = 1 / 60;          // simulation rate (seconds)
+const MAX_FRAME = 0.25;       // clamp to avoid the "spiral of death" after a stall
+let acc = 0, last = performance.now() / 1000;
 
-## Core Principles (All Platforms)
+function frame(nowMs) {
+  const now = nowMs / 1000;
+  acc += Math.min(now - last, MAX_FRAME);
+  last = now;
+  while (acc >= STEP) {
+    applyInput();             // consume actions latched by input events, so a frame with zero ticks loses nothing
+    update(STEP);             // deterministic: same input, same result
+    acc -= STEP;
+  }
+  render(acc / STEP);         // alpha in [0,1): blend previous and current state
+  requestAnimationFrame(frame);
+}
+requestAnimationFrame(frame);
+```
 
-### 1. The Game Loop
+Engines already provide this split; use theirs instead of writing a second loop: Godot `_physics_process` vs `_process`, Unity `FixedUpdate` vs `Update`, Phaser Arcade physics (`fixedStep: true` by default, rate set by `physics.arcade.fps`). Unreal's `Tick` is variable-rate; enable physics substepping in Project Settings and keep `DeltaSeconds` out of deterministic logic.
+
+### 2. Input as actions, not keys
+
+Map device input to named actions and read only actions in gameplay code:
 
 ```
-INPUT  → Read player actions
-UPDATE → Process game logic (fixed timestep)
-RENDER → Draw the frame (interpolated)
+"jump" → Space, Gamepad South, tap
+"move" → WASD / arrows, left stick, virtual joystick
 ```
 
-**Fixed-timestep starting point (not required for every game):**
-- Physics/logic: Fixed rate (e.g., 50Hz)
-- Rendering: Synchronize with the display/frame scheduler and chosen power budget
-- Interpolate where appropriate; cap accumulated lag/substeps after pauses to avoid a catch-up spiral
+This gives rebinding, gamepad and touch support for free, and makes input recordable for replays and tests. Use the engine's system where it exists (Godot InputMap, Unity Input System actions, Unreal Enhanced Input). Buffer short inputs (about 100 ms) so a press just before landing still jumps.
 
-**Hybrid / UI-heavy games:** the outer app may be DOM/event-driven; use a classic game loop only in canvas/WebGL viewports (or wherever simulation ticks).
+### 3. Pick the simplest pattern that fits
 
-### 2. Pattern Selection Matrix
-
-| Pattern | Use When | Example |
+| Pattern | Use when | Example |
 |---------|----------|---------|
-| **State Machine** | 3-5 discrete states | Player: Idle→Walk→Jump |
-| **Object Pooling** | Frequent spawn/destroy | Bullets, particles |
-| **Observer/Events** | Cross-system communication | Health→UI updates |
-| **ECS** | Thousands of similar entities | RTS units, particles |
-| **Command** | Undo, replay, networking | Input recording |
-| **Behavior Tree** | Complex AI decisions | Enemy AI |
-| **Content-as-data** | Designers ship levels/events without code | JSON/YAML packs |
+| State machine | A handful of exclusive states | Player: idle, run, jump, fall |
+| Object pool | Frequent spawn/destroy | Bullets, particles, damage numbers |
+| Events / signals | One system reacts to another | Health change updates the HUD |
+| Command | Undo, replay, networking | Recorded inputs |
+| Behavior tree | Modular AI built by designers | Enemy patrol, chase, attack |
+| ECS / data-oriented | Thousands of similar entities | RTS units, bullet hell |
 
-**Decision Rule:** Start with State Machine. Add ECS only when performance demands.
+Start with plain objects and a state machine; move to ECS only when a profile shows per-entity overhead is the bottleneck.
 
-### 3. Input Abstraction
+### 4. Frame budget
 
-Abstract input into ACTIONS, not raw keys:
+| Target | Budget per frame |
+|--------|------------------|
+| 30 FPS | 33.3 ms |
+| 60 FPS | 16.7 ms |
+| 72 FPS (Quest) | 13.9 ms |
+| 90 FPS (VR) | 11.1 ms |
+| 120 FPS | 8.3 ms |
 
-```
-"jump"  → Space, Gamepad A, Touch tap
-"move"  → WASD, Left stick, Virtual joystick
-```
+CPU (logic, physics, AI, draw submission) and GPU (rendering) work in parallel, so each must fit the budget on its own; the slower one sets the frame rate. Leave headroom (about 20%) for spikes and slower devices. Check which side is the bottleneck before optimizing: lowering resolution helps only if the GPU is the limit.
 
-### 4. Illustrative Performance Budget (60 FPS = 16.67ms)
+Optimization order, cheapest win first:
+1. Better algorithm or data structure (O(n²) checks become a spatial hash)
+2. Do less: culling, update off-screen entities less often, dirty flags
+3. Fewer draw calls: atlases, batching, instancing
+4. No allocations in the hot loop: pooling, reused buffers (avoids GC spikes)
+5. LOD for meshes, effects and AI tick rate
 
-| System | Budget |
-|--------|--------|
-| Input | 1ms |
-| Physics | 3ms |
-| AI | 2ms |
-| Game Logic | 4ms |
-| Rendering | 5ms |
-| Buffer | 1.67ms |
+### 5. AI by complexity
 
-Profile CPU and GPU paths on target hardware before choosing an optimization; these techniques do not have a universal priority order.
+| Approach | Use when |
+|----------|----------|
+| FSM | Few states, predictable behaviour |
+| Behavior tree | Many reusable behaviours, designer-tunable |
+| Utility AI | Choosing among many options by score |
+| GOAP / planning | Emergent multi-step goals (costly; rarely needed) |
 
-### 5. AI Selection by Complexity
+Run AI at a lower rate than the frame (5-10 Hz is often enough) and spread agents across frames.
 
-| AI Type | Complexity | Use When |
-|---------|------------|----------|
-| **FSM** | Simple | 3-5 states, predictable behavior |
-| **Behavior Tree** | Medium | Modular, designer-friendly |
-| **GOAP** | High | Emergent, planning-based |
-| **Utility AI** | High | Scoring-based decisions |
+### 6. Collision
 
-### 6. Collision Strategy
+| Technique | Best for |
+|-----------|----------|
+| AABB / circle | Most 2D games, cheap broad checks |
+| Capsule | Characters (slides along walls and steps) |
+| Spatial hash / grid | Many objects of similar size |
+| Quadtree / BVH | Large worlds with varied sizes |
 
-| Type | Best For |
-|------|----------|
-| **AABB** | Rectangles, fast checks |
-| **Circle** | Round objects, cheap |
-| **Spatial Hash** | Many similar-sized objects |
-| **Quadtree** | Large worlds, varying sizes |
+Use simple collision shapes under detailed visuals. Fast objects need swept (continuous) collision or a raycast between positions, or they tunnel through thin walls.
 
----
+### 7. Game feel
 
-## Anti-Patterns (Universal)
+Small touches decide whether controls feel responsive: coyote time (jump allowed ~100 ms after leaving a ledge), jump buffering, variable jump height, hit-stop of a few frames on impact, short screen shake that decays, and an audio and visual response to every player action within the same frame.
+
+## Anti-patterns
 
 | Don't | Do |
-|-------|-----|
-| Update everything every frame | Use events, dirty flags |
-| Create objects in hot loops | Object pooling |
-| Cache nothing | Cache references |
-| Optimize without profiling | Profile first |
-| Mix input with logic | Abstract input layer |
-| Pick an engine by hype | Match engine to genre + team + delivery target |
-
----
-
-## Routing Examples
-
-### “Browser 2D platformer”
-→ `game-development/engine-selection` → `game-development/web-games` → `game-development/2d-games` → `game-development/game-design`
-
-### “UI-heavy web game with small arcade challenges”
-→ `game-development/engine-selection` (shell vs guest) → `game-development/web-games` → `game-development/2d-games` for guests only
-
-### “Mobile puzzle”
-→ `game-development/mobile-games` → `game-development/game-design`
-
-### “Multiplayer VR shooter”
-→ `game-development/vr-ar` → `game-development/3d-games` → `game-development/multiplayer`
-
-### “Branching narrative with light stats”
-→ `game-development/engine-selection` (Ink/Twine) → host UI of your choice
-
----
-
-> **Remember:** Great games come from iteration, not perfection. Prototype fast, then polish.
-
-## Limitations
-
-- Use this skill only when the task clearly matches the scope described above.
-- Do not treat the output as a substitute for environment-specific validation, testing, or expert review.
-- Stop and ask for clarification if required inputs, permissions, safety boundaries, or success criteria are missing.
+|-------|----|
+| Physics with variable `dt` | Fixed timestep, interpolate rendering |
+| Read raw keys in gameplay code | Action map |
+| Allocate objects every frame | Pools and reused buffers |
+| Poll every system every frame | Events, dirty flags, lower tick rates |
+| Optimize by guess | Profile, fix the top item, profile again |
+| Build menus and content before the loop is fun | Playable prototype first |
+| Trust the client in online games | Server-authoritative state (see `multiplayer.md`) |
+| Switch engines mid-project to fix one problem | Solve it in the current engine |

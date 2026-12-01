@@ -9,9 +9,9 @@
 | [`career-changer-translator`](../skills/career-changer-translator/SKILL.md) | Translate skills from one industry to another and identify transferable skills for career pivots. Use when the user mentions changing careers, switching industries, career pivot, t | community | 75 | MIT |
 | [`azure-ai-translation-document-py`](../skills/azure-ai-translation-document-py/SKILL.md) | Azure AI Document Translation SDK for batch translation of documents with format preservation. Use for translating Word, PDF, Excel, PowerPoint, and other document formats at scale | bulk | 65 | MIT |
 | [`azure-ai-translation-text-py`](../skills/azure-ai-translation-text-py/SKILL.md) | Azure AI Text Translation SDK for real-time text translation, transliteration, language detection, and dictionary lookup. Use for translating text content in applications. | bulk | 65 | MIT |
+| [`i18n-localization`](../skills/i18n-localization/SKILL.md) | Internationalization and localization patterns. Detecting hardcoded strings, managing translations, locale files, RTL support. | community | 65 | MIT |
 | [`odoo-l10n-compliance`](../skills/odoo-l10n-compliance/SKILL.md) | Country-specific Odoo localization: tax configuration, e-invoicing (CFDI, FatturaPA, SAF-T), fiscal reporting, and country chart of accounts setup. | bulk | 58 | MIT |
 | [`azure-ai-translation-ts`](../skills/azure-ai-translation-ts/SKILL.md) | Text and document translation with REST-style clients. | bulk | 55 | MIT |
-| [`i18n-localization`](../skills/i18n-localization/SKILL.md) | Internationalization and localization patterns. Detecting hardcoded strings, managing translations, locale files, RTL support. | bulk | 55 | MIT |
 
 ```bash
 curl -sL https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/<name>/SKILL.md

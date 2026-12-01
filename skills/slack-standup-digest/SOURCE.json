@@ -10,11 +10,11 @@
   "attribution": "OpenHands",
   "tier": "core",
   "upstream_name": "slack-standup-digest",
-  "digest": "45dfbdb1dbeca2d0c7c50139c9f8003eb9eb194ceda02b98a12d09e633131487",
+  "digest": "9a15e3bd4f6efaf9692e5dadbbd5a2b523c4027fc04ada0afa2ed3385e674a50",
   "support_files": [
     ".plugin/plugin.json",
     "README.md",
     "commands/standup-digest-setup.md"
   ],
-  "synced_at": "2026-12-01T08:41:34Z"
+  "synced_at": "2026-12-01T11:25:25Z"
 }

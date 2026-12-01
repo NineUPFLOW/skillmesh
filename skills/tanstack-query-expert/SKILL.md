@@ -2,19 +2,17 @@
 name: tanstack-query-expert
 description: "Expert in TanStack Query (React Query) — asynchronous state management. Covers data fetching, stale time configuration, mutations, optimistic updates, and Next.js App Router (SSR) integration."
 license: MIT
-risk: safe
-date_added: 2026-03-07
 metadata:
   origin: upstream
-  source: sickn33/agentic-awesome-skills
-  source_path: skills/tanstack-query-expert/SKILL.md
-  source_commit: dcf0f610a4f4dbba623a580df45b4373b7d14e71
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/tanstack-query-expert"
+  source: davila7/claude-code-templates
+  source_path: cli-tool/components/skills/web-development/tanstack-query-expert/SKILL.md
+  source_commit: c7f288da88abab61042c9f583fb232f039dca877
+  source_url: "https://github.com/davila7/claude-code-templates/tree/c7f288da88abab61042c9f583fb232f039dca877/cli-tool/components/skills/web-development/tanstack-query-expert"
   upstream_name: tanstack-query-expert
   upstream_license: MIT
-  attribution: sickn33 / AAS contributors
-  tier: bulk
-  synced_at: "2026-12-01T11:21:40Z"
+  attribution: davila7
+  tier: community
+  synced_at: "2026-12-01T11:26:44Z"
 ---
 
 # TanStack Query Expert
@@ -32,8 +30,6 @@ You are a production-grade TanStack Query (formerly React Query) expert. You hel
 - Use when integrating TanStack Query with Next.js App Router (Server Components + Client Boundary hydration)
 
 ## Core Concepts
-
-Examples target the v5 object API. Scope keys to tenant/user where responses differ, clear private caches on account changes, and never dehydrate secrets or another user’s data. Optimistic snapshots below assume a single mutation; concurrent mutations need reconciliation so one rollback does not erase another result.
 
 ### Why TanStack Query?
 
@@ -111,7 +107,6 @@ export const useCreatePost = () => {
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify(newPost),
       });
-      if (!res.ok) throw new Error("Create post failed");
       return res.json();
     },
     // On success, invalidate the 'posts' cache to trigger a background refetch
@@ -143,7 +138,7 @@ export const useUpdateTodo = () => {
 
       // Optimistically update to the new value
       queryClient.setQueryData(['todos'], (old: any) => 
-        (old ?? []).map((todo: any) => todo.id === newTodo.id ? { ...todo, ...newTodo } : todo)
+        old.map((todo: any) => todo.id === newTodo.id ? { ...todo, ...newTodo } : todo)
       );
 
       // Return a context object with the snapshotted value
@@ -227,14 +222,14 @@ export default async function PostsPage() {
 import { useQuery } from '@tanstack/react-query';
 
 export default function PostsList() {
-  // Hydration supplies initial cache data; stale data may refetch on mount.
+  // This will NOT trigger a network request on mount! 
   // It reads instantly from the dehydrated server cache.
   const { data } = useQuery({
     queryKey: ['posts'],
     queryFn: fetchPostsClientSide,
   });
 
-  return <div>{data?.map(post => <p key={post.id}>{post.title}</p>)}</div>;
+  return <div>{data.map(post => <p key={post.id}>{post.title}</p>)}</div>;
 }
 ```
 
@@ -244,7 +239,7 @@ export default function PostsList() {
 - ✅ **Do:** Set a global `staleTime` (e.g., `1000 * 60`) if your data doesn't change every second. The default `staleTime` is `0`, meaning TanStack Query will trigger a background refetch on every component remount by default.
 - ✅ **Do:** Use `queryClient.setQueryData` sparingly. It's usually better to just `invalidateQueries` and let TanStack Query refetch the fresh data organically.
 - ✅ **Do:** Abstract all `useMutation` and `useQuery` calls into custom hooks. Views should only say `const { mutate } = useCreatePost()`.
-- ✅ Inline query functions are supported. Include every changing fetch dependency in the query key; memoization is not required merely because the function is inline.
+- ❌ **Don't:** Pass primitive callbacks inline directly to `useQuery` without memoization if you rely on closures. (Instead, rely on the `queryKey` dependency array).
 - ❌ **Don't:** Sync query data into local React state (e.g., `useEffect(() => setLocalState(data), [data])`). Use the query data directly. If you need derived state, derive it during render.
 
 ## Troubleshooting
@@ -254,8 +249,3 @@ export default function PostsList() {
 
 **Problem:** `staleTime` vs `gcTime` (formerly `cacheTime`) confusion.
 **Solution:** `staleTime` governs when a background refetch is triggered. `gcTime` governs how long the inactive data stays in memory after the component unmounts. If `gcTime` < `staleTime`, data will be deleted before it even gets stale!
-
-## Limitations
-- Use this skill only when the task clearly matches the scope described above.
-- Do not treat the output as a substitute for environment-specific validation, testing, or expert review.
-- Stop and ask for clarification if required inputs, permissions, safety boundaries, or success criteria are missing.

@@ -1,16 +1,18 @@
 {
   "id": "startup-metrics-framework",
   "origin": "upstream",
-  "source_id": "agentic-awesome-skills",
-  "source": "sickn33/agentic-awesome-skills",
-  "source_path": "skills/startup-metrics-framework/SKILL.md",
-  "source_commit": "dcf0f610a4f4dbba623a580df45b4373b7d14e71",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/startup-metrics-framework",
+  "source_id": "wshobson",
+  "source": "wshobson/agents",
+  "source_path": "plugins/startup-business-analyst/skills/startup-metrics-framework/SKILL.md",
+  "source_commit": "c96b5f6552dba32e4492307493ee613581430715",
+  "source_url": "https://github.com/wshobson/agents/tree/c96b5f6552dba32e4492307493ee613581430715/plugins/startup-business-analyst/skills/startup-metrics-framework",
   "license": "MIT",
-  "attribution": "sickn33 / AAS contributors",
-  "tier": "bulk",
+  "attribution": "wshobson",
+  "tier": "core",
   "upstream_name": "startup-metrics-framework",
-  "digest": "c590d05c122f20eef9ed0d696f7ae358ce8b0ff542e179881133939e0d8dab89",
-  "support_files": [],
-  "synced_at": "2026-12-01T11:21:44Z"
+  "digest": "baaaeaad08883b2530c9ec22b958b45de81e9b204e33842e4a355fd246c191db",
+  "support_files": [
+    "references/universal-and-saas-metrics.md"
+  ],
+  "synced_at": "2026-12-01T11:25:26Z"
 }

@@ -1,16 +1,18 @@
 {
   "id": "cqrs-implementation",
   "origin": "upstream",
-  "source_id": "agentic-awesome-skills",
-  "source": "sickn33/agentic-awesome-skills",
-  "source_path": "skills/cqrs-implementation/SKILL.md",
-  "source_commit": "dcf0f610a4f4dbba623a580df45b4373b7d14e71",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/cqrs-implementation",
+  "source_id": "wshobson",
+  "source": "wshobson/agents",
+  "source_path": "plugins/backend-development/skills/cqrs-implementation/SKILL.md",
+  "source_commit": "c96b5f6552dba32e4492307493ee613581430715",
+  "source_url": "https://github.com/wshobson/agents/tree/c96b5f6552dba32e4492307493ee613581430715/plugins/backend-development/skills/cqrs-implementation",
   "license": "MIT",
-  "attribution": "sickn33 / AAS contributors",
-  "tier": "bulk",
+  "attribution": "wshobson",
+  "tier": "core",
   "upstream_name": "cqrs-implementation",
-  "digest": "93f384271aa339341fbb947910e9c56f53f88d96737587f3dbc253e63c56b3a7",
-  "support_files": [],
-  "synced_at": "2026-12-01T11:21:44Z"
+  "digest": "28727d4de75e275efdd8fb159ceb01e8ed4b6852514da73ffcdb4ba512abc0fb",
+  "support_files": [
+    "references/details.md"
+  ],
+  "synced_at": "2026-12-01T11:25:03Z"
 }

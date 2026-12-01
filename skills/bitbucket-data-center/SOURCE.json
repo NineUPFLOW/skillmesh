@@ -10,10 +10,10 @@
   "attribution": "OpenHands",
   "tier": "core",
   "upstream_name": "bitbucket-data-center",
-  "digest": "dd66168c0c3ffa7e46516024b81e5d80afb000e46b31fdaa82f409bf887a6666",
+  "digest": "9079cb3d251812a427f06822cf5ed1fdc8edc65d6b63883ff930e098ab3333ac",
   "support_files": [
     ".plugin/plugin.json",
     "README.md"
   ],
-  "synced_at": "2026-12-01T08:40:26Z"
+  "synced_at": "2026-12-01T11:25:00Z"
 }

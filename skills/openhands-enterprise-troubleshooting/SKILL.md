@@ -24,7 +24,7 @@ metadata:
   upstream_license: MIT
   attribution: OpenHands
   tier: core
-  synced_at: "2026-12-01T08:36:13Z"
+  synced_at: "2026-12-01T11:24:51Z"
   upstream_tags: openhands enterprise, OHE troubleshooting, openhands not working, sandbox failed, replicated admin console, keycloak login, certificate error, LLM connectivity, upgrade failed, support bundle, openhands install
 ---
 

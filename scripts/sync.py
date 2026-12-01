@@ -17,6 +17,7 @@ import argparse
 import concurrent.futures as futures
 import hashlib
 import json
+import posixpath
 import re
 import shutil
 import sys
@@ -71,9 +72,25 @@ def source_commit(gh: GitHub, repo: str, ref: str) -> str:
 
 def source_tree(gh: GitHub, repo: str, sha: str) -> list[dict]:
     data = gh.get(f"/repos/{repo}/git/trees/{sha}?recursive=1")
-    if data.get("truncated"):
-        log(f"warning: tree for {repo} is truncated; results may be incomplete")
-    return data["tree"]
+    if not data.get("truncated"):
+        return data["tree"]
+    # GitHub cuts the recursive listing for very large repositories. Walk the
+    # subtrees instead, so a big upstream never silently loses files.
+    log(f"tree for {repo} is truncated; walking subtrees")
+    tree: list[dict] = []
+    queue = [sha]
+    while queue:
+        node = queue.pop()
+        sub = gh.get(f"/repos/{repo}/git/trees/{node}?recursive=1")
+        if sub.get("truncated"):
+            for item in sub["tree"]:
+                if item["type"] == "tree":
+                    queue.append(item["sha"])
+                else:
+                    tree.append(item)
+        else:
+            tree.extend(sub["tree"])
+    return tree
 
 
 def first_paragraph(body: str) -> str:
@@ -118,6 +135,34 @@ def license_allowed(name: str, fallback: str) -> tuple[bool, str]:
     return False, f"license not allowed: {name or fallback}"
 
 
+MD_LINK_RE = re.compile(r"(!?\[[^\]]*\]\()([^)\s]+)(\))")
+
+
+def absolutize_links(body: str, source: dict, path: str, sha: str) -> str:
+    """Turn links that leave the skill folder into upstream URLs.
+
+    Only files inside a skill folder are copied, so a relative link to a sibling
+    folder would arrive broken. The upstream file at the same commit still says
+    what the author meant.
+    """
+    folder = path.rsplit("/", 1)[0]
+
+    def fix(match: re.Match) -> str:
+        target = match.group(2)
+        if target.startswith(("http://", "https://", "mailto:", "#", "//")):
+            return match.group(0)
+        anchor = target.split("#", 1)[1] if "#" in target else ""
+        rel = posixpath.normpath(posixpath.join(folder, target.split("#", 1)[0]))
+        if rel.startswith("..") or posixpath.dirname(rel) == folder:
+            return match.group(0)
+        url = f"https://github.com/{source['repo']}/blob/{sha}/{rel}"
+        if anchor:
+            url += "#" + anchor
+        return f"{match.group(1)}{url}{match.group(3)}"
+
+    return MD_LINK_RE.sub(fix, body)
+
+
 def build_skill(source: dict, path: str, raw: str, sha: str, license_ok: bool):
     """Return (skill_dict, None) or (None, reason)."""
     if len(raw) > 128 * 1024:
@@ -145,6 +190,7 @@ def build_skill(source: dict, path: str, raw: str, sha: str, license_ok: bool):
     body = body.strip("\n")
     if len(body) < 120:
         return None, "body too short"
+    body = absolutize_links(body, source, path, sha)
 
     license_name = str(meta.get("license") or source["license"]).strip()
     if not license_ok:
@@ -269,6 +315,8 @@ def main() -> int:
             existing[src.parent.name] = data
 
     claimed: dict[str, dict] = {}
+    imported: dict[str, str] = {slug: meta.get("source_id", "?") for slug, meta in existing.items()}
+    priority = {s["id"]: i for i, s in enumerate(cfg["sources"])}
     keep: set[str] = set()
     duplicates: list[dict] = []
     health: list[dict] = []
@@ -364,6 +412,17 @@ def main() -> int:
                 log(f"skip {sid}:{path}: {reason}")
                 continue
             slug = skill["slug"]
+            owner = imported.get(slug)
+            if slug in keep or (owner and priority.get(owner, len(priority)) < priority.get(sid, len(priority))):
+                # a higher-priority source owns this slug; never take it over
+                duplicates.append({
+                    "slug": slug,
+                    "kept": f"{owner or 'cached'}:{slug}",
+                    "dropped": f"{source['repo']}:{path}",
+                    "same_content": False,
+                })
+                entry["skipped"] += 1
+                continue
             if slug in claimed:
                 duplicates.append({
                     "slug": slug,

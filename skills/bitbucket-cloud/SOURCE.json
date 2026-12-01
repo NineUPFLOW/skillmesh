@@ -10,10 +10,10 @@
   "attribution": "OpenHands",
   "tier": "core",
   "upstream_name": "bitbucket-cloud",
-  "digest": "9dd5eeacef6a4dc324a72acc14d18c84f69530100b69f30ecd995a07ed6ebffd",
+  "digest": "6ead9424a1be0fa1b34743df775dd183f638086d0c0f09387f870e4dd7e0119c",
   "support_files": [
     ".plugin/plugin.json",
     "README.md"
   ],
-  "synced_at": "2026-12-01T08:40:26Z"
+  "synced_at": "2026-12-01T11:25:00Z"
 }

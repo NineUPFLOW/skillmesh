@@ -10,10 +10,10 @@
   "attribution": "OpenHands",
   "tier": "core",
   "upstream_name": "release-notes",
-  "digest": "753787ebb573950698c9bb8e3d60947ca4e3fe714db1e2300dd24d82f0441d5e",
+  "digest": "af92a17d684d9800e537d2a86eac30b4a2c8bba3ef0514a615c3b27a4cb934b4",
   "support_files": [
     "README.md",
     "commands/release-notes.md"
   ],
-  "synced_at": "2026-12-01T08:41:31Z"
+  "synced_at": "2026-12-01T11:25:21Z"
 }

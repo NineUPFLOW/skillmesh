@@ -1,38 +1,19 @@
 ---
 name: red-team-tools
-description: Implement proven methodologies and tool workflows from top security researchers for effective reconnaissance, vulnerability discovery, and bug bounty hunting. Automate common tasks while maintaining thorough coverage of attack surfaces.
+description: "This skill should be used when the user asks to \"follow red team methodology\", \"perform bug bounty hunting\", \"automate reconnaissance\", \"hunt for XSS vulnerabilities\", \"enumerate subdomains\", or needs security researcher techniques and tool configurations from top bug bounty hunters."
 license: MIT
-risk: offensive
-author: zebbern
-date_added: 2026-02-27
 metadata:
   origin: upstream
-  source: sickn33/agentic-awesome-skills
-  source_path: skills/red-team-tools/SKILL.md
-  source_commit: dcf0f610a4f4dbba623a580df45b4373b7d14e71
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/red-team-tools"
+  source: davila7/claude-code-templates
+  source_path: cli-tool/components/skills/security/red-team-tools/SKILL.md
+  source_commit: c7f288da88abab61042c9f583fb232f039dca877
+  source_url: "https://github.com/davila7/claude-code-templates/tree/c7f288da88abab61042c9f583fb232f039dca877/cli-tool/components/skills/security/red-team-tools"
   upstream_name: red-team-tools
   upstream_license: MIT
-  attribution: sickn33 / AAS contributors
-  tier: bulk
-  synced_at: "2026-12-01T11:21:40Z"
+  attribution: davila7
+  tier: community
+  synced_at: "2026-12-01T11:26:44Z"
 ---
-
-> **⚠️ AUTHORIZED USE ONLY**
-> This skill is for educational purposes or authorized security assessments only.
-> You must have explicit, written permission from the system owner before using this tool.
-> Misuse of this tool is illegal and strictly prohibited.
-
-> **Mandatory confirmation gate**
-> Before running any command that probes, exploits, changes, persists on, extracts data from, or attempts credential access against a target:
-> 1. Ask the user to state the exact target URL, IP, account, or resource.
-> 2. Ask the user to confirm written authorization and the permitted scope.
-> 3. Show the exact command(s) and explain their expected effect.
-> 4. Wait for explicit confirmation in the current conversation.
->
-> Without that confirmation, remain read-only and provide defensive guidance only. Prefer a sandbox, disposable VM, or controlled lab.
-
-> AUTHORIZED USE ONLY: Use this skill only for authorized security assessments, defensive validation, or controlled educational environments.
 
 # Red Team Tools and Methodology
 
@@ -55,10 +36,6 @@ Implement proven methodologies and tool workflows from top security researchers 
 - Identified vulnerabilities and attack vectors
 - Automated recon pipeline outputs
 - Documented findings for reporting
-
-## Scope and evidence boundaries
-
-Acquisitions, discovered subdomains, third-party integrations and redirect destinations are not automatically in scope. Filter every discovery output against the approved target list before active probes. Set request/concurrency/time budgets and stop on instability or unexpected sensitive data. Review scanner templates before use; a reflected marker or scanner hit alone is not confirmed XSS/CVE impact. The script is illustrative and lacks this scope enforcement: do not run it unchanged against real targets.
 
 ## Core Workflow
 
@@ -225,9 +202,9 @@ ffuf -u https://target.com/api/v1/FUZZ -w api_wordlist.txt
 ffuf -u https://target.com/api/v2/FUZZ -w api_wordlist.txt
 
 # Check for hidden methods
-# Review allowed methods non-destructively first; state-changing methods
-# require an explicitly approved disposable test resource.
-curl -X OPTIONS https://target.com/api/users -v
+for method in GET POST PUT DELETE PATCH; do
+    curl -X $method https://target.com/api/users -v
+done
 ```
 
 ### 10. Automated Recon Script
@@ -249,7 +226,7 @@ subfinder -d "$domain" -silent > "$domain/subs.txt"
 
 # Live host discovery
 echo "[*] Finding live hosts..."
-cat "$domain/subs.txt" | httpx -silent > "$domain/live.txt"
+cat "$domain/subs.txt" | httpx -title -tech-detect -status-code > "$domain/live.txt"
 
 # URL collection
 echo "[*] Collecting URLs..."
@@ -334,12 +311,9 @@ amass enum -d target.com | httpx | nuclei -t ~/nuclei-templates/
 
 | Issue | Solution |
 |-------|----------|
-| Rate limited | Stop/back off, reduce concurrency and follow the program limits; do not rotate identities to evade controls |
+| Rate limited | Use proxy rotation, reduce concurrency |
 | Too many results | Focus on specific technology stacks |
 | False positives | Manually verify findings before reporting |
 | Missing subdomains | Combine multiple enumeration sources |
 | API key errors | Verify keys in config files |
 | Tools not found | Install Go tools with `go install` |
-
-## When to Use
-This skill is applicable to execute the workflow or actions described in the overview.

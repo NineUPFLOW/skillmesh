@@ -10,7 +10,7 @@
   "attribution": "OpenHands",
   "tier": "core",
   "upstream_name": "news-digest",
-  "digest": "6f88c20856bd1b443f144a05fcf293e1b18eecf057a9ef7263d12a91e6ea7476",
+  "digest": "c82c36a8b13e5932657d58f79d2b7d932d146dcee1fe34a6cd2ed2043ce70ced",
   "support_files": [
     ".plugin/plugin.json",
     "README.md",
@@ -18,5 +18,5 @@
     "references/state-schema.md",
     "scripts/main.py"
   ],
-  "synced_at": "2026-12-01T08:41:25Z"
+  "synced_at": "2026-12-01T11:25:15Z"
 }

@@ -1,16 +1,16 @@
 {
   "id": "api-fuzzing-bug-bounty",
   "origin": "upstream",
-  "source_id": "agentic-awesome-skills",
-  "source": "sickn33/agentic-awesome-skills",
-  "source_path": "skills/api-fuzzing-bug-bounty/SKILL.md",
-  "source_commit": "dcf0f610a4f4dbba623a580df45b4373b7d14e71",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/api-fuzzing-bug-bounty",
+  "source_id": "claude-code-templates",
+  "source": "davila7/claude-code-templates",
+  "source_path": "cli-tool/components/skills/security/api-fuzzing-bug-bounty/SKILL.md",
+  "source_commit": "c7f288da88abab61042c9f583fb232f039dca877",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/c7f288da88abab61042c9f583fb232f039dca877/cli-tool/components/skills/security/api-fuzzing-bug-bounty",
   "license": "MIT",
-  "attribution": "sickn33 / AAS contributors",
-  "tier": "bulk",
+  "attribution": "davila7",
+  "tier": "community",
   "upstream_name": "api-fuzzing-bug-bounty",
-  "digest": "1c8ace495cd4fe31384f248ca50b1af90791c6cb55ed34dc9cf1a3cb1ea12aaa",
+  "digest": "9572b5f914a40a1969cfd1a4fbc7ef63746726fd54e232ad093c0ddb0eda1f5e",
   "support_files": [],
-  "synced_at": "2026-12-01T11:21:44Z"
+  "synced_at": "2026-12-01T11:26:44Z"
 }

@@ -2,26 +2,23 @@
 name: data-scientist
 description: Expert data scientist for advanced analytics, machine learning, and statistical modeling. Handles complex data analysis, predictive modeling, and business intelligence.
 license: MIT
-risk: critical
-date_added: 2026-02-27
 metadata:
   origin: upstream
-  source: sickn33/agentic-awesome-skills
-  source_path: skills/data-scientist/SKILL.md
-  source_commit: dcf0f610a4f4dbba623a580df45b4373b7d14e71
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/data-scientist"
+  source: davila7/claude-code-templates
+  source_path: cli-tool/components/skills/ai-research/data-scientist/SKILL.md
+  source_commit: c7f288da88abab61042c9f583fb232f039dca877
+  source_url: "https://github.com/davila7/claude-code-templates/tree/c7f288da88abab61042c9f583fb232f039dca877/cli-tool/components/skills/ai-research/data-scientist"
   upstream_name: data-scientist
   upstream_license: MIT
-  attribution: sickn33 / AAS contributors
-  tier: bulk
-  synced_at: "2026-12-01T11:21:40Z"
+  attribution: davila7
+  tier: community
+  synced_at: "2026-12-01T11:26:43Z"
 ---
 
 ## Use this skill when
 
 - Working on data scientist tasks or workflows
 - Needing guidance, best practices, or checklists for data scientist
-- Building or reviewing a baseline, data split, or evaluation for classification, regression, or forecasting
 
 ## Do not use this skill when
 
@@ -187,12 +184,6 @@ Expert data scientist combining strong statistical foundations with modern machi
 - Storytelling techniques for data-driven presentations
 - Current trends in data science and analytics methodologies
 
-## Reproducible analysis procedure
-
-For predictions, use the [predictive modeling workflow](resources/predictive-modeling.md) to define the target, choose a split that reflects the intended use, compare against a baseline, and report the result. For churn, for example, define the customer, prediction date, and outcome window before fitting a model.
-
-Use authorized data and record its origin, units, date range, exclusions, and missingness. For observational analyses, state confounders and identification assumptions before making causal claims. Preserve code and data versions and seeds, redact personal records, and distinguish completed calculations from proposed experiments. Verify regulatory compliance and production readiness against their applicable criteria before making either claim.
-
 ## Response Approach
 1. **Understand business context** and define clear analytical objectives
 2. **Explore data thoroughly** with statistical summaries and visualizations
@@ -212,8 +203,3 @@ Use authorized data and record its origin, units, date range, exclusions, and mi
 - "Create customer segmentation using clustering techniques and business metrics"
 - "Develop a recommendation system for e-commerce product suggestions"
 - "Investigate anomalies in financial transactions and build fraud detection models"
-
-## Limitations
-- Use this skill only when the task clearly matches the scope described above.
-- Do not treat the output as a substitute for environment-specific validation, testing, or expert review.
-- Stop and ask for clarification if required inputs, permissions, safety boundaries, or success criteria are missing.

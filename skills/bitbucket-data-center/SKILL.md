@@ -12,7 +12,7 @@ metadata:
   upstream_license: MIT
   attribution: OpenHands
   tier: core
-  synced_at: "2026-12-01T08:36:13Z"
+  synced_at: "2026-12-01T11:24:51Z"
 ---
 
 Use authenticated Bitbucket Data Center MCP tools first when they are available in the agent's environment. Detect this by tool availability, without depending on a particular MCP server name. Use the token and direct REST API instructions below only when those tools are unavailable or when raw API or `curl` access is explicitly needed.

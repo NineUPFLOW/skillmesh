@@ -1,16 +1,26 @@
 {
   "id": "prompt-engineering-patterns",
   "origin": "upstream",
-  "source_id": "agentic-awesome-skills",
-  "source": "sickn33/agentic-awesome-skills",
-  "source_path": "skills/prompt-engineering-patterns/SKILL.md",
-  "source_commit": "dcf0f610a4f4dbba623a580df45b4373b7d14e71",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/prompt-engineering-patterns",
+  "source_id": "wshobson",
+  "source": "wshobson/agents",
+  "source_path": "plugins/llm-application-dev/skills/prompt-engineering-patterns/SKILL.md",
+  "source_commit": "c96b5f6552dba32e4492307493ee613581430715",
+  "source_url": "https://github.com/wshobson/agents/tree/c96b5f6552dba32e4492307493ee613581430715/plugins/llm-application-dev/skills/prompt-engineering-patterns",
   "license": "MIT",
-  "attribution": "sickn33 / AAS contributors",
-  "tier": "bulk",
+  "attribution": "wshobson",
+  "tier": "core",
   "upstream_name": "prompt-engineering-patterns",
-  "digest": "affa2141581f5ac806fc8220c90491fc7746539e8a50a2f97198041a681f0b86",
-  "support_files": [],
-  "synced_at": "2026-12-01T11:21:44Z"
+  "digest": "df09780cdf0fa973272e7f7b14775ea17625fb671f51c6df5a4d66db2c02ad9b",
+  "support_files": [
+    "assets/few-shot-examples.json",
+    "assets/prompt-template-library.md",
+    "references/chain-of-thought.md",
+    "references/details.md",
+    "references/few-shot-learning.md",
+    "references/prompt-optimization.md",
+    "references/prompt-templates.md",
+    "references/system-prompts.md",
+    "scripts/optimize-prompt.py"
+  ],
+  "synced_at": "2026-12-01T11:25:19Z"
 }

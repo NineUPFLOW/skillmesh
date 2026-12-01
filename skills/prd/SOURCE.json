@@ -10,11 +10,11 @@
   "attribution": "OpenHands",
   "tier": "core",
   "upstream_name": "prd",
-  "digest": "644f93f76674de70caf10a7d8293befbef8d5494150e9d9ab7a7e7d3160701b5",
+  "digest": "fbc678d472913f0ec291032d26668ef19dbd6b00df65c45278b05e55946b1e03",
   "support_files": [
     ".plugin/plugin.json",
     "README.md",
     "commands/prd.md"
   ],
-  "synced_at": "2026-12-01T08:41:28Z"
+  "synced_at": "2026-12-01T11:25:18Z"
 }

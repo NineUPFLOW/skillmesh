@@ -10,10 +10,10 @@
   "attribution": "OpenHands",
   "tier": "core",
   "upstream_name": "pdflatex",
-  "digest": "f83951770eb380ed8bc2bd52e7944cd3e9ea2c4d675e5c65fe193f36edc5fb21",
+  "digest": "7980612cf3ba03a09974e5b65eb0b17fa3129a2d3234b683703ef65f1ca3e7d3",
   "support_files": [
     ".plugin/plugin.json",
     "README.md"
   ],
-  "synced_at": "2026-12-01T08:41:27Z"
+  "synced_at": "2026-12-01T11:25:17Z"
 }

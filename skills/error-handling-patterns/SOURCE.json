@@ -1,16 +1,18 @@
 {
   "id": "error-handling-patterns",
   "origin": "upstream",
-  "source_id": "agentic-awesome-skills",
-  "source": "sickn33/agentic-awesome-skills",
-  "source_path": "skills/error-handling-patterns/SKILL.md",
-  "source_commit": "dcf0f610a4f4dbba623a580df45b4373b7d14e71",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/error-handling-patterns",
+  "source_id": "wshobson",
+  "source": "wshobson/agents",
+  "source_path": "plugins/developer-essentials/skills/error-handling-patterns/SKILL.md",
+  "source_commit": "c96b5f6552dba32e4492307493ee613581430715",
+  "source_url": "https://github.com/wshobson/agents/tree/c96b5f6552dba32e4492307493ee613581430715/plugins/developer-essentials/skills/error-handling-patterns",
   "license": "MIT",
-  "attribution": "sickn33 / AAS contributors",
-  "tier": "bulk",
+  "attribution": "wshobson",
+  "tier": "core",
   "upstream_name": "error-handling-patterns",
-  "digest": "6f49a673d4042ada615238d71babcb6607ac440c33c77224fb14e0bbfde3d6c6",
-  "support_files": [],
-  "synced_at": "2026-12-01T11:21:44Z"
+  "digest": "54a181537721288002b8d8b60970924ee095ade412d0ca882db943e85d7ac904",
+  "support_files": [
+    "references/details.md"
+  ],
+  "synced_at": "2026-12-01T11:25:06Z"
 }

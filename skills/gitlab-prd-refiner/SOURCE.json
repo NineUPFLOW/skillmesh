@@ -10,12 +10,12 @@
   "attribution": "OpenHands",
   "tier": "core",
   "upstream_name": "gitlab-prd-refiner",
-  "digest": "bcc3ecd4c49705b535f81bf4e6f2ce285429377c38bc44a52a42b6ca7d15cec2",
+  "digest": "6a994efbd58fd88d59a990ee9c6a2858659af26915c909d62e57a214632e71c5",
   "support_files": [
     ".plugin/plugin.json",
     "README.md",
     "commands/gitlab-prd-refiner-setup.md",
     "scripts/main.py"
   ],
-  "synced_at": "2026-12-01T08:41:20Z"
+  "synced_at": "2026-12-01T11:25:09Z"
 }

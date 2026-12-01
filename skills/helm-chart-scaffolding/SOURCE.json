@@ -1,16 +1,20 @@
 {
   "id": "helm-chart-scaffolding",
   "origin": "upstream",
-  "source_id": "agentic-awesome-skills",
-  "source": "sickn33/agentic-awesome-skills",
-  "source_path": "skills/helm-chart-scaffolding/SKILL.md",
-  "source_commit": "dcf0f610a4f4dbba623a580df45b4373b7d14e71",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/helm-chart-scaffolding",
+  "source_id": "wshobson",
+  "source": "wshobson/agents",
+  "source_path": "plugins/kubernetes-operations/skills/helm-chart-scaffolding/SKILL.md",
+  "source_commit": "c96b5f6552dba32e4492307493ee613581430715",
+  "source_url": "https://github.com/wshobson/agents/tree/c96b5f6552dba32e4492307493ee613581430715/plugins/kubernetes-operations/skills/helm-chart-scaffolding",
   "license": "MIT",
-  "attribution": "sickn33 / AAS contributors",
-  "tier": "bulk",
+  "attribution": "wshobson",
+  "tier": "core",
   "upstream_name": "helm-chart-scaffolding",
-  "digest": "8e17e03a972755c1aacb89f33c7bc1f326e0ad9af71dad79907db364eea2dd93",
-  "support_files": [],
-  "synced_at": "2026-12-01T11:21:44Z"
+  "digest": "1722654ec35b4a5d7b9e88b81e083206a451fdd9abb61d072d9578d7f8888c1d",
+  "support_files": [
+    "references/chart-structure.md",
+    "references/details.md",
+    "scripts/validate-chart.sh"
+  ],
+  "synced_at": "2026-12-01T11:25:10Z"
 }

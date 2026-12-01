@@ -1,16 +1,18 @@
 {
   "id": "nft-standards",
   "origin": "upstream",
-  "source_id": "agentic-awesome-skills",
-  "source": "sickn33/agentic-awesome-skills",
-  "source_path": "skills/nft-standards/SKILL.md",
-  "source_commit": "dcf0f610a4f4dbba623a580df45b4373b7d14e71",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/nft-standards",
+  "source_id": "wshobson",
+  "source": "wshobson/agents",
+  "source_path": "plugins/blockchain-web3/skills/nft-standards/SKILL.md",
+  "source_commit": "c96b5f6552dba32e4492307493ee613581430715",
+  "source_url": "https://github.com/wshobson/agents/tree/c96b5f6552dba32e4492307493ee613581430715/plugins/blockchain-web3/skills/nft-standards",
   "license": "MIT",
-  "attribution": "sickn33 / AAS contributors",
-  "tier": "bulk",
+  "attribution": "wshobson",
+  "tier": "core",
   "upstream_name": "nft-standards",
-  "digest": "55c2c5466ab3b1aaea6c4b13c65e49d55231ddc4ffd6548780c49aa0b1d5595f",
-  "support_files": [],
-  "synced_at": "2026-12-01T11:21:44Z"
+  "digest": "458e625509da8358785221d9d5cdf8409f04b07d631eb3694e1c4aee7d230c29",
+  "support_files": [
+    "references/details.md"
+  ],
+  "synced_at": "2026-12-01T11:25:15Z"
 }

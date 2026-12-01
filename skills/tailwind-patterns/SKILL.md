@@ -2,27 +2,23 @@
 name: tailwind-patterns
 description: Tailwind CSS v4 principles. CSS-first configuration, container queries, modern patterns, design token architecture.
 license: MIT
-risk: none
-date_added: 2026-02-27
+allowed-tools: Read, Write, Edit, Glob, Grep
 metadata:
   origin: upstream
-  source: sickn33/agentic-awesome-skills
-  source_path: skills/tailwind-patterns/SKILL.md
-  source_commit: dcf0f610a4f4dbba623a580df45b4373b7d14e71
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/tailwind-patterns"
+  source: davila7/claude-code-templates
+  source_path: cli-tool/components/skills/creative-design/tailwind-patterns/SKILL.md
+  source_commit: c7f288da88abab61042c9f583fb232f039dca877
+  source_url: "https://github.com/davila7/claude-code-templates/tree/c7f288da88abab61042c9f583fb232f039dca877/cli-tool/components/skills/creative-design/tailwind-patterns"
   upstream_name: tailwind-patterns
   upstream_license: MIT
-  attribution: sickn33 / AAS contributors
-  tier: bulk
-  synced_at: "2026-12-01T11:21:40Z"
+  attribution: davila7
+  tier: community
+  synced_at: "2026-12-01T11:26:43Z"
 ---
 
 # Tailwind CSS Patterns (v4 - 2025)
 
 > Modern utility-first CSS with CSS-native configuration.
-
-## When to Use
-Use this skill when configuring Tailwind v4, using CSS-first theme and design tokens, or implementing container queries and modern Tailwind patterns.
 
 ---
 
@@ -133,8 +129,6 @@ Use this skill when configuring Tailwind v4, using CSS-first theme and design to
 ## 5. Dark Mode
 
 ### Configuration Strategies
-
-In v4 the default dark variant follows the media query. To use a class selector in CSS-first configuration, define `@custom-variant dark (&:where(.dark, .dark *));`. The table below describes behavior choices, not v4 JavaScript config keys.
 
 | Method | Behavior | Use When |
 |--------|----------|----------|
@@ -279,14 +273,9 @@ In v4 the default dark variant follows the media query. To use a class selector 
 |-----------|----------------|
 | **Purge unused** | Automatic in v4 |
 | **Avoid dynamism** | No template string classes |
-| **Use supported build integration** | Benchmark the actual project; no universal speedup |
+| **Use Oxide** | Default in v4, 10x faster |
 | **Cache builds** | CI/CD caching |
 
 ---
 
 > **Remember:** Tailwind v4 is CSS-first. Embrace CSS variables, container queries, and native features. The config file is now optional.
-
-## Limitations
-- Use this skill only when the task clearly matches the scope described above.
-- Do not treat the output as a substitute for environment-specific validation, testing, or expert review.
-- Stop and ask for clarification if required inputs, permissions, safety boundaries, or success criteria are missing.

@@ -10,10 +10,10 @@
   "attribution": "wshobson",
   "tier": "core",
   "upstream_name": "eval-harness-first",
-  "digest": "1b5f987ff6b867c660e987221511868c61e0ddd555326bf8df95e30a8a3761df",
+  "digest": "22c7bb457d0b06eb2ffc1005f920d3080079cb6c229a2ad6d9ec5f2d7833664c",
   "support_files": [
     "references/grader-templates.md",
     "references/judge-calibration.md"
   ],
-  "synced_at": "2026-12-01T08:40:32Z"
+  "synced_at": "2026-12-01T11:25:06Z"
 }

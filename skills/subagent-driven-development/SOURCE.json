@@ -1,16 +1,27 @@
 {
   "id": "subagent-driven-development",
   "origin": "upstream",
-  "source_id": "agentic-awesome-skills",
-  "source": "sickn33/agentic-awesome-skills",
+  "source_id": "superpowers",
+  "source": "obra/superpowers",
   "source_path": "skills/subagent-driven-development/SKILL.md",
-  "source_commit": "dcf0f610a4f4dbba623a580df45b4373b7d14e71",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/subagent-driven-development",
+  "source_commit": "22f0b463e7a5e579904dd6211a520321035526f7",
+  "source_url": "https://github.com/obra/superpowers/tree/22f0b463e7a5e579904dd6211a520321035526f7/skills/subagent-driven-development",
   "license": "MIT",
-  "attribution": "sickn33 / AAS contributors",
-  "tier": "bulk",
+  "attribution": "Jesse Vincent (obra)",
+  "tier": "core",
   "upstream_name": "subagent-driven-development",
-  "digest": "cf518a4be63492fab58c952a312d399a26b5c38b562af4c51eee8269e640395a",
-  "support_files": [],
-  "synced_at": "2026-12-01T11:21:44Z"
+  "digest": "7e2279741b377acb925c38541b51bf629ce5f85f319a5a682f5b04272488221d",
+  "support_files": [
+    "implementer-prompt.md",
+    "re-review-prompt.md",
+    "references/batching.md",
+    "references/cannot-verify.md",
+    "references/final-review.md",
+    "references/fix-loop.md",
+    "references/handling-reports.md",
+    "references/preflight.md",
+    "references/resuming.md",
+    "task-reviewer-prompt.md"
+  ],
+  "synced_at": "2026-12-01T11:28:34Z"
 }

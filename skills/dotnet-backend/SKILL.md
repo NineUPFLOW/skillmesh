@@ -2,19 +2,17 @@
 name: dotnet-backend
 description: Build ASP.NET Core 8+ backend services with EF Core, auth, background jobs, and production API patterns.
 license: MIT
-risk: safe
-date_added: 2026-02-27
 metadata:
   origin: upstream
-  source: sickn33/agentic-awesome-skills
-  source_path: skills/dotnet-backend/SKILL.md
-  source_commit: dcf0f610a4f4dbba623a580df45b4373b7d14e71
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/dotnet-backend"
+  source: davila7/claude-code-templates
+  source_path: cli-tool/components/skills/development/dotnet-backend/SKILL.md
+  source_commit: c7f288da88abab61042c9f583fb232f039dca877
+  source_url: "https://github.com/davila7/claude-code-templates/tree/c7f288da88abab61042c9f583fb232f039dca877/cli-tool/components/skills/development/dotnet-backend"
   upstream_name: dotnet-backend
   upstream_license: MIT
-  attribution: sickn33 / AAS contributors
-  tier: bulk
-  synced_at: "2026-12-01T11:21:40Z"
+  attribution: davila7
+  tier: community
+  synced_at: "2026-12-01T11:26:43Z"
 ---
 
 # .NET Backend Agent - ASP.NET Core & Enterprise API Expert
@@ -115,7 +113,7 @@ app.MapPost("/api/users", async (CreateUserRequest request, AppDbContext db) =>
     db.Users.Add(user);
     await db.SaveChangesAsync();
 
-    return Results.Created($"/api/users/{user.Id}", new UserResponse(user.Id, user.Email, user.Name));
+    return Results.Created($"/api/users/{user.Id}", new UserResponse(user));
 })
 .WithName("CreateUser")
 .WithOpenApi();
@@ -165,8 +163,7 @@ public class UsersController : ControllerBase
         _db.Users.Add(user);
         await _db.SaveChangesAsync();
 
-        return Created($"/api/users/{user.Id}", new UserDto(user.Id, user.Email, user.Name));
-        // Implement the corresponding authorized GET route in the application.
+        return CreatedAtAction(nameof(GetUser), new { id = user.Id }, new UserDto(user));
     }
 }
 ```
@@ -247,8 +244,8 @@ public class EmailSenderService : BackgroundService
 
     private async Task SendEmailAsync(PendingEmail email)
     {
-        // Replace with an awaited real provider call; never mark mail sent after a log-only stub.
-        throw new NotImplementedException("Configure the authorized email provider before enabling this worker");
+        // Send email logic
+        _logger.LogInformation("Sending email to {Email}", email.To);
     }
 }
 ```
@@ -274,5 +271,3 @@ public class EmailSenderService : BackgroundService
 - Assumes modern .NET (ASP.NET Core 8+); older .NET Framework projects may require different patterns.
 - Does not cover client-side/frontend implementations.
 - Cloud-provider-specific deployment details (Azure/AWS/GCP) are out of scope unless explicitly requested.
-
-Examples are fragments: supply models/DTOs/packages and configure JWT issuer, audience, signature and lifetime validation before exposing protected routes. Registration needs password policy, unique normalized email handling, rate limits and an established Identity flow; adding authentication services alone does not protect an endpoint. Multi-worker mail delivery needs atomic claiming, durable outcomes and provider idempotency to prevent duplicate sends.

@@ -10,11 +10,11 @@
   "attribution": "OpenHands",
   "tier": "core",
   "upstream_name": "linear",
-  "digest": "01aa13713eb456c552a0d7afdbee6f4cb0b886b4c940ceea25cc90a83b72b4f5",
+  "digest": "30519a45d10a7a7031e4295fad34f1438a7c8e5a5c5875645c4d9a50ad224176",
   "support_files": [
     ".plugin/plugin.json",
     "README.md",
     "references/windows.md"
   ],
-  "synced_at": "2026-12-01T08:41:23Z"
+  "synced_at": "2026-12-01T11:25:13Z"
 }

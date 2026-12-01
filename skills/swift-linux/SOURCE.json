@@ -10,10 +10,10 @@
   "attribution": "OpenHands",
   "tier": "core",
   "upstream_name": "swift-linux",
-  "digest": "9023f4273a18bad523be5b9b2be744125f941b6bef8c9cfddb7879eac0fe89fa",
+  "digest": "d70e57a04ebaa6287c3fd242c046f8d42ca90c3c248205598c7b58e157406fcb",
   "support_files": [
     ".plugin/plugin.json",
     "README.md"
   ],
-  "synced_at": "2026-12-01T08:41:36Z"
+  "synced_at": "2026-12-01T11:25:27Z"
 }

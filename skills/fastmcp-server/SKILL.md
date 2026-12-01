@@ -14,7 +14,7 @@ metadata:
   upstream_license: MIT
   attribution: davila7
   tier: community
-  synced_at: "2026-12-01T08:36:23Z"
+  synced_at: "2026-12-01T11:26:43Z"
   upstream_tags: FastMCP, MCP, Python, AI, Tools, Server, Authentication, Providers
 ---
 

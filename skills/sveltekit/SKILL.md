@@ -2,30 +2,24 @@
 name: sveltekit
 description: "Build full-stack web applications with SvelteKit — file-based routing, SSR, SSG, API routes, and form actions in one framework."
 license: MIT
-tools: [claude, cursor, gemini]
-risk: safe
-author: suhaibjanjua
-date_added: 2026-03-18
 metadata:
   origin: upstream
-  source: sickn33/agentic-awesome-skills
-  source_path: skills/sveltekit/SKILL.md
-  source_commit: dcf0f610a4f4dbba623a580df45b4373b7d14e71
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/sveltekit"
+  source: davila7/claude-code-templates
+  source_path: cli-tool/components/skills/web-development/sveltekit/SKILL.md
+  source_commit: c7f288da88abab61042c9f583fb232f039dca877
+  source_url: "https://github.com/davila7/claude-code-templates/tree/c7f288da88abab61042c9f583fb232f039dca877/cli-tool/components/skills/web-development/sveltekit"
   upstream_name: sveltekit
   upstream_license: MIT
-  attribution: sickn33 / AAS contributors
-  tier: bulk
-  synced_at: "2026-12-01T11:21:40Z"
-  upstream_category: frontend
-  upstream_tags: svelte, sveltekit, fullstack, ssr, ssg, typescript
+  attribution: davila7
+  tier: community
+  synced_at: "2026-12-01T11:26:44Z"
 ---
 
 # SvelteKit Full-Stack Development
 
 ## Overview
 
-SvelteKit is the official full-stack framework built on top of Svelte. It provides file-based routing, server-side rendering (SSR), static site generation (SSG), API routes, and progressive form actions — all with Svelte's compile-time reactivity model that reduces some runtime work through compilation; client-side features still ship runtime JavaScript. Use this skill when building fast, modern web apps where both DX and performance matter.
+SvelteKit is the official full-stack framework built on top of Svelte. It provides file-based routing, server-side rendering (SSR), static site generation (SSG), API routes, and progressive form actions — all with Svelte's compile-time reactivity model that ships zero runtime overhead to the browser. Use this skill when building fast, modern web apps where both DX and performance matter.
 
 ## When to Use This Skill
 
@@ -34,10 +28,6 @@ SvelteKit is the official full-stack framework built on top of Svelte. It provid
 - Use when migrating a SPA to a framework with server capabilities
 - Use when working on a project that needs file-based routing and collocated API endpoints
 - Use when the user asks about `+page.svelte`, `+layout.svelte`, `load` functions, or form actions
-
-## Version and integration scope
-
-Examples use legacy Svelte component syntax and omit DB/email/auth implementations. Use the scaffold and docs matching installed Svelte/SvelteKit versions. Validate/allowlist POST fields and authorize mutations before DB writes; `data: body` is not a production mass-assignment pattern. Handle failed fetch status before parsing JSON, and do not treat built-in form origin checks as complete authorization.
 
 ## How It Works
 
@@ -79,7 +69,7 @@ src/routes/shop/[...path]/+page.svelte → /shop/* (catch-all)
 ```
 
 **Route groups** (no URL segment): wrap in `(group)/` folder.
-**Route groups are not private routes.** Parentheses affect URL/layout organization, not authorization. Guard sensitive loads, actions and endpoints on the server.
+**Private routes** (not accessible as URLs): prefix with `_` or `(group)`.
 
 ### Step 3: Loading Data with `load` Functions
 
@@ -109,7 +99,7 @@ export const load: PageServerLoad = async ({ params, fetch }) => {
 </script>
 
 <h1>{data.post.title}</h1>
-<article>{data.post.content}</article> <!-- Escaped text; use @html only for trusted/sanitized HTML. -->
+<article>{@html data.post.content}</article>
 ```
 
 ### Step 4: API Routes (Server Endpoints)
@@ -123,9 +113,6 @@ import type { RequestHandler } from './$types';
 
 export const GET: RequestHandler = async ({ url }) => {
   const limit = Number(url.searchParams.get('limit') ?? 10);
-  if (!Number.isInteger(limit) || limit < 1 || limit > 100) {
-    return json({ error: "Invalid limit" }, { status: 400 });
-  }
   const posts = await db.post.findMany({ take: limit });
   return json(posts);
 };
@@ -218,9 +205,7 @@ export const csr = false;        // Disable client-side hydration entirely
 
 ## Examples
 
-### Example 1: Dashboard Redirect (not complete authorization)
-
-A layout redirect is useful navigation behavior but is not a substitute for authorization at every protected server data/action/endpoint boundary. Return only public user fields from server loads; their data is serialized to the client. See [SvelteKit auth](https://svelte.dev/docs/kit/auth), [route groups](https://svelte.dev/docs/kit/advanced-routing) and [raw HTML safety](https://svelte.dev/docs/svelte/@html).
+### Example 1: Protected Dashboard Route
 
 ```typescript
 // src/routes/dashboard/+layout.server.ts
@@ -304,8 +289,3 @@ export const handle: Handle = async ({ event, resolve }) => {
 - `@trpc-fullstack` — Add end-to-end type safety to SvelteKit API routes
 - `@auth-implementation-patterns` — Authentication patterns usable with SvelteKit hooks
 - `@tailwind-patterns` — Styling SvelteKit apps with Tailwind CSS
-
-## Limitations
-- Use this skill only when the task clearly matches the scope described above.
-- Do not treat the output as a substitute for environment-specific validation, testing, or expert review.
-- Stop and ask for clarification if required inputs, permissions, safety boundaries, or success criteria are missing.

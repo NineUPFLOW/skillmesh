@@ -10,7 +10,7 @@
   "attribution": "OpenHands",
   "tier": "core",
   "upstream_name": "github-issue-to-pr",
-  "digest": "c468fcc8bf71849681692d0b052994b3a521d5c0b0bb57c0126ec5b7f348cfe8",
+  "digest": "18e966fd82b1150d4668b7fc10c4bad4b11448f8bf87d80d5e7047d86948acd8",
   "support_files": [
     ".plugin/plugin.json",
     "README.md",
@@ -21,5 +21,5 @@
     "scripts/main.py",
     "scripts/worker.py"
   ],
-  "synced_at": "2026-12-01T08:41:19Z"
+  "synced_at": "2026-12-01T11:25:08Z"
 }

@@ -1,16 +1,18 @@
 {
   "id": "hybrid-cloud-networking",
   "origin": "upstream",
-  "source_id": "agentic-awesome-skills",
-  "source": "sickn33/agentic-awesome-skills",
-  "source_path": "skills/hybrid-cloud-networking/SKILL.md",
-  "source_commit": "dcf0f610a4f4dbba623a580df45b4373b7d14e71",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/hybrid-cloud-networking",
+  "source_id": "wshobson",
+  "source": "wshobson/agents",
+  "source_path": "plugins/cloud-infrastructure/skills/hybrid-cloud-networking/SKILL.md",
+  "source_commit": "c96b5f6552dba32e4492307493ee613581430715",
+  "source_url": "https://github.com/wshobson/agents/tree/c96b5f6552dba32e4492307493ee613581430715/plugins/cloud-infrastructure/skills/hybrid-cloud-networking",
   "license": "MIT",
-  "attribution": "sickn33 / AAS contributors",
-  "tier": "bulk",
+  "attribution": "wshobson",
+  "tier": "core",
   "upstream_name": "hybrid-cloud-networking",
-  "digest": "8c450e1cd98a0978518a7b57a7daf28c9e10fb8fb713b98cf6b8d88fffc06115",
-  "support_files": [],
-  "synced_at": "2026-12-01T11:21:44Z"
+  "digest": "9bee9a14ede2c17f4127019e47afef6ad3aee2652af7f3749588078454ef3ced",
+  "support_files": [
+    "references/direct-connect.md"
+  ],
+  "synced_at": "2026-12-01T11:25:10Z"
 }

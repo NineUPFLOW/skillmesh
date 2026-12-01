@@ -2,28 +2,24 @@
 name: progressive-web-app
 description: Build Progressive Web Apps (PWAs) with offline support, installability, and caching strategies. Trigger whenever the user mentions PWA, service workers, web app manifests, Workbox, 'add to home screen', or wants their web app to work offline, feel native, or be installable.
 license: MIT
-tools: [gemini, cursor, claude]
-risk: critical
-date_added: 2026-03-17
 metadata:
   origin: upstream
-  source: sickn33/agentic-awesome-skills
-  source_path: skills/progressive-web-app/SKILL.md
-  source_commit: dcf0f610a4f4dbba623a580df45b4373b7d14e71
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/progressive-web-app"
+  source: davila7/claude-code-templates
+  source_path: cli-tool/components/skills/web-development/progressive-web-app/SKILL.md
+  source_commit: c7f288da88abab61042c9f583fb232f039dca877
+  source_url: "https://github.com/davila7/claude-code-templates/tree/c7f288da88abab61042c9f583fb232f039dca877/cli-tool/components/skills/web-development/progressive-web-app"
   upstream_name: progressive-web-app
   upstream_license: MIT
-  attribution: sickn33 / AAS contributors
-  tier: bulk
-  synced_at: "2026-12-01T11:21:40Z"
-  upstream_tags: pwa, web-dev, service-worker, frontend, offline, caching
+  attribution: davila7
+  tier: community
+  synced_at: "2026-12-01T11:26:44Z"
 ---
 
 # Progressive Web Apps (PWAs)
 
 ## Overview
 
-A Progressive Web App is a web application that uses modern browser capabilities to deliver a fast, reliable, and installable experience — even on unreliable networks. Common building blocks (install criteria vary by browser) are:
+A Progressive Web App is a web application that uses modern browser capabilities to deliver a fast, reliable, and installable experience — even on unreliable networks. The three required pillars are:
 
 1. **HTTPS** — Required in production for service workers to register (localhost is exempt for development).
 2. **Web App Manifest** (`manifest.json`) — Makes the app installable and defines its appearance on device home screens.
@@ -39,13 +35,13 @@ A Progressive Web App is a web application that uses modern browser capabilities
 
 ## Deliverables Checklist
 
-This example layout uses the following files; these exact filenames are not a universal PWA requirement:
+Every PWA implementation must include these files at minimum:
 
 - [ ] `index.html` — Links manifest, registers service worker
 - [ ] `manifest.json` — Full app metadata and icon set
 - [ ] `sw.js` — Service worker with install, activate, and fetch handlers
 - [ ] `app.js` — Main app logic with SW registration and install prompt handling
-- [ ] `offline.html` — Fallback page shown when navigation fails offline (required by this example's cache.addAll list, not by the PWA standard)
+- [ ] `offline.html` — Fallback page shown when navigation fails offline (required — missing file will cause install to fail)
 
 ---
 
@@ -173,7 +169,7 @@ if (installBtn) {
 // Fires when the app is installed (via browser or your button)
 window.addEventListener('appinstalled', () => {
   console.log('[App] PWA installed successfully');
-  if (installBtn) installBtn.hidden = true;
+  installBtn.hidden = true;
 });
 ```
 
@@ -185,9 +181,8 @@ window.addEventListener('appinstalled', () => {
 
 ```javascript
 const CACHE_VERSION = 'v1';
-const CACHE_PREFIX = 'my-pwa-'; // Unique to this app and deployment scope.
-const STATIC_CACHE = `${CACHE_PREFIX}static-${CACHE_VERSION}`;
-const DYNAMIC_CACHE = `${CACHE_PREFIX}dynamic-${CACHE_VERSION}`;
+const STATIC_CACHE = `static-${CACHE_VERSION}`;
+const DYNAMIC_CACHE = `dynamic-${CACHE_VERSION}`;
 
 // Files to pre-cache during install (the "App Shell")
 const APP_SHELL = [
@@ -199,8 +194,6 @@ const APP_SHELL = [
   '/offline.html', // Fallback page shown when network is unavailable
 ];
 ```
-
-The hand-written strategies are teaching sketches. Coordinate updates before skipWaiting/clients.claim to avoid old-page/new-worker incompatibility. Bound cache size/retention, preserve other apps' caches, and tie background revalidation to event.waitUntil with rejection handling.
 
 ### Install — Pre-cache the App Shell
 
@@ -227,7 +220,7 @@ self.addEventListener('activate', (event) => {
     caches.keys().then((cacheNames) => {
       return Promise.all(
         cacheNames
-          .filter((name) => name.startsWith(CACHE_PREFIX) && name !== STATIC_CACHE && name !== DYNAMIC_CACHE)
+          .filter((name) => name !== STATIC_CACHE && name !== DYNAMIC_CACHE)
           .map((name) => {
             console.log('[SW] Deleting old cache:', name);
             return caches.delete(name);
@@ -252,10 +245,6 @@ self.addEventListener('fetch', (event) => {
   // Only handle GET requests from our own origin
   if (request.method !== 'GET' || url.origin !== location.origin) return;
 
-  // Explicit public resources only. Never cache authenticated/user-specific
-  // HTML or API responses by URL; cache contents can survive logout/account changes.
-  if (!APP_SHELL.includes(url.pathname)) return;
-
   // Strategy A: Cache-First (for static assets — fast, tolerates stale)
   if (url.pathname.match(/\.(css|js|png|jpg|svg|woff2)$/)) {
     event.respondWith(cacheFirst(request));
@@ -268,7 +257,11 @@ self.addEventListener('fetch', (event) => {
     return;
   }
 
-  // API caching is intentionally omitted; default to network-only for private data.
+  // Strategy C: Stale-While-Revalidate (for API data — fast and eventually fresh)
+  if (url.pathname.startsWith('/api/')) {
+    event.respondWith(staleWhileRevalidate(request));
+    return;
+  }
 });
 
 // ─── Strategy Implementations ──────────────────────────────────────────────
@@ -279,7 +272,7 @@ async function cacheFirst(request) {
   try {
     const response = await fetch(request);
     const cache = await caches.open(STATIC_CACHE);
-    if (response.ok && response.type !== "opaque") await cache.put(request, response.clone());
+    cache.put(request, response.clone());
     return response;
   } catch {
     // Nothing useful to fall back to for assets
@@ -291,19 +284,19 @@ async function networkFirst(request) {
   try {
     const response = await fetch(request);
     const cache = await caches.open(DYNAMIC_CACHE);
-    if (response.ok && response.type !== "opaque") await cache.put(request, response.clone());
+    cache.put(request, response.clone());
     return response;
   } catch {
     const cached = await caches.match(request);
-    return cached || await caches.match('/offline.html') || new Response("Offline", { status: 503 });
+    return cached || caches.match('/offline.html');
   }
 }
 
 async function staleWhileRevalidate(request) {
   const cache = await caches.open(DYNAMIC_CACHE);
   const cached = await cache.match(request);
-  const fetchPromise = fetch(request).then(async (response) => {
-    if (response.ok && response.type !== "opaque") await cache.put(request, response.clone());
+  const fetchPromise = fetch(request).then((response) => {
+    cache.put(request, response.clone());
     return response;
   });
   return cached || fetchPromise;
@@ -328,7 +321,7 @@ async function staleWhileRevalidate(request) {
 - A common pattern is to inject the version automatically via your build tool (e.g., Vite, Webpack).
 
 ### Opaque Responses (cross-origin requests)
-- Cross-origin no-cors responses can be opaque, with status 0 and unreadable bodies; CORS-enabled responses need not be opaque. Do not interpret status 0 as success.
+- Requests to external origins (e.g., CDN fonts, third-party APIs) return "opaque" responses that cannot be inspected. Cache them with caution — a failed opaque response still gets a `200` status.
 - Prefer `staleWhileRevalidate` for cross-origin resources, or use a library like Workbox which handles this safely.
 
 ---
@@ -362,10 +355,5 @@ registerRoute(({ request }) => request.destination === 'script', new StaleWhileR
 - [ ] `sw.js` registers without errors in DevTools → Application → Service Workers
 - [ ] App shell loads from cache when network is throttled to "Offline" in DevTools
 - [ ] `offline.html` fallback is cached and served when navigation fails offline
-- [ ] Current browser installability, offline, accessibility and performance checks pass; do not rely on a retired Lighthouse PWA category
+- [ ] Lighthouse PWA audit passes (Chrome DevTools → Lighthouse tab)
 - [ ] Tested on iOS Safari (manual install flow) and Android Chrome (install prompt)
-
-## Limitations
-- Use this skill only when the task clearly matches the scope described above.
-- Do not treat the output as a substitute for environment-specific validation, testing, or expert review.
-- Stop and ask for clarification if required inputs, permissions, safety boundaries, or success criteria are missing.

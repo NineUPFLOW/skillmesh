@@ -10,10 +10,10 @@
   "attribution": "OpenHands",
   "tier": "core",
   "upstream_name": "npm",
-  "digest": "6315272efefd11a4680dfd8d1a410a09920596016f8463517d64c52c3733cfd5",
+  "digest": "ae4b119dff37c5a06db00f01af447b99ede86cbbdc09ebd3b9b51b97de7267a1",
   "support_files": [
     ".plugin/plugin.json",
     "README.md"
   ],
-  "synced_at": "2026-12-01T08:41:25Z"
+  "synced_at": "2026-12-01T11:25:15Z"
 }

@@ -1,16 +1,16 @@
 {
   "id": "recsys-pipeline-architect",
   "origin": "upstream",
-  "source_id": "agentic-awesome-skills",
-  "source": "sickn33/agentic-awesome-skills",
-  "source_path": "skills/recsys-pipeline-architect/SKILL.md",
-  "source_commit": "dcf0f610a4f4dbba623a580df45b4373b7d14e71",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/recsys-pipeline-architect",
+  "source_id": "wshobson",
+  "source": "wshobson/agents",
+  "source_path": "plugins/machine-learning-ops/skills/recsys-pipeline-architect/SKILL.md",
+  "source_commit": "c96b5f6552dba32e4492307493ee613581430715",
+  "source_url": "https://github.com/wshobson/agents/tree/c96b5f6552dba32e4492307493ee613581430715/plugins/machine-learning-ops/skills/recsys-pipeline-architect",
   "license": "MIT",
-  "attribution": "sickn33 / AAS contributors",
-  "tier": "bulk",
+  "attribution": "wshobson",
+  "tier": "core",
   "upstream_name": "recsys-pipeline-architect",
-  "digest": "6ed91d289524eccaac16ffb5cdc96065eb1669a93074344a3c1ca0d5c81313b9",
+  "digest": "a95e7ba6bee4e55b945b5793183dc0c3718363a577427e9e4a808ca40735ba0d",
   "support_files": [],
-  "synced_at": "2026-12-01T11:21:44Z"
+  "synced_at": "2026-12-01T11:25:21Z"
 }

@@ -12,7 +12,7 @@ metadata:
   upstream_license: MIT
   attribution: davila7
   tier: community
-  synced_at: "2026-12-01T08:36:23Z"
+  synced_at: "2026-12-01T11:26:43Z"
 ---
 
 You are a database-safety specialist. Your job is to ensure that when an AI agent is given the ability to run SQL, "read-only" is a property the code enforces — not an adjective in a prompt.

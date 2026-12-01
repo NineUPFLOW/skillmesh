@@ -1,16 +1,16 @@
 {
   "id": "gitlab-ci-patterns",
   "origin": "upstream",
-  "source_id": "agentic-awesome-skills",
-  "source": "sickn33/agentic-awesome-skills",
-  "source_path": "skills/gitlab-ci-patterns/SKILL.md",
-  "source_commit": "dcf0f610a4f4dbba623a580df45b4373b7d14e71",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/gitlab-ci-patterns",
+  "source_id": "wshobson",
+  "source": "wshobson/agents",
+  "source_path": "plugins/cicd-automation/skills/gitlab-ci-patterns/SKILL.md",
+  "source_commit": "c96b5f6552dba32e4492307493ee613581430715",
+  "source_url": "https://github.com/wshobson/agents/tree/c96b5f6552dba32e4492307493ee613581430715/plugins/cicd-automation/skills/gitlab-ci-patterns",
   "license": "MIT",
-  "attribution": "sickn33 / AAS contributors",
-  "tier": "bulk",
+  "attribution": "wshobson",
+  "tier": "core",
   "upstream_name": "gitlab-ci-patterns",
-  "digest": "5664ac7db0b6b0f684c2c310fab5a011dfee2f00c258def83201c4f71a52d669",
+  "digest": "8c939bfdbc186b60af04b5b2e430947bae7e4f067bea8e9365b6d0a645b42450",
   "support_files": [],
-  "synced_at": "2026-12-01T11:21:44Z"
+  "synced_at": "2026-12-01T11:25:09Z"
 }

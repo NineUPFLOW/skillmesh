@@ -1,16 +1,16 @@
 {
   "id": "ethical-hacking-methodology",
   "origin": "upstream",
-  "source_id": "agentic-awesome-skills",
-  "source": "sickn33/agentic-awesome-skills",
-  "source_path": "skills/ethical-hacking-methodology/SKILL.md",
-  "source_commit": "dcf0f610a4f4dbba623a580df45b4373b7d14e71",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/ethical-hacking-methodology",
+  "source_id": "claude-code-templates",
+  "source": "davila7/claude-code-templates",
+  "source_path": "cli-tool/components/skills/security/ethical-hacking-methodology/SKILL.md",
+  "source_commit": "c7f288da88abab61042c9f583fb232f039dca877",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/c7f288da88abab61042c9f583fb232f039dca877/cli-tool/components/skills/security/ethical-hacking-methodology",
   "license": "MIT",
-  "attribution": "sickn33 / AAS contributors",
-  "tier": "bulk",
-  "upstream_name": "ethical-hacking-methodology",
-  "digest": "d176ec7a270fd9b4ef14254b79691a2e267a43428b83f750c51b73af9f1afc82",
+  "attribution": "davila7",
+  "tier": "community",
+  "upstream_name": "Ethical Hacking Methodology",
+  "digest": "b072faedb7e44c08ab4cb029769887c968f82d28200b920ae811ac5b0a7f6233",
   "support_files": [],
-  "synced_at": "2026-12-01T11:21:44Z"
+  "synced_at": "2026-12-01T11:26:44Z"
 }

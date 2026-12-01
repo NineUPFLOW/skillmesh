@@ -10,12 +10,12 @@
   "attribution": "wshobson",
   "tier": "core",
   "upstream_name": "responsive-design",
-  "digest": "9c48739230939b88b691245d9a645f94347091f55c0a1219e61fa21c91b2ba55",
+  "digest": "e3b78a9e30a86791112919152e554bdbcf5e9db32327fccc4c3c9c1be21cea2a",
   "support_files": [
     "references/breakpoint-strategies.md",
     "references/container-queries.md",
     "references/details.md",
     "references/fluid-layouts.md"
   ],
-  "synced_at": "2026-12-01T08:41:31Z"
+  "synced_at": "2026-12-01T11:25:22Z"
 }

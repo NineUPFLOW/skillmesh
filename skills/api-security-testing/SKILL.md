@@ -2,35 +2,18 @@
 name: api-security-testing
 description: API security testing workflow for REST and GraphQL APIs covering authentication, authorization, rate limiting, input validation, and security best practices.
 license: MIT
-risk: offensive
-date_added: 2026-02-27
 metadata:
   origin: upstream
-  source: sickn33/agentic-awesome-skills
-  source_path: skills/api-security-testing/SKILL.md
-  source_commit: dcf0f610a4f4dbba623a580df45b4373b7d14e71
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/api-security-testing"
+  source: davila7/claude-code-templates
+  source_path: cli-tool/components/skills/security/api-security-testing/SKILL.md
+  source_commit: c7f288da88abab61042c9f583fb232f039dca877
+  source_url: "https://github.com/davila7/claude-code-templates/tree/c7f288da88abab61042c9f583fb232f039dca877/cli-tool/components/skills/security/api-security-testing"
   upstream_name: api-security-testing
   upstream_license: MIT
-  attribution: sickn33 / AAS contributors
-  tier: bulk
-  synced_at: "2026-12-01T11:21:40Z"
-  upstream_category: granular-workflow-bundle
+  attribution: davila7
+  tier: community
+  synced_at: "2026-12-01T11:26:44Z"
 ---
-
-> **⚠️ AUTHORIZED USE ONLY**
-> This skill is for educational purposes or authorized security assessments only.
-> You must have explicit, written permission from the system owner before using this tool.
-> Misuse of this tool is illegal and strictly prohibited.
-
-> **Mandatory confirmation gate**
-> Before running any command that probes, exploits, changes, persists on, extracts data from, or attempts credential access against a target:
-> 1. Ask the user to state the exact target URL, IP, account, or resource.
-> 2. Ask the user to confirm written authorization and the permitted scope.
-> 3. Show the exact command(s) and explain their expected effect.
-> 4. Wait for explicit confirmation in the current conversation.
->
-> Without that confirmation, remain read-only and provide defensive guidance only. Prefer a sandbox, disposable VM, or controlled lab.
 
 # API Security Testing Workflow
 
@@ -46,10 +29,6 @@ Use this workflow when:
 - Validating API authentication
 - Testing API rate limiting
 - Bug bounty API testing
-
-## Scope and evidence
-
-Select approved phases and test accounts; do not dispatch every listed skill automatically. Use owned fixtures for destructive methods, injections, brute-force, resource exhaustion and deep/complex GraphQL requests. Define request, concurrency, byte and duration limits, stop conditions and cleanup before testing. Keep third-party systems and real customer data out of tests. Public schemas, missing headers and an HTTP success response alone do not prove an authorization flaw or exploitable limit bypass. Record untested endpoints and observed impact instead of checking “all endpoints tested” by assumption.
 
 ## Workflow Phases
 
@@ -197,9 +176,4 @@ Use @api-security-best-practices to audit API error handling
 
 - `security-audit` - Security auditing
 - `web-security-testing` - Web security
-- `api-design-principles` - API contract design
-
-## Limitations
-- Use this skill only when the task clearly matches the scope described above.
-- Do not treat the output as a substitute for environment-specific validation, testing, or expert review.
-- Stop and ask for clarification if required inputs, permissions, safety boundaries, or success criteria are missing.
+- `api-development` - API development

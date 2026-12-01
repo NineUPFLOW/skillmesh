@@ -1,16 +1,22 @@
 {
   "id": "github",
   "origin": "upstream",
-  "source_id": "agentic-awesome-skills",
-  "source": "sickn33/agentic-awesome-skills",
+  "source_id": "openhands",
+  "source": "OpenHands/extensions",
   "source_path": "skills/github/SKILL.md",
-  "source_commit": "dcf0f610a4f4dbba623a580df45b4373b7d14e71",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/github",
+  "source_commit": "8a97e9b908611c9f79ff150ff5ff7a3951602908",
+  "source_url": "https://github.com/OpenHands/extensions/tree/8a97e9b908611c9f79ff150ff5ff7a3951602908/skills/github",
   "license": "MIT",
-  "attribution": "sickn33 / AAS contributors",
-  "tier": "bulk",
+  "attribution": "OpenHands",
+  "tier": "core",
   "upstream_name": "github",
-  "digest": "6149fb4cf53c74696f68e5982baea6e4172be8b69c65906da347027bf26226c9",
-  "support_files": [],
-  "synced_at": "2026-12-01T11:21:44Z"
+  "digest": "5206d60f54a453b42e22f2a2f544e8dba56128e45d831d69834f437718d05f74",
+  "support_files": [
+    ".plugin/plugin.json",
+    "README.md",
+    "references/windows.md",
+    "scripts/agent_conversation.py",
+    "scripts/github_client.py"
+  ],
+  "synced_at": "2026-12-01T11:25:07Z"
 }

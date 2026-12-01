@@ -2,19 +2,17 @@
 name: react-ui-patterns
 description: Modern React UI patterns for loading states, error handling, and data fetching. Use when building UI components, handling async data, or managing UI states.
 license: MIT
-risk: critical
-date_added: 2026-02-27
 metadata:
   origin: upstream
-  source: sickn33/agentic-awesome-skills
-  source_path: skills/react-ui-patterns/SKILL.md
-  source_commit: dcf0f610a4f4dbba623a580df45b4373b7d14e71
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/react-ui-patterns"
+  source: davila7/claude-code-templates
+  source_path: cli-tool/components/skills/development/react-ui-patterns/SKILL.md
+  source_commit: c7f288da88abab61042c9f583fb232f039dca877
+  source_url: "https://github.com/davila7/claude-code-templates/tree/c7f288da88abab61042c9f583fb232f039dca877/cli-tool/components/skills/development/react-ui-patterns"
   upstream_name: react-ui-patterns
   upstream_license: MIT
-  attribution: sickn33 / AAS contributors
-  tier: bulk
-  synced_at: "2026-12-01T11:21:40Z"
+  attribution: davila7
+  tier: community
+  synced_at: "2026-12-01T11:26:43Z"
 ---
 
 # React UI Patterns
@@ -35,7 +33,7 @@ metadata:
 
 ```typescript
 // CORRECT - Only show loading when no data exists
-const { data, loading, error, refetch } = useGetItemsQuery();
+const { data, loading, error } = useGetItemsQuery();
 
 if (error) return <ErrorState error={error} onRetry={refetch} />;
 if (loading && !data) return <LoadingState />;
@@ -123,7 +121,7 @@ const ErrorState = ({ error, onRetry, title }: ErrorStateProps) => (
   <div className="error-state">
     <Icon name="exclamation-circle" />
     <h3>{title ?? 'Something went wrong'}</h3>
-    <p>Unable to load this content. Try again if the problem persists.</p>
+    <p>{error.message}</p>
     {onRetry && (
       <Button onClick={onRetry}>Try Again</Button>
     )}
@@ -212,8 +210,7 @@ const MyForm = () => {
     onError: handleError,
   });
 
-  const handleSubmit = async (event: React.FormEvent) => {
-    event.preventDefault();
+  const handleSubmit = async () => {
     if (!isValid) {
       toast.error({ title: 'Please fix errors' });
       return;
@@ -222,7 +219,7 @@ const MyForm = () => {
   };
 
   return (
-    <form onSubmit={handleSubmit}>
+    <form>
       <Input
         value={values.name}
         onChange={handleChange('name')}
@@ -230,6 +227,7 @@ const MyForm = () => {
       />
       <Button
         type="submit"
+        onClick={handleSubmit}
         disabled={!isValid || loading}
         isLoading={loading}
       >
@@ -301,11 +299,3 @@ Before completing any UI component:
 - **graphql-schema**: Use mutation patterns with proper error handling
 - **testing-patterns**: Test all UI states (loading, error, empty, success)
 - **formik-patterns**: Apply form submission patterns
-
-## When to Use
-This skill is applicable to execute the workflow or actions described in the overview.
-
-## Limitations
-- Use this skill only when the task clearly matches the scope described above.
-- Do not treat the output as a substitute for environment-specific validation, testing, or expert review.
-- Stop and ask for clarification if required inputs, permissions, safety boundaries, or success criteria are missing.

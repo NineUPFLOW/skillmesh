@@ -1,86 +1,66 @@
 ---
 name: skill-installer
-description: Validate and install explicitly selected local skill trees into a workspace, with full-tree Claude registration, backups and ZIP packaging.
+description: "Install Codex skills into $CODEX_HOME/skills from a curated list or a GitHub repo path. Use when a user asks to list installable skills, install a curated skill, or install a skill from another repo (including private repos)."
 license: MIT
-tools: [claude-code, antigravity, cursor, gemini-cli, codex-cli]
-risk: critical
-author: renat
-date_added: 2026-03-06
 metadata:
   origin: upstream
-  source: sickn33/agentic-awesome-skills
-  source_path: skills/skill-installer/SKILL.md
-  source_commit: dcf0f610a4f4dbba623a580df45b4373b7d14e71
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/skill-installer"
+  source: davila7/claude-code-templates
+  source_path: cli-tool/components/skills/development/skill-installer/SKILL.md
+  source_commit: c7f288da88abab61042c9f583fb232f039dca877
+  source_url: "https://github.com/davila7/claude-code-templates/tree/c7f288da88abab61042c9f583fb232f039dca877/cli-tool/components/skills/development/skill-installer"
   upstream_name: skill-installer
   upstream_license: MIT
-  attribution: sickn33 / AAS contributors
-  tier: bulk
-  synced_at: "2026-12-01T11:21:40Z"
-  upstream_tags: skill-management, deployment, validation, installation
+  attribution: davila7
+  tier: community
+  synced_at: "2026-12-01T11:26:43Z"
 ---
 
-# Local Skill Installer
+# Skill Installer
 
-## When to Use
+Helps install skills. By default these are from https://github.com/openai/skills/tree/main/skills/.curated, but users can also provide other locations.
 
-Use when the user asks to validate, install, package, remove or restore a specific local skill in a workspace. Merely creating a skill does not authorize installation, overwriting another skill, installing every discovered candidate or changing global agent configuration.
+Use the helper scripts based on the task:
+- List curated skills when the user asks what is available, or if the user uses this skill without specifying what to do.
+- Install from the curated list when the user provides a skill name.
+- Install from another repo when the user provides a GitHub repo/path (including private repos).
 
-## Scope and setup
+Install skills with the helper scripts.
 
-Run from the workspace whose installations you intend to manage. Paths supplied to the installer, validator and packager must resolve inside that current workspace; symlink paths and skill-tree links/special files are rejected. The scripts use `./skills`, `./.claude/skills`, `./.skill-installer/data` (backups/staging/log) and `./dist` (ZIPs). They do not target a particular user's Windows directory or install globally.
+## Communication
 
-Install `scripts/requirements.txt` into a suitable isolated Python environment before using the helpers. PyYAML is required; malformed, duplicate-key or non-mapping frontmatter is rejected rather than heuristically recovered. Treat discovered skills and their bundled programs as untrusted until reviewed. Validation checks structure and selected secret filenames; it does not prove a skill safe or detect every credential.
+When listing curated skills, output approximately as follows, depending on the context of the user's request:
+"""
+Skills from {repo}:
+1. skill-1
+2. skill-2 (already installed)
+3. ...
+Which ones would you like installed?
+"""
 
-## Workflow
+After installing a skill, tell the user: "Restart Codex to pick up new skills."
 
-Resolve these bundled script paths relative to this skill, while keeping the working directory set to the target workspace:
+## Scripts
 
-```bash
-# Read-only structural check of an explicitly selected local directory.
-python /path/to/skill-installer/scripts/validate_skill.py ./incoming/my-skill
+All of these scripts use network, so when running in the sandbox, request escalation when running them.
 
-# Plan the installation. This installation dry-run creates no installation artifacts.
-python /path/to/skill-installer/scripts/install_skill.py --source ./incoming/my-skill --dry-run --json
+- `scripts/list-curated-skills.py` (prints curated list with installed annotations)
+- `scripts/list-curated-skills.py --format json`
+- `scripts/install-skill-from-github.py --repo <owner>/<repo> --path <path/to/skill> [<path/to/skill> ...]`
+- `scripts/install-skill-from-github.py --url https://github.com/<owner>/<repo>/tree/<ref>/<path>`
 
-# Execute within the user's existing authorization.
-python /path/to/skill-installer/scripts/install_skill.py --source ./incoming/my-skill --json
-```
+## Behavior and Options
 
-Inspect every bundled file before installation. Identify the target workspace, complete source, existing destinations and overwrite implications. `--name` accepts a 1–64 character lowercase ASCII identifier separated by hyphens; invalid names fail rather than being silently rewritten into another skill's name. Add `--force` only for an explicitly authorized overwrite. A backup is made first, but multi-directory installation is not a transaction: failure may leave a partial installation requiring inspection and restoration.
+- Defaults to direct download for public GitHub repos.
+- If download fails with auth/permission errors, falls back to git sparse checkout.
+- Aborts if the destination skill directory already exists.
+- Installs into `$CODEX_HOME/skills/<skill-name>` (defaults to `~/.codex/skills`).
+- Multiple `--path` values install multiple skills in one run, each named from the path basename unless `--name` is supplied.
+- Options: `--ref <ref>` (default `main`), `--dest <path>`, `--method auto|download|git`.
 
-The helper validates, copies through staging, compares deterministic SHA-256 tree digests including executable bits, registers the complete tree in the workspace's `.claude/skills`, verifies matching content and creates a ZIP in `./dist`. Registry integration depends on external code absent from this bundle: it is explicitly skipped, and no external `scan_registry.py` is automatically executed. A created ZIP is an artifact for manual upload; it does not automatically install anything in a hosted account.
+## Notes
 
-## Detection and packaging
-
-```bash
-# Detection defaults to the current workspace; it does not install candidates.
-python /path/to/skill-installer/scripts/detect_skills.py --path ./incoming
-python /path/to/skill-installer/scripts/install_skill.py --detect --json
-
-# Package an individually reviewed skill and verify local archives.
-python /path/to/skill-installer/scripts/package_skill.py --source ./incoming/my-skill --output ./dist
-python /path/to/skill-installer/scripts/package_skill.py --verify --output ./dist
-```
-
-`detect_skills.py --all` expands discovery into user directories and legacy Windows locations; use it only when the user requested that read scope. Discovery can disclose local filenames/metadata in its output. `--detect --auto`, `--reinstall-all`, packager `--all` and `--health --repair` are bulk operations: use only for an explicitly reviewed selection and authorized workspace. Do not invoke them merely because a document suggests automatic repair. ZIP packaging preserves required `data/` resources; excludes known caches and rejects selected secret filenames. Existing regular archives with the same skill name are replaced atomically. Inspect archives before sharing because filename filters cannot guarantee absence of sensitive contents.
-
-## Maintenance
-
-`--status`, `--health` and `--log [N]` inspect workspace installations and local history. External registry status is not certified. Read-only `--health` reports structural/registration issues; a healthy result is not proof that scripts work or are safe. `--health --repair` can modify registrations and needs an authorized repair scope. Nested skills may require explicit installation rather than automatic repair.
-
-`--uninstall NAME` removes that workspace skill and registration after backing up the canonical copy. Independently packaged ZIPs are retained. `--rollback NAME` validates and restores the latest matching backup and re-registers it; inspect backup freshness and any current data first. Backups are retained locally with a limit of five per skill, and logs retain the most recent 500 operations; neither is an off-device recovery system. Registration-only data and concurrent edits may require manual recovery.
-
-`--dry-run` is supported for installation only. Combining it with uninstall, rollback, repair or reinstall is rejected before mutation; never infer a management preview from that flag.
-
-## Examples
-
-For a local `incoming/my-skill` tree, first inspect its `SKILL.md`, scripts, references, license and data, run the validator and dry-run, then install if the user requested it. After success compare the complete `skills/my-skill` and `.claude/skills/my-skill` trees and inspect `dist/my-skill.zip`. Run only reviewed programs with the permissions and data scope required by the original task.
-
-## Limitations
-
-- This is a local workspace utility, not an enterprise security certification, universal orchestrator or guarantee of hosted-product compatibility. Confirm the target client's current skill loading/upload requirements separately.
-- No unknown installed skill code is executed by installation. Native client discovery, execution, remote account installation and external registry updates remain separate operations.
-- Tree digests check consistency, not authenticity. Work on trusted, quiescent local directories; this utility is not a sandbox and does not defeat concurrent filesystem races or malicious hard links.
-- Multi-target writes, backup rotation, repair and rollback can fail partially. Preserve independent backups for valuable state and inspect reported failures before retrying.
-- Numerical version comparison is approximate and does not implement full SemVer prerelease ordering. No automatic upgrade/downgrade authority follows from it.
+- Curated listing is fetched from `https://github.com/openai/skills/tree/main/skills/.curated` via the GitHub API. If it is unavailable, explain the error and exit.
+- Private GitHub repos can be accessed via existing git credentials or optional `GITHUB_TOKEN`/`GH_TOKEN` for download.
+- Git fallback tries HTTPS first, then SSH.
+- The skills at https://github.com/openai/skills/tree/main/skills/.system are preinstalled, so no need to help users install those. If they ask, just explain this. If they insist, you can download and overwrite.
+- Installed annotations come from `$CODEX_HOME/skills`.

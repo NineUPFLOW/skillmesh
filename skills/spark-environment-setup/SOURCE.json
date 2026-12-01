@@ -10,10 +10,10 @@
   "attribution": "wshobson",
   "tier": "core",
   "upstream_name": "spark-environment-setup",
-  "digest": "f2f2f9924edce115efce1bf0053327aa36e72c794ffa35a4afd2e1c5bf3a5a3e",
+  "digest": "332e339c747297b73b3bb2341eba51348a955654280d05a0a604dd0b73170bef",
   "support_files": [
     "references/container-workflow.md",
     "references/stack-matrix.md"
   ],
-  "synced_at": "2026-12-01T08:41:34Z"
+  "synced_at": "2026-12-01T11:25:25Z"
 }

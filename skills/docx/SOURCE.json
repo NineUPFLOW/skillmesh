@@ -10,7 +10,7 @@
   "attribution": "Anthropic",
   "tier": "core",
   "upstream_name": "docx",
-  "digest": "5734e4cd9e8e1659dc9651ab216aebf8d72810e9f446ed6a283bb6fe5c3ac87a",
+  "digest": "c84a1a6c709632debf55b0929b8f44d233da7e7896b4f83d506f7f35a0db21f9",
   "support_files": [
     "LICENSE.txt",
     "scripts/__init__.py",
@@ -25,5 +25,5 @@
     "scripts/templates/commentsIds.xml",
     "scripts/templates/people.xml"
   ],
-  "synced_at": "2026-12-01T08:40:31Z"
+  "synced_at": "2026-12-01T11:25:05Z"
 }

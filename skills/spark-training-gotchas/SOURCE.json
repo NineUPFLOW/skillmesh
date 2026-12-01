@@ -10,10 +10,10 @@
   "attribution": "wshobson",
   "tier": "core",
   "upstream_name": "spark-training-gotchas",
-  "digest": "51acddc54b158238f106ce6c4b26e8ebbb20f6900ec4b7b238bead5185263ab4",
+  "digest": "809227ab3c94bfa864da9b7215b4db17585c89a4d9b9cfc2353f7c641d842ba1",
   "support_files": [
     "assets/preflight.sh",
     "references/gotcha-checks.md"
   ],
-  "synced_at": "2026-12-01T08:41:34Z"
+  "synced_at": "2026-12-01T11:25:26Z"
 }

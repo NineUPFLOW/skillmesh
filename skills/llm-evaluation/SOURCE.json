@@ -1,16 +1,18 @@
 {
   "id": "llm-evaluation",
   "origin": "upstream",
-  "source_id": "agentic-awesome-skills",
-  "source": "sickn33/agentic-awesome-skills",
-  "source_path": "skills/llm-evaluation/SKILL.md",
-  "source_commit": "dcf0f610a4f4dbba623a580df45b4373b7d14e71",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/llm-evaluation",
+  "source_id": "wshobson",
+  "source": "wshobson/agents",
+  "source_path": "plugins/llm-application-dev/skills/llm-evaluation/SKILL.md",
+  "source_commit": "c96b5f6552dba32e4492307493ee613581430715",
+  "source_url": "https://github.com/wshobson/agents/tree/c96b5f6552dba32e4492307493ee613581430715/plugins/llm-application-dev/skills/llm-evaluation",
   "license": "MIT",
-  "attribution": "sickn33 / AAS contributors",
-  "tier": "bulk",
+  "attribution": "wshobson",
+  "tier": "core",
   "upstream_name": "llm-evaluation",
-  "digest": "08562d4fc56985159fc38f8c983397cbbde71362faeaea101c650bd11d29eebb",
-  "support_files": [],
-  "synced_at": "2026-12-01T11:21:44Z"
+  "digest": "c881da9ca2d1d8e4baec52a72bb4cea6381ee5ea675bfcab4c0532a91039a8ce",
+  "support_files": [
+    "references/details.md"
+  ],
+  "synced_at": "2026-12-01T11:25:13Z"
 }

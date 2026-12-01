@@ -1,27 +1,25 @@
 ---
 name: nodejs-backend-patterns
-description: Comprehensive guidance for building scalable, maintainable, and production-ready Node.js backend applications with modern frameworks, architectural patterns, and best practices.
+description: Build production-ready Node.js backend services with Express/Fastify, implementing middleware patterns, error handling, authentication, database integration, and API design best practices. Use when creating Node.js servers, REST APIs, GraphQL backends, or microservices architectures.
 license: MIT
-risk: safe
-date_added: 2026-02-27
 metadata:
   origin: upstream
-  source: sickn33/agentic-awesome-skills
-  source_path: skills/nodejs-backend-patterns/SKILL.md
-  source_commit: dcf0f610a4f4dbba623a580df45b4373b7d14e71
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/nodejs-backend-patterns"
+  source: wshobson/agents
+  source_path: plugins/javascript-typescript/skills/nodejs-backend-patterns/SKILL.md
+  source_commit: c96b5f6552dba32e4492307493ee613581430715
+  source_url: "https://github.com/wshobson/agents/tree/c96b5f6552dba32e4492307493ee613581430715/plugins/javascript-typescript/skills/nodejs-backend-patterns"
   upstream_name: nodejs-backend-patterns
   upstream_license: MIT
-  attribution: sickn33 / AAS contributors
-  tier: bulk
-  synced_at: "2026-12-01T11:21:40Z"
+  attribution: wshobson
+  tier: core
+  synced_at: "2026-12-01T11:24:56Z"
 ---
 
 # Node.js Backend Patterns
 
 Comprehensive guidance for building scalable, maintainable, and production-ready Node.js backend applications with modern frameworks, architectural patterns, and best practices.
 
-## Use this skill when
+## When to Use This Skill
 
 - Building REST APIs or GraphQL servers
 - Creating microservices with Node.js
@@ -32,23 +30,28 @@ Comprehensive guidance for building scalable, maintainable, and production-ready
 - Building real-time applications with WebSockets
 - Implementing background job processing
 
-## Do not use this skill when
+## Detailed patterns and worked examples
 
-- The task is unrelated to node.js backend patterns
-- You need a different domain or tool outside this scope
+Detailed pattern documentation lives in `references/details.md`. Read that file when the navigation tier above is insufficient.
 
-## Instructions
+## Best Practices
 
-- Clarify goals, constraints, and required inputs.
-- Apply relevant best practices and validate outcomes.
-- Provide actionable steps and verification.
-- If detailed examples are required, open `resources/implementation-playbook.md`.
+1. **Use TypeScript**: Type safety prevents runtime errors
+2. **Implement proper error handling**: Use custom error classes
+3. **Validate input**: Use libraries like Zod or Joi
+4. **Use environment variables**: Never hardcode secrets
+5. **Implement logging**: Use structured logging (Pino, Winston)
+6. **Add rate limiting**: Prevent abuse
+7. **Use HTTPS**: Always in production
+8. **Implement CORS properly**: Don't use `*` in production
+9. **Use dependency injection**: Easier testing and maintenance
+10. **Write tests**: Unit, integration, and E2E tests
+11. **Handle graceful shutdown**: Clean up resources
+12. **Use connection pooling**: For databases
+13. **Implement health checks**: For monitoring
+14. **Use compression**: Reduce response size
+15. **Monitor performance**: Use APM tools
 
-## Resources
+## Testing Patterns
 
-- `resources/implementation-playbook.md` for detailed patterns and examples.
-
-## Limitations
-- Use this skill only when the task clearly matches the scope described above.
-- Do not treat the output as a substitute for environment-specific validation, testing, or expert review.
-- Stop and ask for clarification if required inputs, permissions, safety boundaries, or success criteria are missing.
+See `javascript-testing-patterns` skill for comprehensive testing guidance.

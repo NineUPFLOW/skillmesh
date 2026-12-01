@@ -10,7 +10,7 @@
   "attribution": "OpenHands",
   "tier": "core",
   "upstream_name": "cortex-training-rl",
-  "digest": "3b12adf15992a65de9f33a0748cf00d0103df9eaf5cbfafab9722ec1e6760f36",
+  "digest": "f35c47d40766f918f31deeb1effee9ad9b2eb540620d8793858d769de7201313",
   "support_files": [
     ".plugin/plugin.json",
     "README.md",
@@ -18,5 +18,5 @@
     "references/monitoring.md",
     "references/troubleshooting.md"
   ],
-  "synced_at": "2026-12-01T08:40:29Z"
+  "synced_at": "2026-12-01T11:25:02Z"
 }

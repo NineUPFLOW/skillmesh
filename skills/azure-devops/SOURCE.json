@@ -1,16 +1,19 @@
 {
   "id": "azure-devops",
   "origin": "upstream",
-  "source_id": "agentic-awesome-skills",
-  "source": "sickn33/agentic-awesome-skills",
+  "source_id": "openhands",
+  "source": "OpenHands/extensions",
   "source_path": "skills/azure-devops/SKILL.md",
-  "source_commit": "dcf0f610a4f4dbba623a580df45b4373b7d14e71",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/azure-devops",
+  "source_commit": "8a97e9b908611c9f79ff150ff5ff7a3951602908",
+  "source_url": "https://github.com/OpenHands/extensions/tree/8a97e9b908611c9f79ff150ff5ff7a3951602908/skills/azure-devops",
   "license": "MIT",
-  "attribution": "sickn33 / AAS contributors",
-  "tier": "bulk",
+  "attribution": "OpenHands",
+  "tier": "core",
   "upstream_name": "azure-devops",
-  "digest": "88c7609d91123f26fc52405ebe2dae5bc65a79f987c365df200242f91640f1f9",
-  "support_files": [],
-  "synced_at": "2026-12-01T11:21:44Z"
+  "digest": "164743dca7263551f39ee1b6b7bd38d23756bc97b92861ff70fcdd8e35cf797a",
+  "support_files": [
+    ".plugin/plugin.json",
+    "README.md"
+  ],
+  "synced_at": "2026-12-01T11:24:59Z"
 }

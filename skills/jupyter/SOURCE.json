@@ -10,10 +10,10 @@
   "attribution": "OpenHands",
   "tier": "core",
   "upstream_name": "jupyter",
-  "digest": "3b4cef9590e83ff7de12e7cb345f41885b0bcd6739200e97754f5fa94e2f7280",
+  "digest": "a2baacf09f9af77d5946990196b81f38199076d4ae6be7f1ab82b86d73dbbb01",
   "support_files": [
     ".plugin/plugin.json",
     "README.md"
   ],
-  "synced_at": "2026-12-01T08:41:22Z"
+  "synced_at": "2026-12-01T11:25:12Z"
 }

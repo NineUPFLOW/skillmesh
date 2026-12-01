@@ -10,7 +10,7 @@
   "attribution": "OpenHands",
   "tier": "core",
   "upstream_name": "github-agents-md-maintainer",
-  "digest": "9106d4342fb59ae475f526ced0cfab7a113dddb1fef4fdecd40746f5a49ebb69",
+  "digest": "e29b9c68628eb20f88989b8ff479312d6a7f6da4951443136785a018fe6245fa",
   "support_files": [
     ".plugin/plugin.json",
     "README.md",
@@ -19,5 +19,5 @@
     "scripts/github_client.py",
     "scripts/main.py"
   ],
-  "synced_at": "2026-12-01T08:41:19Z"
+  "synced_at": "2026-12-01T11:25:08Z"
 }

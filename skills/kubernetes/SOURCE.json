@@ -10,11 +10,11 @@
   "attribution": "OpenHands",
   "tier": "core",
   "upstream_name": "kubernetes",
-  "digest": "61527947f91f0dcb6699342d717800554d732c83ad347f86173733fa53f6ac77",
+  "digest": "7e54cf2184e1705231e58914ec66c9415f25a84fc8fb2ef7f8f2f0c6202be50d",
   "support_files": [
     ".plugin/plugin.json",
     "README.md",
     "references/windows.md"
   ],
-  "synced_at": "2026-12-01T08:41:22Z"
+  "synced_at": "2026-12-01T11:25:12Z"
 }

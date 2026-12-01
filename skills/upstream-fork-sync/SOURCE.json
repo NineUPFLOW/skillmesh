@@ -10,11 +10,11 @@
   "attribution": "OpenHands",
   "tier": "core",
   "upstream_name": "upstream-fork-sync",
-  "digest": "383c7d19ee7c541746b441a8a09efe2d818e07591fd20b4155658361331beedb",
+  "digest": "f7e22118a684a1b8b69bb67f4c687d4449ff9c639ecaad21b8bab6374720bf86",
   "support_files": [
     ".plugin/plugin.json",
     "README.md",
     "commands/upstream-fork-sync-setup.md"
   ],
-  "synced_at": "2026-12-01T08:41:38Z"
+  "synced_at": "2026-12-01T11:25:29Z"
 }

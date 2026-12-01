@@ -1,54 +1,29 @@
 ---
 name: cost-optimization
-description: Strategies and patterns for optimizing cloud costs across AWS, Azure, and GCP.
+description: Optimize cloud costs across AWS, Azure, GCP, and OCI through resource rightsizing, tagging strategies, reserved instances, and spending analysis. Use when reducing cloud expenses, analyzing infrastructure costs, or implementing cost governance policies.
 license: MIT
-risk: critical
-date_added: 2026-02-27
 metadata:
   origin: upstream
-  source: sickn33/agentic-awesome-skills
-  source_path: skills/cost-optimization/SKILL.md
-  source_commit: dcf0f610a4f4dbba623a580df45b4373b7d14e71
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/cost-optimization"
+  source: wshobson/agents
+  source_path: plugins/cloud-infrastructure/skills/cost-optimization/SKILL.md
+  source_commit: c96b5f6552dba32e4492307493ee613581430715
+  source_url: "https://github.com/wshobson/agents/tree/c96b5f6552dba32e4492307493ee613581430715/plugins/cloud-infrastructure/skills/cost-optimization"
   upstream_name: cost-optimization
   upstream_license: MIT
-  attribution: sickn33 / AAS contributors
-  tier: bulk
-  synced_at: "2026-12-01T11:21:40Z"
+  attribution: wshobson
+  tier: core
+  synced_at: "2026-12-01T11:24:56Z"
 ---
-
-## Bundled upstream support
-
-Supporting files are included at skill-relative paths. See [UPSTREAM-NOTICE.md](UPSTREAM-NOTICE.md) for their pinned sources, licenses, hashes, and import changes.
-
-## Supporting material availability
-
-These paths remain unavailable in this catalog copy:
-
-- `<support-root>/assets/cost-analysis-template.xlsx`
-
-Do not invoke a step that requires one of these files. Obtain the original material and review its dependencies, license, and effects before use. Independent inline steps and the bundled helpers can proceed within the user’s authorized scope.
 
 # Cloud Cost Optimization
 
-Strategies and patterns for optimizing cloud costs across AWS, Azure, and GCP.
-
-## Do not use this skill when
-
-- The task is unrelated to cloud cost optimization
-- You need a different domain or tool outside this scope
-
-## Instructions
-
-- Clarify goals, constraints, and required inputs.
-- Apply relevant best practices and validate outcomes.
-- Provide actionable steps and verification.
+Strategies and patterns for optimizing cloud costs across AWS, Azure, GCP, and OCI.
 
 ## Purpose
 
 Implement systematic cost optimization strategies to reduce cloud spending while maintaining performance and reliability.
 
-## Use this skill when
+## When to Use
 
 - Reduce cloud spending
 - Right-size resources
@@ -56,31 +31,31 @@ Implement systematic cost optimization strategies to reduce cloud spending while
 - Optimize multi-cloud costs
 - Meet budget constraints
 
-## Evidence and irreversible commitments
-
-All discount percentages/terms and example instance sizes below are historical illustrations, not current quotes or workload recommendations. Verify provider/region/service eligibility and actual effective utilization before buying commitments; reservations/discount plans are financial commitments with changing exchange/cancellation rules. Use read-only billing/utilization first, compare equal workload/reliability windows and include egress, storage minimums, retrieval, taxes and idle costs. Deletion/lifecycle expiry, downsizing and alert subscriptions require exact-target authorization and tested recovery. Budget alerts are notifications, not a spending cap; serverless can retain baseline/storage/provisioned costs.
-
 ## Cost Optimization Framework
 
 ### 1. Visibility
+
 - Implement cost allocation tags
 - Use cloud cost management tools
 - Set up budget alerts
 - Create cost dashboards
 
 ### 2. Right-Sizing
+
 - Analyze resource utilization
 - Downsize over-provisioned resources
 - Use auto-scaling
 - Remove idle resources
 
 ### 3. Pricing Models
+
 - Use reserved capacity
 - Leverage spot/preemptible instances
 - Implement savings plans
 - Use committed use discounts
 
 ### 4. Architecture Optimization
+
 - Use managed services
 - Implement caching
 - Optimize data transfer
@@ -89,6 +64,7 @@ All discount percentages/terms and example instance sizes below are historical i
 ## AWS Cost Optimization
 
 ### Reserved Instances
+
 ```
 Savings: 30-72% vs On-Demand
 Term: 1 or 3 years
@@ -97,6 +73,7 @@ Flexibility: Standard or Convertible
 ```
 
 ### Savings Plans
+
 ```
 Compute Savings Plans: 66% savings
 EC2 Instance Savings Plans: 72% savings
@@ -105,6 +82,7 @@ Flexible across: Instance families, regions, OS
 ```
 
 ### Spot Instances
+
 ```
 Savings: Up to 90% vs On-Demand
 Best for: Batch jobs, CI/CD, stateless workloads
@@ -113,6 +91,7 @@ Strategy: Mix with On-Demand for resilience
 ```
 
 ### S3 Cost Optimization
+
 ```hcl
 resource "aws_s3_bucket_lifecycle_configuration" "example" {
   bucket = aws_s3_bucket.example.id
@@ -141,17 +120,20 @@ resource "aws_s3_bucket_lifecycle_configuration" "example" {
 ## Azure Cost Optimization
 
 ### Reserved VM Instances
+
 - 1 or 3 year terms
 - Up to 72% savings
 - Flexible sizing
 - Exchangeable
 
 ### Azure Hybrid Benefit
+
 - Use existing Windows Server licenses
 - Up to 80% savings with RI
 - Available for Windows and SQL Server
 
 ### Azure Advisor Recommendations
+
 - Right-size VMs
 - Delete unused resources
 - Use reserved capacity
@@ -160,25 +142,49 @@ resource "aws_s3_bucket_lifecycle_configuration" "example" {
 ## GCP Cost Optimization
 
 ### Committed Use Discounts
+
 - 1 or 3 year commitment
 - Up to 57% savings
 - Applies to vCPUs and memory
 - Resource-based or spend-based
 
 ### Sustained Use Discounts
+
 - Automatic discounts
 - Up to 30% for running instances
 - No commitment required
 - Applies to Compute Engine, GKE
 
 ### Preemptible VMs
+
 - Up to 80% savings
 - 24-hour maximum runtime
 - Best for batch workloads
 
+## OCI Cost Optimization
+
+### Flexible Shapes
+
+- Scale OCPUs and memory independently
+- Match instance sizing to workload demand
+- Reduce wasted capacity from fixed VM shapes
+
+### Commitments and Budgets
+
+- Use annual commitments for predictable spend
+- Set compartment-level budgets with alerts
+- Track monthly forecasts with OCI Cost Analysis
+
+### Preemptible Capacity
+
+- Use preemptible instances for batch and ephemeral workloads
+- Keep interruption-tolerant autoscaling groups
+- Mix with standard capacity for critical services
+
 ## Tagging Strategy
 
 ### AWS Tagging
+
 ```hcl
 locals {
   common_tags = {
@@ -208,6 +214,7 @@ resource "aws_instance" "example" {
 ## Cost Monitoring
 
 ### Budget Alerts
+
 ```hcl
 # AWS Budget
 resource "aws_budgets_budget" "monthly" {
@@ -229,19 +236,23 @@ resource "aws_budgets_budget" "monthly" {
 ```
 
 ### Cost Anomaly Detection
+
 - AWS Cost Anomaly Detection
 - Azure Cost Management alerts
 - GCP Budget alerts
+- OCI Budgets and Cost Analysis
 
 ## Architecture Patterns
 
 ### Pattern 1: Serverless First
+
 - Use Lambda/Functions for event-driven
 - Pay only for execution time
 - Auto-scaling included
 - No idle costs
 
 ### Pattern 2: Right-Sized Databases
+
 ```
 Development: t3.small RDS
 Staging: t3.large RDS
@@ -249,6 +260,7 @@ Production: r6g.2xlarge RDS with read replicas
 ```
 
 ### Pattern 3: Multi-Tier Storage
+
 ```
 Hot data: S3 Standard
 Warm data: S3 Standard-IA (30 days)
@@ -257,6 +269,7 @@ Archive: S3 Deep Archive (365 days)
 ```
 
 ### Pattern 4: Auto-Scaling
+
 ```hcl
 resource "aws_autoscaling_policy" "scale_up" {
   name                   = "scale-up"
@@ -302,19 +315,11 @@ resource "aws_cloudwatch_metric_alarm" "cpu_high" {
 - **AWS:** Cost Explorer, Cost Anomaly Detection, Compute Optimizer
 - **Azure:** Cost Management, Advisor
 - **GCP:** Cost Management, Recommender
+- **OCI:** Cost Analysis, Budgets, Cloud Advisor
 - **Multi-cloud:** CloudHealth, Cloudability, Kubecost
 
-## Reference Files
-
-- `references/tagging-standards.md` - Tagging conventions
-- `assets/cost-analysis-template.xlsx` - Cost analysis spreadsheet
 
 ## Related Skills
 
 - `terraform-module-library` - For resource provisioning
 - `multi-cloud-architecture` - For cloud selection
-
-## Limitations
-- Use this skill only when the task clearly matches the scope described above.
-- Do not treat the output as a substitute for environment-specific validation, testing, or expert review.
-- Stop and ask for clarification if required inputs, permissions, safety boundaries, or success criteria are missing.

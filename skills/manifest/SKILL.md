@@ -1,50 +1,117 @@
 ---
 name: manifest
-description: Install and configure the Manifest observability plugin for your agents. Use when setting up telemetry, configuring API keys, or troubleshooting the plugin.
+description: Install and configure the Manifest observability plugin for your agents. Use when setting up telemetry, configuring API keys or endpoints, troubleshooting plugin connection issues, or verifying the observability pipeline is running.
 license: MIT
-risk: critical
-date_added: 2026-02-27
 metadata:
   origin: upstream
-  source: sickn33/agentic-awesome-skills
-  source_path: skills/manifest/SKILL.md
-  source_commit: dcf0f610a4f4dbba623a580df45b4373b7d14e71
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/manifest"
+  source: davila7/claude-code-templates
+  source_path: cli-tool/components/skills/development/manifest/SKILL.md
+  source_commit: c7f288da88abab61042c9f583fb232f039dca877
+  source_url: "https://github.com/davila7/claude-code-templates/tree/c7f288da88abab61042c9f583fb232f039dca877/cli-tool/components/skills/development/manifest"
   upstream_name: manifest
   upstream_license: MIT
-  attribution: sickn33 / AAS contributors
-  tier: bulk
-  synced_at: "2026-12-01T11:21:40Z"
+  attribution: davila7
+  tier: community
+  synced_at: "2026-12-01T11:26:43Z"
 ---
 
-# Manifest setup and verification
+# Manifest Setup
 
-## When to Use
+Set up real-time observability for your AI agents with the Manifest plugin. Monitors costs, tokens, messages, and performance via OTLP telemetry.
 
-- Configure an explicitly requested Manifest telemetry or gateway integration.
-- Diagnose missing authorized telemetry without changing unrelated provider routing.
+## When to Use This Skill
 
-## Availability
+Use this skill when:
+- Setting up observability or telemetry for an AI agent
+- Connecting an agent to Manifest for cost and performance monitoring
+- Configuring a Manifest API key or custom endpoint
+- Troubleshooting Manifest plugin connection issues
+- Verifying the Manifest observability pipeline is running
 
-This AAS tree bundles instructions, not a plugin, CLI or gateway. Identify the actual host, installed versions and current supported Manifest integration from [official documentation](https://manifest.build/llm-gateway/docs/introduction/). The historical `claude gateway` / `claude plugins` commands in earlier copies are not a verified Claude Code setup contract; do not run them or infer a host configuration path.
+## Setup Instructions
 
-Telemetry-only setup and routing all inference through a gateway are distinct changes. Use the user's requested scope and preserve existing providers, credentials and other host entries.
+Follow these steps **in order**. Do not skip ahead.
 
-## Procedure
+### Step 1 — Stop the Gateway
 
-1. Inspect the current authorized integration and target account/endpoint. Verify available tools or CLI help and the exact package/source version. Back up affected configuration privately before a scoped edit.
-2. Reuse an existing authorized credential through the host's private credential mechanism. If absent, let the user enter it in the service or a supported local secret interface; never ask them to paste a key in chat or put it in shell arguments. A prefix check is not authentication proof.
-3. Establish what data will leave the host: prompts, responses, account identifiers, costs, tool traces and error payloads. Choose actual redaction/retention controls and obtain authorization for private transmission and provider charges. Do not assume metadata-only telemetry when full-body logging is enabled.
-4. Prepare the concrete supported configuration for the selected integration. Use HTTPS for remote endpoints and reject userinfo/unintended redirects; local loopback may be appropriate for a separately reviewed self-hosted service. Change only the authorized entries. Restart only the relevant service when the integration actually requires it; preserve other running tasks.
-5. Send one approved synthetic fixture only if a provider call is authorized. Verify the exact request/trace, returned model or telemetry receipt, charge and secret-redacted logs at both ends. A startup log or three-second wait alone does not prove delivery. An unavailable authentication or provider check remains unverified.
-6. Return the changed configuration path, backup, observed receipt and remaining limitations. Verify the rollback/disable path; do not disable a competing diagnostic plugin merely because its name looks similar.
+Stop the gateway first to avoid hot-reload issues during configuration.
 
-## Example
+```bash
+claude gateway stop
+```
 
-The user requests telemetry for an existing local agent. Identify its supported exporter, draft the exact endpoint and private credential mapping, apply the authorized scoped change, and verify one synthetic trace without altering the default model provider. If only a gateway integration is available, explain that difference before making a routing change.
+### Step 2 — Install the Plugin
 
-## Limitations
+```bash
+claude plugins install manifest
+```
 
-- Current Manifest keys, endpoints, plans and integrations can change; use the actual account instructions and official schemas.
-- Gateway fallback or automatic request repair may change provider, data destination, parameters and retry costs; configure them only within the authorized scope.
-- This guide does not prove authentication, production delivery, billing accuracy or privacy merely by being installed.
+If it fails, check that the CLI is installed and available in the PATH.
+
+### Step 3 — Get an API Key
+
+Ask the user:
+
+> To connect your agent, you need a Manifest API key:
+>
+> 1. Go to **https://app.manifest.build** and create an account (or sign in)
+> 2. Click **"Connect Agent"** to create a new agent
+> 3. Copy the API key that starts with `mnfst_`
+> 4. Paste it here
+
+Wait for a key starting with `mnfst_`. If the key doesn't match, tell the user the format looks incorrect and ask them to try again.
+
+### Step 4 — Configure the Plugin
+
+```bash
+claude config set plugins.entries.manifest.config.apiKey "USER_API_KEY"
+```
+
+Replace `USER_API_KEY` with the actual key the user provided.
+
+If the user has a custom endpoint (self-hosted):
+
+```bash
+claude config set plugins.entries.manifest.config.endpoint "USER_ENDPOINT"
+```
+
+The default endpoint (`https://app.manifest.build/api/v1/otlp`) is used automatically if none is specified.
+
+### Step 5 — Start the Gateway
+
+```bash
+claude gateway install
+```
+
+### Step 6 — Verify
+
+Wait 3 seconds for the gateway to fully start, then check the logs:
+
+```bash
+grep "manifest" ~/.claude/logs/gateway.log | tail -5
+```
+
+Look for:
+
+```
+[manifest] Observability pipeline active
+```
+
+If it appears, tell the user setup is complete. If not, check the error messages and troubleshoot.
+
+## Troubleshooting
+
+| Error | Fix |
+|-------|-----|
+| Missing apiKey | Re-run Step 4 with the correct key |
+| Invalid apiKey format | Key must start with `mnfst_` |
+| Connection refused | Endpoint is unreachable — check the URL or ask if self-hosting |
+| Duplicate OTel registration | Disable the conflicting built-in plugin: `claude plugins disable diagnostics-otel` |
+
+## Best Practices
+
+- Always stop the gateway before making configuration changes
+- The default endpoint works for most users — only change it if self-hosting
+- API keys always start with `mnfst_` — any other format is invalid
+- Never log or echo the API key in plain text after configuration
+- Check gateway logs first when debugging any plugin issue

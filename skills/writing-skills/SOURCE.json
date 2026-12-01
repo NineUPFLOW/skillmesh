@@ -1,16 +1,25 @@
 {
   "id": "writing-skills",
   "origin": "upstream",
-  "source_id": "agentic-awesome-skills",
-  "source": "sickn33/agentic-awesome-skills",
+  "source_id": "superpowers",
+  "source": "obra/superpowers",
   "source_path": "skills/writing-skills/SKILL.md",
-  "source_commit": "dcf0f610a4f4dbba623a580df45b4373b7d14e71",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/writing-skills",
+  "source_commit": "22f0b463e7a5e579904dd6211a520321035526f7",
+  "source_url": "https://github.com/obra/superpowers/tree/22f0b463e7a5e579904dd6211a520321035526f7/skills/writing-skills",
   "license": "MIT",
-  "attribution": "sickn33 / AAS contributors",
-  "tier": "bulk",
+  "attribution": "Jesse Vincent (obra)",
+  "tier": "core",
   "upstream_name": "writing-skills",
-  "digest": "7066c46d806dece16a823c88d007cd29d8e559fdeb772ffa35ef981928228150",
-  "support_files": [],
-  "synced_at": "2026-12-01T11:21:44Z"
+  "digest": "1ce40289e2e615d13a9b3094b1c27d735e0a02a5315ff25706890b7358bb8edd",
+  "support_files": [
+    "references/CLAUDE_MD_TESTING.md",
+    "references/anthropic-best-practices.md",
+    "references/bulletproofing.md",
+    "references/discovery.md",
+    "references/flowcharts.md",
+    "references/persuasion-principles.md",
+    "references/testing-skills-with-subagents.md",
+    "render-graphs.js"
+  ],
+  "synced_at": "2026-12-01T11:28:34Z"
 }

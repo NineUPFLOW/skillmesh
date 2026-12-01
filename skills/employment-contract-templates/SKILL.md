@@ -1,58 +1,76 @@
 ---
 name: employment-contract-templates
-description: Templates and patterns for creating draft employment documentation for jurisdiction-specific legal review including contracts, offer letters, and HR policies.
+description: Create employment contracts, offer letters, and HR policy documents following legal best practices. Use when drafting employment agreements, creating HR policies, or standardizing employment documentation.
 license: MIT
-risk: critical
-date_added: 2026-02-27
 metadata:
   origin: upstream
-  source: sickn33/agentic-awesome-skills
-  source_path: skills/employment-contract-templates/SKILL.md
-  source_commit: dcf0f610a4f4dbba623a580df45b4373b7d14e71
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/employment-contract-templates"
+  source: wshobson/agents
+  source_path: plugins/hr-legal-compliance/skills/employment-contract-templates/SKILL.md
+  source_commit: c96b5f6552dba32e4492307493ee613581430715
+  source_url: "https://github.com/wshobson/agents/tree/c96b5f6552dba32e4492307493ee613581430715/plugins/hr-legal-compliance/skills/employment-contract-templates"
   upstream_name: employment-contract-templates
   upstream_license: MIT
-  attribution: sickn33 / AAS contributors
-  tier: bulk
-  synced_at: "2026-12-01T11:21:40Z"
+  attribution: wshobson
+  tier: core
+  synced_at: "2026-12-01T11:24:56Z"
 ---
 
 # Employment Contract Templates
 
-Templates and patterns for creating draft employment documentation for jurisdiction-specific legal review including contracts, offer letters, and HR policies.
+Templates and patterns for creating legally sound employment documentation including contracts, offer letters, and HR policies.
 
-## Use this skill when
+## When to Use This Skill
 
 - Drafting employment contracts
 - Creating offer letters
 - Writing employee handbooks
 - Developing HR policies
 - Standardizing employment documentation
-- Preparing onboarding documentation
+- Onboarding documentation
 
-## Do not use this skill when
+## Core Concepts
 
-- You need jurisdiction-specific legal advice
-- The task requires licensed counsel review
-- The request is unrelated to employment documentation
+### 1. Employment Document Types
 
-## Instructions
+| Document                | Purpose                 | When Used     |
+| ----------------------- | ----------------------- | ------------- |
+| **Offer Letter**        | Initial job offer       | Pre-hire      |
+| **Employment Contract** | Formal agreement        | Hire          |
+| **Employee Handbook**   | Policies & procedures   | Onboarding    |
+| **NDA**                 | Confidentiality         | Before access |
+| **Non-Compete**         | Competition restriction | Hire/Exit     |
 
-- Confirm jurisdiction, employment type, and required clauses.
-- Choose a document template and tailor role-specific terms.
-- Validate compensation, benefits, and compliance requirements.
-- Add signature, confidentiality, and IP assignment terms as needed.
-- If detailed templates are required, open `resources/implementation-playbook.md`.
+### 2. Key Legal Considerations
 
-## Safety
+```
+Employment Relationship:
+├── At-Will vs. Contract
+├── Employee vs. Contractor
+├── Full-Time vs. Part-Time
+├── Exempt vs. Non-Exempt
+└── Jurisdiction-Specific Requirements
+```
 
-- These templates are not legal advice; consult qualified counsel before use.
+**DISCLAIMER: These templates are for informational purposes only and do not constitute legal advice. Consult with qualified legal counsel before using any employment documents.**
 
-## Resources
+## Templates and detailed worked examples
 
-- `resources/implementation-playbook.md` for detailed templates and checklists.
+Full template library and detailed worked examples live in `references/details.md`. Read that file when you need the concrete templates.
 
-## Limitations
-- Use this skill only when the task clearly matches the scope described above.
-- Do not treat the output as a substitute for environment-specific validation, testing, or expert review.
-- Stop and ask for clarification if required inputs, permissions, safety boundaries, or success criteria are missing.
+## Best Practices
+
+### Do's
+
+- **Consult legal counsel** - Employment law varies by jurisdiction
+- **Keep copies signed** - Document all agreements
+- **Update regularly** - Laws and policies change
+- **Be clear and specific** - Avoid ambiguity
+- **Train managers** - On policies and procedures
+
+### Don'ts
+
+- **Don't use generic templates** - Customize for your jurisdiction
+- **Don't make promises** - That could create implied contracts
+- **Don't discriminate** - In language or application
+- **Don't forget at-will language** - Where applicable
+- **Don't skip review** - Have legal counsel review all documents

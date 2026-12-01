@@ -10,11 +10,11 @@
   "attribution": "OpenHands",
   "tier": "core",
   "upstream_name": "research-brief",
-  "digest": "0e267a4bfa31fedfdfb52ddd4a223f782d2a8fe64ee67be1223376d5ad1a0840",
+  "digest": "9bcacd83d3013ff0b498d1f292fcfc878768d903d51fdf54b8be51976654f0dc",
   "support_files": [
     ".plugin/plugin.json",
     "README.md",
     "commands/research-brief-setup.md"
   ],
-  "synced_at": "2026-12-01T08:41:31Z"
+  "synced_at": "2026-12-01T11:25:22Z"
 }

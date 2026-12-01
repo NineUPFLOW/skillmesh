@@ -10,10 +10,10 @@
   "attribution": "OpenHands",
   "tier": "core",
   "upstream_name": "docker",
-  "digest": "ec2cb74d4c88bacc4d73bdabd82535fb0a4a9693c19aa98c5d9a0db5edd2f8d0",
+  "digest": "8523a58a177e14138a99a3f6631752891ff7992149719c3b0c924e791c521ac0",
   "support_files": [
     ".plugin/plugin.json",
     "README.md"
   ],
-  "synced_at": "2026-12-01T08:40:31Z"
+  "synced_at": "2026-12-01T11:25:05Z"
 }

@@ -10,12 +10,12 @@
   "attribution": "wshobson",
   "tier": "core",
   "upstream_name": "react-native-design",
-  "digest": "dd84b2728623d41fc95d60c5e5a6288d9a6f51420d8fe73d4d1cdaf4f260bc01",
+  "digest": "e253c361f019ca3821bc782ec7bffa3be29d14c402e7e93c110209173902bbc7",
   "support_files": [
     "references/details.md",
     "references/navigation-patterns.md",
     "references/reanimated-patterns.md",
     "references/styling-patterns.md"
   ],
-  "synced_at": "2026-12-01T08:41:31Z"
+  "synced_at": "2026-12-01T11:25:21Z"
 }

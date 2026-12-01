@@ -1,16 +1,18 @@
 {
   "id": "stripe-integration",
   "origin": "upstream",
-  "source_id": "agentic-awesome-skills",
-  "source": "sickn33/agentic-awesome-skills",
-  "source_path": "skills/stripe-integration/SKILL.md",
-  "source_commit": "dcf0f610a4f4dbba623a580df45b4373b7d14e71",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/stripe-integration",
+  "source_id": "wshobson",
+  "source": "wshobson/agents",
+  "source_path": "plugins/payment-processing/skills/stripe-integration/SKILL.md",
+  "source_commit": "c96b5f6552dba32e4492307493ee613581430715",
+  "source_url": "https://github.com/wshobson/agents/tree/c96b5f6552dba32e4492307493ee613581430715/plugins/payment-processing/skills/stripe-integration",
   "license": "MIT",
-  "attribution": "sickn33 / AAS contributors",
-  "tier": "bulk",
+  "attribution": "wshobson",
+  "tier": "core",
   "upstream_name": "stripe-integration",
-  "digest": "0ec2c1caaf513cb4e2dfe5e494af21c282debd7c0b70d061776347b51dd5193b",
-  "support_files": [],
-  "synced_at": "2026-12-01T11:21:44Z"
+  "digest": "71184c3240f4e95870b041ba52376031233125ac7fab838969c1ed02838eb8d1",
+  "support_files": [
+    "references/details.md"
+  ],
+  "synced_at": "2026-12-01T11:25:27Z"
 }

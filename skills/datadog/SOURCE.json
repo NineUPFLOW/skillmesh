@@ -1,16 +1,20 @@
 {
   "id": "datadog",
   "origin": "upstream",
-  "source_id": "agentic-awesome-skills",
-  "source": "sickn33/agentic-awesome-skills",
+  "source_id": "openhands",
+  "source": "OpenHands/extensions",
   "source_path": "skills/datadog/SKILL.md",
-  "source_commit": "dcf0f610a4f4dbba623a580df45b4373b7d14e71",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/datadog",
+  "source_commit": "8a97e9b908611c9f79ff150ff5ff7a3951602908",
+  "source_url": "https://github.com/OpenHands/extensions/tree/8a97e9b908611c9f79ff150ff5ff7a3951602908/skills/datadog",
   "license": "MIT",
-  "attribution": "sickn33 / AAS contributors",
-  "tier": "bulk",
+  "attribution": "OpenHands",
+  "tier": "core",
   "upstream_name": "datadog",
-  "digest": "639dafe1424a999d8fb8f13a4172c4d8f77e48720175a3e65e3921fa7bc5aa82",
-  "support_files": [],
-  "synced_at": "2026-12-01T11:21:44Z"
+  "digest": "4699e4c80c0d426bc576f8ab59d1102a5ba8ac8e87da2a0ef82dfd53387d116a",
+  "support_files": [
+    ".plugin/plugin.json",
+    "README.md",
+    "references/windows.md"
+  ],
+  "synced_at": "2026-12-01T11:25:03Z"
 }

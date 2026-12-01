@@ -2,19 +2,17 @@
 name: code-review-checklist
 description: Comprehensive checklist for conducting thorough code reviews covering functionality, security, performance, and maintainability
 license: MIT
-risk: critical
-date_added: 2026-02-27
 metadata:
   origin: upstream
-  source: sickn33/agentic-awesome-skills
-  source_path: skills/code-review-checklist/SKILL.md
-  source_commit: dcf0f610a4f4dbba623a580df45b4373b7d14e71
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/code-review-checklist"
+  source: davila7/claude-code-templates
+  source_path: cli-tool/components/skills/development/code-review-checklist/SKILL.md
+  source_commit: c7f288da88abab61042c9f583fb232f039dca877
+  source_url: "https://github.com/davila7/claude-code-templates/tree/c7f288da88abab61042c9f583fb232f039dca877/cli-tool/components/skills/development/code-review-checklist"
   upstream_name: code-review-checklist
   upstream_license: MIT
-  attribution: sickn33 / AAS contributors
-  tier: bulk
-  synced_at: "2026-12-01T11:21:40Z"
+  attribution: davila7
+  tier: community
+  synced_at: "2026-12-01T11:26:43Z"
 ---
 
 # Code Review Checklist
@@ -128,15 +126,14 @@ function createUser(email, password) {
 
 **✅ Good - Proper validation:**
 \`\`\`javascript
-async function createUser(email, password) {
+function createUser(email, password) {
   if (!email || !isValidEmail(email)) {
     throw new Error('Invalid email address');
   }
   if (!password || password.length < 8) {
     throw new Error('Password must be at least 8 characters');
   }
-  const passwordHash = await hashPassword(password); // configured password-hashing library
-  return db.users.create({ email, passwordHash });
+  return db.users.create({ email, password });
 }
 \`\`\`
 ```
@@ -189,7 +186,7 @@ db.query(query, [email]);
 
 **❌ Bad - Hardcoded secret:**
 \`\`\`javascript
-const leakedToken = '[redacted live key]';
+const API_KEY = 'sk_live_abc123xyz';
 \`\`\`
 
 **✅ Good - Environment variable:**
@@ -286,8 +283,6 @@ function processOrder(order) {
 }
 \`\`\`
 ```
-
-The “separated concerns” order example demonstrates structure only: real payment/inventory/email operations need awaited failures, idempotency and a transaction/outbox or compensation strategy. Validation alone does not secure password storage. A checklist records what was inspected, tested or unavailable; do not tick unobserved checks or treat scanner silence as proof of absence.
 
 ## Best Practices
 
@@ -459,8 +454,3 @@ This is great because [explain why]
 ---
 
 **Pro Tip:** Use a checklist template for every review to ensure consistency and thoroughness. Customize it for your team's specific needs!
-
-## Limitations
-- Use this skill only when the task clearly matches the scope described above.
-- Do not treat the output as a substitute for environment-specific validation, testing, or expert review.
-- Stop and ask for clarification if required inputs, permissions, safety boundaries, or success criteria are missing.

@@ -10,11 +10,11 @@
   "attribution": "OpenHands",
   "tier": "core",
   "upstream_name": "add-skill",
-  "digest": "fc9c8c08cf9231f9f269c0b23aaf3cb533a2bcd4c6485d1cfd2ef8b57abf2303",
+  "digest": "e116329183556699acaef594d7c4e512654dfec5530fe626409a7fea629ae7dc",
   "support_files": [
     ".plugin/plugin.json",
     "README.md",
     "scripts/fetch_skill.py"
   ],
-  "synced_at": "2026-12-01T08:40:23Z"
+  "synced_at": "2026-12-01T11:24:56Z"
 }

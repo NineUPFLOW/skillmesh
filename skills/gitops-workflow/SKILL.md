@@ -1,20 +1,18 @@
 ---
 name: gitops-workflow
-description: Complete guide to implementing GitOps workflows with ArgoCD and Flux for automated Kubernetes deployments.
+description: Implement GitOps workflows with ArgoCD and Flux for automated, declarative Kubernetes deployments with continuous reconciliation. Use when implementing GitOps practices, automating Kubernetes deployments, or setting up declarative infrastructure management.
 license: MIT
-risk: critical
-date_added: 2026-02-27
 metadata:
   origin: upstream
-  source: sickn33/agentic-awesome-skills
-  source_path: skills/gitops-workflow/SKILL.md
-  source_commit: dcf0f610a4f4dbba623a580df45b4373b7d14e71
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/gitops-workflow"
+  source: wshobson/agents
+  source_path: plugins/kubernetes-operations/skills/gitops-workflow/SKILL.md
+  source_commit: c96b5f6552dba32e4492307493ee613581430715
+  source_url: "https://github.com/wshobson/agents/tree/c96b5f6552dba32e4492307493ee613581430715/plugins/kubernetes-operations/skills/gitops-workflow"
   upstream_name: gitops-workflow
   upstream_license: MIT
-  attribution: sickn33 / AAS contributors
-  tier: bulk
-  synced_at: "2026-12-01T11:21:40Z"
+  attribution: wshobson
+  tier: core
+  synced_at: "2026-12-01T11:24:56Z"
 ---
 
 # GitOps Workflow
@@ -25,7 +23,7 @@ Complete guide to implementing GitOps workflows with ArgoCD and Flux for automat
 
 Implement declarative, Git-based continuous delivery for Kubernetes using ArgoCD or Flux CD, following OpenGitOps principles.
 
-## Use this skill when
+## When to Use This Skill
 
 - Set up GitOps for Kubernetes clusters
 - Automate application deployments from Git
@@ -33,25 +31,6 @@ Implement declarative, Git-based continuous delivery for Kubernetes using ArgoCD
 - Manage multi-cluster deployments
 - Configure automated sync policies
 - Set up secret management in GitOps
-
-## Do not use this skill when
-
-- You need a one-off manual deployment
-- You cannot manage cluster access or repo permissions
-- You are not deploying to Kubernetes
-
-## Instructions
-
-1. Define repo layout and desired-state conventions.
-2. Review an immutable, version-pinned ArgoCD or Flux installation and connect only authorized clusters.
-3. Configure sync policies, environments, and promotion flow.
-4. Validate rollbacks and secret handling.
-
-## Safety
-
-- Avoid auto-sync to production without approvals.
-- Keep secrets out of Git and use sealed or external secret managers.
-- Confirm kube context, namespace, affected resources and rollback before writes. Review downloaded manifests inertly and pin the reviewed commit/digest; never apply mutable remote YAML directly. Auto-sync, prune and force can delete/recreate resources. The snippets are separate illustrations, not a command sequence to execute in production.
 
 ## OpenGitOps Principles
 
@@ -69,9 +48,7 @@ Implement declarative, Git-based continuous delivery for Kubernetes using ArgoCD
 kubectl create namespace argocd
 
 # Install ArgoCD
-# Obtain the selected release manifest, review its complete content, then apply
-# the reviewed local file to the authorized context:
-kubectl apply -n argocd -f ./reviewed-argocd-install.yaml
+kubectl apply -n argocd -f https://raw.githubusercontent.com/argoproj/argo-cd/stable/manifests/install.yaml
 
 # Get admin password
 kubectl -n argocd get secret argocd-initial-admin-secret -o jsonpath="{.data.password}" | base64 -d
@@ -101,8 +78,6 @@ gitops-repo/
 
 ### 3. Create Application
 
-The following auto-sync/prune configuration is for an authorized non-production example. For production, omit automated sync until approval and promotion controls are established.
-
 ```yaml
 # argocd/applications/my-app.yaml
 apiVersion: argoproj.io/v1alpha1
@@ -124,7 +99,7 @@ spec:
       prune: true
       selfHeal: true
     syncOptions:
-    - CreateNamespace=true
+      - CreateNamespace=true
 ```
 
 ### 4. App of Apps Pattern
@@ -152,16 +127,13 @@ spec:
 
 ### 1. Installation
 
-```bash
-# Install Flux CLI
-brew install fluxcd/tap/flux
+The example uses Homebrew. For other systems, follow the
+[official Flux installation guide](https://fluxcd.io/flux/installation/).
 
-# Alternative: download the official installer, inspect it, then execute it
-tmpdir="$(mktemp -d)"
-trap 'rm -rf "$tmpdir"' EXIT
-curl -fsSLo "$tmpdir/flux-install.sh" https://fluxcd.io/install.sh
-cat "$tmpdir/flux-install.sh"  # review the full installer before sudo
-sudo bash "$tmpdir/flux-install.sh"
+```bash
+# Install the Flux CLI with Homebrew
+brew install fluxcd/tap/flux
+flux check --pre
 
 # Bootstrap Flux
 flux bootstrap github \
@@ -209,11 +181,12 @@ spec:
 ### Auto-Sync Configuration
 
 **ArgoCD:**
+
 ```yaml
 syncPolicy:
   automated:
-    prune: true      # Delete resources not in Git
-    selfHeal: true   # Reconcile manual changes
+    prune: true # Delete resources not in Git
+    selfHeal: true # Reconcile manual changes
     allowEmpty: false
   retry:
     limit: 5
@@ -224,6 +197,7 @@ syncPolicy:
 ```
 
 **Flux:**
+
 ```yaml
 spec:
   interval: 1m
@@ -248,11 +222,11 @@ spec:
   strategy:
     canary:
       steps:
-      - setWeight: 20
-      - pause: {duration: 1m}
-      - setWeight: 50
-      - pause: {duration: 2m}
-      - setWeight: 100
+        - setWeight: 20
+        - pause: { duration: 1m }
+        - setWeight: 50
+        - pause: { duration: 2m }
+        - setWeight: 100
 ```
 
 ### Blue-Green Deployment
@@ -282,9 +256,9 @@ spec:
   target:
     name: db-credentials
   data:
-  - secretKey: password
-    remoteRef:
-      key: prod/db/password
+    - secretKey: password
+      remoteRef:
+        key: prod/db/password
 ```
 
 ### Sealed Secrets
@@ -312,23 +286,20 @@ kubeseal --format yaml < secret.yaml > sealed-secret.yaml
 ## Troubleshooting
 
 **Sync failures:**
+
 ```bash
 argocd app get my-app
-# Inspect diff/health first; pruning is a separately authorized deletion action.
+argocd app sync my-app --prune
 ```
 
 **Out of sync status:**
+
 ```bash
 argocd app diff my-app
-# Force/replacement sync is not a routine fix; inspect the cause and disruption first.
+argocd app sync my-app --force
 ```
 
 ## Related Skills
 
 - `k8s-manifest-generator` - For creating manifests
 - `helm-chart-scaffolding` - For packaging applications
-
-## Limitations
-- Use this skill only when the task clearly matches the scope described above.
-- Do not treat the output as a substitute for environment-specific validation, testing, or expert review.
-- Stop and ask for clarification if required inputs, permissions, safety boundaries, or success criteria are missing.

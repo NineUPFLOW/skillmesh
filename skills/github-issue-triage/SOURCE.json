@@ -10,7 +10,7 @@
   "attribution": "OpenHands",
   "tier": "core",
   "upstream_name": "github-issue-triage",
-  "digest": "b83bed7535564227bbbb4801c9b3ae8e19f609f57526366a69c025e7a872df68",
+  "digest": "990f3667451de0ca579cb621fcfe683324efdae53d5c37d94d3f6bd94c5cadde",
   "support_files": [
     ".plugin/plugin.json",
     "README.md",
@@ -20,5 +20,5 @@
     "scripts/triage_publication.py",
     "scripts/worker.py"
   ],
-  "synced_at": "2026-12-01T08:41:19Z"
+  "synced_at": "2026-12-01T11:25:08Z"
 }

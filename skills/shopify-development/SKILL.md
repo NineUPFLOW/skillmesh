@@ -1,20 +1,18 @@
 ---
 name: shopify-development
-description: Build Shopify apps, extensions, themes using GraphQL Admin API, Shopify CLI, Polaris UI, and Liquid.
+description: "Build Shopify apps, extensions, themes using GraphQL Admin API, Shopify CLI, Polaris UI, and Liquid. TRIGGER: \"shopify\", \"shopify app\", \"checkout extension\", \"admin extension\", \"POS extension\", \"shopify theme\", \"liquid template\", \"polaris\", \"shopify graphql\", \"shopify webhook\", \"shopify billing\", \"app subscription\", \"metafields\", \"shopify functions"
 license: MIT
-risk: critical
-date_added: 2026-02-27
 metadata:
   origin: upstream
-  source: sickn33/agentic-awesome-skills
-  source_path: skills/shopify-development/SKILL.md
-  source_commit: dcf0f610a4f4dbba623a580df45b4373b7d14e71
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/shopify-development"
+  source: davila7/claude-code-templates
+  source_path: cli-tool/components/skills/web-development/shopify-development/SKILL.md
+  source_commit: c7f288da88abab61042c9f583fb232f039dca877
+  source_url: "https://github.com/davila7/claude-code-templates/tree/c7f288da88abab61042c9f583fb232f039dca877/cli-tool/components/skills/web-development/shopify-development"
   upstream_name: shopify-development
   upstream_license: MIT
-  attribution: sickn33 / AAS contributors
-  tier: bulk
-  synced_at: "2026-12-01T11:21:40Z"
+  attribution: davila7
+  tier: community
+  synced_at: "2026-12-01T11:26:44Z"
 ---
 
 # Shopify Development Skill
@@ -45,15 +43,6 @@ Use this skill when the user asks about:
 → Build **App + Theme Extension** combination
 
 ---
-
-## Execution and version boundaries
-
-Pin the CLI/API version. Examples are scaffolding sketches, not tested deployed
-apps. App deployment, theme uploads, fulfillment, billing and data exports require
-the authorized store, scope and intended effect. Do not retry an ambiguous mutation.
-The initializer emits partial configuration only, refuses existing project folders,
-and loads .env files only with `SHOPIFY_LOAD_ENV_FILES=1`. Prefer CLI-generated
-projects. Development tunnels expose endpoints externally; use test data.
 
 ## Shopify CLI Commands
 
@@ -111,7 +100,7 @@ Common scopes:
 
 ---
 
-## GraphQL patterns (example API 2026-01)
+## GraphQL Patterns (Validated against API 2026-01)
 
 ### Query Products
 
@@ -203,17 +192,9 @@ Variables example:
 
 ---
 
-## Checkout extension example (legacy React API)
-
-This React example targets an older extension API, not 2026-01. Generate a Preact
-extension with the pinned CLI for current APIs; do not mix React hooks/components
-with 2026-01 web components. Clear the gift attribute when unchecked and handle
-change failures before using this sketch.
-
-
+## Checkout Extension Example
 
 ```tsx
-import {useState, useEffect} from "react";
 import {
   reactExtension,
   BlockStack,
@@ -232,11 +213,11 @@ function GiftMessage() {
   const applyAttributeChange = useApplyAttributeChange();
 
   useEffect(() => {
-    if (true) { // Also clear a previously saved message when gift is unchecked
+    if (isGift && message) {
       applyAttributeChange({
         type: "updateAttribute",
         key: "gift_message",
-        value: isGift ? message : "",
+        value: message,
       });
     }
   }, [isGift, message]);
@@ -302,9 +283,10 @@ topics = ["products/update"]
 uri = "/webhooks/products"
 
 # GDPR mandatory webhooks (required for app approval)
-[[webhooks.subscriptions]]
-compliance_topics = ["customers/data_request", "customers/redact", "shop/redact"]
-uri = "/webhooks/privacy"
+[webhooks.privacy_compliance]
+customer_data_request_url = "/webhooks/gdpr/data-request"
+customer_deletion_url = "/webhooks/gdpr/customer-deletion"
+shop_deletion_url = "/webhooks/gdpr/shop-deletion"
 ```
 
 ---
@@ -332,7 +314,7 @@ uri = "/webhooks/privacy"
 - Cache API responses when data doesn't change frequently
 - Use lazy loading in extensions
 - Optimize images in themes using `img_url` filter
-- Monitor GraphQL query costs in the response extensions.cost object
+- Monitor GraphQL query costs via response headers
 
 ---
 
@@ -341,7 +323,7 @@ uri = "/webhooks/privacy"
 **IF you see rate limit errors:**
 → Implement exponential backoff retry logic
 → Switch to bulk operations for large datasets
-→ Inspect GraphQL extensions.cost.throttleStatus; the call-limit header is for REST
+→ Monitor `X-Shopify-Shop-Api-Call-Limit` header
 
 **IF authentication fails:**
 → Verify the access token is still valid
@@ -390,11 +372,3 @@ For detailed implementation guides, read these files:
 - Polaris Design System: https://polaris.shopify.com
 
 API Version: 2026-01 (quarterly releases, 12-month deprecation window)
-
-## When to Use
-This skill is applicable to execute the workflow or actions described in the overview.
-
-## Limitations
-- Use this skill only when the task clearly matches the scope described above.
-- Do not treat the output as a substitute for environment-specific validation, testing, or expert review.
-- Stop and ask for clarification if required inputs, permissions, safety boundaries, or success criteria are missing.

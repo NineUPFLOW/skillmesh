@@ -1,16 +1,16 @@
 {
   "id": "github-actions-templates",
   "origin": "upstream",
-  "source_id": "agentic-awesome-skills",
-  "source": "sickn33/agentic-awesome-skills",
-  "source_path": "skills/github-actions-templates/SKILL.md",
-  "source_commit": "dcf0f610a4f4dbba623a580df45b4373b7d14e71",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/github-actions-templates",
+  "source_id": "wshobson",
+  "source": "wshobson/agents",
+  "source_path": "plugins/cicd-automation/skills/github-actions-templates/SKILL.md",
+  "source_commit": "c96b5f6552dba32e4492307493ee613581430715",
+  "source_url": "https://github.com/wshobson/agents/tree/c96b5f6552dba32e4492307493ee613581430715/plugins/cicd-automation/skills/github-actions-templates",
   "license": "MIT",
-  "attribution": "sickn33 / AAS contributors",
-  "tier": "bulk",
+  "attribution": "wshobson",
+  "tier": "core",
   "upstream_name": "github-actions-templates",
-  "digest": "5d3e0cee1b64a30f93c291126ac6ac56c60d6692b0a244f2fce68f11368607bd",
+  "digest": "f9381e104451dd3fab24c1a836eced07ce2324a61d21a5e0a3ce1370ca0295d5",
   "support_files": [],
-  "synced_at": "2026-12-01T11:21:44Z"
+  "synced_at": "2026-12-01T11:25:07Z"
 }

@@ -14,7 +14,7 @@ metadata:
   upstream_license: MIT
   attribution: davila7
   tier: community
-  synced_at: "2026-12-01T08:36:23Z"
+  synced_at: "2026-12-01T11:26:43Z"
   upstream_tags: Prompt Engineering, Outlines, Structured Generation, JSON Schema, Pydantic, Local Models, Grammar-Based Generation, vLLM, Transformers, Type Safety
 ---
 

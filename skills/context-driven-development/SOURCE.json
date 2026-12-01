@@ -1,16 +1,19 @@
 {
   "id": "context-driven-development",
   "origin": "upstream",
-  "source_id": "agentic-awesome-skills",
-  "source": "sickn33/agentic-awesome-skills",
-  "source_path": "skills/context-driven-development/SKILL.md",
-  "source_commit": "dcf0f610a4f4dbba623a580df45b4373b7d14e71",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/context-driven-development",
+  "source_id": "wshobson",
+  "source": "wshobson/agents",
+  "source_path": "plugins/conductor/skills/context-driven-development/SKILL.md",
+  "source_commit": "c96b5f6552dba32e4492307493ee613581430715",
+  "source_url": "https://github.com/wshobson/agents/tree/c96b5f6552dba32e4492307493ee613581430715/plugins/conductor/skills/context-driven-development",
   "license": "MIT",
-  "attribution": "sickn33 / AAS contributors",
-  "tier": "bulk",
+  "attribution": "wshobson",
+  "tier": "core",
   "upstream_name": "context-driven-development",
-  "digest": "ae2983ae729ab1b06ccff56c8eeaafa1b9e3fae9b53fbc8d3e54f371f3140d76",
-  "support_files": [],
-  "synced_at": "2026-12-01T11:21:44Z"
+  "digest": "6c3ae627d82f6a3b43d24da3f8f1c0225f0e4483546a4fb9fcca40efa42f9fb4",
+  "support_files": [
+    "references/artifact-templates.md",
+    "references/details.md"
+  ],
+  "synced_at": "2026-12-01T11:25:02Z"
 }

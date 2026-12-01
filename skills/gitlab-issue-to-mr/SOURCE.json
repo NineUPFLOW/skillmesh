@@ -10,7 +10,7 @@
   "attribution": "OpenHands",
   "tier": "core",
   "upstream_name": "gitlab-issue-to-mr",
-  "digest": "01c7bb3a39f57c23cf446a561131a62e4062575ad65f55c34881cfc2dfff5225",
+  "digest": "f458747778decb35e4172d830a507e3d01fb47a5ec06d9aa6184056f027f0467",
   "support_files": [
     ".plugin/plugin.json",
     "README.md",
@@ -18,5 +18,5 @@
     "references/state-schema.md",
     "scripts/main.py"
   ],
-  "synced_at": "2026-12-01T08:41:20Z"
+  "synced_at": "2026-12-01T11:25:09Z"
 }

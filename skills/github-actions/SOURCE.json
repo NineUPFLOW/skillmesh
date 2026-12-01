@@ -1,16 +1,19 @@
 {
   "id": "github-actions",
   "origin": "upstream",
-  "source_id": "agentic-awesome-skills",
-  "source": "sickn33/agentic-awesome-skills",
+  "source_id": "openhands",
+  "source": "OpenHands/extensions",
   "source_path": "skills/github-actions/SKILL.md",
-  "source_commit": "dcf0f610a4f4dbba623a580df45b4373b7d14e71",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/github-actions",
+  "source_commit": "8a97e9b908611c9f79ff150ff5ff7a3951602908",
+  "source_url": "https://github.com/OpenHands/extensions/tree/8a97e9b908611c9f79ff150ff5ff7a3951602908/skills/github-actions",
   "license": "MIT",
-  "attribution": "sickn33 / AAS contributors",
-  "tier": "bulk",
+  "attribution": "OpenHands",
+  "tier": "core",
   "upstream_name": "github-actions",
-  "digest": "4e97240aef5494ca5be6648c5e6ab98fc364941b224e99b99fe333880ab2751e",
-  "support_files": [],
-  "synced_at": "2026-12-01T11:21:44Z"
+  "digest": "07855b5a7d1cee9cf32afb782b852b39e274d9230b3288a61db019ab56289851",
+  "support_files": [
+    ".plugin/plugin.json",
+    "README.md"
+  ],
+  "synced_at": "2026-12-01T11:25:07Z"
 }

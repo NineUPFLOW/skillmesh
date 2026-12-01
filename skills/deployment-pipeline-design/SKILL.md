@@ -1,290 +1,118 @@
 ---
 name: deployment-pipeline-design
-description: Architecture patterns for multi-stage CI/CD pipelines with approval gates and deployment strategies.
+description: Design multi-stage CI/CD pipelines with approval gates, security checks, and deployment orchestration. Use this skill when designing zero-downtime deployment pipelines, implementing canary rollout strategies, setting up multi-environment promotion workflows, or debugging failed deployment gates in CI/CD.
 license: MIT
-risk: critical
-date_added: 2026-02-27
 metadata:
   origin: upstream
-  source: sickn33/agentic-awesome-skills
-  source_path: skills/deployment-pipeline-design/SKILL.md
-  source_commit: dcf0f610a4f4dbba623a580df45b4373b7d14e71
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/deployment-pipeline-design"
+  source: wshobson/agents
+  source_path: plugins/cicd-automation/skills/deployment-pipeline-design/SKILL.md
+  source_commit: c96b5f6552dba32e4492307493ee613581430715
+  source_url: "https://github.com/wshobson/agents/tree/c96b5f6552dba32e4492307493ee613581430715/plugins/cicd-automation/skills/deployment-pipeline-design"
   upstream_name: deployment-pipeline-design
   upstream_license: MIT
-  attribution: sickn33 / AAS contributors
-  tier: bulk
-  synced_at: "2026-12-01T11:21:40Z"
+  attribution: wshobson
+  tier: core
+  synced_at: "2026-12-01T11:24:56Z"
 ---
 
 # Deployment Pipeline Design
 
-Architecture patterns for multi-stage CI/CD pipelines with approval gates and deployment strategies.
-
-## Do not use this skill when
-
-- The task is unrelated to deployment pipeline design
-- You need a different domain or tool outside this scope
-
-## Instructions
-
-- Clarify goals, constraints, and required inputs.
-- Apply relevant best practices and validate outcomes.
-- Provide actionable steps and verification.
+Architecture patterns for multi-stage CI/CD pipelines with approval gates, deployment strategies, and environment promotion workflows.
 
 ## Purpose
 
-Design robust, secure deployment pipelines that balance speed with safety through proper stage organization and approval workflows.
+Design robust, secure deployment pipelines that balance speed with safety through proper stage organization, automated quality gates, and progressive delivery strategies. This skill covers both the structural design of pipeline architecture and the operational patterns for reliable production deployments.
 
-## Use this skill when
+## Input / Output
 
-- Design CI/CD architecture
-- Implement deployment gates
-- Configure multi-environment pipelines
-- Establish deployment best practices
-- Implement progressive delivery
+### What You Provide
 
-## Pipeline Stages
+- **Application type**: Language/runtime, containerized or bare-metal, monolith or microservices
+- **Deployment target**: Kubernetes, ECS, VMs, serverless, or platform-as-a-service
+- **Environment topology**: Number of environments (dev/staging/prod), region layout, air-gap requirements
+- **Rollout requirements**: Acceptable downtime, rollback SLA, traffic splitting needs, canary vs blue-green preference
+- **Gate constraints**: Approval teams, required test coverage thresholds, compliance scans (SAST, DAST, SCA)
+- **Monitoring stack**: Prometheus, Datadog, CloudWatch, or other metrics sources used for automated promotion decisions
 
-### Standard Pipeline Flow
+### What This Skill Produces
 
-```
-┌─────────┐   ┌──────┐   ┌─────────┐   ┌────────┐   ┌──────────┐
-│  Build  │ → │ Test │ → │ Staging │ → │ Approve│ → │Production│
-└─────────┘   └──────┘   └─────────┘   └────────┘   └──────────┘
-```
+- **Pipeline configuration**: Stage definitions, job dependencies, parallelism, and caching strategy
+- **Deployment strategy**: Chosen rollout pattern with annotated configuration (canary weights, blue-green switchover, rolling parameters)
+- **Health check setup**: Shallow vs deep readiness probes, post-deployment smoke test scripts
+- **Gate definitions**: Automated metric thresholds and manual approval workflows
+- **Rollback plan**: Automated rollback triggers and manual runbook steps
 
-### Detailed Stage Breakdown
+## When to Use
 
-1. **Source** - Code checkout
-2. **Build** - Compile, package, containerize
-3. **Test** - Unit, integration, security scans
-4. **Staging Deploy** - Deploy to staging environment
-5. **Integration Tests** - E2E, smoke tests
-6. **Approval Gate** - Manual approval required
-7. **Production Deploy** - Canary, blue-green, rolling
-8. **Verification** - Health checks, monitoring
-9. **Rollback** - Automated rollback on failure
+- Design CI/CD architecture for a new service or platform migration
+- Implement deployment gates between environments
+- Configure multi-environment pipelines with mandatory security scanning
+- Establish progressive delivery with canary or blue-green strategies
+- Debug pipelines where stages succeed but production behavior is wrong
+- Reduce mean time to recovery by automating rollback on metric degradation
 
-## Approval Gate Patterns
+## Detailed patterns and worked examples
 
-### Pattern 1: Manual Approval
+Detailed pattern documentation lives in `references/details.md`. Read that file when the navigation tier above is insufficient.
 
-```yaml
-# GitHub Actions
-production-deploy:
-  needs: staging-deploy
-  environment:
-    name: production
-    url: https://app.example.com
-  runs-on: ubuntu-latest
-  steps:
-    - name: Deploy to production
-      run: |
-        # Deployment commands
-```
+## Troubleshooting
 
-### Pattern 2: Delayed Deployment
+### Health check passes in pipeline but service is unhealthy in production
+
+The pipeline health check is hitting a shallow `/ping` endpoint that returns 200 even when the database is unreachable. Use a deep readiness check that verifies actual dependencies (see Health Checks section above).
+
+### Canary deployment never promotes to 100%
+
+Argo Rollouts requires a valid `AnalysisTemplate` to auto-promote. If the Prometheus query returns no data (e.g., metric name changed), the analysis stays inconclusive and promotion stalls. Add `inconclusiveLimit` so the rollout fails fast rather than hanging:
 
 ```yaml
-# GitLab CI
-deploy:production:
-  stage: deploy
-  script:
-    - deploy.sh production
-  environment:
-    name: production
-  when: delayed
-  start_in: 30 minutes
-  only:
-    - main
-```
-
-### Pattern 3: Multi-Approver
-
-Configure the platform's actual protected-environment approval policy and verify who may approve or bypass it. For Azure, bind manual validation to the installed task version and its supported agentless job rather than placing it in an arbitrary deployment hook. Record required approvers and evidence; notifications alone are not approval.
-
-## Deployment Strategies
-
-### 1. Rolling Deployment
-
-```yaml
-apiVersion: apps/v1
-kind: Deployment
-metadata:
-  name: my-app
 spec:
-  replicas: 10
-  strategy:
-    type: RollingUpdate
-    rollingUpdate:
-      maxSurge: 2
-      maxUnavailable: 1
+  metrics:
+  - name: error-rate
+    failureCondition: "result[0] > 0.05"
+    inconclusiveLimit: 2   # fail after 2 inconclusive results, not hang indefinitely
+    provider:
+      prometheus:
+        query: |
+          sum(rate(http_requests_total{status=~"5.."}[2m]))
+          / sum(rate(http_requests_total[2m]))
 ```
 
-**Characteristics:**
-- Gradual rollout
-- Availability depends on readiness, capacity and compatible changes
-- Easy rollback
-- Best for most applications
+### Staging deploy succeeds but production job never starts
 
-### 2. Blue-Green Deployment
+Check that production environment protection rules are configured — a missing reviewer assignment means the approval gate waits indefinitely with no notification. In GitHub Actions, ensure `Required reviewers` is set to an existing user or team in **Settings → Environments → production**.
+
+### Docker layer cache busted on every run causing slow builds
+
+If `COPY . .` appears before dependency installation, any source file change invalidates the dependency layer. Reorder to copy dependency manifests first:
+
+```dockerfile
+# Good: dependencies cached separately from source code
+COPY package*.json ./
+RUN npm ci
+COPY . .
+RUN npm run build
+```
+
+### Rollback leaves database migrations applied to old code
+
+A service rollback without a migration rollback causes schema/code mismatch errors. Always make migrations backward-compatible (additive only) for at least one release cycle, and keep undo scripts versioned alongside the migration:
 
 ```bash
-# Blue (current)
-kubectl apply -f blue-deployment.yaml
-kubectl patch service my-app --type merge -p '{"spec":{"selector":{"app":"my-app","version":"blue"}}}'
-
-# Green (new)
-kubectl apply -f green-deployment.yaml
-# Test green environment
-kubectl patch service my-app --type merge -p '{"spec":{"selector":{"app":"my-app","version":"green"}}}'
-
-# Rollback if needed
-kubectl patch service my-app --type merge -p '{"spec":{"selector":{"app":"my-app","version":"blue"}}}'
+# migrations/V20240315__add_nullable_column.sql       (forward)
+# migrations/V20240315__add_nullable_column.undo.sql  (backward)
 ```
 
-**Characteristics:**
-- Instant switchover
-- Easy rollback
-- Doubles infrastructure cost temporarily
-- Good for high-risk deployments
+Never run destructive migrations (DROP COLUMN, ALTER NOT NULL) until the old code version is fully retired from all environments.
 
-### 3. Canary Deployment
+## Advanced Topics
 
-```yaml
-apiVersion: argoproj.io/v1alpha1
-kind: Rollout
-metadata:
-  name: my-app
-spec:
-  replicas: 10
-  strategy:
-    canary:
-      steps:
-      - setWeight: 10
-      - pause: {duration: 5m}
-      - setWeight: 25
-      - pause: {duration: 5m}
-      - setWeight: 50
-      - pause: {duration: 5m}
-      - setWeight: 100
-```
+For platform-specific pipeline configurations, multi-region promotion workflows, and advanced Argo Rollouts patterns, see:
 
-**Characteristics:**
-- Gradual traffic shift
-- Risk mitigation
-- Real user testing
-- Requires service mesh or similar
-
-### 4. Feature Flags
-
-```python
-from flagsmith import Flagsmith
-
-flagsmith = Flagsmith(environment_key="API_KEY")
-
-if flagsmith.has_feature("new_checkout_flow"):
-    # New code path
-    process_checkout_v2()
-else:
-    # Existing code path
-    process_checkout_v1()
-```
-
-**Characteristics:**
-- Deploy without releasing
-- A/B testing
-- Instant rollback
-- Granular control
-
-## Pipeline Orchestration
-
-### Multi-stage implementation contract
-
-Build once, record the commit and immutable artifact digest, run tests/security checks on that artifact, deploy to authorized staging, run integration checks, obtain configured production approval, then deploy that same digest with bounded progressive traffic. Each job must establish its own checkout, locked tools, scoped credentials and artifact transfer. Verify rollout and application metrics before promotion; do not immediately promote a canary and thereby skip its observation window. Notifications require an explicitly configured authorized recipient and destination.
-
-## Pipeline Best Practices
-
-1. **Fail fast** - Run quick tests first
-2. **Parallel execution** - Run independent jobs concurrently
-3. **Caching** - Cache dependencies between runs
-4. **Artifact management** - Store build artifacts
-5. **Environment parity** - Keep environments consistent
-6. **Secrets management** - Use secret stores (Vault, etc.)
-7. **Deployment windows** - Schedule deployments appropriately
-8. **Monitoring integration** - Track deployment metrics
-9. **Rollback automation** - Auto-rollback on failures
-10. **Documentation** - Document pipeline stages
-
-## Rollback Strategies
-
-### Automated Rollback
-
-```yaml
-deploy-and-verify:
-  steps:
-    - name: Deploy new version
-      run: kubectl apply -f k8s/
-
-    - name: Wait for rollout
-      run: kubectl rollout status deployment/my-app
-
-    - name: Health check
-      id: health
-      run: |
-        for i in {1..10}; do
-          if curl -sf https://app.example.com/health; then
-            exit 0
-          fi
-          sleep 10
-        done
-        exit 1
-
-    - name: Rollback on failure
-      if: failure()
-      run: kubectl rollout undo deployment/my-app
-```
-
-### Manual Rollback
-
-```bash
-# List revision history
-kubectl rollout history deployment/my-app
-
-# Rollback to previous version
-kubectl rollout undo deployment/my-app
-
-# Rollback to specific revision
-kubectl rollout undo deployment/my-app --to-revision=3
-```
-
-## Monitoring and Metrics
-
-### Key Pipeline Metrics
-
-- **Deployment Frequency** - How often deployments occur
-- **Lead Time** - Time from commit to production
-- **Change Failure Rate** - Percentage of failed deployments
-- **Mean Time to Recovery (MTTR)** - Time to recover from failure
-- **Pipeline Success Rate** - Percentage of successful runs
-- **Average Pipeline Duration** - Time to complete pipeline
-
-### Integration with Monitoring
-
-Define a measured baseline, minimum traffic, observation interval and justified thresholds. Query a verified metrics endpoint with bounded timeouts and validate the provider status, result shape and numeric values. Missing/empty/malformed metrics are an incomplete verification, never a healthy result. Stop promotion and escalate when verification is unavailable. A fixed sleep and a shell comparison cannot establish deployment health.
-
-## Approval and orchestration checklist
-
-Bind the artifact to an immutable commit/image digest, verify the exact target and existing deploy identity, require protected environment approval for production, and record health criteria and an explicit rollback revision. Every job runs on its own checkout/runtime; transfer verified artifacts rather than assuming the previous runner filesystem remains available. These are schematic examples, not a complete credential or orchestration template. No unbundled playbook is needed.
+- [`references/advanced-strategies.md`](references/advanced-strategies.md) — Extended YAML examples, platform-specific configs (GitHub Actions, GitLab CI, Azure Pipelines), multi-region canary patterns, and database migration rollback strategies
 
 ## Related Skills
 
-- `github-actions-templates` - For GitHub Actions implementation
-- `gitlab-ci-patterns` - For GitLab CI implementation
-- `secrets-management` - For secrets handling
-
-## Limitations
-- Use this skill only when the task clearly matches the scope described above.
-- Do not treat the output as a substitute for environment-specific validation, testing, or expert review.
-- Stop and ask for clarification if required inputs, permissions, safety boundaries, or success criteria are missing.
+- `github-actions-templates` - For GitHub Actions implementation patterns and reusable workflows
+- `gitlab-ci-patterns` - For GitLab CI/CD pipeline implementation
+- `secrets-management` - For secrets handling in CI/CD pipelines

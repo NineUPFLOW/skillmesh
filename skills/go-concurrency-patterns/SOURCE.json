@@ -1,16 +1,18 @@
 {
   "id": "go-concurrency-patterns",
   "origin": "upstream",
-  "source_id": "agentic-awesome-skills",
-  "source": "sickn33/agentic-awesome-skills",
-  "source_path": "skills/go-concurrency-patterns/SKILL.md",
-  "source_commit": "dcf0f610a4f4dbba623a580df45b4373b7d14e71",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/go-concurrency-patterns",
+  "source_id": "wshobson",
+  "source": "wshobson/agents",
+  "source_path": "plugins/systems-programming/skills/go-concurrency-patterns/SKILL.md",
+  "source_commit": "c96b5f6552dba32e4492307493ee613581430715",
+  "source_url": "https://github.com/wshobson/agents/tree/c96b5f6552dba32e4492307493ee613581430715/plugins/systems-programming/skills/go-concurrency-patterns",
   "license": "MIT",
-  "attribution": "sickn33 / AAS contributors",
-  "tier": "bulk",
+  "attribution": "wshobson",
+  "tier": "core",
   "upstream_name": "go-concurrency-patterns",
-  "digest": "ab9815291c6ca8f8bdac1444ebb46d0285ec97a13557604288fc631d234c1138",
-  "support_files": [],
-  "synced_at": "2026-12-01T11:21:44Z"
+  "digest": "4b331b6cb0515eec7c30218f87477ab77dad2b31ddbfd893af7b3c5fab2d0afc",
+  "support_files": [
+    "references/details.md"
+  ],
+  "synced_at": "2026-12-01T11:25:09Z"
 }

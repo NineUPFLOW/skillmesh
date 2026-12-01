@@ -10,12 +10,12 @@
   "attribution": "wshobson",
   "tier": "core",
   "upstream_name": "mobile-android-design",
-  "digest": "3533aa12ec00142092c357fd92348a88825f6be7a983cc0825f2a73fff45545d",
+  "digest": "616ba46d1c72b530fe165446d52e4ccd023bc316313ad6087b9e24b57bdf3a40",
   "support_files": [
     "references/android-navigation.md",
     "references/compose-components.md",
     "references/details.md",
     "references/material3-theming.md"
   ],
-  "synced_at": "2026-12-01T08:41:24Z"
+  "synced_at": "2026-12-01T11:25:14Z"
 }

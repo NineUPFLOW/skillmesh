@@ -10,11 +10,11 @@
   "attribution": "OpenHands",
   "tier": "core",
   "upstream_name": "linear-triage",
-  "digest": "48c99b44adc8cf6a5c06e0463b77a67e0e8ca644370417c435adcd0d49a7300f",
+  "digest": "d21276675339cc5f0802b7fcc0c01755be0612ebcd78f6be4401e260902348ac",
   "support_files": [
     ".plugin/plugin.json",
     "README.md",
     "commands/linear-triage-setup.md"
   ],
-  "synced_at": "2026-12-01T08:41:23Z"
+  "synced_at": "2026-12-01T11:25:13Z"
 }

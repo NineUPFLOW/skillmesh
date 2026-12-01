@@ -1,27 +1,25 @@
 ---
 name: skill-developer
-description: Comprehensive guide for creating and managing skills in Claude Code with auto-activation system, using an illustrative custom hook architecture and concise progressive disclosure and progressive disclosure pattern.
+description: Create and manage Claude Code skills following Anthropic best practices. Use when creating new skills, modifying skill-rules.json, understanding trigger patterns, working with hooks, debugging skill activation, or implementing progressive disclosure. Covers skill structure, YAML frontmatter, trigger types (keywords, intent patterns, file paths, content patterns), enforcement levels (block, suggest, warn), hook mechanisms (UserPromptSubmit, PreToolUse), session tracking, and the 500-line rule.
 license: MIT
-risk: critical
-date_added: 2026-02-27
 metadata:
   origin: upstream
-  source: sickn33/agentic-awesome-skills
-  source_path: skills/skill-developer/SKILL.md
-  source_commit: dcf0f610a4f4dbba623a580df45b4373b7d14e71
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/skill-developer"
+  source: davila7/claude-code-templates
+  source_path: cli-tool/components/skills/productivity/skill-developer/SKILL.md
+  source_commit: c7f288da88abab61042c9f583fb232f039dca877
+  source_url: "https://github.com/davila7/claude-code-templates/tree/c7f288da88abab61042c9f583fb232f039dca877/cli-tool/components/skills/productivity/skill-developer"
   upstream_name: skill-developer
   upstream_license: MIT
-  attribution: sickn33 / AAS contributors
-  tier: bulk
-  synced_at: "2026-12-01T11:21:40Z"
+  attribution: davila7
+  tier: community
+  synced_at: "2026-12-01T11:26:43Z"
 ---
 
 # Skill Developer Guide
 
 ## Purpose
 
-Comprehensive guide for creating and managing skills in Claude Code with auto-activation system, using an illustrative custom hook architecture and concise progressive disclosure and progressive disclosure pattern.
+Comprehensive guide for creating and managing skills in Claude Code with auto-activation system, following Anthropic's official best practices including the 500-line rule and progressive disclosure pattern.
 
 ## When to Use This Skill
 
@@ -38,10 +36,6 @@ Automatically activates when you mention:
 - 500-line rule
 
 ---
-
-## Scope and availability
-
-The hooks, wrappers and skill-rules.json described here are a custom example system, not built-in Claude Code features and not bundled in this tree. Confirm their presence and audit their implementation before running examples. Use pinned local dependencies, preserve existing configuration and obtain authorization before registering arbitrary-code hooks. Hook suggestions and once-per-session reminders are not security enforcement or proof of skill invocation.
 
 ## System Overview
 
@@ -254,7 +248,7 @@ Based on testing:
 
 ### 2. File Markers
 
-**Purpose:** Example convenience skip; a file marker is not verification evidence
+**Purpose:** Permanent skip for verified files
 
 **Marker:** `// @skip-validation`
 
@@ -265,7 +259,7 @@ import { PrismaService } from './prisma';
 // This file has been manually verified
 ```
 
-**NOTE:** Do not use editable markers or environment overrides to bypass real security/policy gates. Require owner-controlled policy and explicit authorization for overrides.
+**NOTE:** Use sparingly - defeats the purpose if overused
 
 ### 3. Environment Variables
 
@@ -442,8 +436,3 @@ See [TROUBLESHOOTING.md](TROUBLESHOOTING.md) for complete debugging guide.
 **Progressive Disclosure**: Reference files for detailed information ✅
 
 **Next**: Create more skills, refine patterns based on usage
-
-## Limitations
-- Use this skill only when the task clearly matches the scope described above.
-- Do not treat the output as a substitute for environment-specific validation, testing, or expert review.
-- Stop and ask for clarification if required inputs, permissions, safety boundaries, or success criteria are missing.

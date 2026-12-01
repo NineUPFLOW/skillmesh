@@ -9,10 +9,10 @@ metadata:
   source_commit: e4bb5d960d87126ff3b3a8af1a104b7db67560ba
   source_url: "https://github.com/anthropics/skills/tree/e4bb5d960d87126ff3b3a8af1a104b7db67560ba/skills/xlsx"
   upstream_name: xlsx
-  upstream_license: Complete terms in LICENSE.txt
+  upstream_license: Apache-2.0
   attribution: Anthropic
   tier: core
-  synced_at: "2026-12-01T08:36:14Z"
+  synced_at: "2026-12-01T11:24:52Z"
 ---
 
 # XLSX creation, editing, and analysis

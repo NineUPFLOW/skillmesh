@@ -2,26 +2,25 @@
 name: track-management
 description: Use this skill when creating, managing, or working with Conductor tracks - the logical work units for features, bugs, and refactors. Applies to spec.md, plan.md, and track lifecycle operations.
 license: MIT
-risk: safe
-date_added: 2026-02-27
+version: 1.0.0
 metadata:
   origin: upstream
-  source: sickn33/agentic-awesome-skills
-  source_path: skills/track-management/SKILL.md
-  source_commit: dcf0f610a4f4dbba623a580df45b4373b7d14e71
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/track-management"
+  source: wshobson/agents
+  source_path: plugins/conductor/skills/track-management/SKILL.md
+  source_commit: c96b5f6552dba32e4492307493ee613581430715
+  source_url: "https://github.com/wshobson/agents/tree/c96b5f6552dba32e4492307493ee613581430715/plugins/conductor/skills/track-management"
   upstream_name: track-management
   upstream_license: MIT
-  attribution: sickn33 / AAS contributors
-  tier: bulk
-  synced_at: "2026-12-01T11:21:40Z"
+  attribution: wshobson
+  tier: core
+  synced_at: "2026-12-01T11:24:56Z"
 ---
 
 # Track Management
 
 Guide for creating, managing, and completing Conductor tracks - the logical work units that organize features, bugs, and refactors through specification, planning, and implementation phases.
 
-## Use this skill when
+## When to Use This Skill
 
 - Creating new feature, bug, or refactor tracks
 - Writing or reviewing spec.md files
@@ -31,23 +30,19 @@ Guide for creating, managing, and completing Conductor tracks - the logical work
 - Working with the tracks.md registry
 - Interpreting or updating track metadata
 
-## Do not use this skill when
+## Detailed patterns and worked examples
 
-- The task is unrelated to track management
-- You need a different domain or tool outside this scope
+Detailed pattern documentation lives in `references/details.md`. Read that file when the navigation tier above is insufficient.
 
-## Instructions
+## Best Practices
 
-- Clarify goals, constraints, and required inputs.
-- Apply relevant best practices and validate outcomes.
-- Provide actionable steps and verification.
-- If detailed examples are required, open `resources/implementation-playbook.md`.
-
-## Resources
-
-- `resources/implementation-playbook.md` for detailed patterns and examples.
-
-## Limitations
-- Use this skill only when the task clearly matches the scope described above.
-- Do not treat the output as a substitute for environment-specific validation, testing, or expert review.
-- Stop and ask for clarification if required inputs, permissions, safety boundaries, or success criteria are missing.
+1. **One track, one concern**: Keep tracks focused on a single logical change
+2. **Small phases**: Break work into phases of 3-5 tasks maximum
+3. **Verification after phases**: Always include verification tasks
+4. **Update markers immediately**: Mark task status as you work
+5. **Record SHAs**: Always note commit SHAs for completed tasks
+6. **Review specs before planning**: Ensure spec is complete before creating plan
+7. **Link dependencies**: Explicitly note track dependencies
+8. **Archive, don't delete**: Preserve completed tracks for reference
+9. **Size appropriately**: Keep tracks between 1-5 days of work
+10. **Clear acceptance criteria**: Every requirement must be testable

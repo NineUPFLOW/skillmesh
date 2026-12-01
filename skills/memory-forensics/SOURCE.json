@@ -1,16 +1,18 @@
 {
   "id": "memory-forensics",
   "origin": "upstream",
-  "source_id": "agentic-awesome-skills",
-  "source": "sickn33/agentic-awesome-skills",
-  "source_path": "skills/memory-forensics/SKILL.md",
-  "source_commit": "dcf0f610a4f4dbba623a580df45b4373b7d14e71",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/memory-forensics",
+  "source_id": "wshobson",
+  "source": "wshobson/agents",
+  "source_path": "plugins/reverse-engineering/skills/memory-forensics/SKILL.md",
+  "source_commit": "c96b5f6552dba32e4492307493ee613581430715",
+  "source_url": "https://github.com/wshobson/agents/tree/c96b5f6552dba32e4492307493ee613581430715/plugins/reverse-engineering/skills/memory-forensics",
   "license": "MIT",
-  "attribution": "sickn33 / AAS contributors",
-  "tier": "bulk",
+  "attribution": "wshobson",
+  "tier": "core",
   "upstream_name": "memory-forensics",
-  "digest": "9c7d2c3278b7ea06b3f9785361d55be0506665ff27ab0b167b172a5859d15713",
-  "support_files": [],
-  "synced_at": "2026-12-01T11:21:44Z"
+  "digest": "4a9e790c3c7e18d089ebbde14d1c8cb78f078e83afefa325da8ee380a80feb8d",
+  "support_files": [
+    "references/details.md"
+  ],
+  "synced_at": "2026-12-01T11:25:13Z"
 }

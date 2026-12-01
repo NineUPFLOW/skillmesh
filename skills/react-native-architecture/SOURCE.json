@@ -1,16 +1,18 @@
 {
   "id": "react-native-architecture",
   "origin": "upstream",
-  "source_id": "agentic-awesome-skills",
-  "source": "sickn33/agentic-awesome-skills",
-  "source_path": "skills/react-native-architecture/SKILL.md",
-  "source_commit": "dcf0f610a4f4dbba623a580df45b4373b7d14e71",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/react-native-architecture",
+  "source_id": "wshobson",
+  "source": "wshobson/agents",
+  "source_path": "plugins/frontend-mobile-development/skills/react-native-architecture/SKILL.md",
+  "source_commit": "c96b5f6552dba32e4492307493ee613581430715",
+  "source_url": "https://github.com/wshobson/agents/tree/c96b5f6552dba32e4492307493ee613581430715/plugins/frontend-mobile-development/skills/react-native-architecture",
   "license": "MIT",
-  "attribution": "sickn33 / AAS contributors",
-  "tier": "bulk",
+  "attribution": "wshobson",
+  "tier": "core",
   "upstream_name": "react-native-architecture",
-  "digest": "27ff86312a84a22a6552df96d251b2ef243c11429fba91916391c14a7338ebc3",
-  "support_files": [],
-  "synced_at": "2026-12-01T11:21:44Z"
+  "digest": "e7161f94a2bbdef15091ca47313f03b3f8636b3271fba30c264b742254f3a7f1",
+  "support_files": [
+    "references/details.md"
+  ],
+  "synced_at": "2026-12-01T11:25:21Z"
 }

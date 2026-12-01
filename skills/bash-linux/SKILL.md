@@ -2,19 +2,18 @@
 name: bash-linux
 description: Bash/Linux terminal patterns. Critical commands, piping, error handling, scripting. Use when working on macOS or Linux systems.
 license: MIT
-risk: critical
-date_added: 2026-02-27
+allowed-tools: Read, Write, Edit, Glob, Grep, Bash
 metadata:
   origin: upstream
-  source: sickn33/agentic-awesome-skills
-  source_path: skills/bash-linux/SKILL.md
-  source_commit: dcf0f610a4f4dbba623a580df45b4373b7d14e71
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/bash-linux"
+  source: davila7/claude-code-templates
+  source_path: cli-tool/components/skills/development/bash-linux/SKILL.md
+  source_commit: c7f288da88abab61042c9f583fb232f039dca877
+  source_url: "https://github.com/davila7/claude-code-templates/tree/c7f288da88abab61042c9f583fb232f039dca877/cli-tool/components/skills/development/bash-linux"
   upstream_name: bash-linux
   upstream_license: MIT
-  attribution: sickn33 / AAS contributors
-  tier: bulk
-  synced_at: "2026-12-01T11:21:40Z"
+  attribution: davila7
+  tier: community
+  synced_at: "2026-12-01T11:26:43Z"
 ---
 
 # Bash Linux Patterns
@@ -60,9 +59,9 @@ metadata:
 |------|---------|
 | List processes | `ps aux` |
 | Find by name | `ps aux \| grep node` |
-| Stop owned process | `kill -TERM <verified-task-PID>`; verify exit, escalate only if necessary |
+| Kill by PID | `kill -9 <PID>` |
 | Find port user | `lsof -i :3000` |
-| Inspect port owner | `lsof -nP -iTCP:3000 -sTCP:LISTEN`; verify ownership before stopping |
+| Kill port | `kill -9 $(lsof -t -i :3000)` |
 | Background | `npm run dev &` |
 | Jobs | `jobs -l` |
 | Bring to front | `fg %1` |
@@ -76,7 +75,7 @@ metadata:
 | Tool | Purpose | Example |
 |------|---------|---------|
 | `grep` | Search | `grep -rn "TODO" src/` |
-| `sed` | Preview replacement | `sed 's/old/new/g' file.txt` (in-place flags differ on macOS/GNU) |
+| `sed` | Replace | `sed -i 's/old/new/g' file.txt` |
 | `awk` | Extract columns | `awk '{print $1}' file.txt` |
 | `cut` | Cut fields | `cut -d',' -f1 data.csv` |
 | `sort` | Sort lines | `sort -u file.txt` |
@@ -194,7 +193,7 @@ done
 set -e          # Exit on error
 set -u          # Exit on undefined variable
 set -o pipefail # Exit on pipe failure
-set -x          # Debug only with non-secret inputs; prints expanded arguments
+set -x          # Debug: print commands
 ```
 
 ### Trap for cleanup
@@ -209,12 +208,4 @@ trap cleanup EXIT
 
 ---
 
-> **Remember:** Bash is text-based. Use `&&` for success chains and quote variables. `set -e` has conditional/pipeline exceptions; explicitly check consequential operations and never infer complete safety from shell flags.
-
-## When to Use
-This skill is applicable to execute the workflow or actions described in the overview.
-
-## Limitations
-- Use this skill only when the task clearly matches the scope described above.
-- Do not treat the output as a substitute for environment-specific validation, testing, or expert review.
-- Stop and ask for clarification if required inputs, permissions, safety boundaries, or success criteria are missing.
+> **Remember:** Bash is text-based. Use `&&` for success chains, `set -e` for safety, and quote your variables!

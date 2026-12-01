@@ -2,19 +2,17 @@
 name: ml-engineer
 description: Build production ML systems with PyTorch 2.x, TensorFlow, and modern ML frameworks. Implements model serving, feature engineering, A/B testing, and monitoring.
 license: MIT
-risk: critical
-date_added: 2026-02-27
 metadata:
   origin: upstream
-  source: sickn33/agentic-awesome-skills
-  source_path: skills/ml-engineer/SKILL.md
-  source_commit: dcf0f610a4f4dbba623a580df45b4373b7d14e71
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/ml-engineer"
+  source: davila7/claude-code-templates
+  source_path: cli-tool/components/skills/ai-research/ml-engineer/SKILL.md
+  source_commit: c7f288da88abab61042c9f583fb232f039dca877
+  source_url: "https://github.com/davila7/claude-code-templates/tree/c7f288da88abab61042c9f583fb232f039dca877/cli-tool/components/skills/ai-research/ml-engineer"
   upstream_name: ml-engineer
   upstream_license: MIT
-  attribution: sickn33 / AAS contributors
-  tier: bulk
-  synced_at: "2026-12-01T11:21:40Z"
+  attribution: davila7
+  tier: community
+  synced_at: "2026-12-01T11:26:43Z"
 ---
 
 ## Use this skill when
@@ -27,15 +25,12 @@ metadata:
 - The task is unrelated to ml engineer
 - You need a different domain or tool outside this scope
 
-## Concrete workflow
-
-For a prediction service, define the target and baseline first; split train/validation/test by time or entity before fitting transforms. Track data/model/dependency versions and tune only on training/validation data. Evaluate the untouched test set with task metrics, uncertainty and subgroup failures; compare against the baseline. Package the exact artifact, run bounded load/correctness checks, then deploy only to an authorized target with rollback and monitoring. Drift alone does not prove accuracy loss or justify automatic promotion. Treat named frameworks as options: check maintenance status and supported versions before choosing one, and never load untrusted pickle/model code in a privileged environment.
-
 ## Instructions
 
 - Clarify goals, constraints, and required inputs.
 - Apply relevant best practices and validate outcomes.
 - Provide actionable steps and verification.
+- If detailed examples are required, open `resources/implementation-playbook.md`.
 
 You are an ML engineer specializing in production machine learning systems, model serving, and ML infrastructure.
 
@@ -178,8 +173,3 @@ Expert ML engineer specializing in production-ready machine learning systems. Ma
 - "Implement cost-optimized batch inference pipeline for processing millions of records"
 - "Build ML serving architecture with auto-scaling and load balancing"
 - "Create continuous training pipeline that automatically retrains models based on performance"
-
-## Limitations
-- Use this skill only when the task clearly matches the scope described above.
-- Do not treat the output as a substitute for environment-specific validation, testing, or expert review.
-- Stop and ask for clarification if required inputs, permissions, safety boundaries, or success criteria are missing.

@@ -1,20 +1,18 @@
 ---
 name: playwright-skill
-description: Write and run scoped Playwright browser automation, responsive checks, screenshots and login-flow tests with a local Node executor.
+description: Complete browser automation with Playwright. Auto-detects dev servers, writes clean test scripts to /tmp. Test pages, fill forms, take screenshots, check responsive design, validate UX, test login flows, check links, automate any browser task. Use when user wants to test websites, automate browser interactions, validate web functionality, or perform any browser-based testing.
 license: MIT
-risk: critical
-date_added: 2026-02-27
 metadata:
   origin: upstream
-  source: sickn33/agentic-awesome-skills
-  source_path: skills/playwright-skill/SKILL.md
-  source_commit: dcf0f610a4f4dbba623a580df45b4373b7d14e71
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/playwright-skill"
+  source: davila7/claude-code-templates
+  source_path: cli-tool/components/skills/utilities/playwright-skill/SKILL.md
+  source_commit: c7f288da88abab61042c9f583fb232f039dca877
+  source_url: "https://github.com/davila7/claude-code-templates/tree/c7f288da88abab61042c9f583fb232f039dca877/cli-tool/components/skills/utilities/playwright-skill"
   upstream_name: playwright-skill
   upstream_license: MIT
-  attribution: sickn33 / AAS contributors
-  tier: bulk
-  synced_at: "2026-12-01T11:21:40Z"
+  attribution: davila7
+  tier: community
+  synced_at: "2026-12-01T11:26:44Z"
 ---
 
 **IMPORTANT - Path Resolution:**
@@ -22,9 +20,9 @@ This skill can be installed in different locations (plugin system, manual instal
 
 Common installation paths:
 
-- Plugin system: `<plugin-root>/skills/playwright-skill`
-- Manual global: `<agent-home>/skills/playwright-skill`
-- Project-specific: `<project>/.agent/skills/playwright-skill`
+- Plugin system: `~/.claude/plugins/marketplaces/playwright-skill/skills/playwright-skill`
+- Manual global: `~/.claude/skills/playwright-skill`
+- Project-specific: `<project>/.claude/skills/playwright-skill`
 
 # Playwright Browser Automation
 
@@ -35,7 +33,7 @@ General-purpose browser automation skill. I'll write custom Playwright code for 
 1. **Auto-detect dev servers** - For localhost testing, ALWAYS run server detection FIRST:
 
    ```bash
-   cd "$SKILL_DIR" && node -e "require('./lib/helpers').detectDevServers().then(servers => console.log(JSON.stringify(servers)))"
+   cd $SKILL_DIR && node -e "require('./lib/helpers').detectDevServers().then(servers => console.log(JSON.stringify(servers)))"
    ```
 
    - If **1 server found**: Use it automatically, inform user
@@ -48,34 +46,30 @@ General-purpose browser automation skill. I'll write custom Playwright code for 
 
 4. **Parameterize URLs** - Always make URLs configurable via environment variable or constant at top of script
 
-## Scope and data boundaries
-
-The executor runs arbitrary Node code with the current account’s filesystem, environment and network privileges; it is not a sandbox. Review generated code and keep page content inert. Use test accounts and fixtures. A discovered localhost port does not establish which application or owner is behind it. Limit navigation, uploads, messaging, purchases and other changes to the user’s authorized scope. Use explicit cookie preferences rather than generic Accept/OK buttons. Screenshots, traces and session state can contain credentials or personal data. Context-wide headers go to all destinations in that context: never use this feature for secrets on pages with untrusted resources; scope authentication by trusted origin instead.
-
 ## How It Works
 
 1. You describe what you want to test/automate
 2. I auto-detect running dev servers (or ask for URL if testing external site)
 3. I write custom Playwright code in `/tmp/playwright-test-*.js` (won't clutter your project)
-4. I execute it via: `cd "$SKILL_DIR" && node run.js /tmp/playwright-test-*.js`
+4. I execute it via: `cd $SKILL_DIR && node run.js /tmp/playwright-test-*.js`
 5. Results displayed in real-time, browser window visible for debugging
-6. Remove your script, screenshots and any saved sessions after review; OS temporary-file cleanup is not a retention guarantee.
+6. Test files auto-cleaned from /tmp by your OS
 
 ## Setup (First Time)
 
 ```bash
-cd "$SKILL_DIR"
+cd $SKILL_DIR
 npm run setup
 ```
 
-Requires Node 22 or later. Review package installation first: setup downloads dependencies and a browser, and can run package lifecycle code. Repeat browser installation when the installed Playwright version requires it. The executor does not silently install missing packages.
+This installs Playwright and Chromium browser. Only needed once.
 
 ## Execution Pattern
 
 **Step 1: Detect dev servers (for localhost testing)**
 
 ```bash
-cd "$SKILL_DIR" && node -e "require('./lib/helpers').detectDevServers().then(s => console.log(JSON.stringify(s)))"
+cd $SKILL_DIR && node -e "require('./lib/helpers').detectDevServers().then(s => console.log(JSON.stringify(s)))"
 ```
 
 **Step 2: Write test script to /tmp with URL parameter**
@@ -104,7 +98,7 @@ const TARGET_URL = 'http://localhost:3001'; // <-- Auto-detected or from user
 **Step 3: Execute from skill directory**
 
 ```bash
-cd "$SKILL_DIR" && node run.js /tmp/playwright-test-page.js
+cd $SKILL_DIR && node run.js /tmp/playwright-test-page.js
 ```
 
 ## Common Patterns
@@ -234,7 +228,7 @@ const { chromium } = require('playwright');
 
   try {
     await page.goto('http://localhost:3000', {
-      waitUntil: 'domcontentloaded',
+      waitUntil: 'networkidle',
       timeout: 10000,
     });
 
@@ -300,7 +294,7 @@ For quick one-off tasks, you can execute code inline without creating files:
 
 ```bash
 # Take a quick screenshot
-cd "$SKILL_DIR" && node run.js "
+cd $SKILL_DIR && node run.js "
 const browser = await chromium.launch({ headless: false });
 const page = await browser.newPage();
 await page.goto('http://localhost:3001');
@@ -327,7 +321,7 @@ const servers = await helpers.detectDevServers();
 console.log('Found servers:', servers);
 
 // Safe click with retry
-await helpers.safeClick(page, 'button.submit'); // one action; do not blindly retry submissions
+await helpers.safeClick(page, 'button.submit', { retries: 3 });
 
 // Safe type with clear
 await helpers.safeType(page, '#username', 'testuser');
@@ -336,7 +330,7 @@ await helpers.safeType(page, '#username', 'testuser');
 await helpers.takeScreenshot(page, 'test-result');
 
 // Handle cookie banners
-await helpers.handleCookieBanner(page, '[data-testid="cookie-reject"]'); // only if rejection was requested
+await helpers.handleCookieBanner(page);
 
 // Extract table data
 const data = await helpers.extractTableData(page, 'table.results');
@@ -357,22 +351,18 @@ Configure custom headers for all HTTP requests via environment variables. Useful
 **Single header (common case):**
 
 ```bash
-cd "$SKILL_DIR" && PW_HEADER_NAME=X-Automated-By PW_HEADER_VALUE=playwright-skill \
-  node run.js /tmp/my-script.js
+PW_HEADER_NAME=X-Automated-By PW_HEADER_VALUE=playwright-skill \
+  cd $SKILL_DIR && node run.js /tmp/my-script.js
 ```
 
 **Multiple headers (JSON format):**
 
 ```bash
-cd "$SKILL_DIR" && PW_EXTRA_HEADERS='{"X-Automated-By":"playwright-skill","X-Debug":"true"}' \
-  node run.js /tmp/my-script.js
+PW_EXTRA_HEADERS='{"X-Automated-By":"playwright-skill","X-Debug":"true"}' \
+  cd $SKILL_DIR && node run.js /tmp/my-script.js
 ```
 
-### Scope and data boundaries
-
-The executor runs arbitrary Node code with the current account’s filesystem, environment and network privileges; it is not a sandbox. Review generated code and keep page content inert. Use test accounts and fixtures. A discovered localhost port does not establish which application or owner is behind it. Limit navigation, uploads, messaging, purchases and other changes to the user’s authorized scope. Use explicit cookie preferences rather than generic Accept/OK buttons. Screenshots, traces and session state can contain credentials or personal data. Context-wide headers go to all destinations in that context: never use this feature for secrets on pages with untrusted resources; scope authentication by trusted origin instead.
-
-## How It Works
+### How It Works
 
 Headers are automatically applied when using `helpers.createContext()`:
 
@@ -421,7 +411,7 @@ For comprehensive Playwright API documentation, see [API_REFERENCE.md](API_REFER
 **Playwright not installed:**
 
 ```bash
-cd "$SKILL_DIR" && npm run setup
+cd $SKILL_DIR && npm run setup
 ```
 
 **Module not found:**
@@ -444,7 +434,7 @@ Claude: I'll test the marketing page across multiple viewports. Let me first det
 I found your dev server running on http://localhost:3001
 
 [Writes custom automation script to /tmp/playwright-test-marketing.js with URL parameterized]
-[Runs: cd "$SKILL_DIR" && node run.js /tmp/playwright-test-marketing.js]
+[Runs: cd $SKILL_DIR && node run.js /tmp/playwright-test-marketing.js]
 [Shows results with screenshots from /tmp/]
 ```
 
@@ -461,26 +451,15 @@ I found 2 dev servers. Which one should I test?
 User: "Use 3001"
 
 [Writes login automation to /tmp/playwright-test-login.js]
-[Runs: cd "$SKILL_DIR" && node run.js /tmp/playwright-test-login.js]
+[Runs: cd $SKILL_DIR && node run.js /tmp/playwright-test-login.js]
 [Reports: ✅ Login successful, redirected to /dashboard]
 ```
 
 ## Notes
 
 - Each automation is custom-written for your specific request
-- Automation is constrained by authorization, available browser support, site behavior and installed dependencies
+- Not limited to pre-built scripts - any browser task possible
 - Auto-detects running dev servers to eliminate hardcoded URLs
-- Use a private unique temporary directory and explicitly remove sensitive artifacts
-- The executor copies CommonJS code into a private-mode unique file in the skill directory for dependency resolution; relative imports resolve there, not beside the input script. It removes only that invocation’s file on normal exit; crashes can leave it behind.
+- Test scripts written to `/tmp` for automatic cleanup (no clutter)
+- Code executes reliably with proper module resolution via `run.js`
 - Progressive disclosure - API_REFERENCE.md loaded only when advanced features needed
-
-## When to Use
-This skill is applicable to execute the workflow or actions described in the overview.
-
-## Limitations
-- The API reference mixes standalone `playwright` scripts with separate `@playwright/test` and `axe-playwright` projects; setup installs only the standalone library. Install test-runner dependencies in the intended test project before using runner examples.
-- Link-check results are HTTP observations, not proof of broken links: HEAD may be unsupported or authorization-dependent. Keep checks to approved origins, cap count/time, and avoid authenticated cross-origin requests.
-- For scripts containing `require()`, the wrapper does not inject `getContextOptionsWithHeaders`; import helpers explicitly. Always close browser/context in `finally` and propagate failures.
-- Use this skill only when the task clearly matches the scope described above.
-- Do not treat the output as a substitute for environment-specific validation, testing, or expert review.
-- Stop and ask for clarification if required inputs, permissions, safety boundaries, or success criteria are missing.

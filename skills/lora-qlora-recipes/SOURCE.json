@@ -10,10 +10,10 @@
   "attribution": "wshobson",
   "tier": "core",
   "upstream_name": "lora-qlora-recipes",
-  "digest": "53c9469481cc8f2f39b85b5dad1acdc2c0d87b3334705c71acb39a7afff2f37c",
+  "digest": "3df005d5bab6b8595638a01deaab515bc30d87021ea2e16363472730e469aba4",
   "support_files": [
     "references/hyperparameters.md",
     "references/unsloth-trl-mapping.md"
   ],
-  "synced_at": "2026-12-01T08:41:23Z"
+  "synced_at": "2026-12-01T11:25:13Z"
 }

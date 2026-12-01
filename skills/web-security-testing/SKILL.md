@@ -2,26 +2,18 @@
 name: web-security-testing
 description: Web application security testing workflow for OWASP Top 10 vulnerabilities including injection, XSS, authentication flaws, and access control issues.
 license: MIT
-risk: offensive
-date_added: 2026-02-27
 metadata:
   origin: upstream
-  source: sickn33/agentic-awesome-skills
-  source_path: skills/web-security-testing/SKILL.md
-  source_commit: dcf0f610a4f4dbba623a580df45b4373b7d14e71
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/web-security-testing"
+  source: davila7/claude-code-templates
+  source_path: cli-tool/components/skills/security/web-security-testing/SKILL.md
+  source_commit: c7f288da88abab61042c9f583fb232f039dca877
+  source_url: "https://github.com/davila7/claude-code-templates/tree/c7f288da88abab61042c9f583fb232f039dca877/cli-tool/components/skills/security/web-security-testing"
   upstream_name: web-security-testing
   upstream_license: MIT
-  attribution: sickn33 / AAS contributors
-  tier: bulk
-  synced_at: "2026-12-01T11:21:40Z"
-  upstream_category: granular-workflow-bundle
+  attribution: davila7
+  tier: community
+  synced_at: "2026-12-01T11:26:44Z"
 ---
-
-> **⚠️ AUTHORIZED USE ONLY**
-> This skill is for educational purposes or authorized security assessments only.
-> You must have explicit, written permission from the system owner before using this tool.
-> Misuse of this tool is illegal and strictly prohibited.
 
 # Web Security Testing Workflow
 
@@ -37,19 +29,6 @@ Use this workflow when:
 - Conducting penetration tests
 - Validating security controls
 - Bug bounty hunting
-
-> **Mandatory confirmation gate**
-> Before running any command that probes, exploits, changes, persists on, extracts data from, or attempts credential access against a target:
-> 1. Ask the user to state the exact target URL, IP, account, or resource.
-> 2. Ask the user to confirm written authorization and the permitted scope.
-> 3. Show the exact command(s) and explain their expected effect.
-> 4. Wait for explicit confirmation in the current conversation.
->
-> Without that confirmation, remain read-only and provide defensive guidance only. Prefer a sandbox, disposable VM, or controlled lab.
-
-## Authorized assessment scope
-
-Establish test window, request limits, excluded paths and stop conditions in addition to the mandatory per-command gate above. Bug-bounty participation alone does not authorize every listed test. Use synthetic accounts/data and non-destructive probes; credential stuffing, brute-force, stored payloads and automated scanners require explicit scope. Stop on instability or unexpected sensitive data, retain only redacted minimal evidence, and report untested areas instead of marking full coverage.
 
 ## Workflow Phases
 
@@ -184,9 +163,7 @@ Use @api-security-best-practices to audit security headers
 Use @reporting-standards to create security report
 ```
 
-## OWASP Top 10 (2021) Checklist
-
-This is the 2021 taxonomy; select the edition required by the assessment and map coverage explicitly. A checklist is not proof every category was tested.
+## OWASP Top 10 Checklist
 
 - [ ] A01: Broken Access Control
 - [ ] A02: Cryptographic Failures
@@ -212,8 +189,3 @@ This is the 2021 taxonomy; select the edition required by the assessment and map
 - `security-audit` - Security auditing
 - `api-security-testing` - API security
 - `wordpress-security` - WordPress security
-
-## Limitations
-- Use this skill only when the task clearly matches the scope described above.
-- Do not treat the output as a substitute for environment-specific validation, testing, or expert review.
-- Stop and ask for clarification if required inputs, permissions, safety boundaries, or success criteria are missing.

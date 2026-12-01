@@ -1,16 +1,18 @@
 {
   "id": "track-management",
   "origin": "upstream",
-  "source_id": "agentic-awesome-skills",
-  "source": "sickn33/agentic-awesome-skills",
-  "source_path": "skills/track-management/SKILL.md",
-  "source_commit": "dcf0f610a4f4dbba623a580df45b4373b7d14e71",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/track-management",
+  "source_id": "wshobson",
+  "source": "wshobson/agents",
+  "source_path": "plugins/conductor/skills/track-management/SKILL.md",
+  "source_commit": "c96b5f6552dba32e4492307493ee613581430715",
+  "source_url": "https://github.com/wshobson/agents/tree/c96b5f6552dba32e4492307493ee613581430715/plugins/conductor/skills/track-management",
   "license": "MIT",
-  "attribution": "sickn33 / AAS contributors",
-  "tier": "bulk",
+  "attribution": "wshobson",
+  "tier": "core",
   "upstream_name": "track-management",
-  "digest": "cf2f4cffb1f9c6abbe90f9c8c77087004572bb934e2abe52b300e56b67d976f5",
-  "support_files": [],
-  "synced_at": "2026-12-01T11:21:44Z"
+  "digest": "c35f2a975082b6244bc814e7e93417fbe8934b9e747183851642c43831b6888c",
+  "support_files": [
+    "references/details.md"
+  ],
+  "synced_at": "2026-12-01T11:25:29Z"
 }

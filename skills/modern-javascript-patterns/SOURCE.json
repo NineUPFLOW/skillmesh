@@ -1,16 +1,19 @@
 {
   "id": "modern-javascript-patterns",
   "origin": "upstream",
-  "source_id": "agentic-awesome-skills",
-  "source": "sickn33/agentic-awesome-skills",
-  "source_path": "skills/modern-javascript-patterns/SKILL.md",
-  "source_commit": "dcf0f610a4f4dbba623a580df45b4373b7d14e71",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/modern-javascript-patterns",
+  "source_id": "wshobson",
+  "source": "wshobson/agents",
+  "source_path": "plugins/javascript-typescript/skills/modern-javascript-patterns/SKILL.md",
+  "source_commit": "c96b5f6552dba32e4492307493ee613581430715",
+  "source_url": "https://github.com/wshobson/agents/tree/c96b5f6552dba32e4492307493ee613581430715/plugins/javascript-typescript/skills/modern-javascript-patterns",
   "license": "MIT",
-  "attribution": "sickn33 / AAS contributors",
-  "tier": "bulk",
+  "attribution": "wshobson",
+  "tier": "core",
   "upstream_name": "modern-javascript-patterns",
-  "digest": "4b071ceb0b515aacc1a8996d5436aa8ae98eab910c3ac76ca292197bc38d0780",
-  "support_files": [],
-  "synced_at": "2026-12-01T11:21:44Z"
+  "digest": "43aac06987873dccaf368f783c74c8a70d755e120cd5d052e0619fe7c16579d4",
+  "support_files": [
+    "references/advanced-patterns.md",
+    "references/details.md"
+  ],
+  "synced_at": "2026-12-01T11:25:14Z"
 }

@@ -10,11 +10,11 @@
   "attribution": "OpenHands",
   "tier": "core",
   "upstream_name": "agent-sdk-builder",
-  "digest": "7554ad3a74c320d8bbc5ddb7289d1692859f5acf4b87ebee8d34617ebb4b8152",
+  "digest": "998e488e05b1a3019cd4fa8116f2bd8a9f710dbb817ed9b467efbcb34958f283",
   "support_files": [
     ".plugin/plugin.json",
     "README.md",
     "commands/agent-builder.md"
   ],
-  "synced_at": "2026-12-01T08:40:23Z"
+  "synced_at": "2026-12-01T11:24:57Z"
 }

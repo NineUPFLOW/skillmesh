@@ -10,10 +10,10 @@
   "attribution": "wshobson",
   "tier": "core",
   "upstream_name": "task-coordination-strategies",
-  "digest": "887d1372cd74ad97d57707e8d146a10b66996f09e8045a2ddd57d83aa6cf6ed9",
+  "digest": "c286845f3f0231e464919b1829f852bd7228d08f2ab3e203547e079e3b7ee116",
   "support_files": [
     "references/dependency-graphs.md",
     "references/task-decomposition.md"
   ],
-  "synced_at": "2026-12-01T08:41:37Z"
+  "synced_at": "2026-12-01T11:25:27Z"
 }

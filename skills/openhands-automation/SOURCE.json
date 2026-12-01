@@ -10,7 +10,7 @@
   "attribution": "OpenHands",
   "tier": "core",
   "upstream_name": "openhands-automation",
-  "digest": "89ae34ded4f1c18aebf656fa72f020f5da7fa279e05ce05d991c4a331b42123b",
+  "digest": "ce6ea4265113ae2281626240758068e5eca55b7effb6f64c67f777fbac2a19ea",
   "support_files": [
     ".plugin/plugin.json",
     "README.md",
@@ -20,5 +20,5 @@
     "references/security.md",
     "references/windows.md"
   ],
-  "synced_at": "2026-12-01T08:41:26Z"
+  "synced_at": "2026-12-01T11:25:16Z"
 }

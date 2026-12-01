@@ -10,10 +10,10 @@
   "attribution": "OpenHands",
   "tier": "core",
   "upstream_name": "agent-canvas-environment",
-  "digest": "15c80bd999d7b9de1dc1d05a3942220d1f3659662812ee5cefdfc3cc0dc122ac",
+  "digest": "a79a101e4772a4350020505b393d8a09a1bfb7ce63bd890a2f87920ba2ccdd65",
   "support_files": [
     ".plugin/plugin.json",
     "README.md"
   ],
-  "synced_at": "2026-12-01T08:40:23Z"
+  "synced_at": "2026-12-01T11:24:56Z"
 }

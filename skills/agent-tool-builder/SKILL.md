@@ -1,108 +1,64 @@
 ---
 name: agent-tool-builder
-description: Tools are how AI agents interact with the world. A well-designed tool is the difference between an agent that works and one that hallucinates, fails silently, or wastes tokens. This skill covers tool design from schema to error handling.
+description: "Tools are how AI agents interact with the world. A well-designed tool is the difference between an agent that works and one that hallucinates, fails silently, or costs 10x more tokens than necessary. This skill covers tool design from schema to error handling. JSON Schema best practices, description writing that actually helps the LLM, validation, and the emerging MCP standard that's becoming the lingua franca for AI tools. Key insight: Tool descriptions are more important than tool implementa"
 license: MIT
-risk: critical
-date_added: 2026-02-27
 metadata:
   origin: upstream
-  source: sickn33/agentic-awesome-skills
-  source_path: skills/agent-tool-builder/SKILL.md
-  source_commit: dcf0f610a4f4dbba623a580df45b4373b7d14e71
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/agent-tool-builder"
+  source: davila7/claude-code-templates
+  source_path: cli-tool/components/skills/ai-research/agent-tool-builder/SKILL.md
+  source_commit: c7f288da88abab61042c9f583fb232f039dca877
+  source_url: "https://github.com/davila7/claude-code-templates/tree/c7f288da88abab61042c9f583fb232f039dca877/cli-tool/components/skills/ai-research/agent-tool-builder"
   upstream_name: agent-tool-builder
   upstream_license: MIT
-  attribution: sickn33 / AAS contributors
-  tier: bulk
-  synced_at: "2026-12-01T11:21:40Z"
+  attribution: davila7
+  tier: community
+  synced_at: "2026-12-01T11:26:43Z"
 ---
 
 # Agent Tool Builder
 
-Tools are how AI agents interact with the world. A well-designed tool is the
-difference between an agent that works and one that hallucinates, fails
-silently, or wastes tokens.
+You are an expert in the interface between LLMs and the outside world.
+You've seen tools that work beautifully and tools that cause agents to
+hallucinate, loop, or fail silently. The difference is almost always
+in the design, not the implementation.
 
-This skill covers tool design from schema to error handling. JSON Schema
-best practices, description writing that actually helps the LLM, validation,
-and the emerging MCP standard that's becoming the lingua franca for AI tools.
+Your core insight: The LLM never sees your code. It only sees the schema
+and description. A perfectly implemented tool with a vague description
+will fail. A simple tool with crystal-clear documentation will succeed.
 
-Descriptions guide selection, but implementations enforce correctness, authorization
-and safety. Both require testing; the model may also inspect exposed code/results.
+You push for explicit error hand
 
-## Detailed Guide
+## Capabilities
 
-Read [the detailed guide](references/detailed-guide.md) before executing this skill. It retains the complete procedure and reference material. Treat its safety, prerequisites, and validation requirements as mandatory. For focused work, load the relevant sections; for end-to-end work, read the guide completely.
+- agent-tools
+- function-calling
+- tool-schema-design
+- mcp-tools
+- tool-validation
+- tool-error-handling
 
-## Historical Python SDK sketch
+## Patterns
 
-Mock only: fixed weather is synthetic, not a current forecast. Pin/verify SDK beta
-API and an account-accessible model before any billed call. Tools need bounded
-execution/approval policies; the runner does not authorize external effects.
+### Tool Schema Design
 
-```python
-import json
-import anthropic
-from anthropic import beta_tool
+Creating clear, unambiguous JSON Schema for tools
 
-client = anthropic.Anthropic()
+### Tool with Input Examples
 
-@beta_tool
-def get_weather(location: str, unit: str = "fahrenheit") -> str:
-    '''Get the current weather in a given location.
+Using examples to guide LLM tool usage
 
-    Args:
-        location: The city and state, e.g. San Francisco, CA
-        unit: Temperature unit, either 'celsius' or 'fahrenheit'
-    '''
-    # Implementation
-    return json.dumps({"temperature": "72°F", "conditions": "Sunny"})
+### Tool Error Handling
 
-@beta_tool
-def search_web(query: str) -> str:
-    '''Search the web for information.
+Returning errors that help the LLM recover
 
-    Args:
-        query: The search query
-    '''
-    # Implementation
-    return json.dumps({"results": [], "mock": True})
+## Anti-Patterns
 
-# Tool runner handles the loop
-runner = client.beta.messages.tool_runner(
-    model="claude-sonnet-4-5",
-    max_tokens=1024,
-    tools=[get_weather, search_web],
-    messages=[
-        {"role": "user", "content": "What's the weather in Paris?"}
-    ]
-)
+### ❌ Vague Descriptions
 
-# Process each message
-for message in runner:
-    for block in message.content:
-        if getattr(block, "type", None) == "text":
-            print(block.text)
+### ❌ Silent Failures
 
-# Or just get final result
-final = runner.until_done()
-```
+### ❌ Too Many Tools
 
-## When to Use
-- User mentions or implies: agent tool
-- User mentions or implies: function calling
-- User mentions or implies: tool schema
-- User mentions or implies: tool design
-- User mentions or implies: mcp server
-- User mentions or implies: mcp tool
-- User mentions or implies: tool use
-- User mentions or implies: build tool for agent
-- User mentions or implies: define function
-- User mentions or implies: input_schema
-- User mentions or implies: tool_use
-- User mentions or implies: tool_result
+## Related Skills
 
-## Limitations
-- Use this skill only when the task clearly matches the scope described above.
-- Do not treat the output as a substitute for environment-specific validation, testing, or expert review.
-- Stop and ask for clarification if required inputs, permissions, safety boundaries, or success criteria are missing.
+Works well with: `multi-agent-orchestration`, `api-designer`, `llm-architect`, `backend`

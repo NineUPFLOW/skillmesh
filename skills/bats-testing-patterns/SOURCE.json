@@ -1,16 +1,18 @@
 {
   "id": "bats-testing-patterns",
   "origin": "upstream",
-  "source_id": "agentic-awesome-skills",
-  "source": "sickn33/agentic-awesome-skills",
-  "source_path": "skills/bats-testing-patterns/SKILL.md",
-  "source_commit": "dcf0f610a4f4dbba623a580df45b4373b7d14e71",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/bats-testing-patterns",
+  "source_id": "wshobson",
+  "source": "wshobson/agents",
+  "source_path": "plugins/shell-scripting/skills/bats-testing-patterns/SKILL.md",
+  "source_commit": "c96b5f6552dba32e4492307493ee613581430715",
+  "source_url": "https://github.com/wshobson/agents/tree/c96b5f6552dba32e4492307493ee613581430715/plugins/shell-scripting/skills/bats-testing-patterns",
   "license": "MIT",
-  "attribution": "sickn33 / AAS contributors",
-  "tier": "bulk",
+  "attribution": "wshobson",
+  "tier": "core",
   "upstream_name": "bats-testing-patterns",
-  "digest": "281bfa6882fe0f0c7dc970720edf5bf693c4e31fbda019f833b28e5489cc07e0",
-  "support_files": [],
-  "synced_at": "2026-12-01T11:21:44Z"
+  "digest": "b07f67a85d43061b6acc223e560b8e5a9b7c95e6834fa25c704a5bfe4aa29298",
+  "support_files": [
+    "references/details.md"
+  ],
+  "synced_at": "2026-12-01T11:24:59Z"
 }

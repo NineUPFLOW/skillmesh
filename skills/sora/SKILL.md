@@ -13,7 +13,7 @@ metadata:
   upstream_license: MIT
   attribution: davila7
   tier: community
-  synced_at: "2026-12-01T08:36:23Z"
+  synced_at: "2026-12-01T11:26:44Z"
 ---
 
 # Sora Video Generation Skill

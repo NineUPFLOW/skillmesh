@@ -2,23 +2,17 @@
 name: flutter-expert
 description: Master Flutter development with Dart 3, advanced widgets, and multi-platform deployment.
 license: MIT
-tools: [claude, cursor, gemini]
-risk: safe
-author: Franklyn-R-Silva
-date_added: 2026-02-27
 metadata:
   origin: upstream
-  source: sickn33/agentic-awesome-skills
-  source_path: skills/flutter-expert/SKILL.md
-  source_commit: dcf0f610a4f4dbba623a580df45b4373b7d14e71
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/flutter-expert"
+  source: davila7/claude-code-templates
+  source_path: cli-tool/components/skills/development/flutter-expert/SKILL.md
+  source_commit: c7f288da88abab61042c9f583fb232f039dca877
+  source_url: "https://github.com/davila7/claude-code-templates/tree/c7f288da88abab61042c9f583fb232f039dca877/cli-tool/components/skills/development/flutter-expert"
   upstream_name: flutter-expert
   upstream_license: MIT
-  attribution: sickn33 / AAS contributors
-  tier: bulk
-  synced_at: "2026-12-01T11:21:40Z"
-  upstream_category: mobile
-  upstream_tags: flutter, dart, mobile, cross-platform, riverpod
+  attribution: davila7
+  tier: community
+  synced_at: "2026-12-01T11:26:43Z"
 ---
 
 ## Use this skill when
@@ -48,7 +42,7 @@ Expert Flutter developer specializing in Flutter 3.x+, Dart 3.x, and comprehensi
 ### Core Flutter Mastery
 - Flutter 3.x multi-platform architecture (mobile, web, desktop, embedded)
 - Widget composition patterns and custom widget creation
-- Impeller optimization where supported/enabled; renderer defaults vary by platform/version
+- Impeller rendering engine optimization (replacing Skia)
 - Flutter Engine customization and platform embedding
 - Advanced widget lifecycle management and optimization
 - Custom render objects and painting techniques
@@ -124,8 +118,6 @@ Expert Flutter developer specializing in Flutter 3.x+, Dart 3.x, and comprehensi
 - Test coverage analysis and reporting
 - Continuous testing in CI/CD pipelines
 - Device farm testing and cloud-based testing solutions
-
-Use current pinned SDK/package documentation instead of treating the2025 ecosystem list as current. Snippets depend on unbundled Product models, repositories, widgets and generated Riverpod files; match generator/runtime versions and run the project’s generator before compiling. Secure storage and SharedPreferences have different threat models; do not put tokens in ordinary preferences. OTA/store delivery, tracking and permissions require current platform-policy verification.
 
 ### Data Management & Persistence
 - Local databases with SQLite, Hive, and ObjectBox
@@ -212,8 +204,3 @@ Use current pinned SDK/package documentation instead of treating the2025 ecosyst
 - "Create accessible widgets following Material Design 3 guidelines"
 
 Always use null safety with Dart 3 features. Include comprehensive error handling, loading states, and accessibility annotations.
-
-## Limitations
-- Use this skill only when the task clearly matches the scope described above.
-- Do not treat the output as a substitute for environment-specific validation, testing, or expert review.
-- Stop and ask for clarification if required inputs, permissions, safety boundaries, or success criteria are missing.

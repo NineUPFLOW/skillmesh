@@ -10,11 +10,11 @@
   "attribution": "wshobson",
   "tier": "core",
   "upstream_name": "mobile-ios-design",
-  "digest": "34991211a4daddf7dde6e71edb9e8b726a96fb98a2d84d7f2870d173a3b6fd74",
+  "digest": "785971bd2d5841472e4f1e13b7f06e0bade885e05efdbdbf0e3b513079abed32",
   "support_files": [
     "references/hig-patterns.md",
     "references/ios-navigation.md",
     "references/swiftui-components.md"
   ],
-  "synced_at": "2026-12-01T08:41:24Z"
+  "synced_at": "2026-12-01T11:25:14Z"
 }

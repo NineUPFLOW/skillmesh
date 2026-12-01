@@ -10,7 +10,7 @@
   "attribution": "Anthropic",
   "tier": "core",
   "upstream_name": "pptx",
-  "digest": "647a47ddcf5cd8c58cd72af55ef0cca1db6d73759cc46de53e2df655ab776203",
+  "digest": "024e1936e3548285e1654ac1d4b028c5688c0cc25000c869dfa804085d2ccdaa",
   "support_files": [
     "LICENSE.txt",
     "scripts/add_slide.py",
@@ -21,5 +21,5 @@
     "scripts/slide_text.py",
     "scripts/thumbnail.py"
   ],
-  "synced_at": "2026-12-01T08:41:27Z"
+  "synced_at": "2026-12-01T11:25:18Z"
 }

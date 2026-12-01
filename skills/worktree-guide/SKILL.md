@@ -12,7 +12,7 @@ metadata:
   upstream_license: MIT
   attribution: davila7
   tier: community
-  synced_at: "2026-12-01T08:36:23Z"
+  synced_at: "2026-12-01T11:26:43Z"
 ---
 
 Guide the user through parallel development workflows using Ghostty terminal panels, git worktrees, and Lazygit. This is both a teaching experience and a practical reference.

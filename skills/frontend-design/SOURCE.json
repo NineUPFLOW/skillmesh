@@ -1,16 +1,20 @@
 {
   "id": "frontend-design",
   "origin": "upstream",
-  "source_id": "agentic-awesome-skills",
-  "source": "sickn33/agentic-awesome-skills",
+  "source_id": "openhands",
+  "source": "OpenHands/extensions",
   "source_path": "skills/frontend-design/SKILL.md",
-  "source_commit": "dcf0f610a4f4dbba623a580df45b4373b7d14e71",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/frontend-design",
+  "source_commit": "8a97e9b908611c9f79ff150ff5ff7a3951602908",
+  "source_url": "https://github.com/OpenHands/extensions/tree/8a97e9b908611c9f79ff150ff5ff7a3951602908/skills/frontend-design",
   "license": "MIT",
-  "attribution": "sickn33 / AAS contributors",
-  "tier": "bulk",
+  "attribution": "OpenHands",
+  "tier": "core",
   "upstream_name": "frontend-design",
-  "digest": "1fa7a85acf92f74d6a567dac7eff5ed9975e7b7eb8b9c52f20d8cc397cfdf37f",
-  "support_files": [],
-  "synced_at": "2026-12-01T11:21:44Z"
+  "digest": "c217f650ecc7cb01ec6f8456340a180febae249dc707dc5db1b9e843d0e9620d",
+  "support_files": [
+    ".plugin/plugin.json",
+    "LICENSE.txt",
+    "README.md"
+  ],
+  "synced_at": "2026-12-01T11:25:07Z"
 }

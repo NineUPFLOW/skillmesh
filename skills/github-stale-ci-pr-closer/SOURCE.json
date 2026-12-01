@@ -10,7 +10,7 @@
   "attribution": "OpenHands",
   "tier": "core",
   "upstream_name": "github-stale-ci-pr-closer",
-  "digest": "dff58c07d8a9e4704d7aec676fd321fd66657dd18b50fb29062b7f7cd7fb053f",
+  "digest": "b7e233137b10fb988a5b51ebb5b61bab9ae5453eabb9528d6fb62f116b033563",
   "support_files": [
     ".plugin/plugin.json",
     "README.md",
@@ -18,5 +18,5 @@
     "scripts/worker.py",
     "tests/test_worker.py"
   ],
-  "synced_at": "2026-12-01T08:41:19Z"
+  "synced_at": "2026-12-01T11:25:09Z"
 }

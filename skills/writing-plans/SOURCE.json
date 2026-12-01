@@ -1,16 +1,16 @@
 {
   "id": "writing-plans",
   "origin": "upstream",
-  "source_id": "agentic-awesome-skills",
-  "source": "sickn33/agentic-awesome-skills",
+  "source_id": "superpowers",
+  "source": "obra/superpowers",
   "source_path": "skills/writing-plans/SKILL.md",
-  "source_commit": "dcf0f610a4f4dbba623a580df45b4373b7d14e71",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/writing-plans",
+  "source_commit": "22f0b463e7a5e579904dd6211a520321035526f7",
+  "source_url": "https://github.com/obra/superpowers/tree/22f0b463e7a5e579904dd6211a520321035526f7/skills/writing-plans",
   "license": "MIT",
-  "attribution": "sickn33 / AAS contributors",
-  "tier": "bulk",
+  "attribution": "Jesse Vincent (obra)",
+  "tier": "core",
   "upstream_name": "writing-plans",
-  "digest": "7189ed00ffbb24e4ea5ba3534273d1920016330ebcc8e3c3c1d70acca7faca74",
+  "digest": "ca99f82de6b022e9fd1acf123632ce253a0442bfdf6da6438baab01907d53e32",
   "support_files": [],
-  "synced_at": "2026-12-01T11:21:44Z"
+  "synced_at": "2026-12-01T11:28:34Z"
 }

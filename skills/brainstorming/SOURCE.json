@@ -1,16 +1,23 @@
 {
   "id": "brainstorming",
   "origin": "upstream",
-  "source_id": "agentic-awesome-skills",
-  "source": "sickn33/agentic-awesome-skills",
+  "source_id": "superpowers",
+  "source": "obra/superpowers",
   "source_path": "skills/brainstorming/SKILL.md",
-  "source_commit": "dcf0f610a4f4dbba623a580df45b4373b7d14e71",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/brainstorming",
+  "source_commit": "22f0b463e7a5e579904dd6211a520321035526f7",
+  "source_url": "https://github.com/obra/superpowers/tree/22f0b463e7a5e579904dd6211a520321035526f7/skills/brainstorming",
   "license": "MIT",
-  "attribution": "sickn33 / AAS contributors",
-  "tier": "bulk",
+  "attribution": "Jesse Vincent (obra)",
+  "tier": "core",
   "upstream_name": "brainstorming",
-  "digest": "d4f0707b4b1526f658048ea4650f4734a2db604fe0d6b456636dcc797c26dc7c",
-  "support_files": [],
-  "synced_at": "2026-12-01T11:21:44Z"
+  "digest": "e11ba226976ef720c830fb5a98958f91430e5816a6a590f4ce688df7ec073f8c",
+  "support_files": [
+    "builder-check-prompt.md",
+    "scripts/frame-template.html",
+    "scripts/helper.js",
+    "scripts/start-server.sh",
+    "scripts/stop-server.sh",
+    "visual-companion.md"
+  ],
+  "synced_at": "2026-12-01T11:28:34Z"
 }

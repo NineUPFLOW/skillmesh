@@ -10,10 +10,10 @@
   "attribution": "wshobson",
   "tier": "core",
   "upstream_name": "spark-memory-thermal-ops",
-  "digest": "0e736cf9945eb1eb6c34a07c6108df1ddc2ce6f6b6ccf7b2fa8e1bb3211a96d9",
+  "digest": "1372604541ff4b5bb2fc7ff323d3885144098c011b3f860b1f451d162393fda6",
   "support_files": [
     "assets/thermal-sample.sh",
     "references/uma-accounting.md"
   ],
-  "synced_at": "2026-12-01T08:41:34Z"
+  "synced_at": "2026-12-01T11:25:25Z"
 }

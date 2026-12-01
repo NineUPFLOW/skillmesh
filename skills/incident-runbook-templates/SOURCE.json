@@ -1,16 +1,18 @@
 {
   "id": "incident-runbook-templates",
   "origin": "upstream",
-  "source_id": "agentic-awesome-skills",
-  "source": "sickn33/agentic-awesome-skills",
-  "source_path": "skills/incident-runbook-templates/SKILL.md",
-  "source_commit": "dcf0f610a4f4dbba623a580df45b4373b7d14e71",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/incident-runbook-templates",
+  "source_id": "wshobson",
+  "source": "wshobson/agents",
+  "source_path": "plugins/incident-response/skills/incident-runbook-templates/SKILL.md",
+  "source_commit": "c96b5f6552dba32e4492307493ee613581430715",
+  "source_url": "https://github.com/wshobson/agents/tree/c96b5f6552dba32e4492307493ee613581430715/plugins/incident-response/skills/incident-runbook-templates",
   "license": "MIT",
-  "attribution": "sickn33 / AAS contributors",
-  "tier": "bulk",
+  "attribution": "wshobson",
+  "tier": "core",
   "upstream_name": "incident-runbook-templates",
-  "digest": "74761db3702fab125eff838034518f520a96793dedd0ed9b5c59645769733715",
-  "support_files": [],
-  "synced_at": "2026-12-01T11:21:44Z"
+  "digest": "6c1d001c7f8ed39f7f64450242d4b3397f2e557567cafd47f8f8f9607a2bd10d",
+  "support_files": [
+    "references/details.md"
+  ],
+  "synced_at": "2026-12-01T11:25:11Z"
 }

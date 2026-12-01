@@ -10,10 +10,10 @@
   "attribution": "wshobson",
   "tier": "core",
   "upstream_name": "team-composition-patterns",
-  "digest": "3072b8a3dd5221b24402896b96e80f1241b698ab02de5ace0e008a8b8aecc710",
+  "digest": "6b44c42f090f3c6f45a9710dce95e40d7b7152b1d5d382a2d6397aa089f7d805",
   "support_files": [
     "references/agent-type-selection.md",
     "references/preset-teams.md"
   ],
-  "synced_at": "2026-12-01T08:41:37Z"
+  "synced_at": "2026-12-01T11:25:28Z"
 }

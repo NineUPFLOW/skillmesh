@@ -10,10 +10,10 @@
   "attribution": "wshobson",
   "tier": "core",
   "upstream_name": "parallel-feature-development",
-  "digest": "1da800f2310dafc1fa78c0104b1ef72450a8e74552f9329086a99ecb51e06852",
+  "digest": "edb68f75ab395f85450421e4656c4ac1f4a5945505c9498084777560c23b0a4e",
   "support_files": [
     "references/file-ownership.md",
     "references/merge-strategies.md"
   ],
-  "synced_at": "2026-12-01T08:41:26Z"
+  "synced_at": "2026-12-01T11:25:17Z"
 }

@@ -1,38 +1,19 @@
 ---
 name: api-fuzzing-bug-bounty
-description: Provide comprehensive techniques for testing REST, SOAP, and GraphQL APIs during bug bounty hunting and penetration testing engagements. Covers vulnerability discovery, authentication bypass, IDOR exploitation, and API-specific attack vectors.
+description: "This skill should be used when the user asks to \"test API security\", \"fuzz APIs\", \"find IDOR vulnerabilities\", \"test REST API\", \"test GraphQL\", \"API penetration testing\", \"bug bounty API testing\", or needs guidance on API security assessment techniques."
 license: MIT
-risk: offensive
-author: zebbern
-date_added: 2026-02-27
 metadata:
   origin: upstream
-  source: sickn33/agentic-awesome-skills
-  source_path: skills/api-fuzzing-bug-bounty/SKILL.md
-  source_commit: dcf0f610a4f4dbba623a580df45b4373b7d14e71
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/api-fuzzing-bug-bounty"
+  source: davila7/claude-code-templates
+  source_path: cli-tool/components/skills/security/api-fuzzing-bug-bounty/SKILL.md
+  source_commit: c7f288da88abab61042c9f583fb232f039dca877
+  source_url: "https://github.com/davila7/claude-code-templates/tree/c7f288da88abab61042c9f583fb232f039dca877/cli-tool/components/skills/security/api-fuzzing-bug-bounty"
   upstream_name: api-fuzzing-bug-bounty
   upstream_license: MIT
-  attribution: sickn33 / AAS contributors
-  tier: bulk
-  synced_at: "2026-12-01T11:21:40Z"
+  attribution: davila7
+  tier: community
+  synced_at: "2026-12-01T11:26:44Z"
 ---
-
-> **⚠️ AUTHORIZED USE ONLY**
-> This skill is for educational purposes or authorized security assessments only.
-> You must have explicit, written permission from the system owner before using this tool.
-> Misuse of this tool is illegal and strictly prohibited.
-
-> **Mandatory confirmation gate**
-> Before running any command that probes, exploits, changes, persists on, extracts data from, or attempts credential access against a target:
-> 1. Ask the user to state the exact target URL, IP, account, or resource.
-> 2. Ask the user to confirm written authorization and the permitted scope.
-> 3. Show the exact command(s) and explain their expected effect.
-> 4. Wait for explicit confirmation in the current conversation.
->
-> Without that confirmation, remain read-only and provide defensive guidance only. Prefer a sandbox, disposable VM, or controlled lab.
-
-> AUTHORIZED USE ONLY: Use this skill only for authorized security assessments, defensive validation, or controlled educational environments.
 
 # API Fuzzing for Bug Bounty
 
@@ -69,8 +50,6 @@ Provide comprehensive techniques for testing REST, SOAP, and GraphQL APIs during
 ---
 
 ## Core Workflow
-
-Use controlled test accounts/tenants and read-only canary resources. Scope rate, concurrency, duration, write/delete methods, SSRF destinations and any callback endpoint in the rules of engagement. DoS/deep recursion, credential attacks and destructive method tests require explicit separate approval and a disposable lab where possible. Stop on rate limits or unexpected access to real personal data; never evade limits through IP rotation. Payloads below are hypotheses, not proof of a vulnerability or a mandate to try every technique.
 
 ### Step 1: API Reconnaissance
 
@@ -149,7 +128,7 @@ URL?id=<LEGIT>&id=<VICTIM>
 {"id":"56456"}                    → OK
 {"id":"56456 AND 1=1#"}           → OK  
 {"id":"56456 AND 1=2#"}           → OK
-{"id":"56456 AND 1=3#"}           → Observe response; an error alone proves nothing
+{"id":"56456 AND 1=3#"}           → ERROR (vulnerable!)
 {"id":"56456 AND sleep(15)#"}     → SLEEP 15 SEC
 ```
 
@@ -224,7 +203,9 @@ Fetch entire backend schema:
 # Try accessing other user IDs
 query {
   user(id: "OTHER_USER_ID") {
-    id  # Controlled canary record only; do not request real passwords/payment data
+    email
+    password
+    creditCard
   }
 }
 ```
@@ -455,10 +436,7 @@ curl -X POST https://target.com/graphql \
 | Issue | Solution |
 |-------|----------|
 | API returns nothing | Add `X-Requested-With: XMLHttpRequest` header |
-| 401 on all endpoints | Verify authorized test credentials/scope first; do not assume a user_id parameter repairs authentication |
+| 401 on all endpoints | Try adding `?user_id=1` parameter |
 | GraphQL introspection disabled | Use clairvoyance for schema reconstruction |
-| Rate limited | Stop/back off, preserve the response and respect the approved rate; do not bypass it |
+| Rate limited | Use IP rotation or batch requests |
 | Can't find endpoints | Check Swagger, archive.org, JS files |
-
-## When to Use
-This skill is applicable to execute the workflow or actions described in the overview.

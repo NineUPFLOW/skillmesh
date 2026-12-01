@@ -10,7 +10,7 @@
   "attribution": "OpenHands",
   "tier": "core",
   "upstream_name": "iterate",
-  "digest": "c02f8f57851cc3b6af2894b43bdf80a9e3eddcf53071b5dabcbe24cdda399142",
+  "digest": "7af54bcfc7c03381bbc3acf6cf944345204dac628f930fd312858e66b0a8e869",
   "support_files": [
     ".claude-plugin/plugin.json",
     ".codex-plugin/plugin.json",
@@ -23,5 +23,5 @@
     "references/verification.md",
     "references/windows.md"
   ],
-  "synced_at": "2026-12-01T08:41:21Z"
+  "synced_at": "2026-12-01T11:25:11Z"
 }

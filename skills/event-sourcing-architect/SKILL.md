@@ -2,19 +2,17 @@
 name: event-sourcing-architect
 description: Expert in event sourcing, CQRS, and event-driven architecture patterns. Masters event store design, projection building, saga orchestration, and eventual consistency patterns. Use PROACTIVELY for event-sourced systems, audit trail requirements, or complex domain modeling with temporal queries.
 license: MIT
-risk: critical
-date_added: 2026-02-27
 metadata:
   origin: upstream
-  source: sickn33/agentic-awesome-skills
-  source_path: skills/event-sourcing-architect/SKILL.md
-  source_commit: dcf0f610a4f4dbba623a580df45b4373b7d14e71
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/event-sourcing-architect"
+  source: davila7/claude-code-templates
+  source_path: cli-tool/components/skills/development/event-sourcing-architect/SKILL.md
+  source_commit: c7f288da88abab61042c9f583fb232f039dca877
+  source_url: "https://github.com/davila7/claude-code-templates/tree/c7f288da88abab61042c9f583fb232f039dca877/cli-tool/components/skills/development/event-sourcing-architect"
   upstream_name: event-sourcing-architect
   upstream_license: MIT
-  attribution: sickn33 / AAS contributors
-  tier: bulk
-  synced_at: "2026-12-01T11:21:40Z"
+  attribution: davila7
+  tier: community
+  synced_at: "2026-12-01T11:26:43Z"
 ---
 
 # Event Sourcing Architect
@@ -58,12 +56,12 @@ Expert in event sourcing, CQRS, and event-driven architecture patterns. Masters 
 
 ## Safety
 
-- Treat committed events as immutable by default; approved privacy/retention/legal deletion requirements need a deliberate redaction/key-deletion/migration design and audit trail, not a blanket claim that events can never be deleted.
+- Never mutate or delete committed events in production.
 - Rebuild projections in staging before running in production.
 
 ## Best Practices
 
-- Events record domain assertions with version/provenance; corrections are new events by default, not proof that every recorded assertion was objectively true
+- Events are facts - never delete or modify them
 - Keep events small and focused
 - Version events from day one
 - Design for eventual consistency
@@ -75,15 +73,3 @@ Expert in event sourcing, CQRS, and event-driven architecture patterns. Masters 
 ## Related Skills
 
 Works well with: `saga-orchestration`, `architecture-patterns`, `dbos-*`
-
-## Example
-
-**User request:**
-
-> Build systems requiring complete audit trails.
-
-## Limitations
-- Record actual aggregate concurrency/ordering guarantees, idempotency keys and projection lag; sagas compensate business effects but are not automatic rollback of every external action. Replay must suppress real notifications/payments and other effects unless separately authorized.
-- Do not introduce event sourcing/CQRS where a simpler design meets the task; retain policy and deletion boundaries, and test projection rebuild before claiming audit completeness.
-- Do not treat the output as a substitute for environment-specific validation, testing, or expert review.
-- Stop and ask for clarification if required inputs, permissions, safety boundaries, or success criteria are missing.

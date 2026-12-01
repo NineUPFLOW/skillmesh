@@ -2,28 +2,24 @@
 name: nodejs-best-practices
 description: Node.js development principles and decision-making. Framework selection, async patterns, security, and architecture. Teaches thinking, not copying.
 license: MIT
-risk: critical
-date_added: 2026-02-27
+allowed-tools: Read, Write, Edit, Glob, Grep
 metadata:
   origin: upstream
-  source: sickn33/agentic-awesome-skills
-  source_path: skills/nodejs-best-practices/SKILL.md
-  source_commit: dcf0f610a4f4dbba623a580df45b4373b7d14e71
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/nodejs-best-practices"
+  source: davila7/claude-code-templates
+  source_path: cli-tool/components/skills/development/nodejs-best-practices/SKILL.md
+  source_commit: c7f288da88abab61042c9f583fb232f039dca877
+  source_url: "https://github.com/davila7/claude-code-templates/tree/c7f288da88abab61042c9f583fb232f039dca877/cli-tool/components/skills/development/nodejs-best-practices"
   upstream_name: nodejs-best-practices
   upstream_license: MIT
-  attribution: sickn33 / AAS contributors
-  tier: bulk
-  synced_at: "2026-12-01T11:21:40Z"
+  attribution: davila7
+  tier: community
+  synced_at: "2026-12-01T11:26:43Z"
 ---
 
 # Node.js Best Practices
 
 > Principles and decision-making for Node.js development in 2025.
 > **Learn to THINK, not memorize code patterns.**
-
-## When to Use
-Use this skill when making Node.js architecture decisions, choosing frameworks, designing async patterns, or applying security and deployment best practices.
 
 ---
 
@@ -48,7 +44,7 @@ What are you building?
 │   └── Hono (zero-dependency, ultra-fast cold starts)
 │
 ├── High Performance API
-│   └── Fastify (benchmark the actual workload)
+│   └── Fastify (2-3x faster than Express)
 │
 ├── Enterprise/Team familiarity
 │   └── NestJS (structured, DI, decorators)
@@ -83,7 +79,7 @@ What are you building?
 ### Native TypeScript
 
 ```
-Node.js TypeScript support depends on the exact runtime version and syntax; verify the installed release before using type stripping
+Node.js 22+: --experimental-strip-types
 ├── Run .ts files directly
 ├── No build step needed for simple projects
 └── Consider for: scripts, simple APIs
@@ -187,7 +183,7 @@ Logs get:
 | Not found | 404 | Resource doesn't exist |
 | Conflict | 409 | Duplicate or state conflict |
 | Validation | 422 | Schema valid but business rules fail |
-| Server error | 500 | Internal failure; log redacted diagnostic context |
+| Server error | 500 | Our fault, log everything |
 
 ---
 
@@ -200,7 +196,7 @@ Logs get:
 | `async/await` | Sequential async operations |
 | `Promise.all` | Parallel independent operations |
 | `Promise.allSettled` | Parallel where some can fail |
-| `Promise.race` | First settled result; a timeout race does not cancel underlying work |
+| `Promise.race` | Timeout or first response wins |
 
 ### Event Loop Awareness
 
@@ -267,7 +263,7 @@ Where to validate:
 - [ ] **Security headers**: Helmet.js or equivalent
 - [ ] **HTTPS**: Everywhere in production
 - [ ] **CORS**: Properly configured
-- [ ] **Secrets**: Approved secret store or protected runtime injection; never source-control secrets
+- [ ] **Secrets**: Environment variables only
 - [ ] **Dependencies**: Regularly audited
 
 ### Security Mindset
@@ -312,7 +308,7 @@ node --test src/**/*.test.ts
 
 ---
 
-## 9. Anti-Patterns to Avoid
+## 10. Anti-Patterns to Avoid
 
 ### ❌ DON'T:
 - Use Express for new edge projects (use Hono)
@@ -333,7 +329,7 @@ node --test src/**/*.test.ts
 
 ---
 
-## 10. Decision Checklist
+## 11. Decision Checklist
 
 Before implementing:
 
@@ -347,9 +343,3 @@ Before implementing:
 ---
 
 > **Remember**: Node.js best practices are about decision-making, not memorizing patterns. Every project deserves fresh consideration based on its requirements.
-
-## Limitations
-- Framework comparisons are qualitative and version/workload dependent. Examples are not benchmark evidence. Use explicit cancellation/deadlines for underlying I/O and redact secrets/PII from diagnostic context.
-- Use this skill only when the task clearly matches the scope described above.
-- Do not treat the output as a substitute for environment-specific validation, testing, or expert review.
-- Stop and ask for clarification if required inputs, permissions, safety boundaries, or success criteria are missing.

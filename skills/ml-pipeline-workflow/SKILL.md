@@ -1,53 +1,29 @@
 ---
 name: ml-pipeline-workflow
-description: Complete end-to-end MLOps pipeline orchestration from data preparation through model deployment.
+description: Build end-to-end MLOps pipelines from data preparation through model training, validation, and production deployment. Use when creating ML pipelines, implementing MLOps practices, or automating model training and deployment workflows.
 license: MIT
-risk: critical
-date_added: 2026-02-27
 metadata:
   origin: upstream
-  source: sickn33/agentic-awesome-skills
-  source_path: skills/ml-pipeline-workflow/SKILL.md
-  source_commit: dcf0f610a4f4dbba623a580df45b4373b7d14e71
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/ml-pipeline-workflow"
+  source: wshobson/agents
+  source_path: plugins/machine-learning-ops/skills/ml-pipeline-workflow/SKILL.md
+  source_commit: c96b5f6552dba32e4492307493ee613581430715
+  source_url: "https://github.com/wshobson/agents/tree/c96b5f6552dba32e4492307493ee613581430715/plugins/machine-learning-ops/skills/ml-pipeline-workflow"
   upstream_name: ml-pipeline-workflow
   upstream_license: MIT
-  attribution: sickn33 / AAS contributors
-  tier: bulk
-  synced_at: "2026-12-01T11:21:40Z"
+  attribution: wshobson
+  tier: core
+  synced_at: "2026-12-01T11:24:56Z"
 ---
-
-## Supporting material availability
-
-This catalog copy contains the inline guidance below, but does not include the following supporting paths. They are external prerequisites, not bundled files:
-
-- `<support-root>/assets/pipeline-dag.yaml.template`
-- `<support-root>/references/data-preparation.md`
-- `<support-root>/references/model-training.md`
-
-Ask for the original supporting material or an existing installation before using a step that depends on these paths; this catalog does not identify a verified download source for them. Resolve each path relative to that installation, inspect its contents, and verify any applicable license and execution prerequisites. Do not run a command or claim a referenced procedure was followed until its required file exists. Do not fabricate the missing scripts or treat an unrelated file with the same name as equivalent. Independent steps fully documented here can proceed within the user’s authorized scope; report any dependent step as unavailable.
-
 
 # ML Pipeline Workflow
 
 Complete end-to-end MLOps pipeline orchestration from data preparation through model deployment.
 
-## Do not use this skill when
-
-- The task is unrelated to ml pipeline workflow
-- You need a different domain or tool outside this scope
-
-## Instructions
-
-- Clarify goals, constraints, and required inputs.
-- Apply relevant best practices and validate outcomes.
-- Provide actionable steps and verification.
-
 ## Overview
 
 This skill provides comprehensive guidance for building production ML pipelines that handle the full lifecycle: data ingestion → preparation → training → validation → deployment → monitoring.
 
-## Use this skill when
+## When to Use This Skill
 
 - Building new ML pipelines from scratch
 - Designing workflow orchestration for ML systems
@@ -92,7 +68,8 @@ This skill provides comprehensive guidance for building production ML pipelines 
 
 ### Reference Documentation
 
-The following upstream reference guides are not bundled in this catalog tree; obtain and inspect them before relying on their procedures:
+See the `references/` directory for detailed guides:
+
 - **data-preparation.md** - Data cleaning, validation, and feature engineering
 - **model-training.md** - Training workflows and best practices
 - **model-validation.md** - Validation strategies and metrics
@@ -100,7 +77,8 @@ The following upstream reference guides are not bundled in this catalog tree; ob
 
 ### Assets and Templates
 
-The following upstream assets are not bundled in this catalog tree:
+The `assets/` directory contains:
+
 - **pipeline-dag.yaml.template** - DAG template for workflow orchestration
 - **training-config.yaml** - Training configuration template
 - **validation-checklist.md** - Pre-deployment validation checklist
@@ -149,10 +127,6 @@ stages = [
    - Deploy to serving infrastructure
    - Configure monitoring
    - Validate production traffic
-
-## Evaluation boundaries
-
-Split by the actual independence unit (for example entity/time), fit preprocessing only on training data, and keep the final test set out of tuning. Pin datasets/code/model artifacts and record baseline metrics plus uncertainty. Cloud training, external experiment tracking and deployment require data-sharing/cost authorization. Treat the inline YAML as a conceptual DAG, not a directly executable Airflow/Kubeflow schema.
 
 ## Best Practices
 
@@ -207,6 +181,7 @@ Split by the actual independence unit (for example entity/time), fit preprocessi
 - AWS SageMaker for managed ML infrastructure
 - Google Vertex AI for GCP deployments
 - Azure ML for Azure cloud
+- OCI Data Science for Oracle Cloud Infrastructure deployments
 - Kubernetes + KServe for cloud-agnostic serving
 
 ## Progressive Disclosure
@@ -283,8 +258,3 @@ After setting up your pipeline:
 - **experiment-tracking-setup**: MLflow and Weights & Biases integration
 - **hyperparameter-tuning**: Automated hyperparameter optimization
 - **model-deployment-patterns**: Advanced deployment strategies
-
-## Limitations
-- Use this skill only when the task clearly matches the scope described above.
-- Do not treat the output as a substitute for environment-specific validation, testing, or expert review.
-- Stop and ask for clarification if required inputs, permissions, safety boundaries, or success criteria are missing.

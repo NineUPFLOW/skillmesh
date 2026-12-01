@@ -1,16 +1,19 @@
 {
   "id": "deployment-pipeline-design",
   "origin": "upstream",
-  "source_id": "agentic-awesome-skills",
-  "source": "sickn33/agentic-awesome-skills",
-  "source_path": "skills/deployment-pipeline-design/SKILL.md",
-  "source_commit": "dcf0f610a4f4dbba623a580df45b4373b7d14e71",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/deployment-pipeline-design",
+  "source_id": "wshobson",
+  "source": "wshobson/agents",
+  "source_path": "plugins/cicd-automation/skills/deployment-pipeline-design/SKILL.md",
+  "source_commit": "c96b5f6552dba32e4492307493ee613581430715",
+  "source_url": "https://github.com/wshobson/agents/tree/c96b5f6552dba32e4492307493ee613581430715/plugins/cicd-automation/skills/deployment-pipeline-design",
   "license": "MIT",
-  "attribution": "sickn33 / AAS contributors",
-  "tier": "bulk",
+  "attribution": "wshobson",
+  "tier": "core",
   "upstream_name": "deployment-pipeline-design",
-  "digest": "a81d1e91f8ab514f8d8ab90a9036d70dc5f52a4fc42f6099f2336beca36a11ab",
-  "support_files": [],
-  "synced_at": "2026-12-01T11:21:44Z"
+  "digest": "136d427007fd20f156ecd7ca245251c77a729dbf1125f2587f5241e6424450c4",
+  "support_files": [
+    "references/advanced-strategies.md",
+    "references/details.md"
+  ],
+  "synced_at": "2026-12-01T11:25:04Z"
 }

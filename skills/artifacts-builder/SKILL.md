@@ -9,10 +9,10 @@ metadata:
   source_commit: c7f288da88abab61042c9f583fb232f039dca877
   source_url: "https://github.com/davila7/claude-code-templates/tree/c7f288da88abab61042c9f583fb232f039dca877/cli-tool/components/skills/development/artifacts-builder"
   upstream_name: artifacts-builder
-  upstream_license: Complete terms in LICENSE.txt
+  upstream_license: MIT
   attribution: davila7
   tier: community
-  synced_at: "2026-12-01T08:36:23Z"
+  synced_at: "2026-12-01T11:26:43Z"
 ---
 
 # Artifacts Builder

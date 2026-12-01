@@ -10,11 +10,11 @@
   "attribution": "OpenHands",
   "tier": "core",
   "upstream_name": "uv",
-  "digest": "52db6c727fa209c8d7bb7fc84604d574a33f3263de63b27e49487c59dbf0320c",
+  "digest": "9849a35b61d864dbf5bcd99db4b6945a16634a187ff11c04d32cfda9da325677",
   "support_files": [
     ".plugin/plugin.json",
     "README.md",
     "references/README.md"
   ],
-  "synced_at": "2026-12-01T08:41:39Z"
+  "synced_at": "2026-12-01T11:25:30Z"
 }

@@ -10,11 +10,11 @@
   "attribution": "OpenHands",
   "tier": "core",
   "upstream_name": "learn-from-code-review",
-  "digest": "538e92d058e6506b7bb2c704b61605415b7dcc83c73220e8cbfdeee20680256b",
+  "digest": "878e534e6091affabc56830af464fdf9fe65e1c2123662bd8d4579b2ac4aec2f",
   "support_files": [
     ".plugin/plugin.json",
     "README.md",
     "commands/learn-from-reviews.md"
   ],
-  "synced_at": "2026-12-01T08:41:22Z"
+  "synced_at": "2026-12-01T11:25:12Z"
 }

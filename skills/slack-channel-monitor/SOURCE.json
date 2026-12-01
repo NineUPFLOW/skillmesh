@@ -10,7 +10,7 @@
   "attribution": "OpenHands",
   "tier": "core",
   "upstream_name": "slack-channel-monitor",
-  "digest": "bf7edaa00f8162736a78e17992798f363bda54c2d6e4f5fe127d3c8af8d8d10d",
+  "digest": "428575c739cf0b9bfbe8ababca83073340b73d419b8122ad8edfe354ce316cf3",
   "support_files": [
     ".plugin/plugin.json",
     "README.md",
@@ -20,5 +20,5 @@
     "references/windows.md",
     "scripts/main.py"
   ],
-  "synced_at": "2026-12-01T08:41:33Z"
+  "synced_at": "2026-12-01T11:25:24Z"
 }

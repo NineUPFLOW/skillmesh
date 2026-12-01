@@ -10,10 +10,10 @@
   "attribution": "OpenHands",
   "tier": "core",
   "upstream_name": "gitlab",
-  "digest": "90b66700941b208caef1a817598c975627678e3e49cd67175d4b68addd36d162",
+  "digest": "960be9137ca189df0cdbb140657b713623972786a86ebe3e3ea61d33e3f01d80",
   "support_files": [
     ".plugin/plugin.json",
     "README.md"
   ],
-  "synced_at": "2026-12-01T08:41:20Z"
+  "synced_at": "2026-12-01T11:25:09Z"
 }

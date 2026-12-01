@@ -10,7 +10,7 @@
   "attribution": "OpenHands",
   "tier": "core",
   "upstream_name": "canvas-extension-api",
-  "digest": "c1b1fde53746125a24ac7e4fd00d60dccad78ad09de38cbb87cd0eb53e9717a9",
+  "digest": "41362f2f621c5b401ee45e04ab1e1d69fd0ccddb0636df208fc7af8f5b51f134",
   "support_files": [
     ".plugin/plugin.json",
     "README.md",
@@ -25,5 +25,5 @@
     "scripts/validate-extension.mjs",
     "scripts/validate-extension.test.mjs"
   ],
-  "synced_at": "2026-12-01T08:40:27Z"
+  "synced_at": "2026-12-01T11:25:01Z"
 }

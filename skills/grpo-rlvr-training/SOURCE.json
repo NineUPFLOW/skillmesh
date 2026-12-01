@@ -10,10 +10,10 @@
   "attribution": "wshobson",
   "tier": "core",
   "upstream_name": "grpo-rlvr-training",
-  "digest": "35e6bb80c043fa0bbd01d4ff09b5bc85ddd138cdee98b3f0ad2b337a02852110",
+  "digest": "235535fb197306a9082353266b8d9d4bb302089f3c9f2ef940f9681261c4458a",
   "support_files": [
     "references/grpo-memory.md",
     "references/reward-functions.md"
   ],
-  "synced_at": "2026-12-01T08:41:20Z"
+  "synced_at": "2026-12-01T11:25:10Z"
 }

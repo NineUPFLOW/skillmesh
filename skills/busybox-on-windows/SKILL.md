@@ -2,19 +2,17 @@
 name: busybox-on-windows
 description: How to use a Win32 build of BusyBox to run many of the standard UNIX command line tools on Windows.
 license: MIT
-risk: critical
-date_added: 2026-02-27
 metadata:
   origin: upstream
-  source: sickn33/agentic-awesome-skills
-  source_path: skills/busybox-on-windows/SKILL.md
-  source_commit: dcf0f610a4f4dbba623a580df45b4373b7d14e71
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/busybox-on-windows"
+  source: davila7/claude-code-templates
+  source_path: cli-tool/components/skills/utilities/busybox-on-windows/SKILL.md
+  source_commit: c7f288da88abab61042c9f583fb232f039dca877
+  source_url: "https://github.com/davila7/claude-code-templates/tree/c7f288da88abab61042c9f583fb232f039dca877/cli-tool/components/skills/utilities/busybox-on-windows"
   upstream_name: busybox-on-windows
   upstream_license: MIT
-  attribution: sickn33 / AAS contributors
-  tier: bulk
-  synced_at: "2026-12-01T11:21:40Z"
+  attribution: davila7
+  tier: community
+  synced_at: "2026-12-01T11:26:44Z"
 ---
 
 BusyBox is a single binary that implements many common Unix tools.
@@ -31,31 +29,13 @@ These are PowerShell commands, if you have a classic `cmd.exe` terminal, then yo
    - 64-bit x86 (Unicode): `$ProgressPreference = 'SilentlyContinue'; Invoke-WebRequest -Uri https://frippery.org/files/busybox/busybox64u.exe -OutFile busybox.exe`
    - 64-bit ARM (Unicode): `$ProgressPreference = 'SilentlyContinue'; Invoke-WebRequest -Uri https://frippery.org/files/busybox/busybox64a.exe -OutFile busybox.exe`
 
-Before executing a downloaded binary, obtain the expected release digest from an independently verified publisher channel and compare `Get-FileHash -Algorithm SHA256`. A computed hash alone does not authenticate the download. If the publisher evidence cannot be checked, report that installation is unverified and do not execute it. Save outside the immutable skill bundle and do not overwrite an existing binary.
-
-PowerShell does not implicitly execute a file in the current directory; use `./busybox.exe` or `& "C:\approved\path\busybox.exe"`. Review the applet's filesystem effects before running it.
-
 Useful commands:
-- Help: `./busybox.exe --list`
-- Available UNIX commands: `./busybox.exe --list`
+- Help: `busybox.exe --list`
+- Available UNIX commands: `busybox.exe --list`
 
-Usage: Prefix the UNIX command with `busybox.exe`, for example: `./busybox.exe ls -1`
+Usage: Prefix the UNIX command with `busybox.exe`, for example: `busybox.exe ls -1`
 
 If you need to run a UNIX command under another CWD, then use the absolute path to `busybox.exe`.
 
 Documentation: https://frippery.org/busybox/
 Original BusyBox: https://busybox.net/
-
-## When to Use
-Use when an authorized Windows task needs Unix-style applets without WSL, and an architecture-compatible reviewed BusyBox binary is available.
-
-## Example
-
-**User request:**
-
-> Use @busybox-on-windows for this task: How to use a Win32 build of BusyBox to run many of the standard UNIX command line tools on Windows.
-
-## Limitations
-- Use this skill only when the task clearly matches the scope described above.
-- Do not treat the output as a substitute for environment-specific validation, testing, or expert review.
-- Stop and ask for clarification if required inputs, permissions, safety boundaries, or success criteria are missing.

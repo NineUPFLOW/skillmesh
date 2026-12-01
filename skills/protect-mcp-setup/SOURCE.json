@@ -10,9 +10,9 @@
   "attribution": "wshobson",
   "tier": "core",
   "upstream_name": "protect-mcp-setup",
-  "digest": "06ba954976f2c8fd1b4f5ca70030c0041fec8864bb8cdd2f8883dbab977f0239",
+  "digest": "a48113a8389a9f0739c3a175cd87e87b4f3f89a65cb20fc6f739305180c88c00",
   "support_files": [
     "references/receipt-format.md"
   ],
-  "synced_at": "2026-12-01T08:41:29Z"
+  "synced_at": "2026-12-01T11:25:19Z"
 }

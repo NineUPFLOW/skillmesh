@@ -10,10 +10,10 @@
   "attribution": "wshobson",
   "tier": "core",
   "upstream_name": "hermes-tweet",
-  "digest": "0eff4b27fdad263eb73345b6cb2b2f26d0ab1d2b64d80d44e4ce46727703defb",
+  "digest": "9dade383122fc7c987e17443a6a39899afb616e2019437c6c6b9b68c8ea61f89",
   "support_files": [
     "references/endpoint-contract.md",
     "references/workflows.md"
   ],
-  "synced_at": "2026-12-01T08:41:21Z"
+  "synced_at": "2026-12-01T11:25:10Z"
 }

@@ -2,17 +2,23 @@
 
 > iOS, Android, React Native, Flutter and mobile release workflows.
 
-[Back to the catalog](../README.md) · 59 skills
+[Back to the catalog](../README.md) · 60 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
 | [`mobile-ios-design`](../skills/mobile-ios-design/SKILL.md) | Master iOS Human Interface Guidelines and SwiftUI patterns for building native iOS apps. Use when designing iOS interfaces, implementing SwiftUI views, or ensuring apps follow Appl | core | 98 | MIT |
+| [`react-native-architecture`](../skills/react-native-architecture/SKILL.md) | Build production React Native apps with Expo, navigation, native modules, offline sync, and cross-platform patterns. Use when developing mobile apps, implementing native integratio | core | 96 | MIT |
 | [`mobile-android-design`](../skills/mobile-android-design/SKILL.md) | Master Material Design 3 and Jetpack Compose patterns for building native Android apps. Use when designing Android interfaces, implementing Compose UI, or following Google's Materi | core | 91 | MIT |
 | [`react-native-design`](../skills/react-native-design/SKILL.md) | Master React Native styling, navigation, and Reanimated animations for cross-platform mobile development. Use when building React Native apps, implementing navigation patterns, or | core | 91 | MIT |
 | [`swift-linux`](../skills/swift-linux/SKILL.md) | Install and configure Swift programming language on Debian Linux for server-side development. Use when building Swift applications on Linux or setting up a Swift development enviro | core | 90 | MIT |
+| [`senior-architect`](../skills/senior-architect/SKILL.md) | Comprehensive software architecture skill for designing scalable, maintainable systems using ReactJS, NextJS, NodeJS, Express, React Native, Swift, Kotlin, Flutter, Postgres, Graph | community | 80 | MIT |
+| [`mobile-design`](../skills/mobile-design/SKILL.md) | Mobile-first design thinking and decision-making for iOS and Android apps. Touch interaction, performance patterns, platform conventions. Teaches principles, not fixed values. Use | community | 75 | MIT |
 | [`android-cicd`](../skills/android-cicd/SKILL.md) | Automated Android CI/CD pipeline to Google Play — supports TWA, React Native, Flutter, and native Android. Run npx android-cicd to set up keystore generation, GitHub Secrets, and a | community | 70 | MIT |
 | [`expo-animation`](../skills/expo-animation/SKILL.md) | Curated upstream guidance for Expo Animation; use when the workflow matches the user goal. | bulk | 70 | MIT |
+| [`kotlin-coroutines-expert`](../skills/kotlin-coroutines-expert/SKILL.md) | Expert patterns for Kotlin Coroutines and Flow, covering structured concurrency, error handling, and testing. | community | 70 | MIT |
+| [`swift-concurrency-expert`](../skills/swift-concurrency-expert/SKILL.md) | Review and fix Swift concurrency issues such as actor isolation and Sendable violations. | community | 68 | MIT |
 | [`add-app-clip`](../skills/add-app-clip/SKILL.md) | Add an iOS App Clip target to an Expo app. Use when the user mentions App Clip, AASA, apple-app-site-association, appclips, smart app banner, or wants to ship a lightweight iOS Cli | bulk | 65 | MIT |
+| [`app-store-optimization`](../skills/app-store-optimization/SKILL.md) | Complete App Store Optimization (ASO) toolkit for researching, optimizing, and tracking mobile app performance on Apple App Store and Google Play Store | community | 65 | MIT |
 | [`eas-workflows`](../skills/eas-workflows/SKILL.md) | Use when writing or reviewing Expo EAS workflow YAML: inspect current schema and job syntax, validate configuration, and separate draft edits from launching builds or submissions. | bulk | 65 | MIT |
 | [`ios-clean`](../skills/ios-clean/SKILL.md) | Remove the DebugBridge SPM package and all #if DEBUG wiring from an iOS app. Use for: clean the ios debug bridge, remove debugbridge. (gstack) | auto | 65 | MIT |
 | [`ios-design-review`](../skills/ios-design-review/SKILL.md) | Visual design audit for iOS apps on real hardware. Use for: review the ios design, audit the iphone app visuals. (gstack) | auto | 65 | MIT |
@@ -21,19 +27,15 @@
 | [`ios-sync`](../skills/ios-sync/SKILL.md) | Regenerate the iOS debug bridge against the latest upstream gstack templates. Use for: resync the ios debug bridge, regenerate ios accessors. (gstack) | auto | 65 | MIT |
 | [`makepad-platform`](../skills/makepad-platform/SKILL.md) | CRITICAL: Use for Makepad cross-platform support. Triggers on: makepad platform, makepad os, makepad macos, makepad windows, makepad linux, makepad android, makepad ios, makepad we | bulk | 65 | MIT |
 | [`mobile-friendly-test`](../skills/mobile-friendly-test/SKILL.md) | Mobile-Friendly Test. Use when working with accessible page or supplied screenshots and HTML. | bulk | 64 | MIT |
-| [`mobile-design`](../skills/mobile-design/SKILL.md) | Design and review iOS, Android, React Native or Flutter interfaces for touch, accessibility, navigation, offline behavior and measured performance. Use for mobile app UI work; not | bulk | 63 | MIT |
+| [`flutter-expert`](../skills/flutter-expert/SKILL.md) | Master Flutter development with Dart 3, advanced widgets, and multi-platform deployment. | community | 62 | MIT |
 | [`expo-cicd-workflows`](../skills/expo-cicd-workflows/SKILL.md) | Helps understand and write EAS workflow YAML files for Expo projects. Use this skill when the user asks about CI/CD or workflows in an Expo or EAS context, mentions .eas/workflows/ | bulk | 61 | MIT |
 | [`android-jetpack-compose-expert`](../skills/android-jetpack-compose-expert/SKILL.md) | Expert guidance for building modern Android UIs with Jetpack Compose, covering state management, navigation, performance, and Material Design 3. | bulk | 60 | MIT |
-| [`expo-deployment`](../skills/expo-deployment/SKILL.md) | Deploy Expo apps with EAS: build and submit iOS and Android releases, configure build and submit profiles, manage versions and store metadata, and deploy web bundles or API routes. | bulk | 60 | MIT |
 | [`expo-module`](../skills/expo-module/SKILL.md) | Guide for creating and writing Expo native modules and views using the Expo Modules API (Swift, Kotlin, TypeScript). Covers module definition DSL, native views, shared objects, con | bulk | 60 | MIT |
-| [`kotlin-coroutines-expert`](../skills/kotlin-coroutines-expert/SKILL.md) | Expert patterns for Kotlin Coroutines and Flow, covering structured concurrency, error handling, and testing. | bulk | 60 | MIT |
-| [`react-native-architecture`](../skills/react-native-architecture/SKILL.md) | Architecture and integration patterns for React Native development with Expo, including navigation, state management, native modules, and offline-first architecture. | bulk | 60 | MIT |
 | [`expo-brownfield`](../skills/expo-brownfield/SKILL.md) | Integrate Expo and React Native into an existing native iOS or Android app. Use when the user mentions brownfield, embedding React Native in a native app, AAR/XCFramework, or addin | bulk | 59 | MIT |
 | [`firebase-basics`](../skills/firebase-basics/SKILL.md) | Sets up and develops projects using Firebase products and services, especially for mobile or web apps. Covers Firebase CLI setup, project configuration, and integration with Fireba | community | 59 | MIT |
-| [`swift-concurrency-expert`](../skills/swift-concurrency-expert/SKILL.md) | Review and fix Swift concurrency issues such as actor isolation and Sendable violations. | bulk | 58 | MIT |
+| [`expo-deployment`](../skills/expo-deployment/SKILL.md) | Deploy Expo apps to production | community | 57 | MIT |
 | [`android-ui-verification`](../skills/android-ui-verification/SKILL.md) | Automated end-to-end UI testing and verification on an Android Emulator using ADB. | bulk | 55 | MIT |
 | [`apk-reverse`](../skills/apk-reverse/SKILL.md) | Android APK reverse engineering: unpacking, Java decompilation, smali modification, repacking and signing, Frida dynamic hooking, and native .so analysis with jadx, apktool, adb, a | bulk | 55 | MIT |
-| [`app-store-optimization`](../skills/app-store-optimization/SKILL.md) | Complete App Store Optimization (ASO) toolkit for researching, optimizing, and tracking mobile app performance on Apple App Store and Google Play Store | bulk | 55 | MIT |
 | [`development`](../skills/development/SKILL.md) | Comprehensive web, mobile, and backend development workflow bundling frontend, backend, full-stack, and mobile development skills for end-to-end application delivery. | bulk | 55 | MIT |
 | [`earllm-build`](../skills/earllm-build/SKILL.md) | Build, maintain, and extend the EarLLM One Android project — a Kotlin/Compose app that connects Bluetooth earbuds to an LLM via voice pipeline. | bulk | 55 | MIT |
 | [`expo-api-routes`](../skills/expo-api-routes/SKILL.md) | Guidelines for creating API routes in Expo Router with EAS Hosting | bulk | 55 | MIT |
@@ -49,7 +51,6 @@
 | [`android-cli`](../skills/android-cli/SKILL.md) | Orchestrates Android development tasks including project creation, deployment, SDK management, and environment diagnostics using the `android` command-line tool. | bulk | 53 | MIT |
 | [`macos-reverse`](../skills/macos-reverse/SKILL.md) | Authorized macOS and Mach-O reverse engineering: codesign inspection, Objective-C/Swift recovery, endpoint-security surfaces, and Apple-platform malware analysis. | bulk | 53 | MIT |
 | [`swiftui-liquid-glass`](../skills/swiftui-liquid-glass/SKILL.md) | Implement or review SwiftUI Liquid Glass APIs with correct fallbacks and modifier order. | bulk | 53 | MIT |
-| [`flutter-expert`](../skills/flutter-expert/SKILL.md) | Master Flutter development with Dart 3, advanced widgets, and multi-platform deployment. | bulk | 52 | MIT |
 | [`ios-debugger-agent`](../skills/ios-debugger-agent/SKILL.md) | Debug the current iOS project on a booted simulator with XcodeBuildMCP. | bulk | 52 | MIT |
 | [`ios-developer`](../skills/ios-developer/SKILL.md) | Develop native iOS applications with Swift/SwiftUI. Masters iOS 18, SwiftUI, UIKit integration, Core Data, networking, and App Store optimization. | bulk | 52 | MIT |
 | [`mobile-developer`](../skills/mobile-developer/SKILL.md) | Develop React Native, Flutter, or native mobile apps with modern architecture patterns. Masters cross-platform development, native integrations, offline sync, and app store optimiz | bulk | 52 | MIT |

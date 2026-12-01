@@ -12,7 +12,7 @@ metadata:
   upstream_license: Apache-2.0
   attribution: OpenHands
   tier: core
-  synced_at: "2026-12-01T08:36:13Z"
+  synced_at: "2026-12-01T11:24:51Z"
 ---
 
 Help the user understand the current topic of conversation visually. Skip the preamble and keep prose brief. Pick the smallest view that makes the key point clear.

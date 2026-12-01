@@ -10,10 +10,10 @@
   "attribution": "OpenHands",
   "tier": "core",
   "upstream_name": "security",
-  "digest": "461a17e8a786f0ea65f6d99feac85e16e27fecddbb519b1f03fd10d375be97ef",
+  "digest": "230f5f8f7b963230a71b71dec5e60023d8d9a2d881ed3d1032430af216058933",
   "support_files": [
     ".plugin/plugin.json",
     "README.md"
   ],
-  "synced_at": "2026-12-01T08:41:32Z"
+  "synced_at": "2026-12-01T11:25:23Z"
 }

@@ -1,20 +1,18 @@
 ---
 name: test-fixing
-description: "Systematically identify and fix all failing tests using smart grouping strategies. Use when explicitly asks to fix tests (\"fix these tests\", \"make tests pass\"), reports test failures (\"tests are failing\", \"test suite is broken\"), or completes implementation and wants tests passing."
+description: Run tests and systematically fix all failing tests using smart error grouping. Use when user asks to fix failing tests, mentions test failures, runs test suite and failures occur, or requests to make tests pass.
 license: MIT
-risk: critical
-date_added: 2026-02-27
 metadata:
   origin: upstream
-  source: sickn33/agentic-awesome-skills
-  source_path: skills/test-fixing/SKILL.md
-  source_commit: dcf0f610a4f4dbba623a580df45b4373b7d14e71
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/test-fixing"
+  source: davila7/claude-code-templates
+  source_path: cli-tool/components/skills/development/test-fixing/SKILL.md
+  source_commit: c7f288da88abab61042c9f583fb232f039dca877
+  source_url: "https://github.com/davila7/claude-code-templates/tree/c7f288da88abab61042c9f583fb232f039dca877/cli-tool/components/skills/development/test-fixing"
   upstream_name: test-fixing
   upstream_license: MIT
-  attribution: sickn33 / AAS contributors
-  tier: bulk
-  synced_at: "2026-12-01T11:21:40Z"
+  attribution: davila7
+  tier: community
+  synced_at: "2026-12-01T11:26:43Z"
 ---
 
 # Test Fixing
@@ -22,6 +20,7 @@ metadata:
 Systematically identify and fix all failing tests using smart grouping strategies.
 
 ## When to Use
+
 - Explicitly asks to fix tests ("fix these tests", "make tests pass")
 - Reports test failures ("tests are failing", "test suite is broken")
 - Completes implementation and wants tests passing
@@ -31,7 +30,7 @@ Systematically identify and fix all failing tests using smart grouping strategie
 
 ### 1. Initial Test Run
 
-Read project instructions, dependency manifests and CI configuration to identify the existing test command. Use `make test` only if that target exists and is the project contract. Inspect fixture/service requirements before running it; do not invoke production operations to obtain a baseline. Preserve pre-existing changes.
+Run `make test` to identify all failing tests.
 
 Analyze output for:
 
@@ -64,8 +63,8 @@ For each group (starting with highest impact):
 
 2. **Implement fix**
 
-   - Use the host's available file-editing tool for code changes
-   - Follow applicable project instructions and conventions
+   - Use Edit tool for code changes
+   - Follow project conventions (see CLAUDE.md)
    - Make minimal, focused changes
 
 3. **Verify fix**
@@ -104,7 +103,7 @@ For each group (starting with highest impact):
 
 After all groups fixed:
 
-- Run the project's verified complete test command
+- Run complete test suite: `make test`
 - Verify no regressions
 - Check test coverage remains intact
 
@@ -116,13 +115,12 @@ After all groups fixed:
 - Look for patterns in failures
 - Don't move to next group until current passes
 - Keep changes minimal and focused
-- Do not delete assertions, skip failing cases, lower coverage thresholds or change expected behavior merely to obtain green tests. A test update requires evidence that the product contract changed. Report unavailable dependencies, flaky failures and unexecuted checks explicitly.
 
 ## Example Workflow
 
 User: "The tests are failing after my refactor"
 
-1. In a repository with a verified `make test` target, run it → 15 failures identified
+1. Run `make test` → 15 failures identified
 2. Group errors:
    - 8 ImportErrors (module renamed)
    - 5 AttributeErrors (function signature changed)
@@ -131,8 +129,3 @@ User: "The tests are failing after my refactor"
 4. Fix AttributeErrors → Run subset → Verify
 5. Fix AssertionErrors → Run subset → Verify
 6. Run full suite → All pass ✓
-
-## Limitations
-- Use this skill only when the task clearly matches the scope described above.
-- Do not treat the output as a substitute for environment-specific validation, testing, or expert review.
-- Stop and ask for clarification if required inputs, permissions, safety boundaries, or success criteria are missing.

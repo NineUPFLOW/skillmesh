@@ -2,26 +2,24 @@
 name: godot-gdscript-patterns
 description: Master Godot 4 GDScript patterns including signals, scenes, state machines, and optimization. Use when building Godot games, implementing game systems, or learning GDScript best practices.
 license: MIT
-risk: safe
-date_added: 2026-02-27
 metadata:
   origin: upstream
-  source: sickn33/agentic-awesome-skills
-  source_path: skills/godot-gdscript-patterns/SKILL.md
-  source_commit: dcf0f610a4f4dbba623a580df45b4373b7d14e71
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/godot-gdscript-patterns"
+  source: wshobson/agents
+  source_path: plugins/game-development/skills/godot-gdscript-patterns/SKILL.md
+  source_commit: c96b5f6552dba32e4492307493ee613581430715
+  source_url: "https://github.com/wshobson/agents/tree/c96b5f6552dba32e4492307493ee613581430715/plugins/game-development/skills/godot-gdscript-patterns"
   upstream_name: godot-gdscript-patterns
   upstream_license: MIT
-  attribution: sickn33 / AAS contributors
-  tier: bulk
-  synced_at: "2026-12-01T11:21:40Z"
+  attribution: wshobson
+  tier: core
+  synced_at: "2026-12-01T11:24:56Z"
 ---
 
 # Godot GDScript Patterns
 
 Production patterns for Godot 4.x game development with GDScript, covering architecture, signals, scenes, and optimization.
 
-## Use this skill when
+## When to Use This Skill
 
 - Building games with Godot 4
 - Implementing game systems in GDScript
@@ -30,25 +28,62 @@ Production patterns for Godot 4.x game development with GDScript, covering archi
 - Optimizing GDScript performance
 - Learning Godot best practices
 
-## Do not use this skill when
+## Core Concepts
 
-- The task is unrelated to godot gdscript patterns
-- You need a different domain or tool outside this scope
+### 1. Godot Architecture
 
-## Instructions
+```
+Node: Base building block
+├── Scene: Reusable node tree (saved as .tscn)
+├── Resource: Data container (saved as .tres)
+├── Signal: Event communication
+└── Group: Node categorization
+```
 
-- Clarify goals, constraints, and required inputs.
-- Apply relevant best practices and validate outcomes.
-- Provide actionable steps and verification.
-- If detailed examples are required, open `resources/implementation-playbook.md`.
+### 2. GDScript Basics
 
-## Resources
+```gdscript
+class_name Player
+extends CharacterBody2D
 
-- `resources/implementation-playbook.md` for detailed patterns and examples.
+# Signals
+signal health_changed(new_health: int)
+signal died
 
-## Limitations
-- Use this skill only when the task clearly matches the scope described above.
-- Do not treat the output as a substitute for environment-specific validation, testing, or expert review.
-- Stop and ask for clarification if required inputs, permissions, safety boundaries, or success criteria are missing.
+# Exports (Inspector-editable)
+@export var speed: float = 200.0
+@export var max_health: int = 100
+@export_range(0, 1) var damage_reduction: float = 0.0
+@export_group("Combat")
+@export var attack_damage: int = 10
+@export var attack_cooldown: float = 0.5
 
-Playbook samples are separate-file fragments; supply Input Map actions, scene nodes, Player/State subclasses, `die()` and other project-specific helpers before use. The pool requires a CanvasItem-compatible scene root and explicit physics/collision reset: disabling processing/visibility does not prevent every signal callback, so inactive objects must reject hits. Validate initial states and guard asynchronous scene loads/transitions against duplicate requests. Save files require schema/version/range validation and atomic replacement; a hardcoded encryption key in a distributed game is extractable and cannot protect secrets or establish anti-cheat trust. Check save/open/delete failures. Pin the Godot version and use the profiler before claiming gains. See [Godot pause/process modes](https://docs.godotengine.org/en/stable/tutorials/scripting/pausing_games.html).
+# Onready (initialized when ready)
+@onready var sprite: Sprite2D = $Sprite2D
+@onready var animation: AnimationPlayer = $AnimationPlayer
+@onready var hitbox: Area2D = $Hitbox
+
+# Private variables (convention: underscore prefix)
+var _health: int
+var _can_attack: bool = true
+
+func _ready() -> void:
+    _health = max_health
+
+func _physics_process(delta: float) -> void:
+    var direction := Input.get_vector("left", "right", "up", "down")
+    velocity = direction * speed
+    move_and_slide()
+
+func take_damage(amount: int) -> void:
+    var actual_damage := int(amount * (1.0 - damage_reduction))
+    _health = max(_health - actual_damage, 0)
+    health_changed.emit(_health)
+
+    if _health <= 0:
+        died.emit()
+```
+
+## Detailed patterns and worked examples
+
+Detailed pattern documentation lives in `references/details.md`. Read that file when the navigation tier above is insufficient.

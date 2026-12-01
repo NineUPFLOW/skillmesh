@@ -1,27 +1,25 @@
 ---
 name: react-native-architecture
-description: Architecture and integration patterns for React Native development with Expo, including navigation, state management, native modules, and offline-first architecture.
+description: Build production React Native apps with Expo, navigation, native modules, offline sync, and cross-platform patterns. Use when developing mobile apps, implementing native integrations, or architecting React Native projects.
 license: MIT
-risk: safe
-date_added: 2026-02-27
 metadata:
   origin: upstream
-  source: sickn33/agentic-awesome-skills
-  source_path: skills/react-native-architecture/SKILL.md
-  source_commit: dcf0f610a4f4dbba623a580df45b4373b7d14e71
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/react-native-architecture"
+  source: wshobson/agents
+  source_path: plugins/frontend-mobile-development/skills/react-native-architecture/SKILL.md
+  source_commit: c96b5f6552dba32e4492307493ee613581430715
+  source_url: "https://github.com/wshobson/agents/tree/c96b5f6552dba32e4492307493ee613581430715/plugins/frontend-mobile-development/skills/react-native-architecture"
   upstream_name: react-native-architecture
   upstream_license: MIT
-  attribution: sickn33 / AAS contributors
-  tier: bulk
-  synced_at: "2026-12-01T11:21:40Z"
+  attribution: wshobson
+  tier: core
+  synced_at: "2026-12-01T11:24:56Z"
 ---
 
 # React Native Architecture
 
-Architecture and integration patterns for React Native development with Expo, including navigation, state management, native modules, and offline-first architecture.
+Production-ready patterns for React Native development with Expo, including navigation, state management, native modules, and offline-first architecture.
 
-## Use this skill when
+## When to Use This Skill
 
 - Starting a new React Native or Expo project
 - Implementing complex navigation patterns
@@ -30,29 +28,87 @@ Architecture and integration patterns for React Native development with Expo, in
 - Optimizing React Native performance
 - Setting up CI/CD for mobile releases
 
-## Do not use this skill when
+## Core Concepts
 
-- The task is unrelated to react native architecture
-- You need a different domain or tool outside this scope
+### 1. Project Structure
 
-## Instructions
+```
+src/
+├── app/                    # Expo Router screens
+│   ├── (auth)/            # Auth group
+│   ├── (tabs)/            # Tab navigation
+│   └── _layout.tsx        # Root layout
+├── components/
+│   ├── ui/                # Reusable UI components
+│   └── features/          # Feature-specific components
+├── hooks/                 # Custom hooks
+├── services/              # API and native services
+├── stores/                # State management
+├── utils/                 # Utilities
+└── types/                 # TypeScript types
+```
 
-- Clarify goals, constraints, and required inputs.
-- Apply relevant best practices and validate outcomes.
-- Provide actionable steps and verification.
-- If detailed examples are required, open `resources/implementation-playbook.md`.
+### 2. Expo vs Bare React Native
 
-## Resources
+| Feature            | Expo           | Bare RN        |
+| ------------------ | -------------- | -------------- |
+| Setup complexity   | Low            | High           |
+| Native modules     | EAS Build      | Manual linking |
+| OTA updates        | Built-in       | Manual setup   |
+| Build service      | EAS            | Custom CI      |
+| Custom native code | Config plugins | Direct access  |
 
-- `resources/implementation-playbook.md` for detailed patterns and examples.
+## Quick Start
 
-## Limitations
-- Use this skill only when the task clearly matches the scope described above.
-- Do not treat the output as a substitute for environment-specific validation, testing, or expert review.
-- Stop and ask for clarification if required inputs, permissions, safety boundaries, or success criteria are missing.
+```bash
+# Create new Expo project
+npx create-expo-app@latest my-app -t expo-template-blank-typescript
 
-## Example
+# Install essential dependencies
+npx expo install expo-router expo-status-bar react-native-safe-area-context
+npx expo install @react-native-async-storage/async-storage
+npx expo install expo-secure-store expo-haptics
+```
 
-For a catalog app, cache public product reads offline, keep session tokens in
-platform secure storage, and block offline purchases until an idempotent order
-outbox and server reconciliation are implemented.
+```typescript
+// app/_layout.tsx
+import { Stack } from 'expo-router'
+import { ThemeProvider } from '@/providers/ThemeProvider'
+import { QueryProvider } from '@/providers/QueryProvider'
+
+export default function RootLayout() {
+  return (
+    <QueryProvider>
+      <ThemeProvider>
+        <Stack screenOptions={{ headerShown: false }}>
+          <Stack.Screen name="(tabs)" />
+          <Stack.Screen name="(auth)" />
+          <Stack.Screen name="modal" options={{ presentation: 'modal' }} />
+        </Stack>
+      </ThemeProvider>
+    </QueryProvider>
+  )
+}
+```
+
+## Detailed patterns and worked examples
+
+Detailed pattern documentation lives in `references/details.md`. Read that file when the navigation tier above is insufficient.
+
+## Best Practices
+
+### Do's
+
+- **Use Expo** - Faster development, OTA updates, managed native code
+- **FlashList over FlatList** - Better performance for long lists
+- **Memoize components** - Prevent unnecessary re-renders
+- **Use Reanimated** - 60fps animations on native thread
+- **Test on real devices** - Simulators miss real-world issues
+
+### Don'ts
+
+- **Don't inline styles** - Use StyleSheet.create for performance
+- **Don't fetch in render** - Use useEffect or React Query
+- **Don't ignore platform differences** - Test on both iOS and Android
+- **Don't store secrets in code** - Use environment variables
+- **Don't skip error boundaries** - Mobile crashes are unforgiving

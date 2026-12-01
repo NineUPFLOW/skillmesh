@@ -10,12 +10,12 @@
   "attribution": "wshobson",
   "tier": "core",
   "upstream_name": "design-system-patterns",
-  "digest": "a8d115b28f227c0a423d5295c9c4af3b4fa3ebaf11d8fb6a3a361a12b75f3ea1",
+  "digest": "fe19426e74dee12095610bebe8649fd61846ffa16ac6e7c6d48fd818e24f3947",
   "support_files": [
     "references/component-architecture.md",
     "references/design-tokens.md",
     "references/details.md",
     "references/theming-architecture.md"
   ],
-  "synced_at": "2026-12-01T08:40:31Z"
+  "synced_at": "2026-12-01T11:25:04Z"
 }

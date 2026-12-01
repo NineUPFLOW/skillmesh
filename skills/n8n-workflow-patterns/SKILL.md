@@ -2,37 +2,30 @@
 name: n8n-workflow-patterns
 description: Proven architectural patterns for building n8n workflows.
 license: MIT
-risk: critical
-date_added: 2026-03-06
 metadata:
   origin: upstream
-  source: sickn33/agentic-awesome-skills
-  source_path: skills/n8n-workflow-patterns/SKILL.md
-  source_commit: dcf0f610a4f4dbba623a580df45b4373b7d14e71
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/n8n-workflow-patterns"
+  source: davila7/claude-code-templates
+  source_path: cli-tool/components/skills/workflow-automation/n8n-workflow-patterns/SKILL.md
+  source_commit: c7f288da88abab61042c9f583fb232f039dca877
+  source_url: "https://github.com/davila7/claude-code-templates/tree/c7f288da88abab61042c9f583fb232f039dca877/cli-tool/components/skills/workflow-automation/n8n-workflow-patterns"
   upstream_name: n8n-workflow-patterns
   upstream_license: MIT
-  attribution: sickn33 / AAS contributors
-  tier: bulk
-  synced_at: "2026-12-01T11:21:40Z"
+  attribution: davila7
+  tier: community
+  synced_at: "2026-12-01T11:26:44Z"
 ---
 
 # n8n Workflow Patterns
 
 Proven architectural patterns for building n8n workflows.
 
-## When to Use
-- You need to choose an architectural pattern for an n8n workflow before building it.
-- The task involves webhook processing, API integration, scheduled jobs, database sync, or AI-agent workflow design.
-- You want a high-level workflow structure rather than node-by-node troubleshooting.
-
 ---
 
 ## The 5 Core Patterns
 
-Common design patterns:
+Based on analysis of real workflow usage:
 
-1. **Webhook Processing**
+1. **Webhook Processing** (Most Common)
    - Receive HTTP requests → Process → Output
    - Pattern: Webhook → Validate → Transform → Respond/Notify
 
@@ -126,8 +119,6 @@ All patterns share these building blocks:
 
 ---
 
-Before activation, confirm credential scope, destination recipients and paid/API effects. Authenticate webhooks, validate payloads, deduplicate delivery IDs and use idempotent writes. Retry with bounds and backoff; a timeout may follow a successful side effect. Restrict AI tools and treat retrieved content as untrusted. The Error Trigger belongs to a separate configured error workflow, not an ordinary branch of the main workflow. Sequential branches are not necessarily concurrent execution.
-
 ## Workflow Creation Checklist
 
 When building ANY workflow, follow this checklist:
@@ -214,7 +205,7 @@ See: n8n Expression Syntax skill
 
 **Solution**: Use "Execute Once" mode or process first item only
 ```javascript
-{{$input.first().json.field}}  // First item only
+{{$json[0].field}}  // First item only
 ```
 
 ### 3. Authentication Issues
@@ -267,9 +258,32 @@ These skills work together with Workflow Patterns:
 
 ---
 
-## Evidence and version scope
+## Pattern Statistics
 
-The patterns are design heuristics, not measured usage statistics. No dataset or methodology is bundled to establish prevalence, percentages or average editing times. Node names and available operations vary by installed n8n and MCP version. The detailed pattern files listed later are not bundled here; use installed documentation or the official n8n docs rather than claiming they were read.
+Common workflow patterns:
+
+**Most Common Triggers**:
+1. Webhook - 35%
+2. Schedule (periodic tasks) - 28%
+3. Manual (testing/admin) - 22%
+4. Service triggers (Slack, email, etc.) - 15%
+
+**Most Common Transformations**:
+1. Set (field mapping) - 68%
+2. Code (custom logic) - 42%
+3. IF (conditional routing) - 38%
+4. Switch (multi-condition) - 18%
+
+**Most Common Outputs**:
+1. HTTP Request (APIs) - 45%
+2. Slack - 32%
+3. Database writes - 28%
+4. Email - 24%
+
+**Average Workflow Complexity**:
+- Simple (3-5 nodes): 42%
+- Medium (6-10 nodes): 38%
+- Complex (11+ nodes): 20%
 
 ---
 
@@ -375,7 +389,7 @@ Use `search_templates` and `get_template` from n8n-mcp tools to find examples!
 
 ### ❌ Don't
 
-- Build workflows in one shot (iterate and inspect each change)
+- Build workflows in one shot (iterate! avg 56s between edits)
 - Skip validation before activation
 - Ignore error scenarios
 - Use complex patterns when simple ones suffice
@@ -389,8 +403,8 @@ Use `search_templates` and `get_template` from n8n-mcp tools to find examples!
 ## Summary
 
 **Key Points**:
-1. **5 core patterns** provide a starting structure
-2. **Webhook processing** suits incoming events
+1. **5 core patterns** cover 90%+ of workflow use cases
+2. **Webhook processing** is the most common pattern
 3. Use the **workflow creation checklist** for every workflow
 4. **Plan pattern** → **Select nodes** → **Build** → **Validate** → **Deploy**
 5. Integrate with other skills for complete workflow development
@@ -407,8 +421,3 @@ Use `search_templates` and `get_template` from n8n-mcp tools to find examples!
 - n8n Expression Syntax - Write expressions correctly
 - n8n Validation Expert - Validate and fix errors
 - n8n Node Configuration - Configure specific operations
-
-## Limitations
-- Use this skill only when the task clearly matches the scope described above.
-- Do not treat the output as a substitute for environment-specific validation, testing, or expert review.
-- Stop and ask for clarification if required inputs, permissions, safety boundaries, or success criteria are missing.

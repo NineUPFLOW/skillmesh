@@ -1,16 +1,18 @@
 {
   "id": "react-modernization",
   "origin": "upstream",
-  "source_id": "agentic-awesome-skills",
-  "source": "sickn33/agentic-awesome-skills",
-  "source_path": "skills/react-modernization/SKILL.md",
-  "source_commit": "dcf0f610a4f4dbba623a580df45b4373b7d14e71",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/react-modernization",
+  "source_id": "wshobson",
+  "source": "wshobson/agents",
+  "source_path": "plugins/framework-migration/skills/react-modernization/SKILL.md",
+  "source_commit": "c96b5f6552dba32e4492307493ee613581430715",
+  "source_url": "https://github.com/wshobson/agents/tree/c96b5f6552dba32e4492307493ee613581430715/plugins/framework-migration/skills/react-modernization",
   "license": "MIT",
-  "attribution": "sickn33 / AAS contributors",
-  "tier": "bulk",
+  "attribution": "wshobson",
+  "tier": "core",
   "upstream_name": "react-modernization",
-  "digest": "9c42aa37ccc0e194d1c52176e7868a106fa0edf61408a4cf4bc2831ed60eb92c",
-  "support_files": [],
-  "synced_at": "2026-12-01T11:21:44Z"
+  "digest": "91de447bbe865c1f3df4b14252a7516020bf7b3d9e47bd0d439569bdbcaf3901",
+  "support_files": [
+    "references/details.md"
+  ],
+  "synced_at": "2026-12-01T11:25:21Z"
 }

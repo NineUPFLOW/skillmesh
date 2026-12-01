@@ -1,16 +1,18 @@
 {
   "id": "dbt-transformation-patterns",
   "origin": "upstream",
-  "source_id": "agentic-awesome-skills",
-  "source": "sickn33/agentic-awesome-skills",
-  "source_path": "skills/dbt-transformation-patterns/SKILL.md",
-  "source_commit": "dcf0f610a4f4dbba623a580df45b4373b7d14e71",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/dbt-transformation-patterns",
+  "source_id": "wshobson",
+  "source": "wshobson/agents",
+  "source_path": "plugins/data-engineering/skills/dbt-transformation-patterns/SKILL.md",
+  "source_commit": "c96b5f6552dba32e4492307493ee613581430715",
+  "source_url": "https://github.com/wshobson/agents/tree/c96b5f6552dba32e4492307493ee613581430715/plugins/data-engineering/skills/dbt-transformation-patterns",
   "license": "MIT",
-  "attribution": "sickn33 / AAS contributors",
-  "tier": "bulk",
+  "attribution": "wshobson",
+  "tier": "core",
   "upstream_name": "dbt-transformation-patterns",
-  "digest": "ea2810793a8fbdf0f6411335208bbc91d1d1ccb8aa64e980e1d0fdfb4b21e88e",
-  "support_files": [],
-  "synced_at": "2026-12-01T11:21:44Z"
+  "digest": "6a268ae6b50122f9882ab01bc787f14531efac4a95ae5d9aac5257cf69d4ea47",
+  "support_files": [
+    "references/details.md"
+  ],
+  "synced_at": "2026-12-01T11:25:04Z"
 }

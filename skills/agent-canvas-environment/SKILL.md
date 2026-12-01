@@ -20,7 +20,7 @@ metadata:
   upstream_license: MIT
   attribution: OpenHands
   tier: core
-  synced_at: "2026-12-01T08:36:13Z"
+  synced_at: "2026-12-01T11:24:51Z"
   upstream_tags: "agent canvas, agent-canvas, local conversation, delegate local conversation, session api key, X-Session-API-Key, {'localhost': 8001}"
 ---
 

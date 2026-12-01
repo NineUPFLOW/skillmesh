@@ -1,36 +1,19 @@
 ---
 name: network-101
-description: Configure and test common network services (HTTP, HTTPS, SNMP, SMB) for penetration testing lab environments. Enable hands-on practice with service enumeration, log analysis, and security testing against properly configured target systems.
+description: "This skill should be used when the user asks to \"set up a web server\", \"configure HTTP or HTTPS\", \"perform SNMP enumeration\", \"configure SMB shares\", \"test network services\", or needs guidance on configuring and testing network services for penetration testing labs."
 license: MIT
-risk: offensive
-author: zebbern
-date_added: 2026-02-27
 metadata:
   origin: upstream
-  source: sickn33/agentic-awesome-skills
-  source_path: skills/network-101/SKILL.md
-  source_commit: dcf0f610a4f4dbba623a580df45b4373b7d14e71
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/network-101"
-  upstream_name: network-101
+  source: davila7/claude-code-templates
+  source_path: cli-tool/components/skills/utilities/network-101/SKILL.md
+  source_commit: c7f288da88abab61042c9f583fb232f039dca877
+  source_url: "https://github.com/davila7/claude-code-templates/tree/c7f288da88abab61042c9f583fb232f039dca877/cli-tool/components/skills/utilities/network-101"
+  upstream_name: Network 101
   upstream_license: MIT
-  attribution: sickn33 / AAS contributors
-  tier: bulk
-  synced_at: "2026-12-01T11:21:40Z"
+  attribution: davila7
+  tier: community
+  synced_at: "2026-12-01T11:26:44Z"
 ---
-
-> **⚠️ AUTHORIZED USE ONLY**
-> This skill is for educational purposes or authorized security assessments only.
-> You must have explicit, written permission from the system owner before using this tool.
-> Misuse of this tool is illegal and strictly prohibited.
-
-> **Mandatory confirmation gate**
-> Before running any command that probes, exploits, changes, persists on, extracts data from, or attempts credential access against a target:
-> 1. Ask the user to state the exact target URL, IP, account, or resource.
-> 2. Ask the user to confirm written authorization and the permitted scope.
-> 3. Show the exact command(s) and explain their expected effect.
-> 4. Wait for explicit confirmation in the current conversation.
->
-> Without that confirmation, remain read-only and provide defensive guidance only. Prefer a sandbox, disposable VM, or controlled lab.
 
 # Network 101
 
@@ -53,10 +36,6 @@ Configure and test common network services (HTTP, HTTPS, SNMP, SMB) for penetrat
 - SMB file shares with various permission levels
 - Captured logs for analysis
 - Documented enumeration results
-
-## Lab boundaries
-
-The public/private SNMP communities, anonymous writable shares, broad firewall rules and `curl -k` below are intentionally insecure lab examples. Bind to an isolated lab interface and restrict source addresses; never reuse these settings on production or an Internet-facing host. `-k` skips certificate verification and does not prove TLS identity. The login form has no bundled `login.php` handler, and ordinary access logs do not contain POST bodies/passwords. Remove lab services/rules afterwards and verify access is closed.
 
 ## Core Workflow
 
@@ -199,8 +178,9 @@ Set up SMB file shares for enumeration:
 # Install Samba
 sudo apt install samba
 
-# Create a group-scoped share directory instead of a world-writable one
-sudo install -d -m 0770 -o root -g sambashare /srv/samba/share
+# Create share directory
+sudo mkdir -p /srv/samba/share
+sudo chmod 777 /srv/samba/share
 
 # Configure Samba
 sudo nano /etc/samba/smb.conf
@@ -252,7 +232,7 @@ sudo tail -f /var/log/apache2/error.log
 # Location: C:\inetpub\logs\LogFiles\W3SVC1\
 ```
 
-**Inspect Request Metadata:**
+**Parse Log for Credentials:**
 
 ```bash
 # Search for POST requests
@@ -352,8 +332,8 @@ snmpwalk -c public -v1 localhost
 ```bash
 # Configure anonymous share
 sudo apt install samba
-# Keep the service-owned anonymous share non-world-writable.
-sudo install -d -m 0770 -o root -g sambashare /srv/samba/anonymous
+sudo mkdir /srv/samba/anonymous
+sudo chmod 777 /srv/samba/anonymous
 
 # Test access
 smbclient //localhost/anonymous -N
@@ -369,6 +349,3 @@ smbclient //localhost/anonymous -N
 | SMB access denied | Verify share permissions and user credentials |
 | HTTPS certificate error | Accept self-signed cert or add to trusted store |
 | Cannot connect remotely | Bind service to 0.0.0.0 instead of localhost |
-
-## When to Use
-This skill is applicable to execute the workflow or actions described in the overview.

@@ -2,19 +2,17 @@
 name: react-component-performance
 description: Diagnose slow React components and suggest targeted performance fixes.
 license: MIT
-risk: safe
-date_added: 2026-03-25
 metadata:
   origin: upstream
-  source: sickn33/agentic-awesome-skills
-  source_path: skills/react-component-performance/SKILL.md
-  source_commit: dcf0f610a4f4dbba623a580df45b4373b7d14e71
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/react-component-performance"
+  source: davila7/claude-code-templates
+  source_path: cli-tool/components/skills/web-development/react-component-performance/SKILL.md
+  source_commit: c7f288da88abab61042c9f583fb232f039dca877
+  source_url: "https://github.com/davila7/claude-code-templates/tree/c7f288da88abab61042c9f583fb232f039dca877/cli-tool/components/skills/web-development/react-component-performance"
   upstream_name: react-component-performance
   upstream_license: MIT
-  attribution: sickn33 / AAS contributors
-  tier: bulk
-  synced_at: "2026-12-01T11:21:40Z"
+  attribution: davila7
+  tier: community
+  synced_at: "2026-12-01T11:26:44Z"
 ---
 
 # React Component Performance
@@ -24,6 +22,7 @@ metadata:
 Identify render hotspots, isolate expensive updates, and apply targeted optimizations without changing UI behavior.
 
 ## When to Use
+
 - When the user asks to profile or improve a slow React component.
 - When you need to reduce re-renders, list lag, or expensive render work in React UI.
 
@@ -100,9 +99,9 @@ function List({ items }: { items: Item[] }) {
   return items.map(item => <Row key={item.id} item={item} onClick={handleClick} />);
 }
 
-// ✅ After – stable handler; memo can skip parent-driven re-renders when props compare equal; state/context can still re-render Row
+// ✅ After – stable handler; Row only re-renders when its own item changes
 const Row = memo(({ item, onClick }: RowProps) => (
-  <li><button type="button" onClick={() => onClick(item.id)}>{item.name}</button></li>
+  <li onClick={() => onClick(item.id)}>{item.name}</li>
 ));
 
 function List({ items }: { items: Item[] }) {
@@ -143,8 +142,3 @@ function Summary({ orders }: { orders: Order[] }) {
 ## Example Reference
 
 Load `references/examples.md` when the user wants a concrete refactor example.
-
-## Limitations
-- Use this skill only when the task clearly matches the scope described above.
-- Do not treat the output as a substitute for environment-specific validation, testing, or expert review.
-- Stop and ask for clarification if required inputs, permissions, safety boundaries, or success criteria are missing.

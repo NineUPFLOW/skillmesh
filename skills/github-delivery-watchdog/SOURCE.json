@@ -10,7 +10,7 @@
   "attribution": "OpenHands",
   "tier": "core",
   "upstream_name": "github-delivery-watchdog",
-  "digest": "de8ec6083d6e2ca10dd730f3a7bf929c1b7d78bfdc020b4084c8cc97e96ce0d8",
+  "digest": "787f292999105dff491f41a6246c193f92bacf50e9b5f269af841e4b007c43bb",
   "support_files": [
     ".plugin/plugin.json",
     "README.md",
@@ -18,5 +18,5 @@
     "scripts/github_client.py",
     "scripts/worker.py"
   ],
-  "synced_at": "2026-12-01T08:41:19Z"
+  "synced_at": "2026-12-01T11:25:08Z"
 }

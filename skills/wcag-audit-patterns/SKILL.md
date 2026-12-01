@@ -1,27 +1,25 @@
 ---
 name: wcag-audit-patterns
-description: Comprehensive guide to auditing web content against WCAG 2.2 guidelines with actionable remediation strategies.
+description: Conduct WCAG 2.2 accessibility audits with automated testing, manual verification, and remediation guidance. Use when auditing websites for accessibility, fixing WCAG violations, or implementing accessible design patterns.
 license: MIT
-risk: safe
-date_added: 2026-02-27
 metadata:
   origin: upstream
-  source: sickn33/agentic-awesome-skills
-  source_path: skills/wcag-audit-patterns/SKILL.md
-  source_commit: dcf0f610a4f4dbba623a580df45b4373b7d14e71
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/wcag-audit-patterns"
+  source: wshobson/agents
+  source_path: plugins/accessibility-compliance/skills/wcag-audit-patterns/SKILL.md
+  source_commit: c96b5f6552dba32e4492307493ee613581430715
+  source_url: "https://github.com/wshobson/agents/tree/c96b5f6552dba32e4492307493ee613581430715/plugins/accessibility-compliance/skills/wcag-audit-patterns"
   upstream_name: wcag-audit-patterns
   upstream_license: MIT
-  attribution: sickn33 / AAS contributors
-  tier: bulk
-  synced_at: "2026-12-01T11:21:40Z"
+  attribution: wshobson
+  tier: core
+  synced_at: "2026-12-01T11:24:56Z"
 ---
 
 # WCAG Audit Patterns
 
 Comprehensive guide to auditing web content against WCAG 2.2 guidelines with actionable remediation strategies.
 
-## Use this skill when
+## When to Use This Skill
 
 - Conducting accessibility audits
 - Fixing WCAG violations
@@ -30,31 +28,65 @@ Comprehensive guide to auditing web content against WCAG 2.2 guidelines with act
 - Meeting ADA/Section 508 requirements
 - Achieving VPAT compliance
 
-## Do not use this skill when
+## Core Concepts
 
-- You need legal advice or formal certification
-- You only want a quick automated scan without manual verification
-- You cannot access the UI or source for remediation work
+### 1. WCAG Conformance Levels
 
-## Instructions
+| Level   | Description            | Required For      |
+| ------- | ---------------------- | ----------------- |
+| **A**   | Minimum accessibility  | Legal baseline    |
+| **AA**  | Standard conformance   | Most regulations  |
+| **AAA** | Enhanced accessibility | Specialized needs |
 
-1. Run automated scans (axe, Lighthouse, WAVE) to collect initial findings.
-2. Perform manual checks (keyboard navigation, focus order, screen reader flows).
-3. Map each issue to a WCAG criterion, severity, and remediation guidance.
-4. Re-test after fixes and document residual risk and compliance status.
+### 2. POUR Principles
 
-Refer to `resources/implementation-playbook.md` for detailed patterns, checklists, and templates.
+```
+Perceivable:  Can users perceive the content?
+Operable:     Can users operate the interface?
+Understandable: Can users understand the content?
+Robust:       Does it work with assistive tech?
+```
 
-## Safety
+### 3. Common Violations by Impact
 
-- Avoid claiming legal compliance without expert review.
-- Keep evidence of test steps and results for audit trails.
+```
+Critical (Blockers):
+├── Missing alt text for functional images
+├── No keyboard access to interactive elements
+├── Missing form labels
+└── Auto-playing media without controls
 
-## Resources
+Serious:
+├── Insufficient color contrast
+├── Missing skip links
+├── Inaccessible custom widgets
+└── Missing page titles
 
-- `resources/implementation-playbook.md` for detailed patterns, checklists, and templates.
+Moderate:
+├── Missing language attribute
+├── Unclear link text
+├── Missing landmarks
+└── Improper heading hierarchy
+```
 
-## Limitations
-- Use this skill only when the task clearly matches the scope described above.
-- Do not treat the output as a substitute for environment-specific validation, testing, or expert review.
-- Stop and ask for clarification if required inputs, permissions, safety boundaries, or success criteria are missing.
+## Detailed patterns and worked examples
+
+Detailed pattern documentation lives in `references/details.md`. Read that file when the navigation tier above is insufficient.
+
+## Best Practices
+
+### Do's
+
+- **Start early** - Accessibility from design phase
+- **Test with real users** - Disabled users provide best feedback
+- **Automate what you can** - 30-50% issues detectable
+- **Use semantic HTML** - Reduces ARIA needs
+- **Document patterns** - Build accessible component library
+
+### Don'ts
+
+- **Don't rely only on automated testing** - Manual testing required
+- **Don't use ARIA as first solution** - Native HTML first
+- **Don't hide focus outlines** - Keyboard users need them
+- **Don't disable zoom** - Users need to resize
+- **Don't use color alone** - Multiple indicators needed

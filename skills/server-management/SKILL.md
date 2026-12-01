@@ -2,19 +2,18 @@
 name: server-management
 description: Server management principles and decision-making. Process management, monitoring strategy, and scaling decisions. Teaches thinking, not commands.
 license: MIT
-risk: safe
-date_added: 2026-02-27
+allowed-tools: Read, Write, Edit, Glob, Grep, Bash
 metadata:
   origin: upstream
-  source: sickn33/agentic-awesome-skills
-  source_path: skills/server-management/SKILL.md
-  source_commit: dcf0f610a4f4dbba623a580df45b4373b7d14e71
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/server-management"
+  source: davila7/claude-code-templates
+  source_path: cli-tool/components/skills/development/server-management/SKILL.md
+  source_commit: c7f288da88abab61042c9f583fb232f039dca877
+  source_url: "https://github.com/davila7/claude-code-templates/tree/c7f288da88abab61042c9f583fb232f039dca877/cli-tool/components/skills/development/server-management"
   upstream_name: server-management
   upstream_license: MIT
-  attribution: sickn33 / AAS contributors
-  tier: bulk
-  synced_at: "2026-12-01T11:21:40Z"
+  attribution: davila7
+  tier: community
+  synced_at: "2026-12-01T11:26:43Z"
 ---
 
 # Server Management
@@ -129,9 +128,9 @@ metadata:
 
 ### Health Check Implementation
 
-- Liveness: confirm the process can make progress; do not fail it solely because a shared dependency is down.
-- Readiness: check dependencies needed to serve traffic, using bounded timeouts.
-- A static 200 alone does not prove application health; keep diagnostic detail private.
+- Simple: Just return 200
+- Deep: Check all dependencies
+- Choose based on load balancer needs
 
 ---
 
@@ -142,7 +141,7 @@ metadata:
 | **Access** | SSH keys only, no passwords |
 | **Firewall** | Only needed ports open |
 | **Updates** | Regular security patches |
-| **Secrets** | Approved secret store or protected runtime injection; keep credentials out of source and logs |
+| **Secrets** | Environment vars, not files |
 | **Audit** | Log access and changes |
 
 ---
@@ -172,17 +171,3 @@ When something's wrong:
 ---
 
 > **Remember:** A well-managed server is boring. That's the goal.
-
-## When to Use
-This skill is applicable to execute the workflow or actions described in the overview.
-
-## Example
-
-**User request:**
-
-> Use @server-management for this task: Server management principles and decision-making.
-
-## Limitations
-- Use this skill only when the task clearly matches the scope described above.
-- Do not treat the output as a substitute for environment-specific validation, testing, or expert review.
-- Stop and ask for clarification if required inputs, permissions, safety boundaries, or success criteria are missing.

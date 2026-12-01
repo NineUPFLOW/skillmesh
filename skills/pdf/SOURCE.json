@@ -10,7 +10,7 @@
   "attribution": "Anthropic",
   "tier": "core",
   "upstream_name": "pdf",
-  "digest": "710634e6bf883d92378e861ad7d920bad689c8346bf692cdcffe7c47b857dd2e",
+  "digest": "d3c3a85c82ef5e961b8867a4bcd73dcf65197809f803288e27c79c9382f4de24",
   "support_files": [
     "FORMS.md",
     "LICENSE.txt",
@@ -24,5 +24,5 @@
     "scripts/fill_fillable_fields.py",
     "scripts/fill_pdf_form_with_annotations.py"
   ],
-  "synced_at": "2026-12-01T08:41:27Z"
+  "synced_at": "2026-12-01T11:25:17Z"
 }

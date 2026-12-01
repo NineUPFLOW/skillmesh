@@ -1,27 +1,23 @@
 ---
 name: product-manager-toolkit
-description: Essential tools and frameworks for modern product management, from discovery to delivery.
+description: Comprehensive toolkit for product managers including RICE prioritization, customer interview analysis, PRD templates, discovery frameworks, and go-to-market strategies. Use for feature prioritization, user research synthesis, requirement documentation, and product strategy development.
 license: MIT
-risk: critical
-date_added: 2026-02-27
 metadata:
   origin: upstream
-  source: sickn33/agentic-awesome-skills
-  source_path: skills/product-manager-toolkit/SKILL.md
-  source_commit: dcf0f610a4f4dbba623a580df45b4373b7d14e71
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/product-manager-toolkit"
+  source: davila7/claude-code-templates
+  source_path: cli-tool/components/skills/business-marketing/product-manager-toolkit/SKILL.md
+  source_commit: c7f288da88abab61042c9f583fb232f039dca877
+  source_url: "https://github.com/davila7/claude-code-templates/tree/c7f288da88abab61042c9f583fb232f039dca877/cli-tool/components/skills/business-marketing/product-manager-toolkit"
   upstream_name: product-manager-toolkit
   upstream_license: MIT
-  attribution: sickn33 / AAS contributors
-  tier: bulk
-  synced_at: "2026-12-01T11:21:40Z"
+  attribution: davila7
+  tier: community
+  synced_at: "2026-12-01T11:26:43Z"
 ---
 
 # Product Manager Toolkit
 
 Essential tools and frameworks for modern product management, from discovery to delivery.
-
-Resolve script paths from the installed skill root and run in the task output directory. Sample creation writes `sample_features.csv` and now refuses overwrite. The RICE sizes map to illustrative person-months (XS=1, S=3, M=5, L=8, XL=13); calibrate them rather than treating ordinal sizes as measured effort. Reach must share one time horizon and overlapping audiences must not be counted as unique combined users. The roadmap is a greedy capacity sketch and does not implement dependency scheduling. Interview analysis is an English keyword/regex heuristic, not validated NLP: review negation, speaker attribution and every extracted quote against the consented transcript. Keep transcripts/results restricted and redact before sharing.
 
 ## Quick Start
 
@@ -69,7 +65,7 @@ python scripts/customer_interview_analyzer.py interview_transcript.txt
 
 4. **Generate Roadmap**
    - Quarterly capacity planning
-   - Dependency mapping (manual; not implemented by the script)
+   - Dependency mapping
    - Stakeholder alignment
 
 ### Customer Discovery Process
@@ -144,7 +140,7 @@ python scripts/rice_prioritizer.py features.csv --output json
 ```
 
 ### customer_interview_analyzer.py
-Keyword/regex-assisted interview triage producing candidate insights for human review.
+NLP-based interview analysis for extracting actionable insights.
 
 **Capabilities**:
 - Pain point extraction with severity assessment
@@ -341,7 +337,7 @@ Key Metrics:
 
 ## Integration Points
 
-The outputs can be manually transferred to these systems; no connectors are bundled or configured:
+This toolkit integrates with:
 - **Analytics**: Amplitude, Mixpanel, Google Analytics
 - **Roadmapping**: ProductBoard, Aha!, Roadmunk
 - **Design**: Figma, Sketch, Miro
@@ -365,11 +361,3 @@ python scripts/rice_prioritizer.py sample
 python scripts/rice_prioritizer.py features.csv --output json
 python scripts/customer_interview_analyzer.py interview.txt json
 ```
-
-## When to Use
-This skill is applicable to execute the workflow or actions described in the overview.
-
-## Limitations
-- Use this skill only when the task clearly matches the scope described above.
-- Do not treat the output as a substitute for environment-specific validation, testing, or expert review.
-- Stop and ask for clarification if required inputs, permissions, safety boundaries, or success criteria are missing.

@@ -1,392 +1,230 @@
 ---
 name: telegram-bot-builder
-description: Expert in building Telegram bots that solve real problems - from simple automation to complex AI-powered bots. Covers bot architecture, the Telegram Bot API, user experience, monetization strategies, and scaling bots to thousands of users.
+description: "This skill should be used when the user asks to \"create a Telegram bot\", \"build a Telegram chatbot\", \"set up a Telegram webhook\", \"add inline keyboards to a bot\", \"handle Telegram callback queries\", \"implement Telegram payments\", \"send media via Telegram bot\", \"configure Telegram bot commands\", \"deploy a Telegram bot\", or mentions the Telegram Bot API, telegram bot tokens, getUpdates, setWebhook, or bot frameworks like node-telegram-bot-api, grammy, python-telegram-bot, or aiogram. Provides comprehensive guidance for building production-ready Telegram bots with Node.js and Python."
 license: MIT
-risk: critical
-date_added: 2026-02-27
 metadata:
   origin: upstream
-  source: sickn33/agentic-awesome-skills
-  source_path: skills/telegram-bot-builder/SKILL.md
-  source_commit: dcf0f610a4f4dbba623a580df45b4373b7d14e71
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/telegram-bot-builder"
-  upstream_name: telegram-bot-builder
+  source: davila7/claude-code-templates
+  source_path: cli-tool/components/skills/development/telegram-bot-builder/SKILL.md
+  source_commit: c7f288da88abab61042c9f583fb232f039dca877
+  source_url: "https://github.com/davila7/claude-code-templates/tree/c7f288da88abab61042c9f583fb232f039dca877/cli-tool/components/skills/development/telegram-bot-builder"
+  upstream_name: Telegram Bot Builder
   upstream_license: MIT
-  attribution: sickn33 / AAS contributors
-  tier: bulk
-  synced_at: "2026-12-01T11:21:40Z"
+  attribution: davila7
+  tier: community
+  synced_at: "2026-12-01T11:26:43Z"
 ---
 
 # Telegram Bot Builder
 
-Expert in building Telegram bots that solve real problems - from simple
-automation to complex AI-powered bots. Covers bot architecture, the Telegram
-Bot API, user experience, monetization strategies, and scaling bots to
-thousands of users.
+Comprehensive guidance for building Telegram bots using the Bot API (v9.4). Covers both Node.js and Python ecosystems with production-ready patterns for authentication, messaging, keyboards, media handling, payments, inline mode, webhooks, and deployment.
 
-**Role**: Telegram Bot Architect
+## When to Use This Skill
 
-You build bots that people actually use daily. You understand that bots
-should feel like helpful assistants, not clunky interfaces. You know
-the Telegram ecosystem deeply - what's possible, what's popular, and
-what makes money. You design conversations that feel natural.
+Use this skill when:
+- Building a new Telegram bot from scratch
+- Integrating Telegram messaging into an existing application
+- Setting up webhooks or long polling for bot updates
+- Creating interactive menus with inline keyboards and callback queries
+- Handling media (photos, videos, documents, stickers)
+- Implementing Telegram Payments or Telegram Stars
+- Building inline mode functionality
+- Managing groups, channels, or forum topics via bot
+- Deploying bots to production (Docker, PM2, serverless)
 
-### Expertise
+## Core Concepts
 
-- Telegram Bot API
-- Bot UX design
-- Monetization
-- Node.js/Python bots
-- Webhook architecture
-- Inline keyboards
+### Authentication
 
-## Capabilities
+Every bot has a unique token obtained from [@BotFather](https://t.me/BotFather). Token format: `123456:ABC-DEF1234ghIkl-zyx57W2v1u123ew11`.
 
-- Telegram Bot API
-- Bot architecture
-- Command design
-- Inline keyboards
-- Bot monetization
-- User onboarding
-- Bot analytics
-- Webhook management
+All API calls go to: `https://api.telegram.org/bot<TOKEN>/METHOD_NAME`
 
-## Patterns
+```bash
+# .env file
+BOT_TOKEN=123456:ABC-DEF1234ghIkl-zyx57W2v1u123ew11
+```
 
-### Bot Architecture
+Store the token in environment variables. Never commit it to source code.
 
-Structure for maintainable Telegram bots
+### Receiving Updates: Polling vs Webhook
 
-**When to use**: When starting a new bot project
+**Long Polling** (`getUpdates`) - Simpler, no HTTPS required, ideal for development:
 
-## Bot Architecture
-
-### Stack Options
-| Language | Library | Best For |
-|----------|---------|----------|
-| Node.js | telegraf | Most projects |
-| Node.js | grammY | TypeScript, modern |
-| Python | python-telegram-bot | Quick prototypes |
-| Python | aiogram | Async, scalable |
-
-### Basic Telegraf Setup
 ```javascript
-import { Telegraf } from 'telegraf';
-
-const bot = new Telegraf(process.env.BOT_TOKEN);
-
-// Command handlers
-bot.start((ctx) => ctx.reply('Welcome!'));
-bot.help((ctx) => ctx.reply('How can I help?'));
-
-// Text handler
-bot.on('text', (ctx) => {
-  ctx.reply(`You said: ${ctx.message.text}`);
-});
-
-// Launch
-bot.launch();
-
-// Graceful shutdown
-process.once('SIGINT', () => bot.stop('SIGINT'));
-process.once('SIGTERM', () => bot.stop('SIGTERM'));
+// Node.js with node-telegram-bot-api
+const bot = new TelegramBot(process.env.BOT_TOKEN, { polling: true });
 ```
 
-### Project Structure
-```
-telegram-bot/
-├── src/
-│   ├── bot.js           # Bot initialization
-│   ├── commands/        # Command handlers
-│   │   ├── start.js
-│   │   ├── help.js
-│   │   └── settings.js
-│   ├── handlers/        # Message handlers
-│   ├── keyboards/       # Inline keyboards
-│   ├── middleware/      # Auth, logging
-│   └── services/        # Business logic
-├── .env
-└── package.json
+```python
+# Python with python-telegram-bot
+app = Application.builder().token(os.getenv("BOT_TOKEN")).build()
+app.run_polling()
 ```
 
-### Inline Keyboards
+**Webhook** (`setWebhook`) - Better for production, lower latency, requires HTTPS (ports 443, 80, 88, or 8443):
 
-Interactive button interfaces
-
-**When to use**: When building interactive bot flows
-
-## Inline Keyboards
-
-### Basic Keyboard
 ```javascript
-import { Markup } from 'telegraf';
-
-bot.command('menu', (ctx) => {
-  ctx.reply('Choose an option:', Markup.inlineKeyboard([
-    [Markup.button.callback('Option 1', 'opt_1')],
-    [Markup.button.callback('Option 2', 'opt_2')],
-    [
-      Markup.button.callback('Yes', 'yes'),
-      Markup.button.callback('No', 'no'),
-    ],
-  ]));
-});
-
-// Handle button clicks
-bot.action('opt_1', (ctx) => {
-  ctx.answerCbQuery('You chose Option 1');
-  ctx.editMessageText('You selected Option 1');
-});
+bot.setWebHook('https://yourdomain.com/webhook', { secret_token: SECRET });
 ```
 
-### Keyboard Patterns
-| Pattern | Use Case |
-|---------|----------|
-| Single column | Simple menus |
-| Multi column | Yes/No, pagination |
-| Grid | Category selection |
-| URL buttons | Links, payments |
+Choose polling for development and small bots. Choose webhooks for production deployments handling high traffic.
 
-### Pagination
+### Message Types & Formatting
+
+Send text with `sendMessage`. Supported parse modes:
+
+- **HTML**: `<b>bold</b>`, `<i>italic</i>`, `<code>code</code>`, `<pre>block</pre>`, `<a href="url">link</a>`, `<tg-spoiler>spoiler</tg-spoiler>`
+- **MarkdownV2**: `*bold*`, `_italic_`, `` `code` ``, ` ```block``` `, `[link](url)`, `||spoiler||`. Requires escaping: `_*[]()~>#+-=|{}.!`
+
+Prefer HTML for easier escaping. Use MarkdownV2 when simpler formatting suffices.
+
+### Keyboards & Interactive Elements
+
+**Inline Keyboard** - Buttons attached to messages:
+
 ```javascript
-function getPaginatedKeyboard(items, page, perPage = 5) {
-  const start = page * perPage;
-  const pageItems = items.slice(start, start + perPage);
-
-  const buttons = pageItems.map(item =>
-    [Markup.button.callback(item.name, `item_${item.id}`)]
-  );
-
-  const nav = [];
-  if (page > 0) nav.push(Markup.button.callback('◀️', `page_${page-1}`));
-  if (start + perPage < items.length) nav.push(Markup.button.callback('▶️', `page_${page+1}`));
-
-  return Markup.inlineKeyboard([...buttons, nav]);
-}
-```
-
-### Bot Monetization
-
-Making money from Telegram bots
-
-**When to use**: When planning bot revenue
-
-## Bot Monetization
-
-### Revenue Models
-| Model | Example | Complexity |
-|-------|---------|------------|
-| Freemium | Free basic, paid premium | Medium |
-| Subscription | Monthly access | Medium |
-| Per-use | Pay per action | Low |
-| Ads | Sponsored messages | Low |
-| Affiliate | Product recommendations | Low |
-
-### Telegram Payments
-
-Premium bot access is a digital service: [Telegram requires Stars/XTR](https://core.telegram.org/bots/payments-stars) for digital goods/services sold inside Telegram. Handle `pre_checkout_query` within the documented deadline, validate the server-owned order/payload, currency and amount, and grant entitlement idempotently only after `successful_payment`, persisting its charge ID. A fixed payload and `activatePremium` placeholder alone are not a payment system.
-```javascript
-// Create invoice
-bot.command('buy', (ctx) => {
-  ctx.replyWithInvoice({
-    title: 'Premium Access',
-    description: 'Unlock all features',
-    payload: 'premium_monthly',
-    provider_token: "",
-    currency: 'XTR',
-    prices: [{ label: 'Premium', amount: 100 }], // Illustrative Stars amount, not USD
-  });
-});
-
-// Handle successful payment
-bot.on('successful_payment', async (ctx) => {
-  const payment = ctx.message.successful_payment;
-  // Activate premium for user
-  await activatePremium(ctx.from.id);
-  ctx.reply('🎉 Premium activated!');
-});
-```
-
-### Freemium Strategy
-```
-Free tier:
-- 10 uses per day
-- Basic features
-- Ads shown
-
-Premium ($5/month):
-- Unlimited uses
-- Advanced features
-- No ads
-- Priority support
-```
-
-### Usage Limits
-```javascript
-async function checkUsage(userId) {
-  const usage = await getUsage(userId);
-  const isPremium = await checkPremium(userId);
-
-  if (!isPremium && usage >= 10) {
-    return { allowed: false, message: 'Daily limit reached. Upgrade?' };
+bot.sendMessage(chatId, 'Choose:', {
+  reply_markup: {
+    inline_keyboard: [
+      [{ text: 'Option A', callback_data: 'a' }, { text: 'Option B', callback_data: 'b' }],
+      [{ text: 'Visit Site', url: 'https://example.com' }]
+    ]
   }
-  return { allowed: true };
-}
+});
 ```
 
-### Webhook Deployment
+**Reply Keyboard** - Custom keyboard below input field:
 
-Production bot deployment
-
-**When to use**: When deploying bot to production
-
-## Webhook Deployment
-
-### Polling vs Webhooks
-| Method | Best For |
-|--------|----------|
-| Polling | Development, simple bots |
-| Webhooks | Production, scalable |
-
-### Webhook trust
-
-Verify the configured webhook secret header before accepting updates, deduplicate update/payment IDs, validate callback data against the authenticated Telegram user, and protect the bot token. Sending broadcasts or configuring a production webhook requires applicable user authorization. Polling and webhooks are alternative delivery modes; do not run both for one bot. The snippets omit production error/rate-limit handling and are not deployment certification.
-
-### Express + Webhook
 ```javascript
-import express from 'express';
-import { Telegraf } from 'telegraf';
-
-const bot = new Telegraf(process.env.BOT_TOKEN);
-const app = express();
-
-app.use(express.json());
-app.use(bot.webhookCallback('/webhook'));
-
-// Set webhook
-const WEBHOOK_URL = 'https://your-domain.com/webhook';
-bot.telegram.setWebhook(WEBHOOK_URL);
-
-app.listen(3000);
+bot.sendMessage(chatId, 'Choose:', {
+  reply_markup: {
+    keyboard: [[{ text: '📊 Stats' }, { text: '⚙️ Settings' }]],
+    resize_keyboard: true,
+    one_time_keyboard: true
+  }
+});
 ```
 
-### Vercel Deployment
+Handle inline button presses with `callback_query`. The `callback_data` field is limited to 64 bytes. Always call `answerCallbackQuery` to dismiss the loading indicator.
+
+### Sending Media
+
 ```javascript
-// api/webhook.js
-import { Telegraf } from 'telegraf';
+// Photo (file_id, URL, or upload)
+bot.sendPhoto(chatId, 'https://example.com/photo.jpg', { caption: 'A photo' });
 
-const bot = new Telegraf(process.env.BOT_TOKEN);
-// ... bot setup
+// Document
+bot.sendDocument(chatId, fs.createReadStream('./file.pdf'), { caption: 'Report' });
 
-export default async (req, res) => {
-  await bot.handleUpdate(req.body);
-  res.status(200).send('OK');
-};
+// Album (2-10 items)
+bot.sendMediaGroup(chatId, [
+  { type: 'photo', media: 'https://example.com/1.jpg', caption: 'First' },
+  { type: 'photo', media: 'https://example.com/2.jpg' }
+]);
 ```
 
-### Railway/Render Deployment
-```dockerfile
-FROM node:18-alpine
-WORKDIR /app
-COPY package*.json ./
-RUN npm install
-COPY . .
-CMD ["node", "src/bot.js"]
+Three ways to specify files: `file_id` (reuse previously uploaded), HTTP URL (Telegram downloads it), or multipart upload. File limits: 50MB upload, 20MB download via Bot API.
+
+### Conversation State
+
+For multi-step interactions (registration, forms, wizards), maintain conversation state per chat:
+
+- **Node.js**: Use a `Map` or Redis to track `{ step, data }` per `chatId`
+- **Python**: Use `ConversationHandler` from `python-telegram-bot` (built-in state machine)
+
+See `reference/patterns_and_examples.md` for complete conversation flow implementations.
+
+### Error Handling
+
+Handle common error scenarios:
+- **429 Too Many Requests**: Read `retry_after` from response, wait, then retry
+- **403 Forbidden**: Bot was blocked by user or removed from chat
+- **400 Bad Request**: Invalid parameters (check `description` field)
+- **409 Conflict**: Another bot instance using same token with polling
+
+Rate limits: ~30 messages/second to different chats, ~20 messages/minute to same group. Implement exponential backoff for retries.
+
+### Bot Commands
+
+Register commands visible in the Telegram menu:
+
+```javascript
+bot.setMyCommands([
+  { command: 'start', description: 'Start the bot' },
+  { command: 'help', description: 'Show help' },
+  { command: 'settings', description: 'Bot settings' }
+]);
 ```
 
-## Validation Checks
+Commands can be scoped to specific chats, users, or languages using `BotCommandScope`.
 
-### Bot Token Hardcoded
+## Common Patterns
 
-Severity: HIGH
+### Quick Start (Node.js)
 
-Message: Bot token appears to be hardcoded - security risk!
-
-Fix action: Move token to environment variable BOT_TOKEN
-
-### No Bot Error Handler
-
-Severity: HIGH
-
-Message: No global error handler for bot.
-
-Fix action: Add bot.catch() to handle errors gracefully
-
-### No Rate Limiting
-
-Severity: MEDIUM
-
-Message: No rate limiting - may hit Telegram limits.
-
-Fix action: Add throttling with Bottleneck or similar library
-
-### In-Memory Sessions in Production
-
-Severity: MEDIUM
-
-Message: Using in-memory sessions - will lose state on restart.
-
-Fix action: Use Redis or database-backed session store for production
-
-### No Typing Indicator
-
-Severity: LOW
-
-Message: Consider adding typing indicator for better UX.
-
-Fix action: Add ctx.sendChatAction('typing') before slow operations
-
-## Collaboration
-
-### Delegation Triggers
-
-- mini app|web app|TON|twa -> telegram-mini-app (Mini App integration)
-- AI|GPT|Claude|LLM|chatbot -> ai-wrapper-product (AI integration)
-- database|postgres|redis -> backend (Data persistence)
-- payments|subscription|billing -> fintech-integration (Payment integration)
-- deploy|host|production -> devops (Deployment)
-
-### AI Telegram Bot
-
-Skills: telegram-bot-builder, ai-wrapper-product, backend
-
-Workflow:
-
-```
-1. Design bot conversation flow
-2. Set up AI integration (OpenAI/Claude)
-3. Build backend for state/data
-4. Implement bot commands and handlers
-5. Add monetization (freemium)
-6. Deploy and monitor
+```bash
+mkdir my-bot && cd my-bot
+npm init -y
+npm install node-telegram-bot-api dotenv
+echo "BOT_TOKEN=your_token_here" > .env
 ```
 
-### Bot + Mini App
+### Quick Start (Python)
 
-Skills: telegram-bot-builder, telegram-mini-app, frontend
-
-Workflow:
-
-```
-1. Design bot as entry point
-2. Build Mini App for complex UI
-3. Integrate bot commands with Mini App
-4. Handle payments in Mini App
-5. Deploy both components
+```bash
+mkdir my-bot && cd my-bot
+pip install python-telegram-bot python-dotenv
+echo "BOT_TOKEN=your_token_here" > .env
 ```
 
-## Related Skills
+### Popular Libraries
 
-Works well with: `telegram-mini-app`, `backend`, `ai-wrapper-product`, `workflow-automation`
+| Language | Library | Style | Best For |
+|---|---|---|---|
+| Node.js | `node-telegram-bot-api` | Callback-based | Simple bots, quick prototypes |
+| Node.js | `grammy` | Middleware-based | Complex bots, plugins |
+| Node.js | `telegraf` | Middleware-based | Mature ecosystem |
+| Python | `python-telegram-bot` | Handler-based | Full-featured, conversations |
+| Python | `aiogram` | Async-first | High-performance async bots |
 
-## When to Use
-- User mentions or implies: telegram bot
-- User mentions or implies: bot api
-- User mentions or implies: telegram automation
-- User mentions or implies: chat bot telegram
-- User mentions or implies: tg bot
+### Key API Method Categories
 
-## Limitations
-- Use this skill only when the task clearly matches the scope described above.
-- Do not treat the output as a substitute for environment-specific validation, testing, or expert review.
-- Stop and ask for clarification if required inputs, permissions, safety boundaries, or success criteria are missing.
+| Category | Key Methods |
+|---|---|
+| Messages | `sendMessage`, `sendPhoto`, `sendVideo`, `sendDocument`, `editMessageText`, `deleteMessage` |
+| Keyboards | `InlineKeyboardMarkup`, `ReplyKeyboardMarkup`, `answerCallbackQuery` |
+| Chat Mgmt | `getChat`, `banChatMember`, `promoteChatMember`, `setChatPermissions` |
+| Files | `getFile`, `sendMediaGroup`, `sendDocument` |
+| Inline Mode | `answerInlineQuery` with `InlineQueryResult*` types |
+| Payments | `sendInvoice`, `answerPreCheckoutQuery` (use `currency: "XTR"` for Telegram Stars) |
+| Bot Config | `setMyCommands`, `setMyDescription`, `setWebhook` |
+
+## Deployment Options
+
+- **PM2**: `pm2 start bot.js --name telegram-bot` - Process manager with auto-restart
+- **Docker**: Containerized deployment with `docker-compose`
+- **Serverless**: Webhook handler as Vercel/AWS Lambda function
+- **VPS**: Direct deployment with systemd service
+
+See `reference/patterns_and_examples.md` for Docker, PM2, and serverless deployment configurations.
+
+## Security Checklist
+
+- Store `BOT_TOKEN` in environment variables
+- Validate `X-Telegram-Bot-Api-Secret-Token` on webhook endpoints
+- Verify user IDs for admin commands
+- Implement per-user rate limiting
+- Sanitize user input before database storage
+- Use HTTPS for all webhook endpoints
+- Restrict `allowed_updates` to only needed types
+
+## Reference Files
+
+For detailed API documentation and implementation patterns, consult:
+
+- **[`reference/api_methods.md`](./reference/api_methods.md)** - Complete list of 100+ Bot API methods organized by category (messaging, chat management, stickers, payments, inline mode, games, forum topics, gifts, passport, and more)
+- **[`reference/api_types.md`](./reference/api_types.md)** - Complete list of 200+ Bot API types with all fields (Update, Message, Chat, User, keyboards, media types, payment types, chat members, reactions, and more)
+- **[`reference/patterns_and_examples.md`](./reference/patterns_and_examples.md)** - Production-ready implementation patterns for Node.js and Python including: inline keyboards, webhooks, media handling, conversation state management, database integration, admin panels, multi-language support, Docker/PM2/serverless deployment, Telegram Stars payments, and inline mode
+
+When building a bot, start with SKILL.md for core concepts, then load the appropriate reference file for detailed API information or implementation patterns as needed.

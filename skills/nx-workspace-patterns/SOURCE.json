@@ -1,16 +1,18 @@
 {
   "id": "nx-workspace-patterns",
   "origin": "upstream",
-  "source_id": "agentic-awesome-skills",
-  "source": "sickn33/agentic-awesome-skills",
-  "source_path": "skills/nx-workspace-patterns/SKILL.md",
-  "source_commit": "dcf0f610a4f4dbba623a580df45b4373b7d14e71",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/nx-workspace-patterns",
+  "source_id": "wshobson",
+  "source": "wshobson/agents",
+  "source_path": "plugins/developer-essentials/skills/nx-workspace-patterns/SKILL.md",
+  "source_commit": "c96b5f6552dba32e4492307493ee613581430715",
+  "source_url": "https://github.com/wshobson/agents/tree/c96b5f6552dba32e4492307493ee613581430715/plugins/developer-essentials/skills/nx-workspace-patterns",
   "license": "MIT",
-  "attribution": "sickn33 / AAS contributors",
-  "tier": "bulk",
+  "attribution": "wshobson",
+  "tier": "core",
   "upstream_name": "nx-workspace-patterns",
-  "digest": "7836620d85f4bf9e9a183756500c3aae44d9572ead9fdaf5998a4ab5958e43b1",
-  "support_files": [],
-  "synced_at": "2026-12-01T11:21:44Z"
+  "digest": "4716fdfd09cc71bbc154c1b086645d3225405bd97d7332a72de22669708ae722",
+  "support_files": [
+    "references/details.md"
+  ],
+  "synced_at": "2026-12-01T11:25:15Z"
 }

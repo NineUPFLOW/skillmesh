@@ -12,7 +12,7 @@ metadata:
   upstream_license: MIT
   attribution: Jesse Vincent (obra)
   tier: core
-  synced_at: "2026-12-01T08:36:16Z"
+  synced_at: "2026-12-01T11:28:34Z"
 ---
 
 # Diagnosing Superpowers

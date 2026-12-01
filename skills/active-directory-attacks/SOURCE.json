@@ -1,16 +1,16 @@
 {
   "id": "active-directory-attacks",
   "origin": "upstream",
-  "source_id": "agentic-awesome-skills",
-  "source": "sickn33/agentic-awesome-skills",
-  "source_path": "skills/active-directory-attacks/SKILL.md",
-  "source_commit": "dcf0f610a4f4dbba623a580df45b4373b7d14e71",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/active-directory-attacks",
+  "source_id": "claude-code-templates",
+  "source": "davila7/claude-code-templates",
+  "source_path": "cli-tool/components/skills/security/active-directory-attacks/SKILL.md",
+  "source_commit": "c7f288da88abab61042c9f583fb232f039dca877",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/c7f288da88abab61042c9f583fb232f039dca877/cli-tool/components/skills/security/active-directory-attacks",
   "license": "MIT",
-  "attribution": "sickn33 / AAS contributors",
-  "tier": "bulk",
-  "upstream_name": "active-directory-attacks",
-  "digest": "2d700ca3512c38a035fd6ef02a68518b4350c5302a254f040793ae91a893e8f5",
+  "attribution": "davila7",
+  "tier": "community",
+  "upstream_name": "Active Directory Attacks",
+  "digest": "0f7f308d7157b292f53868f053bf99f9b28f330a2e1843bf002696a2efd9d524",
   "support_files": [],
-  "synced_at": "2026-12-01T11:21:44Z"
+  "synced_at": "2026-12-01T11:26:44Z"
 }

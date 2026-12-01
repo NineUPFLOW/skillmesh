@@ -10,7 +10,7 @@
   "attribution": "OpenHands",
   "tier": "core",
   "upstream_name": "discord",
-  "digest": "c817096dab85c397e0319cd1d11a799cd5723037735aac9ab2c80c7581c8493a",
+  "digest": "327a06d63117008451bf8489bd5ae582adf7d7dbad9aa21d20f8ac46191f2fde",
   "support_files": [
     ".plugin/plugin.json",
     "README.md",
@@ -19,5 +19,5 @@
     "scripts/post_webhook.py",
     "scripts/send_message.py"
   ],
-  "synced_at": "2026-12-01T08:40:31Z"
+  "synced_at": "2026-12-01T11:25:05Z"
 }

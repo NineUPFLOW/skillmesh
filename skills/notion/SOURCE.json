@@ -10,11 +10,11 @@
   "attribution": "OpenHands",
   "tier": "core",
   "upstream_name": "notion",
-  "digest": "741620be5a25400c02035226dd6ad915ab2fa5cc60c74b576cf6176471e2e450",
+  "digest": "ba3339e6f61af8cd2376b3b548f59067a0cafe26e9a901212b1a43efa64d7a40",
   "support_files": [
     ".plugin/plugin.json",
     "README.md",
     "references/windows.md"
   ],
-  "synced_at": "2026-12-01T08:41:25Z"
+  "synced_at": "2026-12-01T11:25:15Z"
 }

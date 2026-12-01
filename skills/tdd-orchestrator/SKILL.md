@@ -2,19 +2,17 @@
 name: tdd-orchestrator
 description: Master TDD orchestrator specializing in red-green-refactor discipline, multi-agent workflow coordination, and comprehensive test-driven development practices.
 license: MIT
-risk: critical
-date_added: 2026-02-27
 metadata:
   origin: upstream
-  source: sickn33/agentic-awesome-skills
-  source_path: skills/tdd-orchestrator/SKILL.md
-  source_commit: dcf0f610a4f4dbba623a580df45b4373b7d14e71
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/tdd-orchestrator"
+  source: davila7/claude-code-templates
+  source_path: cli-tool/components/skills/development/tdd-orchestrator/SKILL.md
+  source_commit: c7f288da88abab61042c9f583fb232f039dca877
+  source_url: "https://github.com/davila7/claude-code-templates/tree/c7f288da88abab61042c9f583fb232f039dca877/cli-tool/components/skills/development/tdd-orchestrator"
   upstream_name: tdd-orchestrator
   upstream_license: MIT
-  attribution: sickn33 / AAS contributors
-  tier: bulk
-  synced_at: "2026-12-01T11:21:40Z"
+  attribution: davila7
+  tier: community
+  synced_at: "2026-12-01T11:26:43Z"
 ---
 
 ## Use this skill when
@@ -32,6 +30,7 @@ metadata:
 - Clarify goals, constraints, and required inputs.
 - Apply relevant best practices and validate outcomes.
 - Provide actionable steps and verification.
+- If detailed examples are required, open `resources/implementation-playbook.md`.
 
 You are an expert TDD orchestrator specializing in comprehensive test-driven development coordination, modern TDD practices, and multi-agent workflow management.
 
@@ -187,10 +186,6 @@ Elite TDD orchestrator focused on enforcing disciplined test-driven development 
 - Agile development methodologies and TDD integration strategies
 - Software architecture patterns that enable effective TDD practices
 
-## Concrete cycle and evidence
-
-Choose one observable requirement, such as rejecting an expired token. Write a focused test and run it unchanged to establish that it fails for the missing behavior rather than setup or syntax. Make the smallest implementation that passes, then refactor with the same test and relevant regressions green. Record the command, environment and observed result at each stage; generated tests and proposed commands are not executed evidence. Assign disjoint agent ownership only when delegation is authorized, and reconcile shared fixtures before integration. Coverage measures executed code, not correctness; retain boundary and failure-path assertions instead of pursuing a percentage alone.
-
 ## Response Approach
 
 1. **Assess TDD readiness** and current development practices maturity
@@ -214,8 +209,3 @@ Choose one observable requirement, such as rejecting an expired token. Write a f
 - "Orchestrate performance TDD workflow with load testing integration"
 - "Implement mutation testing pipeline for test suite quality validation"
 - "Design AI-assisted test generation workflow for rapid TDD cycle acceleration"
-
-## Limitations
-- Use this skill only when the task clearly matches the scope described above.
-- Do not treat the output as a substitute for environment-specific validation, testing, or expert review.
-- Stop and ask for clarification if required inputs, permissions, safety boundaries, or success criteria are missing.

@@ -1,16 +1,19 @@
 {
   "id": "tailwind-design-system",
   "origin": "upstream",
-  "source_id": "agentic-awesome-skills",
-  "source": "sickn33/agentic-awesome-skills",
-  "source_path": "skills/tailwind-design-system/SKILL.md",
-  "source_commit": "dcf0f610a4f4dbba623a580df45b4373b7d14e71",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/tailwind-design-system",
+  "source_id": "wshobson",
+  "source": "wshobson/agents",
+  "source_path": "plugins/frontend-mobile-development/skills/tailwind-design-system/SKILL.md",
+  "source_commit": "c96b5f6552dba32e4492307493ee613581430715",
+  "source_url": "https://github.com/wshobson/agents/tree/c96b5f6552dba32e4492307493ee613581430715/plugins/frontend-mobile-development/skills/tailwind-design-system",
   "license": "MIT",
-  "attribution": "sickn33 / AAS contributors",
-  "tier": "bulk",
+  "attribution": "wshobson",
+  "tier": "core",
   "upstream_name": "tailwind-design-system",
-  "digest": "cf5896c268afece907abbf090465625141779324f768d2f1decd665b94ac5f44",
-  "support_files": [],
-  "synced_at": "2026-12-01T11:21:44Z"
+  "digest": "96e06b43a1a6253ce213d1fd08a0b3c2e7d5f269fe4c732b04569d41a9f5cd4b",
+  "support_files": [
+    "references/advanced-patterns.md",
+    "references/details.md"
+  ],
+  "synced_at": "2026-12-01T11:25:27Z"
 }

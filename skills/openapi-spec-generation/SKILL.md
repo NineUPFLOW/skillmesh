@@ -2,26 +2,24 @@
 name: openapi-spec-generation
 description: Generate and maintain OpenAPI 3.1 specifications from code, design-first specs, and validation patterns. Use when creating API documentation, generating SDKs, or ensuring API contract compliance.
 license: MIT
-risk: safe
-date_added: 2026-02-27
 metadata:
   origin: upstream
-  source: sickn33/agentic-awesome-skills
-  source_path: skills/openapi-spec-generation/SKILL.md
-  source_commit: dcf0f610a4f4dbba623a580df45b4373b7d14e71
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/openapi-spec-generation"
+  source: wshobson/agents
+  source_path: plugins/documentation-generation/skills/openapi-spec-generation/SKILL.md
+  source_commit: c96b5f6552dba32e4492307493ee613581430715
+  source_url: "https://github.com/wshobson/agents/tree/c96b5f6552dba32e4492307493ee613581430715/plugins/documentation-generation/skills/openapi-spec-generation"
   upstream_name: openapi-spec-generation
   upstream_license: MIT
-  attribution: sickn33 / AAS contributors
-  tier: bulk
-  synced_at: "2026-12-01T11:21:40Z"
+  attribution: wshobson
+  tier: core
+  synced_at: "2026-12-01T11:24:56Z"
 ---
 
 # OpenAPI Spec Generation
 
 Comprehensive patterns for creating, maintaining, and validating OpenAPI 3.1 specifications for RESTful APIs.
 
-## Use this skill when
+## When to Use This Skill
 
 - Creating API documentation from scratch
 - Generating OpenAPI specs from existing code
@@ -30,23 +28,51 @@ Comprehensive patterns for creating, maintaining, and validating OpenAPI 3.1 spe
 - Generating client SDKs from specs
 - Setting up API documentation portals
 
-## Do not use this skill when
+## Core Concepts
 
-- The task is unrelated to openapi spec generation
-- You need a different domain or tool outside this scope
+### 1. OpenAPI 3.1 Structure
 
-## Instructions
+```yaml
+openapi: 3.1.0
+info:
+  title: API Title
+  version: 1.0.0
+servers:
+  - url: https://api.example.com/v1
+paths:
+  /resources:
+    get: ...
+components:
+  schemas: ...
+  securitySchemes: ...
+```
 
-- Clarify goals, constraints, and required inputs.
-- Apply relevant best practices and validate outcomes.
-- Provide actionable steps and verification.
-- If detailed examples are required, open `resources/implementation-playbook.md`.
+### 2. Design Approaches
 
-## Resources
+| Approach         | Description                  | Best For            |
+| ---------------- | ---------------------------- | ------------------- |
+| **Design-First** | Write spec before code       | New APIs, contracts |
+| **Code-First**   | Generate spec from code      | Existing APIs       |
+| **Hybrid**       | Annotate code, generate spec | Evolving APIs       |
 
-- `resources/implementation-playbook.md` for detailed patterns and examples.
+## Templates and detailed worked examples
 
-## Limitations
-- Use this skill only when the task clearly matches the scope described above.
-- Do not treat the output as a substitute for environment-specific validation, testing, or expert review.
-- Stop and ask for clarification if required inputs, permissions, safety boundaries, or success criteria are missing.
+Full template library and detailed worked examples live in `references/details.md`. Read that file when you need the concrete templates.
+
+## Best Practices
+
+### Do's
+
+- **Use $ref** - Reuse schemas, parameters, responses
+- **Add examples** - Real-world values help consumers
+- **Document errors** - All possible error codes
+- **Version your API** - In URL or header
+- **Use semantic versioning** - For spec changes
+
+### Don'ts
+
+- **Don't use generic descriptions** - Be specific
+- **Don't skip security** - Define all schemes
+- **Don't forget nullable** - Be explicit about null
+- **Don't mix styles** - Consistent naming throughout
+- **Don't hardcode URLs** - Use server variables

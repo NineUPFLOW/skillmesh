@@ -1,16 +1,18 @@
 {
   "id": "auth-implementation-patterns",
   "origin": "upstream",
-  "source_id": "agentic-awesome-skills",
-  "source": "sickn33/agentic-awesome-skills",
-  "source_path": "skills/auth-implementation-patterns/SKILL.md",
-  "source_commit": "dcf0f610a4f4dbba623a580df45b4373b7d14e71",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/auth-implementation-patterns",
+  "source_id": "wshobson",
+  "source": "wshobson/agents",
+  "source_path": "plugins/developer-essentials/skills/auth-implementation-patterns/SKILL.md",
+  "source_commit": "c96b5f6552dba32e4492307493ee613581430715",
+  "source_url": "https://github.com/wshobson/agents/tree/c96b5f6552dba32e4492307493ee613581430715/plugins/developer-essentials/skills/auth-implementation-patterns",
   "license": "MIT",
-  "attribution": "sickn33 / AAS contributors",
-  "tier": "bulk",
+  "attribution": "wshobson",
+  "tier": "core",
   "upstream_name": "auth-implementation-patterns",
-  "digest": "48682936a697967b792c40d1f39b2bf24eeec658b12b5ce9129f3d5cf83f7505",
-  "support_files": [],
-  "synced_at": "2026-12-01T11:21:44Z"
+  "digest": "829fe169ce2b13b2a52899a4ad4340c52b4efb240973c73c99211478e7fdbd88",
+  "support_files": [
+    "references/details.md"
+  ],
+  "synced_at": "2026-12-01T11:24:58Z"
 }

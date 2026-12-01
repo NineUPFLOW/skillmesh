@@ -10,7 +10,7 @@
   "attribution": "Jesse Vincent (obra)",
   "tier": "core",
   "upstream_name": "diagnosing-superpowers",
-  "digest": "196e47c17d2094851764ccd4baf011c5d1eb1d4587865fd56dab47c11fed5b5a",
+  "digest": "4de7c46c09fb4576fc63e14f1f6607e4ba80c4505bbd218017c235470b97e3fc",
   "support_files": [
     "prompts/analyst-common.md",
     "prompts/cost-and-time.md",
@@ -32,5 +32,5 @@
     "templates/issue.md",
     "templates/report.md"
   ],
-  "synced_at": "2026-12-01T08:40:31Z"
+  "synced_at": "2026-12-01T11:28:34Z"
 }

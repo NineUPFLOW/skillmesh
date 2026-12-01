@@ -15,13 +15,13 @@
     "repo": "anthropics/skills",
     "commit": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
     "skills": 15,
-    "synced_at": "2026-12-01T11:21:13Z"
+    "synced_at": "2026-12-01T11:24:51Z"
   },
   "claude-code-templates": {
     "repo": "davila7/claude-code-templates",
     "commit": "c7f288da88abab61042c9f583fb232f039dca877",
-    "skills": 833,
-    "synced_at": "2026-12-01T11:21:16Z"
+    "skills": 834,
+    "synced_at": "2026-12-01T11:25:52Z"
   },
   "dietrichgebert-ponytail": {
     "repo": "DietrichGebert/ponytail",
@@ -45,18 +45,18 @@
     "repo": "OpenHands/extensions",
     "commit": "8a97e9b908611c9f79ff150ff5ff7a3951602908",
     "skills": 92,
-    "synced_at": "2026-12-01T11:21:12Z"
+    "synced_at": "2026-12-01T11:24:50Z"
   },
   "superpowers": {
     "repo": "obra/superpowers",
     "commit": "22f0b463e7a5e579904dd6211a520321035526f7",
     "skills": 15,
-    "synced_at": "2026-12-01T11:21:14Z"
+    "synced_at": "2026-12-01T11:28:33Z"
   },
   "wshobson": {
     "repo": "wshobson/agents",
     "commit": "c96b5f6552dba32e4492307493ee613581430715",
     "skills": 185,
-    "synced_at": "2026-12-01T11:21:15Z"
+    "synced_at": "2026-12-01T11:24:53Z"
   }
 }

@@ -2,19 +2,17 @@
 name: cc-skill-project-guidelines-example
 description: Project Guidelines Skill (Example)
 license: MIT
-risk: critical
-date_added: 2026-02-27
 metadata:
   origin: upstream
-  source: sickn33/agentic-awesome-skills
-  source_path: skills/cc-skill-project-guidelines-example/SKILL.md
-  source_commit: dcf0f610a4f4dbba623a580df45b4373b7d14e71
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/cc-skill-project-guidelines-example"
+  source: davila7/claude-code-templates
+  source_path: cli-tool/components/skills/development/cc-skill-project-guidelines-example/SKILL.md
+  source_commit: c7f288da88abab61042c9f583fb232f039dca877
+  source_url: "https://github.com/davila7/claude-code-templates/tree/c7f288da88abab61042c9f583fb232f039dca877/cli-tool/components/skills/development/cc-skill-project-guidelines-example"
   upstream_name: cc-skill-project-guidelines-example
   upstream_license: MIT
-  attribution: sickn33 / AAS contributors
-  tier: bulk
-  synced_at: "2026-12-01T11:21:40Z"
+  attribution: davila7
+  tier: community
+  synced_at: "2026-12-01T11:26:43Z"
 ---
 
 # Project Guidelines Skill (Example)
@@ -26,6 +24,7 @@ Based on a real production application: [Zenith](https://zenith.chat) - AI-power
 ---
 
 ## When to Use
+
 Reference this skill when working on the specific project it's designed for. Project skills contain:
 - Architecture overview
 - File structure
@@ -34,8 +33,6 @@ Reference this skill when working on the specific project it's designed for. Pro
 - Deployment workflow
 
 ---
-
-This is an illustrative project template, not the current repository's architecture or policy. Verify commands/dependencies, preserve local conventions and obtain the applicable deploy authority before adapting it. Route-group names such as `(auth)` do not enforce authentication. SDK/test snippets need project fixtures, lifecycle setup and supported package/model versions; public Supabase keys still require correctly tested RLS, and service-role keys must remain server-only.
 
 ## Architecture Overview
 
@@ -167,8 +164,7 @@ async function fetchApi<T>(
 ### Claude AI Integration (Structured Output)
 
 ```python
-import os
-from anthropic import AsyncAnthropic
+from anthropic import Anthropic
 from pydantic import BaseModel
 
 class AnalysisResult(BaseModel):
@@ -177,10 +173,10 @@ class AnalysisResult(BaseModel):
     confidence: float
 
 async def analyze_with_claude(content: str) -> AnalysisResult:
-    client = AsyncAnthropic()
+    client = Anthropic()
 
-    response = await client.messages.create(
-        model=os.environ["ANTHROPIC_MODEL"]  # verified supported model ID,
+    response = client.messages.create(
+        model="claude-sonnet-4-5-20250514",
         max_tokens=1024,
         messages=[{"role": "user", "content": content}],
         tools=[{
@@ -256,13 +252,12 @@ poetry run pytest tests/test_auth.py -v
 **Test structure:**
 ```python
 import pytest
-from httpx import ASGITransport, AsyncClient
-import pytest_asyncio
+from httpx import AsyncClient
 from main import app
 
-@pytest_asyncio.fixture
+@pytest.fixture
 async def client():
-    async with AsyncClient(transport=ASGITransport(app=app), base_url="http://test") as ac:
+    async with AsyncClient(app=app, base_url="http://test") as ac:
         yield ac
 
 @pytest.mark.asyncio
@@ -365,8 +360,3 @@ SUPABASE_KEY=eyJ...
 - `backend-patterns.md` - API and database patterns
 - `frontend-patterns.md` - React and Next.js patterns
 - `tdd-workflow/` - Test-driven development methodology
-
-## Limitations
-- Use this skill only when the task clearly matches the scope described above.
-- Do not treat the output as a substitute for environment-specific validation, testing, or expert review.
-- Stop and ask for clarification if required inputs, permissions, safety boundaries, or success criteria are missing.

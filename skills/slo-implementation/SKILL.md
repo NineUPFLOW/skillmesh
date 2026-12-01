@@ -1,43 +1,29 @@
 ---
 name: slo-implementation
-description: Framework for defining and implementing Service Level Indicators (SLIs), Service Level Objectives (SLOs), and error budgets.
+description: Define and implement Service Level Indicators (SLIs) and Service Level Objectives (SLOs) with error budgets and alerting. Use when establishing reliability targets, implementing SRE practices, or measuring service performance.
 license: MIT
-risk: critical
-date_added: 2026-02-27
 metadata:
   origin: upstream
-  source: sickn33/agentic-awesome-skills
-  source_path: skills/slo-implementation/SKILL.md
-  source_commit: dcf0f610a4f4dbba623a580df45b4373b7d14e71
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/slo-implementation"
+  source: wshobson/agents
+  source_path: plugins/observability-monitoring/skills/slo-implementation/SKILL.md
+  source_commit: c96b5f6552dba32e4492307493ee613581430715
+  source_url: "https://github.com/wshobson/agents/tree/c96b5f6552dba32e4492307493ee613581430715/plugins/observability-monitoring/skills/slo-implementation"
   upstream_name: slo-implementation
   upstream_license: MIT
-  attribution: sickn33 / AAS contributors
-  tier: bulk
-  synced_at: "2026-12-01T11:21:40Z"
+  attribution: wshobson
+  tier: core
+  synced_at: "2026-12-01T11:24:56Z"
 ---
 
 # SLO Implementation
 
 Framework for defining and implementing Service Level Indicators (SLIs), Service Level Objectives (SLOs), and error budgets.
 
-## Do not use this skill when
-
-- The task is unrelated to slo implementation
-- You need a different domain or tool outside this scope
-
-## Instructions
-
-- Clarify goals, constraints, and required inputs.
-- Apply relevant best practices and validate outcomes.
-- Provide actionable steps and verification.
-- If detailed examples are required, open `resources/implementation-playbook.md`.
-
 ## Purpose
 
 Implement measurable reliability targets using SLIs, SLOs, and error budgets to balance reliability with innovation velocity.
 
-## Use this skill when
+## When to Use
 
 - Define service reliability targets
 - Measure user-perceived reliability
@@ -61,6 +47,7 @@ SLI (Service Level Indicator)
 ### Common SLI Types
 
 #### 1. Availability SLI
+
 ```promql
 # Successful requests / Total requests
 sum(rate(http_requests_total{status!~"5.."}[28d]))
@@ -69,6 +56,7 @@ sum(rate(http_requests_total[28d]))
 ```
 
 #### 2. Latency SLI
+
 ```promql
 # Requests below latency threshold / Total requests
 sum(rate(http_request_duration_seconds_bucket{le="0.5"}[28d]))
@@ -76,32 +64,30 @@ sum(rate(http_request_duration_seconds_bucket{le="0.5"}[28d]))
 sum(rate(http_request_duration_seconds_count[28d]))
 ```
 
-#### 3. Write Success SLI
+#### 3. Durability SLI
+
 ```
 # Successful writes / Total writes
-sum(increase(storage_writes_successful_total[28d]))
+sum(storage_writes_successful_total)
 /
-sum(increase(storage_writes_total[28d]))
+sum(storage_writes_total)
 ```
-
-**Reference:** See `references/slo-definitions.md`
 
 ## Setting SLO Targets
 
 ### Availability SLO Examples
 
-The downtime equivalents below assume a time-based SLI, a 30-day month and a 365-day year; do not convert request-based budgets to downtime without a traffic model.
-
-| SLO % | Downtime/Month | Downtime/Year |
-|-------|----------------|---------------|
-| 99%   | 7.2 hours      | 3.65 days     |
-| 99.9% | 43.2 minutes   | 8.76 hours    |
-| 99.95%| 21.6 minutes   | 4.38 hours    |
-| 99.99%| 4.32 minutes   | 52.56 minutes |
+| SLO %  | Downtime/Month | Downtime/Year |
+| ------ | -------------- | ------------- |
+| 99%    | 7.2 hours      | 3.65 days     |
+| 99.9%  | 43.2 minutes   | 8.76 hours    |
+| 99.95% | 21.6 minutes   | 4.38 hours    |
+| 99.99% | 4.32 minutes   | 52.56 minutes |
 
 ### Choose Appropriate SLOs
 
 **Consider:**
+
 - User expectations
 - Business requirements
 - Current performance
@@ -109,6 +95,7 @@ The downtime equivalents below assume a time-based SLI, a 30-day month and a 365
 - Competitor benchmarks
 
 **Example SLOs:**
+
 ```yaml
 slos:
   - name: api_availability
@@ -119,7 +106,7 @@ slos:
       /
       sum(rate(http_requests_total[28d]))
 
-  - name: api_latency_under_500ms
+  - name: api_latency_p95
     target: 99
     window: 28d
     sli: |
@@ -137,6 +124,7 @@ Error Budget = 1 - SLO Target
 ```
 
 **Example:**
+
 - SLO: 99.9% availability
 - Error Budget: 0.1% = 43.2 minutes/month
 - Current Error: 0.05% = 21.6 minutes/month
@@ -155,8 +143,6 @@ error_budget_policy:
   - remaining_budget: 0%
     action: Feature freeze, focus on reliability
 ```
-
-**Reference:** See `references/error-budget.md`
 
 ## SLO Implementation
 
@@ -207,23 +193,6 @@ groups:
           )) / (1 - 0.999)
 ```
 
-The exhaustion projection below assumes a constant recent burn rate. Zero burn has no finite exhaustion time; an exhausted budget must display as already exhausted. Missing telemetry is not healthy traffic.
-
-Ensure zero-error counters are initialized or derive bad events from the same good/total population. An absent 5xx series must not silently hide burn/compliance rules; test zero-error, no-traffic and missing-telemetry cases separately.
-
-### Additional Burn-Rate Recording Rules
-
-Include these rules in the same recording-rule group before using the alert examples:
-
-```yaml
-- record: slo:http_availability:burn_rate_1h
-  expr: (sum(rate(http_requests_total{status=~"5.."}[1h])) / sum(rate(http_requests_total[1h]))) / (1 - 0.999)
-- record: slo:http_availability:burn_rate_6h
-  expr: (sum(rate(http_requests_total{status=~"5.."}[6h])) / sum(rate(http_requests_total[6h]))) / (1 - 0.999)
-- record: slo:http_availability:burn_rate_30m
-  expr: (sum(rate(http_requests_total{status=~"5.."}[30m])) / sum(rate(http_requests_total[30m]))) / (1 - 0.999)
-```
-
 ### SLO Alerting Rules
 
 ```yaml
@@ -232,7 +201,7 @@ groups:
     interval: 1m
     rules:
       # Fast burn: 14.4x rate, 1 hour window
-      # Approximately 2.14% of a 28-day budget in 1 hour at constant traffic
+      # Consumes 2% error budget in 1 hour
       - alert: SLOErrorBudgetBurnFast
         expr: |
           slo:http_availability:burn_rate_1h > 14.4
@@ -246,7 +215,7 @@ groups:
           description: "Error budget burning at {{ $value }}x rate"
 
       # Slow burn: 6x rate, 6 hour window
-      # Approximately 5.36% of a 28-day budget in 6 hours at constant traffic
+      # Consumes 5% error budget in 6 hours
       - alert: SLOErrorBudgetBurnSlow
         expr: |
           slo:http_availability:burn_rate_6h > 6
@@ -300,78 +269,13 @@ sli:http_availability:ratio * 100
 slo:http_availability:error_budget_remaining
 
 # Days until error budget exhausted (at current burn rate)
-(slo:http_availability:error_budget_remaining / 100) * 28
+(slo:http_availability:error_budget_remaining / 100)
+*
+28
 /
-slo:http_availability:burn_rate_5m
+(1 - sli:http_availability:ratio) * (1 - 0.999)
 ```
 
-## Multi-Window Burn Rate Alerts
+## Additional patterns and templates
 
-```yaml
-# Combination of short and long windows reduces false positives
-rules:
-  - alert: SLOBurnRateHigh
-    expr: |
-      (
-        slo:http_availability:burn_rate_1h > 14.4
-        and
-        slo:http_availability:burn_rate_5m > 14.4
-      )
-      or
-      (
-        slo:http_availability:burn_rate_6h > 6
-        and
-        slo:http_availability:burn_rate_30m > 6
-      )
-    labels:
-      severity: critical
-```
-
-## SLO Review Process
-
-### Weekly Review
-- Current SLO compliance
-- Error budget status
-- Trend analysis
-- Incident impact
-
-### Monthly Review
-- SLO achievement
-- Error budget usage
-- Incident postmortems
-- SLO adjustments
-
-### Quarterly Review
-- SLO relevance
-- Target adjustments
-- Process improvements
-- Tooling enhancements
-
-## Best Practices
-
-1. **Start with user-facing services**
-2. **Use multiple SLIs** (availability, latency, etc.)
-3. **Set achievable SLOs** (don't aim for 100%)
-4. **Implement multi-window alerts** to reduce noise
-5. **Track error budget** consistently
-6. **Review SLOs regularly**
-7. **Document SLO decisions**
-8. **Align with business goals**
-9. **Automate SLO reporting**
-10. **Use SLOs for prioritization**
-
-## Reference Files
-
-- [inline example](#setting-slo-targets) - SLO definition template
-- `references/slo-definitions.md` - SLO definition patterns
-- `references/error-budget.md` - Error budget calculations
-
-## Related Skills
-
-- `prometheus-configuration` - For metric collection
-- `grafana-dashboards` - For SLO visualization
-
-## Limitations
-- Use this skill only when the task clearly matches the scope described above.
-- Do not treat the output as a substitute for environment-specific validation, testing, or expert review.
-- Stop and ask for clarification if required inputs, permissions, safety boundaries, or success criteria are missing.
+More detailed templates and worked examples live in `references/details.md`. Read that file for the full pattern library.

@@ -93,18 +93,18 @@ holds one record per line, and `llms.txt` is a compact map for agents that prefe
 
 | Skill | What it does | Category |
 | --- | --- | --- |
+| [`systematic-debugging`](skills/systematic-debugging/SKILL.md) | Use when encountering any bug, test failure, or unexpected behavior, before proposing fixes | 🧪 Testing & Debugging |
+| [`test-driven-development`](skills/test-driven-development/SKILL.md) | Use when implementing any feature or bugfix, before writing implementation code | 🧪 Testing & Debugging |
+| [`frontend-design`](skills/frontend-design/SKILL.md) | Create distinctive, production-grade frontend interfaces with high design quality. Use this skill when the user asks… | 🖥️ Frontend & Web Apps |
+| [`brainstorming`](skills/brainstorming/SKILL.md) | You MUST use this before any creative work - creating features, building components, adding functionality, modifying… | ⚡ Productivity |
+| [`code-review`](skills/code-review/SKILL.md) | Review code changes for material correctness, security, compatibility, and maintainability risks, grounded in the… | 🔍 Code Quality & Review |
+| [`mcp-builder`](skills/mcp-builder/SKILL.md) | Guide for creating high-quality MCP (Model Context Protocol) servers that enable LLMs to interact with external… | 🧠 Agents & Orchestration |
+| [`skill-creator`](skills/skill-creator/SKILL.md) | This skill should be used when the user wants to "add a skill", "create a skill", "make a new skill", "write a new… | ✍️ Prompt & Skill Engineering |
+| [`dependency-upgrade`](skills/dependency-upgrade/SKILL.md) | Manage major dependency version upgrades with compatibility analysis, staged rollout, and comprehensive testing. Use… | 🧪 Testing & Debugging |
+| [`async-python-patterns`](skills/async-python-patterns/SKILL.md) | Master Python asyncio, concurrent programming, and async/await patterns for high-performance applications. Use when… | 🔌 APIs & Backend |
 | [`hermes-tweet`](skills/hermes-tweet/SKILL.md) | Install and operate Hermes Tweet, a Hermes Agent plugin for X/Twitter research, timeline reading, tweet analysis, and… | 💬 Social Media |
 | [`interaction-design`](skills/interaction-design/SKILL.md) | Design and implement microinteractions, motion design, transitions, and user feedback patterns. Use when adding polish… | 🧩 UX & UI Design |
-| [`mobile-ios-design`](skills/mobile-ios-design/SKILL.md) | Master iOS Human Interface Guidelines and SwiftUI patterns for building native iOS apps. Use when designing iOS… | 📱 Mobile Development |
-| [`pdf`](skills/pdf/SKILL.md) | Use this skill whenever the user wants to do anything with PDF files. This includes reading or extracting text/tables… | ⚡ Productivity |
-| [`python-background-jobs`](skills/python-background-jobs/SKILL.md) | Python background job patterns including task queues, workers, and event-driven architecture. Use when implementing… | 🔌 APIs & Backend |
-| [`python-configuration`](skills/python-configuration/SKILL.md) | Python configuration management via environment variables and typed settings. Use when externalizing config, setting… | 🛡️ Security |
-| [`python-error-handling`](skills/python-error-handling/SKILL.md) | Python error handling patterns including input validation, exception hierarchies, and partial failure handling. Use… | ⚡ Productivity |
-| [`python-observability`](skills/python-observability/SKILL.md) | Python observability patterns including structured logging, metrics, and distributed tracing. Use when adding logging,… | ⚙️ LLM Ops |
-| [`python-resilience`](skills/python-resilience/SKILL.md) | Python resilience patterns including automatic retries, exponential backoff, timeouts, and fault-tolerant decorators.… | ⚡ Productivity |
-| [`python-resource-management`](skills/python-resource-management/SKILL.md) | Python resource management with context managers, cleanup patterns, and streaming. Use when managing connections, file… | ⚡ Productivity |
-| [`python-type-safety`](skills/python-type-safety/SKILL.md) | Python type safety with type hints, generics, protocols, and strict type checking. Use when adding type annotations,… | ⚡ Productivity |
-| [`visual-design-foundations`](skills/visual-design-foundations/SKILL.md) | Apply typography, color theory, spacing systems, and iconography principles to create cohesive visual designs. Use… | 🎨 Branding & Design |
+| [`langchain-architecture`](skills/langchain-architecture/SKILL.md) | Design LLM applications using LangChain 1.x and LangGraph for agents, memory, and tool integration. Use when building… | 🧠 Agents & Orchestration |
 
 ## How it stays current
 
@@ -140,16 +140,16 @@ all 3,789 skills rather than the ones somebody remembered to cross-link.
 
 | Upstream | Skills | Licence |
 | --- | --- | --- |
-| [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) | `██████████` 3036 | MIT, Apache-2.0 +6 |
-| [davila7/claude-code-templates](https://github.com/davila7/claude-code-templates) | `██░░░░░░░░` 522 | MIT, CC-BY-4.0 +1 |
-| [OpenHands/extensions](https://github.com/OpenHands/extensions) | `█░░░░░░░░░` 81 | MIT, Apache-2.0 |
-| [garrytan/gstack](https://github.com/garrytan/gstack) | `█░░░░░░░░░` 68 | MIT |
-| [wshobson/agents](https://github.com/wshobson/agents) | `█░░░░░░░░░` 63 | MIT |
-| [anthropics/skills](https://github.com/anthropics/skills) | `█░░░░░░░░░` 6 | Apache-2.0 |
+| [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) | `██████████` 2570 | MIT, Apache-2.0 +6 |
+| [davila7/claude-code-templates](https://github.com/davila7/claude-code-templates) | `███░░░░░░░` 834 | MIT, CC-BY-4.0 +1 |
+| [wshobson/agents](https://github.com/wshobson/agents) | `█░░░░░░░░░` 185 | MIT |
+| [OpenHands/extensions](https://github.com/OpenHands/extensions) | `█░░░░░░░░░` 92 | MIT, Apache-2.0 |
+| [garrytan/gstack](https://github.com/garrytan/gstack) | `█░░░░░░░░░` 66 | MIT |
+| [anthropics/skills](https://github.com/anthropics/skills) | `█░░░░░░░░░` 15 | Apache-2.0 |
+| [obra/superpowers](https://github.com/obra/superpowers) | `█░░░░░░░░░` 15 | MIT |
 | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | `█░░░░░░░░░` 6 | MIT |
 | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | `█░░░░░░░░░` 5 | MIT |
 | [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) | `█░░░░░░░░░` 1 | MIT |
-| [obra/superpowers](https://github.com/obra/superpowers) | `█░░░░░░░░░` 1 | MIT |
 
 A skill is redistributed only when its licence allows it: MIT, MIT-0, Apache-2.0, BSD, ISC,
 CC0 or CC-BY. Copyleft, source-available, proprietary and unknown licences are skipped, as
@@ -163,37 +163,37 @@ paid marketplaces or from sites that disallow crawling.
 
 | Category | Skills | What lives here |
 | --- | --- | --- |
-| ⚡ [Productivity](catalog/productivity.md) | `██████████████` 378 | Note-taking, task management, personal knowledge and focus systems. |
-| ☁️ [DevOps & Cloud](catalog/devops-cloud.md) | `████████████░░` 330 | CI/CD, containers, Kubernetes, Terraform, observability and incident response. |
-| 🧠 [Agents & Orchestration](catalog/agents-orchestration.md) | `███████████░░░` 304 | Multi-agent systems, delegation, handoffs, subagents, MCP servers and agent runtimes. |
-| 📈 [Marketing & SEO](catalog/marketing-seo.md) | `███████████░░░` 289 | SEO audits, content strategy, campaigns, analytics and growth experiments. |
+| ⚡ [Productivity](catalog/productivity.md) | `██████████████` 367 | Note-taking, task management, personal knowledge and focus systems. |
+| ☁️ [DevOps & Cloud](catalog/devops-cloud.md) | `████████████░░` 327 | CI/CD, containers, Kubernetes, Terraform, observability and incident response. |
+| 🧠 [Agents & Orchestration](catalog/agents-orchestration.md) | `████████████░░` 309 | Multi-agent systems, delegation, handoffs, subagents, MCP servers and agent runtimes. |
+| 📈 [Marketing & SEO](catalog/marketing-seo.md) | `███████████░░░` 288 | SEO audits, content strategy, campaigns, analytics and growth experiments. |
 | 🛡️ [Security](catalog/security.md) | `██████████░░░░` 263 | AppSec, threat modeling, pentesting, secrets, supply chain and compliance hardening. |
-| 🔌 [APIs & Backend](catalog/apis-backend.md) | `████████░░░░░░` 214 | REST, GraphQL, gRPC, auth, queues, microservices and server-side architecture. |
-| 🗄️ [Data & Databases](catalog/data-databases.md) | `██████░░░░░░░░` 170 | SQL, schema design, migrations, analytics engineering and data pipelines. |
-| 🖥️ [Frontend & Web Apps](catalog/frontend-web.md) | `██████░░░░░░░░` 163 | React, Vue, Svelte, Next.js, CSS, accessibility and browser performance. |
-| 🔬 [Research & Analysis](catalog/research-analysis.md) | `██████░░░░░░░░` 160 | Literature review, competitive analysis, data analysis and evidence gathering. |
-| ⚙️ [LLM Ops](catalog/llm-ops.md) | `█████░░░░░░░░░` 136 | Model serving, fine-tuning, inference cost, evals, observability and guardrails. |
-| 🔍 [Code Quality & Review](catalog/code-quality.md) | `█████░░░░░░░░░` 134 | Code review, refactoring, linting, static analysis and maintainability. |
-| 🧪 [Testing & Debugging](catalog/testing-debugging.md) | `█████░░░░░░░░░` 134 | Unit, integration and e2e tests, TDD, flaky tests, debugging and profiling. |
-| ✍️ [Prompt & Skill Engineering](catalog/prompt-engineering.md) | `█████░░░░░░░░░` 131 | Writing prompts, designing skills, evaluation of instructions, context engineering. |
-| 🔁 [Workflow Automation](catalog/workflow-automation.md) | `█████░░░░░░░░░` 131 | n8n, Zapier, Make, cron jobs, webhooks and glue code between services. |
+| 🔌 [APIs & Backend](catalog/apis-backend.md) | `████████░░░░░░` 216 | REST, GraphQL, gRPC, auth, queues, microservices and server-side architecture. |
+| 🗄️ [Data & Databases](catalog/data-databases.md) | `██████░░░░░░░░` 167 | SQL, schema design, migrations, analytics engineering and data pipelines. |
+| 🖥️ [Frontend & Web Apps](catalog/frontend-web.md) | `██████░░░░░░░░` 162 | React, Vue, Svelte, Next.js, CSS, accessibility and browser performance. |
+| 🔬 [Research & Analysis](catalog/research-analysis.md) | `██████░░░░░░░░` 162 | Literature review, competitive analysis, data analysis and evidence gathering. |
+| ✍️ [Prompt & Skill Engineering](catalog/prompt-engineering.md) | `█████░░░░░░░░░` 144 | Writing prompts, designing skills, evaluation of instructions, context engineering. |
+| ⚙️ [LLM Ops](catalog/llm-ops.md) | `█████░░░░░░░░░` 137 | Model serving, fine-tuning, inference cost, evals, observability and guardrails. |
+| 🧪 [Testing & Debugging](catalog/testing-debugging.md) | `█████░░░░░░░░░` 130 | Unit, integration and e2e tests, TDD, flaky tests, debugging and profiling. |
+| 🔍 [Code Quality & Review](catalog/code-quality.md) | `█████░░░░░░░░░` 129 | Code review, refactoring, linting, static analysis and maintainability. |
+| 🔁 [Workflow Automation](catalog/workflow-automation.md) | `█████░░░░░░░░░` 129 | n8n, Zapier, Make, cron jobs, webhooks and glue code between services. |
 | 🏢 [Business & Operations](catalog/business-ops.md) | `█████░░░░░░░░░` 124 | Process design, SOPs, vendor management, support and internal tooling. |
-| ✒️ [Writing & Content](catalog/writing-content.md) | `████░░░░░░░░░░` 106 | Long-form writing, editing, storytelling, copy and content repurposing. |
-| 🎬 [Image & Video](catalog/image-video.md) | `████░░░░░░░░░░` 99 | Image generation, editing, video production, animation and audio. |
-| 🧩 [UX & UI Design](catalog/ux-ui-design.md) | `██░░░░░░░░░░░░` 65 | User research, wireframes, interaction design, usability and design critique. |
-| 📚 [Technical Documentation](catalog/technical-docs.md) | `██░░░░░░░░░░░░` 61 | READMEs, API references, architecture decision records and docs sites. |
-| 📱 [Mobile Development](catalog/mobile.md) | `██░░░░░░░░░░░░` 59 | iOS, Android, React Native, Flutter and mobile release workflows. |
-| 🎨 [Branding & Design](catalog/branding-design.md) | `██░░░░░░░░░░░░` 56 | Brand identity, visual systems, typography, illustration and design ops. |
-| 🗺️ [Product Management](catalog/product-management.md) | `█░░░░░░░░░░░░░` 38 | PRDs, roadmaps, user stories, prioritisation and product discovery. |
+| ✒️ [Writing & Content](catalog/writing-content.md) | `████░░░░░░░░░░` 104 | Long-form writing, editing, storytelling, copy and content repurposing. |
+| 🎬 [Image & Video](catalog/image-video.md) | `████░░░░░░░░░░` 100 | Image generation, editing, video production, animation and audio. |
+| 🧩 [UX & UI Design](catalog/ux-ui-design.md) | `███░░░░░░░░░░░` 66 | User research, wireframes, interaction design, usability and design critique. |
+| 📚 [Technical Documentation](catalog/technical-docs.md) | `██░░░░░░░░░░░░` 62 | READMEs, API references, architecture decision records and docs sites. |
+| 📱 [Mobile Development](catalog/mobile.md) | `██░░░░░░░░░░░░` 60 | iOS, Android, React Native, Flutter and mobile release workflows. |
+| 🎨 [Branding & Design](catalog/branding-design.md) | `██░░░░░░░░░░░░` 55 | Brand identity, visual systems, typography, illustration and design ops. |
+| 💬 [Social Media](catalog/social-media.md) | `█░░░░░░░░░░░░░` 37 | Posts, threads, scheduling, community management and platform playbooks. |
+| 🗺️ [Product Management](catalog/product-management.md) | `█░░░░░░░░░░░░░` 36 | PRDs, roadmaps, user stories, prioritisation and product discovery. |
 | ⚖️ [Legal & Compliance](catalog/legal-compliance.md) | `█░░░░░░░░░░░░░` 35 | Contracts, privacy, GDPR, policy drafting and regulatory mapping. |
-| 💬 [Social Media](catalog/social-media.md) | `█░░░░░░░░░░░░░` 33 | Posts, threads, scheduling, community management and platform playbooks. |
 | 💰 [Finance & Accounting](catalog/finance-accounting.md) | `█░░░░░░░░░░░░░` 28 | Bookkeeping, invoicing, budgeting, forecasting and financial modelling. |
-| 🛒 [E-commerce](catalog/ecommerce.md) | `█░░░░░░░░░░░░░` 26 | Shopify, product pages, checkout, pricing and marketplace operations. |
-| 🎓 [Education & Learning](catalog/education.md) | `█░░░░░░░░░░░░░` 24 | Curriculum design, explanations, quizzes, tutoring and study systems. |
+| 🛒 [E-commerce](catalog/ecommerce.md) | `█░░░░░░░░░░░░░` 27 | Shopify, product pages, checkout, pricing and marketplace operations. |
+| 🎓 [Education & Learning](catalog/education.md) | `█░░░░░░░░░░░░░` 26 | Curriculum design, explanations, quizzes, tutoring and study systems. |
 | 🤝 [Sales & Lead Gen](catalog/sales-leadgen.md) | `█░░░░░░░░░░░░░` 22 | Outbound, prospecting, CRM hygiene, discovery calls and sales collateral. |
-| 📊 [Trading & Investing](catalog/trading-investing.md) | `█░░░░░░░░░░░░░` 17 | Market analysis, backtesting, portfolio construction and risk management. |
-| ⛓️ [Web3 & Crypto](catalog/web3.md) | `█░░░░░░░░░░░░░` 15 | Smart contracts, wallets, DeFi protocols and on-chain tooling. |
-| 👥 [HR & Recruiting](catalog/hr-recruiting.md) | `█░░░░░░░░░░░░░` 15 | Hiring pipelines, interviews, onboarding, performance and people ops. |
+| ⛓️ [Web3 & Crypto](catalog/web3.md) | `█░░░░░░░░░░░░░` 16 | Smart contracts, wallets, DeFi protocols and on-chain tooling. |
+| 📊 [Trading & Investing](catalog/trading-investing.md) | `█░░░░░░░░░░░░░` 16 | Market analysis, backtesting, portfolio construction and risk management. |
+| 👥 [HR & Recruiting](catalog/hr-recruiting.md) | `█░░░░░░░░░░░░░` 16 | Hiring pipelines, interviews, onboarding, performance and people ops. |
 | 🎮 [Game Development](catalog/game-development.md) | `█░░░░░░░░░░░░░` 12 | Gameplay systems, engines, level design, shaders and game art pipelines. |
 | 📦 [Digital Products](catalog/digital-products.md) | `█░░░░░░░░░░░░░` 11 | Info products, templates, licensing, launches and productized services. |
 | 🌍 [Translation & Localization](catalog/translation.md) | `█░░░░░░░░░░░░░` 6 | Translation, localisation, i18n, terminology and transcreation. |

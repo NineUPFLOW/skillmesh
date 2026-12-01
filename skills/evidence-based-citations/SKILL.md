@@ -22,7 +22,7 @@ metadata:
   upstream_license: MIT
   attribution: OpenHands
   tier: core
-  synced_at: "2026-12-01T08:36:13Z"
+  synced_at: "2026-12-01T11:24:51Z"
   upstream_tags: evidence-based, cite source, cite sources, official source, official link, official links, official docs, official documentation, verifiable source
 ---
 

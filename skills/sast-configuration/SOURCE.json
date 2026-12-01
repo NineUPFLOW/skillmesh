@@ -1,16 +1,16 @@
 {
   "id": "sast-configuration",
   "origin": "upstream",
-  "source_id": "agentic-awesome-skills",
-  "source": "sickn33/agentic-awesome-skills",
-  "source_path": "skills/sast-configuration/SKILL.md",
-  "source_commit": "dcf0f610a4f4dbba623a580df45b4373b7d14e71",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/sast-configuration",
+  "source_id": "wshobson",
+  "source": "wshobson/agents",
+  "source_path": "plugins/security-scanning/skills/sast-configuration/SKILL.md",
+  "source_commit": "c96b5f6552dba32e4492307493ee613581430715",
+  "source_url": "https://github.com/wshobson/agents/tree/c96b5f6552dba32e4492307493ee613581430715/plugins/security-scanning/skills/sast-configuration",
   "license": "MIT",
-  "attribution": "sickn33 / AAS contributors",
-  "tier": "bulk",
+  "attribution": "wshobson",
+  "tier": "core",
   "upstream_name": "sast-configuration",
-  "digest": "2e7830b8890868598f2c25debf86b25a57cf81a98e54d639f408302d02ee560b",
+  "digest": "808c08e2def994d667f58ed8eec3864129856ee0e97319a9657d3d215ec4c5cd",
   "support_files": [],
-  "synced_at": "2026-12-01T11:21:44Z"
+  "synced_at": "2026-12-01T11:25:22Z"
 }

@@ -10,7 +10,7 @@
   "attribution": "OpenHands",
   "tier": "core",
   "upstream_name": "github-pr-reviewer",
-  "digest": "57e1ed9501cf3b7716655640fe39ececab1b782b0f4c23f83dc368db0823b247",
+  "digest": "9e01a42242602eedcf69dd7622ce39e63a6f541f88ca15fae2c1f4f9c133706b",
   "support_files": [
     ".plugin/plugin.json",
     "README.md",
@@ -25,5 +25,5 @@
     "scripts/worker.py",
     "tests/test_main.py"
   ],
-  "synced_at": "2026-12-01T08:41:19Z"
+  "synced_at": "2026-12-01T11:25:08Z"
 }

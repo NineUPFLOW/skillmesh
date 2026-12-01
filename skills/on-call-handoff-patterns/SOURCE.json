@@ -1,16 +1,18 @@
 {
   "id": "on-call-handoff-patterns",
   "origin": "upstream",
-  "source_id": "agentic-awesome-skills",
-  "source": "sickn33/agentic-awesome-skills",
-  "source_path": "skills/on-call-handoff-patterns/SKILL.md",
-  "source_commit": "dcf0f610a4f4dbba623a580df45b4373b7d14e71",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/on-call-handoff-patterns",
+  "source_id": "wshobson",
+  "source": "wshobson/agents",
+  "source_path": "plugins/incident-response/skills/on-call-handoff-patterns/SKILL.md",
+  "source_commit": "c96b5f6552dba32e4492307493ee613581430715",
+  "source_url": "https://github.com/wshobson/agents/tree/c96b5f6552dba32e4492307493ee613581430715/plugins/incident-response/skills/on-call-handoff-patterns",
   "license": "MIT",
-  "attribution": "sickn33 / AAS contributors",
-  "tier": "bulk",
+  "attribution": "wshobson",
+  "tier": "core",
   "upstream_name": "on-call-handoff-patterns",
-  "digest": "ec6198ef03e5aa6b37c3a07c191120e851c8338abfbbb8a80a32f010572ee63b",
-  "support_files": [],
-  "synced_at": "2026-12-01T11:21:44Z"
+  "digest": "4c09e19445de065116e4e892400167e7244c141c15b6fa96d2b1348042b3c443",
+  "support_files": [
+    "references/details.md"
+  ],
+  "synced_at": "2026-12-01T11:25:15Z"
 }

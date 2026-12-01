@@ -10,10 +10,10 @@
   "attribution": "OpenHands",
   "tier": "core",
   "upstream_name": "use-jev",
-  "digest": "55e36715d613ffde44d4a7e5574af42162e27fa8af6cea15bc0bb4e73ca5d7df",
+  "digest": "803dc2ad33befc039e88311ecdab785fd944947bcb89e9c2e1672d0203181e8a",
   "support_files": [
     ".plugin/plugin.json",
     "README.md"
   ],
-  "synced_at": "2026-12-01T08:41:38Z"
+  "synced_at": "2026-12-01T11:25:29Z"
 }

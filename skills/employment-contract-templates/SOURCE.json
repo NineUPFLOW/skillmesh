@@ -1,16 +1,18 @@
 {
   "id": "employment-contract-templates",
   "origin": "upstream",
-  "source_id": "agentic-awesome-skills",
-  "source": "sickn33/agentic-awesome-skills",
-  "source_path": "skills/employment-contract-templates/SKILL.md",
-  "source_commit": "dcf0f610a4f4dbba623a580df45b4373b7d14e71",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/employment-contract-templates",
+  "source_id": "wshobson",
+  "source": "wshobson/agents",
+  "source_path": "plugins/hr-legal-compliance/skills/employment-contract-templates/SKILL.md",
+  "source_commit": "c96b5f6552dba32e4492307493ee613581430715",
+  "source_url": "https://github.com/wshobson/agents/tree/c96b5f6552dba32e4492307493ee613581430715/plugins/hr-legal-compliance/skills/employment-contract-templates",
   "license": "MIT",
-  "attribution": "sickn33 / AAS contributors",
-  "tier": "bulk",
+  "attribution": "wshobson",
+  "tier": "core",
   "upstream_name": "employment-contract-templates",
-  "digest": "2a5ff8957e192904bb2b41d21eec0c33273ace6b7b52c77325fa43a18b78e2d6",
-  "support_files": [],
-  "synced_at": "2026-12-01T11:21:44Z"
+  "digest": "baac7735fe79f539ac4fe39401067fd7c6057f139e2f01398fcbb9579703890c",
+  "support_files": [
+    "references/details.md"
+  ],
+  "synced_at": "2026-12-01T11:25:06Z"
 }

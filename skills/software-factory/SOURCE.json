@@ -10,12 +10,12 @@
   "attribution": "OpenHands",
   "tier": "core",
   "upstream_name": "software-factory",
-  "digest": "ef37b280a3890c2bae95237898a4893ea40784fd2ea625f7155c490c7ac70371",
+  "digest": "0910cde2fa3d836f16ffcc53187f8b3c535b4d426c1fde2c48b83f9ced4e9e34",
   "support_files": [
     ".plugin/plugin.json",
     "README.md",
     "commands/software-factory.md",
     "scripts/factory.py"
   ],
-  "synced_at": "2026-12-01T08:41:34Z"
+  "synced_at": "2026-12-01T11:25:25Z"
 }

@@ -10,11 +10,11 @@
   "attribution": "OpenHands",
   "tier": "core",
   "upstream_name": "ssh",
-  "digest": "4f9971fd0e5b0c96552d1673a8d8199dd33c9327fdebb764fd6b7a928554ce31",
+  "digest": "cdf0ff00a3766d057117fba988e44d0aa4c4dbbed3047ca231cb3555c6fb5735",
   "support_files": [
     ".plugin/plugin.json",
     "README.md",
     "references/windows.md"
   ],
-  "synced_at": "2026-12-01T08:41:35Z"
+  "synced_at": "2026-12-01T11:25:26Z"
 }

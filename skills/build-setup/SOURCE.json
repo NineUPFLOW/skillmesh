@@ -10,9 +10,9 @@
   "attribution": "OpenHands",
   "tier": "core",
   "upstream_name": "build-setup",
-  "digest": "943df989ed84306d93e190de3d16c4704fa31c0a5ea269f07c7476fe2fc26532",
+  "digest": "63a9a9f88c3f442c65876e6ac0ca35346c77b66e88723bcd86917ff3b42c4894",
   "support_files": [
     "scripts/install-gnucobol.sh"
   ],
-  "synced_at": "2026-12-01T08:40:26Z"
+  "synced_at": "2026-12-01T11:25:00Z"
 }

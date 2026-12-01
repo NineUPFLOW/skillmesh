@@ -10,11 +10,11 @@
   "attribution": "OpenHands",
   "tier": "core",
   "upstream_name": "incident-retrospective",
-  "digest": "06f5514fd68447e8c613412b5b005fbfa478bd0fc3d7a33b8827c7cb3a721aa8",
+  "digest": "3e313ca5b8c9a26428a98633c0aeef6de0c167ae20df5bc341301aa715157c5f",
   "support_files": [
     ".plugin/plugin.json",
     "README.md",
     "commands/incident-retro-setup.md"
   ],
-  "synced_at": "2026-12-01T08:41:21Z"
+  "synced_at": "2026-12-01T11:25:11Z"
 }

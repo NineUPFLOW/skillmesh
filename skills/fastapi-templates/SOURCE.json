@@ -1,16 +1,18 @@
 {
   "id": "fastapi-templates",
   "origin": "upstream",
-  "source_id": "agentic-awesome-skills",
-  "source": "sickn33/agentic-awesome-skills",
-  "source_path": "skills/fastapi-templates/SKILL.md",
-  "source_commit": "dcf0f610a4f4dbba623a580df45b4373b7d14e71",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/fastapi-templates",
+  "source_id": "wshobson",
+  "source": "wshobson/agents",
+  "source_path": "plugins/api-scaffolding/skills/fastapi-templates/SKILL.md",
+  "source_commit": "c96b5f6552dba32e4492307493ee613581430715",
+  "source_url": "https://github.com/wshobson/agents/tree/c96b5f6552dba32e4492307493ee613581430715/plugins/api-scaffolding/skills/fastapi-templates",
   "license": "MIT",
-  "attribution": "sickn33 / AAS contributors",
-  "tier": "bulk",
+  "attribution": "wshobson",
+  "tier": "core",
   "upstream_name": "fastapi-templates",
-  "digest": "de15bcde629d6cf5aae8b435b0523acc0c28ef00d3ca7261a17202a121302b8e",
-  "support_files": [],
-  "synced_at": "2026-12-01T11:21:44Z"
+  "digest": "e5773c4632b2c2e3035db337dbc07ee0e474f35f364c219c75bef989bd383b7a",
+  "support_files": [
+    "references/details.md"
+  ],
+  "synced_at": "2026-12-01T11:25:06Z"
 }

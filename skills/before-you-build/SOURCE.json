@@ -1,16 +1,18 @@
 {
   "id": "before-you-build",
   "origin": "upstream",
-  "source_id": "agentic-awesome-skills",
-  "source": "sickn33/agentic-awesome-skills",
-  "source_path": "skills/before-you-build/SKILL.md",
-  "source_commit": "dcf0f610a4f4dbba623a580df45b4373b7d14e71",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/before-you-build",
+  "source_id": "wshobson",
+  "source": "wshobson/agents",
+  "source_path": "plugins/before-you-build/skills/before-you-build/SKILL.md",
+  "source_commit": "c96b5f6552dba32e4492307493ee613581430715",
+  "source_url": "https://github.com/wshobson/agents/tree/c96b5f6552dba32e4492307493ee613581430715/plugins/before-you-build/skills/before-you-build",
   "license": "MIT",
-  "attribution": "sickn33 / AAS contributors",
-  "tier": "bulk",
+  "attribution": "wshobson",
+  "tier": "core",
   "upstream_name": "before-you-build",
-  "digest": "d1f43d97e7c74467627146f48816cd950573ebb05d3581eb397a3fac02865864",
-  "support_files": [],
-  "synced_at": "2026-12-01T11:21:44Z"
+  "digest": "cbfea982f994c245c9d538fbea7f343f020f4bab9c72f9fe1948ac9ab7b0daea",
+  "support_files": [
+    "references/risk-checklist.md"
+  ],
+  "synced_at": "2026-12-01T11:24:59Z"
 }

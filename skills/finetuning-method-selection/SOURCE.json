@@ -10,10 +10,10 @@
   "attribution": "wshobson",
   "tier": "core",
   "upstream_name": "finetuning-method-selection",
-  "digest": "503ba684fadac3db47e821d18f0b30677b8ee5fe0b381f8b0969a4cdca0730ef",
+  "digest": "8ebd4330bd064c4a64cf94e5ba2a50939068a0ad44e96f12379561d219a17021",
   "support_files": [
     "references/memory-math.md",
     "references/model-catalog.md"
   ],
-  "synced_at": "2026-12-01T08:40:33Z"
+  "synced_at": "2026-12-01T11:25:06Z"
 }

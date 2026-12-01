@@ -10,12 +10,12 @@
   "attribution": "Anthropic",
   "tier": "core",
   "upstream_name": "xlsx",
-  "digest": "31a8a75e99cab4aff5e4eada3faabcb779a2d31f985d67596fb81045f3da800a",
+  "digest": "7565257bb21335310f316a3905eaf794222a0eaac93a84ff2b1fe8c8b270307e",
   "support_files": [
     "LICENSE.txt",
     "scripts/office/soffice.py",
     "scripts/office/validate.py",
     "scripts/recalc.py"
   ],
-  "synced_at": "2026-12-01T08:41:40Z"
+  "synced_at": "2026-12-01T11:25:31Z"
 }

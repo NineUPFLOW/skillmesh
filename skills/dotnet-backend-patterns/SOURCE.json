@@ -1,16 +1,19 @@
 {
   "id": "dotnet-backend-patterns",
   "origin": "upstream",
-  "source_id": "agentic-awesome-skills",
-  "source": "sickn33/agentic-awesome-skills",
-  "source_path": "skills/dotnet-backend-patterns/SKILL.md",
-  "source_commit": "dcf0f610a4f4dbba623a580df45b4373b7d14e71",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/dotnet-backend-patterns",
+  "source_id": "wshobson",
+  "source": "wshobson/agents",
+  "source_path": "plugins/dotnet-contribution/skills/dotnet-backend-patterns/SKILL.md",
+  "source_commit": "c96b5f6552dba32e4492307493ee613581430715",
+  "source_url": "https://github.com/wshobson/agents/tree/c96b5f6552dba32e4492307493ee613581430715/plugins/dotnet-contribution/skills/dotnet-backend-patterns",
   "license": "MIT",
-  "attribution": "sickn33 / AAS contributors",
-  "tier": "bulk",
+  "attribution": "wshobson",
+  "tier": "core",
   "upstream_name": "dotnet-backend-patterns",
-  "digest": "00db776796a66b8bcd18d7047d8b3281f222480cc772cbd2458019f3d65d333b",
-  "support_files": [],
-  "synced_at": "2026-12-01T11:21:44Z"
+  "digest": "03ced5baa2ff8d56de5ca70025a2e4c855469d1250c829bddec2bac0d87cfd67",
+  "support_files": [
+    "references/dapper-patterns.md",
+    "references/ef-core-best-practices.md"
+  ],
+  "synced_at": "2026-12-01T11:25:05Z"
 }

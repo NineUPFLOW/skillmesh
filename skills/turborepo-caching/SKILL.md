@@ -2,37 +2,24 @@
 name: turborepo-caching
 description: Configure Turborepo for efficient monorepo builds with local and remote caching. Use when setting up Turborepo, optimizing build pipelines, or implementing distributed caching.
 license: MIT
-risk: critical
-date_added: 2026-02-27
 metadata:
   origin: upstream
-  source: sickn33/agentic-awesome-skills
-  source_path: skills/turborepo-caching/SKILL.md
-  source_commit: dcf0f610a4f4dbba623a580df45b4373b7d14e71
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/turborepo-caching"
+  source: wshobson/agents
+  source_path: plugins/developer-essentials/skills/turborepo-caching/SKILL.md
+  source_commit: c96b5f6552dba32e4492307493ee613581430715
+  source_url: "https://github.com/wshobson/agents/tree/c96b5f6552dba32e4492307493ee613581430715/plugins/developer-essentials/skills/turborepo-caching"
   upstream_name: turborepo-caching
   upstream_license: MIT
-  attribution: sickn33 / AAS contributors
-  tier: bulk
-  synced_at: "2026-12-01T11:21:40Z"
+  attribution: wshobson
+  tier: core
+  synced_at: "2026-12-01T11:24:56Z"
 ---
 
 # Turborepo Caching
 
 Production patterns for Turborepo build optimization.
 
-## Do not use this skill when
-
-- The task is unrelated to turborepo caching
-- You need a different domain or tool outside this scope
-
-## Instructions
-
-- Clarify goals, constraints, and required inputs.
-- Apply relevant best practices and validate outcomes.
-- Provide actionable steps and verification.
-
-## Use this skill when
+## When to Use This Skill
 
 - Setting up new Turborepo projects
 - Configuring build pipelines
@@ -63,17 +50,13 @@ Workspace Root/
 
 ### 2. Pipeline Concepts
 
-| Concept | Description |
-|---------|-------------|
-| **dependsOn** | Tasks that must complete first |
-| **cache** | Whether to cache outputs |
-| **outputs** | Files to cache |
-| **inputs** | Files that affect cache key |
+| Concept        | Description                      |
+| -------------- | -------------------------------- |
+| **dependsOn**  | Tasks that must complete first   |
+| **cache**      | Whether to cache outputs         |
+| **outputs**    | Files to cache                   |
+| **inputs**     | Files that affect cache key      |
 | **persistent** | Long-running tasks (dev servers) |
-
-## Version and cache correctness
-
-The JSON below is Turbo 1.x-style (`pipeline`, matching the illustrative `^1.10.0` dependency); Turbo 2 uses `tasks`. Use the installed version’s schema/migration docs. Explicit `inputs` replace defaults: include `$TURBO_DEFAULT$` or all actual source/config/dependency inputs to avoid stale test/build success. Never cache outputs containing secrets, and do not reuse cached success when required external state is unbound.
 
 ## Templates
 
@@ -82,36 +65,18 @@ The JSON below is Turbo 1.x-style (`pipeline`, matching the illustrative `^1.10.
 ```json
 {
   "$schema": "https://turbo.build/schema.json",
-  "globalDependencies": [
-    ".env",
-    ".env.local"
-  ],
-  "globalEnv": [
-    "NODE_ENV",
-    "VERCEL_URL"
-  ],
+  "globalDependencies": [".env", ".env.local"],
+  "globalEnv": ["NODE_ENV", "VERCEL_URL"],
   "pipeline": {
     "build": {
       "dependsOn": ["^build"],
-      "outputs": [
-        "dist/**",
-        ".next/**",
-        "!.next/cache/**"
-      ],
-      "env": [
-        "API_URL",
-        "NEXT_PUBLIC_*"
-      ]
+      "outputs": ["dist/**", ".next/**", "!.next/cache/**"],
+      "env": ["API_URL", "NEXT_PUBLIC_*"]
     },
     "test": {
       "dependsOn": ["build"],
       "outputs": ["coverage/**"],
-      "inputs": [
-        "$TURBO_DEFAULT$",
-        "src/**/*.tsx",
-        "src/**/*.ts",
-        "test/**/*.ts"
-      ]
+      "inputs": ["src/**/*.tsx", "src/**/*.ts", "test/**/*.ts"]
     },
     "lint": {
       "outputs": [],
@@ -142,19 +107,11 @@ The JSON below is Turbo 1.x-style (`pipeline`, matching the illustrative `^1.10.
   "pipeline": {
     "build": {
       "outputs": [".next/**", "!.next/cache/**"],
-      "env": [
-        "NEXT_PUBLIC_API_URL",
-        "NEXT_PUBLIC_ANALYTICS_ID"
-      ]
+      "env": ["NEXT_PUBLIC_API_URL", "NEXT_PUBLIC_ANALYTICS_ID"]
     },
     "test": {
       "outputs": ["coverage/**"],
-      "inputs": [
-        "$TURBO_DEFAULT$",
-        "src/**",
-        "tests/**",
-        "jest.config.js"
-      ]
+      "inputs": ["src/**", "tests/**", "jest.config.js"]
     }
   }
 }
@@ -199,7 +156,7 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 20
-          cache: 'npm'
+          cache: "npm"
 
       - name: Install dependencies
         run: npm ci
@@ -213,7 +170,80 @@ jobs:
 
 ### Template 4: Self-Hosted Remote Cache
 
-Use a reviewed server implementing the installed Turbo remote-cache protocol. Require authentication, server-derived tenant authorization, bounded artifact sizes, safe hash/path validation, atomic writes, stream error handling and retention. Do not build a production cache by joining untrusted `teamId`/`hash` values into filesystem paths. Enable supported artifact signing and verify it end-to-end; a shared cache can supply executable build outputs. Keep tokens out of command arguments/logs and do not grant write access to untrusted PRs.
+```typescript
+// Custom remote cache server (Express)
+import express from "express";
+import { createReadStream, createWriteStream } from "fs";
+import { mkdir } from "fs/promises";
+import { join } from "path";
+
+const app = express();
+const CACHE_DIR = "./cache";
+
+// Get artifact
+app.get("/v8/artifacts/:hash", async (req, res) => {
+  const { hash } = req.params;
+  const team = req.query.teamId || "default";
+  const filePath = join(CACHE_DIR, team, hash);
+
+  try {
+    const stream = createReadStream(filePath);
+    stream.pipe(res);
+  } catch {
+    res.status(404).send("Not found");
+  }
+});
+
+// Put artifact
+app.put("/v8/artifacts/:hash", async (req, res) => {
+  const { hash } = req.params;
+  const team = req.query.teamId || "default";
+  const dir = join(CACHE_DIR, team);
+  const filePath = join(dir, hash);
+
+  await mkdir(dir, { recursive: true });
+
+  const stream = createWriteStream(filePath);
+  req.pipe(stream);
+
+  stream.on("finish", () => {
+    res.json({
+      urls: [`${req.protocol}://${req.get("host")}/v8/artifacts/${hash}`],
+    });
+  });
+});
+
+// Check artifact exists
+app.head("/v8/artifacts/:hash", async (req, res) => {
+  const { hash } = req.params;
+  const team = req.query.teamId || "default";
+  const filePath = join(CACHE_DIR, team, hash);
+
+  try {
+    await fs.access(filePath);
+    res.status(200).end();
+  } catch {
+    res.status(404).end();
+  }
+});
+
+app.listen(3000, "127.0.0.1");
+```
+
+```json
+// turbo.json for the local cache demo
+{
+  "remoteCache": {
+    "signature": false
+  }
+}
+```
+
+```bash
+# This local demo does not authenticate the dummy token.
+# Use only disposable artifacts on a trusted machine; do not expose the server.
+turbo build --api="http://127.0.0.1:3000" --token="my-token" --team="my-team"
+```
 
 ### Template 5: Filtering and Scoping
 
@@ -252,21 +282,12 @@ turbo build --filter='...[HEAD^1]...'
     "build": {
       "dependsOn": ["^build"],
       "outputs": ["dist/**"],
-      "inputs": [
-        "$TURBO_DEFAULT$",
-        "!**/*.md",
-        "!**/*.test.*"
-      ]
+      "inputs": ["$TURBO_DEFAULT$", "!**/*.md", "!**/*.test.*"]
     },
     "test": {
       "dependsOn": ["^build"],
       "outputs": ["coverage/**"],
-      "inputs": [
-        "$TURBO_DEFAULT$",
-        "src/**",
-        "tests/**",
-        "*.config.*"
-      ],
+      "inputs": ["src/**", "tests/**", "*.config.*"],
       "env": ["CI", "NODE_ENV"]
     },
     "test:e2e": {
@@ -301,10 +322,7 @@ turbo build --filter='...[HEAD^1]...'
 {
   "name": "my-turborepo",
   "private": true,
-  "workspaces": [
-    "apps/*",
-    "packages/*"
-  ],
+  "workspaces": ["apps/*", "packages/*"],
   "scripts": {
     "build": "turbo build",
     "dev": "turbo dev",
@@ -350,6 +368,7 @@ TURBO_LOG_VERBOSITY=debug turbo build --filter=@myorg/web
 ## Best Practices
 
 ### Do's
+
 - **Define explicit inputs** - Avoid cache invalidation
 - **Use workspace protocol** - `"@myorg/ui": "workspace:*"`
 - **Enable remote caching** - Share across CI and local
@@ -357,18 +376,8 @@ TURBO_LOG_VERBOSITY=debug turbo build --filter=@myorg/web
 - **Cache build outputs** - Not source files
 
 ### Don'ts
+
 - **Don't cache dev servers** - Use `persistent: true`
 - **Don't include secrets in env** - Use runtime env vars
 - **Don't ignore dependsOn** - Causes race conditions
 - **Don't over-filter** - May miss dependencies
-
-## Resources
-
-- [Turborepo Documentation](https://turbo.build/repo/docs)
-- [Caching Guide](https://turbo.build/repo/docs/core-concepts/caching)
-- [Remote Caching](https://turbo.build/repo/docs/core-concepts/remote-caching)
-
-## Limitations
-- Use this skill only when the task clearly matches the scope described above.
-- Do not treat the output as a substitute for environment-specific validation, testing, or expert review.
-- Stop and ask for clarification if required inputs, permissions, safety boundaries, or success criteria are missing.

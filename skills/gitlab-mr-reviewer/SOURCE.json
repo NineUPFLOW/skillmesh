@@ -10,7 +10,7 @@
   "attribution": "OpenHands",
   "tier": "core",
   "upstream_name": "gitlab-mr-reviewer",
-  "digest": "c4bbba8f8cf8ff22fe07d0cbdccf0ec17076e309c90465da58a61619c5fcb8ff",
+  "digest": "29febf01ef6dfe19def899a49c998554f44944ea4ea1de85820291b819bb0bd2",
   "support_files": [
     ".plugin/plugin.json",
     "README.md",
@@ -18,5 +18,5 @@
     "scripts/common.py",
     "scripts/main.py"
   ],
-  "synced_at": "2026-12-01T08:41:20Z"
+  "synced_at": "2026-12-01T11:25:09Z"
 }

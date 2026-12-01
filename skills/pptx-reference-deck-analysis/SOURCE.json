@@ -10,7 +10,7 @@
   "attribution": "wshobson",
   "tier": "core",
   "upstream_name": "pptx-reference-deck-analysis",
-  "digest": "2ebc3fe224a1acda39c527b3bf9314c9ceaa5dcded543d2d8997f03238df810b",
+  "digest": "378ce601a130640f1bff890b703d4f12dc2a5aab2d378a4ea9ead6b8217ee4a2",
   "support_files": [
     "references/ooxml-parsing.md",
     "references/reference-deck-analysis-patterns.md",
@@ -20,5 +20,5 @@
     "scripts/unpack.py",
     "scripts/validate_package.py"
   ],
-  "synced_at": "2026-12-01T08:41:27Z"
+  "synced_at": "2026-12-01T11:25:18Z"
 }

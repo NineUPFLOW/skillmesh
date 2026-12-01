@@ -1,16 +1,19 @@
 {
   "id": "multi-cloud-architecture",
   "origin": "upstream",
-  "source_id": "agentic-awesome-skills",
-  "source": "sickn33/agentic-awesome-skills",
-  "source_path": "skills/multi-cloud-architecture/SKILL.md",
-  "source_commit": "dcf0f610a4f4dbba623a580df45b4373b7d14e71",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/multi-cloud-architecture",
+  "source_id": "wshobson",
+  "source": "wshobson/agents",
+  "source_path": "plugins/cloud-infrastructure/skills/multi-cloud-architecture/SKILL.md",
+  "source_commit": "c96b5f6552dba32e4492307493ee613581430715",
+  "source_url": "https://github.com/wshobson/agents/tree/c96b5f6552dba32e4492307493ee613581430715/plugins/cloud-infrastructure/skills/multi-cloud-architecture",
   "license": "MIT",
-  "attribution": "sickn33 / AAS contributors",
-  "tier": "bulk",
+  "attribution": "wshobson",
+  "tier": "core",
   "upstream_name": "multi-cloud-architecture",
-  "digest": "bbb71a11e14bfbdf1582f6c6a9fd1190c2dc18774ecec559557a36470f9e672f",
-  "support_files": [],
-  "synced_at": "2026-12-01T11:21:44Z"
+  "digest": "29f2d92f790e3799adaa973994d57e21eee582bf0bbec0cb30201cc3a35656c6",
+  "support_files": [
+    "references/multi-cloud-patterns.md",
+    "references/service-comparison.md"
+  ],
+  "synced_at": "2026-12-01T11:25:14Z"
 }

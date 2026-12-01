@@ -1,16 +1,18 @@
 {
   "id": "uv-package-manager",
   "origin": "upstream",
-  "source_id": "agentic-awesome-skills",
-  "source": "sickn33/agentic-awesome-skills",
-  "source_path": "skills/uv-package-manager/SKILL.md",
-  "source_commit": "dcf0f610a4f4dbba623a580df45b4373b7d14e71",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/uv-package-manager",
+  "source_id": "wshobson",
+  "source": "wshobson/agents",
+  "source_path": "plugins/python-development/skills/uv-package-manager/SKILL.md",
+  "source_commit": "c96b5f6552dba32e4492307493ee613581430715",
+  "source_url": "https://github.com/wshobson/agents/tree/c96b5f6552dba32e4492307493ee613581430715/plugins/python-development/skills/uv-package-manager",
   "license": "MIT",
-  "attribution": "sickn33 / AAS contributors",
-  "tier": "bulk",
+  "attribution": "wshobson",
+  "tier": "core",
   "upstream_name": "uv-package-manager",
-  "digest": "2527f2fabebed2a44f1112237db41c25a326b5784941deb7e55458e1021f4e51",
-  "support_files": [],
-  "synced_at": "2026-12-01T11:21:44Z"
+  "digest": "3b0e2bcfa6bb8090b162261adf22d3597adfa6100c74ded8b4917c3ca30fec99",
+  "support_files": [
+    "references/advanced-patterns.md"
+  ],
+  "synced_at": "2026-12-01T11:25:30Z"
 }

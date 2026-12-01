@@ -1,16 +1,18 @@
 {
   "id": "rag-implementation",
   "origin": "upstream",
-  "source_id": "agentic-awesome-skills",
-  "source": "sickn33/agentic-awesome-skills",
-  "source_path": "skills/rag-implementation/SKILL.md",
-  "source_commit": "dcf0f610a4f4dbba623a580df45b4373b7d14e71",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/rag-implementation",
+  "source_id": "wshobson",
+  "source": "wshobson/agents",
+  "source_path": "plugins/llm-application-dev/skills/rag-implementation/SKILL.md",
+  "source_commit": "c96b5f6552dba32e4492307493ee613581430715",
+  "source_url": "https://github.com/wshobson/agents/tree/c96b5f6552dba32e4492307493ee613581430715/plugins/llm-application-dev/skills/rag-implementation",
   "license": "MIT",
-  "attribution": "sickn33 / AAS contributors",
-  "tier": "bulk",
+  "attribution": "wshobson",
+  "tier": "core",
   "upstream_name": "rag-implementation",
-  "digest": "3d9c842095b788b7cce179b8451f43ce2381c9d05304ea9c292a7cdb0dcba79e",
-  "support_files": [],
-  "synced_at": "2026-12-01T11:21:44Z"
+  "digest": "24c20652d7b25e99b591b2b5eefb4f40a293d52e4ac485b86422ddf4cb03d64d",
+  "support_files": [
+    "references/details.md"
+  ],
+  "synced_at": "2026-12-01T11:25:21Z"
 }

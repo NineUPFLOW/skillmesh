@@ -10,11 +10,11 @@
   "attribution": "OpenHands",
   "tier": "core",
   "upstream_name": "deno",
-  "digest": "bc8c2b5ea10a2b229289b54edecf4b6e269856ba98af33d5d1fdc0a3747003e4",
+  "digest": "325f0babdcd08f41febc825bbf2a8ae1c1255634f4db070380425aad3b3b4782",
   "support_files": [
     ".plugin/plugin.json",
     "README.md",
     "references/README.md"
   ],
-  "synced_at": "2026-12-01T08:40:31Z"
+  "synced_at": "2026-12-01T11:25:04Z"
 }

@@ -2,19 +2,18 @@
 name: plan-writing
 description: Structured task planning with clear breakdowns, dependencies, and verification criteria. Use when implementing features, refactoring, or any multi-step work.
 license: MIT
-risk: critical
-date_added: 2026-02-27
+allowed-tools: Read, Glob, Grep
 metadata:
   origin: upstream
-  source: sickn33/agentic-awesome-skills
-  source_path: skills/plan-writing/SKILL.md
-  source_commit: dcf0f610a4f4dbba623a580df45b4373b7d14e71
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/plan-writing"
+  source: davila7/claude-code-templates
+  source_path: cli-tool/components/skills/productivity/plan-writing/SKILL.md
+  source_commit: c7f288da88abab61042c9f583fb232f039dca877
+  source_url: "https://github.com/davila7/claude-code-templates/tree/c7f288da88abab61042c9f583fb232f039dca877/cli-tool/components/skills/productivity/plan-writing"
   upstream_name: plan-writing
   upstream_license: MIT
-  attribution: sickn33 / AAS contributors
-  tier: bulk
-  synced_at: "2026-12-01T11:21:40Z"
+  attribution: davila7
+  tier: community
+  synced_at: "2026-12-01T11:26:43Z"
 ---
 
 # Plan Writing
@@ -40,12 +39,12 @@ This skill provides a framework for breaking down work into clear, actionable ta
 - Dependencies identified
 - Parallel work where possible
 - Critical path highlighted
-- Verify each task as it is completed, then run a final acceptance check.
+- **Phase X: Verification is always LAST**
 
 ### 4. Dynamic Naming in Project Root
 - Plan files are saved as `{task-slug}.md` in the PROJECT ROOT
 - Name derived from task (e.g., "add auth" → `auth-feature.md`)
-- Follow repository/user conventions when they specify another location; preserve an existing supplied plan.
+- **NEVER** inside `.claude/`, `docs/`, or temp folders
 
 ## Planning Principles (NOT Templates!)
 
@@ -101,13 +100,13 @@ This skill provides a framework for breaking down work into clear, actionable ta
 | Project Type | Relevant Scripts |
 |--------------|------------------|
 | Frontend/React | `ux_audit.py`, `accessibility_checker.py` |
-| Backend/API | `api_validator.py`, `security_scan.py` |
+| Backend/API | `api_validator.py`, the `vulnerability-scanner` skill |
 | Mobile | `mobile_audit.py` |
 | Database | `schema_validator.py` |
 | Full-stack | Mix of above based on what you touched |
 
 **Wrong:** Adding all scripts to every plan
-**Right:** Only existing, inspected scripts relevant to THIS task; the names above are illustrative, not bundled prerequisites
+**Right:** Only scripts relevant to THIS task
 
 ---
 
@@ -141,7 +140,9 @@ One sentence: What are we building/fixing?
 > **That's it.** No phases, no sub-sections unless truly needed.
 > Keep it minimal. Add complexity only when required.
 
-Optional notes may record important considerations.
+## Notes
+[Any important considerations]
+```
 
 ---
 
@@ -156,12 +157,8 @@ Optional notes may record important considerations.
 ---
 
 ## When to Use
+
 - New project from scratch
 - Adding a feature
 - Fixing a bug (if complex)
 - Refactoring multiple files
-
-## Limitations
-- Use this skill only when the task clearly matches the scope described above.
-- Do not treat the output as a substitute for environment-specific validation, testing, or expert review.
-- Stop and ask for clarification if required inputs, permissions, safety boundaries, or success criteria are missing.

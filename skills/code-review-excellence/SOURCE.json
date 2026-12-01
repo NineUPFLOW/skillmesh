@@ -1,16 +1,19 @@
 {
   "id": "code-review-excellence",
   "origin": "upstream",
-  "source_id": "agentic-awesome-skills",
-  "source": "sickn33/agentic-awesome-skills",
-  "source_path": "skills/code-review-excellence/SKILL.md",
-  "source_commit": "dcf0f610a4f4dbba623a580df45b4373b7d14e71",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/code-review-excellence",
+  "source_id": "wshobson",
+  "source": "wshobson/agents",
+  "source_path": "plugins/developer-essentials/skills/code-review-excellence/SKILL.md",
+  "source_commit": "c96b5f6552dba32e4492307493ee613581430715",
+  "source_url": "https://github.com/wshobson/agents/tree/c96b5f6552dba32e4492307493ee613581430715/plugins/developer-essentials/skills/code-review-excellence",
   "license": "MIT",
-  "attribution": "sickn33 / AAS contributors",
-  "tier": "bulk",
+  "attribution": "wshobson",
+  "tier": "core",
   "upstream_name": "code-review-excellence",
-  "digest": "e57a0c3d6962c5f594335171b8c93ce060aa8aa7a78c0e8335e33edf4cda8764",
-  "support_files": [],
-  "synced_at": "2026-12-01T11:21:44Z"
+  "digest": "01df8a75b3842f3be8fe20bbfcd01522c6b179d786235740dddd03c5a962491f",
+  "support_files": [
+    "references/review-patterns.md",
+    "references/review-techniques.md"
+  ],
+  "synced_at": "2026-12-01T11:25:02Z"
 }

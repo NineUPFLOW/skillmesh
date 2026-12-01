@@ -12,7 +12,7 @@ metadata:
   upstream_license: MIT
   attribution: wshobson
   tier: core
-  synced_at: "2026-12-01T08:36:18Z"
+  synced_at: "2026-12-01T11:24:56Z"
 ---
 
 # Social Publishing

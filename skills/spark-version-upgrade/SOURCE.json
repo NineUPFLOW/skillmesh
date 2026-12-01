@@ -10,10 +10,10 @@
   "attribution": "OpenHands",
   "tier": "core",
   "upstream_name": "spark-version-upgrade",
-  "digest": "50f8ef2e6431927ffd2b53369eea0e3d9b474d3fb1dbf398fdf6890dc43e7de4",
+  "digest": "84520fa54e9e201edb61d9fa174b55f62e1b4862785b6f47f1602bdff2e0f1a0",
   "support_files": [
     ".plugin/plugin.json",
     "README.md"
   ],
-  "synced_at": "2026-12-01T08:41:34Z"
+  "synced_at": "2026-12-01T11:25:26Z"
 }

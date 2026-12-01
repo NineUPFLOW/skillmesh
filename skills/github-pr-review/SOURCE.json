@@ -10,12 +10,12 @@
   "attribution": "OpenHands",
   "tier": "core",
   "upstream_name": "github-pr-review",
-  "digest": "4deb4c459f37d2dc8035b15bfc9a54eeb0bdfcfe1b8a09160374473c9ffdb2d4",
+  "digest": "6fd5d9b5b1bf3c96095913a994f9f8b5a279cf586704037620119d6641130c95",
   "support_files": [
     ".plugin/plugin.json",
     "README.md",
     "commands/github-pr-review.md",
     "references/windows.md"
   ],
-  "synced_at": "2026-12-01T08:41:19Z"
+  "synced_at": "2026-12-01T11:25:08Z"
 }

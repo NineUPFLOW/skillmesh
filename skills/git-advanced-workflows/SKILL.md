@@ -1,38 +1,25 @@
 ---
 name: git-advanced-workflows
-description: Master advanced Git techniques to maintain clean history, collaborate effectively, and recover from any situation with confidence.
+description: Master advanced Git workflows including rebasing, cherry-picking, bisect, worktrees, and reflog to maintain clean history and recover from any situation. Use when managing complex Git histories, collaborating on feature branches, or troubleshooting repository issues.
 license: MIT
-risk: critical
-date_added: 2026-02-27
 metadata:
   origin: upstream
-  source: sickn33/agentic-awesome-skills
-  source_path: skills/git-advanced-workflows/SKILL.md
-  source_commit: dcf0f610a4f4dbba623a580df45b4373b7d14e71
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/git-advanced-workflows"
+  source: wshobson/agents
+  source_path: plugins/developer-essentials/skills/git-advanced-workflows/SKILL.md
+  source_commit: c96b5f6552dba32e4492307493ee613581430715
+  source_url: "https://github.com/wshobson/agents/tree/c96b5f6552dba32e4492307493ee613581430715/plugins/developer-essentials/skills/git-advanced-workflows"
   upstream_name: git-advanced-workflows
   upstream_license: MIT
-  attribution: sickn33 / AAS contributors
-  tier: bulk
-  synced_at: "2026-12-01T11:21:40Z"
+  attribution: wshobson
+  tier: core
+  synced_at: "2026-12-01T11:24:56Z"
 ---
 
 # Git Advanced Workflows
 
 Master advanced Git techniques to maintain clean history, collaborate effectively, and recover from any situation with confidence.
 
-## Do not use this skill when
-
-- The task is unrelated to git advanced workflows
-- You need a different domain or tool outside this scope
-
-## Instructions
-
-- Clarify goals, constraints, and required inputs.
-- Apply relevant best practices and validate outcomes.
-- Provide actionable steps and verification.
-
-## When to Use
+## When to Use This Skill
 
 - Cleaning up commit history before merging
 - Applying specific commits across branches
@@ -43,10 +30,6 @@ Master advanced Git techniques to maintain clean history, collaborate effectivel
 - Preparing clean PRs for review
 - Synchronizing diverged branches
 
-## Repository and Recovery Boundary
-
-Read repository instructions and branch protection first. A hotfix follows the protected PR/maintainer path when required; urgency does not authorize a direct default-branch commit or push. Preserve dirty and staged work before checkout, rebase, reset or restore. A backup branch protects committed history only, not uncommitted files. Inspect exact targets before destructive operations and obtain authorization for shared-history rewrites. Reflog availability depends on local expiry and garbage collection; it cannot guarantee recovery of every lost file.
-
 ## Core Concepts
 
 ### 1. Interactive Rebase
@@ -54,6 +37,7 @@ Read repository instructions and branch protection first. A hotfix follows the p
 Interactive rebase is the Swiss Army knife of Git history editing.
 
 **Common Operations:**
+
 - `pick`: Keep commit as-is
 - `reword`: Change commit message
 - `edit`: Amend commit content
@@ -62,6 +46,7 @@ Interactive rebase is the Swiss Army knife of Git history editing.
 - `drop`: Remove commit entirely
 
 **Basic Usage:**
+
 ```bash
 # Rebase last 5 commits
 git rebase -i HEAD~5
@@ -115,6 +100,7 @@ git bisect reset
 ```
 
 **Automated Bisect:**
+
 ```bash
 # Use script to test automatically
 git bisect start HEAD v1.0.0
@@ -166,228 +152,29 @@ git reflog
 git branch deleted-branch abc123
 ```
 
-## Practical Workflows
+## Detailed patterns and worked examples
 
-### Workflow 1: Clean Up Feature Branch Before PR
-
-```bash
-# Start with feature branch
-git checkout feature/user-auth
-
-# Interactive rebase to clean history
-git rebase -i main
-
-# Example rebase operations:
-# - Squash "fix typo" commits
-# - Reword commit messages for clarity
-# - Reorder commits logically
-# - Drop unnecessary commits
-
-# Force push cleaned branch (safe if no one else is using it)
-git push --force-with-lease origin feature/user-auth
-```
-
-### Workflow 2: Apply Hotfix to Multiple Releases
-
-```bash
-# Create fix on an authorized topic branch from the current target
-git fetch origin main
-git switch -c hotfix/security origin/main
-git commit -m "fix: critical security patch"
-
-# Apply to release branches
-git checkout release/2.0
-git cherry-pick abc123
-
-git checkout release/1.9
-git cherry-pick abc123
-
-# Handle conflicts if they arise
-git cherry-pick --continue
-# or
-git cherry-pick --abort
-```
-
-### Workflow 3: Find Bug Introduction
-
-```bash
-# Start bisect
-git bisect start
-git bisect bad HEAD
-git bisect good v2.1.0
-
-# Git checks out middle commit - run tests
-npm test
-
-# If tests fail
-git bisect bad
-
-# If tests pass
-git bisect good
-
-# Git will automatically checkout next commit to test
-# Repeat until bug found
-
-# Automated version
-git bisect start HEAD v2.1.0
-git bisect run npm test
-```
-
-### Workflow 4: Multi-Branch Development
-
-```bash
-# Main project directory
-cd ~/projects/myapp
-
-# Create worktree for urgent bugfix
-git worktree add ../myapp-hotfix hotfix/critical-bug
-
-# Work on hotfix in separate directory
-cd ../myapp-hotfix
-# Make changes, commit
-git commit -m "fix: resolve critical bug"
-git push origin hotfix/critical-bug
-
-# Return to main work without interruption
-cd ~/projects/myapp
-git fetch origin
-git cherry-pick hotfix/critical-bug
-
-# Clean up when done
-git worktree remove ../myapp-hotfix
-```
-
-### Workflow 5: Recover from Mistakes
-
-```bash
-# Accidentally reset to wrong commit
-# Historical incident: a hard reset discarded local work; do not reproduce it.
-
-# Use reflog to find lost commits
-git reflog
-# Output shows:
-# abc123 HEAD@{0}: reset: moving to HEAD~5
-# def456 HEAD@{1}: commit: my important changes
-
-# Preserve the located commit for inspection first
-git branch recovered-commit def456
-# Reset only after saving dirty work and authorizing its loss
-# git reset --hard def456
-
-# Or create branch from lost commit
-git branch recovery def456
-```
-
-## Advanced Techniques
-
-### Rebase vs Merge Strategy
-
-**When to Rebase:**
-- Cleaning up local commits before pushing
-- Keeping feature branch up-to-date with main
-- Creating linear history for easier review
-
-**When to Merge:**
-- Integrating completed features into main
-- Preserving exact history of collaboration
-- Public branches used by others
-
-```bash
-# Update feature branch with main changes (rebase)
-git checkout feature/my-feature
-git fetch origin
-git rebase origin/main
-
-# Handle conflicts
-git status
-# Fix conflicts in files
-git add <resolved-paths>
-git rebase --continue
-
-# Or merge instead
-git merge origin/main
-```
-
-### Autosquash Workflow
-
-Automatically squash fixup commits during rebase.
-
-```bash
-# Make initial commit
-git commit -m "feat: add user authentication"
-
-# Later, fix something in that commit
-# Stage changes
-git commit --fixup HEAD  # or specify commit hash
-
-# Make more changes
-git commit --fixup abc123
-
-# Rebase with autosquash
-git rebase -i --autosquash main
-
-# Git automatically marks fixup commits
-```
-
-### Split Commit
-
-Break one commit into multiple logical commits.
-
-```bash
-# Start interactive rebase
-git rebase -i HEAD~3
-
-# Mark commit to split with 'edit'
-# Git will stop at that commit
-
-# Reset commit but keep changes
-git reset HEAD^
-
-# Stage and commit in logical chunks
-git add file1.py
-git commit -m "feat: add validation"
-
-git add file2.py
-git commit -m "feat: add error handling"
-
-# Continue rebase
-git rebase --continue
-```
-
-### Partial Cherry-Pick
-
-Cherry-pick only specific files from a commit.
-
-```bash
-# Show files in commit
-git show --name-only abc123
-
-# Checkout specific files from commit
-git checkout abc123 -- path/to/file1.py path/to/file2.py
-
-# Stage and commit
-git commit -m "cherry-pick: apply specific changes from abc123"
-```
+Detailed pattern documentation lives in `references/details.md`. Read that file when the navigation tier above is insufficient.
 
 ## Best Practices
 
-1. **Authorized Rewrites Only**: Use an explicit expected remote SHA with a lease for an authorized topic-branch rewrite; a lease is not permission to rewrite shared history
+1. **Always Use --force-with-lease**: Safer than --force, prevents overwriting others' work
 2. **Rebase Only Local Commits**: Don't rebase commits that have been pushed and shared
 3. **Descriptive Commit Messages**: Future you will thank present you
 4. **Atomic Commits**: Each commit should be a single logical change
 5. **Test Before Force Push**: Ensure history rewrite didn't break anything
-6. **Keep Reflog Aware**: Remember reflog is a local recovery aid with configurable expiry; unreachable entries may expire sooner
+6. **Keep Reflog Aware**: Reflog is your safety net, but entries for commits not reachable from the current tip expire after 30 days by default (`gc.reflogExpireUnreachable`), and reachable entries after 90 days (`gc.reflogExpire`)
 7. **Branch Before Risky Operations**: Create backup branch before complex rebases
 
 ```bash
-# Authorized topic rewrite only; verify the expected remote head
+# Safe force push
 git push --force-with-lease origin feature/branch
 
 # Create backup before risky operation
 git branch backup-branch
 git rebase -i main
-# If something goes wrong, inspect the backup in a separate worktree first
-git worktree add --detach ../rebase-recovery backup-branch
+# If something goes wrong
+git reset --hard backup-branch
 ```
 
 ## Common Pitfalls
@@ -415,14 +202,14 @@ git restore --source=abc123 path/to/file
 git reset --soft HEAD^
 
 # Undo last commit and discard changes
+# WARNING: --hard also deletes uncommitted changes (staged and unstaged),
+# and the reflog cannot recover them. Check `git status` and stash first.
 git reset --hard HEAD^
 
-# Recover deleted branch while the commit remains available locally
+# Recover a deleted branch soon. By default, git gc can prune HEAD's reflog
+# entries for unmerged commits once they're 30 days old, counted from when
+# each entry was recorded, not from the deletion
+# Deleting a branch also deletes its own reflog; search HEAD's reflog
 git reflog
 git branch recovered-branch abc123
 ```
-
-## Limitations
-- Use this skill only when the task clearly matches the scope described above.
-- Do not treat the output as a substitute for environment-specific validation, testing, or expert review.
-- Stop and ask for clarification if required inputs, permissions, safety boundaries, or success criteria are missing.

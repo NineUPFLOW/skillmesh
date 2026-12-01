@@ -10,7 +10,7 @@
   "attribution": "OpenHands",
   "tier": "core",
   "upstream_name": "openhands-enterprise-troubleshooting",
-  "digest": "23b27f9a425e014b4bc4aa9f35a4542963e32ab7d59cb10e1375df34401ee3a0",
+  "digest": "5f747d9c4f9a2862663eec17476616b3139927f752d4b0d18bb53fe2bf35826f",
   "support_files": [
     ".plugin/plugin.json",
     "README.md",
@@ -18,5 +18,5 @@
     "references/support-bundle-analysis.md",
     "scripts/bundle_triage.py"
   ],
-  "synced_at": "2026-12-01T08:41:26Z"
+  "synced_at": "2026-12-01T11:25:16Z"
 }

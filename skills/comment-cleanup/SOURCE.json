@@ -10,7 +10,7 @@
   "attribution": "OpenHands",
   "tier": "core",
   "upstream_name": "comment-cleanup",
-  "digest": "6c0ec070b620f4698a27c9cf6d1a789f07d6866ecbf2938bab1221a841e32d9d",
+  "digest": "665b72de8181d1b2e53cc5402e753c4b09561bc131350ef80a7ae99db4714186",
   "support_files": [
     ".plugin/plugin.json",
     "README.md",
@@ -18,5 +18,5 @@
     "scripts/comment_syntax.py",
     "scripts/verify_comment_only.py"
   ],
-  "synced_at": "2026-12-01T08:40:29Z"
+  "synced_at": "2026-12-01T11:25:02Z"
 }

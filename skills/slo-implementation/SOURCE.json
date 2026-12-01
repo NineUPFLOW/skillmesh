@@ -1,16 +1,18 @@
 {
   "id": "slo-implementation",
   "origin": "upstream",
-  "source_id": "agentic-awesome-skills",
-  "source": "sickn33/agentic-awesome-skills",
-  "source_path": "skills/slo-implementation/SKILL.md",
-  "source_commit": "dcf0f610a4f4dbba623a580df45b4373b7d14e71",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/slo-implementation",
+  "source_id": "wshobson",
+  "source": "wshobson/agents",
+  "source_path": "plugins/observability-monitoring/skills/slo-implementation/SKILL.md",
+  "source_commit": "c96b5f6552dba32e4492307493ee613581430715",
+  "source_url": "https://github.com/wshobson/agents/tree/c96b5f6552dba32e4492307493ee613581430715/plugins/observability-monitoring/skills/slo-implementation",
   "license": "MIT",
-  "attribution": "sickn33 / AAS contributors",
-  "tier": "bulk",
+  "attribution": "wshobson",
+  "tier": "core",
   "upstream_name": "slo-implementation",
-  "digest": "1f99a4328382757f71f271e80445e02f1561a7df8a8f68b1a6f779f13422ae82",
-  "support_files": [],
-  "synced_at": "2026-12-01T11:21:44Z"
+  "digest": "d201943ee7f06b4f879bd0beddb275cc6c9d58968c08bade68dad9def71033ab",
+  "support_files": [
+    "references/details.md"
+  ],
+  "synced_at": "2026-12-01T11:25:25Z"
 }

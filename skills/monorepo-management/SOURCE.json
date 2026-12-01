@@ -1,16 +1,18 @@
 {
   "id": "monorepo-management",
   "origin": "upstream",
-  "source_id": "agentic-awesome-skills",
-  "source": "sickn33/agentic-awesome-skills",
-  "source_path": "skills/monorepo-management/SKILL.md",
-  "source_commit": "dcf0f610a4f4dbba623a580df45b4373b7d14e71",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/monorepo-management",
+  "source_id": "wshobson",
+  "source": "wshobson/agents",
+  "source_path": "plugins/developer-essentials/skills/monorepo-management/SKILL.md",
+  "source_commit": "c96b5f6552dba32e4492307493ee613581430715",
+  "source_url": "https://github.com/wshobson/agents/tree/c96b5f6552dba32e4492307493ee613581430715/plugins/developer-essentials/skills/monorepo-management",
   "license": "MIT",
-  "attribution": "sickn33 / AAS contributors",
-  "tier": "bulk",
+  "attribution": "wshobson",
+  "tier": "core",
   "upstream_name": "monorepo-management",
-  "digest": "757ca857a8bf4ba387c9985068fd9076303a57531d511739f0a592a3877686e5",
-  "support_files": [],
-  "synced_at": "2026-12-01T11:21:44Z"
+  "digest": "02852029f1b7045fe22ca5df30af94dbe1198689a4ba636a3c0e8ce538e10d02",
+  "support_files": [
+    "references/details.md"
+  ],
+  "synced_at": "2026-12-01T11:25:14Z"
 }

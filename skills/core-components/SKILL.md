@@ -1,31 +1,29 @@
 ---
 name: core-components
-description: "Adapt an existing project component library and design tokens to a UI change; inspect real exports, preserve native behavior, and verify accessibility."
+description: Core component library and design system patterns. Use when building UI, using design tokens, or working with the component library.
 license: MIT
-risk: none
-date_added: 2026-02-27
 metadata:
   origin: upstream
-  source: sickn33/agentic-awesome-skills
-  source_path: skills/core-components/SKILL.md
-  source_commit: dcf0f610a4f4dbba623a580df45b4373b7d14e71
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/core-components"
+  source: davila7/claude-code-templates
+  source_path: cli-tool/components/skills/development/core-components/SKILL.md
+  source_commit: c7f288da88abab61042c9f583fb232f039dca877
+  source_url: "https://github.com/davila7/claude-code-templates/tree/c7f288da88abab61042c9f583fb232f039dca877/cli-tool/components/skills/development/core-components"
   upstream_name: core-components
   upstream_license: MIT
-  attribution: sickn33 / AAS contributors
-  tier: bulk
-  synced_at: "2026-12-01T11:21:40Z"
+  attribution: davila7
+  tier: community
+  synced_at: "2026-12-01T11:26:43Z"
 ---
 
 # Core Components
 
 ## Design System Overview
 
-Inspect the actual project component exports, token definitions and framework first. The names, $ tokens and props below illustrate an assumed local library; none is bundled here. Use its real documented API, preserve accessibility/native behavior and do not invent components/core imports or variantStyles. Reuse project primitives when appropriate rather than replacing valid native components solely to match this example.
+Use components from your core library instead of raw platform components. This ensures consistent styling and behavior.
 
 ## Design Tokens
 
-Prefer the project's existing semantic tokens. If no token expresses the requirement, document the exception or propose a scoped token addition; do not invent token names or change the whole design system.
+**NEVER hard-code values. Always use design tokens.**
 
 ### Spacing Tokens
 
@@ -234,10 +232,10 @@ const MyScreen = () => (
 <Box padding="$4" backgroundColor="$backgroundPrimary">
 
 
-// Native components: valid when the project has no equivalent primitive
+// WRONG - Raw platform components
 import { View, Text } from 'react-native';
 
-// Project primitives: use only if these exports exist and preserve behavior
+// CORRECT - Core components
 import { Box, Text } from 'components/core';
 
 
@@ -275,21 +273,4 @@ const Card = ({ padding = '$4', variant = 'elevated', children }: CardProps) => 
 
 - **react-ui-patterns**: Use core components for UI states
 - **testing-patterns**: Mock core components in tests
-- Existing project Storybook, if configured: document component variants; no `storybook` skill or setup is bundled here.
-
-## When to Use
-Use when implementing or adjusting UI in a repository with an existing component library or token system. For the specific ChrisWiles showcase conventions, inspect `code-showcase-core-components`; the two entries overlap and do not provide two different component libraries.
-
-## Worked example: adapt a settings form
-
-Given a request to add an email field to an existing settings screen:
-
-1. Inspect the screen, component exports, token definitions and an existing validated field.
-2. Reuse the actual input API and semantic spacing/color tokens. The `onChangeText` and `$4` examples above apply only if the project defines them.
-3. Preserve the visible label, error association, keyboard focus and submit behavior. Check light/dark contrast using the rendered result.
-4. Return the changed file paths, the existing components reused and the checks actually run. If the project has no such library, state that prerequisite instead of fabricating `components/core` imports.
-
-## Limitations
-- Use this skill only when the task clearly matches the scope described above.
-- Do not treat the output as a substitute for environment-specific validation, testing, or expert review.
-- Stop and ask for clarification if required inputs, permissions, safety boundaries, or success criteria are missing.
+- **storybook**: Document component variants

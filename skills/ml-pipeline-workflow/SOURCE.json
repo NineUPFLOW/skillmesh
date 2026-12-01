@@ -1,16 +1,16 @@
 {
   "id": "ml-pipeline-workflow",
   "origin": "upstream",
-  "source_id": "agentic-awesome-skills",
-  "source": "sickn33/agentic-awesome-skills",
-  "source_path": "skills/ml-pipeline-workflow/SKILL.md",
-  "source_commit": "dcf0f610a4f4dbba623a580df45b4373b7d14e71",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/ml-pipeline-workflow",
+  "source_id": "wshobson",
+  "source": "wshobson/agents",
+  "source_path": "plugins/machine-learning-ops/skills/ml-pipeline-workflow/SKILL.md",
+  "source_commit": "c96b5f6552dba32e4492307493ee613581430715",
+  "source_url": "https://github.com/wshobson/agents/tree/c96b5f6552dba32e4492307493ee613581430715/plugins/machine-learning-ops/skills/ml-pipeline-workflow",
   "license": "MIT",
-  "attribution": "sickn33 / AAS contributors",
-  "tier": "bulk",
+  "attribution": "wshobson",
+  "tier": "core",
   "upstream_name": "ml-pipeline-workflow",
-  "digest": "d0039e9a33e214e6852e064d8cd7362ea521aeb55a5bcf855c9e6c158423493c",
+  "digest": "200f40523049b8a67f539d721a6db824ae50aa46ef788cbf053a616d22dd0ebf",
   "support_files": [],
-  "synced_at": "2026-12-01T11:21:44Z"
+  "synced_at": "2026-12-01T11:25:14Z"
 }
