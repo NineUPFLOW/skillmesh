@@ -117,6 +117,7 @@ h1 em{font-style:italic; color:var(--accent); font-weight:300}
 }
 .cmd code{font-family:var(--mono); font-size:.78rem; color:var(--ink-2); overflow:hidden; text-overflow:ellipsis; white-space:nowrap; flex:1}
 .cmd code b{color:var(--ink); font-weight:500}
+.cmd-note{margin:.55rem 0 0; max-width:640px; font-size:.76rem; line-height:1.5; color:var(--ink-3)}
 .copy{border:1px solid var(--line-2); background:var(--paper-2); border-radius:7px; padding:.3rem .55rem; font-family:var(--mono); font-size:.7rem; cursor:pointer; transition:.16s}
 .copy:hover{border-color:var(--accent); color:var(--accent)}
 .copy.done{border-color:var(--ok); color:var(--ok)}
@@ -254,6 +255,7 @@ footer{border-top:1px solid var(--line); padding:2.2rem 0 3rem; color:var(--ink-
           <code><b>npx</b> skills add NineUPFLOW/skillmesh</code>
           <button class="copy" type="button" data-copy="npx skills add NineUPFLOW/skillmesh" data-i18n="copy">Copy</button>
         </div>
+        <p class="cmd-note" data-i18n="cmd-note">Installs the catalog into your agent. Need a single skill? Open any card and copy its curl line.</p>
       </div>
       <div class="figures">
         <div class="figure"><b id="f-skills">—</b><span data-i18n="f-skills">skills</span></div>
@@ -342,6 +344,7 @@ footer{border-top:1px solid var(--line); padding:2.2rem 0 3rem; color:var(--ink-
       eyebrow: "Open catalog · rebuilt every night",
       h1a: "Skills for agents", h1b: "that keep themselves current.",
       lede: "Every folder here is a SKILL.md: YAML frontmatter plus instructions an agent loads when a task matches. Each one records where it came from, when it was synced, and passes validation before it lands.",
+      "cmd-note": "Installs the catalog into your agent. Need a single skill? Open any card and copy its curl line.",
       "f-skills": "skills", "f-cats": "categories", "f-sources": "upstream repos", "f-date": "last sync",
       tier: "Tier", "tier-all": "All tiers", "tier-core": "Core", "tier-community": "Community", "tier-bulk": "Bulk",
       sort: "Sort", "sort-q": "Best quality", "sort-az": "Name A to Z", "sort-new": "Recently synced",
@@ -358,6 +361,7 @@ footer{border-top:1px solid var(--line); padding:2.2rem 0 3rem; color:var(--ink-
       eyebrow: "Открытый каталог · обновляется каждую ночь",
       h1a: "Навыки для агентов,", h1b: "которые обновляют себя сами.",
       lede: "Каждая папка здесь — это SKILL.md: YAML-заголовок и инструкции, которые агент загружает, когда задача совпала. У каждого навыка записано происхождение и дата синхронизации, и он проходит проверку перед публикацией.",
+      "cmd-note": "Ставит весь каталог в вашего агента. Нужен один навык — откройте карточку и скопируйте строку curl.",
       "f-skills": "навыков", "f-cats": "категорий", "f-sources": "репозиториев", "f-date": "обновлено",
       tier: "Уровень", "tier-all": "Все уровни", "tier-core": "Основные", "tier-community": "Сообщество", "tier-bulk": "Массив",
       sort: "Сортировка", "sort-q": "По качеству", "sort-az": "По имени А-Я", "sort-new": "Недавно обновлённые",
