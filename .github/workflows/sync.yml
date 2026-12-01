@@ -14,7 +14,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: sync
+  group: catalog-write
   cancel-in-progress: false
 
 jobs:
@@ -66,8 +66,12 @@ jobs:
             exit 0
           fi
           STATS=$(python3 -c "import json;r=json.load(open('sync-report.json'));print(f\"+{r['added']} ~{r['updated']} -{r['removed']} ={r['total']}\")")
-          git commit -m "chore(sync): ${STATS} skills from upstream" -m "Co-authored-by: openhands <openhands@all-hands.dev>"
-          git push origin HEAD:main
+          git commit -m "chore(sync): ${STATS} skills from upstream"
+          for attempt in 1 2 3; do
+            git pull --rebase --autostash origin main || true
+            if git push origin HEAD:main; then break; fi
+            sleep 5
+          done
           echo "changed=true" >> "$GITHUB_OUTPUT"
           echo "Synced ${STATS}" >> "$GITHUB_STEP_SUMMARY"
 

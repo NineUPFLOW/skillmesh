@@ -18,7 +18,7 @@
     <text x="320" y="84" fill="#6f766a">---</text>
     <text x="320" y="106" fill="#a4ab98">name: <tspan fill="#c6f24e">systematic-debugging</tspan></text>
     <text x="320" y="128" fill="#a4ab98">description: <tspan fill="#8b9184">Find the cause before changing</tspan></text>
-    <text x="320" y="148" fill="#8b9184">  code. Use when a test fails.</text>
+    <text x="320" y="148" fill="#8b9184">code. Use when a test fails.</text>
     <text x="320" y="170" fill="#a4ab98">license: <tspan fill="#e7edd9">MIT</tspan></text>
     <text x="320" y="192" fill="#6f766a">---</text>
     <text x="320" y="220" fill="#e7edd9"># Systematic debugging</text>

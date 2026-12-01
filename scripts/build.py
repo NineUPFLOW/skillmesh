@@ -192,6 +192,14 @@ def _category_graph(skills: list[dict], related: dict[str, list[str]]) -> tuple[
     return cats, edges, counts
 
 
+def render_figures(name: str, stats: dict) -> str:
+    tpl = (CONFIG_DIR / f"{name}.svg.template").read_text(encoding="utf-8")
+    return (tpl.replace("{{TOTAL}}", f"{stats['skills']:,}")
+               .replace("{{CATS}}", str(stats["categories"]))
+               .replace("{{SOURCES}}", str(stats["sources"]))
+               .replace("{{DATE}}", stats["generated_at"][:10]))
+
+
 def render_graph(skills: list[dict], cfg: dict, related: dict[str, list[str]], hubs: int = 12) -> str:
     """Radial map of the most connected categories, sized by skill count."""
     nodes, edges, counts = _category_graph(skills, related)
@@ -633,6 +641,8 @@ def main() -> int:
     outputs[ROOT / "THIRD_PARTY_NOTICES.md"] = render_notices(skills)
     outputs[ROOT / "stats.json"] = json.dumps(stats, ensure_ascii=False, indent=2) + "\n"
     outputs[ROOT / "assets" / "graph.svg"] = render_graph(skills, cfg, related)
+    outputs[ROOT / "assets" / "banner.svg"] = render_figures("banner", stats)
+    outputs[ROOT / "assets" / "preview.svg"] = render_figures("preview", stats)
     outputs[ROOT / ".claude-plugin" / "marketplace.json"] = render_marketplace(skills, cfg, version)
     outputs[ROOT / ".claude-plugin" / "plugin.json"] = render_plugin(cfg, version, codex=False)
     outputs[ROOT / ".codex-plugin" / "plugin.json"] = render_plugin(cfg, version, codex=True)

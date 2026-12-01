@@ -15,7 +15,7 @@ permissions:
   models: read
 
 concurrency:
-  group: grow
+  group: catalog-write
   cancel-in-progress: false
 
 jobs:
@@ -99,8 +99,12 @@ jobs:
             echo "Nothing to commit"
             exit 0
           fi
-          git commit -m "feat(skill): add ${{ steps.generate.outputs.skill }}" -m "Co-authored-by: openhands <openhands@all-hands.dev>"
-          git push origin HEAD:main
+          git commit -m "feat(skill): add ${{ steps.generate.outputs.skill }}"
+          for attempt in 1 2 3; do
+            git pull --rebase --autostash origin main || true
+            if git push origin HEAD:main; then break; fi
+            sleep 5
+          done
           echo "Added skill ${{ steps.generate.outputs.skill }}" >> "$GITHUB_STEP_SUMMARY"
 
   deploy:

@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" width="1200" height="760" role="img" aria-label="Screenshot of the skillmesh catalogue: dark page with a category rail and a list of skills">
-  <rect width="1200" height="760" rx="10" fill="#0a0b09"/>
-  <rect x="0.5" y="0.5" width="1199" height="759" rx="10" fill="none" stroke="#2f352b"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800" role="img" aria-label="Screenshot of the skillmesh catalogue: dark page with a category rail and a list of skills">
+  <rect width="1200" height="800" rx="10" fill="#0a0b09"/>
+  <rect x="0.5" y="0.5" width="1199" height="799" rx="10" fill="none" stroke="#2f352b"/>
   <rect x="0" y="0" width="1200" height="46" rx="10" fill="#101210"/>
   <rect x="0" y="36" width="1200" height="10" fill="#101210"/>
   <g fill="#3a3f34"><circle cx="24" cy="23" r="4"/><circle cx="40" cy="23" r="4"/><circle cx="56" cy="23" r="4"/></g>
@@ -30,8 +30,7 @@
   <g transform="translate(40 168)">
     <text x="0" y="0" font-family="ui-monospace, Menlo, monospace" font-size="11" fill="#6f766a" letter-spacing="2">OPEN INDEX · REBUILT NIGHTLY</text>
     <text x="0" y="62" font-family="Inter, Helvetica, sans-serif" font-size="52" font-weight="700" fill="#e7edd9" letter-spacing="-1.6">Skills for agents</text>
-    <text x="392" y="62" font-family="Inter, Helvetica, sans-serif" font-size="52" font-weight="700" fill="#c6f24e" letter-spacing="-1.6">that</text>
-    <text x="0" y="122" font-family="Inter, Helvetica, sans-serif" font-size="52" font-weight="700" fill="#c6f24e" letter-spacing="-1.6">keep themselves current.</text>
+    <text x="0" y="122" font-family="Inter, Helvetica, sans-serif" font-size="52" font-weight="700" fill="#c6f24e" letter-spacing="-1.6">that keep themselves current.</text>
     <text x="0" y="158" font-family="Inter, Helvetica, sans-serif" font-size="15" fill="#a4ab98">Every folder is a SKILL.md. Each one records where it came from and passes validation.</text>
     <rect x="0" y="182" width="470" height="38" rx="2" fill="#101210" stroke="#2f352b"/>
     <text x="14" y="206" font-family="ui-monospace, Menlo, monospace" font-size="12" fill="#a4ab98">$ npx skills add NineUPFLOW/skillmesh</text>
@@ -52,7 +51,7 @@
     <g stroke="#22261f"><path d="M280 258v56M560 258v56M840 258v56"/></g>
   </g>
 
-  <g transform="translate(40 468)">
+  <g transform="translate(40 506)">
     <rect x="0" y="0" width="236" height="258" rx="2" fill="#101210" stroke="#22261f"/>
     <text x="14" y="22" font-family="ui-monospace, Menlo, monospace" font-size="9" fill="#6f766a" letter-spacing="1.8">CATEGORIES</text>
     <rect x="8" y="32" width="220" height="24" fill="#151814"/>
@@ -71,7 +70,7 @@
     <text x="14" y="252" font-family="ui-monospace, Menlo, monospace" font-size="9" fill="#6f766a" letter-spacing="1.8">TIER · SORT</text>
   </g>
 
-  <g transform="translate(300 468)">
+  <g transform="translate(300 506)">
     <g font-family="ui-monospace, Menlo, monospace" font-size="10" fill="#6f766a" letter-spacing="1.4">
       <text x="0" y="10">3,722 SKILLS</text>
       <text x="760" y="10">60 / 3,722</text>
