@@ -5,7 +5,7 @@
 # skillmesh
 
 <p>Самообновляемая сеть навыков для ИИ-агентов.<br>
-<sub>{{TOTAL}} навыков · {{CATEGORIES}} категорий · {{SOURCES}} репозиториев-источников · пересобирается каждую ночь</sub></p>
+<sub>навыков — {{TOTAL}} · категорий — {{CATEGORIES}} · источников — {{SOURCES}} · пересобирается каждую ночь</sub></p>
 
 [![навыки](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FNineUPFLOW%2Fskillmesh%2Fmain%2Fstats.json&query=%24.skills&label=%D0%BD%D0%B0%D0%B2%D1%8B%D0%BA%D0%B8&style=flat-square&color=c8421d)](index.json)
 [![категории](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FNineUPFLOW%2Fskillmesh%2Fmain%2Fstats.json&query=%24.categories&label=%D0%BA%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D0%B8%D0%B8&style=flat-square&color=2f2a25)](catalog)
@@ -23,9 +23,10 @@
 Навык — это папка с файлом `SKILL.md`: YAML-заголовок и инструкции, которые агент
 загружает, когда задача совпала. Без SDK, без сервера, без привязки к вендору.
 
-skillmesh собирает {{TOTAL}} навыков в {{CATEGORIES}} категориях из {{SOURCES}} репозиториев-источников.
-У каждого навыка остаётся коммит, из которого он пришёл, запись о лицензии и пройденная
-проверка. Репозиторий синхронизируется, проверяется и пересобирается без участия человека.
+skillmesh собирает навыки из {{SOURCES}} репозиториев-источников: сейчас в каталоге
+навыков — {{TOTAL}}, категорий — {{CATEGORIES}}. У каждого навыка остаётся коммит, из
+которого он пришёл, запись о лицензии и пройденная проверка. Репозиторий
+синхронизируется, проверяется и пересобирается без участия человека.
 
 ```markdown
 ---
