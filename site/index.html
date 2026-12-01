@@ -1,174 +1,630 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-theme="auto">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>skillmesh — skills for AI agents</title>
-<meta name="description" content="A self-updating, machine-first catalog of SKILL.md files for AI agents. Search thousands of skills by category, tag and quality.">
-<meta property="og:title" content="skillmesh — skills for AI agents">
-<meta property="og:description" content="A self-updating, machine-first catalog of SKILL.md files for AI agents.">
+<title>skillmesh — the index of agent skills</title>
+<meta name="description" content="A self-updating catalog of SKILL.md folders for AI agents. Every skill is traceable to its upstream commit, validated on every push, and ready to drop into any agent runtime.">
+<meta property="og:title" content="skillmesh — the index of agent skills">
+<meta property="og:description" content="3,700+ agent skills with per-skill provenance, validation and a machine-readable index.">
 <meta property="og:type" content="website">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>◈</text></svg>">
+<meta property="og:url" content="https://nineupflow.github.io/skillmesh/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="color-scheme" content="light dark">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300..700&family=Bricolage+Grotesque:opsz,wght@12..96,300..700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23141310'/%3E%3Cg stroke='%23ff6b3d' stroke-width='1.6' fill='none'%3E%3Ccircle cx='16' cy='9' r='2.6'/%3E%3Ccircle cx='9' cy='21' r='2.6'/%3E%3Ccircle cx='23' cy='21' r='2.6'/%3E%3Cpath d='M16 11.6 10.4 18.8M16 11.6l5.6 7.2M11.6 21h8.8'/%3E%3C/g%3E%3C/svg%3E">
 <style>
-  :root{
-    --bg:#0c0d0b; --panel:#141613; --line:#262a24; --ink:#e8eadf;
-    --muted:#8b9184; --accent:#c8f751; --accent-dim:#8fae3a; --warn:#f5a623;
-    --mono:ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,monospace;
-    --serif:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;
+:root{
+  --paper:#f6f2e9; --paper-2:#efe9dc; --ink:#141310; --ink-2:#4a463d; --ink-3:#7d7669;
+  --line:#d9d2c2; --line-2:#c7bfac; --accent:#c8421d; --accent-2:#a83515; --accent-soft:#f2ddd3;
+  --ok:#2f6b4f; --warn:#8a5a12; --card:#fbf8f1; --shadow:0 1px 0 rgba(20,19,16,.04), 0 12px 28px -18px rgba(20,19,16,.35);
+  --radius:14px; --mono:"JetBrains Mono",ui-monospace,SFMono-Regular,Menlo,monospace;
+  --ui:"Bricolage Grotesque",system-ui,sans-serif;
+  --display:"Fraunces",Georgia,serif;
+  --max:1240px;
+}
+html[data-theme="dark"]{
+  --paper:#0e0f0d; --paper-2:#141612; --ink:#ece7da; --ink-2:#b6b0a1; --ink-3:#8b8577;
+  --line:#26281f; --line-2:#333629; --accent:#ff6b3d; --accent-2:#ff8a63; --accent-soft:#2a1a13;
+  --ok:#7fc7a0; --warn:#e0b062; --card:#131510; --shadow:0 1px 0 rgba(255,255,255,.03), 0 18px 40px -24px rgba(0,0,0,.9);
+}
+@media (prefers-color-scheme: dark){
+  html[data-theme="auto"]{
+    --paper:#0e0f0d; --paper-2:#141612; --ink:#ece7da; --ink-2:#b6b0a1; --ink-3:#8b8577;
+    --line:#26281f; --line-2:#333629; --accent:#ff6b3d; --accent-2:#ff8a63; --accent-soft:#2a1a13;
+    --ok:#7fc7a0; --warn:#e0b062; --card:#131510; --shadow:0 1px 0 rgba(255,255,255,.03), 0 18px 40px -24px rgba(0,0,0,.9);
   }
-  *{box-sizing:border-box}
-  html,body{margin:0;background:var(--bg);color:var(--ink)}
-  body{font-family:var(--mono);font-size:14px;line-height:1.55;-webkit-font-smoothing:antialiased}
-  a{color:inherit;text-decoration:none}
-  a:hover{color:var(--accent)}
-  header{border-bottom:1px solid var(--line);padding:26px 28px 20px;position:sticky;top:0;background:rgba(12,13,11,.94);backdrop-filter:blur(8px);z-index:5}
-  .wrap{max-width:1180px;margin:0 auto}
-  .top{display:flex;align-items:baseline;gap:16px;flex-wrap:wrap}
-  h1{font-family:var(--serif);font-weight:600;font-size:30px;letter-spacing:-.02em;margin:0}
-  h1 span{color:var(--accent)}
-  .tag{color:var(--muted);font-size:12px;letter-spacing:.08em;text-transform:uppercase}
-  .links{margin-left:auto;display:flex;gap:14px;font-size:12px;color:var(--muted)}
-  .links a{border-bottom:1px solid var(--line);padding-bottom:2px}
-  .sub{color:var(--muted);margin:10px 0 0;max-width:70ch}
-  .controls{display:flex;gap:10px;margin-top:18px;flex-wrap:wrap;align-items:center}
-  input[type=search],select{background:var(--panel);border:1px solid var(--line);color:var(--ink);font-family:var(--mono);font-size:13px;padding:9px 12px;border-radius:2px;outline:none}
-  input[type=search]{flex:1;min-width:240px}
-  input[type=search]:focus,select:focus{border-color:var(--accent-dim)}
-  .count{color:var(--muted);font-size:12px;white-space:nowrap}
-  main{padding:22px 28px 80px}
-  .chips{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:16px}
-  .chip{font-size:11px;padding:4px 9px;border:1px solid var(--line);border-radius:999px;color:var(--muted);cursor:pointer;background:transparent;font-family:var(--mono)}
-  .chip:hover{border-color:var(--accent-dim);color:var(--ink)}
-  .chip[aria-pressed=true]{background:var(--accent);color:#0c0d0b;border-color:var(--accent);font-weight:600}
-  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(330px,1fr));gap:1px;background:var(--line);border:1px solid var(--line)}
-  .card{background:var(--bg);padding:16px 18px 14px;display:flex;flex-direction:column;gap:8px;min-height:150px}
-  .card:hover{background:var(--panel)}
-  .card h2{font-family:var(--mono);font-size:14px;font-weight:600;margin:0;letter-spacing:-.01em;color:var(--ink);word-break:break-word}
-  .card h2 a:hover{color:var(--accent)}
-  .card p{margin:0;color:#b9bfae;font-size:12.5px;line-height:1.5;display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}
-  .meta{margin-top:auto;display:flex;gap:8px;flex-wrap:wrap;font-size:10.5px;color:var(--muted);align-items:center}
-  .pill{border:1px solid var(--line);padding:1px 6px;border-radius:2px;text-transform:uppercase;letter-spacing:.05em}
-  .pill.core{color:var(--accent);border-color:#3a4426}
-  .pill.community{color:#9ad1ff;border-color:#243a4a}
-  .pill.bulk{color:#c9b1ff;border-color:#332a4a}
-  .q{margin-left:auto;font-variant-numeric:tabular-nums}
-  .q b{color:var(--accent)}
-  .empty{color:var(--muted);padding:40px 0;text-align:center}
-  footer{border-top:1px solid var(--line);padding:22px 28px;color:var(--muted);font-size:12px;display:flex;gap:16px;flex-wrap:wrap}
-  .kbd{border:1px solid var(--line);border-bottom-width:2px;border-radius:3px;padding:0 5px;font-size:11px}
-  @media(max-width:600px){header{padding:18px}main{padding:16px}.grid{grid-template-columns:1fr}}
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0; background:var(--paper); color:var(--ink); font-family:var(--ui);
+  font-size:16px; line-height:1.55; font-weight:380; letter-spacing:-.006em;
+  background-image:
+    radial-gradient(1200px 600px at 12% -10%, color-mix(in oklab, var(--accent) 9%, transparent), transparent 60%),
+    linear-gradient(to right, color-mix(in oklab, var(--line) 42%, transparent) 1px, transparent 1px),
+    linear-gradient(to bottom, color-mix(in oklab, var(--line) 42%, transparent) 1px, transparent 1px);
+  background-size:auto, 72px 72px, 72px 72px;
+  background-position:center top, -1px -1px, -1px -1px;
+  background-attachment:fixed;
+}
+::selection{background:var(--accent); color:#fff}
+a{color:inherit}
+button,input,select{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--accent); outline-offset:3px; border-radius:6px}
+.wrap{width:min(100% - 2.5rem, var(--max)); margin-inline:auto}
+.skip{position:absolute; left:-9999px; top:0; background:var(--accent); color:#fff; padding:.6rem 1rem; z-index:100}
+.skip:focus{left:1rem; top:1rem}
+.top{
+  position:sticky; top:0; z-index:40; backdrop-filter:blur(14px) saturate(1.2);
+  background:color-mix(in oklab, var(--paper) 82%, transparent);
+  border-bottom:1px solid var(--line);
+}
+.top-in{display:flex; align-items:center; gap:clamp(.6rem,2vw,1.6rem); padding:.7rem 0}
+.brand{display:flex; align-items:center; gap:.55rem; text-decoration:none; flex:0 0 auto}
+.brand svg{width:30px; height:30px; color:var(--accent)}
+.brand b{font-family:var(--display); font-weight:600; font-size:1.18rem; letter-spacing:-.02em}
+.brand small{font-family:var(--mono); font-size:.62rem; color:var(--ink-3); letter-spacing:.08em; text-transform:uppercase; display:block; margin-top:-.25rem}
+.searchbox{position:relative; flex:1 1 320px; min-width:0; max-width:560px}
+.searchbox input{
+  width:100%; padding:.62rem .8rem .62rem 2.3rem; border-radius:10px; border:1px solid var(--line-2);
+  background:var(--card); font-size:.95rem; transition:border-color .18s, box-shadow .18s;
+}
+.searchbox input::placeholder{color:var(--ink-3)}
+.searchbox input:focus{outline:none; border-color:var(--accent); box-shadow:0 0 0 3px color-mix(in oklab, var(--accent) 18%, transparent)}
+.searchbox svg{position:absolute; left:.7rem; top:50%; translate:0 -50%; width:17px; height:17px; color:var(--ink-3); pointer-events:none}
+.searchbox kbd{
+  position:absolute; right:.55rem; top:50%; translate:0 -50%; font-family:var(--mono); font-size:.68rem;
+  color:var(--ink-3); border:1px solid var(--line-2); border-bottom-width:2px; border-radius:5px; padding:.05rem .32rem;
+  background:var(--paper-2);
+}
+.searchbox input:not(:placeholder-shown) ~ kbd{display:none}
+.actions{display:flex; align-items:center; gap:.35rem; flex:0 0 auto; margin-left:auto}
+.iconbtn{
+  display:inline-grid; place-items:center; width:38px; height:38px; border-radius:9px; border:1px solid transparent;
+  background:transparent; cursor:pointer; color:var(--ink-2); transition:background .16s, color .16s, border-color .16s;
+}
+.iconbtn:hover{background:var(--paper-2); color:var(--ink); border-color:var(--line)}
+.iconbtn svg{width:18px; height:18px}
+.lang{
+  font-family:var(--mono); font-size:.72rem; letter-spacing:.06em; border:1px solid var(--line-2);
+  background:var(--card); border-radius:8px; padding:.3rem .45rem; cursor:pointer; text-transform:uppercase;
+}
+.lang:hover{border-color:var(--accent); color:var(--accent)}
+.ghlink{display:inline-flex; align-items:center; gap:.4rem; text-decoration:none; border:1px solid var(--line-2);
+  border-radius:9px; padding:.34rem .6rem; font-size:.82rem; background:var(--card); transition:border-color .16s,color .16s}
+.ghlink:hover{border-color:var(--accent); color:var(--accent)}
+.ghlink svg{width:16px;height:16px}
+.hero{padding:clamp(2.2rem,6vw,4.6rem) 0 clamp(1.4rem,3vw,2.4rem)}
+.eyebrow{font-family:var(--mono); font-size:.72rem; letter-spacing:.16em; text-transform:uppercase; color:var(--accent); margin:0 0 1rem; display:flex; align-items:center; gap:.6rem}
+.eyebrow::before{content:""; width:26px; height:1px; background:var(--accent); display:inline-block}
+h1{
+  font-family:var(--display); font-weight:400; font-size:clamp(2.2rem,6.4vw,4.6rem); line-height:1.02;
+  letter-spacing:-.03em; margin:0 0 1.1rem; max-width:20ch; text-wrap:balance;
+}
+h1 em{font-style:italic; color:var(--accent); font-weight:300}
+.lede{max-width:62ch; color:var(--ink-2); font-size:clamp(1rem,1.6vw,1.14rem); margin:0 0 2rem}
+.hero-grid{display:grid; grid-template-columns:minmax(0,1fr) minmax(280px,.62fr); gap:clamp(1.4rem,4vw,3rem); align-items:end}
+.figures{display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:1px; background:var(--line); border:1px solid var(--line); border-radius:var(--radius); overflow:hidden}
+.figure{background:var(--card); padding:.95rem 1rem}
+.figure b{display:block; font-family:var(--display); font-size:clamp(1.5rem,3vw,2rem); line-height:1; letter-spacing:-.02em; font-variant-numeric:tabular-nums}
+.figure span{display:block; margin-top:.35rem; font-family:var(--mono); font-size:.66rem; letter-spacing:.1em; text-transform:uppercase; color:var(--ink-3)}
+.cmd{
+  margin-top:1.6rem; display:flex; align-items:center; gap:.6rem; background:var(--card); border:1px solid var(--line-2);
+  border-radius:11px; padding:.55rem .6rem .55rem .9rem; max-width:640px; box-shadow:var(--shadow);
+}
+.cmd code{font-family:var(--mono); font-size:.78rem; color:var(--ink-2); overflow:hidden; text-overflow:ellipsis; white-space:nowrap; flex:1}
+.cmd code b{color:var(--ink); font-weight:500}
+.copy{border:1px solid var(--line-2); background:var(--paper-2); border-radius:7px; padding:.3rem .55rem; font-family:var(--mono); font-size:.7rem; cursor:pointer; transition:.16s}
+.copy:hover{border-color:var(--accent); color:var(--accent)}
+.copy.done{border-color:var(--ok); color:var(--ok)}
+.controls{position:sticky; top:61px; z-index:30; padding:.7rem 0 .6rem; background:color-mix(in oklab, var(--paper) 90%, transparent); backdrop-filter:blur(10px); border-bottom:1px solid var(--line)}
+.chips{display:flex; gap:.4rem; overflow-x:auto; padding-bottom:.35rem; scrollbar-width:thin}
+.chips::-webkit-scrollbar{height:5px}
+.chips::-webkit-scrollbar-thumb{background:var(--line-2); border-radius:9px}
+.chip{
+  flex:0 0 auto; border:1px solid var(--line-2); background:var(--card); border-radius:999px; padding:.34rem .72rem;
+  font-size:.8rem; cursor:pointer; white-space:nowrap; transition:.16s; display:inline-flex; align-items:center; gap:.35rem;
+}
+.chip:hover{border-color:var(--accent); color:var(--accent)}
+.chip[aria-pressed="true"]{background:var(--ink); color:var(--paper); border-color:var(--ink)}
+.chip .n{font-family:var(--mono); font-size:.66rem; opacity:.7}
+.tools{display:flex; align-items:center; gap:.6rem; margin-top:.55rem; flex-wrap:wrap}
+.tools label{font-family:var(--mono); font-size:.66rem; letter-spacing:.08em; text-transform:uppercase; color:var(--ink-3)}
+.tools select{border:1px solid var(--line-2); background:var(--card); border-radius:8px; padding:.3rem .5rem; font-size:.82rem; cursor:pointer}
+.count{margin-left:auto; font-family:var(--mono); font-size:.72rem; color:var(--ink-3)}
+.grid{display:grid; grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr)); gap:1rem; padding:1.5rem 0 1rem}
+.card{
+  position:relative; display:flex; flex-direction:column; gap:.55rem; padding:1.05rem 1.05rem 1rem; background:var(--card);
+  border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow); cursor:pointer; text-align:left;
+  transition:transform .18s cubic-bezier(.2,.7,.3,1), border-color .18s, box-shadow .18s;
+  animation:rise .42s cubic-bezier(.2,.7,.3,1) both;
+}
+@keyframes rise{from{opacity:0; transform:translateY(10px)} to{opacity:1; transform:none}}
+.card:hover{transform:translateY(-3px); border-color:color-mix(in oklab, var(--accent) 45%, var(--line)); box-shadow:0 1px 0 rgba(20,19,16,.05), 0 22px 40px -26px rgba(20,19,16,.5)}
+.card::after{content:""; position:absolute; inset:0 auto 0 0; width:3px; border-radius:var(--radius) 0 0 var(--radius); background:transparent; transition:background .18s}
+.card:hover::after{background:var(--accent)}
+.card-head{display:flex; align-items:flex-start; gap:.6rem}
+.card h3{margin:0; font-family:var(--ui); font-weight:600; font-size:1.02rem; letter-spacing:-.01em; line-height:1.25; overflow-wrap:anywhere}
+.card .cat{font-family:var(--mono); font-size:.64rem; letter-spacing:.06em; text-transform:uppercase; color:var(--ink-3); display:flex; align-items:center; gap:.3rem; margin-top:.15rem}
+.card p{margin:0; color:var(--ink-2); font-size:.885rem; line-height:1.5; display:-webkit-box; -webkit-line-clamp:3; -webkit-box-orient:vertical; overflow:hidden}
+.card-foot{display:flex; align-items:center; gap:.5rem; margin-top:auto; padding-top:.5rem; border-top:1px dashed var(--line)}
+.tier{font-family:var(--mono); font-size:.6rem; letter-spacing:.09em; text-transform:uppercase; padding:.14rem .4rem; border-radius:5px; border:1px solid var(--line-2); color:var(--ink-3)}
+.tier.core{background:var(--accent); border-color:var(--accent); color:#fff}
+.tier.community{color:var(--accent); border-color:color-mix(in oklab, var(--accent) 45%, var(--line-2))}
+.q{display:flex; align-items:center; gap:.35rem; margin-left:auto}
+.q .bar{width:46px; height:4px; border-radius:9px; background:var(--line); overflow:hidden}
+.q .bar i{display:block; height:100%; background:var(--accent); border-radius:9px}
+.q span{font-family:var(--mono); font-size:.64rem; color:var(--ink-3); font-variant-numeric:tabular-nums}
+.more{display:flex; justify-content:center; padding:1rem 0 3.5rem}
+.more button{border:1px solid var(--line-2); background:var(--card); border-radius:999px; padding:.62rem 1.3rem; cursor:pointer; font-size:.86rem; transition:.16s; box-shadow:var(--shadow)}
+.more button:hover{border-color:var(--accent); color:var(--accent); transform:translateY(-1px)}
+.empty{padding:4rem 1rem; text-align:center; color:var(--ink-3)}
+.empty b{display:block; font-family:var(--display); font-size:1.4rem; color:var(--ink); margin-bottom:.4rem}
+.scrim{position:fixed; inset:0; background:rgba(10,9,7,.5); backdrop-filter:blur(2px); opacity:0; pointer-events:none; transition:opacity .22s; z-index:50}
+.scrim.on{opacity:1; pointer-events:auto}
+.drawer{
+  position:fixed; z-index:60; top:0; right:0; height:100dvh; width:min(560px,100%); background:var(--paper);
+  border-left:1px solid var(--line); box-shadow:-30px 0 60px -40px rgba(0,0,0,.6);
+  transform:translateX(102%); transition:transform .3s cubic-bezier(.2,.7,.3,1); display:flex; flex-direction:column;
+}
+.drawer.on{transform:none}
+.drawer header{display:flex; align-items:center; gap:.6rem; padding:1rem 1.1rem; border-bottom:1px solid var(--line); position:sticky; top:0; background:var(--paper)}
+.drawer header .tier{margin-left:auto}
+.drawer .body{padding:1.2rem 1.1rem 2.4rem; overflow-y:auto; overscroll-behavior:contain}
+.drawer h2{font-family:var(--display); font-weight:500; font-size:1.75rem; line-height:1.1; letter-spacing:-.02em; margin:.2rem 0 .5rem; overflow-wrap:anywhere}
+.drawer .meta{font-family:var(--mono); font-size:.7rem; color:var(--ink-3); display:flex; flex-wrap:wrap; gap:.4rem .9rem; margin-bottom:1.1rem}
+.drawer .desc{font-size:1rem; color:var(--ink); line-height:1.6; margin:0 0 1.3rem}
+.drawer h4{font-family:var(--mono); font-size:.66rem; letter-spacing:.12em; text-transform:uppercase; color:var(--ink-3); margin:1.4rem 0 .5rem}
+.tags{display:flex; flex-wrap:wrap; gap:.35rem}
+.tag{font-family:var(--mono); font-size:.68rem; border:1px solid var(--line-2); border-radius:999px; padding:.14rem .5rem; color:var(--ink-2)}
+.row{display:flex; gap:.5rem; align-items:center; background:var(--card); border:1px solid var(--line); border-radius:10px; padding:.5rem .55rem .5rem .8rem; margin-bottom:.45rem}
+.row code{font-family:var(--mono); font-size:.74rem; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; flex:1; color:var(--ink-2)}
+.links{display:flex; flex-wrap:wrap; gap:.5rem; margin-top:1.4rem}
+.links a{display:inline-flex; align-items:center; gap:.35rem; text-decoration:none; border:1px solid var(--line-2); border-radius:9px; padding:.42rem .7rem; font-size:.82rem; transition:.16s}
+.links a:hover{border-color:var(--accent); color:var(--accent)}
+.links a.primary{background:var(--ink); color:var(--paper); border-color:var(--ink)}
+.links a.primary:hover{background:var(--accent); border-color:var(--accent); color:#fff}
+footer{border-top:1px solid var(--line); padding:2.2rem 0 3rem; color:var(--ink-3); font-size:.84rem}
+.foot{display:flex; flex-wrap:wrap; gap:1rem 2rem; align-items:flex-start; justify-content:space-between}
+.foot p{margin:0; max-width:52ch}
+.foot nav{display:flex; flex-wrap:wrap; gap:.4rem 1.1rem}
+.foot a{text-decoration:none; border-bottom:1px solid transparent}
+.foot a:hover{border-color:var(--accent); color:var(--accent)}
+.sig{font-family:var(--mono); font-size:.68rem; letter-spacing:.06em; margin-top:1.2rem; color:var(--ink-3)}
+.toast{
+  position:fixed; left:50%; bottom:1.4rem; translate:-50% 0; background:var(--ink); color:var(--paper);
+  padding:.55rem 1rem; border-radius:999px; font-size:.82rem; opacity:0; pointer-events:none; transition:opacity .2s, translate .2s; z-index:80;
+}
+.toast.on{opacity:1; translate:-50% -6px}
+.skeleton{padding:1.5rem 0}
+.sk{height:132px; border-radius:var(--radius); background:linear-gradient(100deg, var(--paper-2) 30%, color-mix(in oklab, var(--paper-2) 60%, var(--line)) 50%, var(--paper-2) 70%); background-size:200% 100%; animation:sheen 1.3s infinite linear; border:1px solid var(--line)}
+@keyframes sheen{to{background-position:-200% 0}}
+@media (max-width:900px){.hero-grid{grid-template-columns:1fr}.controls{top:57px}}
+@media (max-width:640px){
+  body{background-size:auto, 48px 48px, 48px 48px}
+  .top-in{gap:.5rem; padding:.55rem 0; flex-wrap:wrap}
+  .brand small{display:none}
+  .searchbox{order:3; flex-basis:100%; max-width:none}
+  .hero{padding-top:1.6rem}
+  h1{font-size:clamp(1.9rem,8.4vw,2.6rem)}
+  .ghlink span{display:none}
+  .count{margin-left:0; flex-basis:100%}
+  .drawer{width:100%}
+}
+@media (prefers-reduced-motion: reduce){*{animation:none !important; transition:none !important}}
 </style>
 </head>
 <body>
-<header>
-  <div class="wrap">
-    <div class="top">
-      <h1>skill<span>mesh</span></h1>
-      <span class="tag">skills for AI agents</span>
-      <nav class="links">
-        <a href="https://github.com/NineUPFLOW/skillmesh">github</a>
-        <a href="https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/index.json">index.json</a>
-        <a href="https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/llms.txt">llms.txt</a>
-      </nav>
+<a class="skip" href="#catalog" data-i18n="skip">Skip to the catalog</a>
+<header class="top">
+  <div class="wrap top-in">
+    <a class="brand" href="./" aria-label="skillmesh">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><g stroke="currentColor" stroke-width="1.7" fill="none"><circle cx="16" cy="8.5" r="2.7"/><circle cx="8.6" cy="21.5" r="2.7"/><circle cx="23.4" cy="21.5" r="2.7"/><path d="M16 11.2 10 19M16 11.2l6 7.8M11.3 21.5h9.4"/></g></svg>
+      <span><b>skillmesh</b><small data-i18n="tagline">agent skills index</small></span>
+    </a>
+    <div class="searchbox">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+      <input id="q" type="search" autocomplete="off" spellcheck="false" placeholder="Search 3,700+ skills" aria-label="Search skills" data-i18n-ph="search">
+      <kbd>/</kbd>
     </div>
-    <p class="sub">A self-updating catalog of <code>SKILL.md</code> files. Every entry is traceable to its upstream commit, validated on every push, and re-synced nightly.</p>
-    <div class="controls">
-      <input type="search" id="q" placeholder="Search skills, tags, descriptions…  /" autocomplete="off" spellcheck="false">
-      <select id="cat"><option value="">all categories</option></select>
-      <select id="tier">
-        <option value="">all tiers</option>
-        <option value="core">core</option>
-        <option value="community">community</option>
-        <option value="bulk">bulk</option>
-      </select>
-      <select id="sort">
-        <option value="q">sort: quality</option>
-        <option value="n">sort: name</option>
-        <option value="u">sort: updated</option>
-      </select>
-      <span class="count" id="count"></span>
+    <div class="actions">
+      <button class="lang" id="lang" type="button" aria-label="Switch language">EN</button>
+      <button class="iconbtn" id="theme" type="button" aria-label="Toggle theme" title="Toggle theme">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.6v2.2M12 19.2v2.2M2.6 12h2.2M19.2 12h2.2M5.4 5.4l1.6 1.6M17 17l1.6 1.6M18.6 5.4 17 7M7 17l-1.6 1.6"/></svg>
+      </button>
+      <a class="ghlink" href="https://github.com/NineUPFLOW/skillmesh" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C6.5 2 2 6.6 2 12.2c0 4.5 2.9 8.3 6.8 9.6.5.1.7-.2.7-.5v-1.8c-2.8.6-3.4-1.2-3.4-1.2-.4-1.1-1.1-1.4-1.1-1.4-.9-.6.1-.6.1-.6 1 .1 1.5 1 1.5 1 .9 1.6 2.3 1.1 2.9.9.1-.7.4-1.1.6-1.4-2.2-.3-4.6-1.1-4.6-5 0-1.1.4-2 1-2.7-.1-.3-.4-1.3.1-2.7 0 0 .8-.3 2.7 1a9.3 9.3 0 0 1 4.9 0c1.9-1.3 2.7-1 2.7-1 .5 1.4.2 2.4.1 2.7.6.7 1 1.6 1 2.7 0 3.9-2.3 4.7-4.6 5 .4.3.7.9.7 1.9v2.8c0 .3.2.6.7.5A10.1 10.1 0 0 0 22 12.2C22 6.6 17.5 2 12 2Z"/></svg>
+        <span>GitHub</span>
+      </a>
     </div>
-    <div class="chips" id="chips"></div>
   </div>
 </header>
-<main class="wrap">
-  <div class="grid" id="grid"></div>
-  <div class="empty" id="empty" hidden>No skills match. Try a broader query.</div>
+<main>
+  <section class="wrap hero">
+    <p class="eyebrow" data-i18n="eyebrow">Open catalog · rebuilt every night</p>
+    <div class="hero-grid">
+      <div>
+        <h1><span data-i18n="h1a">Skills for agents</span><br><em data-i18n="h1b">that keep themselves current.</em></h1>
+        <p class="lede" data-i18n="lede">Every folder here is a SKILL.md: YAML frontmatter plus instructions an agent loads when a task matches. Each one records where it came from, when it was synced, and passes validation before it lands.</p>
+        <div class="cmd">
+          <code><b>npx</b> skills add NineUPFLOW/skillmesh</code>
+          <button class="copy" type="button" data-copy="npx skills add NineUPFLOW/skillmesh" data-i18n="copy">Copy</button>
+        </div>
+      </div>
+      <div class="figures">
+        <div class="figure"><b id="f-skills">—</b><span data-i18n="f-skills">skills</span></div>
+        <div class="figure"><b id="f-cats">—</b><span data-i18n="f-cats">categories</span></div>
+        <div class="figure"><b id="f-sources">—</b><span data-i18n="f-sources">upstream repos</span></div>
+        <div class="figure"><b id="f-date">—</b><span data-i18n="f-date">last sync</span></div>
+      </div>
+    </div>
+  </section>
+  <section class="controls" id="catalog">
+    <div class="wrap">
+      <div class="chips" id="chips" role="group" aria-label="Filter by category"></div>
+      <div class="tools">
+        <label for="tier" data-i18n="tier">Tier</label>
+        <select id="tier">
+          <option value="" data-i18n="tier-all">All tiers</option>
+          <option value="core" data-i18n="tier-core">Core</option>
+          <option value="community" data-i18n="tier-community">Community</option>
+          <option value="bulk" data-i18n="tier-bulk">Bulk</option>
+        </select>
+        <label for="sort" data-i18n="sort">Sort</label>
+        <select id="sort">
+          <option value="q" data-i18n="sort-q">Best quality</option>
+          <option value="az" data-i18n="sort-az">Name A to Z</option>
+          <option value="new" data-i18n="sort-new">Recently synced</option>
+        </select>
+        <output class="count" id="count" aria-live="polite"></output>
+      </div>
+    </div>
+  </section>
+  <section class="wrap">
+    <div class="skeleton" id="skeleton" aria-hidden="true">
+      <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr));gap:1rem">
+        <div class="sk"></div><div class="sk"></div><div class="sk"></div><div class="sk"></div><div class="sk"></div><div class="sk"></div>
+      </div>
+    </div>
+    <div class="grid" id="grid"></div>
+    <div class="empty" id="empty" hidden><b data-i18n="empty-t">Nothing matched</b><span data-i18n="empty-d">Try a shorter query or clear the category filter.</span></div>
+    <div class="more" id="more" hidden><button type="button" id="more-btn" data-i18n="more">Load more</button></div>
+  </section>
 </main>
 <footer>
-  <div class="wrap" style="display:flex;gap:16px;flex-wrap:wrap;width:100%">
-    <span>MIT + upstream licenses</span>
-    <span>updated <span id="gen">…</span></span>
-    <span>press <span class="kbd">/</span> to search, <span class="kbd">esc</span> to clear</span>
+  <div class="wrap">
+    <div class="foot">
+      <p data-i18n="foot-p">An open index of agent skills. Upstream skills keep their own licence; the catalog tooling is MIT. Built from a machine-readable index that any agent can read.</p>
+      <nav>
+        <a href="https://github.com/NineUPFLOW/skillmesh" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/index.json" target="_blank" rel="noopener">index.json</a>
+        <a href="https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/llms.txt" target="_blank" rel="noopener">llms.txt</a>
+        <a href="https://github.com/NineUPFLOW/skillmesh/blob/main/THIRD_PARTY_NOTICES.md" target="_blank" rel="noopener">Licences</a>
+        <a href="https://github.com/NineUPFLOW/skillmesh/blob/main/CONTRIBUTING.md" target="_blank" rel="noopener">Contribute</a>
+      </nav>
+    </div>
+    <div class="sig"><span id="sig"></span></div>
   </div>
 </footer>
+<div class="scrim" id="scrim"></div>
+<aside class="drawer" id="drawer" role="dialog" aria-modal="true" aria-labelledby="d-title" aria-hidden="true">
+  <header>
+    <span class="cat" id="d-cat"></span>
+    <span class="tier" id="d-tier"></span>
+    <button class="iconbtn" id="d-close" type="button" aria-label="Close">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg>
+    </button>
+  </header>
+  <div class="body">
+    <h2 id="d-title"></h2>
+    <div class="meta" id="d-meta"></div>
+    <p class="desc" id="d-desc"></p>
+    <h4 data-i18n="d-tags">Tags</h4>
+    <div class="tags" id="d-tags"></div>
+    <h4 data-i18n="d-install">Install</h4>
+    <div class="row"><code id="d-cmd"></code><button class="copy" type="button" id="d-copy" data-i18n="copy">Copy</button></div>
+    <h4 data-i18n="d-source">Source</h4>
+    <div class="row"><code id="d-src"></code><button class="copy" type="button" id="d-srccopy" data-i18n="copy">Copy</button></div>
+    <div class="links" id="d-links"></div>
+  </div>
+</aside>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
 <script>
-const RAW="https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/";
-const $=id=>document.getElementById(id);
-let data=[],cats={},shown=0;
-const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+(() => {
+  "use strict";
+  const I18N = {
+    en: {
+      skip: "Skip to the catalog", tagline: "agent skills index",
+      eyebrow: "Open catalog · rebuilt every night",
+      h1a: "Skills for agents", h1b: "that keep themselves current.",
+      lede: "Every folder here is a SKILL.md: YAML frontmatter plus instructions an agent loads when a task matches. Each one records where it came from, when it was synced, and passes validation before it lands.",
+      "f-skills": "skills", "f-cats": "categories", "f-sources": "upstream repos", "f-date": "last sync",
+      tier: "Tier", "tier-all": "All tiers", "tier-core": "Core", "tier-community": "Community", "tier-bulk": "Bulk",
+      sort: "Sort", "sort-q": "Best quality", "sort-az": "Name A to Z", "sort-new": "Recently synced",
+      search: "Search {n} skills", copy: "Copy", copied: "Copied",
+      more: "Load more", all: "All",
+      "empty-t": "Nothing matched", "empty-d": "Try a shorter query or clear the category filter.",
+      "foot-p": "An open index of agent skills. Upstream skills keep their own licence; the catalog tooling is MIT. Built from a machine-readable index that any agent can read.",
+      "d-tags": "Tags", "d-install": "Install", "d-source": "Source",
+      shown: (a, b) => `${a} of ${b} skills`,
+      raw: "Open SKILL.md", repo: "Folder"
+    },
+    ru: {
+      skip: "Перейти к каталогу", tagline: "индекс навыков для агентов",
+      eyebrow: "Открытый каталог · обновляется каждую ночь",
+      h1a: "Навыки для агентов,", h1b: "которые обновляют себя сами.",
+      lede: "Каждая папка здесь — это SKILL.md: YAML-заголовок и инструкции, которые агент загружает, когда задача совпала. У каждого навыка записано происхождение и дата синхронизации, и он проходит проверку перед публикацией.",
+      "f-skills": "навыков", "f-cats": "категорий", "f-sources": "репозиториев", "f-date": "обновлено",
+      tier: "Уровень", "tier-all": "Все уровни", "tier-core": "Основные", "tier-community": "Сообщество", "tier-bulk": "Массив",
+      sort: "Сортировка", "sort-q": "По качеству", "sort-az": "По имени А-Я", "sort-new": "Недавно обновлённые",
+      search: "Поиск по {n} навыкам", copy: "Копировать", copied: "Скопировано",
+      more: "Показать ещё", all: "Все",
+      "empty-t": "Ничего не найдено", "empty-d": "Попробуйте короткий запрос или сбросьте фильтр категории.",
+      "foot-p": "Открытый индекс навыков для агентов. У внешних навыков своя лицензия, инструменты каталога — MIT. Всё построено на машиночитаемом индексе, который прочитает любой агент.",
+      "d-tags": "Теги", "d-install": "Установка", "d-source": "Источник",
+      shown: (a, b) => `${a} из ${b} навыков`,
+      raw: "Открыть SKILL.md", repo: "Папка"
+    }
+  };
+  const PAGE = 48;
+  const state = { all: [], cats: [], stats: {}, filtered: [], shown: PAGE, q: "", cat: "", tier: "", sort: "q", lang: "en" };
+  const $ = (id) => document.getElementById(id);
+  const grid = $("grid"), chips = $("chips"), count = $("count"), more = $("more"), moreBtn = $("more-btn");
+  const lang = () => I18N[state.lang] || I18N.en;
+  const t = (key) => lang()[key] ?? key;
+  const locale = () => (state.lang === "ru" ? "ru-RU" : "en-US");
+  const catName = (c) => (state.lang === "ru" && c.title_ru ? c.title_ru : c.title);
+  const num = (n) => Number(n).toLocaleString(locale());
 
-fetch("data.json").then(r=>r.json()).then(d=>{
-  data=d.skills; d.categories.forEach(c=>cats[c.slug]=c);
-  $("gen").textContent=(d.generated_at||"").slice(0,10);
-  const sel=$("cat");
-  d.categories.filter(c=>data.some(s=>s.c===c.slug)).forEach(c=>{
-    const o=document.createElement("option");o.value=c.slug;o.textContent=`${c.emoji} ${c.title}`;sel.appendChild(o);
-  });
-  render();
-  const params=new URLSearchParams(location.search);
-  if(params.get("q")){$("q").value=params.get("q");render();}
-}).catch(()=>{$("empty").hidden=false;$("empty").textContent="Could not load data.json";});
-
-function render(){
-  const q=$("q").value.trim().toLowerCase();
-  const cat=$("cat").value, tier=$("tier").value, sort=$("sort").value;
-  const terms=q?q.split(/\s+/):[];
-  let rows=data.filter(s=>{
-    if(cat&&s.c!==cat)return false;
-    if(tier&&s.ti!==tier)return false;
-    if(!terms.length)return true;
-    const hay=(s.n+" "+s.d+" "+(s.t||[]).join(" ")+" "+s.c).toLowerCase();
-    return terms.every(t=>hay.includes(t));
-  });
-  if(sort==="q")rows.sort((a,b)=>b.q-a.q||a.n.localeCompare(b.n));
-  else if(sort==="n")rows.sort((a,b)=>a.n.localeCompare(b.n));
-  else rows.sort((a,b)=>(b.u||"").localeCompare(a.u||"")||b.q-a.q);
-  shown=rows.length;
-  $("count").textContent=`${shown.toLocaleString()} / ${data.length.toLocaleString()}`;
-  $("empty").hidden=shown>0;
-  const frag=document.createDocumentFragment();
-  rows.slice(0,600).forEach(s=>{
-    const c=cats[s.c]||{emoji:"•",title:s.c};
-    const card=document.createElement("article");
-    card.className="card";
-    card.innerHTML=`<h2><a href="${RAW}${encodeURIComponent(s.n)}/SKILL.md" target="_blank" rel="noopener">${esc(s.n)}</a></h2>
-      <p>${esc(s.d)}</p>
-      <div class="meta"><span class="pill ${esc(s.ti)}">${esc(s.ti)}</span>
-      <span>${esc(c.emoji)} ${esc(c.title)}</span><span>${esc(s.l||"—")}</span>
-      <span class="q"><b>${s.q}</b>/100</span></div>`;
-    frag.appendChild(card);
-  });
-  $("grid").replaceChildren(frag);
-  if(shown>600){
-    const more=document.createElement("div");
-    more.className="empty";
-    more.textContent=`Showing the top 600 of ${shown.toLocaleString()} matches. Narrow the query for more.`;
-    $("grid").appendChild(more);
+  function esc(s) {
+    return String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
   }
-  const chips=$("chips");chips.innerHTML="";
-  ["core","security","testing-debugging","frontend-web","agents-orchestration","data-databases","writing-content","devops-cloud"].forEach(v=>{
-    if(v==="core"){const b=chip("core tier",()=>{$("tier").value=$("tier").value==="core"?"":"core";render();});b.setAttribute("aria-pressed",$("tier").value==="core");chips.appendChild(b);return;}
-    const b=chip(cats[v]?cats[v].title:v,()=>{$("cat").value=$("cat").value===v?"":v;render();});
-    b.setAttribute("aria-pressed",$("cat").value===v);chips.appendChild(b);
-  });
-}
-function chip(label,fn){const b=document.createElement("button");b.className="chip";b.textContent=label;b.onclick=fn;b.setAttribute("aria-pressed","false");return b;}
-["q","cat","tier","sort"].forEach(id=>$(id).addEventListener("input",render));
-document.addEventListener("keydown",e=>{
-  if(e.key==="/"&&document.activeElement!==$("q")){e.preventDefault();$("q").focus();}
-  if(e.key==="Escape"){$("q").value="";render();$("q").blur();}
-});
+
+  function applyLang() {
+    const dict = lang();
+    document.documentElement.lang = state.lang;
+    document.querySelectorAll("[data-i18n]").forEach((el) => {
+      const v = dict[el.dataset.i18n];
+      if (typeof v === "string") el.textContent = v;
+    });
+    document.querySelectorAll("[data-i18n-ph]").forEach((el) => {
+      const v = dict[el.dataset.i18nPh];
+      if (typeof v === "string") el.placeholder = v.replace("{n}", num(state.all.length || 3700));
+    });
+    $("lang").textContent = state.lang.toUpperCase();
+    renderChips();
+    render();
+  }
+
+  let toastTimer;
+  function toast(msg) {
+    const el = $("toast");
+    el.textContent = msg;
+    el.classList.add("on");
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(() => el.classList.remove("on"), 1500);
+  }
+
+  function fallbackCopy(text, done) {
+    const ta = document.createElement("textarea");
+    ta.value = text;
+    ta.style.position = "fixed";
+    ta.style.opacity = "0";
+    document.body.appendChild(ta);
+    ta.select();
+    try { document.execCommand("copy"); done(); } catch (err) { /* clipboard blocked */ }
+    document.body.removeChild(ta);
+  }
+
+  function copy(text, btn) {
+    const done = () => {
+      if (btn) {
+        const old = btn.textContent;
+        btn.textContent = t("copied");
+        btn.classList.add("done");
+        setTimeout(() => { btn.textContent = old; btn.classList.remove("done"); }, 1400);
+      }
+      toast(t("copied"));
+    };
+    if (navigator.clipboard && window.isSecureContext) {
+      navigator.clipboard.writeText(text).then(done, () => fallbackCopy(text, done));
+    } else {
+      fallbackCopy(text, done);
+    }
+  }
+
+  function renderChips() {
+    const counts = new Map();
+    for (const s of state.all) counts.set(s.c, (counts.get(s.c) || 0) + 1);
+    const items = [{ slug: "", title: t("all"), emoji: "", n: state.all.length }].concat(
+      state.cats.map((c) => ({ slug: c.slug, title: catName(c), emoji: c.emoji, n: counts.get(c.slug) || 0 }))
+    );
+    chips.innerHTML = items.map((c) => {
+      const on = (state.cat || "") === c.slug;
+      return '<button class="chip" type="button" data-cat="' + esc(c.slug) + '" aria-pressed="' + on + '">' +
+        (c.emoji ? '<span aria-hidden="true">' + c.emoji + "</span>" : "") +
+        "<span>" + esc(c.title) + '</span><span class="n">' + c.n + "</span></button>";
+    }).join("");
+  }
+
+  function apply() {
+    const terms = state.q.trim().toLowerCase().split(/\s+/).filter(Boolean);
+    const out = state.all.filter((s) => {
+      if (state.cat && s.c !== state.cat) return false;
+      if (state.tier && s.ti !== state.tier) return false;
+      if (!terms.length) return true;
+      const hay = (s.n + " " + s.d + " " + (s.t || []).join(" ")).toLowerCase();
+      return terms.every((term) => hay.includes(term));
+    });
+    if (state.sort === "az") out.sort((a, b) => a.n.localeCompare(b.n));
+    else if (state.sort === "new") out.sort((a, b) => (b.u || "").localeCompare(a.u || "") || b.q - a.q);
+    else out.sort((a, b) => b.q - a.q || a.n.localeCompare(b.n));
+    state.filtered = out;
+    state.shown = PAGE;
+    render();
+  }
+
+  function card(s, i) {
+    const cat = state.cats.find((c) => c.slug === s.c);
+    return '<article class="card" role="button" tabindex="0" data-name="' + esc(s.n) + '" style="animation-delay:' + Math.min(i * 14, 280) + 'ms">' +
+      '<div class="card-head"><div style="min-width:0"><h3>' + esc(s.n) + "</h3>" +
+      '<div class="cat"><span aria-hidden="true">' + (cat ? cat.emoji : "") + "</span><span>" + esc(cat ? catName(cat) : s.c) + "</span></div></div></div>" +
+      "<p>" + esc(s.d) + "</p>" +
+      '<div class="card-foot"><span class="tier ' + esc(s.ti) + '">' + esc(s.ti) + "</span>" +
+      '<span class="q"><span class="bar"><i style="width:' + Math.max(0, Math.min(100, s.q)) + '%"></i></span><span>' + s.q + "</span></span></div>" +
+      "</article>";
+  }
+
+  function render() {
+    const list = state.filtered;
+    grid.innerHTML = list.slice(0, state.shown).map(card).join("");
+    $("skeleton").hidden = true;
+    $("empty").hidden = list.length !== 0;
+    more.hidden = state.shown >= list.length;
+    count.textContent = t("shown")(num(list.length), num(state.all.length));
+  }
+  function openDrawer(name) {
+    const s = state.all.find((x) => x.n === name);
+    if (!s) return;
+    const cat = state.cats.find((c) => c.slug === s.c);
+    $("d-title").textContent = s.n;
+    $("d-cat").textContent = cat ? cat.emoji + " " + catName(cat) : s.c;
+    $("d-tier").textContent = s.ti;
+    $("d-tier").className = "tier " + s.ti;
+    $("d-meta").textContent = "";
+    ["quality " + s.q, s.l || "see source", s.u || ""].forEach((txt) => {
+      if (!txt) return;
+      const span = document.createElement("span");
+      span.textContent = txt;
+      $("d-meta").appendChild(span);
+    });
+    $("d-desc").textContent = s.d;
+    $("d-tags").textContent = "";
+    (s.t || []).forEach((tag) => {
+      const el = document.createElement("span");
+      el.className = "tag";
+      el.textContent = tag;
+      $("d-tags").appendChild(el);
+    });
+    const raw = "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/" + s.n + "/SKILL.md";
+    const cmd = "mkdir -p .agents/skills/" + s.n + " && curl -sL " + raw + " -o .agents/skills/" + s.n + "/SKILL.md";
+    $("d-cmd").textContent = cmd;
+    $("d-copy").dataset.copy = cmd;
+    $("d-src").textContent = raw;
+    $("d-srccopy").dataset.copy = raw;
+    $("d-links").textContent = "";
+    const a1 = document.createElement("a");
+    a1.className = "primary";
+    a1.href = raw;
+    a1.target = "_blank";
+    a1.rel = "noopener";
+    a1.textContent = t("raw");
+    const a2 = document.createElement("a");
+    a2.href = "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/" + s.n;
+    a2.target = "_blank";
+    a2.rel = "noopener";
+    a2.textContent = t("repo");
+    $("d-links").append(a1, a2);
+    $("drawer").classList.add("on");
+    $("drawer").setAttribute("aria-hidden", "false");
+    $("scrim").classList.add("on");
+    document.body.style.overflow = "hidden";
+    $("d-close").focus();
+  }
+
+  function closeDrawer() {
+    $("drawer").classList.remove("on");
+    $("drawer").setAttribute("aria-hidden", "true");
+    $("scrim").classList.remove("on");
+    document.body.style.overflow = "";
+  }
+
+  function bind() {
+    let timer;
+    $("q").addEventListener("input", (e) => {
+      const value = e.target.value;
+      clearTimeout(timer);
+      timer = setTimeout(() => { state.q = value; apply(); }, 110);
+    });
+    $("tier").addEventListener("change", (e) => { state.tier = e.target.value; apply(); });
+    $("sort").addEventListener("change", (e) => { state.sort = e.target.value; apply(); });
+    chips.addEventListener("click", (e) => {
+      const btn = e.target.closest(".chip");
+      if (!btn) return;
+      state.cat = btn.dataset.cat;
+      chips.querySelectorAll(".chip").forEach((c) => c.setAttribute("aria-pressed", String(c === btn)));
+      apply();
+    });
+    grid.addEventListener("click", (e) => {
+      const c = e.target.closest(".card");
+      if (c) openDrawer(c.dataset.name);
+    });
+    grid.addEventListener("keydown", (e) => {
+      if (e.key !== "Enter" && e.key !== " ") return;
+      const c = e.target.closest(".card");
+      if (c) { e.preventDefault(); openDrawer(c.dataset.name); }
+    });
+    moreBtn.addEventListener("click", () => { state.shown += PAGE; render(); });
+    $("d-close").addEventListener("click", closeDrawer);
+    $("scrim").addEventListener("click", closeDrawer);
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape") closeDrawer();
+      if (e.key === "/" && document.activeElement !== $("q")) { e.preventDefault(); $("q").focus(); }
+    });
+    document.addEventListener("click", (e) => {
+      const btn = e.target.closest("[data-copy]");
+      if (btn) copy(btn.dataset.copy, btn);
+    });
+    $("theme").addEventListener("click", () => {
+      const order = ["auto", "light", "dark"];
+      const cur = localStorage.getItem("sm-theme") || "auto";
+      const next = order[(order.indexOf(cur) + 1) % order.length];
+      localStorage.setItem("sm-theme", next);
+      document.documentElement.dataset.theme = next;
+      toast(next === "auto" ? "auto" : next);
+    });
+    $("lang").addEventListener("click", () => {
+      state.lang = state.lang === "en" ? "ru" : "en";
+      localStorage.setItem("sm-lang", state.lang);
+      applyLang();
+    });
+  }
+  async function boot() {
+    const savedTheme = localStorage.getItem("sm-theme");
+    if (savedTheme) document.documentElement.dataset.theme = savedTheme;
+    state.lang = localStorage.getItem("sm-lang") ||
+      ((navigator.language || "en").toLowerCase().startsWith("ru") ? "ru" : "en");
+    bind();
+    try {
+      const res = await fetch("data.json", { cache: "no-cache" });
+      if (!res.ok) throw new Error("HTTP " + res.status);
+      const data = await res.json();
+      state.all = data.skills || [];
+      state.cats = data.categories || [];
+      state.stats = data.stats || {};
+      const sources = Object.keys(state.stats.by_source || {}).length;
+      $("f-skills").textContent = num(data.count || state.all.length);
+      $("f-cats").textContent = num(state.cats.length);
+      $("f-sources").textContent = num(sources);
+      $("f-date").textContent = (data.generated_at || "").slice(0, 10);
+      $("sig").textContent = "generated " + (data.generated_at || "") + " · " +
+        num(data.count) + " skills · " + num(sources) + " sources · MIT";
+      state.filtered = state.all.slice();
+      applyLang();
+      apply();
+    } catch (err) {
+      $("skeleton").hidden = true;
+      $("empty").hidden = false;
+      $("empty").querySelector("b").textContent = "Could not load data.json";
+      $("empty").querySelector("span").textContent = "Reload the page, or read index.json from the repository.";
+    }
+  }
+
+  boot();
+})();
 </script>
 </body>
 </html>

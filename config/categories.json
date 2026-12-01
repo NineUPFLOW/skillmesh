@@ -29,7 +29,9 @@
         "agents",
         "ai-agents",
         "agent-frameworks"
-      ]
+      ],
+      "title_ru": "Агенты и оркестрация",
+      "blurb_ru": "Мультиагентные системы, делегирование, передача задач, сабагенты, MCP-серверы и рантаймы."
     },
     {
       "slug": "prompt-engineering",
@@ -52,7 +54,9 @@
         "prompt",
         "skill-engineering",
         "prompting"
-      ]
+      ],
+      "title_ru": "Промпты и навыки",
+      "blurb_ru": "Написание промптов, проектирование навыков, оценка инструкций, работа с контекстом."
     },
     {
       "slug": "llm-ops",
@@ -82,7 +86,9 @@
         "llm",
         "mlops",
         "ai-ops"
-      ]
+      ],
+      "title_ru": "LLM-инфраструктура",
+      "blurb_ru": "Запуск моделей, дообучение, стоимость инференса, evals, наблюдаемость и гардрейлы."
     },
     {
       "slug": "frontend-web",
@@ -114,7 +120,9 @@
         "web",
         "web-development",
         "frontend-development"
-      ]
+      ],
+      "title_ru": "Фронтенд и веб",
+      "blurb_ru": "React, Vue, Svelte, Next.js, CSS, доступность и производительность в браузере."
     },
     {
       "slug": "mobile",
@@ -140,7 +148,9 @@
         "mobile-development",
         "ios",
         "android"
-      ]
+      ],
+      "title_ru": "Мобильная разработка",
+      "blurb_ru": "iOS, Android, React Native, Flutter и релизные процессы."
     },
     {
       "slug": "apis-backend",
@@ -184,7 +194,9 @@
         "api",
         "backend-development",
         "apis"
-      ]
+      ],
+      "title_ru": "API и бэкенд",
+      "blurb_ru": "REST, GraphQL, gRPC, авторизация, очереди, микросервисы и серверная архитектура."
     },
     {
       "slug": "code-quality",
@@ -213,7 +225,9 @@
         "code-quality",
         "review",
         "refactoring"
-      ]
+      ],
+      "title_ru": "Качество кода",
+      "blurb_ru": "Ревью, рефакторинг, линтеры, статический анализ и поддерживаемость."
     },
     {
       "slug": "testing-debugging",
@@ -243,7 +257,9 @@
         "testing",
         "debugging",
         "qa"
-      ]
+      ],
+      "title_ru": "Тесты и отладка",
+      "blurb_ru": "Юнит-, интеграционные и e2e-тесты, TDD, флаки, отладка и профилирование."
     },
     {
       "slug": "devops-cloud",
@@ -281,7 +297,9 @@
         "cloud",
         "infrastructure",
         "devops-cloud"
-      ]
+      ],
+      "title_ru": "DevOps и облака",
+      "blurb_ru": "CI/CD, контейнеры, Kubernetes, Terraform, наблюдаемость и инциденты."
     },
     {
       "slug": "data-databases",
@@ -316,7 +334,9 @@
         "data",
         "database",
         "data-engineering"
-      ]
+      ],
+      "title_ru": "Данные и базы",
+      "blurb_ru": "SQL, проектирование схем, миграции, аналитика и пайплайны данных."
     },
     {
       "slug": "web3",
@@ -343,7 +363,9 @@
         "web3",
         "blockchain",
         "crypto"
-      ]
+      ],
+      "title_ru": "Web3 и крипто",
+      "blurb_ru": "Смарт-контракты, кошельки, DeFi-протоколы и ончейн-инструменты."
     },
     {
       "slug": "security",
@@ -376,7 +398,9 @@
         "security",
         "appsec",
         "cybersecurity"
-      ]
+      ],
+      "title_ru": "Безопасность",
+      "blurb_ru": "AppSec, модели угроз, пентест, секреты, цепочка поставок и комплаенс."
     },
     {
       "slug": "technical-docs",
@@ -405,7 +429,9 @@
         "documentation",
         "docs",
         "technical-writing"
-      ]
+      ],
+      "title_ru": "Документация",
+      "blurb_ru": "README, справочники API, ADR и сайты документации."
     },
     {
       "slug": "marketing-seo",
@@ -434,7 +460,9 @@
         "marketing",
         "seo",
         "growth"
-      ]
+      ],
+      "title_ru": "Маркетинг и SEO",
+      "blurb_ru": "SEO-аудит, контент-стратегия, кампании, аналитика и рост."
     },
     {
       "slug": "sales-leadgen",
@@ -460,7 +488,9 @@
       "aliases": [
         "sales",
         "lead-generation"
-      ]
+      ],
+      "title_ru": "Продажи и лиды",
+      "blurb_ru": "Аутрич, поиск клиентов, гигиена CRM, звонки и материалы для продаж."
     },
     {
       "slug": "social-media",
@@ -485,7 +515,9 @@
       "aliases": [
         "social",
         "social-media"
-      ]
+      ],
+      "title_ru": "Соцсети",
+      "blurb_ru": "Посты, треды, планирование, работа с сообществом и площадки."
     },
     {
       "slug": "ecommerce",
@@ -510,7 +542,9 @@
       "aliases": [
         "ecommerce",
         "commerce"
-      ]
+      ],
+      "title_ru": "Электронная коммерция",
+      "blurb_ru": "Shopify, карточки товаров, чекаут, цены и маркетплейсы."
     },
     {
       "slug": "digital-products",
@@ -532,7 +566,9 @@
       "aliases": [
         "digital-products",
         "products"
-      ]
+      ],
+      "title_ru": "Цифровые продукты",
+      "blurb_ru": "Инфопродукты, шаблоны, лицензирование, запуски и продукт-сервисы."
     },
     {
       "slug": "research-analysis",
@@ -558,7 +594,9 @@
         "research",
         "analysis",
         "data-analysis"
-      ]
+      ],
+      "title_ru": "Исследования и аналитика",
+      "blurb_ru": "Обзоры литературы, конкурентный анализ, работа с данными и доказательства."
     },
     {
       "slug": "business-ops",
@@ -586,7 +624,9 @@
         "business",
         "operations",
         "business-operations"
-      ]
+      ],
+      "title_ru": "Бизнес и операции",
+      "blurb_ru": "Процессы, регламенты, вендоры, поддержка и внутренние инструменты."
     },
     {
       "slug": "product-management",
@@ -612,7 +652,9 @@
         "product",
         "product-management",
         "pm"
-      ]
+      ],
+      "title_ru": "Продукт-менеджмент",
+      "blurb_ru": "PRD, роадмапы, пользовательские истории, приоритизация и дискавери."
     },
     {
       "slug": "workflow-automation",
@@ -638,7 +680,9 @@
         "automation",
         "workflow",
         "integrations"
-      ]
+      ],
+      "title_ru": "Автоматизация",
+      "blurb_ru": "n8n, Zapier, Make, cron, вебхуки и связки между сервисами."
     },
     {
       "slug": "productivity",
@@ -671,7 +715,9 @@
       "aliases": [
         "productivity",
         "personal"
-      ]
+      ],
+      "title_ru": "Продуктивность",
+      "blurb_ru": "Заметки, задачи, личная база знаний и системы фокуса."
     },
     {
       "slug": "finance-accounting",
@@ -698,7 +744,9 @@
         "finance",
         "accounting",
         "finops"
-      ]
+      ],
+      "title_ru": "Финансы и учёт",
+      "blurb_ru": "Бухгалтерия, счета, бюджеты, прогнозы и финансовые модели."
     },
     {
       "slug": "legal-compliance",
@@ -723,7 +771,9 @@
       "aliases": [
         "legal",
         "compliance"
-      ]
+      ],
+      "title_ru": "Право и комплаенс",
+      "blurb_ru": "Договоры, приватность, GDPR, политики и карты требований."
     },
     {
       "slug": "trading-investing",
@@ -750,7 +800,9 @@
         "trading",
         "investing",
         "finance-trading"
-      ]
+      ],
+      "title_ru": "Трейдинг и инвестиции",
+      "blurb_ru": "Анализ рынка, бэктесты, портфели и управление риском."
     },
     {
       "slug": "hr-recruiting",
@@ -775,7 +827,9 @@
         "hr",
         "recruiting",
         "people"
-      ]
+      ],
+      "title_ru": "HR и найм",
+      "blurb_ru": "Воронка найма, интервью, онбординг, оценка и people-ops."
     },
     {
       "slug": "writing-content",
@@ -801,7 +855,9 @@
         "writing",
         "content",
         "copywriting"
-      ]
+      ],
+      "title_ru": "Тексты и контент",
+      "blurb_ru": "Лонгриды, редактура, сторителлинг, копирайт и переупаковка."
     },
     {
       "slug": "branding-design",
@@ -826,7 +882,9 @@
         "branding",
         "design",
         "brand"
-      ]
+      ],
+      "title_ru": "Брендинг и дизайн",
+      "blurb_ru": "Айдентика, визуальные системы, типографика, иллюстрация и дизайн-операции."
     },
     {
       "slug": "ux-ui-design",
@@ -852,7 +910,9 @@
         "ux",
         "ui",
         "ux-ui"
-      ]
+      ],
+      "title_ru": "UX/UI-дизайн",
+      "blurb_ru": "Исследования, вайрфреймы, взаимодействие, юзабилити и дизайн-критика."
     },
     {
       "slug": "image-video",
@@ -881,7 +941,9 @@
         "image",
         "video",
         "media"
-      ]
+      ],
+      "title_ru": "Изображения и видео",
+      "blurb_ru": "Генерация и обработка изображений, видео, анимация и звук."
     },
     {
       "slug": "education",
@@ -905,7 +967,9 @@
       "aliases": [
         "education",
         "learning"
-      ]
+      ],
+      "title_ru": "Образование",
+      "blurb_ru": "Учебные программы, объяснения, тесты, тьюторинг и учебные системы."
     },
     {
       "slug": "translation",
@@ -928,7 +992,9 @@
         "translation",
         "localization",
         "i18n"
-      ]
+      ],
+      "title_ru": "Перевод и локализация",
+      "blurb_ru": "Перевод, локализация, i18n, терминология и транскреация."
     },
     {
       "slug": "game-development",
@@ -954,7 +1020,9 @@
         "game",
         "gamedev",
         "games"
-      ]
+      ],
+      "title_ru": "Геймдев",
+      "blurb_ru": "Игровые системы, движки, уровни, шейдеры и пайплайны игровой графики."
     }
   ]
 }

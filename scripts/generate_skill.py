@@ -47,7 +47,10 @@ Format rules (hard):
 """
 
 
-def call_model(token: str, model: str, messages: list[dict], temperature: float = 0.4) -> str:
+FALLBACK_MODELS = ("openai/gpt-4.1", "openai/gpt-4o", "openai/gpt-4o-mini")
+
+
+def _post(token: str, model: str, messages: list[dict], temperature: float) -> str:
     body = json.dumps({
         "model": model,
         "messages": messages,
@@ -58,15 +61,39 @@ def call_model(token: str, model: str, messages: list[dict], temperature: float 
         "Authorization": f"Bearer {token}",
         "Content-Type": "application/json",
         "Accept": "application/vnd.github+json",
+        "X-GitHub-Api-Version": "2022-11-28",
         "User-Agent": "skillmesh-grow/1.0",
     })
     try:
-        with urllib.request.urlopen(req, timeout=180) as resp:
-            payload = json.loads(resp.read().decode("utf-8"))
+        with urllib.request.urlopen(req, timeout=240) as resp:
+            raw = resp.read().decode("utf-8", "replace")
+            status = resp.status
+            ctype = resp.headers.get("Content-Type", "")
     except urllib.error.HTTPError as exc:
         detail = exc.read().decode("utf-8", "replace")[:400]
-        raise RuntimeError(f"model HTTP {exc.code}: {detail}") from exc
-    return payload["choices"][0]["message"]["content"]
+        raise RuntimeError(f"{model}: HTTP {exc.code} {detail}") from exc
+    if not raw.strip():
+        raise RuntimeError(f"{model}: empty response (HTTP {status}, {ctype})")
+    try:
+        payload = json.loads(raw)
+    except json.JSONDecodeError:
+        raise RuntimeError(f"{model}: non-JSON response (HTTP {status}, {ctype}): {raw[:200]}")
+    choices = payload.get("choices") or []
+    if not choices:
+        raise RuntimeError(f"{model}: no choices in response: {raw[:200]}")
+    return choices[0]["message"]["content"]
+
+
+def call_model(token: str, model: str, messages: list[dict], temperature: float = 0.4) -> str:
+    order = [model] + [m for m in FALLBACK_MODELS if m != model]
+    errors = []
+    for candidate in order:
+        try:
+            return _post(token, candidate, messages, temperature)
+        except RuntimeError as exc:
+            errors.append(str(exc))
+            print(f"model {candidate} failed: {exc}", file=sys.stderr)
+    raise RuntimeError("all models failed: " + " | ".join(errors))
 
 
 def strip_fences(text: str) -> str:

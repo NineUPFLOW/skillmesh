@@ -126,9 +126,15 @@ def entry(skill: dict) -> dict:
     }
 
 
-def render_readme(skills: list[dict], stats: dict, cfg: dict, featured: list[dict]) -> str:
-    tpl = (CONFIG_DIR / "README.template.md").read_text(encoding="utf-8")
+def render_readme(skills: list[dict], stats: dict, cfg: dict, featured: list[dict], lang: str = "en") -> str:
+    name = "README.template.md" if lang == "en" else f"README.{lang}.template.md"
+    tpl = (CONFIG_DIR / name).read_text(encoding="utf-8")
     cats = {c["slug"]: c for c in cfg["categories"]}
+
+    def tr(cat: dict, field: str) -> str:
+        if lang == "en":
+            return cat[field]
+        return cat.get(f"{field}_{lang}") or cat[field]
     counts: dict[str, int] = {}
     for s in skills:
         counts[s["category"]] = counts.get(s["category"], 0) + 1
@@ -138,14 +144,14 @@ def render_readme(skills: list[dict], stats: dict, cfg: dict, featured: list[dic
         if not counts.get(slug):
             continue
         cat_rows.append(
-            f"| {cat['emoji']} [{cat['title']}](catalog/{slug}.md) | {counts[slug]} | {cat['blurb']} |"
+            f"| {cat['emoji']} [{tr(cat, 'title')}](catalog/{slug}.md) | {counts[slug]} | {tr(cat, 'blurb')} |"
         )
 
     feat_rows = []
     for s in featured:
         feat_rows.append(
             f"| [`{s['name']}`](skills/{s['name']}/SKILL.md) | {clip(s['description'], 150)} | "
-            f"{cats[s['category']]['emoji']} {cats[s['category']]['title']} | {s['tier']} |"
+            f"{cats[s['category']]['emoji']} {tr(cats[s['category']], 'title')} | {s['tier']} |"
         )
 
     recent = sorted(skills, key=lambda s: (s["updated"], s["quality"]), reverse=True)[:12]
@@ -247,7 +253,17 @@ def render_llms(skills: list[dict], cfg: dict) -> str:
 
 
 def render_site_data(skills: list[dict], cfg: dict, stats: dict) -> str:
-    cats = [{"slug": c["slug"], "title": c["title"], "emoji": c["emoji"], "blurb": c["blurb"]} for c in cfg["categories"]]
+    cats = [
+        {
+            "slug": c["slug"],
+            "title": c["title"],
+            "title_ru": c.get("title_ru", c["title"]),
+            "emoji": c["emoji"],
+            "blurb": c["blurb"],
+            "blurb_ru": c.get("blurb_ru", c["blurb"]),
+        }
+        for c in cfg["categories"]
+    ]
     payload = {
         "generated_at": GEN,
         "repo": REPO,
@@ -373,6 +389,7 @@ def compute_stats(skills: list[dict], previous: dict) -> dict:
     stats = {
         "generated_at": GEN,
         "skills": len(skills),
+        "categories": len({s["category"] for s in skills}),
         "by_tier": count("tier"),
         "by_category": count("category"),
         "by_license": count("license"),
@@ -422,7 +439,8 @@ def main() -> int:
         "skills": entries,
     }, ensure_ascii=False, indent=2) + "\n"
     outputs[ROOT / "skills.jsonl"] = "".join(json.dumps(e, ensure_ascii=False) + "\n" for e in entries)
-    outputs[ROOT / "README.md"] = render_readme(skills, stats, cfg, featured)
+    outputs[ROOT / "README.md"] = render_readme(skills, stats, cfg, featured, "en")
+    outputs[ROOT / "README.ru.md"] = render_readme(skills, stats, cfg, featured, "ru")
     outputs[ROOT / "llms.txt"] = render_llms(skills, cfg)
     outputs[ROOT / "feed.xml"] = render_feed(skills)
     outputs[ROOT / "THIRD_PARTY_NOTICES.md"] = render_notices(skills)

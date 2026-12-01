@@ -4,13 +4,15 @@
 
 **A self-updating mesh of skills for AI agents.**
 
-[![skills](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FNineUPFLOW%2Fskillmesh%2Fmain%2Fstats.json&query=%24.skills&label=skills&color=6f5bff)](index.json)
-[![categories](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FNineUPFLOW%2Fskillmesh%2Fmain%2Fstats.json&query=%24.by_category&label=categories&color=00b894)](catalog)
+[![skills](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FNineUPFLOW%2Fskillmesh%2Fmain%2Fstats.json&query=%24.skills&label=skills&color=c8421d)](index.json)
+[![categories](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FNineUPFLOW%2Fskillmesh%2Fmain%2Fstats.json&query=%24.categories&label=categories&color=141310)](catalog)
 [![validate](https://github.com/NineUPFLOW/skillmesh/actions/workflows/ci.yml/badge.svg)](https://github.com/NineUPFLOW/skillmesh/actions/workflows/ci.yml)
 [![sync](https://github.com/NineUPFLOW/skillmesh/actions/workflows/sync.yml/badge.svg)](https://github.com/NineUPFLOW/skillmesh/actions/workflows/sync.yml)
 [![license](https://img.shields.io/badge/license-MIT%20%2B%20upstream-2d3436)](LICENSE)
 
 [**Browse the catalog**](https://nineupflow.github.io/skillmesh) · [Machine index](index.json) · [llms.txt](llms.txt) · [Add a skill](#add-a-skill)
+
+**English** · [Русский](README.ru.md)
 
 </div>
 
@@ -96,6 +98,7 @@ Subscribe: [`feed.xml`](feed.xml)
 - `core` — hand-picked, widely used sources with permissive licenses.
 - `community` — large community registries, validated but less curated.
 - `bulk` — high-volume aggregators. Great for coverage, score them before trusting them.
+- `auto` — sources found by the discovery workflow; promoted to `community` after review.
 - `skillmesh` — original skills written for this repository.
 
 Only repositories that publish an explicit permissive license are synced. A skill is
@@ -108,7 +111,7 @@ copied from paid marketplaces or scraped from sites that disallow crawling.
 | --- | --- | --- |
 | `sync.yml` | daily 03:17 UTC | Pulls new and updated skills from every source, prunes deleted ones, rebuilds the index and commits. |
 | `ci.yml` | every push / PR | Validates every `SKILL.md` against the spec and checks that generated files are current. |
-| `grow.yml` | weekly | Picks an idea from the backlog, writes a new original skill, opens a PR and merges it once CI is green. |
+| `grow.yml` | weekly | Picks an idea from the backlog, writes a new original skill with GitHub Models, validates it and commits it. |
 | `discover.yml` | weekly | Searches GitHub for new repositories that publish `SKILL.md` files under a permissive license and proposes them as sources. |
 | `stats.yml` | daily | Refreshes repository stats and the badge data. |
 | `release.yml` | monthly | Tags a release with the month's changelog. |
