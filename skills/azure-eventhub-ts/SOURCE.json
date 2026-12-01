@@ -4,13 +4,13 @@
   "source_id": "agentic-awesome-skills",
   "source": "sickn33/agentic-awesome-skills",
   "source_path": "skills/azure-eventhub-ts/SKILL.md",
-  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/azure-eventhub-ts",
+  "source_commit": "dcf0f610a4f4dbba623a580df45b4373b7d14e71",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/azure-eventhub-ts",
   "license": "MIT",
   "attribution": "sickn33 / AAS contributors",
   "tier": "bulk",
   "upstream_name": "azure-eventhub-ts",
-  "digest": "241c3126e76c58c6ae8f39e4f64caf9bdef4d7c76db15bf6ffbd60f50d2ea478",
+  "digest": "007706bfd020ef8beb2a328221cf5f8f61bdba3347ea106d0c45ec703928b7db",
   "support_files": [],
-  "synced_at": "2026-12-01T08:40:25Z"
+  "synced_at": "2026-12-01T11:21:44Z"
 }

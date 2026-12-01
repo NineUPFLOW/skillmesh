@@ -1,16 +1,16 @@
 {
   "id": "langfuse",
   "origin": "upstream",
-  "source_id": "claude-code-templates",
-  "source": "davila7/claude-code-templates",
-  "source_path": "cli-tool/components/skills/ai-research/langfuse/SKILL.md",
-  "source_commit": "c7f288da88abab61042c9f583fb232f039dca877",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/c7f288da88abab61042c9f583fb232f039dca877/cli-tool/components/skills/ai-research/langfuse",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/langfuse/SKILL.md",
+  "source_commit": "dcf0f610a4f4dbba623a580df45b4373b7d14e71",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/langfuse",
   "license": "MIT",
-  "attribution": "davila7",
-  "tier": "community",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
   "upstream_name": "langfuse",
-  "digest": "e9fe4209b4a2275e43fee9f039c353b611e65b66f48d5e6f31166e48f752cbbf",
+  "digest": "0cfa4c8dd6d93fa7d4944b417ed9cfc73aae7a7543780c5846e58f0418f2b299",
   "support_files": [],
-  "synced_at": "2026-12-01T08:41:22Z"
+  "synced_at": "2026-12-01T11:21:44Z"
 }

@@ -1,16 +1,16 @@
 {
   "id": "seo-audit",
   "origin": "upstream",
-  "source_id": "claude-code-templates",
-  "source": "davila7/claude-code-templates",
-  "source_path": "cli-tool/components/skills/business-marketing/seo-audit/SKILL.md",
-  "source_commit": "c7f288da88abab61042c9f583fb232f039dca877",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/c7f288da88abab61042c9f583fb232f039dca877/cli-tool/components/skills/business-marketing/seo-audit",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/seo-audit/SKILL.md",
+  "source_commit": "dcf0f610a4f4dbba623a580df45b4373b7d14e71",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/seo-audit",
   "license": "MIT",
-  "attribution": "davila7",
-  "tier": "community",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
   "upstream_name": "seo-audit",
-  "digest": "b0327d26c1f4f8a7ad227d138ef8bd7b54918c0b103e8ef963af695d8f041d1d",
+  "digest": "c83fc8e568da71e75b02f306dcb671334cd8ac83a78c8df6cb37f35aa0315e1d",
   "support_files": [],
-  "synced_at": "2026-12-01T08:41:32Z"
+  "synced_at": "2026-12-01T11:21:44Z"
 }

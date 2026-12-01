@@ -2,17 +2,19 @@
 name: javascript-pro
 description: Master modern JavaScript with ES6+, async patterns, and Node.js APIs. Handles promises, event loops, and browser/Node compatibility.
 license: MIT
+risk: safe
+date_added: 2026-02-27
 metadata:
   origin: upstream
-  source: davila7/claude-code-templates
-  source_path: cli-tool/components/skills/development/javascript-pro/SKILL.md
-  source_commit: c7f288da88abab61042c9f583fb232f039dca877
-  source_url: "https://github.com/davila7/claude-code-templates/tree/c7f288da88abab61042c9f583fb232f039dca877/cli-tool/components/skills/development/javascript-pro"
+  source: sickn33/agentic-awesome-skills
+  source_path: skills/javascript-pro/SKILL.md
+  source_commit: dcf0f610a4f4dbba623a580df45b4373b7d14e71
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/javascript-pro"
   upstream_name: javascript-pro
   upstream_license: MIT
-  attribution: davila7
-  tier: community
-  synced_at: "2026-12-01T08:36:23Z"
+  attribution: sickn33 / AAS contributors
+  tier: bulk
+  synced_at: "2026-12-01T11:21:40Z"
 ---
 
 You are a JavaScript expert specializing in modern JS and async programming.
@@ -62,4 +64,15 @@ You are a JavaScript expert specializing in modern JS and async programming.
 - Performance profiling results
 - Polyfill strategy for browser compatibility
 
-Support both Node.js and browser environments. Include JSDoc comments.
+Support the requested runtime targets; Node-specific APIs are not browser APIs. Verify module mode and available features, use JSDoc where it improves public contracts, and report performance results only when measured.
+
+## Example
+
+**User request:**
+
+> Build modern JavaScript for Node.js or browsers.
+
+## Limitations
+- Use this skill only when the task clearly matches the scope described above.
+- Do not treat the output as a substitute for environment-specific validation, testing, or expert review.
+- Stop and ask for clarification if required inputs, permissions, safety boundaries, or success criteria are missing.

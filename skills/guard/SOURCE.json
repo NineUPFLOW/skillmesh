@@ -1,0 +1,16 @@
+{
+  "id": "guard",
+  "origin": "upstream",
+  "source_id": "garrytan-gstack",
+  "source": "garrytan/gstack",
+  "source_path": "guard/SKILL.md",
+  "source_commit": "889eb5f8ea5639c947c35c2ead03906da516666e",
+  "source_url": "https://github.com/garrytan/gstack/tree/889eb5f8ea5639c947c35c2ead03906da516666e/guard",
+  "license": "MIT",
+  "attribution": "garrytan",
+  "tier": "auto",
+  "upstream_name": "guard",
+  "digest": "9b126913d51e46241affaa7a12faa44026cc3ff19fd1676b85291a4a5cebd008",
+  "support_files": [],
+  "synced_at": "2026-12-01T11:21:44Z"
+}

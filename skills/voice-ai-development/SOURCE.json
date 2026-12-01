@@ -1,16 +1,16 @@
 {
   "id": "voice-ai-development",
   "origin": "upstream",
-  "source_id": "claude-code-templates",
-  "source": "davila7/claude-code-templates",
-  "source_path": "cli-tool/components/skills/ai-research/voice-ai-development/SKILL.md",
-  "source_commit": "c7f288da88abab61042c9f583fb232f039dca877",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/c7f288da88abab61042c9f583fb232f039dca877/cli-tool/components/skills/ai-research/voice-ai-development",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/voice-ai-development/SKILL.md",
+  "source_commit": "dcf0f610a4f4dbba623a580df45b4373b7d14e71",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/voice-ai-development",
   "license": "MIT",
-  "attribution": "davila7",
-  "tier": "community",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
   "upstream_name": "voice-ai-development",
-  "digest": "c009715f6e8d78c04fe237509150231fd5568e874c8f0d17c28bec667e76b92a",
+  "digest": "748250fcadab9fe97c1a75e659bce4a7d688cc91b95b6fc0ca0b14c4d0d456db",
   "support_files": [],
-  "synced_at": "2026-12-01T08:41:39Z"
+  "synced_at": "2026-12-01T11:21:44Z"
 }

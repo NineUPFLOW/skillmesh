@@ -1,16 +1,16 @@
 {
   "id": "dispatching-parallel-agents",
   "origin": "upstream",
-  "source_id": "superpowers",
-  "source": "obra/superpowers",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
   "source_path": "skills/dispatching-parallel-agents/SKILL.md",
-  "source_commit": "22f0b463e7a5e579904dd6211a520321035526f7",
-  "source_url": "https://github.com/obra/superpowers/tree/22f0b463e7a5e579904dd6211a520321035526f7/skills/dispatching-parallel-agents",
+  "source_commit": "dcf0f610a4f4dbba623a580df45b4373b7d14e71",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/dispatching-parallel-agents",
   "license": "MIT",
-  "attribution": "Jesse Vincent (obra)",
-  "tier": "core",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
   "upstream_name": "dispatching-parallel-agents",
-  "digest": "f18eb989644e60d83aa88509fd215c049d9a4573b358868a99f50ac4a830c7f5",
+  "digest": "e479bfcfde5d72d5583a230c2bd10c00abb7c135519a434b484c4006cb79ac67",
   "support_files": [],
-  "synced_at": "2026-12-01T08:40:31Z"
+  "synced_at": "2026-12-01T11:21:44Z"
 }

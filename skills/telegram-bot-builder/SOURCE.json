@@ -1,16 +1,16 @@
 {
   "id": "telegram-bot-builder",
   "origin": "upstream",
-  "source_id": "claude-code-templates",
-  "source": "davila7/claude-code-templates",
-  "source_path": "cli-tool/components/skills/development/telegram-bot-builder/SKILL.md",
-  "source_commit": "c7f288da88abab61042c9f583fb232f039dca877",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/c7f288da88abab61042c9f583fb232f039dca877/cli-tool/components/skills/development/telegram-bot-builder",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/telegram-bot-builder/SKILL.md",
+  "source_commit": "dcf0f610a4f4dbba623a580df45b4373b7d14e71",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/telegram-bot-builder",
   "license": "MIT",
-  "attribution": "davila7",
-  "tier": "community",
-  "upstream_name": "Telegram Bot Builder",
-  "digest": "f3fae0d6ed6507a1b572c8d09de5c16c08d57ea55b5001b47defce68e218b465",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "telegram-bot-builder",
+  "digest": "55e3e9d17503f1172d6ef093ffa2d62820d0002dbcf6740c0a70a8a8df6d5f50",
   "support_files": [],
-  "synced_at": "2026-12-01T08:41:37Z"
+  "synced_at": "2026-12-01T11:21:44Z"
 }

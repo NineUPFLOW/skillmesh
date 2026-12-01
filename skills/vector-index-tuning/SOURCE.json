@@ -1,18 +1,16 @@
 {
   "id": "vector-index-tuning",
   "origin": "upstream",
-  "source_id": "wshobson",
-  "source": "wshobson/agents",
-  "source_path": "plugins/llm-application-dev/skills/vector-index-tuning/SKILL.md",
-  "source_commit": "c96b5f6552dba32e4492307493ee613581430715",
-  "source_url": "https://github.com/wshobson/agents/tree/c96b5f6552dba32e4492307493ee613581430715/plugins/llm-application-dev/skills/vector-index-tuning",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/vector-index-tuning/SKILL.md",
+  "source_commit": "dcf0f610a4f4dbba623a580df45b4373b7d14e71",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/vector-index-tuning",
   "license": "MIT",
-  "attribution": "wshobson",
-  "tier": "core",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
   "upstream_name": "vector-index-tuning",
-  "digest": "3fd0bc1097c5a50d9f93d9aaf172447db251da9bf1b61462f579bc489a0e458f",
-  "support_files": [
-    "references/details.md"
-  ],
-  "synced_at": "2026-12-01T08:41:39Z"
+  "digest": "9037a6170555d390e3f678f1595140878f9ba1b37586f22728e04abe3b39e40e",
+  "support_files": [],
+  "synced_at": "2026-12-01T11:21:44Z"
 }

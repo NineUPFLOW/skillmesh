@@ -1,20 +1,16 @@
 {
   "id": "web-artifacts-builder",
   "origin": "upstream",
-  "source_id": "anthropic",
-  "source": "anthropics/skills",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
   "source_path": "skills/web-artifacts-builder/SKILL.md",
-  "source_commit": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
-  "source_url": "https://github.com/anthropics/skills/tree/e4bb5d960d87126ff3b3a8af1a104b7db67560ba/skills/web-artifacts-builder",
-  "license": "Apache-2.0",
-  "attribution": "Anthropic",
-  "tier": "core",
+  "source_commit": "dcf0f610a4f4dbba623a580df45b4373b7d14e71",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/web-artifacts-builder",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
   "upstream_name": "web-artifacts-builder",
-  "digest": "af20362392b8d1d0ea4547d96319d2b89516011dfb7fd87ec22d782538549446",
-  "support_files": [
-    "LICENSE.txt",
-    "scripts/bundle-artifact.sh",
-    "scripts/init-artifact.sh"
-  ],
-  "synced_at": "2026-12-01T08:41:39Z"
+  "digest": "ae2c564281ff9544466c7aac5b92b74ea8aeccc742b20d2985261439929751e4",
+  "support_files": [],
+  "synced_at": "2026-12-01T11:21:44Z"
 }

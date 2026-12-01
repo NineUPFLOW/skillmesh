@@ -1,16 +1,16 @@
 {
   "id": "marketing-psychology",
   "origin": "upstream",
-  "source_id": "claude-code-templates",
-  "source": "davila7/claude-code-templates",
-  "source_path": "cli-tool/components/skills/business-marketing/marketing-psychology/SKILL.md",
-  "source_commit": "c7f288da88abab61042c9f583fb232f039dca877",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/c7f288da88abab61042c9f583fb232f039dca877/cli-tool/components/skills/business-marketing/marketing-psychology",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/marketing-psychology/SKILL.md",
+  "source_commit": "dcf0f610a4f4dbba623a580df45b4373b7d14e71",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/marketing-psychology",
   "license": "MIT",
-  "attribution": "davila7",
-  "tier": "community",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
   "upstream_name": "marketing-psychology",
-  "digest": "af1abe943ebec341def04584e3931464dce63108a3dc08bd1d9e82c9a538a26e",
+  "digest": "5ad5c247b0608572e4803c0ba784a4d143b6cb4b1e9258c9478c734c92615b13",
   "support_files": [],
-  "synced_at": "2026-12-01T08:41:23Z"
+  "synced_at": "2026-12-01T11:21:44Z"
 }

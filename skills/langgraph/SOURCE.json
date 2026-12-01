@@ -1,16 +1,16 @@
 {
   "id": "langgraph",
   "origin": "upstream",
-  "source_id": "claude-code-templates",
-  "source": "davila7/claude-code-templates",
-  "source_path": "cli-tool/components/skills/ai-research/langgraph/SKILL.md",
-  "source_commit": "c7f288da88abab61042c9f583fb232f039dca877",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/c7f288da88abab61042c9f583fb232f039dca877/cli-tool/components/skills/ai-research/langgraph",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/langgraph/SKILL.md",
+  "source_commit": "dcf0f610a4f4dbba623a580df45b4373b7d14e71",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/langgraph",
   "license": "MIT",
-  "attribution": "davila7",
-  "tier": "community",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
   "upstream_name": "langgraph",
-  "digest": "dd62318b58f4d9e15a2f688435ed84bd7d11e03a16084f6345568f9062abcb66",
+  "digest": "dd99c88c806141be6075fea8be145dca00c08ffa025cc465b0fff0933befef27",
   "support_files": [],
-  "synced_at": "2026-12-01T08:41:22Z"
+  "synced_at": "2026-12-01T11:21:44Z"
 }

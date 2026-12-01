@@ -1,18 +1,16 @@
 {
   "id": "workflow-patterns",
   "origin": "upstream",
-  "source_id": "wshobson",
-  "source": "wshobson/agents",
-  "source_path": "plugins/conductor/skills/workflow-patterns/SKILL.md",
-  "source_commit": "c96b5f6552dba32e4492307493ee613581430715",
-  "source_url": "https://github.com/wshobson/agents/tree/c96b5f6552dba32e4492307493ee613581430715/plugins/conductor/skills/workflow-patterns",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/workflow-patterns/SKILL.md",
+  "source_commit": "dcf0f610a4f4dbba623a580df45b4373b7d14e71",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/workflow-patterns",
   "license": "MIT",
-  "attribution": "wshobson",
-  "tier": "core",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
   "upstream_name": "workflow-patterns",
-  "digest": "3a3960837b4752752461558f8e253297d77a41dac019296ef77f492cbd4c9410",
-  "support_files": [
-    "references/details.md"
-  ],
-  "synced_at": "2026-12-01T08:41:40Z"
+  "digest": "181c91780b8d47153f68c086ef03ac46a37678afa327e4fdcd9739f160e938d4",
+  "support_files": [],
+  "synced_at": "2026-12-01T11:21:44Z"
 }

@@ -1,16 +1,16 @@
 {
   "id": "sql-injection-testing",
   "origin": "upstream",
-  "source_id": "claude-code-templates",
-  "source": "davila7/claude-code-templates",
-  "source_path": "cli-tool/components/skills/security/sql-injection-testing/SKILL.md",
-  "source_commit": "c7f288da88abab61042c9f583fb232f039dca877",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/c7f288da88abab61042c9f583fb232f039dca877/cli-tool/components/skills/security/sql-injection-testing",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/sql-injection-testing/SKILL.md",
+  "source_commit": "dcf0f610a4f4dbba623a580df45b4373b7d14e71",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/sql-injection-testing",
   "license": "MIT",
-  "attribution": "davila7",
-  "tier": "community",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
   "upstream_name": "sql-injection-testing",
-  "digest": "a87cdc8a9be9cdbfefb52ac7f5092a8b213091b4ff7e6ef63112d0ac9a65742a",
+  "digest": "264d612f1a214f362dd61e32a58f42b46fc40cfe0017cf830232396e76235c67",
   "support_files": [],
-  "synced_at": "2026-12-01T08:41:34Z"
+  "synced_at": "2026-12-01T11:21:44Z"
 }

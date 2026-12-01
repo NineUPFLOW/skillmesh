@@ -2,23 +2,23 @@
 name: remotion-best-practices
 description: Best practices for Remotion - Video creation in React
 license: MIT
-author: remotion-dev
-version: "1.0"
+risk: critical
+date_added: 2026-02-27
 metadata:
   origin: upstream
-  source: davila7/claude-code-templates
-  source_path: cli-tool/components/skills/creative-design/remotion-best-practices/SKILL.md
-  source_commit: c7f288da88abab61042c9f583fb232f039dca877
-  source_url: "https://github.com/davila7/claude-code-templates/tree/c7f288da88abab61042c9f583fb232f039dca877/cli-tool/components/skills/creative-design/remotion-best-practices"
+  source: sickn33/agentic-awesome-skills
+  source_path: skills/remotion-best-practices/SKILL.md
+  source_commit: dcf0f610a4f4dbba623a580df45b4373b7d14e71
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/remotion-best-practices"
   upstream_name: remotion-best-practices
   upstream_license: MIT
-  attribution: davila7
-  tier: community
-  synced_at: "2026-12-01T08:36:23Z"
+  attribution: sickn33 / AAS contributors
+  tier: bulk
+  synced_at: "2026-12-01T11:21:40Z"
+  upstream_tags: remotion, video, react, animation, composition
 ---
 
-## When to use
-
+## When to Use
 Use this skills whenever you are dealing with Remotion code to obtain the domain-specific knowledge.
 
 ## How to use
@@ -53,3 +53,12 @@ Read individual rule files for detailed explanations and code examples:
 - [rules/transitions.md](rules/transitions.md) - Scene transition patterns for Remotion
 - [rules/trimming.md](rules/trimming.md) - Trimming patterns for Remotion - cut the beginning or end of animations
 - [rules/videos.md](rules/videos.md) - Embedding videos in Remotion - trimming, volume, speed, looping, pitch
+
+## Limitations
+- Use this skill only when the task clearly matches the scope described above.
+- Do not treat the output as a substitute for environment-specific validation, testing, or expert review.
+- Stop and ask for clarification if required inputs, permissions, safety boundaries, or success criteria are missing.
+
+## Runtime and data boundaries
+
+Use installed project tooling and lockfile versions; commands using package runners may download code when the CLI is absent. Install only dependencies needed by the agreed task and keep all Remotion packages on the same version. Remote media, font and transcription requests disclose data to their providers; use authorized assets and confirm paid/cloud transcription scope. Examples are partial component snippets unless exported; hooks belong inside React components, not module scope. `using` examples require TypeScript explicit resource management support. Validate rendered frames and audio in the target runtime.

@@ -1,23 +1,16 @@
 {
   "id": "slack-gif-creator",
   "origin": "upstream",
-  "source_id": "anthropic",
-  "source": "anthropics/skills",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
   "source_path": "skills/slack-gif-creator/SKILL.md",
-  "source_commit": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
-  "source_url": "https://github.com/anthropics/skills/tree/e4bb5d960d87126ff3b3a8af1a104b7db67560ba/skills/slack-gif-creator",
-  "license": "Apache-2.0",
-  "attribution": "Anthropic",
-  "tier": "core",
+  "source_commit": "dcf0f610a4f4dbba623a580df45b4373b7d14e71",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/slack-gif-creator",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
   "upstream_name": "slack-gif-creator",
-  "digest": "709d6866ff9b14896d342364399dc97372ee41f2ce49582529405ce7646df60e",
-  "support_files": [
-    "LICENSE.txt",
-    "core/easing.py",
-    "core/frame_composer.py",
-    "core/gif_builder.py",
-    "core/validators.py",
-    "requirements.txt"
-  ],
-  "synced_at": "2026-12-01T08:41:33Z"
+  "digest": "8b191b0ff3d60f9c898a39984a5ab323261f03b61846a802ce15b491c9002d9a",
+  "support_files": [],
+  "synced_at": "2026-12-01T11:21:44Z"
 }

@@ -1,18 +1,16 @@
 {
   "id": "stride-analysis-patterns",
   "origin": "upstream",
-  "source_id": "wshobson",
-  "source": "wshobson/agents",
-  "source_path": "plugins/security-scanning/skills/stride-analysis-patterns/SKILL.md",
-  "source_commit": "c96b5f6552dba32e4492307493ee613581430715",
-  "source_url": "https://github.com/wshobson/agents/tree/c96b5f6552dba32e4492307493ee613581430715/plugins/security-scanning/skills/stride-analysis-patterns",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/stride-analysis-patterns/SKILL.md",
+  "source_commit": "dcf0f610a4f4dbba623a580df45b4373b7d14e71",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/stride-analysis-patterns",
   "license": "MIT",
-  "attribution": "wshobson",
-  "tier": "core",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
   "upstream_name": "stride-analysis-patterns",
-  "digest": "14c7900cf5ed9c11372c19a9d4eb3b292aa2917627ad9ab6b7c1f5df47d7513b",
-  "support_files": [
-    "references/details.md"
-  ],
-  "synced_at": "2026-12-01T08:41:35Z"
+  "digest": "8ded1a475b7e20b0c546a931114846b88b0fc6982e4ea40d3a684de7987a7d63",
+  "support_files": [],
+  "synced_at": "2026-12-01T11:21:44Z"
 }

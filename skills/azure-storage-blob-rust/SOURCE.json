@@ -4,13 +4,13 @@
   "source_id": "agentic-awesome-skills",
   "source": "sickn33/agentic-awesome-skills",
   "source_path": "skills/azure-storage-blob-rust/SKILL.md",
-  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/azure-storage-blob-rust",
+  "source_commit": "dcf0f610a4f4dbba623a580df45b4373b7d14e71",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/azure-storage-blob-rust",
   "license": "MIT",
   "attribution": "sickn33 / AAS contributors",
   "tier": "bulk",
   "upstream_name": "azure-storage-blob-rust",
-  "digest": "b4371d542e2f52c547f54ed7349a7607cfbc56bf8ecab8ecd40e413a02c87412",
+  "digest": "9b6a1bda0a1c7bc60a8177846cac924c1aa73cde34b874b08da5fa08fac3be7a",
   "support_files": [],
-  "synced_at": "2026-12-01T08:40:25Z"
+  "synced_at": "2026-12-01T11:21:44Z"
 }

@@ -4,13 +4,13 @@
   "source_id": "agentic-awesome-skills",
   "source": "sickn33/agentic-awesome-skills",
   "source_path": "skills/ffuf-claude-skill/SKILL.md",
-  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/ffuf-claude-skill",
+  "source_commit": "dcf0f610a4f4dbba623a580df45b4373b7d14e71",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/ffuf-claude-skill",
   "license": "MIT",
   "attribution": "sickn33 / AAS contributors",
   "tier": "bulk",
   "upstream_name": "ffuf-claude-skill",
-  "digest": "4a300f7bc49c822b5ec208235be51064bd45384344296b0f87f4c881dd91ba86",
+  "digest": "46ba3dfb373dc78e1f4ec071de621aaee920ce5887f9c99e031192ca707f6822",
   "support_files": [],
-  "synced_at": "2026-12-01T08:40:32Z"
+  "synced_at": "2026-12-01T11:21:44Z"
 }

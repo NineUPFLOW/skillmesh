@@ -4,13 +4,13 @@
   "source_id": "agentic-awesome-skills",
   "source": "sickn33/agentic-awesome-skills",
   "source_path": "skills/grpc-golang/SKILL.md",
-  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/grpc-golang",
+  "source_commit": "dcf0f610a4f4dbba623a580df45b4373b7d14e71",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/grpc-golang",
   "license": "MIT",
   "attribution": "sickn33 / AAS contributors",
   "tier": "bulk",
   "upstream_name": "grpc-golang",
-  "digest": "668eaa59923d58bfb8fd85dba47ba15951f05cbdfebd2655e62e05ea7fb298c9",
+  "digest": "70ea1366a64f9f9b6ef3620b0dcc071f56f327d3c528709c6c1fb1e7e059e2ec",
   "support_files": [],
-  "synced_at": "2026-12-01T08:41:20Z"
+  "synced_at": "2026-12-01T11:21:44Z"
 }

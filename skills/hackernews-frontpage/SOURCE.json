@@ -1,0 +1,16 @@
+{
+  "id": "hackernews-frontpage",
+  "origin": "upstream",
+  "source_id": "garrytan-gstack",
+  "source": "garrytan/gstack",
+  "source_path": "browser-skills/hackernews-frontpage/SKILL.md",
+  "source_commit": "889eb5f8ea5639c947c35c2ead03906da516666e",
+  "source_url": "https://github.com/garrytan/gstack/tree/889eb5f8ea5639c947c35c2ead03906da516666e/browser-skills/hackernews-frontpage",
+  "license": "MIT",
+  "attribution": "garrytan",
+  "tier": "auto",
+  "upstream_name": "hackernews-frontpage",
+  "digest": "7ce8c0f06f4dadaab7ba7d521dc1e53883b6bd55864cf58ef31976dd59fc4ae2",
+  "support_files": [],
+  "synced_at": "2026-12-01T11:21:44Z"
+}

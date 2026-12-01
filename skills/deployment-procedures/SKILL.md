@@ -2,18 +2,19 @@
 name: deployment-procedures
 description: Production deployment principles and decision-making. Safe deployment workflows, rollback strategies, and verification. Teaches thinking, not scripts.
 license: MIT
-allowed-tools: Read, Glob, Grep, Bash
+risk: critical
+date_added: 2026-02-27
 metadata:
   origin: upstream
-  source: davila7/claude-code-templates
-  source_path: cli-tool/components/skills/development/deployment-procedures/SKILL.md
-  source_commit: c7f288da88abab61042c9f583fb232f039dca877
-  source_url: "https://github.com/davila7/claude-code-templates/tree/c7f288da88abab61042c9f583fb232f039dca877/cli-tool/components/skills/development/deployment-procedures"
+  source: sickn33/agentic-awesome-skills
+  source_path: skills/deployment-procedures/SKILL.md
+  source_commit: dcf0f610a4f4dbba623a580df45b4373b7d14e71
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/deployment-procedures"
   upstream_name: deployment-procedures
   upstream_license: MIT
-  attribution: davila7
-  tier: community
-  synced_at: "2026-12-01T08:36:23Z"
+  attribution: sickn33 / AAS contributors
+  tier: bulk
+  synced_at: "2026-12-01T11:21:40Z"
 ---
 
 # Deployment Procedures
@@ -161,7 +162,7 @@ What are you deploying?
 | **Vercel/Netlify** | Redeploy previous commit |
 | **Railway/Render** | Rollback in dashboard |
 | **VPS + PM2** | Restore backup, restart |
-| **Docker** | Previous image tag |
+| **Docker** | Verified previous immutable image digest |
 | **K8s** | kubectl rollout undo |
 
 ### Rollback Principles
@@ -198,8 +199,8 @@ What are you deploying?
 ### Service Down Priority
 
 1. **Assess**: What's the symptom?
-2. **Quick fix**: Restart if unclear
-3. **Rollback**: If restart doesn't help
+2. **Stabilize**: Preserve logs and identify impact; restart only when the approved incident procedure supports it
+3. **Rollback**: Use a verified compatible artifact and data migration plan when the rollback trigger is met
 4. **Investigate**: After stable
 
 ### Investigation Order
@@ -251,3 +252,11 @@ Before deploying:
 ---
 
 > **Remember:** Every deployment is a risk. Minimize risk through preparation, not speed.
+
+## When to Use
+This skill is applicable to execute the workflow or actions described in the overview.
+
+## Limitations
+- Use this skill only when the task clearly matches the scope described above.
+- Do not treat the output as a substitute for environment-specific validation, testing, or expert review.
+- Stop and ask for clarification if required inputs, permissions, safety boundaries, or success criteria are missing.

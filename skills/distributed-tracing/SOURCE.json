@@ -1,18 +1,16 @@
 {
   "id": "distributed-tracing",
   "origin": "upstream",
-  "source_id": "wshobson",
-  "source": "wshobson/agents",
-  "source_path": "plugins/observability-monitoring/skills/distributed-tracing/SKILL.md",
-  "source_commit": "c96b5f6552dba32e4492307493ee613581430715",
-  "source_url": "https://github.com/wshobson/agents/tree/c96b5f6552dba32e4492307493ee613581430715/plugins/observability-monitoring/skills/distributed-tracing",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/distributed-tracing/SKILL.md",
+  "source_commit": "dcf0f610a4f4dbba623a580df45b4373b7d14e71",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/distributed-tracing",
   "license": "MIT",
-  "attribution": "wshobson",
-  "tier": "core",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
   "upstream_name": "distributed-tracing",
-  "digest": "bb3c2f230c1131dbe331f1d38cd8896699023f611d06e9f992764d2f949b7457",
-  "support_files": [
-    "references/details.md"
-  ],
-  "synced_at": "2026-12-01T08:40:31Z"
+  "digest": "d9964379cc18bcbe5117746d4bc4343ae997e5f6c34fcd50f2f1289511a7bf54",
+  "support_files": [],
+  "synced_at": "2026-12-01T11:21:44Z"
 }

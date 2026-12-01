@@ -1,18 +1,16 @@
 {
   "id": "airflow-dag-patterns",
   "origin": "upstream",
-  "source_id": "wshobson",
-  "source": "wshobson/agents",
-  "source_path": "plugins/data-engineering/skills/airflow-dag-patterns/SKILL.md",
-  "source_commit": "c96b5f6552dba32e4492307493ee613581430715",
-  "source_url": "https://github.com/wshobson/agents/tree/c96b5f6552dba32e4492307493ee613581430715/plugins/data-engineering/skills/airflow-dag-patterns",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/airflow-dag-patterns/SKILL.md",
+  "source_commit": "dcf0f610a4f4dbba623a580df45b4373b7d14e71",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/airflow-dag-patterns",
   "license": "MIT",
-  "attribution": "wshobson",
-  "tier": "core",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
   "upstream_name": "airflow-dag-patterns",
-  "digest": "e81c4387a4c8761ae0167c2b370f9f7af0dc8c14745f0c6125e44f081b0f65e8",
-  "support_files": [
-    "references/details.md"
-  ],
-  "synced_at": "2026-12-01T08:40:23Z"
+  "digest": "1d416df391fe1c513532cfa65c36a2ac23d814d2c8cbb0d90bd3ba983e30d109",
+  "support_files": [],
+  "synced_at": "2026-12-01T11:21:44Z"
 }

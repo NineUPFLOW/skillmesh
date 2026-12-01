@@ -1,16 +1,16 @@
 {
   "id": "signup-flow-cro",
   "origin": "upstream",
-  "source_id": "claude-code-templates",
-  "source": "davila7/claude-code-templates",
-  "source_path": "cli-tool/components/skills/business-marketing/signup-flow-cro/SKILL.md",
-  "source_commit": "c7f288da88abab61042c9f583fb232f039dca877",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/c7f288da88abab61042c9f583fb232f039dca877/cli-tool/components/skills/business-marketing/signup-flow-cro",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/signup-flow-cro/SKILL.md",
+  "source_commit": "dcf0f610a4f4dbba623a580df45b4373b7d14e71",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/signup-flow-cro",
   "license": "MIT",
-  "attribution": "davila7",
-  "tier": "community",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
   "upstream_name": "signup-flow-cro",
-  "digest": "86d60687e035b158b0aa8a279db0ad67d57774bbebe4c46e556a7a2df23c9edf",
+  "digest": "dc804bf63f91161adffb540a8de9a237f7972bdfca7e07d5b4f864683f795ff0",
   "support_files": [],
-  "synced_at": "2026-12-01T08:41:33Z"
+  "synced_at": "2026-12-01T11:21:44Z"
 }

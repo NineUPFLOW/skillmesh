@@ -1,0 +1,16 @@
+{
+  "id": "plan-tune",
+  "origin": "upstream",
+  "source_id": "garrytan-gstack",
+  "source": "garrytan/gstack",
+  "source_path": "plan-tune/SKILL.md",
+  "source_commit": "889eb5f8ea5639c947c35c2ead03906da516666e",
+  "source_url": "https://github.com/garrytan/gstack/tree/889eb5f8ea5639c947c35c2ead03906da516666e/plan-tune",
+  "license": "MIT",
+  "attribution": "garrytan",
+  "tier": "auto",
+  "upstream_name": "plan-tune",
+  "digest": "33e56d45a73a43722bc647ea2d65ed22c6bbedf46fc38cb2566fb2e7740cfa7a",
+  "support_files": [],
+  "synced_at": "2026-12-01T11:21:44Z"
+}

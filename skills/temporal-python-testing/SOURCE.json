@@ -1,21 +1,16 @@
 {
   "id": "temporal-python-testing",
   "origin": "upstream",
-  "source_id": "wshobson",
-  "source": "wshobson/agents",
-  "source_path": "plugins/backend-development/skills/temporal-python-testing/SKILL.md",
-  "source_commit": "c96b5f6552dba32e4492307493ee613581430715",
-  "source_url": "https://github.com/wshobson/agents/tree/c96b5f6552dba32e4492307493ee613581430715/plugins/backend-development/skills/temporal-python-testing",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/temporal-python-testing/SKILL.md",
+  "source_commit": "dcf0f610a4f4dbba623a580df45b4373b7d14e71",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/temporal-python-testing",
   "license": "MIT",
-  "attribution": "wshobson",
-  "tier": "core",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
   "upstream_name": "temporal-python-testing",
-  "digest": "575c6ff3d778b4fdca743e2ffed415c3fb36e6834c59cc1b3e6957f45f2820b0",
-  "support_files": [
-    "resources/integration-testing.md",
-    "resources/local-setup.md",
-    "resources/replay-testing.md",
-    "resources/unit-testing.md"
-  ],
-  "synced_at": "2026-12-01T08:41:37Z"
+  "digest": "4ae7e599bcb1065a2b53ad515b0c03a4c45ce3583172845beaef3e8d7eab6532",
+  "support_files": [],
+  "synced_at": "2026-12-01T11:21:44Z"
 }

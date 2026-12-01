@@ -1,0 +1,16 @@
+{
+  "id": "write-skill",
+  "origin": "upstream",
+  "source_id": "garrytan-gstack",
+  "source": "garrytan/gstack",
+  "source_path": "write-skill/SKILL.md",
+  "source_commit": "889eb5f8ea5639c947c35c2ead03906da516666e",
+  "source_url": "https://github.com/garrytan/gstack/tree/889eb5f8ea5639c947c35c2ead03906da516666e/write-skill",
+  "license": "MIT",
+  "attribution": "garrytan",
+  "tier": "auto",
+  "upstream_name": "write-skill",
+  "digest": "5545d832efdff114ad699b1c8e6d9327f6086aea210edfbb97f8c13214bea978",
+  "support_files": [],
+  "synced_at": "2026-12-01T11:21:44Z"
+}

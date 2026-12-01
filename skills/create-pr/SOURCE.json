@@ -1,16 +1,16 @@
 {
   "id": "create-pr",
   "origin": "upstream",
-  "source_id": "claude-code-templates",
-  "source": "davila7/claude-code-templates",
-  "source_path": "cli-tool/components/skills/sentry/create-pr/SKILL.md",
-  "source_commit": "c7f288da88abab61042c9f583fb232f039dca877",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/c7f288da88abab61042c9f583fb232f039dca877/cli-tool/components/skills/sentry/create-pr",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/create-pr/SKILL.md",
+  "source_commit": "dcf0f610a4f4dbba623a580df45b4373b7d14e71",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/create-pr",
   "license": "MIT",
-  "attribution": "davila7",
-  "tier": "community",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
   "upstream_name": "create-pr",
-  "digest": "581212a1b59a53a9d6a9ca9a7384649467d9b122c686f41af62ac20532bd2e58",
+  "digest": "41596ba87054f9190971ac3143e561f4919484cdbe59d146d37a4dbb18a5739a",
   "support_files": [],
-  "synced_at": "2026-12-01T08:40:29Z"
+  "synced_at": "2026-12-01T11:21:44Z"
 }

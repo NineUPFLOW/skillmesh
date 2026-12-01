@@ -4,13 +4,13 @@
   "source_id": "agentic-awesome-skills",
   "source": "sickn33/agentic-awesome-skills",
   "source_path": "skills/finetune-llm/SKILL.md",
-  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/finetune-llm",
+  "source_commit": "dcf0f610a4f4dbba623a580df45b4373b7d14e71",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/finetune-llm",
   "license": "MIT",
   "attribution": "sickn33 / AAS contributors",
   "tier": "bulk",
   "upstream_name": "finetune-llm",
-  "digest": "0a56067dd399ba7789b3f56d736345328837de63aa4e52ef02c89ae8df063d48",
+  "digest": "729fb12ab8cc79d066ee85e670591b7c94b3f492630acd5efb25f19aa9ed00a7",
   "support_files": [],
-  "synced_at": "2026-12-01T08:40:32Z"
+  "synced_at": "2026-12-01T11:21:44Z"
 }

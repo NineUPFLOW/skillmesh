@@ -1,16 +1,16 @@
 {
   "id": "server-management",
   "origin": "upstream",
-  "source_id": "claude-code-templates",
-  "source": "davila7/claude-code-templates",
-  "source_path": "cli-tool/components/skills/development/server-management/SKILL.md",
-  "source_commit": "c7f288da88abab61042c9f583fb232f039dca877",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/c7f288da88abab61042c9f583fb232f039dca877/cli-tool/components/skills/development/server-management",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/server-management/SKILL.md",
+  "source_commit": "dcf0f610a4f4dbba623a580df45b4373b7d14e71",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/server-management",
   "license": "MIT",
-  "attribution": "davila7",
-  "tier": "community",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
   "upstream_name": "server-management",
-  "digest": "6b805d2c3242d1c4847685483fac57be6785e1c8d55b043e63e723cb0f53291a",
+  "digest": "1fcafc39c218452326010c5c67e3797bfc171237397d50447d9a896de96161b2",
   "support_files": [],
-  "synced_at": "2026-12-01T08:41:32Z"
+  "synced_at": "2026-12-01T11:21:44Z"
 }

@@ -1,16 +1,16 @@
 {
   "id": "busybox-on-windows",
   "origin": "upstream",
-  "source_id": "claude-code-templates",
-  "source": "davila7/claude-code-templates",
-  "source_path": "cli-tool/components/skills/utilities/busybox-on-windows/SKILL.md",
-  "source_commit": "c7f288da88abab61042c9f583fb232f039dca877",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/c7f288da88abab61042c9f583fb232f039dca877/cli-tool/components/skills/utilities/busybox-on-windows",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/busybox-on-windows/SKILL.md",
+  "source_commit": "dcf0f610a4f4dbba623a580df45b4373b7d14e71",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/busybox-on-windows",
   "license": "MIT",
-  "attribution": "davila7",
-  "tier": "community",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
   "upstream_name": "busybox-on-windows",
-  "digest": "13aa2af05404ba852dcbed7b6a4985771be6c267f4deadb436ade3e8c2c6884f",
+  "digest": "fb82509889c543210c014937f0dd2aaf0ae0e55e54db74405b942e0b8f137486",
   "support_files": [],
-  "synced_at": "2026-12-01T08:40:26Z"
+  "synced_at": "2026-12-01T11:21:44Z"
 }

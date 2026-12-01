@@ -1,16 +1,16 @@
 {
   "id": "paid-ads",
   "origin": "upstream",
-  "source_id": "claude-code-templates",
-  "source": "davila7/claude-code-templates",
-  "source_path": "cli-tool/components/skills/business-marketing/paid-ads/SKILL.md",
-  "source_commit": "c7f288da88abab61042c9f583fb232f039dca877",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/c7f288da88abab61042c9f583fb232f039dca877/cli-tool/components/skills/business-marketing/paid-ads",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/paid-ads/SKILL.md",
+  "source_commit": "dcf0f610a4f4dbba623a580df45b4373b7d14e71",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/paid-ads",
   "license": "MIT",
-  "attribution": "davila7",
-  "tier": "community",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
   "upstream_name": "paid-ads",
-  "digest": "eff593d473a8b4e36bb945ce3142c88c4c9a4a4ae4d449614732569900731b7a",
+  "digest": "30914a62d68bdd3630f14b684d0d7b23375bcc9441a9ba648cefde1f1e7c620c",
   "support_files": [],
-  "synced_at": "2026-12-01T08:41:26Z"
+  "synced_at": "2026-12-01T11:21:44Z"
 }

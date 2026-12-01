@@ -1,0 +1,16 @@
+{
+  "id": "open-gstack-browser",
+  "origin": "upstream",
+  "source_id": "garrytan-gstack",
+  "source": "garrytan/gstack",
+  "source_path": "open-gstack-browser/SKILL.md",
+  "source_commit": "889eb5f8ea5639c947c35c2ead03906da516666e",
+  "source_url": "https://github.com/garrytan/gstack/tree/889eb5f8ea5639c947c35c2ead03906da516666e/open-gstack-browser",
+  "license": "MIT",
+  "attribution": "garrytan",
+  "tier": "auto",
+  "upstream_name": "open-gstack-browser",
+  "digest": "d4a824aeb5cd5489d7f65f77cc8cf7c359587ca137b836d253b96221499a16f3",
+  "support_files": [],
+  "synced_at": "2026-12-01T11:21:44Z"
+}

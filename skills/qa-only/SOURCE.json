@@ -1,0 +1,16 @@
+{
+  "id": "qa-only",
+  "origin": "upstream",
+  "source_id": "garrytan-gstack",
+  "source": "garrytan/gstack",
+  "source_path": "qa-only/SKILL.md",
+  "source_commit": "889eb5f8ea5639c947c35c2ead03906da516666e",
+  "source_url": "https://github.com/garrytan/gstack/tree/889eb5f8ea5639c947c35c2ead03906da516666e/qa-only",
+  "license": "MIT",
+  "attribution": "garrytan",
+  "tier": "auto",
+  "upstream_name": "qa-only",
+  "digest": "034a9bafdc72ce802e35a031f04c6f138d318a6031a95458198cc1bcc528cb45",
+  "support_files": [],
+  "synced_at": "2026-12-01T11:21:44Z"
+}

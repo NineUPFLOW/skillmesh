@@ -1,18 +1,16 @@
 {
   "id": "mtls-configuration",
   "origin": "upstream",
-  "source_id": "wshobson",
-  "source": "wshobson/agents",
-  "source_path": "plugins/cloud-infrastructure/skills/mtls-configuration/SKILL.md",
-  "source_commit": "c96b5f6552dba32e4492307493ee613581430715",
-  "source_url": "https://github.com/wshobson/agents/tree/c96b5f6552dba32e4492307493ee613581430715/plugins/cloud-infrastructure/skills/mtls-configuration",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/mtls-configuration/SKILL.md",
+  "source_commit": "dcf0f610a4f4dbba623a580df45b4373b7d14e71",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/mtls-configuration",
   "license": "MIT",
-  "attribution": "wshobson",
-  "tier": "core",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
   "upstream_name": "mtls-configuration",
-  "digest": "6feae6a6f4c64176652142fbe6825fb9a5927f46bae4102b59f698020fc5462b",
-  "support_files": [
-    "references/details.md"
-  ],
-  "synced_at": "2026-12-01T08:41:24Z"
+  "digest": "60b694b21245012b06d8f04dc6dd0f42d3059c328622e2c2efb90003178d0038",
+  "support_files": [],
+  "synced_at": "2026-12-01T11:21:44Z"
 }

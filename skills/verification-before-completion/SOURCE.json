@@ -1,16 +1,16 @@
 {
   "id": "verification-before-completion",
   "origin": "upstream",
-  "source_id": "superpowers",
-  "source": "obra/superpowers",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
   "source_path": "skills/verification-before-completion/SKILL.md",
-  "source_commit": "22f0b463e7a5e579904dd6211a520321035526f7",
-  "source_url": "https://github.com/obra/superpowers/tree/22f0b463e7a5e579904dd6211a520321035526f7/skills/verification-before-completion",
+  "source_commit": "dcf0f610a4f4dbba623a580df45b4373b7d14e71",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/verification-before-completion",
   "license": "MIT",
-  "attribution": "Jesse Vincent (obra)",
-  "tier": "core",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
   "upstream_name": "verification-before-completion",
-  "digest": "79a5e3b94ac53d6374cc4a1875b5e97edb263c4f36d9da07d67dd988d89efd49",
+  "digest": "cafb38ff021720b84746cd7b63ff2b1938904ee917369abb1ad17a757a8b4bc0",
   "support_files": [],
-  "synced_at": "2026-12-01T08:41:39Z"
+  "synced_at": "2026-12-01T11:21:44Z"
 }

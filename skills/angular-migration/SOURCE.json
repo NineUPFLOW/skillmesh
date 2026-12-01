@@ -1,18 +1,16 @@
 {
   "id": "angular-migration",
   "origin": "upstream",
-  "source_id": "wshobson",
-  "source": "wshobson/agents",
-  "source_path": "plugins/framework-migration/skills/angular-migration/SKILL.md",
-  "source_commit": "c96b5f6552dba32e4492307493ee613581430715",
-  "source_url": "https://github.com/wshobson/agents/tree/c96b5f6552dba32e4492307493ee613581430715/plugins/framework-migration/skills/angular-migration",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/angular-migration/SKILL.md",
+  "source_commit": "dcf0f610a4f4dbba623a580df45b4373b7d14e71",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/angular-migration",
   "license": "MIT",
-  "attribution": "wshobson",
-  "tier": "core",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
   "upstream_name": "angular-migration",
-  "digest": "59a52859531b1bbc4c0dedd18b6c4444988e3b58f915fd252eaac447c59398a7",
-  "support_files": [
-    "references/details.md"
-  ],
-  "synced_at": "2026-12-01T08:40:24Z"
+  "digest": "897ce0830cd89429a3f9d3c93115bc20b6e0cf7b3c9a835c339c33c7aff5fcec",
+  "support_files": [],
+  "synced_at": "2026-12-01T11:21:44Z"
 }

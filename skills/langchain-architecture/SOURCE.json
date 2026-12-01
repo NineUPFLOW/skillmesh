@@ -1,18 +1,16 @@
 {
   "id": "langchain-architecture",
   "origin": "upstream",
-  "source_id": "wshobson",
-  "source": "wshobson/agents",
-  "source_path": "plugins/llm-application-dev/skills/langchain-architecture/SKILL.md",
-  "source_commit": "c96b5f6552dba32e4492307493ee613581430715",
-  "source_url": "https://github.com/wshobson/agents/tree/c96b5f6552dba32e4492307493ee613581430715/plugins/llm-application-dev/skills/langchain-architecture",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/langchain-architecture/SKILL.md",
+  "source_commit": "dcf0f610a4f4dbba623a580df45b4373b7d14e71",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/langchain-architecture",
   "license": "MIT",
-  "attribution": "wshobson",
-  "tier": "core",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
   "upstream_name": "langchain-architecture",
-  "digest": "16cadf02f82ec4bae91e16ae58cdf681849aa606432c14eff2daa928b7cf18d1",
-  "support_files": [
-    "references/details.md"
-  ],
-  "synced_at": "2026-12-01T08:41:22Z"
+  "digest": "4415aed866d46350166b0c42f6bef74a7f6ba42709f6c0ffe6266c63a766cd0e",
+  "support_files": [],
+  "synced_at": "2026-12-01T11:21:44Z"
 }

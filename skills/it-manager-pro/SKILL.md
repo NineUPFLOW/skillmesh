@@ -19,13 +19,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/it-manager-pro/SKILL.md
-  source_commit: 4223c6e5b549aa7a424d3859bdfd65d26e026b31
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/it-manager-pro"
+  source_commit: dcf0f610a4f4dbba623a580df45b4373b7d14e71
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/it-manager-pro"
   upstream_name: it-manager-pro
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-01T08:40:22Z"
+  synced_at: "2026-12-01T11:21:40Z"
   upstream_tags: "it manager pro, it management advice, ti management, gestão de ti, finops strategy, leadership coaching ti, ai governance roadmap, cobit 2019 governance, togaf architecture advice, it framework selection"
 ---
 

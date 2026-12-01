@@ -2,18 +2,19 @@
 name: performance-profiling
 description: Performance profiling principles. Measurement, analysis, and optimization techniques.
 license: MIT
-allowed-tools: Read, Glob, Grep, Bash
+risk: critical
+date_added: 2026-02-27
 metadata:
   origin: upstream
-  source: davila7/claude-code-templates
-  source_path: cli-tool/components/skills/development/performance-profiling/SKILL.md
-  source_commit: c7f288da88abab61042c9f583fb232f039dca877
-  source_url: "https://github.com/davila7/claude-code-templates/tree/c7f288da88abab61042c9f583fb232f039dca877/cli-tool/components/skills/development/performance-profiling"
+  source: sickn33/agentic-awesome-skills
+  source_path: skills/performance-profiling/SKILL.md
+  source_commit: dcf0f610a4f4dbba623a580df45b4373b7d14e71
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/performance-profiling"
   upstream_name: performance-profiling
   upstream_license: MIT
-  attribution: davila7
-  tier: community
-  synced_at: "2026-12-01T08:36:23Z"
+  attribution: sickn33 / AAS contributors
+  tier: bulk
+  synced_at: "2026-12-01T11:21:40Z"
 ---
 
 # Performance Profiling
@@ -22,7 +23,7 @@ metadata:
 
 ## 🔧 Runtime Scripts
 
-**Execute these for automated profiling:**
+Inspect this bundled helper as code before use and run only against an authorized URL. Lighthouse launches a browser and can load third-party resources; lab scores do not establish field Core Web Vitals. The helper reports command/JSON failures and unavailable scores separately; inspect the returned error and do not treat an unavailable category as a zero score.
 
 | Script | Purpose | Usage |
 |--------|---------|-------|
@@ -134,7 +135,7 @@ metadata:
 | Priority | Action | Impact |
 |----------|--------|--------|
 | 1 | Enable compression | High |
-| 2 | Lazy load images | High |
+| 2 | Lazy load offscreen images; keep the LCP image eager | Workload-dependent |
 | 3 | Code split routes | High |
 | 4 | Cache static assets | Medium |
 | 5 | Optimize images | Medium |
@@ -153,3 +154,11 @@ metadata:
 ---
 
 > **Remember:** The fastest code is code that doesn't run. Remove before optimizing.
+
+## When to Use
+This skill is applicable to execute the workflow or actions described in the overview.
+
+## Limitations
+- Use this skill only when the task clearly matches the scope described above.
+- Do not treat the output as a substitute for environment-specific validation, testing, or expert review.
+- Stop and ask for clarification if required inputs, permissions, safety boundaries, or success criteria are missing.

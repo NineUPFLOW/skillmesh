@@ -1,0 +1,16 @@
+{
+  "id": "make-pdf",
+  "origin": "upstream",
+  "source_id": "garrytan-gstack",
+  "source": "garrytan/gstack",
+  "source_path": "make-pdf/SKILL.md",
+  "source_commit": "889eb5f8ea5639c947c35c2ead03906da516666e",
+  "source_url": "https://github.com/garrytan/gstack/tree/889eb5f8ea5639c947c35c2ead03906da516666e/make-pdf",
+  "license": "MIT",
+  "attribution": "garrytan",
+  "tier": "auto",
+  "upstream_name": "make-pdf",
+  "digest": "fc7a926a8193e8c2947803fc7e5df7fe7a7d5535300102926a127ca7315a9608",
+  "support_files": [],
+  "synced_at": "2026-12-01T11:21:44Z"
+}

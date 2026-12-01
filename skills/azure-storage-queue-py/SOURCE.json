@@ -4,13 +4,13 @@
   "source_id": "agentic-awesome-skills",
   "source": "sickn33/agentic-awesome-skills",
   "source_path": "skills/azure-storage-queue-py/SKILL.md",
-  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/azure-storage-queue-py",
+  "source_commit": "dcf0f610a4f4dbba623a580df45b4373b7d14e71",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/azure-storage-queue-py",
   "license": "MIT",
   "attribution": "sickn33 / AAS contributors",
   "tier": "bulk",
   "upstream_name": "azure-storage-queue-py",
-  "digest": "c4fbc504422d5319c113bcf2046cdd075b5961bff82be79c998218a7ac0f6fd7",
+  "digest": "229bbddfcb967c5eaff223df48fd01fdba4de0f5651242e28d0acb6b7ffaf1d8",
   "support_files": [],
-  "synced_at": "2026-12-01T08:40:25Z"
+  "synced_at": "2026-12-01T11:21:44Z"
 }

@@ -1,16 +1,16 @@
 {
   "id": "onboarding-cro",
   "origin": "upstream",
-  "source_id": "claude-code-templates",
-  "source": "davila7/claude-code-templates",
-  "source_path": "cli-tool/components/skills/business-marketing/onboarding-cro/SKILL.md",
-  "source_commit": "c7f288da88abab61042c9f583fb232f039dca877",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/c7f288da88abab61042c9f583fb232f039dca877/cli-tool/components/skills/business-marketing/onboarding-cro",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/onboarding-cro/SKILL.md",
+  "source_commit": "dcf0f610a4f4dbba623a580df45b4373b7d14e71",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/onboarding-cro",
   "license": "MIT",
-  "attribution": "davila7",
-  "tier": "community",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
   "upstream_name": "onboarding-cro",
-  "digest": "c8506d968a19529141809df050d2d9c189155d30153c7003b7db97a92cc6d847",
+  "digest": "d2c42a5e32f1e51eb95aa0b169fb462b5f520da1d406e6f75380dd0603ab0dd7",
   "support_files": [],
-  "synced_at": "2026-12-01T08:41:25Z"
+  "synced_at": "2026-12-01T11:21:44Z"
 }

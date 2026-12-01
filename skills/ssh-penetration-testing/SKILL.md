@@ -1,28 +1,35 @@
 ---
 name: ssh-penetration-testing
-description: "This skill should be used when the user asks to \"pentest SSH services\", \"enumerate SSH configurations\", \"brute force SSH credentials\", \"exploit SSH vulnerabilities\", \"perform SSH tunneling\", or \"audit SSH security\". It provides comprehensive SSH penetration testing methodologies and techniques."
+description: Conduct comprehensive SSH security assessments including enumeration, credential attacks, vulnerability exploitation, tunneling techniques, and post-exploitation activities. This skill covers the complete methodology for testing SSH service security.
 license: MIT
+risk: offensive
+author: zebbern
+date_added: 2026-02-27
 metadata:
   origin: upstream
-  source: davila7/claude-code-templates
-  source_path: cli-tool/components/skills/security/ssh-penetration-testing/SKILL.md
-  source_commit: c7f288da88abab61042c9f583fb232f039dca877
-  source_url: "https://github.com/davila7/claude-code-templates/tree/c7f288da88abab61042c9f583fb232f039dca877/cli-tool/components/skills/security/ssh-penetration-testing"
-  upstream_name: SSH Penetration Testing
+  source: sickn33/agentic-awesome-skills
+  source_path: skills/ssh-penetration-testing/SKILL.md
+  source_commit: dcf0f610a4f4dbba623a580df45b4373b7d14e71
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/ssh-penetration-testing"
+  upstream_name: ssh-penetration-testing
   upstream_license: MIT
-  attribution: davila7
-  tier: community
-  synced_at: "2026-12-01T08:36:23Z"
+  attribution: sickn33 / AAS contributors
+  tier: bulk
+  synced_at: "2026-12-01T11:21:40Z"
 ---
 
+> **⚠️ AUTHORIZED USE ONLY**
+> This skill is for educational purposes or authorized security assessments only.
+> You must have explicit, written permission from the system owner before using this tool.
+> Misuse of this tool is illegal and strictly prohibited.
+> **Mandatory confirmation gate**
+> Before any command that probes, exploits, changes, persists on, extracts data from, or attempts credential access against a target, ask for the exact target URL, IP, account, or resource and confirmation of written authorization and permitted scope.
+> Show the exact command(s), explain their expected effect, and wait for explicit confirmation in the current conversation.
+> Without that confirmation, remain read-only and provide defensive guidance only. Prefer a sandbox, disposable VM, or controlled lab.
 # SSH Penetration Testing
-
 ## Purpose
-
 Conduct comprehensive SSH security assessments including enumeration, credential attacks, vulnerability exploitation, tunneling techniques, and post-exploitation activities. This skill covers the complete methodology for testing SSH service security.
-
 ## Prerequisites
-
 ### Required Tools
 - Nmap with SSH scripts
 - Hydra or Medusa for brute-forcing
@@ -112,6 +119,8 @@ Key configuration weaknesses to identify:
 - Deprecated protocol versions
 
 ### Phase 4: Credential Attacks
+
+Use only approved synthetic/test accounts, a bounded attempt/rate/time budget and explicit lockout/stop conditions. Recovered private keys, password cracking, persistence and pivoting each need separate scope. Do not print credentials or read unrelated users' histories. Host identity must be verified out of band; never disable host-key validation to make a test connect.
 
 #### Brute-Force with Hydra
 
@@ -346,14 +355,15 @@ import sys
 def ssh_connect(host, username, password):
     """Attempt SSH connection with credentials"""
     client = paramiko.SSHClient()
-    client.set_missing_host_key_policy(paramiko.AutoAddPolicy())
+    client.load_system_host_keys()
+    client.set_missing_host_key_policy(paramiko.RejectPolicy())
     
     try:
         client.connect(host, username=username, password=password, timeout=5)
-        print(f"[+] Success: {username}:{password}")
+        print("[+] Authentication succeeded for authorized test account")
         return client
     except paramiko.AuthenticationException:
-        print(f"[-] Failed: {username}:{password}")
+        print("[-] Authentication failed (credential redacted)")
         return None
     except Exception as e:
         print(f"[!] Error: {e}")
@@ -440,7 +450,7 @@ sessions -i 1
 |---------|---------|
 | `nc <host> 22` | Banner grabbing |
 | `ssh-audit <host>` | Configuration audit |
-| `nmap --script ssh*` | SSH NSE scripts |
+| Select reviewed individual NSE scripts | Do not run a wildcard including unreviewed intrusive scripts |
 | `searchsploit openssh` | Find exploits |
 
 ### Brute-Force Options
@@ -484,7 +494,7 @@ sessions -i 1
 
 ### Evasion Techniques
 - Use slow brute-force: `-t 1 -w 5`
-- Distribute attacks across IPs
+- Do not distribute attempts to evade lockouts/rate limits; respect the agreed test budget
 - Use timing-based enumeration carefully
 - Respect lockout thresholds
 
@@ -495,3 +505,6 @@ sessions -i 1
 | Connection Refused | Verify SSH running; check firewall; confirm port; test from different IP |
 | Authentication Failures | Verify username; check password policy; key permissions (600); authorized_keys format |
 | Tunnel Not Working | Check GatewayPorts/AllowTcpForwarding in sshd_config; verify firewall; use `ssh -v` |
+
+## When to Use
+This skill is applicable to execute the workflow or actions described in the overview.

@@ -1,18 +1,16 @@
 {
   "id": "paypal-integration",
   "origin": "upstream",
-  "source_id": "wshobson",
-  "source": "wshobson/agents",
-  "source_path": "plugins/payment-processing/skills/paypal-integration/SKILL.md",
-  "source_commit": "c96b5f6552dba32e4492307493ee613581430715",
-  "source_url": "https://github.com/wshobson/agents/tree/c96b5f6552dba32e4492307493ee613581430715/plugins/payment-processing/skills/paypal-integration",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/paypal-integration/SKILL.md",
+  "source_commit": "dcf0f610a4f4dbba623a580df45b4373b7d14e71",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/paypal-integration",
   "license": "MIT",
-  "attribution": "wshobson",
-  "tier": "core",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
   "upstream_name": "paypal-integration",
-  "digest": "8f946b74e8ccb61761aeeddc2faabb05663cdb3cecbd82af8c353aa6f822db1d",
-  "support_files": [
-    "references/details.md"
-  ],
-  "synced_at": "2026-12-01T08:41:26Z"
+  "digest": "e1027ec3f62c248b7352eb8ae0294df47daaad92413a524dc95c54c4a6e5d116",
+  "support_files": [],
+  "synced_at": "2026-12-01T11:21:44Z"
 }

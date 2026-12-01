@@ -1,18 +1,16 @@
 {
   "id": "unity-ecs-patterns",
   "origin": "upstream",
-  "source_id": "wshobson",
-  "source": "wshobson/agents",
-  "source_path": "plugins/game-development/skills/unity-ecs-patterns/SKILL.md",
-  "source_commit": "c96b5f6552dba32e4492307493ee613581430715",
-  "source_url": "https://github.com/wshobson/agents/tree/c96b5f6552dba32e4492307493ee613581430715/plugins/game-development/skills/unity-ecs-patterns",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/unity-ecs-patterns/SKILL.md",
+  "source_commit": "dcf0f610a4f4dbba623a580df45b4373b7d14e71",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/unity-ecs-patterns",
   "license": "MIT",
-  "attribution": "wshobson",
-  "tier": "core",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
   "upstream_name": "unity-ecs-patterns",
-  "digest": "ac1b23592594ae71c4892b78925847c8508562f5b069f3a8244392ada107acb3",
-  "support_files": [
-    "references/details.md"
-  ],
-  "synced_at": "2026-12-01T08:41:38Z"
+  "digest": "d5987d15369811c149a932768885f35f63ef9d79c2180636e9bd15b57914be05",
+  "support_files": [],
+  "synced_at": "2026-12-01T11:21:44Z"
 }

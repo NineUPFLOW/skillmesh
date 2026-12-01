@@ -4,13 +4,13 @@
   "source_id": "agentic-awesome-skills",
   "source": "sickn33/agentic-awesome-skills",
   "source_path": "skills/azure-ai-anomalydetector-java/SKILL.md",
-  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/azure-ai-anomalydetector-java",
+  "source_commit": "dcf0f610a4f4dbba623a580df45b4373b7d14e71",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/azure-ai-anomalydetector-java",
   "license": "MIT",
   "attribution": "sickn33 / AAS contributors",
   "tier": "bulk",
   "upstream_name": "azure-ai-anomalydetector-java",
-  "digest": "003de58e5cef41db8af11834cf6e4397e1ce8f2336e433d9cfa48d9820d6748c",
+  "digest": "1e7417e02cc09ac3cef386bddc69367df0a2c307357e2de4205ec7928d09b5da",
   "support_files": [],
-  "synced_at": "2026-12-01T08:40:25Z"
+  "synced_at": "2026-12-01T11:21:44Z"
 }

@@ -2,18 +2,14 @@
 
 > Posts, threads, scheduling, community management and platform playbooks.
 
-[Back to the catalog](../README.md) · 37 skills
+[Back to the catalog](../README.md) · 33 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
 | [`hermes-tweet`](../skills/hermes-tweet/SKILL.md) | Install and operate Hermes Tweet, a Hermes Agent plugin for X/Twitter research, timeline reading, tweet analysis, and approval-gated private or state-changing operations. Use this | core | 98 | MIT |
 | [`social-publishing`](../skills/social-publishing/SKILL.md) | Schedule and publish social media posts across 13 platforms (X, LinkedIn, Instagram, Facebook Pages, TikTok, Discord, Telegram, YouTube, Reddit, WordPress, Pinterest) via the Socia | core | 90 | MIT |
-| [`blockrun`](../skills/blockrun/SKILL.md) | Use when user needs capabilities Claude lacks (image generation, real-time X/Twitter data) or explicitly requests external models ("blockrun", "use grok", "use gpt", "dall-e", "dee | community | 80 | MIT |
-| [`social-content`](../skills/social-content/SKILL.md) | When the user wants help creating, scheduling, or optimizing social media content for LinkedIn, Twitter/X, Instagram, TikTok, Facebook, or other platforms. Also use when the user m | community | 80 | MIT |
 | [`curviate-profile`](../skills/curviate-profile/SKILL.md) | Read and write LinkedIn profiles and company pages with the Curviate CLI, and resolve human search terms into the opaque filter ids the search commands need. Covers `profile` (me, | community | 75 | MIT |
 | [`curviate-quickstart`](../skills/curviate-quickstart/SKILL.md) | The first run: install the Curviate CLI, authenticate this machine with `curviate setup`, confirm with `curviate doctor`, connect a LinkedIn account, and prove the whole path works | community | 75 | MIT |
-| [`linkedin-profile-optimizer`](../skills/linkedin-profile-optimizer/SKILL.md) | Optimize a LinkedIn profile for searchability, recruiter visibility, and engagement. Use when the user mentions LinkedIn profile, headline, About section, recruiter visibility, or | community | 75 | MIT |
-| [`x-twitter-scraper`](../skills/x-twitter-scraper/SKILL.md) | Use when the user wants to integrate with the X (Twitter) API via Xquik to search tweets, look up user profiles, extract followers, run giveaway draws, monitor accounts, or access | community | 75 | MIT |
 | [`curviate-jobs`](../skills/curviate-jobs/SKILL.md) | Create, publish and manage classic LinkedIn job postings with the Curviate CLI, and read their applicants. Covers `job` (get, list, create, update, budget, publish, close) and `job | community | 71 | MIT |
 | [`curviate-network`](../skills/curviate-network/SKILL.md) | Grow and manage a LinkedIn network with the Curviate CLI. Covers `connect` (send with a note, sent, received, accept, decline, cancel), `profile follow`/`unfollow`, `profile relati | community | 71 | MIT |
 | [`curviate-search`](../skills/curviate-search/SKILL.md) | Find people, companies, posts, jobs, service providers and groups on LinkedIn with the Curviate CLI. Covers `search people\|companies\|posts\|jobs\|services\|groups`, running a pasted L | community | 71 | MIT |

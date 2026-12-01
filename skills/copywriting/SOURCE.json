@@ -1,16 +1,16 @@
 {
   "id": "copywriting",
   "origin": "upstream",
-  "source_id": "claude-code-templates",
-  "source": "davila7/claude-code-templates",
-  "source_path": "cli-tool/components/skills/business-marketing/copywriting/SKILL.md",
-  "source_commit": "c7f288da88abab61042c9f583fb232f039dca877",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/c7f288da88abab61042c9f583fb232f039dca877/cli-tool/components/skills/business-marketing/copywriting",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/copywriting/SKILL.md",
+  "source_commit": "dcf0f610a4f4dbba623a580df45b4373b7d14e71",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/copywriting",
   "license": "MIT",
-  "attribution": "davila7",
-  "tier": "community",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
   "upstream_name": "copywriting",
-  "digest": "cd60a36d60e72312e2380ea43c744986dd038e13523dc48863a9574dd0fef3ef",
+  "digest": "a87b9893d8f00cbffb8704d319ec6b5a4f9c8b83e4aad58127dd7b56a8808180",
   "support_files": [],
-  "synced_at": "2026-12-01T08:40:29Z"
+  "synced_at": "2026-12-01T11:21:44Z"
 }

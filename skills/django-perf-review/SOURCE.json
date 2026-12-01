@@ -4,13 +4,13 @@
   "source_id": "agentic-awesome-skills",
   "source": "sickn33/agentic-awesome-skills",
   "source_path": "skills/django-perf-review/SKILL.md",
-  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/django-perf-review",
+  "source_commit": "dcf0f610a4f4dbba623a580df45b4373b7d14e71",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/django-perf-review",
   "license": "Apache-2.0",
   "attribution": "sickn33 / AAS contributors",
   "tier": "bulk",
   "upstream_name": "django-perf-review",
-  "digest": "c8fa0e73a00ca64bec716d99f06cba3c73f2659a5ead7eda514cd909c591a190",
+  "digest": "f585d355b9288e4e7c706bfe5154ad480a64124339866006163107ec75ec9c02",
   "support_files": [],
-  "synced_at": "2026-12-01T08:40:31Z"
+  "synced_at": "2026-12-01T11:21:44Z"
 }

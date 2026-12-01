@@ -1,16 +1,16 @@
 {
   "id": "wireshark-analysis",
   "origin": "upstream",
-  "source_id": "claude-code-templates",
-  "source": "davila7/claude-code-templates",
-  "source_path": "cli-tool/components/skills/security/wireshark-analysis/SKILL.md",
-  "source_commit": "c7f288da88abab61042c9f583fb232f039dca877",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/c7f288da88abab61042c9f583fb232f039dca877/cli-tool/components/skills/security/wireshark-analysis",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/wireshark-analysis/SKILL.md",
+  "source_commit": "dcf0f610a4f4dbba623a580df45b4373b7d14e71",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/wireshark-analysis",
   "license": "MIT",
-  "attribution": "davila7",
-  "tier": "community",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
   "upstream_name": "wireshark-analysis",
-  "digest": "f1542c94f54c90175c0383c2c5200609463a3b0b3ace7137cf778640b664448a",
+  "digest": "d585dbdc87f41dd31db2a3f3b833c20b8a95809dd39c8d91fb99a173a0631e5e",
   "support_files": [],
-  "synced_at": "2026-12-01T08:41:40Z"
+  "synced_at": "2026-12-01T11:21:44Z"
 }

@@ -1,16 +1,16 @@
 {
   "id": "app-store-optimization",
   "origin": "upstream",
-  "source_id": "claude-code-templates",
-  "source": "davila7/claude-code-templates",
-  "source_path": "cli-tool/components/skills/business-marketing/app-store-optimization/SKILL.md",
-  "source_commit": "c7f288da88abab61042c9f583fb232f039dca877",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/c7f288da88abab61042c9f583fb232f039dca877/cli-tool/components/skills/business-marketing/app-store-optimization",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/app-store-optimization/SKILL.md",
+  "source_commit": "dcf0f610a4f4dbba623a580df45b4373b7d14e71",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/app-store-optimization",
   "license": "MIT",
-  "attribution": "davila7",
-  "tier": "community",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
   "upstream_name": "app-store-optimization",
-  "digest": "aadb6600c8f2d0954e7fcec1118e2a67f4217d85ec621e91763eff3088bf7922",
+  "digest": "109ecb48c251f36b59565e4ea2cdd56eb691e496e2de94b10ab744c73aca6bf7",
   "support_files": [],
-  "synced_at": "2026-12-01T08:40:24Z"
+  "synced_at": "2026-12-01T11:21:44Z"
 }

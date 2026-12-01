@@ -1,91 +1,56 @@
 ---
 name: distributed-tracing
-description: Implement distributed tracing with Jaeger and Tempo to track requests across microservices and identify performance bottlenecks. Use when debugging microservices, analyzing request flows, or implementing observability for distributed systems.
+description: Implement distributed tracing with Jaeger and Tempo for request flow visibility across microservices.
 license: MIT
+risk: critical
+date_added: 2026-02-27
 metadata:
   origin: upstream
-  source: wshobson/agents
-  source_path: plugins/observability-monitoring/skills/distributed-tracing/SKILL.md
-  source_commit: c96b5f6552dba32e4492307493ee613581430715
-  source_url: "https://github.com/wshobson/agents/tree/c96b5f6552dba32e4492307493ee613581430715/plugins/observability-monitoring/skills/distributed-tracing"
+  source: sickn33/agentic-awesome-skills
+  source_path: skills/distributed-tracing/SKILL.md
+  source_commit: dcf0f610a4f4dbba623a580df45b4373b7d14e71
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/distributed-tracing"
   upstream_name: distributed-tracing
   upstream_license: MIT
-  attribution: wshobson
-  tier: core
-  synced_at: "2026-12-01T08:36:18Z"
+  attribution: sickn33 / AAS contributors
+  tier: bulk
+  synced_at: "2026-12-01T11:21:40Z"
 ---
 
 # Distributed Tracing
 
-Implement distributed tracing with Jaeger and Tempo for request flow visibility across microservices.
-
-## Purpose
-
-Track requests across distributed systems to understand latency, dependencies, and failure points.
-
 ## When to Use
 
-- Debug latency issues
-- Understand service dependencies
-- Identify bottlenecks
-- Trace error propagation
-- Analyze request paths
+Trace a request across services, diagnose latency and error propagation, or add observable boundaries to a new integration.
 
-## Detailed patterns and worked examples
+## Inputs and prerequisites
 
-Detailed pattern documentation lives in `references/details.md`. Read that file when the navigation tier above is insufficient.
+Record installed SDK and backend versions, permitted collector endpoints, the service graph and a staging request. Inspect the installed version's primary documentation before selecting exporter APIs or deployment configuration. This bundle does not install a tracing backend.
 
-## Best Practices
+## Procedure
 
-1. **Sample appropriately** (1-10% in production)
-2. **Add meaningful tags** (user_id, request_id)
-3. **Propagate context** across all service boundaries
-4. **Log exceptions** in spans
-5. **Use consistent naming** for operations
-6. **Monitor tracing overhead** (<1% CPU impact)
-7. **Set up alerts** for trace errors
-8. **Implement distributed context** (baggage)
-9. **Use span events** for important milestones
-10. **Document instrumentation** standards
+1. Read `resources/implementation-playbook.md` and identify one user journey.
+2. Configure the matching OpenTelemetry SDK and OTLP exporter before loading instrumented frameworks. Use `references/instrumentation.md` for propagation, shutdown and privacy checks.
+3. Configure Jaeger using `references/jaeger-setup.md`, or the existing Tempo/collector deployment's supported configuration. Review listeners, authentication, transport protection, storage and retention before any deployment.
+4. Propagate context over HTTP and asynchronous messages. Use stable operation names and allowlisted attributes. Do not log credentials, raw request bodies or sensitive query values.
+5. Send successful and failing staging requests and verify connected spans in the backend. Record service identity, parentage, duration units and exporter errors.
+6. Measure queue loss and overhead. Select sampling based on those observations; no fixed percentage guarantees coverage or performance.
 
-## Integration with Logging
+## Example
 
-### Correlated Logs
+A checkout calls inventory and payment. Verify that the root request and both downstream operations share a trace, that a simulated payment timeout is recorded, and that no card data is present. Repeat with exporter connectivity unavailable: request handling must retain the application's defined behavior.
 
-```python
-import logging
-from opentelemetry import trace
+## Verification
 
-logger = logging.getLogger(__name__)
+- Actual trace evidence for each exercised boundary, including queue consumers.
+- Allowed fields only; bounded attribute cardinality.
+- Shutdown flush and exporter failure behavior observed.
+- Access, storage and retention checked independently from UI availability.
 
-def process_request():
-    span = trace.get_current_span()
-    trace_id = span.get_span_context().trace_id
+## Limitations
 
-    logger.info(
-        "Processing request",
-        extra={"trace_id": format(trace_id, '032x')}
-    )
-```
+Head sampling can discard errors before tail sampling sees them. In-memory demos do not prove durable storage. Context propagation and cross-service clocks need actual integration tests; this guide is not a runnable multi-service application.
 
-## Troubleshooting
+## Sources
 
-**No traces appearing:**
-
-- Check collector endpoint
-- Verify network connectivity
-- Check sampling configuration
-- Review application logs
-
-**High latency overhead:**
-
-- Reduce sampling rate
-- Use batch span processor
-- Check exporter configuration
-
-
-## Related Skills
-
-- `prometheus-configuration` - For metrics
-- `grafana-dashboards` - For visualization
-- `slo-implementation` - For latency SLOs
+- [OpenTelemetry exporter documentation](https://opentelemetry.io/docs/languages/python/exporters/) — use the installed SDK's matching documentation.

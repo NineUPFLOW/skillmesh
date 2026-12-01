@@ -1,19 +1,28 @@
 ---
 name: internal-comms-anthropic
-description: A set of resources to help me write all kinds of internal communications, using the formats that my company likes to use. Claude should use this skill whenever asked to write some sort of internal communications (status reports, leadership updates, 3P updates, company newsletters, FAQs, incident reports, project updates, etc.).
+description: "Compatibility alias for internal-comms: draft status updates, newsletters and FAQs from approved sources."
 license: MIT
+risk: safe
+date_added: 2026-02-27
 metadata:
   origin: upstream
-  source: davila7/claude-code-templates
-  source_path: cli-tool/components/skills/enterprise-communication/internal-comms-anthropic/SKILL.md
-  source_commit: c7f288da88abab61042c9f583fb232f039dca877
-  source_url: "https://github.com/davila7/claude-code-templates/tree/c7f288da88abab61042c9f583fb232f039dca877/cli-tool/components/skills/enterprise-communication/internal-comms-anthropic"
+  source: sickn33/agentic-awesome-skills
+  source_path: skills/internal-comms-anthropic/SKILL.md
+  source_commit: dcf0f610a4f4dbba623a580df45b4373b7d14e71
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/internal-comms-anthropic"
   upstream_name: internal-comms-anthropic
-  upstream_license: Complete terms in LICENSE.txt
-  attribution: davila7
-  tier: community
-  synced_at: "2026-12-01T08:36:23Z"
+  upstream_license: MIT
+  attribution: sickn33 / AAS contributors
+  tier: bulk
+  synced_at: "2026-12-01T11:21:40Z"
 ---
+
+## Compatibility and maintenance
+
+Compatibility alias of `internal-comms`; use that ID for new references when no existing contract requires this one. The full instructions and support files remain local so existing installations
+continue to work offline. This is one shared procedure, not an additional capability.
+Preserve the callable ID when an existing manifest or client configuration uses it.
+Modified in AAS on 2026-09-05; original metadata and license notices are retained.
 
 ## When to use this skill
 To write internal communications, use this skill for:
@@ -37,7 +46,24 @@ To write any internal communication:
     - `examples/general-comms.md` - For anything else that doesn't explicitly match one of the above
 3. **Follow the specific instructions** in that file for formatting, tone, and content gathering
 
-If the communication type doesn't match any existing guideline, ask for clarification or more context about the desired format.
+For other formats, use the provided audience/purpose and the general guide. Ask only for missing information that materially changes the draft.
+
+## Scope and example
+
+Use the supplied audience, date range and approved sources. Read only relevant
+accessible material; reactions, executive seniority and document views are not proof
+of accuracy. A private source does not automatically belong in a company-wide update.
+Drafting does not authorize sending, scheduling or publishing the communication.
+
+For a weekly 3P update, turn two confirmed shipped items, one next-week task and one
+open dependency into Progress/Plans/Problems. Preserve dates and uncertainty, link the
+source where appropriate and leave unknown metrics out. Expected handoff is a draft
+for the intended audience, not a claim that a message was sent.
 
 ## Keywords
 3P updates, company newsletter, company comms, weekly update, faqs, common questions, updates, internal comms
+
+## Limitations
+- Use this skill only when the task clearly matches the scope described above.
+- Do not treat the output as a substitute for environment-specific validation, testing, or expert review.
+- Stop and ask for clarification if required inputs, permissions, safety boundaries, or success criteria are missing.

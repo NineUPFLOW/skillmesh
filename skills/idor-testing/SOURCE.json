@@ -1,16 +1,16 @@
 {
   "id": "idor-testing",
   "origin": "upstream",
-  "source_id": "claude-code-templates",
-  "source": "davila7/claude-code-templates",
-  "source_path": "cli-tool/components/skills/security/idor-testing/SKILL.md",
-  "source_commit": "c7f288da88abab61042c9f583fb232f039dca877",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/c7f288da88abab61042c9f583fb232f039dca877/cli-tool/components/skills/security/idor-testing",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/idor-testing/SKILL.md",
+  "source_commit": "dcf0f610a4f4dbba623a580df45b4373b7d14e71",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/idor-testing",
   "license": "MIT",
-  "attribution": "davila7",
-  "tier": "community",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
   "upstream_name": "idor-testing",
-  "digest": "97ba7fc627e7269d21855df7e219bac65e98eb3d3d7d5800e2a6f8855750a2d7",
+  "digest": "a387418c75fe0cb64f05b1b0ae6b71eefcc34d31fc4884e355f1d936329e3c5f",
   "support_files": [],
-  "synced_at": "2026-12-01T08:41:21Z"
+  "synced_at": "2026-12-01T11:21:44Z"
 }

@@ -1,16 +1,16 @@
 {
   "id": "browser-extension-builder",
   "origin": "upstream",
-  "source_id": "claude-code-templates",
-  "source": "davila7/claude-code-templates",
-  "source_path": "cli-tool/components/skills/utilities/browser-extension-builder/SKILL.md",
-  "source_commit": "c7f288da88abab61042c9f583fb232f039dca877",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/c7f288da88abab61042c9f583fb232f039dca877/cli-tool/components/skills/utilities/browser-extension-builder",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/browser-extension-builder/SKILL.md",
+  "source_commit": "dcf0f610a4f4dbba623a580df45b4373b7d14e71",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/browser-extension-builder",
   "license": "MIT",
-  "attribution": "davila7",
-  "tier": "community",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
   "upstream_name": "browser-extension-builder",
-  "digest": "cccbe533f11235579d108c0cfea8f33f031f74f34fdd6cc47d7aa927307dbbb8",
+  "digest": "8a2278db46c91aea9b66418ddddf2cd3d400da1b51fb9443019b79066e27058a",
   "support_files": [],
-  "synced_at": "2026-12-01T08:40:26Z"
+  "synced_at": "2026-12-01T11:21:44Z"
 }

@@ -1,16 +1,16 @@
 {
   "id": "frontend-dev-guidelines",
   "origin": "upstream",
-  "source_id": "claude-code-templates",
-  "source": "davila7/claude-code-templates",
-  "source_path": "cli-tool/components/skills/development/frontend-dev-guidelines/SKILL.md",
-  "source_commit": "c7f288da88abab61042c9f583fb232f039dca877",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/c7f288da88abab61042c9f583fb232f039dca877/cli-tool/components/skills/development/frontend-dev-guidelines",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/frontend-dev-guidelines/SKILL.md",
+  "source_commit": "dcf0f610a4f4dbba623a580df45b4373b7d14e71",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/frontend-dev-guidelines",
   "license": "MIT",
-  "attribution": "davila7",
-  "tier": "community",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
   "upstream_name": "frontend-dev-guidelines",
-  "digest": "5c57437e31da47925e4b82abc3bcb20a2cb403804673be93c17e27d6c2f56ad2",
+  "digest": "cb7cd74c8ab762f1ceffb4d783883407f44c7577b6a260a48c276dd26410d5dc",
   "support_files": [],
-  "synced_at": "2026-12-01T08:41:18Z"
+  "synced_at": "2026-12-01T11:21:44Z"
 }

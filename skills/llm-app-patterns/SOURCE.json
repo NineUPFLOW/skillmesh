@@ -1,16 +1,16 @@
 {
   "id": "llm-app-patterns",
   "origin": "upstream",
-  "source_id": "claude-code-templates",
-  "source": "davila7/claude-code-templates",
-  "source_path": "cli-tool/components/skills/ai-research/llm-app-patterns/SKILL.md",
-  "source_commit": "c7f288da88abab61042c9f583fb232f039dca877",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/c7f288da88abab61042c9f583fb232f039dca877/cli-tool/components/skills/ai-research/llm-app-patterns",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/llm-app-patterns/SKILL.md",
+  "source_commit": "dcf0f610a4f4dbba623a580df45b4373b7d14e71",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/llm-app-patterns",
   "license": "MIT",
-  "attribution": "davila7",
-  "tier": "community",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
   "upstream_name": "llm-app-patterns",
-  "digest": "880c1a5368f5146fc1863c8766a46084a822afccc6874fc015a1192198e25ab1",
+  "digest": "5efb18a7135bf0d9949e73c179430c638e3f4602788f2410be6f1beb3d929b33",
   "support_files": [],
-  "synced_at": "2026-12-01T08:41:23Z"
+  "synced_at": "2026-12-01T11:21:44Z"
 }

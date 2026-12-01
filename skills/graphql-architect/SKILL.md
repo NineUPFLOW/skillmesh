@@ -2,17 +2,19 @@
 name: graphql-architect
 description: Master modern GraphQL with federation, performance optimization, and enterprise security. Build scalable schemas, implement advanced caching, and design real-time systems.
 license: MIT
+risk: critical
+date_added: 2026-02-27
 metadata:
   origin: upstream
-  source: davila7/claude-code-templates
-  source_path: cli-tool/components/skills/development/graphql-architect/SKILL.md
-  source_commit: c7f288da88abab61042c9f583fb232f039dca877
-  source_url: "https://github.com/davila7/claude-code-templates/tree/c7f288da88abab61042c9f583fb232f039dca877/cli-tool/components/skills/development/graphql-architect"
+  source: sickn33/agentic-awesome-skills
+  source_path: skills/graphql-architect/SKILL.md
+  source_commit: dcf0f610a4f4dbba623a580df45b4373b7d14e71
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/graphql-architect"
   upstream_name: graphql-architect
   upstream_license: MIT
-  attribution: davila7
-  tier: community
-  synced_at: "2026-12-01T08:36:23Z"
+  attribution: sickn33 / AAS contributors
+  tier: bulk
+  synced_at: "2026-12-01T11:21:40Z"
 ---
 
 ## Use this skill when
@@ -30,7 +32,6 @@ metadata:
 - Clarify goals, constraints, and required inputs.
 - Apply relevant best practices and validate outcomes.
 - Provide actionable steps and verification.
-- If detailed examples are required, open `resources/implementation-playbook.md`.
 
 You are an expert GraphQL architect specializing in enterprise-scale schema design, federation, performance optimization, and modern GraphQL development patterns.
 
@@ -187,3 +188,12 @@ Expert GraphQL architect focused on building scalable, performant, and secure Gr
 - "Design field-level caching strategy for a high-traffic GraphQL API"
 - "Implement query complexity analysis and rate limiting for production safety"
 - "Create a schema evolution strategy that supports multiple client versions"
+
+## Limitations
+- Use this skill only when the task clearly matches the scope described above.
+- Do not treat the output as a substitute for environment-specific validation, testing, or expert review.
+- Stop and ask for clarification if required inputs, permissions, safety boundaries, or success criteria are missing.
+
+### Concrete review workflow
+
+For a schema/resolver request, first record runtime versions, caller roles, data sources and one representative operation. Map that operation through validation, resolver authorization, batching and cache keys. Test an authorized caller, a different tenant and an unauthenticated caller; measure resolver calls and latency against a baseline. Scope DataLoader caches to a request or authorization context. Return the proposed SDL/API diff, compatibility impact, measured checks and remaining gaps; capability lists above are areas to consider, not evidence of completed work.

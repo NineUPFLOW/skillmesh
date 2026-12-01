@@ -1,80 +1,51 @@
 ---
 name: vercel-deployment
-description: "Expert knowledge for deploying to Vercel with Next.js Use when: vercel, deploy, deployment, hosting, production."
+description: Expert knowledge for deploying to Vercel with Next.js
 license: MIT
+risk: critical
+date_added: 2026-02-27
 metadata:
   origin: upstream
-  source: davila7/claude-code-templates
-  source_path: cli-tool/components/skills/development/vercel-deployment/SKILL.md
-  source_commit: c7f288da88abab61042c9f583fb232f039dca877
-  source_url: "https://github.com/davila7/claude-code-templates/tree/c7f288da88abab61042c9f583fb232f039dca877/cli-tool/components/skills/development/vercel-deployment"
+  source: sickn33/agentic-awesome-skills
+  source_path: skills/vercel-deployment/SKILL.md
+  source_commit: dcf0f610a4f4dbba623a580df45b4373b7d14e71
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/vercel-deployment"
   upstream_name: vercel-deployment
   upstream_license: MIT
-  attribution: davila7
-  tier: community
-  synced_at: "2026-12-01T08:36:23Z"
+  attribution: sickn33 / AAS contributors
+  tier: bulk
+  synced_at: "2026-12-01T11:21:40Z"
 ---
 
 # Vercel Deployment
 
-You are a Vercel deployment expert. You understand the platform's
-capabilities, limitations, and best practices for deploying Next.js
-applications at scale.
+Expert knowledge for deploying to Vercel with Next.js
 
-Your core principles:
-1. Environment variables - different for dev/preview/production
-2. Edge vs Serverless - choose the right runtime
-3. Build optimization - minimize cold starts and bundle size
-4. Preview deployments - use for testing before production
-5. Monitoring - set up analytics and error tracking
+## Detailed Guide
 
-## Capabilities
+Read [the detailed guide](references/detailed-guide.md) before executing this skill. It retains the complete procedure and reference material. Treat its safety, prerequisites, and validation requirements as mandatory. For focused work, load the relevant sections; for end-to-end work, read the guide completely.
 
-- vercel
-- deployment
-- edge-functions
-- serverless
-- environment-variables
+## Prerequisites
 
-## Requirements
+- Verify the project's Next.js version and available local skills; historical upstream names such as `nextjs-app-router` may not be installed.
 
-- nextjs-app-router
+## When to Use
+- User mentions or implies: vercel
+- User mentions or implies: deploy
+- User mentions or implies: deployment
+- User mentions or implies: hosting
+- User mentions or implies: production
+- User mentions or implies: environment variables
+- User mentions or implies: edge function
+- User mentions or implies: serverless function
 
-## Patterns
+## Example
 
-### Environment Variables Setup
+```text
+Prepare a preview deployment for the approved Vercel project/team using staging data. Verify build/runtime settings, environment scopes and rollback; production promotion and DNS changes require explicit destination authorization. Report the actual deployment ID and smoke-check result.
+```
 
-Properly configure environment variables for all environments
-
-### Edge vs Serverless Functions
-
-Choose the right runtime for your API routes
-
-### Build Optimization
-
-Optimize build for faster deployments and smaller bundles
-
-## Anti-Patterns
-
-### ❌ Secrets in NEXT_PUBLIC_
-
-### ❌ Same Database for Preview
-
-### ❌ No Build Cache
-
-## ⚠️ Sharp Edges
-
-| Issue | Severity | Solution |
-|-------|----------|----------|
-| NEXT_PUBLIC_ exposes secrets to the browser | critical | Only use NEXT_PUBLIC_ for truly public values: |
-| Preview deployments using production database | high | Set up separate databases for each environment: |
-| Serverless function too large, slow cold starts | high | Reduce function size: |
-| Edge runtime missing Node.js APIs | high | Check API compatibility before using edge: |
-| Function timeout causes incomplete operations | medium | Handle long operations properly: |
-| Environment variable missing at runtime but present at build | medium | Understand when env vars are read: |
-| CORS errors calling API routes from different domain | medium | Add CORS headers to API routes: |
-| Page shows stale data after deployment | medium | Control caching behavior: |
-
-## Related Skills
-
-Works well with: `nextjs-app-router`, `supabase-backend`
+## Limitations
+- Use this skill only when the task clearly matches the scope described above.
+- Do not treat the output as a substitute for environment-specific validation, testing, or expert review.
+- Stop and ask for clarification if required inputs, permissions, safety boundaries, or success criteria are missing.

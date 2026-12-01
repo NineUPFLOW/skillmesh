@@ -2,24 +2,28 @@
 name: python-patterns
 description: Python development principles and decision-making. Framework selection, async patterns, type hints, project structure. Teaches thinking, not copying.
 license: MIT
-allowed-tools: Read, Write, Edit, Glob, Grep
+risk: critical
+date_added: 2026-02-27
 metadata:
   origin: upstream
-  source: davila7/claude-code-templates
-  source_path: cli-tool/components/skills/development/python-patterns/SKILL.md
-  source_commit: c7f288da88abab61042c9f583fb232f039dca877
-  source_url: "https://github.com/davila7/claude-code-templates/tree/c7f288da88abab61042c9f583fb232f039dca877/cli-tool/components/skills/development/python-patterns"
+  source: sickn33/agentic-awesome-skills
+  source_path: skills/python-patterns/SKILL.md
+  source_commit: dcf0f610a4f4dbba623a580df45b4373b7d14e71
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/python-patterns"
   upstream_name: python-patterns
   upstream_license: MIT
-  attribution: davila7
-  tier: community
-  synced_at: "2026-12-01T08:36:23Z"
+  attribution: sickn33 / AAS contributors
+  tier: bulk
+  synced_at: "2026-12-01T11:21:40Z"
 ---
 
 # Python Patterns
 
 > Python development principles and decision-making for 2025.
 > **Learn to THINK, not memorize patterns.**
+
+## When to Use
+Use this skill when making Python architecture decisions, choosing frameworks, designing async patterns, or structuring Python projects.
 
 ---
 
@@ -61,7 +65,7 @@ What are you building?
 | Factor | FastAPI | Django | Flask |
 |--------|---------|--------|-------|
 | **Best for** | APIs, microservices | Full-stack, CMS | Simple, learning |
-| **Async** | Native | Django 5.0+ | Via extensions |
+| **Async** | ASGI support | ASGI support; check ORM/transaction constraints | Async views with async extra; WSGI constraints apply |
 | **Admin** | Manual | Built-in | Via extensions |
 | **ORM** | Choose your own | Django ORM | Choose your own |
 | **Learning curve** | Low | Medium | Low |
@@ -396,11 +400,11 @@ Include:
 # Use pytest-asyncio for async tests
 
 import pytest
-from httpx import AsyncClient
+from httpx import ASGITransport, AsyncClient
 
 @pytest.mark.asyncio
 async def test_endpoint():
-    async with AsyncClient(app=app, base_url="http://test") as client:
+    async with AsyncClient(transport=ASGITransport(app=app), base_url="http://test") as client:
         response = await client.get("/users")
         assert response.status_code == 200
 ```
@@ -416,6 +420,8 @@ Common fixtures:
 ```
 
 ---
+
+The ASGI test excerpt requires an application fixture and does not manage startup/shutdown automatically; use the project lifespan fixture/manager when needed. Native async views do not make blocking libraries or CPU-heavy work nonblocking. See [HTTPX ASGI transport](https://www.python-httpx.org/advanced/transports/).
 
 ## 10. Decision Checklist
 
@@ -451,3 +457,8 @@ Before implementing:
 ---
 
 > **Remember**: Python patterns are about decision-making for YOUR specific context. Don't copy code—think about what serves your application best.
+
+## Limitations
+- Use this skill only when the task clearly matches the scope described above.
+- Do not treat the output as a substitute for environment-specific validation, testing, or expert review.
+- Stop and ask for clarification if required inputs, permissions, safety boundaries, or success criteria are missing.

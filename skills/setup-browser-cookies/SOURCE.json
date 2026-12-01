@@ -1,0 +1,16 @@
+{
+  "id": "setup-browser-cookies",
+  "origin": "upstream",
+  "source_id": "garrytan-gstack",
+  "source": "garrytan/gstack",
+  "source_path": "setup-browser-cookies/SKILL.md",
+  "source_commit": "889eb5f8ea5639c947c35c2ead03906da516666e",
+  "source_url": "https://github.com/garrytan/gstack/tree/889eb5f8ea5639c947c35c2ead03906da516666e/setup-browser-cookies",
+  "license": "MIT",
+  "attribution": "garrytan",
+  "tier": "auto",
+  "upstream_name": "setup-browser-cookies",
+  "digest": "e2baa937b7628b1f95bafb37e0129019200a0f73036a3d5dcc20ffa71db95246",
+  "support_files": [],
+  "synced_at": "2026-12-01T11:21:44Z"
+}

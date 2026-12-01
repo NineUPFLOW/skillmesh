@@ -1,16 +1,16 @@
 {
   "id": "viral-generator-builder",
   "origin": "upstream",
-  "source_id": "claude-code-templates",
-  "source": "davila7/claude-code-templates",
-  "source_path": "cli-tool/components/skills/business-marketing/viral-generator-builder/SKILL.md",
-  "source_commit": "c7f288da88abab61042c9f583fb232f039dca877",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/c7f288da88abab61042c9f583fb232f039dca877/cli-tool/components/skills/business-marketing/viral-generator-builder",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/viral-generator-builder/SKILL.md",
+  "source_commit": "dcf0f610a4f4dbba623a580df45b4373b7d14e71",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/viral-generator-builder",
   "license": "MIT",
-  "attribution": "davila7",
-  "tier": "community",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
   "upstream_name": "viral-generator-builder",
-  "digest": "6dd9111ec769e22e852a49f3381c651658759884fca37bede584019380228f6d",
+  "digest": "f4de9df3e22d7466fae8a726cdef21917d1b1bf3c7a135c8d88a5bff9ee3e0e0",
   "support_files": [],
-  "synced_at": "2026-12-01T08:41:39Z"
+  "synced_at": "2026-12-01T11:21:44Z"
 }

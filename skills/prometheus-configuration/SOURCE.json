@@ -1,18 +1,16 @@
 {
   "id": "prometheus-configuration",
   "origin": "upstream",
-  "source_id": "wshobson",
-  "source": "wshobson/agents",
-  "source_path": "plugins/observability-monitoring/skills/prometheus-configuration/SKILL.md",
-  "source_commit": "c96b5f6552dba32e4492307493ee613581430715",
-  "source_url": "https://github.com/wshobson/agents/tree/c96b5f6552dba32e4492307493ee613581430715/plugins/observability-monitoring/skills/prometheus-configuration",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/prometheus-configuration/SKILL.md",
+  "source_commit": "dcf0f610a4f4dbba623a580df45b4373b7d14e71",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/prometheus-configuration",
   "license": "MIT",
-  "attribution": "wshobson",
-  "tier": "core",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
   "upstream_name": "prometheus-configuration",
-  "digest": "72944732205a7c997f7378989a693341730b8cb41cb0fec15da6759866284fbc",
-  "support_files": [
-    "references/details.md"
-  ],
-  "synced_at": "2026-12-01T08:41:28Z"
+  "digest": "bcac11138c7a110e35c6f21c81617d8ba83765cba2f1afff2d5289659e4b72c0",
+  "support_files": [],
+  "synced_at": "2026-12-01T11:21:44Z"
 }

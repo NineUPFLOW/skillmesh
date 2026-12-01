@@ -1,16 +1,16 @@
 {
   "id": "lint-and-validate",
   "origin": "upstream",
-  "source_id": "claude-code-templates",
-  "source": "davila7/claude-code-templates",
-  "source_path": "cli-tool/components/skills/development/lint-and-validate/SKILL.md",
-  "source_commit": "c7f288da88abab61042c9f583fb232f039dca877",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/c7f288da88abab61042c9f583fb232f039dca877/cli-tool/components/skills/development/lint-and-validate",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/lint-and-validate/SKILL.md",
+  "source_commit": "dcf0f610a4f4dbba623a580df45b4373b7d14e71",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/lint-and-validate",
   "license": "MIT",
-  "attribution": "davila7",
-  "tier": "community",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
   "upstream_name": "lint-and-validate",
-  "digest": "59e3ed1855c05858dfdf152a27d57e62a83180f2f16614d28c207cfb36895b5b",
+  "digest": "ad14e8bc641b5e416265d543d8cb4450c1474876da7e3a2dbbc611bda3bd855d",
   "support_files": [],
-  "synced_at": "2026-12-01T08:41:23Z"
+  "synced_at": "2026-12-01T11:21:44Z"
 }

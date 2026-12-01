@@ -1,106 +1,10 @@
 {
-  "generated_at": "2026-12-01T09:49:31Z",
+  "generated_at": "2026-12-01T11:21:44Z",
   "duplicates": [
-    {
-      "slug": "3d-web-experience",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/creative-design/3d-web-experience/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/3d-web-experience/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "ab-test-setup",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/business-marketing/ab-test-setup/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/ab-test-setup/SKILL.md",
-      "same_content": false
-    },
     {
       "slug": "academy-guide",
       "kept": "anthropics/skills:skills/academy-guide/SKILL.md",
       "dropped": "davila7/claude-code-templates:cli-tool/components/skills/productivity/academy-guide/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "active-directory-attacks",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/security/active-directory-attacks/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/active-directory-attacks/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "address-github-comments",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/productivity/address-github-comments/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/address-github-comments/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "agent-creator",
-      "kept": "OpenHands/extensions:skills/agent-creator/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/agent-creator/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "agent-evaluation",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/ai-research/agent-evaluation/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/agent-evaluation/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "agent-manager-skill",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/ai-research/agent-manager-skill/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/agent-manager-skill/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "agent-memory",
-      "kept": "OpenHands/extensions:skills/agent-memory/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/agent-memory/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "agent-memory-mcp",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/ai-research/agent-memory-mcp/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/agent-memory-mcp/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "agent-memory-systems",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/ai-research/agent-memory-systems/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/agent-memory-systems/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "agent-tool-builder",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/ai-research/agent-tool-builder/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/agent-tool-builder/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "ai-agents-architect",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/ai-research/ai-agents-architect/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/ai-agents-architect/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "ai-product",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/business-marketing/ai-product/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/ai-product/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "ai-wrapper-product",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/business-marketing/ai-wrapper-product/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/ai-wrapper-product/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "airflow-dag-patterns",
-      "kept": "wshobson/agents:plugins/data-engineering/skills/airflow-dag-patterns/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/airflow-dag-patterns/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "algolia-search",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/development/algolia-search/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/algolia-search/SKILL.md",
       "same_content": false
     },
     {
@@ -110,33 +14,9 @@
       "same_content": false
     },
     {
-      "slug": "algorithmic-art",
-      "kept": "anthropics/skills:skills/algorithmic-art/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/algorithmic-art/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "analytics-tracking",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/business-marketing/analytics-tracking/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/analytics-tracking/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "angular",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/development/angular/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/angular/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "angular-migration",
-      "kept": "wshobson/agents:plugins/framework-migration/skills/angular-migration/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/angular-migration/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "anti-reversing-techniques",
-      "kept": "wshobson/agents:plugins/reverse-engineering/skills/anti-reversing-techniques/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/anti-reversing-techniques/SKILL.md",
+      "slug": "api-and-interface-design",
+      "kept": "sickn33/agentic-awesome-skills:skills/api-and-interface-design/SKILL.md",
+      "dropped": "addyosmani/agent-skills:skills/api-and-interface-design/SKILL.md",
       "same_content": false
     },
     {
@@ -146,69 +26,9 @@
       "same_content": false
     },
     {
-      "slug": "api-design-principles",
-      "kept": "wshobson/agents:plugins/backend-development/skills/api-design-principles/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/api-design-principles/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "api-documentation-generator",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/development/api-documentation-generator/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/api-documentation-generator/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "api-fuzzing-bug-bounty",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/security/api-fuzzing-bug-bounty/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/api-fuzzing-bug-bounty/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "api-patterns",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/development/api-patterns/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/api-patterns/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "api-security-best-practices",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/security/api-security-best-practices/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/api-security-best-practices/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "api-security-testing",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/security/api-security-testing/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/api-security-testing/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "app-builder",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/business-marketing/app-builder/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/app-builder/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "app-store-optimization",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/business-marketing/app-store-optimization/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/app-store-optimization/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "architecture",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/development/architecture/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/architecture/SKILL.md",
-      "same_content": false
-    },
-    {
       "slug": "architecture-decision-records",
       "kept": "wshobson/agents:plugins/documentation-generation/skills/architecture-decision-records/SKILL.md",
       "dropped": "davila7/claude-code-templates:cli-tool/components/skills/development/architecture-decision-records/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "architecture-decision-records",
-      "kept": "wshobson/agents:plugins/documentation-generation/skills/architecture-decision-records/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/architecture-decision-records/SKILL.md",
       "same_content": false
     },
     {
@@ -218,75 +38,9 @@
       "same_content": false
     },
     {
-      "slug": "architecture-patterns",
-      "kept": "wshobson/agents:plugins/backend-development/skills/architecture-patterns/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/architecture-patterns/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "astro",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/web-development/astro/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/astro/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "astropy",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/scientific/astropy/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/astropy/SKILL.md",
-      "same_content": false
-    },
-    {
       "slug": "async-python-patterns",
       "kept": "wshobson/agents:plugins/python-development/skills/async-python-patterns/SKILL.md",
       "dropped": "davila7/claude-code-templates:cli-tool/components/skills/development/async-python-patterns/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "async-python-patterns",
-      "kept": "wshobson/agents:plugins/python-development/skills/async-python-patterns/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/async-python-patterns/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "attack-tree-construction",
-      "kept": "wshobson/agents:plugins/security-scanning/skills/attack-tree-construction/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/attack-tree-construction/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "auth-implementation-patterns",
-      "kept": "wshobson/agents:plugins/developer-essentials/skills/auth-implementation-patterns/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/auth-implementation-patterns/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "autonomous-agent-patterns",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/ai-research/autonomous-agent-patterns/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/autonomous-agent-patterns/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "autonomous-agents",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/ai-research/autonomous-agents/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/autonomous-agents/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "avalonia-layout-zafiro",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/development/avalonia-layout-zafiro/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/avalonia-layout-zafiro/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "avalonia-viewmodels-zafiro",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/development/avalonia-viewmodels-zafiro/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/avalonia-viewmodels-zafiro/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "avalonia-zafiro-development",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/development/avalonia-zafiro-development/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/avalonia-zafiro-development/SKILL.md",
       "same_content": false
     },
     {
@@ -296,135 +50,15 @@
       "same_content": false
     },
     {
-      "slug": "avoid-ai-writing",
-      "kept": "wshobson/agents:plugins/avoid-ai-writing/skills/avoid-ai-writing/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/avoid-ai-writing/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "aws-penetration-testing",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/security/aws-penetration-testing/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/aws-penetration-testing/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "aws-serverless",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/development/aws-serverless/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/aws-serverless/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "azure-devops",
-      "kept": "OpenHands/extensions:skills/azure-devops/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/azure-devops/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "azure-functions",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/development/azure-functions/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/azure-functions/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "backend-architect",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/development/backend-architect/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/backend-architect/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "backend-dev-guidelines",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/development/backend-dev-guidelines/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/backend-dev-guidelines/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "backtesting-frameworks",
-      "kept": "wshobson/agents:plugins/quantitative-trading/skills/backtesting-frameworks/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/backtesting-frameworks/SKILL.md",
-      "same_content": false
-    },
-    {
       "slug": "banner-design",
       "kept": "nextlevelbuilder/ui-ux-pro-max-skill:.claude/skills/banner-design/SKILL.md",
       "dropped": "nextlevelbuilder/ui-ux-pro-max-skill:cli/assets/skills/banner-design/SKILL.md",
       "same_content": false
     },
     {
-      "slug": "bash-defensive-patterns",
-      "kept": "wshobson/agents:plugins/shell-scripting/skills/bash-defensive-patterns/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/bash-defensive-patterns/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "bash-linux",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/development/bash-linux/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/bash-linux/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "bash-pro",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/development/bash-pro/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/bash-pro/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "bats-testing-patterns",
-      "kept": "wshobson/agents:plugins/shell-scripting/skills/bats-testing-patterns/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/bats-testing-patterns/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "bazel-build-optimization",
-      "kept": "wshobson/agents:plugins/developer-essentials/skills/bazel-build-optimization/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/bazel-build-optimization/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "before-you-build",
-      "kept": "wshobson/agents:plugins/before-you-build/skills/before-you-build/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/before-you-build/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "behavioral-modes",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/ai-research/behavioral-modes/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/behavioral-modes/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "billing-automation",
-      "kept": "wshobson/agents:plugins/payment-processing/skills/billing-automation/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/billing-automation/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "binary-analysis-patterns",
-      "kept": "wshobson/agents:plugins/reverse-engineering/skills/binary-analysis-patterns/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/binary-analysis-patterns/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "biopython",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/scientific/biopython/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/biopython/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "blockrun",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/web-development/blockrun/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/blockrun/SKILL.md",
-      "same_content": false
-    },
-    {
       "slug": "brainstorming",
       "kept": "obra/superpowers:skills/brainstorming/SKILL.md",
       "dropped": "davila7/claude-code-templates:cli-tool/components/skills/development/brainstorming/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "brainstorming",
-      "kept": "obra/superpowers:skills/brainstorming/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/brainstorming/SKILL.md",
       "same_content": false
     },
     {
@@ -440,69 +74,9 @@
       "same_content": false
     },
     {
-      "slug": "brand-guidelines",
-      "kept": "anthropics/skills:skills/brand-guidelines/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/brand-guidelines/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "brand-guidelines-anthropic",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/business-marketing/brand-guidelines-anthropic/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/brand-guidelines-anthropic/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "brand-guidelines-community",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/business-marketing/brand-guidelines-community/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/brand-guidelines-community/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "broken-authentication",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/security/broken-authentication/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/broken-authentication/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "browser-automation",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/utilities/browser-automation/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/browser-automation/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "browser-extension-builder",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/utilities/browser-extension-builder/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/browser-extension-builder/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "bullmq-specialist",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/development/bullmq-specialist/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/bullmq-specialist/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "bun-development",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/development/bun-development/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/bun-development/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "burp-suite-testing",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/security/burp-suite-testing/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/burp-suite-testing/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "busybox-on-windows",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/utilities/busybox-on-windows/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/busybox-on-windows/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "c-pro",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/development/c-pro/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/c-pro/SKILL.md",
+      "slug": "browser-testing-with-devtools",
+      "kept": "sickn33/agentic-awesome-skills:skills/browser-testing-with-devtools/SKILL.md",
+      "dropped": "addyosmani/agent-skills:skills/browser-testing-with-devtools/SKILL.md",
       "same_content": false
     },
     {
@@ -512,69 +86,9 @@
       "same_content": false
     },
     {
-      "slug": "canvas-design",
-      "kept": "anthropics/skills:skills/canvas-design/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/canvas-design/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "cc-skill-backend-patterns",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/development/cc-skill-backend-patterns/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/cc-skill-backend-patterns/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "cc-skill-clickhouse-io",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/development/cc-skill-clickhouse-io/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/cc-skill-clickhouse-io/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "cc-skill-coding-standards",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/development/cc-skill-coding-standards/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/cc-skill-coding-standards/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "cc-skill-frontend-patterns",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/development/cc-skill-frontend-patterns/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/cc-skill-frontend-patterns/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "cc-skill-project-guidelines-example",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/development/cc-skill-project-guidelines-example/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/cc-skill-project-guidelines-example/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "cc-skill-security-review",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/development/cc-skill-security-review/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/cc-skill-security-review/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "changelog-automation",
-      "kept": "wshobson/agents:plugins/documentation-generation/skills/changelog-automation/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/changelog-automation/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "chrome-extension-developer",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/web-development/chrome-extension-developer/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/chrome-extension-developer/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "cirq",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/scientific/cirq/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/cirq/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "citation-management",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/scientific/citation-management/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/citation-management/SKILL.md",
+      "slug": "ci-cd-and-automation",
+      "kept": "sickn33/agentic-awesome-skills:skills/ci-cd-and-automation/SKILL.md",
+      "dropped": "addyosmani/agent-skills:skills/ci-cd-and-automation/SKILL.md",
       "same_content": false
     },
     {
@@ -584,69 +98,15 @@
       "same_content": false
     },
     {
-      "slug": "claude-api",
-      "kept": "anthropics/skills:skills/claude-api/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/claude-api/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "claude-code-guide",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/ai-research/claude-code-guide/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/claude-code-guide/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "claude-d3js-skill",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/creative-design/claude-d3js-skill/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/claude-d3js-skill/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "clean-code",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/development/clean-code/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/clean-code/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "clerk-auth",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/development/clerk-auth/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/clerk-auth/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "cloud-architect",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/development/cloud-architect/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/cloud-architect/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "cloud-devops",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/development/cloud-devops/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/cloud-devops/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "cloud-penetration-testing",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/security/cloud-penetration-testing/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/cloud-penetration-testing/SKILL.md",
-      "same_content": false
-    },
-    {
       "slug": "code-review",
       "kept": "OpenHands/extensions:skills/code-review/SKILL.md",
       "dropped": "davila7/claude-code-templates:cli-tool/components/skills/sentry/code-review/SKILL.md",
       "same_content": false
     },
     {
-      "slug": "code-review",
-      "kept": "OpenHands/extensions:skills/code-review/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/code-review/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "code-review-checklist",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/development/code-review-checklist/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/code-review-checklist/SKILL.md",
+      "slug": "code-review-and-quality",
+      "kept": "sickn33/agentic-awesome-skills:skills/code-review-and-quality/SKILL.md",
+      "dropped": "addyosmani/agent-skills:skills/code-review-and-quality/SKILL.md",
       "same_content": false
     },
     {
@@ -656,15 +116,9 @@
       "same_content": false
     },
     {
-      "slug": "code-review-excellence",
-      "kept": "wshobson/agents:plugins/developer-essentials/skills/code-review-excellence/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/code-review-excellence/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "code-reviewer",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/development/code-reviewer/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/code-reviewer/SKILL.md",
+      "slug": "code-simplification",
+      "kept": "sickn33/agentic-awesome-skills:skills/code-simplification/SKILL.md",
+      "dropped": "addyosmani/agent-skills:skills/code-simplification/SKILL.md",
       "same_content": false
     },
     {
@@ -674,171 +128,15 @@
       "same_content": false
     },
     {
-      "slug": "code-simplifier",
-      "kept": "OpenHands/extensions:skills/code-simplifier/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/code-simplifier/SKILL.md",
+      "slug": "constraint-driven-development",
+      "kept": "sickn33/agentic-awesome-skills:skills/constraint-driven-development/SKILL.md",
+      "dropped": "addyosmani/agent-skills:skills/constraint-driven-development/SKILL.md",
       "same_content": false
     },
     {
-      "slug": "codex-review",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/development/codex-review/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/codex-review/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "commit",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/sentry/commit/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/commit/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "competitive-landscape",
-      "kept": "wshobson/agents:plugins/startup-business-analyst/skills/competitive-landscape/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/competitive-landscape/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "competitor-alternatives",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/business-marketing/competitor-alternatives/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/competitor-alternatives/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "computer-use-agents",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/ai-research/computer-use-agents/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/computer-use-agents/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "concise-planning",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/productivity/concise-planning/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/concise-planning/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "content-creator",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/business-marketing/content-creator/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/content-creator/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "context-driven-development",
-      "kept": "wshobson/agents:plugins/conductor/skills/context-driven-development/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/context-driven-development/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "context-window-management",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/ai-research/context-window-management/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/context-window-management/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "context7-auto-research",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/ai-research/context7-auto-research/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/context7-auto-research/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "conversation-memory",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/ai-research/conversation-memory/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/conversation-memory/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "convex",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/development/convex/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/convex/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "copy-editing",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/business-marketing/copy-editing/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/copy-editing/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "copywriting",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/business-marketing/copywriting/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/copywriting/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "core-components",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/development/core-components/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/core-components/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "cost-optimization",
-      "kept": "wshobson/agents:plugins/cloud-infrastructure/skills/cost-optimization/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/cost-optimization/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "cpp-pro",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/development/cpp-pro/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/cpp-pro/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "cqrs-implementation",
-      "kept": "wshobson/agents:plugins/backend-development/skills/cqrs-implementation/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/cqrs-implementation/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "create-pr",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/sentry/create-pr/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/create-pr/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "crewai",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/ai-research/crewai/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/crewai/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "csharp-pro",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/development/csharp-pro/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/csharp-pro/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "data-engineer",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/ai-research/data-engineer/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/data-engineer/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "data-quality-frameworks",
-      "kept": "wshobson/agents:plugins/data-engineering/skills/data-quality-frameworks/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/data-quality-frameworks/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "data-scientist",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/ai-research/data-scientist/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/data-scientist/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "data-storytelling",
-      "kept": "wshobson/agents:plugins/business-analytics/skills/data-storytelling/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/data-storytelling/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "database-architect",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/database/database-architect/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/database-architect/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "database-design",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/development/database-design/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/database-design/SKILL.md",
+      "slug": "context-engineering",
+      "kept": "sickn33/agentic-awesome-skills:skills/context-engineering/SKILL.md",
+      "dropped": "addyosmani/agent-skills:skills/context-engineering/SKILL.md",
       "same_content": false
     },
     {
@@ -848,33 +146,9 @@
       "same_content": false
     },
     {
-      "slug": "database-migration",
-      "kept": "wshobson/agents:plugins/framework-migration/skills/database-migration/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/database-migration/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "database-optimizer",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/database/database-optimizer/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/database-optimizer/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "datadog",
-      "kept": "OpenHands/extensions:skills/datadog/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/datadog/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "dbt-transformation-patterns",
-      "kept": "wshobson/agents:plugins/data-engineering/skills/dbt-transformation-patterns/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/dbt-transformation-patterns/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "debugger",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/productivity/debugger/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/debugger/SKILL.md",
+      "slug": "debugging-and-error-recovery",
+      "kept": "sickn33/agentic-awesome-skills:skills/debugging-and-error-recovery/SKILL.md",
+      "dropped": "addyosmani/agent-skills:skills/debugging-and-error-recovery/SKILL.md",
       "same_content": false
     },
     {
@@ -884,39 +158,9 @@
       "same_content": false
     },
     {
-      "slug": "debugging-strategies",
-      "kept": "wshobson/agents:plugins/developer-essentials/skills/debugging-strategies/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/debugging-strategies/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "deep-research",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/ai-research/deep-research/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/deep-research/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "defi-protocol-templates",
-      "kept": "wshobson/agents:plugins/blockchain-web3/skills/defi-protocol-templates/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/defi-protocol-templates/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "dependency-upgrade",
-      "kept": "wshobson/agents:plugins/framework-migration/skills/dependency-upgrade/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/dependency-upgrade/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "deployment-pipeline-design",
-      "kept": "wshobson/agents:plugins/cicd-automation/skills/deployment-pipeline-design/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/deployment-pipeline-design/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "deployment-procedures",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/development/deployment-procedures/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/deployment-procedures/SKILL.md",
+      "slug": "deprecation-and-migration",
+      "kept": "sickn33/agentic-awesome-skills:skills/deprecation-and-migration/SKILL.md",
+      "dropped": "addyosmani/agent-skills:skills/deprecation-and-migration/SKILL.md",
       "same_content": false
     },
     {
@@ -927,7 +171,13 @@
     },
     {
       "slug": "design-system",
-      "kept": "nextlevelbuilder/ui-ux-pro-max-skill:.claude/skills/design-system/SKILL.md",
+      "kept": "sickn33/agentic-awesome-skills:skills/design-system/SKILL.md",
+      "dropped": "nextlevelbuilder/ui-ux-pro-max-skill:.claude/skills/design-system/SKILL.md",
+      "same_content": false
+    },
+    {
+      "slug": "design-system",
+      "kept": "sickn33/agentic-awesome-skills:skills/design-system/SKILL.md",
       "dropped": "nextlevelbuilder/ui-ux-pro-max-skill:cli/assets/skills/design-system/SKILL.md",
       "same_content": false
     },
@@ -935,12 +185,6 @@
       "slug": "discernment-nudge",
       "kept": "anthropics/skills:skills/discernment-nudge/SKILL.md",
       "dropped": "davila7/claude-code-templates:cli-tool/components/skills/productivity/discernment-nudge/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "discord-bot-architect",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/enterprise-communication/discord-bot-architect/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/discord-bot-architect/SKILL.md",
       "same_content": false
     },
     {
@@ -956,39 +200,9 @@
       "same_content": false
     },
     {
-      "slug": "dispatching-parallel-agents",
-      "kept": "obra/superpowers:skills/dispatching-parallel-agents/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/dispatching-parallel-agents/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "distributed-tracing",
-      "kept": "wshobson/agents:plugins/observability-monitoring/skills/distributed-tracing/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/distributed-tracing/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "django-pro",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/development/django-pro/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/django-pro/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "doc-coauthoring",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/productivity/doc-coauthoring/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/doc-coauthoring/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "docker-expert",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/development/docker-expert/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/docker-expert/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "documentation-templates",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/document-processing/documentation-templates/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/documentation-templates/SKILL.md",
+      "slug": "documentation-and-adrs",
+      "kept": "sickn33/agentic-awesome-skills:skills/documentation-and-adrs/SKILL.md",
+      "dropped": "addyosmani/agent-skills:skills/documentation-and-adrs/SKILL.md",
       "same_content": false
     },
     {
@@ -1004,111 +218,15 @@
       "same_content": false
     },
     {
-      "slug": "domain-driven-design",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/development/domain-driven-design/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/domain-driven-design/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "dotnet-backend",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/development/dotnet-backend/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/dotnet-backend/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "dotnet-backend-patterns",
-      "kept": "wshobson/agents:plugins/dotnet-contribution/skills/dotnet-backend-patterns/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/dotnet-backend-patterns/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "drizzle-orm-expert",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/web-development/drizzle-orm-expert/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/drizzle-orm-expert/SKILL.md",
+      "slug": "doubt-driven-development",
+      "kept": "sickn33/agentic-awesome-skills:skills/doubt-driven-development/SKILL.md",
+      "dropped": "addyosmani/agent-skills:skills/doubt-driven-development/SKILL.md",
       "same_content": false
     },
     {
       "slug": "e2e-testing-patterns",
       "kept": "wshobson/agents:plugins/developer-essentials/skills/e2e-testing-patterns/SKILL.md",
       "dropped": "davila7/claude-code-templates:cli-tool/components/skills/development/e2e-testing-patterns/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "e2e-testing-patterns",
-      "kept": "wshobson/agents:plugins/developer-essentials/skills/e2e-testing-patterns/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/e2e-testing-patterns/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "electron-development",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/web-development/electron-development/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/electron-development/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "elixir-pro",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/development/elixir-pro/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/elixir-pro/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "email-sequence",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/business-marketing/email-sequence/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/email-sequence/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "email-systems",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/business-marketing/email-systems/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/email-systems/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "embedding-strategies",
-      "kept": "wshobson/agents:plugins/llm-application-dev/skills/embedding-strategies/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/embedding-strategies/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "employment-contract-templates",
-      "kept": "wshobson/agents:plugins/hr-legal-compliance/skills/employment-contract-templates/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/employment-contract-templates/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "environment-setup-guide",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/development/environment-setup-guide/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/environment-setup-guide/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "error-handling-patterns",
-      "kept": "wshobson/agents:plugins/developer-essentials/skills/error-handling-patterns/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/error-handling-patterns/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "ethical-hacking-methodology",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/security/ethical-hacking-methodology/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/ethical-hacking-methodology/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "event-sourcing-architect",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/development/event-sourcing-architect/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/event-sourcing-architect/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "event-store-design",
-      "kept": "wshobson/agents:plugins/backend-development/skills/event-store-design/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/event-store-design/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "exa-search",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/web-development/exa-search/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/exa-search/SKILL.md",
       "same_content": false
     },
     {
@@ -1124,93 +242,9 @@
       "same_content": false
     },
     {
-      "slug": "executing-plans",
-      "kept": "obra/superpowers:skills/executing-plans/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/executing-plans/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "expo-deployment",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/web-development/expo-deployment/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/expo-deployment/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "fastapi-pro",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/development/fastapi-pro/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/fastapi-pro/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "fastapi-templates",
-      "kept": "wshobson/agents:plugins/api-scaffolding/skills/fastapi-templates/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/fastapi-templates/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "figma",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/creative-design/figma/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/figma/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "file-organizer",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/productivity/file-organizer/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/file-organizer/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "file-uploads",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/security/file-uploads/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/file-uploads/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "find-bugs",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/sentry/find-bugs/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/find-bugs/SKILL.md",
-      "same_content": false
-    },
-    {
       "slug": "finishing-a-development-branch",
       "kept": "obra/superpowers:skills/finishing-a-development-branch/SKILL.md",
       "dropped": "davila7/claude-code-templates:cli-tool/components/skills/development/finishing-a-development-branch/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "finishing-a-development-branch",
-      "kept": "obra/superpowers:skills/finishing-a-development-branch/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/finishing-a-development-branch/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "firebase",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/development/firebase/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/firebase/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "firecrawl-scraper",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/web-development/firecrawl-scraper/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/firecrawl-scraper/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "flutter-expert",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/development/flutter-expert/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/flutter-expert/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "form-cro",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/business-marketing/form-cro/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/form-cro/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "free-tool-strategy",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/business-marketing/free-tool-strategy/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/free-tool-strategy/SKILL.md",
       "same_content": false
     },
     {
@@ -1226,63 +260,15 @@
       "same_content": false
     },
     {
-      "slug": "frontend-design",
-      "kept": "OpenHands/extensions:skills/frontend-design/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/frontend-design/SKILL.md",
+      "slug": "frontend-ui-engineering",
+      "kept": "sickn33/agentic-awesome-skills:skills/frontend-ui-engineering/SKILL.md",
+      "dropped": "addyosmani/agent-skills:skills/frontend-ui-engineering/SKILL.md",
       "same_content": false
     },
     {
-      "slug": "frontend-dev-guidelines",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/development/frontend-dev-guidelines/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/frontend-dev-guidelines/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "game-development",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/creative-design/game-development/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/game-development/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "gcp-cloud-run",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/development/gcp-cloud-run/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/gcp-cloud-run/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "gdpr-data-handling",
-      "kept": "wshobson/agents:plugins/hr-legal-compliance/skills/gdpr-data-handling/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/gdpr-data-handling/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "geo-fundamentals",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/utilities/geo-fundamentals/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/geo-fundamentals/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "git-advanced-workflows",
-      "kept": "wshobson/agents:plugins/developer-essentials/skills/git-advanced-workflows/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/git-advanced-workflows/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "git-pushing",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/development/git-pushing/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/git-pushing/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "github",
-      "kept": "OpenHands/extensions:skills/github/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/github/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "github-actions",
-      "kept": "OpenHands/extensions:skills/github-actions/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/github-actions/SKILL.md",
+      "slug": "git-workflow-and-versioning",
+      "kept": "sickn33/agentic-awesome-skills:skills/git-workflow-and-versioning/SKILL.md",
+      "dropped": "addyosmani/agent-skills:skills/git-workflow-and-versioning/SKILL.md",
       "same_content": false
     },
     {
@@ -1292,33 +278,9 @@
       "same_content": false
     },
     {
-      "slug": "github-actions-templates",
-      "kept": "wshobson/agents:plugins/cicd-automation/skills/github-actions-templates/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/github-actions-templates/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "github-automation",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/workflow-automation/github-automation/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/github-automation/SKILL.md",
-      "same_content": false
-    },
-    {
       "slug": "github-workflow-automation",
       "kept": "davila7/claude-code-templates:cli-tool/components/skills/development/github-workflow-automation/SKILL.md",
       "dropped": "davila7/claude-code-templates:cli-tool/components/skills/workflow-automation/github-workflow-automation/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "github-workflow-automation",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/development/github-workflow-automation/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/github-workflow-automation/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "gitlab-ci-patterns",
-      "kept": "wshobson/agents:plugins/cicd-automation/skills/gitlab-ci-patterns/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/gitlab-ci-patterns/SKILL.md",
       "same_content": false
     },
     {
@@ -1328,63 +290,9 @@
       "same_content": false
     },
     {
-      "slug": "gitops-workflow",
-      "kept": "wshobson/agents:plugins/kubernetes-operations/skills/gitops-workflow/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/gitops-workflow/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "go-concurrency-patterns",
-      "kept": "wshobson/agents:plugins/systems-programming/skills/go-concurrency-patterns/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/go-concurrency-patterns/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "godot-gdscript-patterns",
-      "kept": "wshobson/agents:plugins/game-development/skills/godot-gdscript-patterns/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/godot-gdscript-patterns/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "golang-pro",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/development/golang-pro/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/golang-pro/SKILL.md",
-      "same_content": false
-    },
-    {
       "slug": "grafana-dashboards",
       "kept": "wshobson/agents:plugins/observability-monitoring/skills/grafana-dashboards/SKILL.md",
       "dropped": "davila7/claude-code-templates:cli-tool/components/skills/development/grafana-dashboards/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "grafana-dashboards",
-      "kept": "wshobson/agents:plugins/observability-monitoring/skills/grafana-dashboards/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/grafana-dashboards/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "graphql",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/development/graphql/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/graphql/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "graphql-architect",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/development/graphql-architect/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/graphql-architect/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "haskell-pro",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/development/haskell-pro/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/haskell-pro/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "healthcare-job-search",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/career/healthcare-job-search/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/healthcare-job-search/SKILL.md",
       "same_content": false
     },
     {
@@ -1394,75 +302,15 @@
       "same_content": false
     },
     {
-      "slug": "helm-chart-scaffolding",
-      "kept": "wshobson/agents:plugins/kubernetes-operations/skills/helm-chart-scaffolding/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/helm-chart-scaffolding/SKILL.md",
+      "slug": "idea-refine",
+      "kept": "sickn33/agentic-awesome-skills:skills/idea-refine/SKILL.md",
+      "dropped": "addyosmani/agent-skills:skills/idea-refine/SKILL.md",
       "same_content": false
     },
     {
-      "slug": "hono",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/web-development/hono/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/hono/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "html-injection-testing",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/security/html-injection-testing/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/html-injection-testing/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "hubspot-integration",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/development/hubspot-integration/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/hubspot-integration/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "hybrid-cloud-networking",
-      "kept": "wshobson/agents:plugins/cloud-infrastructure/skills/hybrid-cloud-networking/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/hybrid-cloud-networking/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "hybrid-search-implementation",
-      "kept": "wshobson/agents:plugins/llm-application-dev/skills/hybrid-search-implementation/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/hybrid-search-implementation/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "i18n-localization",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/development/i18n-localization/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/i18n-localization/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "idor-testing",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/security/idor-testing/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/idor-testing/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "incident-responder",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/development/incident-responder/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/incident-responder/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "incident-runbook-templates",
-      "kept": "wshobson/agents:plugins/incident-response/skills/incident-runbook-templates/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/incident-runbook-templates/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "inngest",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/workflow-automation/inngest/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/inngest/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "interactive-portfolio",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/creative-design/interactive-portfolio/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/interactive-portfolio/SKILL.md",
+      "slug": "incremental-implementation",
+      "kept": "sickn33/agentic-awesome-skills:skills/incremental-implementation/SKILL.md",
+      "dropped": "addyosmani/agent-skills:skills/incremental-implementation/SKILL.md",
       "same_content": false
     },
     {
@@ -1472,51 +320,9 @@
       "same_content": false
     },
     {
-      "slug": "internal-comms",
-      "kept": "anthropics/skills:skills/internal-comms/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/internal-comms/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "internal-comms-anthropic",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/enterprise-communication/internal-comms-anthropic/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/internal-comms-anthropic/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "internal-comms-community",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/enterprise-communication/internal-comms-community/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/internal-comms-community/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "istio-traffic-management",
-      "kept": "wshobson/agents:plugins/cloud-infrastructure/skills/istio-traffic-management/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/istio-traffic-management/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "iterate-pr",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/sentry/iterate-pr/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/iterate-pr/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "java-pro",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/development/java-pro/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/java-pro/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "javascript-mastery",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/development/javascript-mastery/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/javascript-mastery/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "javascript-pro",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/development/javascript-pro/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/javascript-pro/SKILL.md",
+      "slug": "interview-me",
+      "kept": "sickn33/agentic-awesome-skills:skills/interview-me/SKILL.md",
+      "dropped": "addyosmani/agent-skills:skills/interview-me/SKILL.md",
       "same_content": false
     },
     {
@@ -1526,93 +332,9 @@
       "same_content": false
     },
     {
-      "slug": "javascript-testing-patterns",
-      "kept": "wshobson/agents:plugins/javascript-typescript/skills/javascript-testing-patterns/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/javascript-testing-patterns/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "jira-automation",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/workflow-automation/jira-automation/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/jira-automation/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "json-canvas",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/document-processing/json-canvas/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/json-canvas/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "k6-load-testing",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/development/k6-load-testing/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/k6-load-testing/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "k8s-manifest-generator",
-      "kept": "wshobson/agents:plugins/kubernetes-operations/skills/k8s-manifest-generator/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/k8s-manifest-generator/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "k8s-security-policies",
-      "kept": "wshobson/agents:plugins/kubernetes-operations/skills/k8s-security-policies/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/k8s-security-policies/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "kaizen",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/productivity/kaizen/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/kaizen/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "kotlin-coroutines-expert",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/development/kotlin-coroutines-expert/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/kotlin-coroutines-expert/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "kpi-dashboard-design",
-      "kept": "wshobson/agents:plugins/business-analytics/skills/kpi-dashboard-design/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/kpi-dashboard-design/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "kubernetes-architect",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/development/kubernetes-architect/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/kubernetes-architect/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "langchain-architecture",
-      "kept": "wshobson/agents:plugins/llm-application-dev/skills/langchain-architecture/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/langchain-architecture/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "langfuse",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/ai-research/langfuse/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/langfuse/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "langgraph",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/ai-research/langgraph/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/langgraph/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "laravel-expert",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/development/laravel-expert/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/laravel-expert/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "launch-strategy",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/business-marketing/launch-strategy/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/launch-strategy/SKILL.md",
+      "slug": "learn",
+      "kept": "sickn33/agentic-awesome-skills:skills/learn/SKILL.md",
+      "dropped": "garrytan/gstack:learn/SKILL.md",
       "same_content": false
     },
     {
@@ -1622,93 +344,9 @@
       "same_content": false
     },
     {
-      "slug": "linear-automation",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/workflow-automation/linear-automation/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/linear-automation/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "linkedin-profile-optimizer",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/career/linkedin-profile-optimizer/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/linkedin-profile-optimizer/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "linkerd-patterns",
-      "kept": "wshobson/agents:plugins/cloud-infrastructure/skills/linkerd-patterns/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/linkerd-patterns/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "lint-and-validate",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/development/lint-and-validate/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/lint-and-validate/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "linux-privilege-escalation",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/security/linux-privilege-escalation/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/linux-privilege-escalation/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "llm-app-patterns",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/ai-research/llm-app-patterns/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/llm-app-patterns/SKILL.md",
-      "same_content": false
-    },
-    {
       "slug": "llm-evaluation",
       "kept": "wshobson/agents:plugins/llm-application-dev/skills/llm-evaluation/SKILL.md",
       "dropped": "davila7/claude-code-templates:cli-tool/components/skills/ai-research/llm-evaluation/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "llm-evaluation",
-      "kept": "wshobson/agents:plugins/llm-application-dev/skills/llm-evaluation/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/llm-evaluation/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "llm-ops",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/ai-research/llm-ops/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/llm-ops/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "loki-mode",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/ai-research/loki-mode/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/loki-mode/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "manifest",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/development/manifest/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/manifest/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "market-sizing-analysis",
-      "kept": "wshobson/agents:plugins/startup-business-analyst/skills/market-sizing-analysis/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/market-sizing-analysis/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "marketing-ideas",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/business-marketing/marketing-ideas/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/marketing-ideas/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "marketing-psychology",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/business-marketing/marketing-psychology/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/marketing-psychology/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "matplotlib",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/scientific/matplotlib/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/matplotlib/SKILL.md",
       "same_content": false
     },
     {
@@ -1718,135 +356,9 @@
       "same_content": false
     },
     {
-      "slug": "mcp-builder",
-      "kept": "anthropics/skills:skills/mcp-builder/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/mcp-builder/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "memory-forensics",
-      "kept": "wshobson/agents:plugins/reverse-engineering/skills/memory-forensics/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/memory-forensics/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "memory-safety-patterns",
-      "kept": "wshobson/agents:plugins/systems-programming/skills/memory-safety-patterns/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/memory-safety-patterns/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "metasploit-framework",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/security/metasploit-framework/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/metasploit-framework/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "micro-saas-launcher",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/business-marketing/micro-saas-launcher/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/micro-saas-launcher/SKILL.md",
-      "same_content": false
-    },
-    {
       "slug": "microservices-patterns",
       "kept": "wshobson/agents:plugins/backend-development/skills/microservices-patterns/SKILL.md",
       "dropped": "davila7/claude-code-templates:cli-tool/components/skills/development/microservices-patterns/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "microservices-patterns",
-      "kept": "wshobson/agents:plugins/backend-development/skills/microservices-patterns/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/microservices-patterns/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "ml-engineer",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/ai-research/ml-engineer/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/ml-engineer/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "ml-pipeline-workflow",
-      "kept": "wshobson/agents:plugins/machine-learning-ops/skills/ml-pipeline-workflow/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/ml-pipeline-workflow/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "mobile-design",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/creative-design/mobile-design/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/mobile-design/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "modern-javascript-patterns",
-      "kept": "wshobson/agents:plugins/javascript-typescript/skills/modern-javascript-patterns/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/modern-javascript-patterns/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "monorepo-architect",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/development/monorepo-architect/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/monorepo-architect/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "monorepo-management",
-      "kept": "wshobson/agents:plugins/developer-essentials/skills/monorepo-management/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/monorepo-management/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "moodle-external-api-development",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/development/moodle-external-api-development/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/moodle-external-api-development/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "mtls-configuration",
-      "kept": "wshobson/agents:plugins/cloud-infrastructure/skills/mtls-configuration/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/mtls-configuration/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "multi-cloud-architecture",
-      "kept": "wshobson/agents:plugins/cloud-infrastructure/skills/multi-cloud-architecture/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/multi-cloud-architecture/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "n8n-code-javascript",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/workflow-automation/n8n/n8n-code-javascript/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/n8n-code-javascript/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "n8n-code-python",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/workflow-automation/n8n/n8n-code-python/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/n8n-code-python/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "n8n-expression-syntax",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/workflow-automation/n8n/n8n-expression-syntax/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/n8n-expression-syntax/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "n8n-mcp-tools-expert",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/workflow-automation/n8n/n8n-mcp-tools-expert/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/n8n-mcp-tools-expert/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "n8n-node-configuration",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/workflow-automation/n8n/n8n-node-configuration/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/n8n-node-configuration/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "n8n-validation-expert",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/workflow-automation/n8n/n8n-validation-expert/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/n8n-validation-expert/SKILL.md",
       "same_content": false
     },
     {
@@ -1856,63 +368,9 @@
       "same_content": false
     },
     {
-      "slug": "n8n-workflow-patterns",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/workflow-automation/n8n-workflow-patterns/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/n8n-workflow-patterns/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "neon-postgres",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/development/neon-postgres/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/neon-postgres/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "nestjs-expert",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/development/nestjs-expert/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/nestjs-expert/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "network-101",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/utilities/network-101/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/network-101/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "networkx",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/scientific/networkx/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/networkx/SKILL.md",
-      "same_content": false
-    },
-    {
       "slug": "nextjs-app-router-patterns",
       "kept": "wshobson/agents:plugins/frontend-mobile-development/skills/nextjs-app-router-patterns/SKILL.md",
       "dropped": "davila7/claude-code-templates:cli-tool/components/skills/web-development/nextjs-app-router-patterns/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "nextjs-app-router-patterns",
-      "kept": "wshobson/agents:plugins/frontend-mobile-development/skills/nextjs-app-router-patterns/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/nextjs-app-router-patterns/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "nextjs-best-practices",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/development/nextjs-best-practices/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/nextjs-best-practices/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "nextjs-supabase-auth",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/development/nextjs-supabase-auth/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/nextjs-supabase-auth/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "nft-standards",
-      "kept": "wshobson/agents:plugins/blockchain-web3/skills/nft-standards/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/nft-standards/SKILL.md",
       "same_content": false
     },
     {
@@ -1922,123 +380,9 @@
       "same_content": false
     },
     {
-      "slug": "nodejs-backend-patterns",
-      "kept": "wshobson/agents:plugins/javascript-typescript/skills/nodejs-backend-patterns/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/nodejs-backend-patterns/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "nodejs-best-practices",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/development/nodejs-best-practices/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/nodejs-best-practices/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "nosql-expert",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/development/nosql-expert/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/nosql-expert/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "notebooklm",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/productivity/notebooklm/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/notebooklm/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "notion-template-business",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/productivity/notion-template-business/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/notion-template-business/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "npm-supply-chain-check",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/security/npm-supply-chain-check/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/npm-supply-chain-check/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "nx-workspace-patterns",
-      "kept": "wshobson/agents:plugins/developer-essentials/skills/nx-workspace-patterns/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/nx-workspace-patterns/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "observability-engineer",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/development/observability-engineer/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/observability-engineer/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "obsidian-bases",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/document-processing/obsidian-bases/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/obsidian-bases/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "obsidian-clipper-template-creator",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/productivity/obsidian-clipper-template-creator/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/obsidian-clipper-template-creator/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "obsidian-markdown",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/document-processing/obsidian-markdown/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/obsidian-markdown/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "on-call-handoff-patterns",
-      "kept": "wshobson/agents:plugins/incident-response/skills/on-call-handoff-patterns/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/on-call-handoff-patterns/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "onboarding-cro",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/business-marketing/onboarding-cro/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/onboarding-cro/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "openapi-spec-generation",
-      "kept": "wshobson/agents:plugins/documentation-generation/skills/openapi-spec-generation/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/openapi-spec-generation/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "page-cro",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/business-marketing/page-cro/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/page-cro/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "paid-ads",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/business-marketing/paid-ads/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/paid-ads/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "parallel-agents",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/ai-research/parallel-agents/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/parallel-agents/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "paypal-integration",
-      "kept": "wshobson/agents:plugins/payment-processing/skills/paypal-integration/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/paypal-integration/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "paywall-upgrade-cro",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/business-marketing/paywall-upgrade-cro/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/paywall-upgrade-cro/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "pci-compliance",
-      "kept": "wshobson/agents:plugins/payment-processing/skills/pci-compliance/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/pci-compliance/SKILL.md",
+      "slug": "observability-and-instrumentation",
+      "kept": "sickn33/agentic-awesome-skills:skills/observability-and-instrumentation/SKILL.md",
+      "dropped": "addyosmani/agent-skills:skills/observability-and-instrumentation/SKILL.md",
       "same_content": false
     },
     {
@@ -2054,93 +398,21 @@
       "same_content": false
     },
     {
-      "slug": "pennylane",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/scientific/pennylane/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/pennylane/SKILL.md",
+      "slug": "performance-optimization",
+      "kept": "sickn33/agentic-awesome-skills:skills/performance-optimization/SKILL.md",
+      "dropped": "addyosmani/agent-skills:skills/performance-optimization/SKILL.md",
       "same_content": false
     },
     {
-      "slug": "pentest-checklist",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/security/pentest-checklist/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/pentest-checklist/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "pentest-commands",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/security/pentest-commands/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/pentest-commands/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "performance-optimizer",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/productivity/performance-optimizer/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/performance-optimizer/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "performance-profiling",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/development/performance-profiling/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/performance-profiling/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "personal-tool-builder",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/productivity/personal-tool-builder/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/personal-tool-builder/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "php-pro",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/development/php-pro/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/php-pro/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "plaid-fintech",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/development/plaid-fintech/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/plaid-fintech/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "plan-writing",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/productivity/plan-writing/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/plan-writing/SKILL.md",
+      "slug": "planning-and-task-breakdown",
+      "kept": "sickn33/agentic-awesome-skills:skills/planning-and-task-breakdown/SKILL.md",
+      "dropped": "addyosmani/agent-skills:skills/planning-and-task-breakdown/SKILL.md",
       "same_content": false
     },
     {
       "slug": "planning-with-files",
       "kept": "davila7/claude-code-templates:cli-tool/components/skills/productivity/planning-with-files/SKILL.md",
       "dropped": "davila7/claude-code-templates:cli-tool/components/skills/workflow-automation/planning-with-files/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "planning-with-files",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/productivity/planning-with-files/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/planning-with-files/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "playwright-java",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/development/playwright-java/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/playwright-java/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "playwright-skill",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/utilities/playwright-skill/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/playwright-skill/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "plotly",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/scientific/plotly/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/plotly/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "polars",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/scientific/polars/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/polars/SKILL.md",
       "same_content": false
     },
     {
@@ -2180,42 +452,6 @@
       "same_content": false
     },
     {
-      "slug": "popup-cro",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/business-marketing/popup-cro/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/popup-cro/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "postgres-best-practices",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/development/postgres-best-practices/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/postgres-best-practices/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "postgresql",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/database/postgresql/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/postgresql/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "postgresql-optimization",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/database/postgresql-optimization/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/postgresql-optimization/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "postmortem-writing",
-      "kept": "wshobson/agents:plugins/incident-response/skills/postmortem-writing/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/postmortem-writing/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "powershell-windows",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/development/powershell-windows/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/powershell-windows/SKILL.md",
-      "same_content": false
-    },
-    {
       "slug": "pptx",
       "kept": "anthropics/skills:skills/pptx/SKILL.md",
       "dropped": "davila7/claude-code-templates:cli-tool/components/skills/document-processing/pptx/SKILL.md",
@@ -2228,87 +464,9 @@
       "same_content": false
     },
     {
-      "slug": "pricing-strategy",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/business-marketing/pricing-strategy/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/pricing-strategy/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "prisma-expert",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/development/prisma-expert/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/prisma-expert/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "privilege-escalation-methods",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/security/privilege-escalation-methods/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/privilege-escalation-methods/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "product-decision-agent",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/business-marketing/product-decision-agent/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/product-decision-agent/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "product-manager-toolkit",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/business-marketing/product-manager-toolkit/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/product-manager-toolkit/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "production-code-audit",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/development/production-code-audit/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/production-code-audit/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "programmatic-seo",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/business-marketing/programmatic-seo/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/programmatic-seo/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "progressive-web-app",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/web-development/progressive-web-app/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/progressive-web-app/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "projection-patterns",
-      "kept": "wshobson/agents:plugins/backend-development/skills/projection-patterns/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/projection-patterns/SKILL.md",
-      "same_content": false
-    },
-    {
       "slug": "prometheus-configuration",
       "kept": "wshobson/agents:plugins/observability-monitoring/skills/prometheus-configuration/SKILL.md",
       "dropped": "davila7/claude-code-templates:cli-tool/components/skills/development/prometheus-configuration/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "prometheus-configuration",
-      "kept": "wshobson/agents:plugins/observability-monitoring/skills/prometheus-configuration/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/prometheus-configuration/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "prompt-caching",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/ai-research/prompt-caching/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/prompt-caching/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "prompt-engineer",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/ai-research/prompt-engineer/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/prompt-engineer/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "prompt-engineering",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/ai-research/prompt-engineering/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/prompt-engineering/SKILL.md",
       "same_content": false
     },
     {
@@ -2318,81 +476,9 @@
       "same_content": false
     },
     {
-      "slug": "prompt-engineering-patterns",
-      "kept": "wshobson/agents:plugins/llm-application-dev/skills/prompt-engineering-patterns/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/prompt-engineering-patterns/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "prompt-library",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/ai-research/prompt-library/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/prompt-library/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "protocol-reverse-engineering",
-      "kept": "wshobson/agents:plugins/reverse-engineering/skills/protocol-reverse-engineering/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/protocol-reverse-engineering/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "pubmed-database",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/scientific/pubmed-database/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/pubmed-database/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "pydantic-ai",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/ai-research/pydantic-ai/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/pydantic-ai/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "python-packaging",
-      "kept": "wshobson/agents:plugins/python-development/skills/python-packaging/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/python-packaging/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "python-patterns",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/development/python-patterns/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/python-patterns/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "python-performance-optimization",
-      "kept": "wshobson/agents:plugins/python-development/skills/python-performance-optimization/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/python-performance-optimization/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "python-pro",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/development/python-pro/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/python-pro/SKILL.md",
-      "same_content": false
-    },
-    {
       "slug": "python-testing-patterns",
       "kept": "wshobson/agents:plugins/python-development/skills/python-testing-patterns/SKILL.md",
       "dropped": "davila7/claude-code-templates:cli-tool/components/skills/development/python-testing-patterns/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "python-testing-patterns",
-      "kept": "wshobson/agents:plugins/python-development/skills/python-testing-patterns/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/python-testing-patterns/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "qiskit",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/scientific/qiskit/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/qiskit/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "rag-engineer",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/ai-research/rag-engineer/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/rag-engineer/SKILL.md",
       "same_content": false
     },
     {
@@ -2402,33 +488,9 @@
       "same_content": false
     },
     {
-      "slug": "rag-implementation",
-      "kept": "wshobson/agents:plugins/llm-application-dev/skills/rag-implementation/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/rag-implementation/SKILL.md",
-      "same_content": false
-    },
-    {
       "slug": "react-best-practices",
       "kept": "davila7/claude-code-templates:cli-tool/components/skills/development/react-best-practices/SKILL.md",
       "dropped": "davila7/claude-code-templates:cli-tool/components/skills/web-development/react-best-practices/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "react-best-practices",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/development/react-best-practices/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/react-best-practices/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "react-component-performance",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/web-development/react-component-performance/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/react-component-performance/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "react-modernization",
-      "kept": "wshobson/agents:plugins/framework-migration/skills/react-modernization/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/react-modernization/SKILL.md",
       "same_content": false
     },
     {
@@ -2438,33 +500,9 @@
       "same_content": false
     },
     {
-      "slug": "react-native-architecture",
-      "kept": "wshobson/agents:plugins/frontend-mobile-development/skills/react-native-architecture/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/react-native-architecture/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "react-patterns",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/development/react-patterns/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/react-patterns/SKILL.md",
-      "same_content": false
-    },
-    {
       "slug": "react-state-management",
       "kept": "wshobson/agents:plugins/frontend-mobile-development/skills/react-state-management/SKILL.md",
       "dropped": "davila7/claude-code-templates:cli-tool/components/skills/web-development/react-state-management/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "react-state-management",
-      "kept": "wshobson/agents:plugins/frontend-mobile-development/skills/react-state-management/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/react-state-management/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "react-ui-patterns",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/development/react-ui-patterns/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/react-ui-patterns/SKILL.md",
       "same_content": false
     },
     {
@@ -2474,99 +512,9 @@
       "same_content": false
     },
     {
-      "slug": "receiving-code-review",
-      "kept": "obra/superpowers:skills/receiving-code-review/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/receiving-code-review/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "recsys-pipeline-architect",
-      "kept": "wshobson/agents:plugins/machine-learning-ops/skills/recsys-pipeline-architect/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/recsys-pipeline-architect/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "red-team-tactics",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/security/red-team-tactics/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/red-team-tactics/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "red-team-tools",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/security/red-team-tools/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/red-team-tools/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "referral-program",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/business-marketing/referral-program/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/referral-program/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "remotion",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/video/remotion/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/remotion/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "remotion-best-practices",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/creative-design/remotion-best-practices/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/remotion-best-practices/SKILL.md",
-      "same_content": false
-    },
-    {
       "slug": "requesting-code-review",
       "kept": "obra/superpowers:skills/requesting-code-review/SKILL.md",
       "dropped": "davila7/claude-code-templates:cli-tool/components/skills/development/requesting-code-review/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "requesting-code-review",
-      "kept": "obra/superpowers:skills/requesting-code-review/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/requesting-code-review/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "risk-metrics-calculation",
-      "kept": "wshobson/agents:plugins/quantitative-trading/skills/risk-metrics-calculation/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/risk-metrics-calculation/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "ruby-pro",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/development/ruby-pro/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/ruby-pro/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "rust-async-patterns",
-      "kept": "wshobson/agents:plugins/systems-programming/skills/rust-async-patterns/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/rust-async-patterns/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "rust-pro",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/development/rust-pro/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/rust-pro/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "saas-multi-tenant",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/development/saas-multi-tenant/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/saas-multi-tenant/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "saga-orchestration",
-      "kept": "wshobson/agents:plugins/backend-development/skills/saga-orchestration/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/saga-orchestration/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "salesforce-development",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/development/salesforce-development/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/salesforce-development/SKILL.md",
       "same_content": false
     },
     {
@@ -2576,183 +524,21 @@
       "same_content": false
     },
     {
-      "slug": "sast-configuration",
-      "kept": "wshobson/agents:plugins/security-scanning/skills/sast-configuration/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/sast-configuration/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "scala-pro",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/development/scala-pro/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/scala-pro/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "scanpy",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/scientific/scanpy/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/scanpy/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "schema-markup",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/business-marketing/schema-markup/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/schema-markup/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "scientific-writing",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/scientific/scientific-writing/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/scientific-writing/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "scikit-learn",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/scientific/scikit-learn/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/scikit-learn/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "screen-reader-testing",
-      "kept": "wshobson/agents:plugins/accessibility-compliance/skills/screen-reader-testing/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/screen-reader-testing/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "scroll-experience",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/creative-design/scroll-experience/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/scroll-experience/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "seaborn",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/scientific/seaborn/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/seaborn/SKILL.md",
-      "same_content": false
-    },
-    {
       "slug": "secrets-management",
       "kept": "wshobson/agents:plugins/cicd-automation/skills/secrets-management/SKILL.md",
       "dropped": "davila7/claude-code-templates:cli-tool/components/skills/security/secrets-management/SKILL.md",
       "same_content": false
     },
     {
-      "slug": "secrets-management",
-      "kept": "wshobson/agents:plugins/cicd-automation/skills/secrets-management/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/secrets-management/SKILL.md",
+      "slug": "security-and-hardening",
+      "kept": "sickn33/agentic-awesome-skills:skills/security-and-hardening/SKILL.md",
+      "dropped": "addyosmani/agent-skills:skills/security-and-hardening/SKILL.md",
       "same_content": false
     },
     {
-      "slug": "security-audit",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/security/security-audit/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/security-audit/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "security-requirement-extraction",
-      "kept": "wshobson/agents:plugins/security-scanning/skills/security-requirement-extraction/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/security-requirement-extraction/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "segment-cdp",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/web-development/segment-cdp/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/segment-cdp/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "senior-architect",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/development/senior-architect/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/senior-architect/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "senior-frontend",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/development/senior-frontend/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/senior-frontend/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "senior-fullstack",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/development/senior-fullstack/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/senior-fullstack/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "seo",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/development/seo/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/seo/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "seo-audit",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/business-marketing/seo-audit/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/seo-audit/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "seo-fundamentals",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/business-marketing/seo-fundamentals/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/seo-fundamentals/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "server-management",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/development/server-management/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/server-management/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "service-mesh-observability",
-      "kept": "wshobson/agents:plugins/cloud-infrastructure/skills/service-mesh-observability/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/service-mesh-observability/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "session-handoff",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/enterprise-communication/session-handoff/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/session-handoff/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "shadcn",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/web-development/shadcn/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/shadcn/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "shellcheck-configuration",
-      "kept": "wshobson/agents:plugins/shell-scripting/skills/shellcheck-configuration/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/shellcheck-configuration/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "shodan-reconnaissance",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/security/shodan-reconnaissance/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/shodan-reconnaissance/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "shopify-apps",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/web-development/shopify-apps/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/shopify-apps/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "shopify-development",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/web-development/shopify-development/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/shopify-development/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "signup-flow-cro",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/business-marketing/signup-flow-cro/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/signup-flow-cro/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "similarity-search-patterns",
-      "kept": "wshobson/agents:plugins/llm-application-dev/skills/similarity-search-patterns/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/similarity-search-patterns/SKILL.md",
+      "slug": "shipping-and-launch",
+      "kept": "sickn33/agentic-awesome-skills:skills/shipping-and-launch/SKILL.md",
+      "dropped": "addyosmani/agent-skills:skills/shipping-and-launch/SKILL.md",
       "same_content": false
     },
     {
@@ -2774,36 +560,6 @@
       "same_content": false
     },
     {
-      "slug": "skill-creator",
-      "kept": "OpenHands/extensions:skills/skill-creator/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/skill-creator/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "skill-developer",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/productivity/skill-developer/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/skill-developer/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "skill-installer",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/development/skill-installer/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/skill-installer/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "slack-automation",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/workflow-automation/slack-automation/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/slack-automation/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "slack-bot-builder",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/enterprise-communication/slack-bot-builder/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/slack-bot-builder/SKILL.md",
-      "same_content": false
-    },
-    {
       "slug": "slack-gif-creator",
       "kept": "anthropics/skills:skills/slack-gif-creator/SKILL.md",
       "dropped": "davila7/claude-code-templates:cli-tool/components/skills/creative-design/slack-gif-creator/SKILL.md",
@@ -2816,117 +572,27 @@
       "same_content": false
     },
     {
-      "slug": "slack-gif-creator",
-      "kept": "anthropics/skills:skills/slack-gif-creator/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/slack-gif-creator/SKILL.md",
-      "same_content": false
-    },
-    {
       "slug": "slides",
       "kept": "nextlevelbuilder/ui-ux-pro-max-skill:.claude/skills/slides/SKILL.md",
       "dropped": "nextlevelbuilder/ui-ux-pro-max-skill:cli/assets/skills/slides/SKILL.md",
       "same_content": false
     },
     {
-      "slug": "slo-implementation",
-      "kept": "wshobson/agents:plugins/observability-monitoring/skills/slo-implementation/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/slo-implementation/SKILL.md",
+      "slug": "source-driven-development",
+      "kept": "sickn33/agentic-awesome-skills:skills/source-driven-development/SKILL.md",
+      "dropped": "addyosmani/agent-skills:skills/source-driven-development/SKILL.md",
       "same_content": false
     },
     {
-      "slug": "smtp-penetration-testing",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/security/smtp-penetration-testing/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/smtp-penetration-testing/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "social-content",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/business-marketing/social-content/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/social-content/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "software-architecture",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/development/software-architecture/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/software-architecture/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "solidity-security",
-      "kept": "wshobson/agents:plugins/blockchain-web3/skills/solidity-security/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/solidity-security/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "spark-optimization",
-      "kept": "wshobson/agents:plugins/data-engineering/skills/spark-optimization/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/spark-optimization/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "sql-injection-testing",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/security/sql-injection-testing/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/sql-injection-testing/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "sql-optimization-patterns",
-      "kept": "wshobson/agents:plugins/developer-essentials/skills/sql-optimization-patterns/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/sql-optimization-patterns/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "sql-pro",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/database/sql-pro/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/sql-pro/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "sqlmap-database-pentesting",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/security/sqlmap-database-pentesting/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/sqlmap-database-pentesting/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "ssh-penetration-testing",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/security/ssh-penetration-testing/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/ssh-penetration-testing/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "startup-financial-modeling",
-      "kept": "wshobson/agents:plugins/startup-business-analyst/skills/startup-financial-modeling/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/startup-financial-modeling/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "startup-metrics-framework",
-      "kept": "wshobson/agents:plugins/startup-business-analyst/skills/startup-metrics-framework/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/startup-metrics-framework/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "statsmodels",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/scientific/statsmodels/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/statsmodels/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "stride-analysis-patterns",
-      "kept": "wshobson/agents:plugins/security-scanning/skills/stride-analysis-patterns/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/stride-analysis-patterns/SKILL.md",
+      "slug": "spec-driven-development",
+      "kept": "sickn33/agentic-awesome-skills:skills/spec-driven-development/SKILL.md",
+      "dropped": "addyosmani/agent-skills:skills/spec-driven-development/SKILL.md",
       "same_content": false
     },
     {
       "slug": "stripe-integration",
       "kept": "wshobson/agents:plugins/payment-processing/skills/stripe-integration/SKILL.md",
       "dropped": "davila7/claude-code-templates:cli-tool/components/skills/development/stripe-integration/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "stripe-integration",
-      "kept": "wshobson/agents:plugins/payment-processing/skills/stripe-integration/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/stripe-integration/SKILL.md",
       "same_content": false
     },
     {
@@ -2942,45 +608,9 @@
       "same_content": false
     },
     {
-      "slug": "subagent-driven-development",
-      "kept": "obra/superpowers:skills/subagent-driven-development/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/subagent-driven-development/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "supabase-postgres-best-practices",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/database/supabase-postgres-best-practices/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/supabase-postgres-best-practices/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "sveltekit",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/web-development/sveltekit/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/sveltekit/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "swift-concurrency-expert",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/development/swift-concurrency-expert/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/swift-concurrency-expert/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "sympy",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/scientific/sympy/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/sympy/SKILL.md",
-      "same_content": false
-    },
-    {
       "slug": "systematic-debugging",
       "kept": "obra/superpowers:skills/systematic-debugging/SKILL.md",
       "dropped": "davila7/claude-code-templates:cli-tool/components/skills/development/systematic-debugging/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "systematic-debugging",
-      "kept": "obra/superpowers:skills/systematic-debugging/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/systematic-debugging/SKILL.md",
       "same_content": false
     },
     {
@@ -2990,81 +620,9 @@
       "same_content": false
     },
     {
-      "slug": "tailwind-design-system",
-      "kept": "wshobson/agents:plugins/frontend-mobile-development/skills/tailwind-design-system/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/tailwind-design-system/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "tailwind-patterns",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/creative-design/tailwind-patterns/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/tailwind-patterns/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "tanstack-query-expert",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/web-development/tanstack-query-expert/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/tanstack-query-expert/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "tavily-web",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/web-development/tavily-web/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/tavily-web/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "tdd-orchestrator",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/development/tdd-orchestrator/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/tdd-orchestrator/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "tdd-workflow",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/development/tdd-workflow/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/tdd-workflow/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "team-composition-analysis",
-      "kept": "wshobson/agents:plugins/startup-business-analyst/skills/team-composition-analysis/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/team-composition-analysis/SKILL.md",
-      "same_content": false
-    },
-    {
       "slug": "telegram-bot-builder",
       "kept": "davila7/claude-code-templates:cli-tool/components/skills/development/telegram-bot-builder/SKILL.md",
       "dropped": "davila7/claude-code-templates:cli-tool/components/skills/enterprise-communication/telegram-bot-builder/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "telegram-bot-builder",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/development/telegram-bot-builder/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/telegram-bot-builder/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "telegram-mini-app",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/enterprise-communication/telegram-mini-app/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/telegram-mini-app/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "temporal-python-testing",
-      "kept": "wshobson/agents:plugins/backend-development/skills/temporal-python-testing/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/temporal-python-testing/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "terraform-module-library",
-      "kept": "wshobson/agents:plugins/cloud-infrastructure/skills/terraform-module-library/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/terraform-module-library/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "terraform-specialist",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/development/terraform-specialist/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/terraform-specialist/SKILL.md",
       "same_content": false
     },
     {
@@ -3075,20 +633,8 @@
     },
     {
       "slug": "test-driven-development",
-      "kept": "obra/superpowers:skills/test-driven-development/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/test-driven-development/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "test-fixing",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/development/test-fixing/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/test-fixing/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "testing-patterns",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/development/testing-patterns/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/testing-patterns/SKILL.md",
+      "kept": "sickn33/agentic-awesome-skills:skills/test-driven-development/SKILL.md",
+      "dropped": "addyosmani/agent-skills:skills/test-driven-development/SKILL.md",
       "same_content": false
     },
     {
@@ -3104,72 +650,6 @@
       "same_content": false
     },
     {
-      "slug": "theme-factory",
-      "kept": "OpenHands/extensions:skills/theme-factory/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/theme-factory/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "threat-mitigation-mapping",
-      "kept": "wshobson/agents:plugins/security-scanning/skills/threat-mitigation-mapping/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/threat-mitigation-mapping/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "threat-modeling-expert",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/security/threat-modeling-expert/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/threat-modeling-expert/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "top-web-vulnerabilities",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/security/top-web-vulnerabilities/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/top-web-vulnerabilities/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "track-management",
-      "kept": "wshobson/agents:plugins/conductor/skills/track-management/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/track-management/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "trigger-dev",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/workflow-automation/trigger-dev/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/trigger-dev/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "turborepo-caching",
-      "kept": "wshobson/agents:plugins/developer-essentials/skills/turborepo-caching/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/turborepo-caching/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "twilio-communications",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/enterprise-communication/twilio-communications/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/twilio-communications/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "typescript-advanced-types",
-      "kept": "wshobson/agents:plugins/javascript-typescript/skills/typescript-advanced-types/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/typescript-advanced-types/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "typescript-expert",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/development/typescript-expert/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/typescript-expert/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "typescript-pro",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/development/typescript-pro/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/typescript-pro/SKILL.md",
-      "same_content": false
-    },
-    {
       "slug": "ui-styling",
       "kept": "nextlevelbuilder/ui-ux-pro-max-skill:.claude/skills/ui-styling/SKILL.md",
       "dropped": "nextlevelbuilder/ui-ux-pro-max-skill:cli/assets/skills/ui-styling/SKILL.md",
@@ -3177,44 +657,20 @@
     },
     {
       "slug": "ui-ux-pro-max",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/creative-design/ui-ux-pro-max/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/ui-ux-pro-max/SKILL.md",
+      "kept": "sickn33/agentic-awesome-skills:skills/ui-ux-pro-max/SKILL.md",
+      "dropped": "nextlevelbuilder/ui-ux-pro-max-skill:.claude/skills/ui-ux-pro-max/SKILL.md",
       "same_content": false
     },
     {
-      "slug": "uniprot-database",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/scientific/uniprot-database/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/uniprot-database/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "unity-ecs-patterns",
-      "kept": "wshobson/agents:plugins/game-development/skills/unity-ecs-patterns/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/unity-ecs-patterns/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "upstash-qstash",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/web-development/upstash-qstash/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/upstash-qstash/SKILL.md",
+      "slug": "using-agent-skills",
+      "kept": "sickn33/agentic-awesome-skills:skills/using-agent-skills/SKILL.md",
+      "dropped": "addyosmani/agent-skills:skills/using-agent-skills/SKILL.md",
       "same_content": false
     },
     {
       "slug": "using-git-worktrees",
       "kept": "obra/superpowers:skills/using-git-worktrees/SKILL.md",
       "dropped": "davila7/claude-code-templates:cli-tool/components/skills/development/using-git-worktrees/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "using-git-worktrees",
-      "kept": "obra/superpowers:skills/using-git-worktrees/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/using-git-worktrees/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "using-neon",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/database/using-neon/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/using-neon/SKILL.md",
       "same_content": false
     },
     {
@@ -3230,69 +686,9 @@
       "same_content": false
     },
     {
-      "slug": "using-superpowers",
-      "kept": "obra/superpowers:skills/using-superpowers/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/using-superpowers/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "uv-package-manager",
-      "kept": "wshobson/agents:plugins/python-development/skills/uv-package-manager/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/uv-package-manager/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "vector-index-tuning",
-      "kept": "wshobson/agents:plugins/llm-application-dev/skills/vector-index-tuning/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/vector-index-tuning/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "vercel-deployment",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/development/vercel-deployment/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/vercel-deployment/SKILL.md",
-      "same_content": false
-    },
-    {
       "slug": "verification-before-completion",
       "kept": "obra/superpowers:skills/verification-before-completion/SKILL.md",
       "dropped": "davila7/claude-code-templates:cli-tool/components/skills/development/verification-before-completion/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "verification-before-completion",
-      "kept": "obra/superpowers:skills/verification-before-completion/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/verification-before-completion/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "viral-generator-builder",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/business-marketing/viral-generator-builder/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/viral-generator-builder/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "voice-agents",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/ai-research/voice-agents/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/voice-agents/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "voice-ai-development",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/ai-research/voice-ai-development/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/voice-ai-development/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "vulnerability-scanner",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/security/vulnerability-scanner/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/vulnerability-scanner/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "wcag-audit-patterns",
-      "kept": "wshobson/agents:plugins/accessibility-compliance/skills/wcag-audit-patterns/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/wcag-audit-patterns/SKILL.md",
       "same_content": false
     },
     {
@@ -3308,36 +704,6 @@
       "same_content": false
     },
     {
-      "slug": "web-artifacts-builder",
-      "kept": "anthropics/skills:skills/web-artifacts-builder/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/web-artifacts-builder/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "web-design-guidelines",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/creative-design/web-design-guidelines/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/web-design-guidelines/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "web-performance-optimization",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/web-development/web-performance-optimization/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/web-performance-optimization/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "web-security-testing",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/security/web-security-testing/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/web-security-testing/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "web3-testing",
-      "kept": "wshobson/agents:plugins/blockchain-web3/skills/web3-testing/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/web3-testing/SKILL.md",
-      "same_content": false
-    },
-    {
       "slug": "webapp-testing",
       "kept": "anthropics/skills:skills/webapp-testing/SKILL.md",
       "dropped": "davila7/claude-code-templates:cli-tool/components/skills/development/webapp-testing/SKILL.md",
@@ -3347,54 +713,6 @@
       "slug": "webapp-testing",
       "kept": "anthropics/skills:skills/webapp-testing/SKILL.md",
       "dropped": "davila7/claude-code-templates:cli-tool/components/skills/security/webapp-testing/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "webapp-testing",
-      "kept": "anthropics/skills:skills/webapp-testing/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/webapp-testing/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "windows-privilege-escalation",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/security/windows-privilege-escalation/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/windows-privilege-escalation/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "wireshark-analysis",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/security/wireshark-analysis/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/wireshark-analysis/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "wordpress-penetration-testing",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/security/wordpress-penetration-testing/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/wordpress-penetration-testing/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "workflow-automation",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/workflow-automation/workflow-automation/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/workflow-automation/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "workflow-orchestration-patterns",
-      "kept": "wshobson/agents:plugins/backend-development/skills/workflow-orchestration-patterns/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/workflow-orchestration-patterns/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "workflow-patterns",
-      "kept": "wshobson/agents:plugins/conductor/skills/workflow-patterns/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/workflow-patterns/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "workorai",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/career/workorai/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/workorai/SKILL.md",
       "same_content": false
     },
     {
@@ -3410,12 +728,6 @@
       "same_content": false
     },
     {
-      "slug": "writing-plans",
-      "kept": "obra/superpowers:skills/writing-plans/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/writing-plans/SKILL.md",
-      "same_content": false
-    },
-    {
       "slug": "writing-skills",
       "kept": "obra/superpowers:skills/writing-skills/SKILL.md",
       "dropped": "davila7/claude-code-templates:cli-tool/components/skills/development/writing-skills/SKILL.md",
@@ -3428,21 +740,9 @@
       "same_content": false
     },
     {
-      "slug": "writing-skills",
-      "kept": "obra/superpowers:skills/writing-skills/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/writing-skills/SKILL.md",
-      "same_content": false
-    },
-    {
       "slug": "x-twitter-scraper",
       "kept": "davila7/claude-code-templates:cli-tool/components/skills/business-marketing/x-twitter-scraper/SKILL.md",
       "dropped": "davila7/claude-code-templates:cli-tool/components/skills/marketing/x-twitter-scraper/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "x-twitter-scraper",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/business-marketing/x-twitter-scraper/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/x-twitter-scraper/SKILL.md",
       "same_content": false
     },
     {
@@ -3455,24 +755,6 @@
       "slug": "xlsx",
       "kept": "anthropics/skills:skills/xlsx/SKILL.md",
       "dropped": "davila7/claude-code-templates:cli-tool/components/skills/scientific/document-skills/xlsx/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "zapier-make-patterns",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/workflow-automation/zapier-make-patterns/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/zapier-make-patterns/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "zod-validation-expert",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/web-development/zod-validation-expert/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/zod-validation-expert/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "zustand-store-ts",
-      "kept": "davila7/claude-code-templates:cli-tool/components/skills/web-development/zustand-store-ts/SKILL.md",
-      "dropped": "sickn33/agentic-awesome-skills:skills/zustand-store-ts/SKILL.md",
       "same_content": false
     }
   ]

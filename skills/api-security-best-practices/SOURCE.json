@@ -1,16 +1,16 @@
 {
   "id": "api-security-best-practices",
   "origin": "upstream",
-  "source_id": "claude-code-templates",
-  "source": "davila7/claude-code-templates",
-  "source_path": "cli-tool/components/skills/security/api-security-best-practices/SKILL.md",
-  "source_commit": "c7f288da88abab61042c9f583fb232f039dca877",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/c7f288da88abab61042c9f583fb232f039dca877/cli-tool/components/skills/security/api-security-best-practices",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/api-security-best-practices/SKILL.md",
+  "source_commit": "dcf0f610a4f4dbba623a580df45b4373b7d14e71",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/api-security-best-practices",
   "license": "MIT",
-  "attribution": "davila7",
-  "tier": "community",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
   "upstream_name": "api-security-best-practices",
-  "digest": "561f135d6a434598c328342edd820855aac5807d29b3b09a153b398a13e8f16f",
+  "digest": "1b95d6acc8235a37a86295c34acf3f58a97e474d90bd4518d14867f1c442be32",
   "support_files": [],
-  "synced_at": "2026-12-01T08:40:24Z"
+  "synced_at": "2026-12-01T11:21:44Z"
 }

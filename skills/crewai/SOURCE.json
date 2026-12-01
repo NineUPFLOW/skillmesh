@@ -1,16 +1,16 @@
 {
   "id": "crewai",
   "origin": "upstream",
-  "source_id": "claude-code-templates",
-  "source": "davila7/claude-code-templates",
-  "source_path": "cli-tool/components/skills/ai-research/crewai/SKILL.md",
-  "source_commit": "c7f288da88abab61042c9f583fb232f039dca877",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/c7f288da88abab61042c9f583fb232f039dca877/cli-tool/components/skills/ai-research/crewai",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/crewai/SKILL.md",
+  "source_commit": "dcf0f610a4f4dbba623a580df45b4373b7d14e71",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/crewai",
   "license": "MIT",
-  "attribution": "davila7",
-  "tier": "community",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
   "upstream_name": "crewai",
-  "digest": "ffa56a6f92ec7c781d1fb288cfb0a0e4a09bf716d9e0af1c65bfb2e98b19bb27",
+  "digest": "6cb1abad469d4ee9134187ebc40da0371b65e4d43b734d3586f394394d7dfb94",
   "support_files": [],
-  "synced_at": "2026-12-01T08:40:29Z"
+  "synced_at": "2026-12-01T11:21:44Z"
 }

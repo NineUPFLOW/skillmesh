@@ -2,17 +2,23 @@
 name: astro
 description: "Build content-focused websites with Astro — zero JS by default, islands architecture, multi-framework components, and Markdown/MDX support."
 license: MIT
+tools: [claude, cursor, gemini]
+risk: safe
+author: suhaibjanjua
+date_added: 2026-03-18
 metadata:
   origin: upstream
-  source: davila7/claude-code-templates
-  source_path: cli-tool/components/skills/web-development/astro/SKILL.md
-  source_commit: c7f288da88abab61042c9f583fb232f039dca877
-  source_url: "https://github.com/davila7/claude-code-templates/tree/c7f288da88abab61042c9f583fb232f039dca877/cli-tool/components/skills/web-development/astro"
+  source: sickn33/agentic-awesome-skills
+  source_path: skills/astro/SKILL.md
+  source_commit: dcf0f610a4f4dbba623a580df45b4373b7d14e71
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/astro"
   upstream_name: astro
   upstream_license: MIT
-  attribution: davila7
-  tier: community
-  synced_at: "2026-12-01T08:36:23Z"
+  attribution: sickn33 / AAS contributors
+  tier: bulk
+  synced_at: "2026-12-01T11:21:40Z"
+  upstream_category: frontend
+  upstream_tags: astro, ssg, ssr, islands, content, markdown, mdx, performance
 ---
 
 # Astro Web Framework
@@ -120,6 +126,8 @@ const { Content } = await post.render();
 <h1>{post.data.title}</h1>
 <Content />
 ```
+
+The collection examples in Steps 3–4 and RSS use the legacy pre-Astro-5 content API (`src/content/config.ts`, `post.slug`, `post.render()`). Do not combine them with a new project unchanged: select the API for the installed major, migrate to content loaders and `render()` as required, and import `getCollection` in the dynamic page. Tailwind integration setup also depends on its major. See the [Astro 5 migration guide](https://docs.astro.build/en/guides/upgrade-to/v5/).
 
 ### Step 4: Content Collections
 
@@ -235,10 +243,10 @@ Enable SSR for dynamic pages by setting an adapter:
 ```javascript
 // astro.config.mjs
 import { defineConfig } from 'astro/config';
-import vercel from '@astrojs/vercel/serverless';
+import vercel from '@astrojs/vercel';
 
 export default defineConfig({
-  output: 'hybrid',  // 'static' | 'server' | 'hybrid'
+  output: 'static',  // Astro 5+: prerender by default, opt routes out below
   adapter: vercel(),
 });
 ```
@@ -269,6 +277,8 @@ export async function GET(context) {
 }
 ```
 
+The subscribe handler is an incomplete application sketch: define `addToNewsletter`, opt this route out of prerendering in static mode, bound and validate JSON/email inputs, handle downstream errors and add consent, abuse and CSRF protections appropriate to the deployment before exposing it.
+
 ### Example 2: API Endpoint (SSR)
 
 ```typescript
@@ -298,11 +308,14 @@ import { useState } from 'react';
 
 export default function SearchBox() {
   const [query, setQuery] = useState('');
-  const [results, setResults] = useState([]);
+  const [results, setResults] = useState<Array<{ id: string; title: string }>>([]);
 
   async function search(e: React.FormEvent) {
     e.preventDefault();
-    const data = await fetch(`/api/search?q=${query}`).then(r => r.json());
+    const data = await fetch(`/api/search?q=${encodeURIComponent(query)}`).then(r => {
+      if (!r.ok) throw new Error(`Search failed: ${r.status}`);
+      return r.json();
+    });
     setResults(data);
   }
 
@@ -330,15 +343,15 @@ import SearchBox from '../components/SearchBox.tsx';
 - ✅ Use content collections for all Markdown/MDX content — you get type safety and auto-validation
 - ✅ Prefer `client:visible` over `client:load` for below-the-fold components to reduce initial JS
 - ✅ Use `import.meta.env` for environment variables — prefix public vars with `PUBLIC_`
-- ✅ Add `<ViewTransitions />` from `astro:transitions` for smooth page navigation without a full SPA
+- ✅ Add `<ClientRouter />` from `astro:transitions` for smooth page navigation without a full SPA
 - ❌ Don't use `client:load` on every component — this defeats Astro's performance advantage
 - ❌ Don't put secrets in `.astro` frontmatter that gets used in client-facing templates
 - ❌ Don't skip `getStaticPaths` for dynamic routes in static mode — builds will fail
 
 ## Security & Safety Notes
 
-- Frontmatter code in `.astro` files runs server-side only and is never exposed to the browser.
-- Use `import.meta.env.PUBLIC_*` only for non-sensitive values. Private env vars (no `PUBLIC_` prefix) are never sent to the client.
+- Frontmatter executes at build time or on the server, but values interpolated into HTML, props or scripts are exposed to the browser. Keep secrets out of rendered output.
+- Use `import.meta.env.PUBLIC_*` only for non-sensitive values. Private env vars are not automatically exposed to client modules, but interpolating their values into rendered output still leaks them.
 - When using SSR mode, validate all `Astro.request` inputs before database queries or API calls.
 - Sanitize any user-supplied content before rendering with `set:html` — it bypasses auto-escaping.
 
@@ -362,3 +375,8 @@ import SearchBox from '../components/SearchBox.tsx';
 - `@nextjs-app-router-patterns` — When you need a React-first full-stack framework
 - `@tailwind-patterns` — Styling Astro sites with Tailwind CSS
 - `@progressive-web-app` — Adding PWA capabilities to an Astro site
+
+## Limitations
+- Use this skill only when the task clearly matches the scope described above.
+- Do not treat the output as a substitute for environment-specific validation, testing, or expert review.
+- Stop and ask for clarification if required inputs, permissions, safety boundaries, or success criteria are missing.

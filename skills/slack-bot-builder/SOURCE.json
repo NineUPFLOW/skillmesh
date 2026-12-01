@@ -1,16 +1,16 @@
 {
   "id": "slack-bot-builder",
   "origin": "upstream",
-  "source_id": "claude-code-templates",
-  "source": "davila7/claude-code-templates",
-  "source_path": "cli-tool/components/skills/enterprise-communication/slack-bot-builder/SKILL.md",
-  "source_commit": "c7f288da88abab61042c9f583fb232f039dca877",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/c7f288da88abab61042c9f583fb232f039dca877/cli-tool/components/skills/enterprise-communication/slack-bot-builder",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/slack-bot-builder/SKILL.md",
+  "source_commit": "dcf0f610a4f4dbba623a580df45b4373b7d14e71",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/slack-bot-builder",
   "license": "MIT",
-  "attribution": "davila7",
-  "tier": "community",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
   "upstream_name": "slack-bot-builder",
-  "digest": "1f78d37304b7bde4fbe42c28d17990f22ab1008549a2e776bd44348493bc1348",
+  "digest": "3443c85e2fe181d4fc254b808978877cd58db2879717ca6d0de2dfa4102c14c0",
   "support_files": [],
-  "synced_at": "2026-12-01T08:41:33Z"
+  "synced_at": "2026-12-01T11:21:44Z"
 }

@@ -1,0 +1,16 @@
+{
+  "id": "runaway-stopper",
+  "origin": "upstream",
+  "source_id": "garrytan-gstack",
+  "source": "garrytan/gstack",
+  "source_path": "runaway-stopper/SKILL.md",
+  "source_commit": "889eb5f8ea5639c947c35c2ead03906da516666e",
+  "source_url": "https://github.com/garrytan/gstack/tree/889eb5f8ea5639c947c35c2ead03906da516666e/runaway-stopper",
+  "license": "MIT",
+  "attribution": "garrytan",
+  "tier": "auto",
+  "upstream_name": "runaway-stopper",
+  "digest": "db2cd2cc4d98129995b53d2f9805d4bef09fadb8c47bdcb751d9e0b5cca854ab",
+  "support_files": [],
+  "synced_at": "2026-12-01T11:21:44Z"
+}

@@ -1,16 +1,16 @@
 {
   "id": "x-twitter-scraper",
   "origin": "upstream",
-  "source_id": "claude-code-templates",
-  "source": "davila7/claude-code-templates",
-  "source_path": "cli-tool/components/skills/business-marketing/x-twitter-scraper/SKILL.md",
-  "source_commit": "c7f288da88abab61042c9f583fb232f039dca877",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/c7f288da88abab61042c9f583fb232f039dca877/cli-tool/components/skills/business-marketing/x-twitter-scraper",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/x-twitter-scraper/SKILL.md",
+  "source_commit": "dcf0f610a4f4dbba623a580df45b4373b7d14e71",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/x-twitter-scraper",
   "license": "MIT",
-  "attribution": "davila7",
-  "tier": "community",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
   "upstream_name": "x-twitter-scraper",
-  "digest": "a06c6d569d839e891e895f8513ccc2a9f713a8b8405041e347809fbb184336ac",
+  "digest": "6fa725bfc91aa71d3c8ad0ed37397c5194e2658bd73231e86bdf02e76f28f4a0",
   "support_files": [],
-  "synced_at": "2026-12-01T08:41:40Z"
+  "synced_at": "2026-12-01T11:21:44Z"
 }

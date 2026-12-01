@@ -1,16 +1,16 @@
 {
   "id": "executing-plans",
   "origin": "upstream",
-  "source_id": "superpowers",
-  "source": "obra/superpowers",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
   "source_path": "skills/executing-plans/SKILL.md",
-  "source_commit": "22f0b463e7a5e579904dd6211a520321035526f7",
-  "source_url": "https://github.com/obra/superpowers/tree/22f0b463e7a5e579904dd6211a520321035526f7/skills/executing-plans",
+  "source_commit": "dcf0f610a4f4dbba623a580df45b4373b7d14e71",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/executing-plans",
   "license": "MIT",
-  "attribution": "Jesse Vincent (obra)",
-  "tier": "core",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
   "upstream_name": "executing-plans",
-  "digest": "1ff63d7d9b6a472f984eec41beaf3d46d286e39f0b1f0cd044fe6b89853aa657",
+  "digest": "c25b52f418dc4dc08af52767f6206976b6392a42be6b650bf006a3aa1694e680",
   "support_files": [],
-  "synced_at": "2026-12-01T08:40:32Z"
+  "synced_at": "2026-12-01T11:21:44Z"
 }

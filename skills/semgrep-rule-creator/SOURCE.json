@@ -4,13 +4,13 @@
   "source_id": "agentic-awesome-skills",
   "source": "sickn33/agentic-awesome-skills",
   "source_path": "skills/semgrep-rule-creator/SKILL.md",
-  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/semgrep-rule-creator",
+  "source_commit": "dcf0f610a4f4dbba623a580df45b4373b7d14e71",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/semgrep-rule-creator",
   "license": "MIT",
   "attribution": "sickn33 / AAS contributors",
   "tier": "bulk",
   "upstream_name": "semgrep-rule-creator",
-  "digest": "30a23ac3dcba087560fae5c9e339b4a4ecdc576a3055166d02962e6fc09bdba2",
+  "digest": "e7e19112d4195d82a13e7a158c25d5d7ab554407e7cefc474757d1c28a6a1334",
   "support_files": [],
-  "synced_at": "2026-12-01T08:41:32Z"
+  "synced_at": "2026-12-01T11:21:44Z"
 }

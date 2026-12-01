@@ -1,16 +1,16 @@
 {
   "id": "burp-suite-testing",
   "origin": "upstream",
-  "source_id": "claude-code-templates",
-  "source": "davila7/claude-code-templates",
-  "source_path": "cli-tool/components/skills/security/burp-suite-testing/SKILL.md",
-  "source_commit": "c7f288da88abab61042c9f583fb232f039dca877",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/c7f288da88abab61042c9f583fb232f039dca877/cli-tool/components/skills/security/burp-suite-testing",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/burp-suite-testing/SKILL.md",
+  "source_commit": "dcf0f610a4f4dbba623a580df45b4373b7d14e71",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/burp-suite-testing",
   "license": "MIT",
-  "attribution": "davila7",
-  "tier": "community",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
   "upstream_name": "burp-suite-testing",
-  "digest": "13dbf9fb1ed232f35909b808fcb21f6bdaa1aa9bdbf183fec91c6c2a7641cc04",
+  "digest": "c3c4e3effd62db94f575d49817612b61b0a053b2adde1b20c6bd9843d562c63d",
   "support_files": [],
-  "synced_at": "2026-12-01T08:40:26Z"
+  "synced_at": "2026-12-01T11:21:44Z"
 }

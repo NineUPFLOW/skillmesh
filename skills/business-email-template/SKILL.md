@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/business-email-template/SKILL.md
-  source_commit: 4223c6e5b549aa7a424d3859bdfd65d26e026b31
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/business-email-template"
+  source_commit: dcf0f610a4f4dbba623a580df45b4373b7d14e71
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/business-email-template"
   upstream_name: business-email-template
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-01T08:40:22Z"
+  synced_at: "2026-12-01T11:21:40Z"
   upstream_category: business
   upstream_tags: sme, email, templates, spf, dkim, dmarc, deliverability, spam, accessibility, plain-text, mjml, csv
 ---

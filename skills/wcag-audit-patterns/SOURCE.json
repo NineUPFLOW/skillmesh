@@ -1,18 +1,16 @@
 {
   "id": "wcag-audit-patterns",
   "origin": "upstream",
-  "source_id": "wshobson",
-  "source": "wshobson/agents",
-  "source_path": "plugins/accessibility-compliance/skills/wcag-audit-patterns/SKILL.md",
-  "source_commit": "c96b5f6552dba32e4492307493ee613581430715",
-  "source_url": "https://github.com/wshobson/agents/tree/c96b5f6552dba32e4492307493ee613581430715/plugins/accessibility-compliance/skills/wcag-audit-patterns",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/wcag-audit-patterns/SKILL.md",
+  "source_commit": "dcf0f610a4f4dbba623a580df45b4373b7d14e71",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/wcag-audit-patterns",
   "license": "MIT",
-  "attribution": "wshobson",
-  "tier": "core",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
   "upstream_name": "wcag-audit-patterns",
-  "digest": "5cecec0727e8cf689aaa4eb2f98fc4563e6f16e730127a2949eebd5c89ed2a5d",
-  "support_files": [
-    "references/details.md"
-  ],
-  "synced_at": "2026-12-01T08:41:39Z"
+  "digest": "a97d7e234cb3baf8392994298efe730b71012db5e2bc1bb37d3e19e36dd8d4e2",
+  "support_files": [],
+  "synced_at": "2026-12-01T11:21:44Z"
 }

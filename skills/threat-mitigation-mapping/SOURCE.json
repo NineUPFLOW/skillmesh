@@ -1,18 +1,16 @@
 {
   "id": "threat-mitigation-mapping",
   "origin": "upstream",
-  "source_id": "wshobson",
-  "source": "wshobson/agents",
-  "source_path": "plugins/security-scanning/skills/threat-mitigation-mapping/SKILL.md",
-  "source_commit": "c96b5f6552dba32e4492307493ee613581430715",
-  "source_url": "https://github.com/wshobson/agents/tree/c96b5f6552dba32e4492307493ee613581430715/plugins/security-scanning/skills/threat-mitigation-mapping",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/threat-mitigation-mapping/SKILL.md",
+  "source_commit": "dcf0f610a4f4dbba623a580df45b4373b7d14e71",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/threat-mitigation-mapping",
   "license": "MIT",
-  "attribution": "wshobson",
-  "tier": "core",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
   "upstream_name": "threat-mitigation-mapping",
-  "digest": "215ecc3484158cbf7a94e50ded61272ec46ff858496c88d275a41f425b1e18be",
-  "support_files": [
-    "references/details.md"
-  ],
-  "synced_at": "2026-12-01T08:41:38Z"
+  "digest": "4127c601ca9e0054c490714971b2d4d44298eed0c0771d0ae871e53d6a4f4081",
+  "support_files": [],
+  "synced_at": "2026-12-01T11:21:44Z"
 }

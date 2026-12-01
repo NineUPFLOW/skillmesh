@@ -1,16 +1,16 @@
 {
   "id": "tanstack-query-expert",
   "origin": "upstream",
-  "source_id": "claude-code-templates",
-  "source": "davila7/claude-code-templates",
-  "source_path": "cli-tool/components/skills/web-development/tanstack-query-expert/SKILL.md",
-  "source_commit": "c7f288da88abab61042c9f583fb232f039dca877",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/c7f288da88abab61042c9f583fb232f039dca877/cli-tool/components/skills/web-development/tanstack-query-expert",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/tanstack-query-expert/SKILL.md",
+  "source_commit": "dcf0f610a4f4dbba623a580df45b4373b7d14e71",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/tanstack-query-expert",
   "license": "MIT",
-  "attribution": "davila7",
-  "tier": "community",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
   "upstream_name": "tanstack-query-expert",
-  "digest": "a4e3fa63aaf380f296b157596bffceace33f14690754de5aaba5368974267f4a",
+  "digest": "c8b329791ac9c57583726a9409ea72f8aaf6a295383f43fb069a8bc99f2edcaa",
   "support_files": [],
-  "synced_at": "2026-12-01T08:41:37Z"
+  "synced_at": "2026-12-01T11:21:44Z"
 }

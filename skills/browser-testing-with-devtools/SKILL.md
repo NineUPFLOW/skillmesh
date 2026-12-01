@@ -10,13 +10,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/browser-testing-with-devtools/SKILL.md
-  source_commit: 4223c6e5b549aa7a424d3859bdfd65d26e026b31
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/browser-testing-with-devtools"
+  source_commit: dcf0f610a4f4dbba623a580df45b4373b7d14e71
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/browser-testing-with-devtools"
   upstream_name: browser-testing-with-devtools
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-01T08:40:22Z"
+  synced_at: "2026-12-01T11:21:40Z"
   upstream_category: testing
   upstream_tags: browser-testing, chrome-devtools, mcp, frontend, performance
 ---

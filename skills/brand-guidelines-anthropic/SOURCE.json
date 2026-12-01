@@ -1,16 +1,16 @@
 {
   "id": "brand-guidelines-anthropic",
   "origin": "upstream",
-  "source_id": "claude-code-templates",
-  "source": "davila7/claude-code-templates",
-  "source_path": "cli-tool/components/skills/business-marketing/brand-guidelines-anthropic/SKILL.md",
-  "source_commit": "c7f288da88abab61042c9f583fb232f039dca877",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/c7f288da88abab61042c9f583fb232f039dca877/cli-tool/components/skills/business-marketing/brand-guidelines-anthropic",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/brand-guidelines-anthropic/SKILL.md",
+  "source_commit": "dcf0f610a4f4dbba623a580df45b4373b7d14e71",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/brand-guidelines-anthropic",
   "license": "MIT",
-  "attribution": "davila7",
-  "tier": "community",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
   "upstream_name": "brand-guidelines-anthropic",
-  "digest": "a27dfdec7a09a5469ead41b8196c636959b80eda4fd1eb7b22e7722e4a8936a3",
+  "digest": "2de30b2431eb52b1b3a60f6ffd5096ba128af11623f6e6ffefc9e177dba3234b",
   "support_files": [],
-  "synced_at": "2026-12-01T08:40:26Z"
+  "synced_at": "2026-12-01T11:21:44Z"
 }

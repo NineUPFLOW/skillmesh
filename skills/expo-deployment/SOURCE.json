@@ -1,16 +1,16 @@
 {
   "id": "expo-deployment",
   "origin": "upstream",
-  "source_id": "claude-code-templates",
-  "source": "davila7/claude-code-templates",
-  "source_path": "cli-tool/components/skills/web-development/expo-deployment/SKILL.md",
-  "source_commit": "c7f288da88abab61042c9f583fb232f039dca877",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/c7f288da88abab61042c9f583fb232f039dca877/cli-tool/components/skills/web-development/expo-deployment",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/expo-deployment/SKILL.md",
+  "source_commit": "dcf0f610a4f4dbba623a580df45b4373b7d14e71",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/expo-deployment",
   "license": "MIT",
-  "attribution": "davila7",
-  "tier": "community",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
   "upstream_name": "expo-deployment",
-  "digest": "e00651f9c97cd5cde2ede3129d26f70c43fb6b0245a938ef32ef8944e0fd5e2c",
+  "digest": "f979cfbc873dc7a355c6a88d1d8331c60d1ac65c78e24e10a7b344c7e02290c5",
   "support_files": [],
-  "synced_at": "2026-12-01T08:40:32Z"
+  "synced_at": "2026-12-01T11:21:44Z"
 }

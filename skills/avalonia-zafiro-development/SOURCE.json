@@ -1,16 +1,16 @@
 {
   "id": "avalonia-zafiro-development",
   "origin": "upstream",
-  "source_id": "claude-code-templates",
-  "source": "davila7/claude-code-templates",
-  "source_path": "cli-tool/components/skills/development/avalonia-zafiro-development/SKILL.md",
-  "source_commit": "c7f288da88abab61042c9f583fb232f039dca877",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/c7f288da88abab61042c9f583fb232f039dca877/cli-tool/components/skills/development/avalonia-zafiro-development",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/avalonia-zafiro-development/SKILL.md",
+  "source_commit": "dcf0f610a4f4dbba623a580df45b4373b7d14e71",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/avalonia-zafiro-development",
   "license": "MIT",
-  "attribution": "davila7",
-  "tier": "community",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
   "upstream_name": "avalonia-zafiro-development",
-  "digest": "034a689b8fa3a0ddbeb147b841f04294298286c5005182bb2645f6c849a7c8f0",
+  "digest": "a55021a4b54d5a0d004f3f55180fbfd81f350f7b9aa177f8f10364b9571dc6d2",
   "support_files": [],
-  "synced_at": "2026-12-01T08:40:24Z"
+  "synced_at": "2026-12-01T11:21:44Z"
 }

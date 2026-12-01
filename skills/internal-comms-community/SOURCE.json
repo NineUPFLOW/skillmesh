@@ -1,16 +1,16 @@
 {
   "id": "internal-comms-community",
   "origin": "upstream",
-  "source_id": "claude-code-templates",
-  "source": "davila7/claude-code-templates",
-  "source_path": "cli-tool/components/skills/enterprise-communication/internal-comms-community/SKILL.md",
-  "source_commit": "c7f288da88abab61042c9f583fb232f039dca877",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/c7f288da88abab61042c9f583fb232f039dca877/cli-tool/components/skills/enterprise-communication/internal-comms-community",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/internal-comms-community/SKILL.md",
+  "source_commit": "dcf0f610a4f4dbba623a580df45b4373b7d14e71",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/internal-comms-community",
   "license": "MIT",
-  "attribution": "davila7",
-  "tier": "community",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
   "upstream_name": "internal-comms-community",
-  "digest": "b14f2294efc6660632b14abd698b9a0e6dfe6e3f1b89aa39ba8acd3c4e4a0beb",
+  "digest": "3e602855c46755c6c7e6606fd7884f3512cd69c73a08bfb622e0ce8716a0db16",
   "support_files": [],
-  "synced_at": "2026-12-01T08:41:21Z"
+  "synced_at": "2026-12-01T11:21:44Z"
 }

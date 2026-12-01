@@ -1,16 +1,16 @@
 {
   "id": "performance-profiling",
   "origin": "upstream",
-  "source_id": "claude-code-templates",
-  "source": "davila7/claude-code-templates",
-  "source_path": "cli-tool/components/skills/development/performance-profiling/SKILL.md",
-  "source_commit": "c7f288da88abab61042c9f583fb232f039dca877",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/c7f288da88abab61042c9f583fb232f039dca877/cli-tool/components/skills/development/performance-profiling",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/performance-profiling/SKILL.md",
+  "source_commit": "dcf0f610a4f4dbba623a580df45b4373b7d14e71",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/performance-profiling",
   "license": "MIT",
-  "attribution": "davila7",
-  "tier": "community",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
   "upstream_name": "performance-profiling",
-  "digest": "a5537d11f4c4349a9d09a38ee2bd7a3be25587aa8a5051bd3f7d2864b8dfac0c",
+  "digest": "7081ace694e753a48b055de6a246675e6d81669c81ef97ba3a2f057bd3e05249",
   "support_files": [],
-  "synced_at": "2026-12-01T08:41:27Z"
+  "synced_at": "2026-12-01T11:21:44Z"
 }

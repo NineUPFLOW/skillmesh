@@ -1,25 +1,16 @@
 {
   "id": "skill-creator",
   "origin": "upstream",
-  "source_id": "openhands",
-  "source": "OpenHands/extensions",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
   "source_path": "skills/skill-creator/SKILL.md",
-  "source_commit": "8a97e9b908611c9f79ff150ff5ff7a3951602908",
-  "source_url": "https://github.com/OpenHands/extensions/tree/8a97e9b908611c9f79ff150ff5ff7a3951602908/skills/skill-creator",
+  "source_commit": "dcf0f610a4f4dbba623a580df45b4373b7d14e71",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/skill-creator",
   "license": "MIT",
-  "attribution": "OpenHands",
-  "tier": "core",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
   "upstream_name": "skill-creator",
-  "digest": "16f0682c3d11077af51af165f2faf01693e203588d287de6b1ea5533295ccd91",
-  "support_files": [
-    ".plugin/plugin.json",
-    "LICENSE.txt",
-    "README.md",
-    "references/output-patterns.md",
-    "references/windows.md",
-    "references/workflows.md",
-    "scripts/init_skill.py",
-    "scripts/quick_validate.py"
-  ],
-  "synced_at": "2026-12-01T08:41:33Z"
+  "digest": "46884bf65d66d91ce416e80968bb572dc3ce0c8958f503e14f5f66b06c9ffa67",
+  "support_files": [],
+  "synced_at": "2026-12-01T11:21:44Z"
 }

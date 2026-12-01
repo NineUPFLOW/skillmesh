@@ -8,13 +8,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/transformers-js/SKILL.md
-  source_commit: 4223c6e5b549aa7a424d3859bdfd65d26e026b31
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/transformers-js"
+  source_commit: dcf0f610a4f4dbba623a580df45b4373b7d14e71
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/transformers-js"
   upstream_name: transformers-js
   upstream_license: Apache-2.0
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-01T08:40:22Z"
+  synced_at: "2026-12-01T11:21:40Z"
 ---
 
 # Transformers.js - Machine Learning for JavaScript

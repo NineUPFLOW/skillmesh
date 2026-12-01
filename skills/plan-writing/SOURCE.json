@@ -1,16 +1,16 @@
 {
   "id": "plan-writing",
   "origin": "upstream",
-  "source_id": "claude-code-templates",
-  "source": "davila7/claude-code-templates",
-  "source_path": "cli-tool/components/skills/productivity/plan-writing/SKILL.md",
-  "source_commit": "c7f288da88abab61042c9f583fb232f039dca877",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/c7f288da88abab61042c9f583fb232f039dca877/cli-tool/components/skills/productivity/plan-writing",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/plan-writing/SKILL.md",
+  "source_commit": "dcf0f610a4f4dbba623a580df45b4373b7d14e71",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/plan-writing",
   "license": "MIT",
-  "attribution": "davila7",
-  "tier": "community",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
   "upstream_name": "plan-writing",
-  "digest": "9763d7a755296a21c20c5ac3ebe973a7a7ef48cfc90c272aa8541129ca0a3c57",
+  "digest": "9c35ffef8d157cfc6c857620f6b76469ce275b34cf05535d7a250a718f4e9b0f",
   "support_files": [],
-  "synced_at": "2026-12-01T08:41:27Z"
+  "synced_at": "2026-12-01T11:21:44Z"
 }

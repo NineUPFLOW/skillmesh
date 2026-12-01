@@ -4,13 +4,13 @@
   "source_id": "agentic-awesome-skills",
   "source": "sickn33/agentic-awesome-skills",
   "source_path": "skills/hugging-face-evaluation/SKILL.md",
-  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/hugging-face-evaluation",
+  "source_commit": "dcf0f610a4f4dbba623a580df45b4373b7d14e71",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/hugging-face-evaluation",
   "license": "MIT",
   "attribution": "sickn33 / AAS contributors",
   "tier": "bulk",
   "upstream_name": "hugging-face-evaluation",
-  "digest": "b17dfd3c87cd692b390a12a0a1306f430267f6d42971510a63aea3b9914ae3fa",
+  "digest": "52620ba13a16a158516d2dbbfef737b2b0219d2a1aad725dd643ccd02f1cafff",
   "support_files": [],
-  "synced_at": "2026-12-01T08:41:21Z"
+  "synced_at": "2026-12-01T11:21:44Z"
 }

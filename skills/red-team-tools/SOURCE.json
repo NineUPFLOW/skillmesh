@@ -1,16 +1,16 @@
 {
   "id": "red-team-tools",
   "origin": "upstream",
-  "source_id": "claude-code-templates",
-  "source": "davila7/claude-code-templates",
-  "source_path": "cli-tool/components/skills/security/red-team-tools/SKILL.md",
-  "source_commit": "c7f288da88abab61042c9f583fb232f039dca877",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/c7f288da88abab61042c9f583fb232f039dca877/cli-tool/components/skills/security/red-team-tools",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/red-team-tools/SKILL.md",
+  "source_commit": "dcf0f610a4f4dbba623a580df45b4373b7d14e71",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/red-team-tools",
   "license": "MIT",
-  "attribution": "davila7",
-  "tier": "community",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
   "upstream_name": "red-team-tools",
-  "digest": "359083e179851a197f8559e1431580fa395c84b4ec6ffc62d14c3966bb372eb4",
+  "digest": "9bc525fde4a800dadfd0995f20a3c5107ecf66fbf171e9bfcda6e88ab2c3cb03",
   "support_files": [],
-  "synced_at": "2026-12-01T08:41:31Z"
+  "synced_at": "2026-12-01T11:21:44Z"
 }

@@ -1,25 +1,55 @@
 ---
 name: web3-testing
-description: Test smart contracts comprehensively using Hardhat and Foundry with unit tests, integration tests, and mainnet forking. Use when testing Solidity contracts, setting up blockchain test suites, or validating DeFi protocols.
+description: Master comprehensive testing strategies for smart contracts using Hardhat, Foundry, and advanced testing patterns.
 license: MIT
+risk: critical
+date_added: 2026-02-27
 metadata:
   origin: upstream
-  source: wshobson/agents
-  source_path: plugins/blockchain-web3/skills/web3-testing/SKILL.md
-  source_commit: c96b5f6552dba32e4492307493ee613581430715
-  source_url: "https://github.com/wshobson/agents/tree/c96b5f6552dba32e4492307493ee613581430715/plugins/blockchain-web3/skills/web3-testing"
+  source: sickn33/agentic-awesome-skills
+  source_path: skills/web3-testing/SKILL.md
+  source_commit: dcf0f610a4f4dbba623a580df45b4373b7d14e71
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/web3-testing"
   upstream_name: web3-testing
   upstream_license: MIT
-  attribution: wshobson
-  tier: core
-  synced_at: "2026-12-01T08:36:17Z"
+  attribution: sickn33 / AAS contributors
+  tier: bulk
+  synced_at: "2026-12-01T11:21:40Z"
 ---
+
+## Supporting material availability
+
+This catalog copy contains the inline guidance below, but does not include the following supporting paths. They are external prerequisites, not bundled files:
+
+- `<support-root>/references/hardhat-setup.md`
+- `<support-root>/references/foundry-setup.md`
+- `<support-root>/references/test-patterns.md`
+- `<support-root>/references/mainnet-forking.md`
+- `<support-root>/references/contract-verification.md`
+- `<support-root>/assets/hardhat-config.js`
+- `<support-root>/assets/test-suite.js`
+- `<support-root>/assets/foundry.toml`
+- `<support-root>/scripts/test-contract.sh`
+
+Ask for the original supporting material or an existing installation before using a step that depends on these paths; this catalog does not identify a verified download source for them. Resolve each path relative to that installation, inspect its contents, and verify any applicable license and execution prerequisites. Do not run a command or claim a referenced procedure was followed until its required file exists. Do not fabricate the missing scripts or treat an unrelated file with the same name as equivalent. Independent steps fully documented here can proceed within the user’s authorized scope; report any dependent step as unavailable.
+
 
 # Web3 Smart Contract Testing
 
 Master comprehensive testing strategies for smart contracts using Hardhat, Foundry, and advanced testing patterns.
 
-## When to Use This Skill
+## Do not use this skill when
+
+- The task is unrelated to web3 smart contract testing
+- You need a different domain or tool outside this scope
+
+## Instructions
+
+- Clarify goals, constraints, and required inputs.
+- Apply relevant best practices and validate outcomes.
+- Provide actionable steps and verification.
+
+## Use this skill when
 
 - Writing unit tests for smart contracts
 - Setting up integration test suites
@@ -30,6 +60,8 @@ Master comprehensive testing strategies for smart contracts using Hardhat, Found
 - Verifying contracts on Etherscan
 
 ## Hardhat Testing Setup
+
+The CommonJS snippets illustrate a legacy Hardhat 2 / ethers 5 toolchain. Pin compatible reviewed versions from the project lockfile; do not combine them with Hardhat 3 / ethers 6 without migration. Contract fixtures and interfaces are project-specific prerequisites, not bundled deployable code. Use local development chains and disposable keys only. Forked state is local; never broadcast or deploy on a funded network as a testing shortcut. Remote source verification is a separate publication action.
 
 ```javascript
 // hardhat.config.js
@@ -55,10 +87,6 @@ module.exports = {
         blockNumber: 15000000,
       },
     },
-    goerli: {
-      url: process.env.GOERLI_RPC_URL,
-      accounts: [process.env.PRIVATE_KEY],
-    },
   },
   gasReporter: {
     enabled: true,
@@ -75,7 +103,7 @@ module.exports = {
 
 ```javascript
 const { expect } = require("chai");
-const { ethers } = require("hardhat");
+const { ethers, network } = require("hardhat");
 const {
   loadFixture,
   time,
@@ -117,7 +145,7 @@ describe("Token Contract", function () {
     });
 
     it("Should fail if sender doesn't have enough tokens", async function () {
-      const { token, addr1 } = await loadFixture(deployTokenFixture);
+      const { token, owner, addr1 } = await loadFixture(deployTokenFixture);
       const initialBalance = await token.balanceOf(addr1.address);
 
       await expect(
@@ -147,7 +175,7 @@ describe("Token Contract", function () {
 
   describe("Gas optimization", function () {
     it("Should use gas efficiently", async function () {
-      const { token } = await loadFixture(deployTokenFixture);
+      const { token, addr1 } = await loadFixture(deployTokenFixture);
 
       const tx = await token.transfer(addr1.address, 100);
       const receipt = await tx.wait();
@@ -166,6 +194,10 @@ pragma solidity ^0.8.0;
 
 import "forge-std/Test.sol";
 import "../src/Token.sol";
+
+interface IERC20MetadataForTest {
+    function symbol() external view returns (string memory);
+}
 
 contract TokenTest is Test {
     Token token;
@@ -190,7 +222,8 @@ contract TokenTest is Test {
         assertEq(token.balanceOf(owner), token.totalSupply() - 100);
     }
 
-    function testFailTransferInsufficientBalance() public {
+    function testTransferInsufficientBalance() public {
+        vm.expectRevert(); // Prefer the exact expected error from the tested contract.
         vm.prank(user1);
         token.transfer(user2, 100); // Should fail
     }
@@ -225,11 +258,11 @@ contract TokenTest is Test {
 
     // Mainnet fork test
     function testForkMainnet() public {
-        vm.createSelectFork("https://eth-mainnet.alchemyapi.io/v2/...");
+        vm.createSelectFork(vm.envString("MAINNET_RPC_URL"), 15000000);
 
         // Interact with mainnet contracts
         address dai = 0x6B175474E89094C44Da98b954EedeAC495271d0F;
-        assertEq(IERC20(dai).symbol(), "DAI");
+        assertEq(IERC20MetadataForTest(dai).symbol(), "DAI");
     }
 }
 ```
@@ -317,6 +350,93 @@ it("Should impersonate whale account", async function () {
 });
 ```
 
-## Additional patterns and templates
+## Gas Optimization Testing
 
-More detailed templates and worked examples live in `references/details.md`. Read that file for the full pattern library.
+```javascript
+const { expect } = require("chai");
+
+describe("Gas Optimization", function () {
+  it("Compare gas usage between implementations", async function () {
+    const Implementation1 =
+      await ethers.getContractFactory("OptimizedContract");
+    const Implementation2 = await ethers.getContractFactory(
+      "UnoptimizedContract",
+    );
+
+    const contract1 = await Implementation1.deploy();
+    const contract2 = await Implementation2.deploy();
+
+    const tx1 = await contract1.doSomething();
+    const receipt1 = await tx1.wait();
+
+    const tx2 = await contract2.doSomething();
+    const receipt2 = await tx2.wait();
+
+    console.log("Optimized gas:", receipt1.gasUsed.toString());
+    console.log("Unoptimized gas:", receipt2.gasUsed.toString());
+
+    expect(receipt1.gasUsed).to.be.lessThan(receipt2.gasUsed);
+  });
+});
+```
+
+## Coverage Reporting
+
+```bash
+# Generate coverage report
+npx hardhat coverage
+
+# Output shows:
+# File                | % Stmts | % Branch | % Funcs | % Lines |
+# -------------------|---------|----------|---------|---------|
+# contracts/Token.sol |   100   |   90     |   100   |   95    |
+```
+
+## Contract Verification
+
+```javascript
+// Verify on Etherscan
+await hre.run("verify:verify", {
+  address: contractAddress,
+  constructorArguments: [arg1, arg2],
+});
+```
+
+```bash
+# Or via CLI
+npx hardhat verify --network mainnet CONTRACT_ADDRESS "Constructor arg1" "arg2"
+```
+
+## CI/CD Integration
+
+Use the repository's supported Node version and reviewed, commit-pinned Actions. Install from a committed lockfile, compile, run local-chain tests and collect coverage. Keep RPC credentials in the platform secret store; do not expose secrets to untrusted fork jobs. External coverage upload is optional and needs authorization for any source or coverage data disclosed. A green coverage percentage alone is not a security audit.
+
+## Resources
+
+- **references/hardhat-setup.md**: Hardhat configuration guide
+- **references/foundry-setup.md**: Foundry testing framework
+- **references/test-patterns.md**: Testing best practices
+- **references/mainnet-forking.md**: Fork testing strategies
+- **references/contract-verification.md**: Etherscan verification
+- **assets/hardhat-config.js**: Complete Hardhat configuration
+- **assets/test-suite.js**: Comprehensive test examples
+- **assets/foundry.toml**: Foundry configuration
+- **scripts/test-contract.sh**: Automated testing script
+
+## Best Practices
+
+1. **Test Coverage**: Aim for >90% coverage
+2. **Edge Cases**: Test boundary conditions
+3. **Gas Limits**: Verify functions don't hit block gas limit
+4. **Reentrancy**: Test for reentrancy vulnerabilities
+5. **Access Control**: Test unauthorized access attempts
+6. **Events**: Verify event emissions
+7. **Fixtures**: Use fixtures to avoid code duplication
+8. **Mainnet Fork**: Test with real contracts
+9. **Fuzzing**: Use property-based testing
+10. **CI/CD**: Automate testing on every commit
+
+## Limitations
+- Use this skill only when the task clearly matches the scope described above.
+- Do not treat the output as a substitute for environment-specific validation, testing, or expert review.
+- Stop and ask for clarification if required inputs, permissions, safety boundaries, or success criteria are missing.

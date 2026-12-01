@@ -1,18 +1,16 @@
 {
   "id": "javascript-testing-patterns",
   "origin": "upstream",
-  "source_id": "wshobson",
-  "source": "wshobson/agents",
-  "source_path": "plugins/javascript-typescript/skills/javascript-testing-patterns/SKILL.md",
-  "source_commit": "c96b5f6552dba32e4492307493ee613581430715",
-  "source_url": "https://github.com/wshobson/agents/tree/c96b5f6552dba32e4492307493ee613581430715/plugins/javascript-typescript/skills/javascript-testing-patterns",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/javascript-testing-patterns/SKILL.md",
+  "source_commit": "dcf0f610a4f4dbba623a580df45b4373b7d14e71",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/javascript-testing-patterns",
   "license": "MIT",
-  "attribution": "wshobson",
-  "tier": "core",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
   "upstream_name": "javascript-testing-patterns",
-  "digest": "2e07f806b3b11b88f571c9df214e5847dd47a86fdf8416fef5be9538b0cfcbd9",
-  "support_files": [
-    "references/advanced-testing-patterns.md"
-  ],
-  "synced_at": "2026-12-01T08:41:22Z"
+  "digest": "8570388634a4023a04da4dc632cbdfa904ee469e1bb05260a8546f1f927f5e20",
+  "support_files": [],
+  "synced_at": "2026-12-01T11:21:44Z"
 }

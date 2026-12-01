@@ -1,18 +1,16 @@
 {
   "id": "debugging-strategies",
   "origin": "upstream",
-  "source_id": "wshobson",
-  "source": "wshobson/agents",
-  "source_path": "plugins/developer-essentials/skills/debugging-strategies/SKILL.md",
-  "source_commit": "c96b5f6552dba32e4492307493ee613581430715",
-  "source_url": "https://github.com/wshobson/agents/tree/c96b5f6552dba32e4492307493ee613581430715/plugins/developer-essentials/skills/debugging-strategies",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/debugging-strategies/SKILL.md",
+  "source_commit": "dcf0f610a4f4dbba623a580df45b4373b7d14e71",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/debugging-strategies",
   "license": "MIT",
-  "attribution": "wshobson",
-  "tier": "core",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
   "upstream_name": "debugging-strategies",
-  "digest": "a7aa831ec46929c1512adfffa9f3d30685a8d0d6a6a2a410b2a21594876fc4e6",
-  "support_files": [
-    "references/tools-and-techniques.md"
-  ],
-  "synced_at": "2026-12-01T08:40:30Z"
+  "digest": "4a5ae4cf32e3be29490216a8c68653f2b2dea10c2ef084fcba40ee54191f95be",
+  "support_files": [],
+  "synced_at": "2026-12-01T11:21:44Z"
 }

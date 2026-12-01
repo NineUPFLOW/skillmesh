@@ -1,16 +1,16 @@
 {
   "id": "data-engineer",
   "origin": "upstream",
-  "source_id": "claude-code-templates",
-  "source": "davila7/claude-code-templates",
-  "source_path": "cli-tool/components/skills/ai-research/data-engineer/SKILL.md",
-  "source_commit": "c7f288da88abab61042c9f583fb232f039dca877",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/c7f288da88abab61042c9f583fb232f039dca877/cli-tool/components/skills/ai-research/data-engineer",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/data-engineer/SKILL.md",
+  "source_commit": "dcf0f610a4f4dbba623a580df45b4373b7d14e71",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/data-engineer",
   "license": "MIT",
-  "attribution": "davila7",
-  "tier": "community",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
   "upstream_name": "data-engineer",
-  "digest": "13e0dfde469d60b000c51ad0b393dfb6e76802425cf337894ae90668602645e6",
+  "digest": "8ba12f21df15cc4907d4e69503eba7d5bc0522e7037ed6813bb75f534aa38363",
   "support_files": [],
-  "synced_at": "2026-12-01T08:40:30Z"
+  "synced_at": "2026-12-01T11:21:44Z"
 }

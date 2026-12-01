@@ -2,85 +2,78 @@
 name: attack-tree-construction
 description: Build comprehensive attack trees to visualize threat paths. Use when mapping attack scenarios, identifying defense gaps, or communicating security risks to stakeholders.
 license: MIT
+risk: offensive
+date_added: 2026-02-27
 metadata:
   origin: upstream
-  source: wshobson/agents
-  source_path: plugins/security-scanning/skills/attack-tree-construction/SKILL.md
-  source_commit: c96b5f6552dba32e4492307493ee613581430715
-  source_url: "https://github.com/wshobson/agents/tree/c96b5f6552dba32e4492307493ee613581430715/plugins/security-scanning/skills/attack-tree-construction"
+  source: sickn33/agentic-awesome-skills
+  source_path: skills/attack-tree-construction/SKILL.md
+  source_commit: dcf0f610a4f4dbba623a580df45b4373b7d14e71
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/attack-tree-construction"
   upstream_name: attack-tree-construction
   upstream_license: MIT
-  attribution: wshobson
-  tier: core
-  synced_at: "2026-12-01T08:36:18Z"
+  attribution: sickn33 / AAS contributors
+  tier: bulk
+  synced_at: "2026-12-01T11:21:40Z"
 ---
+
+> **⚠️ AUTHORIZED USE ONLY**
+> This skill is for educational purposes or authorized security assessments only.
+> You must have explicit, written permission from the system owner before using this tool.
+> Misuse of this tool is illegal and strictly prohibited.
+
+> **Mandatory confirmation gate**
+> Before running any command that probes, exploits, changes, persists on, extracts data from, or attempts credential access against a target:
+> 1. Ask the user to state the exact target URL, IP, account, or resource.
+> 2. Ask the user to confirm written authorization and the permitted scope.
+> 3. Show the exact command(s) and explain their expected effect.
+> 4. Wait for explicit confirmation in the current conversation.
+>
+> Without that confirmation, remain read-only and provide defensive guidance only. Prefer a sandbox, disposable VM, or controlled lab.
+
+> AUTHORIZED USE ONLY: Use this skill only for authorized security assessments, defensive validation, or controlled educational environments.
 
 # Attack Tree Construction
 
 Systematic attack path visualization and analysis.
 
-## When to Use This Skill
+## Use this skill when
 
 - Visualizing complex attack scenarios
 - Identifying defense gaps and priorities
 - Communicating risks to stakeholders
-- Planning defensive investments
-- Penetration test planning
-- Security architecture review
+- Planning defensive investments or test scopes
 
-## Core Concepts
+## Do not use this skill when
 
-### 1. Attack Tree Structure
+- You lack authorization or a defined scope to model the system
+- The task is a general risk review without attack-path modeling
+- The request is unrelated to security assessment or design
 
-```
-                    [Root Goal]
-                         |
-            ┌────────────┴────────────┐
-            │                         │
-       [Sub-goal 1]              [Sub-goal 2]
-       (OR node)                 (AND node)
-            │                         │
-      ┌─────┴─────┐             ┌─────┴─────┐
-      │           │             │           │
-   [Attack]   [Attack]      [Attack]   [Attack]
-    (leaf)     (leaf)        (leaf)     (leaf)
-```
+## Instructions
 
-### 2. Node Types
+- Confirm scope, assets, and the attacker goal for the root node.
+- Decompose into sub-goals with AND/OR structure.
+- Annotate leaves with cost, skill, time, and detectability.
+- Map mitigations per branch and prioritize high-impact paths.
+- If detailed templates are required, open `resources/implementation-playbook.md`.
 
-| Type     | Symbol    | Description             |
-| -------- | --------- | ----------------------- |
-| **OR**   | Oval      | Any child achieves goal |
-| **AND**  | Rectangle | All children required   |
-| **Leaf** | Box       | Atomic attack step      |
+## Safety
 
-### 3. Attack Attributes
+- Share attack trees only with authorized stakeholders.
+- Avoid including sensitive exploit details unless required.
 
-| Attribute     | Description             | Values             |
-| ------------- | ----------------------- | ------------------ |
-| **Cost**      | Resources needed        | $, $$, $$$         |
-| **Time**      | Duration to execute     | Hours, Days, Weeks |
-| **Skill**     | Expertise required      | Low, Medium, High  |
-| **Detection** | Likelihood of detection | Low, Medium, High  |
+## Resources
 
-## Templates and detailed worked examples
+- `resources/implementation-playbook.md` for detailed patterns, templates, and examples.
 
-Full template library lives in `references/details.md`. Read that file when you need concrete templates for this skill.
+## Limitations
+- Use this skill only when the task clearly matches the scope described above.
+- Do not treat the output as a substitute for environment-specific validation, testing, or expert review.
+- Stop and ask for clarification if required inputs, permissions, safety boundaries, or success criteria are missing.
 
-## Best Practices
+## Model validity and metric limits
 
-### Do's
+Validate a finite acyclic tree with unique IDs, nonempty AND/OR nodes and no children on leaves before recursion/export. The builder does not supply full validation, cycle detection or an enumeration cap; path products can grow exponentially. “Easiest” now uses the same max-difficulty convention as node aggregation, and detection uses a stated worst-step ordinal index, not a probability. The cost enum is an ordinal score; summing it does not produce dollars. Shared prerequisites, correlated detection, parallel time and resource reuse require a richer model.
 
-- **Start with clear goals** - Define what attacker wants
-- **Be exhaustive** - Consider all attack vectors
-- **Attribute attacks** - Cost, skill, and detection
-- **Update regularly** - New threats emerge
-- **Validate with experts** - Red team review
-
-### Don'ts
-
-- **Don't oversimplify** - Real attacks are complex
-- **Don't ignore dependencies** - AND nodes matter
-- **Don't forget insider threats** - Not all attackers are external
-- **Don't skip mitigations** - Trees are for defense planning
-- **Don't make it static** - Threat landscape evolves
+Coverage means the fraction of enumerated modeled paths intersecting a supplied blocked-leaf set. A mitigation label is not evidence it fully blocks a leaf or that paths have equal likelihood; do not call the percentage real security coverage. Escape user-supplied diagram labels in the target grammar before rendering; the exporter sketches still assume reviewed safe labels. CVE references need actual affected-version/configuration evidence. No exploit, renderer or attack-tree implementation was executed during review.

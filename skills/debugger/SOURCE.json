@@ -1,16 +1,16 @@
 {
   "id": "debugger",
   "origin": "upstream",
-  "source_id": "claude-code-templates",
-  "source": "davila7/claude-code-templates",
-  "source_path": "cli-tool/components/skills/productivity/debugger/SKILL.md",
-  "source_commit": "c7f288da88abab61042c9f583fb232f039dca877",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/c7f288da88abab61042c9f583fb232f039dca877/cli-tool/components/skills/productivity/debugger",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/debugger/SKILL.md",
+  "source_commit": "dcf0f610a4f4dbba623a580df45b4373b7d14e71",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/debugger",
   "license": "MIT",
-  "attribution": "davila7",
-  "tier": "community",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
   "upstream_name": "debugger",
-  "digest": "cb91e0705ca66679b770eb65dfefe6c47e05282181c71d768e40f8f28909c548",
+  "digest": "00dd57b5080a0f147ebfd34e3bd944e645a2e6b6af786ea3ce2f72b8d8262be6",
   "support_files": [],
-  "synced_at": "2026-12-01T08:40:30Z"
+  "synced_at": "2026-12-01T11:21:44Z"
 }

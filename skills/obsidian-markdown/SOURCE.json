@@ -1,16 +1,16 @@
 {
   "id": "obsidian-markdown",
   "origin": "upstream",
-  "source_id": "claude-code-templates",
-  "source": "davila7/claude-code-templates",
-  "source_path": "cli-tool/components/skills/document-processing/obsidian-markdown/SKILL.md",
-  "source_commit": "c7f288da88abab61042c9f583fb232f039dca877",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/c7f288da88abab61042c9f583fb232f039dca877/cli-tool/components/skills/document-processing/obsidian-markdown",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/obsidian-markdown/SKILL.md",
+  "source_commit": "dcf0f610a4f4dbba623a580df45b4373b7d14e71",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/obsidian-markdown",
   "license": "MIT",
-  "attribution": "davila7",
-  "tier": "community",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
   "upstream_name": "obsidian-markdown",
-  "digest": "31aa33fe32a7820ace0e6c251b7fcec7a457ce7f00e9e2ebfa344ffa13662b9a",
+  "digest": "41b2375cdfe98ebf26c7eb18cb4b1b5dde5dd8a02bfcfd1a2306823854c167f8",
   "support_files": [],
-  "synced_at": "2026-12-01T08:41:25Z"
+  "synced_at": "2026-12-01T11:21:44Z"
 }

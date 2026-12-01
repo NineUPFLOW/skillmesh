@@ -5,7 +5,7 @@
 <h1 align="center">skillmesh</h1>
 
 <p align="center">Самообновляемая сеть навыков для ИИ-агентов.<br>
-<sub>навыков — 3,722 · категорий — 34 · источников — 8 · пересобирается каждую ночь</sub></p>
+<sub>навыков — 3,789 · категорий — 34 · источников — 10 · пересобирается каждую ночь</sub></p>
 
 <p align="center">
   <a href="stats.json"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FNineUPFLOW%2Fskillmesh%2Fmain%2Fstats.json&query=%24.skills&label=skills&style=flat-square&color=c6f24e&labelColor=0a0b09" alt="skills"></a>
@@ -29,7 +29,7 @@
 загружает, когда задача совпала. Без SDK, без сервера, без привязки к вендору. Подойдёт
 любому агенту, который умеет читать файлы.
 
-В skillmesh таких навыков 3,722 в 34 категориях из 8
+В skillmesh таких навыков 3,789 в 34 категориях из 10
 репозиториев-источников. У каждого записан коммит, из которого он пришёл, лицензия и
 результат проверки — видно, что именно вы копируете.
 
@@ -68,7 +68,7 @@ Claude Code может забрать весь каталог из этого р
 ```
 
 Codex и другие агенты, которые читают `plugin.json`, могут смотреть на
-`.codex-plugin/plugin.json`. Версия каталога — `1.34.3722`, она растёт вместе с ним.
+`.codex-plugin/plugin.json`. Версия каталога — `1.34.3789`, она растёт вместе с ним.
 
 ## Каталог
 
@@ -81,9 +81,9 @@ Codex и другие агенты, которые читают `plugin.json`, �
 
 | | |
 | --- | --- |
-| **Навыков** | 3,722 |
+| **Навыков** | 3,789 |
 | **Категорий** | 34 |
-| **Источников** | 8 |
+| **Источников** | 10 |
 | **Обновлено** | 2026-12-01 |
 
 **Каждый навык — это ещё и файл.** `index.json` содержит весь каталог, `skills.jsonl` —
@@ -93,18 +93,18 @@ Codex и другие агенты, которые читают `plugin.json`, �
 
 | Навык | Что делает | Категория |
 | --- | --- | --- |
-| [`systematic-debugging`](skills/systematic-debugging/SKILL.md) | Use when encountering any bug, test failure, or unexpected behavior, before proposing fixes | 🧪 Тесты и отладка |
-| [`test-driven-development`](skills/test-driven-development/SKILL.md) | Use when implementing any feature or bugfix, before writing implementation code | 🧪 Тесты и отладка |
-| [`frontend-design`](skills/frontend-design/SKILL.md) | Create distinctive, production-grade frontend interfaces with high design quality. Use this skill when the user asks… | 🖥️ Фронтенд и веб |
-| [`brainstorming`](skills/brainstorming/SKILL.md) | You MUST use this before any creative work - creating features, building components, adding functionality, modifying… | ⚡ Продуктивность |
-| [`code-review`](skills/code-review/SKILL.md) | Review code changes for material correctness, security, compatibility, and maintainability risks, grounded in the… | 🔍 Качество кода |
-| [`mcp-builder`](skills/mcp-builder/SKILL.md) | Guide for creating high-quality MCP (Model Context Protocol) servers that enable LLMs to interact with external… | 🧠 Агенты и оркестрация |
-| [`skill-creator`](skills/skill-creator/SKILL.md) | This skill should be used when the user wants to "add a skill", "create a skill", "make a new skill", "write a new… | ✍️ Промпты и навыки |
-| [`dependency-upgrade`](skills/dependency-upgrade/SKILL.md) | Manage major dependency version upgrades with compatibility analysis, staged rollout, and comprehensive testing. Use… | 🧪 Тесты и отладка |
-| [`async-python-patterns`](skills/async-python-patterns/SKILL.md) | Master Python asyncio, concurrent programming, and async/await patterns for high-performance applications. Use when… | 🔌 API и бэкенд |
 | [`hermes-tweet`](skills/hermes-tweet/SKILL.md) | Install and operate Hermes Tweet, a Hermes Agent plugin for X/Twitter research, timeline reading, tweet analysis, and… | 💬 Соцсети |
 | [`interaction-design`](skills/interaction-design/SKILL.md) | Design and implement microinteractions, motion design, transitions, and user feedback patterns. Use when adding polish… | 🧩 UX/UI-дизайн |
-| [`langchain-architecture`](skills/langchain-architecture/SKILL.md) | Design LLM applications using LangChain 1.x and LangGraph for agents, memory, and tool integration. Use when building… | 🧠 Агенты и оркестрация |
+| [`mobile-ios-design`](skills/mobile-ios-design/SKILL.md) | Master iOS Human Interface Guidelines and SwiftUI patterns for building native iOS apps. Use when designing iOS… | 📱 Мобильная разработка |
+| [`pdf`](skills/pdf/SKILL.md) | Use this skill whenever the user wants to do anything with PDF files. This includes reading or extracting text/tables… | ⚡ Продуктивность |
+| [`python-background-jobs`](skills/python-background-jobs/SKILL.md) | Python background job patterns including task queues, workers, and event-driven architecture. Use when implementing… | 🔌 API и бэкенд |
+| [`python-configuration`](skills/python-configuration/SKILL.md) | Python configuration management via environment variables and typed settings. Use when externalizing config, setting… | 🛡️ Безопасность |
+| [`python-error-handling`](skills/python-error-handling/SKILL.md) | Python error handling patterns including input validation, exception hierarchies, and partial failure handling. Use… | ⚡ Продуктивность |
+| [`python-observability`](skills/python-observability/SKILL.md) | Python observability patterns including structured logging, metrics, and distributed tracing. Use when adding logging,… | ⚙️ LLM-инфраструктура |
+| [`python-resilience`](skills/python-resilience/SKILL.md) | Python resilience patterns including automatic retries, exponential backoff, timeouts, and fault-tolerant decorators.… | ⚡ Продуктивность |
+| [`python-resource-management`](skills/python-resource-management/SKILL.md) | Python resource management with context managers, cleanup patterns, and streaming. Use when managing connections, file… | ⚡ Продуктивность |
+| [`python-type-safety`](skills/python-type-safety/SKILL.md) | Python type safety with type hints, generics, protocols, and strict type checking. Use when adding type annotations,… | ⚡ Продуктивность |
+| [`visual-design-foundations`](skills/visual-design-foundations/SKILL.md) | Apply typography, color theory, spacing systems, and iconography principles to create cohesive visual designs. Use… | 🎨 Брендинг и дизайн |
 
 ## Как каталог остаётся свежим
 
@@ -131,7 +131,7 @@ Codex и другие агенты, которые читают `plugin.json`, �
 оптимизации запросов, даже если вы не знаете их названий.
 
 Ничего не размечено вручную: граф пересчитывается на каждой сборке, поэтому покрывает
-все 3,722 навыков, а не только те, которые кто-то не забыл связать.
+все 3,789 навыков, а не только те, которые кто-то не забыл связать.
 
 <p align="center"><img src="assets/graph.svg" width="100%" alt="Карта категорий: двенадцать самых связанных категорий по кругу, рёбра — вычисленные связи соседства, размер узла — число навыков"></p>
 
@@ -139,14 +139,16 @@ Codex и другие агенты, которые читают `plugin.json`, �
 
 | Источник | Навыков | Лицензия |
 | --- | --- | --- |
-| [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) | `██████████` 2569 | MIT, Apache-2.0 +6 |
-| [davila7/claude-code-templates](https://github.com/davila7/claude-code-templates) | `███░░░░░░░` 833 | MIT, CC-BY-4.0 +1 |
-| [wshobson/agents](https://github.com/wshobson/agents) | `█░░░░░░░░░` 185 | MIT |
-| [OpenHands/extensions](https://github.com/OpenHands/extensions) | `█░░░░░░░░░` 92 | MIT, Apache-2.0 |
-| [anthropics/skills](https://github.com/anthropics/skills) | `█░░░░░░░░░` 15 | Apache-2.0 |
-| [obra/superpowers](https://github.com/obra/superpowers) | `█░░░░░░░░░` 15 | MIT |
-| [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | `█░░░░░░░░░` 7 | MIT |
+| [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) | `██████████` 3036 | MIT, Apache-2.0 +6 |
+| [davila7/claude-code-templates](https://github.com/davila7/claude-code-templates) | `██░░░░░░░░` 522 | MIT, CC-BY-4.0 +1 |
+| [OpenHands/extensions](https://github.com/OpenHands/extensions) | `█░░░░░░░░░` 81 | MIT, Apache-2.0 |
+| [garrytan/gstack](https://github.com/garrytan/gstack) | `█░░░░░░░░░` 68 | MIT |
+| [wshobson/agents](https://github.com/wshobson/agents) | `█░░░░░░░░░` 63 | MIT |
+| [anthropics/skills](https://github.com/anthropics/skills) | `█░░░░░░░░░` 6 | Apache-2.0 |
 | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | `█░░░░░░░░░` 6 | MIT |
+| [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | `█░░░░░░░░░` 5 | MIT |
+| [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) | `█░░░░░░░░░` 1 | MIT |
+| [obra/superpowers](https://github.com/obra/superpowers) | `█░░░░░░░░░` 1 | MIT |
 
 Навык попадает в каталог, только если лицензия разрешает распространение: MIT, MIT-0,
 Apache-2.0, BSD, ISC, CC0 или CC-BY. Копилефт, source-available, проприетарные и
@@ -160,37 +162,37 @@ Apache-2.0, BSD, ISC, CC0 или CC-BY. Копилефт, source-available, пр
 
 | Категория | Навыков | Что здесь лежит |
 | --- | --- | --- |
-| ⚡ [Продуктивность](catalog/productivity.md) | `██████████████` 351 | Заметки, задачи, личная база знаний и системы фокуса. |
-| ☁️ [DevOps и облака](catalog/devops-cloud.md) | `█████████████░` 324 | CI/CD, контейнеры, Kubernetes, Terraform, наблюдаемость и инциденты. |
-| 🧠 [Агенты и оркестрация](catalog/agents-orchestration.md) | `████████████░░` 304 | Мультиагентные системы, делегирование, передача задач, сабагенты, MCP-серверы и рантаймы. |
-| 📈 [Маркетинг и SEO](catalog/marketing-seo.md) | `███████████░░░` 288 | SEO-аудит, контент-стратегия, кампании, аналитика и рост. |
+| ⚡ [Продуктивность](catalog/productivity.md) | `██████████████` 378 | Заметки, задачи, личная база знаний и системы фокуса. |
+| ☁️ [DevOps и облака](catalog/devops-cloud.md) | `████████████░░` 330 | CI/CD, контейнеры, Kubernetes, Terraform, наблюдаемость и инциденты. |
+| 🧠 [Агенты и оркестрация](catalog/agents-orchestration.md) | `███████████░░░` 304 | Мультиагентные системы, делегирование, передача задач, сабагенты, MCP-серверы и рантаймы. |
+| 📈 [Маркетинг и SEO](catalog/marketing-seo.md) | `███████████░░░` 289 | SEO-аудит, контент-стратегия, кампании, аналитика и рост. |
 | 🛡️ [Безопасность](catalog/security.md) | `██████████░░░░` 263 | AppSec, модели угроз, пентест, секреты, цепочка поставок и комплаенс. |
-| 🔌 [API и бэкенд](catalog/apis-backend.md) | `█████████░░░░░` 215 | REST, GraphQL, gRPC, авторизация, очереди, микросервисы и серверная архитектура. |
-| 🗄️ [Данные и базы](catalog/data-databases.md) | `███████░░░░░░░` 167 | SQL, проектирование схем, миграции, аналитика и пайплайны данных. |
-| 🔬 [Исследования и аналитика](catalog/research-analysis.md) | `██████░░░░░░░░` 159 | Обзоры литературы, конкурентный анализ, работа с данными и доказательства. |
-| 🖥️ [Фронтенд и веб](catalog/frontend-web.md) | `██████░░░░░░░░` 158 | React, Vue, Svelte, Next.js, CSS, доступность и производительность в браузере. |
-| ✍️ [Промпты и навыки](catalog/prompt-engineering.md) | `██████░░░░░░░░` 142 | Написание промптов, проектирование навыков, оценка инструкций, работа с контекстом. |
-| ⚙️ [LLM-инфраструктура](catalog/llm-ops.md) | `█████░░░░░░░░░` 135 | Запуск моделей, дообучение, стоимость инференса, evals, наблюдаемость и гардрейлы. |
-| 🔁 [Автоматизация](catalog/workflow-automation.md) | `█████░░░░░░░░░` 129 | n8n, Zapier, Make, cron, вебхуки и связки между сервисами. |
-| 🧪 [Тесты и отладка](catalog/testing-debugging.md) | `█████░░░░░░░░░` 127 | Юнит-, интеграционные и e2e-тесты, TDD, флаки, отладка и профилирование. |
+| 🔌 [API и бэкенд](catalog/apis-backend.md) | `████████░░░░░░` 214 | REST, GraphQL, gRPC, авторизация, очереди, микросервисы и серверная архитектура. |
+| 🗄️ [Данные и базы](catalog/data-databases.md) | `██████░░░░░░░░` 170 | SQL, проектирование схем, миграции, аналитика и пайплайны данных. |
+| 🖥️ [Фронтенд и веб](catalog/frontend-web.md) | `██████░░░░░░░░` 163 | React, Vue, Svelte, Next.js, CSS, доступность и производительность в браузере. |
+| 🔬 [Исследования и аналитика](catalog/research-analysis.md) | `██████░░░░░░░░` 160 | Обзоры литературы, конкурентный анализ, работа с данными и доказательства. |
+| ⚙️ [LLM-инфраструктура](catalog/llm-ops.md) | `█████░░░░░░░░░` 136 | Запуск моделей, дообучение, стоимость инференса, evals, наблюдаемость и гардрейлы. |
+| 🔍 [Качество кода](catalog/code-quality.md) | `█████░░░░░░░░░` 134 | Ревью, рефакторинг, линтеры, статический анализ и поддерживаемость. |
+| 🧪 [Тесты и отладка](catalog/testing-debugging.md) | `█████░░░░░░░░░` 134 | Юнит-, интеграционные и e2e-тесты, TDD, флаки, отладка и профилирование. |
+| ✍️ [Промпты и навыки](catalog/prompt-engineering.md) | `█████░░░░░░░░░` 131 | Написание промптов, проектирование навыков, оценка инструкций, работа с контекстом. |
+| 🔁 [Автоматизация](catalog/workflow-automation.md) | `█████░░░░░░░░░` 131 | n8n, Zapier, Make, cron, вебхуки и связки между сервисами. |
 | 🏢 [Бизнес и операции](catalog/business-ops.md) | `█████░░░░░░░░░` 124 | Процессы, регламенты, вендоры, поддержка и внутренние инструменты. |
-| 🔍 [Качество кода](catalog/code-quality.md) | `█████░░░░░░░░░` 114 | Ревью, рефакторинг, линтеры, статический анализ и поддерживаемость. |
-| ✒️ [Тексты и контент](catalog/writing-content.md) | `████░░░░░░░░░░` 103 | Лонгриды, редактура, сторителлинг, копирайт и переупаковка. |
+| ✒️ [Тексты и контент](catalog/writing-content.md) | `████░░░░░░░░░░` 106 | Лонгриды, редактура, сторителлинг, копирайт и переупаковка. |
 | 🎬 [Изображения и видео](catalog/image-video.md) | `████░░░░░░░░░░` 99 | Генерация и обработка изображений, видео, анимация и звук. |
-| 🧩 [UX/UI-дизайн](catalog/ux-ui-design.md) | `███░░░░░░░░░░░` 65 | Исследования, вайрфреймы, взаимодействие, юзабилити и дизайн-критика. |
-| 📚 [Документация](catalog/technical-docs.md) | `██░░░░░░░░░░░░` 60 | README, справочники API, ADR и сайты документации. |
-| 📱 [Мобильная разработка](catalog/mobile.md) | `██░░░░░░░░░░░░` 55 | iOS, Android, React Native, Flutter и релизные процессы. |
-| 🎨 [Брендинг и дизайн](catalog/branding-design.md) | `██░░░░░░░░░░░░` 54 | Айдентика, визуальные системы, типографика, иллюстрация и дизайн-операции. |
-| 💬 [Соцсети](catalog/social-media.md) | `█░░░░░░░░░░░░░` 37 | Посты, треды, планирование, работа с сообществом и площадки. |
-| 🗺️ [Продукт-менеджмент](catalog/product-management.md) | `█░░░░░░░░░░░░░` 35 | PRD, роадмапы, пользовательские истории, приоритизация и дискавери. |
+| 🧩 [UX/UI-дизайн](catalog/ux-ui-design.md) | `██░░░░░░░░░░░░` 65 | Исследования, вайрфреймы, взаимодействие, юзабилити и дизайн-критика. |
+| 📚 [Документация](catalog/technical-docs.md) | `██░░░░░░░░░░░░` 61 | README, справочники API, ADR и сайты документации. |
+| 📱 [Мобильная разработка](catalog/mobile.md) | `██░░░░░░░░░░░░` 59 | iOS, Android, React Native, Flutter и релизные процессы. |
+| 🎨 [Брендинг и дизайн](catalog/branding-design.md) | `██░░░░░░░░░░░░` 56 | Айдентика, визуальные системы, типографика, иллюстрация и дизайн-операции. |
+| 🗺️ [Продукт-менеджмент](catalog/product-management.md) | `█░░░░░░░░░░░░░` 38 | PRD, роадмапы, пользовательские истории, приоритизация и дискавери. |
 | ⚖️ [Право и комплаенс](catalog/legal-compliance.md) | `█░░░░░░░░░░░░░` 35 | Договоры, приватность, GDPR, политики и карты требований. |
+| 💬 [Соцсети](catalog/social-media.md) | `█░░░░░░░░░░░░░` 33 | Посты, треды, планирование, работа с сообществом и площадки. |
 | 💰 [Финансы и учёт](catalog/finance-accounting.md) | `█░░░░░░░░░░░░░` 28 | Бухгалтерия, счета, бюджеты, прогнозы и финансовые модели. |
-| 🛒 [Электронная коммерция](catalog/ecommerce.md) | `█░░░░░░░░░░░░░` 27 | Shopify, карточки товаров, чекаут, цены и маркетплейсы. |
-| 🎓 [Образование](catalog/education.md) | `█░░░░░░░░░░░░░` 26 | Учебные программы, объяснения, тесты, тьюторинг и учебные системы. |
+| 🛒 [Электронная коммерция](catalog/ecommerce.md) | `█░░░░░░░░░░░░░` 26 | Shopify, карточки товаров, чекаут, цены и маркетплейсы. |
+| 🎓 [Образование](catalog/education.md) | `█░░░░░░░░░░░░░` 24 | Учебные программы, объяснения, тесты, тьюторинг и учебные системы. |
 | 🤝 [Продажи и лиды](catalog/sales-leadgen.md) | `█░░░░░░░░░░░░░` 22 | Аутрич, поиск клиентов, гигиена CRM, звонки и материалы для продаж. |
-| ⛓️ [Web3 и крипто](catalog/web3.md) | `█░░░░░░░░░░░░░` 16 | Смарт-контракты, кошельки, DeFi-протоколы и ончейн-инструменты. |
-| 👥 [HR и найм](catalog/hr-recruiting.md) | `█░░░░░░░░░░░░░` 16 | Воронка найма, интервью, онбординг, оценка и people-ops. |
-| 📊 [Трейдинг и инвестиции](catalog/trading-investing.md) | `█░░░░░░░░░░░░░` 15 | Анализ рынка, бэктесты, портфели и управление риском. |
+| 📊 [Трейдинг и инвестиции](catalog/trading-investing.md) | `█░░░░░░░░░░░░░` 17 | Анализ рынка, бэктесты, портфели и управление риском. |
+| ⛓️ [Web3 и крипто](catalog/web3.md) | `█░░░░░░░░░░░░░` 15 | Смарт-контракты, кошельки, DeFi-протоколы и ончейн-инструменты. |
+| 👥 [HR и найм](catalog/hr-recruiting.md) | `█░░░░░░░░░░░░░` 15 | Воронка найма, интервью, онбординг, оценка и people-ops. |
 | 🎮 [Геймдев](catalog/game-development.md) | `█░░░░░░░░░░░░░` 12 | Игровые системы, движки, уровни, шейдеры и пайплайны игровой графики. |
 | 📦 [Цифровые продукты](catalog/digital-products.md) | `█░░░░░░░░░░░░░` 11 | Инфопродукты, шаблоны, лицензирование, запуски и продукт-сервисы. |
 | 🌍 [Перевод и локализация](catalog/translation.md) | `█░░░░░░░░░░░░░` 6 | Перевод, локализация, i18n, терминология и транскреация. |

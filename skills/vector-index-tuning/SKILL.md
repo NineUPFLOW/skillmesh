@@ -2,24 +2,26 @@
 name: vector-index-tuning
 description: Optimize vector index performance for latency, recall, and memory. Use when tuning HNSW parameters, selecting quantization strategies, or scaling vector search infrastructure.
 license: MIT
+risk: safe
+date_added: 2026-02-27
 metadata:
   origin: upstream
-  source: wshobson/agents
-  source_path: plugins/llm-application-dev/skills/vector-index-tuning/SKILL.md
-  source_commit: c96b5f6552dba32e4492307493ee613581430715
-  source_url: "https://github.com/wshobson/agents/tree/c96b5f6552dba32e4492307493ee613581430715/plugins/llm-application-dev/skills/vector-index-tuning"
+  source: sickn33/agentic-awesome-skills
+  source_path: skills/vector-index-tuning/SKILL.md
+  source_commit: dcf0f610a4f4dbba623a580df45b4373b7d14e71
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/vector-index-tuning"
   upstream_name: vector-index-tuning
   upstream_license: MIT
-  attribution: wshobson
-  tier: core
-  synced_at: "2026-12-01T08:36:17Z"
+  attribution: sickn33 / AAS contributors
+  tier: bulk
+  synced_at: "2026-12-01T11:21:40Z"
 ---
 
 # Vector Index Tuning
 
 Guide to optimizing vector indexes for production performance.
 
-## When to Use This Skill
+## Use this skill when
 
 - Tuning HNSW parameters
 - Implementing quantization
@@ -28,54 +30,32 @@ Guide to optimizing vector indexes for production performance.
 - Balancing recall vs speed
 - Scaling to billions of vectors
 
-## Core Concepts
+## Do not use this skill when
 
-### 1. Index Type Selection
+- You only need exact search on small datasets (use a flat index)
+- You lack workload metrics or ground truth to validate recall
+- You need end-to-end retrieval system design beyond index tuning
 
-```
-Data Size           Recommended Index
-────────────────────────────────────────
-< 10K vectors  →    Flat (exact search)
-10K - 1M       →    HNSW
-1M - 100M      →    HNSW + Quantization
-> 100M         →    IVF + PQ or DiskANN
-```
+## Instructions
 
-### 2. HNSW Parameters
+1. Gather workload targets (latency, recall, QPS), data size, and memory budget.
+2. Choose an index type and establish a baseline with default parameters.
+3. Benchmark parameter sweeps using real queries and track recall, latency, and memory.
+4. Validate changes on a staging dataset before rolling out to production.
 
-| Parameter          | Default | Effect                                               |
-| ------------------ | ------- | ---------------------------------------------------- |
-| **M**              | 16      | Connections per node, ↑ = better recall, more memory |
-| **efConstruction** | 100     | Build quality, ↑ = better index, slower build        |
-| **efSearch**       | 50      | Search quality, ↑ = better recall, slower search     |
+Refer to `resources/implementation-playbook.md` for detailed patterns, checklists, and templates.
 
-### 3. Quantization Types
+## Safety
 
-```
-Full Precision (FP32): 4 bytes × dimensions
-Half Precision (FP16): 2 bytes × dimensions
-INT8 Scalar:           1 byte × dimensions
-Product Quantization:  ~32-64 bytes total
-Binary:                dimensions/8 bytes
-```
+- Avoid reindexing in production without a rollback plan.
+- Validate changes under realistic load before applying globally.
+- Track recall regressions and revert if quality drops.
 
-## Templates and detailed worked examples
+## Resources
 
-Full template library and detailed worked examples live in `references/details.md`. Read that file when you need the concrete templates.
+- `resources/implementation-playbook.md` for detailed patterns, checklists, and templates.
 
-## Best Practices
-
-### Do's
-
-- **Benchmark with real queries** - Synthetic may not represent production
-- **Monitor recall continuously** - Can degrade with data drift
-- **Start with defaults** - Tune only when needed
-- **Use quantization** - Significant memory savings
-- **Consider tiered storage** - Hot/cold data separation
-
-### Don'ts
-
-- **Don't over-optimize early** - Profile first
-- **Don't ignore build time** - Index updates have cost
-- **Don't forget reindexing** - Plan for maintenance
-- **Don't skip warming** - Cold indexes are slow
+## Limitations
+- Use this skill only when the task clearly matches the scope described above.
+- Do not treat the output as a substitute for environment-specific validation, testing, or expert review.
+- Stop and ask for clarification if required inputs, permissions, safety boundaries, or success criteria are missing.

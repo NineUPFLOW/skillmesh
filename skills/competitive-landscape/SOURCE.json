@@ -1,18 +1,16 @@
 {
   "id": "competitive-landscape",
   "origin": "upstream",
-  "source_id": "wshobson",
-  "source": "wshobson/agents",
-  "source_path": "plugins/startup-business-analyst/skills/competitive-landscape/SKILL.md",
-  "source_commit": "c96b5f6552dba32e4492307493ee613581430715",
-  "source_url": "https://github.com/wshobson/agents/tree/c96b5f6552dba32e4492307493ee613581430715/plugins/startup-business-analyst/skills/competitive-landscape",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/competitive-landscape/SKILL.md",
+  "source_commit": "dcf0f610a4f4dbba623a580df45b4373b7d14e71",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/competitive-landscape",
   "license": "MIT",
-  "attribution": "wshobson",
-  "tier": "core",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
   "upstream_name": "competitive-landscape",
-  "digest": "ccabceebf4b00da80ba7136b07d5c0ca4f07d4e4154aa12ecda5e03fb5f2e24a",
-  "support_files": [
-    "references/market-forces-and-blue-ocean.md"
-  ],
-  "synced_at": "2026-12-01T08:40:29Z"
+  "digest": "059918722d8dec2c7242f152b8a783868eb64b24e27a0823fb39ee25ebee3b4b",
+  "support_files": [],
+  "synced_at": "2026-12-01T11:21:44Z"
 }

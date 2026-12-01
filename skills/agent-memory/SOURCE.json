@@ -1,20 +1,16 @@
 {
   "id": "agent-memory",
   "origin": "upstream",
-  "source_id": "openhands",
-  "source": "OpenHands/extensions",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
   "source_path": "skills/agent-memory/SKILL.md",
-  "source_commit": "8a97e9b908611c9f79ff150ff5ff7a3951602908",
-  "source_url": "https://github.com/OpenHands/extensions/tree/8a97e9b908611c9f79ff150ff5ff7a3951602908/skills/agent-memory",
+  "source_commit": "dcf0f610a4f4dbba623a580df45b4373b7d14e71",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/agent-memory",
   "license": "MIT",
-  "attribution": "OpenHands",
-  "tier": "core",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
   "upstream_name": "agent-memory",
-  "digest": "d3002b6ba5cd695d865187a30ef968002ed14988e728125df263b3a8923e1878",
-  "support_files": [
-    ".plugin/plugin.json",
-    "README.md",
-    "commands/remember.md"
-  ],
-  "synced_at": "2026-12-01T08:40:23Z"
+  "digest": "c35d00c13daa880f85bfaafb2df12f4663ef58ee15f8abab1a892e0ebe452fa6",
+  "support_files": [],
+  "synced_at": "2026-12-01T11:21:44Z"
 }

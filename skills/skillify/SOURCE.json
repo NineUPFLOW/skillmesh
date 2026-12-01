@@ -1,0 +1,16 @@
+{
+  "id": "skillify",
+  "origin": "upstream",
+  "source_id": "garrytan-gstack",
+  "source": "garrytan/gstack",
+  "source_path": "skillify/SKILL.md",
+  "source_commit": "889eb5f8ea5639c947c35c2ead03906da516666e",
+  "source_url": "https://github.com/garrytan/gstack/tree/889eb5f8ea5639c947c35c2ead03906da516666e/skillify",
+  "license": "MIT",
+  "attribution": "garrytan",
+  "tier": "auto",
+  "upstream_name": "skillify",
+  "digest": "0ecebef6b1bd6d71a3dcfd84ac644d75b22562170dab08f51b326e75d721b531",
+  "support_files": [],
+  "synced_at": "2026-12-01T11:21:44Z"
+}

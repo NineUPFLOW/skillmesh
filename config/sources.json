@@ -108,6 +108,28 @@
       "homepage": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
       "include": "^(?:.*/)?[^/]+/SKILL\\.md$",
       "discovered_at": "2026-12-01"
+    },
+    {
+      "id": "garrytan-gstack",
+      "repo": "garrytan/gstack",
+      "ref": "main",
+      "tier": "auto",
+      "license": "MIT",
+      "attribution": "garrytan",
+      "homepage": "https://github.com/garrytan/gstack",
+      "include": "^(?:.*/)?[^/]+/SKILL\\.md$",
+      "discovered_at": "2026-12-01"
+    },
+    {
+      "id": "addyosmani-agent-skills",
+      "repo": "addyosmani/agent-skills",
+      "ref": "main",
+      "tier": "auto",
+      "license": "MIT",
+      "attribution": "addyosmani",
+      "homepage": "https://github.com/addyosmani/agent-skills",
+      "include": "^(?:.*/)?[^/]+/SKILL\\.md$",
+      "discovered_at": "2026-12-01"
     }
   ]
 }

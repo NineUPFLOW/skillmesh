@@ -1,16 +1,16 @@
 {
   "id": "brand-guidelines-community",
   "origin": "upstream",
-  "source_id": "claude-code-templates",
-  "source": "davila7/claude-code-templates",
-  "source_path": "cli-tool/components/skills/business-marketing/brand-guidelines-community/SKILL.md",
-  "source_commit": "c7f288da88abab61042c9f583fb232f039dca877",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/c7f288da88abab61042c9f583fb232f039dca877/cli-tool/components/skills/business-marketing/brand-guidelines-community",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/brand-guidelines-community/SKILL.md",
+  "source_commit": "dcf0f610a4f4dbba623a580df45b4373b7d14e71",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/brand-guidelines-community",
   "license": "MIT",
-  "attribution": "davila7",
-  "tier": "community",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
   "upstream_name": "brand-guidelines-community",
-  "digest": "c43da8b77c7dd4e1ecd7ea56ded3a6f7ecbeedb8013a90e6f213006cd74c1f3d",
+  "digest": "a744d5ee86697a951447c0f9f3df3417528b5d17e572cc264e7065fb90c4bb9b",
   "support_files": [],
-  "synced_at": "2026-12-01T08:40:26Z"
+  "synced_at": "2026-12-01T11:21:44Z"
 }

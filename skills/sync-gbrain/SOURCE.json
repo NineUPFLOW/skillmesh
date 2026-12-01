@@ -1,0 +1,16 @@
+{
+  "id": "sync-gbrain",
+  "origin": "upstream",
+  "source_id": "garrytan-gstack",
+  "source": "garrytan/gstack",
+  "source_path": "sync-gbrain/SKILL.md",
+  "source_commit": "889eb5f8ea5639c947c35c2ead03906da516666e",
+  "source_url": "https://github.com/garrytan/gstack/tree/889eb5f8ea5639c947c35c2ead03906da516666e/sync-gbrain",
+  "license": "MIT",
+  "attribution": "garrytan",
+  "tier": "auto",
+  "upstream_name": "sync-gbrain",
+  "digest": "9baf58accb43d6dbac4a2d6b72630dbb3fd5d83a819a29dc4396e9510791ac1d",
+  "support_files": [],
+  "synced_at": "2026-12-01T11:21:44Z"
+}

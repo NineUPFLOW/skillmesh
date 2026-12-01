@@ -1,21 +1,16 @@
 {
   "id": "screen-reader-testing",
   "origin": "upstream",
-  "source_id": "wshobson",
-  "source": "wshobson/agents",
-  "source_path": "plugins/accessibility-compliance/skills/screen-reader-testing/SKILL.md",
-  "source_commit": "c96b5f6552dba32e4492307493ee613581430715",
-  "source_url": "https://github.com/wshobson/agents/tree/c96b5f6552dba32e4492307493ee613581430715/plugins/accessibility-compliance/skills/screen-reader-testing",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/screen-reader-testing/SKILL.md",
+  "source_commit": "dcf0f610a4f4dbba623a580df45b4373b7d14e71",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/screen-reader-testing",
   "license": "MIT",
-  "attribution": "wshobson",
-  "tier": "core",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
   "upstream_name": "screen-reader-testing",
-  "digest": "ca703d7db14101727aafb13d3a964d28f8ddeeda5a2a477f94b5dbcc5719fc93",
-  "support_files": [
-    "references/jaws-talkback.md",
-    "references/nvda.md",
-    "references/voiceover-ios.md",
-    "references/voiceover.md"
-  ],
-  "synced_at": "2026-12-01T08:41:32Z"
+  "digest": "d759bc26520ddb13388e0e8247efc1f9e348ceeb95351910f9543768693b7110",
+  "support_files": [],
+  "synced_at": "2026-12-01T11:21:44Z"
 }

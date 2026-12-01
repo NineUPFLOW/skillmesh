@@ -2,17 +2,19 @@
 name: concise-planning
 description: Use when a user asks for a plan for a coding task, to generate a clear, actionable, and atomic checklist.
 license: MIT
+risk: safe
+date_added: 2026-02-27
 metadata:
   origin: upstream
-  source: davila7/claude-code-templates
-  source_path: cli-tool/components/skills/productivity/concise-planning/SKILL.md
-  source_commit: c7f288da88abab61042c9f583fb232f039dca877
-  source_url: "https://github.com/davila7/claude-code-templates/tree/c7f288da88abab61042c9f583fb232f039dca877/cli-tool/components/skills/productivity/concise-planning"
+  source: sickn33/agentic-awesome-skills
+  source_path: skills/concise-planning/SKILL.md
+  source_commit: dcf0f610a4f4dbba623a580df45b4373b7d14e71
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/concise-planning"
   upstream_name: concise-planning
   upstream_license: MIT
-  attribution: davila7
-  tier: community
-  synced_at: "2026-12-01T08:36:23Z"
+  attribution: sickn33 / AAS contributors
+  tier: bulk
+  synced_at: "2026-12-01T11:21:40Z"
 ---
 
 # Concise Planning
@@ -39,7 +41,7 @@ Use the following structure:
 
 - **Approach**: 1-3 sentences on what and why.
 - **Scope**: Bullet points for "In" and "Out".
-- **Action Items**: A list of 6-10 atomic, ordered tasks (Verb-first).
+- **Action Items**: A list sized to the actual task, with atomic, ordered actions (Verb-first).
 - **Validation**: At least one item for testing.
 
 ## Plan Template
@@ -56,11 +58,11 @@ Use the following structure:
 
 ## Action Items
 
-[ ] <Step 1: Discovery>
-[ ] <Step 2: Implementation>
-[ ] <Step 3: Implementation>
-[ ] <Step 4: Validation/Testing>
-[ ] <Step 5: Rollout/Commit>
+- [ ] <Step 1: Discovery>
+- [ ] <Step 2: Implementation>
+- [ ] <Step 3: Implementation>
+- [ ] <Step 4: Validation/Testing>
+- [ ] <Step 5: Rollout/Commit>
 
 ## Open Questions
 
@@ -72,3 +74,11 @@ Use the following structure:
 - **Atomic**: Each step should be a single logical unit of work.
 - **Verb-first**: "Add...", "Refactor...", "Verify...".
 - **Concrete**: Name specific files or modules when possible.
+
+## When to Use
+Use when the user asks for a coding plan and the outcome, scope, dependencies and verification should become a short ordered checklist.
+
+## Limitations
+- Use this skill only when the task clearly matches the scope described above.
+- Do not treat the output as a substitute for environment-specific validation, testing, or expert review.
+- Stop and ask for clarification if required inputs, permissions, safety boundaries, or success criteria are missing.

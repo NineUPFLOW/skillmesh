@@ -1,16 +1,16 @@
 {
   "id": "micro-saas-launcher",
   "origin": "upstream",
-  "source_id": "claude-code-templates",
-  "source": "davila7/claude-code-templates",
-  "source_path": "cli-tool/components/skills/business-marketing/micro-saas-launcher/SKILL.md",
-  "source_commit": "c7f288da88abab61042c9f583fb232f039dca877",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/c7f288da88abab61042c9f583fb232f039dca877/cli-tool/components/skills/business-marketing/micro-saas-launcher",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/micro-saas-launcher/SKILL.md",
+  "source_commit": "dcf0f610a4f4dbba623a580df45b4373b7d14e71",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/micro-saas-launcher",
   "license": "MIT",
-  "attribution": "davila7",
-  "tier": "community",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
   "upstream_name": "micro-saas-launcher",
-  "digest": "06b9953b4ac578710080b34c78e0b705aa0da539ed1cc1b7a8157dd05b00eaab",
+  "digest": "1524511eb0697fb234baa37c1f4b6bc69b3c26cb3ab370528fd4ec2113f7a2dc",
   "support_files": [],
-  "synced_at": "2026-12-01T08:41:24Z"
+  "synced_at": "2026-12-01T11:21:44Z"
 }

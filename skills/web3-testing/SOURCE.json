@@ -1,18 +1,16 @@
 {
   "id": "web3-testing",
   "origin": "upstream",
-  "source_id": "wshobson",
-  "source": "wshobson/agents",
-  "source_path": "plugins/blockchain-web3/skills/web3-testing/SKILL.md",
-  "source_commit": "c96b5f6552dba32e4492307493ee613581430715",
-  "source_url": "https://github.com/wshobson/agents/tree/c96b5f6552dba32e4492307493ee613581430715/plugins/blockchain-web3/skills/web3-testing",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/web3-testing/SKILL.md",
+  "source_commit": "dcf0f610a4f4dbba623a580df45b4373b7d14e71",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/web3-testing",
   "license": "MIT",
-  "attribution": "wshobson",
-  "tier": "core",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
   "upstream_name": "web3-testing",
-  "digest": "c22548b52483655e2caaa4fd0295a2348ca6e2f7b46e7993f47972bdbc73212c",
-  "support_files": [
-    "references/details.md"
-  ],
-  "synced_at": "2026-12-01T08:41:40Z"
+  "digest": "b26ee66143a885abaa28ca5efa2b129cc8b812efc1114efe30772c87f0ca4b37",
+  "support_files": [],
+  "synced_at": "2026-12-01T11:21:44Z"
 }

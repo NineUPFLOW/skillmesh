@@ -1,16 +1,16 @@
 {
   "id": "playwright-java",
   "origin": "upstream",
-  "source_id": "claude-code-templates",
-  "source": "davila7/claude-code-templates",
-  "source_path": "cli-tool/components/skills/development/playwright-java/SKILL.md",
-  "source_commit": "c7f288da88abab61042c9f583fb232f039dca877",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/c7f288da88abab61042c9f583fb232f039dca877/cli-tool/components/skills/development/playwright-java",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/playwright-java/SKILL.md",
+  "source_commit": "dcf0f610a4f4dbba623a580df45b4373b7d14e71",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/playwright-java",
   "license": "MIT",
-  "attribution": "davila7",
-  "tier": "community",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
   "upstream_name": "playwright-java",
-  "digest": "6e5a2a1cd22ec741a35c6cf933abd21c3da749a058ddf6011d7bb35227c6876c",
+  "digest": "0b516b6951334c86236ab800de970c6914f5a1fd364b0c6fa58e1e58e09d27c7",
   "support_files": [],
-  "synced_at": "2026-12-01T08:41:27Z"
+  "synced_at": "2026-12-01T11:21:44Z"
 }

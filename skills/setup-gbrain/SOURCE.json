@@ -1,0 +1,16 @@
+{
+  "id": "setup-gbrain",
+  "origin": "upstream",
+  "source_id": "garrytan-gstack",
+  "source": "garrytan/gstack",
+  "source_path": "setup-gbrain/SKILL.md",
+  "source_commit": "889eb5f8ea5639c947c35c2ead03906da516666e",
+  "source_url": "https://github.com/garrytan/gstack/tree/889eb5f8ea5639c947c35c2ead03906da516666e/setup-gbrain",
+  "license": "MIT",
+  "attribution": "garrytan",
+  "tier": "auto",
+  "upstream_name": "setup-gbrain",
+  "digest": "eb629ac9239259a7c01961e4410380e7639d9557d034fd3228ebbe4ee428b244",
+  "support_files": [],
+  "synced_at": "2026-12-01T11:21:44Z"
+}

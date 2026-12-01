@@ -1,19 +1,16 @@
 {
   "id": "gitops-workflow",
   "origin": "upstream",
-  "source_id": "wshobson",
-  "source": "wshobson/agents",
-  "source_path": "plugins/kubernetes-operations/skills/gitops-workflow/SKILL.md",
-  "source_commit": "c96b5f6552dba32e4492307493ee613581430715",
-  "source_url": "https://github.com/wshobson/agents/tree/c96b5f6552dba32e4492307493ee613581430715/plugins/kubernetes-operations/skills/gitops-workflow",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/gitops-workflow/SKILL.md",
+  "source_commit": "dcf0f610a4f4dbba623a580df45b4373b7d14e71",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/gitops-workflow",
   "license": "MIT",
-  "attribution": "wshobson",
-  "tier": "core",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
   "upstream_name": "gitops-workflow",
-  "digest": "4e1950834967edd9030e37fd255e9bc751bd16b7f3d06ddf6ef843bdb8a0a61a",
-  "support_files": [
-    "references/argocd-setup.md",
-    "references/sync-policies.md"
-  ],
-  "synced_at": "2026-12-01T08:41:20Z"
+  "digest": "af6c4a27cd52b3c10e1f3b5cf9bc238ccf35d2d89594554fa706daff4413351f",
+  "support_files": [],
+  "synced_at": "2026-12-01T11:21:44Z"
 }

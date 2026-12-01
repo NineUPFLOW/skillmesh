@@ -1,16 +1,16 @@
 {
   "id": "free-tool-strategy",
   "origin": "upstream",
-  "source_id": "claude-code-templates",
-  "source": "davila7/claude-code-templates",
-  "source_path": "cli-tool/components/skills/business-marketing/free-tool-strategy/SKILL.md",
-  "source_commit": "c7f288da88abab61042c9f583fb232f039dca877",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/c7f288da88abab61042c9f583fb232f039dca877/cli-tool/components/skills/business-marketing/free-tool-strategy",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/free-tool-strategy/SKILL.md",
+  "source_commit": "dcf0f610a4f4dbba623a580df45b4373b7d14e71",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/free-tool-strategy",
   "license": "MIT",
-  "attribution": "davila7",
-  "tier": "community",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
   "upstream_name": "free-tool-strategy",
-  "digest": "78efd76edc979dfdcfbe733985e142d362302894a5ab430699fe06547c51641c",
+  "digest": "b033aa48b81cea0c0aff29af50c721e8b72b045a7501819109ffd6bf87412a0f",
   "support_files": [],
-  "synced_at": "2026-12-01T08:41:18Z"
+  "synced_at": "2026-12-01T11:21:44Z"
 }

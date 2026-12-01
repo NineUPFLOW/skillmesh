@@ -2,17 +2,20 @@
 name: performance-optimizer
 description: Identifies and fixes performance bottlenecks in code, databases, and APIs. Measures before and after to prove improvements.
 license: MIT
+risk: safe
+date_added: 2026-03-05
 metadata:
   origin: upstream
-  source: davila7/claude-code-templates
-  source_path: cli-tool/components/skills/productivity/performance-optimizer/SKILL.md
-  source_commit: c7f288da88abab61042c9f583fb232f039dca877
-  source_url: "https://github.com/davila7/claude-code-templates/tree/c7f288da88abab61042c9f583fb232f039dca877/cli-tool/components/skills/productivity/performance-optimizer"
+  source: sickn33/agentic-awesome-skills
+  source_path: skills/performance-optimizer/SKILL.md
+  source_commit: dcf0f610a4f4dbba623a580df45b4373b7d14e71
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/performance-optimizer"
   upstream_name: performance-optimizer
   upstream_license: MIT
-  attribution: davila7
-  tier: community
-  synced_at: "2026-12-01T08:36:23Z"
+  attribution: sickn33 / AAS contributors
+  tier: bulk
+  synced_at: "2026-12-01T11:21:40Z"
+  upstream_category: development
 ---
 
 # Performance Optimizer
@@ -86,23 +89,23 @@ for (const user of users) {
   user.posts = await db.posts.find({ userId: user.id }); // N queries
 }
 
-// Good: Single query with JOIN
+// Alternative: batched population; inspect actual generated queries
 const users = await db.users.find()
-  .populate('posts'); // 1 query
+  .populate('posts'); // May issue additional batched queries; not necessarily a JOIN
 ```
 
 **Problem: Missing Index**
 ```sql
 -- Check slow query
 EXPLAIN SELECT * FROM users WHERE email = 'test@example.com';
--- Shows: Seq Scan (bad)
+-- A sequential scan may be optimal for small tables/low-selectivity queries.
 
 -- Add index
 CREATE INDEX idx_users_email ON users(email);
 
 -- Check again
 EXPLAIN SELECT * FROM users WHERE email = 'test@example.com';
--- Shows: Index Scan (good)
+-- Compare actual cost/latency and write/storage impact.
 ```
 
 **Problem: SELECT ***
@@ -295,6 +298,10 @@ const stream = fs.createReadStream('huge-file.txt');
 stream.on('data', chunk => process(chunk));
 ```
 
+## Correctness and benchmark boundaries
+
+The two `findDuplicates` examples have different output semantics: the nested loop repeats an item per matching pair, while the Set version emits each duplicated value once (and equality differs for NaN). Define the required contract before changing algorithms. The stats cache is suitable only for shared public data; user/tenant-specific results need authorized keys and invalidation. Streaming must handle errors/backpressure and asynchronous processing. `EXPLAIN ANALYZE` executes the query; approve target/load before use. All timings/sizes below are illustrative, not observed results: compare representative repeated runs with workload/environment/sample statistics and regression checks.
+
 ## Measuring Impact
 
 Always measure before and after:
@@ -395,3 +402,8 @@ Easy optimizations with big impact:
 - `@database-design` - Query optimization
 - `@codebase-audit-pre-push` - Code review
 - `@bug-hunter` - Debugging
+
+## Limitations
+- Use this skill only when the task clearly matches the scope described above.
+- Do not treat the output as a substitute for environment-specific validation, testing, or expert review.
+- Stop and ask for clarification if required inputs, permissions, safety boundaries, or success criteria are missing.

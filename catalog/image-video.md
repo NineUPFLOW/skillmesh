@@ -6,7 +6,6 @@
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
-| [`slack-gif-creator`](../skills/slack-gif-creator/SKILL.md) | Knowledge and utilities for creating animated GIFs optimized for Slack. Provides constraints, validation tools, and animation concepts. Use when users request animated GIFs for Sla | core | 93 | Apache-2.0 |
 | [`data-processing-nemo-curator`](../skills/data-processing-nemo-curator/SKILL.md) | GPU-accelerated data curation for LLM training. Supports text/image/video/audio. Features fuzzy deduplication (16× faster), quality filtering (30+ heuristics), semantic deduplicati | community | 80 | MIT |
 | [`generate-image`](../skills/generate-image/SKILL.md) | Generate or edit images using AI models (FLUX, Gemini). Use for general-purpose image generation including photos, illustrations, artwork, visual assets, concept art, and any image | community | 80 | MIT |
 | [`histolab`](../skills/histolab/SKILL.md) | Digital pathology image processing toolkit for whole slide images (WSI). Use this skill when working with histopathology slides, processing H&E or IHC stained tissue images, extrac | community | 80 | MIT |
@@ -31,13 +30,13 @@
 | [`image-ocr`](../skills/image-ocr/SKILL.md) | Read the text in images (screenshots, scans, document photos) with the AssetFeed OCR model. Use when given an image file or URL and asked for its text. Up to 8 images per request. | bulk | 68 | MIT |
 | [`riffkit`](../skills/riffkit/SKILL.md) | Create short videos with Riffkit: Adapt a source formula, Swap approved footage, or generate from an idea. Use for UGC ads and localized video; requires an account and render appro | bulk | 68 | MIT |
 | [`pro-motion`](../skills/pro-motion/SKILL.md) | Make a motion-graphics launch, brand or promo film audio first: plan the music, then render the film in code (canvas to MP4) cut to the track. Use for 发布视频, 宣传片, TVC, BGM, Suno pro | bulk | 66 | MIT |
+| [`design-motion`](../skills/design-motion/SKILL.md) | Design motion: animate UI in code, or loop an approved design as MP4/GIF. Use for: animate this component, animate this design. (gstack) | auto | 65 | MIT |
 | [`image-generator`](../skills/image-generator/SKILL.md) | Generate and edit images using Gemini's Nano Banana Pro model (gemini-3-pro-image-preview). Use this skill when the user asks you to generate images, create visuals, edit photos, c | bulk | 65 | MIT |
 | [`makepad-animation`](../skills/makepad-animation/SKILL.md) | CRITICAL: Use for Makepad animation system. Triggers on: makepad animation, makepad animator, makepad hover, makepad state, makepad transition, "from: { all: Forward", makepad pres | bulk | 65 | MIT |
 | [`mmx-cli`](../skills/mmx-cli/SKILL.md) | Use mmx to generate text, images, video, speech, and music via the MiniMax AI platform. Use when the user wants to create media content, chat with MiniMax models, perform web searc | bulk | 65 | MIT |
 | [`motion-canvas`](../skills/motion-canvas/SKILL.md) | Complete production-ready guide for Motion Canvas with ESM/CommonJS workarounds, full setup templates, and troubleshooting for programmatic video creation using TypeScript | community | 65 | MIT |
 | [`recommerce-kits`](../skills/recommerce-kits/SKILL.md) | Assemble a complete setup from new or pre-owned items for an outcome such as recording a podcast, starting photography, or equipping a workshop. Use when several components must wo | community | 65 | MIT |
 | [`image-alt-tag-generator`](../skills/image-alt-tag-generator/SKILL.md) | Image Alt Tag Generator. Use when working with image or accurate image description and page context. | bulk | 64 | MIT |
-| [`remotion`](../skills/remotion/SKILL.md) | Best practices and comprehensive guide for Remotion - programmatic video creation in React with animations, compositions, and media handling | community | 64 | MIT |
 | [`reverse-image-search`](../skills/reverse-image-search/SKILL.md) | Reverse Image Search. Use when working with image or public image URL. | bulk | 64 | MIT |
 | [`fixing-motion-performance`](../skills/fixing-motion-performance/SKILL.md) | Audit and fix animation performance issues including layout thrashing, compositor properties, scroll-linked motion, and blur effects. Use when animations stutter, transitions jank, | bulk | 61 | MIT |
 | [`ai-audiobook-narration`](../skills/ai-audiobook-narration/SKILL.md) | Install and use the official AI Audiobook Generator package, pinned by digest, for paid hosted work on the Beatra service. | bulk | 60 | MIT-0 |
@@ -105,6 +104,7 @@
 | [`stability-ai`](../skills/stability-ai/SKILL.md) | Geracao de imagens via Stability AI (SD3.5, Ultra, Core). Text-to-image, img2img, inpainting, upscale, remove-bg, search-replace. 15 estilos artisticos. | bulk | 49 | MIT |
 | [`screenstudio-alt`](../skills/screenstudio-alt/SKILL.md) | Open-source headless Screen Studio alternative: auto speed-up of idle, auto-zoom on click clusters, keystroke overlay chips, smoothed synthetic cursor, and 9:16 vertical export tha | bulk | 48 | MIT |
 | [`macos-screen-recorder`](../skills/macos-screen-recorder/SKILL.md) | macOS screen recorder that captures the main display PLUS system audio via ScreenCaptureKit — no BlackHole/loopback driver, no sudo, just the standard Screen Recording permission. | bulk | 46 | MIT |
+| [`remotion-best-practices`](../skills/remotion-best-practices/SKILL.md) | Best practices for Remotion - Video creation in React | bulk | 45 | MIT |
 
 ```bash
 curl -sL https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/<name>/SKILL.md

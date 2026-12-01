@@ -1,18 +1,16 @@
 {
   "id": "embedding-strategies",
   "origin": "upstream",
-  "source_id": "wshobson",
-  "source": "wshobson/agents",
-  "source_path": "plugins/llm-application-dev/skills/embedding-strategies/SKILL.md",
-  "source_commit": "c96b5f6552dba32e4492307493ee613581430715",
-  "source_url": "https://github.com/wshobson/agents/tree/c96b5f6552dba32e4492307493ee613581430715/plugins/llm-application-dev/skills/embedding-strategies",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/embedding-strategies/SKILL.md",
+  "source_commit": "dcf0f610a4f4dbba623a580df45b4373b7d14e71",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/embedding-strategies",
   "license": "MIT",
-  "attribution": "wshobson",
-  "tier": "core",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
   "upstream_name": "embedding-strategies",
-  "digest": "17aef1f39e27d4323154c354bef113e41863d9f5d91c17cb98016536100d7a3f",
-  "support_files": [
-    "references/details.md"
-  ],
-  "synced_at": "2026-12-01T08:40:32Z"
+  "digest": "6de074b2ecedf4f538bfb682fdd41ace70f6e8e279dd8fd0ceb323c3fdbe5d22",
+  "support_files": [],
+  "synced_at": "2026-12-01T11:21:44Z"
 }

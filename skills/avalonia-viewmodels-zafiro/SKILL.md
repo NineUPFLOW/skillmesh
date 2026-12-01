@@ -2,17 +2,19 @@
 name: avalonia-viewmodels-zafiro
 description: Optimal ViewModel and Wizard creation patterns for Avalonia using Zafiro and ReactiveUI.
 license: MIT
+risk: none
+date_added: 2026-02-27
 metadata:
   origin: upstream
-  source: davila7/claude-code-templates
-  source_path: cli-tool/components/skills/development/avalonia-viewmodels-zafiro/SKILL.md
-  source_commit: c7f288da88abab61042c9f583fb232f039dca877
-  source_url: "https://github.com/davila7/claude-code-templates/tree/c7f288da88abab61042c9f583fb232f039dca877/cli-tool/components/skills/development/avalonia-viewmodels-zafiro"
+  source: sickn33/agentic-awesome-skills
+  source_path: skills/avalonia-viewmodels-zafiro/SKILL.md
+  source_commit: dcf0f610a4f4dbba623a580df45b4373b7d14e71
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/avalonia-viewmodels-zafiro"
   upstream_name: avalonia-viewmodels-zafiro
   upstream_license: MIT
-  attribution: davila7
-  tier: community
-  synced_at: "2026-12-01T08:36:23Z"
+  attribution: sickn33 / AAS contributors
+  tier: bulk
+  synced_at: "2026-12-01T11:21:40Z"
 ---
 
 # Avalonia ViewModels with Zafiro
@@ -34,8 +36,20 @@ This skill provides a set of best practices and patterns for creating ViewModels
 - [Navigation & Sections](navigation_sections.md): Managing navigation and section-based UIs.
 - [Composition & Mapping](composition.md): Best practices for View-ViewModel wiring and DI.
 
+## Integration boundaries
+
+Guide snippets omit imports, interfaces and application services; verify APIs/source-generator syntax against the installed Zafiro/ReactiveUI version. Do not mix field-based and partial-property generator styles without checking compatibility. Use one actual section registration method rather than assuming both are required. Keep the service provider alive for the app lifetime and dispose it and subscriptions on shutdown; handle wizard cancellation/failure before committing side effects. Angor files named below are external examples, not bundled prerequisites.
+
 ## Example Reference
 
 For real-world implementations, refer to the **Angor** project:
 - `CreateProjectFlowV2.cs`: Excellent example of complex Wizard building.
 - `HomeViewModel.cs`: Simple section ViewModel using functional-reactive commands.
+
+## When to Use
+This skill is applicable to execute the workflow or actions described in the overview.
+
+## Limitations
+- Use this skill only when the task clearly matches the scope described above.
+- Do not treat the output as a substitute for environment-specific validation, testing, or expert review.
+- Stop and ask for clarification if required inputs, permissions, safety boundaries, or success criteria are missing.

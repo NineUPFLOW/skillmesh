@@ -1,16 +1,16 @@
 {
   "id": "cc-skill-coding-standards",
   "origin": "upstream",
-  "source_id": "claude-code-templates",
-  "source": "davila7/claude-code-templates",
-  "source_path": "cli-tool/components/skills/development/cc-skill-coding-standards/SKILL.md",
-  "source_commit": "c7f288da88abab61042c9f583fb232f039dca877",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/c7f288da88abab61042c9f583fb232f039dca877/cli-tool/components/skills/development/cc-skill-coding-standards",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/cc-skill-coding-standards/SKILL.md",
+  "source_commit": "dcf0f610a4f4dbba623a580df45b4373b7d14e71",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/cc-skill-coding-standards",
   "license": "MIT",
-  "attribution": "davila7",
-  "tier": "community",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
   "upstream_name": "cc-skill-coding-standards",
-  "digest": "f9b27b63471d78880df2a3bb8c50bc7aa42dce55ad1276a392d644a3fc79fb5f",
+  "digest": "1948190734bf1dea12d48afa58a6b1a187f982853477d57c76c21bd117990bd0",
   "support_files": [],
-  "synced_at": "2026-12-01T08:40:27Z"
+  "synced_at": "2026-12-01T11:21:44Z"
 }

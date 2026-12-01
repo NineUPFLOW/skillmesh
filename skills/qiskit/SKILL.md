@@ -1,31 +1,43 @@
 ---
 name: qiskit
-description: Comprehensive quantum computing toolkit for building, optimizing, and executing quantum circuits. Use when working with quantum algorithms, simulations, or quantum hardware including (1) Building quantum circuits with gates and measurements, (2) Running quantum algorithms (VQE, QAOA, Grover), (3) Transpiling/optimizing circuits for hardware, (4) Executing on IBM Quantum or other providers, (5) Quantum chemistry and materials science, (6) Quantum machine learning, (7) Visualizing circuits and results, or (8) Any quantum computing development task.
+description: Build and transpile Qiskit circuits, test local simulators and prepare authorized hardware workloads with Sampler/Estimator primitives.
 license: MIT
+risk: critical
+date_added: 2026-03-06
 metadata:
   origin: upstream
-  source: davila7/claude-code-templates
-  source_path: cli-tool/components/skills/scientific/qiskit/SKILL.md
-  source_commit: c7f288da88abab61042c9f583fb232f039dca877
-  source_url: "https://github.com/davila7/claude-code-templates/tree/c7f288da88abab61042c9f583fb232f039dca877/cli-tool/components/skills/scientific/qiskit"
+  source: sickn33/agentic-awesome-skills
+  source_path: skills/qiskit/SKILL.md
+  source_commit: dcf0f610a4f4dbba623a580df45b4373b7d14e71
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/qiskit"
   upstream_name: qiskit
   upstream_license: MIT
-  attribution: davila7
-  tier: community
-  synced_at: "2026-12-01T08:36:23Z"
+  attribution: sickn33 / AAS contributors
+  tier: bulk
+  synced_at: "2026-12-01T11:21:40Z"
 ---
+
+## Bundled upstream support
+
+Supporting files are included at skill-relative paths. See [UPSTREAM-NOTICE.md](UPSTREAM-NOTICE.md) for their pinned sources, licenses, hashes, and import changes.
 
 # Qiskit
 
+## When to Use
+- You are building or optimizing quantum circuits with Qiskit for simulators or real hardware.
+- You need IBM Quantum-style tooling for transpilation, execution, visualization, or algorithm libraries.
+- You want guidance on moving from a simple circuit prototype to backend-aware execution.
+
 ## Overview
 
-Qiskit is the world's most popular open-source quantum computing framework with 13M+ downloads. Build quantum circuits, optimize for hardware, execute on simulators or real quantum computers, and analyze results. Supports IBM Quantum (100+ qubit systems), IonQ, Amazon Braket, and other providers.
+Qiskit provides circuit construction, transpilation and quantum-computing tools.
+Provider plugins and hardware access require their own supported versions,
+authentication and account entitlements. Performance depends on the workload.
 
-**Key Features:**
-- 83x faster transpilation than competitors
-- 29% fewer two-qubit gates in optimized circuits
-- Backend-agnostic execution (local simulators or cloud hardware)
-- Comprehensive algorithm libraries for optimization, chemistry, and ML
+Hardware jobs, sessions and serverless calls can consume paid quota. Prepare and
+test locally first; authorize the exact provider, target and budget before any
+remote submission. Examples are sketches requiring version checks and supplied
+variables, not preauthorized workloads.
 
 ## Quick Start
 
@@ -246,11 +258,11 @@ from qiskit_ibm_runtime import QiskitRuntimeService, SamplerV2 as Sampler
 from qiskit import transpile
 
 service = QiskitRuntimeService()
-backend = service.backend("ibm_brisbane")
+backend = service.least_busy(operational=True, simulator=False)
 
 qc_optimized = transpile(qc, backend=backend, optimization_level=3)
 
-sampler = Sampler(backend)
+sampler = Sampler(mode=backend)
 job = sampler.run([qc_optimized], shots=1024)
 result = job.result()
 ```
@@ -262,12 +274,12 @@ from qiskit_ibm_runtime import Session, EstimatorV2 as Estimator
 from scipy.optimize import minimize
 
 with Session(backend=backend) as session:
-    estimator = Estimator(session=session)
+    estimator = Estimator(mode=session)
 
     def cost_function(params):
         bound_qc = ansatz.assign_parameters(params)
         qc_isa = transpile(bound_qc, backend=backend)
-        result = estimator.run([(qc_isa, hamiltonian)]).result()
+        result = estimator.run([(qc_isa, hamiltonian.apply_layout(qc_isa.layout))]).result()
         return result[0].data.evs
 
     result = minimize(cost_function, initial_params, method='COBYLA')
@@ -279,3 +291,8 @@ with Session(backend=backend) as session:
 - **Qiskit Textbook**: https://qiskit.org/learn
 - **API Reference**: https://docs.quantum.ibm.com/api/qiskit
 - **Patterns Guide**: https://quantum.cloud.ibm.com/docs/en/guides/intro-to-patterns
+
+## Limitations
+- Use this skill only when the task clearly matches the scope described above.
+- Do not treat the output as a substitute for environment-specific validation, testing, or expert review.
+- Stop and ask for clarification if required inputs, permissions, safety boundaries, or success criteria are missing.

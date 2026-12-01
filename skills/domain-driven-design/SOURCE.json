@@ -1,16 +1,16 @@
 {
   "id": "domain-driven-design",
   "origin": "upstream",
-  "source_id": "claude-code-templates",
-  "source": "davila7/claude-code-templates",
-  "source_path": "cli-tool/components/skills/development/domain-driven-design/SKILL.md",
-  "source_commit": "c7f288da88abab61042c9f583fb232f039dca877",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/c7f288da88abab61042c9f583fb232f039dca877/cli-tool/components/skills/development/domain-driven-design",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/domain-driven-design/SKILL.md",
+  "source_commit": "dcf0f610a4f4dbba623a580df45b4373b7d14e71",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/domain-driven-design",
   "license": "MIT",
-  "attribution": "davila7",
-  "tier": "community",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
   "upstream_name": "domain-driven-design",
-  "digest": "849d72076bb9c0986b5080bef5cccb82e765b94b4b1dc23b82c30506866e6500",
+  "digest": "394ab970e58f0db6d8688ff6d0a5f6245059464e19e76575757f336bbfe657af",
   "support_files": [],
-  "synced_at": "2026-12-01T08:40:31Z"
+  "synced_at": "2026-12-01T11:21:44Z"
 }

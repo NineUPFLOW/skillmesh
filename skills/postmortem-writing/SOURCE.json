@@ -1,18 +1,16 @@
 {
   "id": "postmortem-writing",
   "origin": "upstream",
-  "source_id": "wshobson",
-  "source": "wshobson/agents",
-  "source_path": "plugins/incident-response/skills/postmortem-writing/SKILL.md",
-  "source_commit": "c96b5f6552dba32e4492307493ee613581430715",
-  "source_url": "https://github.com/wshobson/agents/tree/c96b5f6552dba32e4492307493ee613581430715/plugins/incident-response/skills/postmortem-writing",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/postmortem-writing/SKILL.md",
+  "source_commit": "dcf0f610a4f4dbba623a580df45b4373b7d14e71",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/postmortem-writing",
   "license": "MIT",
-  "attribution": "wshobson",
-  "tier": "core",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
   "upstream_name": "postmortem-writing",
-  "digest": "fd2f99f0a4edfcab478982dfe6d192e7e46315962c3de358faa5796b0a17cd89",
-  "support_files": [
-    "references/details.md"
-  ],
-  "synced_at": "2026-12-01T08:41:27Z"
+  "digest": "a1a4d2c9222a6509050a77438c01398cd293cc9c326ccfe0782b83a6526128b4",
+  "support_files": [],
+  "synced_at": "2026-12-01T11:21:44Z"
 }

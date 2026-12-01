@@ -1,16 +1,16 @@
 {
   "id": "tdd-workflow",
   "origin": "upstream",
-  "source_id": "claude-code-templates",
-  "source": "davila7/claude-code-templates",
-  "source_path": "cli-tool/components/skills/development/tdd-workflow/SKILL.md",
-  "source_commit": "c7f288da88abab61042c9f583fb232f039dca877",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/c7f288da88abab61042c9f583fb232f039dca877/cli-tool/components/skills/development/tdd-workflow",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/tdd-workflow/SKILL.md",
+  "source_commit": "dcf0f610a4f4dbba623a580df45b4373b7d14e71",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/tdd-workflow",
   "license": "MIT",
-  "attribution": "davila7",
-  "tier": "community",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
   "upstream_name": "tdd-workflow",
-  "digest": "206f88a4af3232a5f4c1721505c559223e3d4334b39b82e2f9a7ce078d88ebaa",
+  "digest": "824fae5907d463d8c112d4b370cc5139f90e4eb360e3b1ccef9f0ae1d0dd09d9",
   "support_files": [],
-  "synced_at": "2026-12-01T08:41:37Z"
+  "synced_at": "2026-12-01T11:21:44Z"
 }

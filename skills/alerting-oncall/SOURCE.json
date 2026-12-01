@@ -4,13 +4,13 @@
   "source_id": "agentic-awesome-skills",
   "source": "sickn33/agentic-awesome-skills",
   "source_path": "skills/alerting-oncall/SKILL.md",
-  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/alerting-oncall",
+  "source_commit": "dcf0f610a4f4dbba623a580df45b4373b7d14e71",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/alerting-oncall",
   "license": "MIT",
   "attribution": "sickn33 / AAS contributors",
   "tier": "bulk",
   "upstream_name": "alerting-oncall",
-  "digest": "004e5ba01b15c6fec20652814d9c648083b9ef48e871c4dc4abcd486112384e0",
+  "digest": "797222cf8520d8c765a5e01e13cb1d1d13279868579c5c5736a0f9fbf4fe35b1",
   "support_files": [],
-  "synced_at": "2026-12-01T08:40:23Z"
+  "synced_at": "2026-12-01T11:21:44Z"
 }

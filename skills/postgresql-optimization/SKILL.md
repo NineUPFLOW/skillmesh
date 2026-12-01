@@ -2,17 +2,20 @@
 name: postgresql-optimization
 description: PostgreSQL database optimization workflow for query tuning, indexing strategies, performance analysis, and production database management.
 license: MIT
+risk: safe
+date_added: 2026-02-27
 metadata:
   origin: upstream
-  source: davila7/claude-code-templates
-  source_path: cli-tool/components/skills/database/postgresql-optimization/SKILL.md
-  source_commit: c7f288da88abab61042c9f583fb232f039dca877
-  source_url: "https://github.com/davila7/claude-code-templates/tree/c7f288da88abab61042c9f583fb232f039dca877/cli-tool/components/skills/database/postgresql-optimization"
+  source: sickn33/agentic-awesome-skills
+  source_path: skills/postgresql-optimization/SKILL.md
+  source_commit: dcf0f610a4f4dbba623a580df45b4373b7d14e71
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/postgresql-optimization"
   upstream_name: postgresql-optimization
   upstream_license: MIT
-  attribution: davila7
-  tier: community
-  synced_at: "2026-12-01T08:36:23Z"
+  attribution: sickn33 / AAS contributors
+  tier: bulk
+  synced_at: "2026-12-01T11:21:40Z"
+  upstream_category: granular-workflow-bundle
 ---
 
 # PostgreSQL Optimization Workflow
@@ -57,7 +60,7 @@ Use @database-optimizer to assess PostgreSQL performance
 - `postgres-best-practices` - PostgreSQL patterns
 
 #### Actions
-1. Run EXPLAIN ANALYZE
+1. Start with EXPLAIN; EXPLAIN ANALYZE executes the statement. Use a representative staging copy for writes or expensive queries, and set appropriate timeouts before an authorized production run.
 2. Identify scan types
 3. Check join strategies
 4. Analyze execution time
@@ -180,3 +183,14 @@ Use @grafana-dashboards to create PostgreSQL monitoring
 - `database` - Database operations
 - `cloud-devops` - Infrastructure
 - `performance-optimization` - Performance
+
+## Operational boundaries
+
+Record baseline latency, rows, plan and workload before changing one variable at a time. Index creation and configuration changes can consume disk, take locks or require restart; agree on a maintenance window and rollback first. Prefer routine autovacuum monitoring over indiscriminate manual maintenance; VACUUM FULL rewrites and locks tables. Validate result equivalence as well as latency.
+
+Reference: [PostgreSQL EXPLAIN guidance](https://www.postgresql.org/docs/current/using-explain.html).
+
+## Limitations
+- Use this skill only when the task clearly matches the scope described above.
+- Do not treat the output as a substitute for environment-specific validation, testing, or expert review.
+- Stop and ask for clarification if required inputs, permissions, safety boundaries, or success criteria are missing.

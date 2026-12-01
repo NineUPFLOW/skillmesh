@@ -1,16 +1,16 @@
 {
   "id": "deep-research",
   "origin": "upstream",
-  "source_id": "claude-code-templates",
-  "source": "davila7/claude-code-templates",
-  "source_path": "cli-tool/components/skills/ai-research/deep-research/SKILL.md",
-  "source_commit": "c7f288da88abab61042c9f583fb232f039dca877",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/c7f288da88abab61042c9f583fb232f039dca877/cli-tool/components/skills/ai-research/deep-research",
-  "license": "MIT",
-  "attribution": "davila7",
-  "tier": "community",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/deep-research/SKILL.md",
+  "source_commit": "dcf0f610a4f4dbba623a580df45b4373b7d14e71",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/deep-research",
+  "license": "Apache-2.0",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
   "upstream_name": "deep-research",
-  "digest": "f89a633bde52320337f4008370f334f476b9486bb3a9f8ed47d12345c3225d8a",
+  "digest": "53306e74352fab0d4d14d2a6fd1cc3dd13397c91a672a60923f8920280dcc964",
   "support_files": [],
-  "synced_at": "2026-12-01T08:40:30Z"
+  "synced_at": "2026-12-01T11:21:44Z"
 }

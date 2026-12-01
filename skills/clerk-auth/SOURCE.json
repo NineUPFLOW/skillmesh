@@ -1,16 +1,16 @@
 {
   "id": "clerk-auth",
   "origin": "upstream",
-  "source_id": "claude-code-templates",
-  "source": "davila7/claude-code-templates",
-  "source_path": "cli-tool/components/skills/development/clerk-auth/SKILL.md",
-  "source_commit": "c7f288da88abab61042c9f583fb232f039dca877",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/c7f288da88abab61042c9f583fb232f039dca877/cli-tool/components/skills/development/clerk-auth",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/clerk-auth/SKILL.md",
+  "source_commit": "dcf0f610a4f4dbba623a580df45b4373b7d14e71",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/clerk-auth",
   "license": "MIT",
-  "attribution": "davila7",
-  "tier": "community",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
   "upstream_name": "clerk-auth",
-  "digest": "f1edc13ceffc85454c98fbb119089ce5f814f4202430c48df651f8e665511875",
+  "digest": "df6d85d9b03b3c82565d045e55be9b173ce9f899ebebcb384486ab6247abeb6d",
   "support_files": [],
-  "synced_at": "2026-12-01T08:40:27Z"
+  "synced_at": "2026-12-01T11:21:44Z"
 }

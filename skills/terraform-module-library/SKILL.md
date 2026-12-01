@@ -1,29 +1,54 @@
 ---
 name: terraform-module-library
-description: Build reusable Terraform modules for AWS, Azure, GCP, and OCI infrastructure following infrastructure-as-code best practices. Use when creating infrastructure modules, standardizing cloud provisioning, or implementing reusable IaC components.
+description: Production-ready Terraform module patterns for AWS, Azure, and GCP infrastructure.
 license: MIT
+risk: critical
+date_added: 2026-02-27
 metadata:
   origin: upstream
-  source: wshobson/agents
-  source_path: plugins/cloud-infrastructure/skills/terraform-module-library/SKILL.md
-  source_commit: c96b5f6552dba32e4492307493ee613581430715
-  source_url: "https://github.com/wshobson/agents/tree/c96b5f6552dba32e4492307493ee613581430715/plugins/cloud-infrastructure/skills/terraform-module-library"
+  source: sickn33/agentic-awesome-skills
+  source_path: skills/terraform-module-library/SKILL.md
+  source_commit: dcf0f610a4f4dbba623a580df45b4373b7d14e71
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/terraform-module-library"
   upstream_name: terraform-module-library
   upstream_license: MIT
-  attribution: wshobson
-  tier: core
-  synced_at: "2026-12-01T08:36:17Z"
+  attribution: sickn33 / AAS contributors
+  tier: bulk
+  synced_at: "2026-12-01T11:21:40Z"
 ---
+
+## Supporting material availability
+
+This catalog copy contains the inline guidance below, but does not include the following supporting paths. They are external prerequisites, not bundled files:
+
+- `<support-root>/assets/vpc-module/`
+- `<support-root>/assets/rds-module/`
+- `<support-root>/references/azure-modules.md`
+- `<support-root>/references/gcp-modules.md`
+
+Ask for the original supporting material or an existing installation before using a step that depends on these paths; this catalog does not identify a verified download source for them. Resolve each path relative to that installation, inspect its contents, and verify any applicable license and execution prerequisites. Do not run a command or claim a referenced procedure was followed until its required file exists. Do not fabricate the missing scripts or treat an unrelated file with the same name as equivalent. Independent steps fully documented here can proceed within the user’s authorized scope; report any dependent step as unavailable.
+
 
 # Terraform Module Library
 
-Production-ready Terraform module patterns for AWS, Azure, GCP, and OCI infrastructure.
+Production-ready Terraform module patterns for AWS, Azure, and GCP infrastructure.
+
+## Do not use this skill when
+
+- The task is unrelated to terraform module library
+- You need a different domain or tool outside this scope
+
+## Instructions
+
+- Clarify goals, constraints, and required inputs.
+- Apply relevant best practices and validate outcomes.
+- Provide actionable steps and verification.
 
 ## Purpose
 
 Create reusable, well-tested Terraform modules for common cloud infrastructure patterns across multiple cloud providers.
 
-## When to Use
+## Use this skill when
 
 - Build reusable infrastructure components
 - Standardize cloud resource provisioning
@@ -44,14 +69,10 @@ terraform-modules/
 │   ├── vnet/
 │   ├── aks/
 │   └── storage/
-├── gcp/
-│   ├── vpc/
-│   ├── gke/
-│   └── cloud-sql/
-└── oci/
-    ├── vcn/
-    ├── oke/
-    └── object-storage/
+└── gcp/
+    ├── vpc/
+    ├── gke/
+    └── cloud-sql/
 ```
 
 ## Standard Module Pattern
@@ -74,7 +95,6 @@ module-name/
 ## AWS VPC Module Example
 
 **main.tf:**
-
 ```hcl
 resource "aws_vpc" "main" {
   cidr_block           = var.cidr_block
@@ -118,7 +138,6 @@ resource "aws_internet_gateway" "main" {
 ```
 
 **variables.tf:**
-
 ```hcl
 variable "name" {
   description = "Name of the VPC"
@@ -129,7 +148,7 @@ variable "cidr_block" {
   description = "CIDR block for VPC"
   type        = string
   validation {
-    condition     = can(regex("^([0-9]{1,3}\\.){3}[0-9]{1,3}/[0-9]{1,2}$", var.cidr_block))
+    condition     = can(cidrnetmask(var.cidr_block))
     error_message = "CIDR block must be valid IPv4 CIDR notation."
   }
 }
@@ -151,6 +170,16 @@ variable "enable_dns_hostnames" {
   default     = true
 }
 
+variable "enable_dns_support" {
+  type    = bool
+  default = true
+}
+
+variable "create_internet_gateway" {
+  type    = bool
+  default = false
+}
+
 variable "tags" {
   description = "Additional tags"
   type        = map(string)
@@ -159,7 +188,6 @@ variable "tags" {
 ```
 
 **outputs.tf:**
-
 ```hcl
 output "vpc_id" {
   description = "ID of the VPC"
@@ -189,8 +217,6 @@ output "vpc_cidr_block" {
 8. **Implement conditional resources** with count/for_each
 9. **Test modules** with Terratest
 10. **Tag all resources** consistently
-
-**Reference:** See `references/aws-modules.md` and `references/oci-modules.md`
 
 ## Module Composition
 
@@ -231,6 +257,13 @@ module "rds" {
 }
 ```
 
+## Reference Files
+
+- `assets/vpc-module/` - Complete VPC module example
+- `assets/rds-module/` - RDS module example
+- `references/aws-modules.md` - AWS module patterns
+- `references/azure-modules.md` - Azure module patterns
+- `references/gcp-modules.md` - GCP module patterns
 
 ## Testing
 
@@ -261,3 +294,10 @@ func TestVPCModule(t *testing.T) {
 
 - `multi-cloud-architecture` - For architectural decisions
 - `cost-optimization` - For cost-effective designs
+
+## Limitations
+- Use this skill only when the task clearly matches the scope described above.
+- Do not treat the output as a substitute for environment-specific validation, testing, or expert review.
+- Stop and ask for clarification if required inputs, permissions, safety boundaries, or success criteria are missing.
+
+The VPC fragment does not create routing/NAT or a full private network. Validate every subnet CIDR, non-overlap, VPC containment and sufficient availability-zone entries before planning; route-table/NAT decisions require a separate design. The RDS module and other missing assets cannot be executed from this catalog. Terratest `InitAndApply`/`Destroy` create/delete billable infrastructure: use an authorized disposable account/workspace, immutable provider/module pins, cost limits and task-owned cleanup. Confirm current engine/provider compatibility rather than treating historical versions as current recommendations.

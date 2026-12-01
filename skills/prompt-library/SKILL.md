@@ -1,18 +1,20 @@
 ---
 name: prompt-library
-description: Curated collection of high-quality prompts for various use cases. Includes role-based prompts, task-specific templates, and prompt refinement techniques. Use when user needs prompt templates, role-play prompts, or ready-to-use prompt examples for coding, writing, analysis, or creative tasks.
+description: "A comprehensive collection of battle-tested prompts inspired by [awesome-chatgpt-prompts](https://github.com/f/awesome-chatgpt-prompts) and community best practices."
 license: MIT
+risk: critical
+date_added: 2026-02-27
 metadata:
   origin: upstream
-  source: davila7/claude-code-templates
-  source_path: cli-tool/components/skills/ai-research/prompt-library/SKILL.md
-  source_commit: c7f288da88abab61042c9f583fb232f039dca877
-  source_url: "https://github.com/davila7/claude-code-templates/tree/c7f288da88abab61042c9f583fb232f039dca877/cli-tool/components/skills/ai-research/prompt-library"
+  source: sickn33/agentic-awesome-skills
+  source_path: skills/prompt-library/SKILL.md
+  source_commit: dcf0f610a4f4dbba623a580df45b4373b7d14e71
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/prompt-library"
   upstream_name: prompt-library
   upstream_license: MIT
-  attribution: davila7
-  tier: community
-  synced_at: "2026-12-01T08:36:23Z"
+  attribution: sickn33 / AAS contributors
+  tier: bulk
+  synced_at: "2026-12-01T11:21:40Z"
 ---
 
 # 📝 Prompt Library
@@ -96,7 +98,7 @@ Debug the following code. Your analysis should include:
 3. **Fix**: Provide corrected code
 4. **Prevention**: How to prevent similar bugs
 
-Show your debugging thought process step by step.
+Provide a concise explanation of the diagnosis, key evidence and verification steps.
 ```
 
 #### Explain Like I'm 5 (ELI5)
@@ -332,3 +334,10 @@ When crafting prompts, ensure:
 ---
 
 > 💡 **Tip**: The best prompts are specific, provide context, and include examples of desired output.
+
+## Limitations
+- Use this skill only when the task clearly matches the scope described above.
+- Do not treat the output as a substitute for environment-specific validation, testing, or expert review.
+- Stop and ask for clarification if required inputs, permissions, safety boundaries, or success criteria are missing.
+
+Role prompts such as “15 years of experience” describe a desired perspective, not real credentials. Do not claim employment, certifications or executed checks from the role. Ask for concise reasoning summaries/evidence rather than hidden internal thought, and mark placeholder citations, statistics and confidence scores as illustrative until verified.

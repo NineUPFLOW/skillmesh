@@ -1,16 +1,16 @@
 {
   "id": "privilege-escalation-methods",
   "origin": "upstream",
-  "source_id": "claude-code-templates",
-  "source": "davila7/claude-code-templates",
-  "source_path": "cli-tool/components/skills/security/privilege-escalation-methods/SKILL.md",
-  "source_commit": "c7f288da88abab61042c9f583fb232f039dca877",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/c7f288da88abab61042c9f583fb232f039dca877/cli-tool/components/skills/security/privilege-escalation-methods",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/privilege-escalation-methods/SKILL.md",
+  "source_commit": "dcf0f610a4f4dbba623a580df45b4373b7d14e71",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/privilege-escalation-methods",
   "license": "MIT",
-  "attribution": "davila7",
-  "tier": "community",
-  "upstream_name": "Privilege Escalation Methods",
-  "digest": "48ef38b80aa52f2b5bd9eb4df293f007b7b4bc83eb01d6da5cdec6d03dfba01f",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "privilege-escalation-methods",
+  "digest": "b2bc4f23de1add231251f8c18ac486e0a568687744fa5da800965d45d32d0c22",
   "support_files": [],
-  "synced_at": "2026-12-01T08:41:28Z"
+  "synced_at": "2026-12-01T11:21:44Z"
 }

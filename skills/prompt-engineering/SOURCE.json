@@ -1,16 +1,16 @@
 {
   "id": "prompt-engineering",
   "origin": "upstream",
-  "source_id": "claude-code-templates",
-  "source": "davila7/claude-code-templates",
-  "source_path": "cli-tool/components/skills/ai-research/prompt-engineering/SKILL.md",
-  "source_commit": "c7f288da88abab61042c9f583fb232f039dca877",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/c7f288da88abab61042c9f583fb232f039dca877/cli-tool/components/skills/ai-research/prompt-engineering",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/prompt-engineering/SKILL.md",
+  "source_commit": "dcf0f610a4f4dbba623a580df45b4373b7d14e71",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/prompt-engineering",
   "license": "MIT",
-  "attribution": "davila7",
-  "tier": "community",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
   "upstream_name": "prompt-engineering",
-  "digest": "bb1349b760c8fd6770dc8fc5d0afe61a184ebfea28e1a2405cf143e180a2762a",
+  "digest": "006b02232cc24e529966e90e9e0f08d3058837e074d058b869396501d1d72835",
   "support_files": [],
-  "synced_at": "2026-12-01T08:41:28Z"
+  "synced_at": "2026-12-01T11:21:44Z"
 }

@@ -1,16 +1,16 @@
 {
   "id": "ssh-penetration-testing",
   "origin": "upstream",
-  "source_id": "claude-code-templates",
-  "source": "davila7/claude-code-templates",
-  "source_path": "cli-tool/components/skills/security/ssh-penetration-testing/SKILL.md",
-  "source_commit": "c7f288da88abab61042c9f583fb232f039dca877",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/c7f288da88abab61042c9f583fb232f039dca877/cli-tool/components/skills/security/ssh-penetration-testing",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/ssh-penetration-testing/SKILL.md",
+  "source_commit": "dcf0f610a4f4dbba623a580df45b4373b7d14e71",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/ssh-penetration-testing",
   "license": "MIT",
-  "attribution": "davila7",
-  "tier": "community",
-  "upstream_name": "SSH Penetration Testing",
-  "digest": "4e9fbba94aca09ba9ec99a5327922be565ecead2e04643c0c8760ad286c76417",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "ssh-penetration-testing",
+  "digest": "d79952e7e2e9f601fa3dea6f86d6508b05f7805941de47d7de0f47a5a229898c",
   "support_files": [],
-  "synced_at": "2026-12-01T08:41:35Z"
+  "synced_at": "2026-12-01T11:21:44Z"
 }

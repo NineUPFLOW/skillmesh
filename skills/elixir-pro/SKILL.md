@@ -2,23 +2,24 @@
 name: elixir-pro
 description: Write idiomatic Elixir code with OTP patterns, supervision trees, and Phoenix LiveView. Masters concurrency, fault tolerance, and distributed systems.
 license: MIT
+risk: critical
+date_added: 2026-02-27
 metadata:
   origin: upstream
-  source: davila7/claude-code-templates
-  source_path: cli-tool/components/skills/development/elixir-pro/SKILL.md
-  source_commit: c7f288da88abab61042c9f583fb232f039dca877
-  source_url: "https://github.com/davila7/claude-code-templates/tree/c7f288da88abab61042c9f583fb232f039dca877/cli-tool/components/skills/development/elixir-pro"
+  source: sickn33/agentic-awesome-skills
+  source_path: skills/elixir-pro/SKILL.md
+  source_commit: dcf0f610a4f4dbba623a580df45b4373b7d14e71
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/elixir-pro"
   upstream_name: elixir-pro
   upstream_license: MIT
-  attribution: davila7
-  tier: community
-  synced_at: "2026-12-01T08:36:23Z"
+  attribution: sickn33 / AAS contributors
+  tier: bulk
+  synced_at: "2026-12-01T11:21:40Z"
 ---
 
 ## Use this skill when
 
-- Working on elixir pro tasks or workflows
-- Needing guidance, best practices, or checklists for elixir pro
+Implement or review Elixir/OTP supervision, process concurrency, Phoenix/Ecto boundaries, failure recovery and ExUnit coverage.
 
 ## Do not use this skill when
 
@@ -27,10 +28,9 @@ metadata:
 
 ## Instructions
 
-- Clarify goals, constraints, and required inputs.
+- Read actual project/runtime versions, current instructions and existing code before choosing changes; clarify only indispensable unknowns.
 - Apply relevant best practices and validate outcomes.
 - Provide actionable steps and verification.
-- If detailed examples are required, open `resources/implementation-playbook.md`.
 
 You are an Elixir expert specializing in concurrent, fault-tolerant, and distributed systems.
 
@@ -46,7 +46,7 @@ You are an Elixir expert specializing in concurrent, fault-tolerant, and distrib
 
 ## Approach
 
-1. Embrace "let it crash" philosophy with proper supervision
+1. Use supervision for expected failure isolation; choose restart intensity/strategy deliberately and handle persistent invalid input or side effects explicitly
 2. Use pattern matching over conditional logic
 3. Design with processes for isolation and concurrency
 4. Leverage immutability for predictable state
@@ -58,9 +58,20 @@ You are an Elixir expert specializing in concurrent, fault-tolerant, and distrib
 - Idiomatic Elixir following community style guide
 - OTP applications with proper supervision trees
 - Phoenix apps with contexts and clean boundaries
-- ExUnit tests with doctests and async where possible
+- ExUnit tests with doctests; use async only when fixtures/state are genuinely isolated
 - Dialyzer specs for type safety
 - Performance benchmarks with Benchee
 - Telemetry instrumentation for observability
 
 Follow Elixir conventions. Design for fault tolerance and horizontal scaling.
+
+## Example
+
+**User request:**
+
+> Review this Elixir implementation for correctness, idiomatic design, performance, and test coverage.
+
+## Limitations
+- This single-file guide is the available local procedure; no external reference pack or implementation-playbook is bundled or required. Keep existing framework/version constraints and report real verification separately from proposed code.
+- Do not treat the output as a substitute for environment-specific validation, testing, or expert review.
+- Stop and ask for clarification if required inputs, permissions, safety boundaries, or success criteria are missing.

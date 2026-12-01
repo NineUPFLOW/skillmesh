@@ -1,16 +1,16 @@
 {
   "id": "network-101",
   "origin": "upstream",
-  "source_id": "claude-code-templates",
-  "source": "davila7/claude-code-templates",
-  "source_path": "cli-tool/components/skills/utilities/network-101/SKILL.md",
-  "source_commit": "c7f288da88abab61042c9f583fb232f039dca877",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/c7f288da88abab61042c9f583fb232f039dca877/cli-tool/components/skills/utilities/network-101",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/network-101/SKILL.md",
+  "source_commit": "dcf0f610a4f4dbba623a580df45b4373b7d14e71",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/network-101",
   "license": "MIT",
-  "attribution": "davila7",
-  "tier": "community",
-  "upstream_name": "Network 101",
-  "digest": "70e889c2139dfedfab5108703de83e691f2740dc47c7f6e75d3205c5b2c2cee1",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "network-101",
+  "digest": "3b57211ec0ef144630a9babd775c08682cf512228065289556325036a3052a82",
   "support_files": [],
-  "synced_at": "2026-12-01T08:41:24Z"
+  "synced_at": "2026-12-01T11:21:44Z"
 }

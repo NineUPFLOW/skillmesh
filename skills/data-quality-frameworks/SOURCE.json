@@ -1,18 +1,16 @@
 {
   "id": "data-quality-frameworks",
   "origin": "upstream",
-  "source_id": "wshobson",
-  "source": "wshobson/agents",
-  "source_path": "plugins/data-engineering/skills/data-quality-frameworks/SKILL.md",
-  "source_commit": "c96b5f6552dba32e4492307493ee613581430715",
-  "source_url": "https://github.com/wshobson/agents/tree/c96b5f6552dba32e4492307493ee613581430715/plugins/data-engineering/skills/data-quality-frameworks",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/data-quality-frameworks/SKILL.md",
+  "source_commit": "dcf0f610a4f4dbba623a580df45b4373b7d14e71",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/data-quality-frameworks",
   "license": "MIT",
-  "attribution": "wshobson",
-  "tier": "core",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
   "upstream_name": "data-quality-frameworks",
-  "digest": "eb3800d1a6b474915beb0d4e364727ffb0c34523a328ebf121a0df638b7e8b79",
-  "support_files": [
-    "references/details.md"
-  ],
-  "synced_at": "2026-12-01T08:40:30Z"
+  "digest": "76bdf05c10a66265782a7a6c557cfb6c943b4004e693c12f97fc6def95355ad2",
+  "support_files": [],
+  "synced_at": "2026-12-01T11:21:44Z"
 }

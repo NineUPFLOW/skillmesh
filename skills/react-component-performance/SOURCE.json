@@ -1,16 +1,16 @@
 {
   "id": "react-component-performance",
   "origin": "upstream",
-  "source_id": "claude-code-templates",
-  "source": "davila7/claude-code-templates",
-  "source_path": "cli-tool/components/skills/web-development/react-component-performance/SKILL.md",
-  "source_commit": "c7f288da88abab61042c9f583fb232f039dca877",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/c7f288da88abab61042c9f583fb232f039dca877/cli-tool/components/skills/web-development/react-component-performance",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/react-component-performance/SKILL.md",
+  "source_commit": "dcf0f610a4f4dbba623a580df45b4373b7d14e71",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/react-component-performance",
   "license": "MIT",
-  "attribution": "davila7",
-  "tier": "community",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
   "upstream_name": "react-component-performance",
-  "digest": "003416a98fab7e3ca2dda8cb87877eb1b9a8e0477ed36427bb424d024a315b34",
+  "digest": "ef880932ca337a09e3d39e66037738d0864856a01a88c198d0f02fa258418fc2",
   "support_files": [],
-  "synced_at": "2026-12-01T08:41:30Z"
+  "synced_at": "2026-12-01T11:21:44Z"
 }

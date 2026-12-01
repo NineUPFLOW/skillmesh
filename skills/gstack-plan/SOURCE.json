@@ -1,0 +1,16 @@
+{
+  "id": "gstack-plan",
+  "origin": "upstream",
+  "source_id": "garrytan-gstack",
+  "source": "garrytan/gstack",
+  "source_path": "qm/sandbox/skills/gstack-plan/SKILL.md",
+  "source_commit": "889eb5f8ea5639c947c35c2ead03906da516666e",
+  "source_url": "https://github.com/garrytan/gstack/tree/889eb5f8ea5639c947c35c2ead03906da516666e/qm/sandbox/skills/gstack-plan",
+  "license": "MIT",
+  "attribution": "garrytan",
+  "tier": "auto",
+  "upstream_name": "gstack-plan",
+  "digest": "eef58cc34fb3b071ec4a9a4a60d533b86ff060b48cb85d5f5d1bbefaa9e93507",
+  "support_files": [],
+  "synced_at": "2026-12-01T11:21:44Z"
+}

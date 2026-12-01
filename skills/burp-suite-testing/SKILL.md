@@ -1,25 +1,46 @@
 ---
 name: burp-suite-testing
-description: "This skill should be used when the user asks to \"intercept HTTP traffic\", \"modify web requests\", \"use Burp Suite for testing\", \"perform web vulnerability scanning\", \"test with Burp Repeater\", \"analyze HTTP history\", or \"configure proxy for web testing\". It provides comprehensive guidance for using Burp Suite's core features for web application security testing."
+description: Execute comprehensive web application security testing using Burp Suite's integrated toolset, including HTTP traffic interception and modification, request analysis and replay, automated vulnerability scanning, and manual testing workflows.
 license: MIT
+risk: offensive
+author: zebbern
+date_added: 2026-02-27
 metadata:
   origin: upstream
-  source: davila7/claude-code-templates
-  source_path: cli-tool/components/skills/security/burp-suite-testing/SKILL.md
-  source_commit: c7f288da88abab61042c9f583fb232f039dca877
-  source_url: "https://github.com/davila7/claude-code-templates/tree/c7f288da88abab61042c9f583fb232f039dca877/cli-tool/components/skills/security/burp-suite-testing"
+  source: sickn33/agentic-awesome-skills
+  source_path: skills/burp-suite-testing/SKILL.md
+  source_commit: dcf0f610a4f4dbba623a580df45b4373b7d14e71
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/burp-suite-testing"
   upstream_name: burp-suite-testing
   upstream_license: MIT
-  attribution: davila7
-  tier: community
-  synced_at: "2026-12-01T08:36:23Z"
+  attribution: sickn33 / AAS contributors
+  tier: bulk
+  synced_at: "2026-12-01T11:21:40Z"
 ---
+
+> **⚠️ AUTHORIZED USE ONLY**
+> This skill is for educational purposes or authorized security assessments only.
+> You must have explicit, written permission from the system owner before using this tool.
+> Misuse of this tool is illegal and strictly prohibited.
+
+> **Mandatory confirmation gate**
+> Before running any command that probes, exploits, changes, persists on, extracts data from, or attempts credential access against a target:
+> 1. Ask the user to state the exact target URL, IP, account, or resource.
+> 2. Ask the user to confirm written authorization and the permitted scope.
+> 3. Show the exact command(s) and explain their expected effect.
+> 4. Wait for explicit confirmation in the current conversation.
+>
+> Without that confirmation, remain read-only and provide defensive guidance only. Prefer a sandbox, disposable VM, or controlled lab.
+
+> AUTHORIZED USE ONLY: Use this skill only for authorized security assessments, defensive validation, or controlled educational environments.
 
 # Burp Suite Web Application Testing
 
 ## Purpose
 
 Execute comprehensive web application security testing using Burp Suite's integrated toolset, including HTTP traffic interception and modification, request analysis and replay, automated vulnerability scanning, and manual testing workflows. This skill enables systematic discovery and exploitation of web application vulnerabilities through proxy-based testing methodology.
+
+Use a dedicated test browser/profile and trust Burp’s CA only there; remove that trust when finished. Scope filters reduce noise but are not a security boundary: explicitly constrain scan/replay destinations, redirects, external services, account actions and rate budgets. Credential testing requires named test accounts and attempt/lockout limits. Store captured sessions privately and redact tokens/passwords from reports. Examples below are hypothetical, not findings from an assessment.
 
 ## Inputs / Prerequisites
 
@@ -124,7 +145,7 @@ productId=1&quantity=1&price=100
 productId=1&quantity=1&price=1
 ```
 
-Result: Item added to cart at modified price.
+Hypothetical vulnerable result: item added at the modified price. Record the observed server behavior; a changed request alone proves nothing.
 
 ### Phase 3: Setting Target Scope
 
@@ -336,7 +357,7 @@ javascript:alert(1)
 2. Identify `price=9999` parameter in POST body
 3. Modify to `price=1`
 4. Forward request
-5. Complete checkout at manipulated price
+5. Verify server-calculated totals using a sandbox cart/test payment; do not place a real order without separate explicit scope
 
 **Finding**: Server trusts client-provided price values.
 
@@ -387,3 +408,6 @@ javascript:alert(1)
 - Check intercept rules aren't filtering target
 - Ensure browser is using Burp proxy
 - Verify target isn't using unsupported protocol
+
+## When to Use
+This skill is applicable to execute the workflow or actions described in the overview.

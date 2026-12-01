@@ -1,18 +1,16 @@
 {
   "id": "rust-async-patterns",
   "origin": "upstream",
-  "source_id": "wshobson",
-  "source": "wshobson/agents",
-  "source_path": "plugins/systems-programming/skills/rust-async-patterns/SKILL.md",
-  "source_commit": "c96b5f6552dba32e4492307493ee613581430715",
-  "source_url": "https://github.com/wshobson/agents/tree/c96b5f6552dba32e4492307493ee613581430715/plugins/systems-programming/skills/rust-async-patterns",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/rust-async-patterns/SKILL.md",
+  "source_commit": "dcf0f610a4f4dbba623a580df45b4373b7d14e71",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/rust-async-patterns",
   "license": "MIT",
-  "attribution": "wshobson",
-  "tier": "core",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
   "upstream_name": "rust-async-patterns",
-  "digest": "84a35cda8c4809ad4ca33d49037a158f14ae374b3f4a56b1d64287744652514e",
-  "support_files": [
-    "references/details.md"
-  ],
-  "synced_at": "2026-12-01T08:41:31Z"
+  "digest": "8b4b6946bbe9e4c15b507689b04668ef2c36f2ca891415a5fc4120f28f6ce338",
+  "support_files": [],
+  "synced_at": "2026-12-01T11:21:44Z"
 }

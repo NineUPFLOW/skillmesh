@@ -1,16 +1,16 @@
 {
   "id": "kotlin-coroutines-expert",
   "origin": "upstream",
-  "source_id": "claude-code-templates",
-  "source": "davila7/claude-code-templates",
-  "source_path": "cli-tool/components/skills/development/kotlin-coroutines-expert/SKILL.md",
-  "source_commit": "c7f288da88abab61042c9f583fb232f039dca877",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/c7f288da88abab61042c9f583fb232f039dca877/cli-tool/components/skills/development/kotlin-coroutines-expert",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/kotlin-coroutines-expert/SKILL.md",
+  "source_commit": "dcf0f610a4f4dbba623a580df45b4373b7d14e71",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/kotlin-coroutines-expert",
   "license": "MIT",
-  "attribution": "davila7",
-  "tier": "community",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
   "upstream_name": "kotlin-coroutines-expert",
-  "digest": "89cf3a9dad46ee9e6ee2a33db2f388cc13a08e20f7b11dcab64c6dda57797a7a",
+  "digest": "1b35be3a2825c7d0bd14ddc12987531170b05be4d6b6994bb09cddeb9a22a252",
   "support_files": [],
-  "synced_at": "2026-12-01T08:41:22Z"
+  "synced_at": "2026-12-01T11:21:44Z"
 }

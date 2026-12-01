@@ -1,16 +1,16 @@
 {
   "id": "workflow-automation",
   "origin": "upstream",
-  "source_id": "claude-code-templates",
-  "source": "davila7/claude-code-templates",
-  "source_path": "cli-tool/components/skills/workflow-automation/workflow-automation/SKILL.md",
-  "source_commit": "c7f288da88abab61042c9f583fb232f039dca877",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/c7f288da88abab61042c9f583fb232f039dca877/cli-tool/components/skills/workflow-automation/workflow-automation",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/workflow-automation/SKILL.md",
+  "source_commit": "dcf0f610a4f4dbba623a580df45b4373b7d14e71",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/workflow-automation",
   "license": "MIT",
-  "attribution": "davila7",
-  "tier": "community",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
   "upstream_name": "workflow-automation",
-  "digest": "f8aa911de065cc6cf0afe26d940ede5db9f95253a102f8dcbb6a1380ee4de21b",
+  "digest": "4445498949907895b4e38cf506ebcc3fbc5ef48b6d6f59ea33ee05403231c5a2",
   "support_files": [],
-  "synced_at": "2026-12-01T08:41:40Z"
+  "synced_at": "2026-12-01T11:21:44Z"
 }

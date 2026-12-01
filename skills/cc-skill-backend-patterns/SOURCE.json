@@ -1,16 +1,16 @@
 {
   "id": "cc-skill-backend-patterns",
   "origin": "upstream",
-  "source_id": "claude-code-templates",
-  "source": "davila7/claude-code-templates",
-  "source_path": "cli-tool/components/skills/development/cc-skill-backend-patterns/SKILL.md",
-  "source_commit": "c7f288da88abab61042c9f583fb232f039dca877",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/c7f288da88abab61042c9f583fb232f039dca877/cli-tool/components/skills/development/cc-skill-backend-patterns",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/cc-skill-backend-patterns/SKILL.md",
+  "source_commit": "dcf0f610a4f4dbba623a580df45b4373b7d14e71",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/cc-skill-backend-patterns",
   "license": "MIT",
-  "attribution": "davila7",
-  "tier": "community",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
   "upstream_name": "cc-skill-backend-patterns",
-  "digest": "91ab4d1feaa3949379de348ef17b141cae69328f2965249d55ec7058483dcf02",
+  "digest": "bdc845d467e37783e2ea17b96a1fc9c725d0573d5cebb83ff72f415f1461eae2",
   "support_files": [],
-  "synced_at": "2026-12-01T08:40:27Z"
+  "synced_at": "2026-12-01T11:21:44Z"
 }

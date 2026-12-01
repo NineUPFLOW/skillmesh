@@ -1,0 +1,16 @@
+{
+  "id": "build-check",
+  "origin": "upstream",
+  "source_id": "garrytan-gstack",
+  "source": "garrytan/gstack",
+  "source_path": "build-check/SKILL.md",
+  "source_commit": "889eb5f8ea5639c947c35c2ead03906da516666e",
+  "source_url": "https://github.com/garrytan/gstack/tree/889eb5f8ea5639c947c35c2ead03906da516666e/build-check",
+  "license": "MIT",
+  "attribution": "garrytan",
+  "tier": "auto",
+  "upstream_name": "build-check",
+  "digest": "c12ed33c11b25d811aab2454aa3dfd7671df393c8d95b6eb6af901d4c499dbc1",
+  "support_files": [],
+  "synced_at": "2026-12-01T11:21:44Z"
+}

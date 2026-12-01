@@ -1,16 +1,16 @@
 {
   "id": "address-github-comments",
   "origin": "upstream",
-  "source_id": "claude-code-templates",
-  "source": "davila7/claude-code-templates",
-  "source_path": "cli-tool/components/skills/productivity/address-github-comments/SKILL.md",
-  "source_commit": "c7f288da88abab61042c9f583fb232f039dca877",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/c7f288da88abab61042c9f583fb232f039dca877/cli-tool/components/skills/productivity/address-github-comments",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/address-github-comments/SKILL.md",
+  "source_commit": "dcf0f610a4f4dbba623a580df45b4373b7d14e71",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/address-github-comments",
   "license": "MIT",
-  "attribution": "davila7",
-  "tier": "community",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
   "upstream_name": "address-github-comments",
-  "digest": "d361fb6bdeb6ee863fb9150bd17fd64bfc9cc546a3818aa1ccdc631d026823b7",
+  "digest": "304f0027ce7b5790f6dd0fffe03d344f1db4a555a44bb6431fa402e05a2b18f8",
   "support_files": [],
-  "synced_at": "2026-12-01T08:40:23Z"
+  "synced_at": "2026-12-01T11:21:44Z"
 }

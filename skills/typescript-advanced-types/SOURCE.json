@@ -1,18 +1,16 @@
 {
   "id": "typescript-advanced-types",
   "origin": "upstream",
-  "source_id": "wshobson",
-  "source": "wshobson/agents",
-  "source_path": "plugins/javascript-typescript/skills/typescript-advanced-types/SKILL.md",
-  "source_commit": "c96b5f6552dba32e4492307493ee613581430715",
-  "source_url": "https://github.com/wshobson/agents/tree/c96b5f6552dba32e4492307493ee613581430715/plugins/javascript-typescript/skills/typescript-advanced-types",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/typescript-advanced-types/SKILL.md",
+  "source_commit": "dcf0f610a4f4dbba623a580df45b4373b7d14e71",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/typescript-advanced-types",
   "license": "MIT",
-  "attribution": "wshobson",
-  "tier": "core",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
   "upstream_name": "typescript-advanced-types",
-  "digest": "84cba54cca04704bc8e550d3a15c83ec3cc0436be7c29ce9d318ddd095d60b9e",
-  "support_files": [
-    "references/details.md"
-  ],
-  "synced_at": "2026-12-01T08:41:38Z"
+  "digest": "26ae2a62fec5a24a9c21a566a010acc88ad54d81c4ab4047fcf7855803405e1e",
+  "support_files": [],
+  "synced_at": "2026-12-01T11:21:44Z"
 }

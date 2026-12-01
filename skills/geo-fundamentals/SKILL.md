@@ -2,18 +2,19 @@
 name: geo-fundamentals
 description: Generative Engine Optimization for AI search engines (ChatGPT, Claude, Perplexity).
 license: MIT
-allowed-tools: Read, Glob, Grep
+risk: critical
+date_added: 2026-02-27
 metadata:
   origin: upstream
-  source: davila7/claude-code-templates
-  source_path: cli-tool/components/skills/utilities/geo-fundamentals/SKILL.md
-  source_commit: c7f288da88abab61042c9f583fb232f039dca877
-  source_url: "https://github.com/davila7/claude-code-templates/tree/c7f288da88abab61042c9f583fb232f039dca877/cli-tool/components/skills/utilities/geo-fundamentals"
+  source: sickn33/agentic-awesome-skills
+  source_path: skills/geo-fundamentals/SKILL.md
+  source_commit: dcf0f610a4f4dbba623a580df45b4373b7d14e71
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/geo-fundamentals"
   upstream_name: geo-fundamentals
   upstream_license: MIT
-  attribution: davila7
-  tier: community
-  synced_at: "2026-12-01T08:36:23Z"
+  attribution: sickn33 / AAS contributors
+  tier: bulk
+  synced_at: "2026-12-01T11:21:40Z"
 ---
 
 # GEO Fundamentals
@@ -45,7 +46,7 @@ metadata:
 
 | Engine | Citation Style | Opportunity |
 |--------|----------------|-------------|
-| **Perplexity** | Numbered [1][2] | Highest citation rate |
+| **Perplexity** | Numbered [1][2] | Citation behavior varies by query/product |
 | **ChatGPT** | Inline/footnotes | Custom GPTs |
 | **Claude** | Contextual | Long-form content |
 | **Gemini** | Sources section | SEO crossover |
@@ -54,15 +55,7 @@ metadata:
 
 ## 3. RAG Retrieval Factors
 
-How AI engines select content to cite:
-
-| Factor | Weight |
-|--------|--------|
-| Semantic relevance | ~40% |
-| Keyword match | ~20% |
-| Authority signals | ~15% |
-| Freshness | ~10% |
-| Source diversity | ~15% |
+Potential retrieval considerations include relevance, source quality, freshness and diversity. The platforms do not publish a universal weighting formula; do not assign invented percentages or infer citation probability from this checklist.
 
 ---
 
@@ -119,16 +112,16 @@ How AI engines select content to cite:
 
 | Crawler | Engine |
 |---------|--------|
-| GPTBot | ChatGPT/OpenAI |
-| Claude-Web | Claude |
+| GPTBot | OpenAI training crawler; search/user agents are separate |
+| ClaudeBot / Claude-SearchBot / Claude-User | Distinct purposes; verify current official crawler docs |
 | PerplexityBot | Perplexity |
-| Googlebot | Gemini (shared) |
+| Googlebot | Google Search; verify separate product controls |
 
 ### Access Decision
 
 | Strategy | When |
 |----------|------|
-| Allow all | Want AI citations |
+| Selective access | Match owner policy to documented training/search/user crawler purposes |
 | Block GPTBot | Don't want OpenAI training |
 | Selective | Allow some, block others |
 
@@ -165,3 +158,19 @@ How AI engines select content to cite:
 | Script | Purpose | Command |
 |--------|---------|---------|
 | `scripts/geo_checker.py` | GEO audit (AI citation readiness) | `python scripts/geo_checker.py <project_path>` |
+
+## When to Use
+This skill is applicable to execute the workflow or actions described in the overview.
+
+## Example
+
+**User request:**
+
+> Use @geo-fundamentals for this task: Generative Engine Optimization for AI search engines (ChatGPT, Claude, Perplexity).
+
+## Limitations
+- Use this skill only when the task clearly matches the scope described above.
+- Do not treat the output as a substitute for environment-specific validation, testing, or expert review.
+- Stop and ask for clarification if required inputs, permissions, safety boundaries, or success criteria are missing.
+
+The bundled checker scans at most30 selected source files; it does not crawl/render pages, validate schema, verify original data or measure AI citation probability. Public Markdown/docs can be relevant but are excluded by this heuristic. Missing files mean not assessed, not passed. FAQ markup and crawler access do not guarantee citations; verify current platform eligibility and measure dated, reproducible query samples.

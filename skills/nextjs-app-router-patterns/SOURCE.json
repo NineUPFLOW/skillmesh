@@ -1,18 +1,16 @@
 {
   "id": "nextjs-app-router-patterns",
   "origin": "upstream",
-  "source_id": "wshobson",
-  "source": "wshobson/agents",
-  "source_path": "plugins/frontend-mobile-development/skills/nextjs-app-router-patterns/SKILL.md",
-  "source_commit": "c96b5f6552dba32e4492307493ee613581430715",
-  "source_url": "https://github.com/wshobson/agents/tree/c96b5f6552dba32e4492307493ee613581430715/plugins/frontend-mobile-development/skills/nextjs-app-router-patterns",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/nextjs-app-router-patterns/SKILL.md",
+  "source_commit": "dcf0f610a4f4dbba623a580df45b4373b7d14e71",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/nextjs-app-router-patterns",
   "license": "MIT",
-  "attribution": "wshobson",
-  "tier": "core",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
   "upstream_name": "nextjs-app-router-patterns",
-  "digest": "3955174c85cdd9530a90e7968f3cde627d09868095878cf6a3a6d3c44c50eae3",
-  "support_files": [
-    "references/details.md"
-  ],
-  "synced_at": "2026-12-01T08:41:25Z"
+  "digest": "dce34fda91022aa8befee3a0fa0b6ed095ca0fb2280aa8f4e1300f7973208550",
+  "support_files": [],
+  "synced_at": "2026-12-01T11:21:44Z"
 }

@@ -1,29 +1,42 @@
 ---
 name: gitlab-ci-patterns
-description: Build GitLab CI/CD pipelines with multi-stage workflows, caching, and distributed runners for scalable automation. Use when implementing GitLab CI/CD, optimizing pipeline performance, or setting up automated testing and deployment.
+description: Comprehensive GitLab CI/CD pipeline patterns for automated testing, building, and deployment.
 license: MIT
+risk: critical
+date_added: 2026-02-27
 metadata:
   origin: upstream
-  source: wshobson/agents
-  source_path: plugins/cicd-automation/skills/gitlab-ci-patterns/SKILL.md
-  source_commit: c96b5f6552dba32e4492307493ee613581430715
-  source_url: "https://github.com/wshobson/agents/tree/c96b5f6552dba32e4492307493ee613581430715/plugins/cicd-automation/skills/gitlab-ci-patterns"
+  source: sickn33/agentic-awesome-skills
+  source_path: skills/gitlab-ci-patterns/SKILL.md
+  source_commit: dcf0f610a4f4dbba623a580df45b4373b7d14e71
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/gitlab-ci-patterns"
   upstream_name: gitlab-ci-patterns
   upstream_license: MIT
-  attribution: wshobson
-  tier: core
-  synced_at: "2026-12-01T08:36:17Z"
+  attribution: sickn33 / AAS contributors
+  tier: bulk
+  synced_at: "2026-12-01T11:21:40Z"
 ---
 
 # GitLab CI Patterns
 
 Comprehensive GitLab CI/CD pipeline patterns for automated testing, building, and deployment.
 
+## Do not use this skill when
+
+- The task is unrelated to gitlab ci patterns
+- You need a different domain or tool outside this scope
+
+## Instructions
+
+- Clarify goals, constraints, and required inputs.
+- Apply relevant best practices and validate outcomes.
+- Provide actionable steps and verification.
+
 ## Purpose
 
 Create efficient GitLab CI pipelines with proper stage organization, caching, and deployment strategies.
 
-## When to Use
+## Use this skill when
 
 - Automate GitLab-based CI/CD
 - Implement multi-stage pipelines
@@ -74,7 +87,7 @@ test:
 
 deploy:
   stage: deploy
-  image: bitnami/kubectl:1.31
+  image: bitnami/kubectl:latest
   script:
     - kubectl apply -f k8s/
     - kubectl rollout status deployment/my-app
@@ -94,7 +107,7 @@ build-docker:
   services:
     - docker:24-dind
   before_script:
-    - docker login -u $CI_REGISTRY_USER -p $CI_REGISTRY_PASSWORD $CI_REGISTRY
+    - printf '%s' "$CI_REGISTRY_PASSWORD" | docker login --username "$CI_REGISTRY_USER" --password-stdin "$CI_REGISTRY"
   script:
     - docker build -t $CI_REGISTRY_IMAGE:$CI_COMMIT_SHA .
     - docker build -t $CI_REGISTRY_IMAGE:latest .
@@ -107,16 +120,11 @@ build-docker:
 
 ## Multi-Environment Deployment
 
-Set `KUBE_CA_CERT_FILE` as a GitLab file variable containing the cluster CA certificate,
-and provide `KUBE_TOKEN` through a protected, masked CI variable. The file variable
-contains a path that kubectl uses to verify the API server certificate. Protect both
-`develop` and `main` so the deployment jobs can read the protected token.
-
 ```yaml
 .deploy_template: &deploy_template
-  image: bitnami/kubectl:1.31
+  image: bitnami/kubectl:latest
   before_script:
-    - kubectl config set-cluster k8s --server="$KUBE_URL" --certificate-authority="$KUBE_CA_CERT_FILE" --embed-certs=true
+    - kubectl config set-cluster k8s --server="$KUBE_URL" --certificate-authority="$KUBE_CA_FILE"
     - kubectl config set-credentials admin --token="$KUBE_TOKEN"
     - kubectl config set-context default --cluster=k8s --user=admin
     - kubectl config use-context default
@@ -205,10 +213,10 @@ include:
 
 trivy-scan:
   stage: test
-  image: aquasec/trivy:0.58.0
+  image: aquasec/trivy:latest
   script:
     - trivy image --exit-code 1 --severity HIGH,CRITICAL $CI_REGISTRY_IMAGE:$CI_COMMIT_SHA
-  allow_failure: true
+  allow_failure: false
 ```
 
 ## Caching Strategies
@@ -263,6 +271,9 @@ trigger-child:
     strategy: depend
 ```
 
+## Template scope
+
+The examples are inline scaffolds. Use verified image digests and installed command versions, a protected scoped kubeconfig and protected production environments. `KUBE_CA_FILE` must point to a verified CI file variable. Do not deploy from untrusted merge requests or automatically grant new credentials. No external template is required by the inline examples.
 
 ## Best Practices
 
@@ -282,3 +293,8 @@ trigger-child:
 - `github-actions-templates` - For GitHub Actions
 - `deployment-pipeline-design` - For architecture
 - `secrets-management` - For secrets handling
+
+## Limitations
+- Use this skill only when the task clearly matches the scope described above.
+- Do not treat the output as a substitute for environment-specific validation, testing, or expert review.
+- Stop and ask for clarification if required inputs, permissions, safety boundaries, or success criteria are missing.

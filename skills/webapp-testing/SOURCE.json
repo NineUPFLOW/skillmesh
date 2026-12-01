@@ -1,22 +1,16 @@
 {
   "id": "webapp-testing",
   "origin": "upstream",
-  "source_id": "anthropic",
-  "source": "anthropics/skills",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
   "source_path": "skills/webapp-testing/SKILL.md",
-  "source_commit": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
-  "source_url": "https://github.com/anthropics/skills/tree/e4bb5d960d87126ff3b3a8af1a104b7db67560ba/skills/webapp-testing",
-  "license": "Apache-2.0",
-  "attribution": "Anthropic",
-  "tier": "core",
+  "source_commit": "dcf0f610a4f4dbba623a580df45b4373b7d14e71",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/webapp-testing",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
   "upstream_name": "webapp-testing",
-  "digest": "d0d625dc9ff80b5b19daa66458c8e6a842b1a80af1267e5ed23110ef69f62836",
-  "support_files": [
-    "LICENSE.txt",
-    "examples/console_logging.py",
-    "examples/element_discovery.py",
-    "examples/static_html_automation.py",
-    "scripts/with_server.py"
-  ],
-  "synced_at": "2026-12-01T08:41:40Z"
+  "digest": "93c29456b9faa18a0fc1ef81198bd5084d78e8476faad7188766ae9a4bacf62a",
+  "support_files": [],
+  "synced_at": "2026-12-01T11:21:44Z"
 }

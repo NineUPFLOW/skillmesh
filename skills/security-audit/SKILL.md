@@ -2,20 +2,32 @@
 name: security-audit
 description: Comprehensive security auditing workflow covering web application testing, API security, penetration testing, vulnerability scanning, and security hardening.
 license: MIT
+risk: offensive
+date_added: 2026-02-27
 metadata:
   origin: upstream
-  source: davila7/claude-code-templates
-  source_path: cli-tool/components/skills/security/security-audit/SKILL.md
-  source_commit: c7f288da88abab61042c9f583fb232f039dca877
-  source_url: "https://github.com/davila7/claude-code-templates/tree/c7f288da88abab61042c9f583fb232f039dca877/cli-tool/components/skills/security/security-audit"
+  source: sickn33/agentic-awesome-skills
+  source_path: skills/security-audit/SKILL.md
+  source_commit: dcf0f610a4f4dbba623a580df45b4373b7d14e71
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/security-audit"
   upstream_name: security-audit
   upstream_license: MIT
-  attribution: davila7
-  tier: community
-  synced_at: "2026-12-01T08:36:23Z"
+  attribution: sickn33 / AAS contributors
+  tier: bulk
+  synced_at: "2026-12-01T11:21:40Z"
+  upstream_category: workflow-bundle
 ---
 
 # Security Auditing Workflow Bundle
+
+> **⚠️ AUTHORIZED USE ONLY**
+> This skill is for educational purposes or authorized security assessments only.
+> You must have explicit, written permission from the system owner before using this tool.
+> Misuse of this tool is illegal and strictly prohibited.
+
+## Mandatory confirmation gate
+
+Before each active security action, state the exact target URL, IP, account, or resource, the written-authorization confirmation, permitted scope, exact command, expected effect and limits. Without confirmation, remain read-only and provide defensive guidance only. Wait for explicit confirmation in the current conversation before executing it. Existing scope does not authorize expanding targets or techniques.
 
 ## Overview
 
@@ -30,6 +42,8 @@ Use this workflow when:
 - Scanning for vulnerabilities
 - Hardening application security
 - Compliance security assessments
+
+Before active testing, obtain written authorization naming exact targets, accounts, techniques, time window, request/concurrency/byte limits, prohibited actions and stop conditions. Select approved phases rather than launching every referenced skill. Use owned test fixtures for injections, exploitation and account actions; never extract real customer data or persist access to prove impact. Static source/dependency review may proceed within authorized read scope. Separate suspected scanner signals from reproduced findings, preserve redacted evidence and record untested scope.
 
 ## Workflow Phases
 
@@ -188,7 +202,7 @@ Use @security-scanning-security-hardening to harden application security
 
 ## Security Testing Checklist
 
-### OWASP Top 10
+### Vulnerability coverage (historical OWASP-style checklist)
 - [ ] Injection (SQL, NoSQL, OS, LDAP)
 - [ ] Broken Authentication
 - [ ] Sensitive Data Exposure
@@ -223,3 +237,8 @@ Use @security-scanning-security-hardening to harden application security
 - `wordpress` - WordPress security
 - `cloud-devops` - Cloud security
 - `testing-qa` - Security testing
+
+## Limitations
+- Use this skill only when the task clearly matches the scope described above.
+- Do not treat the output as a substitute for environment-specific validation, testing, or expert review.
+- Stop and ask for clarification if required inputs, permissions, safety boundaries, or success criteria are missing.

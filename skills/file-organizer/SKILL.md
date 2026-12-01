@@ -1,18 +1,20 @@
 ---
 name: file-organizer
-description: Intelligently organizes files and folders by understanding context, finding duplicates, and suggesting better organizational structures. Use when user wants to clean up directories, organize downloads, remove duplicates, or restructure projects.
+description: Organize files and folders by inspecting their contents, proposing a structure, and reviewing duplicates before authorized changes.
 license: MIT
+risk: critical
+date_added: 2026-02-27
 metadata:
   origin: upstream
-  source: davila7/claude-code-templates
-  source_path: cli-tool/components/skills/productivity/file-organizer/SKILL.md
-  source_commit: c7f288da88abab61042c9f583fb232f039dca877
-  source_url: "https://github.com/davila7/claude-code-templates/tree/c7f288da88abab61042c9f583fb232f039dca877/cli-tool/components/skills/productivity/file-organizer"
+  source: sickn33/agentic-awesome-skills
+  source_path: skills/file-organizer/SKILL.md
+  source_commit: dcf0f610a4f4dbba623a580df45b4373b7d14e71
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/file-organizer"
   upstream_name: file-organizer
   upstream_license: MIT
-  attribution: davila7
-  tier: community
-  synced_at: "2026-12-01T08:36:23Z"
+  attribution: sickn33 / AAS contributors
+  tier: bulk
+  synced_at: "2026-12-01T11:21:40Z"
 ---
 
 # File Organizer
@@ -109,7 +111,9 @@ When a user requests file organization help:
 
    ```bash
    # Find exact duplicates by hash
-   find [directory] -type f -exec md5 {} \; | sort | uniq -d
+   find [directory] -type f -exec shasum -a 256 {} \;
+# Group by the digest field using a filename-safe script; the full output line includes paths.
+# Identical hashes are candidates: compare bytes and metadata before any removal.
 
    # Find files with similar names
    find [directory] -type f -printf '%f\n' | sort | uniq -d
@@ -191,6 +195,7 @@ When a user requests file organization help:
    - Always confirm before deleting anything
    - Log all moves for potential undo
    - Preserve original modification dates
+   - Refuse overwrite by default; show exact source/destination and preserve a reversible move manifest. Do not follow symlinks outside the authorized tree.
    - Handle filename conflicts gracefully
    - Stop and ask if you encounter unexpected situations
 
@@ -260,3 +265,14 @@ When a user requests file organization help:
 - Completed work that might be referenced later
 - Old versions after migration to new systems
 - Files you're hesitant to delete (archive first)
+
+## Example
+
+**User request:**
+
+> Organize my Downloads folder into a predictable structure, show the proposed moves first, and avoid deleting files.
+
+## Limitations
+- Use this skill only when the task clearly matches the scope described above.
+- Do not treat the output as a substitute for environment-specific validation, testing, or expert review.
+- Stop and ask for clarification if required inputs, permissions, safety boundaries, or success criteria are missing.

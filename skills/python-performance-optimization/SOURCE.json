@@ -1,19 +1,16 @@
 {
   "id": "python-performance-optimization",
   "origin": "upstream",
-  "source_id": "wshobson",
-  "source": "wshobson/agents",
-  "source_path": "plugins/python-development/skills/python-performance-optimization/SKILL.md",
-  "source_commit": "c96b5f6552dba32e4492307493ee613581430715",
-  "source_url": "https://github.com/wshobson/agents/tree/c96b5f6552dba32e4492307493ee613581430715/plugins/python-development/skills/python-performance-optimization",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/python-performance-optimization/SKILL.md",
+  "source_commit": "dcf0f610a4f4dbba623a580df45b4373b7d14e71",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/python-performance-optimization",
   "license": "MIT",
-  "attribution": "wshobson",
-  "tier": "core",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
   "upstream_name": "python-performance-optimization",
-  "digest": "f446d725ac6d3ae901b1b014e7e35b5744d1f5136104edd5d635b1e3582f4e5f",
-  "support_files": [
-    "references/advanced-patterns.md",
-    "references/details.md"
-  ],
-  "synced_at": "2026-12-01T08:41:30Z"
+  "digest": "cd733987297f8b9894d2e6acf9b9414d3f20f29031f1d2448453c09f63e7614f",
+  "support_files": [],
+  "synced_at": "2026-12-01T11:21:44Z"
 }

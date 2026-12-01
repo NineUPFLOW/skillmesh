@@ -1,0 +1,16 @@
+{
+  "id": "accessibility-engineering",
+  "origin": "upstream",
+  "source_id": "addyosmani-agent-skills",
+  "source": "addyosmani/agent-skills",
+  "source_path": "skills/accessibility-engineering/SKILL.md",
+  "source_commit": "e997ac5b9a74eab332d5e9793bb38a38c8cfdd74",
+  "source_url": "https://github.com/addyosmani/agent-skills/tree/e997ac5b9a74eab332d5e9793bb38a38c8cfdd74/skills/accessibility-engineering",
+  "license": "MIT",
+  "attribution": "addyosmani",
+  "tier": "auto",
+  "upstream_name": "accessibility-engineering",
+  "digest": "ce6feedaa0108272e27b6002ae1c23f4db94412dc0612ea8e8f9121964ce69c2",
+  "support_files": [],
+  "synced_at": "2026-12-01T11:21:44Z"
+}

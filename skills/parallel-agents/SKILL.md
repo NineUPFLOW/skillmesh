@@ -2,18 +2,19 @@
 name: parallel-agents
 description: Multi-agent orchestration patterns. Use when multiple independent tasks can run with different domain expertise or when comprehensive analysis requires multiple perspectives.
 license: MIT
-allowed-tools: Read, Glob, Grep
+risk: critical
+date_added: 2026-02-27
 metadata:
   origin: upstream
-  source: davila7/claude-code-templates
-  source_path: cli-tool/components/skills/ai-research/parallel-agents/SKILL.md
-  source_commit: c7f288da88abab61042c9f583fb232f039dca877
-  source_url: "https://github.com/davila7/claude-code-templates/tree/c7f288da88abab61042c9f583fb232f039dca877/cli-tool/components/skills/ai-research/parallel-agents"
+  source: sickn33/agentic-awesome-skills
+  source_path: skills/parallel-agents/SKILL.md
+  source_commit: dcf0f610a4f4dbba623a580df45b4373b7d14e71
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/parallel-agents"
   upstream_name: parallel-agents
   upstream_license: MIT
-  attribution: davila7
-  tier: community
-  synced_at: "2026-12-01T08:36:23Z"
+  attribution: sickn33 / AAS contributors
+  tier: bulk
+  synced_at: "2026-12-01T11:21:40Z"
 ---
 
 # Native Parallel Agents
@@ -101,6 +102,8 @@ Agents: security-auditor → penetration-tester → synthesis
 
 ---
 
+Agent names and model assignments below are illustrative upstream roles, not bundled definitions or guaranteed built-ins. Discover the actual host tools/installed agents and respect its delegation permissions. Pass the relevant context explicitly, assign disjoint files/worktrees and clear output contracts, and reserve shared edits/integration to one owner. Active testing/deployment never inherits authorization merely from delegation.
+
 ## Available Agents
 
 | Agent | Expertise | Trigger Phrases |
@@ -170,7 +173,7 @@ After all agents complete, synthesize:
 
 ## Best Practices
 
-1. **Available agents** - 17 specialized agents can be orchestrated
+1. **Available agents** - Use only roles actually installed or supported by the host
 2. **Logical order** - Discovery → Analysis → Implementation → Testing
 3. **Share context** - Pass relevant findings to subsequent agents
 4. **Single synthesis** - One unified report, not separate outputs
@@ -180,8 +183,13 @@ After all agents complete, synthesize:
 
 ## Key Benefits
 
-- ✅ **Single session** - All agents share context
+- ✅ **Coordinated session** - Share only relevant context explicitly; inheritance varies by host
 - ✅ **AI-controlled** - Claude orchestrates autonomously
 - ✅ **Native integration** - Works with built-in Explore, Plan agents
 - ✅ **Resume support** - Can continue previous agent work
 - ✅ **Context passing** - Findings flow between agents
+
+## Limitations
+- Use this skill only when the task clearly matches the scope described above.
+- Do not treat the output as a substitute for environment-specific validation, testing, or expert review.
+- Stop and ask for clarification if required inputs, permissions, safety boundaries, or success criteria are missing.

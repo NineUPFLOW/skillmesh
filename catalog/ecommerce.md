@@ -2,18 +2,15 @@
 
 > Shopify, product pages, checkout, pricing and marketplace operations.
 
-[Back to the catalog](../README.md) · 27 skills
+[Back to the catalog](../README.md) · 26 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
-| [`paypal-integration`](../skills/paypal-integration/SKILL.md) | Integrate PayPal payment processing with support for express checkout, subscriptions, and refund management. Use when implementing PayPal payments, processing online transactions, | core | 96 | MIT |
-| [`stripe-integration`](../skills/stripe-integration/SKILL.md) | Implement Stripe payment processing for robust, PCI-compliant payment flows including checkout, subscriptions, and webhooks. Use when integrating Stripe payments, building subscrip | core | 94 | MIT |
-| [`shopify-development`](../skills/shopify-development/SKILL.md) | Build Shopify apps, extensions, themes using GraphQL Admin API, Shopify CLI, Polaris UI, and Liquid. TRIGGER: "shopify", "shopify app", "checkout extension", "admin extension", "PO | community | 75 | MIT |
 | [`doordash-spend-guard`](../skills/doordash-spend-guard/SKILL.md) | Hard spending policy for agent-driven DoorDash ordering through the DoorDash CLI (dd-cli). Per-order ceiling, daily/weekly/monthly caps, cooldown between orders, and blocked hours | community | 70 | MIT |
 | [`shopify-firebase-app`](../skills/shopify-firebase-app/SKILL.md) | Scaffold, extend and deploy Shopify embedded apps on Firebase with Nitrogen. Use for a Shopify app on Cloud Functions, Firestore and Hosting, or inside a Nitrogen project. | bulk | 70 | MIT |
 | [`doordash-allergy-shield`](../skills/doordash-allergy-shield/SKILL.md) | Persistent dietary safety layer for DoorDash CLI (dd-cli) ordering. Stores a personal/household dietary profile (allergens with severity tiers, diets, dislikes) that every cart is | community | 69 | MIT |
 | [`doordash-order-playbooks`](../skills/doordash-order-playbooks/SKILL.md) | Named, context-bound saved DoorDash orders ("post-gym", "late-night deploy") recalled through the DoorDash CLI (dd-cli) with a mandatory cart-diff before any checkout link is hande | community | 69 | MIT |
-| [`shopify-apps`](../skills/shopify-apps/SKILL.md) | Expert patterns for Shopify app development including Remix/React Router apps, embedded apps with App Bridge, webhook handling, GraphQL Admin API, Polaris components, billing, and | community | 67 | MIT |
+| [`stripe-integration`](../skills/stripe-integration/SKILL.md) | Implement and verify Stripe checkout, subscriptions, webhooks and refunds with explicit server-side authorization and retry boundaries. | bulk | 68 | MIT |
 | [`abc-xyz-segmentation`](../skills/abc-xyz-segmentation/SKILL.md) | Segment a SKU portfolio on value (ABC) and demand variability (XYZ), produce the 9-box with a planning policy per cell, and reallocate planner attention accordingly. Use when the u | community | 65 | MIT |
 | [`apify-ecommerce`](../skills/apify-ecommerce/SKILL.md) | Extract product data, prices, reviews, and seller information from any e-commerce platform using Apify's E-commerce Scraping Tool. | bulk | 60 | MIT |
 | [`doom-pay`](../skills/doom-pay/SKILL.md) | Add self-custodial DOOM and wDOOM checkout links with DoomPay, then verify payment receipts on Doomsday Network Layer-1 or Base Mainnet. | bulk | 60 | MIT |
@@ -25,6 +22,7 @@
 | [`odoo-shopify-integration`](../skills/odoo-shopify-integration/SKILL.md) | Connect Odoo with Shopify: sync products, inventory, orders, and customers using the Shopify API and Odoo's external API or connector modules. | bulk | 56 | MIT |
 | [`odoo-woocommerce-bridge`](../skills/odoo-woocommerce-bridge/SKILL.md) | Sync Odoo with WooCommerce: products, inventory, orders, and customers via WooCommerce REST API and Odoo external API. | bulk | 56 | MIT |
 | [`monetization`](../skills/monetization/SKILL.md) | Estrategia e implementacao de monetizacao para produtos digitais - Stripe, subscriptions, pricing experiments, freemium, upgrade flows, churn prevention, revenue optimization e mod | bulk | 55 | MIT |
+| [`shopify-development`](../skills/shopify-development/SKILL.md) | Build Shopify apps, extensions, themes using GraphQL Admin API, Shopify CLI, Polaris UI, and Liquid. | bulk | 55 | MIT |
 | [`woo-guard`](../skills/woo-guard/SKILL.md) | Review generated or changed WooCommerce extensions, payment and shipping integrations, checkout customizations, and order or product logic. | bulk | 54 | MIT |
 | [`payment-integration`](../skills/payment-integration/SKILL.md) | Integrate Stripe, PayPal, and payment processors. Handles checkout flows, subscriptions, webhooks, and PCI compliance. Use PROACTIVELY when implementing payments, billing, or subsc | bulk | 52 | MIT |
 | [`scarcity-urgency-psychologist`](../skills/scarcity-urgency-psychologist/SKILL.md) | Design honest scarcity and urgency messaging when verified inventory, capacity, or deadlines justify a timely decision. | bulk | 52 | MIT |
@@ -33,6 +31,7 @@
 | [`offers`](../skills/offers/SKILL.md) | When the user wants to design, construct, or improve an offer — the thing they actually sell — including value framing, bonus stacking, guarantee design, scarcity/urgency, naming, | bulk | 49 | MIT |
 | [`shopify-automation`](../skills/shopify-automation/SKILL.md) | Automate Shopify tasks via Rube MCP (Composio): products, orders, customers, inventory, collections. Always search tools first for current schemas. | bulk | 49 | MIT |
 | [`inventory-demand-planning`](../skills/inventory-demand-planning/SKILL.md) | Codified expertise for demand forecasting, safety stock optimisation, replenishment planning, and promotional lift estimation at multi-location retailers. | bulk | 47 | MIT |
+| [`shopify-apps`](../skills/shopify-apps/SKILL.md) | Expert patterns for Shopify app development including Remix/React Router apps, embedded apps with App Bridge, webhook handling, GraphQL Admin API, Polaris components, billing, and | bulk | 45 | MIT |
 
 ```bash
 curl -sL https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/<name>/SKILL.md

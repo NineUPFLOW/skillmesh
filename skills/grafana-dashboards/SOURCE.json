@@ -1,16 +1,16 @@
 {
   "id": "grafana-dashboards",
   "origin": "upstream",
-  "source_id": "wshobson",
-  "source": "wshobson/agents",
-  "source_path": "plugins/observability-monitoring/skills/grafana-dashboards/SKILL.md",
-  "source_commit": "c96b5f6552dba32e4492307493ee613581430715",
-  "source_url": "https://github.com/wshobson/agents/tree/c96b5f6552dba32e4492307493ee613581430715/plugins/observability-monitoring/skills/grafana-dashboards",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/grafana-dashboards/SKILL.md",
+  "source_commit": "dcf0f610a4f4dbba623a580df45b4373b7d14e71",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/grafana-dashboards",
   "license": "MIT",
-  "attribution": "wshobson",
-  "tier": "core",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
   "upstream_name": "grafana-dashboards",
-  "digest": "035310a04c7365941f73dbf9ac956e3377edc6bf1e20beba607135445551df40",
+  "digest": "fee1cc5fc173aab7a9fd5c429419aab43f2382008de48975a7dde158652ca0a9",
   "support_files": [],
-  "synced_at": "2026-12-01T08:41:20Z"
+  "synced_at": "2026-12-01T11:21:44Z"
 }

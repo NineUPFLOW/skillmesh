@@ -1,22 +1,16 @@
 {
   "id": "api-design-principles",
   "origin": "upstream",
-  "source_id": "wshobson",
-  "source": "wshobson/agents",
-  "source_path": "plugins/backend-development/skills/api-design-principles/SKILL.md",
-  "source_commit": "c96b5f6552dba32e4492307493ee613581430715",
-  "source_url": "https://github.com/wshobson/agents/tree/c96b5f6552dba32e4492307493ee613581430715/plugins/backend-development/skills/api-design-principles",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/api-design-principles/SKILL.md",
+  "source_commit": "dcf0f610a4f4dbba623a580df45b4373b7d14e71",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/api-design-principles",
   "license": "MIT",
-  "attribution": "wshobson",
-  "tier": "core",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
   "upstream_name": "api-design-principles",
-  "digest": "1d314d61a475a839e74dc282d3acd6835971b3c7bc2d2c1a25705ae92e1ffc14",
-  "support_files": [
-    "assets/api-design-checklist.md",
-    "assets/rest-api-template.py",
-    "references/details.md",
-    "references/graphql-schema-design.md",
-    "references/rest-best-practices.md"
-  ],
-  "synced_at": "2026-12-01T08:40:24Z"
+  "digest": "6919f0ace7288725b7ac19bea1d33db01004c36e9517477a563ea0a733ae0662",
+  "support_files": [],
+  "synced_at": "2026-12-01T11:21:44Z"
 }

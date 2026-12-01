@@ -1,16 +1,16 @@
 {
   "id": "conversation-memory",
   "origin": "upstream",
-  "source_id": "claude-code-templates",
-  "source": "davila7/claude-code-templates",
-  "source_path": "cli-tool/components/skills/ai-research/conversation-memory/SKILL.md",
-  "source_commit": "c7f288da88abab61042c9f583fb232f039dca877",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/c7f288da88abab61042c9f583fb232f039dca877/cli-tool/components/skills/ai-research/conversation-memory",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/conversation-memory/SKILL.md",
+  "source_commit": "dcf0f610a4f4dbba623a580df45b4373b7d14e71",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/conversation-memory",
   "license": "MIT",
-  "attribution": "davila7",
-  "tier": "community",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
   "upstream_name": "conversation-memory",
-  "digest": "a4a5bd7f53f01d0221bed7db7d0029e33e312b64ecce6d7e5886943b9462f1c7",
+  "digest": "ba7a2e8b37f71279f243369e95819f8e824c90c76b11f81f104d526e679bee92",
   "support_files": [],
-  "synced_at": "2026-12-01T08:40:29Z"
+  "synced_at": "2026-12-01T11:21:44Z"
 }

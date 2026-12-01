@@ -1,25 +1,27 @@
 ---
 name: modern-javascript-patterns
-description: Master ES6+ features including async/await, destructuring, spread operators, arrow functions, promises, modules, iterators, generators, and functional programming patterns for writing clean, efficient JavaScript code. Use when refactoring legacy code, implementing modern patterns, or optimizing JavaScript applications.
+description: Comprehensive guide for mastering modern JavaScript (ES6+) features, functional programming patterns, and best practices for writing clean, maintainable, and performant code.
 license: MIT
+risk: safe
+date_added: 2026-02-27
 metadata:
   origin: upstream
-  source: wshobson/agents
-  source_path: plugins/javascript-typescript/skills/modern-javascript-patterns/SKILL.md
-  source_commit: c96b5f6552dba32e4492307493ee613581430715
-  source_url: "https://github.com/wshobson/agents/tree/c96b5f6552dba32e4492307493ee613581430715/plugins/javascript-typescript/skills/modern-javascript-patterns"
+  source: sickn33/agentic-awesome-skills
+  source_path: skills/modern-javascript-patterns/SKILL.md
+  source_commit: dcf0f610a4f4dbba623a580df45b4373b7d14e71
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/modern-javascript-patterns"
   upstream_name: modern-javascript-patterns
   upstream_license: MIT
-  attribution: wshobson
-  tier: core
-  synced_at: "2026-12-01T08:36:17Z"
+  attribution: sickn33 / AAS contributors
+  tier: bulk
+  synced_at: "2026-12-01T11:21:40Z"
 ---
 
 # Modern JavaScript Patterns
 
 Comprehensive guide for mastering modern JavaScript (ES6+) features, functional programming patterns, and best practices for writing clean, maintainable, and performant code.
 
-## When to Use This Skill
+## Use this skill when
 
 - Refactoring legacy JavaScript to modern syntax
 - Implementing functional programming patterns
@@ -30,26 +32,27 @@ Comprehensive guide for mastering modern JavaScript (ES6+) features, functional 
 - Migrating from callbacks to Promises/async-await
 - Implementing data transformation pipelines
 
-## Detailed patterns and worked examples
+## Do not use this skill when
 
-Detailed pattern documentation lives in `references/details.md`. Read that file when the navigation tier above is insufficient.
+- The task is unrelated to modern javascript patterns
+- You need a different domain or tool outside this scope
 
-## Best Practices
+## Instructions
 
-1. **Use const by default**: Only use let when reassignment is needed
-2. **Prefer arrow functions**: Especially for callbacks
-3. **Use template literals**: Instead of string concatenation
-4. **Destructure objects and arrays**: For cleaner code
-5. **Use async/await**: Instead of Promise chains
-6. **Avoid mutating data**: Use spread operator and array methods
-7. **Use optional chaining**: Prevent "Cannot read property of undefined"
-8. **Use nullish coalescing**: For default values
-9. **Prefer array methods**: Over traditional loops
-10. **Use modules**: For better code organization
-11. **Write pure functions**: Easier to test and reason about
-12. **Use meaningful variable names**: Self-documenting code
-13. **Keep functions small**: Single responsibility principle
-14. **Handle errors properly**: Use try/catch with async/await
-15. **Use strict mode**: `'use strict'` for better error catching
+- Clarify goals, constraints, and required inputs.
+- Apply relevant best practices and validate outcomes.
+- Provide actionable steps and verification.
+- If detailed examples are required, open `resources/implementation-playbook.md`.
 
-For common pitfalls (this binding, promise anti-patterns, memory leaks), see [references/advanced-patterns.md](references/advanced-patterns.md).
+## Resources
+
+- `resources/implementation-playbook.md` for detailed patterns and examples.
+
+## Limitations
+- Use this skill only when the task clearly matches the scope described above.
+- Do not treat the output as a substitute for environment-specific validation, testing, or expert review.
+- Stop and ask for clarification if required inputs, permissions, safety boundaries, or success criteria are missing.
+
+## Example boundaries
+
+Code blocks are independent illustrations and can redeclare names; they are not one runnable application. The class example deliberately rejects password operations: private fields and string prefixes are not credential hashing. The highlighting helper escapes interpolated values for HTML text only; keep literal templates trusted and do not reuse it for attributes, URLs or scripts. Fetch resolves on HTTP errors: check `response.ok`, validate response data, and apply explicit deadlines and cancellation; the retry helper only retries network failures. Pagination needs a page/record cap and repeat-page detection. JSON cloning/memoization loses or rejects non-JSON values and cycles; memoized keys also need bounded storage and receiver/purity rules. A timeout race does not abort network work; propagate an AbortSignal when supported.

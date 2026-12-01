@@ -1,19 +1,38 @@
 ---
 name: aws-penetration-testing
-description: "This skill should be used when the user asks to \"pentest AWS\", \"test AWS security\", \"enumerate IAM\", \"exploit cloud infrastructure\", \"AWS privilege escalation\", \"S3 bucket testing\", \"metadata SSRF\", \"Lambda exploitation\", or needs guidance on Amazon Web Services security assessment."
+description: Provide comprehensive techniques for penetration testing AWS cloud environments. Covers IAM enumeration, privilege escalation, SSRF to metadata endpoint, S3 bucket exploitation, Lambda code extraction, and persistence techniques for red team operations.
 license: MIT
+risk: offensive
+author: zebbern
+date_added: 2026-02-27
 metadata:
   origin: upstream
-  source: davila7/claude-code-templates
-  source_path: cli-tool/components/skills/security/aws-penetration-testing/SKILL.md
-  source_commit: c7f288da88abab61042c9f583fb232f039dca877
-  source_url: "https://github.com/davila7/claude-code-templates/tree/c7f288da88abab61042c9f583fb232f039dca877/cli-tool/components/skills/security/aws-penetration-testing"
-  upstream_name: AWS Penetration Testing
+  source: sickn33/agentic-awesome-skills
+  source_path: skills/aws-penetration-testing/SKILL.md
+  source_commit: dcf0f610a4f4dbba623a580df45b4373b7d14e71
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/aws-penetration-testing"
+  upstream_name: aws-penetration-testing
   upstream_license: MIT
-  attribution: davila7
-  tier: community
-  synced_at: "2026-12-01T08:36:23Z"
+  attribution: sickn33 / AAS contributors
+  tier: bulk
+  synced_at: "2026-12-01T11:21:40Z"
 ---
+
+> **⚠️ AUTHORIZED USE ONLY**
+> This skill is for educational purposes or authorized security assessments only.
+> You must have explicit, written permission from the system owner before using this tool.
+> Misuse of this tool is illegal and strictly prohibited.
+
+> **Mandatory confirmation gate**
+> Before running any command that probes, exploits, changes, persists on, extracts data from, or attempts credential access against a target:
+> 1. Ask the user to state the exact target URL, IP, account, or resource.
+> 2. Ask the user to confirm written authorization and the permitted scope.
+> 3. Show the exact command(s) and explain their expected effect.
+> 4. Wait for explicit confirmation in the current conversation.
+>
+> Without that confirmation, remain read-only and provide defensive guidance only. Prefer a sandbox, disposable VM, or controlled lab.
+
+> AUTHORIZED USE ONLY: Use this skill only for authorized security assessments, defensive validation, or controlled educational environments.
 
 # AWS Penetration Testing
 
@@ -89,7 +108,8 @@ aws iam list-user-policies --user-name TARGET_USER
 
 # Get policy details
 aws iam get-policy --policy-arn POLICY_ARN
-aws iam get-policy-version --policy-arn POLICY_ARN --version-id v1
+# Resolve DefaultVersionId from get-policy; v1 may not be the effective version.
+aws iam get-policy-version --policy-arn POLICY_ARN --version-id DEFAULT_VERSION_ID
 
 # List roles
 aws iam list-roles
@@ -148,7 +168,7 @@ http://169.254.170.2/v2/credentials/CREDENTIAL-PATH
 
 ### Shadow Admin Permissions
 
-These permissions are equivalent to administrator:
+These permissions can enable escalation only when their allowed resources, conditions and effective policies permit the chain. They are not inherently administrator-equivalent:
 
 | Permission | Exploitation |
 |------------|--------------|
@@ -320,9 +340,9 @@ aws_consoler -v -a AKIAXXXXXXXX -s SECRETKEY
 
 ---
 
-## Covering Tracks
+## Logging-control validation in a disposable lab
 
-### Disable CloudTrail
+### Preserve audit evidence
 
 ```bash
 # Delete trail
@@ -337,7 +357,7 @@ aws cloudtrail update-trail --name trail_name \
   --no-include-global-service-events --no-is-multi-region-trail
 ```
 
-**Note:** Kali/Parrot/Pentoo Linux triggers GuardDuty alerts based on user-agent. Use Pacu which modifies the user-agent.
+Do not change user agents or disable logging to evade detection. A user agent alone does not establish whether GuardDuty alerts will fire; validate detections with the monitoring owner. The commands above are destructive configuration examples for a separately approved disposable lab, not cleanup steps.
 
 ---
 
@@ -403,12 +423,21 @@ aws sts get-caller-identity
 |-------|----------|
 | Access Denied on all commands | Enumerate permissions with enumerate-iam |
 | Metadata endpoint blocked | Check for IMDSv2, try container metadata |
-| GuardDuty alerts | Use Pacu with custom user-agent |
+| GuardDuty alerts | Coordinate expected test alerts and preserve evidence with the monitoring owner |
 | Expired credentials | Re-fetch from metadata (temp creds rotate) |
-| CloudTrail logging actions | Consider disable or log obfuscation |
+| CloudTrail logging actions | Preserve logging and review test events with the monitoring owner |
 
 ---
 
 ## Additional Resources
 
 For advanced techniques including Lambda/API Gateway exploitation, Secrets Manager & KMS, Container security (ECS/EKS/ECR), RDS/DynamoDB exploitation, VPC lateral movement, and security checklists, see [references/advanced-aws-pentesting.md](references/advanced-aws-pentesting.md).
+
+## When to Use
+This skill is applicable to execute the workflow or actions described in the overview.
+
+## Effective-access and evidence limits
+
+Inventory commands are not proof of exploitability. Account for explicit denies, SCPs/RCPs, boundaries, session policies, resource policies, conditions and service prerequisites. Updating Lambda code uses its execution role only when the code is actually invoked; `iam:PassRole` needs a compatible trusted service and a usable role. IMDSv2 requires the SSRF primitive to support the token PUT and required headers; the local curl example does not establish a remote bypass. A role name such as AdminRole proves no permission level.
+
+Use named short-lived profiles or approved credential providers. Do not pass secrets as command-line arguments, retain real keys in shell history, dump all bucket/table data by default or upload artifacts to a different account. Prefer owner-created canary objects and bounded listings. Snapshot/volume creation, invocation, image pushes, credential creation and policy changes have cost and state effects; record exact resources and approved rollback. Mount only a disposable copy with filesystem-specific read-only/no-recovery precautions. Preserve CloudTrail and evidence throughout. Tool names and CLI fragments are leads, not a tested interoperable toolchain; no assessment was run.

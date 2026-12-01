@@ -1,16 +1,16 @@
 {
   "id": "shadcn",
   "origin": "upstream",
-  "source_id": "claude-code-templates",
-  "source": "davila7/claude-code-templates",
-  "source_path": "cli-tool/components/skills/web-development/shadcn/SKILL.md",
-  "source_commit": "c7f288da88abab61042c9f583fb232f039dca877",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/c7f288da88abab61042c9f583fb232f039dca877/cli-tool/components/skills/web-development/shadcn",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/shadcn/SKILL.md",
+  "source_commit": "dcf0f610a4f4dbba623a580df45b4373b7d14e71",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/shadcn",
   "license": "MIT",
-  "attribution": "davila7",
-  "tier": "community",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
   "upstream_name": "shadcn",
-  "digest": "df1253b8a81ab5bcc613386a634c8fba3409558eabdc7a02e23306052da024a6",
+  "digest": "fd6cc8a4eaccc009e6d743ca2299749adbfc809e81c1043a70b17fd210c1bf7f",
   "support_files": [],
-  "synced_at": "2026-12-01T08:41:32Z"
+  "synced_at": "2026-12-01T11:21:44Z"
 }

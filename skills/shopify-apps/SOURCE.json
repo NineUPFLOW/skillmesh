@@ -1,16 +1,16 @@
 {
   "id": "shopify-apps",
   "origin": "upstream",
-  "source_id": "claude-code-templates",
-  "source": "davila7/claude-code-templates",
-  "source_path": "cli-tool/components/skills/web-development/shopify-apps/SKILL.md",
-  "source_commit": "c7f288da88abab61042c9f583fb232f039dca877",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/c7f288da88abab61042c9f583fb232f039dca877/cli-tool/components/skills/web-development/shopify-apps",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/shopify-apps/SKILL.md",
+  "source_commit": "dcf0f610a4f4dbba623a580df45b4373b7d14e71",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/shopify-apps",
   "license": "MIT",
-  "attribution": "davila7",
-  "tier": "community",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
   "upstream_name": "shopify-apps",
-  "digest": "ce41c41f323f9e56d5d71db1b8b3e390848e36645106d10b9ab161001a70605e",
+  "digest": "d583818f9ac84768b77a100b5a58d5dde1448a882648b19eaa6d79823430cd62",
   "support_files": [],
-  "synced_at": "2026-12-01T08:41:33Z"
+  "synced_at": "2026-12-01T11:21:44Z"
 }

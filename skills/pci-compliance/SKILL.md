@@ -1,284 +1,53 @@
 ---
 name: pci-compliance
-description: Implement PCI DSS compliance requirements for secure handling of payment card data and payment systems. Use when securing payment processing, achieving PCI compliance, or implementing payment card security measures.
+description: Review payment data flows and engineering control evidence for a scoped PCI assessment, without claiming certification.
 license: MIT
+risk: critical
+date_added: 2026-02-27
 metadata:
   origin: upstream
-  source: wshobson/agents
-  source_path: plugins/payment-processing/skills/pci-compliance/SKILL.md
-  source_commit: c96b5f6552dba32e4492307493ee613581430715
-  source_url: "https://github.com/wshobson/agents/tree/c96b5f6552dba32e4492307493ee613581430715/plugins/payment-processing/skills/pci-compliance"
+  source: sickn33/agentic-awesome-skills
+  source_path: skills/pci-compliance/SKILL.md
+  source_commit: dcf0f610a4f4dbba623a580df45b4373b7d14e71
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/pci-compliance"
   upstream_name: pci-compliance
   upstream_license: MIT
-  attribution: wshobson
-  tier: core
-  synced_at: "2026-12-01T08:36:18Z"
+  attribution: sickn33 / AAS contributors
+  tier: bulk
+  synced_at: "2026-12-01T11:21:40Z"
 ---
 
-# PCI Compliance
+# Payment Data and PCI Evidence Review
 
-Master PCI DSS (Payment Card Industry Data Security Standard) compliance for secure payment processing and handling of cardholder data.
+## When to Use
 
-## When to Use This Skill
+Review payment data flows, prepare engineering controls or collect evidence for a scoped PCI assessment. This skill does not certify compliance or determine assessment eligibility on its own.
 
-- Building payment processing systems
-- Handling credit card information
-- Implementing secure payment flows
-- Conducting PCI compliance audits
-- Reducing PCI compliance scope
-- Implementing tokenization and encryption
-- Preparing for PCI DSS assessments
+## Inputs and prerequisites
 
-## PCI DSS v4.0.1 Requirements (12 Core Requirements)
+Identify the merchant/service-provider role, acquiring institution, processor integration, systems handling account data and the applicable assessment documents. Obtain the current documents from the [PCI SSC document library](https://www.pcisecuritystandards.org/document_library/); confirm applicability with the responsible assessor or acquiring institution.
 
-### Build and Maintain a Secure Network and Systems
+## Procedure
 
-1. Install and Maintain Network Security Controls
-2. Apply Secure Configurations to All System Components
+1. Follow `resources/implementation-playbook.md` to map forms, APIs, storage, queues, logs, telemetry, backups and support exports.
+2. Prefer provider-hosted collection when appropriate. Verify what the application actually receives; a tokenization claim does not prove that raw account data never reaches another system.
+3. Minimize retained data and document purpose, access, retention and deletion. Do not retain sensitive authentication data after authorization, even encrypted. Do not build a custom card vault from an illustrative encryption snippet.
+4. Map required controls to implementation evidence: network boundaries, system configuration, data protection, access, monitoring, testing and operational ownership. Keep unverified controls marked as gaps.
+5. Use allowlisted event fields in logs and responses. Test nested errors and retries with synthetic data; denylist filtering cannot anticipate every sensitive field name.
+6. Verify role and resource authorization together. A broad payment role does not grant access to every customer's payment method.
+7. Produce a control/evidence/gap/owner table and remediation plan. Treat SAQ eligibility, transaction thresholds and formal attestation as decisions requiring the applicable current guidance.
 
-### Protect Account Data
+## Example
 
-3. Protect Stored Account Data
-4. Protect Cardholder Data with Strong Cryptography During Transmission Over Open, Public Networks
+Input: a checkout webhook is copied into application logs. Replace the log payload with approved event type, internal request ID and outcome fields. Exercise success, failure and retries using the processor's test environment. Verify the logs contain no synthetic account-data markers and that payment handling still meets its contract.
 
-### Maintain a Vulnerability Management Program
+## Verification
 
-5. Protect All Systems and Networks from Malicious Software
-6. Develop and Maintain Secure Systems and Software
+- Data-flow inventory reconciled with actual integration and telemetry.
+- Access denial produces no payment or data side effect.
+- Redaction checked on nested data and exceptions.
+- Evidence tied to actual configuration and test results, with explicit gaps.
 
-### Implement Strong Access Control Measures
+## Limitations
 
-7. Restrict Access to System Components and Cardholder Data by Business Need to Know
-8. Identify Users and Authenticate Access to System Components
-9. Restrict Physical Access to Cardholder Data
-
-### Regularly Monitor and Test Networks
-
-10. Log and Monitor All Access to System Components and Cardholder Data
-11. Test Security of Systems and Networks Regularly
-
-### Maintain an Information Security Policy
-
-12. Support Information Security with Organizational Policies and Programs
-
-## Compliance Levels
-
-**Level 1**: > 6 million transactions/year (annual ROC required)
-**Level 2**: 1-6 million transactions/year (annual SAQ)
-**Level 3**: 20,000-1 million e-commerce transactions/year
-**Level 4**: < 20,000 e-commerce or < 1 million total transactions
-
-## Data Minimization (Never Store)
-
-```python
-# NEVER STORE THESE
-PROHIBITED_DATA = {
-    'full_track_data': 'Magnetic stripe data',
-    'cvv': 'Card verification code/value',
-    'pin': 'PIN or PIN block'
-}
-
-# CAN STORE (if encrypted)
-ALLOWED_DATA = {
-    'pan': 'Primary Account Number (card number)',
-    'cardholder_name': 'Name on card',
-    'expiration_date': 'Card expiration',
-    'service_code': 'Service code'
-}
-
-class PaymentData:
-    """Safe payment data handling."""
-
-    def __init__(self):
-        self.prohibited_fields = ['cvv', 'cvv2', 'cvc', 'pin']
-
-    def sanitize_log(self, data):
-        """Remove sensitive data from logs."""
-        sanitized = data.copy()
-
-        # Mask PAN
-        if 'card_number' in sanitized:
-            card = sanitized['card_number']
-            sanitized['card_number'] = f"{card[:6]}{'*' * (len(card) - 10)}{card[-4:]}"
-
-        # Remove prohibited data
-        for field in self.prohibited_fields:
-            sanitized.pop(field, None)
-
-        return sanitized
-
-    def validate_no_prohibited_storage(self, data):
-        """Ensure no prohibited data is being stored."""
-        for field in self.prohibited_fields:
-            if field in data:
-                raise SecurityError(f"Attempting to store prohibited field: {field}")
-```
-
-## Tokenization
-
-### Using Payment Processor Tokens
-
-```python
-import stripe
-
-class TokenizedPayment:
-    """Handle payments using tokens (no card data on server)."""
-
-    @staticmethod
-    def create_payment_method_token(card_details):
-        """Create token from card details (client-side only)."""
-        # THIS SHOULD ONLY BE DONE CLIENT-SIDE WITH STRIPE.JS
-        # NEVER send card details to your server
-
-        """
-        // Frontend JavaScript
-        const stripe = Stripe('pk_...');
-
-        const {token, error} = await stripe.createToken({
-            card: {
-                number: '4242424242424242',
-                exp_month: 12,
-                exp_year: 2024,
-                cvc: '123'
-            }
-        });
-
-        // Send token.id to server (NOT card details)
-        """
-        pass
-
-    @staticmethod
-    def charge_with_token(token_id, amount):
-        """Charge using token (server-side)."""
-        # Your server only sees the token, never the card number
-        stripe.api_key = "sk_..."
-
-        charge = stripe.Charge.create(
-            amount=amount,
-            currency="usd",
-            source=token_id,  # Token instead of card details
-            description="Payment"
-        )
-
-        return charge
-
-    @staticmethod
-    def store_payment_method(customer_id, payment_method_token):
-        """Store payment method as token for future use."""
-        stripe.Customer.modify(
-            customer_id,
-            source=payment_method_token
-        )
-
-        # Store only customer_id and payment_method_id in your database
-        # NEVER store actual card details
-        return {
-            'customer_id': customer_id,
-            'has_payment_method': True
-            # DO NOT store: card number, CVV, etc.
-        }
-```
-
-### Custom Tokenization (Advanced)
-
-```python
-import secrets
-from cryptography.fernet import Fernet
-
-class TokenVault:
-    """Secure token vault for card data (if you must store it)."""
-
-    def __init__(self, encryption_key):
-        self.cipher = Fernet(encryption_key)
-        self.vault = {}  # In production: use encrypted database
-
-    def tokenize(self, card_data):
-        """Convert card data to token."""
-        # Generate secure random token
-        token = secrets.token_urlsafe(32)
-
-        # Encrypt card data
-        encrypted = self.cipher.encrypt(json.dumps(card_data).encode())
-
-        # Store token -> encrypted data mapping
-        self.vault[token] = encrypted
-
-        return token
-
-    def detokenize(self, token):
-        """Retrieve card data from token."""
-        encrypted = self.vault.get(token)
-        if not encrypted:
-            raise ValueError("Token not found")
-
-        # Decrypt
-        decrypted = self.cipher.decrypt(encrypted)
-        return json.loads(decrypted.decode())
-
-    def delete_token(self, token):
-        """Remove token from vault."""
-        self.vault.pop(token, None)
-```
-
-## Encryption
-
-### Data at Rest
-
-```python
-from cryptography.hazmat.primitives.ciphers.aead import AESGCM
-import os
-
-class EncryptedStorage:
-    """Encrypt data at rest using AES-256-GCM."""
-
-    def __init__(self, encryption_key):
-        """Initialize with 256-bit key."""
-        self.key = encryption_key  # Must be 32 bytes
-
-    def encrypt(self, plaintext):
-        """Encrypt data."""
-        # Generate random nonce
-        nonce = os.urandom(12)
-
-        # Encrypt
-        aesgcm = AESGCM(self.key)
-        ciphertext = aesgcm.encrypt(nonce, plaintext.encode(), None)
-
-        # Return nonce + ciphertext
-        return nonce + ciphertext
-
-    def decrypt(self, encrypted_data):
-        """Decrypt data."""
-        # Extract nonce and ciphertext
-        nonce = encrypted_data[:12]
-        ciphertext = encrypted_data[12:]
-
-        # Decrypt
-        aesgcm = AESGCM(self.key)
-        plaintext = aesgcm.decrypt(nonce, ciphertext, None)
-
-        return plaintext.decode()
-
-# Usage
-storage = EncryptedStorage(os.urandom(32))
-encrypted_pan = storage.encrypt("4242424242424242")
-# Store encrypted_pan in database
-```
-
-### Data in Transit
-
-```python
-# Always use TLS 1.2 or higher
-# Flask/Django example
-app.config['SESSION_COOKIE_SECURE'] = True  # HTTPS only
-app.config['SESSION_COOKIE_HTTPONLY'] = True
-app.config['SESSION_COOKIE_SAMESITE'] = 'Strict'
-
-# Enforce HTTPS
-from flask_talisman import Talisman
-Talisman(app, force_https=True)
-```
-
-## Additional patterns and templates
-
-More detailed templates and worked examples live in `references/details.md`. Read that file for the full pattern library.
+Encryption, hosted checkout or a passed scan alone does not prove compliance. This package includes no automated audit script, payment processor client or certified encryption utility. Use reviewed integration code and qualified assessment for the actual environment; never use live cardholder data as a test fixture.

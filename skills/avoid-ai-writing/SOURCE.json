@@ -1,20 +1,16 @@
 {
   "id": "avoid-ai-writing",
   "origin": "upstream",
-  "source_id": "wshobson",
-  "source": "wshobson/agents",
-  "source_path": "plugins/avoid-ai-writing/skills/avoid-ai-writing/SKILL.md",
-  "source_commit": "c96b5f6552dba32e4492307493ee613581430715",
-  "source_url": "https://github.com/wshobson/agents/tree/c96b5f6552dba32e4492307493ee613581430715/plugins/avoid-ai-writing/skills/avoid-ai-writing",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/avoid-ai-writing/SKILL.md",
+  "source_commit": "dcf0f610a4f4dbba623a580df45b4373b7d14e71",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/avoid-ai-writing",
   "license": "MIT",
-  "attribution": "wshobson",
-  "tier": "core",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
   "upstream_name": "avoid-ai-writing",
-  "digest": "873d4f661b4840eed722c29eaba5439bcf973acde1dcaef736f4bd922ba9983f",
-  "support_files": [
-    "references/pattern-catalog.md",
-    "references/profiles.md",
-    "references/word-tiers.md"
-  ],
-  "synced_at": "2026-12-01T08:40:25Z"
+  "digest": "61587aa872c7898aa145ef913ba321a75d77dbd96b2330119555146b1649dab2",
+  "support_files": [],
+  "synced_at": "2026-12-01T11:21:44Z"
 }

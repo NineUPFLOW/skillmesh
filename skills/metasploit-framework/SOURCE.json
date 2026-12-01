@@ -1,16 +1,16 @@
 {
   "id": "metasploit-framework",
   "origin": "upstream",
-  "source_id": "claude-code-templates",
-  "source": "davila7/claude-code-templates",
-  "source_path": "cli-tool/components/skills/security/metasploit-framework/SKILL.md",
-  "source_commit": "c7f288da88abab61042c9f583fb232f039dca877",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/c7f288da88abab61042c9f583fb232f039dca877/cli-tool/components/skills/security/metasploit-framework",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/metasploit-framework/SKILL.md",
+  "source_commit": "dcf0f610a4f4dbba623a580df45b4373b7d14e71",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/metasploit-framework",
   "license": "MIT",
-  "attribution": "davila7",
-  "tier": "community",
-  "upstream_name": "Metasploit Framework",
-  "digest": "d1e9af4e08f34d98836a40dff65a7b52b778b411592b1894e7fb05eed2168192",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "metasploit-framework",
+  "digest": "757e5f6b9fb276f1b55a2368d809bdf6f392d8a772caaf26b8e18c82cd35dca0",
   "support_files": [],
-  "synced_at": "2026-12-01T08:41:24Z"
+  "synced_at": "2026-12-01T11:21:44Z"
 }

@@ -1,16 +1,16 @@
 {
   "id": "astro",
   "origin": "upstream",
-  "source_id": "claude-code-templates",
-  "source": "davila7/claude-code-templates",
-  "source_path": "cli-tool/components/skills/web-development/astro/SKILL.md",
-  "source_commit": "c7f288da88abab61042c9f583fb232f039dca877",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/c7f288da88abab61042c9f583fb232f039dca877/cli-tool/components/skills/web-development/astro",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/astro/SKILL.md",
+  "source_commit": "dcf0f610a4f4dbba623a580df45b4373b7d14e71",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/astro",
   "license": "MIT",
-  "attribution": "davila7",
-  "tier": "community",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
   "upstream_name": "astro",
-  "digest": "27989074adba173350e4dc397064352123b564aac1acb23104c106a126971fac",
+  "digest": "8fa7d8ee94a2e0030b12dc686ab8f463612054da82bb6f85f1d509043755794f",
   "support_files": [],
-  "synced_at": "2026-12-01T08:40:24Z"
+  "synced_at": "2026-12-01T11:21:44Z"
 }

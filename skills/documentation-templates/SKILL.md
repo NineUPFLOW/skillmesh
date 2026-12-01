@@ -2,18 +2,19 @@
 name: documentation-templates
 description: Documentation templates and structure guidelines. README, API docs, code comments, and AI-friendly documentation.
 license: MIT
-allowed-tools: Read, Glob, Grep
+risk: safe
+date_added: 2026-02-27
 metadata:
   origin: upstream
-  source: davila7/claude-code-templates
-  source_path: cli-tool/components/skills/document-processing/documentation-templates/SKILL.md
-  source_commit: c7f288da88abab61042c9f583fb232f039dca877
-  source_url: "https://github.com/davila7/claude-code-templates/tree/c7f288da88abab61042c9f583fb232f039dca877/cli-tool/components/skills/document-processing/documentation-templates"
+  source: sickn33/agentic-awesome-skills
+  source_path: skills/documentation-templates/SKILL.md
+  source_commit: dcf0f610a4f4dbba623a580df45b4373b7d14e71
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/documentation-templates"
   upstream_name: documentation-templates
   upstream_license: MIT
-  attribution: davila7
-  tier: community
-  synced_at: "2026-12-01T08:36:23Z"
+  attribution: sickn33 / AAS contributors
+  tier: bulk
+  synced_at: "2026-12-01T11:21:40Z"
 ---
 
 # Documentation Templates
@@ -60,12 +61,12 @@ Brief one-line description.
 
 ## Documentation
 
-- [API Reference](./docs/api.md)
-- [Architecture](./docs/architecture.md)
+- API Reference
+- Architecture
 
 ## License
 
-MIT
+[Link to the actual project license; do not infer MIT]
 ```
 
 ---
@@ -166,16 +167,16 @@ What are the trade-offs?
 
 ### llms.txt Template
 
-For AI crawlers and agents:
+For AI crawlers and agents (the example.com links illustrate syntax; replace them with actual published project URLs):
 
 ```markdown
 # Project Name
 > One-line objective.
 
 ## Core Files
-- [src/index.ts]: Main entry
-- [src/api/]: API routes
-- [docs/]: Documentation
+- [Main entry](https://example.com/project/src/index.ts): Application entry
+- [API routes](https://example.com/project/src/api/): Endpoint implementation
+- [Documentation](https://example.com/project/docs/): User and contributor guides
 
 ## Key Concepts
 - Concept 1: Brief explanation
@@ -204,3 +205,13 @@ For RAG indexing:
 ---
 
 > **Remember:** Templates are starting points. Adapt to your project's needs.
+
+## When to Use
+Use when an actual project needs a README, endpoint reference, changelog, ADR or agent-readable index, and you need a structure adapted to its existing conventions.
+
+## Limitations
+- Replace illustrative paths, commands, dates and defaults with verified project facts. Templates are not installed workflows or evidence that links and examples work.
+- Preserve the actual license and confidentiality scope; do not publish private endpoints or invent accepted ADR decisions.
+- Use this skill only when the task clearly matches the scope described above.
+- Do not treat the output as a substitute for environment-specific validation, testing, or expert review.
+- Stop and ask for clarification if required inputs, permissions, safety boundaries, or success criteria are missing.

@@ -1,16 +1,16 @@
 {
   "id": "firecrawl-scraper",
   "origin": "upstream",
-  "source_id": "claude-code-templates",
-  "source": "davila7/claude-code-templates",
-  "source_path": "cli-tool/components/skills/web-development/firecrawl-scraper/SKILL.md",
-  "source_commit": "c7f288da88abab61042c9f583fb232f039dca877",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/c7f288da88abab61042c9f583fb232f039dca877/cli-tool/components/skills/web-development/firecrawl-scraper",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/firecrawl-scraper/SKILL.md",
+  "source_commit": "dcf0f610a4f4dbba623a580df45b4373b7d14e71",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/firecrawl-scraper",
   "license": "MIT",
-  "attribution": "davila7",
-  "tier": "community",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
   "upstream_name": "firecrawl-scraper",
-  "digest": "578ae6e3cd2220c1b1e174239ee3a286e5d14e6103d7fab87efe1622c8120d3f",
+  "digest": "7550212c2315dd075537e833c5ba1830e811aa31b9a7f0b0b181336f3659fda0",
   "support_files": [],
-  "synced_at": "2026-12-01T08:40:33Z"
+  "synced_at": "2026-12-01T11:21:44Z"
 }

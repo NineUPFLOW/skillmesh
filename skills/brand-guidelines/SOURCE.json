@@ -1,18 +1,16 @@
 {
   "id": "brand-guidelines",
   "origin": "upstream",
-  "source_id": "anthropic",
-  "source": "anthropics/skills",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
   "source_path": "skills/brand-guidelines/SKILL.md",
-  "source_commit": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
-  "source_url": "https://github.com/anthropics/skills/tree/e4bb5d960d87126ff3b3a8af1a104b7db67560ba/skills/brand-guidelines",
-  "license": "Apache-2.0",
-  "attribution": "Anthropic",
-  "tier": "core",
+  "source_commit": "dcf0f610a4f4dbba623a580df45b4373b7d14e71",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/brand-guidelines",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
   "upstream_name": "brand-guidelines",
-  "digest": "3493443d8e6ff04467eaaef39884a66a90965940029a22d31ffc110cdeae547e",
-  "support_files": [
-    "LICENSE.txt"
-  ],
-  "synced_at": "2026-12-01T08:40:26Z"
+  "digest": "5884873d8405fbcab8145f8df04050e79c82d9cb7bacfc2c9fb46fcc46914657",
+  "support_files": [],
+  "synced_at": "2026-12-01T11:21:44Z"
 }

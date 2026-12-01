@@ -1,16 +1,16 @@
 {
   "id": "top-web-vulnerabilities",
   "origin": "upstream",
-  "source_id": "claude-code-templates",
-  "source": "davila7/claude-code-templates",
-  "source_path": "cli-tool/components/skills/security/top-web-vulnerabilities/SKILL.md",
-  "source_commit": "c7f288da88abab61042c9f583fb232f039dca877",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/c7f288da88abab61042c9f583fb232f039dca877/cli-tool/components/skills/security/top-web-vulnerabilities",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/top-web-vulnerabilities/SKILL.md",
+  "source_commit": "dcf0f610a4f4dbba623a580df45b4373b7d14e71",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/top-web-vulnerabilities",
   "license": "MIT",
-  "attribution": "davila7",
-  "tier": "community",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
   "upstream_name": "top-web-vulnerabilities",
-  "digest": "8106e4458d754bcdd656bbd1d50c4ea17b3d84827427fb7aa70ecd9190b4141f",
+  "digest": "eb0197c4fcf13d33d850773dead20860bb3c41fcf6e7e5f04f27bf4216e65229",
   "support_files": [],
-  "synced_at": "2026-12-01T08:41:38Z"
+  "synced_at": "2026-12-01T11:21:44Z"
 }

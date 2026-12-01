@@ -1,25 +1,39 @@
 ---
 name: postmortem-writing
-description: Write effective blameless postmortems with root cause analysis, timelines, and action items. Use when conducting incident reviews, writing postmortem documents, or improving incident response processes.
+description: Comprehensive guide to writing effective, blameless postmortems that drive organizational learning and prevent incident recurrence.
 license: MIT
+risk: none
+date_added: 2026-02-27
 metadata:
   origin: upstream
-  source: wshobson/agents
-  source_path: plugins/incident-response/skills/postmortem-writing/SKILL.md
-  source_commit: c96b5f6552dba32e4492307493ee613581430715
-  source_url: "https://github.com/wshobson/agents/tree/c96b5f6552dba32e4492307493ee613581430715/plugins/incident-response/skills/postmortem-writing"
+  source: sickn33/agentic-awesome-skills
+  source_path: skills/postmortem-writing/SKILL.md
+  source_commit: dcf0f610a4f4dbba623a580df45b4373b7d14e71
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/postmortem-writing"
   upstream_name: postmortem-writing
   upstream_license: MIT
-  attribution: wshobson
-  tier: core
-  synced_at: "2026-12-01T08:36:17Z"
+  attribution: sickn33 / AAS contributors
+  tier: bulk
+  synced_at: "2026-12-01T11:21:40Z"
 ---
 
 # Postmortem Writing
 
 Comprehensive guide to writing effective, blameless postmortems that drive organizational learning and prevent incident recurrence.
 
-## When to Use This Skill
+## Do not use this skill when
+
+- The task is unrelated to postmortem writing
+- You need a different domain or tool outside this scope
+
+## Instructions
+
+- Clarify goals, constraints, and required inputs.
+- Apply relevant best practices and validate outcomes.
+- Provide actionable steps and verification.
+- If detailed examples are required, open `resources/implementation-playbook.md`.
+
+## Use this skill when
 
 - Conducting post-incident reviews
 - Writing postmortem documents
@@ -32,13 +46,13 @@ Comprehensive guide to writing effective, blameless postmortems that drive organ
 
 ### 1. Blameless Culture
 
-| Blame-Focused            | Blameless                         |
-| ------------------------ | --------------------------------- |
-| "Who caused this?"       | "What conditions allowed this?"   |
+| Blame-Focused | Blameless |
+|---------------|-----------|
+| "Who caused this?" | "What conditions allowed this?" |
 | "Someone made a mistake" | "The system allowed this mistake" |
-| Punish individuals       | Improve systems                   |
-| Hide information         | Share learnings                   |
-| Fear of speaking up      | Psychological safety              |
+| Punish individuals | Improve systems |
+| Hide information | Share learnings |
+| Fear of speaking up | Psychological safety |
 
 ### 2. Postmortem Triggers
 
@@ -52,7 +66,6 @@ Comprehensive guide to writing effective, blameless postmortems that drive organ
 ## Quick Start
 
 ### Postmortem Timeline
-
 ```
 Day 0: Incident occurs
 Day 1-2: Draft postmortem document
@@ -62,9 +75,171 @@ Week 2+: Action item completion
 Quarterly: Review patterns across incidents
 ```
 
-## Templates and detailed worked examples
+The incident figures below are fictional examples. Replace them with sourced observations, label estimates/unknowns, and distinguish deployment time, impact start, detection and recovery. Do not infer absence of data loss from recovery alone.
 
-Full template library and detailed worked examples live in `references/details.md`. Read that file when you need the concrete templates.
+## Templates
+
+### Template 1: Standard Postmortem
+
+```markdown
+# Postmortem: [Incident Title]
+
+**Date**: 2024-01-15
+**Authors**: @alice, @bob
+**Status**: Draft | In Review | Final
+**Incident Severity**: SEV2
+**Incident Duration**: 47 minutes
+
+## Executive Summary
+
+On January 15, 2024, the payment processing service experienced a 47-minute outage affecting approximately 12,000 customers. The root cause was a database connection pool exhaustion triggered by a configuration change in deployment v2.3.4. The incident was resolved by rolling back to v2.3.3 and increasing connection pool limits.
+
+**Impact**:
+- 12,000 customers unable to complete purchases
+- Estimated revenue loss: $45,000
+- 847 support tickets created
+- No data loss or security implications
+
+## Timeline (All times UTC)
+
+| Time | Event |
+|------|-------|
+| 14:23 | Deployment v2.3.4 completed to production |
+| 14:31 | First alert: `payment_error_rate > 5%` |
+| 14:33 | On-call engineer @alice acknowledges alert |
+| 14:35 | Initial investigation begins, error rate at 23% |
+| 14:41 | Incident declared SEV2, @bob joins |
+| 14:45 | Database connection exhaustion identified |
+| 14:52 | Decision to rollback deployment |
+| 14:58 | Rollback to v2.3.3 initiated |
+| 15:10 | Rollback complete, error rate dropping |
+| 15:18 | Service fully recovered, incident resolved |
+
+## Root Cause Analysis
+
+### What Happened
+
+The v2.3.4 deployment included a change to the database query pattern that inadvertently removed connection pooling for a frequently-called endpoint. Each request opened a new database connection instead of reusing pooled connections.
+
+### Why It Happened
+
+1. **Proximate Cause**: Code change in `PaymentRepository.java` replaced pooled `DataSource` with direct `DriverManager.getConnection()` calls.
+
+2. **Contributing Factors**:
+   - Code review did not catch the connection handling change
+   - No integration tests specifically for connection pool behavior
+   - Staging environment has lower traffic, masking the issue
+   - Database connection metrics alert threshold was too high (90%)
+
+3. **5 Whys Analysis**:
+   - Why did the service fail? → Database connections exhausted
+   - Why were connections exhausted? → Each request opened new connection
+   - Why did each request open new connection? → Code bypassed connection pool
+   - Why did code bypass connection pool? → Developer unfamiliar with codebase patterns
+   - Why was developer unfamiliar? → No documentation on connection management patterns
+
+### System Diagram
+
+```
+[Client] → [Load Balancer] → [Payment Service] → [Database]
+                                    ↓
+                            Connection Pool (broken)
+                                    ↓
+                            Direct connections (cause)
+```
+
+## Detection
+
+### What Worked
+- Error rate alert fired within 8 minutes of deployment
+- Grafana dashboard clearly showed connection spike
+- On-call response was swift (2 minute acknowledgment)
+
+### What Didn't Work
+- Database connection metric alert threshold too high
+- No deployment-correlated alerting
+- Canary deployment would have caught this earlier
+
+### Detection Gap
+The deployment completed at 14:23, but the first alert didn't fire until 14:31 (8 minutes). A deployment-aware alert could have detected the issue faster.
+
+## Response
+
+### What Worked
+- On-call engineer quickly identified database as the issue
+- Rollback decision was made decisively
+- Clear communication in incident channel
+
+### What Could Be Improved
+- Took 10 minutes to correlate issue with recent deployment
+- Had to manually check deployment history
+- Rollback took 12 minutes (could be faster)
+
+## Impact
+
+### Customer Impact
+- 12,000 unique customers affected
+- Average impact duration: 35 minutes
+- 847 support tickets (about 7.1% of the affected-user count; not necessarily unique users)
+- Customer satisfaction score dropped 12 points
+
+### Business Impact
+- Estimated revenue loss: $45,000
+- Support cost: ~$2,500 (agent time)
+- Engineering time: ~8 person-hours
+
+### Technical Impact
+- Database primary experienced elevated load
+- Some replica lag during incident
+- No permanent damage to systems
+
+## Lessons Learned
+
+### What Went Well
+1. Alerting detected the issue before customer reports
+2. Team collaborated effectively under pressure
+3. Rollback procedure worked smoothly
+4. Communication was clear and timely
+
+### What Went Wrong
+1. Code review missed critical change
+2. Test coverage gap for connection pooling
+3. Staging environment doesn't reflect production traffic
+4. Alert thresholds were not tuned properly
+
+### Where We Got Lucky
+1. Incident occurred during business hours with full team available
+2. Database handled the load without failing completely
+3. No other incidents occurred simultaneously
+
+## Action Items
+
+| Priority | Action | Owner | Due Date | Ticket |
+|----------|--------|-------|----------|--------|
+| P0 | Add integration test for connection pool behavior | @alice | 2024-01-22 | ENG-1234 |
+| P0 | Lower database connection alert threshold to 70% | @bob | 2024-01-17 | OPS-567 |
+| P1 | Document connection management patterns | @alice | 2024-01-29 | DOC-89 |
+| P1 | Implement deployment-correlated alerting | @bob | 2024-02-05 | OPS-568 |
+| P2 | Evaluate canary deployment strategy | @charlie | 2024-02-15 | ENG-1235 |
+| P2 | Load test staging with production-like traffic | @dave | 2024-02-28 | QA-123 |
+
+## Appendix
+
+### Supporting Data
+
+#### Error Rate Graph
+[Link to Grafana dashboard snapshot]
+
+#### Database Connection Graph
+[Link to metrics]
+
+### Related Incidents
+- 2023-11-02: Similar connection issue in User Service (POSTMORTEM-42)
+
+### References
+- Connection Pool Best Practices
+- Deployment Runbook
+```
 
 ### Template 2: 5 Whys Analysis
 
@@ -72,13 +247,11 @@ Full template library and detailed worked examples live in `references/details.m
 # 5 Whys Analysis: [Incident]
 
 ## Problem Statement
-
 Payment service experienced 47-minute outage due to database connection exhaustion.
 
 ## Analysis
 
 ### Why #1: Why did the service fail?
-
 **Answer**: Database connections were exhausted, causing all new requests to fail.
 
 **Evidence**: Metrics showed connection count at 100/100 (max), with 500+ pending requests.
@@ -86,7 +259,6 @@ Payment service experienced 47-minute outage due to database connection exhausti
 ---
 
 ### Why #2: Why were database connections exhausted?
-
 **Answer**: Each incoming request opened a new database connection instead of using the connection pool.
 
 **Evidence**: Code diff shows direct `DriverManager.getConnection()` instead of pooled `DataSource`.
@@ -94,7 +266,6 @@ Payment service experienced 47-minute outage due to database connection exhausti
 ---
 
 ### Why #3: Why did the code bypass the connection pool?
-
 **Answer**: A developer refactored the repository class and inadvertently changed the connection acquisition method.
 
 **Evidence**: PR #1234 shows the change, made while fixing a different bug.
@@ -102,7 +273,6 @@ Payment service experienced 47-minute outage due to database connection exhausti
 ---
 
 ### Why #4: Why wasn't this caught in code review?
-
 **Answer**: The reviewer focused on the functional change (the bug fix) and didn't notice the infrastructure change.
 
 **Evidence**: Review comments only discuss business logic.
@@ -110,7 +280,6 @@ Payment service experienced 47-minute outage due to database connection exhausti
 ---
 
 ### Why #5: Why isn't there a safety net for this type of change?
-
 **Answer**: We lack automated tests that verify connection pool behavior and lack documentation about our connection patterns.
 
 **Evidence**: Test suite has no tests for connection handling; wiki has no article on database connections.
@@ -123,12 +292,12 @@ Payment service experienced 47-minute outage due to database connection exhausti
 
 ## Systemic Improvements
 
-| Root Cause    | Improvement                       | Type       |
-| ------------- | --------------------------------- | ---------- |
+| Root Cause | Improvement | Type |
+|------------|-------------|------|
 | Missing tests | Add infrastructure behavior tests | Prevention |
-| Missing docs  | Document connection patterns      | Prevention |
-| Review gaps   | Update review checklist           | Detection  |
-| No canary     | Implement canary deployments      | Mitigation |
+| Missing docs | Document connection patterns | Prevention |
+| Review gaps | Update review checklist | Detection |
+| No canary | Implement canary deployments | Mitigation |
 ```
 
 ### Template 3: Quick Postmortem (Minor Incidents)
@@ -139,11 +308,9 @@ Payment service experienced 47-minute outage due to database connection exhausti
 **Date**: 2024-01-15 | **Duration**: 12 min | **Severity**: SEV3
 
 ## What Happened
-
 API latency spiked to 5s due to cache miss storm after cache flush.
 
 ## Timeline
-
 - 10:00 - Cache flush initiated for config update
 - 10:02 - Latency alerts fire
 - 10:05 - Identified as cache miss storm
@@ -151,16 +318,13 @@ API latency spiked to 5s due to cache miss storm after cache flush.
 - 10:12 - Latency normalized
 
 ## Root Cause
-
 Full cache flush for minor config update caused thundering herd.
 
 ## Fix
-
 - Immediate: Enabled cache warming
 - Long-term: Implement partial cache invalidation (ENG-999)
 
 ## Lessons
-
 Don't full-flush cache in production; use targeted invalidation.
 ```
 
@@ -172,38 +336,32 @@ Don't full-flush cache in production; use targeted invalidation.
 ## Meeting Structure (60 minutes)
 
 ### 1. Opening (5 min)
-
 - Remind everyone of blameless culture
 - "We're here to learn, not to blame"
 - Review meeting norms
 
 ### 2. Timeline Review (15 min)
-
 - Walk through events chronologically
 - Ask clarifying questions
 - Identify gaps in timeline
 
 ### 3. Analysis Discussion (20 min)
-
 - What failed?
 - Why did it fail?
 - What conditions allowed this?
 - What would have prevented it?
 
 ### 4. Action Items (15 min)
-
 - Brainstorm improvements
 - Prioritize by impact and effort
 - Assign owners and due dates
 
 ### 5. Closing (5 min)
-
 - Summarize key learnings
 - Confirm action item owners
 - Schedule follow-up if needed
 
 ## Facilitation Tips
-
 - Keep discussion on track
 - Redirect blame to systems
 - Encourage quiet participants
@@ -213,28 +371,37 @@ Don't full-flush cache in production; use targeted invalidation.
 
 ## Anti-Patterns to Avoid
 
-| Anti-Pattern            | Problem                    | Better Approach                 |
-| ----------------------- | -------------------------- | ------------------------------- |
-| **Blame game**          | Shuts down learning        | Focus on systems                |
-| **Shallow analysis**    | Doesn't prevent recurrence | Ask "why" 5 times               |
-| **No action items**     | Waste of time              | Always have concrete next steps |
-| **Unrealistic actions** | Never completed            | Scope to achievable tasks       |
-| **No follow-up**        | Actions forgotten          | Track in ticketing system       |
+| Anti-Pattern | Problem | Better Approach |
+|--------------|---------|-----------------|
+| **Blame game** | Shuts down learning | Focus on systems |
+| **Shallow analysis** | Doesn't prevent recurrence | Follow evidence across contributing conditions; do not force five whys |
+| **No action items** | Waste of time | Always have concrete next steps |
+| **Unrealistic actions** | Never completed | Scope to achievable tasks |
+| **No follow-up** | Actions forgotten | Track in ticketing system |
 
 ## Best Practices
 
 ### Do's
-
 - **Start immediately** - Memory fades fast
 - **Be specific** - Exact times, exact errors
 - **Include graphs** - Visual evidence
 - **Assign owners** - No orphan action items
-- **Share widely** - Organizational learning
+- **Share with the authorized audience** - Redact credentials, personal data and sensitive incident details before broader learning
 
 ### Don'ts
-
 - **Don't name and shame** - Ever
 - **Don't skip small incidents** - They reveal patterns
 - **Don't make it a blame doc** - That kills learning
 - **Don't create busywork** - Actions should be meaningful
 - **Don't skip follow-up** - Verify actions completed
+
+## Resources
+
+- [Google SRE - Postmortem Culture](https://sre.google/sre-book/postmortem-culture/)
+- [Etsy's Blameless Postmortems](https://codeascraft.com/2012/05/22/blameless-postmortems/)
+- [PagerDuty Postmortem Guide](https://postmortems.pagerduty.com/)
+
+## Limitations
+- Use this skill only when the task clearly matches the scope described above.
+- Do not treat the output as a substitute for environment-specific validation, testing, or expert review.
+- Stop and ask for clarification if required inputs, permissions, safety boundaries, or success criteria are missing.

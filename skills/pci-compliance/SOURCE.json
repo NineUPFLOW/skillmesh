@@ -1,18 +1,16 @@
 {
   "id": "pci-compliance",
   "origin": "upstream",
-  "source_id": "wshobson",
-  "source": "wshobson/agents",
-  "source_path": "plugins/payment-processing/skills/pci-compliance/SKILL.md",
-  "source_commit": "c96b5f6552dba32e4492307493ee613581430715",
-  "source_url": "https://github.com/wshobson/agents/tree/c96b5f6552dba32e4492307493ee613581430715/plugins/payment-processing/skills/pci-compliance",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/pci-compliance/SKILL.md",
+  "source_commit": "dcf0f610a4f4dbba623a580df45b4373b7d14e71",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/pci-compliance",
   "license": "MIT",
-  "attribution": "wshobson",
-  "tier": "core",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
   "upstream_name": "pci-compliance",
-  "digest": "705f82ca7e185d0ec9e0f0437c6eb1e5eb88c51b100291f0a39c08cebfae2160",
-  "support_files": [
-    "references/details.md"
-  ],
-  "synced_at": "2026-12-01T08:41:26Z"
+  "digest": "46bb0c4a90546216ae1b86b5c4da3b2117b18bf522b73b7d156b27ea0fa16eca",
+  "support_files": [],
+  "synced_at": "2026-12-01T11:21:44Z"
 }

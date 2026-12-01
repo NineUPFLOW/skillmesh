@@ -1,16 +1,16 @@
 {
   "id": "page-cro",
   "origin": "upstream",
-  "source_id": "claude-code-templates",
-  "source": "davila7/claude-code-templates",
-  "source_path": "cli-tool/components/skills/business-marketing/page-cro/SKILL.md",
-  "source_commit": "c7f288da88abab61042c9f583fb232f039dca877",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/c7f288da88abab61042c9f583fb232f039dca877/cli-tool/components/skills/business-marketing/page-cro",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/page-cro/SKILL.md",
+  "source_commit": "dcf0f610a4f4dbba623a580df45b4373b7d14e71",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/page-cro",
   "license": "MIT",
-  "attribution": "davila7",
-  "tier": "community",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
   "upstream_name": "page-cro",
-  "digest": "a988d0745d989644b82cfc0d7e54d2b1a3eefd39f2b579ce3a3be917f6c4282e",
+  "digest": "e1e864919ebee1b2bba4fbc777a80ad14aa97d9e12848618c7e3dbb2aa8b32cc",
   "support_files": [],
-  "synced_at": "2026-12-01T08:41:26Z"
+  "synced_at": "2026-12-01T11:21:44Z"
 }

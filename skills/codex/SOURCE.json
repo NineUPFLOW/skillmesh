@@ -1,16 +1,16 @@
 {
   "id": "codex",
   "origin": "upstream",
-  "source_id": "claude-code-templates",
-  "source": "davila7/claude-code-templates",
-  "source_path": "cli-tool/components/skills/development/codex/SKILL.md",
-  "source_commit": "c7f288da88abab61042c9f583fb232f039dca877",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/c7f288da88abab61042c9f583fb232f039dca877/cli-tool/components/skills/development/codex",
+  "source_id": "garrytan-gstack",
+  "source": "garrytan/gstack",
+  "source_path": "codex/SKILL.md",
+  "source_commit": "889eb5f8ea5639c947c35c2ead03906da516666e",
+  "source_url": "https://github.com/garrytan/gstack/tree/889eb5f8ea5639c947c35c2ead03906da516666e/codex",
   "license": "MIT",
-  "attribution": "davila7",
-  "tier": "community",
+  "attribution": "garrytan",
+  "tier": "auto",
   "upstream_name": "codex",
-  "digest": "0c3b943820a02e31bd93c6f4da4ee3d0af80c9e6343d0874a8f6aa9f5cd90189",
+  "digest": "563e511e28cc209f9b8de39feb1e3699f77bfaac9e101ada2f7bdb88de39ff20",
   "support_files": [],
-  "synced_at": "2026-12-01T08:40:29Z"
+  "synced_at": "2026-12-01T11:21:44Z"
 }

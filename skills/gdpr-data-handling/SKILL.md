@@ -1,25 +1,27 @@
 ---
 name: gdpr-data-handling
-description: Implement GDPR-compliant data handling with consent management, data subject rights, and privacy by design. Use when building systems that process EU personal data, implementing privacy controls, or conducting GDPR compliance reviews.
+description: Practical implementation guide for GDPR-oriented data-processing design, consent management, and privacy controls.
 license: MIT
+risk: critical
+date_added: 2026-02-27
 metadata:
   origin: upstream
-  source: wshobson/agents
-  source_path: plugins/hr-legal-compliance/skills/gdpr-data-handling/SKILL.md
-  source_commit: c96b5f6552dba32e4492307493ee613581430715
-  source_url: "https://github.com/wshobson/agents/tree/c96b5f6552dba32e4492307493ee613581430715/plugins/hr-legal-compliance/skills/gdpr-data-handling"
+  source: sickn33/agentic-awesome-skills
+  source_path: skills/gdpr-data-handling/SKILL.md
+  source_commit: dcf0f610a4f4dbba623a580df45b4373b7d14e71
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/gdpr-data-handling"
   upstream_name: gdpr-data-handling
   upstream_license: MIT
-  attribution: wshobson
-  tier: core
-  synced_at: "2026-12-01T08:36:17Z"
+  attribution: sickn33 / AAS contributors
+  tier: bulk
+  synced_at: "2026-12-01T11:21:40Z"
 ---
 
 # GDPR Data Handling
 
-Practical implementation guide for GDPR-compliant data processing, consent management, and privacy controls.
+Practical implementation guide for GDPR-oriented data-processing design, consent management, and privacy controls.
 
-## When to Use This Skill
+## Use this skill when
 
 - Building systems that process EU personal data
 - Implementing consent management
@@ -28,58 +30,25 @@ Practical implementation guide for GDPR-compliant data processing, consent manag
 - Designing privacy-first architectures
 - Creating data processing agreements
 
-## Core Concepts
+## Do not use this skill when
 
-### 1. Personal Data Categories
+- The task is unrelated to gdpr data handling
+- You need a different domain or tool outside this scope
 
-| Category               | Examples                    | Protection Level   |
-| ---------------------- | --------------------------- | ------------------ |
-| **Basic**              | Name, email, phone          | Standard           |
-| **Sensitive (Art. 9)** | Health, religion, ethnicity | Explicit consent   |
-| **Criminal (Art. 10)** | Convictions, offenses       | Official authority |
-| **Children's**         | Under 16 data               | Parental consent   |
+## Instructions
 
-### 2. Legal Bases for Processing
+- Clarify goals, constraints, and required inputs.
+- Apply relevant best practices and validate outcomes.
+- Provide actionable steps and verification.
+- If detailed examples are required, open `resources/implementation-playbook.md`.
 
-```
-Article 6 - Lawful Bases:
-├── Consent: Freely given, specific, informed
-├── Contract: Necessary for contract performance
-├── Legal Obligation: Required by law
-├── Vital Interests: Protecting someone's life
-├── Public Interest: Official functions
-└── Legitimate Interest: Balanced against rights
-```
+## Resources
 
-### 3. Data Subject Rights
+- `resources/implementation-playbook.md` for detailed patterns and examples.
 
-```
-Right to Access (Art. 15)      ─┐
-Right to Rectification (Art. 16) │
-Right to Erasure (Art. 17)       │ Must respond
-Right to Restrict (Art. 18)      │ within 1 month
-Right to Portability (Art. 20)   │
-Right to Object (Art. 21)       ─┘
-```
+## Limitations
+- Use this skill only when the task clearly matches the scope described above.
+- Do not treat the output as a substitute for environment-specific validation, testing, or expert review.
+- Stop and ask for clarification if required inputs, permissions, safety boundaries, or success criteria are missing.
 
-## Detailed worked examples and patterns
-
-Detailed sections (starting with `## Implementation Patterns`) live in `references/details.md`. Read that file when the navigation summary above is insufficient.
-
-## Best Practices
-
-### Do's
-
-- **Minimize data collection** - Only collect what's needed
-- **Document everything** - Processing activities, legal bases
-- **Encrypt PII** - At rest and in transit
-- **Implement access controls** - Need-to-know basis
-- **Regular audits** - Verify compliance continuously
-
-### Don'ts
-
-- **Don't pre-check consent boxes** - Must be opt-in
-- **Don't bundle consent** - Separate purposes separately
-- **Don't retain indefinitely** - Define and enforce retention
-- **Don't ignore DSARs** - 30-day response required
-- **Don't transfer without safeguards** - SCCs or adequacy decisions
+The playbook is partial application scaffolding, not a compliance certification. Database/auth/event/notification helpers and calendar-month deadline computation must be implemented and tested before use; a request-supplied `verified` boolean is not identity proof. Authenticate/authorize the handler and subject ownership before any export/deletion, filter third-party data and report partial-source failures without marking complete. Portability has specific legal scope and is not identical to access. Retention periods and consent-log fields are illustrative, not universal legal minima; justify collection and apply legal holds/backups/restore handling. Pseudonymisation/removing IDs does not establish anonymity. Breach risk flags require a documented competent assessment, with the controller clock tied to actual awareness; high-risk subject notification is without undue delay and has legal exceptions. Do not dispatch notices or delete data outside the authorized incident/request procedure. See [EDPB rights timing](https://www.edpb.europa.eu/sme/be-compliant/respect-individuals-rights_en) and [EDPB breaches](https://www.edpb.europa.eu/sme/assess-the-risks/data-breaches_en).

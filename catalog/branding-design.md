@@ -2,25 +2,25 @@
 
 > Brand identity, visual systems, typography, illustration and design ops.
 
-[Back to the catalog](../README.md) · 54 skills
+[Back to the catalog](../README.md) · 56 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
 | [`visual-design-foundations`](../skills/visual-design-foundations/SKILL.md) | Apply typography, color theory, spacing systems, and iconography principles to create cohesive visual designs. Use when establishing design tokens, building style guides, or improv | core | 98 | MIT |
 | [`design-system-patterns`](../skills/design-system-patterns/SKILL.md) | Build scalable design systems with design tokens, theming infrastructure, and component architecture patterns. Use when creating design tokens, implementing theme switching, buildi | core | 92 | MIT |
-| [`brand-guidelines`](../skills/brand-guidelines/SKILL.md) | Applies Anthropic's official brand colors and typography to any sort of artifact that may benefit from having Anthropic's look-and-feel. Use it when brand colors or style guideline | core | 85 | Apache-2.0 |
-| [`design-system`](../skills/design-system/SKILL.md) | Token architecture, component specifications, and slide generation. Three-layer tokens (primitive→semantic→component), CSS variables, spacing/typography scales, component specs, st | auto | 70 | MIT |
+| [`brand-guidelines`](../skills/brand-guidelines/SKILL.md) | Write copy following Sentry brand guidelines. Use when writing UI text, error messages, empty states, onboarding flows, 404 pages, documentation, marketing copy, or any user-facing | bulk | 70 | MIT |
 | [`design-system-starter`](../skills/design-system-starter/SKILL.md) | Create and evolve design systems with design tokens, component architecture, accessibility guidelines, and documentation templates. Ensures consistent, scalable, and accessible UI | community | 70 | MIT |
 | [`free-design-resources`](../skills/free-design-resources/SKILL.md) | Design resource register: resource and provider, licence type, commercial-use and attribution rules, export format, lock-in risk, free tier limit and accessibility notes. Use for t | bulk | 70 | MIT |
-| [`brand-guidelines-anthropic`](../skills/brand-guidelines-anthropic/SKILL.md) | Applies Anthropic's official brand colors and typography to any sort of artifact that may benefit from having Anthropic's look-and-feel. Use it when brand colors or style guideline | community | 67 | MIT |
-| [`brand-guidelines-community`](../skills/brand-guidelines-community/SKILL.md) | Applies Anthropic's official brand colors and typography to any sort of artifact that may benefit from having Anthropic's look-and-feel. Use it when brand colors or style guideline | community | 67 | MIT |
 | [`logo-to-stickers`](../skills/logo-to-stickers/SKILL.md) | Turn a brand mark or existing IP into consistent, playful paper stickers with small visual stories and separate transparent images. Use for brand characters and website sticker set | bulk | 66 | MIT |
 | [`qrx`](../skills/qrx/SKILL.md) | Make branded, print-ready art QR codes to validate before use with QRX (qrx.codes). Use when a link needs a QR code that looks like artwork or matches a brand for print, packaging, | bulk | 66 | MIT |
 | [`azure-identity-py`](../skills/azure-identity-py/SKILL.md) | Azure Identity SDK for Python authentication. Use for DefaultAzureCredential, managed identity, service principals, and token caching. | bulk | 65 | MIT |
 | [`makepad-font`](../skills/makepad-font/SKILL.md) | CRITICAL: Use for Makepad font and text rendering. Triggers on: makepad font, makepad text, makepad glyph, makepad typography, font atlas, text layout, font family, font size, text | bulk | 65 | MIT |
+| [`brand-guidelines-anthropic`](../skills/brand-guidelines-anthropic/SKILL.md) | To access Anthropic's official brand identity and style resources, use this skill. | bulk | 62 | MIT |
+| [`brand-guidelines-community`](../skills/brand-guidelines-community/SKILL.md) | To access Anthropic's official brand identity and style resources, use this skill. | bulk | 62 | MIT |
 | [`brand`](../skills/brand/SKILL.md) | Brand voice, visual identity, messaging frameworks, asset management, brand consistency. Activate for branded content, tone of voice, marketing assets, brand compliance, style guid | auto | 60 | MIT |
 | [`brand-templates`](../skills/brand-templates/SKILL.md) | Make an email, page or social image from a team's brand template with Hyper Elements, or write a template from a brand brief. A local check enforces the template's fields and rules | bulk | 60 | MIT |
 | [`rayden-use`](../skills/rayden-use/SKILL.md) | Build and maintain Rayden UI components and screens in Figma via Figma MCP with full design token enforcement | bulk | 60 | MIT |
+| [`theme-factory`](../skills/theme-factory/SKILL.md) | This skill provides a curated collection of professional font and color themes, each with carefully selected color palettes and font pairings. Once a theme is chosen, it can be app | bulk | 60 | Apache-2.0 |
 | [`check-identity-pack`](../skills/check-identity-pack/SKILL.md) | Run an AFP 100-point or AUSTRAC safe-harbour identity check over a set of documents, and report exactly what's missing. Use when the user asks to check identity documents, verify s | bulk | 58 | Apache-2.0 |
 | [`codebase-aware-ui-prompts`](../skills/codebase-aware-ui-prompts/SKILL.md) | Transform product requirements into precise, architecture-preserving UI implementation prompts for Cursor, Claude Code, v0, Lovable, and Stitch without duplicating packages or brea | bulk | 58 | MIT |
 | [`devlog-poster`](../skills/devlog-poster/SKILL.md) | Summarize single or multi-repo git commits into multi-platform Build-in-Public devlogs, 4-slide visual cards, and daily/weekly work reports. | bulk | 58 | MIT |
@@ -51,6 +51,7 @@
 | [`design-how-migrate-design-system`](../skills/design-how-migrate-design-system/SKILL.md) | Audit or replace legacy UI with an existing design system in bounded waves while preserving route behavior and rendering. | bulk | 52 | MIT |
 | [`design-how-token-mapping`](../skills/design-how-token-mapping/SKILL.md) | Produce a read-only mapping from hardcoded styling to semantic design tokens with exact, near, ambiguous and missing matches. | bulk | 52 | MIT |
 | [`design-how-ui-review`](../skills/design-how-ui-review/SKILL.md) | Review a rendered screen or flow and rank reproducible usability, accessibility and responsive defects with evidence. | bulk | 52 | MIT |
+| [`design-system`](../skills/design-system/SKILL.md) | Mechanical implementation invariants for frontend design: token architecture, typography hierarchy, loading order, FOUT prevention, chrome stability, motion timing, color semantics | bulk | 52 | MIT |
 | [`explain-interface`](../skills/explain-interface/SKILL.md) | Explains how a website, a visual effect or an animation was built, from a live URL or a screenshot. | bulk | 52 | MIT |
 | [`identity-mirror`](../skills/identity-mirror/SKILL.md) | Map an audience's current and aspirational identity into credible messaging when copy needs stronger personal relevance. | bulk | 52 | MIT |
 | [`not-a-vibe-coder`](../skills/not-a-vibe-coder/SKILL.md) | Turns vague prompts into 8 structured planning files for brand new projects. DO NOT use on existing codebases. | bulk | 52 | MIT |
@@ -59,6 +60,7 @@
 | [`variant`](../skills/variant/SKILL.md) | Builds multiple variants of a component you're working on and helps you iterate and pick one. | bulk | 52 | MIT |
 | [`visual-emotion-engineer`](../skills/visual-emotion-engineer/SKILL.md) | Create a visual direction brief for color, typography, imagery, and hierarchy when design must support a defined emotion, culture, and accessibility needs. | bulk | 52 | MIT |
 | [`identity-federation`](../skills/identity-federation/SKILL.md) | Authorized assessment of federated identity systems: SAML, OIDC, OAuth2 flows, SSO misconfiguration, and token-confusion issues. | bulk | 49 | MIT |
+| [`design-consultation`](../skills/design-consultation/SKILL.md) | Design consultation: understands your product, researches the landscape, proposes a complete design system (aesthetic, typography, color, layout, spacing, motion), and generates fo | auto | 48 | MIT |
 | [`uxui-principles`](../skills/uxui-principles/SKILL.md) | Evaluate interfaces against 168 research-backed UX/UI principles, detect antipatterns, and inject UX context into AI coding sessions. | bulk | 48 | MIT |
 
 ```bash

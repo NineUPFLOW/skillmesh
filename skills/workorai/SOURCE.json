@@ -1,16 +1,16 @@
 {
   "id": "workorai",
   "origin": "upstream",
-  "source_id": "claude-code-templates",
-  "source": "davila7/claude-code-templates",
-  "source_path": "cli-tool/components/skills/career/workorai/SKILL.md",
-  "source_commit": "c7f288da88abab61042c9f583fb232f039dca877",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/c7f288da88abab61042c9f583fb232f039dca877/cli-tool/components/skills/career/workorai",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/workorai/SKILL.md",
+  "source_commit": "dcf0f610a4f4dbba623a580df45b4373b7d14e71",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/workorai",
   "license": "MIT",
-  "attribution": "davila7",
-  "tier": "community",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
   "upstream_name": "workorai",
-  "digest": "f84476106bf9803dfdb6f834179da08452d7b9007e682fa0205ce1e8d1e4fe66",
+  "digest": "dbaa69842b2ece66d4ba3688d11e5d2ae83c81e7b530ac9dde2bbdc9298dabf0",
   "support_files": [],
-  "synced_at": "2026-12-01T08:41:40Z"
+  "synced_at": "2026-12-01T11:21:44Z"
 }

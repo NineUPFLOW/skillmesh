@@ -1,16 +1,16 @@
 {
   "id": "3d-web-experience",
   "origin": "upstream",
-  "source_id": "claude-code-templates",
-  "source": "davila7/claude-code-templates",
-  "source_path": "cli-tool/components/skills/creative-design/3d-web-experience/SKILL.md",
-  "source_commit": "c7f288da88abab61042c9f583fb232f039dca877",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/c7f288da88abab61042c9f583fb232f039dca877/cli-tool/components/skills/creative-design/3d-web-experience",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/3d-web-experience/SKILL.md",
+  "source_commit": "dcf0f610a4f4dbba623a580df45b4373b7d14e71",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/3d-web-experience",
   "license": "MIT",
-  "attribution": "davila7",
-  "tier": "community",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
   "upstream_name": "3d-web-experience",
-  "digest": "e242f9514c0dfd208bceef6f22ca5a6d66b6652fbd6871cff33ab28c6f8b9b67",
+  "digest": "c29d71035b86b49442408acc737a8ed190faefe4153a1ea876dcf52466f56fa0",
   "support_files": [],
-  "synced_at": "2026-12-01T08:40:22Z"
+  "synced_at": "2026-12-01T11:21:44Z"
 }

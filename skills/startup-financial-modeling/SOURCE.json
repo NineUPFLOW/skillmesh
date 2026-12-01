@@ -1,18 +1,16 @@
 {
   "id": "startup-financial-modeling",
   "origin": "upstream",
-  "source_id": "wshobson",
-  "source": "wshobson/agents",
-  "source_path": "plugins/startup-business-analyst/skills/startup-financial-modeling/SKILL.md",
-  "source_commit": "c96b5f6552dba32e4492307493ee613581430715",
-  "source_url": "https://github.com/wshobson/agents/tree/c96b5f6552dba32e4492307493ee613581430715/plugins/startup-business-analyst/skills/startup-financial-modeling",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/startup-financial-modeling/SKILL.md",
+  "source_commit": "dcf0f610a4f4dbba623a580df45b4373b7d14e71",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/startup-financial-modeling",
   "license": "MIT",
-  "attribution": "wshobson",
-  "tier": "core",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
   "upstream_name": "startup-financial-modeling",
-  "digest": "0074c760381fd8f5b0ee30ead364bd0a4b8e6d405441678b455272cf6a5cc671",
-  "support_files": [
-    "references/details.md"
-  ],
-  "synced_at": "2026-12-01T08:41:35Z"
+  "digest": "8cc77317eabd2a4d80259713b79ff6de69b605d133118d4a98683915a827a391",
+  "support_files": [],
+  "synced_at": "2026-12-01T11:21:44Z"
 }

@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/gridpin-offline-geocoding/SKILL.md
-  source_commit: 4223c6e5b549aa7a424d3859bdfd65d26e026b31
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/gridpin-offline-geocoding"
+  source_commit: dcf0f610a4f4dbba623a580df45b4373b7d14e71
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/gridpin-offline-geocoding"
   upstream_name: gridpin-offline-geocoding
   upstream_license: Apache-2.0
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-01T08:40:22Z"
+  synced_at: "2026-12-01T11:21:40Z"
   upstream_category: data
   upstream_tags: geocoding, reverse-geocoding, addresses, offline, privacy, csv
 ---
@@ -39,8 +39,8 @@ gridpin is an open-source command-line geocoder. It answers from a country file 
 
 ## Prerequisites
 
-- The `gridpin` program, 0.10 or later, on `PATH`. If `gridpin --version` fails, tell the user and point to https://gridpin.dev/docs#install. Do not install it without asking.
-- A sheet for each country of the list: from 29 MB (New Zealand) to 1452 MB (United States) in release 0.10.0. Downloading one needs the network once and the user's consent. Geocoding itself uses no network.
+- The `gridpin` program, 0.10 or later, on `PATH`. Belgium requires 0.11.0 or later. If `gridpin --version` fails, tell the user and point to https://gridpin.dev/docs#install. Do not install it without asking.
+- A sheet for each country of the list: from 29 MB (New Zealand) to 1452 MB (United States) in release 0.11.0. Downloading one needs the network once and the user's consent. Geocoding itself uses no network.
 
 ## How It Works
 
@@ -103,7 +103,7 @@ Illustrative report: 1,000 rows: 910 house, 40 near, 25 street, 25 without an an
 
 ## Limitations
 
-- Thirteen countries in release 0.10.0: Australia, Brazil, Canada, France, Germany, Italy, Mexico, the Netherlands, New Zealand, Poland, Serbia, Spain, the United States.
+- Fourteen countries in release 0.11.0: Australia, Belgium, Brazil, Canada, France, Germany, Italy, Mexico, the Netherlands, New Zealand, Poland, Serbia, Spain, the United States.
 - A house number or a town that the sheet lacks can be answered with a same-named street in another town, and the answer is not always marked weak. In large cities the same street name often exists in several districts. That is why step 3 compares the town and looks for rivals.
 - Quality differs by country and by how messy the input is. Measured results, including the sets where other geocoders do better, are at https://gridpin.dev/bench.
 - A Markdown batch stops at 200 rows. For more, write CSV and summarise it with a script.

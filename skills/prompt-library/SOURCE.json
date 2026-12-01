@@ -1,16 +1,16 @@
 {
   "id": "prompt-library",
   "origin": "upstream",
-  "source_id": "claude-code-templates",
-  "source": "davila7/claude-code-templates",
-  "source_path": "cli-tool/components/skills/ai-research/prompt-library/SKILL.md",
-  "source_commit": "c7f288da88abab61042c9f583fb232f039dca877",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/c7f288da88abab61042c9f583fb232f039dca877/cli-tool/components/skills/ai-research/prompt-library",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/prompt-library/SKILL.md",
+  "source_commit": "dcf0f610a4f4dbba623a580df45b4373b7d14e71",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/prompt-library",
   "license": "MIT",
-  "attribution": "davila7",
-  "tier": "community",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
   "upstream_name": "prompt-library",
-  "digest": "a833f52972feceab332afddbf5776661fbe68ca2fab5dd183c92075e21940816",
+  "digest": "e37741cd11d42b77e6835889a0b0a4dbfe758f3b2ae7391595bac1a868b00112",
   "support_files": [],
-  "synced_at": "2026-12-01T08:41:29Z"
+  "synced_at": "2026-12-01T11:21:44Z"
 }

@@ -2,18 +2,19 @@
 name: nextjs-best-practices
 description: Next.js App Router principles. Server Components, data fetching, routing patterns.
 license: MIT
-allowed-tools: Read, Write, Edit, Glob, Grep
+risk: critical
+date_added: 2026-02-27
 metadata:
   origin: upstream
-  source: davila7/claude-code-templates
-  source_path: cli-tool/components/skills/development/nextjs-best-practices/SKILL.md
-  source_commit: c7f288da88abab61042c9f583fb232f039dca877
-  source_url: "https://github.com/davila7/claude-code-templates/tree/c7f288da88abab61042c9f583fb232f039dca877/cli-tool/components/skills/development/nextjs-best-practices"
+  source: sickn33/agentic-awesome-skills
+  source_path: skills/nextjs-best-practices/SKILL.md
+  source_commit: dcf0f610a4f4dbba623a580df45b4373b7d14e71
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/nextjs-best-practices"
   upstream_name: nextjs-best-practices
   upstream_license: MIT
-  attribution: davila7
-  tier: community
-  synced_at: "2026-12-01T08:36:23Z"
+  attribution: sickn33 / AAS contributors
+  tier: bulk
+  synced_at: "2026-12-01T11:21:40Z"
 ---
 
 # Next.js Best Practices
@@ -54,7 +55,8 @@ Does it need...?
 
 | Pattern | Use |
 |---------|-----|
-| **Default** | Static (cached at build) |
+| **Default** | Version/config dependent; current fetch defaults are uncached |
+| **Explicit cache** | `fetch(url, { cache: "force-cache" })` when data may be shared |
 | **Revalidate** | ISR (time-based refresh) |
 | **No-store** | Dynamic (every request) |
 
@@ -106,7 +108,7 @@ Does it need...?
 - Validate input with Zod
 - Return proper status codes
 - Handle errors gracefully
-- Use Edge runtime when possible
+- Choose Node.js or Edge runtime according to dependency and deployment support; do not assume Node APIs are available on Edge
 
 ---
 
@@ -176,6 +178,7 @@ Does it need...?
 ### Best Practices
 
 - Mark with 'use server'
+- Authenticate and authorize each action/handler on the server; exported actions are callable endpoints
 - Validate all inputs
 - Return typed responses
 - Handle errors
@@ -213,3 +216,15 @@ app/
 ---
 
 > **Remember:** Server Components are the default for a reason. Start there, add client only when needed.
+
+## When to Use
+This skill is applicable to execute the workflow or actions described in the overview.
+
+## Version scope
+
+Check the installed Next.js version and whether Cache Components is enabled before applying caching advice. The [official caching guide](https://nextjs.org/docs/app/guides/caching) distinguishes these models. Test freshness and invalidation explicitly; never put user-specific secrets or authorization-dependent responses into a shared cache.
+
+## Limitations
+- Use this skill only when the task clearly matches the scope described above.
+- Do not treat the output as a substitute for environment-specific validation, testing, or expert review.
+- Stop and ask for clarification if required inputs, permissions, safety boundaries, or success criteria are missing.

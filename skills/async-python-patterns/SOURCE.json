@@ -1,18 +1,16 @@
 {
   "id": "async-python-patterns",
   "origin": "upstream",
-  "source_id": "wshobson",
-  "source": "wshobson/agents",
-  "source_path": "plugins/python-development/skills/async-python-patterns/SKILL.md",
-  "source_commit": "c96b5f6552dba32e4492307493ee613581430715",
-  "source_url": "https://github.com/wshobson/agents/tree/c96b5f6552dba32e4492307493ee613581430715/plugins/python-development/skills/async-python-patterns",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/async-python-patterns/SKILL.md",
+  "source_commit": "dcf0f610a4f4dbba623a580df45b4373b7d14e71",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/async-python-patterns",
   "license": "MIT",
-  "attribution": "wshobson",
-  "tier": "core",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
   "upstream_name": "async-python-patterns",
-  "digest": "dff2a2d4bd23f0293bbc544fa9c321bccf1e47f4503766e3e1d155665433c9ab",
-  "support_files": [
-    "references/details.md"
-  ],
-  "synced_at": "2026-12-01T08:40:24Z"
+  "digest": "6a00066f2370761c0bbf97a3cfdfff4578446cd505a7e1ba66b199395e91e435",
+  "support_files": [],
+  "synced_at": "2026-12-01T11:21:44Z"
 }

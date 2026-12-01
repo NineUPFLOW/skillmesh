@@ -1,16 +1,16 @@
 {
   "id": "neon-postgres",
   "origin": "upstream",
-  "source_id": "claude-code-templates",
-  "source": "davila7/claude-code-templates",
-  "source_path": "cli-tool/components/skills/development/neon-postgres/SKILL.md",
-  "source_commit": "c7f288da88abab61042c9f583fb232f039dca877",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/c7f288da88abab61042c9f583fb232f039dca877/cli-tool/components/skills/development/neon-postgres",
-  "license": "MIT",
-  "attribution": "davila7",
-  "tier": "community",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/neon-postgres/SKILL.md",
+  "source_commit": "dcf0f610a4f4dbba623a580df45b4373b7d14e71",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/neon-postgres",
+  "license": "Apache-2.0",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
   "upstream_name": "neon-postgres",
-  "digest": "b1e5546482d4931132013c7955828029f7706a2dc4aba46eadfba6856a180fe1",
+  "digest": "7322f4e1d77589d6f5b33ebf31a1953ba3c748ecfc01b5fdac89c910b9cd41b3",
   "support_files": [],
-  "synced_at": "2026-12-01T08:41:24Z"
+  "synced_at": "2026-12-01T11:21:44Z"
 }

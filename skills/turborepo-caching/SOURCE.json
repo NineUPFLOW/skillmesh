@@ -1,16 +1,16 @@
 {
   "id": "turborepo-caching",
   "origin": "upstream",
-  "source_id": "wshobson",
-  "source": "wshobson/agents",
-  "source_path": "plugins/developer-essentials/skills/turborepo-caching/SKILL.md",
-  "source_commit": "c96b5f6552dba32e4492307493ee613581430715",
-  "source_url": "https://github.com/wshobson/agents/tree/c96b5f6552dba32e4492307493ee613581430715/plugins/developer-essentials/skills/turborepo-caching",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/turborepo-caching/SKILL.md",
+  "source_commit": "dcf0f610a4f4dbba623a580df45b4373b7d14e71",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/turborepo-caching",
   "license": "MIT",
-  "attribution": "wshobson",
-  "tier": "core",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
   "upstream_name": "turborepo-caching",
-  "digest": "ab02da6b25341bf19a8ec6632fe22234dbd2f77057032bea4352b341795a632c",
+  "digest": "46fe46995bc8db3a250e7feef0225152a2efe726b21ff27e1be53ab9a5e038be",
   "support_files": [],
-  "synced_at": "2026-12-01T08:41:38Z"
+  "synced_at": "2026-12-01T11:21:44Z"
 }

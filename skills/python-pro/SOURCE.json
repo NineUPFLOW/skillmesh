@@ -1,16 +1,16 @@
 {
   "id": "python-pro",
   "origin": "upstream",
-  "source_id": "claude-code-templates",
-  "source": "davila7/claude-code-templates",
-  "source_path": "cli-tool/components/skills/development/python-pro/SKILL.md",
-  "source_commit": "c7f288da88abab61042c9f583fb232f039dca877",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/c7f288da88abab61042c9f583fb232f039dca877/cli-tool/components/skills/development/python-pro",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/python-pro/SKILL.md",
+  "source_commit": "dcf0f610a4f4dbba623a580df45b4373b7d14e71",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/python-pro",
   "license": "MIT",
-  "attribution": "davila7",
-  "tier": "community",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
   "upstream_name": "python-pro",
-  "digest": "fcf905d49095e0ec04fd5c126bacf929a7008867879d24ceea46308674ec1d14",
+  "digest": "9dd9af17a36d9525b1c71b1e155da3fe917ec62bd9a402229f17165c1746020c",
   "support_files": [],
-  "synced_at": "2026-12-01T08:41:30Z"
+  "synced_at": "2026-12-01T11:21:44Z"
 }

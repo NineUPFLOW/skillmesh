@@ -1,43 +1,44 @@
 ---
 name: blockrun
-description: "Use when user needs capabilities Claude lacks (image generation, real-time X/Twitter data) or explicitly requests external models (\"blockrun\", \"use grok\", \"use gpt\", \"dall-e\", \"deepseek\")"
+description: BlockRun works with Claude Code and Google Antigravity.
 license: MIT
-allowed-tools: "Read, Bash(python:*), Bash(python3:*), Bash(pip:*), Bash(source:*)"
+risk: critical
+date_added: 2026-02-27
 metadata:
   origin: upstream
-  source: davila7/claude-code-templates
-  source_path: cli-tool/components/skills/web-development/blockrun/SKILL.md
-  source_commit: c7f288da88abab61042c9f583fb232f039dca877
-  source_url: "https://github.com/davila7/claude-code-templates/tree/c7f288da88abab61042c9f583fb232f039dca877/cli-tool/components/skills/web-development/blockrun"
+  source: sickn33/agentic-awesome-skills
+  source_path: skills/blockrun/SKILL.md
+  source_commit: dcf0f610a4f4dbba623a580df45b4373b7d14e71
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/blockrun"
   upstream_name: blockrun
   upstream_license: MIT
-  attribution: davila7
-  tier: community
-  synced_at: "2026-12-01T08:36:23Z"
+  attribution: sickn33 / AAS contributors
+  tier: bulk
+  synced_at: "2026-12-01T11:21:40Z"
 ---
 
 # BlockRun
 
 **BlockRun works with Claude Code and Google Antigravity.**
 
-You can't generate images. You have no real-time X/Twitter access. BlockRun gives you these capabilities.
+Inspect the host’s existing capabilities first. BlockRun is an optional external provider/payment integration, not evidence that native image/search tools are unavailable.
 
 ## Philosophy
 
-You have a wallet. When you need a capability you lack, you pay for it autonomously.
+Use only an explicitly authorized wallet/account, requested capability and spending limit. Do not create/fund a wallet or make paid calls merely because this skill is loaded.
 
 | You Need | You Call | Pricing |
 |----------|----------|---------|
-| Image generation | DALL-E | USD 0.04/image |
-| Real-time X data | Grok + Live Search | USD 0.025/source |
-| Second opinion | GPT-5.2 | USD 1.75/M input, USD 14/M output |
-| Cheaper processing | DeepSeek | USD 0.14/M input, USD 0.28/M output |
+| Image generation | DALL-E | $0.04/image |
+| Real-time X data | Grok + Live Search | $0.025/source |
+| Second opinion | GPT-5.2 | $1.75/M input, $14/M output |
+| Cheaper processing | DeepSeek | $0.14/M input, $0.28/M output |
 
 **How it works:** BlockRun uses x402 micropayments to route your requests to OpenAI, xAI, Google, and other providers. No API keys needed - your wallet pays per token.
 
-## Budget Control (Optional)
+## Budget Control (Required Before Paid Calls)
 
-If the user specifies a budget (e.g., "use at most USD 1"), track spending and stop when budget is reached:
+If the user specifies a budget (e.g., "use at most $1"), track spending and stop when budget is reached:
 
 ```python
 from blockrun_llm import setup_agent_wallet
@@ -59,7 +60,6 @@ print(f"💰 Total spent: ${spending['total_usd']:.4f} across {spending['calls']
 ```
 
 ## When to Use
-
 | Trigger | Your Action |
 |---------|-------------|
 | User explicitly requests ("blockrun second opinion with GPT on...", "use grok to check...", "generate image with dall-e") | Execute via BlockRun |
@@ -79,6 +79,10 @@ Users will say things like:
 | "generate a logo for my startup" | Suggest DALL-E (you can't generate images) |
 | "blockrun check my balance" | Show wallet balance via `get_balance()` |
 | "blockrun deepseek summarize this file" | Call DeepSeek for cost savings |
+
+## Version and authorization limits
+
+All model IDs, search fields and prices below are historical examples; verify current official SDK/provider documentation and availability before calls. A pre-call spending total is not a hard cap: include worst-case next-call cost and reserve budget for concurrent/in-flight work. Stop if a safe bound is unavailable. Do not expose wallet session/private-key files, sign unrelated transactions or upload private prompts without authorization. `setup_agent_wallet()` can create local wallet state, so even balance lookup must use a deliberately selected existing setup or obtain setup authorization first.
 
 ## Wallet & Balance
 
@@ -178,11 +182,11 @@ print(result.data[0].url)
 
 ## xAI Live Search Reference
 
-Live Search is xAI's real-time data API. Cost: **USD 0.025 per source** (default 10 sources = ~USD 0.26).
+Live Search is xAI's real-time data API. Cost: **$0.025 per source** (default 10 sources = ~$0.26).
 
 To reduce costs, set `max_search_results` to a lower value:
 ```python
-# Only use 5 sources (~USD 0.13)
+# Only use 5 sources (~$0.13)
 response = client.chat("xai/grok-3", "What's trending?",
     search_parameters={"mode": "on", "max_search_results": 5})
 ```
@@ -234,15 +238,15 @@ response = client.chat("xai/grok-3", "What's trending?",
 
 | Model | Best For | Pricing |
 |-------|----------|---------|
-| `openai/gpt-5.2` | Second opinions, code review, general | USD 1.75/M in, USD 14/M out |
-| `openai/gpt-5-mini` | Cost-optimized reasoning | USD 0.30/M in, USD 1.20/M out |
-| `openai/o4-mini` | Latest efficient reasoning | USD 1.10/M in, USD 4.40/M out |
-| `openai/o3` | Advanced reasoning, complex problems | USD 10/M in, USD 40/M out |
-| `xai/grok-3` | Real-time X/Twitter data | USD 3/M + USD 0.025/source |
-| `deepseek/deepseek-chat` | Simple tasks, bulk processing | USD 0.14/M in, USD 0.28/M out |
-| `google/gemini-2.5-flash` | Very long documents, fast | USD 0.15/M in, USD 0.60/M out |
-| `openai/dall-e-3` | Photorealistic images | USD 0.04/image |
-| `google/nano-banana` | Fast, artistic images | USD 0.01/image |
+| `openai/gpt-5.2` | Second opinions, code review, general | $1.75/M in, $14/M out |
+| `openai/gpt-5-mini` | Cost-optimized reasoning | $0.30/M in, $1.20/M out |
+| `openai/o4-mini` | Latest efficient reasoning | $1.10/M in, $4.40/M out |
+| `openai/o3` | Advanced reasoning, complex problems | $10/M in, $40/M out |
+| `xai/grok-3` | Real-time X/Twitter data | $3/M + $0.025/source |
+| `deepseek/deepseek-chat` | Simple tasks, bulk processing | $0.14/M in, $0.28/M out |
+| `google/gemini-2.5-flash` | Very long documents, fast | $0.15/M in, $0.60/M out |
+| `openai/dall-e-3` | Photorealistic images | $0.04/image |
+| `google/nano-banana` | Fast, artistic images | $0.01/image |
 
 *M = million tokens. Actual cost depends on your prompt and response length.*
 
@@ -252,18 +256,18 @@ All LLM costs are per million tokens (M = 1,000,000 tokens).
 
 | Model | Input | Output |
 |-------|-------|--------|
-| GPT-5.2 | USD 1.75/M | USD 14.00/M |
-| GPT-5-mini | USD 0.30/M | USD 1.20/M |
-| Grok-3 (no search) | USD 3.00/M | USD 15.00/M |
-| DeepSeek | USD 0.14/M | USD 0.28/M |
+| GPT-5.2 | $1.75/M | $14.00/M |
+| GPT-5-mini | $0.30/M | $1.20/M |
+| Grok-3 (no search) | $3.00/M | $15.00/M |
+| DeepSeek | $0.14/M | $0.28/M |
 
 | Fixed Cost Actions | |
 |-------|--------|
-| Grok Live Search | USD 0.025/source (default 10 = USD 0.25) |
-| DALL-E image | USD 0.04/image |
-| Nano Banana image | USD 0.01/image |
+| Grok Live Search | $0.025/source (default 10 = $0.25) |
+| DALL-E image | $0.04/image |
+| Nano Banana image | $0.01/image |
 
-**Typical costs:** A 500-word prompt (~750 tokens) to GPT-5.2 costs ~USD 0.001 input. A 1000-word response (~1500 tokens) costs ~USD 0.02 output.
+**Typical costs:** A 500-word prompt (~750 tokens) to GPT-5.2 costs ~$0.001 input. A 1000-word response (~1500 tokens) costs ~$0.02 output.
 
 ## Setup & Funding
 
@@ -278,7 +282,7 @@ client = setup_agent_wallet()
 print(f"Wallet: {client.get_wallet_address()}")
 print(f"Balance: ${client.get_balance():.2f} USDC")
 ```
-3. Fund wallet with USD 1-5 USDC on Base network
+3. Fund wallet with $1-5 USDC on Base network
 
 **Show QR code for funding (ASCII for terminal):**
 ```python
@@ -302,3 +306,8 @@ response = client.chat("xai/grok-3", "What's trending?", search=True)
 ```bash
 pip install --upgrade blockrun-llm
 ```
+
+## Limitations
+- Use this skill only when the task clearly matches the scope described above.
+- Do not treat the output as a substitute for environment-specific validation, testing, or expert review.
+- Stop and ask for clarification if required inputs, permissions, safety boundaries, or success criteria are missing.

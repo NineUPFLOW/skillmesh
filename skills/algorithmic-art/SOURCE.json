@@ -1,20 +1,16 @@
 {
   "id": "algorithmic-art",
   "origin": "upstream",
-  "source_id": "anthropic",
-  "source": "anthropics/skills",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
   "source_path": "skills/algorithmic-art/SKILL.md",
-  "source_commit": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
-  "source_url": "https://github.com/anthropics/skills/tree/e4bb5d960d87126ff3b3a8af1a104b7db67560ba/skills/algorithmic-art",
-  "license": "Apache-2.0",
-  "attribution": "Anthropic",
-  "tier": "core",
+  "source_commit": "dcf0f610a4f4dbba623a580df45b4373b7d14e71",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/algorithmic-art",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
   "upstream_name": "algorithmic-art",
-  "digest": "eedc2c27c4bda2c756c2aa10a69af51531bead58cd5d03894c5d4fa54dadb6e0",
-  "support_files": [
-    "LICENSE.txt",
-    "templates/generator_template.js",
-    "templates/viewer.html"
-  ],
-  "synced_at": "2026-12-01T08:40:23Z"
+  "digest": "1c20b354d6b1a62893d702e3392c9bbd1de54274cc44f405e1fde5c77af9bf88",
+  "support_files": [],
+  "synced_at": "2026-12-01T11:21:44Z"
 }

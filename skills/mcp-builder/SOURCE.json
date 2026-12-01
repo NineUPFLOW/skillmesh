@@ -1,27 +1,16 @@
 {
   "id": "mcp-builder",
   "origin": "upstream",
-  "source_id": "anthropic",
-  "source": "anthropics/skills",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
   "source_path": "skills/mcp-builder/SKILL.md",
-  "source_commit": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
-  "source_url": "https://github.com/anthropics/skills/tree/e4bb5d960d87126ff3b3a8af1a104b7db67560ba/skills/mcp-builder",
-  "license": "Apache-2.0",
-  "attribution": "Anthropic",
-  "tier": "core",
+  "source_commit": "dcf0f610a4f4dbba623a580df45b4373b7d14e71",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/mcp-builder",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
   "upstream_name": "mcp-builder",
-  "digest": "b8e50b67f72c4e900c1223ed7587094b205fac336c8855a959221a9618e7756d",
-  "support_files": [
-    "LICENSE.txt",
-    "reference/evaluation.md",
-    "reference/mcp_best_practices.md",
-    "reference/node_mcp_server.md",
-    "reference/node_mcp_server_v2.md",
-    "reference/python_mcp_server.md",
-    "scripts/connections.py",
-    "scripts/evaluation.py",
-    "scripts/example_evaluation.xml",
-    "scripts/requirements.txt"
-  ],
-  "synced_at": "2026-12-01T08:41:23Z"
+  "digest": "220b61cfc5c4e49bb1612e3626debf4f6802a32e2b860b1a4e28526d4e07822c",
+  "support_files": [],
+  "synced_at": "2026-12-01T11:21:44Z"
 }

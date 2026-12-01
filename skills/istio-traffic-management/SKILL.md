@@ -1,25 +1,38 @@
 ---
 name: istio-traffic-management
-description: Configure Istio traffic management including routing, load balancing, circuit breakers, and canary deployments. Use when implementing service mesh traffic policies, progressive delivery, or resilience patterns.
+description: Comprehensive guide to Istio traffic management for production service mesh deployments.
 license: MIT
+risk: critical
+date_added: 2026-02-27
 metadata:
   origin: upstream
-  source: wshobson/agents
-  source_path: plugins/cloud-infrastructure/skills/istio-traffic-management/SKILL.md
-  source_commit: c96b5f6552dba32e4492307493ee613581430715
-  source_url: "https://github.com/wshobson/agents/tree/c96b5f6552dba32e4492307493ee613581430715/plugins/cloud-infrastructure/skills/istio-traffic-management"
+  source: sickn33/agentic-awesome-skills
+  source_path: skills/istio-traffic-management/SKILL.md
+  source_commit: dcf0f610a4f4dbba623a580df45b4373b7d14e71
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/istio-traffic-management"
   upstream_name: istio-traffic-management
   upstream_license: MIT
-  attribution: wshobson
-  tier: core
-  synced_at: "2026-12-01T08:36:17Z"
+  attribution: sickn33 / AAS contributors
+  tier: bulk
+  synced_at: "2026-12-01T11:21:40Z"
 ---
 
 # Istio Traffic Management
 
 Comprehensive guide to Istio traffic management for production service mesh deployments.
 
-## When to Use This Skill
+## Do not use this skill when
+
+- The task is unrelated to istio traffic management
+- You need a different domain or tool outside this scope
+
+## Instructions
+
+- Clarify goals, constraints, and required inputs.
+- Apply relevant best practices and validate outcomes.
+- Provide actionable steps and verification.
+
+## Use this skill when
 
 - Configuring service-to-service routing
 - Implementing canary or blue-green deployments
@@ -32,12 +45,12 @@ Comprehensive guide to Istio traffic management for production service mesh depl
 
 ### 1. Traffic Management Resources
 
-| Resource            | Purpose                       | Scope         |
-| ------------------- | ----------------------------- | ------------- |
-| **VirtualService**  | Route traffic to destinations | Host-based    |
+| Resource | Purpose | Scope |
+|----------|---------|-------|
+| **VirtualService** | Route traffic to destinations | Host-based |
 | **DestinationRule** | Define policies after routing | Service-based |
-| **Gateway**         | Configure ingress/egress      | Cluster edge  |
-| **ServiceEntry**    | Add external services         | Mesh-wide     |
+| **Gateway** | Configure ingress/egress | Cluster edge |
+| **ServiceEntry** | Add external services | Mesh-wide |
 
 ### 2. Traffic Flow
 
@@ -283,7 +296,7 @@ spec:
   host: my-service
   trafficPolicy:
     loadBalancer:
-      simple: ROUND_ROBIN # or LEAST_CONN, RANDOM, PASSTHROUGH
+      simple: ROUND_ROBIN  # or LEAST_CONN, RANDOM, PASSTHROUGH
 ---
 # Consistent hashing for sticky sessions
 apiVersion: networking.istio.io/v1beta1
@@ -302,7 +315,6 @@ spec:
 ## Best Practices
 
 ### Do's
-
 - **Start simple** - Add complexity incrementally
 - **Use subsets** - Version your services clearly
 - **Set timeouts** - Always configure reasonable timeouts
@@ -310,7 +322,6 @@ spec:
 - **Monitor** - Use Kiali and Jaeger for visibility
 
 ### Don'ts
-
 - **Don't over-retry** - Can cause cascading failures
 - **Don't ignore outlier detection** - Enable circuit breakers
 - **Don't mirror to production** - Mirror to test environments
@@ -331,3 +342,16 @@ istioctl proxy-config endpoints deploy/my-app
 # Debug traffic
 istioctl proxy-config log deploy/my-app --level debug
 ```
+
+## Resources
+
+- [Istio Traffic Management](https://istio.io/latest/docs/concepts/traffic-management/)
+- [Virtual Service Reference](https://istio.io/latest/docs/reference/config/networking/virtual-service/)
+- [Destination Rule Reference](https://istio.io/latest/docs/reference/config/networking/destination-rule/)
+
+## Limitations
+- Use this skill only when the task clearly matches the scope described above.
+- Do not treat the output as a substitute for environment-specific validation, testing, or expert review.
+- Stop and ask for clarification if required inputs, permissions, safety boundaries, or success criteria are missing.
+
+Before applying templates, verify the installed CRDs/API version, namespace, subset labels and gateway secret scope, then run the available schema/analyze checks and stage a bounded canary with rollback. Fault injection and debug logging need the authorized environment and duration. Mirroring duplicates requests: isolate writes and notifications in the mirror destination, redact sensitive data, and start below 100%. Retry only operations whose semantics tolerate replay.

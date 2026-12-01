@@ -1,18 +1,16 @@
 {
   "id": "test-driven-development",
   "origin": "upstream",
-  "source_id": "superpowers",
-  "source": "obra/superpowers",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
   "source_path": "skills/test-driven-development/SKILL.md",
-  "source_commit": "22f0b463e7a5e579904dd6211a520321035526f7",
-  "source_url": "https://github.com/obra/superpowers/tree/22f0b463e7a5e579904dd6211a520321035526f7/skills/test-driven-development",
+  "source_commit": "dcf0f610a4f4dbba623a580df45b4373b7d14e71",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/test-driven-development",
   "license": "MIT",
-  "attribution": "Jesse Vincent (obra)",
-  "tier": "core",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
   "upstream_name": "test-driven-development",
-  "digest": "db9dbc49d85c3bb49b77a6a1ffa2e8ac5935696e7fe84fdc5befe425397a19a6",
-  "support_files": [
-    "writing-good-tests.md"
-  ],
-  "synced_at": "2026-12-01T08:41:37Z"
+  "digest": "a65d836a8d707d76278dbba7eb3982e9bfdef3d5bc2dd1d8d4a8309f807bde56",
+  "support_files": [],
+  "synced_at": "2026-12-01T11:21:44Z"
 }

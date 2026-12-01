@@ -1,18 +1,16 @@
 {
   "id": "team-composition-analysis",
   "origin": "upstream",
-  "source_id": "wshobson",
-  "source": "wshobson/agents",
-  "source_path": "plugins/startup-business-analyst/skills/team-composition-analysis/SKILL.md",
-  "source_commit": "c96b5f6552dba32e4492307493ee613581430715",
-  "source_url": "https://github.com/wshobson/agents/tree/c96b5f6552dba32e4492307493ee613581430715/plugins/startup-business-analyst/skills/team-composition-analysis",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/team-composition-analysis/SKILL.md",
+  "source_commit": "dcf0f610a4f4dbba623a580df45b4373b7d14e71",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/team-composition-analysis",
   "license": "MIT",
-  "attribution": "wshobson",
-  "tier": "core",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
   "upstream_name": "team-composition-analysis",
-  "digest": "58ca3e10292c4cb04fdc44b09d5a3889726ec39f6440cb956f3f77592d3d0efc",
-  "support_files": [
-    "references/details.md"
-  ],
-  "synced_at": "2026-12-01T08:41:37Z"
+  "digest": "028d70a3194699f58f84599ed3126cb968ed4a990e5994d0bb4a94ef645bb8ae",
+  "support_files": [],
+  "synced_at": "2026-12-01T11:21:44Z"
 }

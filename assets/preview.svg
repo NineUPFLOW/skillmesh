@@ -39,11 +39,11 @@
 
     <rect x="0" y="248" width="1120" height="76" rx="2" fill="none" stroke="#22261f"/>
     <g font-family="ui-monospace, Menlo, monospace">
-      <text x="20" y="290" font-size="26" fill="#e7edd9">3,722</text>
+      <text x="20" y="290" font-size="26" fill="#e7edd9">3,789</text>
       <text x="20" y="308" font-size="9" fill="#6f766a" letter-spacing="1.6">SKILLS</text>
       <text x="300" y="290" font-size="26" fill="#e7edd9">34</text>
       <text x="300" y="308" font-size="9" fill="#6f766a" letter-spacing="1.6">CATEGORIES</text>
-      <text x="580" y="290" font-size="26" fill="#e7edd9">8</text>
+      <text x="580" y="290" font-size="26" fill="#e7edd9">10</text>
       <text x="580" y="308" font-size="9" fill="#6f766a" letter-spacing="1.6">SOURCES</text>
       <text x="860" y="290" font-size="26" fill="#e7edd9">2026-12-01</text>
       <text x="860" y="308" font-size="9" fill="#6f766a" letter-spacing="1.6">LAST SYNC</text>
@@ -57,7 +57,7 @@
     <rect x="8" y="32" width="220" height="24" fill="#151814"/>
     <rect x="8" y="32" width="2" height="24" fill="#c6f24e"/>
     <g font-family="Inter, Helvetica, sans-serif" font-size="11.5" fill="#a4ab98">
-      <text x="22" y="48">all</text><text x="200" y="48" font-family="ui-monospace, Menlo, monospace" font-size="10" fill="#c6f24e">3,722</text>
+      <text x="22" y="48">all</text><text x="200" y="48" font-family="ui-monospace, Menlo, monospace" font-size="10" fill="#c6f24e">3,789</text>
       <text x="22" y="76">Productivity</text><text x="206" y="76" font-family="ui-monospace, Menlo, monospace" font-size="10" fill="#6f766a">351</text>
       <text x="22" y="102">DevOps &amp; Cloud</text><text x="206" y="102" font-family="ui-monospace, Menlo, monospace" font-size="10" fill="#6f766a">324</text>
       <text x="22" y="128">Agents &amp; Orchestration</text><text x="206" y="128" font-family="ui-monospace, Menlo, monospace" font-size="10" fill="#6f766a">304</text>
@@ -72,8 +72,8 @@
 
   <g transform="translate(300 506)">
     <g font-family="ui-monospace, Menlo, monospace" font-size="10" fill="#6f766a" letter-spacing="1.4">
-      <text x="0" y="10">3,722 SKILLS</text>
-      <text x="760" y="10">60 / 3,722</text>
+      <text x="0" y="10">3,789 SKILLS</text>
+      <text x="760" y="10">60 / 3,789</text>
     </g>
     <path d="M0 22h860" stroke="#22261f"/>
     <g font-family="ui-monospace, Menlo, monospace" font-size="10" fill="#3f4539">
