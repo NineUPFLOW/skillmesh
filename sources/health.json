@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-01T09:13:30Z",
+  "checked_at": "2026-12-01T09:24:04Z",
   "sources": [
     {
       "id": "agentic-awesome-skills",
@@ -9,7 +9,7 @@
       "skipped": 0,
       "fetched": 0,
       "error": null,
-      "checked_at": "2026-12-01T09:13:28Z",
+      "checked_at": "2026-12-01T09:24:02Z",
       "commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
       "candidates": 3072
     },
@@ -21,7 +21,7 @@
       "skipped": 0,
       "fetched": 0,
       "error": null,
-      "checked_at": "2026-12-01T09:13:25Z",
+      "checked_at": "2026-12-01T09:23:57Z",
       "commit": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
       "candidates": 19
     },
@@ -33,7 +33,7 @@
       "skipped": 0,
       "fetched": 0,
       "error": null,
-      "checked_at": "2026-12-01T09:13:27Z",
+      "checked_at": "2026-12-01T09:24:00Z",
       "commit": "c7f288da88abab61042c9f583fb232f039dca877",
       "candidates": 928
     },
@@ -45,7 +45,7 @@
       "skipped": 0,
       "fetched": 0,
       "error": null,
-      "checked_at": "2026-12-01T09:13:24Z",
+      "checked_at": "2026-12-01T09:23:56Z",
       "commit": "8a97e9b908611c9f79ff150ff5ff7a3951602908",
       "candidates": 92
     },
@@ -57,7 +57,7 @@
       "skipped": 0,
       "fetched": 0,
       "error": null,
-      "checked_at": "2026-12-01T09:13:26Z",
+      "checked_at": "2026-12-01T09:23:58Z",
       "commit": "22f0b463e7a5e579904dd6211a520321035526f7",
       "candidates": 15
     },
@@ -69,7 +69,7 @@
       "skipped": 0,
       "fetched": 0,
       "error": null,
-      "checked_at": "2026-12-01T09:13:26Z",
+      "checked_at": "2026-12-01T09:23:59Z",
       "commit": "c96b5f6552dba32e4492307493ee613581430715",
       "candidates": 185
     }

@@ -240,8 +240,17 @@ def main() -> int:
     keep: set[str] = set()
     duplicates: list[dict] = []
     health: list[dict] = []
+    cached_total = 0
     errors = 0
     previous_lock = read_json(SOURCES_DIR / "lock.json", {}) or {}
+    previous_health = {
+        e["id"]: e for e in (read_json(SOURCES_DIR / "health.json", {}) or {}).get("sources", [])
+    }
+    previous_duplicates = (read_json(SOURCES_DIR / "duplicates.json", {}) or {}).get("duplicates", [])
+    dup_by_repo: dict[str, list[dict]] = {}
+    for dup in previous_duplicates:
+        repo = str(dup.get("dropped", "")).split(":", 1)[0]
+        dup_by_repo.setdefault(repo, []).append(dup)
 
     for source in sources:
         sid = source["id"]
@@ -266,7 +275,15 @@ def main() -> int:
             if not args.refresh and (previous_lock.get(sid) or {}).get("commit") == sha:
                 cached = {slug for slug, meta in existing.items() if meta.get("source_id") == sid}
                 keep |= cached
-                entry.update(status="cached", skills=len(cached))
+                previous = previous_health.get(sid, {})
+                duplicates.extend(dup_by_repo.get(source["repo"], []))
+                cached_total += len(cached)
+                entry.update(
+                    status="cached",
+                    skills=len(cached),
+                    skipped=previous.get("skipped", 0),
+                    candidates=previous.get("candidates", 0),
+                )
                 health.append(entry)
                 log(f"{sid}: unchanged at {sha[:8]}, keeping {len(cached)} skills")
                 continue
@@ -415,12 +432,12 @@ def main() -> int:
     report = {
         "added": added,
         "updated": updated,
-        "unchanged": unchanged,
+        "unchanged": unchanged + cached_total,
         "removed": removed,
         "duplicates": len(duplicates),
         "total": len(set(claimed) | keep),
         "errors": errors,
-        "source_errors": [e["id"] for e in health if e["status"] != "ok"],
+        "source_errors": [e["id"] for e in health if e["status"] not in ("ok", "cached")],
     }
     if not args.dry_run:
         write_json(ROOT / "sync-report.json", report)
