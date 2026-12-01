@@ -1,16 +1,16 @@
 {
   "id": "ui-ux-pro-max",
   "origin": "upstream",
-  "source_id": "claude-code-templates",
-  "source": "davila7/claude-code-templates",
-  "source_path": "cli-tool/components/skills/creative-design/ui-ux-pro-max/SKILL.md",
-  "source_commit": "c7f288da88abab61042c9f583fb232f039dca877",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/c7f288da88abab61042c9f583fb232f039dca877/cli-tool/components/skills/creative-design/ui-ux-pro-max",
+  "source_id": "nextlevelbuilder-ui-ux-pro-max-skill",
+  "source": "nextlevelbuilder/ui-ux-pro-max-skill",
+  "source_path": ".claude/skills/ui-ux-pro-max/SKILL.md",
+  "source_commit": "8dcc92c1970fa40d204dcdcce42bda9862371501",
+  "source_url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/tree/8dcc92c1970fa40d204dcdcce42bda9862371501/.claude/skills/ui-ux-pro-max",
   "license": "MIT",
-  "attribution": "davila7",
-  "tier": "community",
+  "attribution": "nextlevelbuilder",
+  "tier": "auto",
   "upstream_name": "ui-ux-pro-max",
-  "digest": "3950f8ad5f71c445e34aee9e5e4faaab5772232b524e748ff6d1bc938fcd4bfa",
+  "digest": "80632fd5ad525e57434b2a7d01eaca61f149b2e945a4e1b546dc2cefd3dcf42e",
   "support_files": [],
-  "synced_at": "2026-12-01T08:41:38Z"
+  "synced_at": "2026-12-01T09:35:44Z"
 }

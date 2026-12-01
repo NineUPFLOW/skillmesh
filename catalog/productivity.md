@@ -2,7 +2,7 @@
 
 > Note-taking, task management, personal knowledge and focus systems.
 
-[Back to the catalog](../README.md) · 355 skills
+[Back to the catalog](../README.md) · 357 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -325,6 +325,7 @@
 | [`makepad-reference`](../skills/makepad-reference/SKILL.md) | Guide to diagnosing Makepad build, widget, redraw and layout issues against the exact runtime revision. | bulk | 51 | MIT |
 | [`markdown-rendering`](../skills/markdown-rendering/SKILL.md) | Open Markdown reliably in cmux panes and recover from blank rendered surfaces. | bulk | 51 | MIT |
 | [`plan-ledger-tasks-yylo`](../skills/plan-ledger-tasks-yylo/SKILL.md) | Create a concise Product Development Requirement and one or more implementation-sized YYLO Ledger tasks when the user explicitly asks to plan or register work. | bulk | 51 | MIT |
+| [`ponytail-help`](../skills/ponytail-help/SKILL.md) | Quick reference for ponytail's modes, skills, and commands. One-shot display. | auto | 51 | MIT |
 | [`setup-help`](../skills/setup-help/SKILL.md) | Walk a user through setup or installation one step at a time with the remaining steps visible. | bulk | 51 | MIT |
 | [`time-machine-recovery`](../skills/time-machine-recovery/SKILL.md) | Diagnose failed or stalled macOS Time Machine backups and recover space on local APFS destinations that remain full after backup deletion. | bulk | 51 | MIT |
 | [`accint-solve`](../skills/accint-solve/SKILL.md) | Route a goal through acc's scored-memory loop via acc_act(runtime="solve"); deliberate any returned brain_frame and submit via continue. | bulk | 50 | Apache-2.0 |
@@ -358,6 +359,7 @@
 | [`ai-md`](../skills/ai-md/SKILL.md) | Convert human-written CLAUDE.md into AI-native structured-label format. Propose and evaluate structured-label rewrites while preserving rule meaning; benefits require measured evid | bulk | 44 | MIT |
 | [`goal-analyzer`](../skills/goal-analyzer/SKILL.md) | 分析健康目标数据、识别目标模式、评估目标进度,并提供个性化目标管理建议。支持与营养、运动、睡眠等健康数据的关联分析。 | bulk | 44 | MIT |
 | [`mental-health-analyzer`](../skills/mental-health-analyzer/SKILL.md) | 分析心理健康数据、识别心理模式、评估心理健康状况、提供个性化心理健康建议。支持与睡眠、运动、营养等其他健康数据的关联分析。 | bulk | 44 | MIT |
+| [`ponytail`](../skills/ponytail/SKILL.md) | Lazy senior dev mode for any coding task: the smallest change that fully solves it, and a reply a busy human understands in one read. | auto | 44 | MIT |
 | [`power-user-cultivation`](../skills/power-user-cultivation/SKILL.md) | When the user wants to identify and nurture developer advocates, build champion programs, or turn active users into contributors and evangelists. | bulk | 44 | MIT |
 | [`rehabilitation-analyzer`](../skills/rehabilitation-analyzer/SKILL.md) | 分析康复训练数据、识别康复模式、评估康复进展，并提供个性化康复建议 | bulk | 44 | MIT |
 | [`tcm-constitution-analyzer`](../skills/tcm-constitution-analyzer/SKILL.md) | 分析中医体质数据、识别体质类型、评估体质特征,并提供个性化养生建议。支持与营养、运动、睡眠等健康数据的关联分析。 | bulk | 44 | MIT |

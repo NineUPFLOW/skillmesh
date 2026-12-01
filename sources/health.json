@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-01T09:24:04Z",
+  "checked_at": "2026-12-01T09:35:44Z",
   "sources": [
     {
       "id": "agentic-awesome-skills",
@@ -9,7 +9,7 @@
       "skipped": 0,
       "fetched": 0,
       "error": null,
-      "checked_at": "2026-12-01T09:24:02Z",
+      "checked_at": "2026-12-01T09:35:40Z",
       "commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
       "candidates": 3072
     },
@@ -21,7 +21,7 @@
       "skipped": 0,
       "fetched": 0,
       "error": null,
-      "checked_at": "2026-12-01T09:23:57Z",
+      "checked_at": "2026-12-01T09:35:35Z",
       "commit": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
       "candidates": 19
     },
@@ -33,9 +33,33 @@
       "skipped": 0,
       "fetched": 0,
       "error": null,
-      "checked_at": "2026-12-01T09:24:00Z",
+      "checked_at": "2026-12-01T09:35:38Z",
       "commit": "c7f288da88abab61042c9f583fb232f039dca877",
       "candidates": 928
+    },
+    {
+      "id": "dietrichgebert-ponytail",
+      "repo": "DietrichGebert/ponytail",
+      "status": "ok",
+      "skills": 6,
+      "skipped": 6,
+      "fetched": 0,
+      "error": null,
+      "checked_at": "2026-12-01T09:35:42Z",
+      "commit": "ebd8654c2c627f721eb8f9c0d1bd4090a29f9e10",
+      "candidates": 12
+    },
+    {
+      "id": "nextlevelbuilder-ui-ux-pro-max-skill",
+      "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "status": "ok",
+      "skills": 7,
+      "skipped": 6,
+      "fetched": 0,
+      "error": null,
+      "checked_at": "2026-12-01T09:35:43Z",
+      "commit": "8dcc92c1970fa40d204dcdcce42bda9862371501",
+      "candidates": 13
     },
     {
       "id": "openhands",
@@ -45,7 +69,7 @@
       "skipped": 0,
       "fetched": 0,
       "error": null,
-      "checked_at": "2026-12-01T09:23:56Z",
+      "checked_at": "2026-12-01T09:35:34Z",
       "commit": "8a97e9b908611c9f79ff150ff5ff7a3951602908",
       "candidates": 92
     },
@@ -57,7 +81,7 @@
       "skipped": 0,
       "fetched": 0,
       "error": null,
-      "checked_at": "2026-12-01T09:23:58Z",
+      "checked_at": "2026-12-01T09:35:36Z",
       "commit": "22f0b463e7a5e579904dd6211a520321035526f7",
       "candidates": 15
     },
@@ -69,7 +93,7 @@
       "skipped": 0,
       "fetched": 0,
       "error": null,
-      "checked_at": "2026-12-01T09:23:59Z",
+      "checked_at": "2026-12-01T09:35:37Z",
       "commit": "c96b5f6552dba32e4492307493ee613581430715",
       "candidates": 185
     }

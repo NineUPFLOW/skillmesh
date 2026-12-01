@@ -2,7 +2,7 @@
 
 > Code review, refactoring, linting, static analysis and maintainability.
 
-[Back to the catalog](../README.md) · 115 skills
+[Back to the catalog](../README.md) · 116 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -119,6 +119,7 @@
 | [`orchestrate-batch-refactor`](../skills/orchestrate-batch-refactor/SKILL.md) | Plan and execute large refactors with dependency-aware work packets and parallel analysis. | bulk | 47 | MIT |
 | [`performance-testing-review-multi-agent-review`](../skills/performance-testing-review-multi-agent-review/SKILL.md) | Review a defined code diff from relevant correctness, authorization and performance perspectives; delegate only when authorized and reproduce findings centrally. | bulk | 47 | MIT |
 | [`brooks-debt`](../skills/brooks-debt/SKILL.md) | Tech debt assessment that identifies, classifies, and prioritizes maintainability problems — helping teams build a refactoring roadmap — drawing on twelve classic engineering books | bulk | 46 | MIT |
+| [`ponytail-review`](../skills/ponytail-review/SKILL.md) | Quality review of a diff: bugs, security, real load, missing tests, speed, and what to delete. Each finding says what goes wrong and how to fix it. | auto | 45 | MIT |
 | [`fp-refactor`](../skills/fp-refactor/SKILL.md) | Comprehensive guide for refactoring imperative TypeScript code to fp-ts functional patterns | bulk | 44 | MIT |
 | [`independent-review`](../skills/independent-review/SKILL.md) | Before 'ship it', a deploy or release, for 'an independent review', and after each fix until a round is clean: a fresh reviewer that never saw the build. | bulk | 44 | MIT |
 

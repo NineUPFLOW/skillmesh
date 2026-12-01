@@ -20,7 +20,7 @@
 
 **Навык** — это папка с файлом `SKILL.md`: YAML-заголовок и инструкции, которые агент
 загружает, когда задача совпала. Без SDK, без сервера, без привязки к вендору. skillmesh
-собирает 3738 навыков в 34 категориях, сохраняет у каждого ссылку на
+собирает 3749 навыков в 34 категориях, сохраняет у каждого ссылку на
 исходный коммит и синхронизируется сам каждую ночь.
 
 - **Сначала машина.** `index.json`, `skills.jsonl`, `llms.txt` и прямые ссылки на каждый навык.
@@ -88,33 +88,33 @@ npx skills add NineUPFLOW/skillmesh
 | 🧠 [Агенты и оркестрация](catalog/agents-orchestration.md) | 306 | Мультиагентные системы, делегирование, передача задач, сабагенты, MCP-серверы и рантаймы. |
 | ✍️ [Промпты и навыки](catalog/prompt-engineering.md) | 144 | Написание промптов, проектирование навыков, оценка инструкций, работа с контекстом. |
 | ⚙️ [LLM-инфраструктура](catalog/llm-ops.md) | 136 | Запуск моделей, дообучение, стоимость инференса, evals, наблюдаемость и гардрейлы. |
-| 🖥️ [Фронтенд и веб](catalog/frontend-web.md) | 158 | React, Vue, Svelte, Next.js, CSS, доступность и производительность в браузере. |
+| 🖥️ [Фронтенд и веб](catalog/frontend-web.md) | 159 | React, Vue, Svelte, Next.js, CSS, доступность и производительность в браузере. |
 | 📱 [Мобильная разработка](catalog/mobile.md) | 55 | iOS, Android, React Native, Flutter и релизные процессы. |
 | 🔌 [API и бэкенд](catalog/apis-backend.md) | 215 | REST, GraphQL, gRPC, авторизация, очереди, микросервисы и серверная архитектура. |
-| 🔍 [Качество кода](catalog/code-quality.md) | 115 | Ревью, рефакторинг, линтеры, статический анализ и поддерживаемость. |
+| 🔍 [Качество кода](catalog/code-quality.md) | 116 | Ревью, рефакторинг, линтеры, статический анализ и поддерживаемость. |
 | 🧪 [Тесты и отладка](catalog/testing-debugging.md) | 130 | Юнит-, интеграционные и e2e-тесты, TDD, флаки, отладка и профилирование. |
 | ☁️ [DevOps и облака](catalog/devops-cloud.md) | 324 | CI/CD, контейнеры, Kubernetes, Terraform, наблюдаемость и инциденты. |
 | 🗄️ [Данные и базы](catalog/data-databases.md) | 167 | SQL, проектирование схем, миграции, аналитика и пайплайны данных. |
 | ⛓️ [Web3 и крипто](catalog/web3.md) | 16 | Смарт-контракты, кошельки, DeFi-протоколы и ончейн-инструменты. |
-| 🛡️ [Безопасность](catalog/security.md) | 263 | AppSec, модели угроз, пентест, секреты, цепочка поставок и комплаенс. |
+| 🛡️ [Безопасность](catalog/security.md) | 264 | AppSec, модели угроз, пентест, секреты, цепочка поставок и комплаенс. |
 | 📚 [Документация](catalog/technical-docs.md) | 60 | README, справочники API, ADR и сайты документации. |
 | 📈 [Маркетинг и SEO](catalog/marketing-seo.md) | 292 | SEO-аудит, контент-стратегия, кампании, аналитика и рост. |
 | 🤝 [Продажи и лиды](catalog/sales-leadgen.md) | 22 | Аутрич, поиск клиентов, гигиена CRM, звонки и материалы для продаж. |
-| 💬 [Соцсети](catalog/social-media.md) | 36 | Посты, треды, планирование, работа с сообществом и площадки. |
+| 💬 [Соцсети](catalog/social-media.md) | 37 | Посты, треды, планирование, работа с сообществом и площадки. |
 | 🛒 [Электронная коммерция](catalog/ecommerce.md) | 27 | Shopify, карточки товаров, чекаут, цены и маркетплейсы. |
 | 📦 [Цифровые продукты](catalog/digital-products.md) | 11 | Инфопродукты, шаблоны, лицензирование, запуски и продукт-сервисы. |
-| 🔬 [Исследования и аналитика](catalog/research-analysis.md) | 159 | Обзоры литературы, конкурентный анализ, работа с данными и доказательства. |
+| 🔬 [Исследования и аналитика](catalog/research-analysis.md) | 161 | Обзоры литературы, конкурентный анализ, работа с данными и доказательства. |
 | 🏢 [Бизнес и операции](catalog/business-ops.md) | 125 | Процессы, регламенты, вендоры, поддержка и внутренние инструменты. |
 | 🗺️ [Продукт-менеджмент](catalog/product-management.md) | 35 | PRD, роадмапы, пользовательские истории, приоритизация и дискавери. |
 | 🔁 [Автоматизация](catalog/workflow-automation.md) | 130 | n8n, Zapier, Make, cron, вебхуки и связки между сервисами. |
-| ⚡ [Продуктивность](catalog/productivity.md) | 355 | Заметки, задачи, личная база знаний и системы фокуса. |
+| ⚡ [Продуктивность](catalog/productivity.md) | 357 | Заметки, задачи, личная база знаний и системы фокуса. |
 | 💰 [Финансы и учёт](catalog/finance-accounting.md) | 28 | Бухгалтерия, счета, бюджеты, прогнозы и финансовые модели. |
 | ⚖️ [Право и комплаенс](catalog/legal-compliance.md) | 35 | Договоры, приватность, GDPR, политики и карты требований. |
 | 📊 [Трейдинг и инвестиции](catalog/trading-investing.md) | 15 | Анализ рынка, бэктесты, портфели и управление риском. |
 | 👥 [HR и найм](catalog/hr-recruiting.md) | 17 | Воронка найма, интервью, онбординг, оценка и people-ops. |
 | ✒️ [Тексты и контент](catalog/writing-content.md) | 103 | Лонгриды, редактура, сторителлинг, копирайт и переупаковка. |
-| 🎨 [Брендинг и дизайн](catalog/branding-design.md) | 52 | Айдентика, визуальные системы, типографика, иллюстрация и дизайн-операции. |
-| 🧩 [UX/UI-дизайн](catalog/ux-ui-design.md) | 64 | Исследования, вайрфреймы, взаимодействие, юзабилити и дизайн-критика. |
+| 🎨 [Брендинг и дизайн](catalog/branding-design.md) | 54 | Айдентика, визуальные системы, типографика, иллюстрация и дизайн-операции. |
+| 🧩 [UX/UI-дизайн](catalog/ux-ui-design.md) | 65 | Исследования, вайрфреймы, взаимодействие, юзабилити и дизайн-критика. |
 | 🎬 [Изображения и видео](catalog/image-video.md) | 99 | Генерация и обработка изображений, видео, анимация и звук. |
 | 🎓 [Образование](catalog/education.md) | 26 | Учебные программы, объяснения, тесты, тьюторинг и учебные системы. |
 | 🌍 [Перевод и локализация](catalog/translation.md) | 6 | Перевод, локализация, i18n, терминология и транскреация. |
@@ -146,12 +146,14 @@ npx skills add NineUPFLOW/skillmesh
 
 | Источник | Навыков | Лицензия | Уровень |
 | --- | ---: | --- | --- |
-| [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) | 2591 | AGPL-3.0, AGPL-3.0-only, AGPL-3.0-or-later, Apache-2.0, Apache-2.0 OR MIT, BSD-3-Clause, CC-BY-3.0, CC-BY-4.0, CC0-1.0, FSL-1.1-ALv2, GPL-3.0-only, LicenseRef-Treg, MIT, MIT OR Apache-2.0, MIT-0 | bulk |
-| [davila7/claude-code-templates](https://github.com/davila7/claude-code-templates) | 840 | Apache-2.0, CC-BY-4.0, Complete terms in LICENSE.txt, MIT, Proprietary. LICENSE.txt has complete terms | community |
+| [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) | 2590 | AGPL-3.0, AGPL-3.0-only, AGPL-3.0-or-later, Apache-2.0, Apache-2.0 OR MIT, BSD-3-Clause, CC-BY-3.0, CC-BY-4.0, CC0-1.0, FSL-1.1-ALv2, GPL-3.0-only, LicenseRef-Treg, MIT, MIT OR Apache-2.0, MIT-0 | bulk |
+| [davila7/claude-code-templates](https://github.com/davila7/claude-code-templates) | 839 | Apache-2.0, CC-BY-4.0, Complete terms in LICENSE.txt, MIT, Proprietary. LICENSE.txt has complete terms | community |
 | [wshobson/agents](https://github.com/wshobson/agents) | 185 | MIT | core |
 | [OpenHands/extensions](https://github.com/OpenHands/extensions) | 92 | Apache-2.0, Complete terms in LICENSE.txt, MIT | core |
 | [anthropics/skills](https://github.com/anthropics/skills) | 15 | Complete terms in LICENSE.txt | core |
 | [obra/superpowers](https://github.com/obra/superpowers) | 15 | MIT | core |
+| [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | 7 | MIT | auto |
+| [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | 6 | MIT | auto |
 
 **Уровни**
 

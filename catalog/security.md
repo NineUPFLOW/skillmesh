@@ -2,7 +2,7 @@
 
 > AppSec, threat modeling, pentesting, secrets, supply chain and compliance hardening.
 
-[Back to the catalog](../README.md) · 263 skills
+[Back to the catalog](../README.md) · 264 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -269,6 +269,7 @@
 | [`cred-omega`](../skills/cred-omega/SKILL.md) | CISO operacional enterprise para gestao total de credenciais e segredos. | bulk | 46 | MIT |
 | [`security-scanning-security-sast`](../skills/security-scanning-security-sast/SKILL.md) | Static Application Security Testing (SAST) for code vulnerability analysis across multiple languages and frameworks | bulk | 46 | MIT |
 | [`007`](../skills/007/SKILL.md) | Security audit, hardening, threat modeling (STRIDE/PASTA), Red/Blue Team, OWASP checks, code review, incident response, and infrastructure security for any project. | bulk | 45 | MIT |
+| [`ponytail-audit`](../skills/ponytail-audit/SKILL.md) | Quality audit of the whole repo: bugs, security, real load, missing tests, speed, and what to delete. Most important first. | auto | 45 | MIT |
 
 ```bash
 curl -sL https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/<name>/SKILL.md

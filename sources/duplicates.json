@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T09:24:04Z",
+  "generated_at": "2026-12-01T09:35:44Z",
   "duplicates": [
     {
       "slug": "3d-web-experience",
@@ -344,6 +344,12 @@
       "same_content": false
     },
     {
+      "slug": "banner-design",
+      "kept": "nextlevelbuilder/ui-ux-pro-max-skill:.claude/skills/banner-design/SKILL.md",
+      "dropped": "nextlevelbuilder/ui-ux-pro-max-skill:cli/assets/skills/banner-design/SKILL.md",
+      "same_content": false
+    },
+    {
       "slug": "bash-defensive-patterns",
       "kept": "wshobson/agents:plugins/shell-scripting/skills/bash-defensive-patterns/SKILL.md",
       "dropped": "sickn33/agentic-awesome-skills:skills/bash-defensive-patterns/SKILL.md",
@@ -419,6 +425,12 @@
       "slug": "brainstorming",
       "kept": "obra/superpowers:skills/brainstorming/SKILL.md",
       "dropped": "sickn33/agentic-awesome-skills:skills/brainstorming/SKILL.md",
+      "same_content": false
+    },
+    {
+      "slug": "brand",
+      "kept": "nextlevelbuilder/ui-ux-pro-max-skill:.claude/skills/brand/SKILL.md",
+      "dropped": "nextlevelbuilder/ui-ux-pro-max-skill:cli/assets/skills/brand/SKILL.md",
       "same_content": false
     },
     {
@@ -905,6 +917,18 @@
       "slug": "deployment-procedures",
       "kept": "davila7/claude-code-templates:cli-tool/components/skills/development/deployment-procedures/SKILL.md",
       "dropped": "sickn33/agentic-awesome-skills:skills/deployment-procedures/SKILL.md",
+      "same_content": false
+    },
+    {
+      "slug": "design",
+      "kept": "nextlevelbuilder/ui-ux-pro-max-skill:.claude/skills/design/SKILL.md",
+      "dropped": "nextlevelbuilder/ui-ux-pro-max-skill:cli/assets/skills/design/SKILL.md",
+      "same_content": false
+    },
+    {
+      "slug": "design-system",
+      "kept": "nextlevelbuilder/ui-ux-pro-max-skill:.claude/skills/design-system/SKILL.md",
+      "dropped": "nextlevelbuilder/ui-ux-pro-max-skill:cli/assets/skills/design-system/SKILL.md",
       "same_content": false
     },
     {
@@ -2120,6 +2144,42 @@
       "same_content": false
     },
     {
+      "slug": "ponytail",
+      "kept": "DietrichGebert/ponytail:.openclaw/skills/ponytail/SKILL.md",
+      "dropped": "DietrichGebert/ponytail:skills/ponytail/SKILL.md",
+      "same_content": false
+    },
+    {
+      "slug": "ponytail-audit",
+      "kept": "DietrichGebert/ponytail:.openclaw/skills/ponytail-audit/SKILL.md",
+      "dropped": "DietrichGebert/ponytail:skills/ponytail-audit/SKILL.md",
+      "same_content": false
+    },
+    {
+      "slug": "ponytail-debt",
+      "kept": "DietrichGebert/ponytail:.openclaw/skills/ponytail-debt/SKILL.md",
+      "dropped": "DietrichGebert/ponytail:skills/ponytail-debt/SKILL.md",
+      "same_content": false
+    },
+    {
+      "slug": "ponytail-gain",
+      "kept": "DietrichGebert/ponytail:.openclaw/skills/ponytail-gain/SKILL.md",
+      "dropped": "DietrichGebert/ponytail:skills/ponytail-gain/SKILL.md",
+      "same_content": false
+    },
+    {
+      "slug": "ponytail-help",
+      "kept": "DietrichGebert/ponytail:.openclaw/skills/ponytail-help/SKILL.md",
+      "dropped": "DietrichGebert/ponytail:skills/ponytail-help/SKILL.md",
+      "same_content": false
+    },
+    {
+      "slug": "ponytail-review",
+      "kept": "DietrichGebert/ponytail:.openclaw/skills/ponytail-review/SKILL.md",
+      "dropped": "DietrichGebert/ponytail:skills/ponytail-review/SKILL.md",
+      "same_content": false
+    },
+    {
       "slug": "popup-cro",
       "kept": "davila7/claude-code-templates:cli-tool/components/skills/business-marketing/popup-cro/SKILL.md",
       "dropped": "sickn33/agentic-awesome-skills:skills/popup-cro/SKILL.md",
@@ -2762,6 +2822,12 @@
       "same_content": false
     },
     {
+      "slug": "slides",
+      "kept": "nextlevelbuilder/ui-ux-pro-max-skill:.claude/skills/slides/SKILL.md",
+      "dropped": "nextlevelbuilder/ui-ux-pro-max-skill:cli/assets/skills/slides/SKILL.md",
+      "same_content": false
+    },
+    {
       "slug": "slo-implementation",
       "kept": "wshobson/agents:plugins/observability-monitoring/skills/slo-implementation/SKILL.md",
       "dropped": "sickn33/agentic-awesome-skills:skills/slo-implementation/SKILL.md",
@@ -3101,6 +3167,12 @@
       "slug": "typescript-pro",
       "kept": "davila7/claude-code-templates:cli-tool/components/skills/development/typescript-pro/SKILL.md",
       "dropped": "sickn33/agentic-awesome-skills:skills/typescript-pro/SKILL.md",
+      "same_content": false
+    },
+    {
+      "slug": "ui-styling",
+      "kept": "nextlevelbuilder/ui-ux-pro-max-skill:.claude/skills/ui-styling/SKILL.md",
+      "dropped": "nextlevelbuilder/ui-ux-pro-max-skill:cli/assets/skills/ui-styling/SKILL.md",
       "same_content": false
     },
     {

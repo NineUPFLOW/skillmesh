@@ -1,0 +1,16 @@
+{
+  "id": "ponytail-help",
+  "origin": "upstream",
+  "source_id": "dietrichgebert-ponytail",
+  "source": "DietrichGebert/ponytail",
+  "source_path": ".openclaw/skills/ponytail-help/SKILL.md",
+  "source_commit": "ebd8654c2c627f721eb8f9c0d1bd4090a29f9e10",
+  "source_url": "https://github.com/DietrichGebert/ponytail/tree/ebd8654c2c627f721eb8f9c0d1bd4090a29f9e10/.openclaw/skills/ponytail-help",
+  "license": "MIT",
+  "attribution": "DietrichGebert",
+  "tier": "auto",
+  "upstream_name": "ponytail-help",
+  "digest": "9503c03e593c67b576981fbac2aa41ddbd2180d0fc205946f5924cb95e3bc201",
+  "support_files": [],
+  "synced_at": "2026-12-01T09:35:44Z"
+}

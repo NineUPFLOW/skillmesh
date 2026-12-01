@@ -2,7 +2,7 @@
 
 > React, Vue, Svelte, Next.js, CSS, accessibility and browser performance.
 
-[Back to the catalog](../README.md) · 158 skills
+[Back to the catalog](../README.md) · 159 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -160,6 +160,7 @@
 | [`improve-animations`](../skills/improve-animations/SKILL.md) | Audit existing motion and write prioritized implementation plans with exact evidence, scope, and verification steps. | bulk | 47 | MIT |
 | [`react-flow-architect`](../skills/react-flow-architect/SKILL.md) | Build production-ready ReactFlow applications with hierarchical navigation, performance optimization, and advanced state management. | bulk | 47 | MIT |
 | [`review-animations`](../skills/review-animations/SKILL.md) | Review motion code against a craft, performance, accessibility, and interaction-quality standard with evidence. | bulk | 47 | MIT |
+| [`slides`](../skills/slides/SKILL.md) | Create strategic HTML presentations with Chart.js, design tokens, responsive layouts, copywriting formulas, and contextual slide strategies. | auto | 46 | MIT |
 | [`write-swift`](../skills/write-swift/SKILL.md) | Write and review modern Swift with value types, concurrency, protocols, API design, memory management, and testing. | bulk | 46 | MIT |
 | [`frontend-seo`](../skills/frontend-seo/SKILL.md) | A portable, framework-agnostic SEO system for any React or React Native-for-web frontend. | bulk | 45 | MIT |
 | [`frontend-ui-dark-ts`](../skills/frontend-ui-dark-ts/SKILL.md) | A modern dark-themed React UI system using Tailwind CSS and Framer Motion. Designed for dashboards, admin panels, and data-rich applications with glassmorphism effects and tasteful | bulk | 45 | MIT |

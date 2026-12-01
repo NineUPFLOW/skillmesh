@@ -20,7 +20,7 @@
 
 A **skill** is a folder with a `SKILL.md` file: YAML frontmatter plus instructions an
 agent loads when a task matches. No SDK, no server, no lock-in. skillmesh collects
-3738 of them across 34 categories, keeps every one traceable to its
+3749 of them across 34 categories, keeps every one traceable to its
 upstream commit, and re-syncs itself every night.
 
 - **Machine-first.** `index.json`, `skills.jsonl`, `llms.txt`, per-skill raw URLs.
@@ -88,33 +88,33 @@ Point it at [`llms.txt`](llms.txt) or [`index.json`](index.json) and tell it:
 | 🧠 [Agents & Orchestration](catalog/agents-orchestration.md) | 306 | Multi-agent systems, delegation, handoffs, subagents, MCP servers and agent runtimes. |
 | ✍️ [Prompt & Skill Engineering](catalog/prompt-engineering.md) | 144 | Writing prompts, designing skills, evaluation of instructions, context engineering. |
 | ⚙️ [LLM Ops](catalog/llm-ops.md) | 136 | Model serving, fine-tuning, inference cost, evals, observability and guardrails. |
-| 🖥️ [Frontend & Web Apps](catalog/frontend-web.md) | 158 | React, Vue, Svelte, Next.js, CSS, accessibility and browser performance. |
+| 🖥️ [Frontend & Web Apps](catalog/frontend-web.md) | 159 | React, Vue, Svelte, Next.js, CSS, accessibility and browser performance. |
 | 📱 [Mobile Development](catalog/mobile.md) | 55 | iOS, Android, React Native, Flutter and mobile release workflows. |
 | 🔌 [APIs & Backend](catalog/apis-backend.md) | 215 | REST, GraphQL, gRPC, auth, queues, microservices and server-side architecture. |
-| 🔍 [Code Quality & Review](catalog/code-quality.md) | 115 | Code review, refactoring, linting, static analysis and maintainability. |
+| 🔍 [Code Quality & Review](catalog/code-quality.md) | 116 | Code review, refactoring, linting, static analysis and maintainability. |
 | 🧪 [Testing & Debugging](catalog/testing-debugging.md) | 130 | Unit, integration and e2e tests, TDD, flaky tests, debugging and profiling. |
 | ☁️ [DevOps & Cloud](catalog/devops-cloud.md) | 324 | CI/CD, containers, Kubernetes, Terraform, observability and incident response. |
 | 🗄️ [Data & Databases](catalog/data-databases.md) | 167 | SQL, schema design, migrations, analytics engineering and data pipelines. |
 | ⛓️ [Web3 & Crypto](catalog/web3.md) | 16 | Smart contracts, wallets, DeFi protocols and on-chain tooling. |
-| 🛡️ [Security](catalog/security.md) | 263 | AppSec, threat modeling, pentesting, secrets, supply chain and compliance hardening. |
+| 🛡️ [Security](catalog/security.md) | 264 | AppSec, threat modeling, pentesting, secrets, supply chain and compliance hardening. |
 | 📚 [Technical Documentation](catalog/technical-docs.md) | 60 | READMEs, API references, architecture decision records and docs sites. |
 | 📈 [Marketing & SEO](catalog/marketing-seo.md) | 292 | SEO audits, content strategy, campaigns, analytics and growth experiments. |
 | 🤝 [Sales & Lead Gen](catalog/sales-leadgen.md) | 22 | Outbound, prospecting, CRM hygiene, discovery calls and sales collateral. |
-| 💬 [Social Media](catalog/social-media.md) | 36 | Posts, threads, scheduling, community management and platform playbooks. |
+| 💬 [Social Media](catalog/social-media.md) | 37 | Posts, threads, scheduling, community management and platform playbooks. |
 | 🛒 [E-commerce](catalog/ecommerce.md) | 27 | Shopify, product pages, checkout, pricing and marketplace operations. |
 | 📦 [Digital Products](catalog/digital-products.md) | 11 | Info products, templates, licensing, launches and productized services. |
-| 🔬 [Research & Analysis](catalog/research-analysis.md) | 159 | Literature review, competitive analysis, data analysis and evidence gathering. |
+| 🔬 [Research & Analysis](catalog/research-analysis.md) | 161 | Literature review, competitive analysis, data analysis and evidence gathering. |
 | 🏢 [Business & Operations](catalog/business-ops.md) | 125 | Process design, SOPs, vendor management, support and internal tooling. |
 | 🗺️ [Product Management](catalog/product-management.md) | 35 | PRDs, roadmaps, user stories, prioritisation and product discovery. |
 | 🔁 [Workflow Automation](catalog/workflow-automation.md) | 130 | n8n, Zapier, Make, cron jobs, webhooks and glue code between services. |
-| ⚡ [Productivity](catalog/productivity.md) | 355 | Note-taking, task management, personal knowledge and focus systems. |
+| ⚡ [Productivity](catalog/productivity.md) | 357 | Note-taking, task management, personal knowledge and focus systems. |
 | 💰 [Finance & Accounting](catalog/finance-accounting.md) | 28 | Bookkeeping, invoicing, budgeting, forecasting and financial modelling. |
 | ⚖️ [Legal & Compliance](catalog/legal-compliance.md) | 35 | Contracts, privacy, GDPR, policy drafting and regulatory mapping. |
 | 📊 [Trading & Investing](catalog/trading-investing.md) | 15 | Market analysis, backtesting, portfolio construction and risk management. |
 | 👥 [HR & Recruiting](catalog/hr-recruiting.md) | 17 | Hiring pipelines, interviews, onboarding, performance and people ops. |
 | ✒️ [Writing & Content](catalog/writing-content.md) | 103 | Long-form writing, editing, storytelling, copy and content repurposing. |
-| 🎨 [Branding & Design](catalog/branding-design.md) | 52 | Brand identity, visual systems, typography, illustration and design ops. |
-| 🧩 [UX & UI Design](catalog/ux-ui-design.md) | 64 | User research, wireframes, interaction design, usability and design critique. |
+| 🎨 [Branding & Design](catalog/branding-design.md) | 54 | Brand identity, visual systems, typography, illustration and design ops. |
+| 🧩 [UX & UI Design](catalog/ux-ui-design.md) | 65 | User research, wireframes, interaction design, usability and design critique. |
 | 🎬 [Image & Video](catalog/image-video.md) | 99 | Image generation, editing, video production, animation and audio. |
 | 🎓 [Education & Learning](catalog/education.md) | 26 | Curriculum design, explanations, quizzes, tutoring and study systems. |
 | 🌍 [Translation & Localization](catalog/translation.md) | 6 | Translation, localisation, i18n, terminology and transcreation. |
@@ -146,12 +146,14 @@ Subscribe: [`feed.xml`](feed.xml)
 
 | Upstream | Skills | License | Tier |
 | --- | ---: | --- | --- |
-| [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) | 2591 | AGPL-3.0, AGPL-3.0-only, AGPL-3.0-or-later, Apache-2.0, Apache-2.0 OR MIT, BSD-3-Clause, CC-BY-3.0, CC-BY-4.0, CC0-1.0, FSL-1.1-ALv2, GPL-3.0-only, LicenseRef-Treg, MIT, MIT OR Apache-2.0, MIT-0 | bulk |
-| [davila7/claude-code-templates](https://github.com/davila7/claude-code-templates) | 840 | Apache-2.0, CC-BY-4.0, Complete terms in LICENSE.txt, MIT, Proprietary. LICENSE.txt has complete terms | community |
+| [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) | 2590 | AGPL-3.0, AGPL-3.0-only, AGPL-3.0-or-later, Apache-2.0, Apache-2.0 OR MIT, BSD-3-Clause, CC-BY-3.0, CC-BY-4.0, CC0-1.0, FSL-1.1-ALv2, GPL-3.0-only, LicenseRef-Treg, MIT, MIT OR Apache-2.0, MIT-0 | bulk |
+| [davila7/claude-code-templates](https://github.com/davila7/claude-code-templates) | 839 | Apache-2.0, CC-BY-4.0, Complete terms in LICENSE.txt, MIT, Proprietary. LICENSE.txt has complete terms | community |
 | [wshobson/agents](https://github.com/wshobson/agents) | 185 | MIT | core |
 | [OpenHands/extensions](https://github.com/OpenHands/extensions) | 92 | Apache-2.0, Complete terms in LICENSE.txt, MIT | core |
 | [anthropics/skills](https://github.com/anthropics/skills) | 15 | Complete terms in LICENSE.txt | core |
 | [obra/superpowers](https://github.com/obra/superpowers) | 15 | MIT | core |
+| [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | 7 | MIT | auto |
+| [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | 6 | MIT | auto |
 
 **Tiers**
 

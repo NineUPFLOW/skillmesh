@@ -1,35 +1,36 @@
 {
   "generated_at": "2026-12-01T00:00:00Z",
-  "skills": 3738,
+  "skills": 3749,
   "categories": 34,
   "by_tier": {
-    "bulk": 2591,
-    "community": 840,
-    "core": 307
+    "bulk": 2590,
+    "community": 839,
+    "core": 307,
+    "auto": 13
   },
   "by_category": {
-    "productivity": 355,
+    "productivity": 357,
     "devops-cloud": 324,
     "agents-orchestration": 306,
     "marketing-seo": 292,
-    "security": 263,
+    "security": 264,
     "apis-backend": 215,
     "data-databases": 167,
-    "research-analysis": 159,
-    "frontend-web": 158,
+    "research-analysis": 161,
+    "frontend-web": 159,
     "prompt-engineering": 144,
     "llm-ops": 136,
     "testing-debugging": 130,
     "workflow-automation": 130,
     "business-ops": 125,
-    "code-quality": 115,
+    "code-quality": 116,
     "writing-content": 103,
     "image-video": 99,
-    "ux-ui-design": 64,
+    "ux-ui-design": 65,
     "technical-docs": 60,
     "mobile": 55,
-    "branding-design": 52,
-    "social-media": 36,
+    "branding-design": 54,
+    "social-media": 37,
     "legal-compliance": 35,
     "product-management": 35,
     "finance-accounting": 28,
@@ -44,7 +45,7 @@
     "translation": 6
   },
   "by_license": {
-    "MIT": 3529,
+    "MIT": 3540,
     "Apache-2.0": 112,
     "MIT-0": 29,
     "Complete terms in LICENSE.txt": 24,
@@ -63,12 +64,14 @@
     "Apache-2.0 OR MIT": 1
   },
   "by_source": {
-    "sickn33/agentic-awesome-skills": 2591,
-    "davila7/claude-code-templates": 840,
+    "sickn33/agentic-awesome-skills": 2590,
+    "davila7/claude-code-templates": 839,
     "wshobson/agents": 185,
     "OpenHands/extensions": 92,
     "anthropics/skills": 15,
-    "obra/superpowers": 15
+    "obra/superpowers": 15,
+    "nextlevelbuilder/ui-ux-pro-max-skill": 7,
+    "DietrichGebert/ponytail": 6
   },
-  "total_skill_bytes": 32929784
+  "total_skill_bytes": 32980729
 }

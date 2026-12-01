@@ -2,7 +2,7 @@
 
 > User research, wireframes, interaction design, usability and design critique.
 
-[Back to the catalog](../README.md) · 64 skills
+[Back to the catalog](../README.md) · 65 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -13,7 +13,7 @@
 | [`accessibility-auditor`](../skills/accessibility-auditor/SKILL.md) | Web accessibility specialist for WCAG compliance, ARIA implementation, and inclusive design. Use when auditing websites for accessibility issues, implementing WCAG 2.1 AA/AAA stand | community | 75 | MIT |
 | [`react-ui-patterns`](../skills/react-ui-patterns/SKILL.md) | Modern React UI patterns for loading states, error handling, and data fetching. Use when building UI components, handling async data, or managing UI states. | community | 75 | MIT |
 | [`web-design-guidelines`](../skills/web-design-guidelines/SKILL.md) | Review UI code for Web Interface Guidelines compliance. Use when asked to "review my UI", "check accessibility", "audit design", "review UX", or "check my site against best practic | community | 71 | MIT |
-| [`ui-ux-pro-max`](../skills/ui-ux-pro-max/SKILL.md) | UI/UX design intelligence. 50 styles, 21 palettes, 50 font pairings, 20 charts, 9 stacks (React, Next.js, Vue, Svelte, SwiftUI, React Native, Flutter, Tailwind, shadcn/ui). Actions | community | 70 | MIT |
+| [`ui-styling`](../skills/ui-styling/SKILL.md) | Create beautiful, accessible user interfaces with shadcn/ui components (built on Radix UI + Tailwind), Tailwind CSS utility-first styling, and canvas-based visual designs. Use when | auto | 70 | MIT |
 | [`figma`](../skills/figma/SKILL.md) | Use the Figma MCP server to fetch design context, screenshots, variables, and assets from Figma, and to translate Figma nodes into production code. Trigger when a task involves Fig | community | 67 | MIT |
 | [`code-showcase-react-ui-patterns`](../skills/code-showcase-react-ui-patterns/SKILL.md) | Modern React UI patterns for loading states, error handling, and data fetching. Use when building UI components, handling async data, or managing UI states. | bulk | 65 | MIT |
 | [`makepad-dsl`](../skills/makepad-dsl/SKILL.md) | CRITICAL: Use for Makepad DSL syntax and inheritance. Triggers on: makepad dsl, live_design, makepad inheritance, makepad prototype, "<Widget>", "Foo = { }", makepad object, makepa | bulk | 65 | MIT |
@@ -22,6 +22,7 @@
 | [`ux-researcher-designer`](../skills/ux-researcher-designer/SKILL.md) | UX research and design toolkit for Senior UX Designer/Researcher including data-driven persona generation, journey mapping, usability testing frameworks, and research synthesis. Us | community | 64 | MIT |
 | [`baseline-ui`](../skills/baseline-ui/SKILL.md) | Quickly deslop UI code by fixing spacing, hierarchy, typography, and small layout issues. Use when the interface needs a fast cleanup or polish pass. | bulk | 62 | MIT |
 | [`hig-technologies`](../skills/hig-technologies/SKILL.md) | Review Apple-platform technology UX against HIG patterns for payments, health data, identity, Siri, AR, cloud sync, and shared experiences. Use for integration flow design, permiss | bulk | 62 | MIT |
+| [`ui-ux-pro-max`](../skills/ui-ux-pro-max/SKILL.md) | UI/UX design intelligence for web, mobile, and desktop. This skill should be used when designing, building, reviewing, or fixing interfaces, including pages, components, design sys | auto | 60 | MIT |
 | [`fixing-accessibility`](../skills/fixing-accessibility/SKILL.md) | Audit and fix HTML accessibility issues including ARIA labels, keyboard navigation, focus management, color contrast, and form errors. Use when adding interactive controls, forms, | bulk | 59 | MIT |
 | [`liuguang-banlan-ui`](../skills/liuguang-banlan-ui/SKILL.md) | Builds two parameterized UI modes—流光溢彩白 (iridescent white) and 五彩斑斓黑 (colorful black)—with OKLCH, WebGL/CSS fallback, vision gating, screenshot QA, and total/per-color intensity re | bulk | 59 | MIT |
 | [`cockney`](../skills/cockney/SKILL.md) | Cheeky Cockney coding mode: terse replies, the smallest correct change, plain English for anything risky. | bulk | 58 | MIT |

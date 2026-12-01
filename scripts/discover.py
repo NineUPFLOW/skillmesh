@@ -6,7 +6,6 @@ import argparse
 import json
 import re
 import sys
-from collections import Counter
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -20,16 +19,11 @@ MIN_SKILLS = 10
 
 
 def infer_include(paths: list[str]) -> str | None:
-    dirs = Counter()
-    for path in paths:
-        parts = path.split("/")
-        if len(parts) < 2:
-            continue
-        dirs[parts[-2]] += 1
-    if not dirs:
+    pattern = r"^(?:.*/)?[^/]+/SKILL\.md$"
+    rx = re.compile(pattern)
+    if not any(rx.match(path) for path in paths):
         return None
-    top = dirs.most_common(1)[0][0]
-    return rf"^(?:.*/)?{re.escape(top)}/[^/]+/SKILL\.md$"
+    return pattern
 
 
 def main() -> int:

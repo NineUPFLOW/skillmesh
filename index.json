@@ -1,7 +1,7 @@
 {
   "generated_at": "2026-12-01T00:00:00Z",
   "repo": "https://github.com/NineUPFLOW/skillmesh",
-  "count": 3738,
+  "count": 3749,
   "categories": [
     {
       "slug": "agents-orchestration",
@@ -14969,6 +14969,37 @@
       "updated": "2026-12-01"
     },
     {
+      "name": "banner-design",
+      "description": "Design banners for social media, ads, website heroes, creative assets, and print. Multiple art direction options with optional generated or supplied visuals. Actions: design, create, generate banner. Platforms: Facebook, Twitter/X, LinkedIn, YouTube, Instagram, Google Display, website hero, print. Styles: minimalist, gradient, bold typography, photo-based, illustrated, geometric, retro, glassmorphism, 3D, neon, duotone, editorial, collage.",
+      "category": "social-media",
+      "tags": [
+        "ads",
+        "social-media",
+        "twitter",
+        "linkedin",
+        "instagram",
+        "youtube",
+        "options",
+        "typography",
+        "photo",
+        "banner"
+      ],
+      "tier": "auto",
+      "quality": 49,
+      "license": "MIT",
+      "risk": "unknown",
+      "origin": "upstream",
+      "source": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "source_url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/tree/8dcc92c1970fa40d204dcdcce42bda9862371501/.claude/skills/banner-design",
+      "path": "skills/banner-design/SKILL.md",
+      "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/banner-design/SKILL.md",
+      "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/banner-design",
+      "files": [
+        "SKILL.md"
+      ],
+      "updated": "2026-12-01"
+    },
+    {
       "name": "basecamp-automation",
       "description": "Automate Basecamp project management, to-dos, messages, people, and to-do list organization via Rube MCP (Composio). Always search tools first for current schemas.",
       "category": "workflow-automation",
@@ -17985,6 +18016,37 @@
         "scripts/start-server.sh",
         "scripts/stop-server.sh",
         "visual-companion.md"
+      ],
+      "updated": "2026-12-01"
+    },
+    {
+      "name": "brand",
+      "description": "Brand voice, visual identity, messaging frameworks, asset management, brand consistency. Activate for branded content, tone of voice, marketing assets, brand compliance, style guides.",
+      "category": "branding-design",
+      "tags": [
+        "marketing",
+        "compliance",
+        "content",
+        "tone-of-voice",
+        "brand",
+        "identity",
+        "visual-identity",
+        "voice",
+        "visual",
+        "messaging"
+      ],
+      "tier": "auto",
+      "quality": 60,
+      "license": "MIT",
+      "risk": "unknown",
+      "origin": "upstream",
+      "source": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "source_url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/tree/8dcc92c1970fa40d204dcdcce42bda9862371501/.claude/skills/brand",
+      "path": "skills/brand/SKILL.md",
+      "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/brand/SKILL.md",
+      "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/brand",
+      "files": [
+        "SKILL.md"
       ],
       "updated": "2026-12-01"
     },
@@ -32515,6 +32577,37 @@
       "updated": "2026-12-01"
     },
     {
+      "name": "design",
+      "description": "Comprehensive design skill: brand identity, design tokens, UI styling, logo generation (55 styles, Gemini, Atlas Cloud, MuAPI, or UberLLM AI), corporate identity program (50 deliverables, CIP mockups), HTML presentations (Chart.js), banner design (22 styles, social/ads/web/print), icon design (15 styles, SVG, Gemini 3.1 Pro), social photos (HTML→screenshot, multi-platform). Actions: design logo, create CIP, generate mockups, build slides, design banner, generate icon, create social photos, social media images, brand identity, design system. Platforms: Facebook, Twitter, LinkedIn, YouTube, Instagram, Pinterest, TikTok, Threads, Google Ads.",
+      "category": "branding-design",
+      "tags": [
+        "skill",
+        "html",
+        "ads",
+        "social-media",
+        "twitter",
+        "linkedin",
+        "instagram",
+        "tiktok",
+        "youtube",
+        "brand"
+      ],
+      "tier": "auto",
+      "quality": 55,
+      "license": "MIT",
+      "risk": "unknown",
+      "origin": "upstream",
+      "source": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "source_url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/tree/8dcc92c1970fa40d204dcdcce42bda9862371501/.claude/skills/design",
+      "path": "skills/design/SKILL.md",
+      "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/design/SKILL.md",
+      "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/design",
+      "files": [
+        "SKILL.md"
+      ],
+      "updated": "2026-12-01"
+    },
+    {
       "name": "design-how-build-design-system",
       "description": "Extract semantic tokens and reusable components from an existing app, check behavior and visual parity, and validate one pilot flow.",
       "category": "branding-design",
@@ -33003,27 +33096,27 @@
     },
     {
       "name": "design-system",
-      "description": "Mechanical implementation invariants for frontend design: token architecture, typography hierarchy, loading order, FOUT prevention, chrome stability, motion timing, color semantics. Use with design when building components, pages, or design systems.",
+      "description": "Token architecture, component specifications, and slide generation. Three-layer tokens (primitive→semantic→component), CSS variables, spacing/typography scales, component specs, strategic slide creation. Use for design tokens, systematic design, brand-compliant presentations.",
       "category": "branding-design",
       "tags": [
         "token",
-        "frontend",
+        "css",
+        "component",
+        "brand",
         "design-system",
         "typography",
-        "color",
-        "motion",
         "design",
         "system",
-        "mechanical",
-        "implementation"
+        "architecture",
+        "specifications"
       ],
-      "tier": "bulk",
-      "quality": 52,
+      "tier": "auto",
+      "quality": 70,
       "license": "MIT",
-      "risk": "critical",
+      "risk": "unknown",
       "origin": "upstream",
-      "source": "sickn33/agentic-awesome-skills",
-      "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/design-system",
+      "source": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "source_url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/tree/8dcc92c1970fa40d204dcdcce42bda9862371501/.claude/skills/design-system",
       "path": "skills/design-system/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/design-system/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/design-system",
@@ -79570,6 +79663,189 @@
       "updated": "2026-12-01"
     },
     {
+      "name": "ponytail",
+      "description": "Lazy senior dev mode for any coding task: the smallest change that fully solves it, and a reply a busy human understands in one read.",
+      "category": "productivity",
+      "tags": [
+        "ponytail",
+        "lazy",
+        "senior",
+        "dev",
+        "mode",
+        "coding",
+        "smallest",
+        "change",
+        "fully",
+        "solves"
+      ],
+      "tier": "auto",
+      "quality": 44,
+      "license": "MIT",
+      "risk": "unknown",
+      "origin": "upstream",
+      "source": "DietrichGebert/ponytail",
+      "source_url": "https://github.com/DietrichGebert/ponytail/tree/ebd8654c2c627f721eb8f9c0d1bd4090a29f9e10/.openclaw/skills/ponytail",
+      "path": "skills/ponytail/SKILL.md",
+      "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/ponytail/SKILL.md",
+      "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/ponytail",
+      "files": [
+        "SKILL.md"
+      ],
+      "updated": "2026-12-01"
+    },
+    {
+      "name": "ponytail-audit",
+      "description": "Quality audit of the whole repo: bugs, security, real load, missing tests, speed, and what to delete. Most important first.",
+      "category": "security",
+      "tags": [
+        "security",
+        "audit",
+        "ponytail",
+        "quality",
+        "whole",
+        "repo",
+        "bugs",
+        "real",
+        "load",
+        "missing"
+      ],
+      "tier": "auto",
+      "quality": 45,
+      "license": "MIT",
+      "risk": "unknown",
+      "origin": "upstream",
+      "source": "DietrichGebert/ponytail",
+      "source_url": "https://github.com/DietrichGebert/ponytail/tree/ebd8654c2c627f721eb8f9c0d1bd4090a29f9e10/.openclaw/skills/ponytail-audit",
+      "path": "skills/ponytail-audit/SKILL.md",
+      "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/ponytail-audit/SKILL.md",
+      "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/ponytail-audit",
+      "files": [
+        "SKILL.md"
+      ],
+      "updated": "2026-12-01"
+    },
+    {
+      "name": "ponytail-debt",
+      "description": "Harvest every shortcut: comment into one debt ledger, so deferrals get tracked instead of forgotten. One-shot report.",
+      "category": "research-analysis",
+      "tags": [
+        "report",
+        "ponytail",
+        "debt",
+        "harvest",
+        "shortcut",
+        "comment",
+        "ledger",
+        "deferrals",
+        "tracked",
+        "forgotten"
+      ],
+      "tier": "auto",
+      "quality": 44,
+      "license": "MIT",
+      "risk": "unknown",
+      "origin": "upstream",
+      "source": "DietrichGebert/ponytail",
+      "source_url": "https://github.com/DietrichGebert/ponytail/tree/ebd8654c2c627f721eb8f9c0d1bd4090a29f9e10/.openclaw/skills/ponytail-debt",
+      "path": "skills/ponytail-debt/SKILL.md",
+      "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/ponytail-debt/SKILL.md",
+      "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/ponytail-debt",
+      "files": [
+        "SKILL.md"
+      ],
+      "updated": "2026-12-01"
+    },
+    {
+      "name": "ponytail-gain",
+      "description": "Show ponytail measured impact as a scoreboard: less code, less cost, more speed, from the agentic benchmark averages. One-shot display.",
+      "category": "research-analysis",
+      "tags": [
+        "benchmark",
+        "ponytail",
+        "gain",
+        "show",
+        "measured",
+        "impact",
+        "scoreboard",
+        "less",
+        "cost",
+        "speed"
+      ],
+      "tier": "auto",
+      "quality": 46,
+      "license": "MIT",
+      "risk": "unknown",
+      "origin": "upstream",
+      "source": "DietrichGebert/ponytail",
+      "source_url": "https://github.com/DietrichGebert/ponytail/tree/ebd8654c2c627f721eb8f9c0d1bd4090a29f9e10/.openclaw/skills/ponytail-gain",
+      "path": "skills/ponytail-gain/SKILL.md",
+      "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/ponytail-gain/SKILL.md",
+      "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/ponytail-gain",
+      "files": [
+        "SKILL.md"
+      ],
+      "updated": "2026-12-01"
+    },
+    {
+      "name": "ponytail-help",
+      "description": "Quick reference for ponytail's modes, skills, and commands. One-shot display.",
+      "category": "productivity",
+      "tags": [
+        "ponytail",
+        "quick",
+        "reference",
+        "modes",
+        "commands",
+        "one-shot",
+        "display"
+      ],
+      "tier": "auto",
+      "quality": 51,
+      "license": "MIT",
+      "risk": "unknown",
+      "origin": "upstream",
+      "source": "DietrichGebert/ponytail",
+      "source_url": "https://github.com/DietrichGebert/ponytail/tree/ebd8654c2c627f721eb8f9c0d1bd4090a29f9e10/.openclaw/skills/ponytail-help",
+      "path": "skills/ponytail-help/SKILL.md",
+      "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/ponytail-help/SKILL.md",
+      "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/ponytail-help",
+      "files": [
+        "SKILL.md"
+      ],
+      "updated": "2026-12-01"
+    },
+    {
+      "name": "ponytail-review",
+      "description": "Quality review of a diff: bugs, security, real load, missing tests, speed, and what to delete. Each finding says what goes wrong and how to fix it.",
+      "category": "code-quality",
+      "tags": [
+        "review",
+        "security",
+        "ponytail",
+        "quality",
+        "diff",
+        "bugs",
+        "real",
+        "load",
+        "missing",
+        "tests"
+      ],
+      "tier": "auto",
+      "quality": 45,
+      "license": "MIT",
+      "risk": "unknown",
+      "origin": "upstream",
+      "source": "DietrichGebert/ponytail",
+      "source_url": "https://github.com/DietrichGebert/ponytail/tree/ebd8654c2c627f721eb8f9c0d1bd4090a29f9e10/.openclaw/skills/ponytail-review",
+      "path": "skills/ponytail-review/SKILL.md",
+      "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/ponytail-review/SKILL.md",
+      "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/ponytail-review",
+      "files": [
+        "SKILL.md"
+      ],
+      "updated": "2026-12-01"
+    },
+    {
       "name": "popup-cro",
       "description": "When the user wants to create or optimize popups, modals, overlays, slide-ins, or banners for conversion purposes. Also use when the user mentions \"exit intent,\" \"popup conversions,\" \"modal optimization,\" \"lead capture popup,\" \"email popup,\" \"announcement banner,\" or \"overlay.\" For forms outside of popups, see form-cro. For general page conversion optimization, see page-cro.",
       "category": "marketing-seo",
@@ -97842,6 +98118,37 @@
       "updated": "2026-12-01"
     },
     {
+      "name": "slides",
+      "description": "Create strategic HTML presentations with Chart.js, design tokens, responsive layouts, copywriting formulas, and contextual slide strategies.",
+      "category": "frontend-web",
+      "tags": [
+        "html",
+        "responsive",
+        "copywriting",
+        "slides",
+        "create",
+        "strategic",
+        "presentations",
+        "chart.js",
+        "design",
+        "tokens"
+      ],
+      "tier": "auto",
+      "quality": 46,
+      "license": "MIT",
+      "risk": "unknown",
+      "origin": "upstream",
+      "source": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "source_url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/tree/8dcc92c1970fa40d204dcdcce42bda9862371501/.claude/skills/slides",
+      "path": "skills/slides/SKILL.md",
+      "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/slides/SKILL.md",
+      "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/slides",
+      "files": [
+        "SKILL.md"
+      ],
+      "updated": "2026-12-01"
+    },
+    {
       "name": "slideshow",
       "description": "Build live HyperFrames slide decks with fragments, branching hotspots and presenter notes.",
       "category": "writing-content",
@@ -107280,6 +107587,37 @@
       "updated": "2026-12-01"
     },
     {
+      "name": "ui-styling",
+      "description": "Create beautiful, accessible user interfaces with shadcn/ui components (built on Radix UI + Tailwind), Tailwind CSS utility-first styling, and canvas-based visual designs. Use when building user interfaces, implementing design systems, creating responsive layouts, adding accessible components (dialogs, dropdowns, forms, tables), customizing themes and colors, implementing dark mode, generating visual designs and posters, or establishing consistent styling patterns across applications.",
+      "category": "ux-ui-design",
+      "tags": [
+        "css",
+        "tailwind",
+        "responsive",
+        "ui",
+        "styling",
+        "create",
+        "beautiful",
+        "accessible",
+        "user",
+        "interfaces"
+      ],
+      "tier": "auto",
+      "quality": 70,
+      "license": "MIT",
+      "risk": "unknown",
+      "origin": "upstream",
+      "source": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "source_url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/tree/8dcc92c1970fa40d204dcdcce42bda9862371501/.claude/skills/ui-styling",
+      "path": "skills/ui-styling/SKILL.md",
+      "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/ui-styling/SKILL.md",
+      "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/ui-styling",
+      "files": [
+        "SKILL.md"
+      ],
+      "updated": "2026-12-01"
+    },
+    {
       "name": "ui-tokens",
       "description": "View, add, or modify design tokens in the StyleSeed design system",
       "category": "ux-ui-design",
@@ -107371,27 +107709,27 @@
     },
     {
       "name": "ui-ux-pro-max",
-      "description": "UI/UX design intelligence. 50 styles, 21 palettes, 50 font pairings, 20 charts, 9 stacks (React, Next.js, Vue, Svelte, SwiftUI, React Native, Flutter, Tailwind, shadcn/ui). Actions: plan, build, create, design, implement, review, fix, improve, optimize, enhance, refactor, check UI/UX code. Projects: website, landing page, dashboard, admin panel, e-commerce, SaaS, portfolio, blog, mobile app, .html, .tsx, .vue, .svelte. Elements: button, modal, navbar, sidebar, card, table, form, chart. Styles: glassmorphism, claymorphism, minimalism, brutalism, neumorphism, bento grid, dark mode, responsive, skeuomorphism, flat design. Topics: color palette, accessibility, animation, layout, typography, font pairing, spacing, hover, shadow, gradient. Integrations: shadcn/ui MCP for component search and examples.",
+      "description": "UI/UX design intelligence for web, mobile, and desktop. This skill should be used when designing, building, reviewing, or fixing interfaces, including pages, components, design systems, accessibility, interaction, responsive layout, typography, color, charts, and stack-specific UI implementation. Searchable local data: 80 searchable styles (51 active), 194 product palettes and reasoning profiles, 74 font pairings, 141 UX guidelines, 105 icons, 20 GSAP presets, 25 chart types, and 23 stacks.",
       "category": "ux-ui-design",
       "tags": [
-        "mcp",
-        "react",
-        "vue",
-        "svelte",
-        "next.js",
-        "tailwind",
-        "html",
-        "component",
+        "skill",
         "responsive",
-        "swiftui"
+        "mobile",
+        "typography",
+        "color",
+        "ux",
+        "ui",
+        "accessibility",
+        "pro",
+        "max"
       ],
-      "tier": "community",
-      "quality": 70,
+      "tier": "auto",
+      "quality": 60,
       "license": "MIT",
       "risk": "unknown",
       "origin": "upstream",
-      "source": "davila7/claude-code-templates",
-      "source_url": "https://github.com/davila7/claude-code-templates/tree/c7f288da88abab61042c9f583fb232f039dca877/cli-tool/components/skills/creative-design/ui-ux-pro-max",
+      "source": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "source_url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/tree/8dcc92c1970fa40d204dcdcce42bda9862371501/.claude/skills/ui-ux-pro-max",
       "path": "skills/ui-ux-pro-max/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/ui-ux-pro-max/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/ui-ux-pro-max",

@@ -391,7 +391,6 @@ def main() -> int:
             updated += 1
         else:
             added += 1
-        fetched += 1
     support_pool.shutdown(wait=True)
 
     # ---- remove skills that vanished upstream -------------------------

@@ -1,0 +1,16 @@
+{
+  "id": "ponytail-debt",
+  "origin": "upstream",
+  "source_id": "dietrichgebert-ponytail",
+  "source": "DietrichGebert/ponytail",
+  "source_path": ".openclaw/skills/ponytail-debt/SKILL.md",
+  "source_commit": "ebd8654c2c627f721eb8f9c0d1bd4090a29f9e10",
+  "source_url": "https://github.com/DietrichGebert/ponytail/tree/ebd8654c2c627f721eb8f9c0d1bd4090a29f9e10/.openclaw/skills/ponytail-debt",
+  "license": "MIT",
+  "attribution": "DietrichGebert",
+  "tier": "auto",
+  "upstream_name": "ponytail-debt",
+  "digest": "bd09aeca9174f89c8a8f771fdf05a3588dcee6a24951433fab2dd3becf1ad660",
+  "support_files": [],
+  "synced_at": "2026-12-01T09:35:44Z"
+}

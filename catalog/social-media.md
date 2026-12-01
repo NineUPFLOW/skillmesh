@@ -2,7 +2,7 @@
 
 > Posts, threads, scheduling, community management and platform playbooks.
 
-[Back to the catalog](../README.md) · 36 skills
+[Back to the catalog](../README.md) · 37 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -40,6 +40,7 @@
 | [`instagram-automation`](../skills/instagram-automation/SKILL.md) | Automate Instagram tasks via Rube MCP (Composio): create posts, carousels, manage media, get insights, and publishing limits. Always search tools first for current schemas. | bulk | 51 | MIT |
 | [`linkedin-automation`](../skills/linkedin-automation/SKILL.md) | Automate LinkedIn tasks via Rube MCP (Composio): create posts, manage profile, company info, comments, and image uploads. Always search tools first for current schemas. | bulk | 51 | MIT |
 | [`youtube-automation`](../skills/youtube-automation/SKILL.md) | Automate YouTube tasks via Rube MCP (Composio): upload videos, manage playlists, search content, get analytics, and handle comments. Always search tools first for current schemas. | bulk | 51 | MIT |
+| [`banner-design`](../skills/banner-design/SKILL.md) | Design banners for social media, ads, website heroes, creative assets, and print. Multiple art direction options with optional generated or supplied visuals. Actions: design, creat | auto | 49 | MIT |
 | [`tiktok-automation`](../skills/tiktok-automation/SKILL.md) | Automate TikTok tasks via Rube MCP (Composio): upload/publish videos, post photos, manage content, and view user profiles/stats. Always search tools first for current schemas. | bulk | 49 | MIT |
 | [`twitter-automation`](../skills/twitter-automation/SKILL.md) | Automate Twitter/X tasks via Rube MCP (Composio): posts, search, users, bookmarks, lists, media. Always search tools first for current schemas. | bulk | 49 | MIT |
 

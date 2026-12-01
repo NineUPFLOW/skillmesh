@@ -620,7 +620,7 @@
     },
     {
       "name": "skillmesh-frontend-web",
-      "description": "Frontend & Web Apps: 158 skills. React, Vue, Svelte, Next.js, CSS, accessibility and browser performance.",
+      "description": "Frontend & Web Apps: 159 skills. React, Vue, Svelte, Next.js, CSS, accessibility and browser performance.",
       "source": "./",
       "strict": false,
       "skills": [
@@ -750,6 +750,7 @@
         "./skills/senior-frontend",
         "./skills/senior-fullstack",
         "./skills/show-me",
+        "./skills/slides",
         "./skills/specstream-browser-sessions",
         "./skills/stageshow",
         "./skills/stitch-design-taste",
@@ -1072,7 +1073,7 @@
     },
     {
       "name": "skillmesh-code-quality",
-      "description": "Code Quality & Review: 115 skills. Code review, refactoring, linting, static analysis and maintainability.",
+      "description": "Code Quality & Review: 116 skills. Code review, refactoring, linting, static analysis and maintainability.",
       "source": "./",
       "strict": false,
       "skills": [
@@ -1163,6 +1164,7 @@
         "./skills/permission-manager",
         "./skills/poka-yoke",
         "./skills/ponder",
+        "./skills/ponytail-review",
         "./skills/professional-proofreader",
         "./skills/python-code-style",
         "./skills/quality-manager-qms-iso13485",
@@ -1864,7 +1866,7 @@
     },
     {
       "name": "skillmesh-security",
-      "description": "Security: 263 skills. AppSec, threat modeling, pentesting, secrets, supply chain and compliance hardening.",
+      "description": "Security: 264 skills. AppSec, threat modeling, pentesting, secrets, supply chain and compliance hardening.",
       "source": "./",
       "strict": false,
       "skills": [
@@ -2052,6 +2054,7 @@
         "./skills/performance",
         "./skills/performance-audit-static",
         "./skills/policy-as-code",
+        "./skills/ponytail-audit",
         "./skills/production-audit",
         "./skills/production-code-audit",
         "./skills/project-skill-audit",
@@ -2533,7 +2536,7 @@
     },
     {
       "name": "skillmesh-social-media",
-      "description": "Social Media: 36 skills. Posts, threads, scheduling, community management and platform playbooks.",
+      "description": "Social Media: 37 skills. Posts, threads, scheduling, community management and platform playbooks.",
       "source": "./",
       "strict": false,
       "skills": [
@@ -2542,6 +2545,7 @@
         "./skills/apify-audience-analysis",
         "./skills/apify-competitor-intelligence",
         "./skills/apify-influencer-discovery",
+        "./skills/banner-design",
         "./skills/blockrun",
         "./skills/curviate",
         "./skills/curviate-jobs",
@@ -2631,7 +2635,7 @@
     },
     {
       "name": "skillmesh-research-analysis",
-      "description": "Research & Analysis: 159 skills. Literature review, competitive analysis, data analysis and evidence gathering.",
+      "description": "Research & Analysis: 161 skills. Literature review, competitive analysis, data analysis and evidence gathering.",
       "source": "./",
       "strict": false,
       "skills": [
@@ -2739,6 +2743,8 @@
         "./skills/pi-web-search",
         "./skills/planning",
         "./skills/planning-with-files",
+        "./skills/ponytail-debt",
+        "./skills/ponytail-gain",
         "./skills/product-strategist",
         "./skills/pydeseq2",
         "./skills/pyopenms",
@@ -3112,7 +3118,7 @@
     },
     {
       "name": "skillmesh-productivity",
-      "description": "Productivity: 355 skills. Note-taking, task management, personal knowledge and focus systems.",
+      "description": "Productivity: 357 skills. Note-taking, task management, personal knowledge and focus systems.",
       "source": "./",
       "strict": false,
       "skills": [
@@ -3354,6 +3360,8 @@
         "./skills/pitch-psychologist",
         "./skills/plan-ledger-tasks-yylo",
         "./skills/plc-program-design",
+        "./skills/ponytail",
+        "./skills/ponytail-help",
         "./skills/posix-shell-pro",
         "./skills/post-training-grpo-rl-training",
         "./skills/post-training-torchforge",
@@ -3713,7 +3721,7 @@
     },
     {
       "name": "skillmesh-branding-design",
-      "description": "Branding & Design: 52 skills. Brand identity, visual systems, typography, illustration and design ops.",
+      "description": "Branding & Design: 54 skills. Brand identity, visual systems, typography, illustration and design ops.",
       "source": "./",
       "strict": false,
       "skills": [
@@ -3727,6 +3735,7 @@
         "./skills/better-typography",
         "./skills/better-ui",
         "./skills/better-writing",
+        "./skills/brand",
         "./skills/brand-guidelines",
         "./skills/brand-guidelines-anthropic",
         "./skills/brand-guidelines-community",
@@ -3737,6 +3746,7 @@
         "./skills/build-design",
         "./skills/check-identity-pack",
         "./skills/codebase-aware-ui-prompts",
+        "./skills/design",
         "./skills/design-how-build-design-system",
         "./skills/design-how-component-docs",
         "./skills/design-how-design-system-boss",
@@ -3773,7 +3783,7 @@
     },
     {
       "name": "skillmesh-ux-ui-design",
-      "description": "UX & UI Design: 64 skills. User research, wireframes, interaction design, usability and design critique.",
+      "description": "UX & UI Design: 65 skills. User research, wireframes, interaction design, usability and design critique.",
       "source": "./",
       "strict": false,
       "skills": [
@@ -3825,6 +3835,7 @@
         "./skills/ui-setup",
         "./skills/ui-skills",
         "./skills/ui-skills-root",
+        "./skills/ui-styling",
         "./skills/ui-tokens",
         "./skills/ui-update",
         "./skills/ui-ux-designer",

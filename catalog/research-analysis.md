@@ -2,7 +2,7 @@
 
 > Literature review, competitive analysis, data analysis and evidence gathering.
 
-[Back to the catalog](../README.md) · 159 skills
+[Back to the catalog](../README.md) · 161 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -162,9 +162,11 @@
 | [`error-diagnostics-error-analysis`](../skills/error-diagnostics-error-analysis/SKILL.md) | You are an expert error analysis specialist with deep expertise in debugging distributed systems, analyzing production incidents, and implementing comprehensive observability solut | bulk | 47 | MIT |
 | [`xvary-stock-research`](../skills/xvary-stock-research/SKILL.md) | Thesis-driven equity analysis from public SEC EDGAR and market data; /analyze, /score, /compare workflows with bundled Python tools (Claude Code, Cursor, Codex). | bulk | 47 | MIT |
 | [`leiloeiro-edital`](../skills/leiloeiro-edital/SKILL.md) | Analise e auditoria de editais de leilao judicial e extrajudicial. Riscos ocultos, clausulas perigosas, debitos, ocupante e classificacao da oportunidade. | bulk | 46 | MIT |
+| [`ponytail-gain`](../skills/ponytail-gain/SKILL.md) | Show ponytail measured impact as a scoreboard: less code, less cost, more speed, from the agentic benchmark averages. One-shot display. | auto | 46 | MIT |
 | [`leiloeiro-mercado`](../skills/leiloeiro-mercado/SKILL.md) | Analise de mercado imobiliario para leiloes. Liquidez, desagio tipico, ROI, estrategias de saida (flip/reforma/renda), Selic 2025 e benchmark CDI/FII. | bulk | 45 | MIT |
 | [`deepapi`](../skills/deepapi/SKILL.md) | Use DeepAPI for supported scraping, research, and email workflows with explicit credentials and approval. | bulk | 44 | MIT |
 | [`hugging-face-paper-publisher`](../skills/hugging-face-paper-publisher/SKILL.md) | Publish and manage research papers on Hugging Face Hub. Supports creating paper pages, linking papers to models/datasets, claiming authorship, and generating professional markdown- | bulk | 44 | Apache-2.0 |
+| [`ponytail-debt`](../skills/ponytail-debt/SKILL.md) | Harvest every shortcut: comment into one debt ledger, so deferrals get tracked instead of forgotten. One-shot report. | auto | 44 | MIT |
 
 ```bash
 curl -sL https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/<name>/SKILL.md
