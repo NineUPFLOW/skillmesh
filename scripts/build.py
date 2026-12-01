@@ -6,6 +6,7 @@ import argparse
 import datetime as dt
 import json
 import re
+import shutil
 import sys
 from pathlib import Path
 
@@ -474,6 +475,7 @@ def main() -> int:
     )
     outputs[SITE_DIR / "robots.txt"] = f"User-agent: *\nAllow: /\nSitemap: {PAGES}/sitemap.xml\n"
     outputs[SITE_DIR / "logo.svg"] = (ROOT / "assets" / "logo.svg").read_text(encoding="utf-8")
+    shutil.copyfile(ROOT / "assets" / "social.png", SITE_DIR / "social.png")
 
     by_cat: dict[str, list[dict]] = {}
     for s in skills:

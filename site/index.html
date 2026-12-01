@@ -9,7 +9,10 @@
 <meta property="og:title" content="skillmesh — agent skills index">
 <meta property="og:description" content="A self-updating index of SKILL.md skills for AI agents.">
 <meta property="og:type" content="website">
-<meta property="og:image" content="logo.svg">
+<meta property="og:image" content="social.png">
+<meta property="og:site_name" content="skillmesh">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="social.png">
 <link rel="icon" href="logo.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -119,8 +122,9 @@ a{color:inherit}
 .rail-tools label{font-family:var(--mono); font-size:.6rem; letter-spacing:.12em; text-transform:uppercase; color:var(--ink-3)}
 select{width:100%; background:var(--panel-2); color:var(--ink); border:1px solid var(--line-2); border-radius:2px;
   font-family:var(--mono); font-size:.74rem; padding:.35rem .4rem; cursor:pointer}
-.rail-mobile{display:none}
-.rail-mobile .row{display:flex; gap:.5rem; overflow-x:auto; padding-bottom:.4rem; scrollbar-width:thin}
+.rail-mobile .row{display:flex; gap:.5rem; overflow-x:auto; padding-bottom:.2rem; scrollbar-width:none;
+  -ms-overflow-style:none; scroll-snap-type:x proximity}
+.rail-mobile .row::-webkit-scrollbar{display:none}
 .chip{flex:0 0 auto; font-family:var(--mono); font-size:.68rem; letter-spacing:.04em; border:1px solid var(--line-2);
   background:var(--panel); color:var(--ink-2); padding:.32rem .5rem; border-radius:2px; cursor:pointer; white-space:nowrap}
 .chip[aria-pressed="true"]{background:var(--accent-fill); border-color:var(--accent-fill); color:var(--accent-ink); font-weight:600}
