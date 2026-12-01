@@ -456,11 +456,13 @@ def main() -> int:
         if unchanged_skill:
             unchanged += 1
             continue
+        same_text = (dest / "SKILL.md").exists() and (dest / "SKILL.md").read_text(encoding="utf-8") == skill["text"]
         if args.dry_run:
             log(f"would write {slug}")
             continue
         dest.mkdir(parents=True, exist_ok=True)
-        write_text(dest / "SKILL.md", skill["text"])
+        if not same_text:
+            write_text(dest / "SKILL.md", skill["text"])
         support_written = download_support(support_pool, skill, dest)
         write_json(dest / "SOURCE.json", {
             "id": slug,

@@ -20,10 +20,10 @@
     <rect x="300" y="-4" width="420" height="30" rx="2" fill="#101210" stroke="#2f352b"/>
     <text x="312" y="15" font-family="ui-monospace, Menlo, monospace" font-size="12" fill="#6f766a">&gt; search skills</text>
     <g fill="none" stroke="#2f352b">
-      <rect x="740" y="-4" width="44" height="30" rx="2"/><rect x="792" y="-4" width="44" height="30" rx="2"/><rect x="844" y="-4" width="86" height="30" rx="2"/>
+      <rect x="740" y="-4" width="44" height="30" rx="2"/><rect x="792" y="-4" width="86" height="30" rx="2"/>
     </g>
     <text x="756" y="15" font-family="ui-monospace, Menlo, monospace" font-size="11" fill="#a4ab98">EN</text>
-    <text x="864" y="15" font-family="ui-monospace, Menlo, monospace" font-size="11" fill="#a4ab98">GitHub</text>
+    <text x="816" y="15" font-family="ui-monospace, Menlo, monospace" font-size="11" fill="#a4ab98">GitHub</text>
     <rect x="0" y="52" width="1120" height="1" fill="#22261f"/>
   </g>
 
@@ -52,7 +52,7 @@
   </g>
 
   <g transform="translate(40 506)">
-    <rect x="0" y="0" width="236" height="258" rx="2" fill="#101210" stroke="#22261f"/>
+    <rect x="0" y="0" width="236" height="266" rx="2" fill="#101210" stroke="#22261f"/>
     <text x="14" y="22" font-family="ui-monospace, Menlo, monospace" font-size="9" fill="#6f766a" letter-spacing="1.8">CATEGORIES</text>
     <rect x="8" y="32" width="220" height="24" fill="#151814"/>
     <rect x="8" y="32" width="2" height="24" fill="#c6f24e"/>
