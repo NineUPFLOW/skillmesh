@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/piloterr-mcp/SKILL.md
-  source_commit: dcf0f610a4f4dbba623a580df45b4373b7d14e71
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/piloterr-mcp"
+  source_commit: ce9700f6985d971ae9e0c96c56ddb89f13cb9945
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/ce9700f6985d971ae9e0c96c56ddb89f13cb9945/skills/piloterr-mcp"
   upstream_name: piloterr-mcp
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-01T11:21:40Z"
+  synced_at: "2026-12-01T11:31:19Z"
   upstream_category: mcp
   upstream_tags: mcp, web-scraping, structured-data, ecommerce, real-estate, jobs
 ---

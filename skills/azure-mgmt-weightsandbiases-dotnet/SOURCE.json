@@ -4,13 +4,13 @@
   "source_id": "agentic-awesome-skills",
   "source": "sickn33/agentic-awesome-skills",
   "source_path": "skills/azure-mgmt-weightsandbiases-dotnet/SKILL.md",
-  "source_commit": "dcf0f610a4f4dbba623a580df45b4373b7d14e71",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/azure-mgmt-weightsandbiases-dotnet",
+  "source_commit": "ce9700f6985d971ae9e0c96c56ddb89f13cb9945",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/ce9700f6985d971ae9e0c96c56ddb89f13cb9945/skills/azure-mgmt-weightsandbiases-dotnet",
   "license": "MIT",
   "attribution": "sickn33 / AAS contributors",
   "tier": "bulk",
   "upstream_name": "azure-mgmt-weightsandbiases-dotnet",
-  "digest": "4cc50dc11d1ff1b402bd87daf6b78f734e34949a7e8220a63b1a22c1ba2aa44a",
+  "digest": "2f88f9afe28cf7d9cbda226edf9f67a49cf656eaedc2d30f0f5ec8c604eb9b5f",
   "support_files": [],
-  "synced_at": "2026-12-01T11:21:44Z"
+  "synced_at": "2026-12-01T11:31:22Z"
 }

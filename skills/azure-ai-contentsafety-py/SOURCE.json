@@ -4,13 +4,13 @@
   "source_id": "agentic-awesome-skills",
   "source": "sickn33/agentic-awesome-skills",
   "source_path": "skills/azure-ai-contentsafety-py/SKILL.md",
-  "source_commit": "dcf0f610a4f4dbba623a580df45b4373b7d14e71",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/azure-ai-contentsafety-py",
+  "source_commit": "ce9700f6985d971ae9e0c96c56ddb89f13cb9945",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/ce9700f6985d971ae9e0c96c56ddb89f13cb9945/skills/azure-ai-contentsafety-py",
   "license": "MIT",
   "attribution": "sickn33 / AAS contributors",
   "tier": "bulk",
   "upstream_name": "azure-ai-contentsafety-py",
-  "digest": "a7bab8d574ea0ab5ae0c182d1092ef66b25ac9f2b4a0bc7ce2ad971334adbd1d",
+  "digest": "722d1c8e705d65ab951b47b0cd31e8c00306636723a116a44055ba5cbaf83013",
   "support_files": [],
-  "synced_at": "2026-12-01T11:21:44Z"
+  "synced_at": "2026-12-01T11:31:22Z"
 }

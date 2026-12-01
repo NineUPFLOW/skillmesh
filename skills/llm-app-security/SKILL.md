@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/llm-app-security/SKILL.md
-  source_commit: dcf0f610a4f4dbba623a580df45b4373b7d14e71
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/llm-app-security"
+  source_commit: ce9700f6985d971ae9e0c96c56ddb89f13cb9945
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/ce9700f6985d971ae9e0c96c56ddb89f13cb9945/skills/llm-app-security"
   upstream_name: llm-app-security
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-01T11:21:40Z"
+  synced_at: "2026-12-01T11:31:19Z"
   upstream_category: security
 ---
 
@@ -373,13 +373,13 @@ async def safe_output(raw_response: str) -> dict:
 
 ## Contents
 
-- [Secure RAG Pipeline](references/details.md)
-- [Tenant Isolation](references/details.md)
-- [Rate Limiting](references/details.md)
-- [Monitoring and Alerting](references/details.md)
-- [Compliance](references/details.md)
-- [Baseline Security Checklist](references/details.md)
-- [Related Skills](references/details.md)
+- [Secure RAG Pipeline](https://github.com/sickn33/agentic-awesome-skills/blob/ce9700f6985d971ae9e0c96c56ddb89f13cb9945/skills/llm-app-security/references/details.md)
+- [Tenant Isolation](https://github.com/sickn33/agentic-awesome-skills/blob/ce9700f6985d971ae9e0c96c56ddb89f13cb9945/skills/llm-app-security/references/details.md)
+- [Rate Limiting](https://github.com/sickn33/agentic-awesome-skills/blob/ce9700f6985d971ae9e0c96c56ddb89f13cb9945/skills/llm-app-security/references/details.md)
+- [Monitoring and Alerting](https://github.com/sickn33/agentic-awesome-skills/blob/ce9700f6985d971ae9e0c96c56ddb89f13cb9945/skills/llm-app-security/references/details.md)
+- [Compliance](https://github.com/sickn33/agentic-awesome-skills/blob/ce9700f6985d971ae9e0c96c56ddb89f13cb9945/skills/llm-app-security/references/details.md)
+- [Baseline Security Checklist](https://github.com/sickn33/agentic-awesome-skills/blob/ce9700f6985d971ae9e0c96c56ddb89f13cb9945/skills/llm-app-security/references/details.md)
+- [Related Skills](https://github.com/sickn33/agentic-awesome-skills/blob/ce9700f6985d971ae9e0c96c56ddb89f13cb9945/skills/llm-app-security/references/details.md)
 
 ## When to Use
 

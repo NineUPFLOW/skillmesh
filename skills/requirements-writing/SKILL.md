@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/requirements-writing/SKILL.md
-  source_commit: dcf0f610a4f4dbba623a580df45b4373b7d14e71
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/requirements-writing"
+  source_commit: ce9700f6985d971ae9e0c96c56ddb89f13cb9945
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/ce9700f6985d971ae9e0c96c56ddb89f13cb9945/skills/requirements-writing"
   upstream_name: requirements-writing
   upstream_license: CC-BY-4.0
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-01T11:21:40Z"
+  synced_at: "2026-12-01T11:31:19Z"
   upstream_tags: requirements, ears, specification, quality, verification
 ---
 
@@ -59,12 +59,12 @@ Supporting files: `glossary.md`, `patterns.md`, `cheatsheet.md` (the EARS patter
 
 | # | Section | Key content |
 |---|---------|-------------|
-| [ch01](chapters/ch01-quality-characteristics.md) | What makes a good requirement | the nine quality characteristics; the necessary+verifiable gate |
-| [ch02](chapters/ch02-ears-overview.md) | EARS overview | constrained natural language; why a small ruleset works |
-| [ch03](chapters/ch03-ears-patterns.md) | The EARS patterns | Ubiquitous / When / While / Where / If-Then / Complex + examples |
-| [ch04](chapters/ch04-applying-ears.md) | Applying EARS | pattern selection; convert-in-place; before/after examples |
-| [ch05](chapters/ch05-defects-and-anti-patterns.md) | Defects & anti-patterns | ambiguity, compounding, embedded design, weak words, unverifiability |
-| [ch06](chapters/ch06-verifiability-and-traceability.md) | Verifiability & traceability | T/A/I/D methods; measurable responses; bidirectional trace |
+| [ch01](https://github.com/sickn33/agentic-awesome-skills/blob/ce9700f6985d971ae9e0c96c56ddb89f13cb9945/skills/requirements-writing/chapters/ch01-quality-characteristics.md) | What makes a good requirement | the nine quality characteristics; the necessary+verifiable gate |
+| [ch02](https://github.com/sickn33/agentic-awesome-skills/blob/ce9700f6985d971ae9e0c96c56ddb89f13cb9945/skills/requirements-writing/chapters/ch02-ears-overview.md) | EARS overview | constrained natural language; why a small ruleset works |
+| [ch03](https://github.com/sickn33/agentic-awesome-skills/blob/ce9700f6985d971ae9e0c96c56ddb89f13cb9945/skills/requirements-writing/chapters/ch03-ears-patterns.md) | The EARS patterns | Ubiquitous / When / While / Where / If-Then / Complex + examples |
+| [ch04](https://github.com/sickn33/agentic-awesome-skills/blob/ce9700f6985d971ae9e0c96c56ddb89f13cb9945/skills/requirements-writing/chapters/ch04-applying-ears.md) | Applying EARS | pattern selection; convert-in-place; before/after examples |
+| [ch05](https://github.com/sickn33/agentic-awesome-skills/blob/ce9700f6985d971ae9e0c96c56ddb89f13cb9945/skills/requirements-writing/chapters/ch05-defects-and-anti-patterns.md) | Defects & anti-patterns | ambiguity, compounding, embedded design, weak words, unverifiability |
+| [ch06](https://github.com/sickn33/agentic-awesome-skills/blob/ce9700f6985d971ae9e0c96c56ddb89f13cb9945/skills/requirements-writing/chapters/ch06-verifiability-and-traceability.md) | Verifiability & traceability | T/A/I/D methods; measurable responses; bidirectional trace |
 
 ## Topic Index
 

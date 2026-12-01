@@ -8,13 +8,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/analytics/SKILL.md
-  source_commit: dcf0f610a4f4dbba623a580df45b4373b7d14e71
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/analytics"
+  source_commit: ce9700f6985d971ae9e0c96c56ddb89f13cb9945
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/ce9700f6985d971ae9e0c96c56ddb89f13cb9945/skills/analytics"
   upstream_name: analytics
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-01T11:21:40Z"
+  synced_at: "2026-12-01T11:31:19Z"
 ---
 
 # Analytics Tracking
@@ -80,7 +80,7 @@ Event Name | Category | Properties | Trigger | Notes
 | System Events | Signup completed, purchase, subscription changed |
 | Custom Conversions | Goal completions, funnel stages |
 
-**For comprehensive event lists**: See [references/event-library.md](references/event-library.md)
+**For comprehensive event lists**: See [references/event-library.md](https://github.com/sickn33/agentic-awesome-skills/blob/ce9700f6985d971ae9e0c96c56ddb89f13cb9945/skills/analytics/references/event-library.md)
 
 ---
 
@@ -125,7 +125,7 @@ checkout_payment_completed
 | purchase_completed | plan, value |
 | subscription_cancelled | reason |
 
-**For full event library by business type**: See [references/event-library.md](references/event-library.md)
+**For full event library by business type**: See [references/event-library.md](https://github.com/sickn33/agentic-awesome-skills/blob/ce9700f6985d971ae9e0c96c56ddb89f13cb9945/skills/analytics/references/event-library.md)
 
 ---
 
@@ -169,7 +169,7 @@ gtag('event', 'signup_completed', {
 });
 ```
 
-**For detailed GA4 implementation**: See [references/ga4-implementation.md](references/ga4-implementation.md)
+**For detailed GA4 implementation**: See [references/ga4-implementation.md](https://github.com/sickn33/agentic-awesome-skills/blob/ce9700f6985d971ae9e0c96c56ddb89f13cb9945/skills/analytics/references/ga4-implementation.md)
 
 ---
 
@@ -193,7 +193,7 @@ dataLayer.push({
 });
 ```
 
-**For detailed GTM implementation**: See [references/gtm-implementation.md](references/gtm-implementation.md)
+**For detailed GTM implementation**: See [references/gtm-implementation.md](https://github.com/sickn33/agentic-awesome-skills/blob/ce9700f6985d971ae9e0c96c56ddb89f13cb9945/skills/analytics/references/gtm-implementation.md)
 
 ---
 

@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/windows-hardening/SKILL.md
-  source_commit: dcf0f610a4f4dbba623a580df45b4373b7d14e71
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/windows-hardening"
+  source_commit: ce9700f6985d971ae9e0c96c56ddb89f13cb9945
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/ce9700f6985d971ae9e0c96c56ddb89f13cb9945/skills/windows-hardening"
   upstream_name: windows-hardening
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-01T11:21:40Z"
+  synced_at: "2026-12-01T11:31:20Z"
   upstream_category: security
 ---
 
@@ -428,13 +428,13 @@ Update-MpSignature
 
 ## Contents
 
-- [BitLocker Drive Encryption](references/details.md)
-- [Credential Guard](references/details.md)
-- [AppLocker Configuration](references/details.md)
-- [Security Audit Script](references/details.md)
-- [Troubleshooting](references/details.md)
-- [Best Practices](references/details.md)
-- [Related Skills](references/details.md)
+- [BitLocker Drive Encryption](https://github.com/sickn33/agentic-awesome-skills/blob/ce9700f6985d971ae9e0c96c56ddb89f13cb9945/skills/windows-hardening/references/details.md)
+- [Credential Guard](https://github.com/sickn33/agentic-awesome-skills/blob/ce9700f6985d971ae9e0c96c56ddb89f13cb9945/skills/windows-hardening/references/details.md)
+- [AppLocker Configuration](https://github.com/sickn33/agentic-awesome-skills/blob/ce9700f6985d971ae9e0c96c56ddb89f13cb9945/skills/windows-hardening/references/details.md)
+- [Security Audit Script](https://github.com/sickn33/agentic-awesome-skills/blob/ce9700f6985d971ae9e0c96c56ddb89f13cb9945/skills/windows-hardening/references/details.md)
+- [Troubleshooting](https://github.com/sickn33/agentic-awesome-skills/blob/ce9700f6985d971ae9e0c96c56ddb89f13cb9945/skills/windows-hardening/references/details.md)
+- [Best Practices](https://github.com/sickn33/agentic-awesome-skills/blob/ce9700f6985d971ae9e0c96c56ddb89f13cb9945/skills/windows-hardening/references/details.md)
+- [Related Skills](https://github.com/sickn33/agentic-awesome-skills/blob/ce9700f6985d971ae9e0c96c56ddb89f13cb9945/skills/windows-hardening/references/details.md)
 
 ## When to Use This Skill
 

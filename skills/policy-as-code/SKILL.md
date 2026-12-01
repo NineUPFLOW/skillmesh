@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/policy-as-code/SKILL.md
-  source_commit: dcf0f610a4f4dbba623a580df45b4373b7d14e71
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/policy-as-code"
+  source_commit: ce9700f6985d971ae9e0c96c56ddb89f13cb9945
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/ce9700f6985d971ae9e0c96c56ddb89f13cb9945/skills/policy-as-code"
   upstream_name: policy-as-code
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-01T11:21:40Z"
+  synced_at: "2026-12-01T11:31:19Z"
   upstream_category: security
 ---
 
@@ -386,10 +386,10 @@ checkov -d ./terraform \
 
 ## Contents
 
-- [CI/CD Pipeline Integration](references/details.md)
-- [Policy Exception Management](references/details.md)
-- [Policy Testing](references/details.md)
-- [Best Practices](references/details.md)
+- [CI/CD Pipeline Integration](https://github.com/sickn33/agentic-awesome-skills/blob/ce9700f6985d971ae9e0c96c56ddb89f13cb9945/skills/policy-as-code/references/details.md)
+- [Policy Exception Management](https://github.com/sickn33/agentic-awesome-skills/blob/ce9700f6985d971ae9e0c96c56ddb89f13cb9945/skills/policy-as-code/references/details.md)
+- [Policy Testing](https://github.com/sickn33/agentic-awesome-skills/blob/ce9700f6985d971ae9e0c96c56ddb89f13cb9945/skills/policy-as-code/references/details.md)
+- [Best Practices](https://github.com/sickn33/agentic-awesome-skills/blob/ce9700f6985d971ae9e0c96c56ddb89f13cb9945/skills/policy-as-code/references/details.md)
 
 ## When to Use
 

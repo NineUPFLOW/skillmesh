@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/gdpr-compliance/SKILL.md
-  source_commit: dcf0f610a4f4dbba623a580df45b4373b7d14e71
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/gdpr-compliance"
+  source_commit: ce9700f6985d971ae9e0c96c56ddb89f13cb9945
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/ce9700f6985d971ae9e0c96c56ddb89f13cb9945/skills/gdpr-compliance"
   upstream_name: gdpr-compliance
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-01T11:21:40Z"
+  synced_at: "2026-12-01T11:31:19Z"
   upstream_category: security
 ---
 
@@ -430,9 +430,9 @@ dpa_requirements:
 
 ## Contents
 
-- [Data Protection Impact Assessment (DPIA) Template](references/details.md)
-- [GDPR Compliance Checklist](references/details.md)
-- [Best Practices](references/details.md)
+- [Data Protection Impact Assessment (DPIA) Template](https://github.com/sickn33/agentic-awesome-skills/blob/ce9700f6985d971ae9e0c96c56ddb89f13cb9945/skills/gdpr-compliance/references/details.md)
+- [GDPR Compliance Checklist](https://github.com/sickn33/agentic-awesome-skills/blob/ce9700f6985d971ae9e0c96c56ddb89f13cb9945/skills/gdpr-compliance/references/details.md)
+- [Best Practices](https://github.com/sickn33/agentic-awesome-skills/blob/ce9700f6985d971ae9e0c96c56ddb89f13cb9945/skills/gdpr-compliance/references/details.md)
 
 ## When to Use
 

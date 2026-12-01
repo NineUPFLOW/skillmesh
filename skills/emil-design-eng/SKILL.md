@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/emil-design-eng/SKILL.md
-  source_commit: dcf0f610a4f4dbba623a580df45b4373b7d14e71
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/emil-design-eng"
+  source_commit: ce9700f6985d971ae9e0c96c56ddb89f13cb9945
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/ce9700f6985d971ae9e0c96c56ddb89f13cb9945/skills/emil-design-eng"
   upstream_name: emil-design-eng
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-01T11:21:40Z"
+  synced_at: "2026-12-01T11:31:19Z"
   upstream_category: frontend
 ---
 
@@ -23,7 +23,7 @@ metadata:
 
 ## Detailed guide
 
-Read [the complete design engineering guide](references/detailed-guide.md) before applying this skill. It contains the pinned upstream procedure and AAS safety boundaries. Read it fully for end-to-end work, or load the relevant sections for a focused request.
+Read [the complete design engineering guide](https://github.com/sickn33/agentic-awesome-skills/blob/ce9700f6985d971ae9e0c96c56ddb89f13cb9945/skills/emil-design-eng/references/detailed-guide.md) before applying this skill. It contains the pinned upstream procedure and AAS safety boundaries. Read it fully for end-to-end work, or load the relevant sections for a focused request.
 
 ## When to Use
 

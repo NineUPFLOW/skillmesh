@@ -10,13 +10,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/client-secret-exposure-audit/SKILL.md
-  source_commit: dcf0f610a4f4dbba623a580df45b4373b7d14e71
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/client-secret-exposure-audit"
+  source_commit: ce9700f6985d971ae9e0c96c56ddb89f13cb9945
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/ce9700f6985d971ae9e0c96c56ddb89f13cb9945/skills/client-secret-exposure-audit"
   upstream_name: client-secret-exposure-audit
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-01T11:21:40Z"
+  synced_at: "2026-12-01T11:31:19Z"
   upstream_category: security
   upstream_tags: security, secrets, owasp, reconnaissance, web, headers
 ---
@@ -133,7 +133,7 @@ key the same way — report the pattern.
 ### Step 6: Report
 
 Write findings as Markdown using the format in
-[references/example-report.md](references/example-report.md): one row/section per finding with
+[references/example-report.md](https://github.com/sickn33/agentic-awesome-skills/blob/ce9700f6985d971ae9e0c96c56ddb89f13cb9945/skills/client-secret-exposure-audit/references/example-report.md): one row/section per finding with
 `Severity · Category (OWASP/CWE) · Location · Evidence (redacted) · Impact ·
 Remediation`. Redact real secret material to a prefix + length. End with
 prioritized remediation and a note on which secrets must be **rotated**, not just
@@ -179,7 +179,7 @@ done
 #    Stripe/Khalti secret keys + webhook secret. Distinct sizes are candidates only; verify content locally.
 ```
 
-A full worked report for this target is in [references/example-report.md](references/example-report.md).
+A full worked report for this target is in [references/example-report.md](https://github.com/sickn33/agentic-awesome-skills/blob/ce9700f6985d971ae9e0c96c56ddb89f13cb9945/skills/client-secret-exposure-audit/references/example-report.md).
 
 ## Best Practices
 

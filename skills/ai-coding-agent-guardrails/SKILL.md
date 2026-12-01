@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/ai-coding-agent-guardrails/SKILL.md
-  source_commit: dcf0f610a4f4dbba623a580df45b4373b7d14e71
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/ai-coding-agent-guardrails"
+  source_commit: ce9700f6985d971ae9e0c96c56ddb89f13cb9945
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/ce9700f6985d971ae9e0c96c56ddb89f13cb9945/skills/ai-coding-agent-guardrails"
   upstream_name: ai-coding-agent-guardrails
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-01T11:21:40Z"
+  synced_at: "2026-12-01T11:31:19Z"
   upstream_category: security
 ---
 
@@ -379,18 +379,18 @@ Untested illustrative syscall policy: architecture/runtime requirements differ a
 
 ## Contents
 
-- [Code Review Gates](references/details.md)
-- [Repository Configuration](references/details.md)
-- [Security Rules](references/details.md)
-- [File Restrictions](references/details.md)
-- [Code Quality](references/details.md)
-- [Git Behavior](references/details.md)
-- [Rules](references/details.md)
-- [Network Controls](references/details.md)
-- [Audit Trail](references/details.md)
-- [Team Policies](references/details.md)
-- [Testing Agent Output](references/details.md)
-- [Quick Reference](references/details.md)
+- [Code Review Gates](https://github.com/sickn33/agentic-awesome-skills/blob/ce9700f6985d971ae9e0c96c56ddb89f13cb9945/skills/ai-coding-agent-guardrails/references/details.md)
+- [Repository Configuration](https://github.com/sickn33/agentic-awesome-skills/blob/ce9700f6985d971ae9e0c96c56ddb89f13cb9945/skills/ai-coding-agent-guardrails/references/details.md)
+- [Security Rules](https://github.com/sickn33/agentic-awesome-skills/blob/ce9700f6985d971ae9e0c96c56ddb89f13cb9945/skills/ai-coding-agent-guardrails/references/details.md)
+- [File Restrictions](https://github.com/sickn33/agentic-awesome-skills/blob/ce9700f6985d971ae9e0c96c56ddb89f13cb9945/skills/ai-coding-agent-guardrails/references/details.md)
+- [Code Quality](https://github.com/sickn33/agentic-awesome-skills/blob/ce9700f6985d971ae9e0c96c56ddb89f13cb9945/skills/ai-coding-agent-guardrails/references/details.md)
+- [Git Behavior](https://github.com/sickn33/agentic-awesome-skills/blob/ce9700f6985d971ae9e0c96c56ddb89f13cb9945/skills/ai-coding-agent-guardrails/references/details.md)
+- [Rules](https://github.com/sickn33/agentic-awesome-skills/blob/ce9700f6985d971ae9e0c96c56ddb89f13cb9945/skills/ai-coding-agent-guardrails/references/details.md)
+- [Network Controls](https://github.com/sickn33/agentic-awesome-skills/blob/ce9700f6985d971ae9e0c96c56ddb89f13cb9945/skills/ai-coding-agent-guardrails/references/details.md)
+- [Audit Trail](https://github.com/sickn33/agentic-awesome-skills/blob/ce9700f6985d971ae9e0c96c56ddb89f13cb9945/skills/ai-coding-agent-guardrails/references/details.md)
+- [Team Policies](https://github.com/sickn33/agentic-awesome-skills/blob/ce9700f6985d971ae9e0c96c56ddb89f13cb9945/skills/ai-coding-agent-guardrails/references/details.md)
+- [Testing Agent Output](https://github.com/sickn33/agentic-awesome-skills/blob/ce9700f6985d971ae9e0c96c56ddb89f13cb9945/skills/ai-coding-agent-guardrails/references/details.md)
+- [Quick Reference](https://github.com/sickn33/agentic-awesome-skills/blob/ce9700f6985d971ae9e0c96c56ddb89f13cb9945/skills/ai-coding-agent-guardrails/references/details.md)
 
 ## When to Use
 

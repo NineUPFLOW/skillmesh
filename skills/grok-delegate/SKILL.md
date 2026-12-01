@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/grok-delegate/SKILL.md
-  source_commit: dcf0f610a4f4dbba623a580df45b4373b7d14e71
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/grok-delegate"
+  source_commit: ce9700f6985d971ae9e0c96c56ddb89f13cb9945
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/ce9700f6985d971ae9e0c96c56ddb89f13cb9945/skills/grok-delegate"
   upstream_name: grok-delegate
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-01T11:21:40Z"
+  synced_at: "2026-12-01T11:31:19Z"
   upstream_category: agent-orchestration
 ---
 
@@ -63,7 +63,7 @@ Grok sees **only** the text you send — no orchestrator chat history, no shared
 task needs goes in the brief: the goal, the current state, what to change, what to leave untouched,
 the project's **actual** gate commands (discover them from the repo's CLAUDE.md/AGENTS.md/Makefile —
 do not assume), and a report contract. Tell Grok it will **not** commit (you will). Keep one task per
-brief. Full guidance and a template: [references/writing-the-brief.md](references/writing-the-brief.md).
+brief. Full guidance and a template: [references/writing-the-brief.md](https://github.com/sickn33/agentic-awesome-skills/blob/ce9700f6985d971ae9e0c96c56ddb89f13cb9945/skills/grok-delegate/references/writing-the-brief.md).
 
 ### 2. Dispatch
 
@@ -83,7 +83,7 @@ node "<skill-dir>/scripts/relay.mjs" --brief brief.txt --cd /path/to/repo
 The helper defaults to a write-capable (`workspace-write`) autonomy profile — `--always-approve` plus
 `--sandbox workspace` — and writes its artifacts to a temp dir, so the repo under review stays clean.
 It **never commits** — see step 5. Mechanics, flags, and the `result.json` shape:
-[references/dispatch-and-poll.md](references/dispatch-and-poll.md).
+[references/dispatch-and-poll.md](https://github.com/sickn33/agentic-awesome-skills/blob/ce9700f6985d971ae9e0c96c56ddb89f13cb9945/skills/grok-delegate/references/dispatch-and-poll.md).
 
 ### 3. Wait for completion
 
@@ -114,7 +114,7 @@ Grok's `result.json` includes its own summary and gate claims. **Re-verify, don'
   test-guard, etc. from `guard-skills`) — this skill produces the work; those skills judge it.
 - For schema/migration changes, round-trip them; for removals, grep for dangling references.
 
-Full checklist: [references/review-and-land.md](references/review-and-land.md).
+Full checklist: [references/review-and-land.md](https://github.com/sickn33/agentic-awesome-skills/blob/ce9700f6985d971ae9e0c96c56ddb89f13cb9945/skills/grok-delegate/references/review-and-land.md).
 
 ### 5. Land it
 
@@ -156,17 +156,17 @@ verified, gate-passing work is the agreed contract — that is the whole point. 
 mandate: **surface, don't absorb** (report Grok's design decisions, defensible-but-unasked turns, and
 non-blocking nitpicks rather than silently keeping them) and **stop for scope changes** (if correct
 completion needs going beyond the brief, ask — don't expand the mandate yourself). The full treatment
-is in [references/review-and-land.md](references/review-and-land.md).
+is in [references/review-and-land.md](https://github.com/sickn33/agentic-awesome-skills/blob/ce9700f6985d971ae9e0c96c56ddb89f13cb9945/skills/grok-delegate/references/review-and-land.md).
 
 ## References
 
-- [references/writing-the-brief.md](references/writing-the-brief.md) — how to write a brief Grok can
+- [references/writing-the-brief.md](https://github.com/sickn33/agentic-awesome-skills/blob/ce9700f6985d971ae9e0c96c56ddb89f13cb9945/skills/grok-delegate/references/writing-the-brief.md) — how to write a brief Grok can
   execute blind: structure, XML blocks, the report contract, embedding the real gate commands.
-- [references/dispatch-and-poll.md](references/dispatch-and-poll.md) — `relay.mjs` flags, the
+- [references/dispatch-and-poll.md](https://github.com/sickn33/agentic-awesome-skills/blob/ce9700f6985d971ae9e0c96c56ddb89f13cb9945/skills/grok-delegate/references/dispatch-and-poll.md) — `relay.mjs` flags, the
   `result.json` contract, backgrounding per orchestrator, and recovery when a run misbehaves.
-- [references/review-and-land.md](references/review-and-land.md) — the review checklist, the commit
+- [references/review-and-land.md](https://github.com/sickn33/agentic-awesome-skills/blob/ce9700f6985d971ae9e0c96c56ddb89f13cb9945/skills/grok-delegate/references/review-and-land.md) — the review checklist, the commit
   boundary, and the rework cycle via `--resume-last`.
-- [references/multi-task-queues.md](references/multi-task-queues.md) — running a sequential queue:
+- [references/multi-task-queues.md](https://github.com/sickn33/agentic-awesome-skills/blob/ce9700f6985d971ae9e0c96c56ddb89f13cb9945/skills/grok-delegate/references/multi-task-queues.md) — running a sequential queue:
   carrying constraints forward, progress tracking, and the end-of-run coherence check.
 
 

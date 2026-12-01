@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/ebpf-observability/SKILL.md
-  source_commit: dcf0f610a4f4dbba623a580df45b4373b7d14e71
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/ebpf-observability"
+  source_commit: ce9700f6985d971ae9e0c96c56ddb89f13cb9945
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/ce9700f6985d971ae9e0c96c56ddb89f13cb9945/skills/ebpf-observability"
   upstream_name: ebpf-observability
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-01T11:21:40Z"
+  synced_at: "2026-12-01T11:31:19Z"
   upstream_category: devops
 ---
 
@@ -390,11 +390,11 @@ sudo bpftrace -e 'kprobe:__alloc_pages { @pages[cgroup] = count(); }
 
 ## Contents
 
-- [6. Prometheus Integration](references/details.md)
-- [7. Network Observability](references/details.md)
-- [8. Security Monitoring](references/details.md)
-- [9. Performance Profiling](references/details.md)
-- [10. Troubleshooting](references/details.md)
+- [6. Prometheus Integration](https://github.com/sickn33/agentic-awesome-skills/blob/ce9700f6985d971ae9e0c96c56ddb89f13cb9945/skills/ebpf-observability/references/details.md)
+- [7. Network Observability](https://github.com/sickn33/agentic-awesome-skills/blob/ce9700f6985d971ae9e0c96c56ddb89f13cb9945/skills/ebpf-observability/references/details.md)
+- [8. Security Monitoring](https://github.com/sickn33/agentic-awesome-skills/blob/ce9700f6985d971ae9e0c96c56ddb89f13cb9945/skills/ebpf-observability/references/details.md)
+- [9. Performance Profiling](https://github.com/sickn33/agentic-awesome-skills/blob/ce9700f6985d971ae9e0c96c56ddb89f13cb9945/skills/ebpf-observability/references/details.md)
+- [10. Troubleshooting](https://github.com/sickn33/agentic-awesome-skills/blob/ce9700f6985d971ae9e0c96c56ddb89f13cb9945/skills/ebpf-observability/references/details.md)
 
 ## When to Use
 

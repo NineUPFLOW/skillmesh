@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/web3-audit/SKILL.md
-  source_commit: dcf0f610a4f4dbba623a580df45b4373b7d14e71
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/web3-audit"
+  source_commit: ce9700f6985d971ae9e0c96c56ddb89f13cb9945
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/ce9700f6985d971ae9e0c96c56ddb89f13cb9945/skills/web3-audit"
   upstream_name: web3-audit
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-01T11:21:40Z"
+  synced_at: "2026-12-01T11:31:20Z"
   upstream_category: security
 ---
 
@@ -425,12 +425,12 @@ grep -rn "nonReentrant\|ReentrancyGuard\|_notEntered" contracts/
 
 ## Contents
 
-- [8. FLASH LOAN ATTACKS](references/details.md)
-- [9. SIGNATURE REPLAY](references/details.md)
-- [10. PROXY / UPGRADE ISSUES](references/details.md)
-- [FOUNDRY POC TEMPLATE](references/details.md)
-- [Related Skills & Chains](references/details.md)
-- [Operator Notes (Claude-BugHunter)](references/details.md)
+- [8. FLASH LOAN ATTACKS](https://github.com/sickn33/agentic-awesome-skills/blob/ce9700f6985d971ae9e0c96c56ddb89f13cb9945/skills/web3-audit/references/details.md)
+- [9. SIGNATURE REPLAY](https://github.com/sickn33/agentic-awesome-skills/blob/ce9700f6985d971ae9e0c96c56ddb89f13cb9945/skills/web3-audit/references/details.md)
+- [10. PROXY / UPGRADE ISSUES](https://github.com/sickn33/agentic-awesome-skills/blob/ce9700f6985d971ae9e0c96c56ddb89f13cb9945/skills/web3-audit/references/details.md)
+- [FOUNDRY POC TEMPLATE](https://github.com/sickn33/agentic-awesome-skills/blob/ce9700f6985d971ae9e0c96c56ddb89f13cb9945/skills/web3-audit/references/details.md)
+- [Related Skills & Chains](https://github.com/sickn33/agentic-awesome-skills/blob/ce9700f6985d971ae9e0c96c56ddb89f13cb9945/skills/web3-audit/references/details.md)
+- [Operator Notes (Claude-BugHunter)](https://github.com/sickn33/agentic-awesome-skills/blob/ce9700f6985d971ae9e0c96c56ddb89f13cb9945/skills/web3-audit/references/details.md)
 
 ## When to Use
 

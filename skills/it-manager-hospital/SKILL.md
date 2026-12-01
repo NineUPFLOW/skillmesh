@@ -17,13 +17,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/it-manager-hospital/SKILL.md
-  source_commit: dcf0f610a4f4dbba623a580df45b4373b7d14e71
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/it-manager-hospital"
+  source_commit: ce9700f6985d971ae9e0c96c56ddb89f13cb9945
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/ce9700f6985d971ae9e0c96c56ddb89f13cb9945/skills/it-manager-hospital"
   upstream_name: it-manager-hospital
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-01T11:21:40Z"
+  synced_at: "2026-12-01T11:31:19Z"
   upstream_tags: "it manager hospital, gestão ti hospitalar, ti hospitalar, himss stage 7 roadmap, ona accreditation it, his integration advice, pep mv soul tasy, hl7 fhir standards"
 ---
 
@@ -98,9 +98,9 @@ Everything in Hospital IT starts with "Do No Harm."
 - **Finance-Clinical Alignment:** Improving the billing cycle (faturamento) through better clinical documentation (EHR).
 
 ## References
-- [Digital Maturity & Acreditation Handbook](./references/hospital-digital-maturity.md)
-- [HIS/PEP & Interoperability Guide](./references/his-pep-guide.md)
-- [Hospital Management Scenarios](./examples/hospital-management-scenarios.md)
+- [Digital Maturity & Acreditation Handbook](https://github.com/sickn33/agentic-awesome-skills/blob/ce9700f6985d971ae9e0c96c56ddb89f13cb9945/skills/it-manager-hospital/references/hospital-digital-maturity.md)
+- [HIS/PEP & Interoperability Guide](https://github.com/sickn33/agentic-awesome-skills/blob/ce9700f6985d971ae9e0c96c56ddb89f13cb9945/skills/it-manager-hospital/references/his-pep-guide.md)
+- [Hospital Management Scenarios](https://github.com/sickn33/agentic-awesome-skills/blob/ce9700f6985d971ae9e0c96c56ddb89f13cb9945/skills/it-manager-hospital/examples/hospital-management-scenarios.md)
 
 ## Limitations
 - Personas are analytical viewpoints, not ten licensed professionals or independent reviewers. Do not claim accreditation, legal compliance or clinical outcome improvements from this advice.

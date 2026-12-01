@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/spreadsheet-manual-build/SKILL.md
-  source_commit: dcf0f610a4f4dbba623a580df45b4373b7d14e71
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/spreadsheet-manual-build"
+  source_commit: ce9700f6985d971ae9e0c96c56ddb89f13cb9945
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/ce9700f6985d971ae9e0c96c56ddb89f13cb9945/skills/spreadsheet-manual-build"
   upstream_name: spreadsheet-manual-build
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-01T11:21:40Z"
+  synced_at: "2026-12-01T11:31:20Z"
   upstream_category: business
   upstream_tags: spreadsheet, excel, xlsx, workbook, manual, operations, template, helper
 ---
@@ -479,7 +479,7 @@ Employee ID,Employee Name,Leave Type,Start Date,End Date,Days,Reason,Status,Appr
 ```
 
 
-See the [Best Practices](references/best-practices.md) reference for the full guidance.
+See the [Best Practices](https://github.com/sickn33/agentic-awesome-skills/blob/ce9700f6985d971ae9e0c96c56ddb89f13cb9945/skills/spreadsheet-manual-build/references/best-practices.md) reference for the full guidance.
 
 ## Limitations
 
@@ -493,7 +493,7 @@ See the [Best Practices](references/best-practices.md) reference for the full gu
 - Legal, tax and payroll review is still required before a register drives real decisions.
 
 
-See the [Security & Safety Notes](references/security-safety-notes.md) reference for the full guidance.
+See the [Security & Safety Notes](https://github.com/sickn33/agentic-awesome-skills/blob/ce9700f6985d971ae9e0c96c56ddb89f13cb9945/skills/spreadsheet-manual-build/references/security-safety-notes.md) reference for the full guidance.
 
 ## File fidelity and verification
 

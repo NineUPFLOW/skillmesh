@@ -10,13 +10,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/pixeltable/SKILL.md
-  source_commit: dcf0f610a4f4dbba623a580df45b4373b7d14e71
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/pixeltable"
+  source_commit: ce9700f6985d971ae9e0c96c56ddb89f13cb9945
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/ce9700f6985d971ae9e0c96c56ddb89f13cb9945/skills/pixeltable"
   upstream_name: pixeltable
   upstream_license: Apache-2.0
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-01T11:21:40Z"
+  synced_at: "2026-12-01T11:31:19Z"
   upstream_category: databases
   upstream_tags: pixeltable, multimodal, embeddings, rag, computed-columns, vector-search
 ---
@@ -53,7 +53,7 @@ Within an agreed Pixeltable implementation, prefer the following native patterns
 4. **A separate vector database.** In an app, `__indexes__ = [pxt.EmbeddingIndex(...)]` on the model. In a notebook, `t.add_embedding_index(col, embedding=fn)`. Search with `.similarity(string=query)`.
 5. **`while not done:` agent loops.** Insert a row. The computed-column chain runs.
 
-Details and the model-loading case: [anti-patterns.md](references/anti-patterns.md).
+Details and the model-loading case: [anti-patterns.md](https://github.com/sickn33/agentic-awesome-skills/blob/ce9700f6985d971ae9e0c96c56ddb89f13cb9945/skills/pixeltable/references/anti-patterns.md).
 
 ### Step 2: Start a project
 
@@ -74,7 +74,7 @@ pxt service list                  # assigned port; do not hard-code :8000
 
 `pxt schema update` creates tables and does not start HTTP. `pxt service update` starts HTTP (local or `pxt://`) and does not create tables. `pxt service list` prints the URL. Do not reach for `pxt service run` except as a container entrypoint. Schema only, with no HTTP: `pxt schema example --brief --out app.py`. Do not `python app.py`.
 
-The last argument (`my_app`, or `pxt://org:db` on Cloud) is a catalog directory, not a folder on disk. `pxt init` marks the project root. Full flags: [cli.md](references/cli.md).
+The last argument (`my_app`, or `pxt://org:db` on Cloud) is a catalog directory, not a folder on disk. `pxt init` marks the project root. Full flags: [cli.md](https://github.com/sickn33/agentic-awesome-skills/blob/ce9700f6985d971ae9e0c96c56ddb89f13cb9945/skills/pixeltable/references/cli.md).
 
 ### Step 3: Declare tables and routes in app.py
 
@@ -82,7 +82,7 @@ Edit the file from `pxt service example`. An annotation is a stored column. An a
 
 After a schema change, run `pxt service update ... -f` again if routes exist. Until then they answer 409.
 
-Already have FastAPI: after schema update, `ingest.bind('my_app')` then `app.include_router(ingest)`. Or define the `fastapi.FastAPI` object in `app.py` and `include_router()` each router there. Call `pxt.get_table()` inside custom handlers. Worked routes: [workflows.md](references/workflows.md).
+Already have FastAPI: after schema update, `ingest.bind('my_app')` then `app.include_router(ingest)`. Or define the `fastapi.FastAPI` object in `app.py` and `include_router()` each router there. Call `pxt.get_table()` inside custom handlers. Worked routes: [workflows.md](https://github.com/sickn33/agentic-awesome-skills/blob/ce9700f6985d971ae9e0c96c56ddb89f13cb9945/skills/pixeltable/references/workflows.md).
 
 ### Step 4: Apply, then call the app
 
@@ -99,22 +99,22 @@ pxt schema update app.py pxt://org:db -f
 pxt service update app.py pxt://org:db -f
 ```
 
-Cloud handle: `pxt.get_table('pxt://org:db/docs')`. Org secrets: `pxt secret set pxt://org OPENAI_API_KEY=<value>`, never in `pixeltable.toml`. A hosted `pxt db update` also refuses a secret key in the project file, such as `[openai] api_key`. The user types the value in their own terminal. Media goes to the database's managed home bucket unless a column sets `destination=`. Try the app with a dashboard insert plus `pxt schema diff`. Read failures with `pxt service logs` or `pxt db logs`. Hosted `pxt db` commands wait until Cloud applies the change; pass `--no-wait` and follow with `pxt db status` when a tool call would time out. See [cli.md](references/cli.md).
+Cloud handle: `pxt.get_table('pxt://org:db/docs')`. Org secrets: `pxt secret set pxt://org OPENAI_API_KEY=<value>`, never in `pixeltable.toml`. A hosted `pxt db update` also refuses a secret key in the project file, such as `[openai] api_key`. The user types the value in their own terminal. Media goes to the database's managed home bucket unless a column sets `destination=`. Try the app with a dashboard insert plus `pxt schema diff`. Read failures with `pxt service logs` or `pxt db logs`. Hosted `pxt db` commands wait until Cloud applies the change; pass `--no-wait` and follow with `pxt db status` when a tool call would time out. See [cli.md](https://github.com/sickn33/agentic-awesome-skills/blob/ce9700f6985d971ae9e0c96c56ddb89f13cb9945/skills/pixeltable/references/cli.md).
 
 Since Pixeltable 0.7.20, a command refused for want of `-f` or `--allow-destructive` exits 3 and ends with `next: <command>  # <what it does>`. `pxt errors` prints the same line for each recomputable failed column. A snapshot column never changes, so it names no recompute. A hosted wait stopped with SIGTERM (0.7.22+) exits 143 and prints a `next:` line. A database wait prints `next: pxt db status ...`. The change continues in Cloud. Run that line. Run a `next:` command when it does what the user asked. Ask first when it drops data, stops or restarts what others call, or recomputes rows the user did not mention. When Pixeltable cannot do what the task needs, or you work around it, show the user `pxt feedback --kind gap '<what was needed, what you tried, what happened>'`. That prints a preview and sends nothing. Add `--send` only once they agree. Single quotes keep the shell from expanding the text. Use placeholder data, never customer names, hosts, paths, or secrets.
 
-OpenAI chat, embeddings, and responses, plus Anthropic and Gemini, retry on their own (rate limits, 503s, timeouts, with backoff). Fixed request-rate calls retry up to 3 times, including Bedrock `converse`, `invoke_model`, and `embed`. The local model integrations do not retry. OpenAI-compatible calls reach a proxy through `OPENAI_BASE_URL`. DeepSeek also reads `DEEPSEEK_BASE_URL`. Do not wrap a call that already retries in another retry loop or client. [providers.md](references/providers.md#retries-and-proxies).
+OpenAI chat, embeddings, and responses, plus Anthropic and Gemini, retry on their own (rate limits, 503s, timeouts, with backoff). Fixed request-rate calls retry up to 3 times, including Bedrock `converse`, `invoke_model`, and `embed`. The local model integrations do not retry. OpenAI-compatible calls reach a proxy through `OPENAI_BASE_URL`. DeepSeek also reads `DEEPSEEK_BASE_URL`. Do not wrap a call that already retries in another retry loop or client. [providers.md](https://github.com/sickn33/agentic-awesome-skills/blob/ce9700f6985d971ae9e0c96c56ddb89f13cb9945/skills/pixeltable/references/providers.md#retries-and-proxies).
 
 ### Step 5: Look up the operation
 
 | Need | Open |
 |------|------|
-| `pxt schema`, `pxt service`, inspect, logs | [cli.md](references/cli.md) |
-| Types, views, UDFs, UDAs, tool calling | [core-api.md](references/core-api.md) |
-| Versions, snapshots, time travel | [core-api.md](references/core-api.md#versioning) |
-| Provider import, arguments, output shape, retries | [providers.md](references/providers.md) |
-| Serving, FastAPIRouter, routes | [workflows.md](references/workflows.md) |
-| Wrong stack | [anti-patterns.md](references/anti-patterns.md) |
+| `pxt schema`, `pxt service`, inspect, logs | [cli.md](https://github.com/sickn33/agentic-awesome-skills/blob/ce9700f6985d971ae9e0c96c56ddb89f13cb9945/skills/pixeltable/references/cli.md) |
+| Types, views, UDFs, UDAs, tool calling | [core-api.md](https://github.com/sickn33/agentic-awesome-skills/blob/ce9700f6985d971ae9e0c96c56ddb89f13cb9945/skills/pixeltable/references/core-api.md) |
+| Versions, snapshots, time travel | [core-api.md](https://github.com/sickn33/agentic-awesome-skills/blob/ce9700f6985d971ae9e0c96c56ddb89f13cb9945/skills/pixeltable/references/core-api.md#versioning) |
+| Provider import, arguments, output shape, retries | [providers.md](https://github.com/sickn33/agentic-awesome-skills/blob/ce9700f6985d971ae9e0c96c56ddb89f13cb9945/skills/pixeltable/references/providers.md) |
+| Serving, FastAPIRouter, routes | [workflows.md](https://github.com/sickn33/agentic-awesome-skills/blob/ce9700f6985d971ae9e0c96c56ddb89f13cb9945/skills/pixeltable/references/workflows.md) |
+| Wrong stack | [anti-patterns.md](https://github.com/sickn33/agentic-awesome-skills/blob/ce9700f6985d971ae9e0c96c56ddb89f13cb9945/skills/pixeltable/references/anti-patterns.md) |
 
 Add video, audio, agents, or a UI by editing `app.py`. A view is either a filter (`base=Docs.where(...)`) or an iterator (`frame_iterator`, `audio_splitter`, `document_splitter`, `video_splitter`, `string_splitter`, `list_iterator`, `tile_iterator`). Check `pixeltable.functions` before writing a UDF (`pxt.list_functions()` or `pxt functions`). Apps use `app.py` plus `pxt schema update` and `pxt service update`, with indexes on the model. Notebooks and the REPL use `pxt.create_table()`, `add_computed_column()`, and `add_embedding_index()`.
 

@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/gbp-local-seo-intent/SKILL.md
-  source_commit: dcf0f610a4f4dbba623a580df45b4373b7d14e71
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/gbp-local-seo-intent"
+  source_commit: ce9700f6985d971ae9e0c96c56ddb89f13cb9945
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/ce9700f6985d971ae9e0c96c56ddb89f13cb9945/skills/gbp-local-seo-intent"
   upstream_name: gbp-local-seo-intent
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-01T11:21:40Z"
+  synced_at: "2026-12-01T11:31:19Z"
   upstream_category: business
   upstream_tags: sme, gbp, google-business-profile, local-seo, local-pack, map-pack, intent, categories, services, reviews, posts, photos
 ---
@@ -439,7 +439,7 @@ video of the shopfront.
 > Want the CSV, SQL DDL, JSON Schema and Notion mapping for this?
 
 
-See the [Best Practices](references/best-practices.md) reference for the full guidance.
+See the [Best Practices](https://github.com/sickn33/agentic-awesome-skills/blob/ce9700f6985d971ae9e0c96c56ddb89f13cb9945/skills/gbp-local-seo-intent/references/best-practices.md) reference for the full guidance.
 
 ## Limitations
 
@@ -467,4 +467,4 @@ See the [Best Practices](references/best-practices.md) reference for the full gu
   and closer proximity - not that they did something the business cannot do.
 
 
-See the [Security & Safety Notes](references/security-safety-notes.md) reference for the full guidance.
+See the [Security & Safety Notes](https://github.com/sickn33/agentic-awesome-skills/blob/ce9700f6985d971ae9e0c96c56ddb89f13cb9945/skills/gbp-local-seo-intent/references/security-safety-notes.md) reference for the full guidance.

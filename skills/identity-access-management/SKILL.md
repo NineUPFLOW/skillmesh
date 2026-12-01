@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/identity-access-management/SKILL.md
-  source_commit: dcf0f610a4f4dbba623a580df45b4373b7d14e71
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/identity-access-management"
+  source_commit: ce9700f6985d971ae9e0c96c56ddb89f13cb9945
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/ce9700f6985d971ae9e0c96c56ddb89f13cb9945/skills/identity-access-management"
   upstream_name: identity-access-management
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-01T11:21:40Z"
+  synced_at: "2026-12-01T11:31:19Z"
   upstream_category: devops
 ---
 
@@ -355,13 +355,13 @@ curl -s -X POST \
 
 ## Contents
 
-- [5. SSO Integration Patterns](references/details.md)
-- [6. SCIM Provisioning](references/details.md)
-- [7. MFA Enforcement](references/details.md)
-- [8. Role-Based Access Control](references/details.md)
-- [9. Audit & Compliance](references/details.md)
-- [10. Offboarding](references/details.md)
-- [Quick Reference](references/details.md)
+- [5. SSO Integration Patterns](https://github.com/sickn33/agentic-awesome-skills/blob/ce9700f6985d971ae9e0c96c56ddb89f13cb9945/skills/identity-access-management/references/details.md)
+- [6. SCIM Provisioning](https://github.com/sickn33/agentic-awesome-skills/blob/ce9700f6985d971ae9e0c96c56ddb89f13cb9945/skills/identity-access-management/references/details.md)
+- [7. MFA Enforcement](https://github.com/sickn33/agentic-awesome-skills/blob/ce9700f6985d971ae9e0c96c56ddb89f13cb9945/skills/identity-access-management/references/details.md)
+- [8. Role-Based Access Control](https://github.com/sickn33/agentic-awesome-skills/blob/ce9700f6985d971ae9e0c96c56ddb89f13cb9945/skills/identity-access-management/references/details.md)
+- [9. Audit & Compliance](https://github.com/sickn33/agentic-awesome-skills/blob/ce9700f6985d971ae9e0c96c56ddb89f13cb9945/skills/identity-access-management/references/details.md)
+- [10. Offboarding](https://github.com/sickn33/agentic-awesome-skills/blob/ce9700f6985d971ae9e0c96c56ddb89f13cb9945/skills/identity-access-management/references/details.md)
+- [Quick Reference](https://github.com/sickn33/agentic-awesome-skills/blob/ce9700f6985d971ae9e0c96c56ddb89f13cb9945/skills/identity-access-management/references/details.md)
 
 ## When to Use This Skill
 

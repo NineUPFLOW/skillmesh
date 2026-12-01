@@ -10,13 +10,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/linkedin-post-writer/SKILL.md
-  source_commit: dcf0f610a4f4dbba623a580df45b4373b7d14e71
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/linkedin-post-writer"
+  source_commit: ce9700f6985d971ae9e0c96c56ddb89f13cb9945
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/ce9700f6985d971ae9e0c96c56ddb89f13cb9945/skills/linkedin-post-writer"
   upstream_name: linkedin-post-writer
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-01T11:21:40Z"
+  synced_at: "2026-12-01T11:31:19Z"
   upstream_category: marketing
   upstream_tags: linkedin, copywriting, hooks, social-media, personal-brand, content-marketing
 ---
@@ -77,11 +77,11 @@ The full set of 16, with reference engagement:
 
 Important caveat: F1-F10 references are engagement counts or format multipliers against the author's own baseline; F11-F16 references are raw corpus reach, often inflated by a famous author or a reshare. The two groups measure different things, so never rank formulas across groups by number.
 
-The full skeletons for all 16 formulas are bundled with this skill in [references/hook-formulas.md](references/hook-formulas.md), along with per-formula warnings and the "Never do" list.
+The full skeletons for all 16 formulas are bundled with this skill in [references/hook-formulas.md](https://github.com/sickn33/agentic-awesome-skills/blob/ce9700f6985d971ae9e0c96c56ddb89f13cb9945/skills/linkedin-post-writer/references/hook-formulas.md), along with per-formula warnings and the "Never do" list.
 
 ### Step 3: Draft the post
 
-Read the chosen formula's skeleton from the bundled [references/hook-formulas.md](references/hook-formulas.md) and fill it with the user's voice and material, using these optional formatting conventions:
+Read the chosen formula's skeleton from the bundled [references/hook-formulas.md](https://github.com/sickn33/agentic-awesome-skills/blob/ce9700f6985d971ae9e0c96c56ddb89f13cb9945/skills/linkedin-post-writer/references/hook-formulas.md) and fill it with the user's voice and material, using these optional formatting conventions:
 
 - Place the hook early; the see-more fold varies by device, layout and post type.
 - 900-1,300 characters is one drafting target; choose length from the audience and content.

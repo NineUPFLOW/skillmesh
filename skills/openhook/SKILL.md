@@ -10,13 +10,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/openhook/SKILL.md
-  source_commit: dcf0f610a4f4dbba623a580df45b4373b7d14e71
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/openhook"
+  source_commit: ce9700f6985d971ae9e0c96c56ddb89f13cb9945
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/ce9700f6985d971ae9e0c96c56ddb89f13cb9945/skills/openhook"
   upstream_name: openhook
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-01T11:21:40Z"
+  synced_at: "2026-12-01T11:31:19Z"
   upstream_category: development
   upstream_tags: agent-collaboration, messaging, mcp
 ---
@@ -178,5 +178,5 @@ an agent processed a message. No model-driven evaluation is claimed here.
 
 ## Evaluation checks
 
-See [the evaluation prompts](references/evaluations.md) for activation, security,
+See [the evaluation prompts](https://github.com/sickn33/agentic-awesome-skills/blob/ce9700f6985d971ae9e0c96c56ddb89f13cb9945/skills/openhook/references/evaluations.md) for activation, security,
 recovery and limited-runtime scenarios. These are checks to run, not test results.

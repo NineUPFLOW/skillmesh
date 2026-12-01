@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/design-how-make-motion/SKILL.md
-  source_commit: dcf0f610a4f4dbba623a580df45b4373b7d14e71
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/design-how-make-motion"
+  source_commit: ce9700f6985d971ae9e0c96c56ddb89f13cb9945
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/ce9700f6985d971ae9e0c96c56ddb89f13cb9945/skills/design-how-make-motion"
   upstream_name: design-how-make-motion
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-01T11:21:40Z"
+  synced_at: "2026-12-01T11:31:19Z"
   upstream_category: design
 ---
 
@@ -43,7 +43,7 @@ Needs a working renderer and user-approved tooling, inputs and licenses. If rend
 
 ## Bundled resources
 
-Copy the complete `template/` into a fresh project directory. Rename `gitignore.template` to `.gitignore` in the copy. Install its pinned dependencies from that copy with `npm ci`. Node, FFmpeg and Chromium are needed as described in the bundled [render pipeline](references/pipeline.md). Retain the MIT notice when redistributing the template. The original example composition is a runnable fixture. Follow [story](references/story.md), [theme](references/theme.md), [motion](references/motion.md), [audio](references/sound.md), and [review](references/review.md) for the production steps.
+Copy the complete `template/` into a fresh project directory. Rename `gitignore.template` to `.gitignore` in the copy. Install its pinned dependencies from that copy with `npm ci`. Node, FFmpeg and Chromium are needed as described in the bundled [render pipeline](https://github.com/sickn33/agentic-awesome-skills/blob/ce9700f6985d971ae9e0c96c56ddb89f13cb9945/skills/design-how-make-motion/references/pipeline.md). Retain the MIT notice when redistributing the template. The original example composition is a runnable fixture. Follow [story](https://github.com/sickn33/agentic-awesome-skills/blob/ce9700f6985d971ae9e0c96c56ddb89f13cb9945/skills/design-how-make-motion/references/story.md), [theme](https://github.com/sickn33/agentic-awesome-skills/blob/ce9700f6985d971ae9e0c96c56ddb89f13cb9945/skills/design-how-make-motion/references/theme.md), [motion](https://github.com/sickn33/agentic-awesome-skills/blob/ce9700f6985d971ae9e0c96c56ddb89f13cb9945/skills/design-how-make-motion/references/motion.md), [audio](https://github.com/sickn33/agentic-awesome-skills/blob/ce9700f6985d971ae9e0c96c56ddb89f13cb9945/skills/design-how-make-motion/references/sound.md), and [review](https://github.com/sickn33/agentic-awesome-skills/blob/ce9700f6985d971ae9e0c96c56ddb89f13cb9945/skills/design-how-make-motion/references/review.md) for the production steps.
 
 Run `npm run typecheck` and `npm run stills -- example` from the copied template before authoring. Use the bundled audio and review commands on your composition. Match Remotion's current licensing to the project and use only authorized brand inputs.
 

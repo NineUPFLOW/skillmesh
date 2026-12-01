@@ -8,13 +8,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/apify-actorization/SKILL.md
-  source_commit: dcf0f610a4f4dbba623a580df45b4373b7d14e71
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/dcf0f610a4f4dbba623a580df45b4373b7d14e71/skills/apify-actorization"
+  source_commit: ce9700f6985d971ae9e0c96c56ddb89f13cb9945
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/ce9700f6985d971ae9e0c96c56ddb89f13cb9945/skills/apify-actorization"
   upstream_name: apify-actorization
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-01T11:21:40Z"
+  synced_at: "2026-12-01T11:31:19Z"
 ---
 
 # Apify Actorization
@@ -107,9 +107,9 @@ This creates:
 
 Choose based on your project's language:
 
-- **JavaScript/TypeScript**: See [js-ts-actorization.md](references/js-ts-actorization.md)
-- **Python**: See [python-actorization.md](references/python-actorization.md)
-- **Other Languages (CLI-based)**: See [cli-actorization.md](references/cli-actorization.md)
+- **JavaScript/TypeScript**: See [js-ts-actorization.md](https://github.com/sickn33/agentic-awesome-skills/blob/ce9700f6985d971ae9e0c96c56ddb89f13cb9945/skills/apify-actorization/references/js-ts-actorization.md)
+- **Python**: See [python-actorization.md](https://github.com/sickn33/agentic-awesome-skills/blob/ce9700f6985d971ae9e0c96c56ddb89f13cb9945/skills/apify-actorization/references/python-actorization.md)
+- **Other Languages (CLI-based)**: See [cli-actorization.md](https://github.com/sickn33/agentic-awesome-skills/blob/ce9700f6985d971ae9e0c96c56ddb89f13cb9945/skills/apify-actorization/references/cli-actorization.md)
 
 ### Quick Reference
 
@@ -121,7 +121,7 @@ Choose based on your project's language:
 
 ## Steps 4-6: Configure Schemas
 
-See [schemas-and-output.md](references/schemas-and-output.md) for detailed configuration of:
+See [schemas-and-output.md](https://github.com/sickn33/agentic-awesome-skills/blob/ce9700f6985d971ae9e0c96c56ddb89f13cb9945/skills/apify-actorization/references/schemas-and-output.md) for detailed configuration of:
 - Input schema (`.actor/input_schema.json`)
 - Output schema (`.actor/output_schema.json`)
 - Actor configuration (`.actor/actor.json`)
