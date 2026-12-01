@@ -1,0 +1,16 @@
+{
+  "id": "ghost-record",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/ghost-record/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/ghost-record",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "ghost-record",
+  "digest": "fe2b45056ca5ca6063a4866c4cf419d05a17d8a59ea47f934a438bf051c9c3b7",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:41:18Z"
+}

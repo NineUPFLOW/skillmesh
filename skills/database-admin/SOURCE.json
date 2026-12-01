@@ -1,0 +1,16 @@
+{
+  "id": "database-admin",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/database-admin/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/database-admin",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "database-admin",
+  "digest": "7c623774b3e16c548fab91d602f1980d0ca52d9a02ea8d98075a9bae6df4cbbe",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:40:30Z"
+}

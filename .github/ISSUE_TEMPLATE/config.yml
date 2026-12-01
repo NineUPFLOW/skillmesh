@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Browse the catalog
+    url: https://nineupflow.github.io/skillmesh
+    about: Search every skill by category, tag and quality.
+  - name: Machine index
+    url: https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/index.json
+    about: The JSON index agents should read.

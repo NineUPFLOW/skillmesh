@@ -1,0 +1,16 @@
+{
+  "id": "pilot-protocol",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/pilot-protocol/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/pilot-protocol",
+  "license": "AGPL-3.0",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "pilot-protocol",
+  "digest": "f3dec7b56647502f1f7449989391fe2ae4a125883833e3ae59755a8047631b1e",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:41:27Z"
+}

@@ -1,0 +1,16 @@
+{
+  "id": "ai-red-teaming",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/ai-red-teaming/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/ai-red-teaming",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "ai-red-teaming",
+  "digest": "39c6c1f319a76a2f81ab53d62e4199fc11a6f62b7d0a146c44f3743408eece2d",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:40:23Z"
+}

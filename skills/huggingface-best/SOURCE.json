@@ -1,0 +1,16 @@
+{
+  "id": "huggingface-best",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/huggingface-best/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/huggingface-best",
+  "license": "Apache-2.0",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "huggingface-best",
+  "digest": "9a96649d8f25e74f51fd86e175a1d5aa95c5beba9eccc367f4d8fc1a4e12ebc5",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:41:21Z"
+}

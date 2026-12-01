@@ -1,0 +1,16 @@
+{
+  "id": "kubernetes-deployment",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/kubernetes-deployment/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/kubernetes-deployment",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "kubernetes-deployment",
+  "digest": "90b8e6a7cff8f2220e090dcd82242dd7f0b9c53449a1ab1fbabca2b7f22c47ff",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:41:22Z"
+}

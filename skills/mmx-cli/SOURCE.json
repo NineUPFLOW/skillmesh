@@ -1,0 +1,16 @@
+{
+  "id": "mmx-cli",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/mmx-cli/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/mmx-cli",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "mmx-cli",
+  "digest": "8f9930f00ad27d11ffe97baca39efa00ee6cfebf31094c928345e4f673541b01",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:41:24Z"
+}

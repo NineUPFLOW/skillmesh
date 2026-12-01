@@ -1,0 +1,16 @@
+{
+  "id": "app-builder",
+  "origin": "upstream",
+  "source_id": "claude-code-templates",
+  "source": "davila7/claude-code-templates",
+  "source_path": "cli-tool/components/skills/business-marketing/app-builder/SKILL.md",
+  "source_commit": "c7f288da88abab61042c9f583fb232f039dca877",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/c7f288da88abab61042c9f583fb232f039dca877/cli-tool/components/skills/business-marketing/app-builder",
+  "license": "MIT",
+  "attribution": "davila7",
+  "tier": "community",
+  "upstream_name": "app-builder",
+  "digest": "46f35e55c66f9bd8d16e3f9526e18544529c155cb5c1014e73511ec24d936357",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:40:24Z"
+}

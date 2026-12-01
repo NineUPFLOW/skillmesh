@@ -1,0 +1,16 @@
+{
+  "id": "aws-agentic-ai",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/aws-agentic-ai/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/aws-agentic-ai",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "aws-agentic-ai",
+  "digest": "e22373a7e67be2014cecbcd1b0611ba77284f5a40cef2c64c30cced11e84743d",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:40:25Z"
+}

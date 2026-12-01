@@ -1,0 +1,16 @@
+{
+  "id": "post-training-trl-fine-tuning",
+  "origin": "upstream",
+  "source_id": "claude-code-templates",
+  "source": "davila7/claude-code-templates",
+  "source_path": "cli-tool/components/skills/ai-research/post-training-trl-fine-tuning/SKILL.md",
+  "source_commit": "c7f288da88abab61042c9f583fb232f039dca877",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/c7f288da88abab61042c9f583fb232f039dca877/cli-tool/components/skills/ai-research/post-training-trl-fine-tuning",
+  "license": "MIT",
+  "attribution": "davila7",
+  "tier": "community",
+  "upstream_name": "post-training-trl-fine-tuning",
+  "digest": "f8661b892f096d685a2fee1676915f8a2e6b40ef59f73032e6f6a167a2286e31",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:41:27Z"
+}

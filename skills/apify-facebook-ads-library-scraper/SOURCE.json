@@ -1,0 +1,16 @@
+{
+  "id": "apify-facebook-ads-library-scraper",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/apify-facebook-ads-library-scraper/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/apify-facebook-ads-library-scraper",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "apify-facebook-ads-library-scraper",
+  "digest": "1fb263e8adcc52e0c20dcb784a65a6e414fc549d621b391de8dd158fd0e92c5d",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:40:24Z"
+}

@@ -1,0 +1,16 @@
+{
+  "id": "security-scanning-security-hardening",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/security-scanning-security-hardening/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/security-scanning-security-hardening",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "security-scanning-security-hardening",
+  "digest": "74367e1b7e32522ee8db8118f177d6c42f1b2d9641e0c2b6733acd3d9e1ecda5",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:41:32Z"
+}

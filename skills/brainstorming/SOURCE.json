@@ -1,0 +1,23 @@
+{
+  "id": "brainstorming",
+  "origin": "upstream",
+  "source_id": "superpowers",
+  "source": "obra/superpowers",
+  "source_path": "skills/brainstorming/SKILL.md",
+  "source_commit": "22f0b463e7a5e579904dd6211a520321035526f7",
+  "source_url": "https://github.com/obra/superpowers/tree/22f0b463e7a5e579904dd6211a520321035526f7/skills/brainstorming",
+  "license": "MIT",
+  "attribution": "Jesse Vincent (obra)",
+  "tier": "core",
+  "upstream_name": "brainstorming",
+  "digest": "d95d85b1d35aad97b156b3d616c8128922f523c5aa5e90daa583e0c73b694372",
+  "support_files": [
+    "builder-check-prompt.md",
+    "scripts/frame-template.html",
+    "scripts/helper.js",
+    "scripts/start-server.sh",
+    "scripts/stop-server.sh",
+    "visual-companion.md"
+  ],
+  "synced_at": "2026-12-01T08:40:26Z"
+}

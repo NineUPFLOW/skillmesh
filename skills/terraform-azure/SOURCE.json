@@ -1,0 +1,16 @@
+{
+  "id": "terraform-azure",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/terraform-azure/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/terraform-azure",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "terraform-azure",
+  "digest": "5b33296e12823475fccb44333b287c543e0a1b5514905eeec7a07e46d587982e",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:41:37Z"
+}

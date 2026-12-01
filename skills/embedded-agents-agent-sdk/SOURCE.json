@@ -1,0 +1,16 @@
+{
+  "id": "embedded-agents-agent-sdk",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/embedded-agents-agent-sdk/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/embedded-agents-agent-sdk",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "embedded-agents-agent-sdk",
+  "digest": "d5f8b1a7ef56a876a7dc5a1e240534e191ab18fdfb1ff193e3152334d148d177",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:40:32Z"
+}

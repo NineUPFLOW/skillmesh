@@ -1,0 +1,16 @@
+{
+  "id": "codebase-to-wordpress-converter",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/codebase-to-wordpress-converter/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/codebase-to-wordpress-converter",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "codebase-to-wordpress-converter",
+  "digest": "4ee1b6d6e583d872d868eb458eea45d4910e145314b1e2f4fda5283cc3cbe5d4",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:40:29Z"
+}

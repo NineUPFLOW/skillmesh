@@ -1,0 +1,18 @@
+{
+  "id": "brand-guidelines",
+  "origin": "upstream",
+  "source_id": "anthropic",
+  "source": "anthropics/skills",
+  "source_path": "skills/brand-guidelines/SKILL.md",
+  "source_commit": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
+  "source_url": "https://github.com/anthropics/skills/tree/e4bb5d960d87126ff3b3a8af1a104b7db67560ba/skills/brand-guidelines",
+  "license": "Complete terms in LICENSE.txt",
+  "attribution": "Anthropic",
+  "tier": "core",
+  "upstream_name": "brand-guidelines",
+  "digest": "3493443d8e6ff04467eaaef39884a66a90965940029a22d31ffc110cdeae547e",
+  "support_files": [
+    "LICENSE.txt"
+  ],
+  "synced_at": "2026-12-01T08:40:26Z"
+}

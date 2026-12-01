@@ -1,0 +1,38 @@
+name: Release
+
+on:
+  schedule:
+    - cron: "0 7 1 * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Tag and publish
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          TAG="v$(date -u +%Y.%m)"
+          if gh release view "$TAG" >/dev/null 2>&1; then
+            echo "Release $TAG already exists."
+            exit 0
+          fi
+          PREV=$(git describe --tags --abbrev=0 2>/dev/null || echo "")
+          if [ -z "$PREV" ]; then RANGE="HEAD"; else RANGE="$PREV..HEAD"; fi
+          COUNT=$(git rev-list --count $RANGE)
+          NOTES=$(git log $RANGE --pretty="- %s" --no-merges | head -60)
+          {
+            echo "Catalog snapshot for $(date -u +%B\ %Y)."
+            echo ""
+            echo "$COUNT commits since the previous release."
+            echo ""
+            echo "$NOTES"
+          } > /tmp/notes.md
+          gh release create "$TAG" --title "skillmesh $TAG" --notes-file /tmp/notes.md

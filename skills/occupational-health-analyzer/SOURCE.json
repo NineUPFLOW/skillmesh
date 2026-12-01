@@ -1,0 +1,16 @@
+{
+  "id": "occupational-health-analyzer",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/occupational-health-analyzer/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/occupational-health-analyzer",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "occupational-health-analyzer",
+  "digest": "046c991261e9f504cefd70301ef2f25d590b6a4d077c75504b5c832d1e9d53b4",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:41:25Z"
+}

@@ -1,0 +1,16 @@
+{
+  "id": "triage-validation",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/triage-validation/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/triage-validation",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "triage-validation",
+  "digest": "2c891803b0c8ab7f8a27919ad7e2aae1d675548970dc0fecd6aa4b67518a1c63",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:41:38Z"
+}

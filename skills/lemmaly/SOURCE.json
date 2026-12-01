@@ -1,0 +1,16 @@
+{
+  "id": "lemmaly",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/lemmaly/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/lemmaly",
+  "license": "Apache-2.0",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "lemmaly",
+  "digest": "e5be22e424c99036dc6ec62f8bb6ddf591e52a87250c47cdd372e269a6932e91",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:41:22Z"
+}

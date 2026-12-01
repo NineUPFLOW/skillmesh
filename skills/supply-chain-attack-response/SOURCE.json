@@ -1,0 +1,16 @@
+{
+  "id": "supply-chain-attack-response",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/supply-chain-attack-response/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/supply-chain-attack-response",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "supply-chain-attack-response",
+  "digest": "381b85b521ecb4a1b92899ab274498d3a202ffaabd92562ffa5a66c3c575ee98",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:41:36Z"
+}

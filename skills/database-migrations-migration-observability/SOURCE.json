@@ -1,0 +1,16 @@
+{
+  "id": "database-migrations-migration-observability",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/database-migrations-migration-observability/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/database-migrations-migration-observability",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "database-migrations-migration-observability",
+  "digest": "61ca1ea629e5d32fa74544caaa27bcff2dcc50c0079c47a177a24dbd72b43ec5",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:40:30Z"
+}

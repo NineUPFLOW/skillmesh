@@ -1,0 +1,16 @@
+{
+  "id": "ai-agent-tool-routing",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/ai-agent-tool-routing/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/ai-agent-tool-routing",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "ai-agent-tool-routing",
+  "digest": "70235c90e5681033ff4fc15270eba585806c40bf9f825b041edf84ac217720a3",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:40:23Z"
+}

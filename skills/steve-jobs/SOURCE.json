@@ -1,0 +1,16 @@
+{
+  "id": "steve-jobs",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/steve-jobs/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/steve-jobs",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "steve-jobs",
+  "digest": "5c11d0a44b9b13a59f35c4f76875f978bf5947a05a53cdf9ad7271a212a79815",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:41:35Z"
+}

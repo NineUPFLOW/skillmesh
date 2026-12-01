@@ -1,0 +1,16 @@
+{
+  "id": "postgres-readonly-queries",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/postgres-readonly-queries/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/postgres-readonly-queries",
+  "license": "Apache-2.0",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "postgres-readonly-queries",
+  "digest": "18d90cc17bf785cbeff47609802574ec500339bac282d6607c7e530f4efabd1b",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:41:27Z"
+}

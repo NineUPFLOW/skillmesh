@@ -1,0 +1,16 @@
+{
+  "id": "threat-modeling",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/threat-modeling/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/threat-modeling",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "threat-modeling",
+  "digest": "d29d61e2dc19e48aee54e2f0723d558050a49f72d513c3a020e95b3111b80993",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:41:38Z"
+}

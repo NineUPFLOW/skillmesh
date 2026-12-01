@@ -1,0 +1,16 @@
+{
+  "id": "distribute-skill-to-all-agents",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/distribute-skill-to-all-agents/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/distribute-skill-to-all-agents",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "distribute-skill-to-all-agents",
+  "digest": "44a115ae180eab64c54f9ce3daa6f4ee5156d2aef7d9cbee01f1a8c7d50c14b1",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:40:31Z"
+}

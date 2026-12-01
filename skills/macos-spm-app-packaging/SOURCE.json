@@ -1,0 +1,16 @@
+{
+  "id": "macos-spm-app-packaging",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/macos-spm-app-packaging/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/macos-spm-app-packaging",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "macos-spm-app-packaging",
+  "digest": "d9495cc821bcdfc5c4e2d0fc605b4ffee66431b0be6c8e73c75ccaa78ad07c1c",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:41:23Z"
+}

@@ -1,0 +1,16 @@
+{
+  "id": "aws-sst-development",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/aws-sst-development/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/aws-sst-development",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "aws-sst-development",
+  "digest": "4acefd935f7ea55673d9714ae997d614fb7e8e635d9d6d0cfec2eab22df515b1",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:40:25Z"
+}

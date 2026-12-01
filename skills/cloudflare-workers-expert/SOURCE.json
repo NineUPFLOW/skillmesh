@@ -1,0 +1,16 @@
+{
+  "id": "cloudflare-workers-expert",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/cloudflare-workers-expert/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/cloudflare-workers-expert",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "cloudflare-workers-expert",
+  "digest": "4c6a1c8a4423e087043fd76f58ca70cf376b46e5b2e5561184c65f06e5ba6c5e",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:40:27Z"
+}

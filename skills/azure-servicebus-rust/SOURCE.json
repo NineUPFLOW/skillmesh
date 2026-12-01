@@ -1,0 +1,16 @@
+{
+  "id": "azure-servicebus-rust",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/azure-servicebus-rust/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/azure-servicebus-rust",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "azure-servicebus-rust",
+  "digest": "fa36a4e14e85bac7b68ef8f01b149a294e75cb031059ac683ff6ae0c1def44c5",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:40:25Z"
+}

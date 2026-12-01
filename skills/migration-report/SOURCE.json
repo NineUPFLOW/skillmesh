@@ -1,0 +1,16 @@
+{
+  "id": "migration-report",
+  "origin": "upstream",
+  "source_id": "openhands",
+  "source": "OpenHands/extensions",
+  "source_path": "plugins/migration-scoring/skills/migration-report/SKILL.md",
+  "source_commit": "8a97e9b908611c9f79ff150ff5ff7a3951602908",
+  "source_url": "https://github.com/OpenHands/extensions/tree/8a97e9b908611c9f79ff150ff5ff7a3951602908/plugins/migration-scoring/skills/migration-report",
+  "license": "MIT",
+  "attribution": "OpenHands",
+  "tier": "core",
+  "upstream_name": "migration-report",
+  "digest": "ac08b7ae4662de9a90fc4e1072bf6ca2418b4beb1ffd1ca1c460441a4aa17f98",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:41:24Z"
+}

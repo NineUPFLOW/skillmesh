@@ -1,0 +1,16 @@
+{
+  "id": "onboarding-playbook",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/onboarding-playbook/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/onboarding-playbook",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "onboarding-playbook",
+  "digest": "b1f7dd70d49d2c81c1ef1ccc9d019f043eb387e583e9a321b5aeb22b41f2bf24",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:41:25Z"
+}

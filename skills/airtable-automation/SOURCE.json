@@ -1,0 +1,16 @@
+{
+  "id": "airtable-automation",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/airtable-automation/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/airtable-automation",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "airtable-automation",
+  "digest": "eb1d695316307ed79312e8e827019b05de1713136e6b39f3442ad93b1c323e46",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:40:23Z"
+}

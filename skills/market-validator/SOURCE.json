@@ -1,0 +1,16 @@
+{
+  "id": "market-validator",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/market-validator/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/market-validator",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "market-validator",
+  "digest": "af411d140abb95bb2b1a0e2e0679f5880e47281c4acf954239721f15f418ad09",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:41:23Z"
+}

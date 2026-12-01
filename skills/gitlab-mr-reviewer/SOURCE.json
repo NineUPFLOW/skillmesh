@@ -1,0 +1,22 @@
+{
+  "id": "gitlab-mr-reviewer",
+  "origin": "upstream",
+  "source_id": "openhands",
+  "source": "OpenHands/extensions",
+  "source_path": "skills/gitlab-mr-reviewer/SKILL.md",
+  "source_commit": "8a97e9b908611c9f79ff150ff5ff7a3951602908",
+  "source_url": "https://github.com/OpenHands/extensions/tree/8a97e9b908611c9f79ff150ff5ff7a3951602908/skills/gitlab-mr-reviewer",
+  "license": "MIT",
+  "attribution": "OpenHands",
+  "tier": "core",
+  "upstream_name": "gitlab-mr-reviewer",
+  "digest": "c4bbba8f8cf8ff22fe07d0cbdccf0ec17076e309c90465da58a61619c5fcb8ff",
+  "support_files": [
+    ".plugin/plugin.json",
+    "README.md",
+    "commands/gitlab-mr-reviewer-setup.md",
+    "scripts/common.py",
+    "scripts/main.py"
+  ],
+  "synced_at": "2026-12-01T08:41:20Z"
+}

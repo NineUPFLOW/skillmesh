@@ -1,0 +1,16 @@
+{
+  "id": "using-n8n-mcp-skills",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/using-n8n-mcp-skills/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/using-n8n-mcp-skills",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "using-n8n-mcp-skills",
+  "digest": "f0299f33ffd042f39154d0c2b9e9b5c8da990a52724742ae2ee95167379e5191",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:41:38Z"
+}

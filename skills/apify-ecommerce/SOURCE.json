@@ -1,0 +1,16 @@
+{
+  "id": "apify-ecommerce",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/apify-ecommerce/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/apify-ecommerce",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "apify-ecommerce",
+  "digest": "d3dcf5392009e08a445fbb41db7dd0d223fc6fec66ef4baa643bcafb30ee4376",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:40:24Z"
+}

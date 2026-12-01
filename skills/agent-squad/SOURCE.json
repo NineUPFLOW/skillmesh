@@ -1,0 +1,16 @@
+{
+  "id": "agent-squad",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/agent-squad/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/agent-squad",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "agent-squad",
+  "digest": "0d2da45ae080342e56f72f992c7e18ffe85215c575fb6a174e818224826d0d5b",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:40:23Z"
+}

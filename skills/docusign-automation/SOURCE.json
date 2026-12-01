@@ -1,0 +1,16 @@
+{
+  "id": "docusign-automation",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/docusign-automation/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/docusign-automation",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "docusign-automation",
+  "digest": "c0752ae052025c7bd1d6bc1d9032aaadb068630e230b6b2c9b413afa5bbd45b3",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:40:31Z"
+}

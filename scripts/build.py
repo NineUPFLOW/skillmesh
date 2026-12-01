@@ -1,0 +1,472 @@
+#!/usr/bin/env python3
+"""Generate every derived artifact: index, catalogs, README, llms.txt, site data."""
+from __future__ import annotations
+
+import argparse
+import datetime as dt
+import json
+import re
+import sys
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+
+from classify import classify, extract_tags, quality_score  # noqa: E402
+from common import (  # noqa: E402
+    CATALOG_DIR,
+    CONFIG_DIR,
+    ROOT,
+    SITE_DIR,
+    SKILLS_DIR,
+    read_json,
+    write_json,
+    write_text,
+)
+from skillmd import parse_yaml, split_frontmatter  # noqa: E402
+
+REPO = "NineUPFLOW/skillmesh"
+RAW = f"https://raw.githubusercontent.com/{REPO}/main"
+BLOB = f"https://github.com/{REPO}/blob/main"
+TREE = f"https://github.com/{REPO}/tree/main"
+PAGES = "https://nineupflow.github.io/skillmesh"
+
+
+GEN = "1970-01-01T00:00:00Z"
+
+
+def clip(text: str, limit: int) -> str:
+    text = " ".join(text.split())
+    if len(text) <= limit:
+        return md_escape(text)
+    return md_escape(text[: limit - 1].rsplit(" ", 1)[0]) + "…"
+
+
+def md_escape(text: str) -> str:
+    return text.replace("|", "\\|").replace("\n", " ").strip()
+
+
+def load_skills() -> list[dict]:
+    cfg = read_json(CONFIG_DIR / "categories.json")
+    cat_titles = {c["slug"]: c for c in cfg["categories"]}
+    skills = []
+    for skill_dir in sorted(p for p in SKILLS_DIR.iterdir() if p.is_dir() and not p.name.startswith(".")):
+        md = skill_dir / "SKILL.md"
+        if not md.exists():
+            continue
+        fm, body = split_frontmatter(md.read_text(encoding="utf-8"))
+        meta = parse_yaml(fm)
+        source = read_json(skill_dir / "SOURCE.json", {}) or {}
+        name = str(meta.get("name") or skill_dir.name)
+        description = " ".join(str(meta.get("description") or "").split())
+        license_name = str(meta.get("license") or source.get("license") or "").strip()
+        upstream_tags = []
+        raw_tags = meta.get("metadata", {}).get("upstream_tags") if isinstance(meta.get("metadata"), dict) else None
+        if raw_tags:
+            upstream_tags = [t.strip() for t in str(raw_tags).split(",") if t.strip()]
+        if not upstream_tags:
+            for key in ("tags", "triggers"):
+                value = meta.get(key)
+                if isinstance(value, list):
+                    upstream_tags.extend(str(v) for v in value)
+                elif isinstance(value, str):
+                    upstream_tags.extend(v.strip() for v in value.split(","))
+        upstream_category = None
+        meta_block = meta.get("metadata") if isinstance(meta.get("metadata"), dict) else {}
+        upstream_category = meta_block.get("upstream_category") or meta.get("category")
+        files = ["SKILL.md"] + [
+            str(p.relative_to(skill_dir)).replace("\\", "/")
+            for p in sorted(skill_dir.rglob("*"))
+            if p.is_file() and p.name not in ("SKILL.md", "SOURCE.json")
+        ]
+        tier = source.get("tier") or meta_block.get("tier") or "community"
+        skill = {
+            "name": name,
+            "description": description,
+            "body": body,
+            "license": license_name,
+            "tier": tier,
+            "origin": source.get("origin", "upstream"),
+            "source": source.get("source", ""),
+            "source_url": source.get("source_url", ""),
+            "source_path": source.get("source_path", ""),
+            "source_commit": source.get("source_commit", ""),
+            "attribution": source.get("attribution", ""),
+            "files": files,
+            "updated": (source.get("synced_at") or "")[:10],
+            "risk": str(meta.get("risk") or "unknown"),
+        }
+        skill["category"] = classify(name, description, upstream_tags, upstream_category)
+        skill["tags"] = extract_tags(name, description, upstream_tags)
+        skill["quality"] = quality_score(skill)
+        if skill["category"] not in cat_titles:
+            skill["category"] = cfg.get("default", "productivity")
+        skills.append(skill)
+    return skills
+
+
+def entry(skill: dict) -> dict:
+    name = skill["name"]
+    return {
+        "name": name,
+        "description": skill["description"],
+        "category": skill["category"],
+        "tags": skill["tags"],
+        "tier": skill["tier"],
+        "quality": skill["quality"],
+        "license": skill["license"],
+        "risk": skill["risk"],
+        "origin": skill["origin"],
+        "source": skill["source"],
+        "source_url": skill["source_url"],
+        "path": f"skills/{name}/SKILL.md",
+        "raw_url": f"{RAW}/skills/{name}/SKILL.md",
+        "repo_url": f"{TREE}/skills/{name}",
+        "files": skill["files"],
+        "updated": skill["updated"],
+    }
+
+
+def render_readme(skills: list[dict], stats: dict, cfg: dict, featured: list[dict]) -> str:
+    tpl = (CONFIG_DIR / "README.template.md").read_text(encoding="utf-8")
+    cats = {c["slug"]: c for c in cfg["categories"]}
+    counts: dict[str, int] = {}
+    for s in skills:
+        counts[s["category"]] = counts.get(s["category"], 0) + 1
+
+    cat_rows = []
+    for slug, cat in cats.items():
+        if not counts.get(slug):
+            continue
+        cat_rows.append(
+            f"| {cat['emoji']} [{cat['title']}](catalog/{slug}.md) | {counts[slug]} | {cat['blurb']} |"
+        )
+
+    feat_rows = []
+    for s in featured:
+        feat_rows.append(
+            f"| [`{s['name']}`](skills/{s['name']}/SKILL.md) | {clip(s['description'], 150)} | "
+            f"{cats[s['category']]['emoji']} {cats[s['category']]['title']} | {s['tier']} |"
+        )
+
+    recent = sorted(skills, key=lambda s: (s["updated"], s["quality"]), reverse=True)[:12]
+    new_rows = [
+        f"| [`{s['name']}`](skills/{s['name']}/SKILL.md) | {clip(s['description'], 130)} | {s['updated'] or '—'} |"
+        for s in recent
+    ]
+
+    sources: dict[str, dict] = {}
+    for s in skills:
+        if not s["source"]:
+            continue
+        row = sources.setdefault(s["source"], {"count": 0, "license": set(), "tier": s["tier"]})
+        row["count"] += 1
+        row["license"].add(s["license"] or "—")
+    src_rows = []
+    for repo, row in sorted(sources.items(), key=lambda kv: -kv[1]["count"]):
+        src_rows.append(
+            f"| [{repo}](https://github.com/{repo}) | {row['count']} | {', '.join(sorted(row['license']))} | {row['tier']} |"
+        )
+
+    values = {
+        "STATS": stats,
+        "CATEGORY_TABLE": "\n".join(cat_rows),
+        "FEATURED_TABLE": "\n".join(feat_rows),
+        "NEW_TABLE": "\n".join(new_rows),
+        "SOURCE_TABLE": "\n".join(src_rows),
+        "TOTAL": str(len(skills)),
+        "CATEGORIES": str(len(counts)),
+        "UPDATED": GEN[:10],
+        "REPO": REPO,
+        "PAGES": PAGES,
+    }
+    for key, value in values.items():
+        tpl = tpl.replace("{{" + key + "}}", str(value))
+    return tpl
+
+
+def render_catalog(slug: str, cat: dict, skills: list[dict]) -> str:
+    lines = [
+        f"# {cat['emoji']} {cat['title']}",
+        "",
+        f"> {cat['blurb']}",
+        "",
+        f"[Back to the catalog](../README.md) · {len(skills)} skills",
+        "",
+        "| Skill | What it does | Tier | Quality | License |",
+        "| --- | --- | --- | --- | --- |",
+    ]
+    for s in sorted(skills, key=lambda x: (-x["quality"], x["name"])):
+        lines.append(
+            f"| [`{s['name']}`](../skills/{s['name']}/SKILL.md) | {md_escape(s['description'][:180])} "
+            f"| {s['tier']} | {s['quality']} | {s['license'] or '—'} |"
+        )
+    lines += [
+        "",
+        "```bash",
+        f"curl -sL {RAW}/skills/<name>/SKILL.md",
+        "```",
+        "",
+    ]
+    return "\n".join(lines)
+
+
+def render_llms(skills: list[dict], cfg: dict) -> str:
+    counts: dict[str, int] = {}
+    for s in skills:
+        counts[s["category"]] = counts.get(s["category"], 0) + 1
+    lines = [
+        "# skillmesh",
+        "",
+        "> An open, machine-first catalog of AI agent skills (SKILL.md). Every skill is a",
+        "> folder with YAML frontmatter and instructions, ready to be dropped into any agent",
+        "> that supports the Agent Skills format. Auto-synced from permissively licensed",
+        "> upstream repositories and validated on every commit.",
+        "",
+        "Machine entry points:",
+        f"- Full index (JSON): {RAW}/index.json",
+        f"- Streaming index (JSONL): {RAW}/skills.jsonl",
+        f"- Repository: https://github.com/{REPO}",
+        f"- Web search: {PAGES}",
+        "",
+        "## How to use",
+        "",
+        "1. Read `index.json` and filter by `category`, `tags`, `tier` or `quality`.",
+        "2. Fetch `raw_url` for the skill you need and follow its instructions.",
+        "3. Copy the folder into `.agents/skills/`, `.claude/skills/` or your agent's skill directory.",
+        "",
+        "## Categories",
+        "",
+    ]
+    for cat in cfg["categories"]:
+        if counts.get(cat["slug"]):
+            lines.append(f"- [{cat['title']}]({RAW}/catalog/{cat['slug']}.md): {counts[cat['slug']]} skills — {cat['blurb']}")
+    lines += ["", "## Featured skills", ""]
+    for s in sorted(skills, key=lambda x: -x["quality"])[:60]:
+        lines.append(f"- [{s['name']}]({RAW}/skills/{s['name']}/SKILL.md): {s['description']}")
+    return "\n".join(lines) + "\n"
+
+
+def render_site_data(skills: list[dict], cfg: dict, stats: dict) -> str:
+    cats = [{"slug": c["slug"], "title": c["title"], "emoji": c["emoji"], "blurb": c["blurb"]} for c in cfg["categories"]]
+    payload = {
+        "generated_at": GEN,
+        "repo": REPO,
+        "count": len(skills),
+        "stats": stats,
+        "categories": cats,
+        "skills": [
+            {
+                "n": s["name"],
+                "d": s["description"],
+                "c": s["category"],
+                "t": s["tags"],
+                "q": s["quality"],
+                "l": s["license"],
+                "ti": s["tier"],
+                "u": s["updated"],
+            }
+            for s in sorted(skills, key=lambda x: (-x["quality"], x["name"]))
+        ],
+    }
+    return json.dumps(payload, ensure_ascii=False, separators=(",", ":"))
+
+
+def render_feed(skills: list[dict]) -> str:
+    now = dt.datetime.strptime(GEN, "%Y-%m-%dT%H:%M:%SZ").strftime("%a, %d %b %Y %H:%M:%S +0000")
+    recent = sorted(skills, key=lambda s: (s["updated"], s["quality"]), reverse=True)[:30]
+    items = []
+    for s in recent:
+        url = f"{TREE}/skills/{s['name']}"
+        items.append(
+            "    <item>\n"
+            f"      <title>{s['name']}</title>\n"
+            f"      <link>{url}</link>\n"
+            f"      <guid>{url}</guid>\n"
+            f"      <description>{s['description'].replace('&', '&amp;').replace('<', '&lt;')}</description>\n"
+            "    </item>"
+        )
+    return (
+        '<?xml version="1.0" encoding="UTF-8"?>\n'
+        '<rss version="2.0">\n  <channel>\n'
+        "    <title>skillmesh — new agent skills</title>\n"
+        f"    <link>https://github.com/{REPO}</link>\n"
+        "    <description>Freshly synced skills from the skillmesh catalog.</description>\n"
+        f"    <lastBuildDate>{now}</lastBuildDate>\n"
+        + "\n".join(items)
+        + "\n  </channel>\n</rss>\n"
+    )
+
+
+def render_notices(skills: list[dict]) -> str:
+    groups: dict[str, dict] = {}
+    for s in skills:
+        if s["origin"] == "skillmesh" or not s["source"]:
+            continue
+        row = groups.setdefault(s["source"], {"count": 0, "licenses": set(), "attribution": set()})
+        row["count"] += 1
+        row["licenses"].add(s["license"] or "unknown")
+        if s["attribution"]:
+            row["attribution"].add(s["attribution"])
+    lines = [
+        "# Third-party notices",
+        "",
+        "skillmesh redistributes skills from the repositories below. Each skill keeps its",
+        "original license in `skills/<name>/SOURCE.json` and in its upstream folder. The",
+        "catalog tooling, the site and the skills marked `origin: skillmesh` are MIT licensed.",
+        "",
+        "| Upstream repository | Skills | License | Attribution |",
+        "| --- | ---: | --- | --- |",
+    ]
+    for repo, row in sorted(groups.items(), key=lambda kv: -kv[1]["count"]):
+        lines.append(
+            f"| [{repo}](https://github.com/{repo}) | {row['count']} | "
+            f"{', '.join(sorted(row['licenses']))} | {', '.join(sorted(row['attribution']))} |"
+        )
+    lines += [
+        "",
+        "## Removing content",
+        "",
+        "If you own a repository listed above and want a skill removed, open an issue with",
+        "the repository and skill name. Removals are applied by deleting the source from",
+        "`config/sources.json`, which the next sync respects.",
+        "",
+    ]
+    return "\n".join(lines)
+
+
+def render_marketplace(skills: list[dict], cfg: dict) -> str:
+    by_cat: dict[str, list[str]] = {}
+    for s in skills:
+        by_cat.setdefault(s["category"], []).append(s["name"])
+    plugins = []
+    for cat in cfg["categories"]:
+        names = sorted(by_cat.get(cat["slug"], []))
+        if not names:
+            continue
+        plugins.append({
+            "name": f"skillmesh-{cat['slug']}",
+            "description": f"{cat['title']}: {len(names)} skills. {cat['blurb']}",
+            "source": "./",
+            "strict": False,
+            "skills": [f"./skills/{n}" for n in names],
+        })
+    payload = {
+        "name": "skillmesh",
+        "owner": {"name": "skillmesh"},
+        "metadata": {
+            "description": "Open, auto-synced catalog of AI agent skills",
+            "version": "1.0.0",
+        },
+        "plugins": plugins,
+    }
+    return json.dumps(payload, ensure_ascii=False, indent=2) + "\n"
+
+
+def compute_stats(skills: list[dict], previous: dict) -> dict:
+    def count(key):
+        out: dict[str, int] = {}
+        for s in skills:
+            value = s.get(key) or "unknown"
+            out[value] = out.get(value, 0) + 1
+        return dict(sorted(out.items(), key=lambda kv: -kv[1]))
+
+    stats = {
+        "generated_at": GEN,
+        "skills": len(skills),
+        "by_tier": count("tier"),
+        "by_category": count("category"),
+        "by_license": count("license"),
+        "by_source": count("source"),
+        "total_skill_bytes": sum(len(s["body"]) for s in skills),
+    }
+    if previous.get("github"):
+        stats["github"] = previous["github"]
+    return stats
+
+
+def main() -> int:
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--check", action="store_true", help="fail if generated files are stale")
+    args = ap.parse_args()
+
+    global GEN
+    cfg = read_json(CONFIG_DIR / "categories.json")
+    skills = load_skills()
+    dates = sorted(s["updated"] for s in skills if s["updated"])
+    GEN = (dates[-1] + "T00:00:00Z") if dates else "1970-01-01T00:00:00Z"
+    if not skills:
+        print("no skills found", file=sys.stderr)
+        return 1
+    cats = {c["slug"]: c for c in cfg["categories"]}
+
+    previous_stats = read_json(ROOT / "stats.json", {}) or {}
+    stats = compute_stats(skills, previous_stats)
+
+    pinned = read_json(CONFIG_DIR / "featured.json", {}) or {}
+    by_name = {s["name"]: s for s in skills}
+    featured = [by_name[n] for n in pinned.get("skills", [])
+                if n in by_name and by_name[n]["tier"] == "core"]
+    if len(featured) < 12:
+        chosen = {s["name"] for s in featured}
+        extra = [s for s in sorted(skills, key=lambda x: (-x["quality"], x["name"]))
+                 if s["tier"] == "core" and s["name"] not in chosen]
+        featured += extra[: 12 - len(featured)]
+
+    outputs: dict[Path, str] = {}
+    entries = [entry(s) for s in skills]
+    outputs[ROOT / "index.json"] = json.dumps({
+        "generated_at": stats["generated_at"],
+        "repo": f"https://github.com/{REPO}",
+        "count": len(entries),
+        "categories": [{"slug": c["slug"], "title": c["title"], "emoji": c["emoji"], "blurb": c["blurb"]} for c in cfg["categories"]],
+        "skills": entries,
+    }, ensure_ascii=False, indent=2) + "\n"
+    outputs[ROOT / "skills.jsonl"] = "".join(json.dumps(e, ensure_ascii=False) + "\n" for e in entries)
+    outputs[ROOT / "README.md"] = render_readme(skills, stats, cfg, featured)
+    outputs[ROOT / "llms.txt"] = render_llms(skills, cfg)
+    outputs[ROOT / "feed.xml"] = render_feed(skills)
+    outputs[ROOT / "THIRD_PARTY_NOTICES.md"] = render_notices(skills)
+    outputs[ROOT / "stats.json"] = json.dumps(stats, ensure_ascii=False, indent=2) + "\n"
+    outputs[ROOT / ".claude-plugin" / "marketplace.json"] = render_marketplace(skills, cfg)
+    outputs[SITE_DIR / "data.json"] = render_site_data(skills, cfg, stats)
+    outputs[SITE_DIR / "sitemap.xml"] = (
+        '<?xml version="1.0" encoding="UTF-8"?>\n'
+        '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
+        f"  <url><loc>{PAGES}/</loc></url>\n"
+        "</urlset>\n"
+    )
+    outputs[SITE_DIR / "robots.txt"] = f"User-agent: *\nAllow: /\nSitemap: {PAGES}/sitemap.xml\n"
+
+    by_cat: dict[str, list[dict]] = {}
+    for s in skills:
+        by_cat.setdefault(s["category"], []).append(s)
+    for slug, cat in cats.items():
+        path = CATALOG_DIR / f"{slug}.md"
+        if by_cat.get(slug):
+            outputs[path] = render_catalog(slug, cat, by_cat[slug])
+        elif path.exists():
+            path.unlink()
+
+    stale = []
+    for path, content in outputs.items():
+        if args.check:
+            current = path.read_text(encoding="utf-8") if path.exists() else None
+            if current != content:
+                stale.append(str(path.relative_to(ROOT)))
+        else:
+            write_text(path, content)
+
+    if args.check:
+        if stale:
+            print("stale generated files:\n  " + "\n  ".join(stale), file=sys.stderr)
+            return 1
+        print(f"generated files are up to date ({len(outputs)} files)")
+        return 0
+
+    write_json(ROOT / "sync-report.json", read_json(ROOT / "sync-report.json", {}) or {})
+    print(json.dumps({"skills": len(skills), "categories": len(by_cat), "files": len(outputs)}))
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

@@ -1,0 +1,16 @@
+{
+  "id": "nano-settlement-verify",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/nano-settlement-verify/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/nano-settlement-verify",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "nano-settlement-verify",
+  "digest": "fa609a56be46403427d12e19f8db6db46f3821e17795eebd4bb7410a026bb9c9",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:41:24Z"
+}

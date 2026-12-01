@@ -1,0 +1,16 @@
+{
+  "id": "nexrad-mosaic-access",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/nexrad-mosaic-access/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/nexrad-mosaic-access",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "nexrad-mosaic-access",
+  "digest": "b3387de4bb80634cb82699bd64b93e92aaff7bee36bceabad17a0c976c5c2eaa",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:41:25Z"
+}

@@ -1,0 +1,16 @@
+{
+  "id": "expense-management",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/expense-management/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/expense-management",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "expense-management",
+  "digest": "e62a6ec0d66b33595a6d43e4ad3b60a523ff5b2305aa6552006a43b32f5c6c72",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:40:32Z"
+}

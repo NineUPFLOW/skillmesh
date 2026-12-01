@@ -1,0 +1,16 @@
+{
+  "id": "emerging-techniques-model-merging",
+  "origin": "upstream",
+  "source_id": "claude-code-templates",
+  "source": "davila7/claude-code-templates",
+  "source_path": "cli-tool/components/skills/ai-research/emerging-techniques-model-merging/SKILL.md",
+  "source_commit": "c7f288da88abab61042c9f583fb232f039dca877",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/c7f288da88abab61042c9f583fb232f039dca877/cli-tool/components/skills/ai-research/emerging-techniques-model-merging",
+  "license": "MIT",
+  "attribution": "davila7",
+  "tier": "community",
+  "upstream_name": "emerging-techniques-model-merging",
+  "digest": "5ab60fdf15455e0c41ee17d65a09f27af0aba60a0435d125f8f55ea6269dc822",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:40:32Z"
+}

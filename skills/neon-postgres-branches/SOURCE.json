@@ -1,0 +1,16 @@
+{
+  "id": "neon-postgres-branches",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/neon-postgres-branches/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/neon-postgres-branches",
+  "license": "Apache-2.0",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "neon-postgres-branches",
+  "digest": "d8bf4e31c373bf3154a69c458e943f6b30304419f8b64bfba46c893fca099595",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:41:24Z"
+}

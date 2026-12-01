@@ -1,0 +1,16 @@
+{
+  "id": "aws-cost-cleanup",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/aws-cost-cleanup/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/aws-cost-cleanup",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "aws-cost-cleanup",
+  "digest": "fd7fd426f74c45cce8a6f5763ae1126c841d43b2d848eb9bad942b80285a9ee2",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:40:25Z"
+}

@@ -1,0 +1,35 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  validate:
+    name: Validate catalog
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Validate every skill
+        run: python3 scripts/validate.py
+      - name: Check generated files are current
+        run: python3 scripts/build.py --check
+      - name: Cross-check index and artifacts
+        run: python3 scripts/check.py
+      - name: Job summary
+        if: always()
+        run: |
+          python3 -c "import json;s=json.load(open('stats.json'));print('skills:',s['skills']);print('tiers:',s['by_tier']);print('categories:',len(s['by_category']))" >> "$GITHUB_STEP_SUMMARY"

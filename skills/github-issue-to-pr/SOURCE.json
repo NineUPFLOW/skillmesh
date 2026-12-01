@@ -1,0 +1,25 @@
+{
+  "id": "github-issue-to-pr",
+  "origin": "upstream",
+  "source_id": "openhands",
+  "source": "OpenHands/extensions",
+  "source_path": "skills/github-issue-to-pr/SKILL.md",
+  "source_commit": "8a97e9b908611c9f79ff150ff5ff7a3951602908",
+  "source_url": "https://github.com/OpenHands/extensions/tree/8a97e9b908611c9f79ff150ff5ff7a3951602908/skills/github-issue-to-pr",
+  "license": "MIT",
+  "attribution": "OpenHands",
+  "tier": "core",
+  "upstream_name": "github-issue-to-pr",
+  "digest": "c468fcc8bf71849681692d0b052994b3a521d5c0b0bb57c0126ec5b7f348cfe8",
+  "support_files": [
+    ".plugin/plugin.json",
+    "README.md",
+    "commands/issue-to-pr-setup.md",
+    "references/state-schema.md",
+    "scripts/agent_conversation.py",
+    "scripts/github_client.py",
+    "scripts/main.py",
+    "scripts/worker.py"
+  ],
+  "synced_at": "2026-12-01T08:41:19Z"
+}

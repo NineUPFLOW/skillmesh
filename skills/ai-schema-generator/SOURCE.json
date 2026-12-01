@@ -1,0 +1,16 @@
+{
+  "id": "ai-schema-generator",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/ai-schema-generator/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/ai-schema-generator",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "ai-schema-generator",
+  "digest": "d667f34acb8a634d064f5fe568545e592fcba844f64c9bfd22757d56272e78c3",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:40:23Z"
+}

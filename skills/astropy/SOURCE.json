@@ -1,0 +1,16 @@
+{
+  "id": "astropy",
+  "origin": "upstream",
+  "source_id": "claude-code-templates",
+  "source": "davila7/claude-code-templates",
+  "source_path": "cli-tool/components/skills/scientific/astropy/SKILL.md",
+  "source_commit": "c7f288da88abab61042c9f583fb232f039dca877",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/c7f288da88abab61042c9f583fb232f039dca877/cli-tool/components/skills/scientific/astropy",
+  "license": "MIT",
+  "attribution": "davila7",
+  "tier": "community",
+  "upstream_name": "astropy",
+  "digest": "b387df5d1547276ec64a1f8137c4e5d794081a3cb6115742ea711e63b76d155e",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:40:24Z"
+}

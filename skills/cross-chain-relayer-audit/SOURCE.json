@@ -1,0 +1,16 @@
+{
+  "id": "cross-chain-relayer-audit",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/cross-chain-relayer-audit/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/cross-chain-relayer-audit",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "cross-chain-relayer-audit",
+  "digest": "5c4897fa81c11db0e3a694c661276fdfde7083fe7820c354b4428373c653bc9c",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:40:29Z"
+}

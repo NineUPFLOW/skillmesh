@@ -1,0 +1,16 @@
+{
+  "id": "mailchimp-automation",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/mailchimp-automation/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/mailchimp-automation",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "mailchimp-automation",
+  "digest": "5f65f5faa95cc5879993295bfc1650e0568b36627f5bcbb3b9d8062be7f27aa4",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:41:23Z"
+}

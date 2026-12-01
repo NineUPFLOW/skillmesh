@@ -1,0 +1,16 @@
+{
+  "id": "react-dev",
+  "origin": "upstream",
+  "source_id": "claude-code-templates",
+  "source": "davila7/claude-code-templates",
+  "source_path": "cli-tool/components/skills/development/react-dev/SKILL.md",
+  "source_commit": "c7f288da88abab61042c9f583fb232f039dca877",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/c7f288da88abab61042c9f583fb232f039dca877/cli-tool/components/skills/development/react-dev",
+  "license": "MIT",
+  "attribution": "davila7",
+  "tier": "community",
+  "upstream_name": "react-dev",
+  "digest": "3dee3cecf02ee197c8ef35726f22d8c0dba73cd264f4b1421e7f5ea02d7a4f1f",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:41:30Z"
+}

@@ -1,0 +1,16 @@
+{
+  "id": "e2e",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/e2e/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/e2e",
+  "license": "Apache-2.0",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "e2e",
+  "digest": "05f85f2a244a3fff76a891df42762a84d33948089dd86c8f61102ef78e825528",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:40:32Z"
+}

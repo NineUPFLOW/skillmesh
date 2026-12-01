@@ -1,0 +1,16 @@
+{
+  "id": "openalex-database",
+  "origin": "upstream",
+  "source_id": "claude-code-templates",
+  "source": "davila7/claude-code-templates",
+  "source_path": "cli-tool/components/skills/scientific/openalex-database/SKILL.md",
+  "source_commit": "c7f288da88abab61042c9f583fb232f039dca877",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/c7f288da88abab61042c9f583fb232f039dca877/cli-tool/components/skills/scientific/openalex-database",
+  "license": "MIT",
+  "attribution": "davila7",
+  "tier": "community",
+  "upstream_name": "openalex-database",
+  "digest": "b0343fe0a1472a262f0d4fc29def4fad86e3894f72b9dfa4de954c6191a8678e",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:41:25Z"
+}

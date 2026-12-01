@@ -1,0 +1,16 @@
+{
+  "id": "crossframe-dialogue",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/crossframe-dialogue/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/crossframe-dialogue",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "crossframe-dialogue",
+  "digest": "0ab26f2273f7cc116b47e74c7ef842b0f44e9c0eb1be84ac7e699fe4eeb8d92d",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:40:29Z"
+}

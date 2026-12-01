@@ -1,0 +1,16 @@
+{
+  "id": "resume-ats-optimizer",
+  "origin": "upstream",
+  "source_id": "claude-code-templates",
+  "source": "davila7/claude-code-templates",
+  "source_path": "cli-tool/components/skills/career/resume-ats-optimizer/SKILL.md",
+  "source_commit": "c7f288da88abab61042c9f583fb232f039dca877",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/c7f288da88abab61042c9f583fb232f039dca877/cli-tool/components/skills/career/resume-ats-optimizer",
+  "license": "MIT",
+  "attribution": "davila7",
+  "tier": "community",
+  "upstream_name": "resume-ats-optimizer",
+  "digest": "3dbe5c2bd4bffce26fb14f1c084d7a76402ebc2abf27cd94c8a3f30d849b8944",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:41:31Z"
+}

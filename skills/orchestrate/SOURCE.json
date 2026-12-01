@@ -1,0 +1,16 @@
+{
+  "id": "orchestrate",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/orchestrate/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/orchestrate",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "orchestrate",
+  "digest": "a371b0f3b69a20717cabff9d2326213a7f625058f1b99f52237b3f19b41feee0",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:41:26Z"
+}

@@ -1,0 +1,16 @@
+{
+  "id": "loss-aversion-designer",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/loss-aversion-designer/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/loss-aversion-designer",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "loss-aversion-designer",
+  "digest": "a61c786ac2b43c4aa6e3c5500c10bc962b1bd8bb296539ca90164c1ba526cf14",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:41:23Z"
+}

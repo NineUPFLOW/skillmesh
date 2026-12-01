@@ -1,0 +1,16 @@
+{
+  "id": "inference-serving-llama-cpp",
+  "origin": "upstream",
+  "source_id": "claude-code-templates",
+  "source": "davila7/claude-code-templates",
+  "source_path": "cli-tool/components/skills/ai-research/inference-serving-llama-cpp/SKILL.md",
+  "source_commit": "c7f288da88abab61042c9f583fb232f039dca877",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/c7f288da88abab61042c9f583fb232f039dca877/cli-tool/components/skills/ai-research/inference-serving-llama-cpp",
+  "license": "MIT",
+  "attribution": "davila7",
+  "tier": "community",
+  "upstream_name": "inference-serving-llama-cpp",
+  "digest": "dcb544703c4678a4898464a31260a010a980c9d0b7e00c2d9cca8ca76716d0b6",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:41:21Z"
+}

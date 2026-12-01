@@ -1,0 +1,16 @@
+{
+  "id": "m365-entra-attack",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/m365-entra-attack/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/m365-entra-attack",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "m365-entra-attack",
+  "digest": "fb517a3f7430d465cf1d7c11d579e982a2ab04c69ec40aff68c4ee408b96d29f",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:41:23Z"
+}

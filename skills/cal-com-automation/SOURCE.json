@@ -1,0 +1,16 @@
+{
+  "id": "cal-com-automation",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/cal-com-automation/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/cal-com-automation",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "cal-com-automation",
+  "digest": "6ab44efdef59fce407eb9be5d8a783c22c4f70dbf36192749d631c97665e8062",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:40:26Z"
+}

@@ -1,0 +1,16 @@
+{
+  "id": "docx-official",
+  "origin": "upstream",
+  "source_id": "claude-code-templates",
+  "source": "davila7/claude-code-templates",
+  "source_path": "cli-tool/components/skills/document-processing/docx-official/SKILL.md",
+  "source_commit": "c7f288da88abab61042c9f583fb232f039dca877",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/c7f288da88abab61042c9f583fb232f039dca877/cli-tool/components/skills/document-processing/docx-official",
+  "license": "Proprietary. LICENSE.txt has complete terms",
+  "attribution": "davila7",
+  "tier": "community",
+  "upstream_name": "docx-official",
+  "digest": "b79c5b38cbec916bd364e0f006f71e17e78a4b29cbd15c2877095a0a2d61c6b5",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:40:31Z"
+}

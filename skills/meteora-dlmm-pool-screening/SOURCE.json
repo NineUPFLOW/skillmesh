@@ -1,0 +1,16 @@
+{
+  "id": "meteora-dlmm-pool-screening",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/meteora-dlmm-pool-screening/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/meteora-dlmm-pool-screening",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "meteora-dlmm-pool-screening",
+  "digest": "c77178983b0b6120edb3cd4c55f21b1f40d7a0123000b64fc23c664891e86060",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:41:24Z"
+}

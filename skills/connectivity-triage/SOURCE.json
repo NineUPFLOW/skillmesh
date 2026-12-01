@@ -1,0 +1,18 @@
+{
+  "id": "connectivity-triage",
+  "origin": "upstream",
+  "source_id": "wshobson",
+  "source": "wshobson/agents",
+  "source_path": "plugins/incident-response/skills/connectivity-triage/SKILL.md",
+  "source_commit": "c96b5f6552dba32e4492307493ee613581430715",
+  "source_url": "https://github.com/wshobson/agents/tree/c96b5f6552dba32e4492307493ee613581430715/plugins/incident-response/skills/connectivity-triage",
+  "license": "MIT",
+  "attribution": "wshobson",
+  "tier": "core",
+  "upstream_name": "connectivity-triage",
+  "digest": "4b7a1661431ce1019923cf098ca629c2b8769d2e0b452f2e60c0bf5db1ad3a23",
+  "support_files": [
+    "references/details.md"
+  ],
+  "synced_at": "2026-12-01T08:40:29Z"
+}

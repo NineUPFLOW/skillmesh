@@ -1,0 +1,16 @@
+{
+  "id": "session-guard",
+  "origin": "upstream",
+  "source_id": "wshobson",
+  "source": "wshobson/agents",
+  "source_path": "plugins/skill-forge-essentials/skills/session-guard/SKILL.md",
+  "source_commit": "c96b5f6552dba32e4492307493ee613581430715",
+  "source_url": "https://github.com/wshobson/agents/tree/c96b5f6552dba32e4492307493ee613581430715/plugins/skill-forge-essentials/skills/session-guard",
+  "license": "MIT",
+  "attribution": "wshobson",
+  "tier": "core",
+  "upstream_name": "session-guard",
+  "digest": "a158e24f8782187f3a36f17c56741be2050a52ca67584ef773581dd8e2260992",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:41:32Z"
+}

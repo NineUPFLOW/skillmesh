@@ -1,0 +1,16 @@
+{
+  "id": "arcmira-find-quotes",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/arcmira-find-quotes/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/arcmira-find-quotes",
+  "license": "Apache-2.0",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "arcmira-find-quotes",
+  "digest": "0a5f5fd4c092b3912b6dcefae23eaabc6624d4a0d68641017e685d15cd12a434",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:40:24Z"
+}

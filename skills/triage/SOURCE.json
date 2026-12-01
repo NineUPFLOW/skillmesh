@@ -1,0 +1,16 @@
+{
+  "id": "triage",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/triage/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/triage",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "triage",
+  "digest": "533d58dba392f305871346f2707ecc8c2c650bfa1168f69b763c63675b841452",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:41:38Z"
+}

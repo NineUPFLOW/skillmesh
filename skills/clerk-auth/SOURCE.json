@@ -1,0 +1,16 @@
+{
+  "id": "clerk-auth",
+  "origin": "upstream",
+  "source_id": "claude-code-templates",
+  "source": "davila7/claude-code-templates",
+  "source_path": "cli-tool/components/skills/development/clerk-auth/SKILL.md",
+  "source_commit": "c7f288da88abab61042c9f583fb232f039dca877",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/c7f288da88abab61042c9f583fb232f039dca877/cli-tool/components/skills/development/clerk-auth",
+  "license": "MIT",
+  "attribution": "davila7",
+  "tier": "community",
+  "upstream_name": "clerk-auth",
+  "digest": "f1edc13ceffc85454c98fbb119089ce5f814f4202430c48df651f8e665511875",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:40:27Z"
+}

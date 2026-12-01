@@ -1,0 +1,16 @@
+{
+  "id": "nsfw-ai-spicyapi",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/nsfw-ai-spicyapi/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/nsfw-ai-spicyapi",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "nsfw-ai-spicyapi",
+  "digest": "bd4058bb048860ed1ac1c85b2d8ccc0593e1ed5954450d1cddb99cb71b879eae",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:41:25Z"
+}

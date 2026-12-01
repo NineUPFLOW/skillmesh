@@ -1,0 +1,16 @@
+{
+  "id": "capacity-workload-planner",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/capacity-workload-planner/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/capacity-workload-planner",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "capacity-workload-planner",
+  "digest": "5777768a021ab01a2970c651a466d3ebc6cee6c32f3c611f39915be03f9b2636",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:40:27Z"
+}

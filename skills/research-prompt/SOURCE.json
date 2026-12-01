@@ -1,0 +1,16 @@
+{
+  "id": "research-prompt",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/research-prompt/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/research-prompt",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "research-prompt",
+  "digest": "231506befa3219e72bf0eb129fb1c9fb34beace6b6dc10a7f3a5216d67ff160c",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:41:31Z"
+}

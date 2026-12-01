@@ -1,0 +1,16 @@
+{
+  "id": "datawebot",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/datawebot/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/datawebot",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "datawebot",
+  "digest": "969fb11b5890c14e27f38531d0ff6d22b56a05f35ed3e6ba43b00b9d1b2ef4a2",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:40:30Z"
+}

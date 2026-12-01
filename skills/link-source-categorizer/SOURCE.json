@@ -1,0 +1,16 @@
+{
+  "id": "link-source-categorizer",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/link-source-categorizer/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/link-source-categorizer",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "link-source-categorizer",
+  "digest": "c8a11a75ded0177852266f6d66b9499dbcf141914586d3e5aede73fe70aebbc6",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:41:23Z"
+}

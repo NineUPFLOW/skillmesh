@@ -1,0 +1,16 @@
+{
+  "id": "wifi-wireless",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/wifi-wireless/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/wifi-wireless",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "wifi-wireless",
+  "digest": "4fd858c16446955fcc049cd88ac2ffbb17668f285faa9d446836a6380914ff9a",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:41:40Z"
+}

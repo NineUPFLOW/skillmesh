@@ -1,0 +1,16 @@
+{
+  "id": "mesh-memory",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/mesh-memory/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/mesh-memory",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "mesh-memory",
+  "digest": "a87e82e6ee9744a2d280aa071e439e78a99f39cf98a1f5331efe54c9789d264c",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:41:24Z"
+}

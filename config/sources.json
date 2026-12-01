@@ -1,0 +1,81 @@
+{
+  "version": 1,
+  "policy": {
+    "allowed_licenses": ["MIT", "Apache-2.0", "BSD-2-Clause", "BSD-3-Clause", "ISC", "CC0-1.0", "CC-BY-4.0", "CC-BY-SA-4.0", "Unlicense"],
+    "note": "Only sources that publish an explicit permissive license are synced. Every skill keeps a SOURCE.json with the upstream repo, path, commit and license."
+  },
+  "sources": [
+    {
+      "id": "openhands",
+      "repo": "OpenHands/extensions",
+      "ref": "main",
+      "tier": "core",
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "attribution": "OpenHands",
+      "homepage": "https://github.com/OpenHands/extensions",
+      "include": "^(?:skills|plugins/[^/]+/skills)/[^/]+/SKILL\\.md$",
+      "support_files": true
+    },
+    {
+      "id": "anthropic",
+      "repo": "anthropics/skills",
+      "ref": "main",
+      "tier": "core",
+      "license": "Apache-2.0",
+      "license_file": "LICENSE.txt",
+      "require_skill_license_file": true,
+      "attribution": "Anthropic",
+      "homepage": "https://github.com/anthropics/skills",
+      "include": "^skills/[^/]+/SKILL\\.md$",
+      "support_files": true
+    },
+    {
+      "id": "superpowers",
+      "repo": "obra/superpowers",
+      "ref": "main",
+      "tier": "core",
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "attribution": "Jesse Vincent (obra)",
+      "homepage": "https://github.com/obra/superpowers",
+      "include": "^skills/[^/]+/SKILL\\.md$",
+      "support_files": true
+    },
+    {
+      "id": "wshobson",
+      "repo": "wshobson/agents",
+      "ref": "main",
+      "tier": "core",
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "attribution": "wshobson",
+      "homepage": "https://github.com/wshobson/agents",
+      "include": "^plugins/[^/]+/skills/[^/]+/SKILL\\.md$",
+      "support_files": true
+    },
+    {
+      "id": "claude-code-templates",
+      "repo": "davila7/claude-code-templates",
+      "ref": "main",
+      "tier": "community",
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "attribution": "davila7",
+      "homepage": "https://github.com/davila7/claude-code-templates",
+      "include": "^cli-tool/components/skills/(?:[^/]+/)+SKILL\\.md$"
+    },
+    {
+      "id": "agentic-awesome-skills",
+      "repo": "sickn33/agentic-awesome-skills",
+      "ref": "main",
+      "tier": "bulk",
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "attribution": "sickn33 / AAS contributors",
+      "homepage": "https://github.com/sickn33/agentic-awesome-skills",
+      "include": "^skills/[^/]+/SKILL\\.md$",
+      "exclude": "^skills/(README|SPDD)/"
+    }
+  ]
+}

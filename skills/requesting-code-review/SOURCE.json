@@ -1,0 +1,18 @@
+{
+  "id": "requesting-code-review",
+  "origin": "upstream",
+  "source_id": "superpowers",
+  "source": "obra/superpowers",
+  "source_path": "skills/requesting-code-review/SKILL.md",
+  "source_commit": "22f0b463e7a5e579904dd6211a520321035526f7",
+  "source_url": "https://github.com/obra/superpowers/tree/22f0b463e7a5e579904dd6211a520321035526f7/skills/requesting-code-review",
+  "license": "MIT",
+  "attribution": "Jesse Vincent (obra)",
+  "tier": "core",
+  "upstream_name": "requesting-code-review",
+  "digest": "248494f9e0c65ad1f693599de55a862a2d9e5746070b24ad8b74126a72baa0ef",
+  "support_files": [
+    "code-reviewer.md"
+  ],
+  "synced_at": "2026-12-01T08:41:31Z"
+}

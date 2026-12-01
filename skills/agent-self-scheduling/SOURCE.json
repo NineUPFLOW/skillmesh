@@ -1,0 +1,16 @@
+{
+  "id": "agent-self-scheduling",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/agent-self-scheduling/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/agent-self-scheduling",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "agent-self-scheduling",
+  "digest": "899b08f706ff444ad707afe80e21375ecfaa43828900e50c46d58969e8cd38c4",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:40:23Z"
+}

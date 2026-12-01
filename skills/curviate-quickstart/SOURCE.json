@@ -1,0 +1,16 @@
+{
+  "id": "curviate-quickstart",
+  "origin": "upstream",
+  "source_id": "claude-code-templates",
+  "source": "davila7/claude-code-templates",
+  "source_path": "cli-tool/components/skills/curviate/curviate-quickstart/SKILL.md",
+  "source_commit": "c7f288da88abab61042c9f583fb232f039dca877",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/c7f288da88abab61042c9f583fb232f039dca877/cli-tool/components/skills/curviate/curviate-quickstart",
+  "license": "MIT",
+  "attribution": "davila7",
+  "tier": "community",
+  "upstream_name": "curviate-quickstart",
+  "digest": "f4191f37afc819230f6147f07cfe40c61c4cd66342fcc972b5fa375bee778dab",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:40:29Z"
+}

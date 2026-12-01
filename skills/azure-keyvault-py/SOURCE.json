@@ -1,0 +1,16 @@
+{
+  "id": "azure-keyvault-py",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/azure-keyvault-py/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/azure-keyvault-py",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "azure-keyvault-py",
+  "digest": "8aa630c24338e28366106fb76a37ac31230934fa0e506d14d11f4f238f1fdaf3",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:40:25Z"
+}

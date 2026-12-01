@@ -1,0 +1,19 @@
+{
+  "id": "finetuning-method-selection",
+  "origin": "upstream",
+  "source_id": "wshobson",
+  "source": "wshobson/agents",
+  "source_path": "plugins/llm-finetuning/skills/finetuning-method-selection/SKILL.md",
+  "source_commit": "c96b5f6552dba32e4492307493ee613581430715",
+  "source_url": "https://github.com/wshobson/agents/tree/c96b5f6552dba32e4492307493ee613581430715/plugins/llm-finetuning/skills/finetuning-method-selection",
+  "license": "MIT",
+  "attribution": "wshobson",
+  "tier": "core",
+  "upstream_name": "finetuning-method-selection",
+  "digest": "503ba684fadac3db47e821d18f0b30677b8ee5fe0b381f8b0969a4cdca0730ef",
+  "support_files": [
+    "references/memory-math.md",
+    "references/model-catalog.md"
+  ],
+  "synced_at": "2026-12-01T08:40:33Z"
+}

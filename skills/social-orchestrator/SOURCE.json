@@ -1,0 +1,16 @@
+{
+  "id": "social-orchestrator",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/social-orchestrator/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/social-orchestrator",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "social-orchestrator",
+  "digest": "f2f9336a3ef5317dda3f2342daffc0ef123fc9eda7a07ad691d23fea1a91065d",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:41:34Z"
+}

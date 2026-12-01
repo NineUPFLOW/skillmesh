@@ -1,0 +1,27 @@
+{
+  "id": "iterate",
+  "origin": "upstream",
+  "source_id": "openhands",
+  "source": "OpenHands/extensions",
+  "source_path": "skills/iterate/SKILL.md",
+  "source_commit": "8a97e9b908611c9f79ff150ff5ff7a3951602908",
+  "source_url": "https://github.com/OpenHands/extensions/tree/8a97e9b908611c9f79ff150ff5ff7a3951602908/skills/iterate",
+  "license": "MIT",
+  "attribution": "OpenHands",
+  "tier": "core",
+  "upstream_name": "iterate",
+  "digest": "c02f8f57851cc3b6af2894b43bdf80a9e3eddcf53071b5dabcbe24cdda399142",
+  "support_files": [
+    ".claude-plugin/plugin.json",
+    ".codex-plugin/plugin.json",
+    ".plugin/plugin.json",
+    "README.md",
+    "commands/babysit.md",
+    "commands/iterate.md",
+    "commands/verify.md",
+    "references/heuristics.md",
+    "references/verification.md",
+    "references/windows.md"
+  ],
+  "synced_at": "2026-12-01T08:41:21Z"
+}

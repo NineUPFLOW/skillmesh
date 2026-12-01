@@ -1,0 +1,16 @@
+{
+  "id": "antigravity-agent-manager",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/antigravity-agent-manager/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/antigravity-agent-manager",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "antigravity-agent-manager",
+  "digest": "92c06fe4b51df8560d9f2c10f5c6a3ecbad3128d014ef777f2031765c08b349b",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:40:24Z"
+}

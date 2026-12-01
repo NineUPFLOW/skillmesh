@@ -1,0 +1,16 @@
+{
+  "id": "error-diagnostics-smart-debug",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/error-diagnostics-smart-debug/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/error-diagnostics-smart-debug",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "error-diagnostics-smart-debug",
+  "digest": "983ba139e28cc4ac113cee668872f68f41205c1846510a41f48adc6950a8afb7",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:40:32Z"
+}

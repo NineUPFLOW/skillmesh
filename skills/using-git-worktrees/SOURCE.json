@@ -1,0 +1,16 @@
+{
+  "id": "using-git-worktrees",
+  "origin": "upstream",
+  "source_id": "superpowers",
+  "source": "obra/superpowers",
+  "source_path": "skills/using-git-worktrees/SKILL.md",
+  "source_commit": "22f0b463e7a5e579904dd6211a520321035526f7",
+  "source_url": "https://github.com/obra/superpowers/tree/22f0b463e7a5e579904dd6211a520321035526f7/skills/using-git-worktrees",
+  "license": "MIT",
+  "attribution": "Jesse Vincent (obra)",
+  "tier": "core",
+  "upstream_name": "using-git-worktrees",
+  "digest": "02da778a01597130eb5f90073d0e3b0056f7ab2a835a27a0d05d54bc0b71a01b",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:41:38Z"
+}

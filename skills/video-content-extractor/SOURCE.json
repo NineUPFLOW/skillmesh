@@ -1,0 +1,16 @@
+{
+  "id": "video-content-extractor",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/video-content-extractor/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/video-content-extractor",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "video-content-extractor",
+  "digest": "b427faf1328bf90944cf67c2de5e08ffd64d245917c4e1245881997863931319",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:41:39Z"
+}

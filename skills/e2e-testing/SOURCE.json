@@ -1,0 +1,16 @@
+{
+  "id": "e2e-testing",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/e2e-testing/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/e2e-testing",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "e2e-testing",
+  "digest": "b5c2f98312d7522a828d38dc2c085c3f242ad8f09d29546fa29efbbf8d2ef563",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:40:32Z"
+}

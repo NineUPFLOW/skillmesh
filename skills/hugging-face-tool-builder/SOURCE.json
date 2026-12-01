@@ -1,0 +1,16 @@
+{
+  "id": "hugging-face-tool-builder",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/hugging-face-tool-builder/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/hugging-face-tool-builder",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "hugging-face-tool-builder",
+  "digest": "36679db4e0bbe6fe4d1ca840f71e426ac83ad1b85263243d8bf5ffec1c58e092",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:41:21Z"
+}

@@ -1,0 +1,16 @@
+{
+  "id": "posthog-automation",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/posthog-automation/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/posthog-automation",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "posthog-automation",
+  "digest": "6d22dd369b1c194a191891b8142a96242a7251301ef857e50099917e54ed6094",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:41:27Z"
+}

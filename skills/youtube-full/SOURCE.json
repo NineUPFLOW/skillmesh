@@ -1,0 +1,16 @@
+{
+  "id": "youtube-full",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/youtube-full/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/youtube-full",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "youtube-full",
+  "digest": "434545e54868a906fa351872df97ddb7547440c145e3609d8a5a5b5410b552f9",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:41:40Z"
+}

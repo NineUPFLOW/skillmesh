@@ -1,0 +1,16 @@
+{
+  "id": "ab-testing",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/ab-testing/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/ab-testing",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "ab-testing",
+  "digest": "5719ca4513576c62d2999b2c2da248683ced89cd194e73d5ad97fcebcd29c4de",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:40:22Z"
+}

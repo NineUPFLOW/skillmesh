@@ -1,0 +1,16 @@
+{
+  "id": "jq",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/jq/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/jq",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "jq",
+  "digest": "d79bb6d95075b278491d72af780fa9a04e8bb62a3d066174768117bca6da3450",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:41:22Z"
+}

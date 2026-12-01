@@ -1,0 +1,16 @@
+{
+  "id": "event-staffing-compliance",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/event-staffing-compliance/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/event-staffing-compliance",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "event-staffing-compliance",
+  "digest": "37cac68b2d10dbe0a16f375e0d0e47f474f8399b4ea1b25b20056b737a3ea6ff",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:40:32Z"
+}

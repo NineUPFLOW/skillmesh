@@ -1,0 +1,16 @@
+{
+  "id": "pipedrive-automation",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/pipedrive-automation/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/pipedrive-automation",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "pipedrive-automation",
+  "digest": "5e1f3d34e54556e830e3b342b853f21bff28c24fddc1abe4cd10dabbdf7270ae",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:41:27Z"
+}

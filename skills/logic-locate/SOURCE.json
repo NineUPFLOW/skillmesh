@@ -1,0 +1,16 @@
+{
+  "id": "logic-locate",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/logic-locate/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/logic-locate",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "logic-locate",
+  "digest": "ab025277370ece055dc63b6295ee5a237d94783cbe0ca80b5ea55ab27e22a6db",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:41:23Z"
+}

@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>skillmesh — skills for AI agents</title>
+<meta name="description" content="A self-updating, machine-first catalog of SKILL.md files for AI agents. Search thousands of skills by category, tag and quality.">
+<meta property="og:title" content="skillmesh — skills for AI agents">
+<meta property="og:description" content="A self-updating, machine-first catalog of SKILL.md files for AI agents.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>◈</text></svg>">
+<style>
+  :root{
+    --bg:#0c0d0b; --panel:#141613; --line:#262a24; --ink:#e8eadf;
+    --muted:#8b9184; --accent:#c8f751; --accent-dim:#8fae3a; --warn:#f5a623;
+    --mono:ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,monospace;
+    --serif:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;background:var(--bg);color:var(--ink)}
+  body{font-family:var(--mono);font-size:14px;line-height:1.55;-webkit-font-smoothing:antialiased}
+  a{color:inherit;text-decoration:none}
+  a:hover{color:var(--accent)}
+  header{border-bottom:1px solid var(--line);padding:26px 28px 20px;position:sticky;top:0;background:rgba(12,13,11,.94);backdrop-filter:blur(8px);z-index:5}
+  .wrap{max-width:1180px;margin:0 auto}
+  .top{display:flex;align-items:baseline;gap:16px;flex-wrap:wrap}
+  h1{font-family:var(--serif);font-weight:600;font-size:30px;letter-spacing:-.02em;margin:0}
+  h1 span{color:var(--accent)}
+  .tag{color:var(--muted);font-size:12px;letter-spacing:.08em;text-transform:uppercase}
+  .links{margin-left:auto;display:flex;gap:14px;font-size:12px;color:var(--muted)}
+  .links a{border-bottom:1px solid var(--line);padding-bottom:2px}
+  .sub{color:var(--muted);margin:10px 0 0;max-width:70ch}
+  .controls{display:flex;gap:10px;margin-top:18px;flex-wrap:wrap;align-items:center}
+  input[type=search],select{background:var(--panel);border:1px solid var(--line);color:var(--ink);font-family:var(--mono);font-size:13px;padding:9px 12px;border-radius:2px;outline:none}
+  input[type=search]{flex:1;min-width:240px}
+  input[type=search]:focus,select:focus{border-color:var(--accent-dim)}
+  .count{color:var(--muted);font-size:12px;white-space:nowrap}
+  main{padding:22px 28px 80px}
+  .chips{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:16px}
+  .chip{font-size:11px;padding:4px 9px;border:1px solid var(--line);border-radius:999px;color:var(--muted);cursor:pointer;background:transparent;font-family:var(--mono)}
+  .chip:hover{border-color:var(--accent-dim);color:var(--ink)}
+  .chip[aria-pressed=true]{background:var(--accent);color:#0c0d0b;border-color:var(--accent);font-weight:600}
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(330px,1fr));gap:1px;background:var(--line);border:1px solid var(--line)}
+  .card{background:var(--bg);padding:16px 18px 14px;display:flex;flex-direction:column;gap:8px;min-height:150px}
+  .card:hover{background:var(--panel)}
+  .card h2{font-family:var(--mono);font-size:14px;font-weight:600;margin:0;letter-spacing:-.01em;color:var(--ink);word-break:break-word}
+  .card h2 a:hover{color:var(--accent)}
+  .card p{margin:0;color:#b9bfae;font-size:12.5px;line-height:1.5;display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}
+  .meta{margin-top:auto;display:flex;gap:8px;flex-wrap:wrap;font-size:10.5px;color:var(--muted);align-items:center}
+  .pill{border:1px solid var(--line);padding:1px 6px;border-radius:2px;text-transform:uppercase;letter-spacing:.05em}
+  .pill.core{color:var(--accent);border-color:#3a4426}
+  .pill.community{color:#9ad1ff;border-color:#243a4a}
+  .pill.bulk{color:#c9b1ff;border-color:#332a4a}
+  .q{margin-left:auto;font-variant-numeric:tabular-nums}
+  .q b{color:var(--accent)}
+  .empty{color:var(--muted);padding:40px 0;text-align:center}
+  footer{border-top:1px solid var(--line);padding:22px 28px;color:var(--muted);font-size:12px;display:flex;gap:16px;flex-wrap:wrap}
+  .kbd{border:1px solid var(--line);border-bottom-width:2px;border-radius:3px;padding:0 5px;font-size:11px}
+  @media(max-width:600px){header{padding:18px}main{padding:16px}.grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <div class="top">
+      <h1>skill<span>mesh</span></h1>
+      <span class="tag">skills for AI agents</span>
+      <nav class="links">
+        <a href="https://github.com/NineUPFLOW/skillmesh">github</a>
+        <a href="https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/index.json">index.json</a>
+        <a href="https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/llms.txt">llms.txt</a>
+      </nav>
+    </div>
+    <p class="sub">A self-updating catalog of <code>SKILL.md</code> files. Every entry is traceable to its upstream commit, validated on every push, and re-synced nightly.</p>
+    <div class="controls">
+      <input type="search" id="q" placeholder="Search skills, tags, descriptions…  /" autocomplete="off" spellcheck="false">
+      <select id="cat"><option value="">all categories</option></select>
+      <select id="tier">
+        <option value="">all tiers</option>
+        <option value="core">core</option>
+        <option value="community">community</option>
+        <option value="bulk">bulk</option>
+      </select>
+      <select id="sort">
+        <option value="q">sort: quality</option>
+        <option value="n">sort: name</option>
+        <option value="u">sort: updated</option>
+      </select>
+      <span class="count" id="count"></span>
+    </div>
+    <div class="chips" id="chips"></div>
+  </div>
+</header>
+<main class="wrap">
+  <div class="grid" id="grid"></div>
+  <div class="empty" id="empty" hidden>No skills match. Try a broader query.</div>
+</main>
+<footer>
+  <div class="wrap" style="display:flex;gap:16px;flex-wrap:wrap;width:100%">
+    <span>MIT + upstream licenses</span>
+    <span>updated <span id="gen">…</span></span>
+    <span>press <span class="kbd">/</span> to search, <span class="kbd">esc</span> to clear</span>
+  </div>
+</footer>
+<script>
+const RAW="https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/";
+const $=id=>document.getElementById(id);
+let data=[],cats={},shown=0;
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+
+fetch("data.json").then(r=>r.json()).then(d=>{
+  data=d.skills; d.categories.forEach(c=>cats[c.slug]=c);
+  $("gen").textContent=(d.generated_at||"").slice(0,10);
+  const sel=$("cat");
+  d.categories.filter(c=>data.some(s=>s.c===c.slug)).forEach(c=>{
+    const o=document.createElement("option");o.value=c.slug;o.textContent=`${c.emoji} ${c.title}`;sel.appendChild(o);
+  });
+  render();
+  const params=new URLSearchParams(location.search);
+  if(params.get("q")){$("q").value=params.get("q");render();}
+}).catch(()=>{$("empty").hidden=false;$("empty").textContent="Could not load data.json";});
+
+function render(){
+  const q=$("q").value.trim().toLowerCase();
+  const cat=$("cat").value, tier=$("tier").value, sort=$("sort").value;
+  const terms=q?q.split(/\s+/):[];
+  let rows=data.filter(s=>{
+    if(cat&&s.c!==cat)return false;
+    if(tier&&s.ti!==tier)return false;
+    if(!terms.length)return true;
+    const hay=(s.n+" "+s.d+" "+(s.t||[]).join(" ")+" "+s.c).toLowerCase();
+    return terms.every(t=>hay.includes(t));
+  });
+  if(sort==="q")rows.sort((a,b)=>b.q-a.q||a.n.localeCompare(b.n));
+  else if(sort==="n")rows.sort((a,b)=>a.n.localeCompare(b.n));
+  else rows.sort((a,b)=>(b.u||"").localeCompare(a.u||"")||b.q-a.q);
+  shown=rows.length;
+  $("count").textContent=`${shown.toLocaleString()} / ${data.length.toLocaleString()}`;
+  $("empty").hidden=shown>0;
+  const frag=document.createDocumentFragment();
+  rows.slice(0,600).forEach(s=>{
+    const c=cats[s.c]||{emoji:"•",title:s.c};
+    const card=document.createElement("article");
+    card.className="card";
+    card.innerHTML=`<h2><a href="${RAW}${encodeURIComponent(s.n)}/SKILL.md" target="_blank" rel="noopener">${esc(s.n)}</a></h2>
+      <p>${esc(s.d)}</p>
+      <div class="meta"><span class="pill ${esc(s.ti)}">${esc(s.ti)}</span>
+      <span>${esc(c.emoji)} ${esc(c.title)}</span><span>${esc(s.l||"—")}</span>
+      <span class="q"><b>${s.q}</b>/100</span></div>`;
+    frag.appendChild(card);
+  });
+  $("grid").replaceChildren(frag);
+  if(shown>600){
+    const more=document.createElement("div");
+    more.className="empty";
+    more.textContent=`Showing the top 600 of ${shown.toLocaleString()} matches. Narrow the query for more.`;
+    $("grid").appendChild(more);
+  }
+  const chips=$("chips");chips.innerHTML="";
+  ["core","security","testing-debugging","frontend-web","agents-orchestration","data-databases","writing-content","devops-cloud"].forEach(v=>{
+    if(v==="core"){const b=chip("core tier",()=>{$("tier").value=$("tier").value==="core"?"":"core";render();});b.setAttribute("aria-pressed",$("tier").value==="core");chips.appendChild(b);return;}
+    const b=chip(cats[v]?cats[v].title:v,()=>{$("cat").value=$("cat").value===v?"":v;render();});
+    b.setAttribute("aria-pressed",$("cat").value===v);chips.appendChild(b);
+  });
+}
+function chip(label,fn){const b=document.createElement("button");b.className="chip";b.textContent=label;b.onclick=fn;b.setAttribute("aria-pressed","false");return b;}
+["q","cat","tier","sort"].forEach(id=>$(id).addEventListener("input",render));
+document.addEventListener("keydown",e=>{
+  if(e.key==="/"&&document.activeElement!==$("q")){e.preventDefault();$("q").focus();}
+  if(e.key==="Escape"){$("q").value="";render();$("q").blur();}
+});
+</script>
+</body>
+</html>

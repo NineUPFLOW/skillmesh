@@ -1,0 +1,16 @@
+{
+  "id": "agent-qa-authoring",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/agent-qa-authoring/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/agent-qa-authoring",
+  "license": "FSL-1.1-ALv2",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "agent-qa-authoring",
+  "digest": "54b0b39220204afb6ad09b1e89584327e61f50644a39a30e58f4b7c750bc5ce3",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:40:23Z"
+}

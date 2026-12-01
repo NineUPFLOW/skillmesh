@@ -1,0 +1,16 @@
+{
+  "id": "energy-procurement",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/energy-procurement/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/energy-procurement",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "energy-procurement",
+  "digest": "28a29622883fd59c10c8601eebf4ae7a2ab58b3e41b56767b6f711c56e0dc6be",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:40:32Z"
+}

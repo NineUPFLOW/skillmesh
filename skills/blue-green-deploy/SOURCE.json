@@ -1,0 +1,16 @@
+{
+  "id": "blue-green-deploy",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/blue-green-deploy/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/blue-green-deploy",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "blue-green-deploy",
+  "digest": "5b276573a9f06427ced8ce9303a8720d7ecc61f067223d1d1b2abc04d05451be",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:40:26Z"
+}

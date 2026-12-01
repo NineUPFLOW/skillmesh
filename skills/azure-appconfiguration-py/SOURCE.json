@@ -1,0 +1,16 @@
+{
+  "id": "azure-appconfiguration-py",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/azure-appconfiguration-py/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/azure-appconfiguration-py",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "azure-appconfiguration-py",
+  "digest": "1e3387dbe5c114b06c7f009add1ea4552c429b9c36fe89a63d82df23b640d5ff",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:40:25Z"
+}

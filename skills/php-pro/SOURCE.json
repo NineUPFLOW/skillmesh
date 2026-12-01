@@ -1,0 +1,16 @@
+{
+  "id": "php-pro",
+  "origin": "upstream",
+  "source_id": "claude-code-templates",
+  "source": "davila7/claude-code-templates",
+  "source_path": "cli-tool/components/skills/development/php-pro/SKILL.md",
+  "source_commit": "c7f288da88abab61042c9f583fb232f039dca877",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/c7f288da88abab61042c9f583fb232f039dca877/cli-tool/components/skills/development/php-pro",
+  "license": "MIT",
+  "attribution": "davila7",
+  "tier": "community",
+  "upstream_name": "php-pro",
+  "digest": "8a15054f63b823e949f5fa506fea5d250437098017fd2d0a097a8320dfd5dabe",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:41:27Z"
+}

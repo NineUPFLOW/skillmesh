@@ -1,0 +1,27 @@
+{
+  "id": "subagent-driven-development",
+  "origin": "upstream",
+  "source_id": "superpowers",
+  "source": "obra/superpowers",
+  "source_path": "skills/subagent-driven-development/SKILL.md",
+  "source_commit": "22f0b463e7a5e579904dd6211a520321035526f7",
+  "source_url": "https://github.com/obra/superpowers/tree/22f0b463e7a5e579904dd6211a520321035526f7/skills/subagent-driven-development",
+  "license": "MIT",
+  "attribution": "Jesse Vincent (obra)",
+  "tier": "core",
+  "upstream_name": "subagent-driven-development",
+  "digest": "cd9c0733f04bf66294e41edfb8309450fc4bea5ba82adbfe67284e8342a0f9eb",
+  "support_files": [
+    "implementer-prompt.md",
+    "re-review-prompt.md",
+    "references/batching.md",
+    "references/cannot-verify.md",
+    "references/final-review.md",
+    "references/fix-loop.md",
+    "references/handling-reports.md",
+    "references/preflight.md",
+    "references/resuming.md",
+    "task-reviewer-prompt.md"
+  ],
+  "synced_at": "2026-12-01T08:41:36Z"
+}

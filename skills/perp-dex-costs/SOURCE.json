@@ -1,0 +1,16 @@
+{
+  "id": "perp-dex-costs",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/perp-dex-costs/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/perp-dex-costs",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "perp-dex-costs",
+  "digest": "05e0d58650ed1b8131d022a1d400b9a73595c549d2c6043c3f0bf7c9ebc33bfe",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:41:27Z"
+}

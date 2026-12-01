@@ -1,0 +1,16 @@
+{
+  "id": "azure-keyvault-keys-rust",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/azure-keyvault-keys-rust/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/azure-keyvault-keys-rust",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "azure-keyvault-keys-rust",
+  "digest": "76f89939e77b287ec60bad0c37ac6126a336f60b93e142ff1c35d54c1a8e9f0d",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:40:25Z"
+}

@@ -1,0 +1,16 @@
+{
+  "id": "azure-ai-language-conversations-py",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/azure-ai-language-conversations-py/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/azure-ai-language-conversations-py",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "azure-ai-language-conversations-py",
+  "digest": "e3fa6be057f6c0bd4d30c595e8578b951f2afae4cf8d7ca95f26b8e9d158e542",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:40:25Z"
+}

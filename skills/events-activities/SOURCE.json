@@ -1,0 +1,16 @@
+{
+  "id": "events-activities",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/events-activities/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/events-activities",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "events-activities",
+  "digest": "32befcc6e6f266f708cb370f399c01aad878ae0b3502d4eb55beda08e33582b2",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:40:32Z"
+}

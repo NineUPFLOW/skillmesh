@@ -1,0 +1,16 @@
+{
+  "id": "mcp-server",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/mcp-server/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/mcp-server",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "mcp-server",
+  "digest": "6e1941701d0d6f2686807db5130ba1a7efa19efd72be3f761fd4893a4029b069",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:41:23Z"
+}

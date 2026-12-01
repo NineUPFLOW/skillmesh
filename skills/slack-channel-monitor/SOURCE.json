@@ -1,0 +1,24 @@
+{
+  "id": "slack-channel-monitor",
+  "origin": "upstream",
+  "source_id": "openhands",
+  "source": "OpenHands/extensions",
+  "source_path": "skills/slack-channel-monitor/SKILL.md",
+  "source_commit": "8a97e9b908611c9f79ff150ff5ff7a3951602908",
+  "source_url": "https://github.com/OpenHands/extensions/tree/8a97e9b908611c9f79ff150ff5ff7a3951602908/skills/slack-channel-monitor",
+  "license": "MIT",
+  "attribution": "OpenHands",
+  "tier": "core",
+  "upstream_name": "slack-channel-monitor",
+  "digest": "bf7edaa00f8162736a78e17992798f363bda54c2d6e4f5fe127d3c8af8d8d10d",
+  "support_files": [
+    ".plugin/plugin.json",
+    "README.md",
+    "commands/slack-monitor-poll.md",
+    "references/slack-api.md",
+    "references/state-schema.md",
+    "references/windows.md",
+    "scripts/main.py"
+  ],
+  "synced_at": "2026-12-01T08:41:33Z"
+}

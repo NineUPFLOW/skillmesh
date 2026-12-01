@@ -1,0 +1,84 @@
+name: Grow
+
+on:
+  schedule:
+    - cron: "23 5 * * 1"
+  workflow_dispatch:
+    inputs:
+      idea:
+        description: Backlog idea id (leave empty to take the next open one)
+        required: false
+        type: string
+
+permissions:
+  contents: write
+  models: read
+
+concurrency:
+  group: grow
+  cancel-in-progress: false
+
+jobs:
+  write:
+    name: Write one new skill
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    outputs:
+      created: ${{ steps.generate.outputs.skill }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Pick an idea
+        id: pick
+        run: |
+          IDEA="${{ inputs.idea }}"
+          if [ -z "$IDEA" ]; then
+            IDEA=$(python3 -c "import json,os;d=json.load(open('backlog/ideas.json'));print(next((i['id'] for i in d['ideas'] if i.get('status')=='open' and not os.path.isdir('skills/'+i['name'])),''))")
+          fi
+          if [ -z "$IDEA" ]; then
+            echo "Backlog is empty, refilling from the model."
+            GITHUB_TOKEN="${{ secrets.GITHUB_TOKEN }}" python3 scripts/refill_backlog.py --count 12
+            IDEA=$(python3 -c "import json,os;d=json.load(open('backlog/ideas.json'));print(next((i['id'] for i in d['ideas'] if i.get('status')=='open' and not os.path.isdir('skills/'+i['name'])),''))")
+          fi
+          echo "idea=$IDEA" >> "$GITHUB_OUTPUT"
+          echo "Using idea: $IDEA"
+
+      - name: Generate the skill
+        id: generate
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          SKILLMESH_MODEL: openai/gpt-4.1
+        run: |
+          python3 scripts/generate_skill.py --idea "${{ steps.pick.outputs.idea }}" | tee /tmp/generate.json
+          SKILL=$(python3 -c "import json;print(json.load(open('/tmp/generate.json'))['skill'])")
+          echo "skill=$SKILL" >> "$GITHUB_OUTPUT"
+
+      - name: Validate and rebuild
+        run: |
+          python3 scripts/validate.py
+          python3 scripts/build.py
+          python3 scripts/check.py
+
+      - name: Commit and push
+        run: |
+          git config user.name "NineUPFLOW"
+          git config user.email "71975429+NineUPFLOW@users.noreply.github.com"
+          git add -A
+          git commit -m "feat(skill): add ${{ steps.generate.outputs.skill }}" -m "Co-authored-by: openhands <openhands@all-hands.dev>"
+          git push origin HEAD:main
+          echo "Added skill ${{ steps.generate.outputs.skill }}" >> "$GITHUB_STEP_SUMMARY"
+
+  deploy:
+    name: Deploy catalog site
+    needs: write
+    if: needs.write.outputs.created != ''
+    uses: ./.github/workflows/pages.yml
+    permissions:
+      contents: read
+      pages: write
+      id-token: write

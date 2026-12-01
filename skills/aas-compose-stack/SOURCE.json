@@ -1,0 +1,16 @@
+{
+  "id": "aas-compose-stack",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/aas-compose-stack/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/aas-compose-stack",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "aas-compose-stack",
+  "digest": "df3403607c7253961cead6417b4edb603bec9f5cca02ab285f1a45b6d8979b45",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:40:22Z"
+}

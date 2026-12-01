@@ -1,0 +1,22 @@
+{
+  "id": "internal-comms",
+  "origin": "upstream",
+  "source_id": "anthropic",
+  "source": "anthropics/skills",
+  "source_path": "skills/internal-comms/SKILL.md",
+  "source_commit": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
+  "source_url": "https://github.com/anthropics/skills/tree/e4bb5d960d87126ff3b3a8af1a104b7db67560ba/skills/internal-comms",
+  "license": "Complete terms in LICENSE.txt",
+  "attribution": "Anthropic",
+  "tier": "core",
+  "upstream_name": "internal-comms",
+  "digest": "20f208b7c484fcf10ae08e7e26ce5dd88e8aaa220fd50fe283e86529909202e7",
+  "support_files": [
+    "LICENSE.txt",
+    "examples/3p-updates.md",
+    "examples/company-newsletter.md",
+    "examples/faq-answers.md",
+    "examples/general-comms.md"
+  ],
+  "synced_at": "2026-12-01T08:41:21Z"
+}

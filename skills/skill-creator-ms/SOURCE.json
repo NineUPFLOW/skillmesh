@@ -1,0 +1,16 @@
+{
+  "id": "skill-creator-ms",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/skill-creator-ms/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/skill-creator-ms",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "skill-creator-ms",
+  "digest": "2fa4cdd97a0227cf6a94a8f1909eba8707843c793d00e9d3ee21871e554b966d",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:41:33Z"
+}

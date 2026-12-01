@@ -1,0 +1,85 @@
+---
+name: markstream-angular
+description: Integrate the alpha markstream-angular renderer into Angular 20+ applications with standalone components, signals, safe HTML defaults, and optional peer features.
+license: MIT
+tools: [claude, cursor, gemini, codex]
+risk: critical
+author: Simon-He95
+date_added: 2026-07-21
+metadata:
+  origin: upstream
+  source: sickn33/agentic-awesome-skills
+  source_path: skills/markstream-angular/SKILL.md
+  source_commit: 4223c6e5b549aa7a424d3859bdfd65d26e026b31
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/markstream-angular"
+  upstream_name: markstream-angular
+  upstream_license: MIT
+  attribution: sickn33 / AAS contributors
+  tier: bulk
+  synced_at: "2026-12-01T08:40:22Z"
+  upstream_category: frontend
+  upstream_tags: angular, markdown, streaming, ai-chat, frontend
+---
+
+# Markstream Angular
+
+## Overview
+
+Add Markstream to Angular 20+ while preserving standalone-component patterns, signal-friendly bindings, safe rendering defaults, and explicit optional dependencies. Use `markstream-install` for framework selection; use this skill once Angular is confirmed.
+
+## When to Use
+
+Use for Angular-specific standalone imports, CSS, signals, custom tags or components, streaming state, and optional peers. Do not use below Angular 20 or when the application cannot accept an alpha renderer API.
+
+## Workflow
+
+Inspect the existing package manager, installed package version and project conventions. A requested scoped integration already authorizes routine source/dependency edits; seek approval only for a material scope expansion or unresolved beta/alpha adoption decision.
+
+1. Confirm Angular 20+ and record that `markstream-angular` is alpha.
+2. Install the package plus only requested peers. Import `markstream-angular/index.css`; add KaTeX CSS only for math.
+3. Import `MarkstreamAngularComponent` into the standalone component's `imports`.
+4. Start with `[content]` and `[smoothStreaming]="'auto'"`. Use `nodes` plus `final` only when another layer owns the AST.
+5. For live chat use `[fade]="false"` and opt into `[typewriter]="true"`. On completion set `[final]="true"`, disable pacing/cursor, and enable fade only if desired.
+6. Use `[customHtmlTags]` and `[customComponents]` only for trusted tag workflows.
+7. Keep `[htmlPolicy]="'safe'"` and Mermaid strict mode unless a narrowly scoped trusted legacy surface requires otherwise.
+8. Validate with the smallest Angular build, typecheck, or dev command.
+
+## Example
+
+```ts
+import { Component, signal } from '@angular/core'
+import { MarkstreamAngularComponent } from 'markstream-angular'
+import 'markstream-angular/index.css'
+
+@Component({
+  selector: 'app-answer',
+  standalone: true,
+  imports: [MarkstreamAngularComponent],
+  template: `
+    <markstream-angular
+      [content]="markdown()"
+      [final]="done()"
+      [fade]="done()"
+      [typewriter]="!done()"
+      [smoothStreaming]="done() ? false : 'auto'"
+      [htmlPolicy]="'safe'"
+    />
+  `,
+})
+export class AnswerComponent {
+  markdown = signal('# Streaming answer')
+  done = signal(false)
+}
+```
+
+## Limitations
+
+- Requires Angular 20+ and an alpha package.
+- Browser-heavy peers may need bundler or client-boundary work.
+- This skill does not design the host chat architecture or visual system.
+
+## Security & Safety Notes
+
+Review dependency changes before installation. Never broaden HTML or Mermaid trust settings for untrusted model output.
+
+Verify props, export paths and peer ranges against the installed package, not a mutable upstream main. Test partial and completed streams, malformed/untrusted Markdown, links and image URLs, cancellation and reduced motion. Safe HTML and strict diagrams reduce exposure but do not alone enforce URL/network privacy or application component permissions.

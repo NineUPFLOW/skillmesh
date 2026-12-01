@@ -1,0 +1,16 @@
+{
+  "id": "azure-ai-agents-persistent-dotnet",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/azure-ai-agents-persistent-dotnet/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/azure-ai-agents-persistent-dotnet",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "azure-ai-agents-persistent-dotnet",
+  "digest": "b78e90c8a12a0cff0abb196a5db49dcd4f86fd8c0ce84ff7faed3fee0a5b8147",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:40:25Z"
+}

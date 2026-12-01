@@ -1,0 +1,16 @@
+{
+  "id": "okta-attack",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/okta-attack/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/okta-attack",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "okta-attack",
+  "digest": "4583bec5ab7ef85e6a3f1cde31fd6e74ee9a97a5f071b9a2964c2cc25894225e",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:41:25Z"
+}

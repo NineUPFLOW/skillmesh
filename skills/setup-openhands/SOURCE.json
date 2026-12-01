@@ -1,0 +1,18 @@
+{
+  "id": "setup-openhands",
+  "origin": "upstream",
+  "source_id": "openhands",
+  "source": "OpenHands/extensions",
+  "source_path": "plugins/onboarding/skills/setup-openhands/SKILL.md",
+  "source_commit": "8a97e9b908611c9f79ff150ff5ff7a3951602908",
+  "source_url": "https://github.com/OpenHands/extensions/tree/8a97e9b908611c9f79ff150ff5ff7a3951602908/plugins/onboarding/skills/setup-openhands",
+  "license": "MIT",
+  "attribution": "OpenHands",
+  "tier": "core",
+  "upstream_name": "setup-openhands",
+  "digest": "108e98e394051f0f1f6eba7382e433fa607ee693e572e89c4b55af61583040c8",
+  "support_files": [
+    "README.md"
+  ],
+  "synced_at": "2026-12-01T08:41:32Z"
+}

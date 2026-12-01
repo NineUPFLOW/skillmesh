@@ -1,0 +1,16 @@
+{
+  "id": "search",
+  "origin": "upstream",
+  "source_id": "claude-code-templates",
+  "source": "davila7/claude-code-templates",
+  "source_path": "cli-tool/components/skills/web-data/search/SKILL.md",
+  "source_commit": "c7f288da88abab61042c9f583fb232f039dca877",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/c7f288da88abab61042c9f583fb232f039dca877/cli-tool/components/skills/web-data/search",
+  "license": "MIT",
+  "attribution": "davila7",
+  "tier": "community",
+  "upstream_name": "search",
+  "digest": "c8121d4e4665fbff33a5e2b020470e5e103f76da70ee8b1bb2d00680b3723a54",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:41:32Z"
+}

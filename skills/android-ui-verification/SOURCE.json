@@ -1,0 +1,16 @@
+{
+  "id": "android-ui-verification",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/android_ui_verification/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/android_ui_verification",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "android_ui_verification",
+  "digest": "3b202791c0aaf5548ac77f745b465386c489ba7bd0afe1a30df51282fdbf1876",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:40:23Z"
+}

@@ -1,0 +1,41 @@
+---
+name: chat-widget
+description: Build a real-time support chat system with a floating widget for users and an admin dashboard for support staff. Use when the user wants live chat, customer support chat, real-time messaging, or in-app support.
+license: MIT
+risk: critical
+date_added: 2026-03-06
+metadata:
+  origin: upstream
+  source: sickn33/agentic-awesome-skills
+  source_path: skills/chat-widget/SKILL.md
+  source_commit: 4223c6e5b549aa7a424d3859bdfd65d26e026b31
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/chat-widget"
+  upstream_name: chat-widget
+  upstream_license: MIT
+  attribution: sickn33 / AAS contributors
+  tier: bulk
+  synced_at: "2026-12-01T08:40:22Z"
+---
+
+# Live Support Chat Widget
+
+Build a real-time support chat system with a floating widget for users and an admin dashboard for support staff.
+
+## Detailed Guide
+
+Use the bundled guide as a design sketch, not a production implementation. Authentication, per-chat/tenant authorization, private channels, bounded history and acknowledged delivery must be implemented and tested before exposing support messages.
+
+Read [the detailed guide](references/detailed-guide.md) before executing this skill. It retains the complete procedure and reference material. Treat its safety, prerequisites, and validation requirements as mandatory. For focused work, load the relevant sections; for end-to-end work, read the guide completely.
+
+## When to Use This Skill
+
+Use when the user wants to:
+- Add a live chat widget to their app
+- Build customer support chat functionality
+- Create real-time messaging between users and admins
+- Add an in-app support channel
+
+## Limitations
+- Use this skill only when the task clearly matches the scope described above.
+- Do not treat the output as a substitute for environment-specific validation, testing, or expert review.
+- Stop and ask for clarification if required inputs, permissions, safety boundaries, or success criteria are missing.

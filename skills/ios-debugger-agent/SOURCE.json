@@ -1,0 +1,16 @@
+{
+  "id": "ios-debugger-agent",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/ios-debugger-agent/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/ios-debugger-agent",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "ios-debugger-agent",
+  "digest": "e3f7c7f3567e22e36bdc237773b981164597b638104d287c4fe8621aa7855d7a",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:41:21Z"
+}

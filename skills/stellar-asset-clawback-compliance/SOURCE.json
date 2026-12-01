@@ -1,0 +1,16 @@
+{
+  "id": "stellar-asset-clawback-compliance",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/stellar-asset-clawback-compliance/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/stellar-asset-clawback-compliance",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "stellar-asset-clawback-compliance",
+  "digest": "adfd2a9ee6f6e07e5150c8274f1ed22c1048795474ff23e2cb1a1a84979c2286",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:41:35Z"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "agent-creator",
+  "origin": "upstream",
+  "source_id": "openhands",
+  "source": "OpenHands/extensions",
+  "source_path": "skills/agent-creator/SKILL.md",
+  "source_commit": "8a97e9b908611c9f79ff150ff5ff7a3951602908",
+  "source_url": "https://github.com/OpenHands/extensions/tree/8a97e9b908611c9f79ff150ff5ff7a3951602908/skills/agent-creator",
+  "license": "MIT",
+  "attribution": "OpenHands",
+  "tier": "core",
+  "upstream_name": "agent-creator",
+  "digest": "a1f4fae87c8ff805ce16945b64d8488f75896e201c755103f5c0d475fae2f125",
+  "support_files": [
+    ".plugin/plugin.json",
+    "README.md",
+    "commands/agent-creator.md",
+    "references/fallback.md"
+  ],
+  "synced_at": "2026-12-01T08:40:23Z"
+}

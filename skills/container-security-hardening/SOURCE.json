@@ -1,0 +1,16 @@
+{
+  "id": "container-security-hardening",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/container-security-hardening/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/container-security-hardening",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "container-security-hardening",
+  "digest": "d0168f3e250f46b4e1e479c8e6ecf8dac04803e32416357a40348754b856576a",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:40:29Z"
+}

@@ -1,0 +1,16 @@
+{
+  "id": "bevy-ecs-expert",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/bevy-ecs-expert/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/bevy-ecs-expert",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "bevy-ecs-expert",
+  "digest": "dad6d5f81f249a17e1602705586b8b6511f5c26c14551a4b9bbcfefdc6d7d9de",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:40:25Z"
+}

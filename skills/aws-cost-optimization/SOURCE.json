@@ -1,0 +1,16 @@
+{
+  "id": "aws-cost-optimization",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/aws-cost-optimization/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/aws-cost-optimization",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "aws-cost-optimization",
+  "digest": "51cd3fd73416121fea68bc69d894e1b8a3116c907a621884ba98a9faa2d2655d",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:40:25Z"
+}

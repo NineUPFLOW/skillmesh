@@ -1,0 +1,16 @@
+{
+  "id": "github-issue-creator",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/github-issue-creator/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/github-issue-creator",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "github-issue-creator",
+  "digest": "e2b5fc72b77216e771bb15f1a4a63005d86051b7f9503de9f44cfed92c766e2f",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:41:19Z"
+}

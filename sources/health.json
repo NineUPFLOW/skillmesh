@@ -1,0 +1,77 @@
+{
+  "checked_at": "2026-12-01T08:55:03Z",
+  "sources": [
+    {
+      "id": "agentic-awesome-skills",
+      "repo": "sickn33/agentic-awesome-skills",
+      "status": "ok",
+      "skills": 2591,
+      "skipped": 481,
+      "fetched": 0,
+      "error": null,
+      "checked_at": "2026-12-01T08:52:06Z",
+      "commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+      "candidates": 3072
+    },
+    {
+      "id": "anthropic",
+      "repo": "anthropics/skills",
+      "status": "ok",
+      "skills": 15,
+      "skipped": 4,
+      "fetched": 0,
+      "error": null,
+      "checked_at": "2026-12-01T08:50:00Z",
+      "commit": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
+      "candidates": 19
+    },
+    {
+      "id": "claude-code-templates",
+      "repo": "davila7/claude-code-templates",
+      "status": "ok",
+      "skills": 840,
+      "skipped": 88,
+      "fetched": 0,
+      "error": null,
+      "checked_at": "2026-12-01T08:50:05Z",
+      "commit": "c7f288da88abab61042c9f583fb232f039dca877",
+      "candidates": 928
+    },
+    {
+      "id": "openhands",
+      "repo": "OpenHands/extensions",
+      "status": "ok",
+      "skills": 92,
+      "skipped": 0,
+      "fetched": 0,
+      "error": null,
+      "checked_at": "2026-12-01T08:49:57Z",
+      "commit": "8a97e9b908611c9f79ff150ff5ff7a3951602908",
+      "candidates": 92
+    },
+    {
+      "id": "superpowers",
+      "repo": "obra/superpowers",
+      "status": "ok",
+      "skills": 15,
+      "skipped": 0,
+      "fetched": 0,
+      "error": null,
+      "checked_at": "2026-12-01T08:50:01Z",
+      "commit": "22f0b463e7a5e579904dd6211a520321035526f7",
+      "candidates": 15
+    },
+    {
+      "id": "wshobson",
+      "repo": "wshobson/agents",
+      "status": "ok",
+      "skills": 185,
+      "skipped": 0,
+      "fetched": 0,
+      "error": null,
+      "checked_at": "2026-12-01T08:50:02Z",
+      "commit": "c96b5f6552dba32e4492307493ee613581430715",
+      "candidates": 185
+    }
+  ]
+}

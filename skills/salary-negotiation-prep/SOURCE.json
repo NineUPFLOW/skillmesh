@@ -1,0 +1,16 @@
+{
+  "id": "salary-negotiation-prep",
+  "origin": "upstream",
+  "source_id": "claude-code-templates",
+  "source": "davila7/claude-code-templates",
+  "source_path": "cli-tool/components/skills/career/salary-negotiation-prep/SKILL.md",
+  "source_commit": "c7f288da88abab61042c9f583fb232f039dca877",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/c7f288da88abab61042c9f583fb232f039dca877/cli-tool/components/skills/career/salary-negotiation-prep",
+  "license": "MIT",
+  "attribution": "davila7",
+  "tier": "community",
+  "upstream_name": "salary-negotiation-prep",
+  "digest": "cf67e2cfb25fd9c36b26a8c43cb3dc4ee9a69a3f9bd0a3679d0316a705fdd9bc",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:41:31Z"
+}

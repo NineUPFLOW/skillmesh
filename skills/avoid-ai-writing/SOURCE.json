@@ -1,0 +1,20 @@
+{
+  "id": "avoid-ai-writing",
+  "origin": "upstream",
+  "source_id": "wshobson",
+  "source": "wshobson/agents",
+  "source_path": "plugins/avoid-ai-writing/skills/avoid-ai-writing/SKILL.md",
+  "source_commit": "c96b5f6552dba32e4492307493ee613581430715",
+  "source_url": "https://github.com/wshobson/agents/tree/c96b5f6552dba32e4492307493ee613581430715/plugins/avoid-ai-writing/skills/avoid-ai-writing",
+  "license": "MIT",
+  "attribution": "wshobson",
+  "tier": "core",
+  "upstream_name": "avoid-ai-writing",
+  "digest": "873d4f661b4840eed722c29eaba5439bcf973acde1dcaef736f4bd922ba9983f",
+  "support_files": [
+    "references/pattern-catalog.md",
+    "references/profiles.md",
+    "references/word-tiers.md"
+  ],
+  "synced_at": "2026-12-01T08:40:25Z"
+}

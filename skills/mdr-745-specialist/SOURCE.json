@@ -1,0 +1,16 @@
+{
+  "id": "mdr-745-specialist",
+  "origin": "upstream",
+  "source_id": "claude-code-templates",
+  "source": "davila7/claude-code-templates",
+  "source_path": "cli-tool/components/skills/enterprise-communication/mdr-745-specialist/SKILL.md",
+  "source_commit": "c7f288da88abab61042c9f583fb232f039dca877",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/c7f288da88abab61042c9f583fb232f039dca877/cli-tool/components/skills/enterprise-communication/mdr-745-specialist",
+  "license": "MIT",
+  "attribution": "davila7",
+  "tier": "community",
+  "upstream_name": "mdr-745-specialist",
+  "digest": "7e7bb6a36481a456a457e992e62062a8c93414e6d28e8b537d4ba9f4faf28843",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:41:23Z"
+}

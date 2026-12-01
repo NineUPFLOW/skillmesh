@@ -1,0 +1,16 @@
+{
+  "id": "headline-analyzer",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/headline-analyzer/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/headline-analyzer",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "headline-analyzer",
+  "digest": "c7d0b5d8cff84631a59434d930114b073d81a8fb0a6f02f9cd0654319589b92e",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:41:20Z"
+}

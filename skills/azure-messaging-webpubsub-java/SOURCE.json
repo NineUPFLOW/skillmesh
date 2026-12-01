@@ -1,0 +1,16 @@
+{
+  "id": "azure-messaging-webpubsub-java",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/azure-messaging-webpubsub-java/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/azure-messaging-webpubsub-java",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "azure-messaging-webpubsub-java",
+  "digest": "6e9401a1696c25906103ff502f7f6c637afdc4b3ab5d20cbf7a7742c0ab116c7",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:40:25Z"
+}

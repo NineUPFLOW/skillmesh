@@ -1,0 +1,19 @@
+{
+  "id": "spark-environment-setup",
+  "origin": "upstream",
+  "source_id": "wshobson",
+  "source": "wshobson/agents",
+  "source_path": "plugins/dgx-spark-ops/skills/spark-environment-setup/SKILL.md",
+  "source_commit": "c96b5f6552dba32e4492307493ee613581430715",
+  "source_url": "https://github.com/wshobson/agents/tree/c96b5f6552dba32e4492307493ee613581430715/plugins/dgx-spark-ops/skills/spark-environment-setup",
+  "license": "MIT",
+  "attribution": "wshobson",
+  "tier": "core",
+  "upstream_name": "spark-environment-setup",
+  "digest": "f2f2f9924edce115efce1bf0053327aa36e72c794ffa35a4afd2e1c5bf3a5a3e",
+  "support_files": [
+    "references/container-workflow.md",
+    "references/stack-matrix.md"
+  ],
+  "synced_at": "2026-12-01T08:41:34Z"
+}

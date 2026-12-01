@@ -1,0 +1,40 @@
+name: Skill request
+description: Ask for a new skill. An agent writes it, validates it and merges it.
+title: "skill: "
+labels: ["skill-request"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Describe the job, not the solution. An agent will turn this into a `SKILL.md`
+        and merge it once the catalog checks pass.
+  - type: input
+    id: name
+    attributes:
+      label: Skill name
+      description: Lowercase, hyphen-separated. Leave empty if you do not care.
+      placeholder: kubernetes-cost-review
+  - type: textarea
+    id: job
+    attributes:
+      label: What job should it do?
+      description: "One or two sentences. Include the trigger: when should an agent load it?"
+      placeholder: Review a Kubernetes cluster for wasted CPU and memory requests and propose concrete limits.
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Details an agent needs
+      description: Commands, files, constraints, examples of good output, things to avoid.
+      placeholder: |
+        - Use kubectl top and the metrics API
+        - Never propose a request lower than p95 usage
+        - Output a table with namespace, workload, current, proposed, saving
+  - type: checkboxes
+    id: license
+    attributes:
+      label: License
+      options:
+        - label: This skill can be published under MIT.
+          required: true

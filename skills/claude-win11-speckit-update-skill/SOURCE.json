@@ -1,0 +1,16 @@
+{
+  "id": "claude-win11-speckit-update-skill",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/claude-win11-speckit-update-skill/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/claude-win11-speckit-update-skill",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "claude-win11-speckit-update-skill",
+  "digest": "0cd0f234367afc4e5975647035f273483516c5c465953ca7a9bdc65ed491c737",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:40:27Z"
+}

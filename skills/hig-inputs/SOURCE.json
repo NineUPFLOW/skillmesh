@@ -1,0 +1,16 @@
+{
+  "id": "hig-inputs",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/hig-inputs/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/hig-inputs",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "hig-inputs",
+  "digest": "c16bf725c987009f5b7d90b0961d7d8861d86de1c1d1cf3ef24239942b5a2df1",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:41:21Z"
+}

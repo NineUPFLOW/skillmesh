@@ -1,0 +1,16 @@
+{
+  "id": "azure-ai-contentsafety-java",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/azure-ai-contentsafety-java/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/azure-ai-contentsafety-java",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "azure-ai-contentsafety-java",
+  "digest": "e3d6e43d95bf51c92cfa7605f67dc39a758e66199a9e6c7b6aa69b7a259e376a",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:40:25Z"
+}

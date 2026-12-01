@@ -1,0 +1,16 @@
+{
+  "id": "visual-edit-precision",
+  "origin": "upstream",
+  "source_id": "wshobson",
+  "source": "wshobson/agents",
+  "source_path": "plugins/skill-forge-essentials/skills/visual-edit-precision/SKILL.md",
+  "source_commit": "c96b5f6552dba32e4492307493ee613581430715",
+  "source_url": "https://github.com/wshobson/agents/tree/c96b5f6552dba32e4492307493ee613581430715/plugins/skill-forge-essentials/skills/visual-edit-precision",
+  "license": "MIT",
+  "attribution": "wshobson",
+  "tier": "core",
+  "upstream_name": "visual-edit-precision",
+  "digest": "75402279622efc01edca76420f80d00f912bdcde6fd291f6d76ddeab02468beb",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:41:39Z"
+}

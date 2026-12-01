@@ -1,0 +1,16 @@
+{
+  "id": "godot-4-migration",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/godot-4-migration/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/godot-4-migration",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "godot-4-migration",
+  "digest": "058c340c8dbe67c0c061f15842c67df9bd687add0f47819fbb1f79a765890e2c",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:41:20Z"
+}

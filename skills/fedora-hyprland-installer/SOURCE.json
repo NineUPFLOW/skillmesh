@@ -1,0 +1,16 @@
+{
+  "id": "fedora-hyprland-installer",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/fedora-hyprland-installer/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/fedora-hyprland-installer",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "fedora-hyprland-installer",
+  "digest": "c22d7c78d1c25c7a1e4f6450413de6e2f22085805a6b39df9a5fcf0f83ec40f2",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:40:32Z"
+}

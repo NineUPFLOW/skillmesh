@@ -1,0 +1,16 @@
+{
+  "id": "azure-cosmos-ts",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/azure-cosmos-ts/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/azure-cosmos-ts",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "azure-cosmos-ts",
+  "digest": "ad352881ac98169659d4c8bf9dafd28f3dc8ab069932d3b83585938386b95574",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:40:25Z"
+}

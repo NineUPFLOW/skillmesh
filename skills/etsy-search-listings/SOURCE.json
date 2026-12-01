@@ -1,0 +1,16 @@
+{
+  "id": "etsy-search-listings",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/etsy-search-listings/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/etsy-search-listings",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "etsy-search-listings",
+  "digest": "ab28fbdcbd9e047f404eb0af46f1be8def779a669c5c2de1164b3c438ede17ff",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:40:32Z"
+}

@@ -1,0 +1,16 @@
+{
+  "id": "bumblebee",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/bumblebee/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/bumblebee",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "bumblebee",
+  "digest": "7d1477cddc0ea2ff8bb99fa4fd66544942e2379c5f09b2222cdd7a2c513e2415",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:40:26Z"
+}

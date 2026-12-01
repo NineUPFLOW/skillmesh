@@ -1,0 +1,16 @@
+{
+  "id": "windows-shell-reliability",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/windows-shell-reliability/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/windows-shell-reliability",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "windows-shell-reliability",
+  "digest": "3f7d1f25bccae0e6a251fd6c234cee8f867ab4f5b893294c548986e7b625fd25",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:41:40Z"
+}

@@ -1,0 +1,16 @@
+{
+  "id": "soroban-contract-audit",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/soroban-contract-audit/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/soroban-contract-audit",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "soroban-contract-audit",
+  "digest": "61a2ff90e8bc7c8415b5e6e3621c98d5fa1689757d2be9b02c4af5ebefec0e4f",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:41:34Z"
+}

@@ -1,0 +1,25 @@
+{
+  "id": "pptx",
+  "origin": "upstream",
+  "source_id": "anthropic",
+  "source": "anthropics/skills",
+  "source_path": "skills/pptx/SKILL.md",
+  "source_commit": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
+  "source_url": "https://github.com/anthropics/skills/tree/e4bb5d960d87126ff3b3a8af1a104b7db67560ba/skills/pptx",
+  "license": "Complete terms in LICENSE.txt",
+  "attribution": "Anthropic",
+  "tier": "core",
+  "upstream_name": "pptx",
+  "digest": "647a47ddcf5cd8c58cd72af55ef0cca1db6d73759cc46de53e2df655ab776203",
+  "support_files": [
+    "LICENSE.txt",
+    "scripts/add_slide.py",
+    "scripts/apply_theme.js",
+    "scripts/clean.py",
+    "scripts/office/soffice.py",
+    "scripts/office/validate.py",
+    "scripts/slide_text.py",
+    "scripts/thumbnail.py"
+  ],
+  "synced_at": "2026-12-01T08:41:27Z"
+}

@@ -1,0 +1,16 @@
+{
+  "id": "notion-spec-to-implementation",
+  "origin": "upstream",
+  "source_id": "claude-code-templates",
+  "source": "davila7/claude-code-templates",
+  "source_path": "cli-tool/components/skills/productivity/notion-spec-to-implementation/SKILL.md",
+  "source_commit": "c7f288da88abab61042c9f583fb232f039dca877",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/c7f288da88abab61042c9f583fb232f039dca877/cli-tool/components/skills/productivity/notion-spec-to-implementation",
+  "license": "MIT",
+  "attribution": "davila7",
+  "tier": "community",
+  "upstream_name": "notion-spec-to-implementation",
+  "digest": "90787d2d115a9c9eb0fb1af6bb35ddc4ff55dd85d346e4413e2e995835fed96b",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:41:25Z"
+}

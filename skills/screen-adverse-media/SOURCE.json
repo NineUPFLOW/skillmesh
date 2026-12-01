@@ -1,0 +1,16 @@
+{
+  "id": "screen-adverse-media",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/screen-adverse-media/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/screen-adverse-media",
+  "license": "Apache-2.0",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "screen-adverse-media",
+  "digest": "2d6cea040ea586e0545b356f31d052bd33926c5b07dbbc7d9e7d44f54daf7287",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:41:32Z"
+}

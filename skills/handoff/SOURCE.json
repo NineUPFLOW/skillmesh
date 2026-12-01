@@ -1,0 +1,16 @@
+{
+  "id": "handoff",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/handoff/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/handoff",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "handoff",
+  "digest": "311bbcd0ecf1d8012c8cd33d6eef09ef731eee1bfae52a7fe6f93bc116e1917f",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:41:20Z"
+}

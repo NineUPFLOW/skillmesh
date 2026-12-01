@@ -1,0 +1,16 @@
+{
+  "id": "monte-carlo-remediation",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/monte-carlo-remediation/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/monte-carlo-remediation",
+  "license": "Apache-2.0",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "monte-carlo-remediation",
+  "digest": "1d458dacc76d4b4efca5c499ba3fe2115e656c355894ecfd9a76e97a06bc0fcc",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:41:24Z"
+}

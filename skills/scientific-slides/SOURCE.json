@@ -1,0 +1,16 @@
+{
+  "id": "scientific-slides",
+  "origin": "upstream",
+  "source_id": "claude-code-templates",
+  "source": "davila7/claude-code-templates",
+  "source_path": "cli-tool/components/skills/scientific/scientific-slides/SKILL.md",
+  "source_commit": "c7f288da88abab61042c9f583fb232f039dca877",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/c7f288da88abab61042c9f583fb232f039dca877/cli-tool/components/skills/scientific/scientific-slides",
+  "license": "MIT",
+  "attribution": "davila7",
+  "tier": "community",
+  "upstream_name": "scientific-slides",
+  "digest": "c3b8854c9b734e6847a8d0197561e915707be9aa0ff26f94bbfe906ee2eabd10",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:41:32Z"
+}

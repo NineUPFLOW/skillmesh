@@ -1,0 +1,16 @@
+{
+  "id": "azure-ai-ml-py",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/azure-ai-ml-py/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/azure-ai-ml-py",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "azure-ai-ml-py",
+  "digest": "36dc2b078385a810bd00df3ed1271a05363e80526f2b3e841ca3e515219fd875",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:40:25Z"
+}

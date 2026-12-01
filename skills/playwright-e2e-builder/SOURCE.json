@@ -1,0 +1,16 @@
+{
+  "id": "playwright-e2e-builder",
+  "origin": "upstream",
+  "source_id": "claude-code-templates",
+  "source": "davila7/claude-code-templates",
+  "source_path": "cli-tool/components/skills/development/playwright-e2e-builder/SKILL.md",
+  "source_commit": "c7f288da88abab61042c9f583fb232f039dca877",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/c7f288da88abab61042c9f583fb232f039dca877/cli-tool/components/skills/development/playwright-e2e-builder",
+  "license": "MIT",
+  "attribution": "davila7",
+  "tier": "community",
+  "upstream_name": "playwright-e2e-builder",
+  "digest": "a4b8e306ee1c9c36d01a89ca6357c90f6df9024caeab8a8daf5cc1ebcfc399cb",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:41:27Z"
+}

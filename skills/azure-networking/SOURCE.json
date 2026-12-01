@@ -1,0 +1,16 @@
+{
+  "id": "azure-networking",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/azure-networking/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/azure-networking",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "azure-networking",
+  "digest": "88f54b8972ea204e5a85bff00d8f4f62188cab6b07fa9d52ea3f1bc4e04545be",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:40:25Z"
+}

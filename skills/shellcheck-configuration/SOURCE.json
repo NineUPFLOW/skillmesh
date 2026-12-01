@@ -1,0 +1,18 @@
+{
+  "id": "shellcheck-configuration",
+  "origin": "upstream",
+  "source_id": "wshobson",
+  "source": "wshobson/agents",
+  "source_path": "plugins/shell-scripting/skills/shellcheck-configuration/SKILL.md",
+  "source_commit": "c96b5f6552dba32e4492307493ee613581430715",
+  "source_url": "https://github.com/wshobson/agents/tree/c96b5f6552dba32e4492307493ee613581430715/plugins/shell-scripting/skills/shellcheck-configuration",
+  "license": "MIT",
+  "attribution": "wshobson",
+  "tier": "core",
+  "upstream_name": "shellcheck-configuration",
+  "digest": "fa59ffe5efc9c68ef127525a73b411696c3186ee66e8005c88541836916b04ee",
+  "support_files": [
+    "references/details.md"
+  ],
+  "synced_at": "2026-12-01T08:41:33Z"
+}

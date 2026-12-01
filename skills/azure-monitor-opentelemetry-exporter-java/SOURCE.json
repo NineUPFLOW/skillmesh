@@ -1,0 +1,16 @@
+{
+  "id": "azure-monitor-opentelemetry-exporter-java",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/azure-monitor-opentelemetry-exporter-java/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/azure-monitor-opentelemetry-exporter-java",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "azure-monitor-opentelemetry-exporter-java",
+  "digest": "f241fc5c2fa7eb834bcb710c42e05c288297b97314fc26a7ef024bca1767c10c",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:40:25Z"
+}

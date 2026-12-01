@@ -1,0 +1,16 @@
+{
+  "id": "apk-redteam-pipeline",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/apk-redteam-pipeline/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/apk-redteam-pipeline",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "apk-redteam-pipeline",
+  "digest": "ebf6cc3bb7b6f8711a4efad291afd2c9741a6b8f44f06b8eb60487308857c918",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:40:24Z"
+}

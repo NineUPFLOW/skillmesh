@@ -1,0 +1,16 @@
+{
+  "id": "ollama-stack",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/ollama-stack/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/ollama-stack",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "ollama-stack",
+  "digest": "db9cb534be51d918b3cbd37ef9042db4df136fa61f01c32c3da192e713c7c8ed",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:41:25Z"
+}

@@ -1,0 +1,16 @@
+{
+  "id": "qiskit",
+  "origin": "upstream",
+  "source_id": "claude-code-templates",
+  "source": "davila7/claude-code-templates",
+  "source_path": "cli-tool/components/skills/scientific/qiskit/SKILL.md",
+  "source_commit": "c7f288da88abab61042c9f583fb232f039dca877",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/c7f288da88abab61042c9f583fb232f039dca877/cli-tool/components/skills/scientific/qiskit",
+  "license": "MIT",
+  "attribution": "davila7",
+  "tier": "community",
+  "upstream_name": "qiskit",
+  "digest": "b15a2b14cc11cec2d1704f114f5abaecaff2615b1b427b9cfaf904f9a01cdcb0",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:41:30Z"
+}

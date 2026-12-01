@@ -1,0 +1,16 @@
+{
+  "id": "pdf-processing",
+  "origin": "upstream",
+  "source_id": "claude-code-templates",
+  "source": "davila7/claude-code-templates",
+  "source_path": "cli-tool/components/skills/document-processing/pdf-processing/SKILL.md",
+  "source_commit": "c7f288da88abab61042c9f583fb232f039dca877",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/c7f288da88abab61042c9f583fb232f039dca877/cli-tool/components/skills/document-processing/pdf-processing",
+  "license": "Proprietary. LICENSE.txt has complete terms",
+  "attribution": "davila7",
+  "tier": "community",
+  "upstream_name": "pdf-processing",
+  "digest": "8af3c6f10b304283c2a6d2cafd1489a8c6911b569e19b1870177cc5727f327f5",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:41:27Z"
+}

@@ -1,0 +1,16 @@
+{
+  "id": "robots-txt-creator",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/robots-txt-creator/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/robots-txt-creator",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "robots-txt-creator",
+  "digest": "a90d30abeff03917320f095a6dda7bf5f7948a575084fd4cc7f558572295da53",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:41:31Z"
+}

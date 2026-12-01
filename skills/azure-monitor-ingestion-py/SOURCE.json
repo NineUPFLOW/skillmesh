@@ -1,0 +1,16 @@
+{
+  "id": "azure-monitor-ingestion-py",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/azure-monitor-ingestion-py/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/azure-monitor-ingestion-py",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "azure-monitor-ingestion-py",
+  "digest": "68379bfb9f048df0c8874517c9a9d7bf25c0dda8ee77b0cd6f9212e0436e47d8",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:40:25Z"
+}

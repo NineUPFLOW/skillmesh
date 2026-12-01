@@ -1,0 +1,16 @@
+{
+  "id": "redirect-301-generator",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/redirect-301-generator/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/redirect-301-generator",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "redirect-301-generator",
+  "digest": "1dc067735b1fc751faa8743cb7bce7d409a320a0bc4a304ec9f5099fc1440eb1",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:41:31Z"
+}

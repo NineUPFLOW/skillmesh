@@ -1,0 +1,16 @@
+{
+  "id": "azure-ai-vision-imageanalysis-py",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/azure-ai-vision-imageanalysis-py/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/azure-ai-vision-imageanalysis-py",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "azure-ai-vision-imageanalysis-py",
+  "digest": "de2d596dbd66bdfcce446ef9abed414434b2432defd6a53b19aed83e95c7b228",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:40:25Z"
+}

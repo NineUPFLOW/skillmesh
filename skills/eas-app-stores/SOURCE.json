@@ -1,0 +1,16 @@
+{
+  "id": "eas-app-stores",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/eas-app-stores/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/eas-app-stores",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "eas-app-stores",
+  "digest": "6874301de8eb62329e3710a6399d05f1562d7b4034faff6ec05cc370d17d221d",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:40:32Z"
+}

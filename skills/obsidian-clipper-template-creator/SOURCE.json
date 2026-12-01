@@ -1,0 +1,16 @@
+{
+  "id": "obsidian-clipper-template-creator",
+  "origin": "upstream",
+  "source_id": "claude-code-templates",
+  "source": "davila7/claude-code-templates",
+  "source_path": "cli-tool/components/skills/productivity/obsidian-clipper-template-creator/SKILL.md",
+  "source_commit": "c7f288da88abab61042c9f583fb232f039dca877",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/c7f288da88abab61042c9f583fb232f039dca877/cli-tool/components/skills/productivity/obsidian-clipper-template-creator",
+  "license": "MIT",
+  "attribution": "davila7",
+  "tier": "community",
+  "upstream_name": "obsidian-clipper-template-creator",
+  "digest": "a98fefd438e88c10babd1d3f1c30ed886c35b8bd0ba75f43f756845fdb80aa82",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:41:25Z"
+}

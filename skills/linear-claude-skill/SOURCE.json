@@ -1,0 +1,16 @@
+{
+  "id": "linear-claude-skill",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/linear-claude-skill/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/linear-claude-skill",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "linear-claude-skill",
+  "digest": "9f3ea2a53330ca4cd5c6950bfc1e878c41bbf351ed848ae88e7f9a8b966e984f",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:41:23Z"
+}

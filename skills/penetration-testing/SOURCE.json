@@ -1,0 +1,16 @@
+{
+  "id": "penetration-testing",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/penetration-testing/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/penetration-testing",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "penetration-testing",
+  "digest": "cbedd9bf4e8315bc1c02eec7970bbd9fdd2eb974d259c478d4a5ecde205fbfce",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:41:27Z"
+}

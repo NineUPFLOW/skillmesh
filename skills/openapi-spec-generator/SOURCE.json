@@ -1,0 +1,16 @@
+{
+  "id": "openapi-spec-generator",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/openapi-spec-generator/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/openapi-spec-generator",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "openapi-spec-generator",
+  "digest": "7ef2576a961a16a777d2bb8cd8d0239cd52507f99aecb87bbc90fd01f8cf7f16",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:41:26Z"
+}

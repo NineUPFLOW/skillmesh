@@ -1,0 +1,16 @@
+{
+  "id": "azure-search-documents-py",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/azure-search-documents-py/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/azure-search-documents-py",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "azure-search-documents-py",
+  "digest": "8bf7a39bf6922cc710bd473931aa37a2b4aca9e769dd10f74ce5877a9f114a80",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:40:25Z"
+}

@@ -1,0 +1,16 @@
+{
+  "id": "multi-agent-architect",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/multi-agent-architect/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/multi-agent-architect",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "multi-agent-architect",
+  "digest": "2b36be7611dcda0e1df39cb2e3fe9591cfe90ed80f4bb39fb0a2b80cb3037e9e",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:41:24Z"
+}

@@ -1,0 +1,16 @@
+{
+  "id": "azure-functions-devsec",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/azure-functions-devsec/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/azure-functions-devsec",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "azure-functions-devsec",
+  "digest": "2e3de558a7dca726dac54d93d2f13e2587836e55bb4aba45c294925a8d5d3562",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:40:25Z"
+}

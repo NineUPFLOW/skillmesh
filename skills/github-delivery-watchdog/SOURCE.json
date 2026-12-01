@@ -1,0 +1,22 @@
+{
+  "id": "github-delivery-watchdog",
+  "origin": "upstream",
+  "source_id": "openhands",
+  "source": "OpenHands/extensions",
+  "source_path": "skills/github-delivery-watchdog/SKILL.md",
+  "source_commit": "8a97e9b908611c9f79ff150ff5ff7a3951602908",
+  "source_url": "https://github.com/OpenHands/extensions/tree/8a97e9b908611c9f79ff150ff5ff7a3951602908/skills/github-delivery-watchdog",
+  "license": "MIT",
+  "attribution": "OpenHands",
+  "tier": "core",
+  "upstream_name": "github-delivery-watchdog",
+  "digest": "de8ec6083d6e2ca10dd730f3a7bf929c1b7d78bfdc020b4084c8cc97e96ce0d8",
+  "support_files": [
+    ".plugin/plugin.json",
+    "README.md",
+    "commands/github-delivery-watchdog.md",
+    "scripts/github_client.py",
+    "scripts/worker.py"
+  ],
+  "synced_at": "2026-12-01T08:41:19Z"
+}

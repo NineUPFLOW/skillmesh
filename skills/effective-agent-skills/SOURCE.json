@@ -1,0 +1,16 @@
+{
+  "id": "effective-agent-skills",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/effective-agent-skills/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/effective-agent-skills",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "effective-agent-skills",
+  "digest": "6d7d76f957b1ca5ddce9d9fd2284e12f5ddf14b7eb7933e8184ef1af0d3a93ba",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:40:32Z"
+}

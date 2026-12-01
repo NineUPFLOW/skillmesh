@@ -1,0 +1,16 @@
+{
+  "id": "helpdesk-automation",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/helpdesk-automation/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/helpdesk-automation",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "helpdesk-automation",
+  "digest": "485311d2c7aeb839e715b820b73af5a932409baa7ad36e19dd5e79915630f439",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:41:20Z"
+}

@@ -1,0 +1,16 @@
+{
+  "id": "customer-journey",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/customer-journey/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/customer-journey",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "customer-journey",
+  "digest": "1ea0331f85aa04d0e532111e0922765b72344379ecfa006c2a5a9a42f3346715",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:40:29Z"
+}

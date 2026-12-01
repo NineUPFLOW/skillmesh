@@ -1,0 +1,16 @@
+{
+  "id": "content-length-comparator",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/content-length-comparator/SKILL.md",
+  "source_commit": "4223c6e5b549aa7a424d3859bdfd65d26e026b31",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4223c6e5b549aa7a424d3859bdfd65d26e026b31/skills/content-length-comparator",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "content-length-comparator",
+  "digest": "2834b40949c1849e4f890c2d7074512fe4eb5f0d68eaeeac68fd874150b5c011",
+  "support_files": [],
+  "synced_at": "2026-12-01T08:40:29Z"
+}
