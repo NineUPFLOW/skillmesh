@@ -171,6 +171,89 @@ def compute_related(skills: list[dict], limit: int = 3) -> dict[str, list[str]]:
     return related
 
 
+def _xml(text: str) -> str:
+    return (text.replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;"))
+
+
+def _category_graph(skills: list[dict], related: dict[str, list[str]]) -> tuple[list[str], list[tuple[str, str, float]], dict[str, int]]:
+    cats = sorted({s["category"] for s in skills})
+    category = {s["name"]: s["category"] for s in skills}
+    weight: dict[tuple[str, str], float] = {}
+    for name, neighbours in related.items():
+        source = category[name]
+        for other in neighbours:
+            target = category[other]
+            if source == target:
+                continue
+            key = tuple(sorted((source, target)))
+            weight[key] = weight.get(key, 0) + 1
+    counts = {c: sum(1 for s in skills if s["category"] == c) for c in cats}
+    edges = [(a, b, w) for (a, b), w in sorted(weight.items(), key=lambda kv: -kv[1])][:70]
+    return cats, edges, counts
+
+
+def render_graph(skills: list[dict], cfg: dict, related: dict[str, list[str]], hubs: int = 12) -> str:
+    """Radial map of the most connected categories, sized by skill count."""
+    nodes, edges, counts = _category_graph(skills, related)
+    degree: dict[str, float] = {c: 0.0 for c in nodes}
+    for a, b, w in edges:
+        degree[a] += w
+        degree[b] += w
+    top = sorted(nodes, key=lambda c: (-degree[c], c))[:hubs]
+    keep = set(top)
+    links = [(a, b, w) for a, b, w in edges if a in keep and b in keep][:30]
+
+    width, height = 1200, 640
+    cx, cy, radius = width / 2, 322, 215
+    titles = {c["slug"]: c["title"] for c in cfg["categories"]}
+    heaviest = max((w for _, _, w in links), default=1)
+    biggest = max(counts[c] for c in top)
+
+    spots = {}
+    for i, name in enumerate(top):
+        angle = -math.pi / 2 + i * 2 * math.pi / len(top)
+        spots[name] = (cx + radius * math.cos(angle), cy + radius * math.sin(angle), math.cos(angle))
+
+    parts = [
+        f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {width} {height}" width="{width}" height="{height}" '
+        f'role="img" aria-label="Map of the {len(top)} most connected categories, sized by skill count">',
+        f'  <rect width="{width}" height="{height}" rx="4" fill="#0d0f0c"/>',
+        '  <text x="28" y="34" font-family="ui-monospace, Menlo, monospace" font-size="11" fill="#6f766a" '
+        f'letter-spacing="2">CATEGORY MAP · THE {len(top)} BEST-CONNECTED CATEGORIES</text>',
+        '  <text x="28" y="54" font-family="ui-monospace, Menlo, monospace" font-size="10" fill="#4d5348">'
+        'EDGES ARE COMPUTED NEIGHBOUR LINKS · NODE AREA IS SKILL COUNT</text>',
+        '  <g stroke="#c6f24e" stroke-linecap="round" fill="none">',
+    ]
+    for a, b, w in links:
+        (x1, y1, _), (x2, y2, _) = spots[a], spots[b]
+        bend = 0.18
+        mx, my = (x1 + x2) / 2, (y1 + y2) / 2
+        qx, qy = mx + (cy - my) * bend * 0.9, my + (cx - mx) * bend * 0.9
+        share = w / heaviest
+        parts.append(f'    <path d="M{x1:.1f} {y1:.1f} Q{qx:.1f} {qy:.1f} {x2:.1f} {y2:.1f}" '
+                     f'stroke-opacity="{0.10 + 0.40 * share:.2f}" stroke-width="{0.6 + 1.8 * share:.2f}"/>')
+    parts.append('  </g>')
+
+    for name in top:
+        x, y, _ = spots[name]
+        r = 8 + 20 * math.sqrt(counts[name] / biggest)
+        parts.append(f'  <circle cx="{x:.1f}" cy="{y:.1f}" r="{r:.1f}" fill="#12160f" stroke="#c6f24e" '
+                     f'stroke-opacity="0.85" stroke-width="1.5"/>')
+        parts.append(f'  <circle cx="{x:.1f}" cy="{y:.1f}" r="{max(2.0, r - 7):.1f}" fill="#c6f24e" '
+                     f'fill-opacity="0.10"/>')
+        label = titles.get(name, name)
+        if len(label) > 24:
+            label = label[:23].rstrip() + "…"
+        anchor = "start" if spots[name][2] >= 0 else "end"
+        dx = (r + 14) if anchor == "start" else -(r + 14)
+        parts.append(f'  <text x="{x + dx:.1f}" y="{y + 4:.1f}" text-anchor="{anchor}" '
+                     f'font-family="ui-monospace, Menlo, monospace" font-size="11" fill="#a4ab98">'
+                     f'{_xml(label)}<tspan fill="#5f665a" dx="6">{counts[name]}</tspan></text>')
+
+    parts.append('</svg>')
+    return "\n".join(parts) + "\n"
+
+
 def catalog_version(cfg: dict, skills: list[dict]) -> str:
     return f"1.{len(cfg['categories'])}.{len(skills)}"
 
@@ -549,6 +632,7 @@ def main() -> int:
     outputs[ROOT / "feed.xml"] = render_feed(skills)
     outputs[ROOT / "THIRD_PARTY_NOTICES.md"] = render_notices(skills)
     outputs[ROOT / "stats.json"] = json.dumps(stats, ensure_ascii=False, indent=2) + "\n"
+    outputs[ROOT / "assets" / "graph.svg"] = render_graph(skills, cfg, related)
     outputs[ROOT / ".claude-plugin" / "marketplace.json"] = render_marketplace(skills, cfg, version)
     outputs[ROOT / ".claude-plugin" / "plugin.json"] = render_plugin(cfg, version, codex=False)
     outputs[ROOT / ".codex-plugin" / "plugin.json"] = render_plugin(cfg, version, codex=True)

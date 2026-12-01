@@ -96,6 +96,8 @@ a{color:inherit}
 }
 .hero h1 em{font-style:normal; color:var(--accent); border-bottom:2px solid var(--accent)}
 .hero p.lede{max-width:58ch; color:var(--ink-2); margin:0 0 1.4rem; font-size:clamp(.94rem,1.4vw,1.05rem)}
+.cmd-alt{display:flex; align-items:center; gap:.5rem; flex-wrap:wrap; margin:.55rem 0 0; font-size:.72rem; color:var(--dim)}
+.cmd-alt .btn{text-transform:none; letter-spacing:0; font-family:var(--mono); font-size:.68rem; padding:.22rem .45rem}
 .cmd{display:flex; align-items:center; gap:.5rem; border:1px solid var(--line-2); background:var(--panel); padding:.4rem .4rem .4rem .7rem; max-width:560px; border-radius:2px}
 .cmd code{font-family:var(--mono); font-size:.76rem; color:var(--ink-2); overflow:hidden; text-overflow:ellipsis; white-space:nowrap; flex:1}
 .cmd code b{color:var(--accent); font-weight:600}
@@ -262,6 +264,9 @@ select{width:100%; background:var(--panel-2); color:var(--ink); border:1px solid
         <code><b>$</b> npx skills add NineUPFLOW/skillmesh</code>
         <button class="btn" type="button" data-copy="npx skills add NineUPFLOW/skillmesh" data-i18n="copy">Copy</button>
       </div>
+      <p class="cmd-alt"><span data-i18n="plugin">or as a plugin:</span>
+        <button class="btn" type="button" data-copy="/plugin marketplace add NineUPFLOW/skillmesh">/plugin marketplace add NineUPFLOW/skillmesh</button>
+      </p>
       <div class="spec">
         <div><b id="f-skills">—</b><span data-i18n="f-skills">skills</span></div>
         <div><b id="f-cats">—</b><span data-i18n="f-cats">categories</span></div>
@@ -383,6 +388,7 @@ select{width:100%; background:var(--panel-2); color:var(--ink); border:1px solid
       "tier-all": "All tiers", "tier-core": "Core", "tier-community": "Community", "tier-bulk": "Bulk", "tier-auto": "Auto",
       "sort-q": "Best score", "sort-az": "Name A-Z", "sort-new": "Recently synced",
       search: "search skills", install: "install", links: "links", related: "related",
+      plugin: "or as a plugin:",
       countLabel: "skills", more: "load more",
       emptyTitle: "nothing matches", emptyBody: "Try a shorter query or reset the filters.", reset: "reset",
       score: "score", license: "license", updated: "synced",
@@ -399,6 +405,7 @@ select{width:100%; background:var(--panel-2); color:var(--ink); border:1px solid
       "tier-all": "Все уровни", "tier-core": "Основные", "tier-community": "Сообщество", "tier-bulk": "Массив", "tier-auto": "Авто",
       "sort-q": "По качеству", "sort-az": "По имени А-Я", "sort-new": "Недавно обновлённые",
       search: "поиск по навыкам", install: "установка", links: "ссылки", related: "похожие навыки",
+      plugin: "или плагином:",
       countLabel: "навыков", more: "показать ещё",
       emptyTitle: "ничего не найдено", emptyBody: "Попробуйте короткий запрос или сбросьте фильтры.", reset: "сбросить",
       score: "оценка", license: "лицензия", updated: "синхронизирован",

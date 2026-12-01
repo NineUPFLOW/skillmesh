@@ -123,6 +123,8 @@ schema can lead to migrations, indexing and query tuning without you knowing the
 Nothing is hand-curated: the graph is recomputed on every build, which is why it covers
 all {{TOTAL}} skills rather than the ones somebody remembered to cross-link.
 
+<p align="center"><img src="assets/graph.svg" width="100%" alt="Category map: the twelve best-connected categories drawn in a ring, linked by computed neighbour edges, node size showing skill count"></p>
+
 ## Where skills come from
 
 | Upstream | Skills | Licence |
