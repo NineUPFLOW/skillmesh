@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-02T21:18:31Z",
+  "checked_at": "2026-12-02T21:37:29Z",
   "sources": [
     {
       "id": "addyosmani-agent-skills",
@@ -9,19 +9,19 @@
       "skipped": 0,
       "fetched": 0,
       "error": null,
-      "checked_at": "2026-12-02T21:18:12Z",
+      "checked_at": "2026-12-02T21:37:28Z",
       "commit": "e997ac5b9a74eab332d5e9793bb38a38c8cfdd74",
       "candidates": 0
     },
     {
       "id": "agentic-awesome-skills",
       "repo": "sickn33/agentic-awesome-skills",
-      "status": "ok",
+      "status": "cached",
       "skills": 2615,
       "skipped": 502,
       "fetched": 0,
       "error": null,
-      "checked_at": "2026-12-02T21:17:46Z",
+      "checked_at": "2026-12-02T21:37:22Z",
       "commit": "00a4cf931d73804619de50f776cf406a85a77844",
       "candidates": 3117
     },
@@ -33,19 +33,19 @@
       "skipped": 4,
       "fetched": 0,
       "error": null,
-      "checked_at": "2026-12-02T21:17:33Z",
+      "checked_at": "2026-12-02T21:37:18Z",
       "commit": "6e83444ffacecd38b93d1be8381967de84a427f6",
       "candidates": 19
     },
     {
       "id": "claude-code-templates",
       "repo": "davila7/claude-code-templates",
-      "status": "ok",
+      "status": "cached",
       "skills": 834,
       "skipped": 94,
       "fetched": 0,
       "error": null,
-      "checked_at": "2026-12-02T21:17:39Z",
+      "checked_at": "2026-12-02T21:37:21Z",
       "commit": "26a999b59e82b07c191652b4c2b782c841976fff",
       "candidates": 928
     },
@@ -57,7 +57,7 @@
       "skipped": 0,
       "fetched": 0,
       "error": null,
-      "checked_at": "2026-12-02T21:18:07Z",
+      "checked_at": "2026-12-02T21:37:24Z",
       "commit": "ebd8654c2c627f721eb8f9c0d1bd4090a29f9e10",
       "candidates": 0
     },
@@ -69,19 +69,19 @@
       "skipped": 4,
       "fetched": 0,
       "error": null,
-      "checked_at": "2026-12-02T21:18:10Z",
-      "commit": "99085df9585eb867411c0fe965322a91bd09a224",
+      "checked_at": "2026-12-02T21:37:26Z",
+      "commit": "dc0be2418df003d79f8abcaf43e68ee32836d7a0",
       "candidates": 70
     },
     {
       "id": "nextlevelbuilder-ui-ux-pro-max-skill",
       "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
-      "status": "ok",
+      "status": "cached",
       "skills": 5,
       "skipped": 8,
       "fetched": 0,
       "error": null,
-      "checked_at": "2026-12-02T21:18:08Z",
+      "checked_at": "2026-12-02T21:37:25Z",
       "commit": "5b829a25718a9156c809403bc09d259ca87e89b7",
       "candidates": 13
     },
@@ -93,7 +93,7 @@
       "skipped": 0,
       "fetched": 0,
       "error": null,
-      "checked_at": "2026-12-02T21:17:32Z",
+      "checked_at": "2026-12-02T21:37:17Z",
       "commit": "1d1109d8b42f5b8c539eaf86f900b674d57a0425",
       "candidates": 92
     },
@@ -105,19 +105,19 @@
       "skipped": 0,
       "fetched": 0,
       "error": null,
-      "checked_at": "2026-12-02T21:17:35Z",
+      "checked_at": "2026-12-02T21:37:19Z",
       "commit": "22f0b463e7a5e579904dd6211a520321035526f7",
       "candidates": 0
     },
     {
       "id": "wshobson",
       "repo": "wshobson/agents",
-      "status": "ok",
+      "status": "cached",
       "skills": 185,
       "skipped": 0,
       "fetched": 0,
       "error": null,
-      "checked_at": "2026-12-02T21:17:37Z",
+      "checked_at": "2026-12-02T21:37:20Z",
       "commit": "e66c24f24d475dff3d34cc3042038b4003ced44e",
       "candidates": 185
     }
