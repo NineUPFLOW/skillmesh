@@ -1,0 +1,30 @@
+name: Health
+
+on:
+  schedule:
+    - cron: "43 7 * * *"
+    - cron: "43 19 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  freshness:
+    name: Catalog freshness
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fail when the catalogue has not been rebuilt for two days
+        run: |
+          python3 - <<'PY'
+          import json, datetime, sys
+          stamp = json.load(open("index.json"))["generated_at"]
+          built = datetime.datetime.strptime(stamp, "%Y-%m-%dT%H:%M:%SZ").replace(
+              tzinfo=datetime.timezone.utc)
+          age = datetime.datetime.now(datetime.timezone.utc) - built
+          print(f"index.json built at {stamp}, age {age.total_seconds()/3600:.1f} h")
+          if age > datetime.timedelta(hours=48):
+              print("::error::catalogue is stale - the sync schedule is not firing")
+              sys.exit(1)
+          PY

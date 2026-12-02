@@ -1,7 +1,7 @@
 name: Sched probe
 on:
   schedule:
-    - cron: "*/5 * * * *"
+    - cron: "2,22,42 * * * *"
   workflow_dispatch:
 permissions:
   contents: read
