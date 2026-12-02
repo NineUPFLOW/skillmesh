@@ -85,11 +85,16 @@ jobs:
           fi
           STATS=$(python3 -c "import json;r=json.load(open('sync-report.json'));print(f\"+{r['added']} ~{r['updated']} -{r['removed']} ={r['total']}\")")
           git commit -m "chore(sync): ${STATS} skills from upstream"
+          pushed=0
           for attempt in 1 2 3; do
             git pull --rebase --autostash origin main || true
-            if git push origin HEAD:main; then break; fi
+            if git push origin HEAD:main; then pushed=1; break; fi
             sleep 5
           done
+          if [ "$pushed" -ne 1 ]; then
+            echo "::error::could not push to main after three attempts"
+            exit 1
+          fi
           echo "changed=true" >> "$GITHUB_OUTPUT"
           echo "Synced ${STATS}" >> "$GITHUB_STEP_SUMMARY"
 

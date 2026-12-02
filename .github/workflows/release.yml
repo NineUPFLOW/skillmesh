@@ -24,8 +24,10 @@ jobs:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           TAG="v$(date -u +%Y.%m)"
+          python3 scripts/package_release.py --tag "$TAG"
           if gh release view "$TAG" >/dev/null 2>&1; then
-            echo "Release $TAG already exists."
+            echo "Release $TAG already exists; making sure its assets are present."
+            gh release upload "$TAG" "skillmesh-$TAG.zip" SHA256SUMS --clobber
             exit 0
           fi
           PREV=$(git describe --tags --abbrev=0 2>/dev/null || echo "")
@@ -40,5 +42,4 @@ jobs:
             echo "$NOTES"
           } > /tmp/notes.md
           gh release create "$TAG" --title "skillmesh $TAG" --notes-file /tmp/notes.md
-          python3 scripts/package_release.py --tag "$TAG"
           gh release upload "$TAG" "skillmesh-$TAG.zip" SHA256SUMS
