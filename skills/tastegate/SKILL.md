@@ -10,13 +10,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/tastegate/SKILL.md
-  source_commit: 4ba381123502991af622adb53f2360773e85e1c4
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/4ba381123502991af622adb53f2360773e85e1c4/skills/tastegate"
+  source_commit: 00a4cf931d73804619de50f776cf406a85a77844
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/00a4cf931d73804619de50f776cf406a85a77844/skills/tastegate"
   upstream_name: tastegate
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-02T10:07:07Z"
+  synced_at: "2026-12-02T21:18:07Z"
   upstream_category: frontend
   upstream_tags: frontend, design, ui, browser-testing, quality-gate
 ---
@@ -132,7 +132,7 @@ is a style warning to assess against the brief, not objective evidence of poor q
 
 Adapted from [stas4000/tastegate](https://github.com/stas4000/tastegate) (MIT). The direction
 rules derive from taste-skill (MIT) and the craft floor from impeccable (Apache-2.0); both
-notices ship here in [references/THIRD_PARTY_NOTICES.md](https://github.com/sickn33/agentic-awesome-skills/blob/4ba381123502991af622adb53f2360773e85e1c4/skills/tastegate/references/THIRD_PARTY_NOTICES.md) with their
+notices ship here in [references/THIRD_PARTY_NOTICES.md](https://github.com/sickn33/agentic-awesome-skills/blob/00a4cf931d73804619de50f776cf406a85a77844/skills/tastegate/references/THIRD_PARTY_NOTICES.md) with their
 full licenses under `references/`.
 
 Output must be a new directory with a non-symlink parent; existing output directories are rejected. Choose a fresh `--out` path for each run.

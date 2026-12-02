@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-02T10:07:13Z",
+  "checked_at": "2026-12-02T21:18:31Z",
   "sources": [
     {
       "id": "addyosmani-agent-skills",
@@ -9,7 +9,7 @@
       "skipped": 0,
       "fetched": 0,
       "error": null,
-      "checked_at": "2026-12-02T10:07:10Z",
+      "checked_at": "2026-12-02T21:18:12Z",
       "commit": "e997ac5b9a74eab332d5e9793bb38a38c8cfdd74",
       "candidates": 0
     },
@@ -17,13 +17,13 @@
       "id": "agentic-awesome-skills",
       "repo": "sickn33/agentic-awesome-skills",
       "status": "ok",
-      "skills": 2600,
+      "skills": 2615,
       "skipped": 502,
       "fetched": 0,
       "error": null,
-      "checked_at": "2026-12-02T10:06:46Z",
-      "commit": "4ba381123502991af622adb53f2360773e85e1c4",
-      "candidates": 3102
+      "checked_at": "2026-12-02T21:17:46Z",
+      "commit": "00a4cf931d73804619de50f776cf406a85a77844",
+      "candidates": 3117
     },
     {
       "id": "anthropic",
@@ -33,20 +33,20 @@
       "skipped": 4,
       "fetched": 0,
       "error": null,
-      "checked_at": "2026-12-02T10:06:42Z",
+      "checked_at": "2026-12-02T21:17:33Z",
       "commit": "6e83444ffacecd38b93d1be8381967de84a427f6",
       "candidates": 19
     },
     {
       "id": "claude-code-templates",
       "repo": "davila7/claude-code-templates",
-      "status": "cached",
+      "status": "ok",
       "skills": 834,
       "skipped": 94,
       "fetched": 0,
       "error": null,
-      "checked_at": "2026-12-02T10:06:45Z",
-      "commit": "3e02837a654025c57efb375ff6be05a55d5eb1b1",
+      "checked_at": "2026-12-02T21:17:39Z",
+      "commit": "26a999b59e82b07c191652b4c2b782c841976fff",
       "candidates": 928
     },
     {
@@ -57,20 +57,20 @@
       "skipped": 0,
       "fetched": 0,
       "error": null,
-      "checked_at": "2026-12-02T10:07:07Z",
+      "checked_at": "2026-12-02T21:18:07Z",
       "commit": "ebd8654c2c627f721eb8f9c0d1bd4090a29f9e10",
       "candidates": 0
     },
     {
       "id": "garrytan-gstack",
       "repo": "garrytan/gstack",
-      "status": "cached",
+      "status": "ok",
       "skills": 66,
       "skipped": 4,
       "fetched": 0,
       "error": null,
-      "checked_at": "2026-12-02T10:07:09Z",
-      "commit": "63000abdb9250abc5d489c5cc578514bf15088cb",
+      "checked_at": "2026-12-02T21:18:10Z",
+      "commit": "99085df9585eb867411c0fe965322a91bd09a224",
       "candidates": 70
     },
     {
@@ -81,8 +81,8 @@
       "skipped": 8,
       "fetched": 0,
       "error": null,
-      "checked_at": "2026-12-02T10:07:08Z",
-      "commit": "a242a3ed43da69dd0bcf265f54a6082111ec1988",
+      "checked_at": "2026-12-02T21:18:08Z",
+      "commit": "5b829a25718a9156c809403bc09d259ca87e89b7",
       "candidates": 13
     },
     {
@@ -93,7 +93,7 @@
       "skipped": 0,
       "fetched": 0,
       "error": null,
-      "checked_at": "2026-12-02T10:06:41Z",
+      "checked_at": "2026-12-02T21:17:32Z",
       "commit": "1d1109d8b42f5b8c539eaf86f900b674d57a0425",
       "candidates": 92
     },
@@ -105,21 +105,21 @@
       "skipped": 0,
       "fetched": 0,
       "error": null,
-      "checked_at": "2026-12-02T10:06:43Z",
+      "checked_at": "2026-12-02T21:17:35Z",
       "commit": "22f0b463e7a5e579904dd6211a520321035526f7",
       "candidates": 0
     },
     {
       "id": "wshobson",
       "repo": "wshobson/agents",
-      "status": "cached",
+      "status": "ok",
       "skills": 185,
       "skipped": 0,
       "fetched": 0,
       "error": null,
-      "checked_at": "2026-12-02T10:06:44Z",
-      "commit": "c96b5f6552dba32e4492307493ee613581430715",
-      "candidates": 0
+      "checked_at": "2026-12-02T21:17:37Z",
+      "commit": "e66c24f24d475dff3d34cc3042038b4003ced44e",
+      "candidates": 185
     }
   ]
 }

@@ -1,0 +1,16 @@
+{
+  "id": "onnx-opset-compatibility-audit",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/onnx-opset-compatibility-audit/SKILL.md",
+  "source_commit": "00a4cf931d73804619de50f776cf406a85a77844",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/00a4cf931d73804619de50f776cf406a85a77844/skills/onnx-opset-compatibility-audit",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "onnx-opset-compatibility-audit",
+  "digest": "f226eb03f6fcd5aa0e9bdb90ab7d54f668d1abe5fd816989c7bc981902860985",
+  "support_files": [],
+  "synced_at": "2026-12-02T21:18:23Z"
+}

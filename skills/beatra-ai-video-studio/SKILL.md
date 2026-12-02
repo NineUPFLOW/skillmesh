@@ -10,13 +10,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/beatra-ai-video-studio/SKILL.md
-  source_commit: 4ba381123502991af622adb53f2360773e85e1c4
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/4ba381123502991af622adb53f2360773e85e1c4/skills/beatra-ai-video-studio"
+  source_commit: 00a4cf931d73804619de50f776cf406a85a77844
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/00a4cf931d73804619de50f776cf406a85a77844/skills/beatra-ai-video-studio"
   upstream_name: beatra-ai-video-studio
   upstream_license: MIT-0
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-02T10:07:07Z"
+  synced_at: "2026-12-02T21:18:06Z"
   upstream_category: media
   upstream_tags: video-generation, text-to-video, image-to-video, video-editing, mcp, paid-api, beatra
 ---

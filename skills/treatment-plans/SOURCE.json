@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/scientific/treatment-plans/SKILL.md",
-  "source_commit": "3e02837a654025c57efb375ff6be05a55d5eb1b1",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/3e02837a654025c57efb375ff6be05a55d5eb1b1/cli-tool/components/skills/scientific/treatment-plans",
+  "source_commit": "26a999b59e82b07c191652b4c2b782c841976fff",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/26a999b59e82b07c191652b4c2b782c841976fff/cli-tool/components/skills/scientific/treatment-plans",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "treatment-plans",
-  "digest": "b5684de39b11f0dbd320444b41ba99f37bf29b63145ea4919a0bad890a4d9f2d",
+  "digest": "8c342399230aba263b3af13573ffdb20e47840c84167c1193921a7698ed808e4",
   "support_files": [],
-  "synced_at": "2026-12-02T07:23:35Z"
+  "synced_at": "2026-12-02T21:18:30Z"
 }

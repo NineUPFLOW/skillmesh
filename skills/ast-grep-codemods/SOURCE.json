@@ -4,13 +4,13 @@
   "source_id": "agentic-awesome-skills",
   "source": "sickn33/agentic-awesome-skills",
   "source_path": "skills/ast-grep-codemods/SKILL.md",
-  "source_commit": "4ba381123502991af622adb53f2360773e85e1c4",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4ba381123502991af622adb53f2360773e85e1c4/skills/ast-grep-codemods",
+  "source_commit": "00a4cf931d73804619de50f776cf406a85a77844",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/00a4cf931d73804619de50f776cf406a85a77844/skills/ast-grep-codemods",
   "license": "MIT",
   "attribution": "sickn33 / AAS contributors",
   "tier": "bulk",
   "upstream_name": "ast-grep-codemods",
-  "digest": "85aa6e4b305f294058536a44a4df4d7c0726968fc600534f0ad60763cb62ba51",
+  "digest": "b1258a24101a8dd1f797ff938e95d0e41205c917251ec22c7c968679024b25bf",
   "support_files": [],
-  "synced_at": "2026-12-02T10:07:11Z"
+  "synced_at": "2026-12-02T21:18:14Z"
 }

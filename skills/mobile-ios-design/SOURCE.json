@@ -4,17 +4,17 @@
   "source_id": "wshobson",
   "source": "wshobson/agents",
   "source_path": "plugins/ui-design/skills/mobile-ios-design/SKILL.md",
-  "source_commit": "c96b5f6552dba32e4492307493ee613581430715",
-  "source_url": "https://github.com/wshobson/agents/tree/c96b5f6552dba32e4492307493ee613581430715/plugins/ui-design/skills/mobile-ios-design",
+  "source_commit": "e66c24f24d475dff3d34cc3042038b4003ced44e",
+  "source_url": "https://github.com/wshobson/agents/tree/e66c24f24d475dff3d34cc3042038b4003ced44e/plugins/ui-design/skills/mobile-ios-design",
   "license": "MIT",
   "attribution": "wshobson",
   "tier": "core",
   "upstream_name": "mobile-ios-design",
-  "digest": "785971bd2d5841472e4f1e13b7f06e0bade885e05efdbdbf0e3b513079abed32",
+  "digest": "a8dd50fc74f41e6df76e05880d30fe82bc003d017b8e4cdad7a9ed67bfecf1a7",
   "support_files": [
     "references/hig-patterns.md",
     "references/ios-navigation.md",
     "references/swiftui-components.md"
   ],
-  "synced_at": "2026-12-01T11:25:14Z"
+  "synced_at": "2026-12-02T21:18:22Z"
 }

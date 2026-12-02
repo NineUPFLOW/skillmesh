@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/scientific/pennylane/SKILL.md",
-  "source_commit": "3e02837a654025c57efb375ff6be05a55d5eb1b1",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/3e02837a654025c57efb375ff6be05a55d5eb1b1/cli-tool/components/skills/scientific/pennylane",
+  "source_commit": "26a999b59e82b07c191652b4c2b782c841976fff",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/26a999b59e82b07c191652b4c2b782c841976fff/cli-tool/components/skills/scientific/pennylane",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "pennylane",
-  "digest": "35969d9ae5be867a4ba4fa48bc5bbfe0f88e8e88ac345176a6eded268e124a93",
+  "digest": "c487b1e47b074dd972cc03ec068acc928b73378ee129477e69882bbd59ca1cd2",
   "support_files": [],
-  "synced_at": "2026-12-02T07:23:31Z"
+  "synced_at": "2026-12-02T21:18:24Z"
 }

@@ -10,13 +10,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/uncle-bob-craft/SKILL.md
-  source_commit: 4ba381123502991af622adb53f2360773e85e1c4
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/4ba381123502991af622adb53f2360773e85e1c4/skills/uncle-bob-craft"
+  source_commit: 00a4cf931d73804619de50f776cf406a85a77844
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/00a4cf931d73804619de50f776cf406a85a77844/skills/uncle-bob-craft"
   upstream_name: uncle-bob-craft
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-02T10:07:07Z"
+  synced_at: "2026-12-02T21:18:07Z"
   upstream_category: code-quality
   upstream_tags: clean-code, clean-architecture, solid, code-review, craftsmanship, uncle-bob
 ---
@@ -48,10 +48,10 @@ This skill aggregates principles from Uncle Bob's body of work for **reviewing**
 | Source | Focus | Where to go |
 |--------|--------|-------------|
 | **Clean Code** | Names, functions, comments, formatting, tests, classes, smells | Use `@clean-code` for detail; this skill references it for review/production. |
-| **Clean Architecture** | Dependency Rule, layers, boundaries, SOLID in architecture | See [reference.md](./reference.md) and [references/clean-architecture.md](https://github.com/sickn33/agentic-awesome-skills/blob/4ba381123502991af622adb53f2360773e85e1c4/skills/uncle-bob-craft/references/clean-architecture.md). |
-| **The Clean Coder** | Professionalism, estimation, saying no, sustainable pace | See [reference.md](./reference.md) and [references/clean-coder.md](https://github.com/sickn33/agentic-awesome-skills/blob/4ba381123502991af622adb53f2360773e85e1c4/skills/uncle-bob-craft/references/clean-coder.md). |
-| **Clean Agile** | Values, Iron Cross, TDD, refactoring, pair programming | See [reference.md](./reference.md) and [references/clean-agile.md](https://github.com/sickn33/agentic-awesome-skills/blob/4ba381123502991af622adb53f2360773e85e1c4/skills/uncle-bob-craft/references/clean-agile.md). |
-| **Design patterns** | When to use, misuse, cargo cult | See [reference.md](./reference.md) and [references/design-patterns.md](https://github.com/sickn33/agentic-awesome-skills/blob/4ba381123502991af622adb53f2360773e85e1c4/skills/uncle-bob-craft/references/design-patterns.md). |
+| **Clean Architecture** | Dependency Rule, layers, boundaries, SOLID in architecture | See [reference.md](./reference.md) and [references/clean-architecture.md](https://github.com/sickn33/agentic-awesome-skills/blob/00a4cf931d73804619de50f776cf406a85a77844/skills/uncle-bob-craft/references/clean-architecture.md). |
+| **The Clean Coder** | Professionalism, estimation, saying no, sustainable pace | See [reference.md](./reference.md) and [references/clean-coder.md](https://github.com/sickn33/agentic-awesome-skills/blob/00a4cf931d73804619de50f776cf406a85a77844/skills/uncle-bob-craft/references/clean-coder.md). |
+| **Clean Agile** | Values, Iron Cross, TDD, refactoring, pair programming | See [reference.md](./reference.md) and [references/clean-agile.md](https://github.com/sickn33/agentic-awesome-skills/blob/00a4cf931d73804619de50f776cf406a85a77844/skills/uncle-bob-craft/references/clean-agile.md). |
+| **Design patterns** | When to use, misuse, cargo cult | See [reference.md](./reference.md) and [references/design-patterns.md](https://github.com/sickn33/agentic-awesome-skills/blob/00a4cf931d73804619de50f776cf406a85a77844/skills/uncle-bob-craft/references/design-patterns.md). |
 
 ## Design Patterns: Use vs Misuse
 
@@ -86,7 +86,7 @@ A compact editorial grouping (its C/T identifiers are not canonical book heurist
 
 ### When reviewing code
 
-1. **Boundaries and Dependency Rule**: Check that dependencies point inward (e.g., use cases do not depend on UI or DB details). See [references/clean-architecture.md](https://github.com/sickn33/agentic-awesome-skills/blob/4ba381123502991af622adb53f2360773e85e1c4/skills/uncle-bob-craft/references/clean-architecture.md).
+1. **Boundaries and Dependency Rule**: Check that dependencies point inward (e.g., use cases do not depend on UI or DB details). See [references/clean-architecture.md](https://github.com/sickn33/agentic-awesome-skills/blob/00a4cf931d73804619de50f776cf406a85a77844/skills/uncle-bob-craft/references/clean-architecture.md).
 2. **SOLID in context**: Check Single Responsibility, Open/Closed, Liskov, Interface Segregation, Dependency Inversion where they apply to the changed code.
 3. **Smells**: Scan for rigidity, fragility, immobility, viscosity, needless complexity/repetition, opacity; list them with file/area.
 4. **Concrete suggestions**: Propose one or two refactors (e.g., "Extract this into a function named X," "Introduce an interface so this layer does not depend on the concrete DB client").

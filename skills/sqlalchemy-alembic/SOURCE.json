@@ -4,13 +4,13 @@
   "source_id": "agentic-awesome-skills",
   "source": "sickn33/agentic-awesome-skills",
   "source_path": "skills/sqlalchemy-alembic/SKILL.md",
-  "source_commit": "4ba381123502991af622adb53f2360773e85e1c4",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4ba381123502991af622adb53f2360773e85e1c4/skills/sqlalchemy-alembic",
+  "source_commit": "00a4cf931d73804619de50f776cf406a85a77844",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/00a4cf931d73804619de50f776cf406a85a77844/skills/sqlalchemy-alembic",
   "license": "MIT",
   "attribution": "sickn33 / AAS contributors",
   "tier": "bulk",
   "upstream_name": "sqlalchemy-alembic",
-  "digest": "e3335ace71d2784fe8cad80e703f0df099d44cf213055c17ecc8d637fc0312fb",
+  "digest": "c5432fc5dd211103fc5979e3ca7f18fba79ec72ebce19e3757baaf6d964c591c",
   "support_files": [],
-  "synced_at": "2026-12-02T10:07:13Z"
+  "synced_at": "2026-12-02T21:18:29Z"
 }

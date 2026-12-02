@@ -2,7 +2,7 @@
 
 > Image generation, editing, video production, animation and audio.
 
-[Back to the catalog](../README.md) · 100 skills
+[Back to the catalog](../README.md) · 101 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -87,6 +87,7 @@
 | [`favicon`](../skills/favicon/SKILL.md) | Generate favicons from a source image | bulk | 55 | MIT |
 | [`image-studio`](../skills/image-studio/SKILL.md) | Studio de geracao de imagens inteligente — roteamento automatico entre ai-studio-image (fotos humanizadas/influencer) e stability-ai (arte/ ilustracao/edicao). Detecta o tipo de im | bulk | 55 | MIT |
 | [`youtube-notetaker`](../skills/youtube-notetaker/SKILL.md) | Turn YouTube talks into local study notes with slides, transcripts, editable annotations, and a markdown-backed viewer. | bulk | 55 | MIT |
+| [`ai-video-pricing`](../skills/ai-video-pricing/SKILL.md) | Query live AI video model pricing, direct API floors, and 1x-3x retry-adjusted cost-per-clip budgets using AIVideoWatch MCP or REST API. | bulk | 54 | CC-BY-4.0 |
 | [`threejs-animation`](../skills/threejs-animation/SKILL.md) | Three.js animation - keyframe animation, skeletal animation, morph targets, animation mixing. Use when animating objects, playing GLTF animations, creating procedural motion, or bl | bulk | 54 | MIT |
 | [`watch-igaming`](../skills/watch-igaming/SKILL.md) | Reviews a video link or local screen recording from transcript and scene-change frames matched by timecode, then returns a review, QA table, UX audit, comparison or minutes. | bulk | 54 | MIT |
 | [`web-media-getter`](../skills/web-media-getter/SKILL.md) | One query across free image / video / GIF APIs (stock + historical/archival + GIF engines), returning normalized, license-tagged results with optional top-K download + attribution | bulk | 54 | MIT |

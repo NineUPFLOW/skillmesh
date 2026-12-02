@@ -4,13 +4,13 @@
   "source_id": "agentic-awesome-skills",
   "source": "sickn33/agentic-awesome-skills",
   "source_path": "skills/hugging-face-gradio/SKILL.md",
-  "source_commit": "4ba381123502991af622adb53f2360773e85e1c4",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4ba381123502991af622adb53f2360773e85e1c4/skills/hugging-face-gradio",
+  "source_commit": "00a4cf931d73804619de50f776cf406a85a77844",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/00a4cf931d73804619de50f776cf406a85a77844/skills/hugging-face-gradio",
   "license": "Apache-2.0",
   "attribution": "sickn33 / AAS contributors",
   "tier": "bulk",
   "upstream_name": "hugging-face-gradio",
-  "digest": "54ecb61e8f8a94161303278ebb3592d937459405f5a84dc62a9a05d4a9bffaf5",
+  "digest": "2ef8cafb78a7fb7d7636a20c615a8e8d554ac39a7653deb143ed56126c26345a",
   "support_files": [],
-  "synced_at": "2026-12-02T10:07:12Z"
+  "synced_at": "2026-12-02T21:18:20Z"
 }

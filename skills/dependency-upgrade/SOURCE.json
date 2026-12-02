@@ -4,13 +4,13 @@
   "source_id": "wshobson",
   "source": "wshobson/agents",
   "source_path": "plugins/framework-migration/skills/dependency-upgrade/SKILL.md",
-  "source_commit": "c96b5f6552dba32e4492307493ee613581430715",
-  "source_url": "https://github.com/wshobson/agents/tree/c96b5f6552dba32e4492307493ee613581430715/plugins/framework-migration/skills/dependency-upgrade",
+  "source_commit": "e66c24f24d475dff3d34cc3042038b4003ced44e",
+  "source_url": "https://github.com/wshobson/agents/tree/e66c24f24d475dff3d34cc3042038b4003ced44e/plugins/framework-migration/skills/dependency-upgrade",
   "license": "MIT",
   "attribution": "wshobson",
   "tier": "core",
   "upstream_name": "dependency-upgrade",
-  "digest": "a17da2a843ff5ae93c42ec8e97f0146959d4023b0b2fe42c4b4ea763bc3e46d9",
+  "digest": "ece8eecd07318bab1b8cee0197fb721e7a2f50ebc8d1308d0e18ac3c6581f6be",
   "support_files": [],
-  "synced_at": "2026-12-01T11:25:04Z"
+  "synced_at": "2026-12-02T21:18:17Z"
 }

@@ -198,6 +198,7 @@
 | [`careful`](../skills/careful/SKILL.md) | Safety guardrails for destructive commands. Use for: be careful, warn before destructive, safety mode. (gstack) | auto | 59 | MIT |
 | [`composition-patterns`](../skills/composition-patterns/SKILL.md) | Use when working with composition-patterns tasks or workflows | bulk | 59 | MIT |
 | [`grilling`](../skills/grilling/SKILL.md) | Interview the user relentlessly about a plan or design. Use when the user wants to stress-test a plan before building, or uses any 'grill' trigger phrases. | bulk | 59 | MIT |
+| [`office-hours`](../skills/office-hours/SKILL.md) | YC Office Hours — two modes. Use for: brainstorm this, is this worth building. (gstack) | auto | 59 | MIT |
 | [`red-team-tactics`](../skills/red-team-tactics/SKILL.md) | Red team tactics principles based on MITRE ATT&CK. Attack phases, detection evasion, reporting. | community | 59 | MIT |
 | [`resolving-merge-conflicts`](../skills/resolving-merge-conflicts/SKILL.md) | Use when you need to resolve an in-progress git merge/rebase conflict. | bulk | 59 | MIT |
 | [`supabase`](../skills/supabase/SKILL.md) | Use when doing ANY task involving Supabase. | bulk | 59 | MIT |
@@ -210,7 +211,6 @@
 | [`odoo-manufacturing-advisor`](../skills/odoo-manufacturing-advisor/SKILL.md) | Expert guide for Odoo Manufacturing: Bills of Materials (BoM), Work Centers, routings, MRP planning, and production order workflows. | bulk | 58 | MIT |
 | [`odoo-purchase-workflow`](../skills/odoo-purchase-workflow/SKILL.md) | Expert guide for Odoo Purchase: RFQ → PO → Receipt → Vendor Bill workflow, purchase agreements, vendor price lists, and 3-way matching. | bulk | 58 | MIT |
 | [`odoo-upgrade-advisor`](../skills/odoo-upgrade-advisor/SKILL.md) | Step-by-step Odoo version upgrade advisor: pre-upgrade checklist, community vs enterprise upgrade path, OCA module compatibility, and post-upgrade validation. | bulk | 58 | MIT |
-| [`office-hours`](../skills/office-hours/SKILL.md) | YC Office Hours — two modes. Use for: brainstorm this, is this worth building. (gstack) | auto | 58 | MIT |
 | [`plan-tune`](../skills/plan-tune/SKILL.md) | Self-tuning question sensitivity + developer psychographic for gstack (v1: observational). Use for: tune questions, stop asking me that. (gstack) | auto | 58 | MIT |
 | [`remotion-captions`](../skills/remotion-captions/SKILL.md) | Transcribing, displaying and animating captions | bulk | 58 | MIT |
 | [`retro`](../skills/retro/SKILL.md) | Weekly engineering retrospective. Use for: weekly retro, what did we ship. (gstack) | auto | 58 | MIT |

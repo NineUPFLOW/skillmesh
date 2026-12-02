@@ -2,7 +2,7 @@
 
 > User research, wireframes, interaction design, usability and design critique.
 
-[Back to the catalog](../README.md) · 66 skills
+[Back to the catalog](../README.md) · 67 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -40,6 +40,7 @@
 | [`ux-feedback`](../skills/ux-feedback/SKILL.md) | Add appropriate user feedback states (loading, success, error, empty) to a component or page | bulk | 55 | MIT |
 | [`20-andruia-niche-intelligence`](../skills/20-andruia-niche-intelligence/SKILL.md) | Usar tras definir el sector de un proyecto: prepara un dossier en español con contexto, normas aplicables, patrones UX y riesgos, distinguiendo fuentes verificadas de hipótesis. | bulk | 54 | MIT |
 | [`avalonia-zafiro-development`](../skills/avalonia-zafiro-development/SKILL.md) | Mandatory skills, conventions, and behavioral rules for Avalonia UI development using the Zafiro toolkit. | community | 54 | MIT |
+| [`epub-accessibility-audit`](../skills/epub-accessibility-audit/SKILL.md) | Audit local EPUB 3 publications offline with EPUBCheck and bounded XML inspection across container/OPF manifest/spine, navigation fragment targets, a11y metadata, lang, and alt tex | bulk | 54 | MIT |
 | [`antigravity-design-expert`](../skills/antigravity-design-expert/SKILL.md) | Core UI/UX engineering skill for building highly interactive, spatial, weightless, and glassmorphism-based web interfaces using GSAP and 3D CSS. | bulk | 52 | MIT |
 | [`design-ux`](../skills/design-ux/SKILL.md) | UX / usability audit — heuristic evaluation of INTERACTIVE UIs (not just visual polish). Load with design when a UI "feels off", "sucks to use", is hard to learn, needs an instruct | bulk | 52 | MIT |
 | [`figma-designer`](../skills/figma-designer/SKILL.md) | Create structured Figma screens and libraries with ELAYA spacing, radius, semantic color variables, text styles, auto layout, and component states. | bulk | 52 | MIT |

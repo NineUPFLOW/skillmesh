@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/productivity/rex-claude/SKILL.md",
-  "source_commit": "3e02837a654025c57efb375ff6be05a55d5eb1b1",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/3e02837a654025c57efb375ff6be05a55d5eb1b1/cli-tool/components/skills/productivity/rex-claude",
+  "source_commit": "26a999b59e82b07c191652b4c2b782c841976fff",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/26a999b59e82b07c191652b4c2b782c841976fff/cli-tool/components/skills/productivity/rex-claude",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "rex-claude",
-  "digest": "a92fd0945f5a6556ae34bc1b79a5681d351b1be4f71a82c5e19d5bfefa10eee2",
+  "digest": "5d04914fc29727207c0be8d5dbb533fcbb6f9d782d2370456861c21f4672e9eb",
   "support_files": [],
-  "synced_at": "2026-12-02T07:23:32Z"
+  "synced_at": "2026-12-02T21:18:27Z"
 }

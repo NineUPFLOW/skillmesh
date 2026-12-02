@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/scientific/plotly/SKILL.md",
-  "source_commit": "3e02837a654025c57efb375ff6be05a55d5eb1b1",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/3e02837a654025c57efb375ff6be05a55d5eb1b1/cli-tool/components/skills/scientific/plotly",
+  "source_commit": "26a999b59e82b07c191652b4c2b782c841976fff",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/26a999b59e82b07c191652b4c2b782c841976fff/cli-tool/components/skills/scientific/plotly",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "plotly",
-  "digest": "f0c62cac026cd767c6c1555361739ffaa290d8cbd80ece2f89ed20834d9e57f6",
+  "digest": "c46876d9ed27f95e38c4a8bca4a72ff2c30c843f164a130c369a0e4b33e23094",
   "support_files": [],
-  "synced_at": "2026-12-02T07:23:31Z"
+  "synced_at": "2026-12-02T21:18:24Z"
 }

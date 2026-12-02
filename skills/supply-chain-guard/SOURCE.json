@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/security/supply-chain-guard/SKILL.md",
-  "source_commit": "3e02837a654025c57efb375ff6be05a55d5eb1b1",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/3e02837a654025c57efb375ff6be05a55d5eb1b1/cli-tool/components/skills/security/supply-chain-guard",
+  "source_commit": "26a999b59e82b07c191652b4c2b782c841976fff",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/26a999b59e82b07c191652b4c2b782c841976fff/cli-tool/components/skills/security/supply-chain-guard",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "supply-chain-guard",
-  "digest": "f63b022e74b2e92f306472e5a1c6d7fbd5c80508cdfa6102eb1da033148fc3bc",
+  "digest": "1a1dca92e05da50e49ba8a89cbef569ed2d19cbb0f6b961a60e983fbf079d4f7",
   "support_files": [],
-  "synced_at": "2026-12-02T07:23:34Z"
+  "synced_at": "2026-12-02T21:18:29Z"
 }

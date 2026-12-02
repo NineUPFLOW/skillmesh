@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/lightweight-charts-react-components/SKILL.md
-  source_commit: 4ba381123502991af622adb53f2360773e85e1c4
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/4ba381123502991af622adb53f2360773e85e1c4/skills/lightweight-charts-react-components"
+  source_commit: 00a4cf931d73804619de50f776cf406a85a77844
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/00a4cf931d73804619de50f776cf406a85a77844/skills/lightweight-charts-react-components"
   upstream_name: lightweight-charts-react-components
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-02T10:07:07Z"
+  synced_at: "2026-12-02T21:18:06Z"
   upstream_category: development
   upstream_tags: react, typescript, financial-charts, lightweight-charts
 ---
@@ -120,15 +120,15 @@ not load every reference for a simple chart.
 
 | User request                                                                         | Reference                                                                        |
 | ------------------------------------------------------------------------------------ | -------------------------------------------------------------------------------- |
-| WebSocket candles, updating the current bar, stale history, excessive chart renders  | [Market data and live updates](https://github.com/sickn33/agentic-awesome-skills/blob/4ba381123502991af622adb53f2360773e85e1c4/skills/lightweight-charts-react-components/references/market-data-and-live-updates.md)       |
-| Older history on scroll, viewport jumps, symbol/interval changes, late API responses | [History and range selection](https://github.com/sickn33/agentic-awesome-skills/blob/4ba381123502991af622adb53f2360773e85e1c4/skills/lightweight-charts-react-components/references/history-and-range-selection.md)         |
-| Candles plus volume, moving averages, oscillator panes, independent price scales     | [Price, volume, and indicators](https://github.com/sickn33/agentic-awesome-skills/blob/4ba381123502991af622adb53f2360773e85e1c4/skills/lightweight-charts-react-components/references/price-volume-and-indicators.md)       |
-| OHLC legend, hover details, missing data, tooltip positioning                        | [Hover legends and tooltips](https://github.com/sickn33/agentic-awesome-skills/blob/4ba381123502991af622adb53f2360773e85e1c4/skills/lightweight-charts-react-components/references/hover-legends-and-tooltips.md)           |
-| Executions and signals, stop/target levels, click-to-place price lines               | [Trade markers and price levels](https://github.com/sickn33/agentic-awesome-skills/blob/4ba381123502991af622adb53f2360773e85e1c4/skills/lightweight-charts-react-components/references/trade-markers-and-price-levels.md)   |
-| Compare assets with different prices, fixed-baseline returns, toggle comparisons     | [Performance comparison](https://github.com/sickn33/agentic-awesome-skills/blob/4ba381123502991af622adb53f2360773e85e1c4/skills/lightweight-charts-react-components/references/performance-comparison.md)                   |
-| Separate charts that share scrolling, zooming, and a crosshair                       | [Synchronized charts](https://github.com/sickn33/agentic-awesome-skills/blob/4ba381123502991af622adb53f2360773e85e1c4/skills/lightweight-charts-react-components/references/synchronized-charts.md)                         |
-| Trading-session shading, pane backgrounds, custom drawing that follows zoom          | [Session overlays and primitives](https://github.com/sickn33/agentic-awesome-skills/blob/4ba381123502991af622adb53f2360773e85e1c4/skills/lightweight-charts-react-components/references/session-overlays-and-primitives.md) |
-| Options strikes, yield maturities, choosing a numeric or custom horizontal axis      | [Numeric axes and chart types](https://github.com/sickn33/agentic-awesome-skills/blob/4ba381123502991af622adb53f2360773e85e1c4/skills/lightweight-charts-react-components/references/numeric-axes-and-chart-types.md)       |
+| WebSocket candles, updating the current bar, stale history, excessive chart renders  | [Market data and live updates](https://github.com/sickn33/agentic-awesome-skills/blob/00a4cf931d73804619de50f776cf406a85a77844/skills/lightweight-charts-react-components/references/market-data-and-live-updates.md)       |
+| Older history on scroll, viewport jumps, symbol/interval changes, late API responses | [History and range selection](https://github.com/sickn33/agentic-awesome-skills/blob/00a4cf931d73804619de50f776cf406a85a77844/skills/lightweight-charts-react-components/references/history-and-range-selection.md)         |
+| Candles plus volume, moving averages, oscillator panes, independent price scales     | [Price, volume, and indicators](https://github.com/sickn33/agentic-awesome-skills/blob/00a4cf931d73804619de50f776cf406a85a77844/skills/lightweight-charts-react-components/references/price-volume-and-indicators.md)       |
+| OHLC legend, hover details, missing data, tooltip positioning                        | [Hover legends and tooltips](https://github.com/sickn33/agentic-awesome-skills/blob/00a4cf931d73804619de50f776cf406a85a77844/skills/lightweight-charts-react-components/references/hover-legends-and-tooltips.md)           |
+| Executions and signals, stop/target levels, click-to-place price lines               | [Trade markers and price levels](https://github.com/sickn33/agentic-awesome-skills/blob/00a4cf931d73804619de50f776cf406a85a77844/skills/lightweight-charts-react-components/references/trade-markers-and-price-levels.md)   |
+| Compare assets with different prices, fixed-baseline returns, toggle comparisons     | [Performance comparison](https://github.com/sickn33/agentic-awesome-skills/blob/00a4cf931d73804619de50f776cf406a85a77844/skills/lightweight-charts-react-components/references/performance-comparison.md)                   |
+| Separate charts that share scrolling, zooming, and a crosshair                       | [Synchronized charts](https://github.com/sickn33/agentic-awesome-skills/blob/00a4cf931d73804619de50f776cf406a85a77844/skills/lightweight-charts-react-components/references/synchronized-charts.md)                         |
+| Trading-session shading, pane backgrounds, custom drawing that follows zoom          | [Session overlays and primitives](https://github.com/sickn33/agentic-awesome-skills/blob/00a4cf931d73804619de50f776cf406a85a77844/skills/lightweight-charts-react-components/references/session-overlays-and-primitives.md) |
+| Options strikes, yield maturities, choosing a numeric or custom horizontal axis      | [Numeric axes and chart types](https://github.com/sickn33/agentic-awesome-skills/blob/00a4cf931d73804619de50f776cf406a85a77844/skills/lightweight-charts-react-components/references/numeric-axes-and-chart-types.md)       |
 
 If no reference matches the request, tell the user that the skill has no recipe
 for it. Then build the solution from the public components and the upstream
@@ -168,7 +168,7 @@ the installed package.
   imperative setup.
 - **Viewport resets:** To preserve scroll/zoom, keep the chart's key stable and
   live/history updates out of fit-trigger dependencies. Fit on initial load or a
-  deliberate reset. See [range handling](https://github.com/sickn33/agentic-awesome-skills/blob/4ba381123502991af622adb53f2360773e85e1c4/skills/lightweight-charts-react-components/references/history-and-range-selection.md).
+  deliberate reset. See [range handling](https://github.com/sickn33/agentic-awesome-skills/blob/00a4cf931d73804619de50f776cf406a85a77844/skills/lightweight-charts-react-components/references/history-and-range-selection.md).
 - **Data updates:** Use `data` for React-owned updates, or `reactive={false}` and the
   series API when per-tick React renders are measurably costly. Avoid mixing both.
   Reactive `data` is always the complete dataset. The wrapper calls `update()` only
@@ -176,7 +176,7 @@ the installed package.
   replaces the last item with one of the same time or appends exactly one item
   with a new time. Anything else (including `alwaysReplaceData`) calls `setData()`.
   To keep the incremental path, copy data once at the boundary and never clone or
-  mutate earlier items. See [live updates](https://github.com/sickn33/agentic-awesome-skills/blob/4ba381123502991af622adb53f2360773e85e1c4/skills/lightweight-charts-react-components/references/market-data-and-live-updates.md).
+  mutate earlier items. See [live updates](https://github.com/sickn33/agentic-awesome-skills/blob/00a4cf931d73804619de50f776cf406a85a77844/skills/lightweight-charts-react-components/references/market-data-and-live-updates.md).
 
 ## Example request
 

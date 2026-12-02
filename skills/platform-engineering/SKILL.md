@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/platform-engineering/SKILL.md
-  source_commit: 4ba381123502991af622adb53f2360773e85e1c4
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/4ba381123502991af622adb53f2360773e85e1c4/skills/platform-engineering"
+  source_commit: 00a4cf931d73804619de50f776cf406a85a77844
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/00a4cf931d73804619de50f776cf406a85a77844/skills/platform-engineering"
   upstream_name: platform-engineering
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-02T10:07:07Z"
+  synced_at: "2026-12-02T21:18:06Z"
   upstream_category: devops
 ---
 
@@ -298,14 +298,14 @@ spec:
 
 ## Contents
 
-- [4. Golden Paths](https://github.com/sickn33/agentic-awesome-skills/blob/4ba381123502991af622adb53f2360773e85e1c4/skills/platform-engineering/references/details.md)
-- [5. Service Catalog](https://github.com/sickn33/agentic-awesome-skills/blob/4ba381123502991af622adb53f2360773e85e1c4/skills/platform-engineering/references/details.md)
-- [6. Developer Portal -- Backstage Plugins](https://github.com/sickn33/agentic-awesome-skills/blob/4ba381123502991af622adb53f2360773e85e1c4/skills/platform-engineering/references/details.md)
-- [7. Score Specification](https://github.com/sickn33/agentic-awesome-skills/blob/4ba381123502991af622adb53f2360773e85e1c4/skills/platform-engineering/references/details.md)
-- [8. Self-Service Workflows](https://github.com/sickn33/agentic-awesome-skills/blob/4ba381123502991af622adb53f2360773e85e1c4/skills/platform-engineering/references/details.md)
-- [9. Platform Metrics](https://github.com/sickn33/agentic-awesome-skills/blob/4ba381123502991af622adb53f2360773e85e1c4/skills/platform-engineering/references/details.md)
-- [10. Governance -- Policy Enforcement](https://github.com/sickn33/agentic-awesome-skills/blob/4ba381123502991af622adb53f2360773e85e1c4/skills/platform-engineering/references/details.md)
-- [Summary](https://github.com/sickn33/agentic-awesome-skills/blob/4ba381123502991af622adb53f2360773e85e1c4/skills/platform-engineering/references/details.md)
+- [4. Golden Paths](https://github.com/sickn33/agentic-awesome-skills/blob/00a4cf931d73804619de50f776cf406a85a77844/skills/platform-engineering/references/details.md)
+- [5. Service Catalog](https://github.com/sickn33/agentic-awesome-skills/blob/00a4cf931d73804619de50f776cf406a85a77844/skills/platform-engineering/references/details.md)
+- [6. Developer Portal -- Backstage Plugins](https://github.com/sickn33/agentic-awesome-skills/blob/00a4cf931d73804619de50f776cf406a85a77844/skills/platform-engineering/references/details.md)
+- [7. Score Specification](https://github.com/sickn33/agentic-awesome-skills/blob/00a4cf931d73804619de50f776cf406a85a77844/skills/platform-engineering/references/details.md)
+- [8. Self-Service Workflows](https://github.com/sickn33/agentic-awesome-skills/blob/00a4cf931d73804619de50f776cf406a85a77844/skills/platform-engineering/references/details.md)
+- [9. Platform Metrics](https://github.com/sickn33/agentic-awesome-skills/blob/00a4cf931d73804619de50f776cf406a85a77844/skills/platform-engineering/references/details.md)
+- [10. Governance -- Policy Enforcement](https://github.com/sickn33/agentic-awesome-skills/blob/00a4cf931d73804619de50f776cf406a85a77844/skills/platform-engineering/references/details.md)
+- [Summary](https://github.com/sickn33/agentic-awesome-skills/blob/00a4cf931d73804619de50f776cf406a85a77844/skills/platform-engineering/references/details.md)
 
 ## When to Use
 

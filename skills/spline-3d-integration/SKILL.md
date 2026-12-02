@@ -8,13 +8,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/spline-3d-integration/SKILL.md
-  source_commit: 4ba381123502991af622adb53f2360773e85e1c4
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/4ba381123502991af622adb53f2360773e85e1c4/skills/spline-3d-integration"
+  source_commit: 00a4cf931d73804619de50f776cf406a85a77844
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/00a4cf931d73804619de50f776cf406a85a77844/skills/spline-3d-integration"
   upstream_name: spline-3d-integration
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-02T10:07:07Z"
+  synced_at: "2026-12-02T21:18:06Z"
 ---
 
 # Spline 3D Integration Skill
@@ -32,18 +32,18 @@ Master guide for embedding interactive 3D scenes from [Spline.design](https://sp
 
 | Task                              | Guide                                                          |
 | --------------------------------- | -------------------------------------------------------------- |
-| Vanilla HTML/JS embed             | [guides/VANILLA_INTEGRATION.md](https://github.com/sickn33/agentic-awesome-skills/blob/4ba381123502991af622adb53f2360773e85e1c4/skills/spline-3d-integration/guides/VANILLA_INTEGRATION.md) |
-| React / Next.js / Vue embed       | [guides/REACT_INTEGRATION.md](https://github.com/sickn33/agentic-awesome-skills/blob/4ba381123502991af622adb53f2360773e85e1c4/skills/spline-3d-integration/guides/REACT_INTEGRATION.md)     |
-| Performance & mobile optimization | [guides/PERFORMANCE.md](https://github.com/sickn33/agentic-awesome-skills/blob/4ba381123502991af622adb53f2360773e85e1c4/skills/spline-3d-integration/guides/PERFORMANCE.md)                 |
-| Debugging & common problems       | [guides/COMMON_PROBLEMS.md](https://github.com/sickn33/agentic-awesome-skills/blob/4ba381123502991af622adb53f2360773e85e1c4/skills/spline-3d-integration/guides/COMMON_PROBLEMS.md)         |
+| Vanilla HTML/JS embed             | [guides/VANILLA_INTEGRATION.md](https://github.com/sickn33/agentic-awesome-skills/blob/00a4cf931d73804619de50f776cf406a85a77844/skills/spline-3d-integration/guides/VANILLA_INTEGRATION.md) |
+| React / Next.js / Vue embed       | [guides/REACT_INTEGRATION.md](https://github.com/sickn33/agentic-awesome-skills/blob/00a4cf931d73804619de50f776cf406a85a77844/skills/spline-3d-integration/guides/REACT_INTEGRATION.md)     |
+| Performance & mobile optimization | [guides/PERFORMANCE.md](https://github.com/sickn33/agentic-awesome-skills/blob/00a4cf931d73804619de50f776cf406a85a77844/skills/spline-3d-integration/guides/PERFORMANCE.md)                 |
+| Debugging & common problems       | [guides/COMMON_PROBLEMS.md](https://github.com/sickn33/agentic-awesome-skills/blob/00a4cf931d73804619de50f776cf406a85a77844/skills/spline-3d-integration/guides/COMMON_PROBLEMS.md)         |
 
 ## Working Examples
 
 | File                                                                   | What it shows                                            |
 | ---------------------------------------------------------------------- | -------------------------------------------------------- |
-| [examples/vanilla-embed.html](https://github.com/sickn33/agentic-awesome-skills/blob/4ba381123502991af622adb53f2360773e85e1c4/skills/spline-3d-integration/examples/vanilla-embed.html)             | Minimal vanilla JS embed with background + fallback      |
-| [examples/react-spline-wrapper.tsx](https://github.com/sickn33/agentic-awesome-skills/blob/4ba381123502991af622adb53f2360773e85e1c4/skills/spline-3d-integration/examples/react-spline-wrapper.tsx) | Illustrative lazy-loaded React wrapper with fallback |
-| [examples/interactive-scene.tsx](https://github.com/sickn33/agentic-awesome-skills/blob/4ba381123502991af622adb53f2360773e85e1c4/skills/spline-3d-integration/examples/interactive-scene.tsx)       | Full interactive example: events, object control, camera |
+| [examples/vanilla-embed.html](https://github.com/sickn33/agentic-awesome-skills/blob/00a4cf931d73804619de50f776cf406a85a77844/skills/spline-3d-integration/examples/vanilla-embed.html)             | Minimal vanilla JS embed with background + fallback      |
+| [examples/react-spline-wrapper.tsx](https://github.com/sickn33/agentic-awesome-skills/blob/00a4cf931d73804619de50f776cf406a85a77844/skills/spline-3d-integration/examples/react-spline-wrapper.tsx) | Illustrative lazy-loaded React wrapper with fallback |
+| [examples/interactive-scene.tsx](https://github.com/sickn33/agentic-awesome-skills/blob/00a4cf931d73804619de50f776cf406a85a77844/skills/spline-3d-integration/examples/interactive-scene.tsx)       | Full interactive example: events, object control, camera |
 
 ---
 

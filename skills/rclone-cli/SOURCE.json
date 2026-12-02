@@ -4,13 +4,13 @@
   "source_id": "agentic-awesome-skills",
   "source": "sickn33/agentic-awesome-skills",
   "source_path": "skills/rclone-cli/SKILL.md",
-  "source_commit": "4ba381123502991af622adb53f2360773e85e1c4",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4ba381123502991af622adb53f2360773e85e1c4/skills/rclone-cli",
+  "source_commit": "00a4cf931d73804619de50f776cf406a85a77844",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/00a4cf931d73804619de50f776cf406a85a77844/skills/rclone-cli",
   "license": "Apache-2.0",
   "attribution": "sickn33 / AAS contributors",
   "tier": "bulk",
   "upstream_name": "rclone-cli",
-  "digest": "28278c3ca6de3f6f8b995ba88e3505132c041590f430983a86ccbc29b28138a7",
+  "digest": "2cbe8fe4185c694c87a258e1040519972be33feee7086aa22388a7b61c10f4e5",
   "support_files": [],
-  "synced_at": "2026-12-02T10:07:12Z"
+  "synced_at": "2026-12-02T21:18:27Z"
 }

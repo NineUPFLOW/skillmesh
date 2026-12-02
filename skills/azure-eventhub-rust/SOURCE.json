@@ -4,13 +4,13 @@
   "source_id": "agentic-awesome-skills",
   "source": "sickn33/agentic-awesome-skills",
   "source_path": "skills/azure-eventhub-rust/SKILL.md",
-  "source_commit": "4ba381123502991af622adb53f2360773e85e1c4",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4ba381123502991af622adb53f2360773e85e1c4/skills/azure-eventhub-rust",
+  "source_commit": "00a4cf931d73804619de50f776cf406a85a77844",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/00a4cf931d73804619de50f776cf406a85a77844/skills/azure-eventhub-rust",
   "license": "MIT",
   "attribution": "sickn33 / AAS contributors",
   "tier": "bulk",
   "upstream_name": "azure-eventhub-rust",
-  "digest": "839e646fc7f4abe380895f8c3806081951535e00c132d757c8342b475f5e5ee9",
+  "digest": "85bd11b467f40d0c924d4571ce5d32b12ae9490d296dfa37987b33b1895eb7ae",
   "support_files": [],
-  "synced_at": "2026-12-02T10:07:11Z"
+  "synced_at": "2026-12-02T21:18:15Z"
 }

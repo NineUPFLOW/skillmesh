@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/development/algolia-search/SKILL.md",
-  "source_commit": "3e02837a654025c57efb375ff6be05a55d5eb1b1",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/3e02837a654025c57efb375ff6be05a55d5eb1b1/cli-tool/components/skills/development/algolia-search",
+  "source_commit": "26a999b59e82b07c191652b4c2b782c841976fff",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/26a999b59e82b07c191652b4c2b782c841976fff/cli-tool/components/skills/development/algolia-search",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "algolia-search",
-  "digest": "f122fb799eb64990d1cac0079c0e3968b2e863d39f2a0af2af8e7a4c7f8cf17a",
+  "digest": "cd14cbb33f6b0230ed05f51b6c92b432d14be315504365208def8d32c6eb6138",
   "support_files": [],
-  "synced_at": "2026-12-02T07:23:21Z"
+  "synced_at": "2026-12-02T21:18:13Z"
 }

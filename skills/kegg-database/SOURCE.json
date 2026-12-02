@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/scientific/kegg-database/SKILL.md",
-  "source_commit": "3e02837a654025c57efb375ff6be05a55d5eb1b1",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/3e02837a654025c57efb375ff6be05a55d5eb1b1/cli-tool/components/skills/scientific/kegg-database",
+  "source_commit": "26a999b59e82b07c191652b4c2b782c841976fff",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/26a999b59e82b07c191652b4c2b782c841976fff/cli-tool/components/skills/scientific/kegg-database",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "kegg-database",
-  "digest": "8e04d5282fa0e1cef0f2bc77195e99d57c0265bbf6c06e1df647cf99688c0f7c",
+  "digest": "12953bf8017cd5f07902ce266ec887e764a335e9d772c92243e71b17a119a729",
   "support_files": [],
-  "synced_at": "2026-12-02T07:23:29Z"
+  "synced_at": "2026-12-02T21:18:21Z"
 }

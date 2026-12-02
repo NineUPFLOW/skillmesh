@@ -4,13 +4,13 @@
   "source_id": "wshobson",
   "source": "wshobson/agents",
   "source_path": "plugins/python-development/skills/python-project-structure/SKILL.md",
-  "source_commit": "c96b5f6552dba32e4492307493ee613581430715",
-  "source_url": "https://github.com/wshobson/agents/tree/c96b5f6552dba32e4492307493ee613581430715/plugins/python-development/skills/python-project-structure",
+  "source_commit": "e66c24f24d475dff3d34cc3042038b4003ced44e",
+  "source_url": "https://github.com/wshobson/agents/tree/e66c24f24d475dff3d34cc3042038b4003ced44e/plugins/python-development/skills/python-project-structure",
   "license": "MIT",
   "attribution": "wshobson",
   "tier": "core",
   "upstream_name": "python-project-structure",
-  "digest": "a5e911285095c7798c2177688ecf3e96d76cdc77ce61948784ec183d57b94646",
+  "digest": "7354b5d799464cbabec5156447c72497de3dee9c86c650614e0d1238dac3d756",
   "support_files": [],
-  "synced_at": "2026-12-01T11:25:20Z"
+  "synced_at": "2026-12-02T21:18:26Z"
 }

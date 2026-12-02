@@ -4,15 +4,15 @@
   "source_id": "wshobson",
   "source": "wshobson/agents",
   "source_path": "plugins/frontend-mobile-development/skills/react-state-management/SKILL.md",
-  "source_commit": "c96b5f6552dba32e4492307493ee613581430715",
-  "source_url": "https://github.com/wshobson/agents/tree/c96b5f6552dba32e4492307493ee613581430715/plugins/frontend-mobile-development/skills/react-state-management",
+  "source_commit": "e66c24f24d475dff3d34cc3042038b4003ced44e",
+  "source_url": "https://github.com/wshobson/agents/tree/e66c24f24d475dff3d34cc3042038b4003ced44e/plugins/frontend-mobile-development/skills/react-state-management",
   "license": "MIT",
   "attribution": "wshobson",
   "tier": "core",
   "upstream_name": "react-state-management",
-  "digest": "364f8ce57541d11bc21dc2a383bbda8ef290f76530c4aeb6cd1fb81bb1e81f35",
+  "digest": "2acade9b44bd0c5cec01d3927fb5cf48def13c659667052bf2bad98288504f67",
   "support_files": [
     "references/details.md"
   ],
-  "synced_at": "2026-12-01T11:25:21Z"
+  "synced_at": "2026-12-02T21:18:27Z"
 }

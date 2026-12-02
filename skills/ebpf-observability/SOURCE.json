@@ -4,13 +4,13 @@
   "source_id": "agentic-awesome-skills",
   "source": "sickn33/agentic-awesome-skills",
   "source_path": "skills/ebpf-observability/SKILL.md",
-  "source_commit": "4ba381123502991af622adb53f2360773e85e1c4",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4ba381123502991af622adb53f2360773e85e1c4/skills/ebpf-observability",
+  "source_commit": "00a4cf931d73804619de50f776cf406a85a77844",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/00a4cf931d73804619de50f776cf406a85a77844/skills/ebpf-observability",
   "license": "MIT",
   "attribution": "sickn33 / AAS contributors",
   "tier": "bulk",
   "upstream_name": "ebpf-observability",
-  "digest": "457429d8feda2de4919083a907d6baf37717b1f20721640abc8c278d55178c01",
+  "digest": "ced175081f316be6ece78c3bf172b07690685771de44fd4e9b6a569f15a62784",
   "support_files": [],
-  "synced_at": "2026-12-02T10:07:12Z"
+  "synced_at": "2026-12-02T21:18:18Z"
 }

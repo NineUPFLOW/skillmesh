@@ -4,15 +4,15 @@
   "source_id": "wshobson",
   "source": "wshobson/agents",
   "source_path": "plugins/python-development/skills/python-error-handling/SKILL.md",
-  "source_commit": "c96b5f6552dba32e4492307493ee613581430715",
-  "source_url": "https://github.com/wshobson/agents/tree/c96b5f6552dba32e4492307493ee613581430715/plugins/python-development/skills/python-error-handling",
+  "source_commit": "e66c24f24d475dff3d34cc3042038b4003ced44e",
+  "source_url": "https://github.com/wshobson/agents/tree/e66c24f24d475dff3d34cc3042038b4003ced44e/plugins/python-development/skills/python-error-handling",
   "license": "MIT",
   "attribution": "wshobson",
   "tier": "core",
   "upstream_name": "python-error-handling",
-  "digest": "5558dacdbb5fa6ec0fb00996050b400ddcc562c6eb85189453dc0a2e89087759",
+  "digest": "8f282ec538ef1ea844c2e7ff0f190d45e4b286c9f9a40e4322c976329314a09e",
   "support_files": [
     "references/details.md"
   ],
-  "synced_at": "2026-12-01T11:25:19Z"
+  "synced_at": "2026-12-02T21:18:26Z"
 }

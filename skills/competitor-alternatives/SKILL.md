@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: davila7/claude-code-templates
   source_path: cli-tool/components/skills/business-marketing/competitor-alternatives/SKILL.md
-  source_commit: 3e02837a654025c57efb375ff6be05a55d5eb1b1
-  source_url: "https://github.com/davila7/claude-code-templates/tree/3e02837a654025c57efb375ff6be05a55d5eb1b1/cli-tool/components/skills/business-marketing/competitor-alternatives"
+  source_commit: 26a999b59e82b07c191652b4c2b782c841976fff
+  source_url: "https://github.com/davila7/claude-code-templates/tree/26a999b59e82b07c191652b4c2b782c841976fff/cli-tool/components/skills/business-marketing/competitor-alternatives"
   upstream_name: competitor-alternatives
   upstream_license: MIT
   attribution: davila7
   tier: community
-  synced_at: "2026-12-02T07:23:12Z"
+  synced_at: "2026-12-02T21:17:46Z"
 ---
 
 # Competitor & Alternative Pages
@@ -208,9 +208,9 @@ Each format needs an index page that lists all pages of that type. These hub pag
 
 Looking to switch? See how [Your Product] compares to the tools you're evaluating:
 
-- **[Notion Alternative](https://github.com/davila7/claude-code-templates/blob/3e02837a654025c57efb375ff6be05a55d5eb1b1//alternatives/notion)** — Better for teams who need [X]
-- **[Airtable Alternative](https://github.com/davila7/claude-code-templates/blob/3e02837a654025c57efb375ff6be05a55d5eb1b1//alternatives/airtable)** — Better for teams who need [Y]
-- **[Monday Alternative](https://github.com/davila7/claude-code-templates/blob/3e02837a654025c57efb375ff6be05a55d5eb1b1//alternatives/monday)** — Better for teams who need [Z]
+- **[Notion Alternative](https://github.com/davila7/claude-code-templates/blob/26a999b59e82b07c191652b4c2b782c841976fff//alternatives/notion)** — Better for teams who need [X]
+- **[Airtable Alternative](https://github.com/davila7/claude-code-templates/blob/26a999b59e82b07c191652b4c2b782c841976fff//alternatives/airtable)** — Better for teams who need [Y]
+- **[Monday Alternative](https://github.com/davila7/claude-code-templates/blob/26a999b59e82b07c191652b4c2b782c841976fff//alternatives/monday)** — Better for teams who need [Z]
 ```
 
 ---
@@ -236,9 +236,9 @@ Looking to switch? See how [Your Product] compares to the tools you're evaluatin
 
 Comparing your options? Our guides cover the top alternatives:
 
-- **[Best Notion Alternatives](https://github.com/davila7/claude-code-templates/blob/3e02837a654025c57efb375ff6be05a55d5eb1b1//alternatives/notion-alternatives)** — 7 tools compared
-- **[Best Airtable Alternatives](https://github.com/davila7/claude-code-templates/blob/3e02837a654025c57efb375ff6be05a55d5eb1b1//alternatives/airtable-alternatives)** — 6 tools compared
-- **[Best Monday Alternatives](https://github.com/davila7/claude-code-templates/blob/3e02837a654025c57efb375ff6be05a55d5eb1b1//alternatives/monday-alternatives)** — 5 tools compared
+- **[Best Notion Alternatives](https://github.com/davila7/claude-code-templates/blob/26a999b59e82b07c191652b4c2b782c841976fff//alternatives/notion-alternatives)** — 7 tools compared
+- **[Best Airtable Alternatives](https://github.com/davila7/claude-code-templates/blob/26a999b59e82b07c191652b4c2b782c841976fff//alternatives/airtable-alternatives)** — 6 tools compared
+- **[Best Monday Alternatives](https://github.com/davila7/claude-code-templates/blob/26a999b59e82b07c191652b4c2b782c841976fff//alternatives/monday-alternatives)** — 5 tools compared
 ```
 
 ---
@@ -270,9 +270,9 @@ Comparing your options? Our guides cover the top alternatives:
 
 Evaluating tools we compete with? We've done the research:
 
-- **[Notion vs Airtable](https://github.com/davila7/claude-code-templates/blob/3e02837a654025c57efb375ff6be05a55d5eb1b1//compare/notion-vs-airtable)**
-- **[Notion vs Monday](https://github.com/davila7/claude-code-templates/blob/3e02837a654025c57efb375ff6be05a55d5eb1b1//compare/notion-vs-monday)**
-- **[Airtable vs Monday](https://github.com/davila7/claude-code-templates/blob/3e02837a654025c57efb375ff6be05a55d5eb1b1//compare/airtable-vs-monday)**
+- **[Notion vs Airtable](https://github.com/davila7/claude-code-templates/blob/26a999b59e82b07c191652b4c2b782c841976fff//compare/notion-vs-airtable)**
+- **[Notion vs Monday](https://github.com/davila7/claude-code-templates/blob/26a999b59e82b07c191652b4c2b782c841976fff//compare/notion-vs-monday)**
+- **[Airtable vs Monday](https://github.com/davila7/claude-code-templates/blob/26a999b59e82b07c191652b4c2b782c841976fff//compare/airtable-vs-monday)**
 ```
 
 ---

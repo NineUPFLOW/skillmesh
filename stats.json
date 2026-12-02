@@ -1,24 +1,24 @@
 {
   "generated_at": "2026-12-02T00:00:00Z",
-  "skills": 3819,
+  "skills": 3834,
   "categories": 34,
   "sources": 10,
   "by_tier": {
-    "bulk": 2600,
+    "bulk": 2615,
     "community": 834,
     "core": 307,
     "auto": 78
   },
   "by_category": {
     "productivity": 367,
-    "devops-cloud": 329,
+    "devops-cloud": 331,
     "agents-orchestration": 310,
     "marketing-seo": 289,
-    "security": 263,
+    "security": 265,
     "apis-backend": 224,
-    "data-databases": 174,
-    "frontend-web": 163,
-    "research-analysis": 162,
+    "data-databases": 179,
+    "frontend-web": 164,
+    "research-analysis": 163,
     "prompt-engineering": 144,
     "llm-ops": 138,
     "testing-debugging": 133,
@@ -26,11 +26,11 @@
     "workflow-automation": 129,
     "business-ops": 124,
     "writing-content": 105,
-    "image-video": 100,
-    "ux-ui-design": 66,
+    "image-video": 101,
+    "ux-ui-design": 67,
     "technical-docs": 63,
     "mobile": 61,
-    "branding-design": 55,
+    "branding-design": 57,
     "social-media": 37,
     "product-management": 36,
     "legal-compliance": 35,
@@ -46,17 +46,17 @@
     "translation": 6
   },
   "by_license": {
-    "MIT": 3646,
+    "MIT": 3660,
     "Apache-2.0": 127,
     "MIT-0": 29,
-    "CC-BY-4.0": 9,
+    "CC-BY-4.0": 10,
     "CC0-1.0": 3,
     "BSD-3-Clause": 3,
     "MIT OR Apache-2.0": 1,
     "Apache-2.0 OR MIT": 1
   },
   "by_source": {
-    "sickn33/agentic-awesome-skills": 2600,
+    "sickn33/agentic-awesome-skills": 2615,
     "davila7/claude-code-templates": 834,
     "wshobson/agents": 185,
     "OpenHands/extensions": 92,
@@ -67,7 +67,7 @@
     "nextlevelbuilder/ui-ux-pro-max-skill": 5,
     "addyosmani/agent-skills": 1
   },
-  "total_skill_bytes": 34609777,
+  "total_skill_bytes": 34574034,
   "github": {
     "repo": "NineUPFLOW/skillmesh",
     "stars": 0,
@@ -79,5 +79,5 @@
     "pushed_at": "2026-12-02T10:07:48Z",
     "checked_at": "2026-12-02T10:14:37Z"
   },
-  "version": "1.34.3819"
+  "version": "1.34.3834"
 }

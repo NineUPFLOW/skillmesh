@@ -4,13 +4,13 @@
   "source_id": "agentic-awesome-skills",
   "source": "sickn33/agentic-awesome-skills",
   "source_path": "skills/terraform-aws/SKILL.md",
-  "source_commit": "4ba381123502991af622adb53f2360773e85e1c4",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4ba381123502991af622adb53f2360773e85e1c4/skills/terraform-aws",
+  "source_commit": "00a4cf931d73804619de50f776cf406a85a77844",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/00a4cf931d73804619de50f776cf406a85a77844/skills/terraform-aws",
   "license": "MIT",
   "attribution": "sickn33 / AAS contributors",
   "tier": "bulk",
   "upstream_name": "terraform-aws",
-  "digest": "5807e235d468c47686e4a798eb2a3b147694e983ff08b16854377ffc74492957",
+  "digest": "de4a22cd426c8e79d50dc2b9c1e9d1764f68b0352525c49839e4b4b72fc50ed6",
   "support_files": [],
-  "synced_at": "2026-12-02T10:07:13Z"
+  "synced_at": "2026-12-02T21:18:30Z"
 }

@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/ai-research/post-training-openrlhf/SKILL.md",
-  "source_commit": "3e02837a654025c57efb375ff6be05a55d5eb1b1",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/3e02837a654025c57efb375ff6be05a55d5eb1b1/cli-tool/components/skills/ai-research/post-training-openrlhf",
+  "source_commit": "26a999b59e82b07c191652b4c2b782c841976fff",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/26a999b59e82b07c191652b4c2b782c841976fff/cli-tool/components/skills/ai-research/post-training-openrlhf",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "post-training-openrlhf",
-  "digest": "aa9a723655eca82638dd040cb515f12c24059cb4160d1261f3785e0b2995f5d1",
+  "digest": "5d798f1a9502271e47a259d06b1d5aeb843b106c7f8032b3283511f058e35d91",
   "support_files": [],
-  "synced_at": "2026-12-02T07:23:31Z"
+  "synced_at": "2026-12-02T21:18:24Z"
 }

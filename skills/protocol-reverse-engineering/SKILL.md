@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: wshobson/agents
   source_path: plugins/reverse-engineering/skills/protocol-reverse-engineering/SKILL.md
-  source_commit: c96b5f6552dba32e4492307493ee613581430715
-  source_url: "https://github.com/wshobson/agents/tree/c96b5f6552dba32e4492307493ee613581430715/plugins/reverse-engineering/skills/protocol-reverse-engineering"
+  source_commit: e66c24f24d475dff3d34cc3042038b4003ced44e
+  source_url: "https://github.com/wshobson/agents/tree/e66c24f24d475dff3d34cc3042038b4003ced44e/plugins/reverse-engineering/skills/protocol-reverse-engineering"
   upstream_name: protocol-reverse-engineering
   upstream_license: MIT
   attribution: wshobson
   tier: core
-  synced_at: "2026-12-01T11:24:56Z"
+  synced_at: "2026-12-02T21:17:39Z"
 ---
 
 # Protocol Reverse Engineering
@@ -170,9 +170,9 @@ MongoDB     - BSON documents with specific header
 +--------+--------+--------+--------+
 ```
 
-Before binary protocol or encryption analysis, read [parsers, structure identification, and TLS techniques](references/binary-encryption-analysis.md).
+Before binary protocol or encryption analysis, read [parsers, structure identification, and TLS techniques](https://github.com/wshobson/agents/blob/e66c24f24d475dff3d34cc3042038b4003ced44e/plugins/reverse-engineering/skills/protocol-reverse-engineering/references/binary-encryption-analysis.md).
 
-Before documenting a protocol or writing a dissector, read [the specification template and Lua example](references/protocol-documentation.md).
+Before documenting a protocol or writing a dissector, read [the specification template and Lua example](https://github.com/wshobson/agents/blob/e66c24f24d475dff3d34cc3042038b4003ced44e/plugins/reverse-engineering/skills/protocol-reverse-engineering/references/protocol-documentation.md).
 
 ## Active Testing
 

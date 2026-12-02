@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/creative-design/ui-design-system/SKILL.md",
-  "source_commit": "3e02837a654025c57efb375ff6be05a55d5eb1b1",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/3e02837a654025c57efb375ff6be05a55d5eb1b1/cli-tool/components/skills/creative-design/ui-design-system",
+  "source_commit": "26a999b59e82b07c191652b4c2b782c841976fff",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/26a999b59e82b07c191652b4c2b782c841976fff/cli-tool/components/skills/creative-design/ui-design-system",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "ui-design-system",
-  "digest": "20d3966d91789cfe040064be090cb29a306c26be4e21e8806751b6968b5ce877",
+  "digest": "3c2890182161ce3525955e711bdad006b0527732521aea6dd64e1e24464d3c81",
   "support_files": [],
-  "synced_at": "2026-12-02T07:23:35Z"
+  "synced_at": "2026-12-02T21:18:30Z"
 }

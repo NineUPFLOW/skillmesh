@@ -4,16 +4,16 @@
   "source_id": "wshobson",
   "source": "wshobson/agents",
   "source_path": "plugins/documentation-generation/skills/openapi-spec-generation/SKILL.md",
-  "source_commit": "c96b5f6552dba32e4492307493ee613581430715",
-  "source_url": "https://github.com/wshobson/agents/tree/c96b5f6552dba32e4492307493ee613581430715/plugins/documentation-generation/skills/openapi-spec-generation",
+  "source_commit": "e66c24f24d475dff3d34cc3042038b4003ced44e",
+  "source_url": "https://github.com/wshobson/agents/tree/e66c24f24d475dff3d34cc3042038b4003ced44e/plugins/documentation-generation/skills/openapi-spec-generation",
   "license": "MIT",
   "attribution": "wshobson",
   "tier": "core",
   "upstream_name": "openapi-spec-generation",
-  "digest": "29216386de2018adc1a31681f9c9a9850722922a30f388d33e8369df03f182f8",
+  "digest": "d4ee02fa80b6ed12ad9b7d701ebb438cdde682e9ec3df588bdab251361bef50c",
   "support_files": [
     "references/code-first-and-tooling.md",
     "references/details.md"
   ],
-  "synced_at": "2026-12-01T11:25:16Z"
+  "synced_at": "2026-12-02T21:18:23Z"
 }

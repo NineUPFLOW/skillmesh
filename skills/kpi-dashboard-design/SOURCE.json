@@ -4,15 +4,15 @@
   "source_id": "wshobson",
   "source": "wshobson/agents",
   "source_path": "plugins/business-analytics/skills/kpi-dashboard-design/SKILL.md",
-  "source_commit": "c96b5f6552dba32e4492307493ee613581430715",
-  "source_url": "https://github.com/wshobson/agents/tree/c96b5f6552dba32e4492307493ee613581430715/plugins/business-analytics/skills/kpi-dashboard-design",
+  "source_commit": "e66c24f24d475dff3d34cc3042038b4003ced44e",
+  "source_url": "https://github.com/wshobson/agents/tree/e66c24f24d475dff3d34cc3042038b4003ced44e/plugins/business-analytics/skills/kpi-dashboard-design",
   "license": "MIT",
   "attribution": "wshobson",
   "tier": "core",
   "upstream_name": "kpi-dashboard-design",
-  "digest": "f4083c44fabb656a769f29950acb734e7bf8cf84e7a0e8524dbe027e05f9d6e3",
+  "digest": "5c741933193d2b18d7f36087e092682f88a4b5c47008668ee5f2577216b8a976",
   "support_files": [
     "references/details.md"
   ],
-  "synced_at": "2026-12-01T11:25:12Z"
+  "synced_at": "2026-12-02T21:18:21Z"
 }

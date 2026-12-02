@@ -4,15 +4,15 @@
   "source_id": "wshobson",
   "source": "wshobson/agents",
   "source_path": "plugins/security-scanning/skills/stride-analysis-patterns/SKILL.md",
-  "source_commit": "c96b5f6552dba32e4492307493ee613581430715",
-  "source_url": "https://github.com/wshobson/agents/tree/c96b5f6552dba32e4492307493ee613581430715/plugins/security-scanning/skills/stride-analysis-patterns",
+  "source_commit": "e66c24f24d475dff3d34cc3042038b4003ced44e",
+  "source_url": "https://github.com/wshobson/agents/tree/e66c24f24d475dff3d34cc3042038b4003ced44e/plugins/security-scanning/skills/stride-analysis-patterns",
   "license": "MIT",
   "attribution": "wshobson",
   "tier": "core",
   "upstream_name": "stride-analysis-patterns",
-  "digest": "36338cee1d4f747910318373b653d45b50fddd4fccdba12779939a8caf6b63b5",
+  "digest": "7ad9b83b2488323dd5b034dadaf4278757d7d1c880706bb8928ce76ee39bc8e8",
   "support_files": [
     "references/details.md"
   ],
-  "synced_at": "2026-12-01T11:25:26Z"
+  "synced_at": "2026-12-02T21:18:29Z"
 }

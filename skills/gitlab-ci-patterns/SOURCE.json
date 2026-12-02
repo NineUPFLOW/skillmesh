@@ -4,13 +4,13 @@
   "source_id": "wshobson",
   "source": "wshobson/agents",
   "source_path": "plugins/cicd-automation/skills/gitlab-ci-patterns/SKILL.md",
-  "source_commit": "c96b5f6552dba32e4492307493ee613581430715",
-  "source_url": "https://github.com/wshobson/agents/tree/c96b5f6552dba32e4492307493ee613581430715/plugins/cicd-automation/skills/gitlab-ci-patterns",
+  "source_commit": "e66c24f24d475dff3d34cc3042038b4003ced44e",
+  "source_url": "https://github.com/wshobson/agents/tree/e66c24f24d475dff3d34cc3042038b4003ced44e/plugins/cicd-automation/skills/gitlab-ci-patterns",
   "license": "MIT",
   "attribution": "wshobson",
   "tier": "core",
   "upstream_name": "gitlab-ci-patterns",
-  "digest": "8c939bfdbc186b60af04b5b2e430947bae7e4f067bea8e9365b6d0a645b42450",
+  "digest": "78ed9c0ed1047b649c25c4b807c889cf75f6aae9e05c207a5145bd090b1f10f7",
   "support_files": [],
-  "synced_at": "2026-12-01T11:25:09Z"
+  "synced_at": "2026-12-02T21:18:19Z"
 }

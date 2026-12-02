@@ -4,15 +4,15 @@
   "source_id": "wshobson",
   "source": "wshobson/agents",
   "source_path": "plugins/backend-development/skills/event-store-design/SKILL.md",
-  "source_commit": "c96b5f6552dba32e4492307493ee613581430715",
-  "source_url": "https://github.com/wshobson/agents/tree/c96b5f6552dba32e4492307493ee613581430715/plugins/backend-development/skills/event-store-design",
+  "source_commit": "e66c24f24d475dff3d34cc3042038b4003ced44e",
+  "source_url": "https://github.com/wshobson/agents/tree/e66c24f24d475dff3d34cc3042038b4003ced44e/plugins/backend-development/skills/event-store-design",
   "license": "MIT",
   "attribution": "wshobson",
   "tier": "core",
   "upstream_name": "event-store-design",
-  "digest": "dc2adfd8a814baa01e85467c0a2d9e044b531fe23c20c8d81ef7c0e0ee7f77a3",
+  "digest": "df2746276e2e60f30dbe9efaca9c04908aff7ba4887c261a401a1842af358aeb",
   "support_files": [
     "references/details.md"
   ],
-  "synced_at": "2026-12-01T11:25:06Z"
+  "synced_at": "2026-12-02T21:18:19Z"
 }

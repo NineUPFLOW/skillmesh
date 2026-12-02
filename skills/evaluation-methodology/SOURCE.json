@@ -4,16 +4,16 @@
   "source_id": "wshobson",
   "source": "wshobson/agents",
   "source_path": "plugins/plugin-eval/skills/evaluation-methodology/SKILL.md",
-  "source_commit": "c96b5f6552dba32e4492307493ee613581430715",
-  "source_url": "https://github.com/wshobson/agents/tree/c96b5f6552dba32e4492307493ee613581430715/plugins/plugin-eval/skills/evaluation-methodology",
+  "source_commit": "e66c24f24d475dff3d34cc3042038b4003ced44e",
+  "source_url": "https://github.com/wshobson/agents/tree/e66c24f24d475dff3d34cc3042038b4003ced44e/plugins/plugin-eval/skills/evaluation-methodology",
   "license": "MIT",
   "attribution": "wshobson",
   "tier": "core",
   "upstream_name": "evaluation-methodology",
-  "digest": "94a377956f81e2e7e27fdafb8becb2f74f1328a583cc65d4dc60cb3692ad69f6",
+  "digest": "4201560eb3b3986264bb0c166629aa563c8e91ba95cc3fb2216a8309eb82c283",
   "support_files": [
     "references/improving-scores.md",
     "references/rubrics.md"
   ],
-  "synced_at": "2026-12-01T11:25:06Z"
+  "synced_at": "2026-12-02T21:18:19Z"
 }

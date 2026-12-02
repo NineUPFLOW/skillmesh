@@ -4,13 +4,13 @@
   "source_id": "wshobson",
   "source": "wshobson/agents",
   "source_path": "plugins/skill-forge-essentials/skills/ai-debt-detector/SKILL.md",
-  "source_commit": "c96b5f6552dba32e4492307493ee613581430715",
-  "source_url": "https://github.com/wshobson/agents/tree/c96b5f6552dba32e4492307493ee613581430715/plugins/skill-forge-essentials/skills/ai-debt-detector",
+  "source_commit": "e66c24f24d475dff3d34cc3042038b4003ced44e",
+  "source_url": "https://github.com/wshobson/agents/tree/e66c24f24d475dff3d34cc3042038b4003ced44e/plugins/skill-forge-essentials/skills/ai-debt-detector",
   "license": "MIT",
   "attribution": "wshobson",
   "tier": "core",
   "upstream_name": "ai-debt-detector",
-  "digest": "f2619266d89f631390c001bc13f8e2352deadfc6b4e019bd540cc7bc79bb5af9",
+  "digest": "9694ce983afce1d9cf56b9cc87a8a00d6409d07a651adb4c919c78ca12941d7a",
   "support_files": [],
-  "synced_at": "2026-12-01T11:24:57Z"
+  "synced_at": "2026-12-02T21:18:13Z"
 }

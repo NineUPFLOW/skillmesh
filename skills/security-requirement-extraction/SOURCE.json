@@ -4,15 +4,15 @@
   "source_id": "wshobson",
   "source": "wshobson/agents",
   "source_path": "plugins/security-scanning/skills/security-requirement-extraction/SKILL.md",
-  "source_commit": "c96b5f6552dba32e4492307493ee613581430715",
-  "source_url": "https://github.com/wshobson/agents/tree/c96b5f6552dba32e4492307493ee613581430715/plugins/security-scanning/skills/security-requirement-extraction",
+  "source_commit": "e66c24f24d475dff3d34cc3042038b4003ced44e",
+  "source_url": "https://github.com/wshobson/agents/tree/e66c24f24d475dff3d34cc3042038b4003ced44e/plugins/security-scanning/skills/security-requirement-extraction",
   "license": "MIT",
   "attribution": "wshobson",
   "tier": "core",
   "upstream_name": "security-requirement-extraction",
-  "digest": "ebe7e8840061dd58c02095eb947ccf9d16e8bc29dad84f6a13b88007ab6d7894",
+  "digest": "16f35f488fe50422a057329acfe8f12ee85b445a9f09411edda080adabb07405",
   "support_files": [
     "references/details.md"
   ],
-  "synced_at": "2026-12-01T11:25:23Z"
+  "synced_at": "2026-12-02T21:18:28Z"
 }

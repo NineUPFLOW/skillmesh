@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: wshobson/agents
   source_path: plugins/documentation-generation/skills/architecture-decision-records/SKILL.md
-  source_commit: c96b5f6552dba32e4492307493ee613581430715
-  source_url: "https://github.com/wshobson/agents/tree/c96b5f6552dba32e4492307493ee613581430715/plugins/documentation-generation/skills/architecture-decision-records"
+  source_commit: e66c24f24d475dff3d34cc3042038b4003ced44e
+  source_url: "https://github.com/wshobson/agents/tree/e66c24f24d475dff3d34cc3042038b4003ced44e/plugins/documentation-generation/skills/architecture-decision-records"
   upstream_name: architecture-decision-records
   upstream_license: MIT
   attribution: wshobson
   tier: core
-  synced_at: "2026-12-01T11:24:56Z"
+  synced_at: "2026-12-02T21:17:39Z"
 ---
 
 # Architecture Decision Records
@@ -56,9 +56,9 @@ Proposed → Accepted → Deprecated → Superseded
            Rejected
 ```
 
-Before drafting a standard, lightweight, or Y-statement ADR, read [decision templates](references/decision-templates.md).
+Before drafting a standard, lightweight, or Y-statement ADR, read [decision templates](https://github.com/wshobson/agents/blob/e66c24f24d475dff3d34cc3042038b4003ced44e/plugins/documentation-generation/skills/architecture-decision-records/references/decision-templates.md).
 
-Before drafting a deprecation ADR or RFC, read [deprecation and RFC templates](references/deprecation-rfc-templates.md).
+Before drafting a deprecation ADR or RFC, read [deprecation and RFC templates](https://github.com/wshobson/agents/blob/e66c24f24d475dff3d34cc3042038b4003ced44e/plugins/documentation-generation/skills/architecture-decision-records/references/deprecation-rfc-templates.md).
 
 ## ADR Management
 

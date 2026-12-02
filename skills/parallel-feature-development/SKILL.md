@@ -7,13 +7,13 @@ metadata:
   origin: upstream
   source: wshobson/agents
   source_path: plugins/agent-teams/skills/parallel-feature-development/SKILL.md
-  source_commit: c96b5f6552dba32e4492307493ee613581430715
-  source_url: "https://github.com/wshobson/agents/tree/c96b5f6552dba32e4492307493ee613581430715/plugins/agent-teams/skills/parallel-feature-development"
+  source_commit: e66c24f24d475dff3d34cc3042038b4003ced44e
+  source_url: "https://github.com/wshobson/agents/tree/e66c24f24d475dff3d34cc3042038b4003ced44e/plugins/agent-teams/skills/parallel-feature-development"
   upstream_name: parallel-feature-development
   upstream_license: MIT
   attribution: wshobson
   tier: core
-  synced_at: "2026-12-01T11:24:56Z"
+  synced_at: "2026-12-02T21:17:39Z"
 ---
 
 # Parallel Feature Development
@@ -182,5 +182,5 @@ Interface contracts drifted: the implementer who owns the API changed a signatur
 
 ## Related Skills
 
-- [team-composition-patterns](../team-composition-patterns/SKILL.md) — Choose the right team size and agent types before decomposing work
-- [team-communication-protocols](../team-communication-protocols/SKILL.md) — Coordinate integration handoffs and plan approvals between implementers
+- [team-composition-patterns](https://github.com/wshobson/agents/blob/e66c24f24d475dff3d34cc3042038b4003ced44e/plugins/agent-teams/skills/team-composition-patterns/SKILL.md) — Choose the right team size and agent types before decomposing work
+- [team-communication-protocols](https://github.com/wshobson/agents/blob/e66c24f24d475dff3d34cc3042038b4003ced44e/plugins/agent-teams/skills/team-communication-protocols/SKILL.md) — Coordinate integration handoffs and plan approvals between implementers

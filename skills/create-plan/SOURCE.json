@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/development/create-plan/SKILL.md",
-  "source_commit": "3e02837a654025c57efb375ff6be05a55d5eb1b1",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/3e02837a654025c57efb375ff6be05a55d5eb1b1/cli-tool/components/skills/development/create-plan",
+  "source_commit": "26a999b59e82b07c191652b4c2b782c841976fff",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/26a999b59e82b07c191652b4c2b782c841976fff/cli-tool/components/skills/development/create-plan",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "create-plan",
-  "digest": "17c1a62a78be49fca46d7279bc498c9180036d844d2570f48a4cc1f730a1443c",
+  "digest": "f76b7496f866da394093a68c11652be53eb6cf30a5030fe44b861a58c3a80280",
   "support_files": [],
-  "synced_at": "2026-12-02T07:23:23Z"
+  "synced_at": "2026-12-02T21:18:17Z"
 }

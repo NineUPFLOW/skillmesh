@@ -4,13 +4,13 @@
   "source_id": "wshobson",
   "source": "wshobson/agents",
   "source_path": "plugins/llm-application-dev/skills/prompt-engineering-patterns/SKILL.md",
-  "source_commit": "c96b5f6552dba32e4492307493ee613581430715",
-  "source_url": "https://github.com/wshobson/agents/tree/c96b5f6552dba32e4492307493ee613581430715/plugins/llm-application-dev/skills/prompt-engineering-patterns",
+  "source_commit": "e66c24f24d475dff3d34cc3042038b4003ced44e",
+  "source_url": "https://github.com/wshobson/agents/tree/e66c24f24d475dff3d34cc3042038b4003ced44e/plugins/llm-application-dev/skills/prompt-engineering-patterns",
   "license": "MIT",
   "attribution": "wshobson",
   "tier": "core",
   "upstream_name": "prompt-engineering-patterns",
-  "digest": "df09780cdf0fa973272e7f7b14775ea17625fb671f51c6df5a4d66db2c02ad9b",
+  "digest": "cf9d4b74d81a57fac2aed5a78d6451489adbe5ef6ac821adb70270ddb2313161",
   "support_files": [
     "assets/few-shot-examples.json",
     "assets/prompt-template-library.md",
@@ -22,5 +22,5 @@
     "references/system-prompts.md",
     "scripts/optimize-prompt.py"
   ],
-  "synced_at": "2026-12-01T11:25:19Z"
+  "synced_at": "2026-12-02T21:18:25Z"
 }

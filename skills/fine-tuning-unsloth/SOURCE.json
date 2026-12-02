@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/ai-research/fine-tuning-unsloth/SKILL.md",
-  "source_commit": "3e02837a654025c57efb375ff6be05a55d5eb1b1",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/3e02837a654025c57efb375ff6be05a55d5eb1b1/cli-tool/components/skills/ai-research/fine-tuning-unsloth",
+  "source_commit": "26a999b59e82b07c191652b4c2b782c841976fff",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/26a999b59e82b07c191652b4c2b782c841976fff/cli-tool/components/skills/ai-research/fine-tuning-unsloth",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "fine-tuning-unsloth",
-  "digest": "ec1e3bf4c56fd3954932acb68291254f3cfee4b0dec7bab6f2cf2a11ba072b33",
+  "digest": "5dee3561cdc5bf42b640089a5a846b5033cba9b24334011b8f7110c5ccb9c0e8",
   "support_files": [],
-  "synced_at": "2026-12-02T07:23:25Z"
+  "synced_at": "2026-12-02T21:18:19Z"
 }

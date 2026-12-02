@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: wshobson/agents
   source_path: plugins/documentation-standards/skills/grounded-vault/SKILL.md
-  source_commit: c96b5f6552dba32e4492307493ee613581430715
-  source_url: "https://github.com/wshobson/agents/tree/c96b5f6552dba32e4492307493ee613581430715/plugins/documentation-standards/skills/grounded-vault"
+  source_commit: e66c24f24d475dff3d34cc3042038b4003ced44e
+  source_url: "https://github.com/wshobson/agents/tree/e66c24f24d475dff3d34cc3042038b4003ced44e/plugins/documentation-standards/skills/grounded-vault"
   upstream_name: grounded-vault
   upstream_license: MIT
   attribution: wshobson
   tier: core
-  synced_at: "2026-12-01T11:24:56Z"
+  synced_at: "2026-12-02T21:17:39Z"
 ---
 
 # Grounded Vault
@@ -53,13 +53,13 @@ Every `wiki/` page opens with a header block:
 ```markdown
 # Authentication architecture
 
-> Raw: [raw/notes/auth-v1.md](../raw/notes/auth-v1.md), [raw/adr/0007-jwt.md](../raw/adr/0007-jwt.md)
+> Raw: [raw/notes/auth-v1.md](https://github.com/wshobson/agents/blob/e66c24f24d475dff3d34cc3042038b4003ced44e/plugins/documentation-standards/skills/raw/notes/auth-v1.md), [raw/adr/0007-jwt.md](https://github.com/wshobson/agents/blob/e66c24f24d475dff3d34cc3042038b4003ced44e/plugins/documentation-standards/skills/raw/adr/0007-jwt.md)
 > Fingerprint: git:5b237fa
 > Monitored: src/auth/jwt.ts, src/auth/session.ts, package.json
 > Status: Current
 ```
 
-- `Raw:` lists every source the page was compiled from. Inline claims link to their specific source as well: `Tokens expire after 15 minutes ([raw/adr/0007-jwt.md](../raw/adr/0007-jwt.md)).`
+- `Raw:` lists every source the page was compiled from. Inline claims link to their specific source as well: `Tokens expire after 15 minutes ([raw/adr/0007-jwt.md](https://github.com/wshobson/agents/blob/e66c24f24d475dff3d34cc3042038b4003ced44e/plugins/documentation-standards/skills/raw/adr/0007-jwt.md)).`
 - `Fingerprint:` is the short commit hash the page was compiled against.
 - `Monitored:` lists the code paths the page describes. A change to any of them after the fingerprint means the page may be stale.
 - `Status:` is `Current`, `Outdated` (monitored code moved on), or `Disputed` (a newer source contradicts the page).

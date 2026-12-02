@@ -4,17 +4,17 @@
   "source_id": "wshobson",
   "source": "wshobson/agents",
   "source_path": "plugins/ui-design/skills/visual-design-foundations/SKILL.md",
-  "source_commit": "c96b5f6552dba32e4492307493ee613581430715",
-  "source_url": "https://github.com/wshobson/agents/tree/c96b5f6552dba32e4492307493ee613581430715/plugins/ui-design/skills/visual-design-foundations",
+  "source_commit": "e66c24f24d475dff3d34cc3042038b4003ced44e",
+  "source_url": "https://github.com/wshobson/agents/tree/e66c24f24d475dff3d34cc3042038b4003ced44e/plugins/ui-design/skills/visual-design-foundations",
   "license": "MIT",
   "attribution": "wshobson",
   "tier": "core",
   "upstream_name": "visual-design-foundations",
-  "digest": "6e087a194d2eca44263291c062c89a3043e621574541d57547af3d05a647c695",
+  "digest": "04f03c92ff081b45c2b821b3a37de2860c0ead5287c33cedf0492649f8a75e90",
   "support_files": [
     "references/color-systems.md",
     "references/spacing-iconography.md",
     "references/typography-systems.md"
   ],
-  "synced_at": "2026-12-01T11:25:30Z"
+  "synced_at": "2026-12-02T21:18:31Z"
 }

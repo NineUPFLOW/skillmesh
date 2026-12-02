@@ -4,16 +4,16 @@
   "source_id": "wshobson",
   "source": "wshobson/agents",
   "source_path": "plugins/cicd-automation/skills/deployment-pipeline-design/SKILL.md",
-  "source_commit": "c96b5f6552dba32e4492307493ee613581430715",
-  "source_url": "https://github.com/wshobson/agents/tree/c96b5f6552dba32e4492307493ee613581430715/plugins/cicd-automation/skills/deployment-pipeline-design",
+  "source_commit": "e66c24f24d475dff3d34cc3042038b4003ced44e",
+  "source_url": "https://github.com/wshobson/agents/tree/e66c24f24d475dff3d34cc3042038b4003ced44e/plugins/cicd-automation/skills/deployment-pipeline-design",
   "license": "MIT",
   "attribution": "wshobson",
   "tier": "core",
   "upstream_name": "deployment-pipeline-design",
-  "digest": "136d427007fd20f156ecd7ca245251c77a729dbf1125f2587f5241e6424450c4",
+  "digest": "b3f883e3cce21c88516a27cbb79682a74d0125afd12e4825019d840749405d2f",
   "support_files": [
     "references/advanced-strategies.md",
     "references/details.md"
   ],
-  "synced_at": "2026-12-01T11:25:04Z"
+  "synced_at": "2026-12-02T21:18:17Z"
 }

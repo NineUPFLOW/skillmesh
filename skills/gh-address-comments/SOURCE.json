@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/development/gh-address-comments/SKILL.md",
-  "source_commit": "3e02837a654025c57efb375ff6be05a55d5eb1b1",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/3e02837a654025c57efb375ff6be05a55d5eb1b1/cli-tool/components/skills/development/gh-address-comments",
+  "source_commit": "26a999b59e82b07c191652b4c2b782c841976fff",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/26a999b59e82b07c191652b4c2b782c841976fff/cli-tool/components/skills/development/gh-address-comments",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "gh-address-comments",
-  "digest": "732782830c37597ce5edcb5a26368e7830a2db7c5b73ca6ecff7a60e3bd2adc6",
+  "digest": "6a46f91682002a21357e9bfa722394f896f24342b7ee2be830d590f5667d11ea",
   "support_files": [],
-  "synced_at": "2026-12-02T07:23:25Z"
+  "synced_at": "2026-12-02T21:18:19Z"
 }

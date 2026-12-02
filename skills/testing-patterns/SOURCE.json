@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/development/testing-patterns/SKILL.md",
-  "source_commit": "3e02837a654025c57efb375ff6be05a55d5eb1b1",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/3e02837a654025c57efb375ff6be05a55d5eb1b1/cli-tool/components/skills/development/testing-patterns",
+  "source_commit": "26a999b59e82b07c191652b4c2b782c841976fff",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/26a999b59e82b07c191652b4c2b782c841976fff/cli-tool/components/skills/development/testing-patterns",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "testing-patterns",
-  "digest": "b1f970b53de6040edfdcda329e8ce154ea40539d652a70ffb7ae296cd15db477",
+  "digest": "68bf25dfaae0d52e98ea2339f595c4d40a5c9800b2c54d3f24e216797a02ceb4",
   "support_files": [],
-  "synced_at": "2026-12-02T07:23:34Z"
+  "synced_at": "2026-12-02T21:18:30Z"
 }

@@ -1,0 +1,16 @@
+{
+  "id": "netcdf-cf-time-audit",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/netcdf-cf-time-audit/SKILL.md",
+  "source_commit": "00a4cf931d73804619de50f776cf406a85a77844",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/00a4cf931d73804619de50f776cf406a85a77844/skills/netcdf-cf-time-audit",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "netcdf-cf-time-audit",
+  "digest": "7ad083c5781560b89793683bb183c9c1368492df7f0d5c807ef9eb816d594059",
+  "support_files": [],
+  "synced_at": "2026-12-02T21:18:23Z"
+}

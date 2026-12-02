@@ -17,13 +17,13 @@ metadata:
   origin: upstream
   source: garrytan/gstack
   source_path: setup-gbrain/SKILL.md
-  source_commit: 63000abdb9250abc5d489c5cc578514bf15088cb
-  source_url: "https://github.com/garrytan/gstack/tree/63000abdb9250abc5d489c5cc578514bf15088cb/setup-gbrain"
+  source_commit: 99085df9585eb867411c0fe965322a91bd09a224
+  source_url: "https://github.com/garrytan/gstack/tree/99085df9585eb867411c0fe965322a91bd09a224/setup-gbrain"
   upstream_name: setup-gbrain
   upstream_license: MIT
   attribution: garrytan
   tier: auto
-  synced_at: "2026-12-02T09:33:49Z"
+  synced_at: "2026-12-02T21:18:12Z"
   upstream_tags: setup gbrain, install gbrain, connect gbrain, start gbrain, configure gbrain
 ---
 
@@ -32,7 +32,7 @@ metadata:
 
 ## Shared preamble (load first)
 
-This skill follows gstack shared preamble `f8d13c870224` (Claims Need Evidence, ground rules, state root, completion status and AskUserQuestion pointer). A section or subsection here with a shared heading replaces the shared one. Unless the next line loaded that file: if your Read of that file, headed by this id, is still in context, do not read it again; otherwise Read `~/.claude/skills/gstack/setup-gbrain/sections/preamble.md` in full before the command below.
+This skill follows gstack shared preamble `61e2cb24e415` (Claims Need Evidence, ground rules, state root, completion status and AskUserQuestion pointer). A section or subsection here with a shared heading replaces the shared one. Unless the next line loaded that file: if your Read of that file, headed by this id, is still in context, do not read it again; otherwise Read `~/.claude/skills/gstack/setup-gbrain/sections/preamble.md` in full before the command below.
 
 !`~/.claude/skills/gstack/bin/gstack-skill-load preamble ~/.claude/skills/gstack/setup-gbrain/sections/preamble.md`
 
@@ -693,28 +693,29 @@ or `headless`, end by naming `/sync-gbrain` as the next step. On PGLite, while
 
 Re-collect a PAT (show the Path 2a PAT scope disclosure — it lives in the
 brain-init section; read that section if it isn't already loaded), then
-collect it with the secret-read helper and list the user's Supabase projects.
-The PAT is read from the user's paste into the environment; never type it into
-a command:
+collect it with the secret-read helper and list orphan Supabase projects.
+Never type the PAT into a command; the helper reads it from the environment:
 
 ```bash
-# We don't rely on a stored PAT.
+# We don't rely on a stored PAT. Clear SUPABASE_API_BASE so an ambient test
+# endpoint cannot receive the newly entered production PAT.
 . ~/.claude/skills/gstack/bin/gstack-gbrain-lib.sh
 read_secret_to_env SUPABASE_ACCESS_TOKEN "Paste PAT: " || exit 1
-projects=$(curl -s -H "Authorization: Bearer $SUPABASE_ACCESS_TOKEN" \
-  https://api.supabase.com/v1/projects)
+orphans=$(SUPABASE_API_BASE= ~/.claude/skills/gstack/bin/gstack-gbrain-supabase-provision list-orphans --json)
 ```
 
-Parse the response, identify any project named starting with `gbrain` whose
-`ref` doesn't match the user's active `~/.gbrain/config.json` pooler URL.
+`list-orphans` returns `{ "active_ref", "orphans": [...] }` (projects named
+starting with `gbrain`, excluding `active_ref` when resolved from
+`GBRAIN_HOME`/`~/.gbrain/config.json`). If `active_ref` is `null`, the
+active brain could not be identified — treat every listed project as
+potentially active and require a second explicit confirmation before deletion.
 For each orphan, AskUserQuestion per project: "Delete orphan project
 `<ref>` (`<name>`, created `<created_at>`)?" — NEVER batch; per-project
 confirm is a one-way door.
 
 On confirmed delete:
 ```bash
-curl -s -X DELETE -H "Authorization: Bearer $SUPABASE_ACCESS_TOKEN" \
-  https://api.supabase.com/v1/projects/$REF
+SUPABASE_API_BASE= ~/.claude/skills/gstack/bin/gstack-gbrain-supabase-provision delete-project "$REF" --json
 ```
 
 Never delete the active brain without a second explicit confirmation.

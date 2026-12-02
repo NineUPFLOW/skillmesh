@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/scientific/chembl-database/SKILL.md",
-  "source_commit": "3e02837a654025c57efb375ff6be05a55d5eb1b1",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/3e02837a654025c57efb375ff6be05a55d5eb1b1/cli-tool/components/skills/scientific/chembl-database",
+  "source_commit": "26a999b59e82b07c191652b4c2b782c841976fff",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/26a999b59e82b07c191652b4c2b782c841976fff/cli-tool/components/skills/scientific/chembl-database",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "chembl-database",
-  "digest": "41876f79353f18b48fc2f9c940f854c59683cf8361f0ea48953c02ca810bde79",
+  "digest": "b19798488c23c6c8af0619bee2c2202b77cfed99ff5f22d6ea0aed06410978e2",
   "support_files": [],
-  "synced_at": "2026-12-02T07:23:22Z"
+  "synced_at": "2026-12-02T21:18:16Z"
 }

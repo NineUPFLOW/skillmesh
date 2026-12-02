@@ -4,15 +4,15 @@
   "source_id": "wshobson",
   "source": "wshobson/agents",
   "source_path": "plugins/cloud-infrastructure/skills/mtls-configuration/SKILL.md",
-  "source_commit": "c96b5f6552dba32e4492307493ee613581430715",
-  "source_url": "https://github.com/wshobson/agents/tree/c96b5f6552dba32e4492307493ee613581430715/plugins/cloud-infrastructure/skills/mtls-configuration",
+  "source_commit": "e66c24f24d475dff3d34cc3042038b4003ced44e",
+  "source_url": "https://github.com/wshobson/agents/tree/e66c24f24d475dff3d34cc3042038b4003ced44e/plugins/cloud-infrastructure/skills/mtls-configuration",
   "license": "MIT",
   "attribution": "wshobson",
   "tier": "core",
   "upstream_name": "mtls-configuration",
-  "digest": "8ef7e6e625823a3b7f3189a3204cafc611b0902ec8656ccca25cbfab2b9c1207",
+  "digest": "27609c86cdea4cfce649d68a3e7bb5f4bed2b5579a21783e24f582bc89f5c175",
   "support_files": [
     "references/details.md"
   ],
-  "synced_at": "2026-12-01T11:25:14Z"
+  "synced_at": "2026-12-02T21:18:22Z"
 }

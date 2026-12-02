@@ -4,15 +4,15 @@
   "source_id": "wshobson",
   "source": "wshobson/agents",
   "source_path": "plugins/python-development/skills/python-resilience/SKILL.md",
-  "source_commit": "c96b5f6552dba32e4492307493ee613581430715",
-  "source_url": "https://github.com/wshobson/agents/tree/c96b5f6552dba32e4492307493ee613581430715/plugins/python-development/skills/python-resilience",
+  "source_commit": "e66c24f24d475dff3d34cc3042038b4003ced44e",
+  "source_url": "https://github.com/wshobson/agents/tree/e66c24f24d475dff3d34cc3042038b4003ced44e/plugins/python-development/skills/python-resilience",
   "license": "MIT",
   "attribution": "wshobson",
   "tier": "core",
   "upstream_name": "python-resilience",
-  "digest": "8a07f1392a7d6e2f6bdad3691cccb5743ccaf35a8dbb738e1c56f73daf68de8c",
+  "digest": "f09bd98dc69fcf6f8c6c7e9ef5c137914b6d0e716e311cc61537a82919a2cf6e",
   "support_files": [
     "references/details.md"
   ],
-  "synced_at": "2026-12-01T11:25:20Z"
+  "synced_at": "2026-12-02T21:18:26Z"
 }

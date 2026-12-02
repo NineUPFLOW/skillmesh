@@ -8,13 +8,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/seo-aeo-content-quality-auditor/SKILL.md
-  source_commit: 4ba381123502991af622adb53f2360773e85e1c4
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/4ba381123502991af622adb53f2360773e85e1c4/skills/seo-aeo-content-quality-auditor"
+  source_commit: 00a4cf931d73804619de50f776cf406a85a77844
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/00a4cf931d73804619de50f776cf406a85a77844/skills/seo-aeo-content-quality-auditor"
   upstream_name: seo-aeo-content-quality-auditor
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-02T10:07:07Z"
+  synced_at: "2026-12-02T21:18:06Z"
 ---
 
 # Content Quality Auditor Skill
@@ -48,7 +48,7 @@ a website, codebase, URL, page, or content set for SEO and AEO performance. Trig
 
 For a new project, default to a full website/codebase audit before recommending new content. If the user has not supplied target keywords, identify candidate keywords from the site and ask which ones matter before finalizing the content strategy. If the user does not know, continue with a clearly labelled fallback strategy based on observed search intent.
 
-Read [references/seo-audit-checklist.md](https://github.com/sickn33/agentic-awesome-skills/blob/4ba381123502991af622adb53f2360773e85e1c4/skills/seo-aeo-content-quality-auditor/references/seo-audit-checklist.md) for the audit dimensions, evidence rules, and audit-to-implementation loop.
+Read [references/seo-audit-checklist.md](https://github.com/sickn33/agentic-awesome-skills/blob/00a4cf931d73804619de50f776cf406a85a77844/skills/seo-aeo-content-quality-auditor/references/seo-audit-checklist.md) for the audit dimensions, evidence rules, and audit-to-implementation loop.
 
 ---
 

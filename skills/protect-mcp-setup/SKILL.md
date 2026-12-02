@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: wshobson/agents
   source_path: plugins/protect-mcp/skills/protect-mcp-setup/SKILL.md
-  source_commit: c96b5f6552dba32e4492307493ee613581430715
-  source_url: "https://github.com/wshobson/agents/tree/c96b5f6552dba32e4492307493ee613581430715/plugins/protect-mcp/skills/protect-mcp-setup"
+  source_commit: e66c24f24d475dff3d34cc3042038b4003ced44e
+  source_url: "https://github.com/wshobson/agents/tree/e66c24f24d475dff3d34cc3042038b4003ced44e/plugins/protect-mcp/skills/protect-mcp-setup"
   upstream_name: protect-mcp-setup
   upstream_license: MIT
   attribution: wshobson
   tier: core
-  synced_at: "2026-12-01T11:24:56Z"
+  synced_at: "2026-12-02T21:17:39Z"
 ---
 
 # protect-mcp — Policy Enforcement + Signed Receipts
@@ -57,10 +57,10 @@ claude plugin install wshobson/agents/protect-mcp
 
 # 2. Create ./protect.cedar (see below). The plugin installs the hooks.
 
-# 3. Create the signing key once (protect-mcp 0.32.4 sign does not create it).
+# 3. Create the signing key once (protect-mcp 0.32.5 sign does not create it).
 #    An existing key is never replaced. See references/receipt-format.md to rotate.
 if [ ! -e ./protect-mcp.key ]; then
-  d=$(mktemp -d) && npx protect-mcp@0.32.4 init --dir "$d" && mv "$d/keys/gateway.json" ./protect-mcp.key
+  d=$(mktemp -d) && npx protect-mcp@0.32.5 init --dir "$d" && mv "$d/keys/gateway.json" ./protect-mcp.key
 fi
 chmod 600 ./protect-mcp.key
 echo "/protect-mcp.key" >> .gitignore
@@ -103,8 +103,9 @@ set `TOOL_NAME` or `TOOL_INPUT` variables. `evaluate.sh` reads `tool_name` and
 `tool_name` only, preserving tool-only receipt coverage. The signing hook
 keeps stdout empty, checks the CLI summary, and reports signer failures on stderr. Set
 `PROTECT_MCP_POLICY`, `PROTECT_MCP_RECEIPTS`, and `PROTECT_MCP_KEY` to change the
-default paths. When the policy file is missing, the PreToolUse hook prints a
-warning to stderr and allows the call.
+default paths. When `PROTECT_MCP_POLICY` is unset and `./protect.cedar` is missing, the
+PreToolUse hook prints a warning to stderr and allows the call. When
+`PROTECT_MCP_POLICY` names a file that does not exist, the hook denies the call.
 
 ### What each hook does
 
@@ -189,7 +190,7 @@ takes one receipt in its own file, e.g., from
 ## Receipt Format
 
 Each receipt is one line of `./receipts/receipts.jsonl`. See
-[`references/receipt-format.md`](references/receipt-format.md) for a sample.
+[`references/receipt-format.md`](https://github.com/wshobson/agents/blob/e66c24f24d475dff3d34cc3042038b4003ced44e/plugins/protect-mcp/skills/protect-mcp-setup/references/receipt-format.md) for a sample.
 
 - **Ed25519** signatures (RFC 8032) over the canonical `payload`
 - **JCS canonicalization** (RFC 8785) before signing

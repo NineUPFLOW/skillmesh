@@ -2,7 +2,7 @@
 
 > Literature review, competitive analysis, data analysis and evidence gathering.
 
-[Back to the catalog](../README.md) · 162 skills
+[Back to the catalog](../README.md) · 163 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -103,6 +103,7 @@
 | [`ask-human-expert`](../skills/ask-human-expert/SKILL.md) | Ask real executives and domain experts a question through Instant Expert for a written answer or short call: practitioner knowledge, customer discovery. Free test mode; live sends | bulk | 58 | MIT-0 |
 | [`detect-ai-text`](../skills/detect-ai-text/SKILL.md) | Estimate whether a document's prose was written by AI, with the linguistic tells and honest abstention on non-prose. Use when the user asks whether an essay, report, CV, submission | bulk | 58 | Apache-2.0 |
 | [`find-matching-tenders`](../skills/find-matching-tenders/SKILL.md) | Find open AU/NZ government tenders matching what a company does, ranked by fit with why and gap analysis. Use when the user asks to find tenders, bid opportunities, government cont | bulk | 58 | Apache-2.0 |
+| [`git-brief`](../skills/git-brief/SKILL.md) | Generate minimalist executive engineering daily/weekly/standup/exec/release/perf work briefs, local interactive studio views, CSV/Email/PDF exports, opt-in local AI session rollups | bulk | 58 | MIT |
 | [`multi-source-search`](../skills/multi-source-search/SKILL.md) | Cross-validate web research and produce an offline-checkable evidence ledger with explicit source diversity, confidence, conflicts, and gaps. | bulk | 58 | Apache-2.0 |
 | [`news-sentiment-engine`](../skills/news-sentiment-engine/SKILL.md) | Multi-source RSS news aggregation with Claude-powered sentiment analysis and structured briefing output | bulk | 58 | MIT |
 | [`ontoly-software-graph`](../skills/ontoly-software-graph/SKILL.md) | Use Ontoly's deterministic Software Graph, MCP server, and agent skills for architecture review, request tracing, impact analysis, and dependency analysis. | bulk | 58 | MIT |

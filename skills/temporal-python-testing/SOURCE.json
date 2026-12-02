@@ -4,18 +4,18 @@
   "source_id": "wshobson",
   "source": "wshobson/agents",
   "source_path": "plugins/backend-development/skills/temporal-python-testing/SKILL.md",
-  "source_commit": "c96b5f6552dba32e4492307493ee613581430715",
-  "source_url": "https://github.com/wshobson/agents/tree/c96b5f6552dba32e4492307493ee613581430715/plugins/backend-development/skills/temporal-python-testing",
+  "source_commit": "e66c24f24d475dff3d34cc3042038b4003ced44e",
+  "source_url": "https://github.com/wshobson/agents/tree/e66c24f24d475dff3d34cc3042038b4003ced44e/plugins/backend-development/skills/temporal-python-testing",
   "license": "MIT",
   "attribution": "wshobson",
   "tier": "core",
   "upstream_name": "temporal-python-testing",
-  "digest": "d4d525628573e77aabd3a3c4a891151d896368096d0633e57c12d275f5f8d491",
+  "digest": "c0a6464f00aed9c4fc2ee48526fb0a345723b7c5470c29323bdb00e0338abf79",
   "support_files": [
     "resources/integration-testing.md",
     "resources/local-setup.md",
     "resources/replay-testing.md",
     "resources/unit-testing.md"
   ],
-  "synced_at": "2026-12-01T11:25:28Z"
+  "synced_at": "2026-12-02T21:18:30Z"
 }

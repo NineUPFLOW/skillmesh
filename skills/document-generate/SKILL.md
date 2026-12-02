@@ -24,13 +24,13 @@ metadata:
   origin: upstream
   source: garrytan/gstack
   source_path: document-generate/SKILL.md
-  source_commit: 63000abdb9250abc5d489c5cc578514bf15088cb
-  source_url: "https://github.com/garrytan/gstack/tree/63000abdb9250abc5d489c5cc578514bf15088cb/document-generate"
+  source_commit: 99085df9585eb867411c0fe965322a91bd09a224
+  source_url: "https://github.com/garrytan/gstack/tree/99085df9585eb867411c0fe965322a91bd09a224/document-generate"
   upstream_name: document-generate
   upstream_license: MIT
   attribution: garrytan
   tier: auto
-  synced_at: "2026-12-02T09:33:49Z"
+  synced_at: "2026-12-02T21:18:12Z"
   upstream_tags: write docs for this, generate documentation, document this feature, create a tutorial, write a how-to, explain this module, docs for this project
 ---
 
@@ -39,7 +39,7 @@ metadata:
 
 ## Shared preamble (load first)
 
-This skill follows gstack shared preamble `f8d13c870224` (Claims Need Evidence, ground rules, state root, completion status and AskUserQuestion pointer). A section or subsection here with a shared heading replaces the shared one. Unless the next line loaded that file: if your Read of that file, headed by this id, is still in context, do not read it again; otherwise Read `~/.claude/skills/gstack/document-generate/sections/preamble.md` in full before the command below.
+This skill follows gstack shared preamble `61e2cb24e415` (Claims Need Evidence, ground rules, state root, completion status and AskUserQuestion pointer). A section or subsection here with a shared heading replaces the shared one. Unless the next line loaded that file: if your Read of that file, headed by this id, is still in context, do not read it again; otherwise Read `~/.claude/skills/gstack/document-generate/sections/preamble.md` in full before the command below.
 
 !`~/.claude/skills/gstack/bin/gstack-skill-load preamble ~/.claude/skills/gstack/document-generate/sections/preamble.md`
 

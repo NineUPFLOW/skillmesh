@@ -2,7 +2,7 @@
 
 > CI/CD, containers, Kubernetes, Terraform, observability and incident response.
 
-[Back to the catalog](../README.md) · 329 skills
+[Back to the catalog](../README.md) · 331 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -300,6 +300,8 @@
 | [`azure-maps-search-dotnet`](../skills/azure-maps-search-dotnet/SKILL.md) | Azure Maps SDK for .NET. Location-based services including geocoding, routing, rendering, geolocation, and weather. Use for address search, directions, map tiles, IP geolocation, a | bulk | 54 | MIT |
 | [`azure-search-documents-py`](../skills/azure-search-documents-py/SKILL.md) | Azure AI Search SDK for Python. Use for vector search, hybrid search, semantic ranking, indexing, and skillsets. | bulk | 54 | MIT |
 | [`fedora-hyprland-installer`](../skills/fedora-hyprland-installer/SKILL.md) | Install, configure, verify, repair, update, and uninstall Hyprland on Fedora Linux with GPU-aware detection (NVIDIA/AMD/Intel). | bulk | 54 | MIT |
+| [`kubernetes-crd-storage-version-audit`](../skills/kubernetes-crd-storage-version-audit/SKILL.md) | Audit Kubernetes CustomResourceDefinition storage version changes read-only against saved status.storedVersions, served flags, conversion webhooks, and safe migration steps. | bulk | 54 | MIT |
+| [`oci-image-platform-audit`](../skills/oci-image-platform-audit/SKILL.md) | Audit local OCI Image Layout v1.1.1 directories offline for index/manifest media types, blob digests and sizes, platform vs. config OS/arch/variant alignment, and non-image artifac | bulk | 54 | MIT |
 | [`openclaw-local-mac-mini`](../skills/openclaw-local-mac-mini/SKILL.md) | Set up OpenClaw locally and run it reliably on a Mac mini for private, always-on local agent workflows. | bulk | 54 | MIT |
 | [`prometheus-alert-rule-testing`](../skills/prometheus-alert-rule-testing/SKILL.md) | Unit-test Prometheus alerting rules offline with pinned promtool test rules across pending/firing states, for-duration clearing, labels, annotations, and missing series. | bulk | 54 | MIT |
 | [`terraform-provider-lock-platform-audit`](../skills/terraform-provider-lock-platform-audit/SKILL.md) | Audit .terraform.lock.hcl files and multi-platform CI matrices offline with pinned Terraform providers lock and synthetic filesystem mirrors across checksums and trust limits. | bulk | 54 | MIT |

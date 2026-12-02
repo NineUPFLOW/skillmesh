@@ -2,7 +2,7 @@
 
 > SQL, schema design, migrations, analytics engineering and data pipelines.
 
-[Back to the catalog](../README.md) · 174 skills
+[Back to the catalog](../README.md) · 179 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -142,12 +142,17 @@
 | [`footval-scout-and-rank-players`](../skills/footval-scout-and-rank-players/SKILL.md) | Scout and rank footballers with FootVal: shortlists by league, position, age, foot and value; undervalued, overvalued, rising and young players; club, league and national squads. | bulk | 54 | MIT |
 | [`footval-stats-and-transfer-news`](../skills/footval-stats-and-transfer-news/SKILL.md) | Football season leaderboards and transfer news from FootVal: top scorers, assists, minutes and appearances per competition, plus confirmed transfers and rumours with reliability. | bulk | 54 | MIT |
 | [`footval-value-and-compare-players`](../skills/footval-value-and-compare-players/SKILL.md) | Explain what a footballer is worth with FootVal: its own transfer value next to the market value, the factors behind the gap, and comparisons of two to four players. | bulk | 54 | MIT |
+| [`geoparquet-metadata-validation`](../skills/geoparquet-metadata-validation/SKILL.md) | Audit local GeoParquet 1.1.0 files offline with PyArrow for valid geo JSON metadata, primary_column, physical Arrow column types, geometry types, CRS semantics, and bbox. | bulk | 54 | MIT |
 | [`icalendar-recurrence-audit`](../skills/icalendar-recurrence-audit/SKILL.md) | Audit RFC 5545 .ics recurrence expansion read-only across RRULE, RDATE, EXDATE, RECURRENCE-ID overrides, cancellations, TZID DST transitions, floating times, and all-day events. | bulk | 54 | MIT |
+| [`iceberg-snapshot-maintenance-review`](../skills/iceberg-snapshot-maintenance-review/SKILL.md) | Run read-only Apache Iceberg snapshot-retention and rollback-window reviews from table metadata across branches, tags, parent lineage, and ref expiry rules. | bulk | 54 | MIT |
 | [`invokely-statistics`](../skills/invokely-statistics/SKILL.md) | Use Invokely MCP to find official statistics, retrieve values and series, compare or rank places, and report each figure with its period, unit, and source citation. | bulk | 54 | MIT |
 | [`monte-carlo-push-ingestion`](../skills/monte-carlo-push-ingestion/SKILL.md) | Review and adapt warehouse metadata, lineage and query-log collection templates for an explicitly authorized Monte Carlo destination. | bulk | 54 | MIT |
+| [`netcdf-cf-time-audit`](../skills/netcdf-cf-time-audit/SKILL.md) | Audit NetCDF CF-Conventions time coordinates offline with xarray and cftime across reference units, Gregorian vs. 360_day/noleap calendars, Feb 30, time_bnds, and round-trips. | bulk | 54 | MIT |
 | [`nexrad-product-access`](../skills/nexrad-product-access/SKILL.md) | Discover and access NEXRAD data for a selected radar site, time, product, or Level II moment using completed archive volumes, real-time chunks, or supported Level III sources with | bulk | 54 | MIT |
 | [`odoo-migration-helper`](../skills/odoo-migration-helper/SKILL.md) | Step-by-step guide for migrating Odoo custom modules between versions (v14→v15→v16→v17). Covers API changes, deprecated methods, and view migration. | bulk | 54 | MIT |
+| [`onnx-opset-compatibility-audit`](../skills/onnx-opset-compatibility-audit/SKILL.md) | Audit ONNX graph validity, IR/opset domain boundaries, CPU ONNX Runtime session creation, known-output numerical assertions, and custom-op limits offline. | bulk | 54 | MIT |
 | [`pangolinfo-amazon-data-research`](../skills/pangolinfo-amazon-data-research/SKILL.md) | Plan and run read-only Amazon product, review, category, seller, and market research through Pangolinfo's documented MCP bridge. | bulk | 54 | MIT |
+| [`research-dataset-discovery`](../skills/research-dataset-discovery/SKILL.md) | Discover and evaluate primary datasets for scientific research, weather, climate, Earth observation, and public data using metadata APIs, coverage contracts, and license checks. | bulk | 54 | MIT |
 | [`stac-catalog-validation`](../skills/stac-catalog-validation/SKILL.md) | Validate STAC Items, Catalogs, and Collections offline across 1.0.0 and 1.1.0 schemas, temporal rules, geometry/bbox bounds, collection links, local assets, and extensions. | bulk | 54 | MIT |
 | [`warehouse`](../skills/warehouse/SKILL.md) | Plan and review read-only data warehouse analysis with explicit scope, privacy, provenance, and validation checks. | bulk | 54 | MIT |
 | [`xarray-coordinate-alignment`](../skills/xarray-coordinate-alignment/SKILL.md) | Diagnose xarray coordinate mismatches and choose explicit alignment before comparing or merging labeled scientific datasets, including weather and climate grids. | bulk | 54 | MIT |

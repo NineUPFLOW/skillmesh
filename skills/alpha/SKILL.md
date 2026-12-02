@@ -7,13 +7,13 @@ metadata:
   origin: upstream
   source: garrytan/gstack
   source_path: test/fixtures/context-bill/tree-a/alpha/SKILL.md
-  source_commit: 63000abdb9250abc5d489c5cc578514bf15088cb
-  source_url: "https://github.com/garrytan/gstack/tree/63000abdb9250abc5d489c5cc578514bf15088cb/test/fixtures/context-bill/tree-a/alpha"
+  source_commit: 99085df9585eb867411c0fe965322a91bd09a224
+  source_url: "https://github.com/garrytan/gstack/tree/99085df9585eb867411c0fe965322a91bd09a224/test/fixtures/context-bill/tree-a/alpha"
   upstream_name: alpha
   upstream_license: MIT
   attribution: garrytan
   tier: auto
-  synced_at: "2026-12-02T09:33:49Z"
+  synced_at: "2026-12-02T21:18:12Z"
   upstream_tags: a-key-the-upstream-router-DOES-read
 ---
 

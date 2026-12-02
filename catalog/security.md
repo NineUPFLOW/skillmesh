@@ -2,7 +2,7 @@
 
 > AppSec, threat modeling, pentesting, secrets, supply chain and compliance hardening.
 
-[Back to the catalog](../README.md) · 263 skills
+[Back to the catalog](../README.md) · 265 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -223,11 +223,13 @@
 | [`vibe-code-auditor`](../skills/vibe-code-auditor/SKILL.md) | Audit rapidly generated or AI-produced code for structural flaws, fragility, and production risks. | bulk | 55 | MIT |
 | [`bug-bounty`](../skills/bug-bounty/SKILL.md) | Complete bug bounty workflow | bulk | 54 | MIT |
 | [`cloudflare-security-audit`](../skills/cloudflare-security-audit/SKILL.md) | Audit authorized codebases for exploitable vulnerabilities using scoped reconnaissance, adversarial review, validation, and structured reporting. | bulk | 54 | MIT |
+| [`fda-483-readiness`](../skills/fda-483-readiness/SKILL.md) | Plan a voluntary FDA Form 483 response, estimate the 15-business-day FDA review window, and organize an evidence-based corrective action response. | bulk | 54 | MIT |
 | [`fsi-compliance-checker`](../skills/fsi-compliance-checker/SKILL.md) | Maps code, architecture, and infrastructure changes to specific control IDs in PCI-DSS v4.0.1 and MAS TRM (Singapore financial regulator), producing an audit-traceable findings rep | bulk | 54 | MIT |
 | [`hunt-brute-force`](../skills/hunt-brute-force/SKILL.md) | Hunt Missing/Weak Rate Limiting | bulk | 54 | MIT |
 | [`hunt-forgot-password`](../skills/hunt-forgot-password/SKILL.md) | Hunt Forgot Password / Account Recovery Authentication Flaws | bulk | 54 | MIT |
 | [`hunt-websocket`](../skills/hunt-websocket/SKILL.md) | Hunt WebSocket vulnerabilities | bulk | 54 | MIT |
 | [`laravel-security-audit`](../skills/laravel-security-audit/SKILL.md) | Security auditor for Laravel applications. Analyzes code for vulnerabilities, misconfigurations, and insecure practices using OWASP standards and Laravel security best practices. | bulk | 54 | MIT |
+| [`npm-package-exports-audit`](../skills/npm-package-exports-audit/SKILL.md) | Audit packed npm tarballs and package.json exports across ESM, CommonJS, and TypeScript consumers to catch missing entrypoints, condition ordering bugs, and declaration mismatches. | bulk | 54 | MIT |
 | [`nullclear-firewall`](../skills/nullclear-firewall/SKILL.md) | Audit EVM and Solana tokens, inspect proxies and bytecode, decode calldata or EIP-712 permits, and simulate transactions pre-sign via NullClear. | bulk | 54 | MIT |
 | [`vibe-security-guard`](../skills/vibe-security-guard/SKILL.md) | Run a 16-rule pre-launch static security checklist for AI-generated Next.js, Supabase, Stripe, and Node/Python web apps before deployment. | bulk | 54 | MIT |
 | [`hunt-sharepoint`](../skills/hunt-sharepoint/SKILL.md) | Hunt Microsoft SharePoint Server (2013/2016/2019/Subscription Edition) on-prem farms | bulk | 53 | MIT |

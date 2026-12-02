@@ -8,13 +8,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/apify-actorization/SKILL.md
-  source_commit: 4ba381123502991af622adb53f2360773e85e1c4
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/4ba381123502991af622adb53f2360773e85e1c4/skills/apify-actorization"
+  source_commit: 00a4cf931d73804619de50f776cf406a85a77844
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/00a4cf931d73804619de50f776cf406a85a77844/skills/apify-actorization"
   upstream_name: apify-actorization
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-02T10:07:07Z"
+  synced_at: "2026-12-02T21:18:06Z"
 ---
 
 # Apify Actorization
@@ -107,9 +107,9 @@ This creates:
 
 Choose based on your project's language:
 
-- **JavaScript/TypeScript**: See [js-ts-actorization.md](https://github.com/sickn33/agentic-awesome-skills/blob/4ba381123502991af622adb53f2360773e85e1c4/skills/apify-actorization/references/js-ts-actorization.md)
-- **Python**: See [python-actorization.md](https://github.com/sickn33/agentic-awesome-skills/blob/4ba381123502991af622adb53f2360773e85e1c4/skills/apify-actorization/references/python-actorization.md)
-- **Other Languages (CLI-based)**: See [cli-actorization.md](https://github.com/sickn33/agentic-awesome-skills/blob/4ba381123502991af622adb53f2360773e85e1c4/skills/apify-actorization/references/cli-actorization.md)
+- **JavaScript/TypeScript**: See [js-ts-actorization.md](https://github.com/sickn33/agentic-awesome-skills/blob/00a4cf931d73804619de50f776cf406a85a77844/skills/apify-actorization/references/js-ts-actorization.md)
+- **Python**: See [python-actorization.md](https://github.com/sickn33/agentic-awesome-skills/blob/00a4cf931d73804619de50f776cf406a85a77844/skills/apify-actorization/references/python-actorization.md)
+- **Other Languages (CLI-based)**: See [cli-actorization.md](https://github.com/sickn33/agentic-awesome-skills/blob/00a4cf931d73804619de50f776cf406a85a77844/skills/apify-actorization/references/cli-actorization.md)
 
 ### Quick Reference
 
@@ -121,7 +121,7 @@ Choose based on your project's language:
 
 ## Steps 4-6: Configure Schemas
 
-See [schemas-and-output.md](https://github.com/sickn33/agentic-awesome-skills/blob/4ba381123502991af622adb53f2360773e85e1c4/skills/apify-actorization/references/schemas-and-output.md) for detailed configuration of:
+See [schemas-and-output.md](https://github.com/sickn33/agentic-awesome-skills/blob/00a4cf931d73804619de50f776cf406a85a77844/skills/apify-actorization/references/schemas-and-output.md) for detailed configuration of:
 - Input schema (`.actor/input_schema.json`)
 - Output schema (`.actor/output_schema.json`)
 - Actor configuration (`.actor/actor.json`)

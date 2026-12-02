@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: davila7/claude-code-templates
   source_path: cli-tool/components/skills/scientific/geopandas/SKILL.md
-  source_commit: 3e02837a654025c57efb375ff6be05a55d5eb1b1
-  source_url: "https://github.com/davila7/claude-code-templates/tree/3e02837a654025c57efb375ff6be05a55d5eb1b1/cli-tool/components/skills/scientific/geopandas"
+  source_commit: 26a999b59e82b07c191652b4c2b782c841976fff
+  source_url: "https://github.com/davila7/claude-code-templates/tree/26a999b59e82b07c191652b4c2b782c841976fff/cli-tool/components/skills/scientific/geopandas"
   upstream_name: geopandas
   upstream_license: MIT
   attribution: davila7
   tier: community
-  synced_at: "2026-12-02T07:23:13Z"
+  synced_at: "2026-12-02T21:17:46Z"
 ---
 
 # GeoPandas
@@ -81,7 +81,7 @@ gdf.to_file("output.gpkg")
 - **GeoSeries**: Vector of geometries with spatial operations
 - **GeoDataFrame**: Tabular data structure with geometry column
 
-See [data-structures.md](https://github.com/davila7/claude-code-templates/blob/3e02837a654025c57efb375ff6be05a55d5eb1b1/cli-tool/components/skills/scientific/geopandas/references/data-structures.md) for details.
+See [data-structures.md](https://github.com/davila7/claude-code-templates/blob/26a999b59e82b07c191652b4c2b782c841976fff/cli-tool/components/skills/scientific/geopandas/references/data-structures.md) for details.
 
 ### Reading and Writing Data
 
@@ -95,7 +95,7 @@ gdf = gpd.read_file("data.gpkg", bbox=(xmin, ymin, xmax, ymax))
 gdf.to_file("output.gpkg", use_arrow=True)
 ```
 
-See [data-io.md](https://github.com/davila7/claude-code-templates/blob/3e02837a654025c57efb375ff6be05a55d5eb1b1/cli-tool/components/skills/scientific/geopandas/references/data-io.md) for comprehensive I/O operations.
+See [data-io.md](https://github.com/davila7/claude-code-templates/blob/26a999b59e82b07c191652b4c2b782c841976fff/cli-tool/components/skills/scientific/geopandas/references/data-io.md) for comprehensive I/O operations.
 
 ### Coordinate Reference Systems
 
@@ -112,7 +112,7 @@ gdf_projected = gdf.to_crs("EPSG:3857")
 gdf = gdf.set_crs("EPSG:4326")
 ```
 
-See [crs-management.md](https://github.com/davila7/claude-code-templates/blob/3e02837a654025c57efb375ff6be05a55d5eb1b1/cli-tool/components/skills/scientific/geopandas/references/crs-management.md) for CRS operations.
+See [crs-management.md](https://github.com/davila7/claude-code-templates/blob/26a999b59e82b07c191652b4c2b782c841976fff/cli-tool/components/skills/scientific/geopandas/references/crs-management.md) for CRS operations.
 
 ## Common Operations
 
@@ -131,7 +131,7 @@ simplified = gdf.geometry.simplify(tolerance=5, preserve_topology=True)
 centroids = gdf.geometry.centroid
 ```
 
-See [geometric-operations.md](https://github.com/davila7/claude-code-templates/blob/3e02837a654025c57efb375ff6be05a55d5eb1b1/cli-tool/components/skills/scientific/geopandas/references/geometric-operations.md) for all operations.
+See [geometric-operations.md](https://github.com/davila7/claude-code-templates/blob/26a999b59e82b07c191652b4c2b782c841976fff/cli-tool/components/skills/scientific/geopandas/references/geometric-operations.md) for all operations.
 
 ### Spatial Analysis
 
@@ -151,7 +151,7 @@ intersection = gpd.overlay(gdf1, gdf2, how='intersection')
 dissolved = gdf.dissolve(by='region', aggfunc='sum')
 ```
 
-See [spatial-analysis.md](https://github.com/davila7/claude-code-templates/blob/3e02837a654025c57efb375ff6be05a55d5eb1b1/cli-tool/components/skills/scientific/geopandas/references/spatial-analysis.md) for analysis operations.
+See [spatial-analysis.md](https://github.com/davila7/claude-code-templates/blob/26a999b59e82b07c191652b4c2b782c841976fff/cli-tool/components/skills/scientific/geopandas/references/spatial-analysis.md) for analysis operations.
 
 ### Visualization
 
@@ -171,16 +171,16 @@ gdf1.plot(ax=ax, color='blue')
 gdf2.plot(ax=ax, color='red')
 ```
 
-See [visualization.md](https://github.com/davila7/claude-code-templates/blob/3e02837a654025c57efb375ff6be05a55d5eb1b1/cli-tool/components/skills/scientific/geopandas/references/visualization.md) for mapping techniques.
+See [visualization.md](https://github.com/davila7/claude-code-templates/blob/26a999b59e82b07c191652b4c2b782c841976fff/cli-tool/components/skills/scientific/geopandas/references/visualization.md) for mapping techniques.
 
 ## Detailed Documentation
 
-- **[Data Structures](https://github.com/davila7/claude-code-templates/blob/3e02837a654025c57efb375ff6be05a55d5eb1b1/cli-tool/components/skills/scientific/geopandas/references/data-structures.md)** - GeoSeries and GeoDataFrame fundamentals
-- **[Data I/O](https://github.com/davila7/claude-code-templates/blob/3e02837a654025c57efb375ff6be05a55d5eb1b1/cli-tool/components/skills/scientific/geopandas/references/data-io.md)** - Reading/writing files, PostGIS, Parquet
-- **[Geometric Operations](https://github.com/davila7/claude-code-templates/blob/3e02837a654025c57efb375ff6be05a55d5eb1b1/cli-tool/components/skills/scientific/geopandas/references/geometric-operations.md)** - Buffer, simplify, affine transforms
-- **[Spatial Analysis](https://github.com/davila7/claude-code-templates/blob/3e02837a654025c57efb375ff6be05a55d5eb1b1/cli-tool/components/skills/scientific/geopandas/references/spatial-analysis.md)** - Joins, overlay, dissolve, clipping
-- **[Visualization](https://github.com/davila7/claude-code-templates/blob/3e02837a654025c57efb375ff6be05a55d5eb1b1/cli-tool/components/skills/scientific/geopandas/references/visualization.md)** - Plotting, choropleth maps, interactive maps
-- **[CRS Management](https://github.com/davila7/claude-code-templates/blob/3e02837a654025c57efb375ff6be05a55d5eb1b1/cli-tool/components/skills/scientific/geopandas/references/crs-management.md)** - Coordinate reference systems and projections
+- **[Data Structures](https://github.com/davila7/claude-code-templates/blob/26a999b59e82b07c191652b4c2b782c841976fff/cli-tool/components/skills/scientific/geopandas/references/data-structures.md)** - GeoSeries and GeoDataFrame fundamentals
+- **[Data I/O](https://github.com/davila7/claude-code-templates/blob/26a999b59e82b07c191652b4c2b782c841976fff/cli-tool/components/skills/scientific/geopandas/references/data-io.md)** - Reading/writing files, PostGIS, Parquet
+- **[Geometric Operations](https://github.com/davila7/claude-code-templates/blob/26a999b59e82b07c191652b4c2b782c841976fff/cli-tool/components/skills/scientific/geopandas/references/geometric-operations.md)** - Buffer, simplify, affine transforms
+- **[Spatial Analysis](https://github.com/davila7/claude-code-templates/blob/26a999b59e82b07c191652b4c2b782c841976fff/cli-tool/components/skills/scientific/geopandas/references/spatial-analysis.md)** - Joins, overlay, dissolve, clipping
+- **[Visualization](https://github.com/davila7/claude-code-templates/blob/26a999b59e82b07c191652b4c2b782c841976fff/cli-tool/components/skills/scientific/geopandas/references/visualization.md)** - Plotting, choropleth maps, interactive maps
+- **[CRS Management](https://github.com/davila7/claude-code-templates/blob/26a999b59e82b07c191652b4c2b782c841976fff/cli-tool/components/skills/scientific/geopandas/references/crs-management.md)** - Coordinate reference systems and projections
 
 ## Common Workflows
 

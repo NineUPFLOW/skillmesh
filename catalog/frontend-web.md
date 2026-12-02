@@ -2,7 +2,7 @@
 
 > React, Vue, Svelte, Next.js, CSS, accessibility and browser performance.
 
-[Back to the catalog](../README.md) · 163 skills
+[Back to the catalog](../README.md) · 164 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -134,6 +134,7 @@
 | [`ui-from-screenshot`](../skills/ui-from-screenshot/SKILL.md) | Turn a screenshot or mockup into matching UI with the project's own components, then compare the result side by side with the image and fix the differences. | bulk | 54 | MIT |
 | [`ui-states`](../skills/ui-states/SKILL.md) | Design and build the UI states agents forget: first use, empty, loading, error, offline, no results, long content, permission denied and success. | bulk | 54 | MIT |
 | [`uxkin-research`](../skills/uxkin-research/SKILL.md) | Research how real products handle a screen, flow or visual style before designing it: search UXKIN's real iOS screens, user journeys and website design systems, compare several and | bulk | 54 | MIT |
+| [`wasm-component-wit-compatibility`](../skills/wasm-component-wit-compatibility/SKILL.md) | Audit WebAssembly Component Model WIT world evolution offline with pinned wasm-tools AST/semver-check across imports, exports, signatures, types, resources, and binary components. | bulk | 54 | MIT |
 | [`web-design-system`](../skills/web-design-system/SKILL.md) | Choose a design direction for a website from real sites and write it down as a DESIGN.md: colors with roles, type, spacing, radius, shadows and components, in light and dark. | bulk | 54 | MIT |
 | [`web-review`](../skills/web-review/SKILL.md) | Review a website or landing page and list what to fix, most important first: message, generic AI look, consistency, copy, mobile, accessibility, speed and missing states. | bulk | 54 | MIT |
 | [`animate-expo`](../skills/animate-expo/SKILL.md) | Build React Native and Expo motion with gestures, Reanimated, haptics, accessible fallbacks, and device verification. | bulk | 53 | MIT |
