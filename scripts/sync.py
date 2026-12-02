@@ -352,8 +352,11 @@ def main() -> int:
                              if re.search(r"/(LICENSE|LICENSE\.txt|LICENSE\.md)$", n["path"], re.I)}
             entry["commit"] = sha
             entry["candidates"] = len(paths)
-            if not args.refresh and (previous_lock.get(sid) or {}).get("commit") == sha:
-                cached = {slug for slug, meta in existing.items() if meta.get("source_id") == sid}
+            locked = previous_lock.get(sid) or {}
+            cached = {slug for slug, meta in existing.items() if meta.get("source_id") == sid}
+            expected = locked.get("skills")
+            if not args.refresh and locked.get("commit") == sha and (
+                    expected is None or len(cached) == expected):
                 keep |= cached
                 previous = previous_health.get(sid, {})
                 duplicates.extend(dup_by_repo.get(source["repo"], []))
@@ -367,9 +370,14 @@ def main() -> int:
                 health.append(entry)
                 log(f"{sid}: unchanged at {sha[:8]}, keeping {len(cached)} skills")
                 continue
+            if not args.refresh and locked.get("commit") == sha:
+                log(f"{sid}: lock lists {expected} skills, {len(cached)} on disk - refetching")
         except Exception as exc:  # noqa: BLE001
             log(f"error: source {sid}: {exc}")
             entry.update(status="error", error=str(exc))
+            # A source that could not be read has not deleted anything. Without
+            # this the removal pass below treats every one of its skills as gone.
+            keep |= {slug for slug, meta in existing.items() if meta.get("source_id") == sid}
             health.append(entry)
             errors += 1
             continue
@@ -412,6 +420,15 @@ def main() -> int:
                 log(f"skip {sid}:{path}: {reason}")
                 continue
             slug = skill["slug"]
+            if (existing.get(slug) or {}).get("origin") == "skillmesh":
+                duplicates.append({
+                    "slug": slug,
+                    "kept": f"local:{slug}",
+                    "dropped": f"{source['repo']}:{path}",
+                    "same_content": False,
+                })
+                entry["skipped"] += 1
+                continue
             owner = imported.get(slug)
             if slug in keep or (owner and priority.get(owner, len(priority)) < priority.get(sid, len(priority))):
                 # a higher-priority source owns this slug; never take it over
