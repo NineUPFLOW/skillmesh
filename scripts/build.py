@@ -21,7 +21,6 @@ from common import (  # noqa: E402
     SITE_DIR,
     SKILLS_DIR,
     read_json,
-    write_json,
     write_text,
 )
 from skillmd import parse_yaml, split_frontmatter  # noqa: E402
@@ -37,7 +36,8 @@ def pages_url() -> str:
     """Custom domain from config/domain.txt wins; the GitHub Pages URL is the default."""
     custom = CONFIG_DIR / "domain.txt"
     if custom.exists():
-        host = custom.read_text(encoding="utf-8").strip().splitlines()[0].strip()
+        lines = custom.read_text(encoding="utf-8").splitlines()
+        host = lines[0].strip() if lines else ""
         if host:
             return f"https://{host}"
     return DEFAULT_PAGES
@@ -638,8 +638,7 @@ def main() -> int:
 
     pinned = read_json(CONFIG_DIR / "featured.json", {}) or {}
     by_name = {s["name"]: s for s in skills}
-    featured = [by_name[n] for n in pinned.get("skills", [])
-                if n in by_name and by_name[n]["tier"] == "core"]
+    featured = [by_name[n] for n in pinned.get("skills", []) if n in by_name]
     if len(featured) < 12:
         chosen = {s["name"] for s in featured}
         extra = [s for s in sorted(skills, key=lambda x: (-x["quality"], x["name"]))
@@ -685,22 +684,39 @@ def main() -> int:
         "</urlset>\n"
     )
     outputs[SITE_DIR / "robots.txt"] = f"User-agent: *\nAllow: /\nSitemap: {PAGES}/sitemap.xml\n"
+    cname = SITE_DIR / "CNAME"
     if PAGES != DEFAULT_PAGES:
-        outputs[SITE_DIR / "CNAME"] = PAGES.removeprefix("https://") + "\n"
+        outputs[cname] = PAGES.removeprefix("https://") + "\n"
     outputs[SITE_DIR / "logo.svg"] = (ROOT / "assets" / "logo.svg").read_text(encoding="utf-8")
-    shutil.copyfile(ROOT / "assets" / "social.png", SITE_DIR / "social.png")
 
     by_cat: dict[str, list[dict]] = {}
     for s in skills:
         by_cat.setdefault(s["category"], []).append(s)
     for slug, cat in cats.items():
-        path = CATALOG_DIR / f"{slug}.md"
         if by_cat.get(slug):
-            outputs[path] = render_catalog(slug, cat, by_cat[slug])
-        elif path.exists():
+            outputs[CATALOG_DIR / f"{slug}.md"] = render_catalog(slug, cat, by_cat[slug])
+
+    stale: list[str] = []
+    for path in sorted(CATALOG_DIR.glob("*.md")):
+        if path in outputs:
+            continue
+        if args.check:
+            stale.append(str(path.relative_to(ROOT)))
+        else:
             path.unlink()
 
-    stale = []
+    social = SITE_DIR / "social.png"
+    if args.check:
+        if not social.exists() or social.read_bytes() != (ROOT / "assets" / "social.png").read_bytes():
+            stale.append(str(social.relative_to(ROOT)))
+    else:
+        shutil.copyfile(ROOT / "assets" / "social.png", social)
+    if PAGES == DEFAULT_PAGES and cname.exists():
+        if args.check:
+            stale.append(str(cname.relative_to(ROOT)))
+        else:
+            cname.unlink()
+
     for path, content in outputs.items():
         if args.check:
             current = path.read_text(encoding="utf-8") if path.exists() else None
@@ -716,7 +732,6 @@ def main() -> int:
         print(f"generated files are up to date ({len(outputs)} files)")
         return 0
 
-    write_json(ROOT / "sync-report.json", read_json(ROOT / "sync-report.json", {}) or {})
     print(json.dumps({"skills": len(skills), "categories": len(by_cat), "files": len(outputs)}))
     return 0
 

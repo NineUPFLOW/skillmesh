@@ -9,12 +9,12 @@
     "skill-creator",
     "security-audit",
     "prompt-injection-defense",
-    "repo-triage",
+    "github-issue-triage",
     "api-contract-testing",
-    "incident-postmortem",
-    "changelog-writer",
+    "postmortem-writing",
+    "changelog-automation",
     "dependency-upgrade",
-    "agent-handoff",
-    "sql-review"
+    "on-call-handoff-patterns",
+    "postgresql-table-design"
   ]
 }

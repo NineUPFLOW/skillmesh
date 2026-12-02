@@ -21,7 +21,8 @@ SECRET_PATTERNS = [
     (re.compile(r"xox[baprs]-[0-9A-Za-z-]{10,}"), "Slack token"),
     (re.compile(r"AIza[0-9A-Za-z_-]{35}"), "Google API key"),
 ]
-PLACEHOLDER_RE = re.compile(r"(your|example|placeholder|redacted|dummy|sample|token|secret|xxxx|\.\.\.|<)", re.I)
+PLACEHOLDER_RE = re.compile(r"(xxxx|example|placeholder|redacted|dummy|sample|\.\.\.|your)", re.I)
+LEAD_RE = re.compile(r"(your|example|placeholder|dummy|sample)\W*$", re.I)
 
 
 def _looks_like_real_key(text: str, start: int) -> bool:
@@ -31,13 +32,23 @@ def _looks_like_real_key(text: str, start: int) -> bool:
     return bool(re.search(r"[A-Za-z0-9+/=]{120,}", body))
 
 
+def _is_placeholder(text: str, start: int, end: int) -> bool:
+    """Only the value itself (or the word right before it) can mark a fake key.
+
+    Judging by the 120 characters that follow the match hid real keys written in
+    the usual ``KEY=<secret>  # replace with your own token`` shape.
+    """
+    if PLACEHOLDER_RE.search(text[start:end]):
+        return True
+    return bool(LEAD_RE.search(text[max(0, start - 24): start]))
+
+
 def scan_secrets(text: str) -> list[str]:
     """Return the labels of secret patterns that look real, not documentation examples."""
     found = []
     for pattern, label in SECRET_PATTERNS:
         for match in pattern.finditer(text):
-            window = text[match.start(): match.start() + 120]
-            if PLACEHOLDER_RE.search(window):
+            if _is_placeholder(text, match.start(), match.end()):
                 continue
             if label == "private key" and not _looks_like_real_key(text, match.start()):
                 continue
@@ -85,7 +96,7 @@ def validate_skill(skill_dir: Path) -> tuple[list[str], list[str]]:
 
     if not meta.get("license"):
         warnings.append(f"{skill_dir.name}: no license field")
-    elif isinstance(desc, str) and not TRIGGER_RE.search(desc):
+    if isinstance(desc, str) and not TRIGGER_RE.search(desc):
         warnings.append(f"trigger: {skill_dir.name}: description has no trigger cue (\"Use when …\" / \"When the user …\")")
 
     body_text = body.strip()
@@ -160,6 +171,11 @@ def main() -> int:
 
     all_errors = validate_sources()
     all_warnings: list[str] = []
+
+    present = {p.name for p in SKILLS_DIR.iterdir() if p.is_dir()}
+    for pin in (read_json(CONFIG_DIR / "featured.json", {}) or {}).get("skills", []):
+        if pin not in present:
+            all_warnings.append(f"featured: {pin}: pinned skill does not exist")
     dirs = sorted(p for p in SKILLS_DIR.iterdir() if p.is_dir() and not p.name.startswith("."))
     for d in dirs:
         errors, warnings = validate_skill(d)

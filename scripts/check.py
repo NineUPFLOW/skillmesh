@@ -33,9 +33,9 @@ def main() -> int:
         for key in ("name", "description", "category", "raw_url", "path", "license"):
             if not skill.get(key):
                 errors.append(f"{skill.get('name', '?')}: index entry missing '{key}'")
-        if not (ROOT / skill["path"]).exists():
+        if skill.get("path") and not (ROOT / skill["path"]).exists():
             errors.append(f"{skill['name']}: {skill['path']} does not exist")
-        if len(skill["description"]) > 1024:
+        if len(skill.get("description") or "") > 1024:
             errors.append(f"{skill['name']}: description too long")
 
     jsonl = (ROOT / "skills.jsonl").read_text(encoding="utf-8").strip().splitlines()

@@ -144,7 +144,6 @@ def _logical_lines(src: str) -> list[tuple[int, str, int]]:
 
 def parse_yaml(src: str) -> dict:
     lines = _logical_lines(src)
-    i = 0
 
     def skip_blank(j):
         while j < len(lines) and (not lines[j][1].strip() or lines[j][1].lstrip().startswith("#")):

@@ -59,8 +59,8 @@ def google_batch(texts: list[str]) -> list[str]:
     query += [("q", t) for t in texts]
     url = "https://clients5.google.com/translate_a/t?" + urllib.parse.urlencode(query)
     data = json.loads(get(url).decode("utf-8"))
-    if isinstance(data, dict):  # single input comes back as {"sentences": ...}
-        data = [data.get("sentences", [{}])[0].get("trans", "")]
+    if isinstance(data, dict):  # single input comes back as {"sentences": [...]}
+        data = ["".join(s.get("trans", "") for s in data.get("sentences", []))]
     if isinstance(data, str):
         data = [data]
     if len(data) != len(texts):
