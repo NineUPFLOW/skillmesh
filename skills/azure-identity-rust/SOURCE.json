@@ -4,13 +4,13 @@
   "source_id": "agentic-awesome-skills",
   "source": "sickn33/agentic-awesome-skills",
   "source_path": "skills/azure-identity-rust/SKILL.md",
-  "source_commit": "e4dcf3977b6d1e18a2539f630bd82c2433d283e2",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/e4dcf3977b6d1e18a2539f630bd82c2433d283e2/skills/azure-identity-rust",
+  "source_commit": "dd1f537edcd22aa870df8a650c74fc2598b9e4e7",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/dd1f537edcd22aa870df8a650c74fc2598b9e4e7/skills/azure-identity-rust",
   "license": "MIT",
   "attribution": "sickn33 / AAS contributors",
   "tier": "bulk",
   "upstream_name": "azure-identity-rust",
-  "digest": "9f103d376726f94a0a2003081b9a68dc4d2bc9e6b196fe86ba0b9dab758f78e4",
+  "digest": "22ebb5b1f15c872519c36fe42aa47b2f4586ba9c1faf4b0c3ec40f9e14e6915d",
   "support_files": [],
-  "synced_at": "2026-12-01T15:20:23Z"
+  "synced_at": "2026-12-02T08:53:51Z"
 }

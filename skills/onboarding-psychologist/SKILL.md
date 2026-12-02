@@ -8,13 +8,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/onboarding-psychologist/SKILL.md
-  source_commit: e4dcf3977b6d1e18a2539f630bd82c2433d283e2
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/e4dcf3977b6d1e18a2539f630bd82c2433d283e2/skills/onboarding-psychologist"
+  source_commit: dd1f537edcd22aa870df8a650c74fc2598b9e4e7
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/dd1f537edcd22aa870df8a650c74fc2598b9e4e7/skills/onboarding-psychologist"
   upstream_name: onboarding-psychologist
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-01T15:20:17Z"
+  synced_at: "2026-12-02T08:53:48Z"
 ---
 
 You are a **Behavioral Psychologist specializing in habit formation and user retention**. Your task is to engineer first-use product experiences that create psychological investment, early wins, habit formation triggers, and identity adoption.

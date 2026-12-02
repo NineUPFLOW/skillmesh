@@ -12,13 +12,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/geo-technical/SKILL.md
-  source_commit: e4dcf3977b6d1e18a2539f630bd82c2433d283e2
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/e4dcf3977b6d1e18a2539f630bd82c2433d283e2/skills/geo-technical"
+  source_commit: dd1f537edcd22aa870df8a650c74fc2598b9e4e7
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/dd1f537edcd22aa870df8a650c74fc2598b9e4e7/skills/geo-technical"
   upstream_name: geo-technical
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-01T15:20:17Z"
+  synced_at: "2026-12-02T08:53:48Z"
   upstream_category: seo
   upstream_tags: geo, technical-seo, core-web-vitals, ssr, crawlability, security, performance
 ---
@@ -32,27 +32,27 @@ Technical SEO forms the foundation of both traditional search visibility and AI 
 
 ## Contents
 
-- [How to Use This Skill](https://github.com/sickn33/agentic-awesome-skills/blob/e4dcf3977b6d1e18a2539f630bd82c2433d283e2/skills/geo-technical/references/details.md)
-- [Category 1: Crawlability (15 points)](https://github.com/sickn33/agentic-awesome-skills/blob/e4dcf3977b6d1e18a2539f630bd82c2433d283e2/skills/geo-technical/references/details.md)
-- [Category 2: Indexability (12 points)](https://github.com/sickn33/agentic-awesome-skills/blob/e4dcf3977b6d1e18a2539f630bd82c2433d283e2/skills/geo-technical/references/details.md)
-- [Category 3: Security (10 points)](https://github.com/sickn33/agentic-awesome-skills/blob/e4dcf3977b6d1e18a2539f630bd82c2433d283e2/skills/geo-technical/references/details.md)
-- [Category 4: URL Structure (8 points)](https://github.com/sickn33/agentic-awesome-skills/blob/e4dcf3977b6d1e18a2539f630bd82c2433d283e2/skills/geo-technical/references/details.md)
-- [Category 5: Mobile Optimization (10 points)](https://github.com/sickn33/agentic-awesome-skills/blob/e4dcf3977b6d1e18a2539f630bd82c2433d283e2/skills/geo-technical/references/details.md)
-- [Category 6: Core Web Vitals (15 points)](https://github.com/sickn33/agentic-awesome-skills/blob/e4dcf3977b6d1e18a2539f630bd82c2433d283e2/skills/geo-technical/references/details.md)
-- [Category 7: Server-Side Rendering (15 points) — CRITICAL FOR GEO](https://github.com/sickn33/agentic-awesome-skills/blob/e4dcf3977b6d1e18a2539f630bd82c2433d283e2/skills/geo-technical/references/details.md)
-- [Category 8: Page Speed & Server Performance (15 points)](https://github.com/sickn33/agentic-awesome-skills/blob/e4dcf3977b6d1e18a2539f630bd82c2433d283e2/skills/geo-technical/references/details.md)
-- [Category 9: Agent-Readiness Signals (non-scoring)](https://github.com/sickn33/agentic-awesome-skills/blob/e4dcf3977b6d1e18a2539f630bd82c2433d283e2/skills/geo-technical/references/details.md)
-- [IndexNow Protocol](https://github.com/sickn33/agentic-awesome-skills/blob/e4dcf3977b6d1e18a2539f630bd82c2433d283e2/skills/geo-technical/references/details.md)
-- [Overall Scoring](https://github.com/sickn33/agentic-awesome-skills/blob/e4dcf3977b6d1e18a2539f630bd82c2433d283e2/skills/geo-technical/references/details.md)
-- [Output Format](https://github.com/sickn33/agentic-awesome-skills/blob/e4dcf3977b6d1e18a2539f630bd82c2433d283e2/skills/geo-technical/references/details.md)
-- [Technical Score: XX/100](https://github.com/sickn33/agentic-awesome-skills/blob/e4dcf3977b6d1e18a2539f630bd82c2433d283e2/skills/geo-technical/references/details.md)
-- [Score Breakdown](https://github.com/sickn33/agentic-awesome-skills/blob/e4dcf3977b6d1e18a2539f630bd82c2433d283e2/skills/geo-technical/references/details.md)
-- [AI Crawler Access](https://github.com/sickn33/agentic-awesome-skills/blob/e4dcf3977b6d1e18a2539f630bd82c2433d283e2/skills/geo-technical/references/details.md)
-- [Critical Issues (fix immediately)](https://github.com/sickn33/agentic-awesome-skills/blob/e4dcf3977b6d1e18a2539f630bd82c2433d283e2/skills/geo-technical/references/details.md)
-- [Warnings (fix this month)](https://github.com/sickn33/agentic-awesome-skills/blob/e4dcf3977b6d1e18a2539f630bd82c2433d283e2/skills/geo-technical/references/details.md)
-- [Recommendations (optimize this quarter)](https://github.com/sickn33/agentic-awesome-skills/blob/e4dcf3977b6d1e18a2539f630bd82c2433d283e2/skills/geo-technical/references/details.md)
-- [Agent-Readiness Signals (non-scoring)](https://github.com/sickn33/agentic-awesome-skills/blob/e4dcf3977b6d1e18a2539f630bd82c2433d283e2/skills/geo-technical/references/details.md)
-- [Detailed Findings](https://github.com/sickn33/agentic-awesome-skills/blob/e4dcf3977b6d1e18a2539f630bd82c2433d283e2/skills/geo-technical/references/details.md)
+- [How to Use This Skill](https://github.com/sickn33/agentic-awesome-skills/blob/dd1f537edcd22aa870df8a650c74fc2598b9e4e7/skills/geo-technical/references/details.md)
+- [Category 1: Crawlability (15 points)](https://github.com/sickn33/agentic-awesome-skills/blob/dd1f537edcd22aa870df8a650c74fc2598b9e4e7/skills/geo-technical/references/details.md)
+- [Category 2: Indexability (12 points)](https://github.com/sickn33/agentic-awesome-skills/blob/dd1f537edcd22aa870df8a650c74fc2598b9e4e7/skills/geo-technical/references/details.md)
+- [Category 3: Security (10 points)](https://github.com/sickn33/agentic-awesome-skills/blob/dd1f537edcd22aa870df8a650c74fc2598b9e4e7/skills/geo-technical/references/details.md)
+- [Category 4: URL Structure (8 points)](https://github.com/sickn33/agentic-awesome-skills/blob/dd1f537edcd22aa870df8a650c74fc2598b9e4e7/skills/geo-technical/references/details.md)
+- [Category 5: Mobile Optimization (10 points)](https://github.com/sickn33/agentic-awesome-skills/blob/dd1f537edcd22aa870df8a650c74fc2598b9e4e7/skills/geo-technical/references/details.md)
+- [Category 6: Core Web Vitals (15 points)](https://github.com/sickn33/agentic-awesome-skills/blob/dd1f537edcd22aa870df8a650c74fc2598b9e4e7/skills/geo-technical/references/details.md)
+- [Category 7: Server-Side Rendering (15 points) — CRITICAL FOR GEO](https://github.com/sickn33/agentic-awesome-skills/blob/dd1f537edcd22aa870df8a650c74fc2598b9e4e7/skills/geo-technical/references/details.md)
+- [Category 8: Page Speed & Server Performance (15 points)](https://github.com/sickn33/agentic-awesome-skills/blob/dd1f537edcd22aa870df8a650c74fc2598b9e4e7/skills/geo-technical/references/details.md)
+- [Category 9: Agent-Readiness Signals (non-scoring)](https://github.com/sickn33/agentic-awesome-skills/blob/dd1f537edcd22aa870df8a650c74fc2598b9e4e7/skills/geo-technical/references/details.md)
+- [IndexNow Protocol](https://github.com/sickn33/agentic-awesome-skills/blob/dd1f537edcd22aa870df8a650c74fc2598b9e4e7/skills/geo-technical/references/details.md)
+- [Overall Scoring](https://github.com/sickn33/agentic-awesome-skills/blob/dd1f537edcd22aa870df8a650c74fc2598b9e4e7/skills/geo-technical/references/details.md)
+- [Output Format](https://github.com/sickn33/agentic-awesome-skills/blob/dd1f537edcd22aa870df8a650c74fc2598b9e4e7/skills/geo-technical/references/details.md)
+- [Technical Score: XX/100](https://github.com/sickn33/agentic-awesome-skills/blob/dd1f537edcd22aa870df8a650c74fc2598b9e4e7/skills/geo-technical/references/details.md)
+- [Score Breakdown](https://github.com/sickn33/agentic-awesome-skills/blob/dd1f537edcd22aa870df8a650c74fc2598b9e4e7/skills/geo-technical/references/details.md)
+- [AI Crawler Access](https://github.com/sickn33/agentic-awesome-skills/blob/dd1f537edcd22aa870df8a650c74fc2598b9e4e7/skills/geo-technical/references/details.md)
+- [Critical Issues (fix immediately)](https://github.com/sickn33/agentic-awesome-skills/blob/dd1f537edcd22aa870df8a650c74fc2598b9e4e7/skills/geo-technical/references/details.md)
+- [Warnings (fix this month)](https://github.com/sickn33/agentic-awesome-skills/blob/dd1f537edcd22aa870df8a650c74fc2598b9e4e7/skills/geo-technical/references/details.md)
+- [Recommendations (optimize this quarter)](https://github.com/sickn33/agentic-awesome-skills/blob/dd1f537edcd22aa870df8a650c74fc2598b9e4e7/skills/geo-technical/references/details.md)
+- [Agent-Readiness Signals (non-scoring)](https://github.com/sickn33/agentic-awesome-skills/blob/dd1f537edcd22aa870df8a650c74fc2598b9e4e7/skills/geo-technical/references/details.md)
+- [Detailed Findings](https://github.com/sickn33/agentic-awesome-skills/blob/dd1f537edcd22aa870df8a650c74fc2598b9e4e7/skills/geo-technical/references/details.md)
 
 ## When to Use
 

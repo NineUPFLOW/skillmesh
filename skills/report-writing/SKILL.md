@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/report-writing/SKILL.md
-  source_commit: e4dcf3977b6d1e18a2539f630bd82c2433d283e2
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/e4dcf3977b6d1e18a2539f630bd82c2433d283e2/skills/report-writing"
+  source_commit: dd1f537edcd22aa870df8a650c74fc2598b9e4e7
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/dd1f537edcd22aa870df8a650c74fc2598b9e4e7/skills/report-writing"
   upstream_name: report-writing
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-01T15:20:17Z"
+  synced_at: "2026-12-02T08:53:48Z"
   upstream_category: security
 ---
 
@@ -376,11 +376,11 @@ These are evidence questions, not an additive severity formula:
 
 ## Contents
 
-- [CVSS 4.0 QUICK REFERENCE (newer programs)](https://github.com/sickn33/agentic-awesome-skills/blob/e4dcf3977b6d1e18a2539f630bd82c2433d283e2/skills/report-writing/references/details.md)
-- [HUMAN TONE GUIDELINES](https://github.com/sickn33/agentic-awesome-skills/blob/e4dcf3977b6d1e18a2539f630bd82c2433d283e2/skills/report-writing/references/details.md)
-- [STEPS TO REPRODUCE FORMAT (triager-optimized)](https://github.com/sickn33/agentic-awesome-skills/blob/e4dcf3977b6d1e18a2539f630bd82c2433d283e2/skills/report-writing/references/details.md)
-- [Related Skills & Chains](https://github.com/sickn33/agentic-awesome-skills/blob/e4dcf3977b6d1e18a2539f630bd82c2433d283e2/skills/report-writing/references/details.md)
-- [Operator Notes (Claude-BugHunter)](https://github.com/sickn33/agentic-awesome-skills/blob/e4dcf3977b6d1e18a2539f630bd82c2433d283e2/skills/report-writing/references/details.md)
+- [CVSS 4.0 QUICK REFERENCE (newer programs)](https://github.com/sickn33/agentic-awesome-skills/blob/dd1f537edcd22aa870df8a650c74fc2598b9e4e7/skills/report-writing/references/details.md)
+- [HUMAN TONE GUIDELINES](https://github.com/sickn33/agentic-awesome-skills/blob/dd1f537edcd22aa870df8a650c74fc2598b9e4e7/skills/report-writing/references/details.md)
+- [STEPS TO REPRODUCE FORMAT (triager-optimized)](https://github.com/sickn33/agentic-awesome-skills/blob/dd1f537edcd22aa870df8a650c74fc2598b9e4e7/skills/report-writing/references/details.md)
+- [Related Skills & Chains](https://github.com/sickn33/agentic-awesome-skills/blob/dd1f537edcd22aa870df8a650c74fc2598b9e4e7/skills/report-writing/references/details.md)
+- [Operator Notes (Claude-BugHunter)](https://github.com/sickn33/agentic-awesome-skills/blob/dd1f537edcd22aa870df8a650c74fc2598b9e4e7/skills/report-writing/references/details.md)
 
 ## When to Use
 

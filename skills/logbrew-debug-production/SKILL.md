@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/logbrew-debug-production/SKILL.md
-  source_commit: e4dcf3977b6d1e18a2539f630bd82c2433d283e2
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/e4dcf3977b6d1e18a2539f630bd82c2433d283e2/skills/logbrew-debug-production"
+  source_commit: dd1f537edcd22aa870df8a650c74fc2598b9e4e7
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/dd1f537edcd22aa870df8a650c74fc2598b9e4e7/skills/logbrew-debug-production"
   upstream_name: logbrew-debug-production
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-01T15:20:17Z"
+  synced_at: "2026-12-02T08:53:48Z"
   upstream_category: devops
   upstream_tags: debugging, production, error-tracking, observability, mcp, logbrew
 ---

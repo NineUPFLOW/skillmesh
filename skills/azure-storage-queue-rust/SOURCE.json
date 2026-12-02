@@ -4,13 +4,13 @@
   "source_id": "agentic-awesome-skills",
   "source": "sickn33/agentic-awesome-skills",
   "source_path": "skills/azure-storage-queue-rust/SKILL.md",
-  "source_commit": "e4dcf3977b6d1e18a2539f630bd82c2433d283e2",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/e4dcf3977b6d1e18a2539f630bd82c2433d283e2/skills/azure-storage-queue-rust",
+  "source_commit": "dd1f537edcd22aa870df8a650c74fc2598b9e4e7",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/dd1f537edcd22aa870df8a650c74fc2598b9e4e7/skills/azure-storage-queue-rust",
   "license": "MIT",
   "attribution": "sickn33 / AAS contributors",
   "tier": "bulk",
   "upstream_name": "azure-storage-queue-rust",
-  "digest": "cef07b587e3eea7d8317e4f8f58e98726ee184c28849cca82a44c43f30e8a3b0",
+  "digest": "f2737f866863529ba3f289084d534d39d7fdaad91935c31e664bfd2df670be97",
   "support_files": [],
-  "synced_at": "2026-12-01T15:20:23Z"
+  "synced_at": "2026-12-02T08:53:51Z"
 }

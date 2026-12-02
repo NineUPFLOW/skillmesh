@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/domain-migration/SKILL.md
-  source_commit: e4dcf3977b6d1e18a2539f630bd82c2433d283e2
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/e4dcf3977b6d1e18a2539f630bd82c2433d283e2/skills/domain-migration"
+  source_commit: dd1f537edcd22aa870df8a650c74fc2598b9e4e7
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/dd1f537edcd22aa870df8a650c74fc2598b9e4e7/skills/domain-migration"
   upstream_name: domain-migration
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-01T15:20:17Z"
+  synced_at: "2026-12-02T08:53:47Z"
   upstream_category: marketing
 ---
 
@@ -139,7 +139,7 @@ Both listeners serve the same explicit map. Configure reviewed 410 responses for
 
 ### Verify the redirect map
 
-Run the bundled [verifier](https://github.com/sickn33/agentic-awesome-skills/blob/e4dcf3977b6d1e18a2539f630bd82c2433d283e2/skills/domain-migration/scripts/verify-redirects.sh) with Bash and curl against a reviewed map:
+Run the bundled [verifier](https://github.com/sickn33/agentic-awesome-skills/blob/dd1f537edcd22aa870df8a650c74fc2598b9e4e7/skills/domain-migration/scripts/verify-redirects.sh) with Bash and curl against a reviewed map:
 
 ```bash
 bash scripts/verify-redirects.sh seo/redirect-map.csv

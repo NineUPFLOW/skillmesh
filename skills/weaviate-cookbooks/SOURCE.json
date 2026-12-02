@@ -4,13 +4,13 @@
   "source_id": "agentic-awesome-skills",
   "source": "sickn33/agentic-awesome-skills",
   "source_path": "skills/weaviate-cookbooks/SKILL.md",
-  "source_commit": "e4dcf3977b6d1e18a2539f630bd82c2433d283e2",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/e4dcf3977b6d1e18a2539f630bd82c2433d283e2/skills/weaviate-cookbooks",
+  "source_commit": "dd1f537edcd22aa870df8a650c74fc2598b9e4e7",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/dd1f537edcd22aa870df8a650c74fc2598b9e4e7/skills/weaviate-cookbooks",
   "license": "BSD-3-Clause",
   "attribution": "sickn33 / AAS contributors",
   "tier": "bulk",
   "upstream_name": "weaviate-cookbooks",
-  "digest": "b835c6c579b75eae86981536074c657a4b4b39cf4c121e5f3766b605b8611af9",
+  "digest": "b1c24fad7da88866122434bb09de0ef2c5b788c1fd7818f49ec4285dd6ec512b",
   "support_files": [],
-  "synced_at": "2026-12-01T15:20:24Z"
+  "synced_at": "2026-12-02T08:53:51Z"
 }

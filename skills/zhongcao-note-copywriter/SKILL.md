@@ -10,13 +10,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/zhongcao-note-copywriter/SKILL.md
-  source_commit: e4dcf3977b6d1e18a2539f630bd82c2433d283e2
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/e4dcf3977b6d1e18a2539f630bd82c2433d283e2/skills/zhongcao-note-copywriter"
+  source_commit: dd1f537edcd22aa870df8a650c74fc2598b9e4e7
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/dd1f537edcd22aa870df8a650c74fc2598b9e4e7/skills/zhongcao-note-copywriter"
   upstream_name: zhongcao-note-copywriter
   upstream_license: MIT-0
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-01T15:20:18Z"
+  synced_at: "2026-12-02T08:53:48Z"
   upstream_category: marketing
   upstream_tags: xiaohongshu, rednote, copywriting, social-media, social-data, mcp, paid-api, beatra
 ---

@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/landing-page-design/SKILL.md
-  source_commit: e4dcf3977b6d1e18a2539f630bd82c2433d283e2
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/e4dcf3977b6d1e18a2539f630bd82c2433d283e2/skills/landing-page-design"
+  source_commit: dd1f537edcd22aa870df8a650c74fc2598b9e4e7
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/dd1f537edcd22aa870df8a650c74fc2598b9e4e7/skills/landing-page-design"
   upstream_name: landing-page-design
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-01T15:20:17Z"
+  synced_at: "2026-12-02T08:53:48Z"
 ---
 
 # Landing Page Design
@@ -108,7 +108,7 @@ If the user cannot answer, make a reasonable assumption, state it in one line, a
 11. Risk reversal, trial, cancel anytime, guarantee
 12. Final CTA, identical to the top
 
-Include the tagline reveal section from [B11 in the visual system](https://github.com/sickn33/agentic-awesome-skills/blob/e4dcf3977b6d1e18a2539f630bd82c2433d283e2/skills/landing-page-design/references/visual-system.md#b11-tagline-reveal-section-mandatory) somewhere in the mid page argument, typically right after the hero or after benefits.
+Include the tagline reveal section from [B11 in the visual system](https://github.com/sickn33/agentic-awesome-skills/blob/dd1f537edcd22aa870df8a650c74fc2598b9e4e7/skills/landing-page-design/references/visual-system.md#b11-tagline-reveal-section-mandatory) somewhere in the mid page argument, typically right after the hero or after benefits.
 
 ## A3. Layout selection
 
@@ -184,7 +184,7 @@ Never rebuild the whole page on each iteration. Section by section keeps control
 
 ## Part B: Visual system
 
-Before choosing visual values, read the complete [visual system](https://github.com/sickn33/agentic-awesome-skills/blob/e4dcf3977b6d1e18a2539f630bd82c2433d283e2/skills/landing-page-design/references/visual-system.md) for typography, spacing, radius, hero, icons, motion, content, states, ship requirements and tagline reveal (B1–B11). Its defaults remain subject to the boundaries above.
+Before choosing visual values, read the complete [visual system](https://github.com/sickn33/agentic-awesome-skills/blob/dd1f537edcd22aa870df8a650c74fc2598b9e4e7/skills/landing-page-design/references/visual-system.md) for typography, spacing, radius, hero, icons, motion, content, states, ship requirements and tagline reveal (B1–B11). Its defaults remain subject to the boundaries above.
 
 ---
 

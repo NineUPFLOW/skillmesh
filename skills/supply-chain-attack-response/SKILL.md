@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/supply-chain-attack-response/SKILL.md
-  source_commit: e4dcf3977b6d1e18a2539f630bd82c2433d283e2
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/e4dcf3977b6d1e18a2539f630bd82c2433d283e2/skills/supply-chain-attack-response"
+  source_commit: dd1f537edcd22aa870df8a650c74fc2598b9e4e7
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/dd1f537edcd22aa870df8a650c74fc2598b9e4e7/skills/supply-chain-attack-response"
   upstream_name: supply-chain-attack-response
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-01T15:20:18Z"
+  synced_at: "2026-12-02T08:53:48Z"
   upstream_category: security
 ---
 
@@ -402,12 +402,12 @@ kubectl run test --image=ghcr.io/myorg/unsigned-image:latest
 
 ## Contents
 
-- [7. CI/CD Pipeline Hardening](https://github.com/sickn33/agentic-awesome-skills/blob/e4dcf3977b6d1e18a2539f630bd82c2433d283e2/skills/supply-chain-attack-response/references/details.md)
-- [8. SLSA Framework Implementation](https://github.com/sickn33/agentic-awesome-skills/blob/e4dcf3977b6d1e18a2539f630bd82c2433d283e2/skills/supply-chain-attack-response/references/details.md)
-- [9. Dependency Firewall](https://github.com/sickn33/agentic-awesome-skills/blob/e4dcf3977b6d1e18a2539f630bd82c2433d283e2/skills/supply-chain-attack-response/references/details.md)
-- [10. Monitoring and Alerting](https://github.com/sickn33/agentic-awesome-skills/blob/e4dcf3977b6d1e18a2539f630bd82c2433d283e2/skills/supply-chain-attack-response/references/details.md)
-- [11. Post-Incident Response](https://github.com/sickn33/agentic-awesome-skills/blob/e4dcf3977b6d1e18a2539f630bd82c2433d283e2/skills/supply-chain-attack-response/references/details.md)
-- [Quick Reference](https://github.com/sickn33/agentic-awesome-skills/blob/e4dcf3977b6d1e18a2539f630bd82c2433d283e2/skills/supply-chain-attack-response/references/details.md)
+- [7. CI/CD Pipeline Hardening](https://github.com/sickn33/agentic-awesome-skills/blob/dd1f537edcd22aa870df8a650c74fc2598b9e4e7/skills/supply-chain-attack-response/references/details.md)
+- [8. SLSA Framework Implementation](https://github.com/sickn33/agentic-awesome-skills/blob/dd1f537edcd22aa870df8a650c74fc2598b9e4e7/skills/supply-chain-attack-response/references/details.md)
+- [9. Dependency Firewall](https://github.com/sickn33/agentic-awesome-skills/blob/dd1f537edcd22aa870df8a650c74fc2598b9e4e7/skills/supply-chain-attack-response/references/details.md)
+- [10. Monitoring and Alerting](https://github.com/sickn33/agentic-awesome-skills/blob/dd1f537edcd22aa870df8a650c74fc2598b9e4e7/skills/supply-chain-attack-response/references/details.md)
+- [11. Post-Incident Response](https://github.com/sickn33/agentic-awesome-skills/blob/dd1f537edcd22aa870df8a650c74fc2598b9e4e7/skills/supply-chain-attack-response/references/details.md)
+- [Quick Reference](https://github.com/sickn33/agentic-awesome-skills/blob/dd1f537edcd22aa870df8a650c74fc2598b9e4e7/skills/supply-chain-attack-response/references/details.md)
 
 ## When to Use This Skill
 

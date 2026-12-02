@@ -10,13 +10,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/comment-to-dm-cta/SKILL.md
-  source_commit: e4dcf3977b6d1e18a2539f630bd82c2433d283e2
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/e4dcf3977b6d1e18a2539f630bd82c2433d283e2/skills/comment-to-dm-cta"
+  source_commit: dd1f537edcd22aa870df8a650c74fc2598b9e4e7
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/dd1f537edcd22aa870df8a650c74fc2598b9e4e7/skills/comment-to-dm-cta"
   upstream_name: comment-to-dm-cta
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-01T15:20:17Z"
+  synced_at: "2026-12-02T08:53:47Z"
   upstream_category: marketing
   upstream_tags: instagram, reels, comment-to-dm, cta, short-form-video, mcp
 ---
@@ -104,7 +104,7 @@ Choose the target:
 1. Call `list_keywords` with `search` set to the keyword, to catch conflicts.
 2. Call `create_keyword`. Or, to reuse an existing automation for a new video, call `update_keyword` with `target: "next_post"`.
 
-**Without the MCP tools**, call the REST API with the token in `COMMENTKEYWORD_API_TOKEN`. See [references/api.md](https://github.com/sickn33/agentic-awesome-skills/blob/e4dcf3977b6d1e18a2539f630bd82c2433d283e2/skills/comment-to-dm-cta/references/api.md) for curl examples. Never print the token or write it into project files.
+**Without the MCP tools**, call the REST API with the token in `COMMENTKEYWORD_API_TOKEN`. See [references/api.md](https://github.com/sickn33/agentic-awesome-skills/blob/dd1f537edcd22aa870df8a650c74fc2598b9e4e7/skills/comment-to-dm-cta/references/api.md) for curl examples. Never print the token or write it into project files.
 
 **Errors:**
 

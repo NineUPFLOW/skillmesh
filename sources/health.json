@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-02T07:23:36Z",
+  "checked_at": "2026-12-02T08:53:51Z",
   "sources": [
     {
       "id": "addyosmani-agent-skills",
@@ -9,43 +9,43 @@
       "skipped": 0,
       "fetched": 0,
       "error": null,
-      "checked_at": "2026-12-02T07:23:19Z",
+      "checked_at": "2026-12-02T08:53:50Z",
       "commit": "e997ac5b9a74eab332d5e9793bb38a38c8cfdd74",
       "candidates": 0
     },
     {
       "id": "agentic-awesome-skills",
       "repo": "sickn33/agentic-awesome-skills",
-      "status": "cached",
+      "status": "ok",
       "skills": 2585,
       "skipped": 502,
       "fetched": 0,
       "error": null,
-      "checked_at": "2026-12-02T07:23:13Z",
-      "commit": "e4dcf3977b6d1e18a2539f630bd82c2433d283e2",
+      "checked_at": "2026-12-02T08:53:36Z",
+      "commit": "dd1f537edcd22aa870df8a650c74fc2598b9e4e7",
       "candidates": 3087
     },
     {
       "id": "anthropic",
       "repo": "anthropics/skills",
-      "status": "ok",
+      "status": "cached",
       "skills": 15,
       "skipped": 4,
       "fetched": 0,
       "error": null,
-      "checked_at": "2026-12-02T07:23:02Z",
+      "checked_at": "2026-12-02T08:53:34Z",
       "commit": "6e83444ffacecd38b93d1be8381967de84a427f6",
       "candidates": 19
     },
     {
       "id": "claude-code-templates",
       "repo": "davila7/claude-code-templates",
-      "status": "ok",
+      "status": "cached",
       "skills": 834,
       "skipped": 94,
       "fetched": 0,
       "error": null,
-      "checked_at": "2026-12-02T07:23:06Z",
+      "checked_at": "2026-12-02T08:53:35Z",
       "commit": "3e02837a654025c57efb375ff6be05a55d5eb1b1",
       "candidates": 928
     },
@@ -57,7 +57,7 @@
       "skipped": 0,
       "fetched": 0,
       "error": null,
-      "checked_at": "2026-12-02T07:23:15Z",
+      "checked_at": "2026-12-02T08:53:48Z",
       "commit": "ebd8654c2c627f721eb8f9c0d1bd4090a29f9e10",
       "candidates": 0
     },
@@ -69,31 +69,31 @@
       "skipped": 4,
       "fetched": 0,
       "error": null,
-      "checked_at": "2026-12-02T07:23:17Z",
-      "commit": "02c2f7ac17b0b05176b5a9ef71d31df6cb376ae7",
+      "checked_at": "2026-12-02T08:53:49Z",
+      "commit": "69db874808530954652f6a669b3625242a5e8ea5",
       "candidates": 70
     },
     {
       "id": "nextlevelbuilder-ui-ux-pro-max-skill",
       "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
-      "status": "ok",
+      "status": "cached",
       "skills": 5,
       "skipped": 8,
       "fetched": 0,
       "error": null,
-      "checked_at": "2026-12-02T07:23:16Z",
+      "checked_at": "2026-12-02T08:53:49Z",
       "commit": "1edeab8d34078fe4d785c80889de447ed1c9fa86",
       "candidates": 13
     },
     {
       "id": "openhands",
       "repo": "OpenHands/extensions",
-      "status": "ok",
+      "status": "cached",
       "skills": 92,
       "skipped": 0,
       "fetched": 0,
       "error": null,
-      "checked_at": "2026-12-02T07:23:00Z",
+      "checked_at": "2026-12-02T08:53:33Z",
       "commit": "1d1109d8b42f5b8c539eaf86f900b674d57a0425",
       "candidates": 92
     },
@@ -105,7 +105,7 @@
       "skipped": 0,
       "fetched": 0,
       "error": null,
-      "checked_at": "2026-12-02T07:23:04Z",
+      "checked_at": "2026-12-02T08:53:34Z",
       "commit": "22f0b463e7a5e579904dd6211a520321035526f7",
       "candidates": 0
     },
@@ -117,7 +117,7 @@
       "skipped": 0,
       "fetched": 0,
       "error": null,
-      "checked_at": "2026-12-02T07:23:05Z",
+      "checked_at": "2026-12-02T08:53:35Z",
       "commit": "c96b5f6552dba32e4492307493ee613581430715",
       "candidates": 0
     }

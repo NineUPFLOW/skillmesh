@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: garrytan/gstack
   source_path: openclaw/skills/gstack-openclaw-retro/SKILL.md
-  source_commit: 02c2f7ac17b0b05176b5a9ef71d31df6cb376ae7
-  source_url: "https://github.com/garrytan/gstack/tree/02c2f7ac17b0b05176b5a9ef71d31df6cb376ae7/openclaw/skills/gstack-openclaw-retro"
+  source_commit: 69db874808530954652f6a669b3625242a5e8ea5
+  source_url: "https://github.com/garrytan/gstack/tree/69db874808530954652f6a669b3625242a5e8ea5/openclaw/skills/gstack-openclaw-retro"
   upstream_name: gstack-openclaw-retro
   upstream_license: MIT
   attribution: garrytan
   tier: auto
-  synced_at: "2026-12-02T07:23:19Z"
+  synced_at: "2026-12-02T08:53:50Z"
 ---
 
 # Weekly Engineering Retrospective

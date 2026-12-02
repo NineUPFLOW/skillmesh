@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/zcode-delegate/SKILL.md
-  source_commit: e4dcf3977b6d1e18a2539f630bd82c2433d283e2
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/e4dcf3977b6d1e18a2539f630bd82c2433d283e2/skills/zcode-delegate"
+  source_commit: dd1f537edcd22aa870df8a650c74fc2598b9e4e7
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/dd1f537edcd22aa870df8a650c74fc2598b9e4e7/skills/zcode-delegate"
   upstream_name: zcode-delegate
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-01T15:20:18Z"
+  synced_at: "2026-12-02T08:53:48Z"
   upstream_category: agent-orchestration
 ---
 
@@ -121,7 +121,7 @@ in the brief: the goal, the current state, what to change, what to leave untouch
 assume), and a report contract. Tell ZCode it will **not** commit. One task per brief. The relay
 delivers the brief as an attached file, so the command line no longer bounds its length — the
 model's context window still does. Full guidance and a template:
-[references/writing-the-brief.md](https://github.com/sickn33/agentic-awesome-skills/blob/e4dcf3977b6d1e18a2539f630bd82c2433d283e2/skills/zcode-delegate/references/writing-the-brief.md).
+[references/writing-the-brief.md](https://github.com/sickn33/agentic-awesome-skills/blob/dd1f537edcd22aa870df8a650c74fc2598b9e4e7/skills/zcode-delegate/references/writing-the-brief.md).
 
 ### 2. Dispatch
 
@@ -140,7 +140,7 @@ node "<skill-dir>/scripts/relay.mjs" --brief brief.txt --cd /path/to/repo
 
 The relay writes its artifacts to a temp dir, so the repo under review stays clean. It **never
 commits** — see step 5. Mechanics, flags, and the `result.json` shape:
-[references/dispatch-and-poll.md](https://github.com/sickn33/agentic-awesome-skills/blob/e4dcf3977b6d1e18a2539f630bd82c2433d283e2/skills/zcode-delegate/references/dispatch-and-poll.md).
+[references/dispatch-and-poll.md](https://github.com/sickn33/agentic-awesome-skills/blob/dd1f537edcd22aa870df8a650c74fc2598b9e4e7/skills/zcode-delegate/references/dispatch-and-poll.md).
 
 ### 3. Wait for completion
 
@@ -162,7 +162,7 @@ Do not trust progress trackers over reality: read the working tree, not a status
 - **On a `--read-only` run, check `readOnlyViolation` and compare `touchedFiles` with the pre-run baseline.**
 - Run the relevant guard skills on the diff if you have them installed.
 
-Full checklist: [references/review-and-land.md](https://github.com/sickn33/agentic-awesome-skills/blob/e4dcf3977b6d1e18a2539f630bd82c2433d283e2/skills/zcode-delegate/references/review-and-land.md).
+Full checklist: [references/review-and-land.md](https://github.com/sickn33/agentic-awesome-skills/blob/dd1f537edcd22aa870df8a650c74fc2598b9e4e7/skills/zcode-delegate/references/review-and-land.md).
 
 ### 5. Land it
 
@@ -185,17 +185,17 @@ Delegation is something the human opts into. Once they have, committing verified
 is the agreed contract. Two limits: **surface, don't absorb** (report ZCode's design decisions and
 defensible-but-unasked turns rather than silently keeping them) and **stop for scope changes** (if
 correct completion needs going beyond the brief, ask). The full treatment is in
-[references/review-and-land.md](https://github.com/sickn33/agentic-awesome-skills/blob/e4dcf3977b6d1e18a2539f630bd82c2433d283e2/skills/zcode-delegate/references/review-and-land.md).
+[references/review-and-land.md](https://github.com/sickn33/agentic-awesome-skills/blob/dd1f537edcd22aa870df8a650c74fc2598b9e4e7/skills/zcode-delegate/references/review-and-land.md).
 
 ## References
 
-- [references/writing-the-brief.md](https://github.com/sickn33/agentic-awesome-skills/blob/e4dcf3977b6d1e18a2539f630bd82c2433d283e2/skills/zcode-delegate/references/writing-the-brief.md) — how to write a brief ZCode can
+- [references/writing-the-brief.md](https://github.com/sickn33/agentic-awesome-skills/blob/dd1f537edcd22aa870df8a650c74fc2598b9e4e7/skills/zcode-delegate/references/writing-the-brief.md) — how to write a brief ZCode can
   execute blind: structure, the report contract, embedding the real gate commands.
-- [references/dispatch-and-poll.md](https://github.com/sickn33/agentic-awesome-skills/blob/e4dcf3977b6d1e18a2539f630bd82c2433d283e2/skills/zcode-delegate/references/dispatch-and-poll.md) — `relay.mjs` flags, the
+- [references/dispatch-and-poll.md](https://github.com/sickn33/agentic-awesome-skills/blob/dd1f537edcd22aa870df8a650c74fc2598b9e4e7/skills/zcode-delegate/references/dispatch-and-poll.md) — `relay.mjs` flags, the
   `result.json` contract, how the CLI is resolved, backgrounding, and recovery.
-- [references/review-and-land.md](https://github.com/sickn33/agentic-awesome-skills/blob/e4dcf3977b6d1e18a2539f630bd82c2433d283e2/skills/zcode-delegate/references/review-and-land.md) — the review checklist, the commit
+- [references/review-and-land.md](https://github.com/sickn33/agentic-awesome-skills/blob/dd1f537edcd22aa870df8a650c74fc2598b9e4e7/skills/zcode-delegate/references/review-and-land.md) — the review checklist, the commit
   boundary, and the exact-session rework cycle.
-- [references/multi-task-queues.md](https://github.com/sickn33/agentic-awesome-skills/blob/e4dcf3977b6d1e18a2539f630bd82c2433d283e2/skills/zcode-delegate/references/multi-task-queues.md) — running a sequential queue:
+- [references/multi-task-queues.md](https://github.com/sickn33/agentic-awesome-skills/blob/dd1f537edcd22aa870df8a650c74fc2598b9e4e7/skills/zcode-delegate/references/multi-task-queues.md) — running a sequential queue:
   carrying constraints forward, progress tracking, and the end-of-run coherence check.
 
 

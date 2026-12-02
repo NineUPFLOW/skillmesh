@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/ast-grep-codemods/SKILL.md
-  source_commit: e4dcf3977b6d1e18a2539f630bd82c2433d283e2
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/e4dcf3977b6d1e18a2539f630bd82c2433d283e2/skills/ast-grep-codemods"
+  source_commit: dd1f537edcd22aa870df8a650c74fc2598b9e4e7
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/dd1f537edcd22aa870df8a650c74fc2598b9e4e7/skills/ast-grep-codemods"
   upstream_name: ast-grep-codemods
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-01T15:20:17Z"
+  synced_at: "2026-12-02T08:53:47Z"
   upstream_category: development
   upstream_tags: ast-grep, tree-sitter, codemod, refactoring, static-analysis
 ---
@@ -49,7 +49,7 @@ Verify `ast-grep` (`sg` or `ast-grep`) is installed and check its version (`ast-
 
 > Migrate multi-line `legacyFetch(url, opts)` calls in TypeScript to `apiClient.request({ url, options })` without altering comments or string literals that mention `legacyFetch`.
 
-Run the [worked TypeScript structural rewrite](https://github.com/sickn33/agentic-awesome-skills/blob/e4dcf3977b6d1e18a2539f630bd82c2433d283e2/skills/ast-grep-codemods/references/structural-rewrite.md) to verify the quoted YAML rule, dry-run diff output, and `--update-all` result.
+Run the [worked TypeScript structural rewrite](https://github.com/sickn33/agentic-awesome-skills/blob/dd1f537edcd22aa870df8a650c74fc2598b9e4e7/skills/ast-grep-codemods/references/structural-rewrite.md) to verify the quoted YAML rule, dry-run diff output, and `--update-all` result.
 
 ## Limitations
 
