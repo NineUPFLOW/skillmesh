@@ -21,21 +21,6 @@ jobs:
     name: Start the daily cycle
     runs-on: ubuntu-latest
     steps:
-      - name: Decide what today needs
-        id: plan
-        run: |
-          dow=$(date -u +%u)
-          dom=$(date -u +%d)
-          if [ "$dow" = "1" ]; then grow=true; else grow=false; fi
-          if [ "$dow" = "2" ]; then discover=true; else discover=false; fi
-          if [ "$dom" = "01" ]; then release=true; else release=false; fi
-          {
-            echo "grow=$grow"
-            echo "discover=$discover"
-            echo "release=$release"
-          } >> "$GITHUB_OUTPUT"
-          echo "grow=$grow discover=$discover release=$release"
-
       - name: Start the jobs
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
@@ -48,12 +33,24 @@ jobs:
               exit 1
             fi
           }
+
+          # Ask the run history instead of the calendar, so the hour the external
+          # scheduler fires (and its timezone) cannot shift a weekly or monthly job.
+          overdue() {
+            last=$(gh run list --workflow="$1" --status=success --limit 1 \
+                     --json createdAt -q '.[0].createdAt')
+            if [ -z "$last" ]; then return 0; fi
+            age=$(( ( $(date -u +%s) - $(date -u -d "$last" +%s) ) / 3600 ))
+            echo "  $1 last succeeded ${age}h ago"
+            [ "$age" -ge "$2" ]
+          }
+
           start sync.yml
-          if [ "${{ steps.plan.outputs.discover }}" = "true" ]; then start discover.yml; fi
-          if [ "${{ steps.plan.outputs.grow }}" = "true" ]; then start grow.yml; fi
           start stats.yml
           start health.yml
-          if [ "${{ steps.plan.outputs.release }}" = "true" ]; then start release.yml; fi
+          if overdue grow.yml 144; then start grow.yml; fi
+          if overdue discover.yml 144; then start discover.yml; fi
+          if overdue release.yml 600; then start release.yml; fi
 
       - name: Report what is queued
         env:
