@@ -4,13 +4,13 @@
   "source_id": "agentic-awesome-skills",
   "source": "sickn33/agentic-awesome-skills",
   "source_path": "skills/microsoft-azure-webjobs-extensions-authentication-events-dotnet/SKILL.md",
-  "source_commit": "dd1f537edcd22aa870df8a650c74fc2598b9e4e7",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/dd1f537edcd22aa870df8a650c74fc2598b9e4e7/skills/microsoft-azure-webjobs-extensions-authentication-events-dotnet",
+  "source_commit": "72e2f5476d3a229ad13601d868af45eac0592e1c",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/72e2f5476d3a229ad13601d868af45eac0592e1c/skills/microsoft-azure-webjobs-extensions-authentication-events-dotnet",
   "license": "MIT",
   "attribution": "sickn33 / AAS contributors",
   "tier": "bulk",
   "upstream_name": "microsoft-azure-webjobs-extensions-authentication-events-dotnet",
-  "digest": "903901cebfd61daf34d189784cc4290e5bdcdb4f60eafb47b017db6b9fd4761c",
+  "digest": "b0c3771f55ed53eac4b9aa1b84164fc3eef38b74413b11569e86241c53d0e10f",
   "support_files": [],
-  "synced_at": "2026-12-02T08:53:51Z"
+  "synced_at": "2026-12-02T08:57:37Z"
 }

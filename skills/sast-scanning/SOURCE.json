@@ -4,13 +4,13 @@
   "source_id": "agentic-awesome-skills",
   "source": "sickn33/agentic-awesome-skills",
   "source_path": "skills/sast-scanning/SKILL.md",
-  "source_commit": "dd1f537edcd22aa870df8a650c74fc2598b9e4e7",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/dd1f537edcd22aa870df8a650c74fc2598b9e4e7/skills/sast-scanning",
+  "source_commit": "72e2f5476d3a229ad13601d868af45eac0592e1c",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/72e2f5476d3a229ad13601d868af45eac0592e1c/skills/sast-scanning",
   "license": "MIT",
   "attribution": "sickn33 / AAS contributors",
   "tier": "bulk",
   "upstream_name": "sast-scanning",
-  "digest": "8822a7307ba1acae733b701d35f45ecf1709bf603a099c257fbe2ef3968462c9",
+  "digest": "addba3162f37dfe3cbbb2bf69df717c4e571a905784cee19f9e1730a29458678",
   "support_files": [],
-  "synced_at": "2026-12-02T08:53:51Z"
+  "synced_at": "2026-12-02T08:57:38Z"
 }

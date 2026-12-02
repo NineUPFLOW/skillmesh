@@ -8,13 +8,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/qoder-delegate/SKILL.md
-  source_commit: dd1f537edcd22aa870df8a650c74fc2598b9e4e7
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/dd1f537edcd22aa870df8a650c74fc2598b9e4e7/skills/qoder-delegate"
+  source_commit: 72e2f5476d3a229ad13601d868af45eac0592e1c
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/72e2f5476d3a229ad13601d868af45eac0592e1c/skills/qoder-delegate"
   upstream_name: qoder-delegate
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-02T08:53:48Z"
+  synced_at: "2026-12-02T08:57:33Z"
   upstream_category: agent-orchestration
 ---
 
@@ -73,7 +73,7 @@ Run these five steps per task. Steps 1, 4, and 5 require judgment; 2 and 3 are m
 Qoder sees the brief plus what it can inspect in the workspace, not this chat. Include the goal,
 current state, what to change, what to leave untouched, the project's **actual** gates, and a closing
 report contract. Tell Qoder not to commit. Keep one task per brief. See
-[references/writing-the-brief.md](https://github.com/sickn33/agentic-awesome-skills/blob/dd1f537edcd22aa870df8a650c74fc2598b9e4e7/skills/qoder-delegate/references/writing-the-brief.md).
+[references/writing-the-brief.md](https://github.com/sickn33/agentic-awesome-skills/blob/72e2f5476d3a229ad13601d868af45eac0592e1c/skills/qoder-delegate/references/writing-the-brief.md).
 
 ### 2. Dispatch
 
@@ -91,7 +91,7 @@ node "<skill-dir>/scripts/relay.mjs" --brief brief.txt --cd /path/to/repo
 
 Implementation runs default to Qoder's `auto` permission mode. The relay never bypasses permissions
 unless the caller explicitly requests it, and it never directly commits. The child can still invoke git; the brief is a behavioral constraint, not enforcement. Capture the baseline HEAD and inspect the final commit history as well as staged, unstaged and untracked files. See
-[references/dispatch-and-poll.md](https://github.com/sickn33/agentic-awesome-skills/blob/dd1f537edcd22aa870df8a650c74fc2598b9e4e7/skills/qoder-delegate/references/dispatch-and-poll.md).
+[references/dispatch-and-poll.md](https://github.com/sickn33/agentic-awesome-skills/blob/72e2f5476d3a229ad13601d868af45eac0592e1c/skills/qoder-delegate/references/dispatch-and-poll.md).
 
 ### 3. Wait for completion
 
@@ -114,7 +114,7 @@ Treat Qoder's final message and gate outcomes as claims:
 - Run relevant guard skills if installed.
 - Round-trip migrations and grep for dangling references after removals or renames.
 
-See [references/review-and-land.md](https://github.com/sickn33/agentic-awesome-skills/blob/dd1f537edcd22aa870df8a650c74fc2598b9e4e7/skills/qoder-delegate/references/review-and-land.md).
+See [references/review-and-land.md](https://github.com/sickn33/agentic-awesome-skills/blob/72e2f5476d3a229ad13601d868af45eac0592e1c/skills/qoder-delegate/references/review-and-land.md).
 
 ### 5. Land it
 
@@ -142,17 +142,17 @@ Delegation sends the brief and accessible workspace context to the configured pr
 Delegation is something the human opts into. Once they ask for it, landing verified, gate-passing work
 is the contract. Two limits remain: **surface, do not absorb** (report Qoder's design decisions and
 non-blocking deviations) and **stop for scope changes** (ask before expanding beyond the brief). See
-[references/review-and-land.md](https://github.com/sickn33/agentic-awesome-skills/blob/dd1f537edcd22aa870df8a650c74fc2598b9e4e7/skills/qoder-delegate/references/review-and-land.md).
+[references/review-and-land.md](https://github.com/sickn33/agentic-awesome-skills/blob/72e2f5476d3a229ad13601d868af45eac0592e1c/skills/qoder-delegate/references/review-and-land.md).
 
 ## References
 
-- [references/writing-the-brief.md](https://github.com/sickn33/agentic-awesome-skills/blob/dd1f537edcd22aa870df8a650c74fc2598b9e4e7/skills/qoder-delegate/references/writing-the-brief.md) - brief structure, real gates,
+- [references/writing-the-brief.md](https://github.com/sickn33/agentic-awesome-skills/blob/72e2f5476d3a229ad13601d868af45eac0592e1c/skills/qoder-delegate/references/writing-the-brief.md) - brief structure, real gates,
   report contract, secrets, and delta briefs.
-- [references/dispatch-and-poll.md](https://github.com/sickn33/agentic-awesome-skills/blob/dd1f537edcd22aa870df8a650c74fc2598b9e4e7/skills/qoder-delegate/references/dispatch-and-poll.md) - flags, model/context controls,
+- [references/dispatch-and-poll.md](https://github.com/sickn33/agentic-awesome-skills/blob/72e2f5476d3a229ad13601d868af45eac0592e1c/skills/qoder-delegate/references/dispatch-and-poll.md) - flags, model/context controls,
   artifacts, result fields, sessions, and failure recovery.
-- [references/review-and-land.md](https://github.com/sickn33/agentic-awesome-skills/blob/dd1f537edcd22aa870df8a650c74fc2598b9e4e7/skills/qoder-delegate/references/review-and-land.md) - independent review, commit boundary,
+- [references/review-and-land.md](https://github.com/sickn33/agentic-awesome-skills/blob/72e2f5476d3a229ad13601d868af45eac0592e1c/skills/qoder-delegate/references/review-and-land.md) - independent review, commit boundary,
   and rework.
-- [references/multi-task-queues.md](https://github.com/sickn33/agentic-awesome-skills/blob/dd1f537edcd22aa870df8a650c74fc2598b9e4e7/skills/qoder-delegate/references/multi-task-queues.md) - sequential queues, constraint
+- [references/multi-task-queues.md](https://github.com/sickn33/agentic-awesome-skills/blob/72e2f5476d3a229ad13601d868af45eac0592e1c/skills/qoder-delegate/references/multi-task-queues.md) - sequential queues, constraint
   carry-forward, progress tracking, and final coherence.
 
 

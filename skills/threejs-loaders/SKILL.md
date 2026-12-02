@@ -8,20 +8,20 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/threejs-loaders/SKILL.md
-  source_commit: dd1f537edcd22aa870df8a650c74fc2598b9e4e7
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/dd1f537edcd22aa870df8a650c74fc2598b9e4e7/skills/threejs-loaders"
+  source_commit: 72e2f5476d3a229ad13601d868af45eac0592e1c
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/72e2f5476d3a229ad13601d868af45eac0592e1c/skills/threejs-loaders"
   upstream_name: threejs-loaders
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-02T08:53:48Z"
+  synced_at: "2026-12-02T08:57:34Z"
 ---
 
 # Three.js Loaders
 
 ## Detailed Guide
 
-Read [the detailed guide](https://github.com/sickn33/agentic-awesome-skills/blob/dd1f537edcd22aa870df8a650c74fc2598b9e4e7/skills/threejs-loaders/references/detailed-guide.md) before executing this skill. It retains the complete procedure and reference material. Treat its safety, prerequisites, and validation requirements as mandatory. For focused work, load the relevant sections; for end-to-end work, read the guide completely.
+Read [the detailed guide](https://github.com/sickn33/agentic-awesome-skills/blob/72e2f5476d3a229ad13601d868af45eac0592e1c/skills/threejs-loaders/references/detailed-guide.md) before executing this skill. It retains the complete procedure and reference material. Treat its safety, prerequisites, and validation requirements as mandatory. For focused work, load the relevant sections; for end-to-end work, read the guide completely.
 
 ## When to Use
 - You need to load models, textures, HDR assets, or other external resources in Three.js.

@@ -4,13 +4,13 @@
   "source_id": "agentic-awesome-skills",
   "source": "sickn33/agentic-awesome-skills",
   "source_path": "skills/upstash-ratelimit/SKILL.md",
-  "source_commit": "dd1f537edcd22aa870df8a650c74fc2598b9e4e7",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/dd1f537edcd22aa870df8a650c74fc2598b9e4e7/skills/upstash-ratelimit",
+  "source_commit": "72e2f5476d3a229ad13601d868af45eac0592e1c",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/72e2f5476d3a229ad13601d868af45eac0592e1c/skills/upstash-ratelimit",
   "license": "MIT",
   "attribution": "sickn33 / AAS contributors",
   "tier": "bulk",
   "upstream_name": "upstash-ratelimit",
-  "digest": "3b1bca65fcf3b3a807bbdcfacaa8b3b1bfea5c5d30a480bcb9770ce1a2e31994",
+  "digest": "93f38fa3e87db4a6fb0293abf8b0d98f9d64deb0129f52318386d37fcad948c0",
   "support_files": [],
-  "synced_at": "2026-12-02T08:53:51Z"
+  "synced_at": "2026-12-02T08:57:38Z"
 }

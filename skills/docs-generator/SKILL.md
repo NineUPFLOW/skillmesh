@@ -8,13 +8,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/docs-generator/SKILL.md
-  source_commit: dd1f537edcd22aa870df8a650c74fc2598b9e4e7
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/dd1f537edcd22aa870df8a650c74fc2598b9e4e7/skills/docs-generator"
+  source_commit: 72e2f5476d3a229ad13601d868af45eac0592e1c
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/72e2f5476d3a229ad13601d868af45eac0592e1c/skills/docs-generator"
   upstream_name: docs-generator
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-02T08:53:47Z"
+  synced_at: "2026-12-02T08:57:33Z"
 ---
 
 ## Bundled upstream support
@@ -161,7 +161,7 @@ Every concept needs a concrete example.
 
 ## Templates
 
-For README, API endpoint, and file organization templates, see [references/templates.md](https://github.com/sickn33/agentic-awesome-skills/blob/dd1f537edcd22aa870df8a650c74fc2598b9e4e7/skills/docs-generator/references/templates.md).
+For README, API endpoint, and file organization templates, see [references/templates.md](https://github.com/sickn33/agentic-awesome-skills/blob/72e2f5476d3a229ad13601d868af45eac0592e1c/skills/docs-generator/references/templates.md).
 
 ## Related Skills
 

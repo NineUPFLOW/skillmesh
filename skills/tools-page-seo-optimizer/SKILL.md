@@ -11,13 +11,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/tools-page-seo-optimizer/SKILL.md
-  source_commit: dd1f537edcd22aa870df8a650c74fc2598b9e4e7
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/dd1f537edcd22aa870df8a650c74fc2598b9e4e7/skills/tools-page-seo-optimizer"
+  source_commit: 72e2f5476d3a229ad13601d868af45eac0592e1c
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/72e2f5476d3a229ad13601d868af45eac0592e1c/skills/tools-page-seo-optimizer"
   upstream_name: tools-page-seo-optimizer
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-02T08:53:48Z"
+  synced_at: "2026-12-02T08:57:34Z"
   upstream_category: seo
   upstream_tags: seo, tools-pages, product-pages, duplicate-content, content-registry, meta-tags, internal-linking, url-slugs, e-e-a-t, framework-agnostic
 ---
@@ -32,7 +32,7 @@ The contributor describes an audit that found 93 of 105 tool pages sharing ident
 
 ## Detailed Guide
 
-Read [the detailed guide](https://github.com/sickn33/agentic-awesome-skills/blob/dd1f537edcd22aa870df8a650c74fc2598b9e4e7/skills/tools-page-seo-optimizer/references/detailed-guide.md) before executing this skill. It retains the complete procedure and reference material. Treat its safety, prerequisites, and validation requirements as mandatory. For focused work, load the relevant sections; for end-to-end work, read the guide completely.
+Read [the detailed guide](https://github.com/sickn33/agentic-awesome-skills/blob/72e2f5476d3a229ad13601d868af45eac0592e1c/skills/tools-page-seo-optimizer/references/detailed-guide.md) before executing this skill. It retains the complete procedure and reference material. Treat its safety, prerequisites, and validation requirements as mandatory. For focused work, load the relevant sections; for end-to-end work, read the guide completely.
 
 ## When to Use
 

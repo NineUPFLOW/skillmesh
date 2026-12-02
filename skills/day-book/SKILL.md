@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/day-book/SKILL.md
-  source_commit: dd1f537edcd22aa870df8a650c74fc2598b9e4e7
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/dd1f537edcd22aa870df8a650c74fc2598b9e4e7/skills/day-book"
+  source_commit: 72e2f5476d3a229ad13601d868af45eac0592e1c
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/72e2f5476d3a229ad13601d868af45eac0592e1c/skills/day-book"
   upstream_name: day-book
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-02T08:53:47Z"
+  synced_at: "2026-12-02T08:57:33Z"
   upstream_category: business
   upstream_tags: sme, accounting, audit, finance, database, csv, notion, sql, day-book, cash-book, bank-book, reconciliation
 ---
@@ -265,7 +265,7 @@ connection. For requested workspace changes, follow the shared contract: verify 
 tool access and the target before writing. A user saying "connected" is not tool evidence.
 Never ask for a Notion password or token.
 
-See [artifact examples](https://github.com/sickn33/agentic-awesome-skills/blob/dd1f537edcd22aa870df8a650c74fc2598b9e4e7/skills/day-book/references/how-it-works.md#artifact-examples) for CSV, PostgreSQL DDL, JSON Schema and Notion mapping generated from the same field model.
+See [artifact examples](https://github.com/sickn33/agentic-awesome-skills/blob/72e2f5476d3a229ad13601d868af45eac0592e1c/skills/day-book/references/how-it-works.md#artifact-examples) for CSV, PostgreSQL DDL, JSON Schema and Notion mapping generated from the same field model.
 
 The linked rows are documentation examples only. Emit empty templates unless the user explicitly requests examples. Money stays `currency`, dates stay `date`, and
 anything pointing at another table stays `relation`. Every option list below is a starting set -
@@ -283,7 +283,7 @@ and again on the four artifacts as written:
 - Does the debit/credit statement match the `Debit/Credit Presentation` field, or has a universal
   rule crept into the model?
 
-See the [How It Works](https://github.com/sickn33/agentic-awesome-skills/blob/dd1f537edcd22aa870df8a650c74fc2598b9e4e7/skills/day-book/references/how-it-works.md) reference for the rest of this section.
+See the [How It Works](https://github.com/sickn33/agentic-awesome-skills/blob/72e2f5476d3a229ad13601d868af45eac0592e1c/skills/day-book/references/how-it-works.md) reference for the rest of this section.
 ## Examples
 
 **Prompt**
@@ -319,7 +319,7 @@ same payment entered twice.
 > Want the CSV, SQL, JSON Schema and Notion mapping for this?
 
 
-See the [Best Practices](https://github.com/sickn33/agentic-awesome-skills/blob/dd1f537edcd22aa870df8a650c74fc2598b9e4e7/skills/day-book/references/best-practices.md) reference for the full guidance.
+See the [Best Practices](https://github.com/sickn33/agentic-awesome-skills/blob/72e2f5476d3a229ad13601d868af45eac0592e1c/skills/day-book/references/best-practices.md) reference for the full guidance.
 
 ## Limitations
 
@@ -346,4 +346,4 @@ See the [Best Practices](https://github.com/sickn33/agentic-awesome-skills/blob/
 - Legal, tax and HR review is still required before this drives real decisions.
 
 
-See the [Security & Safety Notes](https://github.com/sickn33/agentic-awesome-skills/blob/dd1f537edcd22aa870df8a650c74fc2598b9e4e7/skills/day-book/references/security-safety-notes.md) reference for the full guidance.
+See the [Security & Safety Notes](https://github.com/sickn33/agentic-awesome-skills/blob/72e2f5476d3a229ad13601d868af45eac0592e1c/skills/day-book/references/security-safety-notes.md) reference for the full guidance.

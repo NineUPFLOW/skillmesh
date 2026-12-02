@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/codex-delegate/SKILL.md
-  source_commit: dd1f537edcd22aa870df8a650c74fc2598b9e4e7
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/dd1f537edcd22aa870df8a650c74fc2598b9e4e7/skills/codex-delegate"
+  source_commit: 72e2f5476d3a229ad13601d868af45eac0592e1c
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/72e2f5476d3a229ad13601d868af45eac0592e1c/skills/codex-delegate"
   upstream_name: codex-delegate
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-02T08:53:47Z"
+  synced_at: "2026-12-02T08:57:33Z"
   upstream_category: agent-orchestration
 ---
 
@@ -60,7 +60,7 @@ Codex receives no orchestrator chat history; normal local configuration, instruc
 task needs goes in the brief: the goal, the current state, what to change, what to leave untouched,
 the project's **actual** gate commands (discover them from the repo's CLAUDE.md/AGENTS.md/Makefile —
 do not assume), and a report contract. Tell Codex it will **not** commit (you will). Keep one task per
-brief. Full guidance and a template: [references/writing-the-brief.md](https://github.com/sickn33/agentic-awesome-skills/blob/dd1f537edcd22aa870df8a650c74fc2598b9e4e7/skills/codex-delegate/references/writing-the-brief.md).
+brief. Full guidance and a template: [references/writing-the-brief.md](https://github.com/sickn33/agentic-awesome-skills/blob/72e2f5476d3a229ad13601d868af45eac0592e1c/skills/codex-delegate/references/writing-the-brief.md).
 
 ### 2. Dispatch
 
@@ -80,7 +80,7 @@ node "<skill-dir>/scripts/relay.mjs" --brief brief.txt --cd /path/to/repo
 
 The helper defaults to a write-capable (`workspace-write`) sandbox and writes its artifacts to a temp
 dir, so the repo under review stays clean. It **never commits** — see step 5. Mechanics, flags, and the
-`result.json` shape: [references/dispatch-and-poll.md](https://github.com/sickn33/agentic-awesome-skills/blob/dd1f537edcd22aa870df8a650c74fc2598b9e4e7/skills/codex-delegate/references/dispatch-and-poll.md).
+`result.json` shape: [references/dispatch-and-poll.md](https://github.com/sickn33/agentic-awesome-skills/blob/72e2f5476d3a229ad13601d868af45eac0592e1c/skills/codex-delegate/references/dispatch-and-poll.md).
 
 ### 3. Wait for completion
 
@@ -111,7 +111,7 @@ Codex's `result.json` includes its own summary and gate claims. **Re-verify, don
   test-guard, etc. from `guard-skills`) — this skill produces the work; those skills judge it.
 - For schema/migration changes, round-trip them; for removals, grep for dangling references.
 
-Full checklist: [references/review-and-land.md](https://github.com/sickn33/agentic-awesome-skills/blob/dd1f537edcd22aa870df8a650c74fc2598b9e4e7/skills/codex-delegate/references/review-and-land.md).
+Full checklist: [references/review-and-land.md](https://github.com/sickn33/agentic-awesome-skills/blob/72e2f5476d3a229ad13601d868af45eac0592e1c/skills/codex-delegate/references/review-and-land.md).
 
 ### 5. Land it
 
@@ -139,7 +139,7 @@ verified, gate-passing work is the agreed contract — that is the whole point. 
 mandate: **surface, don't absorb** (report Codex's design decisions, defensible-but-unasked turns, and
 non-blocking nitpicks rather than silently keeping them) and **stop for scope changes** (if correct
 completion needs going beyond the brief, ask — don't expand the mandate yourself). The full treatment
-is in [references/review-and-land.md](https://github.com/sickn33/agentic-awesome-skills/blob/dd1f537edcd22aa870df8a650c74fc2598b9e4e7/skills/codex-delegate/references/review-and-land.md).
+is in [references/review-and-land.md](https://github.com/sickn33/agentic-awesome-skills/blob/72e2f5476d3a229ad13601d868af45eac0592e1c/skills/codex-delegate/references/review-and-land.md).
 
 ## If you have the openai-codex plugin
 
@@ -160,13 +160,13 @@ upstream `relay.mjs` is a separate runtime dependency beyond the `codex` binary
 
 ## References
 
-- [references/writing-the-brief.md](https://github.com/sickn33/agentic-awesome-skills/blob/dd1f537edcd22aa870df8a650c74fc2598b9e4e7/skills/codex-delegate/references/writing-the-brief.md) — how to write a brief Codex can
+- [references/writing-the-brief.md](https://github.com/sickn33/agentic-awesome-skills/blob/72e2f5476d3a229ad13601d868af45eac0592e1c/skills/codex-delegate/references/writing-the-brief.md) — how to write a brief Codex can
   execute blind: structure, XML blocks, the report contract, embedding the real gate commands.
-- [references/dispatch-and-poll.md](https://github.com/sickn33/agentic-awesome-skills/blob/dd1f537edcd22aa870df8a650c74fc2598b9e4e7/skills/codex-delegate/references/dispatch-and-poll.md) — `relay.mjs` flags, the
+- [references/dispatch-and-poll.md](https://github.com/sickn33/agentic-awesome-skills/blob/72e2f5476d3a229ad13601d868af45eac0592e1c/skills/codex-delegate/references/dispatch-and-poll.md) — `relay.mjs` flags, the
   `result.json` contract, backgrounding per orchestrator, and recovery when a run misbehaves.
-- [references/review-and-land.md](https://github.com/sickn33/agentic-awesome-skills/blob/dd1f537edcd22aa870df8a650c74fc2598b9e4e7/skills/codex-delegate/references/review-and-land.md) — the review checklist, the commit
+- [references/review-and-land.md](https://github.com/sickn33/agentic-awesome-skills/blob/72e2f5476d3a229ad13601d868af45eac0592e1c/skills/codex-delegate/references/review-and-land.md) — the review checklist, the commit
   boundary, and the exact-session rework cycle.
-- [references/multi-task-queues.md](https://github.com/sickn33/agentic-awesome-skills/blob/dd1f537edcd22aa870df8a650c74fc2598b9e4e7/skills/codex-delegate/references/multi-task-queues.md) — running a sequential queue:
+- [references/multi-task-queues.md](https://github.com/sickn33/agentic-awesome-skills/blob/72e2f5476d3a229ad13601d868af45eac0592e1c/skills/codex-delegate/references/multi-task-queues.md) — running a sequential queue:
   carrying constraints forward, progress tracking, and the end-of-run coherence check.
 
 

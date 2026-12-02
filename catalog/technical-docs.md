@@ -2,7 +2,7 @@
 
 > READMEs, API references, architecture decision records and docs sites.
 
-[Back to the catalog](../README.md) · 62 skills
+[Back to the catalog](../README.md) · 63 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -24,6 +24,7 @@
 | [`documentation-and-adrs`](../skills/documentation-and-adrs/SKILL.md) | Records decisions and documentation. Use when making architectural decisions, changing public APIs, shipping features, or when you need to record context that future engineers and | bulk | 70 | MIT |
 | [`documentation-templates`](../skills/documentation-templates/SKILL.md) | Documentation templates and structure guidelines. README, API docs, code comments, and AI-friendly documentation. | community | 70 | MIT |
 | [`github-presence`](../skills/github-presence/SKILL.md) | When the user wants to optimize their GitHub profile, README, or project discoverability. Trigger phrases include "GitHub README," "README optimization," "GitHub profile," "GitHub | bulk | 70 | MIT |
+| [`epistemic-claim-hygiene`](../skills/epistemic-claim-hygiene/SKILL.md) | Use when drafting or reviewing docs, READMEs, reports, or PRs with numbers, metrics, or dates; classifies claims as structural, floor, volatile, superseded, or retired to prevent s | bulk | 68 | MIT |
 | [`crafting-effective-readmes`](../skills/crafting-effective-readmes/SKILL.md) | Use when writing or improving README files. Not all READMEs are the same — provides templates and guidance matched to your audience and project type. | community | 67 | MIT |
 | [`doc-coauthoring`](../skills/doc-coauthoring/SKILL.md) | Guide users through a structured workflow for co-authoring documentation. Use when user wants to write documentation, proposals, technical specs, decision docs, or similar structur | community | 67 | MIT |
 | [`railway-docs`](../skills/railway-docs/SKILL.md) | Fetch up-to-date Railway documentation to answer questions accurately. Use when user asks about Railway features, how Railway works, or shares a docs.railway.com URL. | community | 67 | MIT |

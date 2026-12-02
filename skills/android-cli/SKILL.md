@@ -10,13 +10,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/android-cli/SKILL.md
-  source_commit: dd1f537edcd22aa870df8a650c74fc2598b9e4e7
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/dd1f537edcd22aa870df8a650c74fc2598b9e4e7/skills/android-cli"
+  source_commit: 72e2f5476d3a229ad13601d868af45eac0592e1c
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/72e2f5476d3a229ad13601d868af45eac0592e1c/skills/android-cli"
   upstream_name: android-cli
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-02T08:53:47Z"
+  synced_at: "2026-12-02T08:57:33Z"
   upstream_category: tools
   upstream_tags: android, cli, adb, mobile, build, emulator
 ---
@@ -68,11 +68,11 @@ android create empty-activity --name="My App" --output=./my-app
 
 ## Interacting with Devices
 
-For more information on interacting with running devices, see [here](https://github.com/sickn33/agentic-awesome-skills/blob/dd1f537edcd22aa870df8a650c74fc2598b9e4e7/skills/android-cli/references/interact.md).
+For more information on interacting with running devices, see [here](https://github.com/sickn33/agentic-awesome-skills/blob/72e2f5476d3a229ad13601d868af45eac0592e1c/skills/android-cli/references/interact.md).
 
 ## Running Journey Tests
 
-For more information on running journeys, see [here](https://github.com/sickn33/agentic-awesome-skills/blob/dd1f537edcd22aa870df8a650c74fc2598b9e4e7/skills/android-cli/references/journeys.md).
+For more information on running journeys, see [here](https://github.com/sickn33/agentic-awesome-skills/blob/72e2f5476d3a229ad13601d868af45eac0592e1c/skills/android-cli/references/journeys.md).
 
 ## Doc Searching
 
