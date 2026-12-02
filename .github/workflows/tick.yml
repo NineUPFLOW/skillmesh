@@ -1,0 +1,65 @@
+name: Tick
+
+# One entry point for an external scheduler: it starts everything else.
+# A single cron-job.org job can therefore keep the whole catalogue current.
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "7 3 * * *"
+
+concurrency:
+  group: tick
+  cancel-in-progress: false
+
+permissions:
+  actions: write
+  contents: read
+
+jobs:
+  dispatch:
+    name: Start the daily cycle
+    runs-on: ubuntu-latest
+    steps:
+      - name: Decide what today needs
+        id: plan
+        run: |
+          dow=$(date -u +%u)
+          dom=$(date -u +%d)
+          if [ "$dow" = "1" ]; then grow=true; else grow=false; fi
+          if [ "$dow" = "2" ]; then discover=true; else discover=false; fi
+          if [ "$dom" = "01" ]; then release=true; else release=false; fi
+          {
+            echo "grow=$grow"
+            echo "discover=$discover"
+            echo "release=$release"
+          } >> "$GITHUB_OUTPUT"
+          echo "grow=$grow discover=$discover release=$release"
+
+      - name: Start the jobs
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          start() {
+            echo "→ $1"
+            if ! gh workflow run "$1" --ref main; then
+              echo "::error::could not start $1"
+              exit 1
+            fi
+          }
+          start sync.yml
+          if [ "${{ steps.plan.outputs.discover }}" = "true" ]; then start discover.yml; fi
+          if [ "${{ steps.plan.outputs.grow }}" = "true" ]; then start grow.yml; fi
+          start stats.yml
+          start health.yml
+          if [ "${{ steps.plan.outputs.release }}" = "true" ]; then start release.yml; fi
+
+      - name: Report what is queued
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          sleep 8
+          gh run list --limit 8 --json workflowName,event,status \
+            -q '.[] | "\(.workflowName) · \(.event) · \(.status)"'
