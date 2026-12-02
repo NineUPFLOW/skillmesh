@@ -100,11 +100,15 @@ holds one record per line, and `llms.txt` is a compact map for agents that prefe
 | [`code-review`](skills/code-review/SKILL.md) | Review code changes for material correctness, security, compatibility, and maintainability risks, grounded in the… | 🔍 Code Quality & Review |
 | [`mcp-builder`](skills/mcp-builder/SKILL.md) | Guide for creating high-quality MCP (Model Context Protocol) servers that enable LLMs to interact with external… | 🧠 Agents & Orchestration |
 | [`skill-creator`](skills/skill-creator/SKILL.md) | This skill should be used when the user wants to "add a skill", "create a skill", "make a new skill", "write a new… | ✍️ Prompt & Skill Engineering |
+| [`security-audit`](skills/security-audit/SKILL.md) | Comprehensive security auditing workflow covering web application testing, API security, penetration testing,… | 🛡️ Security |
+| [`prompt-injection-defense`](skills/prompt-injection-defense/SKILL.md) | Defend AI systems against prompt injection and indirect prompt attacks using input controls, tool permissions, output… | 🛡️ Security |
+| [`github-issue-triage`](skills/github-issue-triage/SKILL.md) | Prioritize open issues and establish acceptance criteria before marking them ready for development. | 🗺️ Product Management |
+| [`api-contract-testing`](skills/api-contract-testing/SKILL.md) | Design and review API contract tests across providers and consumers. Use for schema changes, compatibility regressions… | 🔌 APIs & Backend |
+| [`postmortem-writing`](skills/postmortem-writing/SKILL.md) | Write effective blameless postmortems with root cause analysis, timelines, and action items. Use when conducting… | ✒️ Writing & Content |
+| [`changelog-automation`](skills/changelog-automation/SKILL.md) | Automate changelog generation from commits, PRs, and releases following Keep a Changelog format. Use when setting up… | 📚 Technical Documentation |
 | [`dependency-upgrade`](skills/dependency-upgrade/SKILL.md) | Manage major dependency version upgrades with compatibility analysis, staged rollout, and comprehensive testing. Use… | 🧪 Testing & Debugging |
-| [`async-python-patterns`](skills/async-python-patterns/SKILL.md) | Master Python asyncio, concurrent programming, and async/await patterns for high-performance applications. Use when… | 🔌 APIs & Backend |
-| [`hermes-tweet`](skills/hermes-tweet/SKILL.md) | Install and operate Hermes Tweet, a Hermes Agent plugin for X/Twitter research, timeline reading, tweet analysis, and… | 💬 Social Media |
-| [`interaction-design`](skills/interaction-design/SKILL.md) | Design and implement microinteractions, motion design, transitions, and user feedback patterns. Use when adding polish… | 🧩 UX & UI Design |
-| [`langchain-architecture`](skills/langchain-architecture/SKILL.md) | Design LLM applications using LangChain 1.x and LangGraph for agents, memory, and tool integration. Use when building… | 🧠 Agents & Orchestration |
+| [`on-call-handoff-patterns`](skills/on-call-handoff-patterns/SKILL.md) | Master on-call shift handoffs with context transfer, escalation procedures, and documentation. Use this skill when… | 🧠 Agents & Orchestration |
+| [`postgresql-table-design`](skills/postgresql-table-design/SKILL.md) | Use this skill when designing or reviewing a PostgreSQL-specific schema. Covers best-practices, data types, indexing,… | 🗄️ Data & Databases |
 
 ## How it stays current
 
