@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/biome-toolchain/SKILL.md
-  source_commit: 72e2f5476d3a229ad13601d868af45eac0592e1c
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/72e2f5476d3a229ad13601d868af45eac0592e1c/skills/biome-toolchain"
+  source_commit: ac15f7849c1e9e4559c3666be576d3446049fd0b
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/ac15f7849c1e9e4559c3666be576d3446049fd0b/skills/biome-toolchain"
   upstream_name: biome-toolchain
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-02T08:57:33Z"
+  synced_at: "2026-12-02T09:04:00Z"
   upstream_category: code-quality
   upstream_tags: biome, typescript, javascript, linting, formatting, ci
 ---
@@ -55,7 +55,7 @@ Inspect the repository's `package.json`, lockfile, installed `@biomejs/biome` ve
 
 > Configure a Biome 2.6 project that bans `any` in `src/**` while allowing it in `tests/**`, and prove `biome check --write` applies safe fixes without silently applying unsafe rewrites.
 
-Run the [worked Biome check and safe-fix verification](https://github.com/sickn33/agentic-awesome-skills/blob/72e2f5476d3a229ad13601d868af45eac0592e1c/skills/biome-toolchain/references/biome-check-and-migration.md) to verify `biome.json` schema compliance, per-directory overrides, safe vs unsafe autofix behavior, and a passing `biome ci` run after fixing the source error.
+Run the [worked Biome check and safe-fix verification](https://github.com/sickn33/agentic-awesome-skills/blob/ac15f7849c1e9e4559c3666be576d3446049fd0b/skills/biome-toolchain/references/biome-check-and-migration.md) to verify `biome.json` schema compliance, per-directory overrides, safe vs unsafe autofix behavior, and a passing `biome ci` run after fixing the source error.
 
 ## Limitations
 

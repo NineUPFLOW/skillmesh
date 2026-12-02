@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/kubernetes-ops/SKILL.md
-  source_commit: 72e2f5476d3a229ad13601d868af45eac0592e1c
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/72e2f5476d3a229ad13601d868af45eac0592e1c/skills/kubernetes-ops"
+  source_commit: ac15f7849c1e9e4559c3666be576d3446049fd0b
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/ac15f7849c1e9e4559c3666be576d3446049fd0b/skills/kubernetes-ops"
   upstream_name: kubernetes-ops
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-02T08:57:33Z"
+  synced_at: "2026-12-02T09:04:00Z"
   upstream_category: devops
 ---
 
@@ -425,11 +425,11 @@ spec:
 
 ## Contents
 
-- [Resource Quotas](https://github.com/sickn33/agentic-awesome-skills/blob/72e2f5476d3a229ad13601d868af45eac0592e1c/skills/kubernetes-ops/references/details.md)
-- [Rolling Updates](https://github.com/sickn33/agentic-awesome-skills/blob/72e2f5476d3a229ad13601d868af45eac0592e1c/skills/kubernetes-ops/references/details.md)
-- [Common Issues](https://github.com/sickn33/agentic-awesome-skills/blob/72e2f5476d3a229ad13601d868af45eac0592e1c/skills/kubernetes-ops/references/details.md)
-- [Best Practices](https://github.com/sickn33/agentic-awesome-skills/blob/72e2f5476d3a229ad13601d868af45eac0592e1c/skills/kubernetes-ops/references/details.md)
-- [Related Skills](https://github.com/sickn33/agentic-awesome-skills/blob/72e2f5476d3a229ad13601d868af45eac0592e1c/skills/kubernetes-ops/references/details.md)
+- [Resource Quotas](https://github.com/sickn33/agentic-awesome-skills/blob/ac15f7849c1e9e4559c3666be576d3446049fd0b/skills/kubernetes-ops/references/details.md)
+- [Rolling Updates](https://github.com/sickn33/agentic-awesome-skills/blob/ac15f7849c1e9e4559c3666be576d3446049fd0b/skills/kubernetes-ops/references/details.md)
+- [Common Issues](https://github.com/sickn33/agentic-awesome-skills/blob/ac15f7849c1e9e4559c3666be576d3446049fd0b/skills/kubernetes-ops/references/details.md)
+- [Best Practices](https://github.com/sickn33/agentic-awesome-skills/blob/ac15f7849c1e9e4559c3666be576d3446049fd0b/skills/kubernetes-ops/references/details.md)
+- [Related Skills](https://github.com/sickn33/agentic-awesome-skills/blob/ac15f7849c1e9e4559c3666be576d3446049fd0b/skills/kubernetes-ops/references/details.md)
 
 ## When to Use This Skill
 

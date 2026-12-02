@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/presentation-deck/SKILL.md
-  source_commit: 72e2f5476d3a229ad13601d868af45eac0592e1c
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/72e2f5476d3a229ad13601d868af45eac0592e1c/skills/presentation-deck"
+  source_commit: ac15f7849c1e9e4559c3666be576d3446049fd0b
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/ac15f7849c1e9e4559c3666be576d3446049fd0b/skills/presentation-deck"
   upstream_name: presentation-deck
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-02T08:57:33Z"
+  synced_at: "2026-12-02T09:04:00Z"
   upstream_category: business
   upstream_tags: sme, presentation, deck, pitch, slides, storytelling, speaker-notes, data-source, brand-kit, csv, sql, notion
 ---
@@ -495,4 +495,4 @@ template that has been used for other loans. We have no idea what to put in it.
   **Solution:** that is expected. Apply the property mapping table once, after import.
 
 
-See the [Related Skills](https://github.com/sickn33/agentic-awesome-skills/blob/72e2f5476d3a229ad13601d868af45eac0592e1c/skills/presentation-deck/references/related-skills.md) reference for the full guidance.
+See the [Related Skills](https://github.com/sickn33/agentic-awesome-skills/blob/ac15f7849c1e9e4559c3666be576d3446049fd0b/skills/presentation-deck/references/related-skills.md) reference for the full guidance.

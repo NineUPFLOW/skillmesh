@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/videodb/SKILL.md
-  source_commit: 72e2f5476d3a229ad13601d868af45eac0592e1c
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/72e2f5476d3a229ad13601d868af45eac0592e1c/skills/videodb"
+  source_commit: ac15f7849c1e9e4559c3666be576d3446049fd0b
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/ac15f7849c1e9e4559c3666be576d3446049fd0b/skills/videodb"
   upstream_name: videodb
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-02T08:57:34Z"
+  synced_at: "2026-12-02T09:04:00Z"
   upstream_category: media
   upstream_tags: "[video, editing, transcription, subtitles, search, streaming, ai-generation, media, live-streams, desktop-capture]"
 ---
@@ -325,16 +325,16 @@ except InvalidRequestError as e:
 
 Reference documentation is in the `reference/` directory adjacent to this SKILL.md file. Use the Glob tool to locate it if needed.
 
-- [reference/api-reference.md](https://github.com/sickn33/agentic-awesome-skills/blob/72e2f5476d3a229ad13601d868af45eac0592e1c/skills/videodb/reference/api-reference.md) - Complete VideoDB Python SDK API reference
-- [reference/search.md](https://github.com/sickn33/agentic-awesome-skills/blob/72e2f5476d3a229ad13601d868af45eac0592e1c/skills/videodb/reference/search.md) - In-depth guide to video search (spoken word and scene-based)
-- [reference/editor.md](https://github.com/sickn33/agentic-awesome-skills/blob/72e2f5476d3a229ad13601d868af45eac0592e1c/skills/videodb/reference/editor.md) - Timeline editing, assets, and composition
-- [reference/streaming.md](https://github.com/sickn33/agentic-awesome-skills/blob/72e2f5476d3a229ad13601d868af45eac0592e1c/skills/videodb/reference/streaming.md) - HLS streaming and instant playback
-- [reference/generative.md](https://github.com/sickn33/agentic-awesome-skills/blob/72e2f5476d3a229ad13601d868af45eac0592e1c/skills/videodb/reference/generative.md) - AI-powered media generation (images, video, audio)
-- [reference/rtstream.md](https://github.com/sickn33/agentic-awesome-skills/blob/72e2f5476d3a229ad13601d868af45eac0592e1c/skills/videodb/reference/rtstream.md) - Live stream ingestion workflow (RTSP/RTMP)
-- [reference/rtstream-reference.md](https://github.com/sickn33/agentic-awesome-skills/blob/72e2f5476d3a229ad13601d868af45eac0592e1c/skills/videodb/reference/rtstream-reference.md) - RTStream SDK methods and AI pipelines
-- [reference/capture.md](https://github.com/sickn33/agentic-awesome-skills/blob/72e2f5476d3a229ad13601d868af45eac0592e1c/skills/videodb/reference/capture.md) - Desktop capture workflow
-- [reference/capture-reference.md](https://github.com/sickn33/agentic-awesome-skills/blob/72e2f5476d3a229ad13601d868af45eac0592e1c/skills/videodb/reference/capture-reference.md) - Capture SDK and WebSocket events
-- [reference/use-cases.md](https://github.com/sickn33/agentic-awesome-skills/blob/72e2f5476d3a229ad13601d868af45eac0592e1c/skills/videodb/reference/use-cases.md) - Common video processing patterns and examples
+- [reference/api-reference.md](https://github.com/sickn33/agentic-awesome-skills/blob/ac15f7849c1e9e4559c3666be576d3446049fd0b/skills/videodb/reference/api-reference.md) - Complete VideoDB Python SDK API reference
+- [reference/search.md](https://github.com/sickn33/agentic-awesome-skills/blob/ac15f7849c1e9e4559c3666be576d3446049fd0b/skills/videodb/reference/search.md) - In-depth guide to video search (spoken word and scene-based)
+- [reference/editor.md](https://github.com/sickn33/agentic-awesome-skills/blob/ac15f7849c1e9e4559c3666be576d3446049fd0b/skills/videodb/reference/editor.md) - Timeline editing, assets, and composition
+- [reference/streaming.md](https://github.com/sickn33/agentic-awesome-skills/blob/ac15f7849c1e9e4559c3666be576d3446049fd0b/skills/videodb/reference/streaming.md) - HLS streaming and instant playback
+- [reference/generative.md](https://github.com/sickn33/agentic-awesome-skills/blob/ac15f7849c1e9e4559c3666be576d3446049fd0b/skills/videodb/reference/generative.md) - AI-powered media generation (images, video, audio)
+- [reference/rtstream.md](https://github.com/sickn33/agentic-awesome-skills/blob/ac15f7849c1e9e4559c3666be576d3446049fd0b/skills/videodb/reference/rtstream.md) - Live stream ingestion workflow (RTSP/RTMP)
+- [reference/rtstream-reference.md](https://github.com/sickn33/agentic-awesome-skills/blob/ac15f7849c1e9e4559c3666be576d3446049fd0b/skills/videodb/reference/rtstream-reference.md) - RTStream SDK methods and AI pipelines
+- [reference/capture.md](https://github.com/sickn33/agentic-awesome-skills/blob/ac15f7849c1e9e4559c3666be576d3446049fd0b/skills/videodb/reference/capture.md) - Desktop capture workflow
+- [reference/capture-reference.md](https://github.com/sickn33/agentic-awesome-skills/blob/ac15f7849c1e9e4559c3666be576d3446049fd0b/skills/videodb/reference/capture-reference.md) - Capture SDK and WebSocket events
+- [reference/use-cases.md](https://github.com/sickn33/agentic-awesome-skills/blob/ac15f7849c1e9e4559c3666be576d3446049fd0b/skills/videodb/reference/use-cases.md) - Common video processing patterns and examples
 
 ## Screen Recording (Desktop Capture)
 
@@ -366,9 +366,9 @@ recent_visual = [e for e in events
 
 ### Utility Scripts
 
-- [scripts/ws_listener.py](https://github.com/sickn33/agentic-awesome-skills/blob/72e2f5476d3a229ad13601d868af45eac0592e1c/skills/videodb/scripts/ws_listener.py) - WebSocket event listener (dumps to JSONL)
+- [scripts/ws_listener.py](https://github.com/sickn33/agentic-awesome-skills/blob/ac15f7849c1e9e4559c3666be576d3446049fd0b/skills/videodb/scripts/ws_listener.py) - WebSocket event listener (dumps to JSONL)
 
-For complete capture workflow, see [reference/capture.md](https://github.com/sickn33/agentic-awesome-skills/blob/72e2f5476d3a229ad13601d868af45eac0592e1c/skills/videodb/reference/capture.md).
+For complete capture workflow, see [reference/capture.md](https://github.com/sickn33/agentic-awesome-skills/blob/ac15f7849c1e9e4559c3666be576d3446049fd0b/skills/videodb/reference/capture.md).
 
 Choose VideoDB when the user has authorized cloud processing and its costs; honor a local-processing preference. The following are all handled server-side by VideoDB — trimming, combining clips, overlaying audio or music, adding subtitles, text/image overlays, transcoding, resolution changes, aspect-ratio conversion, resizing for platform requirements, transcription, and media generation. Only fall back to local tools for operations listed under Limitations in reference/editor.md (transitions, speed changes, crop/zoom, colour grading, volume mixing).
 

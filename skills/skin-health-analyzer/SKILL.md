@@ -8,20 +8,20 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/skin-health-analyzer/SKILL.md
-  source_commit: 72e2f5476d3a229ad13601d868af45eac0592e1c
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/72e2f5476d3a229ad13601d868af45eac0592e1c/skills/skin-health-analyzer"
+  source_commit: ac15f7849c1e9e4559c3666be576d3446049fd0b
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/ac15f7849c1e9e4559c3666be576d3446049fd0b/skills/skin-health-analyzer"
   upstream_name: skin-health-analyzer
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-02T08:57:34Z"
+  synced_at: "2026-12-02T09:04:00Z"
 ---
 
 # 皮肤健康分析技能
 
 ## Detailed Guide
 
-Read [the detailed guide](https://github.com/sickn33/agentic-awesome-skills/blob/72e2f5476d3a229ad13601d868af45eac0592e1c/skills/skin-health-analyzer/references/detailed-guide.md) before executing this skill. It retains the complete procedure and reference material. Treat its safety, prerequisites, and validation requirements as mandatory. For focused work, load the relevant sections; for end-to-end work, read the guide completely.
+Read [the detailed guide](https://github.com/sickn33/agentic-awesome-skills/blob/ac15f7849c1e9e4559c3666be576d3446049fd0b/skills/skin-health-analyzer/references/detailed-guide.md) before executing this skill. It retains the complete procedure and reference material. Treat its safety, prerequisites, and validation requirements as mandatory. For focused work, load the relevant sections; for end-to-end work, read the guide completely.
 
 ## When to Use
 Use for organizing user-supplied skin symptom/lesion diaries and preparing questions for a clinician. Do not diagnose lesions, assign cancer probabilities or prescribe treatment. Obtain permission before reading linked medical records or transmitting photos to any external service.

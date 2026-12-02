@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/cloud-iam-deep/SKILL.md
-  source_commit: 72e2f5476d3a229ad13601d868af45eac0592e1c
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/72e2f5476d3a229ad13601d868af45eac0592e1c/skills/cloud-iam-deep"
+  source_commit: ac15f7849c1e9e4559c3666be576d3446049fd0b
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/ac15f7849c1e9e4559c3666be576d3446049fd0b/skills/cloud-iam-deep"
   upstream_name: cloud-iam-deep
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-02T08:57:33Z"
+  synced_at: "2026-12-02T09:04:00Z"
   upstream_category: security
 ---
 
@@ -438,8 +438,8 @@ Cloud activity is trivially auditable; the client WILL find it post-engagement. 
 
 ## Contents
 
-- [AWS Cognito Identity Pool — Unauthenticated-Role Attack Chain (2024-2026 surface)](https://github.com/sickn33/agentic-awesome-skills/blob/72e2f5476d3a229ad13601d868af45eac0592e1c/skills/cloud-iam-deep/references/details.md)
-- [Related Skills & Chains](https://github.com/sickn33/agentic-awesome-skills/blob/72e2f5476d3a229ad13601d868af45eac0592e1c/skills/cloud-iam-deep/references/details.md)
+- [AWS Cognito Identity Pool — Unauthenticated-Role Attack Chain (2024-2026 surface)](https://github.com/sickn33/agentic-awesome-skills/blob/ac15f7849c1e9e4559c3666be576d3446049fd0b/skills/cloud-iam-deep/references/details.md)
+- [Related Skills & Chains](https://github.com/sickn33/agentic-awesome-skills/blob/ac15f7849c1e9e4559c3666be576d3446049fd0b/skills/cloud-iam-deep/references/details.md)
 
 ## Limitations
 

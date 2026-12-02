@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/observability-cloud-planning/SKILL.md
-  source_commit: 72e2f5476d3a229ad13601d868af45eac0592e1c
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/72e2f5476d3a229ad13601d868af45eac0592e1c/skills/observability-cloud-planning"
+  source_commit: ac15f7849c1e9e4559c3666be576d3446049fd0b
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/ac15f7849c1e9e4559c3666be576d3446049fd0b/skills/observability-cloud-planning"
   upstream_name: observability-cloud-planning
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-02T08:57:33Z"
+  synced_at: "2026-12-02T09:04:00Z"
   upstream_category: engineering
   upstream_tags: sme, observability, monitoring, slo, sli, alerting, cloud-cost, uptime, incident, reliability, csv, sql
 ---
@@ -490,4 +490,4 @@ what we should be paying for all this.
   question.
 
 
-See the [Security & Safety Notes](https://github.com/sickn33/agentic-awesome-skills/blob/72e2f5476d3a229ad13601d868af45eac0592e1c/skills/observability-cloud-planning/references/security-safety-notes.md) reference for the full guidance.
+See the [Security & Safety Notes](https://github.com/sickn33/agentic-awesome-skills/blob/ac15f7849c1e9e4559c3666be576d3446049fd0b/skills/observability-cloud-planning/references/security-safety-notes.md) reference for the full guidance.

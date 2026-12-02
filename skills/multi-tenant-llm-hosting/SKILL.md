@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/multi-tenant-llm-hosting/SKILL.md
-  source_commit: 72e2f5476d3a229ad13601d868af45eac0592e1c
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/72e2f5476d3a229ad13601d868af45eac0592e1c/skills/multi-tenant-llm-hosting"
+  source_commit: ac15f7849c1e9e4559c3666be576d3446049fd0b
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/ac15f7849c1e9e4559c3666be576d3446049fd0b/skills/multi-tenant-llm-hosting"
   upstream_name: multi-tenant-llm-hosting
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-02T08:57:33Z"
+  synced_at: "2026-12-02T09:04:00Z"
   upstream_category: devops
 ---
 
@@ -317,14 +317,14 @@ been tested. Never infer cache confidentiality from Kubernetes namespaces alone.
 
 ## Contents
 
-- [Rate Limiting with Envoy](https://github.com/sickn33/agentic-awesome-skills/blob/72e2f5476d3a229ad13601d868af45eac0592e1c/skills/multi-tenant-llm-hosting/references/details.md)
-- [Billing Integration](https://github.com/sickn33/agentic-awesome-skills/blob/72e2f5476d3a229ad13601d868af45eac0592e1c/skills/multi-tenant-llm-hosting/references/details.md)
-- [Noisy-Neighbor Controls](https://github.com/sickn33/agentic-awesome-skills/blob/72e2f5476d3a229ad13601d868af45eac0592e1c/skills/multi-tenant-llm-hosting/references/details.md)
-- [Per-Tenant Monitoring](https://github.com/sickn33/agentic-awesome-skills/blob/72e2f5476d3a229ad13601d868af45eac0592e1c/skills/multi-tenant-llm-hosting/references/details.md)
-- [Security Baseline](https://github.com/sickn33/agentic-awesome-skills/blob/72e2f5476d3a229ad13601d868af45eac0592e1c/skills/multi-tenant-llm-hosting/references/details.md)
-- [Operational Runbook](https://github.com/sickn33/agentic-awesome-skills/blob/72e2f5476d3a229ad13601d868af45eac0592e1c/skills/multi-tenant-llm-hosting/references/details.md)
-- [Troubleshooting](https://github.com/sickn33/agentic-awesome-skills/blob/72e2f5476d3a229ad13601d868af45eac0592e1c/skills/multi-tenant-llm-hosting/references/details.md)
-- [Related Skills](https://github.com/sickn33/agentic-awesome-skills/blob/72e2f5476d3a229ad13601d868af45eac0592e1c/skills/multi-tenant-llm-hosting/references/details.md)
+- [Rate Limiting with Envoy](https://github.com/sickn33/agentic-awesome-skills/blob/ac15f7849c1e9e4559c3666be576d3446049fd0b/skills/multi-tenant-llm-hosting/references/details.md)
+- [Billing Integration](https://github.com/sickn33/agentic-awesome-skills/blob/ac15f7849c1e9e4559c3666be576d3446049fd0b/skills/multi-tenant-llm-hosting/references/details.md)
+- [Noisy-Neighbor Controls](https://github.com/sickn33/agentic-awesome-skills/blob/ac15f7849c1e9e4559c3666be576d3446049fd0b/skills/multi-tenant-llm-hosting/references/details.md)
+- [Per-Tenant Monitoring](https://github.com/sickn33/agentic-awesome-skills/blob/ac15f7849c1e9e4559c3666be576d3446049fd0b/skills/multi-tenant-llm-hosting/references/details.md)
+- [Security Baseline](https://github.com/sickn33/agentic-awesome-skills/blob/ac15f7849c1e9e4559c3666be576d3446049fd0b/skills/multi-tenant-llm-hosting/references/details.md)
+- [Operational Runbook](https://github.com/sickn33/agentic-awesome-skills/blob/ac15f7849c1e9e4559c3666be576d3446049fd0b/skills/multi-tenant-llm-hosting/references/details.md)
+- [Troubleshooting](https://github.com/sickn33/agentic-awesome-skills/blob/ac15f7849c1e9e4559c3666be576d3446049fd0b/skills/multi-tenant-llm-hosting/references/details.md)
+- [Related Skills](https://github.com/sickn33/agentic-awesome-skills/blob/ac15f7849c1e9e4559c3666be576d3446049fd0b/skills/multi-tenant-llm-hosting/references/details.md)
 
 ## When to Use This Skill
 

@@ -10,13 +10,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/footval-follow-matches-and-tables/SKILL.md
-  source_commit: 72e2f5476d3a229ad13601d868af45eac0592e1c
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/72e2f5476d3a229ad13601d868af45eac0592e1c/skills/footval-follow-matches-and-tables"
+  source_commit: ac15f7849c1e9e4559c3666be576d3446049fd0b
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/ac15f7849c1e9e4559c3666be576d3446049fd0b/skills/footval-follow-matches-and-tables"
   upstream_name: footval-follow-matches-and-tables
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-02T08:57:33Z"
+  synced_at: "2026-12-02T09:04:00Z"
   upstream_category: data
   upstream_tags: footval, football, soccer, live-scores, league-tables, mcp
 ---
@@ -40,7 +40,7 @@ metadata:
 - A table → `get_standings` (current season by default; `season` is the start year).
 
 Full argument list:
-[`references/tools.md`](https://github.com/sickn33/agentic-awesome-skills/blob/72e2f5476d3a229ad13601d868af45eac0592e1c/skills/footval-follow-matches-and-tables/references/tools.md).
+[`references/tools.md`](https://github.com/sickn33/agentic-awesome-skills/blob/ac15f7849c1e9e4559c3666be576d3446049fd0b/skills/footval-follow-matches-and-tables/references/tools.md).
 
 ## Time and dates
 

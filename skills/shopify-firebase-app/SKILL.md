@@ -10,13 +10,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/shopify-firebase-app/SKILL.md
-  source_commit: 72e2f5476d3a229ad13601d868af45eac0592e1c
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/72e2f5476d3a229ad13601d868af45eac0592e1c/skills/shopify-firebase-app"
+  source_commit: ac15f7849c1e9e4559c3666be576d3446049fd0b
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/ac15f7849c1e9e4559c3666be576d3446049fd0b/skills/shopify-firebase-app"
   upstream_name: shopify-firebase-app
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-02T08:57:34Z"
+  synced_at: "2026-12-02T09:04:00Z"
   upstream_category: development
   upstream_tags: shopify, shopify-app, firebase, cloud-functions, firestore, polaris, app-bridge
 ---
@@ -29,8 +29,8 @@ Nitrogen (`npx @mksd0398/nitrogen`) scaffolds a Shopify embedded app on Firebase
 
 Two rules come before anything else:
 
-- **Working inside an app?** Read its `AGENTS.md` first; it is the project's own guide. Apps made before Nitrogen 3.4 have none, so read [references/app-guide.md](https://github.com/sickn33/agentic-awesome-skills/blob/72e2f5476d3a229ad13601d868af45eac0592e1c/skills/shopify-firebase-app/references/app-guide.md) instead. It is the same guide, written for TypeScript; a JavaScript app has `.js` files.
-- **Building UI?** Use [references/polaris.md](https://github.com/sickn33/agentic-awesome-skills/blob/72e2f5476d3a229ad13601d868af45eac0592e1c/skills/shopify-firebase-app/references/polaris.md) for every Polaris web component, and [references/app-bridge.md](https://github.com/sickn33/agentic-awesome-skills/blob/72e2f5476d3a229ad13601d868af45eac0592e1c/skills/shopify-firebase-app/references/app-bridge.md) for the `shopify` global. Never use Polaris React or `@shopify/app-bridge-react`.
+- **Working inside an app?** Read its `AGENTS.md` first; it is the project's own guide. Apps made before Nitrogen 3.4 have none, so read [references/app-guide.md](https://github.com/sickn33/agentic-awesome-skills/blob/ac15f7849c1e9e4559c3666be576d3446049fd0b/skills/shopify-firebase-app/references/app-guide.md) instead. It is the same guide, written for TypeScript; a JavaScript app has `.js` files.
+- **Building UI?** Use [references/polaris.md](https://github.com/sickn33/agentic-awesome-skills/blob/ac15f7849c1e9e4559c3666be576d3446049fd0b/skills/shopify-firebase-app/references/polaris.md) for every Polaris web component, and [references/app-bridge.md](https://github.com/sickn33/agentic-awesome-skills/blob/ac15f7849c1e9e4559c3666be576d3446049fd0b/skills/shopify-firebase-app/references/app-bridge.md) for the `shopify` global. Never use Polaris React or `@shopify/app-bridge-react`.
 
 Adapted from the [upstream skill](https://github.com/mksd0398/nitrogen/tree/master/skills/shopify-firebase-app) (MIT). Nitrogen is an independent project, not affiliated with or endorsed by Shopify or Google.
 
@@ -196,7 +196,7 @@ Before any authorized deploy, inspect the actual generated source and dependenci
 - The Firestore location cannot be changed after it is created.
 - Shopify refuses order and customer webhooks until the user selects protected customer data in the Partner Dashboard.
 - Hosting ends a rewritten request at 60 seconds, whatever `timeoutSeconds` says.
-- Apps made before Nitrogen 3.4 have no `AGENTS.md`; use [references/app-guide.md](https://github.com/sickn33/agentic-awesome-skills/blob/72e2f5476d3a229ad13601d868af45eac0592e1c/skills/shopify-firebase-app/references/app-guide.md) for them.
+- Apps made before Nitrogen 3.4 have no `AGENTS.md`; use [references/app-guide.md](https://github.com/sickn33/agentic-awesome-skills/blob/ac15f7849c1e9e4559c3666be576d3446049fd0b/skills/shopify-firebase-app/references/app-guide.md) for them.
 - Stop and ask when a value only the user can give is missing.
 
 ## Security & Safety Notes
@@ -229,4 +229,4 @@ Before any authorized deploy, inspect the actual generated source and dependenci
 - [Nitrogen on GitHub](https://github.com/mksd0398/nitrogen) (MIT licence)
 - [`@mksd0398/nitrogen` on npm](https://www.npmjs.com/package/@mksd0398/nitrogen)
 - [Upstream skill](https://github.com/mksd0398/nitrogen/tree/master/skills/shopify-firebase-app), also installable with `npx skills add mksd0398/nitrogen`
-- Bundled references, copied from the upstream skill: [Polaris web components](https://github.com/sickn33/agentic-awesome-skills/blob/72e2f5476d3a229ad13601d868af45eac0592e1c/skills/shopify-firebase-app/references/polaris.md), [App Bridge](https://github.com/sickn33/agentic-awesome-skills/blob/72e2f5476d3a229ad13601d868af45eac0592e1c/skills/shopify-firebase-app/references/app-bridge.md), [App guide](https://github.com/sickn33/agentic-awesome-skills/blob/72e2f5476d3a229ad13601d868af45eac0592e1c/skills/shopify-firebase-app/references/app-guide.md)
+- Bundled references, copied from the upstream skill: [Polaris web components](https://github.com/sickn33/agentic-awesome-skills/blob/ac15f7849c1e9e4559c3666be576d3446049fd0b/skills/shopify-firebase-app/references/polaris.md), [App Bridge](https://github.com/sickn33/agentic-awesome-skills/blob/ac15f7849c1e9e4559c3666be576d3446049fd0b/skills/shopify-firebase-app/references/app-bridge.md), [App guide](https://github.com/sickn33/agentic-awesome-skills/blob/ac15f7849c1e9e4559c3666be576d3446049fd0b/skills/shopify-firebase-app/references/app-guide.md)

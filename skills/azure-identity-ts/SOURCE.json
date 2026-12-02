@@ -4,13 +4,13 @@
   "source_id": "agentic-awesome-skills",
   "source": "sickn33/agentic-awesome-skills",
   "source_path": "skills/azure-identity-ts/SKILL.md",
-  "source_commit": "72e2f5476d3a229ad13601d868af45eac0592e1c",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/72e2f5476d3a229ad13601d868af45eac0592e1c/skills/azure-identity-ts",
+  "source_commit": "ac15f7849c1e9e4559c3666be576d3446049fd0b",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/ac15f7849c1e9e4559c3666be576d3446049fd0b/skills/azure-identity-ts",
   "license": "MIT",
   "attribution": "sickn33 / AAS contributors",
   "tier": "bulk",
   "upstream_name": "azure-identity-ts",
-  "digest": "50726e83c3c9a07fc025406e3372760270348ccfe621d19d8d2125a6bd4a221f",
+  "digest": "8f939ea3e1ebf007c296c7ff1e76e50d2ea92f0a6927fd145b7e7bc43d105cff",
   "support_files": [],
-  "synced_at": "2026-12-02T08:57:37Z"
+  "synced_at": "2026-12-02T09:04:04Z"
 }

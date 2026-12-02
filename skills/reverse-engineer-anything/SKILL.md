@@ -8,13 +8,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/reverse-engineer-anything/SKILL.md
-  source_commit: 72e2f5476d3a229ad13601d868af45eac0592e1c
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/72e2f5476d3a229ad13601d868af45eac0592e1c/skills/reverse-engineer-anything"
+  source_commit: ac15f7849c1e9e4559c3666be576d3446049fd0b
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/ac15f7849c1e9e4559c3666be576d3446049fd0b/skills/reverse-engineer-anything"
   upstream_name: reverse-engineer-anything
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-02T08:57:33Z"
+  synced_at: "2026-12-02T09:04:00Z"
 ---
 
 # REA
@@ -235,15 +235,15 @@ as complete while required questions remain open.
 ## Read only the relevant guide
 
 - Native binaries, managed assemblies, archives, and extraction:
-  [references/native-and-artifacts.md](https://github.com/sickn33/agentic-awesome-skills/blob/72e2f5476d3a229ad13601d868af45eac0592e1c/skills/reverse-engineer-anything/references/native-and-artifacts.md)
+  [references/native-and-artifacts.md](https://github.com/sickn33/agentic-awesome-skills/blob/ac15f7849c1e9e4559c3666be576d3446049fd0b/skills/reverse-engineer-anything/references/native-and-artifacts.md)
 - ASARs, extracted JavaScript, feature tracing, and version comparison:
-  [references/javascript-applications.md](https://github.com/sickn33/agentic-awesome-skills/blob/72e2f5476d3a229ad13601d868af45eac0592e1c/skills/reverse-engineer-anything/references/javascript-applications.md)
+  [references/javascript-applications.md](https://github.com/sickn33/agentic-awesome-skills/blob/ac15f7849c1e9e4559c3666be576d3446049fd0b/skills/reverse-engineer-anything/references/javascript-applications.md)
 - Android APK declarations, classes, methods, and static references:
-  [references/android-applications.md](https://github.com/sickn33/agentic-awesome-skills/blob/72e2f5476d3a229ad13601d868af45eac0592e1c/skills/reverse-engineer-anything/references/android-applications.md)
+  [references/android-applications.md](https://github.com/sickn33/agentic-awesome-skills/blob/ac15f7849c1e9e4559c3666be576d3446049fd0b/skills/reverse-engineer-anything/references/android-applications.md)
 - Passive browser/Electron observation and static/runtime reconciliation:
-  [references/runtime-observation.md](https://github.com/sickn33/agentic-awesome-skills/blob/72e2f5476d3a229ad13601d868af45eac0592e1c/skills/reverse-engineer-anything/references/runtime-observation.md)
+  [references/runtime-observation.md](https://github.com/sickn33/agentic-awesome-skills/blob/ac15f7849c1e9e4559c3666be576d3446049fd0b/skills/reverse-engineer-anything/references/runtime-observation.md)
 - Evidence paging, comparisons, residual unknowns, and verification:
-  [references/evidence-workflows.md](https://github.com/sickn33/agentic-awesome-skills/blob/72e2f5476d3a229ad13601d868af45eac0592e1c/skills/reverse-engineer-anything/references/evidence-workflows.md)
+  [references/evidence-workflows.md](https://github.com/sickn33/agentic-awesome-skills/blob/ac15f7849c1e9e4559c3666be576d3446049fd0b/skills/reverse-engineer-anything/references/evidence-workflows.md)
 
 ## Finish the task
 

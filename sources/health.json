@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-02T09:00:47Z",
+  "checked_at": "2026-12-02T09:04:04Z",
   "sources": [
     {
       "id": "addyosmani-agent-skills",
@@ -9,20 +9,20 @@
       "skipped": 0,
       "fetched": 0,
       "error": null,
-      "checked_at": "2026-12-02T09:00:47Z",
+      "checked_at": "2026-12-02T09:04:03Z",
       "commit": "e997ac5b9a74eab332d5e9793bb38a38c8cfdd74",
       "candidates": 0
     },
     {
       "id": "agentic-awesome-skills",
       "repo": "sickn33/agentic-awesome-skills",
-      "status": "cached",
+      "status": "ok",
       "skills": 2586,
       "skipped": 502,
       "fetched": 0,
       "error": null,
-      "checked_at": "2026-12-02T09:00:42Z",
-      "commit": "72e2f5476d3a229ad13601d868af45eac0592e1c",
+      "checked_at": "2026-12-02T09:03:40Z",
+      "commit": "ac15f7849c1e9e4559c3666be576d3446049fd0b",
       "candidates": 3088
     },
     {
@@ -33,7 +33,7 @@
       "skipped": 4,
       "fetched": 0,
       "error": null,
-      "checked_at": "2026-12-02T09:00:38Z",
+      "checked_at": "2026-12-02T09:03:35Z",
       "commit": "6e83444ffacecd38b93d1be8381967de84a427f6",
       "candidates": 19
     },
@@ -45,7 +45,7 @@
       "skipped": 94,
       "fetched": 0,
       "error": null,
-      "checked_at": "2026-12-02T09:00:41Z",
+      "checked_at": "2026-12-02T09:03:39Z",
       "commit": "3e02837a654025c57efb375ff6be05a55d5eb1b1",
       "candidates": 928
     },
@@ -57,7 +57,7 @@
       "skipped": 0,
       "fetched": 0,
       "error": null,
-      "checked_at": "2026-12-02T09:00:44Z",
+      "checked_at": "2026-12-02T09:04:00Z",
       "commit": "ebd8654c2c627f721eb8f9c0d1bd4090a29f9e10",
       "candidates": 0
     },
@@ -69,7 +69,7 @@
       "skipped": 4,
       "fetched": 0,
       "error": null,
-      "checked_at": "2026-12-02T09:00:46Z",
+      "checked_at": "2026-12-02T09:04:02Z",
       "commit": "69db874808530954652f6a669b3625242a5e8ea5",
       "candidates": 70
     },
@@ -81,7 +81,7 @@
       "skipped": 8,
       "fetched": 0,
       "error": null,
-      "checked_at": "2026-12-02T09:00:45Z",
+      "checked_at": "2026-12-02T09:04:01Z",
       "commit": "1edeab8d34078fe4d785c80889de447ed1c9fa86",
       "candidates": 13
     },
@@ -93,7 +93,7 @@
       "skipped": 0,
       "fetched": 0,
       "error": null,
-      "checked_at": "2026-12-02T09:00:37Z",
+      "checked_at": "2026-12-02T09:03:35Z",
       "commit": "1d1109d8b42f5b8c539eaf86f900b674d57a0425",
       "candidates": 92
     },
@@ -105,7 +105,7 @@
       "skipped": 0,
       "fetched": 0,
       "error": null,
-      "checked_at": "2026-12-02T09:00:39Z",
+      "checked_at": "2026-12-02T09:03:37Z",
       "commit": "22f0b463e7a5e579904dd6211a520321035526f7",
       "candidates": 0
     },
@@ -117,7 +117,7 @@
       "skipped": 0,
       "fetched": 0,
       "error": null,
-      "checked_at": "2026-12-02T09:00:40Z",
+      "checked_at": "2026-12-02T09:03:38Z",
       "commit": "c96b5f6552dba32e4492307493ee613581430715",
       "candidates": 0
     }

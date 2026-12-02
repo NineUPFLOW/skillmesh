@@ -8,13 +8,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/longbridge-fundamentals/SKILL.md
-  source_commit: 72e2f5476d3a229ad13601d868af45eac0592e1c
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/72e2f5476d3a229ad13601d868af45eac0592e1c/skills/longbridge-fundamentals"
+  source_commit: ac15f7849c1e9e4559c3666be576d3446049fd0b
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/ac15f7849c1e9e4559c3666be576d3446049fd0b/skills/longbridge-fundamentals"
   upstream_name: longbridge-fundamentals
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-02T08:57:33Z"
+  synced_at: "2026-12-02T09:04:00Z"
 ---
 
 ## Bundled upstream support
@@ -81,22 +81,22 @@ Run `longbridge <cmd> --help` for current flags and output fields.
 ## Frameworks
 
 ### DCF Valuation
-Historical FCF, WACC, terminal value, intrinsic value vs current price. See [references/dcf.md](https://github.com/sickn33/agentic-awesome-skills/blob/72e2f5476d3a229ad13601d868af45eac0592e1c/skills/longbridge-fundamentals/references/dcf.md).
+Historical FCF, WACC, terminal value, intrinsic value vs current price. See [references/dcf.md](https://github.com/sickn33/agentic-awesome-skills/blob/ac15f7849c1e9e4559c3666be576d3446049fd0b/skills/longbridge-fundamentals/references/dcf.md).
 
 ### Valuation Methodology
-PE-Band, PB-ROE, EV-EBITDA, DDM, SOTP frameworks. See [references/valuation-methodology.md](https://github.com/sickn33/agentic-awesome-skills/blob/72e2f5476d3a229ad13601d868af45eac0592e1c/skills/longbridge-fundamentals/references/valuation-methodology.md).
+PE-Band, PB-ROE, EV-EBITDA, DDM, SOTP frameworks. See [references/valuation-methodology.md](https://github.com/sickn33/agentic-awesome-skills/blob/ac15f7849c1e9e4559c3666be576d3446049fd0b/skills/longbridge-fundamentals/references/valuation-methodology.md).
 
 ### Behavioral Finance
-Overreaction/underreaction, disposition effect, anchoring, herding — momentum/reversal signals. See [references/behavioral-finance.md](https://github.com/sickn33/agentic-awesome-skills/blob/72e2f5476d3a229ad13601d868af45eac0592e1c/skills/longbridge-fundamentals/references/behavioral-finance.md).
+Overreaction/underreaction, disposition effect, anchoring, herding — momentum/reversal signals. See [references/behavioral-finance.md](https://github.com/sickn33/agentic-awesome-skills/blob/ac15f7849c1e9e4559c3666be576d3446049fd0b/skills/longbridge-fundamentals/references/behavioral-finance.md).
 
 ### Value Screen
-Low PE/PB + high ROE + dividend yield screening for undervalued stocks. See [references/value-screen.md](https://github.com/sickn33/agentic-awesome-skills/blob/72e2f5476d3a229ad13601d868af45eac0592e1c/skills/longbridge-fundamentals/references/value-screen.md).
+Low PE/PB + high ROE + dividend yield screening for undervalued stocks. See [references/value-screen.md](https://github.com/sickn33/agentic-awesome-skills/blob/ac15f7849c1e9e4559c3666be576d3446049fd0b/skills/longbridge-fundamentals/references/value-screen.md).
 
 ### Small-Cap Growth (专精特新)
-Market cap < 10B, revenue growth > 30%, ROE > 15%, low institutional ownership. See [references/smallcap-growth.md](https://github.com/sickn33/agentic-awesome-skills/blob/72e2f5476d3a229ad13601d868af45eac0592e1c/skills/longbridge-fundamentals/references/smallcap-growth.md).
+Market cap < 10B, revenue growth > 30%, ROE > 15%, low institutional ownership. See [references/smallcap-growth.md](https://github.com/sickn33/agentic-awesome-skills/blob/ac15f7849c1e9e4559c3666be576d3446049fd0b/skills/longbridge-fundamentals/references/smallcap-growth.md).
 
 ### Main Business Analysis (主营业务分析)
-Revenue structure, segment breakdown, growth attribution (CR1/CR3/HHI), industry ranking, and competitive positioning. See [references/main-business-analysis.md](https://github.com/sickn33/agentic-awesome-skills/blob/72e2f5476d3a229ad13601d868af45eac0592e1c/skills/longbridge-fundamentals/references/main-business-analysis.md).
+Revenue structure, segment breakdown, growth attribution (CR1/CR3/HHI), industry ranking, and competitive positioning. See [references/main-business-analysis.md](https://github.com/sickn33/agentic-awesome-skills/blob/ac15f7849c1e9e4559c3666be576d3446049fd0b/skills/longbridge-fundamentals/references/main-business-analysis.md).
 
 ## Auth requirements
 

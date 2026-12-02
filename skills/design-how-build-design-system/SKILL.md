@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/design-how-build-design-system/SKILL.md
-  source_commit: 72e2f5476d3a229ad13601d868af45eac0592e1c
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/72e2f5476d3a229ad13601d868af45eac0592e1c/skills/design-how-build-design-system"
+  source_commit: ac15f7849c1e9e4559c3666be576d3446049fd0b
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/ac15f7849c1e9e4559c3666be576d3446049fd0b/skills/design-how-build-design-system"
   upstream_name: design-how-build-design-system
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-02T08:57:33Z"
+  synced_at: "2026-12-02T09:04:00Z"
   upstream_category: design
 ---
 
@@ -45,7 +45,7 @@ A screenshot checks a rendered state. It cannot establish event or accessibility
 
 Resolve `SKILL_DIR` to the directory of this installed skill, independent of the project working directory.
 
-- Use [tokens](https://github.com/sickn33/agentic-awesome-skills/blob/72e2f5476d3a229ad13601d868af45eac0592e1c/skills/design-how-build-design-system/references/tokens.md), [components](https://github.com/sickn33/agentic-awesome-skills/blob/72e2f5476d3a229ad13601d868af45eac0592e1c/skills/design-how-build-design-system/references/components.md), [glossary](https://github.com/sickn33/agentic-awesome-skills/blob/72e2f5476d3a229ad13601d868af45eac0592e1c/skills/design-how-build-design-system/references/glossary.md), [taste](https://github.com/sickn33/agentic-awesome-skills/blob/72e2f5476d3a229ad13601d868af45eac0592e1c/skills/design-how-build-design-system/references/taste.md), and [traps](https://github.com/sickn33/agentic-awesome-skills/blob/72e2f5476d3a229ad13601d868af45eac0592e1c/skills/design-how-build-design-system/references/traps.md) for inventory and design decisions.
+- Use [tokens](https://github.com/sickn33/agentic-awesome-skills/blob/ac15f7849c1e9e4559c3666be576d3446049fd0b/skills/design-how-build-design-system/references/tokens.md), [components](https://github.com/sickn33/agentic-awesome-skills/blob/ac15f7849c1e9e4559c3666be576d3446049fd0b/skills/design-how-build-design-system/references/components.md), [glossary](https://github.com/sickn33/agentic-awesome-skills/blob/ac15f7849c1e9e4559c3666be576d3446049fd0b/skills/design-how-build-design-system/references/glossary.md), [taste](https://github.com/sickn33/agentic-awesome-skills/blob/ac15f7849c1e9e4559c3666be576d3446049fd0b/skills/design-how-build-design-system/references/taste.md), and [traps](https://github.com/sickn33/agentic-awesome-skills/blob/ac15f7849c1e9e4559c3666be576d3446049fd0b/skills/design-how-build-design-system/references/traps.md) for inventory and design decisions.
 - Run `node "$SKILL_DIR/scripts/check-system.mjs" --self-test` for the bundled checker fixtures. Use `--help` for scanning the target project and configuring rules. If installing the checker into the target repository, copy it together with its `oklch.mjs` dependency. The checker matches JSX names literally and keeps pipes and backslashes in reported values inside their Markdown table cells.
 - Use `scripts/capture.mjs` and `scripts/pixdiff.mjs` for before/after images. Use Node and Playwright with a supported Chromium or Chrome. Read the help and use disposable local fixtures with the bundled guard. Never name a real write endpoint as a read procedure. Select a writable output directory in the project workspace.
 

@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/inventory-stock-reconciliation/SKILL.md
-  source_commit: 72e2f5476d3a229ad13601d868af45eac0592e1c
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/72e2f5476d3a229ad13601d868af45eac0592e1c/skills/inventory-stock-reconciliation"
+  source_commit: ac15f7849c1e9e4559c3666be576d3446049fd0b
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/ac15f7849c1e9e4559c3666be576d3446049fd0b/skills/inventory-stock-reconciliation"
   upstream_name: inventory-stock-reconciliation
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-02T08:57:33Z"
+  synced_at: "2026-12-02T09:04:00Z"
   upstream_category: business
   upstream_tags: sme, accounting, audit, finance, database, csv, notion, sql, reconciliation
 ---
@@ -405,7 +405,7 @@ fails: a variance with no investigated reason, an adjustment with no named appro
 missing unit all hold it at `In progress` or `Blocked`.
 
 
-See the [Select Options](https://github.com/sickn33/agentic-awesome-skills/blob/72e2f5476d3a229ad13601d868af45eac0592e1c/skills/inventory-stock-reconciliation/references/select-options.md) reference for the full guidance.
+See the [Select Options](https://github.com/sickn33/agentic-awesome-skills/blob/ac15f7849c1e9e4559c3666be576d3446049fd0b/skills/inventory-stock-reconciliation/references/select-options.md) reference for the full guidance.
 
 ## Examples
 
@@ -455,7 +455,7 @@ is still `Unknown`, because nobody supplied it.
 > Want me to build the CSV, SQL DDL, JSON Schema and Notion mapping?
 
 
-See the [Best Practices](https://github.com/sickn33/agentic-awesome-skills/blob/72e2f5476d3a229ad13601d868af45eac0592e1c/skills/inventory-stock-reconciliation/references/best-practices.md) reference for the full guidance.
+See the [Best Practices](https://github.com/sickn33/agentic-awesome-skills/blob/ac15f7849c1e9e4559c3666be576d3446049fd0b/skills/inventory-stock-reconciliation/references/best-practices.md) reference for the full guidance.
 
 ## Limitations
 
@@ -476,4 +476,4 @@ See the [Best Practices](https://github.com/sickn33/agentic-awesome-skills/blob/
   matters before this drives any real decision.
 
 
-See the [Security & Safety Notes](https://github.com/sickn33/agentic-awesome-skills/blob/72e2f5476d3a229ad13601d868af45eac0592e1c/skills/inventory-stock-reconciliation/references/security-safety-notes.md) reference for the full guidance.
+See the [Security & Safety Notes](https://github.com/sickn33/agentic-awesome-skills/blob/ac15f7849c1e9e4559c3666be576d3446049fd0b/skills/inventory-stock-reconciliation/references/security-safety-notes.md) reference for the full guidance.

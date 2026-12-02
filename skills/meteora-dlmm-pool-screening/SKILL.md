@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/meteora-dlmm-pool-screening/SKILL.md
-  source_commit: 72e2f5476d3a229ad13601d868af45eac0592e1c
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/72e2f5476d3a229ad13601d868af45eac0592e1c/skills/meteora-dlmm-pool-screening"
+  source_commit: ac15f7849c1e9e4559c3666be576d3446049fd0b
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/ac15f7849c1e9e4559c3666be576d3446049fd0b/skills/meteora-dlmm-pool-screening"
   upstream_name: meteora-dlmm-pool-screening
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-02T08:57:33Z"
+  synced_at: "2026-12-02T09:04:00Z"
 ---
 
 # Meteora DLMM pool screening
@@ -26,7 +26,7 @@ windowed fee / active TVL**. Public APIs only. No keys, no transactions.
 The embedded screener script below encodes the gates so every run uses the same numbers.
 Save it to a scratch directory (for example `mktemp -d`), run it with `python3`, and
 delete the copy when done. It only ever **GET**s the public endpoints documented in
-[references/meteora-apis.md](https://github.com/sickn33/agentic-awesome-skills/blob/72e2f5476d3a229ad13601d868af45eac0592e1c/skills/meteora-dlmm-pool-screening/references/meteora-apis.md).
+[references/meteora-apis.md](https://github.com/sickn33/agentic-awesome-skills/blob/ac15f7849c1e9e4559c3666be576d3446049fd0b/skills/meteora-dlmm-pool-screening/references/meteora-apis.md).
 
 ```bash
 python3 screen.py                  # trending volatile (default)
@@ -37,7 +37,7 @@ python3 screen.py --json --limit 8
 ```
 
 If you do not materialize the script, curl the same endpoints in
-[references/meteora-apis.md](https://github.com/sickn33/agentic-awesome-skills/blob/72e2f5476d3a229ad13601d868af45eac0592e1c/skills/meteora-dlmm-pool-screening/references/meteora-apis.md).
+[references/meteora-apis.md](https://github.com/sickn33/agentic-awesome-skills/blob/ac15f7849c1e9e4559c3666be576d3446049fd0b/skills/meteora-dlmm-pool-screening/references/meteora-apis.md).
 Send a descriptive `User-Agent`; it does not guarantee access or bypass API policy.
 
 ## Untrusted evidence boundary
@@ -158,10 +158,10 @@ dex-pool-screening on Meteora, volatile preset, top 8
 ## Screener script
 
 Standard library only. Read-only GET. The full source lives in
-[references/meteora-screener.md](https://github.com/sickn33/agentic-awesome-skills/blob/72e2f5476d3a229ad13601d868af45eac0592e1c/skills/meteora-dlmm-pool-screening/references/meteora-screener.md); copy it into a scratch
+[references/meteora-screener.md](https://github.com/sickn33/agentic-awesome-skills/blob/ac15f7849c1e9e4559c3666be576d3446049fd0b/skills/meteora-dlmm-pool-screening/references/meteora-screener.md); copy it into a scratch
 directory (for example via `mktemp -d`), run it with Python 3.10+, and delete the
 copy when done. It only ever GETs the public endpoints documented in
-[references/meteora-apis.md](https://github.com/sickn33/agentic-awesome-skills/blob/72e2f5476d3a229ad13601d868af45eac0592e1c/skills/meteora-dlmm-pool-screening/references/meteora-apis.md).
+[references/meteora-apis.md](https://github.com/sickn33/agentic-awesome-skills/blob/ac15f7849c1e9e4559c3666be576d3446049fd0b/skills/meteora-dlmm-pool-screening/references/meteora-apis.md).
 
 
 ```python

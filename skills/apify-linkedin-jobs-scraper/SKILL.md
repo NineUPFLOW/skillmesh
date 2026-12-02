@@ -10,13 +10,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/apify-linkedin-jobs-scraper/SKILL.md
-  source_commit: 72e2f5476d3a229ad13601d868af45eac0592e1c
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/72e2f5476d3a229ad13601d868af45eac0592e1c/skills/apify-linkedin-jobs-scraper"
+  source_commit: ac15f7849c1e9e4559c3666be576d3446049fd0b
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/ac15f7849c1e9e4559c3666be576d3446049fd0b/skills/apify-linkedin-jobs-scraper"
   upstream_name: apify-linkedin-jobs-scraper
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-02T08:57:33Z"
+  synced_at: "2026-12-02T09:04:00Z"
   upstream_category: data
   upstream_tags: linkedin, jobs, apify, salary-data, recruiting
 ---
@@ -178,7 +178,7 @@ See <https://github.com/apify/mcpc>.
 - **Fewer jobs than `maxItems`** → the search ran out, or it hit LinkedIn's limit of about 1,000. Widen the words or the location, or use `splitByLocation`.
 - **Remote or senior filter looks loose** → expected. See `references/gotchas.md`.
 - **Pasted URL returns unrelated jobs** → it is a single job URL (`/jobs/view/...`), not a search URL. `startUrls` reads only the search words and filters in a `/jobs/search/?...` URL. Copy the URL of the job search you want.
-- For filter behavior, cost examples and MCP delivery fields, see [references/gotchas.md](https://github.com/sickn33/agentic-awesome-skills/blob/72e2f5476d3a229ad13601d868af45eac0592e1c/skills/apify-linkedin-jobs-scraper/references/gotchas.md).
+- For filter behavior, cost examples and MCP delivery fields, see [references/gotchas.md](https://github.com/sickn33/agentic-awesome-skills/blob/ac15f7849c1e9e4559c3666be576d3446049fd0b/skills/apify-linkedin-jobs-scraper/references/gotchas.md).
 
 ## Limitations
 
