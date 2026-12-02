@@ -13,13 +13,13 @@ metadata:
   origin: upstream
   source: garrytan/gstack
   source_path: pair-agent/SKILL.md
-  source_commit: 69db874808530954652f6a669b3625242a5e8ea5
-  source_url: "https://github.com/garrytan/gstack/tree/69db874808530954652f6a669b3625242a5e8ea5/pair-agent"
+  source_commit: 63000abdb9250abc5d489c5cc578514bf15088cb
+  source_url: "https://github.com/garrytan/gstack/tree/63000abdb9250abc5d489c5cc578514bf15088cb/pair-agent"
   upstream_name: pair-agent
   upstream_license: MIT
   attribution: garrytan
   tier: auto
-  synced_at: "2026-12-02T08:53:50Z"
+  synced_at: "2026-12-02T09:33:49Z"
   upstream_tags: pair with agent, connect remote agent, share my browser
 ---
 

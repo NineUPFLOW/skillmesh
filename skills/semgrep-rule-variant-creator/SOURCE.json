@@ -4,13 +4,13 @@
   "source_id": "agentic-awesome-skills",
   "source": "sickn33/agentic-awesome-skills",
   "source_path": "skills/semgrep-rule-variant-creator/SKILL.md",
-  "source_commit": "ac15f7849c1e9e4559c3666be576d3446049fd0b",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/ac15f7849c1e9e4559c3666be576d3446049fd0b/skills/semgrep-rule-variant-creator",
+  "source_commit": "4a9613f816521cfe2c88beba041b7fba5866dade",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4a9613f816521cfe2c88beba041b7fba5866dade/skills/semgrep-rule-variant-creator",
   "license": "MIT",
   "attribution": "sickn33 / AAS contributors",
   "tier": "bulk",
   "upstream_name": "semgrep-rule-variant-creator",
-  "digest": "ea549bf83d3c4ea04a56d20b9195e13ed5daf4fc1745047680f0e07e0ae8f6aa",
+  "digest": "479233706bb55a1d764ea6da2756e3ab36a018518b19a9823775c91bbbaea0ae",
   "support_files": [],
-  "synced_at": "2026-12-02T09:04:04Z"
+  "synced_at": "2026-12-02T09:33:51Z"
 }

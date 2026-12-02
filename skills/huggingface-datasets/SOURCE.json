@@ -4,13 +4,13 @@
   "source_id": "agentic-awesome-skills",
   "source": "sickn33/agentic-awesome-skills",
   "source_path": "skills/huggingface-datasets/SKILL.md",
-  "source_commit": "ac15f7849c1e9e4559c3666be576d3446049fd0b",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/ac15f7849c1e9e4559c3666be576d3446049fd0b/skills/huggingface-datasets",
+  "source_commit": "4a9613f816521cfe2c88beba041b7fba5866dade",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4a9613f816521cfe2c88beba041b7fba5866dade/skills/huggingface-datasets",
   "license": "MIT",
   "attribution": "sickn33 / AAS contributors",
   "tier": "bulk",
   "upstream_name": "huggingface-datasets",
-  "digest": "3a1392d04e0f8cd070c9c5e0013a36b11a160aea03f75ef7fe627b056585f520",
+  "digest": "38671b759ed712d3d8ead0d8e4ee2bc822ffe7a8d92394b77061cf908d9f1733",
   "support_files": [],
-  "synced_at": "2026-12-02T09:04:04Z"
+  "synced_at": "2026-12-02T09:33:51Z"
 }

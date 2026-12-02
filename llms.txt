@@ -22,17 +22,17 @@ Machine entry points:
 - [Agents & Orchestration](https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/catalog/agents-orchestration.md): 310 skills — Multi-agent systems, delegation, handoffs, subagents, MCP servers and agent runtimes.
 - [Prompt & Skill Engineering](https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/catalog/prompt-engineering.md): 144 skills — Writing prompts, designing skills, evaluation of instructions, context engineering.
 - [LLM Ops](https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/catalog/llm-ops.md): 138 skills — Model serving, fine-tuning, inference cost, evals, observability and guardrails.
-- [Frontend & Web Apps](https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/catalog/frontend-web.md): 162 skills — React, Vue, Svelte, Next.js, CSS, accessibility and browser performance.
+- [Frontend & Web Apps](https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/catalog/frontend-web.md): 163 skills — React, Vue, Svelte, Next.js, CSS, accessibility and browser performance.
 - [Mobile Development](https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/catalog/mobile.md): 61 skills — iOS, Android, React Native, Flutter and mobile release workflows.
 - [APIs & Backend](https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/catalog/apis-backend.md): 220 skills — REST, GraphQL, gRPC, auth, queues, microservices and server-side architecture.
 - [Code Quality & Review](https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/catalog/code-quality.md): 131 skills — Code review, refactoring, linting, static analysis and maintainability.
-- [Testing & Debugging](https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/catalog/testing-debugging.md): 131 skills — Unit, integration and e2e tests, TDD, flaky tests, debugging and profiling.
-- [DevOps & Cloud](https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/catalog/devops-cloud.md): 327 skills — CI/CD, containers, Kubernetes, Terraform, observability and incident response.
-- [Data & Databases](https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/catalog/data-databases.md): 170 skills — SQL, schema design, migrations, analytics engineering and data pipelines.
+- [Testing & Debugging](https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/catalog/testing-debugging.md): 133 skills — Unit, integration and e2e tests, TDD, flaky tests, debugging and profiling.
+- [DevOps & Cloud](https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/catalog/devops-cloud.md): 329 skills — CI/CD, containers, Kubernetes, Terraform, observability and incident response.
+- [Data & Databases](https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/catalog/data-databases.md): 172 skills — SQL, schema design, migrations, analytics engineering and data pipelines.
 - [Web3 & Crypto](https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/catalog/web3.md): 16 skills — Smart contracts, wallets, DeFi protocols and on-chain tooling.
 - [Security](https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/catalog/security.md): 263 skills — AppSec, threat modeling, pentesting, secrets, supply chain and compliance hardening.
 - [Technical Documentation](https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/catalog/technical-docs.md): 63 skills — READMEs, API references, architecture decision records and docs sites.
-- [Marketing & SEO](https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/catalog/marketing-seo.md): 288 skills — SEO audits, content strategy, campaigns, analytics and growth experiments.
+- [Marketing & SEO](https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/catalog/marketing-seo.md): 289 skills — SEO audits, content strategy, campaigns, analytics and growth experiments.
 - [Sales & Lead Gen](https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/catalog/sales-leadgen.md): 22 skills — Outbound, prospecting, CRM hygiene, discovery calls and sales collateral.
 - [Social Media](https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/catalog/social-media.md): 37 skills — Posts, threads, scheduling, community management and platform playbooks.
 - [E-commerce](https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/catalog/ecommerce.md): 27 skills — Shopify, product pages, checkout, pricing and marketplace operations.

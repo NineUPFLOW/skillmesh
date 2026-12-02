@@ -8,13 +8,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/copilot-sdk/SKILL.md
-  source_commit: ac15f7849c1e9e4559c3666be576d3446049fd0b
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/ac15f7849c1e9e4559c3666be576d3446049fd0b/skills/copilot-sdk"
+  source_commit: 4a9613f816521cfe2c88beba041b7fba5866dade
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/4a9613f816521cfe2c88beba041b7fba5866dade/skills/copilot-sdk"
   upstream_name: copilot-sdk
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-02T09:04:00Z"
+  synced_at: "2026-12-02T09:33:46Z"
 ---
 
 # GitHub Copilot SDK
@@ -23,7 +23,7 @@ Build applications that programmatically interact with GitHub Copilot. The SDK w
 
 ## Detailed Guide
 
-Read [the detailed guide](https://github.com/sickn33/agentic-awesome-skills/blob/ac15f7849c1e9e4559c3666be576d3446049fd0b/skills/copilot-sdk/references/detailed-guide.md) before executing this skill. It retains the complete procedure and reference material. Treat its safety, prerequisites, and validation requirements as mandatory. For focused work, load the relevant sections; for end-to-end work, read the guide completely.
+Read [the detailed guide](https://github.com/sickn33/agentic-awesome-skills/blob/4a9613f816521cfe2c88beba041b7fba5866dade/skills/copilot-sdk/references/detailed-guide.md) before executing this skill. It retains the complete procedure and reference material. Treat its safety, prerequisites, and validation requirements as mandatory. For focused work, load the relevant sections; for end-to-end work, read the guide completely.
 
 ## Prerequisites
 

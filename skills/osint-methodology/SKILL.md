@@ -68,13 +68,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/osint-methodology/SKILL.md
-  source_commit: ac15f7849c1e9e4559c3666be576d3446049fd0b
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/ac15f7849c1e9e4559c3666be576d3446049fd0b/skills/osint-methodology"
+  source_commit: 4a9613f816521cfe2c88beba041b7fba5866dade
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/4a9613f816521cfe2c88beba041b7fba5866dade/skills/osint-methodology"
   upstream_name: osint-methodology
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-02T09:04:00Z"
+  synced_at: "2026-12-02T09:33:46Z"
   upstream_category: security
   upstream_tags: external recon, external red team, red team external, attack surface management, attack surface mapping, ASM, perimeter recon, target reconnaissance, bug bounty recon, asset discovery, footprint, attack path
 ---
@@ -164,7 +164,7 @@ private: check logging, telemetry, access and storage. Do not acquire stolen dum
 or validate found credentials merely to increase confidence; stop and notify via
 the approved owner channel, with redaction.
 
-Read [technical interpretation guidance](https://github.com/sickn33/agentic-awesome-skills/blob/ac15f7849c1e9e4559c3666be576d3446049fd0b/skills/osint-methodology/references/details.md) before classifying
+Read [technical interpretation guidance](https://github.com/sickn33/agentic-awesome-skills/blob/4a9613f816521cfe2c88beba041b7fba5866dade/skills/osint-methodology/references/details.md) before classifying
 identity, cloud, media, blockchain or vulnerability data.
 
 ## Limitations and provenance

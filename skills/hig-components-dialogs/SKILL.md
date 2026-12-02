@@ -8,13 +8,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/hig-components-dialogs/SKILL.md
-  source_commit: ac15f7849c1e9e4559c3666be576d3446049fd0b
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/ac15f7849c1e9e4559c3666be576d3446049fd0b/skills/hig-components-dialogs"
+  source_commit: 4a9613f816521cfe2c88beba041b7fba5866dade
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/4a9613f816521cfe2c88beba041b7fba5866dade/skills/hig-components-dialogs"
   upstream_name: hig-components-dialogs
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-02T09:04:00Z"
+  synced_at: "2026-12-02T09:33:46Z"
 ---
 
 # Apple HIG: Presentation Components
@@ -47,11 +47,11 @@ Check for `.claude/apple-design-context.md` before asking questions. Use existin
 
 | Reference | Topic | Key content |
 |---|---|---|
-| [alerts.md](https://github.com/sickn33/agentic-awesome-skills/blob/ac15f7849c1e9e4559c3666be576d3446049fd0b/skills/hig-components-dialogs/references/alerts.md) | Alerts | Button ordering, title/message text, confirmation, destructive actions |
-| [action-sheets.md](https://github.com/sickn33/agentic-awesome-skills/blob/ac15f7849c1e9e4559c3666be576d3446049fd0b/skills/hig-components-dialogs/references/action-sheets.md) | Action sheets | Multiple actions, cancel option, destructive handling |
-| [popovers.md](https://github.com/sickn33/agentic-awesome-skills/blob/ac15f7849c1e9e4559c3666be576d3446049fd0b/skills/hig-components-dialogs/references/popovers.md) | Popovers | Non-modal, dismiss on tap outside, iPad/Mac |
-| [sheets.md](https://github.com/sickn33/agentic-awesome-skills/blob/ac15f7849c1e9e4559c3666be576d3446049fd0b/skills/hig-components-dialogs/references/sheets.md) | Sheets | Modal task, context preservation |
-| [digit-entry-views.md](https://github.com/sickn33/agentic-awesome-skills/blob/ac15f7849c1e9e4559c3666be576d3446049fd0b/skills/hig-components-dialogs/references/digit-entry-views.md) | Digit entry | PIN input, autofill, auto-advance |
+| [alerts.md](https://github.com/sickn33/agentic-awesome-skills/blob/4a9613f816521cfe2c88beba041b7fba5866dade/skills/hig-components-dialogs/references/alerts.md) | Alerts | Button ordering, title/message text, confirmation, destructive actions |
+| [action-sheets.md](https://github.com/sickn33/agentic-awesome-skills/blob/4a9613f816521cfe2c88beba041b7fba5866dade/skills/hig-components-dialogs/references/action-sheets.md) | Action sheets | Multiple actions, cancel option, destructive handling |
+| [popovers.md](https://github.com/sickn33/agentic-awesome-skills/blob/4a9613f816521cfe2c88beba041b7fba5866dade/skills/hig-components-dialogs/references/popovers.md) | Popovers | Non-modal, dismiss on tap outside, iPad/Mac |
+| [sheets.md](https://github.com/sickn33/agentic-awesome-skills/blob/4a9613f816521cfe2c88beba041b7fba5866dade/skills/hig-components-dialogs/references/sheets.md) | Sheets | Modal task, context preservation |
+| [digit-entry-views.md](https://github.com/sickn33/agentic-awesome-skills/blob/4a9613f816521cfe2c88beba041b7fba5866dade/skills/hig-components-dialogs/references/digit-entry-views.md) | Digit entry | PIN input, autofill, auto-advance |
 
 ## Output Format
 

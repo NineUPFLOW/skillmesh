@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/cloudflare-security-audit/SKILL.md
-  source_commit: ac15f7849c1e9e4559c3666be576d3446049fd0b
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/ac15f7849c1e9e4559c3666be576d3446049fd0b/skills/cloudflare-security-audit"
+  source_commit: 4a9613f816521cfe2c88beba041b7fba5866dade
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/4a9613f816521cfe2c88beba041b7fba5866dade/skills/cloudflare-security-audit"
   upstream_name: cloudflare-security-audit
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-02T09:04:00Z"
+  synced_at: "2026-12-02T09:33:46Z"
 ---
 
 > **⚠️ AUTHORIZED USE ONLY**
@@ -124,18 +124,18 @@ The key distinction between HIGH and MEDIUM for business logic findings: **does 
 
 If you cannot describe the concrete damage an attacker achieves, the severity is probably lower than you think.
 
-These principles are enforced operationally by the **validation rules in [HUNTING.md](https://github.com/sickn33/agentic-awesome-skills/blob/ac15f7849c1e9e4559c3666be576d3446049fd0b/skills/cloudflare-security-audit/references/HUNTING.md)** — the canonical bar every hunter applies before reporting a finding, and that Phase 3 re-applies adversarially. The domain companion files add domain-specific checks on top of that bar; they do not replace it.
+These principles are enforced operationally by the **validation rules in [HUNTING.md](https://github.com/sickn33/agentic-awesome-skills/blob/4a9613f816521cfe2c88beba041b7fba5866dade/skills/cloudflare-security-audit/references/HUNTING.md)** — the canonical bar every hunter applies before reporting a finding, and that Phase 3 re-applies adversarially. The domain companion files add domain-specific checks on top of that bar; they do not replace it.
 
 ## Workflow overview
 
 Follow all six phases in order:
 
-1. **Recon** — Run Phase 1 from [RECONNAISSANCE.md](https://github.com/sickn33/agentic-awesome-skills/blob/ac15f7849c1e9e4559c3666be576d3446049fd0b/skills/cloudflare-security-audit/references/RECONNAISSANCE.md) to map the application's architecture, trust boundaries, and input surfaces.
-2. **Hunt** — Use [HUNTING.md](https://github.com/sickn33/agentic-awesome-skills/blob/ac15f7849c1e9e4559c3666be576d3446049fd0b/skills/cloudflare-security-audit/references/HUNTING.md) for Phase 2 orchestration, methodology, and validation rules; select scopes from [ATTACK-CLASSES.md](https://github.com/sickn33/agentic-awesome-skills/blob/ac15f7849c1e9e4559c3666be576d3446049fd0b/skills/cloudflare-security-audit/references/ATTACK-CLASSES.md), which routes native, AI/LLM, HTTP-protocol/auth, and client-side targets to specialized companion files ([MEMORY-SAFETY-AND-BINARY.md](https://github.com/sickn33/agentic-awesome-skills/blob/ac15f7849c1e9e4559c3666be576d3446049fd0b/skills/cloudflare-security-audit/references/MEMORY-SAFETY-AND-BINARY.md), [AI-AND-LLM.md](https://github.com/sickn33/agentic-awesome-skills/blob/ac15f7849c1e9e4559c3666be576d3446049fd0b/skills/cloudflare-security-audit/references/AI-AND-LLM.md), [WEB-PROTOCOL-AND-AUTH.md](https://github.com/sickn33/agentic-awesome-skills/blob/ac15f7849c1e9e4559c3666be576d3446049fd0b/skills/cloudflare-security-audit/references/WEB-PROTOCOL-AND-AUTH.md), [CLIENT-SIDE.md](https://github.com/sickn33/agentic-awesome-skills/blob/ac15f7849c1e9e4559c3666be576d3446049fd0b/skills/cloudflare-security-audit/references/CLIENT-SIDE.md)).
-3. **Validate** — Use Phase 3 in [VALIDATION-AND-REPORTING.md](https://github.com/sickn33/agentic-awesome-skills/blob/ac15f7849c1e9e4559c3666be576d3446049fd0b/skills/cloudflare-security-audit/references/VALIDATION-AND-REPORTING.md) to consolidate duplicates and independently try to disprove every finding.
-4. **Report** — Use Phase 4 in [VALIDATION-AND-REPORTING.md](https://github.com/sickn33/agentic-awesome-skills/blob/ac15f7849c1e9e4559c3666be576d3446049fd0b/skills/cloudflare-security-audit/references/VALIDATION-AND-REPORTING.md) to write `REPORT.md` and `FINDINGS-DETAIL.md`.
-5. **Structured output** — Use Phase 5 in [VALIDATION-AND-REPORTING.md](https://github.com/sickn33/agentic-awesome-skills/blob/ac15f7849c1e9e4559c3666be576d3446049fd0b/skills/cloudflare-security-audit/references/VALIDATION-AND-REPORTING.md) and `resources/report-schema.json` to write `findings.json`, then validate the complete array against the bundled JSON Schema with a trusted validator already available in the user’s environment.
-6. **Independent verification** — Use Phase 6 in [VALIDATION-AND-REPORTING.md](https://github.com/sickn33/agentic-awesome-skills/blob/ac15f7849c1e9e4559c3666be576d3446049fd0b/skills/cloudflare-security-audit/references/VALIDATION-AND-REPORTING.md) to verify every factual claim and reconcile all outputs.
+1. **Recon** — Run Phase 1 from [RECONNAISSANCE.md](https://github.com/sickn33/agentic-awesome-skills/blob/4a9613f816521cfe2c88beba041b7fba5866dade/skills/cloudflare-security-audit/references/RECONNAISSANCE.md) to map the application's architecture, trust boundaries, and input surfaces.
+2. **Hunt** — Use [HUNTING.md](https://github.com/sickn33/agentic-awesome-skills/blob/4a9613f816521cfe2c88beba041b7fba5866dade/skills/cloudflare-security-audit/references/HUNTING.md) for Phase 2 orchestration, methodology, and validation rules; select scopes from [ATTACK-CLASSES.md](https://github.com/sickn33/agentic-awesome-skills/blob/4a9613f816521cfe2c88beba041b7fba5866dade/skills/cloudflare-security-audit/references/ATTACK-CLASSES.md), which routes native, AI/LLM, HTTP-protocol/auth, and client-side targets to specialized companion files ([MEMORY-SAFETY-AND-BINARY.md](https://github.com/sickn33/agentic-awesome-skills/blob/4a9613f816521cfe2c88beba041b7fba5866dade/skills/cloudflare-security-audit/references/MEMORY-SAFETY-AND-BINARY.md), [AI-AND-LLM.md](https://github.com/sickn33/agentic-awesome-skills/blob/4a9613f816521cfe2c88beba041b7fba5866dade/skills/cloudflare-security-audit/references/AI-AND-LLM.md), [WEB-PROTOCOL-AND-AUTH.md](https://github.com/sickn33/agentic-awesome-skills/blob/4a9613f816521cfe2c88beba041b7fba5866dade/skills/cloudflare-security-audit/references/WEB-PROTOCOL-AND-AUTH.md), [CLIENT-SIDE.md](https://github.com/sickn33/agentic-awesome-skills/blob/4a9613f816521cfe2c88beba041b7fba5866dade/skills/cloudflare-security-audit/references/CLIENT-SIDE.md)).
+3. **Validate** — Use Phase 3 in [VALIDATION-AND-REPORTING.md](https://github.com/sickn33/agentic-awesome-skills/blob/4a9613f816521cfe2c88beba041b7fba5866dade/skills/cloudflare-security-audit/references/VALIDATION-AND-REPORTING.md) to consolidate duplicates and independently try to disprove every finding.
+4. **Report** — Use Phase 4 in [VALIDATION-AND-REPORTING.md](https://github.com/sickn33/agentic-awesome-skills/blob/4a9613f816521cfe2c88beba041b7fba5866dade/skills/cloudflare-security-audit/references/VALIDATION-AND-REPORTING.md) to write `REPORT.md` and `FINDINGS-DETAIL.md`.
+5. **Structured output** — Use Phase 5 in [VALIDATION-AND-REPORTING.md](https://github.com/sickn33/agentic-awesome-skills/blob/4a9613f816521cfe2c88beba041b7fba5866dade/skills/cloudflare-security-audit/references/VALIDATION-AND-REPORTING.md) and `resources/report-schema.json` to write `findings.json`, then validate the complete array against the bundled JSON Schema with a trusted validator already available in the user’s environment.
+6. **Independent verification** — Use Phase 6 in [VALIDATION-AND-REPORTING.md](https://github.com/sickn33/agentic-awesome-skills/blob/4a9613f816521cfe2c88beba041b7fba5866dade/skills/cloudflare-security-audit/references/VALIDATION-AND-REPORTING.md) to verify every factual claim and reconcile all outputs.
 
 ## Limitations
 

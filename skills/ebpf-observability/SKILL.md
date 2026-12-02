@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/ebpf-observability/SKILL.md
-  source_commit: ac15f7849c1e9e4559c3666be576d3446049fd0b
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/ac15f7849c1e9e4559c3666be576d3446049fd0b/skills/ebpf-observability"
+  source_commit: 4a9613f816521cfe2c88beba041b7fba5866dade
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/4a9613f816521cfe2c88beba041b7fba5866dade/skills/ebpf-observability"
   upstream_name: ebpf-observability
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-02T09:04:00Z"
+  synced_at: "2026-12-02T09:33:46Z"
   upstream_category: devops
 ---
 
@@ -390,11 +390,11 @@ sudo bpftrace -e 'kprobe:__alloc_pages { @pages[cgroup] = count(); }
 
 ## Contents
 
-- [6. Prometheus Integration](https://github.com/sickn33/agentic-awesome-skills/blob/ac15f7849c1e9e4559c3666be576d3446049fd0b/skills/ebpf-observability/references/details.md)
-- [7. Network Observability](https://github.com/sickn33/agentic-awesome-skills/blob/ac15f7849c1e9e4559c3666be576d3446049fd0b/skills/ebpf-observability/references/details.md)
-- [8. Security Monitoring](https://github.com/sickn33/agentic-awesome-skills/blob/ac15f7849c1e9e4559c3666be576d3446049fd0b/skills/ebpf-observability/references/details.md)
-- [9. Performance Profiling](https://github.com/sickn33/agentic-awesome-skills/blob/ac15f7849c1e9e4559c3666be576d3446049fd0b/skills/ebpf-observability/references/details.md)
-- [10. Troubleshooting](https://github.com/sickn33/agentic-awesome-skills/blob/ac15f7849c1e9e4559c3666be576d3446049fd0b/skills/ebpf-observability/references/details.md)
+- [6. Prometheus Integration](https://github.com/sickn33/agentic-awesome-skills/blob/4a9613f816521cfe2c88beba041b7fba5866dade/skills/ebpf-observability/references/details.md)
+- [7. Network Observability](https://github.com/sickn33/agentic-awesome-skills/blob/4a9613f816521cfe2c88beba041b7fba5866dade/skills/ebpf-observability/references/details.md)
+- [8. Security Monitoring](https://github.com/sickn33/agentic-awesome-skills/blob/4a9613f816521cfe2c88beba041b7fba5866dade/skills/ebpf-observability/references/details.md)
+- [9. Performance Profiling](https://github.com/sickn33/agentic-awesome-skills/blob/4a9613f816521cfe2c88beba041b7fba5866dade/skills/ebpf-observability/references/details.md)
+- [10. Troubleshooting](https://github.com/sickn33/agentic-awesome-skills/blob/4a9613f816521cfe2c88beba041b7fba5866dade/skills/ebpf-observability/references/details.md)
 
 ## When to Use
 

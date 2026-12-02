@@ -1,0 +1,16 @@
+{
+  "id": "avro-schema-evolution-audit",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/avro-schema-evolution-audit/SKILL.md",
+  "source_commit": "4a9613f816521cfe2c88beba041b7fba5866dade",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4a9613f816521cfe2c88beba041b7fba5866dade/skills/avro-schema-evolution-audit",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "avro-schema-evolution-audit",
+  "digest": "41ca76925bf9034c0f8cbb1761254643a2c5dadabb66072c0b090f160182a0df",
+  "support_files": [],
+  "synced_at": "2026-12-02T09:33:50Z"
+}

@@ -1,0 +1,16 @@
+{
+  "id": "http-range-response-testing",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/http-range-response-testing/SKILL.md",
+  "source_commit": "4a9613f816521cfe2c88beba041b7fba5866dade",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4a9613f816521cfe2c88beba041b7fba5866dade/skills/http-range-response-testing",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "http-range-response-testing",
+  "digest": "0dc09bcb68352d8d362bafd8cd746a222fafc3b1e76ae9bfbfe74404a25a1b7c",
+  "support_files": [],
+  "synced_at": "2026-12-02T09:33:51Z"
+}

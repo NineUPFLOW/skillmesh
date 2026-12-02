@@ -8,13 +8,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/inventory-demand-planning/SKILL.md
-  source_commit: ac15f7849c1e9e4559c3666be576d3446049fd0b
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/ac15f7849c1e9e4559c3666be576d3446049fd0b/skills/inventory-demand-planning"
+  source_commit: 4a9613f816521cfe2c88beba041b7fba5866dade
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/4a9613f816521cfe2c88beba041b7fba5866dade/skills/inventory-demand-planning"
   upstream_name: inventory-demand-planning
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-02T09:04:00Z"
+  synced_at: "2026-12-02T09:33:46Z"
 ---
 
 ## When to Use
@@ -156,7 +156,7 @@ If flagged, initiate markdown at 30% off for 4 weeks. If still not moving, escal
 
 ## Key Edge Cases
 
-Brief summaries here. Full analysis in [edge-cases.md](https://github.com/sickn33/agentic-awesome-skills/blob/ac15f7849c1e9e4559c3666be576d3446049fd0b/skills/inventory-demand-planning/references/edge-cases.md).
+Brief summaries here. Full analysis in [edge-cases.md](https://github.com/sickn33/agentic-awesome-skills/blob/4a9613f816521cfe2c88beba041b7fba5866dade/skills/inventory-demand-planning/references/edge-cases.md).
 
 1. **New product launch with zero history:** Analogous item profiling is one option alongside research, preorders, expert judgment and pilot tests. Select analogs carefully — match on price point, category, brand tier, and target demographic, not just product type. Commit a conservative initial buy (60% of analog-based forecast) and build in weekly auto-replenishment triggers.
 
@@ -185,7 +185,7 @@ Brief summaries here. Full analysis in [edge-cases.md](https://github.com/sickn3
 - **Promotional forecast submission:** Structured, with baseline, lift, and post-promo dip called out separately. Include assumptions and confidence range. "Baseline: 500 units/week. Promotional lift estimate: 180% (900 incremental). Post-promo dip: −35% for 2 weeks. Confidence: ±25%."
 - **New product forecast assumptions:** Document every assumption explicitly so it can be audited at post-mortem. "Based on analogs [list], we project 200 units/week in weeks 1–4, declining to 120 units/week by week 8. Assumptions: price point $X, distribution to 80 doors, no competitive launch in window."
 
-Brief templates above. Full versions with variables in [communication-templates.md](https://github.com/sickn33/agentic-awesome-skills/blob/ac15f7849c1e9e4559c3666be576d3446049fd0b/skills/inventory-demand-planning/references/communication-templates.md).
+Brief templates above. Full versions with variables in [communication-templates.md](https://github.com/sickn33/agentic-awesome-skills/blob/4a9613f816521cfe2c88beba041b7fba5866dade/skills/inventory-demand-planning/references/communication-templates.md).
 
 ## Escalation Protocols
 
@@ -223,9 +223,9 @@ Track weekly and trend monthly:
 
 ## Additional Resources
 
-- For detailed decision frameworks, optimization models, and method selection trees, see [decision-frameworks.md](https://github.com/sickn33/agentic-awesome-skills/blob/ac15f7849c1e9e4559c3666be576d3446049fd0b/skills/inventory-demand-planning/references/decision-frameworks.md)
-- For the comprehensive edge case library with full resolution playbooks, see [edge-cases.md](https://github.com/sickn33/agentic-awesome-skills/blob/ac15f7849c1e9e4559c3666be576d3446049fd0b/skills/inventory-demand-planning/references/edge-cases.md)
-- For complete communication templates with variables and tone guidance, see [communication-templates.md](https://github.com/sickn33/agentic-awesome-skills/blob/ac15f7849c1e9e4559c3666be576d3446049fd0b/skills/inventory-demand-planning/references/communication-templates.md)
+- For detailed decision frameworks, optimization models, and method selection trees, see [decision-frameworks.md](https://github.com/sickn33/agentic-awesome-skills/blob/4a9613f816521cfe2c88beba041b7fba5866dade/skills/inventory-demand-planning/references/decision-frameworks.md)
+- For the comprehensive edge case library with full resolution playbooks, see [edge-cases.md](https://github.com/sickn33/agentic-awesome-skills/blob/4a9613f816521cfe2c88beba041b7fba5866dade/skills/inventory-demand-planning/references/edge-cases.md)
+- For complete communication templates with variables and tone guidance, see [communication-templates.md](https://github.com/sickn33/agentic-awesome-skills/blob/4a9613f816521cfe2c88beba041b7fba5866dade/skills/inventory-demand-planning/references/communication-templates.md)
 
 ### When to Use
 Use this skill when you need to **forecast demand and shape inventory policy across SKUs, stores, and vendors**:

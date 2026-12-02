@@ -1,0 +1,16 @@
+{
+  "id": "sse-reconnect-replay-testing",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/sse-reconnect-replay-testing/SKILL.md",
+  "source_commit": "4a9613f816521cfe2c88beba041b7fba5866dade",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4a9613f816521cfe2c88beba041b7fba5866dade/skills/sse-reconnect-replay-testing",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "sse-reconnect-replay-testing",
+  "digest": "162d787ea755c0292e8f4efbf9584767dc206370be30ec42c36e0da3af0087d8",
+  "support_files": [],
+  "synced_at": "2026-12-02T09:33:51Z"
+}

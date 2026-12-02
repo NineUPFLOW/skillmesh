@@ -2,7 +2,7 @@
 
 > SQL, schema design, migrations, analytics engineering and data pipelines.
 
-[Back to the catalog](../README.md) · 170 skills
+[Back to the catalog](../README.md) · 172 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -135,11 +135,13 @@
 | [`postgresql-cli`](../skills/postgresql-cli/SKILL.md) | PostgreSQL interactive terminal (psql) reference and usage guide. | bulk | 55 | Apache-2.0 |
 | [`seo-aeo-schema-generator`](../skills/seo-aeo-schema-generator/SKILL.md) | Generates and validates implementation-ready JSON-LD structured data for relevant page types and rich-result eligibility. | bulk | 55 | MIT |
 | [`snowflake-development`](../skills/snowflake-development/SKILL.md) | Comprehensive Snowflake development assistant covering SQL best practices, data pipeline design (Dynamic Tables, Streams, Tasks, Snowpipe), Cortex AI functions, Cortex Agents, Snow | bulk | 55 | MIT |
+| [`avro-schema-evolution-audit`](../skills/avro-schema-evolution-audit/SKILL.md) | Audit Apache Avro writer-reader schema compatibility offline with binary encoding/decoding across defaults, numeric promotions, unions, aliases, enums, and direction rules. | bulk | 54 | MIT |
 | [`data-engineering-data-pipeline`](../skills/data-engineering-data-pipeline/SKILL.md) | You are a data pipeline architecture expert specializing in scalable, reliable, and cost-effective data pipelines for batch and streaming data processing. | bulk | 54 | MIT |
 | [`footval-follow-matches-and-tables`](../skills/footval-follow-matches-and-tables/SKILL.md) | Football scores, fixtures, match centres and league tables through FootVal: live and past results, a team's next or last matches, events, statistics, line-ups and standings. | bulk | 54 | MIT |
 | [`footval-scout-and-rank-players`](../skills/footval-scout-and-rank-players/SKILL.md) | Scout and rank footballers with FootVal: shortlists by league, position, age, foot and value; undervalued, overvalued, rising and young players; club, league and national squads. | bulk | 54 | MIT |
 | [`footval-stats-and-transfer-news`](../skills/footval-stats-and-transfer-news/SKILL.md) | Football season leaderboards and transfer news from FootVal: top scorers, assists, minutes and appearances per competition, plus confirmed transfers and rumours with reliability. | bulk | 54 | MIT |
 | [`footval-value-and-compare-players`](../skills/footval-value-and-compare-players/SKILL.md) | Explain what a footballer is worth with FootVal: its own transfer value next to the market value, the factors behind the gap, and comparisons of two to four players. | bulk | 54 | MIT |
+| [`icalendar-recurrence-audit`](../skills/icalendar-recurrence-audit/SKILL.md) | Audit RFC 5545 .ics recurrence expansion read-only across RRULE, RDATE, EXDATE, RECURRENCE-ID overrides, cancellations, TZID DST transitions, floating times, and all-day events. | bulk | 54 | MIT |
 | [`invokely-statistics`](../skills/invokely-statistics/SKILL.md) | Use Invokely MCP to find official statistics, retrieve values and series, compare or rank places, and report each figure with its period, unit, and source citation. | bulk | 54 | MIT |
 | [`monte-carlo-push-ingestion`](../skills/monte-carlo-push-ingestion/SKILL.md) | Review and adapt warehouse metadata, lineage and query-log collection templates for an explicitly authorized Monte Carlo destination. | bulk | 54 | MIT |
 | [`nexrad-product-access`](../skills/nexrad-product-access/SKILL.md) | Discover and access NEXRAD data for a selected radar site, time, product, or Level II moment using completed archive volumes, real-time chunks, or supported Level III sources with | bulk | 54 | MIT |

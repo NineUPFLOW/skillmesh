@@ -2,7 +2,7 @@
 
 > React, Vue, Svelte, Next.js, CSS, accessibility and browser performance.
 
-[Back to the catalog](../README.md) · 162 skills
+[Back to the catalog](../README.md) · 163 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -128,6 +128,7 @@
 | [`markstream-vue2`](../skills/markstream-vue2/SKILL.md) | Integrate markstream-vue2 into Vue 2.6 or 2.7 with correct Composition API decisions, CSS, streaming state, optional peers, and scoped overrides. | bulk | 54 | MIT |
 | [`markstream-vue2-cli`](../skills/markstream-vue2-cli/SKILL.md) | Integrate markstream-vue2 into Vue CLI or Webpack 4 with export-map-safe CSS, CDN worker fallbacks, and conservative code-block defaults. | bulk | 54 | MIT |
 | [`markstream-vue2-vite`](../skills/markstream-vue2-vite/SKILL.md) | Integrate markstream-vue2 into Vue 2 plus Vite with bundled worker imports, CSS ordering, Composition API compatibility, and safe streaming defaults. | bulk | 54 | MIT |
+| [`optimize-react`](../skills/optimize-react/SKILL.md) | Measure one slow React or Next.js route, trace its delay, fix the cause and compare before and after medians. | bulk | 54 | MIT |
 | [`scroll-3d-world`](../skills/scroll-3d-world/SKILL.md) | Build a scroll-scrubbed Three.js fly-through landing page: one continuous camera path through diorama scenes, with no AI video, no seams and no render credits. | bulk | 54 | MIT |
 | [`tastegate`](../skills/tastegate/SKILL.md) | Build or fix a frontend so it looks designed, not AI-generated, then prove it in a real browser: renders at phone and desktop width and fails on overlap, low contrast and AI-slop d | bulk | 54 | MIT |
 | [`ui-from-screenshot`](../skills/ui-from-screenshot/SKILL.md) | Turn a screenshot or mockup into matching UI with the project's own components, then compare the result side by side with the image and fix the differences. | bulk | 54 | MIT |

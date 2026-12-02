@@ -1,0 +1,16 @@
+{
+  "id": "icalendar-recurrence-audit",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/icalendar-recurrence-audit/SKILL.md",
+  "source_commit": "4a9613f816521cfe2c88beba041b7fba5866dade",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4a9613f816521cfe2c88beba041b7fba5866dade/skills/icalendar-recurrence-audit",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "icalendar-recurrence-audit",
+  "digest": "faca4c1aa7e7ca7efb64e71d0605df6fb300e9a77cd686f7bf1ff9d6172d153d",
+  "support_files": [],
+  "synced_at": "2026-12-02T09:33:51Z"
+}

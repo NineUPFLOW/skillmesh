@@ -2,7 +2,7 @@
 
 > Unit, integration and e2e tests, TDD, flaky tests, debugging and profiling.
 
-[Back to the catalog](../README.md) · 131 skills
+[Back to the catalog](../README.md) · 133 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -110,6 +110,8 @@
 | [`debugger`](../skills/debugger/SKILL.md) | Debugging specialist for errors, test failures, and unexpected behavior. Use proactively when encountering any issues. | community | 54 | MIT |
 | [`debugging-toolkit-smart-debug`](../skills/debugging-toolkit-smart-debug/SKILL.md) | Diagnose failures from reproduction steps, traces, logs and code; test hypotheses and verify a scoped fix without inventing production evidence. | bulk | 54 | MIT |
 | [`error-diagnostics-smart-debug`](../skills/error-diagnostics-smart-debug/SKILL.md) | Diagnose failures from reproduction steps, traces, logs and code; test hypotheses and verify a scoped fix without inventing production evidence. | bulk | 54 | MIT |
+| [`http-range-response-testing`](../skills/http-range-response-testing/SKILL.md) | Verify HTTP byte-range server behavior on deterministic loopback routes across 206 Partial Content, Content-Range, 416, If-Range validators, suffix/open ranges, and multi-range. | bulk | 54 | MIT |
+| [`sse-reconnect-replay-testing`](../skills/sse-reconnect-replay-testing/SKILL.md) | Test Server-Sent Events (SSE) reconnect, Last-Event-ID replay, duplicate/gap/order defects, cursor expiry, HTTP 204 termination, and frame edge cases locally. | bulk | 54 | MIT |
 | [`tdd-workflows-tdd-red`](../skills/tdd-workflows-tdd-red/SKILL.md) | Generate failing tests for the TDD red phase to define expected behavior and edge cases. | bulk | 54 | MIT |
 | [`derive-tests`](../skills/derive-tests/SKILL.md) | What should we test' or a coverage map: derive the coverage map and missing tests from docs and code; check mode reports staleness. | bulk | 53 | MIT |
 | [`dwarf-expert`](../skills/dwarf-expert/SKILL.md) | Provides expertise for analyzing DWARF debug files and understanding the DWARF debug format/standard (v3-v5). Triggers when understanding DWARF information, interacting with DWARF | bulk | 53 | MIT |

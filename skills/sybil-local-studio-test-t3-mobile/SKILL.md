@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/sybil-local-studio-test-t3-mobile/SKILL.md
-  source_commit: ac15f7849c1e9e4559c3666be576d3446049fd0b
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/ac15f7849c1e9e4559c3666be576d3446049fd0b/skills/sybil-local-studio-test-t3-mobile"
+  source_commit: 4a9613f816521cfe2c88beba041b7fba5866dade
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/4a9613f816521cfe2c88beba041b7fba5866dade/skills/sybil-local-studio-test-t3-mobile"
   upstream_name: sybil-local-studio-test-t3-mobile
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-02T09:04:00Z"
+  synced_at: "2026-12-02T09:33:47Z"
   upstream_category: development
 ---
 
@@ -44,7 +44,7 @@ Requires a compatible dev client and Device panel. A browser pass does not estab
 
 Resolve `SKILL_DIR` to the directory of this installed skill, independent of the project working directory.
 
-Use the [bundled SQLite fixture guide](https://github.com/sickn33/agentic-awesome-skills/blob/ac15f7849c1e9e4559c3666be576d3446049fd0b/skills/sybil-local-studio-test-t3-mobile/references/sqlite-fixtures.md) for synthetic data. From the target T3 Code checkout, invoke the installed helper with the currently approved fixture and the Device panel's returned command and arguments:
+Use the [bundled SQLite fixture guide](https://github.com/sickn33/agentic-awesome-skills/blob/4a9613f816521cfe2c88beba041b7fba5866dade/skills/sybil-local-studio-test-t3-mobile/references/sqlite-fixtures.md) for synthetic data. From the target T3 Code checkout, invoke the installed helper with the currently approved fixture and the Device panel's returned command and arguments:
 
 ```sh
 bash "$SKILL_DIR/scripts/pair-client.sh" "$server_port" "$base_dir" "$mobile_origin" "$agent_device_command" "${agent_device_target_args[@]}"

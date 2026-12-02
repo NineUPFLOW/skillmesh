@@ -8,13 +8,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/supabase/SKILL.md
-  source_commit: ac15f7849c1e9e4559c3666be576d3446049fd0b
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/ac15f7849c1e9e4559c3666be576d3446049fd0b/skills/supabase"
+  source_commit: 4a9613f816521cfe2c88beba041b7fba5866dade
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/4a9613f816521cfe2c88beba041b7fba5866dade/skills/supabase"
   upstream_name: supabase
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-02T09:04:00Z"
+  synced_at: "2026-12-02T09:33:47Z"
 ---
 
 # Supabase
@@ -146,7 +146,7 @@ A concrete RLS check uses two synthetic users: user A can read/update A’s row,
 
 ## Reference Guides
 
-- **Skill Feedback** → [references/skill-feedback.md](https://github.com/sickn33/agentic-awesome-skills/blob/ac15f7849c1e9e4559c3666be576d3446049fd0b/skills/supabase/references/skill-feedback.md)
+- **Skill Feedback** → [references/skill-feedback.md](https://github.com/sickn33/agentic-awesome-skills/blob/4a9613f816521cfe2c88beba041b7fba5866dade/skills/supabase/references/skill-feedback.md)
   **MUST read when** the user reports that this skill gave incorrect guidance or is missing information.
 
 ## Limitations

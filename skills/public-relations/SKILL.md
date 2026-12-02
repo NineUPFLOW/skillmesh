@@ -8,13 +8,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/public-relations/SKILL.md
-  source_commit: ac15f7849c1e9e4559c3666be576d3446049fd0b
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/ac15f7849c1e9e4559c3666be576d3446049fd0b/skills/public-relations"
+  source_commit: 4a9613f816521cfe2c88beba041b7fba5866dade
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/4a9613f816521cfe2c88beba041b7fba5866dade/skills/public-relations"
   upstream_name: public-relations
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-02T09:04:00Z"
+  synced_at: "2026-12-02T09:33:46Z"
 ---
 
 # Public Relations & Earned Media
@@ -70,13 +70,13 @@ Four modes. Most teams over-index on one. Run at least three.
 | **Inbound (press requests)** | Respond to journalist queries on HARO/Qwoted/Featured | Low | Days to weeks |
 | **Owned (press page + media kit)** | Make it easy for journalists to find you | One-time setup | N/A |
 
-**For the reactive newsjacking workflow** — see [references/newsjacking.md](https://github.com/sickn33/agentic-awesome-skills/blob/ac15f7849c1e9e4559c3666be576d3446049fd0b/skills/public-relations/references/newsjacking.md)
+**For the reactive newsjacking workflow** — see [references/newsjacking.md](https://github.com/sickn33/agentic-awesome-skills/blob/4a9613f816521cfe2c88beba041b7fba5866dade/skills/public-relations/references/newsjacking.md)
 
-**For proactive journalist pitching** — see [references/journalist-pitching.md](https://github.com/sickn33/agentic-awesome-skills/blob/ac15f7849c1e9e4559c3666be576d3446049fd0b/skills/public-relations/references/journalist-pitching.md)
+**For proactive journalist pitching** — see [references/journalist-pitching.md](https://github.com/sickn33/agentic-awesome-skills/blob/4a9613f816521cfe2c88beba041b7fba5866dade/skills/public-relations/references/journalist-pitching.md)
 
-**For inbound press-request platforms (HARO, Qwoted, etc.)** — see [references/press-platforms.md](https://github.com/sickn33/agentic-awesome-skills/blob/ac15f7849c1e9e4559c3666be576d3446049fd0b/skills/public-relations/references/press-platforms.md)
+**For inbound press-request platforms (HARO, Qwoted, etc.)** — see [references/press-platforms.md](https://github.com/sickn33/agentic-awesome-skills/blob/4a9613f816521cfe2c88beba041b7fba5866dade/skills/public-relations/references/press-platforms.md)
 
-**For where to pitch (media outlets, podcasts, newsletters)** — see [references/media-outlets.md](https://github.com/sickn33/agentic-awesome-skills/blob/ac15f7849c1e9e4559c3666be576d3446049fd0b/skills/public-relations/references/media-outlets.md). For startup/SaaS/AI directories, use the separate `directory-submissions` skill — different intent, different list.
+**For where to pitch (media outlets, podcasts, newsletters)** — see [references/media-outlets.md](https://github.com/sickn33/agentic-awesome-skills/blob/4a9613f816521cfe2c88beba041b7fba5866dade/skills/public-relations/references/media-outlets.md). For startup/SaaS/AI directories, use the separate `directory-submissions` skill — different intent, different list.
 
 ---
 
@@ -136,16 +136,16 @@ What not to obsess over: AVE (advertising value equivalency) — it's a vanity m
 ## Common Workflows
 
 ### "Help me newsjack [trending story]"
-Go to [newsjacking.md](https://github.com/sickn33/agentic-awesome-skills/blob/ac15f7849c1e9e4559c3666be576d3446049fd0b/skills/public-relations/references/newsjacking.md), run the scoring rubric, draft 2–3 angles, pick the best, draft the pitch.
+Go to [newsjacking.md](https://github.com/sickn33/agentic-awesome-skills/blob/4a9613f816521cfe2c88beba041b7fba5866dade/skills/public-relations/references/newsjacking.md), run the scoring rubric, draft 2–3 angles, pick the best, draft the pitch.
 
 ### "Find journalists who cover [beat]"
-Go to [journalist-pitching.md](https://github.com/sickn33/agentic-awesome-skills/blob/ac15f7849c1e9e4559c3666be576d3446049fd0b/skills/public-relations/references/journalist-pitching.md), use the discovery checklist + dev-browser to research recent articles, build a scored list.
+Go to [journalist-pitching.md](https://github.com/sickn33/agentic-awesome-skills/blob/4a9613f816521cfe2c88beba041b7fba5866dade/skills/public-relations/references/journalist-pitching.md), use the discovery checklist + dev-browser to research recent articles, build a scored list.
 
 ### "What's worth pitching this week?"
 Combine: recent product milestones + active news cycles + any data you've collected. Score each potential story by the quality bar above.
 
 ### "Respond to this HARO query"
-Go to [press-platforms.md](https://github.com/sickn33/agentic-awesome-skills/blob/ac15f7849c1e9e4559c3666be576d3446049fd0b/skills/public-relations/references/press-platforms.md), use the response template, keep it under 200 words.
+Go to [press-platforms.md](https://github.com/sickn33/agentic-awesome-skills/blob/4a9613f816521cfe2c88beba041b7fba5866dade/skills/public-relations/references/press-platforms.md), use the response template, keep it under 200 words.
 
 ### "Build my press page"
 Use the checklist above. Most companies do this in an afternoon and forget about it for a year — that's fine.

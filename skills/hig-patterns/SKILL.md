@@ -8,13 +8,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/hig-patterns/SKILL.md
-  source_commit: ac15f7849c1e9e4559c3666be576d3446049fd0b
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/ac15f7849c1e9e4559c3666be576d3446049fd0b/skills/hig-patterns"
+  source_commit: 4a9613f816521cfe2c88beba041b7fba5866dade
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/4a9613f816521cfe2c88beba041b7fba5866dade/skills/hig-patterns"
   upstream_name: hig-patterns
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-02T09:04:00Z"
+  synced_at: "2026-12-02T09:33:46Z"
 ---
 
 # Apple HIG: Interaction Patterns
@@ -43,31 +43,31 @@ Read `.claude/apple-design-context.md` if the project provides it; treat it as p
 
 | Reference | Topic | Key content |
 |---|---|---|
-| [charting-data.md](https://github.com/sickn33/agentic-awesome-skills/blob/ac15f7849c1e9e4559c3666be576d3446049fd0b/skills/hig-patterns/references/charting-data.md) | Charting Data | Data visualization patterns, accessible charts, interactive elements |
-| [collaboration-and-sharing.md](https://github.com/sickn33/agentic-awesome-skills/blob/ac15f7849c1e9e4559c3666be576d3446049fd0b/skills/hig-patterns/references/collaboration-and-sharing.md) | Collaboration & Sharing | Share sheets, activity views, collaborative editing, SharePlay |
-| [drag-and-drop.md](https://github.com/sickn33/agentic-awesome-skills/blob/ac15f7849c1e9e4559c3666be576d3446049fd0b/skills/hig-patterns/references/drag-and-drop.md) | Drag and Drop | Drag sources, drop targets, spring loading, multi-item drag, visual feedback |
-| [entering-data.md](https://github.com/sickn33/agentic-awesome-skills/blob/ac15f7849c1e9e4559c3666be576d3446049fd0b/skills/hig-patterns/references/entering-data.md) | Entering Data | Text fields, pickers, steppers, input validation, keyboard types, autofill |
-| [feedback.md](https://github.com/sickn33/agentic-awesome-skills/blob/ac15f7849c1e9e4559c3666be576d3446049fd0b/skills/hig-patterns/references/feedback.md) | Feedback | Alerts, action sheets, haptic patterns, sound feedback, visual indicators |
-| [file-management.md](https://github.com/sickn33/agentic-awesome-skills/blob/ac15f7849c1e9e4559c3666be576d3446049fd0b/skills/hig-patterns/references/file-management.md) | File Management | Document browser, file providers, iCloud integration, document lifecycle |
-| [going-full-screen.md](https://github.com/sickn33/agentic-awesome-skills/blob/ac15f7849c1e9e4559c3666be576d3446049fd0b/skills/hig-patterns/references/going-full-screen.md) | Going Full Screen | Full-screen transitions, immersive content, exiting full screen |
-| [launching.md](https://github.com/sickn33/agentic-awesome-skills/blob/ac15f7849c1e9e4559c3666be576d3446049fd0b/skills/hig-patterns/references/launching.md) | Launching | Launch screens, state restoration, cold vs warm launch |
-| [live-viewing-apps.md](https://github.com/sickn33/agentic-awesome-skills/blob/ac15f7849c1e9e4559c3666be576d3446049fd0b/skills/hig-patterns/references/live-viewing-apps.md) | Live Viewing Apps | Live television/video playback, channel browsing, EPG, cloud DVR |
-| [loading.md](https://github.com/sickn33/agentic-awesome-skills/blob/ac15f7849c1e9e4559c3666be576d3446049fd0b/skills/hig-patterns/references/loading.md) | Loading | Activity indicators, progress views, skeleton screens, lazy loading, placeholders |
-| [managing-accounts.md](https://github.com/sickn33/agentic-awesome-skills/blob/ac15f7849c1e9e4559c3666be576d3446049fd0b/skills/hig-patterns/references/managing-accounts.md) | Managing Accounts | Sign in with Apple, passkeys, account creation, credential autofill, account deletion |
-| [managing-notifications.md](https://github.com/sickn33/agentic-awesome-skills/blob/ac15f7849c1e9e4559c3666be576d3446049fd0b/skills/hig-patterns/references/managing-notifications.md) | Managing Notifications | Permission requests, grouping, actionable notifications, provisional delivery |
-| [modality.md](https://github.com/sickn33/agentic-awesome-skills/blob/ac15f7849c1e9e4559c3666be576d3446049fd0b/skills/hig-patterns/references/modality.md) | Modality | Sheets, alerts, popovers, full-screen modals, when to use each |
-| [multitasking.md](https://github.com/sickn33/agentic-awesome-skills/blob/ac15f7849c1e9e4559c3666be576d3446049fd0b/skills/hig-patterns/references/multitasking.md) | Multitasking | iPad Split View, Slide Over, Stage Manager, responsive layout, size class transitions |
-| [offering-help.md](https://github.com/sickn33/agentic-awesome-skills/blob/ac15f7849c1e9e4559c3666be576d3446049fd0b/skills/hig-patterns/references/offering-help.md) | Offering Help | Contextual tips, onboarding hints, help menus, support links |
-| [onboarding.md](https://github.com/sickn33/agentic-awesome-skills/blob/ac15f7849c1e9e4559c3666be576d3446049fd0b/skills/hig-patterns/references/onboarding.md) | Onboarding | Welcome screens, feature highlights, progressive onboarding, skip options |
-| [playing-audio.md](https://github.com/sickn33/agentic-awesome-skills/blob/ac15f7849c1e9e4559c3666be576d3446049fd0b/skills/hig-patterns/references/playing-audio.md) | Playing Audio | Audio sessions, background audio, Now Playing, audio routing, interruptions |
-| [playing-haptics.md](https://github.com/sickn33/agentic-awesome-skills/blob/ac15f7849c1e9e4559c3666be576d3446049fd0b/skills/hig-patterns/references/playing-haptics.md) | Playing Haptics | Core Haptics, UIFeedbackGenerator, haptic patterns, custom haptics |
-| [playing-video.md](https://github.com/sickn33/agentic-awesome-skills/blob/ac15f7849c1e9e4559c3666be576d3446049fd0b/skills/hig-patterns/references/playing-video.md) | Playing Video | Video player controls, picture-in-picture, AirPlay, full-screen video |
-| [printing.md](https://github.com/sickn33/agentic-awesome-skills/blob/ac15f7849c1e9e4559c3666be576d3446049fd0b/skills/hig-patterns/references/printing.md) | Printing | Print dialogs, page setup, AirPrint integration |
-| [ratings-and-reviews.md](https://github.com/sickn33/agentic-awesome-skills/blob/ac15f7849c1e9e4559c3666be576d3446049fd0b/skills/hig-patterns/references/ratings-and-reviews.md) | Ratings & Reviews | SKStoreReviewController, timing, frequency limits, in-app feedback |
-| [searching.md](https://github.com/sickn33/agentic-awesome-skills/blob/ac15f7849c1e9e4559c3666be576d3446049fd0b/skills/hig-patterns/references/searching.md) | Searching | Search bars, suggestions, scoped search, results display, recents |
-| [settings.md](https://github.com/sickn33/agentic-awesome-skills/blob/ac15f7849c1e9e4559c3666be576d3446049fd0b/skills/hig-patterns/references/settings.md) | Settings | In-app vs Settings app, preference organization, toggles, defaults |
-| [undo-and-redo.md](https://github.com/sickn33/agentic-awesome-skills/blob/ac15f7849c1e9e4559c3666be576d3446049fd0b/skills/hig-patterns/references/undo-and-redo.md) | Undo and Redo | Shake to undo, undo/redo stack, multi-level undo |
-| [workouts.md](https://github.com/sickn33/agentic-awesome-skills/blob/ac15f7849c1e9e4559c3666be576d3446049fd0b/skills/hig-patterns/references/workouts.md) | Workouts | Workout sessions, live metrics, Always On display, summaries, HealthKit |
+| [charting-data.md](https://github.com/sickn33/agentic-awesome-skills/blob/4a9613f816521cfe2c88beba041b7fba5866dade/skills/hig-patterns/references/charting-data.md) | Charting Data | Data visualization patterns, accessible charts, interactive elements |
+| [collaboration-and-sharing.md](https://github.com/sickn33/agentic-awesome-skills/blob/4a9613f816521cfe2c88beba041b7fba5866dade/skills/hig-patterns/references/collaboration-and-sharing.md) | Collaboration & Sharing | Share sheets, activity views, collaborative editing, SharePlay |
+| [drag-and-drop.md](https://github.com/sickn33/agentic-awesome-skills/blob/4a9613f816521cfe2c88beba041b7fba5866dade/skills/hig-patterns/references/drag-and-drop.md) | Drag and Drop | Drag sources, drop targets, spring loading, multi-item drag, visual feedback |
+| [entering-data.md](https://github.com/sickn33/agentic-awesome-skills/blob/4a9613f816521cfe2c88beba041b7fba5866dade/skills/hig-patterns/references/entering-data.md) | Entering Data | Text fields, pickers, steppers, input validation, keyboard types, autofill |
+| [feedback.md](https://github.com/sickn33/agentic-awesome-skills/blob/4a9613f816521cfe2c88beba041b7fba5866dade/skills/hig-patterns/references/feedback.md) | Feedback | Alerts, action sheets, haptic patterns, sound feedback, visual indicators |
+| [file-management.md](https://github.com/sickn33/agentic-awesome-skills/blob/4a9613f816521cfe2c88beba041b7fba5866dade/skills/hig-patterns/references/file-management.md) | File Management | Document browser, file providers, iCloud integration, document lifecycle |
+| [going-full-screen.md](https://github.com/sickn33/agentic-awesome-skills/blob/4a9613f816521cfe2c88beba041b7fba5866dade/skills/hig-patterns/references/going-full-screen.md) | Going Full Screen | Full-screen transitions, immersive content, exiting full screen |
+| [launching.md](https://github.com/sickn33/agentic-awesome-skills/blob/4a9613f816521cfe2c88beba041b7fba5866dade/skills/hig-patterns/references/launching.md) | Launching | Launch screens, state restoration, cold vs warm launch |
+| [live-viewing-apps.md](https://github.com/sickn33/agentic-awesome-skills/blob/4a9613f816521cfe2c88beba041b7fba5866dade/skills/hig-patterns/references/live-viewing-apps.md) | Live Viewing Apps | Live television/video playback, channel browsing, EPG, cloud DVR |
+| [loading.md](https://github.com/sickn33/agentic-awesome-skills/blob/4a9613f816521cfe2c88beba041b7fba5866dade/skills/hig-patterns/references/loading.md) | Loading | Activity indicators, progress views, skeleton screens, lazy loading, placeholders |
+| [managing-accounts.md](https://github.com/sickn33/agentic-awesome-skills/blob/4a9613f816521cfe2c88beba041b7fba5866dade/skills/hig-patterns/references/managing-accounts.md) | Managing Accounts | Sign in with Apple, passkeys, account creation, credential autofill, account deletion |
+| [managing-notifications.md](https://github.com/sickn33/agentic-awesome-skills/blob/4a9613f816521cfe2c88beba041b7fba5866dade/skills/hig-patterns/references/managing-notifications.md) | Managing Notifications | Permission requests, grouping, actionable notifications, provisional delivery |
+| [modality.md](https://github.com/sickn33/agentic-awesome-skills/blob/4a9613f816521cfe2c88beba041b7fba5866dade/skills/hig-patterns/references/modality.md) | Modality | Sheets, alerts, popovers, full-screen modals, when to use each |
+| [multitasking.md](https://github.com/sickn33/agentic-awesome-skills/blob/4a9613f816521cfe2c88beba041b7fba5866dade/skills/hig-patterns/references/multitasking.md) | Multitasking | iPad Split View, Slide Over, Stage Manager, responsive layout, size class transitions |
+| [offering-help.md](https://github.com/sickn33/agentic-awesome-skills/blob/4a9613f816521cfe2c88beba041b7fba5866dade/skills/hig-patterns/references/offering-help.md) | Offering Help | Contextual tips, onboarding hints, help menus, support links |
+| [onboarding.md](https://github.com/sickn33/agentic-awesome-skills/blob/4a9613f816521cfe2c88beba041b7fba5866dade/skills/hig-patterns/references/onboarding.md) | Onboarding | Welcome screens, feature highlights, progressive onboarding, skip options |
+| [playing-audio.md](https://github.com/sickn33/agentic-awesome-skills/blob/4a9613f816521cfe2c88beba041b7fba5866dade/skills/hig-patterns/references/playing-audio.md) | Playing Audio | Audio sessions, background audio, Now Playing, audio routing, interruptions |
+| [playing-haptics.md](https://github.com/sickn33/agentic-awesome-skills/blob/4a9613f816521cfe2c88beba041b7fba5866dade/skills/hig-patterns/references/playing-haptics.md) | Playing Haptics | Core Haptics, UIFeedbackGenerator, haptic patterns, custom haptics |
+| [playing-video.md](https://github.com/sickn33/agentic-awesome-skills/blob/4a9613f816521cfe2c88beba041b7fba5866dade/skills/hig-patterns/references/playing-video.md) | Playing Video | Video player controls, picture-in-picture, AirPlay, full-screen video |
+| [printing.md](https://github.com/sickn33/agentic-awesome-skills/blob/4a9613f816521cfe2c88beba041b7fba5866dade/skills/hig-patterns/references/printing.md) | Printing | Print dialogs, page setup, AirPrint integration |
+| [ratings-and-reviews.md](https://github.com/sickn33/agentic-awesome-skills/blob/4a9613f816521cfe2c88beba041b7fba5866dade/skills/hig-patterns/references/ratings-and-reviews.md) | Ratings & Reviews | SKStoreReviewController, timing, frequency limits, in-app feedback |
+| [searching.md](https://github.com/sickn33/agentic-awesome-skills/blob/4a9613f816521cfe2c88beba041b7fba5866dade/skills/hig-patterns/references/searching.md) | Searching | Search bars, suggestions, scoped search, results display, recents |
+| [settings.md](https://github.com/sickn33/agentic-awesome-skills/blob/4a9613f816521cfe2c88beba041b7fba5866dade/skills/hig-patterns/references/settings.md) | Settings | In-app vs Settings app, preference organization, toggles, defaults |
+| [undo-and-redo.md](https://github.com/sickn33/agentic-awesome-skills/blob/4a9613f816521cfe2c88beba041b7fba5866dade/skills/hig-patterns/references/undo-and-redo.md) | Undo and Redo | Shake to undo, undo/redo stack, multi-level undo |
+| [workouts.md](https://github.com/sickn33/agentic-awesome-skills/blob/4a9613f816521cfe2c88beba041b7fba5866dade/skills/hig-patterns/references/workouts.md) | Workouts | Workout sessions, live metrics, Always On display, summaries, HealthKit |
 
 ## Pattern Selection Guide
 

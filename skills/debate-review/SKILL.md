@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/debate-review/SKILL.md
-  source_commit: ac15f7849c1e9e4559c3666be576d3446049fd0b
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/ac15f7849c1e9e4559c3666be576d3446049fd0b/skills/debate-review"
+  source_commit: 4a9613f816521cfe2c88beba041b7fba5866dade
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/4a9613f816521cfe2c88beba041b7fba5866dade/skills/debate-review"
   upstream_name: debate-review
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-02T09:04:00Z"
+  synced_at: "2026-12-02T09:33:46Z"
   upstream_category: code-quality
 ---
 
@@ -61,8 +61,8 @@ node "<reviewed-runtime>/scripts/review-pr.mjs" <pr-url | number> --dry-run
 - A run takes minutes, since it is two or three implementer sessions back to back. Run it in the
   background and report the printed URL when it finishes. Don't poll tightly.
 
-All flags: `--help`. Contracts: [references/schema.md](https://github.com/sickn33/agentic-awesome-skills/blob/ac15f7849c1e9e4559c3666be576d3446049fd0b/skills/debate-review/references/schema.md). What gets posted:
-[references/comment-format.md](https://github.com/sickn33/agentic-awesome-skills/blob/ac15f7849c1e9e4559c3666be576d3446049fd0b/skills/debate-review/references/comment-format.md). The reviewer briefs live in `assets/prompts/`
+All flags: `--help`. Contracts: [references/schema.md](https://github.com/sickn33/agentic-awesome-skills/blob/4a9613f816521cfe2c88beba041b7fba5866dade/skills/debate-review/references/schema.md). What gets posted:
+[references/comment-format.md](https://github.com/sickn33/agentic-awesome-skills/blob/4a9613f816521cfe2c88beba041b7fba5866dade/skills/debate-review/references/comment-format.md). The reviewer briefs live in `assets/prompts/`
 and the script fills them in; you don't need to read them.
 
 ## After it posts

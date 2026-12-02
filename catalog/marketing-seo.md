@@ -2,7 +2,7 @@
 
 > SEO audits, content strategy, campaigns, analytics and growth experiments.
 
-[Back to the catalog](../README.md) · 288 skills
+[Back to the catalog](../README.md) · 289 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -156,6 +156,7 @@
 | [`groundsocial-subreddit-research`](../skills/groundsocial-subreddit-research/SKILL.md) | Find the right subreddits for a topic, read their rules, size and top posts, and collect recurring questions and pain points before posting or doing market research. | bulk | 60 | MIT |
 | [`internal-linking`](../skills/internal-linking/SKILL.md) | Audit contextual inbound links, find underlinked commercial pages and verify targeted internal-link edits with a static route graph. | bulk | 60 | MIT |
 | [`linkdr`](../skills/linkdr/SKILL.md) | Review LinkDR placement options, pricing and editorial controls, and prepare a budget estimate for an explicitly authorized handoff. | bulk | 60 | MIT |
+| [`multi-layer-seo-governance`](../skills/multi-layer-seo-governance/SKILL.md) | Govern cross-layer technical SEO across edge/CDN, backend API, SSR frontend, and CMS teams with ownership maps, decision locks, status discipline, and audit triage. | bulk | 60 | MIT |
 | [`proof-kb`](../skills/proof-kb/SKILL.md) | Maintain a source-linked knowledge base of first-hand SEO evidence and update pages that depend on superseded facts. | bulk | 60 | MIT |
 | [`reddit-serp`](../skills/reddit-serp/SKILL.md) | Find relevant public Reddit threads in search or citation reports and draft transparent practitioner replies for user review. | bulk | 60 | MIT |
 | [`saas-pricing-strategist`](../skills/saas-pricing-strategist/SKILL.md) | Design, optimize, and test pricing strategies for SaaS products using data-driven frameworks, competitive analysis, and psychological pricing principles. | bulk | 60 | MIT |

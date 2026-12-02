@@ -10,13 +10,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/agent-orchestrator/SKILL.md
-  source_commit: ac15f7849c1e9e4559c3666be576d3446049fd0b
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/ac15f7849c1e9e4559c3666be576d3446049fd0b/skills/agent-orchestrator"
+  source_commit: 4a9613f816521cfe2c88beba041b7fba5866dade
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/4a9613f816521cfe2c88beba041b7fba5866dade/skills/agent-orchestrator"
   upstream_name: agent-orchestrator
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-02T09:04:00Z"
+  synced_at: "2026-12-02T09:33:46Z"
   upstream_tags: orchestration, multi-agent, workflow, automation
 ---
 
@@ -223,7 +223,7 @@ Uma skill principal lidera; outras fornecem dados de apoio.
 user_query -> whatsapp-cloud-api (primary) + web-scraper (support) -> result
 ```
 
-## Detalhes em [orchestration-patterns.md](https://github.com/sickn33/agentic-awesome-skills/blob/ac15f7849c1e9e4559c3666be576d3446049fd0b/skills/agent-orchestrator/references/orchestration-patterns.md)
+## Detalhes em [orchestration-patterns.md](https://github.com/sickn33/agentic-awesome-skills/blob/4a9613f816521cfe2c88beba041b7fba5866dade/skills/agent-orchestrator/references/orchestration-patterns.md)
 
 ---
 

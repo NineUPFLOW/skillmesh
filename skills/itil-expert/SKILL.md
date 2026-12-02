@@ -15,13 +15,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/itil-expert/SKILL.md
-  source_commit: ac15f7849c1e9e4559c3666be576d3446049fd0b
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/ac15f7849c1e9e4559c3666be576d3446049fd0b/skills/itil-expert"
+  source_commit: 4a9613f816521cfe2c88beba041b7fba5866dade
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/4a9613f816521cfe2c88beba041b7fba5866dade/skills/itil-expert"
   upstream_name: itil-expert
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-02T09:04:00Z"
+  synced_at: "2026-12-02T09:33:46Z"
   upstream_tags: itil expert, itil 5 guidance, itil 4 process, design service value stream, ai governance guidance, digital product management itil
 ---
 
@@ -101,6 +101,6 @@ Sustainability is a primary metric of success in ITIL 5.
 - Best used in conjunction with "Agile," "Lean," and "DevOps" expert skills.
 
 ## References
-- [ITIL 5 Evolution Guide](https://github.com/sickn33/agentic-awesome-skills/blob/ac15f7849c1e9e4559c3666be576d3446049fd0b/skills/itil-expert/references/itil-5-evolution.md)
-- [Real-World Usage Scenarios](https://github.com/sickn33/agentic-awesome-skills/blob/ac15f7849c1e9e4559c3666be576d3446049fd0b/skills/itil-expert/examples/itil-usage.md)
+- [ITIL 5 Evolution Guide](https://github.com/sickn33/agentic-awesome-skills/blob/4a9613f816521cfe2c88beba041b7fba5866dade/skills/itil-expert/references/itil-5-evolution.md)
+- [Real-World Usage Scenarios](https://github.com/sickn33/agentic-awesome-skills/blob/4a9613f816521cfe2c88beba041b7fba5866dade/skills/itil-expert/examples/itil-usage.md)
 - [ITIL 5 Extension Modules (2026 Edition)](https://www.peoplecert.org)

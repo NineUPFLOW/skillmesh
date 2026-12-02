@@ -2,7 +2,7 @@
 
 > CI/CD, containers, Kubernetes, Terraform, observability and incident response.
 
-[Back to the catalog](../README.md) · 327 skills
+[Back to the catalog](../README.md) · 329 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -301,6 +301,8 @@
 | [`azure-search-documents-py`](../skills/azure-search-documents-py/SKILL.md) | Azure AI Search SDK for Python. Use for vector search, hybrid search, semantic ranking, indexing, and skillsets. | bulk | 54 | MIT |
 | [`fedora-hyprland-installer`](../skills/fedora-hyprland-installer/SKILL.md) | Install, configure, verify, repair, update, and uninstall Hyprland on Fedora Linux with GPU-aware detection (NVIDIA/AMD/Intel). | bulk | 54 | MIT |
 | [`openclaw-local-mac-mini`](../skills/openclaw-local-mac-mini/SKILL.md) | Set up OpenClaw locally and run it reliably on a Mac mini for private, always-on local agent workflows. | bulk | 54 | MIT |
+| [`prometheus-alert-rule-testing`](../skills/prometheus-alert-rule-testing/SKILL.md) | Unit-test Prometheus alerting rules offline with pinned promtool test rules across pending/firing states, for-duration clearing, labels, annotations, and missing series. | bulk | 54 | MIT |
+| [`terraform-provider-lock-platform-audit`](../skills/terraform-provider-lock-platform-audit/SKILL.md) | Audit .terraform.lock.hcl files and multi-platform CI matrices offline with pinned Terraform providers lock and synthetic filesystem mirrors across checksums and trust limits. | bulk | 54 | MIT |
 | [`webly`](../skills/webly/SKILL.md) | Publish a website or share files at a live URL in seconds with no account, then let the person claim it, edit it over Webly's MCP server, and publish drafts they approve. | bulk | 54 | Apache-2.0 |
 | [`aegisops-ai`](../skills/aegisops-ai/SKILL.md) | Autonomous DevSecOps & FinOps Guardrails. Guide to reviewing Linux kernel patches, Terraform cost changes and Kubernetes policy with a separately reviewed upstream tool and configu | bulk | 53 | MIT |
 | [`azure-communication-callingserver-java`](../skills/azure-communication-callingserver-java/SKILL.md) | ⚠️ DEPRECATED: This SDK has been renamed to Call Automation. For new projects, use azure-communication-callautomation instead. This skill is for maintaining legacy code only. | bulk | 53 | MIT |
