@@ -8,23 +8,22 @@ on:
 
 permissions:
   contents: read
+  actions: read
 
 jobs:
   freshness:
-    name: Catalog freshness
+    name: Sync freshness
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - name: Fail when the catalogue has not been rebuilt for two days
+      - name: Fail when no sync has succeeded for two days
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          python3 - <<'PY'
-          import json, datetime, sys
-          stamp = json.load(open("index.json"))["generated_at"]
-          built = datetime.datetime.strptime(stamp, "%Y-%m-%dT%H:%M:%SZ").replace(
-              tzinfo=datetime.timezone.utc)
-          age = datetime.datetime.now(datetime.timezone.utc) - built
-          print(f"index.json built at {stamp}, age {age.total_seconds()/3600:.1f} h")
-          if age > datetime.timedelta(hours=48):
-              print("::error::catalogue is stale - the sync schedule is not firing")
-              sys.exit(1)
-          PY
+          last=$(gh run list --workflow=sync.yml --status=success --limit 1 \
+                   --json createdAt -q '.[0].createdAt')
+          age=$(( ( $(date -u +%s) - $(date -u -d "$last" +%s) ) / 3600 ))
+          echo "last successful sync: $last (${age} h ago)"
+          if [ "$age" -gt 48 ]; then
+            echo "::error::no successful sync for ${age} h - the trigger is not firing"
+            exit 1
+          fi
