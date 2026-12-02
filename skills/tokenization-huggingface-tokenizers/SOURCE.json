@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/ai-research/tokenization-huggingface-tokenizers/SKILL.md",
-  "source_commit": "95bddad8c25fd48d88797b6d14956fd42f2c3406",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/95bddad8c25fd48d88797b6d14956fd42f2c3406/cli-tool/components/skills/ai-research/tokenization-huggingface-tokenizers",
+  "source_commit": "3e02837a654025c57efb375ff6be05a55d5eb1b1",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/3e02837a654025c57efb375ff6be05a55d5eb1b1/cli-tool/components/skills/ai-research/tokenization-huggingface-tokenizers",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "tokenization-huggingface-tokenizers",
-  "digest": "85c3d7544c3388e3f543ad457f7fa2de83a5a779b35f5f228c0659f0dc6e5592",
+  "digest": "4c4c57f628fc49f330db42ba6ce44d6fcb208e81f40076a6cb59edbf6bc8ee20",
   "support_files": [],
-  "synced_at": "2026-12-01T15:20:24Z"
+  "synced_at": "2026-12-02T07:23:35Z"
 }

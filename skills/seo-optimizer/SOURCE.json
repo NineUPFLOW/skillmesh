@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/business-marketing/seo-optimizer/SKILL.md",
-  "source_commit": "95bddad8c25fd48d88797b6d14956fd42f2c3406",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/95bddad8c25fd48d88797b6d14956fd42f2c3406/cli-tool/components/skills/business-marketing/seo-optimizer",
+  "source_commit": "3e02837a654025c57efb375ff6be05a55d5eb1b1",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/3e02837a654025c57efb375ff6be05a55d5eb1b1/cli-tool/components/skills/business-marketing/seo-optimizer",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "seo-optimizer",
-  "digest": "647f3c61cb7f7129c79cb3c4e4d9a550fc3e9975b3f10ff3549e7641fc02bd4c",
+  "digest": "6c07dbd7eddfa775d7c0245f6e47cf05390b6a248bc884fb41abb6366a0e8a70",
   "support_files": [],
-  "synced_at": "2026-12-01T15:20:24Z"
+  "synced_at": "2026-12-02T07:23:32Z"
 }

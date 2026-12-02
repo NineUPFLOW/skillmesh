@@ -8,13 +8,13 @@ metadata:
   origin: upstream
   source: OpenHands/extensions
   source_path: plugins/cobol-modernization/skills/mainframe-removal/SKILL.md
-  source_commit: 8a97e9b908611c9f79ff150ff5ff7a3951602908
-  source_url: "https://github.com/OpenHands/extensions/tree/8a97e9b908611c9f79ff150ff5ff7a3951602908/plugins/cobol-modernization/skills/mainframe-removal"
+  source_commit: 1d1109d8b42f5b8c539eaf86f900b674d57a0425
+  source_url: "https://github.com/OpenHands/extensions/tree/1d1109d8b42f5b8c539eaf86f900b674d57a0425/plugins/cobol-modernization/skills/mainframe-removal"
   upstream_name: mainframe-removal
   upstream_license: MIT
   attribution: OpenHands
   tier: core
-  synced_at: "2026-12-01T11:24:51Z"
+  synced_at: "2026-12-02T07:23:02Z"
   upstream_tags: remove mainframe, cobol transformation, cics removal, standard cobol
 ---
 
@@ -45,7 +45,7 @@ Apply the transformations from a transformation guide to convert mainframe-speci
 - Replace HANDLE CONDITION with explicit status checking after operations
 - Ensure error paths don't leave files open
 
-See [references/cics-transformation-examples.md](references/cics-transformation-examples.md) for before/after code examples.
+See [references/cics-transformation-examples.md](https://github.com/OpenHands/extensions/blob/1d1109d8b42f5b8c539eaf86f900b674d57a0425/plugins/cobol-modernization/skills/mainframe-removal/references/cics-transformation-examples.md) for before/after code examples.
 
 ## Verification
 

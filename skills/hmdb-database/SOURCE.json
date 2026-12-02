@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/scientific/hmdb-database/SKILL.md",
-  "source_commit": "95bddad8c25fd48d88797b6d14956fd42f2c3406",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/95bddad8c25fd48d88797b6d14956fd42f2c3406/cli-tool/components/skills/scientific/hmdb-database",
+  "source_commit": "3e02837a654025c57efb375ff6be05a55d5eb1b1",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/3e02837a654025c57efb375ff6be05a55d5eb1b1/cli-tool/components/skills/scientific/hmdb-database",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "hmdb-database",
-  "digest": "bfcfedf5321e955b25b3a1b003e16256e9ddd42e8e23e021c7e032b00036a7e1",
+  "digest": "628d1d39705fc0b0d29d57454765d303e3dd216bfc5db38829bab2156b306f25",
   "support_files": [],
-  "synced_at": "2026-12-01T15:20:23Z"
+  "synced_at": "2026-12-02T07:23:28Z"
 }

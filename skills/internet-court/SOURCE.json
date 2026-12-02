@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/development/internet-court/SKILL.md",
-  "source_commit": "95bddad8c25fd48d88797b6d14956fd42f2c3406",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/95bddad8c25fd48d88797b6d14956fd42f2c3406/cli-tool/components/skills/development/internet-court",
+  "source_commit": "3e02837a654025c57efb375ff6be05a55d5eb1b1",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/3e02837a654025c57efb375ff6be05a55d5eb1b1/cli-tool/components/skills/development/internet-court",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "internet-court",
-  "digest": "d0d4c7e99f9da07dfa51014e1f2565f3288e569b5d6a76e5ab03cc7f44a33378",
+  "digest": "5e3086329804c44ea7ea149427fbe2a2dd3d153fe08207a3e54e97d8ae7e5413",
   "support_files": [],
-  "synced_at": "2026-12-01T15:20:23Z"
+  "synced_at": "2026-12-02T07:23:28Z"
 }

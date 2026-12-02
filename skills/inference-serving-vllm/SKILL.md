@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: davila7/claude-code-templates
   source_path: cli-tool/components/skills/ai-research/inference-serving-vllm/SKILL.md
-  source_commit: 95bddad8c25fd48d88797b6d14956fd42f2c3406
-  source_url: "https://github.com/davila7/claude-code-templates/tree/95bddad8c25fd48d88797b6d14956fd42f2c3406/cli-tool/components/skills/ai-research/inference-serving-vllm"
+  source_commit: 3e02837a654025c57efb375ff6be05a55d5eb1b1
+  source_url: "https://github.com/davila7/claude-code-templates/tree/3e02837a654025c57efb375ff6be05a55d5eb1b1/cli-tool/components/skills/ai-research/inference-serving-vllm"
   upstream_name: inference-serving-vllm
   upstream_license: MIT
   attribution: davila7
   tier: community
-  synced_at: "2026-12-01T15:19:59Z"
+  synced_at: "2026-12-02T07:23:12Z"
 ---
 
 # vLLM - High-Performance LLM Serving
@@ -344,13 +344,13 @@ vllm serve MODEL --speculative-model DRAFT_MODEL
 
 ## Advanced topics
 
-**Server deployment patterns**: See [references/server-deployment.md](https://github.com/davila7/claude-code-templates/blob/95bddad8c25fd48d88797b6d14956fd42f2c3406/cli-tool/components/skills/ai-research/inference-serving-vllm/references/server-deployment.md) for Docker, Kubernetes, and load balancing configurations.
+**Server deployment patterns**: See [references/server-deployment.md](https://github.com/davila7/claude-code-templates/blob/3e02837a654025c57efb375ff6be05a55d5eb1b1/cli-tool/components/skills/ai-research/inference-serving-vllm/references/server-deployment.md) for Docker, Kubernetes, and load balancing configurations.
 
-**Performance optimization**: See [references/optimization.md](https://github.com/davila7/claude-code-templates/blob/95bddad8c25fd48d88797b6d14956fd42f2c3406/cli-tool/components/skills/ai-research/inference-serving-vllm/references/optimization.md) for PagedAttention tuning, continuous batching details, and benchmark results.
+**Performance optimization**: See [references/optimization.md](https://github.com/davila7/claude-code-templates/blob/3e02837a654025c57efb375ff6be05a55d5eb1b1/cli-tool/components/skills/ai-research/inference-serving-vllm/references/optimization.md) for PagedAttention tuning, continuous batching details, and benchmark results.
 
-**Quantization guide**: See [references/quantization.md](https://github.com/davila7/claude-code-templates/blob/95bddad8c25fd48d88797b6d14956fd42f2c3406/cli-tool/components/skills/ai-research/inference-serving-vllm/references/quantization.md) for AWQ/GPTQ/FP8 setup, model preparation, and accuracy comparisons.
+**Quantization guide**: See [references/quantization.md](https://github.com/davila7/claude-code-templates/blob/3e02837a654025c57efb375ff6be05a55d5eb1b1/cli-tool/components/skills/ai-research/inference-serving-vllm/references/quantization.md) for AWQ/GPTQ/FP8 setup, model preparation, and accuracy comparisons.
 
-**Troubleshooting**: See [references/troubleshooting.md](https://github.com/davila7/claude-code-templates/blob/95bddad8c25fd48d88797b6d14956fd42f2c3406/cli-tool/components/skills/ai-research/inference-serving-vllm/references/troubleshooting.md) for detailed error messages, debugging steps, and performance diagnostics.
+**Troubleshooting**: See [references/troubleshooting.md](https://github.com/davila7/claude-code-templates/blob/3e02837a654025c57efb375ff6be05a55d5eb1b1/cli-tool/components/skills/ai-research/inference-serving-vllm/references/troubleshooting.md) for detailed error messages, debugging steps, and performance diagnostics.
 
 ## Hardware requirements
 

@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/security/npm-supply-chain-check/SKILL.md",
-  "source_commit": "95bddad8c25fd48d88797b6d14956fd42f2c3406",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/95bddad8c25fd48d88797b6d14956fd42f2c3406/cli-tool/components/skills/security/npm-supply-chain-check",
+  "source_commit": "3e02837a654025c57efb375ff6be05a55d5eb1b1",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/3e02837a654025c57efb375ff6be05a55d5eb1b1/cli-tool/components/skills/security/npm-supply-chain-check",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "npm-supply-chain-check",
-  "digest": "96f65c223fbd7c2cfe89920043cf09c9c18244a7696affa714b895f9de4cb558",
+  "digest": "1ad2b5568db7ffcca7b01edf243af72d03e917f7ef46b2f6d5cc3191385d0b2b",
   "support_files": [],
-  "synced_at": "2026-12-01T15:20:24Z"
+  "synced_at": "2026-12-02T07:23:30Z"
 }

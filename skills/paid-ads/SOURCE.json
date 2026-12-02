@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/business-marketing/paid-ads/SKILL.md",
-  "source_commit": "95bddad8c25fd48d88797b6d14956fd42f2c3406",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/95bddad8c25fd48d88797b6d14956fd42f2c3406/cli-tool/components/skills/business-marketing/paid-ads",
+  "source_commit": "3e02837a654025c57efb375ff6be05a55d5eb1b1",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/3e02837a654025c57efb375ff6be05a55d5eb1b1/cli-tool/components/skills/business-marketing/paid-ads",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "paid-ads",
-  "digest": "960943ce7fc79ef0f21c1202a81dd96f6c0fe259a9fcbd7680180c0e3c88ac73",
+  "digest": "30f382f0d9db68fe4b173b8dbddf42fe3ad1e8e45a432a43eaac5f083e51d066",
   "support_files": [],
-  "synced_at": "2026-12-01T15:20:24Z"
+  "synced_at": "2026-12-02T07:23:31Z"
 }

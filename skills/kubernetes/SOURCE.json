@@ -4,17 +4,17 @@
   "source_id": "openhands",
   "source": "OpenHands/extensions",
   "source_path": "skills/kubernetes/SKILL.md",
-  "source_commit": "8a97e9b908611c9f79ff150ff5ff7a3951602908",
-  "source_url": "https://github.com/OpenHands/extensions/tree/8a97e9b908611c9f79ff150ff5ff7a3951602908/skills/kubernetes",
+  "source_commit": "1d1109d8b42f5b8c539eaf86f900b674d57a0425",
+  "source_url": "https://github.com/OpenHands/extensions/tree/1d1109d8b42f5b8c539eaf86f900b674d57a0425/skills/kubernetes",
   "license": "MIT",
   "attribution": "OpenHands",
   "tier": "core",
   "upstream_name": "kubernetes",
-  "digest": "7e54cf2184e1705231e58914ec66c9415f25a84fc8fb2ef7f8f2f0c6202be50d",
+  "digest": "173d05421979d8efedf2e65aac7c01297a48cf95d6c074e3de2e60eafce004c4",
   "support_files": [
     ".plugin/plugin.json",
     "README.md",
     "references/windows.md"
   ],
-  "synced_at": "2026-12-01T11:25:12Z"
+  "synced_at": "2026-12-02T07:23:29Z"
 }

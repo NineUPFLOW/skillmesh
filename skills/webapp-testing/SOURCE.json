@@ -4,13 +4,13 @@
   "source_id": "anthropic",
   "source": "anthropics/skills",
   "source_path": "skills/webapp-testing/SKILL.md",
-  "source_commit": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
-  "source_url": "https://github.com/anthropics/skills/tree/e4bb5d960d87126ff3b3a8af1a104b7db67560ba/skills/webapp-testing",
+  "source_commit": "6e83444ffacecd38b93d1be8381967de84a427f6",
+  "source_url": "https://github.com/anthropics/skills/tree/6e83444ffacecd38b93d1be8381967de84a427f6/skills/webapp-testing",
   "license": "Apache-2.0",
   "attribution": "Anthropic",
   "tier": "core",
   "upstream_name": "webapp-testing",
-  "digest": "4dfd618795892d931715c07a751e256616a41a609df4e8a583dec2317433fef1",
+  "digest": "c9c4befaa645e1c2a86cb091e520bbde15b4698fc35b4776aa74d4df80d76043",
   "support_files": [
     "LICENSE.txt",
     "examples/console_logging.py",
@@ -18,5 +18,5 @@
     "examples/static_html_automation.py",
     "scripts/with_server.py"
   ],
-  "synced_at": "2026-12-01T11:25:31Z"
+  "synced_at": "2026-12-02T07:23:36Z"
 }

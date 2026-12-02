@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: davila7/claude-code-templates
   source_path: cli-tool/components/skills/ai-research/post-training-verl/SKILL.md
-  source_commit: 95bddad8c25fd48d88797b6d14956fd42f2c3406
-  source_url: "https://github.com/davila7/claude-code-templates/tree/95bddad8c25fd48d88797b6d14956fd42f2c3406/cli-tool/components/skills/ai-research/post-training-verl"
+  source_commit: 3e02837a654025c57efb375ff6be05a55d5eb1b1
+  source_url: "https://github.com/davila7/claude-code-templates/tree/3e02837a654025c57efb375ff6be05a55d5eb1b1/cli-tool/components/skills/ai-research/post-training-verl"
   upstream_name: post-training-verl
   upstream_license: MIT
   attribution: davila7
   tier: community
-  synced_at: "2026-12-01T15:19:59Z"
+  synced_at: "2026-12-02T07:23:12Z"
 ---
 
 # verl: Volcano Engine Reinforcement Learning for LLMs
@@ -361,7 +361,7 @@ pip install vllm>=0.8.5,<=0.12.0
 
 ### Multi-Turn Tool Calling
 
-See [references/multi-turn.md](https://github.com/davila7/claude-code-templates/blob/95bddad8c25fd48d88797b6d14956fd42f2c3406/cli-tool/components/skills/ai-research/post-training-verl/references/multi-turn.md) for agentic workflows with tool use.
+See [references/multi-turn.md](https://github.com/davila7/claude-code-templates/blob/3e02837a654025c57efb375ff6be05a55d5eb1b1/cli-tool/components/skills/ai-research/post-training-verl/references/multi-turn.md) for agentic workflows with tool use.
 
 ### Vision-Language Models
 

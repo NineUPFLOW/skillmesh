@@ -7,10 +7,10 @@
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
 | [`code-review-excellence`](../skills/code-review-excellence/SKILL.md) | Master effective code review practices to provide constructive feedback, catch bugs early, and foster knowledge sharing while maintaining team morale. Use when reviewing pull reque | core | 93 | MIT |
-| [`github-pr-reviewer`](../skills/github-pr-reviewer/SKILL.md) | Create an automation that reviews GitHub pull requests when a configured reviewer is requested or a trigger label is applied. Starts one OpenHands review conversation per request w | core | 93 | MIT |
 | [`requesting-code-review`](../skills/requesting-code-review/SKILL.md) | Use when completing tasks, implementing major features, or before merging to verify work meets requirements | core | 93 | MIT |
 | [`python-code-style`](../skills/python-code-style/SKILL.md) | Python code style, linting, formatting, naming conventions, and documentation standards. Use when writing new code, reviewing style, configuring linters, writing docstrings, or est | core | 90 | MIT |
 | [`learn-from-code-review`](../skills/learn-from-code-review/SKILL.md) | Distill code review feedback from GitHub PRs into reusable skills and guidelines. This skill should be used when users ask to "learn from code reviews", "distill PR feedback", "imp | core | 88 | MIT |
+| [`github-pr-reviewer`](../skills/github-pr-reviewer/SKILL.md) | Create an automation that reviews GitHub pull requests when a configured reviewer is requested or a trigger label is applied. Starts one OpenHands review conversation per request w | core | 86 | MIT |
 | [`receiving-code-review`](../skills/receiving-code-review/SKILL.md) | Use when receiving code review feedback, before implementing suggestions, especially if feedback seems unclear or technically questionable - requires technical rigor and verificati | core | 85 | MIT |
 | [`setup-pr-review`](../skills/setup-pr-review/SKILL.md) | Set up the OpenHands automated PR review workflow in a GitHub repository. Creates the workflow file and asks the user for configuration preferences. Use when a user wants AI code r | core | 84 | MIT |
 | [`github-pr-review`](../skills/github-pr-review/SKILL.md) | Post PR review comments using the GitHub API with inline comments, suggestions, and priority labels. | core | 83 | MIT |
@@ -49,6 +49,7 @@
 | [`health`](../skills/health/SKILL.md) | Code quality dashboard. Use for: code health check, quality dashboard. (gstack) | auto | 65 | MIT |
 | [`medchem`](../skills/medchem/SKILL.md) | Medicinal chemistry filters. Apply drug-likeness rules (Lipinski, Veber), PAINS filters, structural alerts, complexity metrics, for compound prioritization and library filtering. | community | 65 | MIT |
 | [`peer-review`](../skills/peer-review/SKILL.md) | Systematic peer review toolkit. Evaluate methodology, statistics, design, reproducibility, ethics, figure integrity, reporting standards, for manuscript and grant review across dis | community | 65 | MIT |
+| [`review`](../skills/review/SKILL.md) | Use when you review a diff before it lands: local changes, a branch or a PR. Use for: review my changes, look over my diff, review this pr. (gstack) | auto | 65 | MIT |
 | [`codex-review`](../skills/codex-review/SKILL.md) | Professional code review with auto CHANGELOG generation, integrated with Codex AI | community | 64 | MIT |
 | [`review-response-generator`](../skills/review-response-generator/SKILL.md) | Review Response Generator. Use when working with review text and verified business context. | bulk | 64 | MIT |
 | [`closed-loop-delivery`](../skills/closed-loop-delivery/SKILL.md) | Use when a coding task must be completed against explicit acceptance criteria with minimal user re-intervention across implementation, review feedback, deployment, and runtime veri | bulk | 62 | MIT |
@@ -81,7 +82,6 @@
 | [`plan-design-review`](../skills/plan-design-review/SKILL.md) | Designer's eye plan review — interactive, like CEO and Eng review. Use for: design plan review, review ux plan. (gstack) | auto | 58 | MIT |
 | [`plan-devex-review`](../skills/plan-devex-review/SKILL.md) | Interactive developer experience plan review. Use for: developer experience review, dx plan review. (gstack) | auto | 58 | MIT |
 | [`plan-eng-review`](../skills/plan-eng-review/SKILL.md) | Use when you plan a feature before building it, or review a plan: locks in architecture, data flow, diagrams, edge cases, test coverage and performance. Use for: plan a feature, re | auto | 58 | MIT |
-| [`review`](../skills/review/SKILL.md) | Use when you review a diff before it lands: local changes, a branch or a PR. Use for: review my changes, look over my diff, review this pr. (gstack) | auto | 58 | MIT |
 | [`vibers-code-review`](../skills/vibers-code-review/SKILL.md) | Human review workflow for AI-generated GitHub projects with spec-based feedback, security review, and follow-up PRs from the Vibers service. | bulk | 58 | MIT |
 | [`gstack-openclaw-ceo-review`](../skills/gstack-openclaw-ceo-review/SKILL.md) | Use when asked to review a plan, challenge a proposal, run a CEO review, poke holes in an approach, think bigger about scope, or decide whether to expand or reduce the plan. | auto | 57 | MIT |
 | [`lint-and-validate`](../skills/lint-and-validate/SKILL.md) | Automatic quality control, linting, and static analysis procedures. Use after every code modification to ensure syntax correctness and project standards. Triggers onKeywords: lint, | community | 57 | MIT |

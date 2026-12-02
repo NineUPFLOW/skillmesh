@@ -4,13 +4,13 @@
   "source_id": "openhands",
   "source": "OpenHands/extensions",
   "source_path": "skills/openhands-enterprise-troubleshooting/SKILL.md",
-  "source_commit": "8a97e9b908611c9f79ff150ff5ff7a3951602908",
-  "source_url": "https://github.com/OpenHands/extensions/tree/8a97e9b908611c9f79ff150ff5ff7a3951602908/skills/openhands-enterprise-troubleshooting",
+  "source_commit": "1d1109d8b42f5b8c539eaf86f900b674d57a0425",
+  "source_url": "https://github.com/OpenHands/extensions/tree/1d1109d8b42f5b8c539eaf86f900b674d57a0425/skills/openhands-enterprise-troubleshooting",
   "license": "MIT",
   "attribution": "OpenHands",
   "tier": "core",
   "upstream_name": "openhands-enterprise-troubleshooting",
-  "digest": "5f747d9c4f9a2862663eec17476616b3139927f752d4b0d18bb53fe2bf35826f",
+  "digest": "ae7af129da1e465ae1a400d10ccfa17576d346476bfec1c63c6aadd75507be2d",
   "support_files": [
     ".plugin/plugin.json",
     "README.md",
@@ -18,5 +18,5 @@
     "references/support-bundle-analysis.md",
     "scripts/bundle_triage.py"
   ],
-  "synced_at": "2026-12-01T11:25:16Z"
+  "synced_at": "2026-12-02T07:23:31Z"
 }

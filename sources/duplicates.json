@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T15:20:24Z",
+  "generated_at": "2026-12-02T07:23:36Z",
   "duplicates": [
     {
       "slug": "3d-web-experience",
@@ -1187,6 +1187,12 @@
       "slug": "free-tool-strategy",
       "kept": "claude-code-templates:free-tool-strategy",
       "dropped": "sickn33/agentic-awesome-skills:skills/free-tool-strategy/SKILL.md",
+      "same_content": false
+    },
+    {
+      "slug": "frontend-design",
+      "kept": "openhands:frontend-design",
+      "dropped": "anthropics/skills:skills/frontend-design/SKILL.md",
       "same_content": false
     },
     {
@@ -2632,6 +2638,12 @@
     {
       "slug": "skill-creator",
       "kept": "openhands:skill-creator",
+      "dropped": "anthropics/skills:skills/skill-creator/SKILL.md",
+      "same_content": false
+    },
+    {
+      "slug": "skill-creator",
+      "kept": "openhands:skill-creator",
       "dropped": "davila7/claude-code-templates:cli-tool/components/skills/development/skill-creator/SKILL.md",
       "same_content": false
     },
@@ -2945,6 +2957,12 @@
       "slug": "testing-patterns",
       "kept": "claude-code-templates:testing-patterns",
       "dropped": "sickn33/agentic-awesome-skills:skills/testing-patterns/SKILL.md",
+      "same_content": false
+    },
+    {
+      "slug": "theme-factory",
+      "kept": "openhands:theme-factory",
+      "dropped": "anthropics/skills:skills/theme-factory/SKILL.md",
       "same_content": false
     },
     {

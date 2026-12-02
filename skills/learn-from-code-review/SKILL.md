@@ -7,13 +7,13 @@ metadata:
   origin: upstream
   source: OpenHands/extensions
   source_path: skills/learn-from-code-review/SKILL.md
-  source_commit: 8a97e9b908611c9f79ff150ff5ff7a3951602908
-  source_url: "https://github.com/OpenHands/extensions/tree/8a97e9b908611c9f79ff150ff5ff7a3951602908/skills/learn-from-code-review"
+  source_commit: 1d1109d8b42f5b8c539eaf86f900b674d57a0425
+  source_url: "https://github.com/OpenHands/extensions/tree/1d1109d8b42f5b8c539eaf86f900b674d57a0425/skills/learn-from-code-review"
   upstream_name: learn-from-code-review
   upstream_license: MIT
   attribution: OpenHands
   tier: core
-  synced_at: "2026-12-01T11:24:51Z"
+  synced_at: "2026-12-02T07:23:02Z"
   upstream_tags: "/learn-from-reviews, learn from code review, distill reviews"
 ---
 

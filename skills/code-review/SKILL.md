@@ -7,13 +7,13 @@ metadata:
   origin: upstream
   source: OpenHands/extensions
   source_path: skills/code-review/SKILL.md
-  source_commit: 8a97e9b908611c9f79ff150ff5ff7a3951602908
-  source_url: "https://github.com/OpenHands/extensions/tree/8a97e9b908611c9f79ff150ff5ff7a3951602908/skills/code-review"
+  source_commit: 1d1109d8b42f5b8c539eaf86f900b674d57a0425
+  source_url: "https://github.com/OpenHands/extensions/tree/1d1109d8b42f5b8c539eaf86f900b674d57a0425/skills/code-review"
   upstream_name: code-review
   upstream_license: MIT
   attribution: OpenHands
   tier: core
-  synced_at: "2026-12-01T11:24:51Z"
+  synced_at: "2026-12-02T07:23:02Z"
   upstream_tags: "/codereview, /codereview-roasted"
 ---
 
@@ -144,7 +144,7 @@ For a new dependency or version bump, inspect the exact released artifact and it
 provenance. Do not approve a third-party version published less than seven days
 ago. First-party packages maintained by the repository's organization are exempt
 from the waiting period but still require compatibility and release-order review.
-Use [the supply-chain checklist](references/supply-chain-security.md) for the
+Use [the supply-chain checklist](https://github.com/OpenHands/extensions/blob/1d1109d8b42f5b8c539eaf86f900b674d57a0425/skills/code-review/references/supply-chain-security.md) for the
 risk-based checks.
 
 For a PR that only updates GitHub Actions, verify that current-head CI actually
@@ -153,7 +153,7 @@ updated action that was never exercised.
 
 ## Risk and Safety Evaluation and output
 
-Read [the risk evaluation framework](references/risk-evaluation.md). Risk informs
+Read [the risk evaluation framework](https://github.com/OpenHands/extensions/blob/1d1109d8b42f5b8c539eaf86f900b674d57a0425/skills/code-review/references/risk-evaluation.md). Risk informs
 escalation; it is not itself a defect. A large or unfamiliar change may need human
 review even when no concrete bug is proven, but it should not receive fabricated
 findings.

@@ -4,17 +4,17 @@
   "source_id": "openhands",
   "source": "OpenHands/extensions",
   "source_path": "skills/add-skill/SKILL.md",
-  "source_commit": "8a97e9b908611c9f79ff150ff5ff7a3951602908",
-  "source_url": "https://github.com/OpenHands/extensions/tree/8a97e9b908611c9f79ff150ff5ff7a3951602908/skills/add-skill",
+  "source_commit": "1d1109d8b42f5b8c539eaf86f900b674d57a0425",
+  "source_url": "https://github.com/OpenHands/extensions/tree/1d1109d8b42f5b8c539eaf86f900b674d57a0425/skills/add-skill",
   "license": "MIT",
   "attribution": "OpenHands",
   "tier": "core",
   "upstream_name": "add-skill",
-  "digest": "e116329183556699acaef594d7c4e512654dfec5530fe626409a7fea629ae7dc",
+  "digest": "0068f6a7e4aaba3e59b24389c7bbec43fa6db4bc7353d62c4b450b15c4b5da8a",
   "support_files": [
     ".plugin/plugin.json",
     "README.md",
     "scripts/fetch_skill.py"
   ],
-  "synced_at": "2026-12-01T11:24:56Z"
+  "synced_at": "2026-12-02T07:23:20Z"
 }

@@ -4,16 +4,16 @@
   "source_id": "openhands",
   "source": "OpenHands/extensions",
   "source_path": "skills/qa-changes/SKILL.md",
-  "source_commit": "8a97e9b908611c9f79ff150ff5ff7a3951602908",
-  "source_url": "https://github.com/OpenHands/extensions/tree/8a97e9b908611c9f79ff150ff5ff7a3951602908/skills/qa-changes",
+  "source_commit": "1d1109d8b42f5b8c539eaf86f900b674d57a0425",
+  "source_url": "https://github.com/OpenHands/extensions/tree/1d1109d8b42f5b8c539eaf86f900b674d57a0425/skills/qa-changes",
   "license": "MIT",
   "attribution": "OpenHands",
   "tier": "core",
   "upstream_name": "qa-changes",
-  "digest": "1fbd5034ea60c98ed29906f064d9698a84cb6b7bf0df1b856dd369eb36b99ffc",
+  "digest": "d97764608393467252dff9cadf206bdcd83e32af112385bdd766449b46a60095",
   "support_files": [
     "README.md",
     "commands/qa-changes.md"
   ],
-  "synced_at": "2026-12-01T11:25:20Z"
+  "synced_at": "2026-12-02T07:23:32Z"
 }

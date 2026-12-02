@@ -18,13 +18,13 @@ metadata:
   origin: upstream
   source: OpenHands/extensions
   source_path: skills/openhands-enterprise-troubleshooting/SKILL.md
-  source_commit: 8a97e9b908611c9f79ff150ff5ff7a3951602908
-  source_url: "https://github.com/OpenHands/extensions/tree/8a97e9b908611c9f79ff150ff5ff7a3951602908/skills/openhands-enterprise-troubleshooting"
+  source_commit: 1d1109d8b42f5b8c539eaf86f900b674d57a0425
+  source_url: "https://github.com/OpenHands/extensions/tree/1d1109d8b42f5b8c539eaf86f900b674d57a0425/skills/openhands-enterprise-troubleshooting"
   upstream_name: openhands-enterprise-troubleshooting
   upstream_license: MIT
   attribution: OpenHands
   tier: core
-  synced_at: "2026-12-01T11:24:51Z"
+  synced_at: "2026-12-02T07:23:02Z"
   upstream_tags: openhands enterprise, OHE troubleshooting, openhands not working, sandbox failed, replicated admin console, keycloak login, certificate error, LLM connectivity, upgrade failed, support bundle, openhands install
 ---
 
@@ -53,7 +53,7 @@ worth recording as you go so the handoff can say exactly what was changed.
 Work from whatever the user has. A described symptom starts at step 1; a support bundle goes to
 [Analyzing the Support Bundle](#analyzing-the-support-bundle). If they paste raw log output, the
 triage method in
-[`references/support-bundle-analysis.md`](references/support-bundle-analysis.md#triaging-a-log-file)
+[`references/support-bundle-analysis.md`](https://github.com/OpenHands/extensions/blob/1d1109d8b42f5b8c539eaf86f900b674d57a0425/skills/openhands-enterprise-troubleshooting/references/support-bundle-analysis.md#triaging-a-log-file)
 applies to pasted text as well as to files, and notes what a hand-picked excerpt can hide.
 
 ## Common Failure Modes
@@ -226,7 +226,7 @@ the OpenHands team gives you, and avoid pasting raw excerpts into public issues 
 
 ### Analyzing the Support Bundle
 
-**Full guide: [`references/support-bundle-analysis.md`](references/support-bundle-analysis.md).**
+**Full guide: [`references/support-bundle-analysis.md`](https://github.com/OpenHands/extensions/blob/1d1109d8b42f5b8c539eaf86f900b674d57a0425/skills/openhands-enterprise-troubleshooting/references/support-bundle-analysis.md).**
 Read it before drawing conclusions — the bundle's layout is not what you would guess from `kubectl`,
 and several of its gaps produce convincing false negatives.
 
@@ -340,8 +340,8 @@ When an issue cannot be resolved, produce this summary:
 
 ## Additional Resources
 
-- **Diagnostic Reference:** [`references/diagnostics.md`](references/diagnostics.md) — detailed commands and log interpretation for each failure mode
-- **Support Bundle Analysis:** [`references/support-bundle-analysis.md`](references/support-bundle-analysis.md) — reading a bundle offline: file map, interpretation traps, known gaps
+- **Diagnostic Reference:** [`references/diagnostics.md`](https://github.com/OpenHands/extensions/blob/1d1109d8b42f5b8c539eaf86f900b674d57a0425/skills/openhands-enterprise-troubleshooting/references/diagnostics.md) — detailed commands and log interpretation for each failure mode
+- **Support Bundle Analysis:** [`references/support-bundle-analysis.md`](https://github.com/OpenHands/extensions/blob/1d1109d8b42f5b8c539eaf86f900b674d57a0425/skills/openhands-enterprise-troubleshooting/references/support-bundle-analysis.md) — reading a bundle offline: file map, interpretation traps, known gaps
 - **Triage Script:** `scripts/bundle_triage.py` — offline first-pass triage, standard library only
 - **Replicated Docs:** [Generating support bundles for Embedded Cluster](https://docs.replicated.com/vendor/support-bundle-embedded)
 

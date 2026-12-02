@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: anthropics/skills
   source_path: skills/slack-gif-creator/SKILL.md
-  source_commit: e4bb5d960d87126ff3b3a8af1a104b7db67560ba
-  source_url: "https://github.com/anthropics/skills/tree/e4bb5d960d87126ff3b3a8af1a104b7db67560ba/skills/slack-gif-creator"
+  source_commit: 6e83444ffacecd38b93d1be8381967de84a427f6
+  source_url: "https://github.com/anthropics/skills/tree/6e83444ffacecd38b93d1be8381967de84a427f6/skills/slack-gif-creator"
   upstream_name: slack-gif-creator
   upstream_license: Apache-2.0
   attribution: Anthropic
   tier: core
-  synced_at: "2026-12-01T11:24:52Z"
+  synced_at: "2026-12-02T07:23:04Z"
 ---
 
 # Slack GIF Creator

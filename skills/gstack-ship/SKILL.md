@@ -19,13 +19,13 @@ metadata:
   origin: upstream
   source: garrytan/gstack
   source_path: ship/SKILL.md
-  source_commit: 58d4ae65dba8b333de5f3f4201115afcf0af4fbb
-  source_url: "https://github.com/garrytan/gstack/tree/58d4ae65dba8b333de5f3f4201115afcf0af4fbb/ship"
+  source_commit: 02c2f7ac17b0b05176b5a9ef71d31df6cb376ae7
+  source_url: "https://github.com/garrytan/gstack/tree/02c2f7ac17b0b05176b5a9ef71d31df6cb376ae7/ship"
   upstream_name: gstack-ship
   upstream_license: MIT
   attribution: garrytan
   tier: auto
-  synced_at: "2026-12-01T15:20:22Z"
+  synced_at: "2026-12-02T07:23:19Z"
   upstream_tags: ship it, create a pr, push to main
 ---
 
@@ -573,10 +573,9 @@ runs items 1 and 3–5; item commands serve only a `STOP:`, which names its reru
 
 3. **Queue-aware pick:**
    ```bash
-   QUEUE_JSON=$(bun --no-env-file --config=/dev/null run ~/.claude/skills/gstack/bin/gstack-next-version --base <base> --bump "$BUMP_LEVEL" --current-version "$BASE_VERSION" 2>/dev/null || echo '{"offline":true}')
-   CANDIDATE_VERSION=$(echo "$QUEUE_JSON" | jq -r '.version // empty')
+   bun --no-env-file --config=/dev/null run ~/.claude/skills/gstack/bin/gstack-next-version --base <base> --bump "$BUMP_LEVEL" --current-version "$BASE_VERSION" --ship-summary 2>/dev/null || echo '{"offline":true}'
    ```
-   **Qualify first:** require successful utility output and a nonempty valid version.
+   **Qualify first:** read `CANDIDATE_VERSION` from the JSON's `version`; require successful utility output and a nonempty valid version.
    `offline:false` qualifies; `offline:true` qualifies only with `fallback:"git"`.
    Offline output without that fallback, failure, malformed output or an empty version
    is unusable, even when it contains a version-looking string.
@@ -589,7 +588,7 @@ runs items 1 and 3–5; item commands serve only a `STOP:`, which names its reru
      ALREADY_BUMPED compares it with `currentVersion`: if different, ask to rebump
      (refresh CHANGELOG/PR title) or keep current (CI rejects a collision).
      Only approval changes the existing version. Check JSON `active_siblings` by
-     `branch` and `version`; a sibling holding `>= NEW_VERSION` requires a choice:
+     `version`; a sibling holding `>= NEW_VERSION` requires a choice:
      advance past it, or stop this attempt and sync.
    - **No usable candidate:** print queue-unverified. FRESH uses local `BUMP_LEVEL`
      arithmetic; ALREADY_BUMPED keeps `currentVersion`. Never use an empty candidate.

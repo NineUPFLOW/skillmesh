@@ -13,13 +13,13 @@ metadata:
   origin: upstream
   source: OpenHands/extensions
   source_path: skills/openhands-api/SKILL.md
-  source_commit: 8a97e9b908611c9f79ff150ff5ff7a3951602908
-  source_url: "https://github.com/OpenHands/extensions/tree/8a97e9b908611c9f79ff150ff5ff7a3951602908/skills/openhands-api"
+  source_commit: 1d1109d8b42f5b8c539eaf86f900b674d57a0425
+  source_url: "https://github.com/OpenHands/extensions/tree/1d1109d8b42f5b8c539eaf86f900b674d57a0425/skills/openhands-api"
   upstream_name: openhands-api
   upstream_license: MIT
   attribution: OpenHands
   tier: core
-  synced_at: "2026-12-01T11:24:51Z"
+  synced_at: "2026-12-02T07:23:02Z"
   upstream_tags: openhands-api, openhands-api-v1, openhands-cloud, openhands-cloud-api-v1, oh-api-v1, oh-cloud-api-v1
 ---
 
@@ -308,7 +308,7 @@ In the agent-server API, event IDs are UUIDs (not monotonically increasing integ
 
 ## Troubleshooting
 
-For common issues and solutions, see [TROUBLESHOOTING.md](references/TROUBLESHOOTING.md).
+For common issues and solutions, see [TROUBLESHOOTING.md](https://github.com/OpenHands/extensions/blob/1d1109d8b42f5b8c539eaf86f900b674d57a0425/skills/openhands-api/references/TROUBLESHOOTING.md).
 
 ## Event structure (for debugging)
 

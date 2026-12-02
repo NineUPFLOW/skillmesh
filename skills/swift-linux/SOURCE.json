@@ -4,16 +4,16 @@
   "source_id": "openhands",
   "source": "OpenHands/extensions",
   "source_path": "skills/swift-linux/SKILL.md",
-  "source_commit": "8a97e9b908611c9f79ff150ff5ff7a3951602908",
-  "source_url": "https://github.com/OpenHands/extensions/tree/8a97e9b908611c9f79ff150ff5ff7a3951602908/skills/swift-linux",
+  "source_commit": "1d1109d8b42f5b8c539eaf86f900b674d57a0425",
+  "source_url": "https://github.com/OpenHands/extensions/tree/1d1109d8b42f5b8c539eaf86f900b674d57a0425/skills/swift-linux",
   "license": "MIT",
   "attribution": "OpenHands",
   "tier": "core",
   "upstream_name": "swift-linux",
-  "digest": "d70e57a04ebaa6287c3fd242c046f8d42ca90c3c248205598c7b58e157406fcb",
+  "digest": "1cd86294aa41afa0c7eeead2d609a45bec98882adf3f6487bbb09379c45a5739",
   "support_files": [
     ".plugin/plugin.json",
     "README.md"
   ],
-  "synced_at": "2026-12-01T11:25:27Z"
+  "synced_at": "2026-12-02T07:23:34Z"
 }

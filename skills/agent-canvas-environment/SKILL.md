@@ -14,13 +14,13 @@ metadata:
   origin: upstream
   source: OpenHands/extensions
   source_path: skills/agent-canvas-environment/SKILL.md
-  source_commit: 8a97e9b908611c9f79ff150ff5ff7a3951602908
-  source_url: "https://github.com/OpenHands/extensions/tree/8a97e9b908611c9f79ff150ff5ff7a3951602908/skills/agent-canvas-environment"
+  source_commit: 1d1109d8b42f5b8c539eaf86f900b674d57a0425
+  source_url: "https://github.com/OpenHands/extensions/tree/1d1109d8b42f5b8c539eaf86f900b674d57a0425/skills/agent-canvas-environment"
   upstream_name: agent-canvas-environment
   upstream_license: MIT
   attribution: OpenHands
   tier: core
-  synced_at: "2026-12-01T11:24:51Z"
+  synced_at: "2026-12-02T07:23:02Z"
   upstream_tags: "agent canvas, agent-canvas, local conversation, delegate local conversation, session api key, X-Session-API-Key, {'localhost': 8001}"
 ---
 

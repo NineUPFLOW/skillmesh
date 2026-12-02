@@ -4,13 +4,13 @@
   "source_id": "anthropic",
   "source": "anthropics/skills",
   "source_path": "skills/docx/SKILL.md",
-  "source_commit": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
-  "source_url": "https://github.com/anthropics/skills/tree/e4bb5d960d87126ff3b3a8af1a104b7db67560ba/skills/docx",
+  "source_commit": "6e83444ffacecd38b93d1be8381967de84a427f6",
+  "source_url": "https://github.com/anthropics/skills/tree/6e83444ffacecd38b93d1be8381967de84a427f6/skills/docx",
   "license": "Apache-2.0",
   "attribution": "Anthropic",
   "tier": "core",
   "upstream_name": "docx",
-  "digest": "c84a1a6c709632debf55b0929b8f44d233da7e7896b4f83d506f7f35a0db21f9",
+  "digest": "39f7fbd7bd9b071b748fffa1a7125b9fb1f6f6bb5f84efa79109105eb5402f56",
   "support_files": [
     "LICENSE.txt",
     "scripts/__init__.py",
@@ -25,5 +25,5 @@
     "scripts/templates/commentsIds.xml",
     "scripts/templates/people.xml"
   ],
-  "synced_at": "2026-12-01T11:25:05Z"
+  "synced_at": "2026-12-02T07:23:24Z"
 }

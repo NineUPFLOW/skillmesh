@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: davila7/claude-code-templates
   source_path: cli-tool/components/skills/git/star-history-chart/SKILL.md
-  source_commit: 95bddad8c25fd48d88797b6d14956fd42f2c3406
-  source_url: "https://github.com/davila7/claude-code-templates/tree/95bddad8c25fd48d88797b6d14956fd42f2c3406/cli-tool/components/skills/git/star-history-chart"
+  source_commit: 3e02837a654025c57efb375ff6be05a55d5eb1b1
+  source_url: "https://github.com/davila7/claude-code-templates/tree/3e02837a654025c57efb375ff6be05a55d5eb1b1/cli-tool/components/skills/git/star-history-chart"
   upstream_name: star-history-chart
   upstream_license: MIT
   attribution: davila7
   tier: community
-  synced_at: "2026-12-01T15:19:59Z"
+  synced_at: "2026-12-02T07:23:13Z"
 ---
 
 # Star History Chart (self-hosted, never breaks)
@@ -76,7 +76,7 @@ your own site):
 
 ```markdown
 ## Stargazers over time
-[![Stargazers over time](https://github.com/davila7/claude-code-templates/blob/95bddad8c25fd48d88797b6d14956fd42f2c3406/cli-tool/components/skills/git/star-history-chart/docs/star-history.svg)](https://github.com/OWNER/REPO/stargazers)
+[![Stargazers over time](https://github.com/davila7/claude-code-templates/blob/3e02837a654025c57efb375ff6be05a55d5eb1b1/cli-tool/components/skills/git/star-history-chart/docs/star-history.svg)](https://github.com/OWNER/REPO/stargazers)
 ```
 
 If replacing a broken `star-history.com` / `starchart.cc` embed, swap only the

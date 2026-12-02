@@ -4,17 +4,17 @@
   "source_id": "openhands",
   "source": "OpenHands/extensions",
   "source_path": "skills/learn-from-code-review/SKILL.md",
-  "source_commit": "8a97e9b908611c9f79ff150ff5ff7a3951602908",
-  "source_url": "https://github.com/OpenHands/extensions/tree/8a97e9b908611c9f79ff150ff5ff7a3951602908/skills/learn-from-code-review",
+  "source_commit": "1d1109d8b42f5b8c539eaf86f900b674d57a0425",
+  "source_url": "https://github.com/OpenHands/extensions/tree/1d1109d8b42f5b8c539eaf86f900b674d57a0425/skills/learn-from-code-review",
   "license": "MIT",
   "attribution": "OpenHands",
   "tier": "core",
   "upstream_name": "learn-from-code-review",
-  "digest": "878e534e6091affabc56830af464fdf9fe65e1c2123662bd8d4579b2ac4aec2f",
+  "digest": "6a1072a3d5aed9924ffca807cc90709eba4969147bfaecef50b8301f5c65eb39",
   "support_files": [
     ".plugin/plugin.json",
     "README.md",
     "commands/learn-from-reviews.md"
   ],
-  "synced_at": "2026-12-01T11:25:12Z"
+  "synced_at": "2026-12-02T07:23:29Z"
 }

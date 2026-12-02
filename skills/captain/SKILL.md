@@ -25,13 +25,13 @@ metadata:
   origin: upstream
   source: garrytan/gstack
   source_path: captain/SKILL.md
-  source_commit: 58d4ae65dba8b333de5f3f4201115afcf0af4fbb
-  source_url: "https://github.com/garrytan/gstack/tree/58d4ae65dba8b333de5f3f4201115afcf0af4fbb/captain"
+  source_commit: 02c2f7ac17b0b05176b5a9ef71d31df6cb376ae7
+  source_url: "https://github.com/garrytan/gstack/tree/02c2f7ac17b0b05176b5a9ef71d31df6cb376ae7/captain"
   upstream_name: captain
   upstream_license: MIT
   attribution: garrytan
   tier: auto
-  synced_at: "2026-12-01T15:20:22Z"
+  synced_at: "2026-12-02T07:23:19Z"
   upstream_tags: captain, crew, run the crew, merge train, call the slot, validate this ready, write the digest, flaky pass
 ---
 

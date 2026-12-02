@@ -4,13 +4,13 @@
   "source_id": "anthropic",
   "source": "anthropics/skills",
   "source_path": "skills/pdf/SKILL.md",
-  "source_commit": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
-  "source_url": "https://github.com/anthropics/skills/tree/e4bb5d960d87126ff3b3a8af1a104b7db67560ba/skills/pdf",
+  "source_commit": "6e83444ffacecd38b93d1be8381967de84a427f6",
+  "source_url": "https://github.com/anthropics/skills/tree/6e83444ffacecd38b93d1be8381967de84a427f6/skills/pdf",
   "license": "Apache-2.0",
   "attribution": "Anthropic",
   "tier": "core",
   "upstream_name": "pdf",
-  "digest": "d3c3a85c82ef5e961b8867a4bcd73dcf65197809f803288e27c79c9382f4de24",
+  "digest": "8c4040a84d6359a49a134da9ec42307435e907ec1b3b9216b134d1be08d5b772",
   "support_files": [
     "FORMS.md",
     "LICENSE.txt",
@@ -24,5 +24,5 @@
     "scripts/fill_fillable_fields.py",
     "scripts/fill_pdf_form_with_annotations.py"
   ],
-  "synced_at": "2026-12-01T11:25:17Z"
+  "synced_at": "2026-12-02T07:23:31Z"
 }

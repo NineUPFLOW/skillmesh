@@ -4,13 +4,13 @@
   "source_id": "openhands",
   "source": "OpenHands/extensions",
   "source_path": "skills/theme-factory/SKILL.md",
-  "source_commit": "8a97e9b908611c9f79ff150ff5ff7a3951602908",
-  "source_url": "https://github.com/OpenHands/extensions/tree/8a97e9b908611c9f79ff150ff5ff7a3951602908/skills/theme-factory",
+  "source_commit": "1d1109d8b42f5b8c539eaf86f900b674d57a0425",
+  "source_url": "https://github.com/OpenHands/extensions/tree/1d1109d8b42f5b8c539eaf86f900b674d57a0425/skills/theme-factory",
   "license": "MIT",
   "attribution": "OpenHands",
   "tier": "core",
   "upstream_name": "theme-factory",
-  "digest": "8277554c514ef522fa60ba7c96399b0b264a3c2f8b3d8c39d09eb1aa32e14b14",
+  "digest": "126db6ec7f8b2299302ae879c0e5a2ecebb1ddfba043f18c3f46e8bafc217929",
   "support_files": [
     ".plugin/plugin.json",
     "LICENSE.txt",
@@ -26,5 +26,5 @@
     "themes/sunset-boulevard.md",
     "themes/tech-innovation.md"
   ],
-  "synced_at": "2026-12-01T11:25:28Z"
+  "synced_at": "2026-12-02T07:23:35Z"
 }
