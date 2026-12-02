@@ -4,13 +4,13 @@
   "source_id": "agentic-awesome-skills",
   "source": "sickn33/agentic-awesome-skills",
   "source_path": "skills/audio-transcriber/SKILL.md",
-  "source_commit": "4ffe863568239c99acd5600a7e3e01ca4552c2fd",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4ffe863568239c99acd5600a7e3e01ca4552c2fd/skills/audio-transcriber",
+  "source_commit": "4ba381123502991af622adb53f2360773e85e1c4",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4ba381123502991af622adb53f2360773e85e1c4/skills/audio-transcriber",
   "license": "MIT",
   "attribution": "sickn33 / AAS contributors",
   "tier": "bulk",
   "upstream_name": "audio-transcriber",
-  "digest": "6b397335d3645ac61f9673281d33f32d26808cace6e4b85ec0fdcf93017c2e30",
+  "digest": "fec1c7405b7ab436d99e7ed1af84ba0705b53d4aadf6243cb109ce2bee9cc3b8",
   "support_files": [],
-  "synced_at": "2026-12-02T09:57:24Z"
+  "synced_at": "2026-12-02T10:07:11Z"
 }

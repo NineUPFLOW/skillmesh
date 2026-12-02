@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/rag-observability-evals/SKILL.md
-  source_commit: 4ffe863568239c99acd5600a7e3e01ca4552c2fd
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/4ffe863568239c99acd5600a7e3e01ca4552c2fd/skills/rag-observability-evals"
+  source_commit: 4ba381123502991af622adb53f2360773e85e1c4
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/4ba381123502991af622adb53f2360773e85e1c4/skills/rag-observability-evals"
   upstream_name: rag-observability-evals
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-02T09:57:21Z"
+  synced_at: "2026-12-02T10:07:07Z"
   upstream_category: devops
 ---
 
@@ -450,11 +450,11 @@ spec:
 
 ## Contents
 
-- [Alerting Strategy](https://github.com/sickn33/agentic-awesome-skills/blob/4ffe863568239c99acd5600a7e3e01ca4552c2fd/skills/rag-observability-evals/references/details.md)
-- [Practical Guardrails](https://github.com/sickn33/agentic-awesome-skills/blob/4ffe863568239c99acd5600a7e3e01ca4552c2fd/skills/rag-observability-evals/references/details.md)
-- [Incident Triage Checklist](https://github.com/sickn33/agentic-awesome-skills/blob/4ffe863568239c99acd5600a7e3e01ca4552c2fd/skills/rag-observability-evals/references/details.md)
-- [Troubleshooting](https://github.com/sickn33/agentic-awesome-skills/blob/4ffe863568239c99acd5600a7e3e01ca4552c2fd/skills/rag-observability-evals/references/details.md)
-- [Related Skills](https://github.com/sickn33/agentic-awesome-skills/blob/4ffe863568239c99acd5600a7e3e01ca4552c2fd/skills/rag-observability-evals/references/details.md)
+- [Alerting Strategy](https://github.com/sickn33/agentic-awesome-skills/blob/4ba381123502991af622adb53f2360773e85e1c4/skills/rag-observability-evals/references/details.md)
+- [Practical Guardrails](https://github.com/sickn33/agentic-awesome-skills/blob/4ba381123502991af622adb53f2360773e85e1c4/skills/rag-observability-evals/references/details.md)
+- [Incident Triage Checklist](https://github.com/sickn33/agentic-awesome-skills/blob/4ba381123502991af622adb53f2360773e85e1c4/skills/rag-observability-evals/references/details.md)
+- [Troubleshooting](https://github.com/sickn33/agentic-awesome-skills/blob/4ba381123502991af622adb53f2360773e85e1c4/skills/rag-observability-evals/references/details.md)
+- [Related Skills](https://github.com/sickn33/agentic-awesome-skills/blob/4ba381123502991af622adb53f2360773e85e1c4/skills/rag-observability-evals/references/details.md)
 
 ## When to Use This Skill
 

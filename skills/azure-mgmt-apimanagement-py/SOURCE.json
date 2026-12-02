@@ -4,13 +4,13 @@
   "source_id": "agentic-awesome-skills",
   "source": "sickn33/agentic-awesome-skills",
   "source_path": "skills/azure-mgmt-apimanagement-py/SKILL.md",
-  "source_commit": "4ffe863568239c99acd5600a7e3e01ca4552c2fd",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4ffe863568239c99acd5600a7e3e01ca4552c2fd/skills/azure-mgmt-apimanagement-py",
+  "source_commit": "4ba381123502991af622adb53f2360773e85e1c4",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4ba381123502991af622adb53f2360773e85e1c4/skills/azure-mgmt-apimanagement-py",
   "license": "MIT",
   "attribution": "sickn33 / AAS contributors",
   "tier": "bulk",
   "upstream_name": "azure-mgmt-apimanagement-py",
-  "digest": "c06956506ed4bb5787280651d837679b3c772420cf4bb99b39db184a4ff6c9e5",
+  "digest": "574ec7753adf7f7e03883b3d1e6a128ece6910489dc560319367805f4ffbf9b2",
   "support_files": [],
-  "synced_at": "2026-12-02T09:57:24Z"
+  "synced_at": "2026-12-02T10:07:11Z"
 }

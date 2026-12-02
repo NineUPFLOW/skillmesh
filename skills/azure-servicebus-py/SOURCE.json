@@ -4,13 +4,13 @@
   "source_id": "agentic-awesome-skills",
   "source": "sickn33/agentic-awesome-skills",
   "source_path": "skills/azure-servicebus-py/SKILL.md",
-  "source_commit": "4ffe863568239c99acd5600a7e3e01ca4552c2fd",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4ffe863568239c99acd5600a7e3e01ca4552c2fd/skills/azure-servicebus-py",
+  "source_commit": "4ba381123502991af622adb53f2360773e85e1c4",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4ba381123502991af622adb53f2360773e85e1c4/skills/azure-servicebus-py",
   "license": "MIT",
   "attribution": "sickn33 / AAS contributors",
   "tier": "bulk",
   "upstream_name": "azure-servicebus-py",
-  "digest": "054dde6a2499ffff11e2d4d79598b229788a7d23b950ec7be4adbc942399a17e",
+  "digest": "855b5846800297fba2a981347bacc2b6682b7ec9ac0f526a2832625c30881d56",
   "support_files": [],
-  "synced_at": "2026-12-02T09:57:24Z"
+  "synced_at": "2026-12-02T10:07:11Z"
 }

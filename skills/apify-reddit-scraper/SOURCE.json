@@ -4,13 +4,13 @@
   "source_id": "agentic-awesome-skills",
   "source": "sickn33/agentic-awesome-skills",
   "source_path": "skills/apify-reddit-scraper/SKILL.md",
-  "source_commit": "4ffe863568239c99acd5600a7e3e01ca4552c2fd",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4ffe863568239c99acd5600a7e3e01ca4552c2fd/skills/apify-reddit-scraper",
+  "source_commit": "4ba381123502991af622adb53f2360773e85e1c4",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4ba381123502991af622adb53f2360773e85e1c4/skills/apify-reddit-scraper",
   "license": "MIT",
   "attribution": "sickn33 / AAS contributors",
   "tier": "bulk",
   "upstream_name": "apify-reddit-scraper",
-  "digest": "c4fb60309cc7ba22d496adbf71b90f071dcaf7ba12003fff56977929d2dfc756",
+  "digest": "cc2c1e16efdd7411e912f81491d4bfed9ab1f513ab38896f023e5b9786ee689d",
   "support_files": [],
-  "synced_at": "2026-12-02T09:57:24Z"
+  "synced_at": "2026-12-02T10:07:11Z"
 }

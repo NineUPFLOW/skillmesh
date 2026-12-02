@@ -8,13 +8,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/pricing/SKILL.md
-  source_commit: 4ffe863568239c99acd5600a7e3e01ca4552c2fd
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/4ffe863568239c99acd5600a7e3e01ca4552c2fd/skills/pricing"
+  source_commit: 4ba381123502991af622adb53f2360773e85e1c4
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/4ba381123502991af622adb53f2360773e85e1c4/skills/pricing"
   upstream_name: pricing
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-02T09:57:21Z"
+  synced_at: "2026-12-02T10:07:07Z"
 ---
 
 # Pricing Strategy
@@ -129,7 +129,7 @@ Ask: "As a customer uses more of [metric], do they get more value?"
 - **Support level** — Email → Priority → Dedicated
 - **Access** — API, SSO, custom branding
 
-**For detailed tier structures and persona-based packaging**: See [references/tier-structure.md](https://github.com/sickn33/agentic-awesome-skills/blob/4ffe863568239c99acd5600a7e3e01ca4552c2fd/skills/pricing/references/tier-structure.md)
+**For detailed tier structures and persona-based packaging**: See [references/tier-structure.md](https://github.com/sickn33/agentic-awesome-skills/blob/4ba381123502991af622adb53f2360773e85e1c4/skills/pricing/references/tier-structure.md)
 
 ---
 
@@ -152,7 +152,7 @@ Identifies which features customers value most:
 - Ask: Most important? Least important?
 - Results inform tier packaging
 
-**For detailed research methods**: See [references/research-methods.md](https://github.com/sickn33/agentic-awesome-skills/blob/4ffe863568239c99acd5600a7e3e01ca4552c2fd/skills/pricing/references/research-methods.md)
+**For detailed research methods**: See [references/research-methods.md](https://github.com/sickn33/agentic-awesome-skills/blob/4ba381123502991af622adb53f2360773e85e1c4/skills/pricing/references/research-methods.md)
 
 ---
 

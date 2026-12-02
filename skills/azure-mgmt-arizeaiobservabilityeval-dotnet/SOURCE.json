@@ -4,13 +4,13 @@
   "source_id": "agentic-awesome-skills",
   "source": "sickn33/agentic-awesome-skills",
   "source_path": "skills/azure-mgmt-arizeaiobservabilityeval-dotnet/SKILL.md",
-  "source_commit": "4ffe863568239c99acd5600a7e3e01ca4552c2fd",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4ffe863568239c99acd5600a7e3e01ca4552c2fd/skills/azure-mgmt-arizeaiobservabilityeval-dotnet",
+  "source_commit": "4ba381123502991af622adb53f2360773e85e1c4",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4ba381123502991af622adb53f2360773e85e1c4/skills/azure-mgmt-arizeaiobservabilityeval-dotnet",
   "license": "MIT",
   "attribution": "sickn33 / AAS contributors",
   "tier": "bulk",
   "upstream_name": "azure-mgmt-arizeaiobservabilityeval-dotnet",
-  "digest": "8c95c65033d741e925641c0dce78cf0703ac6c38a81312c3994d6879d764f9da",
+  "digest": "aabe44a54cda2cbbc8702b5ebcd059a2670d1e57ffdce7005ccc111a0c7ae1e3",
   "support_files": [],
-  "synced_at": "2026-12-02T09:57:24Z"
+  "synced_at": "2026-12-02T10:07:11Z"
 }

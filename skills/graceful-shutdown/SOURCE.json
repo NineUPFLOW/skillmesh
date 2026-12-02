@@ -4,13 +4,13 @@
   "source_id": "agentic-awesome-skills",
   "source": "sickn33/agentic-awesome-skills",
   "source_path": "skills/graceful-shutdown/SKILL.md",
-  "source_commit": "4ffe863568239c99acd5600a7e3e01ca4552c2fd",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4ffe863568239c99acd5600a7e3e01ca4552c2fd/skills/graceful-shutdown",
+  "source_commit": "4ba381123502991af622adb53f2360773e85e1c4",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4ba381123502991af622adb53f2360773e85e1c4/skills/graceful-shutdown",
   "license": "MIT",
   "attribution": "sickn33 / AAS contributors",
   "tier": "bulk",
   "upstream_name": "graceful-shutdown",
-  "digest": "23c5b44497a46b4d7c81f5e167bd8c069197674242c6907afb8cc504ea211631",
+  "digest": "781a93e4146a17e029ec63034bb001dcf9fc0dff870187ecd8d79945a6bb882e",
   "support_files": [],
-  "synced_at": "2026-12-02T09:57:25Z"
+  "synced_at": "2026-12-02T10:07:12Z"
 }

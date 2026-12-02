@@ -17,13 +17,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/it-manager-hospital/SKILL.md
-  source_commit: 4ffe863568239c99acd5600a7e3e01ca4552c2fd
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/4ffe863568239c99acd5600a7e3e01ca4552c2fd/skills/it-manager-hospital"
+  source_commit: 4ba381123502991af622adb53f2360773e85e1c4
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/4ba381123502991af622adb53f2360773e85e1c4/skills/it-manager-hospital"
   upstream_name: it-manager-hospital
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-02T09:57:21Z"
+  synced_at: "2026-12-02T10:07:07Z"
   upstream_tags: "it manager hospital, gestão ti hospitalar, ti hospitalar, himss stage 7 roadmap, ona accreditation it, his integration advice, pep mv soul tasy, hl7 fhir standards"
 ---
 
@@ -98,9 +98,9 @@ Everything in Hospital IT starts with "Do No Harm."
 - **Finance-Clinical Alignment:** Improving the billing cycle (faturamento) through better clinical documentation (EHR).
 
 ## References
-- [Digital Maturity & Acreditation Handbook](https://github.com/sickn33/agentic-awesome-skills/blob/4ffe863568239c99acd5600a7e3e01ca4552c2fd/skills/it-manager-hospital/references/hospital-digital-maturity.md)
-- [HIS/PEP & Interoperability Guide](https://github.com/sickn33/agentic-awesome-skills/blob/4ffe863568239c99acd5600a7e3e01ca4552c2fd/skills/it-manager-hospital/references/his-pep-guide.md)
-- [Hospital Management Scenarios](https://github.com/sickn33/agentic-awesome-skills/blob/4ffe863568239c99acd5600a7e3e01ca4552c2fd/skills/it-manager-hospital/examples/hospital-management-scenarios.md)
+- [Digital Maturity & Acreditation Handbook](https://github.com/sickn33/agentic-awesome-skills/blob/4ba381123502991af622adb53f2360773e85e1c4/skills/it-manager-hospital/references/hospital-digital-maturity.md)
+- [HIS/PEP & Interoperability Guide](https://github.com/sickn33/agentic-awesome-skills/blob/4ba381123502991af622adb53f2360773e85e1c4/skills/it-manager-hospital/references/his-pep-guide.md)
+- [Hospital Management Scenarios](https://github.com/sickn33/agentic-awesome-skills/blob/4ba381123502991af622adb53f2360773e85e1c4/skills/it-manager-hospital/examples/hospital-management-scenarios.md)
 
 ## Limitations
 - Personas are analytical viewpoints, not ten licensed professionals or independent reviewers. Do not claim accreditation, legal compliance or clinical outcome improvements from this advice.

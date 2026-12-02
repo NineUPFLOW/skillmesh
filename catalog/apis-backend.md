@@ -2,7 +2,7 @@
 
 > REST, GraphQL, gRPC, auth, queues, microservices and server-side architecture.
 
-[Back to the catalog](../README.md) · 222 skills
+[Back to the catalog](../README.md) · 224 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -119,6 +119,8 @@
 | [`grpc-golang`](../skills/grpc-golang/SKILL.md) | Build production-ready gRPC services in Go with mTLS, streaming, and observability. Use when designing Protobuf contracts with Buf or implementing secure service-to-service transpo | bulk | 64 | MIT |
 | [`rust-cargo-feature-unification`](../skills/rust-cargo-feature-unification/SKILL.md) | Use when a Rust workspace builds but a package fails on its own, a dependency feature appears unexpectedly, or CI needs reliable Cargo feature checks. | bulk | 64 | MIT |
 | [`rust-tokio-cancellation-safe-io`](../skills/rust-tokio-cancellation-safe-io/SKILL.md) | Use when retries after a Tokio select! or timeout corrupt framed reads or writes because an interrupted operation already consumed bytes. | bulk | 64 | MIT |
+| [`rust-tree-sitter-queries`](../skills/rust-tree-sitter-queries/SKILL.md) | Use when a native Tree-sitter query captures nested syntax unexpectedly, a grammar update breaks a pattern, or Rust capture offsets corrupt UTF-8 text. | bulk | 64 | MIT |
+| [`rust-yrs-shared-map-identity`](../skills/rust-yrs-shared-map-identity/SKILL.md) | Use when Rust Yrs replicas converge but lose offline edits after creating nested shared maps independently, or when designing shared map initialization. | bulk | 64 | MIT |
 | [`tavily-web`](../skills/tavily-web/SKILL.md) | Web search, content extraction, crawling, and research capabilities using Tavily API | community | 64 | MIT |
 | [`us-property-data`](../skills/us-property-data/SKILL.md) | Use when a task needs real U.S. residential property data: valuation, listings, price or tax history, schools, or a zillow.com URL. | bulk | 64 | MIT-0 |
 | [`dbos-python`](../skills/dbos-python/SKILL.md) | Guide for building reliable, fault-tolerant Python applications with DBOS durable workflows. Use when adding DBOS to existing Python code, creating workflows and steps, or using qu | bulk | 63 | MIT |

@@ -10,13 +10,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/fedora-hyprland-installer/SKILL.md
-  source_commit: 4ffe863568239c99acd5600a7e3e01ca4552c2fd
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/4ffe863568239c99acd5600a7e3e01ca4552c2fd/skills/fedora-hyprland-installer"
+  source_commit: 4ba381123502991af622adb53f2360773e85e1c4
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/4ba381123502991af622adb53f2360773e85e1c4/skills/fedora-hyprland-installer"
   upstream_name: fedora-hyprland-installer
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-02T09:57:21Z"
+  synced_at: "2026-12-02T10:07:07Z"
   upstream_category: devops
   upstream_tags: fedora, hyprland, wayland, linux
 ---
@@ -89,14 +89,14 @@ When the user asks to **"Uninstall Hyprland"**:
 
 ## Reference Manuals
 
-- [Fedora Details](https://github.com/sickn33/agentic-awesome-skills/blob/4ffe863568239c99acd5600a7e3e01ca4552c2fd/skills/fedora-hyprland-installer/references/fedora.md)
-- [Hyprland Config Guide](https://github.com/sickn33/agentic-awesome-skills/blob/4ffe863568239c99acd5600a7e3e01ca4552c2fd/skills/fedora-hyprland-installer/references/hyprland.md)
-- [NVIDIA Setup & Wayland](https://github.com/sickn33/agentic-awesome-skills/blob/4ffe863568239c99acd5600a7e3e01ca4552c2fd/skills/fedora-hyprland-installer/references/nvidia.md)
-- [AMD Mesa Stack](https://github.com/sickn33/agentic-awesome-skills/blob/4ffe863568239c99acd5600a7e3e01ca4552c2fd/skills/fedora-hyprland-installer/references/amd.md)
-- [Intel Mesa Stack](https://github.com/sickn33/agentic-awesome-skills/blob/4ffe863568239c99acd5600a7e3e01ca4552c2fd/skills/fedora-hyprland-installer/references/intel.md)
-- [Wayland & Environment](https://github.com/sickn33/agentic-awesome-skills/blob/4ffe863568239c99acd5600a7e3e01ca4552c2fd/skills/fedora-hyprland-installer/references/wayland.md)
-- [Portals & PipeWire](https://github.com/sickn33/agentic-awesome-skills/blob/4ffe863568239c99acd5600a7e3e01ca4552c2fd/skills/fedora-hyprland-installer/references/portals.md)
-- [Troubleshooting Matrix](https://github.com/sickn33/agentic-awesome-skills/blob/4ffe863568239c99acd5600a7e3e01ca4552c2fd/skills/fedora-hyprland-installer/references/troubleshooting.md)
+- [Fedora Details](https://github.com/sickn33/agentic-awesome-skills/blob/4ba381123502991af622adb53f2360773e85e1c4/skills/fedora-hyprland-installer/references/fedora.md)
+- [Hyprland Config Guide](https://github.com/sickn33/agentic-awesome-skills/blob/4ba381123502991af622adb53f2360773e85e1c4/skills/fedora-hyprland-installer/references/hyprland.md)
+- [NVIDIA Setup & Wayland](https://github.com/sickn33/agentic-awesome-skills/blob/4ba381123502991af622adb53f2360773e85e1c4/skills/fedora-hyprland-installer/references/nvidia.md)
+- [AMD Mesa Stack](https://github.com/sickn33/agentic-awesome-skills/blob/4ba381123502991af622adb53f2360773e85e1c4/skills/fedora-hyprland-installer/references/amd.md)
+- [Intel Mesa Stack](https://github.com/sickn33/agentic-awesome-skills/blob/4ba381123502991af622adb53f2360773e85e1c4/skills/fedora-hyprland-installer/references/intel.md)
+- [Wayland & Environment](https://github.com/sickn33/agentic-awesome-skills/blob/4ba381123502991af622adb53f2360773e85e1c4/skills/fedora-hyprland-installer/references/wayland.md)
+- [Portals & PipeWire](https://github.com/sickn33/agentic-awesome-skills/blob/4ba381123502991af622adb53f2360773e85e1c4/skills/fedora-hyprland-installer/references/portals.md)
+- [Troubleshooting Matrix](https://github.com/sickn33/agentic-awesome-skills/blob/4ba381123502991af622adb53f2360773e85e1c4/skills/fedora-hyprland-installer/references/troubleshooting.md)
 
 ## Examples
 

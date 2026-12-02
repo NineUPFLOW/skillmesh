@@ -2,7 +2,7 @@
 
 > SQL, schema design, migrations, analytics engineering and data pipelines.
 
-[Back to the catalog](../README.md) · 173 skills
+[Back to the catalog](../README.md) · 174 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -148,6 +148,7 @@
 | [`nexrad-product-access`](../skills/nexrad-product-access/SKILL.md) | Discover and access NEXRAD data for a selected radar site, time, product, or Level II moment using completed archive volumes, real-time chunks, or supported Level III sources with | bulk | 54 | MIT |
 | [`odoo-migration-helper`](../skills/odoo-migration-helper/SKILL.md) | Step-by-step guide for migrating Odoo custom modules between versions (v14→v15→v16→v17). Covers API changes, deprecated methods, and view migration. | bulk | 54 | MIT |
 | [`pangolinfo-amazon-data-research`](../skills/pangolinfo-amazon-data-research/SKILL.md) | Plan and run read-only Amazon product, review, category, seller, and market research through Pangolinfo's documented MCP bridge. | bulk | 54 | MIT |
+| [`stac-catalog-validation`](../skills/stac-catalog-validation/SKILL.md) | Validate STAC Items, Catalogs, and Collections offline across 1.0.0 and 1.1.0 schemas, temporal rules, geometry/bbox bounds, collection links, local assets, and extensions. | bulk | 54 | MIT |
 | [`warehouse`](../skills/warehouse/SKILL.md) | Plan and review read-only data warehouse analysis with explicit scope, privacy, provenance, and validation checks. | bulk | 54 | MIT |
 | [`xarray-coordinate-alignment`](../skills/xarray-coordinate-alignment/SKILL.md) | Diagnose xarray coordinate mismatches and choose explicit alignment before comparing or merging labeled scientific datasets, including weather and climate grids. | bulk | 54 | MIT |
 | [`weather-model-run-discovery`](../skills/weather-model-run-discovery/SKILL.md) | Resolve the newest complete numerical weather prediction cycle and forecast objects across provider mirrors without downloading full payloads. | bulk | 53 | MIT |
