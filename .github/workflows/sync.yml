@@ -4,6 +4,11 @@ on:
   schedule:
     - cron: "17 3 * * *"
     - cron: "17 15 * * *"
+  # Any push also refreshes the catalogue, so the repo keeps growing even when
+  # the schedule trigger is not delivered. Commits made by this workflow use
+  # GITHUB_TOKEN and therefore never start a run, so this cannot loop.
+  push:
+    branches: [main]
   workflow_dispatch:
     inputs:
       refresh:
