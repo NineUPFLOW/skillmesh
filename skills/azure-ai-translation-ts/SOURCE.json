@@ -4,13 +4,13 @@
   "source_id": "agentic-awesome-skills",
   "source": "sickn33/agentic-awesome-skills",
   "source_path": "skills/azure-ai-translation-ts/SKILL.md",
-  "source_commit": "4a9613f816521cfe2c88beba041b7fba5866dade",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4a9613f816521cfe2c88beba041b7fba5866dade/skills/azure-ai-translation-ts",
+  "source_commit": "4ffe863568239c99acd5600a7e3e01ca4552c2fd",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4ffe863568239c99acd5600a7e3e01ca4552c2fd/skills/azure-ai-translation-ts",
   "license": "MIT",
   "attribution": "sickn33 / AAS contributors",
   "tier": "bulk",
   "upstream_name": "azure-ai-translation-ts",
-  "digest": "8772169b29689464511cab5cb92ffa4bc80d8104d2efb3a05ae31d2672339309",
+  "digest": "c196acfc40693408bde0df9e3e2920d4f5d796c10c6aa423ffc68b8abd8ddfd0",
   "support_files": [],
-  "synced_at": "2026-12-02T09:33:50Z"
+  "synced_at": "2026-12-02T09:57:24Z"
 }

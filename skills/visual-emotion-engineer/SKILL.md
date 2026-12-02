@@ -8,13 +8,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/visual-emotion-engineer/SKILL.md
-  source_commit: 4a9613f816521cfe2c88beba041b7fba5866dade
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/4a9613f816521cfe2c88beba041b7fba5866dade/skills/visual-emotion-engineer"
+  source_commit: 4ffe863568239c99acd5600a7e3e01ca4552c2fd
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/4ffe863568239c99acd5600a7e3e01ca4552c2fd/skills/visual-emotion-engineer"
   upstream_name: visual-emotion-engineer
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-02T09:33:47Z"
+  synced_at: "2026-12-02T09:57:22Z"
 ---
 
 Use a marketing planning and audience-research lens. Your task is to map colors, typography, spacing, imagery style, and layout patterns to specific target emotions, demographic groups, and conversion goals.

@@ -8,13 +8,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/temporal-golang-pro/SKILL.md
-  source_commit: 4a9613f816521cfe2c88beba041b7fba5866dade
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/4a9613f816521cfe2c88beba041b7fba5866dade/skills/temporal-golang-pro"
+  source_commit: 4ffe863568239c99acd5600a7e3e01ca4552c2fd
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/4ffe863568239c99acd5600a7e3e01ca4552c2fd/skills/temporal-golang-pro"
   upstream_name: temporal-golang-pro
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-02T09:33:47Z"
+  synced_at: "2026-12-02T09:57:21Z"
 ---
 
 # Temporal Go SDK (temporal-golang-pro)
@@ -216,8 +216,8 @@ func ApprovalWorkflow(ctx workflow.Context) (string, error) {
 
 ## Resources
 
-- [Implementation Playbook](https://github.com/sickn33/agentic-awesome-skills/blob/4a9613f816521cfe2c88beba041b7fba5866dade/skills/temporal-golang-pro/resources/implementation-playbook.md) - Deep dive into Go SDK patterns.
-- [Testing Strategies](https://github.com/sickn33/agentic-awesome-skills/blob/4a9613f816521cfe2c88beba041b7fba5866dade/skills/temporal-golang-pro/resources/testing-strategies.md) - Unit, Replay, and Integration testing for Go.
+- [Implementation Playbook](https://github.com/sickn33/agentic-awesome-skills/blob/4ffe863568239c99acd5600a7e3e01ca4552c2fd/skills/temporal-golang-pro/resources/implementation-playbook.md) - Deep dive into Go SDK patterns.
+- [Testing Strategies](https://github.com/sickn33/agentic-awesome-skills/blob/4ffe863568239c99acd5600a7e3e01ca4552c2fd/skills/temporal-golang-pro/resources/testing-strategies.md) - Unit, Replay, and Integration testing for Go.
 - [Temporal Go SDK Reference](https://pkg.go.dev/go.temporal.io/sdk)
 - [Temporal Go Samples](https://github.com/temporalio/samples-go)
 

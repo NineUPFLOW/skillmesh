@@ -10,13 +10,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/geo-brand-mentions/SKILL.md
-  source_commit: 4a9613f816521cfe2c88beba041b7fba5866dade
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/4a9613f816521cfe2c88beba041b7fba5866dade/skills/geo-brand-mentions"
+  source_commit: 4ffe863568239c99acd5600a7e3e01ca4552c2fd
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/4ffe863568239c99acd5600a7e3e01ca4552c2fd/skills/geo-brand-mentions"
   upstream_name: geo-brand-mentions
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-02T09:33:46Z"
+  synced_at: "2026-12-02T09:57:21Z"
   upstream_category: seo
 ---
 
@@ -38,16 +38,16 @@ actual answers separately.
 
 ## Contents
 
-- [Platform Importance Ranking for AI Citations](https://github.com/sickn33/agentic-awesome-skills/blob/4a9613f816521cfe2c88beba041b7fba5866dade/skills/geo-brand-mentions/references/details.md)
-- [Composite Brand Authority Score](https://github.com/sickn33/agentic-awesome-skills/blob/4a9613f816521cfe2c88beba041b7fba5866dade/skills/geo-brand-mentions/references/details.md)
-- [Analysis Procedure](https://github.com/sickn33/agentic-awesome-skills/blob/4a9613f816521cfe2c88beba041b7fba5866dade/skills/geo-brand-mentions/references/details.md)
-- [Output Format](https://github.com/sickn33/agentic-awesome-skills/blob/4a9613f816521cfe2c88beba041b7fba5866dade/skills/geo-brand-mentions/references/details.md)
+- [Platform Importance Ranking for AI Citations](https://github.com/sickn33/agentic-awesome-skills/blob/4ffe863568239c99acd5600a7e3e01ca4552c2fd/skills/geo-brand-mentions/references/details.md)
+- [Composite Brand Authority Score](https://github.com/sickn33/agentic-awesome-skills/blob/4ffe863568239c99acd5600a7e3e01ca4552c2fd/skills/geo-brand-mentions/references/details.md)
+- [Analysis Procedure](https://github.com/sickn33/agentic-awesome-skills/blob/4ffe863568239c99acd5600a7e3e01ca4552c2fd/skills/geo-brand-mentions/references/details.md)
+- [Output Format](https://github.com/sickn33/agentic-awesome-skills/blob/4ffe863568239c99acd5600a7e3e01ca4552c2fd/skills/geo-brand-mentions/references/details.md)
 - [Brand Authority Score: [X]/100 ([Rating])](references/details.md)
-- [Platform Detail](https://github.com/sickn33/agentic-awesome-skills/blob/4a9613f816521cfe2c88beba041b7fba5866dade/skills/geo-brand-mentions/references/details.md)
-- [Recommendations](https://github.com/sickn33/agentic-awesome-skills/blob/4a9613f816521cfe2c88beba041b7fba5866dade/skills/geo-brand-mentions/references/details.md)
-- [Competitive Context](https://github.com/sickn33/agentic-awesome-skills/blob/4a9613f816521cfe2c88beba041b7fba5866dade/skills/geo-brand-mentions/references/details.md)
-- [Key Takeaway](https://github.com/sickn33/agentic-awesome-skills/blob/4a9613f816521cfe2c88beba041b7fba5866dade/skills/geo-brand-mentions/references/details.md)
-- [Reference Data](https://github.com/sickn33/agentic-awesome-skills/blob/4a9613f816521cfe2c88beba041b7fba5866dade/skills/geo-brand-mentions/references/details.md)
+- [Platform Detail](https://github.com/sickn33/agentic-awesome-skills/blob/4ffe863568239c99acd5600a7e3e01ca4552c2fd/skills/geo-brand-mentions/references/details.md)
+- [Recommendations](https://github.com/sickn33/agentic-awesome-skills/blob/4ffe863568239c99acd5600a7e3e01ca4552c2fd/skills/geo-brand-mentions/references/details.md)
+- [Competitive Context](https://github.com/sickn33/agentic-awesome-skills/blob/4ffe863568239c99acd5600a7e3e01ca4552c2fd/skills/geo-brand-mentions/references/details.md)
+- [Key Takeaway](https://github.com/sickn33/agentic-awesome-skills/blob/4ffe863568239c99acd5600a7e3e01ca4552c2fd/skills/geo-brand-mentions/references/details.md)
+- [Reference Data](https://github.com/sickn33/agentic-awesome-skills/blob/4ffe863568239c99acd5600a7e3e01ca4552c2fd/skills/geo-brand-mentions/references/details.md)
 
 ## When to Use
 

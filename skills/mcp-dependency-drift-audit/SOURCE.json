@@ -4,13 +4,13 @@
   "source_id": "agentic-awesome-skills",
   "source": "sickn33/agentic-awesome-skills",
   "source_path": "skills/mcp-dependency-drift-audit/SKILL.md",
-  "source_commit": "4a9613f816521cfe2c88beba041b7fba5866dade",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4a9613f816521cfe2c88beba041b7fba5866dade/skills/mcp-dependency-drift-audit",
+  "source_commit": "4ffe863568239c99acd5600a7e3e01ca4552c2fd",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4ffe863568239c99acd5600a7e3e01ca4552c2fd/skills/mcp-dependency-drift-audit",
   "license": "MIT",
   "attribution": "sickn33 / AAS contributors",
   "tier": "bulk",
   "upstream_name": "mcp-dependency-drift-audit",
-  "digest": "d19cfc5ed8d9940be74c527ca82bfe2df1f5a89c24904c0f3be9be62c5328d4a",
+  "digest": "75ac6800ebef4a3621fc917d9285410fad268a04f9d4a4f56390e34e36663106",
   "support_files": [],
-  "synced_at": "2026-12-02T09:33:51Z"
+  "synced_at": "2026-12-02T09:57:25Z"
 }

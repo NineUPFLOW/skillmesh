@@ -8,13 +8,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/site-architecture/SKILL.md
-  source_commit: 4a9613f816521cfe2c88beba041b7fba5866dade
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/4a9613f816521cfe2c88beba041b7fba5866dade/skills/site-architecture"
+  source_commit: 4ffe863568239c99acd5600a7e3e01ca4552c2fd
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/4ffe863568239c99acd5600a7e3e01ca4552c2fd/skills/site-architecture"
   upstream_name: site-architecture
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-02T09:33:47Z"
+  synced_at: "2026-12-02T09:57:21Z"
 ---
 
 # Site Architecture
@@ -71,7 +71,7 @@ Gather this context (ask if not provided):
 | Hybrid SaaS+content | 3-4 levels | Home, Product, Blog, Resources, Docs | `/product/feature`, `/blog/slug` |
 | Small business | 1-2 levels | Home, Services, About, Contact | `/services/name` |
 
-**For full page hierarchy templates**: See [references/site-type-templates.md](https://github.com/sickn33/agentic-awesome-skills/blob/4a9613f816521cfe2c88beba041b7fba5866dade/skills/site-architecture/references/site-type-templates.md)
+**For full page hierarchy templates**: See [references/site-type-templates.md](https://github.com/sickn33/agentic-awesome-skills/blob/4ffe863568239c99acd5600a7e3e01ca4552c2fd/skills/site-architecture/references/site-type-templates.md)
 
 ---
 
@@ -169,7 +169,7 @@ Home > Blog > SEO Category > Post Title
 
 Breadcrumbs should represent a useful user-facing page hierarchy; they need not reproduce URL path segments exactly. Every breadcrumb segment should be a clickable link except the current page.
 
-**For detailed navigation patterns**: See [references/navigation-patterns.md](https://github.com/sickn33/agentic-awesome-skills/blob/4a9613f816521cfe2c88beba041b7fba5866dade/skills/site-architecture/references/navigation-patterns.md)
+**For detailed navigation patterns**: See [references/navigation-patterns.md](https://github.com/sickn33/agentic-awesome-skills/blob/4ffe863568239c99acd5600a7e3e01ca4552c2fd/skills/site-architecture/references/navigation-patterns.md)
 
 ---
 
@@ -271,7 +271,7 @@ graph TD
     FEAT --> F2[Automation]
 ```
 
-**For more Mermaid templates**: See [references/mermaid-templates.md](https://github.com/sickn33/agentic-awesome-skills/blob/4a9613f816521cfe2c88beba041b7fba5866dade/skills/site-architecture/references/mermaid-templates.md)
+**For more Mermaid templates**: See [references/mermaid-templates.md](https://github.com/sickn33/agentic-awesome-skills/blob/4ffe863568239c99acd5600a7e3e01ca4552c2fd/skills/site-architecture/references/mermaid-templates.md)
 
 ---
 

@@ -4,13 +4,13 @@
   "source_id": "agentic-awesome-skills",
   "source": "sickn33/agentic-awesome-skills",
   "source_path": "skills/prompt-injection-defense/SKILL.md",
-  "source_commit": "4a9613f816521cfe2c88beba041b7fba5866dade",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4a9613f816521cfe2c88beba041b7fba5866dade/skills/prompt-injection-defense",
+  "source_commit": "4ffe863568239c99acd5600a7e3e01ca4552c2fd",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4ffe863568239c99acd5600a7e3e01ca4552c2fd/skills/prompt-injection-defense",
   "license": "MIT",
   "attribution": "sickn33 / AAS contributors",
   "tier": "bulk",
   "upstream_name": "prompt-injection-defense",
-  "digest": "276fcc8f222e2846a65b0c69ee215965db57b1816d0896fba1f54ad0dde73cb6",
+  "digest": "2c35191056ce0aec7119c4806bc3df40d9e462618e0d936b33775c45493c7248",
   "support_files": [],
-  "synced_at": "2026-12-02T09:33:51Z"
+  "synced_at": "2026-12-02T09:57:25Z"
 }

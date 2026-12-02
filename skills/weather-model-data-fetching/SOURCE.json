@@ -4,13 +4,13 @@
   "source_id": "agentic-awesome-skills",
   "source": "sickn33/agentic-awesome-skills",
   "source_path": "skills/weather-model-data-fetching/SKILL.md",
-  "source_commit": "4a9613f816521cfe2c88beba041b7fba5866dade",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4a9613f816521cfe2c88beba041b7fba5866dade/skills/weather-model-data-fetching",
+  "source_commit": "4ffe863568239c99acd5600a7e3e01ca4552c2fd",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4ffe863568239c99acd5600a7e3e01ca4552c2fd/skills/weather-model-data-fetching",
   "license": "MIT",
   "attribution": "sickn33 / AAS contributors",
   "tier": "bulk",
   "upstream_name": "weather-model-data-fetching",
-  "digest": "44e74bb74632133fa2e364d4635798c81184053a52bd1b5bd7a90c21e001235d",
+  "digest": "31ebe020caee2ce78d62619c294609f9263e617011b168ddd27a6c7728ec23f4",
   "support_files": [],
-  "synced_at": "2026-12-02T09:33:51Z"
+  "synced_at": "2026-12-02T09:57:25Z"
 }

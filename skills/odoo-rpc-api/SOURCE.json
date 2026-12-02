@@ -4,13 +4,13 @@
   "source_id": "agentic-awesome-skills",
   "source": "sickn33/agentic-awesome-skills",
   "source_path": "skills/odoo-rpc-api/SKILL.md",
-  "source_commit": "4a9613f816521cfe2c88beba041b7fba5866dade",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4a9613f816521cfe2c88beba041b7fba5866dade/skills/odoo-rpc-api",
+  "source_commit": "4ffe863568239c99acd5600a7e3e01ca4552c2fd",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4ffe863568239c99acd5600a7e3e01ca4552c2fd/skills/odoo-rpc-api",
   "license": "MIT",
   "attribution": "sickn33 / AAS contributors",
   "tier": "bulk",
   "upstream_name": "odoo-rpc-api",
-  "digest": "803195d3f10295d7ae6d4af55f102c561a73c32348436711626b4532532a96ad",
+  "digest": "216623d47d990fc17fedaec575479a1dd67b95cc83989e8c70ebbb99c63d55a6",
   "support_files": [],
-  "synced_at": "2026-12-02T09:33:51Z"
+  "synced_at": "2026-12-02T09:57:25Z"
 }

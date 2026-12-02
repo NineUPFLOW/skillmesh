@@ -10,13 +10,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/what-could-break/SKILL.md
-  source_commit: 4a9613f816521cfe2c88beba041b7fba5866dade
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/4a9613f816521cfe2c88beba041b7fba5866dade/skills/what-could-break"
+  source_commit: 4ffe863568239c99acd5600a7e3e01ca4552c2fd
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/4ffe863568239c99acd5600a7e3e01ca4552c2fd/skills/what-could-break"
   upstream_name: what-could-break
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-02T09:33:47Z"
+  synced_at: "2026-12-02T09:57:22Z"
   upstream_category: development
   upstream_tags: code-review, refactoring, testing, blast-radius, verification
 ---
@@ -132,6 +132,6 @@ is false and the design changes before any code is written.
 
 Adapted from [stas4000/what-could-break](https://github.com/stas4000/what-could-break) (MIT).
 Includes material adapted from pstack by Lauren Tan (MIT); its notice ships here in
-[references/LICENSE-pstack.txt](https://github.com/sickn33/agentic-awesome-skills/blob/4a9613f816521cfe2c88beba041b7fba5866dade/skills/what-could-break/references/LICENSE-pstack.txt).
+[references/LICENSE-pstack.txt](https://github.com/sickn33/agentic-awesome-skills/blob/4ffe863568239c99acd5600a7e3e01ca4552c2fd/skills/what-could-break/references/LICENSE-pstack.txt).
 
 One passing proof covers its stated predicate and tested inputs, not all possible regressions. Name the searched repositories, versions, unobserved consumers and remaining risks; never convert a bounded search or replay into a whole-system safety guarantee.

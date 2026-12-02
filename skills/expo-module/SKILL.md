@@ -8,13 +8,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/expo-module/SKILL.md
-  source_commit: 4a9613f816521cfe2c88beba041b7fba5866dade
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/4a9613f816521cfe2c88beba041b7fba5866dade/skills/expo-module"
+  source_commit: 4ffe863568239c99acd5600a7e3e01ca4552c2fd
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/4ffe863568239c99acd5600a7e3e01ca4552c2fd/skills/expo-module"
   upstream_name: expo-module
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-02T09:33:46Z"
+  synced_at: "2026-12-02T09:57:21Z"
 ---
 
 # Writing Expo Modules
@@ -54,7 +54,7 @@ Prefer `create-expo-module` over manually creating native module files and direc
 
 If an existing Expo module only needs another platform, use `create-expo-module add-platform-support` instead of manually copying native directories.
 
-See [references/create-expo-module.md](https://github.com/sickn33/agentic-awesome-skills/blob/4a9613f816521cfe2c88beba041b7fba5866dade/skills/expo-module/references/create-expo-module.md) before scaffolding or extending a module. It covers:
+See [references/create-expo-module.md](https://github.com/sickn33/agentic-awesome-skills/blob/4ffe863568239c99acd5600a7e3e01ca4552c2fd/skills/expo-module/references/create-expo-module.md) before scaffolding or extending a module. It covers:
 
 - local vs standalone modules
 - `--platform`, `--features`, `--barrel`, `--package-manager`, and non-interactive mode

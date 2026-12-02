@@ -10,13 +10,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/multi-source-search/SKILL.md
-  source_commit: 4a9613f816521cfe2c88beba041b7fba5866dade
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/4a9613f816521cfe2c88beba041b7fba5866dade/skills/multi-source-search"
+  source_commit: 4ffe863568239c99acd5600a7e3e01ca4552c2fd
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/4ffe863568239c99acd5600a7e3e01ca4552c2fd/skills/multi-source-search"
   upstream_name: multi-source-search
   upstream_license: Apache-2.0
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-02T09:33:46Z"
+  synced_at: "2026-12-02T09:57:21Z"
   upstream_category: research
   upstream_tags: research, fact-checking, citations, evidence, verification
 ---
@@ -81,7 +81,7 @@ for high. A conflicting claim cannot be high confidence.
 
 ### Step 4: Validate before presenting
 
-Create a JSON report using [`references/report-schema.md`](https://github.com/sickn33/agentic-awesome-skills/blob/4a9613f816521cfe2c88beba041b7fba5866dade/skills/multi-source-search/references/report-schema.md),
+Create a JSON report using [`references/report-schema.md`](https://github.com/sickn33/agentic-awesome-skills/blob/4ffe863568239c99acd5600a7e3e01ca4552c2fd/skills/multi-source-search/references/report-schema.md),
 then run the bundled zero-dependency validator from the skill directory:
 
 ```bash

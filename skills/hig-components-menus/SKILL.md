@@ -8,13 +8,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/hig-components-menus/SKILL.md
-  source_commit: 4a9613f816521cfe2c88beba041b7fba5866dade
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/4a9613f816521cfe2c88beba041b7fba5866dade/skills/hig-components-menus"
+  source_commit: 4ffe863568239c99acd5600a7e3e01ca4552c2fd
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/4ffe863568239c99acd5600a7e3e01ca4552c2fd/skills/hig-components-menus"
   upstream_name: hig-components-menus
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-02T09:33:46Z"
+  synced_at: "2026-12-02T09:57:21Z"
 ---
 
 # Apple HIG: Menus and Buttons
@@ -47,17 +47,17 @@ Use existing project design context when available, including `.claude/apple-des
 
 | Reference | Topic | Key content |
 |---|---|---|
-| [menus.md](https://github.com/sickn33/agentic-awesome-skills/blob/4a9613f816521cfe2c88beba041b7fba5866dade/skills/hig-components-menus/references/menus.md) | General menu design | Item ordering, grouping, shortcuts |
-| [context-menus.md](https://github.com/sickn33/agentic-awesome-skills/blob/4a9613f816521cfe2c88beba041b7fba5866dade/skills/hig-components-menus/references/context-menus.md) | Context menus | Right-click, long press, secondary actions |
-| [dock-menus.md](https://github.com/sickn33/agentic-awesome-skills/blob/4a9613f816521cfe2c88beba041b7fba5866dade/skills/hig-components-menus/references/dock-menus.md) | Dock menus | macOS app-level actions, running state |
-| [edit-menus.md](https://github.com/sickn33/agentic-awesome-skills/blob/4a9613f816521cfe2c88beba041b7fba5866dade/skills/hig-components-menus/references/edit-menus.md) | Edit menus | Undo, copy, paste, standard items |
-| [the-menu-bar.md](https://github.com/sickn33/agentic-awesome-skills/blob/4a9613f816521cfe2c88beba041b7fba5866dade/skills/hig-components-menus/references/the-menu-bar.md) | Menu bar | macOS primary command interface, structure |
-| [toolbars.md](https://github.com/sickn33/agentic-awesome-skills/blob/4a9613f816521cfe2c88beba041b7fba5866dade/skills/hig-components-menus/references/toolbars.md) | Toolbars | Frequent actions, customization, placement |
-| [buttons.md](https://github.com/sickn33/agentic-awesome-skills/blob/4a9613f816521cfe2c88beba041b7fba5866dade/skills/hig-components-menus/references/buttons.md) | Buttons | System styles, sizing, affordance |
-| [action-button.md](https://github.com/sickn33/agentic-awesome-skills/blob/4a9613f816521cfe2c88beba041b7fba5866dade/skills/hig-components-menus/references/action-button.md) | Action button | Grouped secondary actions, toolbar use |
-| [pop-up-buttons.md](https://github.com/sickn33/agentic-awesome-skills/blob/4a9613f816521cfe2c88beba041b7fba5866dade/skills/hig-components-menus/references/pop-up-buttons.md) | Pop-up buttons | Mutually exclusive choice selection |
-| [pull-down-buttons.md](https://github.com/sickn33/agentic-awesome-skills/blob/4a9613f816521cfe2c88beba041b7fba5866dade/skills/hig-components-menus/references/pull-down-buttons.md) | Pull-down buttons | Action lists, no current selection |
-| [disclosure-controls.md](https://github.com/sickn33/agentic-awesome-skills/blob/4a9613f816521cfe2c88beba041b7fba5866dade/skills/hig-components-menus/references/disclosure-controls.md) | Disclosure controls | Progressive disclosure, show/hide |
+| [menus.md](https://github.com/sickn33/agentic-awesome-skills/blob/4ffe863568239c99acd5600a7e3e01ca4552c2fd/skills/hig-components-menus/references/menus.md) | General menu design | Item ordering, grouping, shortcuts |
+| [context-menus.md](https://github.com/sickn33/agentic-awesome-skills/blob/4ffe863568239c99acd5600a7e3e01ca4552c2fd/skills/hig-components-menus/references/context-menus.md) | Context menus | Right-click, long press, secondary actions |
+| [dock-menus.md](https://github.com/sickn33/agentic-awesome-skills/blob/4ffe863568239c99acd5600a7e3e01ca4552c2fd/skills/hig-components-menus/references/dock-menus.md) | Dock menus | macOS app-level actions, running state |
+| [edit-menus.md](https://github.com/sickn33/agentic-awesome-skills/blob/4ffe863568239c99acd5600a7e3e01ca4552c2fd/skills/hig-components-menus/references/edit-menus.md) | Edit menus | Undo, copy, paste, standard items |
+| [the-menu-bar.md](https://github.com/sickn33/agentic-awesome-skills/blob/4ffe863568239c99acd5600a7e3e01ca4552c2fd/skills/hig-components-menus/references/the-menu-bar.md) | Menu bar | macOS primary command interface, structure |
+| [toolbars.md](https://github.com/sickn33/agentic-awesome-skills/blob/4ffe863568239c99acd5600a7e3e01ca4552c2fd/skills/hig-components-menus/references/toolbars.md) | Toolbars | Frequent actions, customization, placement |
+| [buttons.md](https://github.com/sickn33/agentic-awesome-skills/blob/4ffe863568239c99acd5600a7e3e01ca4552c2fd/skills/hig-components-menus/references/buttons.md) | Buttons | System styles, sizing, affordance |
+| [action-button.md](https://github.com/sickn33/agentic-awesome-skills/blob/4ffe863568239c99acd5600a7e3e01ca4552c2fd/skills/hig-components-menus/references/action-button.md) | Action button | Grouped secondary actions, toolbar use |
+| [pop-up-buttons.md](https://github.com/sickn33/agentic-awesome-skills/blob/4ffe863568239c99acd5600a7e3e01ca4552c2fd/skills/hig-components-menus/references/pop-up-buttons.md) | Pop-up buttons | Mutually exclusive choice selection |
+| [pull-down-buttons.md](https://github.com/sickn33/agentic-awesome-skills/blob/4ffe863568239c99acd5600a7e3e01ca4552c2fd/skills/hig-components-menus/references/pull-down-buttons.md) | Pull-down buttons | Action lists, no current selection |
+| [disclosure-controls.md](https://github.com/sickn33/agentic-awesome-skills/blob/4ffe863568239c99acd5600a7e3e01ca4552c2fd/skills/hig-components-menus/references/disclosure-controls.md) | Disclosure controls | Progressive disclosure, show/hide |
 
 ## Output Format
 

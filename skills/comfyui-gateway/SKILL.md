@@ -10,13 +10,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/comfyui-gateway/SKILL.md
-  source_commit: 4a9613f816521cfe2c88beba041b7fba5866dade
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/4a9613f816521cfe2c88beba041b7fba5866dade/skills/comfyui-gateway"
+  source_commit: 4ffe863568239c99acd5600a7e3e01ca4552c2fd
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/4ffe863568239c99acd5600a7e3e01ca4552c2fd/skills/comfyui-gateway"
   upstream_name: comfyui-gateway
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-02T09:33:46Z"
+  synced_at: "2026-12-02T09:57:21Z"
   upstream_tags: comfyui, api-gateway, image-generation, typescript
 ---
 
@@ -91,8 +91,8 @@ allowed callers and output retention. I will propose a job-state/auth contract,
 then test invalid inputs, cross-user job access, callback SSRF, replay, restart
 recovery and cancellation in an isolated deployment before exposing it.”
 
-Read [integration guidance](https://github.com/sickn33/agentic-awesome-skills/blob/4a9613f816521cfe2c88beba041b7fba5866dade/skills/comfyui-gateway/references/integration.md) for webhook verification
-and [troubleshooting](https://github.com/sickn33/agentic-awesome-skills/blob/4a9613f816521cfe2c88beba041b7fba5866dade/skills/comfyui-gateway/references/troubleshooting.md) for bounded diagnosis.
+Read [integration guidance](https://github.com/sickn33/agentic-awesome-skills/blob/4ffe863568239c99acd5600a7e3e01ca4552c2fd/skills/comfyui-gateway/references/integration.md) for webhook verification
+and [troubleshooting](https://github.com/sickn33/agentic-awesome-skills/blob/4ffe863568239c99acd5600a7e3e01ca4552c2fd/skills/comfyui-gateway/references/troubleshooting.md) for bounded diagnosis.
 
 ## Limitations
 

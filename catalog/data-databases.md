@@ -2,7 +2,7 @@
 
 > SQL, schema design, migrations, analytics engineering and data pipelines.
 
-[Back to the catalog](../README.md) · 172 skills
+[Back to the catalog](../README.md) · 173 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -92,6 +92,7 @@
 | [`bigquery-basics`](../skills/bigquery-basics/SKILL.md) | Manages datasets, tables, and jobs in BigQuery, and integrates with BigQuery ML and Gemini for advanced data analytics and AI-driven insights. Use for SQL queries, resource managem | community | 64 | MIT |
 | [`featured-tool-schema-generator`](../skills/featured-tool-schema-generator/SKILL.md) | Featured Tool Schema Generator. Use when working with tool page URL and visible tool capabilities. | bulk | 64 | MIT |
 | [`local-schema-builder`](../skills/local-schema-builder/SKILL.md) | Local Schema Builder. Use when working with business facts, page URL and actual address or service area. | bulk | 64 | MIT |
+| [`sqlx-sqlite-transactions`](../skills/sqlx-sqlite-transactions/SKILL.md) | Use when Rust SQLx writes survive a SQLite rollback, an operation hangs on a small pool, or multiple statements must commit together. | bulk | 64 | MIT |
 | [`seo-schema`](../skills/seo-schema/SKILL.md) | Detect, validate, and generate Schema.org structured data. JSON-LD format preferred. Use when user says "schema", "structured data", "rich results", "JSON-LD", or "markup". | bulk | 63 | MIT |
 | [`data-engineer`](../skills/data-engineer/SKILL.md) | Build scalable data pipelines, modern data warehouses, and real-time streaming architectures. Implements Apache Spark, dbt, Airflow, and cloud-native data platforms. | community | 62 | MIT |
 | [`database-architect`](../skills/database-architect/SKILL.md) | Expert database architect specializing in data layer design from scratch, technology selection, schema modeling, and scalable database architectures. | community | 62 | MIT |
