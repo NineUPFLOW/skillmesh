@@ -45,6 +45,16 @@ jobs:
             [ "$age" -ge "$2" ]
           }
 
+          # A failed deploy leaves the site behind the repository, and that run
+          # cannot be retried: a re-run uploads a second "github-pages" artifact
+          # and deploy-pages then refuses the run for having two. Start a fresh
+          # Pages run instead.
+          last_sync=$(gh run list --workflow=sync.yml --limit 1 --json databaseId,conclusion -q '.[0] | "\(.databaseId) \(.conclusion)"')
+          if [ "${last_sync#* }" = "failure" ]; then
+            echo "→ pages.yml (previous sync failed to deploy)"
+            gh workflow run pages.yml --ref main || echo "::warning::could not start pages.yml"
+          fi
+
           start sync.yml
           start stats.yml
           start health.yml
