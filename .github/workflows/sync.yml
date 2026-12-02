@@ -74,6 +74,15 @@ jobs:
             echo "No upstream changes." >> "$GITHUB_STEP_SUMMARY"
             exit 0
           fi
+          # Bookkeeping files carry a "checked at" stamp, so they always differ.
+          # On their own they are not a catalogue change and do not deserve a commit.
+          real=$(git diff --cached --name-only | grep -vE '^sources/(health|lock|duplicates)\.json$' || true)
+          if [ -z "$real" ]; then
+            git reset -q
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+            echo "Only source bookkeeping changed." >> "$GITHUB_STEP_SUMMARY"
+            exit 0
+          fi
           STATS=$(python3 -c "import json;r=json.load(open('sync-report.json'));print(f\"+{r['added']} ~{r['updated']} -{r['removed']} ={r['total']}\")")
           git commit -m "chore(sync): ${STATS} skills from upstream"
           for attempt in 1 2 3; do
