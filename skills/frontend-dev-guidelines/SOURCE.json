@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/development/frontend-dev-guidelines/SKILL.md",
-  "source_commit": "5b57a764fbbe0314fadfc33834c4e4df62b764a4",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/skills/development/frontend-dev-guidelines",
+  "source_commit": "592c28d43df53b9878db5243b85b35f5dce44b82",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/592c28d43df53b9878db5243b85b35f5dce44b82/cli-tool/components/skills/development/frontend-dev-guidelines",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "frontend-dev-guidelines",
-  "digest": "deecda908093abd88e7cef33f8dbdd9f6848c9efe6c3ad12bac4103e61854f86",
+  "digest": "82ee593a3be5a2bb89a12130bb9af435a9e14d5e59b2a4443020bca7ab9988aa",
   "support_files": [],
-  "synced_at": "2026-12-03T17:16:43Z"
+  "synced_at": "2026-12-03T21:17:59Z"
 }

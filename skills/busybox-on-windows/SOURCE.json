@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/utilities/busybox-on-windows/SKILL.md",
-  "source_commit": "5b57a764fbbe0314fadfc33834c4e4df62b764a4",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/skills/utilities/busybox-on-windows",
+  "source_commit": "592c28d43df53b9878db5243b85b35f5dce44b82",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/592c28d43df53b9878db5243b85b35f5dce44b82/cli-tool/components/skills/utilities/busybox-on-windows",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "busybox-on-windows",
-  "digest": "d68673526c9ab396f0c69dda24a85dc40b29a28519d450bcd978144bfdeef533",
+  "digest": "d943a369e5dcbcb772c0315549c6eca28e3d7567a14e4dfc9b5e686984d608ad",
   "support_files": [],
-  "synced_at": "2026-12-03T17:16:43Z"
+  "synced_at": "2026-12-03T21:17:59Z"
 }

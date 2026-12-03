@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/development/kubernetes-architect/SKILL.md",
-  "source_commit": "5b57a764fbbe0314fadfc33834c4e4df62b764a4",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/skills/development/kubernetes-architect",
+  "source_commit": "592c28d43df53b9878db5243b85b35f5dce44b82",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/592c28d43df53b9878db5243b85b35f5dce44b82/cli-tool/components/skills/development/kubernetes-architect",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "kubernetes-architect",
-  "digest": "93c52977fba19e1c06f5bd70a3b6ac8bdadda9e68fbe4d922c300efb14b0e10a",
+  "digest": "5abcd41e3f0ca87bc710a961a8e45e660ba9de77f822efc4b7b774e895ee515c",
   "support_files": [],
-  "synced_at": "2026-12-03T17:16:43Z"
+  "synced_at": "2026-12-03T21:17:59Z"
 }

@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/business-marketing/agile-product-owner/SKILL.md",
-  "source_commit": "5b57a764fbbe0314fadfc33834c4e4df62b764a4",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/skills/business-marketing/agile-product-owner",
+  "source_commit": "592c28d43df53b9878db5243b85b35f5dce44b82",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/592c28d43df53b9878db5243b85b35f5dce44b82/cli-tool/components/skills/business-marketing/agile-product-owner",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "agile-product-owner",
-  "digest": "cc55a91cad7635bbd6d5e84bf44a2f681f85a71ecb4099588b91c8de46d275a0",
+  "digest": "eb1872d5bb5bb0adcd1b519a186d76c7f4f37d34456a1f301a7c4fd8ccb38765",
   "support_files": [],
-  "synced_at": "2026-12-03T17:16:43Z"
+  "synced_at": "2026-12-03T21:17:59Z"
 }

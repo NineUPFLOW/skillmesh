@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: davila7/claude-code-templates
   source_path: cli-tool/components/skills/ai-research/mechanistic-interpretability-nnsight/SKILL.md
-  source_commit: 5b57a764fbbe0314fadfc33834c4e4df62b764a4
-  source_url: "https://github.com/davila7/claude-code-templates/tree/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/skills/ai-research/mechanistic-interpretability-nnsight"
+  source_commit: 592c28d43df53b9878db5243b85b35f5dce44b82
+  source_url: "https://github.com/davila7/claude-code-templates/tree/592c28d43df53b9878db5243b85b35f5dce44b82/cli-tool/components/skills/ai-research/mechanistic-interpretability-nnsight"
   upstream_name: mechanistic-interpretability-nnsight
   upstream_license: MIT
   attribution: davila7
   tier: community
-  synced_at: "2026-12-03T17:16:36Z"
+  synced_at: "2026-12-03T21:17:51Z"
 ---
 
 # nnsight: Transparent Access to Neural Network Internals
@@ -412,9 +412,9 @@ For detailed API documentation, tutorials, and advanced usage, see the `referenc
 
 | File | Contents |
 |------|----------|
-| [references/README.md](https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/skills/ai-research/mechanistic-interpretability-nnsight/references/README.md) | Overview and quick start guide |
-| [references/api.md](https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/skills/ai-research/mechanistic-interpretability-nnsight/references/api.md) | Complete API reference for LanguageModel, tracing, proxy objects |
-| [references/tutorials.md](https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/skills/ai-research/mechanistic-interpretability-nnsight/references/tutorials.md) | Step-by-step tutorials for local and remote interpretability |
+| [references/README.md](https://github.com/davila7/claude-code-templates/blob/592c28d43df53b9878db5243b85b35f5dce44b82/cli-tool/components/skills/ai-research/mechanistic-interpretability-nnsight/references/README.md) | Overview and quick start guide |
+| [references/api.md](https://github.com/davila7/claude-code-templates/blob/592c28d43df53b9878db5243b85b35f5dce44b82/cli-tool/components/skills/ai-research/mechanistic-interpretability-nnsight/references/api.md) | Complete API reference for LanguageModel, tracing, proxy objects |
+| [references/tutorials.md](https://github.com/davila7/claude-code-templates/blob/592c28d43df53b9878db5243b85b35f5dce44b82/cli-tool/components/skills/ai-research/mechanistic-interpretability-nnsight/references/tutorials.md) | Step-by-step tutorials for local and remote interpretability |
 
 ## External Resources
 

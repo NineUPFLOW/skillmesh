@@ -3,60 +3,60 @@
     "repo": "addyosmani/agent-skills",
     "commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
     "skills": 1,
-    "synced_at": "2026-12-03T17:16:42Z"
+    "synced_at": "2026-12-03T21:17:58Z"
   },
   "agentic-awesome-skills": {
     "repo": "sickn33/agentic-awesome-skills",
     "commit": "00a4cf931d73804619de50f776cf406a85a77844",
     "skills": 2615,
-    "synced_at": "2026-12-03T17:16:36Z"
+    "synced_at": "2026-12-03T21:17:51Z"
   },
   "anthropic": {
     "repo": "anthropics/skills",
     "commit": "6e83444ffacecd38b93d1be8381967de84a427f6",
     "skills": 15,
-    "synced_at": "2026-12-03T17:16:26Z"
+    "synced_at": "2026-12-03T21:17:37Z"
   },
   "claude-code-templates": {
     "repo": "davila7/claude-code-templates",
-    "commit": "5b57a764fbbe0314fadfc33834c4e4df62b764a4",
-    "skills": 834,
-    "synced_at": "2026-12-03T17:16:29Z"
+    "commit": "592c28d43df53b9878db5243b85b35f5dce44b82",
+    "skills": 835,
+    "synced_at": "2026-12-03T21:17:41Z"
   },
   "dietrichgebert-ponytail": {
     "repo": "DietrichGebert/ponytail",
     "commit": "ebd8654c2c627f721eb8f9c0d1bd4090a29f9e10",
     "skills": 6,
-    "synced_at": "2026-12-03T17:16:38Z"
+    "synced_at": "2026-12-03T21:17:54Z"
   },
   "garrytan-gstack": {
     "repo": "garrytan/gstack",
-    "commit": "3d435525a52473acc51edfe94e5e293294d6b52a",
+    "commit": "3acc02fe3f55a3af0ce6a07043e43709f893f4aa",
     "skills": 67,
-    "synced_at": "2026-12-03T17:16:40Z"
+    "synced_at": "2026-12-03T21:17:56Z"
   },
   "nextlevelbuilder-ui-ux-pro-max-skill": {
     "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
     "commit": "eceaaca451febd5d6928f7edde90809ad20d7831",
     "skills": 5,
-    "synced_at": "2026-12-03T17:16:39Z"
+    "synced_at": "2026-12-03T21:17:55Z"
   },
   "openhands": {
     "repo": "OpenHands/extensions",
     "commit": "1d1109d8b42f5b8c539eaf86f900b674d57a0425",
     "skills": 92,
-    "synced_at": "2026-12-03T17:16:25Z"
+    "synced_at": "2026-12-03T21:17:36Z"
   },
   "superpowers": {
     "repo": "obra/superpowers",
     "commit": "22f0b463e7a5e579904dd6211a520321035526f7",
     "skills": 15,
-    "synced_at": "2026-12-03T17:16:27Z"
+    "synced_at": "2026-12-03T21:17:39Z"
   },
   "wshobson": {
     "repo": "wshobson/agents",
     "commit": "e66c24f24d475dff3d34cc3042038b4003ced44e",
     "skills": 185,
-    "synced_at": "2026-12-03T17:16:28Z"
+    "synced_at": "2026-12-03T21:17:40Z"
   }
 }

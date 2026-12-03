@@ -5,7 +5,7 @@
 <h1 align="center">skillmesh</h1>
 
 <p align="center">A self-updating mesh of skills for AI agents.<br>
-<sub>3,835 skills · 34 categories · 10 upstream repositories · rebuilt every night</sub></p>
+<sub>3,836 skills · 34 categories · 10 upstream repositories · rebuilt every night</sub></p>
 
 <p align="center">
   <a href="stats.json"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FNineUPFLOW%2Fskillmesh%2Fmain%2Fstats.json&query=%24.skills&label=skills&style=flat-square&color=c6f24e&labelColor=0a0b09" alt="skills"></a>
@@ -29,7 +29,7 @@ A skill is a folder with a `SKILL.md` inside: YAML frontmatter plus instructions
 loads when a task matches. No SDK, no server, no vendor lock-in. Any agent that can read a
 file can use one.
 
-skillmesh keeps 3,835 of them in 34 categories, pulled from 10
+skillmesh keeps 3,836 of them in 34 categories, pulled from 10
 upstream repositories. Every skill carries the commit it came from, a licence record and a
 validation result, so you can trust what you copy.
 
@@ -68,7 +68,7 @@ Claude Code can take the whole catalog from this repository:
 ```
 
 Codex and other agents that read a `plugin.json` can point at `.codex-plugin/plugin.json`.
-The catalog version is `1.34.3835` and it moves as the catalog grows.
+The catalog version is `1.34.3836` and it moves as the catalog grows.
 
 ## The catalogue
 
@@ -81,7 +81,7 @@ the panel.
 
 | | |
 | --- | --- |
-| **Skills** | 3,835 |
+| **Skills** | 3,836 |
 | **Categories** | 34 |
 | **Sources** | 10 |
 | **Rebuilt** | 2026-12-03 |
@@ -141,7 +141,7 @@ description overlap — and the three closest ones are written into `index.json`
 schema can lead to migrations, indexing and query tuning without you knowing the names.
 
 Nothing is hand-curated: the graph is recomputed on every build, which is why it covers
-all 3,835 skills rather than the ones somebody remembered to cross-link.
+all 3,836 skills rather than the ones somebody remembered to cross-link.
 
 <p align="center"><img src="assets/graph.svg" width="100%" alt="Category map: the twelve best-connected categories drawn in a ring, linked by computed neighbour edges, node size showing skill count"></p>
 
@@ -150,7 +150,7 @@ all 3,835 skills rather than the ones somebody remembered to cross-link.
 | Upstream | Skills | Licence |
 | --- | --- | --- |
 | [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) | `██████████` 2615 | MIT, Apache-2.0 +6 |
-| [davila7/claude-code-templates](https://github.com/davila7/claude-code-templates) | `███░░░░░░░` 834 | MIT, CC-BY-4.0 +1 |
+| [davila7/claude-code-templates](https://github.com/davila7/claude-code-templates) | `███░░░░░░░` 835 | MIT, CC-BY-4.0 +1 |
 | [wshobson/agents](https://github.com/wshobson/agents) | `█░░░░░░░░░` 185 | MIT |
 | [OpenHands/extensions](https://github.com/OpenHands/extensions) | `█░░░░░░░░░` 92 | MIT, Apache-2.0 |
 | [garrytan/gstack](https://github.com/garrytan/gstack) | `█░░░░░░░░░` 67 | MIT |
@@ -177,7 +177,7 @@ paid marketplaces or from sites that disallow crawling.
 | 🧠 [Agents & Orchestration](catalog/agents-orchestration.md) | `████████████░░` 310 | Multi-agent systems, delegation, handoffs, subagents, MCP servers and agent runtimes. |
 | 📈 [Marketing & SEO](catalog/marketing-seo.md) | `███████████░░░` 289 | SEO audits, content strategy, campaigns, analytics and growth experiments. |
 | 🛡️ [Security](catalog/security.md) | `██████████░░░░` 265 | AppSec, threat modeling, pentesting, secrets, supply chain and compliance hardening. |
-| 🔌 [APIs & Backend](catalog/apis-backend.md) | `█████████░░░░░` 224 | REST, GraphQL, gRPC, auth, queues, microservices and server-side architecture. |
+| 🔌 [APIs & Backend](catalog/apis-backend.md) | `█████████░░░░░` 225 | REST, GraphQL, gRPC, auth, queues, microservices and server-side architecture. |
 | 🗄️ [Data & Databases](catalog/data-databases.md) | `███████░░░░░░░` 179 | SQL, schema design, migrations, analytics engineering and data pipelines. |
 | 🖥️ [Frontend & Web Apps](catalog/frontend-web.md) | `██████░░░░░░░░` 164 | React, Vue, Svelte, Next.js, CSS, accessibility and browser performance. |
 | 🔬 [Research & Analysis](catalog/research-analysis.md) | `██████░░░░░░░░` 163 | Literature review, competitive analysis, data analysis and evidence gathering. |

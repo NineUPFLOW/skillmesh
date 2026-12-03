@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/scientific/umap-learn/SKILL.md",
-  "source_commit": "5b57a764fbbe0314fadfc33834c4e4df62b764a4",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/skills/scientific/umap-learn",
+  "source_commit": "592c28d43df53b9878db5243b85b35f5dce44b82",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/592c28d43df53b9878db5243b85b35f5dce44b82/cli-tool/components/skills/scientific/umap-learn",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "umap-learn",
-  "digest": "377272e1d50f2d9906b7b76bef6ab01e0b3cf004730fa1f172d2ce01a094bfb9",
+  "digest": "c626fac000b6b2f8f4f7953af6235d456303d7c62cda04437740ca62840314f2",
   "support_files": [],
-  "synced_at": "2026-12-03T17:16:43Z"
+  "synced_at": "2026-12-03T21:17:59Z"
 }

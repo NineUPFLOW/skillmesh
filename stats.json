@@ -1,11 +1,11 @@
 {
   "generated_at": "2026-12-03T00:00:00Z",
-  "skills": 3835,
+  "skills": 3836,
   "categories": 34,
   "sources": 10,
   "by_tier": {
     "bulk": 2615,
-    "community": 834,
+    "community": 835,
     "core": 307,
     "auto": 79
   },
@@ -15,7 +15,7 @@
     "agents-orchestration": 310,
     "marketing-seo": 289,
     "security": 265,
-    "apis-backend": 224,
+    "apis-backend": 225,
     "data-databases": 179,
     "frontend-web": 164,
     "research-analysis": 163,
@@ -46,7 +46,7 @@
     "translation": 6
   },
   "by_license": {
-    "MIT": 3661,
+    "MIT": 3662,
     "Apache-2.0": 127,
     "MIT-0": 29,
     "CC-BY-4.0": 10,
@@ -57,7 +57,7 @@
   },
   "by_source": {
     "sickn33/agentic-awesome-skills": 2615,
-    "davila7/claude-code-templates": 834,
+    "davila7/claude-code-templates": 835,
     "wshobson/agents": 185,
     "OpenHands/extensions": 92,
     "garrytan/gstack": 67,
@@ -67,7 +67,7 @@
     "nextlevelbuilder/ui-ux-pro-max-skill": 5,
     "addyosmani/agent-skills": 1
   },
-  "total_skill_bytes": 34582958,
+  "total_skill_bytes": 34588881,
   "github": {
     "repo": "NineUPFLOW/skillmesh",
     "stars": 0,
@@ -79,5 +79,5 @@
     "pushed_at": "2026-12-03T17:17:17Z",
     "checked_at": "2026-12-03T19:28:57Z"
   },
-  "version": "1.34.3835"
+  "version": "1.34.3836"
 }

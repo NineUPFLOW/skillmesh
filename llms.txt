@@ -24,7 +24,7 @@ Machine entry points:
 - [LLM Ops](https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/catalog/llm-ops.md): 138 skills — Model serving, fine-tuning, inference cost, evals, observability and guardrails.
 - [Frontend & Web Apps](https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/catalog/frontend-web.md): 164 skills — React, Vue, Svelte, Next.js, CSS, accessibility and browser performance.
 - [Mobile Development](https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/catalog/mobile.md): 61 skills — iOS, Android, React Native, Flutter and mobile release workflows.
-- [APIs & Backend](https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/catalog/apis-backend.md): 224 skills — REST, GraphQL, gRPC, auth, queues, microservices and server-side architecture.
+- [APIs & Backend](https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/catalog/apis-backend.md): 225 skills — REST, GraphQL, gRPC, auth, queues, microservices and server-side architecture.
 - [Code Quality & Review](https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/catalog/code-quality.md): 131 skills — Code review, refactoring, linting, static analysis and maintainability.
 - [Testing & Debugging](https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/catalog/testing-debugging.md): 134 skills — Unit, integration and e2e tests, TDD, flaky tests, debugging and profiling.
 - [DevOps & Cloud](https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/catalog/devops-cloud.md): 331 skills — CI/CD, containers, Kubernetes, Terraform, observability and incident response.

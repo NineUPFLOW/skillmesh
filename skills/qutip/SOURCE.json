@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/scientific/qutip/SKILL.md",
-  "source_commit": "5b57a764fbbe0314fadfc33834c4e4df62b764a4",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/skills/scientific/qutip",
+  "source_commit": "592c28d43df53b9878db5243b85b35f5dce44b82",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/592c28d43df53b9878db5243b85b35f5dce44b82/cli-tool/components/skills/scientific/qutip",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "qutip",
-  "digest": "c365e6b1a59c790beffa7b5bf48c41ecc12215dc89e7eeac3df8d47591e0ad06",
+  "digest": "f08c967213f3985fb4e62f1f715989784c06ce4e07f9e860df5244a3b7bedf3f",
   "support_files": [],
-  "synced_at": "2026-12-03T17:16:43Z"
+  "synced_at": "2026-12-03T21:17:59Z"
 }

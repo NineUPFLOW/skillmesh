@@ -2,7 +2,7 @@
 
 > REST, GraphQL, gRPC, auth, queues, microservices and server-side architecture.
 
-[Back to the catalog](../README.md) · 224 skills
+[Back to the catalog](../README.md) · 225 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -117,6 +117,7 @@
 | [`exa-search`](../skills/exa-search/SKILL.md) | Semantic search, similar content discovery, and structured research using Exa API | community | 64 | MIT |
 | [`firecrawl-scraper`](../skills/firecrawl-scraper/SKILL.md) | Deep web scraping, screenshots, PDF parsing, and website crawling using Firecrawl API | community | 64 | MIT |
 | [`grpc-golang`](../skills/grpc-golang/SKILL.md) | Build production-ready gRPC services in Go with mTLS, streaming, and observability. Use when designing Protobuf contracts with Buf or implementing secure service-to-service transpo | bulk | 64 | MIT |
+| [`keenable-search`](../skills/keenable-search/SKILL.md) | Web search for agents using the Keenable API. Works without an API key through the free public endpoint; KEENABLE_API_KEY unlocks the keyed endpoint | community | 64 | MIT |
 | [`rust-cargo-feature-unification`](../skills/rust-cargo-feature-unification/SKILL.md) | Use when a Rust workspace builds but a package fails on its own, a dependency feature appears unexpectedly, or CI needs reliable Cargo feature checks. | bulk | 64 | MIT |
 | [`rust-tokio-cancellation-safe-io`](../skills/rust-tokio-cancellation-safe-io/SKILL.md) | Use when retries after a Tokio select! or timeout corrupt framed reads or writes because an interrupted operation already consumed bytes. | bulk | 64 | MIT |
 | [`rust-tree-sitter-queries`](../skills/rust-tree-sitter-queries/SKILL.md) | Use when a native Tree-sitter query captures nested syntax unexpectedly, a grammar update breaks a pattern, or Rust capture offsets corrupt UTF-8 text. | bulk | 64 | MIT |

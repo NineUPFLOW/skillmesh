@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/business-marketing/product-strategist/SKILL.md",
-  "source_commit": "5b57a764fbbe0314fadfc33834c4e4df62b764a4",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/skills/business-marketing/product-strategist",
+  "source_commit": "592c28d43df53b9878db5243b85b35f5dce44b82",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/592c28d43df53b9878db5243b85b35f5dce44b82/cli-tool/components/skills/business-marketing/product-strategist",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "product-strategist",
-  "digest": "c675e9b9b47b8b067d047262f42627760ad541e7a0e26dca9e6af9c4ad1862d8",
+  "digest": "afbdc275b4a5ec0412e17754ed078ec94cf0c849324d8834a941fdf17fa7f884",
   "support_files": [],
-  "synced_at": "2026-12-03T17:16:43Z"
+  "synced_at": "2026-12-03T21:17:59Z"
 }
