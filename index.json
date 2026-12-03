@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-02T00:00:00Z",
+  "generated_at": "2026-12-03T00:00:00Z",
   "repo": "https://github.com/NineUPFLOW/skillmesh",
-  "count": 3834,
+  "count": 3835,
   "categories": [
     {
       "slug": "agents-orchestration",
@@ -5938,14 +5938,14 @@
       "risk": "unknown",
       "origin": "upstream",
       "source": "garrytan/gstack",
-      "source_url": "https://github.com/garrytan/gstack/tree/dc0be2418df003d79f8abcaf43e68ee32836d7a0/test/fixtures/context-bill/tree-a/alpha",
+      "source_url": "https://github.com/garrytan/gstack/tree/b958876945e5a5cf8f4df12de85a424f38d59766/test/fixtures/context-bill/tree-a/alpha",
       "path": "skills/alpha/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/alpha/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/alpha",
       "files": [
         "SKILL.md"
       ],
-      "updated": "2026-12-02",
+      "updated": "2026-12-03",
       "related": []
     },
     {
@@ -11214,14 +11214,14 @@
       "risk": "unknown",
       "origin": "upstream",
       "source": "garrytan/gstack",
-      "source_url": "https://github.com/garrytan/gstack/tree/dc0be2418df003d79f8abcaf43e68ee32836d7a0/autoplan",
+      "source_url": "https://github.com/garrytan/gstack/tree/b958876945e5a5cf8f4df12de85a424f38d59766/autoplan",
       "path": "skills/autoplan/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/autoplan/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/autoplan",
       "files": [
         "SKILL.md"
       ],
-      "updated": "2026-12-02",
+      "updated": "2026-12-03",
       "related": [
         "plan-ceo-review",
         "plan-eng-review",
@@ -17404,14 +17404,14 @@
       "risk": "unknown",
       "origin": "upstream",
       "source": "nextlevelbuilder/ui-ux-pro-max-skill",
-      "source_url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/tree/5b829a25718a9156c809403bc09d259ca87e89b7/.claude/skills/banner-design",
+      "source_url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/tree/9ef93c0d87e466c23a5352ca0bc59f10c5fcca9f/.claude/skills/banner-design",
       "path": "skills/banner-design/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/banner-design/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/banner-design",
       "files": [
         "SKILL.md"
       ],
-      "updated": "2026-12-02",
+      "updated": "2026-12-03",
       "related": [
         "design",
         "social-content",
@@ -18128,14 +18128,14 @@
       "risk": "unknown",
       "origin": "upstream",
       "source": "garrytan/gstack",
-      "source_url": "https://github.com/garrytan/gstack/tree/dc0be2418df003d79f8abcaf43e68ee32836d7a0/benchmark",
+      "source_url": "https://github.com/garrytan/gstack/tree/b958876945e5a5cf8f4df12de85a424f38d59766/benchmark",
       "path": "skills/benchmark/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/benchmark/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/benchmark",
       "files": [
         "SKILL.md"
       ],
-      "updated": "2026-12-02",
+      "updated": "2026-12-03",
       "related": [
         "page-speed-score-simulator",
         "web-performance-optimization",
@@ -18164,14 +18164,14 @@
       "risk": "unknown",
       "origin": "upstream",
       "source": "garrytan/gstack",
-      "source_url": "https://github.com/garrytan/gstack/tree/dc0be2418df003d79f8abcaf43e68ee32836d7a0/benchmark-models",
+      "source_url": "https://github.com/garrytan/gstack/tree/b958876945e5a5cf8f4df12de85a424f38d59766/benchmark-models",
       "path": "skills/benchmark-models/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/benchmark-models/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/benchmark-models",
       "files": [
         "SKILL.md"
       ],
-      "updated": "2026-12-02",
+      "updated": "2026-12-03",
       "related": [
         "huggingface-best",
         "benchmark",
@@ -21053,14 +21053,14 @@
       "risk": "unknown",
       "origin": "upstream",
       "source": "nextlevelbuilder/ui-ux-pro-max-skill",
-      "source_url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/tree/5b829a25718a9156c809403bc09d259ca87e89b7/.claude/skills/brand",
+      "source_url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/tree/9ef93c0d87e466c23a5352ca0bc59f10c5fcca9f/.claude/skills/brand",
       "path": "skills/brand/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/brand/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/brand",
       "files": [
         "SKILL.md"
       ],
-      "updated": "2026-12-02",
+      "updated": "2026-12-03",
       "related": [
         "tone-of-voice-analyzer",
         "twilio-communications",
@@ -22099,14 +22099,14 @@
       "risk": "unknown",
       "origin": "upstream",
       "source": "garrytan/gstack",
-      "source_url": "https://github.com/garrytan/gstack/tree/dc0be2418df003d79f8abcaf43e68ee32836d7a0/browse",
+      "source_url": "https://github.com/garrytan/gstack/tree/b958876945e5a5cf8f4df12de85a424f38d59766/browse",
       "path": "skills/browse/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/browse/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/browse",
       "files": [
         "SKILL.md"
       ],
-      "updated": "2026-12-02",
+      "updated": "2026-12-03",
       "related": [
         "browser-harness",
         "setup-browser-cookies",
@@ -22703,14 +22703,14 @@
       "risk": "unknown",
       "origin": "upstream",
       "source": "garrytan/gstack",
-      "source_url": "https://github.com/garrytan/gstack/tree/dc0be2418df003d79f8abcaf43e68ee32836d7a0/build-check",
+      "source_url": "https://github.com/garrytan/gstack/tree/b958876945e5a5cf8f4df12de85a424f38d59766/build-check",
       "path": "skills/build-check/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/build-check/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/build-check",
       "files": [
         "SKILL.md"
       ],
-      "updated": "2026-12-02",
+      "updated": "2026-12-03",
       "related": [
         "deployment-validation-config-validate",
         "finishing-a-development-branch",
@@ -23771,14 +23771,14 @@
       "risk": "unknown",
       "origin": "upstream",
       "source": "garrytan/gstack",
-      "source_url": "https://github.com/garrytan/gstack/tree/dc0be2418df003d79f8abcaf43e68ee32836d7a0/canary",
+      "source_url": "https://github.com/garrytan/gstack/tree/b958876945e5a5cf8f4df12de85a424f38d59766/canary",
       "path": "skills/canary/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/canary/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/canary",
       "files": [
         "SKILL.md"
       ],
-      "updated": "2026-12-02",
+      "updated": "2026-12-03",
       "related": [
         "health",
         "land-and-deploy",
@@ -24133,14 +24133,14 @@
       "risk": "unknown",
       "origin": "upstream",
       "source": "garrytan/gstack",
-      "source_url": "https://github.com/garrytan/gstack/tree/dc0be2418df003d79f8abcaf43e68ee32836d7a0/captain",
+      "source_url": "https://github.com/garrytan/gstack/tree/b958876945e5a5cf8f4df12de85a424f38d59766/captain",
       "path": "skills/captain/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/captain/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/captain",
       "files": [
         "SKILL.md"
       ],
-      "updated": "2026-12-02",
+      "updated": "2026-12-03",
       "related": [
         "crewai",
         "autonomous-agent-patterns",
@@ -24311,14 +24311,14 @@
       "risk": "unknown",
       "origin": "upstream",
       "source": "garrytan/gstack",
-      "source_url": "https://github.com/garrytan/gstack/tree/dc0be2418df003d79f8abcaf43e68ee32836d7a0/careful",
+      "source_url": "https://github.com/garrytan/gstack/tree/b958876945e5a5cf8f4df12de85a424f38d59766/careful",
       "path": "skills/careful/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/careful/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/careful",
       "files": [
         "SKILL.md"
       ],
-      "updated": "2026-12-02",
+      "updated": "2026-12-03",
       "related": [
         "guard",
         "fable-safe-prompt",
@@ -31706,14 +31706,14 @@
       "risk": "unknown",
       "origin": "upstream",
       "source": "garrytan/gstack",
-      "source_url": "https://github.com/garrytan/gstack/tree/dc0be2418df003d79f8abcaf43e68ee32836d7a0/context-restore",
+      "source_url": "https://github.com/garrytan/gstack/tree/b958876945e5a5cf8f4df12de85a424f38d59766/context-restore",
       "path": "skills/context-restore/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/context-restore/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/context-restore",
       "files": [
         "SKILL.md"
       ],
-      "updated": "2026-12-02",
+      "updated": "2026-12-03",
       "related": [
         "code-refactoring-context-restore",
         "context-management-context-restore",
@@ -31741,14 +31741,14 @@
       "risk": "unknown",
       "origin": "upstream",
       "source": "garrytan/gstack",
-      "source_url": "https://github.com/garrytan/gstack/tree/dc0be2418df003d79f8abcaf43e68ee32836d7a0/context-save",
+      "source_url": "https://github.com/garrytan/gstack/tree/b958876945e5a5cf8f4df12de85a424f38d59766/context-save",
       "path": "skills/context-save/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/context-save/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/context-save",
       "files": [
         "SKILL.md"
       ],
-      "updated": "2026-12-02",
+      "updated": "2026-12-03",
       "related": [
         "context-management-context-save",
         "notion-spec-to-implementation",
@@ -38054,14 +38054,14 @@
       "risk": "unknown",
       "origin": "upstream",
       "source": "nextlevelbuilder/ui-ux-pro-max-skill",
-      "source_url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/tree/5b829a25718a9156c809403bc09d259ca87e89b7/.claude/skills/design",
+      "source_url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/tree/9ef93c0d87e466c23a5352ca0bc59f10c5fcca9f/.claude/skills/design",
       "path": "skills/design/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/design/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/design",
       "files": [
         "SKILL.md"
       ],
-      "updated": "2026-12-02",
+      "updated": "2026-12-03",
       "related": [
         "banner-design",
         "socialclaw",
@@ -38090,14 +38090,14 @@
       "risk": "unknown",
       "origin": "upstream",
       "source": "garrytan/gstack",
-      "source_url": "https://github.com/garrytan/gstack/tree/dc0be2418df003d79f8abcaf43e68ee32836d7a0/design-consultation",
+      "source_url": "https://github.com/garrytan/gstack/tree/b958876945e5a5cf8f4df12de85a424f38d59766/design-consultation",
       "path": "skills/design-consultation/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/design-consultation/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/design-consultation",
       "files": [
         "SKILL.md"
       ],
-      "updated": "2026-12-02",
+      "updated": "2026-12-03",
       "related": [
         "design-system",
         "stitch-design-taste",
@@ -38450,14 +38450,14 @@
       "risk": "unknown",
       "origin": "upstream",
       "source": "garrytan/gstack",
-      "source_url": "https://github.com/garrytan/gstack/tree/dc0be2418df003d79f8abcaf43e68ee32836d7a0/design-html",
+      "source_url": "https://github.com/garrytan/gstack/tree/b958876945e5a5cf8f4df12de85a424f38d59766/design-html",
       "path": "skills/design-html/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/design-html/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/design-html",
       "files": [
         "SKILL.md"
       ],
-      "updated": "2026-12-02",
+      "updated": "2026-12-03",
       "related": [
         "frontend-design",
         "senior-frontend",
@@ -38592,14 +38592,14 @@
       "risk": "unknown",
       "origin": "upstream",
       "source": "garrytan/gstack",
-      "source_url": "https://github.com/garrytan/gstack/tree/dc0be2418df003d79f8abcaf43e68ee32836d7a0/design-motion",
+      "source_url": "https://github.com/garrytan/gstack/tree/b958876945e5a5cf8f4df12de85a424f38d59766/design-motion",
       "path": "skills/design-motion/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/design-motion/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/design-motion",
       "files": [
         "SKILL.md"
       ],
-      "updated": "2026-12-02",
+      "updated": "2026-12-03",
       "related": [
         "core-components",
         "interaction-design",
@@ -38700,14 +38700,14 @@
       "risk": "unknown",
       "origin": "upstream",
       "source": "garrytan/gstack",
-      "source_url": "https://github.com/garrytan/gstack/tree/dc0be2418df003d79f8abcaf43e68ee32836d7a0/design-review",
+      "source_url": "https://github.com/garrytan/gstack/tree/b958876945e5a5cf8f4df12de85a424f38d59766/design-review",
       "path": "skills/design-review/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/design-review/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/design-review",
       "files": [
         "SKILL.md"
       ],
-      "updated": "2026-12-02",
+      "updated": "2026-12-03",
       "related": [
         "plan-design-review",
         "web-design-guidelines",
@@ -38736,14 +38736,14 @@
       "risk": "unknown",
       "origin": "upstream",
       "source": "garrytan/gstack",
-      "source_url": "https://github.com/garrytan/gstack/tree/dc0be2418df003d79f8abcaf43e68ee32836d7a0/design-shotgun",
+      "source_url": "https://github.com/garrytan/gstack/tree/b958876945e5a5cf8f4df12de85a424f38d59766/design-shotgun",
       "path": "skills/design-shotgun/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/design-shotgun/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/design-shotgun",
       "files": [
         "SKILL.md"
       ],
-      "updated": "2026-12-02",
+      "updated": "2026-12-03",
       "related": [
         "seo-competitor-pages",
         "variant",
@@ -39237,14 +39237,14 @@
       "risk": "unknown",
       "origin": "upstream",
       "source": "garrytan/gstack",
-      "source_url": "https://github.com/garrytan/gstack/tree/dc0be2418df003d79f8abcaf43e68ee32836d7a0/deslop-shared-libs",
+      "source_url": "https://github.com/garrytan/gstack/tree/b958876945e5a5cf8f4df12de85a424f38d59766/deslop-shared-libs",
       "path": "skills/deslop-shared-libs/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/deslop-shared-libs/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/deslop-shared-libs",
       "files": [
         "SKILL.md"
       ],
-      "updated": "2026-12-02",
+      "updated": "2026-12-03",
       "related": [
         "resume-quantifier",
         "office-hours",
@@ -39885,14 +39885,14 @@
       "risk": "unknown",
       "origin": "upstream",
       "source": "garrytan/gstack",
-      "source_url": "https://github.com/garrytan/gstack/tree/dc0be2418df003d79f8abcaf43e68ee32836d7a0/devex-review",
+      "source_url": "https://github.com/garrytan/gstack/tree/b958876945e5a5cf8f4df12de85a424f38d59766/devex-review",
       "path": "skills/devex-review/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/devex-review/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/devex-review",
       "files": [
         "SKILL.md"
       ],
-      "updated": "2026-12-02",
+      "updated": "2026-12-03",
       "related": [
         "plan-devex-review",
         "best-practices",
@@ -40299,14 +40299,14 @@
       "risk": "unknown",
       "origin": "upstream",
       "source": "garrytan/gstack",
-      "source_url": "https://github.com/garrytan/gstack/tree/dc0be2418df003d79f8abcaf43e68ee32836d7a0/diagram",
+      "source_url": "https://github.com/garrytan/gstack/tree/b958876945e5a5cf8f4df12de85a424f38d59766/diagram",
       "path": "skills/diagram/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/diagram/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/diagram",
       "files": [
         "SKILL.md"
       ],
-      "updated": "2026-12-02",
+      "updated": "2026-12-03",
       "related": [
         "simplified-technical-english",
         "notion-spec-to-implementation",
@@ -40631,6 +40631,42 @@
         "memory-forensics",
         "incident-runbook-templates",
         "incident-reporting-navigator"
+      ]
+    },
+    {
+      "name": "digital-twin",
+      "description": "Headless end-to-end tests with local, contract-checked fakes of external APIs (Stripe, Slack, GitHub, OAuth). Use for: mock stripe, test webhooks. (gstack)",
+      "category": "testing-debugging",
+      "tags": [
+        "mock stripe",
+        "test webhooks",
+        "integration test external api",
+        "local service fake",
+        "digital twin",
+        "headless e2e",
+        "verify twin drift",
+        "oauth",
+        "test",
+        "stripe"
+      ],
+      "tier": "auto",
+      "quality": 63,
+      "license": "MIT",
+      "risk": "unknown",
+      "origin": "upstream",
+      "source": "garrytan/gstack",
+      "source_url": "https://github.com/garrytan/gstack/tree/b958876945e5a5cf8f4df12de85a424f38d59766/digital-twin",
+      "path": "skills/digital-twin/SKILL.md",
+      "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/digital-twin/SKILL.md",
+      "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/digital-twin",
+      "files": [
+        "SKILL.md"
+      ],
+      "updated": "2026-12-03",
+      "related": [
+        "temporal-python-testing",
+        "e2e-testing-patterns",
+        "cypress-skill"
       ]
     },
     {
@@ -41986,14 +42022,14 @@
       "risk": "unknown",
       "origin": "upstream",
       "source": "garrytan/gstack",
-      "source_url": "https://github.com/garrytan/gstack/tree/dc0be2418df003d79f8abcaf43e68ee32836d7a0/document-generate",
+      "source_url": "https://github.com/garrytan/gstack/tree/b958876945e5a5cf8f4df12de85a424f38d59766/document-generate",
       "path": "skills/document-generate/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/document-generate/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/document-generate",
       "files": [
         "SKILL.md"
       ],
-      "updated": "2026-12-02",
+      "updated": "2026-12-03",
       "related": [
         "document-release",
         "document-app",
@@ -42058,14 +42094,14 @@
       "risk": "unknown",
       "origin": "upstream",
       "source": "garrytan/gstack",
-      "source_url": "https://github.com/garrytan/gstack/tree/dc0be2418df003d79f8abcaf43e68ee32836d7a0/document-release",
+      "source_url": "https://github.com/garrytan/gstack/tree/b958876945e5a5cf8f4df12de85a424f38d59766/document-release",
       "path": "skills/document-release/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/document-release/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/document-release",
       "files": [
         "SKILL.md"
       ],
-      "updated": "2026-12-02",
+      "updated": "2026-12-03",
       "related": [
         "document-generate",
         "effect-smol-ai-docs",
@@ -46740,14 +46776,14 @@
       "risk": "unknown",
       "origin": "upstream",
       "source": "garrytan/gstack",
-      "source_url": "https://github.com/garrytan/gstack/tree/dc0be2418df003d79f8abcaf43e68ee32836d7a0/eval-plan",
+      "source_url": "https://github.com/garrytan/gstack/tree/b958876945e5a5cf8f4df12de85a424f38d59766/eval-plan",
       "path": "skills/eval-plan/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/eval-plan/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/eval-plan",
       "files": [
         "SKILL.md"
       ],
-      "updated": "2026-12-02",
+      "updated": "2026-12-03",
       "related": [
         "eval-harness-first"
       ]
@@ -52266,14 +52302,14 @@
       "risk": "unknown",
       "origin": "upstream",
       "source": "garrytan/gstack",
-      "source_url": "https://github.com/garrytan/gstack/tree/dc0be2418df003d79f8abcaf43e68ee32836d7a0/freeze",
+      "source_url": "https://github.com/garrytan/gstack/tree/b958876945e5a5cf8f4df12de85a424f38d59766/freeze",
       "path": "skills/freeze/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/freeze/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/freeze",
       "files": [
         "SKILL.md"
       ],
-      "updated": "2026-12-02",
+      "updated": "2026-12-03",
       "related": [
         "unfreeze",
         "writing-skills",
@@ -58945,14 +58981,14 @@
       "risk": "unknown",
       "origin": "upstream",
       "source": "garrytan/gstack",
-      "source_url": "https://github.com/garrytan/gstack/tree/dc0be2418df003d79f8abcaf43e68ee32836d7a0/capy/skill/gstack",
+      "source_url": "https://github.com/garrytan/gstack/tree/b958876945e5a5cf8f4df12de85a424f38d59766/capy/skill/gstack",
       "path": "skills/gstack/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/gstack/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/gstack",
       "files": [
         "SKILL.md"
       ],
-      "updated": "2026-12-02",
+      "updated": "2026-12-03",
       "related": [
         "code-review",
         "code-review-checklist",
@@ -58981,14 +59017,14 @@
       "risk": "unknown",
       "origin": "upstream",
       "source": "garrytan/gstack",
-      "source_url": "https://github.com/garrytan/gstack/tree/dc0be2418df003d79f8abcaf43e68ee32836d7a0/openclaw/skills/gstack-openclaw-ceo-review",
+      "source_url": "https://github.com/garrytan/gstack/tree/b958876945e5a5cf8f4df12de85a424f38d59766/openclaw/skills/gstack-openclaw-ceo-review",
       "path": "skills/gstack-openclaw-ceo-review/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/gstack-openclaw-ceo-review/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/gstack-openclaw-ceo-review",
       "files": [
         "SKILL.md"
       ],
-      "updated": "2026-12-02",
+      "updated": "2026-12-03",
       "related": [
         "plan-ceo-review",
         "gstack-openclaw-office-hours",
@@ -59017,14 +59053,14 @@
       "risk": "unknown",
       "origin": "upstream",
       "source": "garrytan/gstack",
-      "source_url": "https://github.com/garrytan/gstack/tree/dc0be2418df003d79f8abcaf43e68ee32836d7a0/openclaw/skills/gstack-openclaw-office-hours",
+      "source_url": "https://github.com/garrytan/gstack/tree/b958876945e5a5cf8f4df12de85a424f38d59766/openclaw/skills/gstack-openclaw-office-hours",
       "path": "skills/gstack-openclaw-office-hours/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/gstack-openclaw-office-hours/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/gstack-openclaw-office-hours",
       "files": [
         "SKILL.md"
       ],
-      "updated": "2026-12-02",
+      "updated": "2026-12-03",
       "related": [
         "office-hours",
         "gstack-openclaw-ceo-review",
@@ -59053,14 +59089,14 @@
       "risk": "unknown",
       "origin": "upstream",
       "source": "garrytan/gstack",
-      "source_url": "https://github.com/garrytan/gstack/tree/dc0be2418df003d79f8abcaf43e68ee32836d7a0/openclaw/skills/gstack-openclaw-retro",
+      "source_url": "https://github.com/garrytan/gstack/tree/b958876945e5a5cf8f4df12de85a424f38d59766/openclaw/skills/gstack-openclaw-retro",
       "path": "skills/gstack-openclaw-retro/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/gstack-openclaw-retro/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/gstack-openclaw-retro",
       "files": [
         "SKILL.md"
       ],
-      "updated": "2026-12-02",
+      "updated": "2026-12-03",
       "related": [
         "retro",
         "gstack-openclaw-ceo-review",
@@ -59089,14 +59125,14 @@
       "risk": "unknown",
       "origin": "upstream",
       "source": "garrytan/gstack",
-      "source_url": "https://github.com/garrytan/gstack/tree/dc0be2418df003d79f8abcaf43e68ee32836d7a0/qm/sandbox/skills/gstack-plan",
+      "source_url": "https://github.com/garrytan/gstack/tree/b958876945e5a5cf8f4df12de85a424f38d59766/qm/sandbox/skills/gstack-plan",
       "path": "skills/gstack-plan/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/gstack-plan/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/gstack-plan",
       "files": [
         "SKILL.md"
       ],
-      "updated": "2026-12-02",
+      "updated": "2026-12-03",
       "related": [
         "gstack-openclaw-ceo-review",
         "health",
@@ -59125,14 +59161,14 @@
       "risk": "unknown",
       "origin": "upstream",
       "source": "garrytan/gstack",
-      "source_url": "https://github.com/garrytan/gstack/tree/dc0be2418df003d79f8abcaf43e68ee32836d7a0/qm/sandbox/skills/gstack-review",
+      "source_url": "https://github.com/garrytan/gstack/tree/b958876945e5a5cf8f4df12de85a424f38d59766/qm/sandbox/skills/gstack-review",
       "path": "skills/gstack-review/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/gstack-review/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/gstack-review",
       "files": [
         "SKILL.md"
       ],
-      "updated": "2026-12-02",
+      "updated": "2026-12-03",
       "related": [
         "make-pdf",
         "code-reviewer",
@@ -59161,14 +59197,14 @@
       "risk": "unknown",
       "origin": "upstream",
       "source": "garrytan/gstack",
-      "source_url": "https://github.com/garrytan/gstack/tree/dc0be2418df003d79f8abcaf43e68ee32836d7a0/ship",
+      "source_url": "https://github.com/garrytan/gstack/tree/b958876945e5a5cf8f4df12de85a424f38d59766/ship",
       "path": "skills/gstack-ship/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/gstack-ship/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/gstack-ship",
       "files": [
         "SKILL.md"
       ],
-      "updated": "2026-12-02",
+      "updated": "2026-12-03",
       "related": [
         "land-and-deploy",
         "gitlab-mr-reviewer",
@@ -59195,14 +59231,14 @@
       "risk": "unknown",
       "origin": "upstream",
       "source": "garrytan/gstack",
-      "source_url": "https://github.com/garrytan/gstack/tree/dc0be2418df003d79f8abcaf43e68ee32836d7a0/gstack-upgrade",
+      "source_url": "https://github.com/garrytan/gstack/tree/b958876945e5a5cf8f4df12de85a424f38d59766/gstack-upgrade",
       "path": "skills/gstack-upgrade/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/gstack-upgrade/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/gstack-upgrade",
       "files": [
         "SKILL.md"
       ],
-      "updated": "2026-12-02",
+      "updated": "2026-12-03",
       "related": [
         "odoo-upgrade-advisor",
         "react-modernization",
@@ -59267,14 +59303,14 @@
       "risk": "unknown",
       "origin": "upstream",
       "source": "garrytan/gstack",
-      "source_url": "https://github.com/garrytan/gstack/tree/dc0be2418df003d79f8abcaf43e68ee32836d7a0/guard",
+      "source_url": "https://github.com/garrytan/gstack/tree/b958876945e5a5cf8f4df12de85a424f38d59766/guard",
       "path": "skills/guard/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/guard/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/guard",
       "files": [
         "SKILL.md"
       ],
-      "updated": "2026-12-02",
+      "updated": "2026-12-03",
       "related": [
         "careful",
         "screenshot",
@@ -59447,14 +59483,14 @@
       "risk": "unknown",
       "origin": "upstream",
       "source": "garrytan/gstack",
-      "source_url": "https://github.com/garrytan/gstack/tree/dc0be2418df003d79f8abcaf43e68ee32836d7a0/browser-skills/hackernews-frontpage",
+      "source_url": "https://github.com/garrytan/gstack/tree/b958876945e5a5cf8f4df12de85a424f38d59766/browser-skills/hackernews-frontpage",
       "path": "skills/hackernews-frontpage/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/hackernews-frontpage/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/hackernews-frontpage",
       "files": [
         "SKILL.md"
       ],
-      "updated": "2026-12-02",
+      "updated": "2026-12-03",
       "related": []
     },
     {
@@ -59895,14 +59931,14 @@
       "risk": "unknown",
       "origin": "upstream",
       "source": "garrytan/gstack",
-      "source_url": "https://github.com/garrytan/gstack/tree/dc0be2418df003d79f8abcaf43e68ee32836d7a0/health",
+      "source_url": "https://github.com/garrytan/gstack/tree/b958876945e5a5cf8f4df12de85a424f38d59766/health",
       "path": "skills/health/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/health/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/health",
       "files": [
         "SKILL.md"
       ],
-      "updated": "2026-12-02",
+      "updated": "2026-12-03",
       "related": [
         "gstack-plan",
         "gstack-openclaw-retro",
@@ -67587,14 +67623,14 @@
       "risk": "unknown",
       "origin": "upstream",
       "source": "garrytan/gstack",
-      "source_url": "https://github.com/garrytan/gstack/tree/dc0be2418df003d79f8abcaf43e68ee32836d7a0/ios-clean",
+      "source_url": "https://github.com/garrytan/gstack/tree/b958876945e5a5cf8f4df12de85a424f38d59766/ios-clean",
       "path": "skills/ios-clean/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/ios-clean/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/ios-clean",
       "files": [
         "SKILL.md"
       ],
-      "updated": "2026-12-02",
+      "updated": "2026-12-03",
       "related": [
         "macos-spm-app-packaging",
         "ios-sync",
@@ -67657,14 +67693,14 @@
       "risk": "unknown",
       "origin": "upstream",
       "source": "garrytan/gstack",
-      "source_url": "https://github.com/garrytan/gstack/tree/dc0be2418df003d79f8abcaf43e68ee32836d7a0/ios-design-review",
+      "source_url": "https://github.com/garrytan/gstack/tree/b958876945e5a5cf8f4df12de85a424f38d59766/ios-design-review",
       "path": "skills/ios-design-review/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/ios-design-review/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/ios-design-review",
       "files": [
         "SKILL.md"
       ],
-      "updated": "2026-12-02",
+      "updated": "2026-12-03",
       "related": [
         "mobile-ios-design",
         "expo-ui",
@@ -67729,14 +67765,14 @@
       "risk": "unknown",
       "origin": "upstream",
       "source": "garrytan/gstack",
-      "source_url": "https://github.com/garrytan/gstack/tree/dc0be2418df003d79f8abcaf43e68ee32836d7a0/ios-fix",
+      "source_url": "https://github.com/garrytan/gstack/tree/b958876945e5a5cf8f4df12de85a424f38d59766/ios-fix",
       "path": "skills/ios-fix/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/ios-fix/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/ios-fix",
       "files": [
         "SKILL.md"
       ],
-      "updated": "2026-12-02",
+      "updated": "2026-12-03",
       "related": [
         "ios-review",
         "ios-qa",
@@ -67801,14 +67837,14 @@
       "risk": "unknown",
       "origin": "upstream",
       "source": "garrytan/gstack",
-      "source_url": "https://github.com/garrytan/gstack/tree/dc0be2418df003d79f8abcaf43e68ee32836d7a0/ios-qa",
+      "source_url": "https://github.com/garrytan/gstack/tree/b958876945e5a5cf8f4df12de85a424f38d59766/ios-qa",
       "path": "skills/ios-qa/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/ios-qa/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/ios-qa",
       "files": [
         "SKILL.md"
       ],
-      "updated": "2026-12-02",
+      "updated": "2026-12-03",
       "related": [
         "expo-ui",
         "ios-developer",
@@ -67940,14 +67976,14 @@
       "risk": "unknown",
       "origin": "upstream",
       "source": "garrytan/gstack",
-      "source_url": "https://github.com/garrytan/gstack/tree/dc0be2418df003d79f8abcaf43e68ee32836d7a0/ios-sync",
+      "source_url": "https://github.com/garrytan/gstack/tree/b958876945e5a5cf8f4df12de85a424f38d59766/ios-sync",
       "path": "skills/ios-sync/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/ios-sync/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/ios-sync",
       "files": [
         "SKILL.md"
       ],
-      "updated": "2026-12-02",
+      "updated": "2026-12-03",
       "related": [
         "ios-clean",
         "ios-debugger-agent",
@@ -70730,14 +70766,14 @@
       "risk": "unknown",
       "origin": "upstream",
       "source": "garrytan/gstack",
-      "source_url": "https://github.com/garrytan/gstack/tree/dc0be2418df003d79f8abcaf43e68ee32836d7a0/land-and-deploy",
+      "source_url": "https://github.com/garrytan/gstack/tree/b958876945e5a5cf8f4df12de85a424f38d59766/land-and-deploy",
       "path": "skills/land-and-deploy/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/land-and-deploy/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/land-and-deploy",
       "files": [
         "SKILL.md"
       ],
-      "updated": "2026-12-02",
+      "updated": "2026-12-03",
       "related": [
         "gstack-ship",
         "railway-deploy",
@@ -70874,14 +70910,14 @@
       "risk": "unknown",
       "origin": "upstream",
       "source": "garrytan/gstack",
-      "source_url": "https://github.com/garrytan/gstack/tree/dc0be2418df003d79f8abcaf43e68ee32836d7a0/landing-report",
+      "source_url": "https://github.com/garrytan/gstack/tree/b958876945e5a5cf8f4df12de85a424f38d59766/landing-report",
       "path": "skills/landing-report/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/landing-report/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/landing-report",
       "files": [
         "SKILL.md"
       ],
-      "updated": "2026-12-02",
+      "updated": "2026-12-03",
       "related": [
         "cyber-audit",
         "bullmq-specialist",
@@ -76110,14 +76146,14 @@
       "risk": "unknown",
       "origin": "upstream",
       "source": "garrytan/gstack",
-      "source_url": "https://github.com/garrytan/gstack/tree/dc0be2418df003d79f8abcaf43e68ee32836d7a0/make-pdf",
+      "source_url": "https://github.com/garrytan/gstack/tree/b958876945e5a5cf8f4df12de85a424f38d59766/make-pdf",
       "path": "skills/make-pdf/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/make-pdf/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/make-pdf",
       "files": [
         "SKILL.md"
       ],
-      "updated": "2026-12-02",
+      "updated": "2026-12-03",
       "related": [
         "gstack-review",
         "deep-research",
@@ -81340,14 +81376,14 @@
       "risk": "unknown",
       "origin": "upstream",
       "source": "garrytan/gstack",
-      "source_url": "https://github.com/garrytan/gstack/tree/dc0be2418df003d79f8abcaf43e68ee32836d7a0/modernize",
+      "source_url": "https://github.com/garrytan/gstack/tree/b958876945e5a5cf8f4df12de85a424f38d59766/modernize",
       "path": "skills/modernize/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/modernize/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/modernize",
       "files": [
         "SKILL.md"
       ],
-      "updated": "2026-12-02",
+      "updated": "2026-12-03",
       "related": [
         "obsidian-bases",
         "using-git-worktrees"
@@ -87901,14 +87937,14 @@
       "risk": "unknown",
       "origin": "upstream",
       "source": "garrytan/gstack",
-      "source_url": "https://github.com/garrytan/gstack/tree/dc0be2418df003d79f8abcaf43e68ee32836d7a0/office-hours",
+      "source_url": "https://github.com/garrytan/gstack/tree/b958876945e5a5cf8f4df12de85a424f38d59766/office-hours",
       "path": "skills/office-hours/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/office-hours/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/office-hours",
       "files": [
         "SKILL.md"
       ],
-      "updated": "2026-12-02",
+      "updated": "2026-12-03",
       "related": [
         "gstack-openclaw-office-hours",
         "behavioral-modes",
@@ -88685,14 +88721,14 @@
       "risk": "unknown",
       "origin": "upstream",
       "source": "garrytan/gstack",
-      "source_url": "https://github.com/garrytan/gstack/tree/dc0be2418df003d79f8abcaf43e68ee32836d7a0/open-gstack-browser",
+      "source_url": "https://github.com/garrytan/gstack/tree/b958876945e5a5cf8f4df12de85a424f38d59766/open-gstack-browser",
       "path": "skills/open-gstack-browser/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/open-gstack-browser/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/open-gstack-browser",
       "files": [
         "SKILL.md"
       ],
-      "updated": "2026-12-02",
+      "updated": "2026-12-03",
       "related": [
         "setup-browser-cookies",
         "browse",
@@ -90668,14 +90704,14 @@
       "risk": "unknown",
       "origin": "upstream",
       "source": "garrytan/gstack",
-      "source_url": "https://github.com/garrytan/gstack/tree/dc0be2418df003d79f8abcaf43e68ee32836d7a0/pair-agent",
+      "source_url": "https://github.com/garrytan/gstack/tree/b958876945e5a5cf8f4df12de85a424f38d59766/pair-agent",
       "path": "skills/pair-agent/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/pair-agent/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/pair-agent",
       "files": [
         "SKILL.md"
       ],
-      "updated": "2026-12-02",
+      "updated": "2026-12-03",
       "related": [
         "autonomous-agent-patterns",
         "open-gstack-browser",
@@ -93449,14 +93485,14 @@
       "risk": "unknown",
       "origin": "upstream",
       "source": "garrytan/gstack",
-      "source_url": "https://github.com/garrytan/gstack/tree/dc0be2418df003d79f8abcaf43e68ee32836d7a0/plan-ceo-review",
+      "source_url": "https://github.com/garrytan/gstack/tree/b958876945e5a5cf8f4df12de85a424f38d59766/plan-ceo-review",
       "path": "skills/plan-ceo-review/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/plan-ceo-review/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/plan-ceo-review",
       "files": [
         "SKILL.md"
       ],
-      "updated": "2026-12-02",
+      "updated": "2026-12-03",
       "related": [
         "gstack-openclaw-ceo-review",
         "gemini",
@@ -93485,14 +93521,14 @@
       "risk": "unknown",
       "origin": "upstream",
       "source": "garrytan/gstack",
-      "source_url": "https://github.com/garrytan/gstack/tree/dc0be2418df003d79f8abcaf43e68ee32836d7a0/plan-design-review",
+      "source_url": "https://github.com/garrytan/gstack/tree/b958876945e5a5cf8f4df12de85a424f38d59766/plan-design-review",
       "path": "skills/plan-design-review/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/plan-design-review/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/plan-design-review",
       "files": [
         "SKILL.md"
       ],
-      "updated": "2026-12-02",
+      "updated": "2026-12-03",
       "related": [
         "design-review",
         "plan-devex-review",
@@ -93521,14 +93557,14 @@
       "risk": "unknown",
       "origin": "upstream",
       "source": "garrytan/gstack",
-      "source_url": "https://github.com/garrytan/gstack/tree/dc0be2418df003d79f8abcaf43e68ee32836d7a0/plan-devex-review",
+      "source_url": "https://github.com/garrytan/gstack/tree/b958876945e5a5cf8f4df12de85a424f38d59766/plan-devex-review",
       "path": "skills/plan-devex-review/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/plan-devex-review/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/plan-devex-review",
       "files": [
         "SKILL.md"
       ],
-      "updated": "2026-12-02",
+      "updated": "2026-12-03",
       "related": [
         "devex-review",
         "plan-design-review",
@@ -93557,14 +93593,14 @@
       "risk": "unknown",
       "origin": "upstream",
       "source": "garrytan/gstack",
-      "source_url": "https://github.com/garrytan/gstack/tree/dc0be2418df003d79f8abcaf43e68ee32836d7a0/plan-eng-review",
+      "source_url": "https://github.com/garrytan/gstack/tree/b958876945e5a5cf8f4df12de85a424f38d59766/plan-eng-review",
       "path": "skills/plan-eng-review/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/plan-eng-review/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/plan-eng-review",
       "files": [
         "SKILL.md"
       ],
-      "updated": "2026-12-02",
+      "updated": "2026-12-03",
       "related": [
         "gstack-plan",
         "gemini",
@@ -93629,14 +93665,14 @@
       "risk": "unknown",
       "origin": "upstream",
       "source": "garrytan/gstack",
-      "source_url": "https://github.com/garrytan/gstack/tree/dc0be2418df003d79f8abcaf43e68ee32836d7a0/plan-tune",
+      "source_url": "https://github.com/garrytan/gstack/tree/b958876945e5a5cf8f4df12de85a424f38d59766/plan-tune",
       "path": "skills/plan-tune/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/plan-tune/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/plan-tune",
       "files": [
         "SKILL.md"
       ],
-      "updated": "2026-12-02",
+      "updated": "2026-12-03",
       "related": []
     },
     {
@@ -100728,14 +100764,14 @@
       "risk": "unknown",
       "origin": "upstream",
       "source": "garrytan/gstack",
-      "source_url": "https://github.com/garrytan/gstack/tree/dc0be2418df003d79f8abcaf43e68ee32836d7a0/qa",
+      "source_url": "https://github.com/garrytan/gstack/tree/b958876945e5a5cf8f4df12de85a424f38d59766/qa",
       "path": "skills/qa/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/qa/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/qa",
       "files": [
         "SKILL.md"
       ],
-      "updated": "2026-12-02",
+      "updated": "2026-12-03",
       "related": [
         "test-fixing",
         "fix-review",
@@ -100802,14 +100838,14 @@
       "risk": "unknown",
       "origin": "upstream",
       "source": "garrytan/gstack",
-      "source_url": "https://github.com/garrytan/gstack/tree/dc0be2418df003d79f8abcaf43e68ee32836d7a0/qa-only",
+      "source_url": "https://github.com/garrytan/gstack/tree/b958876945e5a5cf8f4df12de85a424f38d59766/qa-only",
       "path": "skills/qa-only/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/qa-only/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/qa-only",
       "files": [
         "SKILL.md"
       ],
-      "updated": "2026-12-02",
+      "updated": "2026-12-03",
       "related": [
         "shopify-development",
         "curviate-inbox",
@@ -105966,14 +106002,14 @@
       "risk": "unknown",
       "origin": "upstream",
       "source": "garrytan/gstack",
-      "source_url": "https://github.com/garrytan/gstack/tree/dc0be2418df003d79f8abcaf43e68ee32836d7a0/retro",
+      "source_url": "https://github.com/garrytan/gstack/tree/b958876945e5a5cf8f4df12de85a424f38d59766/retro",
       "path": "skills/retro/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/retro/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/retro",
       "files": [
         "SKILL.md"
       ],
-      "updated": "2026-12-02",
+      "updated": "2026-12-03",
       "related": [
         "gstack-openclaw-retro",
         "land-and-deploy",
@@ -106287,14 +106323,14 @@
       "risk": "unknown",
       "origin": "upstream",
       "source": "garrytan/gstack",
-      "source_url": "https://github.com/garrytan/gstack/tree/dc0be2418df003d79f8abcaf43e68ee32836d7a0/review",
+      "source_url": "https://github.com/garrytan/gstack/tree/b958876945e5a5cf8f4df12de85a424f38d59766/review",
       "path": "skills/review/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/review/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/review",
       "files": [
         "SKILL.md"
       ],
-      "updated": "2026-12-02",
+      "updated": "2026-12-03",
       "related": [
         "find-bugs",
         "debate-review",
@@ -107367,14 +107403,14 @@
       "risk": "unknown",
       "origin": "upstream",
       "source": "garrytan/gstack",
-      "source_url": "https://github.com/garrytan/gstack/tree/dc0be2418df003d79f8abcaf43e68ee32836d7a0/runaway-stopper",
+      "source_url": "https://github.com/garrytan/gstack/tree/b958876945e5a5cf8f4df12de85a424f38d59766/runaway-stopper",
       "path": "skills/runaway-stopper/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/runaway-stopper/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/runaway-stopper",
       "files": [
         "SKILL.md"
       ],
-      "updated": "2026-12-02",
+      "updated": "2026-12-03",
       "related": [
         "reddit-serp",
         "gstack",
@@ -113800,14 +113836,14 @@
       "risk": "unknown",
       "origin": "upstream",
       "source": "garrytan/gstack",
-      "source_url": "https://github.com/garrytan/gstack/tree/dc0be2418df003d79f8abcaf43e68ee32836d7a0/setup-browser-cookies",
+      "source_url": "https://github.com/garrytan/gstack/tree/b958876945e5a5cf8f4df12de85a424f38d59766/setup-browser-cookies",
       "path": "skills/setup-browser-cookies/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/setup-browser-cookies/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/setup-browser-cookies",
       "files": [
         "SKILL.md"
       ],
-      "updated": "2026-12-02",
+      "updated": "2026-12-03",
       "related": [
         "open-gstack-browser",
         "browse",
@@ -113835,14 +113871,14 @@
       "risk": "unknown",
       "origin": "upstream",
       "source": "garrytan/gstack",
-      "source_url": "https://github.com/garrytan/gstack/tree/dc0be2418df003d79f8abcaf43e68ee32836d7a0/setup-deploy",
+      "source_url": "https://github.com/garrytan/gstack/tree/b958876945e5a5cf8f4df12de85a424f38d59766/setup-deploy",
       "path": "skills/setup-deploy/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/setup-deploy/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/setup-deploy",
       "files": [
         "SKILL.md"
       ],
-      "updated": "2026-12-02",
+      "updated": "2026-12-03",
       "related": [
         "waf-setup",
         "vercel-deployment",
@@ -113871,14 +113907,14 @@
       "risk": "unknown",
       "origin": "upstream",
       "source": "garrytan/gstack",
-      "source_url": "https://github.com/garrytan/gstack/tree/dc0be2418df003d79f8abcaf43e68ee32836d7a0/setup-gbrain",
+      "source_url": "https://github.com/garrytan/gstack/tree/b958876945e5a5cf8f4df12de85a424f38d59766/setup-gbrain",
       "path": "skills/setup-gbrain/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/setup-gbrain/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/setup-gbrain",
       "files": [
         "SKILL.md"
       ],
-      "updated": "2026-12-02",
+      "updated": "2026-12-03",
       "related": [
         "protect-mcp-setup",
         "agent-readiness-report",
@@ -116183,14 +116219,14 @@
       "risk": "unknown",
       "origin": "upstream",
       "source": "garrytan/gstack",
-      "source_url": "https://github.com/garrytan/gstack/tree/dc0be2418df003d79f8abcaf43e68ee32836d7a0/skillify",
+      "source_url": "https://github.com/garrytan/gstack/tree/b958876945e5a5cf8f4df12de85a424f38d59766/skillify",
       "path": "skills/skillify/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/skillify/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/skillify",
       "files": [
         "SKILL.md"
       ],
-      "updated": "2026-12-02",
+      "updated": "2026-12-03",
       "related": [
         "notebooklm",
         "deslop-shared-libs"
@@ -116510,14 +116546,14 @@
       "risk": "unknown",
       "origin": "upstream",
       "source": "nextlevelbuilder/ui-ux-pro-max-skill",
-      "source_url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/tree/5b829a25718a9156c809403bc09d259ca87e89b7/.claude/skills/slides",
+      "source_url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/tree/9ef93c0d87e466c23a5352ca0bc59f10c5fcca9f/.claude/skills/slides",
       "path": "skills/slides/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/slides/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/slides",
       "files": [
         "SKILL.md"
       ],
-      "updated": "2026-12-02",
+      "updated": "2026-12-03",
       "related": [
         "frontend-slides-frontend-slides",
         "frontend-slides",
@@ -117961,14 +117997,14 @@
       "risk": "unknown",
       "origin": "upstream",
       "source": "garrytan/gstack",
-      "source_url": "https://github.com/garrytan/gstack/tree/dc0be2418df003d79f8abcaf43e68ee32836d7a0/spec",
+      "source_url": "https://github.com/garrytan/gstack/tree/b958876945e5a5cf8f4df12de85a424f38d59766/spec",
       "path": "skills/spec/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/spec/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/spec",
       "files": [
         "SKILL.md"
       ],
-      "updated": "2026-12-02",
+      "updated": "2026-12-03",
       "related": [
         "research-prompt",
         "notion-spec-to-implementation",
@@ -121371,14 +121407,14 @@
       "risk": "unknown",
       "origin": "upstream",
       "source": "garrytan/gstack",
-      "source_url": "https://github.com/garrytan/gstack/tree/dc0be2418df003d79f8abcaf43e68ee32836d7a0/sync-gbrain",
+      "source_url": "https://github.com/garrytan/gstack/tree/b958876945e5a5cf8f4df12de85a424f38d59766/sync-gbrain",
       "path": "skills/sync-gbrain/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/sync-gbrain/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/sync-gbrain",
       "files": [
         "SKILL.md"
       ],
-      "updated": "2026-12-02",
+      "updated": "2026-12-03",
       "related": [
         "agent-md-refactor",
         "github-agents-md-maintainer",
@@ -123798,14 +123834,14 @@
       "risk": "unknown",
       "origin": "upstream",
       "source": "garrytan/gstack",
-      "source_url": "https://github.com/garrytan/gstack/tree/dc0be2418df003d79f8abcaf43e68ee32836d7a0/test-audit",
+      "source_url": "https://github.com/garrytan/gstack/tree/b958876945e5a5cf8f4df12de85a424f38d59766/test-audit",
       "path": "skills/test-audit/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/test-audit/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/test-audit",
       "files": [
         "SKILL.md"
       ],
-      "updated": "2026-12-02",
+      "updated": "2026-12-03",
       "related": [
         "test-fixing",
         "pytest-skill",
@@ -127287,14 +127323,14 @@
       "risk": "unknown",
       "origin": "upstream",
       "source": "garrytan/gstack",
-      "source_url": "https://github.com/garrytan/gstack/tree/dc0be2418df003d79f8abcaf43e68ee32836d7a0/ubicloud",
+      "source_url": "https://github.com/garrytan/gstack/tree/b958876945e5a5cf8f4df12de85a424f38d59766/ubicloud",
       "path": "skills/ubicloud/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/ubicloud/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/ubicloud",
       "files": [
         "SKILL.md"
       ],
-      "updated": "2026-12-02",
+      "updated": "2026-12-03",
       "related": [
         "burp-suite-testing",
         "test-fixing",
@@ -127887,14 +127923,14 @@
       "risk": "unknown",
       "origin": "upstream",
       "source": "nextlevelbuilder/ui-ux-pro-max-skill",
-      "source_url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/tree/5b829a25718a9156c809403bc09d259ca87e89b7/.claude/skills/ui-styling",
+      "source_url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/tree/9ef93c0d87e466c23a5352ca0bc59f10c5fcca9f/.claude/skills/ui-styling",
       "path": "skills/ui-styling/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/ui-styling/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/ui-styling",
       "files": [
         "SKILL.md"
       ],
-      "updated": "2026-12-02",
+      "updated": "2026-12-03",
       "related": [
         "tailwind-design-system",
         "expo-tailwind-setup",
@@ -128316,14 +128352,14 @@
       "risk": "unknown",
       "origin": "upstream",
       "source": "garrytan/gstack",
-      "source_url": "https://github.com/garrytan/gstack/tree/dc0be2418df003d79f8abcaf43e68ee32836d7a0/unfreeze",
+      "source_url": "https://github.com/garrytan/gstack/tree/b958876945e5a5cf8f4df12de85a424f38d59766/unfreeze",
       "path": "skills/unfreeze/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/unfreeze/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/unfreeze",
       "files": [
         "SKILL.md"
       ],
-      "updated": "2026-12-02",
+      "updated": "2026-12-03",
       "related": [
         "freeze"
       ]
@@ -131488,7 +131524,7 @@
       "related": [
         "launch-check",
         "vibe-shield",
-        "production-audit"
+        "nextjs-supabase-auth"
       ]
     },
     {
@@ -135897,14 +135933,14 @@
       "risk": "unknown",
       "origin": "upstream",
       "source": "garrytan/gstack",
-      "source_url": "https://github.com/garrytan/gstack/tree/dc0be2418df003d79f8abcaf43e68ee32836d7a0/write-skill",
+      "source_url": "https://github.com/garrytan/gstack/tree/b958876945e5a5cf8f4df12de85a424f38d59766/write-skill",
       "path": "skills/write-skill/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/write-skill/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/write-skill",
       "files": [
         "SKILL.md"
       ],
-      "updated": "2026-12-02",
+      "updated": "2026-12-03",
       "related": [
         "skill-creator",
         "skill-improver",

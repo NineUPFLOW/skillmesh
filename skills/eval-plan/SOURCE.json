@@ -4,13 +4,13 @@
   "source_id": "garrytan-gstack",
   "source": "garrytan/gstack",
   "source_path": "eval-plan/SKILL.md",
-  "source_commit": "dc0be2418df003d79f8abcaf43e68ee32836d7a0",
-  "source_url": "https://github.com/garrytan/gstack/tree/dc0be2418df003d79f8abcaf43e68ee32836d7a0/eval-plan",
+  "source_commit": "b958876945e5a5cf8f4df12de85a424f38d59766",
+  "source_url": "https://github.com/garrytan/gstack/tree/b958876945e5a5cf8f4df12de85a424f38d59766/eval-plan",
   "license": "MIT",
   "attribution": "garrytan",
   "tier": "auto",
   "upstream_name": "eval-plan",
-  "digest": "9fcba61c9e803f1b9407391dc86171c660dbf16ed83d9cbd63156d23b8d39ac8",
+  "digest": "eef7a979e70c37715ad95e0589e788bf49274ed2e355ca10d55c7ecc3738909b",
   "support_files": [],
-  "synced_at": "2026-12-02T21:37:29Z"
+  "synced_at": "2026-12-03T02:33:21Z"
 }

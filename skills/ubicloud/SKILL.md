@@ -12,13 +12,13 @@ metadata:
   origin: upstream
   source: garrytan/gstack
   source_path: ubicloud/SKILL.md
-  source_commit: dc0be2418df003d79f8abcaf43e68ee32836d7a0
-  source_url: "https://github.com/garrytan/gstack/tree/dc0be2418df003d79f8abcaf43e68ee32836d7a0/ubicloud"
+  source_commit: b958876945e5a5cf8f4df12de85a424f38d59766
+  source_url: "https://github.com/garrytan/gstack/tree/b958876945e5a5cf8f4df12de85a424f38d59766/ubicloud"
   upstream_name: ubicloud
   upstream_license: MIT
   attribution: garrytan
   tier: auto
-  synced_at: "2026-12-02T21:37:28Z"
+  synced_at: "2026-12-03T02:33:20Z"
   upstream_tags: run on ubicloud, ubicloud vm, remote test run, full suite on a vm
 ---
 

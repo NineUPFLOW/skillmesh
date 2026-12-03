@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-02T21:37:29Z",
+  "checked_at": "2026-12-03T02:33:21Z",
   "sources": [
     {
       "id": "addyosmani-agent-skills",
@@ -9,7 +9,7 @@
       "skipped": 0,
       "fetched": 0,
       "error": null,
-      "checked_at": "2026-12-02T21:37:28Z",
+      "checked_at": "2026-12-03T02:33:20Z",
       "commit": "e997ac5b9a74eab332d5e9793bb38a38c8cfdd74",
       "candidates": 0
     },
@@ -21,7 +21,7 @@
       "skipped": 502,
       "fetched": 0,
       "error": null,
-      "checked_at": "2026-12-02T21:37:22Z",
+      "checked_at": "2026-12-03T02:33:14Z",
       "commit": "00a4cf931d73804619de50f776cf406a85a77844",
       "candidates": 3117
     },
@@ -33,7 +33,7 @@
       "skipped": 4,
       "fetched": 0,
       "error": null,
-      "checked_at": "2026-12-02T21:37:18Z",
+      "checked_at": "2026-12-03T02:33:10Z",
       "commit": "6e83444ffacecd38b93d1be8381967de84a427f6",
       "candidates": 19
     },
@@ -45,7 +45,7 @@
       "skipped": 94,
       "fetched": 0,
       "error": null,
-      "checked_at": "2026-12-02T21:37:21Z",
+      "checked_at": "2026-12-03T02:33:13Z",
       "commit": "26a999b59e82b07c191652b4c2b782c841976fff",
       "candidates": 928
     },
@@ -57,7 +57,7 @@
       "skipped": 0,
       "fetched": 0,
       "error": null,
-      "checked_at": "2026-12-02T21:37:24Z",
+      "checked_at": "2026-12-03T02:33:17Z",
       "commit": "ebd8654c2c627f721eb8f9c0d1bd4090a29f9e10",
       "candidates": 0
     },
@@ -65,24 +65,24 @@
       "id": "garrytan-gstack",
       "repo": "garrytan/gstack",
       "status": "ok",
-      "skills": 66,
+      "skills": 67,
       "skipped": 4,
       "fetched": 0,
       "error": null,
-      "checked_at": "2026-12-02T21:37:26Z",
-      "commit": "dc0be2418df003d79f8abcaf43e68ee32836d7a0",
-      "candidates": 70
+      "checked_at": "2026-12-03T02:33:19Z",
+      "commit": "b958876945e5a5cf8f4df12de85a424f38d59766",
+      "candidates": 71
     },
     {
       "id": "nextlevelbuilder-ui-ux-pro-max-skill",
       "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
-      "status": "cached",
+      "status": "ok",
       "skills": 5,
       "skipped": 8,
       "fetched": 0,
       "error": null,
-      "checked_at": "2026-12-02T21:37:25Z",
-      "commit": "5b829a25718a9156c809403bc09d259ca87e89b7",
+      "checked_at": "2026-12-03T02:33:17Z",
+      "commit": "9ef93c0d87e466c23a5352ca0bc59f10c5fcca9f",
       "candidates": 13
     },
     {
@@ -93,7 +93,7 @@
       "skipped": 0,
       "fetched": 0,
       "error": null,
-      "checked_at": "2026-12-02T21:37:17Z",
+      "checked_at": "2026-12-03T02:33:09Z",
       "commit": "1d1109d8b42f5b8c539eaf86f900b674d57a0425",
       "candidates": 92
     },
@@ -105,7 +105,7 @@
       "skipped": 0,
       "fetched": 0,
       "error": null,
-      "checked_at": "2026-12-02T21:37:19Z",
+      "checked_at": "2026-12-03T02:33:11Z",
       "commit": "22f0b463e7a5e579904dd6211a520321035526f7",
       "candidates": 0
     },
@@ -117,7 +117,7 @@
       "skipped": 0,
       "fetched": 0,
       "error": null,
-      "checked_at": "2026-12-02T21:37:20Z",
+      "checked_at": "2026-12-03T02:33:12Z",
       "commit": "e66c24f24d475dff3d34cc3042038b4003ced44e",
       "candidates": 185
     }

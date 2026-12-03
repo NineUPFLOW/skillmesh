@@ -2,7 +2,7 @@
 
 > Unit, integration and e2e tests, TDD, flaky tests, debugging and profiling.
 
-[Back to the catalog](../README.md) · 133 skills
+[Back to the catalog](../README.md) · 134 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -67,6 +67,7 @@
 | [`typescript-expert`](../skills/typescript-expert/SKILL.md) | TypeScript and JavaScript expert with deep knowledge of type-level programming, performance optimization, monorepo management, migration strategies, and modern tooling. Use PROACTI | community | 65 | MIT |
 | [`ubicloud`](../skills/ubicloud/SKILL.md) | Run a heavy suite, build or eval on an ephemeral 16-vCPU Ubicloud VM: TTL-named VMs, a reaper, quota preflight and a hang watchdog. Use for: run on ubicloud, ubicloud vm, remote te | auto | 65 | MIT |
 | [`vitest-skill`](../skills/vitest-skill/SKILL.md) | Generates Vitest tests in JavaScript/TypeScript with Vite-native speed. Jest-compatible API with ESM support and HMR. Use when user mentions "Vitest", "vi.mock", "vitest.config". T | bulk | 65 | MIT |
+| [`digital-twin`](../skills/digital-twin/SKILL.md) | Headless end-to-end tests with local, contract-checked fakes of external APIs (Stripe, Slack, GitHub, OAuth). Use for: mock stripe, test webhooks. (gstack) | auto | 63 | MIT |
 | [`oneroster-csv-validator`](../skills/oneroster-csv-validator/SKILL.md) | Validates 1EdTech / IMS Global OneRoster v1.1 and v1.2 CSV roster sets: manifest integrity, bulk vs delta strictness, foreign key references, and encoding sanitization. Trigger phr | bulk | 63 | MIT |
 | [`debugging-toolkit`](../skills/debugging-toolkit/SKILL.md) | Use when working with debugging toolkit smart debug (Alias for debugging-toolkit-smart-debug) | bulk | 62 | MIT |
 | [`ml-engineer`](../skills/ml-engineer/SKILL.md) | Build production ML systems with PyTorch 2.x, TensorFlow, and modern ML frameworks. Implements model serving, feature engineering, A/B testing, and monitoring. | community | 62 | MIT |
