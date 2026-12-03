@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/security/wordpress-penetration-testing/SKILL.md",
-  "source_commit": "26a999b59e82b07c191652b4c2b782c841976fff",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/26a999b59e82b07c191652b4c2b782c841976fff/cli-tool/components/skills/security/wordpress-penetration-testing",
+  "source_commit": "5b57a764fbbe0314fadfc33834c4e4df62b764a4",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/skills/security/wordpress-penetration-testing",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "WordPress Penetration Testing",
-  "digest": "8a53a3aebd6dbe15101bc25756baf8c85cea6935465a9048e65c67badb6224bc",
+  "digest": "9f9a7e75b76cf5775f47af59751877aab836ada4045bf63f3ffbc6ab5d9b6198",
   "support_files": [],
-  "synced_at": "2026-12-02T21:18:31Z"
+  "synced_at": "2026-12-03T17:16:43Z"
 }

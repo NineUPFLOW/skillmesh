@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/development/heygen-best-practices/SKILL.md",
-  "source_commit": "26a999b59e82b07c191652b4c2b782c841976fff",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/26a999b59e82b07c191652b4c2b782c841976fff/cli-tool/components/skills/development/heygen-best-practices",
+  "source_commit": "5b57a764fbbe0314fadfc33834c4e4df62b764a4",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/skills/development/heygen-best-practices",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "heygen-best-practices",
-  "digest": "0d965b4152b6fc2549610f0af9e43d5fef3281338b244bdd41798d7a66b2427c",
+  "digest": "569dfbbf6d462d3c29aa5a98239674d5796006377cdb407b8d18bd9dbf9e5eb3",
   "support_files": [],
-  "synced_at": "2026-12-02T21:18:20Z"
+  "synced_at": "2026-12-03T17:16:43Z"
 }

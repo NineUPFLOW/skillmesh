@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/creative-design/premium-web-design/SKILL.md",
-  "source_commit": "26a999b59e82b07c191652b4c2b782c841976fff",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/26a999b59e82b07c191652b4c2b782c841976fff/cli-tool/components/skills/creative-design/premium-web-design",
+  "source_commit": "5b57a764fbbe0314fadfc33834c4e4df62b764a4",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/skills/creative-design/premium-web-design",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "premium-web-design",
-  "digest": "319997da4b3eeec75aa8d64b5cc2cca23a11f65bfbd3d9dd274d8e401353ed24",
+  "digest": "1ee97bfe0c52a600a0ea49089775858839328357485832a7a0a1c93f9e4a79f0",
   "support_files": [],
-  "synced_at": "2026-12-02T21:18:25Z"
+  "synced_at": "2026-12-03T17:16:43Z"
 }

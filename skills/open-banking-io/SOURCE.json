@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/open-banking-io/open-banking-io/SKILL.md",
-  "source_commit": "26a999b59e82b07c191652b4c2b782c841976fff",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/26a999b59e82b07c191652b4c2b782c841976fff/cli-tool/components/skills/open-banking-io/open-banking-io",
+  "source_commit": "5b57a764fbbe0314fadfc33834c4e4df62b764a4",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/skills/open-banking-io/open-banking-io",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "open-banking-io",
-  "digest": "5ce219c19702f9bcd6d92449e192388f5d5aa750ea6313ad42f8e1dcf5c93290",
+  "digest": "16cafb02ba30d3bcb479f0ffe21462cd0d09702de8bebf24122ee1759f63a42b",
   "support_files": [],
-  "synced_at": "2026-12-02T21:18:23Z"
+  "synced_at": "2026-12-03T17:16:43Z"
 }

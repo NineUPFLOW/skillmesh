@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/ai-research/ml-paper-writing/SKILL.md",
-  "source_commit": "26a999b59e82b07c191652b4c2b782c841976fff",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/26a999b59e82b07c191652b4c2b782c841976fff/cli-tool/components/skills/ai-research/ml-paper-writing",
+  "source_commit": "5b57a764fbbe0314fadfc33834c4e4df62b764a4",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/skills/ai-research/ml-paper-writing",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "ml-paper-writing",
-  "digest": "accbfd7eab6eacd2dd0627a241be008c33ce485c601a02c5c1626b9c960aa07e",
+  "digest": "af91be46bdcd35e1c826fb66cd1b9bb9fd6e5a243b3b19079355a072aece3eee",
   "support_files": [],
-  "synced_at": "2026-12-02T21:18:22Z"
+  "synced_at": "2026-12-03T17:16:43Z"
 }

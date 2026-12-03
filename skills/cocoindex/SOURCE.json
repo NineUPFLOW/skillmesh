@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/development/cocoindex/SKILL.md",
-  "source_commit": "26a999b59e82b07c191652b4c2b782c841976fff",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/26a999b59e82b07c191652b4c2b782c841976fff/cli-tool/components/skills/development/cocoindex",
+  "source_commit": "5b57a764fbbe0314fadfc33834c4e4df62b764a4",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/skills/development/cocoindex",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "cocoindex",
-  "digest": "8acdf13168566f3b0bf5f02f0b9ae4f327bcccc5fefb7072cb1244b9caf33f62",
+  "digest": "8592a905d98b91203273a27227f514a449cb90359dcbc893b20807d4f9b043f4",
   "support_files": [],
-  "synced_at": "2026-12-02T21:18:16Z"
+  "synced_at": "2026-12-03T17:16:43Z"
 }

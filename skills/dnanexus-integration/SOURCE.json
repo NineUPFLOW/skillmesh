@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/scientific/dnanexus-integration/SKILL.md",
-  "source_commit": "26a999b59e82b07c191652b4c2b782c841976fff",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/26a999b59e82b07c191652b4c2b782c841976fff/cli-tool/components/skills/scientific/dnanexus-integration",
+  "source_commit": "5b57a764fbbe0314fadfc33834c4e4df62b764a4",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/skills/scientific/dnanexus-integration",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "dnanexus-integration",
-  "digest": "caf0757189568b612b503f8b66e683bd755490a787ba86002ca628b49c96844b",
+  "digest": "ce7ac6de3cbed0e5aaf84f1edc267bfd69592543aaf580249caa4da64f5d97b7",
   "support_files": [],
-  "synced_at": "2026-12-02T21:18:18Z"
+  "synced_at": "2026-12-03T17:16:43Z"
 }

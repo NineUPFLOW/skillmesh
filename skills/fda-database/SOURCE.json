@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/scientific/fda-database/SKILL.md",
-  "source_commit": "26a999b59e82b07c191652b4c2b782c841976fff",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/26a999b59e82b07c191652b4c2b782c841976fff/cli-tool/components/skills/scientific/fda-database",
+  "source_commit": "5b57a764fbbe0314fadfc33834c4e4df62b764a4",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/skills/scientific/fda-database",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "fda-database",
-  "digest": "4aec889fbcd274b78cce60769cb266f4b98f7ca89c57f397e3dd906f1729b3be",
+  "digest": "88087c1eddce73be88a3ce20802f8cfe17231962de90051d3c676f68b9d03e91",
   "support_files": [],
-  "synced_at": "2026-12-02T21:18:19Z"
+  "synced_at": "2026-12-03T17:16:43Z"
 }

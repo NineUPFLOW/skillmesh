@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/pocketbase/pb-migrations/SKILL.md",
-  "source_commit": "26a999b59e82b07c191652b4c2b782c841976fff",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/26a999b59e82b07c191652b4c2b782c841976fff/cli-tool/components/skills/pocketbase/pb-migrations",
+  "source_commit": "5b57a764fbbe0314fadfc33834c4e4df62b764a4",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/skills/pocketbase/pb-migrations",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "pb-migrations",
-  "digest": "4e6ff88f76a7b93d3f30ac510090064c3bc8b69942b656b5624ba78c6b93137b",
+  "digest": "f136b5ffe420a554051cfdde1a869f6d5625606d61c97bc95c1cbdb63aac57f6",
   "support_files": [],
-  "synced_at": "2026-12-02T21:18:24Z"
+  "synced_at": "2026-12-03T17:16:43Z"
 }

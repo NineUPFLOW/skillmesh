@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/ai-research/distributed-training-accelerate/SKILL.md",
-  "source_commit": "26a999b59e82b07c191652b4c2b782c841976fff",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/26a999b59e82b07c191652b4c2b782c841976fff/cli-tool/components/skills/ai-research/distributed-training-accelerate",
+  "source_commit": "5b57a764fbbe0314fadfc33834c4e4df62b764a4",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/skills/ai-research/distributed-training-accelerate",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "distributed-training-accelerate",
-  "digest": "965cbf29497de76830cd892caeed629148646f061936afc469327e9361d694ef",
+  "digest": "31b299e5a40f5e51168b77d4fee58a35ab49db94217ed793f558edc1e6d4e325",
   "support_files": [],
-  "synced_at": "2026-12-02T21:18:18Z"
+  "synced_at": "2026-12-03T17:16:43Z"
 }

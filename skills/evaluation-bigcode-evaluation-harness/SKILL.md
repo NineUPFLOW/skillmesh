@@ -8,13 +8,13 @@ metadata:
   origin: upstream
   source: davila7/claude-code-templates
   source_path: cli-tool/components/skills/ai-research/evaluation-bigcode-evaluation-harness/SKILL.md
-  source_commit: 26a999b59e82b07c191652b4c2b782c841976fff
-  source_url: "https://github.com/davila7/claude-code-templates/tree/26a999b59e82b07c191652b4c2b782c841976fff/cli-tool/components/skills/ai-research/evaluation-bigcode-evaluation-harness"
+  source_commit: 5b57a764fbbe0314fadfc33834c4e4df62b764a4
+  source_url: "https://github.com/davila7/claude-code-templates/tree/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/skills/ai-research/evaluation-bigcode-evaluation-harness"
   upstream_name: evaluation-bigcode-evaluation-harness
   upstream_license: MIT
   attribution: davila7
   tier: community
-  synced_at: "2026-12-02T21:17:46Z"
+  synced_at: "2026-12-03T17:16:36Z"
   upstream_tags: Evaluation, Code Generation, HumanEval, MBPP, MultiPL-E, Pass@k, BigCode, Benchmarking, Code Models
 ---
 

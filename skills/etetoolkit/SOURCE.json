@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/scientific/etetoolkit/SKILL.md",
-  "source_commit": "26a999b59e82b07c191652b4c2b782c841976fff",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/26a999b59e82b07c191652b4c2b782c841976fff/cli-tool/components/skills/scientific/etetoolkit",
+  "source_commit": "5b57a764fbbe0314fadfc33834c4e4df62b764a4",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/skills/scientific/etetoolkit",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "etetoolkit",
-  "digest": "49a5193e2d9508ca668073f4816abf88147acf86ca4311a77c0bd65593a00ab2",
+  "digest": "88fb8138b45f9284e6668685023adde498f6f7f369adf7cb67144ff56ab6f612",
   "support_files": [],
-  "synced_at": "2026-12-02T21:18:18Z"
+  "synced_at": "2026-12-03T17:16:43Z"
 }

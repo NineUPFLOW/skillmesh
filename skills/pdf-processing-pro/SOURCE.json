@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/document-processing/pdf-processing-pro/SKILL.md",
-  "source_commit": "26a999b59e82b07c191652b4c2b782c841976fff",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/26a999b59e82b07c191652b4c2b782c841976fff/cli-tool/components/skills/document-processing/pdf-processing-pro",
+  "source_commit": "5b57a764fbbe0314fadfc33834c4e4df62b764a4",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/skills/document-processing/pdf-processing-pro",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "pdf-processing-pro",
-  "digest": "0b48c70f5277525b33244f538eff2fa6a76e7f5b8d0d0cf3e6ba9a6ef28cd331",
+  "digest": "9c5020dcb829941d7523d7b74a268356129388ead0abb2d66c50356292dacab6",
   "support_files": [],
-  "synced_at": "2026-12-02T21:18:24Z"
+  "synced_at": "2026-12-03T17:16:43Z"
 }

@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/scientific/pydeseq2/SKILL.md",
-  "source_commit": "26a999b59e82b07c191652b4c2b782c841976fff",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/26a999b59e82b07c191652b4c2b782c841976fff/cli-tool/components/skills/scientific/pydeseq2",
+  "source_commit": "5b57a764fbbe0314fadfc33834c4e4df62b764a4",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/skills/scientific/pydeseq2",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "pydeseq2",
-  "digest": "6d48ef9ce8ba54f5d3723a667b5bec9fd4f683de03583f6736c6b708666cc7bb",
+  "digest": "a4f5bece002ba1cb05424d86e029d886cd3b0f55dd7493c9f28ea1a0190ef2ea",
   "support_files": [],
-  "synced_at": "2026-12-02T21:18:25Z"
+  "synced_at": "2026-12-03T17:16:43Z"
 }

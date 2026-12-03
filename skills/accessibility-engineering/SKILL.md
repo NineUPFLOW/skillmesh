@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: addyosmani/agent-skills
   source_path: skills/accessibility-engineering/SKILL.md
-  source_commit: e997ac5b9a74eab332d5e9793bb38a38c8cfdd74
-  source_url: "https://github.com/addyosmani/agent-skills/tree/e997ac5b9a74eab332d5e9793bb38a38c8cfdd74/skills/accessibility-engineering"
+  source_commit: 57d90c8b288b6d87787e6451f24af6e095ef4488
+  source_url: "https://github.com/addyosmani/agent-skills/tree/57d90c8b288b6d87787e6451f24af6e095ef4488/skills/accessibility-engineering"
   upstream_name: accessibility-engineering
   upstream_license: MIT
   attribution: addyosmani
   tier: auto
-  synced_at: "2026-12-01T11:21:44Z"
+  synced_at: "2026-12-03T17:16:43Z"
 ---
 
 # Accessibility Engineering
@@ -52,7 +52,7 @@ npx --yes @axe-core/cli@4.13.0 http://localhost:3000 --dir ./a11y-reports --save
 npx --yes pa11y@9.1.1 http://localhost:3000
 ```
 
-For a combined report, resolve [scripts/audit-a11y.sh](scripts/audit-a11y.sh) relative to this skill's directory, then run `bash "<absolute-skill-directory>/scripts/audit-a11y.sh" url <url> --json`. Replace `<absolute-skill-directory>` with the absolute path to the directory containing this loaded `SKILL.md`; a plugin or per-skill install may place it outside the project being audited. It runs both pinned tools, records their status and versions, and fails rather than reporting a clean result when either tool does not produce a valid report.
+For a combined report, resolve [scripts/audit-a11y.sh](https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/skills/accessibility-engineering/scripts/audit-a11y.sh) relative to this skill's directory, then run `bash "<absolute-skill-directory>/scripts/audit-a11y.sh" url <url> --json`. Replace `<absolute-skill-directory>` with the absolute path to the directory containing this loaded `SKILL.md`; a plugin or per-skill install may place it outside the project being audited. It runs both pinned tools, records their status and versions, and fails rather than reporting a clean result when either tool does not produce a valid report.
 
 Review the violations grouped by severity:
 - **Critical** — Blocks screen reader access entirely (missing alt text on info images, empty buttons)

@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/productivity/plan-writing/SKILL.md",
-  "source_commit": "26a999b59e82b07c191652b4c2b782c841976fff",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/26a999b59e82b07c191652b4c2b782c841976fff/cli-tool/components/skills/productivity/plan-writing",
+  "source_commit": "5b57a764fbbe0314fadfc33834c4e4df62b764a4",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/skills/productivity/plan-writing",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "plan-writing",
-  "digest": "d65754b0723f83b7d05374f76969c3a451c390c119f53b3d64aebe27813380ec",
+  "digest": "bfab0a92f27a7fbf7df7ff3590ff5ef4208cb306e4a4b7d3b6b89634ae0dc471",
   "support_files": [],
-  "synced_at": "2026-12-02T21:18:24Z"
+  "synced_at": "2026-12-03T17:16:43Z"
 }

@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/productivity/ship-learn-next/SKILL.md",
-  "source_commit": "26a999b59e82b07c191652b4c2b782c841976fff",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/26a999b59e82b07c191652b4c2b782c841976fff/cli-tool/components/skills/productivity/ship-learn-next",
+  "source_commit": "5b57a764fbbe0314fadfc33834c4e4df62b764a4",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/skills/productivity/ship-learn-next",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "ship-learn-next",
-  "digest": "5d13a13bb988ea84d356224fd82bc0f9421ed546b706e7384714cf1060962b23",
+  "digest": "eb596e5e2d68a8bc943bb57a1604894cc1afb0a2bb33f67688226ded49e19d98",
   "support_files": [],
-  "synced_at": "2026-12-02T21:18:28Z"
+  "synced_at": "2026-12-03T17:16:43Z"
 }

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T02:33:21Z",
+  "generated_at": "2026-12-03T17:16:43Z",
   "duplicates": [
     {
       "slug": "3d-web-experience",
@@ -137,6 +137,12 @@
       "slug": "anti-reversing-techniques",
       "kept": "wshobson:anti-reversing-techniques",
       "dropped": "sickn33/agentic-awesome-skills:skills/anti-reversing-techniques/SKILL.md",
+      "same_content": false
+    },
+    {
+      "slug": "api-and-interface-design",
+      "kept": "agentic-awesome-skills:api-and-interface-design",
+      "dropped": "addyosmani/agent-skills:skills/api-and-interface-design/SKILL.md",
       "same_content": false
     },
     {
@@ -464,6 +470,12 @@
       "same_content": false
     },
     {
+      "slug": "browser-testing-with-devtools",
+      "kept": "agentic-awesome-skills:browser-testing-with-devtools",
+      "dropped": "addyosmani/agent-skills:skills/browser-testing-with-devtools/SKILL.md",
+      "same_content": false
+    },
+    {
       "slug": "bullmq-specialist",
       "kept": "claude-code-templates:bullmq-specialist",
       "dropped": "sickn33/agentic-awesome-skills:skills/bullmq-specialist/SKILL.md",
@@ -554,6 +566,12 @@
       "same_content": false
     },
     {
+      "slug": "ci-cd-and-automation",
+      "kept": "agentic-awesome-skills:ci-cd-and-automation",
+      "dropped": "addyosmani/agent-skills:skills/ci-cd-and-automation/SKILL.md",
+      "same_content": false
+    },
+    {
       "slug": "claude-api",
       "kept": "anthropic:claude-api",
       "dropped": "davila7/claude-code-templates:cli-tool/components/skills/development/claude-api/SKILL.md",
@@ -620,6 +638,12 @@
       "same_content": false
     },
     {
+      "slug": "code-review-and-quality",
+      "kept": "agentic-awesome-skills:code-review-and-quality",
+      "dropped": "addyosmani/agent-skills:skills/code-review-and-quality/SKILL.md",
+      "same_content": false
+    },
+    {
       "slug": "code-review-checklist",
       "kept": "claude-code-templates:code-review-checklist",
       "dropped": "sickn33/agentic-awesome-skills:skills/code-review-checklist/SKILL.md",
@@ -641,6 +665,12 @@
       "slug": "code-reviewer",
       "kept": "claude-code-templates:code-reviewer",
       "dropped": "sickn33/agentic-awesome-skills:skills/code-reviewer/SKILL.md",
+      "same_content": false
+    },
+    {
+      "slug": "code-simplification",
+      "kept": "agentic-awesome-skills:code-simplification",
+      "dropped": "addyosmani/agent-skills:skills/code-simplification/SKILL.md",
       "same_content": false
     },
     {
@@ -698,6 +728,12 @@
       "same_content": false
     },
     {
+      "slug": "constraint-driven-development",
+      "kept": "agentic-awesome-skills:constraint-driven-development",
+      "dropped": "addyosmani/agent-skills:skills/constraint-driven-development/SKILL.md",
+      "same_content": false
+    },
+    {
       "slug": "content-creator",
       "kept": "claude-code-templates:content-creator",
       "dropped": "sickn33/agentic-awesome-skills:skills/content-creator/SKILL.md",
@@ -707,6 +743,12 @@
       "slug": "context-driven-development",
       "kept": "wshobson:context-driven-development",
       "dropped": "sickn33/agentic-awesome-skills:skills/context-driven-development/SKILL.md",
+      "same_content": false
+    },
+    {
+      "slug": "context-engineering",
+      "kept": "agentic-awesome-skills:context-engineering",
+      "dropped": "addyosmani/agent-skills:skills/context-engineering/SKILL.md",
       "same_content": false
     },
     {
@@ -860,6 +902,12 @@
       "same_content": false
     },
     {
+      "slug": "debugging-and-error-recovery",
+      "kept": "agentic-awesome-skills:debugging-and-error-recovery",
+      "dropped": "addyosmani/agent-skills:skills/debugging-and-error-recovery/SKILL.md",
+      "same_content": false
+    },
+    {
       "slug": "debugging-strategies",
       "kept": "wshobson:debugging-strategies",
       "dropped": "davila7/claude-code-templates:cli-tool/components/skills/productivity/debugging-strategies/SKILL.md",
@@ -899,6 +947,12 @@
       "slug": "deployment-procedures",
       "kept": "claude-code-templates:deployment-procedures",
       "dropped": "sickn33/agentic-awesome-skills:skills/deployment-procedures/SKILL.md",
+      "same_content": false
+    },
+    {
+      "slug": "deprecation-and-migration",
+      "kept": "agentic-awesome-skills:deprecation-and-migration",
+      "dropped": "addyosmani/agent-skills:skills/deprecation-and-migration/SKILL.md",
       "same_content": false
     },
     {
@@ -974,6 +1028,12 @@
       "same_content": false
     },
     {
+      "slug": "documentation-and-adrs",
+      "kept": "agentic-awesome-skills:documentation-and-adrs",
+      "dropped": "addyosmani/agent-skills:skills/documentation-and-adrs/SKILL.md",
+      "same_content": false
+    },
+    {
       "slug": "documentation-templates",
       "kept": "claude-code-templates:documentation-templates",
       "dropped": "sickn33/agentic-awesome-skills:skills/documentation-templates/SKILL.md",
@@ -995,6 +1055,12 @@
       "slug": "dotnet-backend-patterns",
       "kept": "wshobson:dotnet-backend-patterns",
       "dropped": "sickn33/agentic-awesome-skills:skills/dotnet-backend-patterns/SKILL.md",
+      "same_content": false
+    },
+    {
+      "slug": "doubt-driven-development",
+      "kept": "agentic-awesome-skills:doubt-driven-development",
+      "dropped": "addyosmani/agent-skills:skills/doubt-driven-development/SKILL.md",
       "same_content": false
     },
     {
@@ -1214,6 +1280,12 @@
       "same_content": false
     },
     {
+      "slug": "frontend-ui-engineering",
+      "kept": "agentic-awesome-skills:frontend-ui-engineering",
+      "dropped": "addyosmani/agent-skills:skills/frontend-ui-engineering/SKILL.md",
+      "same_content": false
+    },
+    {
       "slug": "game-development",
       "kept": "claude-code-templates:game-development",
       "dropped": "sickn33/agentic-awesome-skills:skills/game-development/SKILL.md",
@@ -1247,6 +1319,12 @@
       "slug": "git-pushing",
       "kept": "claude-code-templates:git-pushing",
       "dropped": "sickn33/agentic-awesome-skills:skills/git-pushing/SKILL.md",
+      "same_content": false
+    },
+    {
+      "slug": "git-workflow-and-versioning",
+      "kept": "agentic-awesome-skills:git-workflow-and-versioning",
+      "dropped": "addyosmani/agent-skills:skills/git-workflow-and-versioning/SKILL.md",
       "same_content": false
     },
     {
@@ -1412,6 +1490,12 @@
       "same_content": false
     },
     {
+      "slug": "idea-refine",
+      "kept": "agentic-awesome-skills:idea-refine",
+      "dropped": "addyosmani/agent-skills:skills/idea-refine/SKILL.md",
+      "same_content": false
+    },
+    {
       "slug": "idor-testing",
       "kept": "claude-code-templates:idor-testing",
       "dropped": "sickn33/agentic-awesome-skills:skills/idor-testing/SKILL.md",
@@ -1427,6 +1511,12 @@
       "slug": "incident-runbook-templates",
       "kept": "wshobson:incident-runbook-templates",
       "dropped": "sickn33/agentic-awesome-skills:skills/incident-runbook-templates/SKILL.md",
+      "same_content": false
+    },
+    {
+      "slug": "incremental-implementation",
+      "kept": "agentic-awesome-skills:incremental-implementation",
+      "dropped": "addyosmani/agent-skills:skills/incremental-implementation/SKILL.md",
       "same_content": false
     },
     {
@@ -1463,6 +1553,12 @@
       "slug": "internal-comms-community",
       "kept": "claude-code-templates:internal-comms-community",
       "dropped": "sickn33/agentic-awesome-skills:skills/internal-comms-community/SKILL.md",
+      "same_content": false
+    },
+    {
+      "slug": "interview-me",
+      "kept": "agentic-awesome-skills:interview-me",
+      "dropped": "addyosmani/agent-skills:skills/interview-me/SKILL.md",
       "same_content": false
     },
     {
@@ -1940,6 +2036,12 @@
       "same_content": false
     },
     {
+      "slug": "observability-and-instrumentation",
+      "kept": "agentic-awesome-skills:observability-and-instrumentation",
+      "dropped": "addyosmani/agent-skills:skills/observability-and-instrumentation/SKILL.md",
+      "same_content": false
+    },
+    {
       "slug": "observability-engineer",
       "kept": "claude-code-templates:observability-engineer",
       "dropped": "sickn33/agentic-awesome-skills:skills/observability-engineer/SKILL.md",
@@ -2036,6 +2138,12 @@
       "same_content": false
     },
     {
+      "slug": "performance-optimization",
+      "kept": "agentic-awesome-skills:performance-optimization",
+      "dropped": "addyosmani/agent-skills:skills/performance-optimization/SKILL.md",
+      "same_content": false
+    },
+    {
       "slug": "performance-optimizer",
       "kept": "claude-code-templates:performance-optimizer",
       "dropped": "sickn33/agentic-awesome-skills:skills/performance-optimizer/SKILL.md",
@@ -2069,6 +2177,12 @@
       "slug": "plan-writing",
       "kept": "claude-code-templates:plan-writing",
       "dropped": "sickn33/agentic-awesome-skills:skills/plan-writing/SKILL.md",
+      "same_content": false
+    },
+    {
+      "slug": "planning-and-task-breakdown",
+      "kept": "agentic-awesome-skills:planning-and-task-breakdown",
+      "dropped": "addyosmani/agent-skills:skills/planning-and-task-breakdown/SKILL.md",
       "same_content": false
     },
     {
@@ -2522,6 +2636,12 @@
       "same_content": false
     },
     {
+      "slug": "security-and-hardening",
+      "kept": "agentic-awesome-skills:security-and-hardening",
+      "dropped": "addyosmani/agent-skills:skills/security-and-hardening/SKILL.md",
+      "same_content": false
+    },
+    {
       "slug": "security-audit",
       "kept": "claude-code-templates:security-audit",
       "dropped": "sickn33/agentic-awesome-skills:skills/security-audit/SKILL.md",
@@ -2603,6 +2723,12 @@
       "slug": "shellcheck-configuration",
       "kept": "wshobson:shellcheck-configuration",
       "dropped": "sickn33/agentic-awesome-skills:skills/shellcheck-configuration/SKILL.md",
+      "same_content": false
+    },
+    {
+      "slug": "shipping-and-launch",
+      "kept": "agentic-awesome-skills:shipping-and-launch",
+      "dropped": "addyosmani/agent-skills:skills/shipping-and-launch/SKILL.md",
       "same_content": false
     },
     {
@@ -2738,9 +2864,21 @@
       "same_content": false
     },
     {
+      "slug": "source-driven-development",
+      "kept": "agentic-awesome-skills:source-driven-development",
+      "dropped": "addyosmani/agent-skills:skills/source-driven-development/SKILL.md",
+      "same_content": false
+    },
+    {
       "slug": "spark-optimization",
       "kept": "wshobson:spark-optimization",
       "dropped": "sickn33/agentic-awesome-skills:skills/spark-optimization/SKILL.md",
+      "same_content": false
+    },
+    {
+      "slug": "spec-driven-development",
+      "kept": "agentic-awesome-skills:spec-driven-development",
+      "dropped": "addyosmani/agent-skills:skills/spec-driven-development/SKILL.md",
       "same_content": false
     },
     {
@@ -2948,6 +3086,12 @@
       "same_content": false
     },
     {
+      "slug": "test-driven-development",
+      "kept": "superpowers:test-driven-development",
+      "dropped": "addyosmani/agent-skills:skills/test-driven-development/SKILL.md",
+      "same_content": false
+    },
+    {
       "slug": "test-fixing",
       "kept": "claude-code-templates:test-fixing",
       "dropped": "sickn33/agentic-awesome-skills:skills/test-fixing/SKILL.md",
@@ -3065,6 +3209,12 @@
       "slug": "upstash-qstash",
       "kept": "claude-code-templates:upstash-qstash",
       "dropped": "sickn33/agentic-awesome-skills:skills/upstash-qstash/SKILL.md",
+      "same_content": false
+    },
+    {
+      "slug": "using-agent-skills",
+      "kept": "agentic-awesome-skills:using-agent-skills",
+      "dropped": "addyosmani/agent-skills:skills/using-agent-skills/SKILL.md",
       "same_content": false
     },
     {

@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/ai-research/rag-chroma/SKILL.md",
-  "source_commit": "26a999b59e82b07c191652b4c2b782c841976fff",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/26a999b59e82b07c191652b4c2b782c841976fff/cli-tool/components/skills/ai-research/rag-chroma",
+  "source_commit": "5b57a764fbbe0314fadfc33834c4e4df62b764a4",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/skills/ai-research/rag-chroma",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "rag-chroma",
-  "digest": "9732dfc2e003592edc40a91874a808cd12c2d86a936eeddf4876ed8a2b94facc",
+  "digest": "a42539f1c6ccaa7df88ec316133b63f10abe43ed26f07394cba5a6f8dd92b5b2",
   "support_files": [],
-  "synced_at": "2026-12-02T21:18:26Z"
+  "synced_at": "2026-12-03T17:16:43Z"
 }

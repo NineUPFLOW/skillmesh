@@ -8,13 +8,13 @@ metadata:
   origin: upstream
   source: davila7/claude-code-templates
   source_path: cli-tool/components/skills/ai-research/ml-paper-writing/SKILL.md
-  source_commit: 26a999b59e82b07c191652b4c2b782c841976fff
-  source_url: "https://github.com/davila7/claude-code-templates/tree/26a999b59e82b07c191652b4c2b782c841976fff/cli-tool/components/skills/ai-research/ml-paper-writing"
+  source_commit: 5b57a764fbbe0314fadfc33834c4e4df62b764a4
+  source_url: "https://github.com/davila7/claude-code-templates/tree/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/skills/ai-research/ml-paper-writing"
   upstream_name: ml-paper-writing
   upstream_license: MIT
   attribution: davila7
   tier: community
-  synced_at: "2026-12-02T21:17:46Z"
+  synced_at: "2026-12-03T17:16:36Z"
   upstream_tags: Academic Writing, NeurIPS, ICML, ICLR, ACL, AAAI, COLM, LaTeX, Paper Writing, Citations, Research
 ---
 
@@ -351,7 +351,7 @@ All major conferences require this. Counter-intuitively, honesty helps:
 
 **Step 9: Paper Checklist**
 
-NeurIPS, ICML, and ICLR all require paper checklists. See [references/checklists.md](https://github.com/davila7/claude-code-templates/blob/26a999b59e82b07c191652b4c2b782c841976fff/cli-tool/components/skills/ai-research/ml-paper-writing/references/checklists.md).
+NeurIPS, ICML, and ICLR all require paper checklists. See [references/checklists.md](https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/skills/ai-research/ml-paper-writing/references/checklists.md).
 
 ---
 
@@ -376,8 +376,8 @@ This skill synthesizes writing philosophy from researchers who have published ex
 | **Andrej Karpathy** | Single contribution focus | Various lectures |
 
 **For deeper dives into any of these, see:**
-- [references/writing-guide.md](https://github.com/davila7/claude-code-templates/blob/26a999b59e82b07c191652b4c2b782c841976fff/cli-tool/components/skills/ai-research/ml-paper-writing/references/writing-guide.md) - Full explanations with examples
-- [references/sources.md](https://github.com/davila7/claude-code-templates/blob/26a999b59e82b07c191652b4c2b782c841976fff/cli-tool/components/skills/ai-research/ml-paper-writing/references/sources.md) - Complete bibliography
+- [references/writing-guide.md](https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/skills/ai-research/ml-paper-writing/references/writing-guide.md) - Full explanations with examples
+- [references/sources.md](https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/skills/ai-research/ml-paper-writing/references/sources.md) - Complete bibliography
 
 ### Time Allocation (From Neel Nanda)
 
@@ -405,7 +405,7 @@ These principles are based on how readers actually process prose. Violating them
 | **Action in verb** | Use verbs, not nominalizations | ❌ "We performed an analysis" → ✅ "We analyzed" |
 | **Context before new** | Set stage before presenting | Explain before showing equation |
 
-**Full 7 principles with detailed examples:** See [references/writing-guide.md](https://github.com/davila7/claude-code-templates/blob/26a999b59e82b07c191652b4c2b782c841976fff/cli-tool/components/skills/ai-research/ml-paper-writing/references/writing-guide.md#the-7-principles-of-reader-expectations)
+**Full 7 principles with detailed examples:** See [references/writing-guide.md](https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/skills/ai-research/ml-paper-writing/references/writing-guide.md#the-7-principles-of-reader-expectations)
 
 #### Micro-Level Tips (Ethan Perez)
 
@@ -416,7 +416,7 @@ These small changes accumulate into significantly clearer prose:
 - **Unfold apostrophes**: ❌ "X's Y" → ✅ "The Y of X" (when awkward)
 - **Delete filler words**: "actually," "a bit," "very," "really," "basically," "quite," "essentially"
 
-**Full micro-tips with examples:** See [references/writing-guide.md](https://github.com/davila7/claude-code-templates/blob/26a999b59e82b07c191652b4c2b782c841976fff/cli-tool/components/skills/ai-research/ml-paper-writing/references/writing-guide.md#micro-level-writing-tips)
+**Full micro-tips with examples:** See [references/writing-guide.md](https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/skills/ai-research/ml-paper-writing/references/writing-guide.md#micro-level-writing-tips)
 
 #### Word Choice (Zachary Lipton)
 
@@ -818,7 +818,7 @@ If you cannot verify a citation at ANY step:
 
 **🚨 NEVER generate BibTeX from memory—always fetch programmatically. 🚨**
 
-See [references/citation-workflow.md](https://github.com/davila7/claude-code-templates/blob/26a999b59e82b07c191652b4c2b782c841976fff/cli-tool/components/skills/ai-research/ml-paper-writing/references/citation-workflow.md) for complete API documentation.
+See [references/citation-workflow.md](https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/skills/ai-research/ml-paper-writing/references/citation-workflow.md) for complete API documentation.
 
 ---
 
@@ -870,7 +870,7 @@ Reviewers assess papers on four dimensions:
 - 2: Reject - Technical flaws
 - 1: Strong Reject - Known results or ethics issues
 
-See [references/reviewer-guidelines.md](https://github.com/davila7/claude-code-templates/blob/26a999b59e82b07c191652b4c2b782c841976fff/cli-tool/components/skills/ai-research/ml-paper-writing/references/reviewer-guidelines.md) for detailed reviewer instructions.
+See [references/reviewer-guidelines.md](https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/skills/ai-research/ml-paper-writing/references/reviewer-guidelines.md) for detailed reviewer instructions.
 
 ---
 
@@ -915,11 +915,11 @@ Baseline & 85.2 & 45ms \\
 
 | Document | Contents |
 |----------|----------|
-| [writing-guide.md](https://github.com/davila7/claude-code-templates/blob/26a999b59e82b07c191652b4c2b782c841976fff/cli-tool/components/skills/ai-research/ml-paper-writing/references/writing-guide.md) | Gopen & Swan 7 principles, Ethan Perez micro-tips, word choice |
-| [citation-workflow.md](https://github.com/davila7/claude-code-templates/blob/26a999b59e82b07c191652b4c2b782c841976fff/cli-tool/components/skills/ai-research/ml-paper-writing/references/citation-workflow.md) | Citation APIs, Python code, BibTeX management |
-| [checklists.md](https://github.com/davila7/claude-code-templates/blob/26a999b59e82b07c191652b4c2b782c841976fff/cli-tool/components/skills/ai-research/ml-paper-writing/references/checklists.md) | NeurIPS 16-item, ICML, ICLR, ACL requirements |
-| [reviewer-guidelines.md](https://github.com/davila7/claude-code-templates/blob/26a999b59e82b07c191652b4c2b782c841976fff/cli-tool/components/skills/ai-research/ml-paper-writing/references/reviewer-guidelines.md) | Evaluation criteria, scoring, rebuttals |
-| [sources.md](https://github.com/davila7/claude-code-templates/blob/26a999b59e82b07c191652b4c2b782c841976fff/cli-tool/components/skills/ai-research/ml-paper-writing/references/sources.md) | Complete bibliography of all sources |
+| [writing-guide.md](https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/skills/ai-research/ml-paper-writing/references/writing-guide.md) | Gopen & Swan 7 principles, Ethan Perez micro-tips, word choice |
+| [citation-workflow.md](https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/skills/ai-research/ml-paper-writing/references/citation-workflow.md) | Citation APIs, Python code, BibTeX management |
+| [checklists.md](https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/skills/ai-research/ml-paper-writing/references/checklists.md) | NeurIPS 16-item, ICML, ICLR, ACL requirements |
+| [reviewer-guidelines.md](https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/skills/ai-research/ml-paper-writing/references/reviewer-guidelines.md) | Evaluation criteria, scoring, rebuttals |
+| [sources.md](https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/skills/ai-research/ml-paper-writing/references/sources.md) | Complete bibliography of all sources |
 
 ### LaTeX Templates
 
@@ -930,7 +930,7 @@ Templates in `templates/` directory: **ICML 2026**, **ICLR 2026**, **NeurIPS 202
 - **Command line**: `latexmk -pdf main.tex` or `pdflatex` + `bibtex` workflow
 - **Online**: Upload to [Overleaf](https://overleaf.com)
 
-See [templates/README.md](https://github.com/davila7/claude-code-templates/blob/26a999b59e82b07c191652b4c2b782c841976fff/cli-tool/components/skills/ai-research/ml-paper-writing/templates/README.md) for detailed setup instructions.
+See [templates/README.md](https://github.com/davila7/claude-code-templates/blob/5b57a764fbbe0314fadfc33834c4e4df62b764a4/cli-tool/components/skills/ai-research/ml-paper-writing/templates/README.md) for detailed setup instructions.
 
 ### Key External Sources
 
