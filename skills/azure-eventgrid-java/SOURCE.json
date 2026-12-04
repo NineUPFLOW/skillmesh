@@ -4,13 +4,13 @@
   "source_id": "agentic-awesome-skills",
   "source": "sickn33/agentic-awesome-skills",
   "source_path": "skills/azure-eventgrid-java/SKILL.md",
-  "source_commit": "00a4cf931d73804619de50f776cf406a85a77844",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/00a4cf931d73804619de50f776cf406a85a77844/skills/azure-eventgrid-java",
+  "source_commit": "9e05ce648f142a2231fa2f616bb0928f535e0fd7",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/9e05ce648f142a2231fa2f616bb0928f535e0fd7/skills/azure-eventgrid-java",
   "license": "MIT",
   "attribution": "sickn33 / AAS contributors",
   "tier": "bulk",
   "upstream_name": "azure-eventgrid-java",
-  "digest": "c786b792b9d184500f12bdf2bd7a7456f00c4068c5f4027665a14bf211457552",
+  "digest": "6ab9698c52396c75ec1e6a070ff32739f023ff9e19e71338bd83891a7e9516c8",
   "support_files": [],
-  "synced_at": "2026-12-02T21:18:15Z"
+  "synced_at": "2026-12-04T21:17:54Z"
 }

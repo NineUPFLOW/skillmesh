@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/ai-research/data-engineer/SKILL.md",
-  "source_commit": "b3f7377ed6802ba4c944b577562b3a8beb4cb8b0",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/b3f7377ed6802ba4c944b577562b3a8beb4cb8b0/cli-tool/components/skills/ai-research/data-engineer",
+  "source_commit": "6c4e8d621e509e2be982764886afd0fcfe4d1f0c",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/6c4e8d621e509e2be982764886afd0fcfe4d1f0c/cli-tool/components/skills/ai-research/data-engineer",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "data-engineer",
-  "digest": "766c03972200055703138f966e8d519d5376198d0cb019b62e792e889bc61073",
+  "digest": "2dc522fb31bcec97cd8e2ea987dac77af718fbe1be4f35e8eeb30a91e218996f",
   "support_files": [],
-  "synced_at": "2026-12-04T04:06:48Z"
+  "synced_at": "2026-12-04T21:17:55Z"
 }

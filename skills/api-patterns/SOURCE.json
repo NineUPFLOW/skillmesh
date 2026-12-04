@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/development/api-patterns/SKILL.md",
-  "source_commit": "b3f7377ed6802ba4c944b577562b3a8beb4cb8b0",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/b3f7377ed6802ba4c944b577562b3a8beb4cb8b0/cli-tool/components/skills/development/api-patterns",
+  "source_commit": "6c4e8d621e509e2be982764886afd0fcfe4d1f0c",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/6c4e8d621e509e2be982764886afd0fcfe4d1f0c/cli-tool/components/skills/development/api-patterns",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "api-patterns",
-  "digest": "c118a3f8d8c391f80d69a6104388f0182a35d2384c53d10c367529e1752f4d1a",
+  "digest": "9e7f72eac3b7d171b8a18d7ead7f8830f74406f3983fd51a7a74f5a05496a788",
   "support_files": [],
-  "synced_at": "2026-12-04T04:06:48Z"
+  "synced_at": "2026-12-04T21:17:54Z"
 }

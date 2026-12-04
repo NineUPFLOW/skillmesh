@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/nano-settlement-verify/SKILL.md
-  source_commit: 00a4cf931d73804619de50f776cf406a85a77844
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/00a4cf931d73804619de50f776cf406a85a77844/skills/nano-settlement-verify"
+  source_commit: 9e05ce648f142a2231fa2f616bb0928f535e0fd7
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/9e05ce648f142a2231fa2f616bb0928f535e0fd7/skills/nano-settlement-verify"
   upstream_name: nano-settlement-verify
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-02T21:18:06Z"
+  synced_at: "2026-12-04T21:17:51Z"
   upstream_category: finance
   upstream_tags: nano, xno, payments, settlement, x402
 ---
@@ -67,7 +67,9 @@ def verdict(block, expect_raw, account, rpc="https://rpc.nano.to"):
     if not isinstance(info, dict):
         return 4, {"settled": False, "verdict": "invalid_node_response"}
     if "error" in info:
-        return 3, {"settled": False, "verdict": "no_such_block"}
+        if info.get("error") == "Block not found":
+            return 3, {"settled": False, "verdict": "no_such_block"}
+        return 4, {"settled": False, "verdict": "node_error"}
     c = info.get("contents", {})
     amount = info.get("amount")
     if not isinstance(c, dict) or not isinstance(amount, str) or not amount or not all(ch in "0123456789" for ch in amount):
@@ -106,7 +108,7 @@ python3 verify.py BLOCK_HASH EXPECT_RAW ACCOUNT [RPC_URL]
 | 0 | `settled` | continue to the order binding and atomic replay check below |
 | 2 | `unconfirmed` | the node has the block but it is not confirmed: wait briefly, ask again |
 | 3 | `mismatch`, `no_such_block`, `invalid_amount`, `invalid_block` | do not serve |
-| 4 | `node_unreachable`, `invalid_node_response` | verification failed: do not serve; investigate or retry with a trusted RPC |
+| 4 | `node_unreachable`, `invalid_node_response`, `node_error` | verification failed: do not serve; investigate or retry with a trusted RPC |
 | 64 | usage | fix the call |
 
 Exit 4 is not a bad payment. Treating it as a refusal cheats an honest buyer; treating it as success serves for free.

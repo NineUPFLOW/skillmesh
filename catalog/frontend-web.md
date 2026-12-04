@@ -2,7 +2,7 @@
 
 > React, Vue, Svelte, Next.js, CSS, accessibility and browser performance.
 
-[Back to the catalog](../README.md) · 164 skills
+[Back to the catalog](../README.md) · 166 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -129,12 +129,14 @@
 | [`markstream-vue2-cli`](../skills/markstream-vue2-cli/SKILL.md) | Integrate markstream-vue2 into Vue CLI or Webpack 4 with export-map-safe CSS, CDN worker fallbacks, and conservative code-block defaults. | bulk | 54 | MIT |
 | [`markstream-vue2-vite`](../skills/markstream-vue2-vite/SKILL.md) | Integrate markstream-vue2 into Vue 2 plus Vite with bundled worker imports, CSS ordering, Composition API compatibility, and safe streaming defaults. | bulk | 54 | MIT |
 | [`optimize-react`](../skills/optimize-react/SKILL.md) | Measure one slow React or Next.js route, trace its delay, fix the cause and compare before and after medians. | bulk | 54 | MIT |
+| [`react-doctor-verified-cleanup`](../skills/react-doctor-verified-cleanup/SKILL.md) | Fix verified React Doctor findings. Reproduce effect bugs, profile expensive updates, and confirm entry points before removing dead modules. | bulk | 54 | MIT |
 | [`scroll-3d-world`](../skills/scroll-3d-world/SKILL.md) | Build a scroll-scrubbed Three.js fly-through landing page: one continuous camera path through diorama scenes, with no AI video, no seams and no render credits. | bulk | 54 | MIT |
 | [`tastegate`](../skills/tastegate/SKILL.md) | Build or fix a frontend so it looks designed, not AI-generated, then prove it in a real browser: renders at phone and desktop width and fails on overlap, low contrast and AI-slop d | bulk | 54 | MIT |
 | [`ui-from-screenshot`](../skills/ui-from-screenshot/SKILL.md) | Turn a screenshot or mockup into matching UI with the project's own components, then compare the result side by side with the image and fix the differences. | bulk | 54 | MIT |
 | [`ui-states`](../skills/ui-states/SKILL.md) | Design and build the UI states agents forget: first use, empty, loading, error, offline, no results, long content, permission denied and success. | bulk | 54 | MIT |
 | [`uxkin-research`](../skills/uxkin-research/SKILL.md) | Research how real products handle a screen, flow or visual style before designing it: search UXKIN's real iOS screens, user journeys and website design systems, compare several and | bulk | 54 | MIT |
 | [`wasm-component-wit-compatibility`](../skills/wasm-component-wit-compatibility/SKILL.md) | Audit WebAssembly Component Model WIT world evolution offline with pinned wasm-tools AST/semver-check across imports, exports, signatures, types, resources, and binary components. | bulk | 54 | MIT |
+| [`wasp-add-feature`](../skills/wasp-add-feature/SKILL.md) | Add Wasp's built-in full-stack features (auth, PostgreSQL/SQLite database, email provider, Tailwind/shadcn styling, and app branding) to a Wasp app. | bulk | 54 | MIT |
 | [`web-design-system`](../skills/web-design-system/SKILL.md) | Choose a design direction for a website from real sites and write it down as a DESIGN.md: colors with roles, type, spacing, radius, shadows and components, in light and dark. | bulk | 54 | MIT |
 | [`web-review`](../skills/web-review/SKILL.md) | Review a website or landing page and list what to fix, most important first: message, generic AI look, consistency, copy, mobile, accessibility, speed and missing states. | bulk | 54 | MIT |
 | [`animate-expo`](../skills/animate-expo/SKILL.md) | Build React Native and Expo motion with gestures, Reanimated, haptics, accessible fallbacks, and device verification. | bulk | 53 | MIT |

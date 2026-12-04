@@ -4,13 +4,13 @@
   "source_id": "agentic-awesome-skills",
   "source": "sickn33/agentic-awesome-skills",
   "source_path": "skills/kernel-prompt/SKILL.md",
-  "source_commit": "00a4cf931d73804619de50f776cf406a85a77844",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/00a4cf931d73804619de50f776cf406a85a77844/skills/kernel-prompt",
+  "source_commit": "9e05ce648f142a2231fa2f616bb0928f535e0fd7",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/9e05ce648f142a2231fa2f616bb0928f535e0fd7/skills/kernel-prompt",
   "license": "MIT",
   "attribution": "sickn33 / AAS contributors",
   "tier": "bulk",
   "upstream_name": "kernel-prompt",
-  "digest": "773d2b326d5359393765c14393e950dcf1ddd20058327bd6a6c53f39dc183854",
+  "digest": "b6473daae220d212ce29a918771dbc91f22020cdd134f47202145927298dd433",
   "support_files": [],
-  "synced_at": "2026-12-02T21:18:21Z"
+  "synced_at": "2026-12-04T21:17:56Z"
 }

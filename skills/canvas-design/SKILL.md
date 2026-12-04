@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: anthropics/skills
   source_path: skills/canvas-design/SKILL.md
-  source_commit: 6e83444ffacecd38b93d1be8381967de84a427f6
-  source_url: "https://github.com/anthropics/skills/tree/6e83444ffacecd38b93d1be8381967de84a427f6/skills/canvas-design"
+  source_commit: c82f95bc9d46711013adb11f692bcd915f559ce0
+  source_url: "https://github.com/anthropics/skills/tree/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/canvas-design"
   upstream_name: canvas-design
   upstream_license: Apache-2.0
   attribution: Anthropic
   tier: core
-  synced_at: "2026-12-02T07:23:04Z"
+  synced_at: "2026-12-04T21:17:30Z"
 ---
 
 These are instructions for creating design philosophies - aesthetic movements that are then EXPRESSED VISUALLY. Output only .md files, .pdf files, and .png files.

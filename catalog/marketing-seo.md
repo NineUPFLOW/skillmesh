@@ -2,7 +2,7 @@
 
 > SEO audits, content strategy, campaigns, analytics and growth experiments.
 
-[Back to the catalog](../README.md) · 289 skills
+[Back to the catalog](../README.md) · 290 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -259,6 +259,7 @@
 | [`kotler-macro-analyzer`](../skills/kotler-macro-analyzer/SKILL.md) | Professional PESTEL/SWOT analysis agent based on Kotler's methodology for strategic market audits. | bulk | 52 | MIT |
 | [`postel-writing`](../skills/postel-writing/SKILL.md) | Find posts going viral in the user's niche, write their own version in their voice for X (Twitter), LinkedIn, Bluesky or Mastodon, and schedule or publish it through the user's Pos | bulk | 52 | MIT |
 | [`product-analytics`](../skills/product-analytics/SKILL.md) | Adding analytics, session recordings, heatmaps, 'what did users do', Clarity or PostHog: behaviour analytics without analytics cookies, read back by the agent. | bulk | 52 | MIT |
+| [`reddit-rules-first`](../skills/reddit-rules-first/SKILL.md) | Post to Reddit the way communities accept it: read each subreddit's rules first, one fresh post per community, disclose affiliation, check what stayed up. | bulk | 52 | MIT |
 | [`social-post-writer-seo`](../skills/social-post-writer-seo/SKILL.md) | Social Media Strategist and Content Writer. Creates clear, engaging social media posts for Instagram, LinkedIn, and Facebook. | bulk | 52 | MIT |
 | [`talivia-agent-kit`](../skills/talivia-agent-kit/SKILL.md) | Set up and verify Talivia revenue analytics through MCP, with explicit confirmation for website changes and payment attribution. | bulk | 52 | MIT |
 | [`telegram-channel-ads`](../skills/telegram-channel-ads/SKILL.md) | Vet and price ad posts in Telegram channels: reach benchmarks by size, topic and language, ad-network and channel-age checks, CPM and deletion-window math. | bulk | 52 | MIT |

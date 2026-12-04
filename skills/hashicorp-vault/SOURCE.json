@@ -4,13 +4,13 @@
   "source_id": "agentic-awesome-skills",
   "source": "sickn33/agentic-awesome-skills",
   "source_path": "skills/hashicorp-vault/SKILL.md",
-  "source_commit": "00a4cf931d73804619de50f776cf406a85a77844",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/00a4cf931d73804619de50f776cf406a85a77844/skills/hashicorp-vault",
+  "source_commit": "9e05ce648f142a2231fa2f616bb0928f535e0fd7",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/9e05ce648f142a2231fa2f616bb0928f535e0fd7/skills/hashicorp-vault",
   "license": "MIT",
   "attribution": "sickn33 / AAS contributors",
   "tier": "bulk",
   "upstream_name": "hashicorp-vault",
-  "digest": "e276e97f5fa8db1c0331af2a4d05f7f1f45f3c1b7d1eb51dba8d67211a2c671d",
+  "digest": "82756b47aa00050ad53901a9ae2938836a24ac4e91a9f873ea1fc7c27ffdf21e",
   "support_files": [],
-  "synced_at": "2026-12-02T21:18:20Z"
+  "synced_at": "2026-12-04T21:17:56Z"
 }

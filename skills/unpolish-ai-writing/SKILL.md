@@ -10,13 +10,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/unpolish-ai-writing/SKILL.md
-  source_commit: 00a4cf931d73804619de50f776cf406a85a77844
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/00a4cf931d73804619de50f776cf406a85a77844/skills/unpolish-ai-writing"
+  source_commit: 9e05ce648f142a2231fa2f616bb0928f535e0fd7
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/9e05ce648f142a2231fa2f616bb0928f535e0fd7/skills/unpolish-ai-writing"
   upstream_name: unpolish-ai-writing
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-02T21:18:07Z"
+  synced_at: "2026-12-04T21:17:51Z"
   upstream_category: writing
   upstream_tags: writing, editing, ai-writing, humanize, deslop, typos, content-quality
 ---
@@ -209,7 +209,7 @@ Fix anything that fails. If the draft is structurally AI end-to-end, prefer a fu
 
 ### 3. Imperfections pass
 
-**Skip unless the user asked for imperfections.** When they did, read [references/imperfections.md](https://github.com/sickn33/agentic-awesome-skills/blob/00a4cf931d73804619de50f776cf406a85a77844/skills/unpolish-ai-writing/references/imperfections.md) and apply it: λ ≈ max(0.05, word_count / 600), SHA-256 recipe, type bands, misspelling / wrong-word pools, QWERTY. Soft skip is Poisson P(k=0) or no eligible type. Report `imperfection: none` or `imperfection: <type> @ …` (`wrong_word` for misspelling / wrong word).
+**Skip unless the user asked for imperfections.** When they did, read [references/imperfections.md](https://github.com/sickn33/agentic-awesome-skills/blob/9e05ce648f142a2231fa2f616bb0928f535e0fd7/skills/unpolish-ai-writing/references/imperfections.md) and apply it: λ ≈ max(0.05, word_count / 600), SHA-256 recipe, type bands, misspelling / wrong-word pools, QWERTY. Soft skip is Poisson P(k=0) or no eligible type. Report `imperfection: none` or `imperfection: <type> @ …` (`wrong_word` for misspelling / wrong word).
 
 If the user skipped deslop (imperfections only), the recipe’s `text` is the **original paste/file**, not a strip rewrite. After deslop + imperfections, hash the stripped draft.
 

@@ -2,7 +2,7 @@
 
 > REST, GraphQL, gRPC, auth, queues, microservices and server-side architecture.
 
-[Back to the catalog](../README.md) · 226 skills
+[Back to the catalog](../README.md) · 243 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -212,7 +212,24 @@
 | [`mcp-server`](../skills/mcp-server/SKILL.md) | Before adding a remote MCP server or tool to a web product, adding OAuth to it, or listing it in a directory: ship it right the first time, tests included. | bulk | 52 | MIT |
 | [`minecraft-bukkit-pro`](../skills/minecraft-bukkit-pro/SKILL.md) | Master Minecraft server plugin development with Bukkit, Spigot, and Paper APIs. | bulk | 52 | MIT |
 | [`python-development`](../skills/python-development/SKILL.md) | You are a Python project architecture expert specializing in scaffolding production-ready Python applications. Generate complete project structures with modern tooling (uv, FastAPI | bulk | 52 | MIT |
+| [`rust-arc-swap-snapshot-reads`](../skills/rust-arc-swap-snapshot-reads/SKILL.md) | Keep related Rust ArcSwap configuration reads in one generation. Reproduce a mixed snapshot and verify reload behavior for old and new readers. | bulk | 52 | MIT |
+| [`rust-binary-record-byte-order`](../skills/rust-binary-record-byte-order/SKILL.md) | Decode fixed-width Rust binary records with the format's byte order. Diagnose bytemuck alignment errors and verify unaligned payloads and partial words. | bulk | 52 | MIT |
+| [`rust-clap-config-precedence`](../skills/rust-clap-config-precedence/SKILL.md) | Keep Rust Clap parser defaults from overriding file configuration. Use ArgMatches value sources to preserve explicit flags, false values, and documented setting precedence. | bulk | 52 | MIT |
+| [`rust-csv-logical-records`](../skills/rust-csv-logical-records/SKILL.md) | Fix Rust CSV imports that split quoted records across physical lines. Parse the original stream with the csv crate and report record positions on validation errors. | bulk | 52 | MIT |
+| [`rust-dashmap-guard-scope`](../skills/rust-dashmap-guard-scope/SKILL.md) | Diagnose Rust DashMap write contention caused by a held guard. Verify same-shard keys and preserve atomic updates with the entry API. | bulk | 52 | MIT |
+| [`rust-file-lock-lifetime`](../skills/rust-file-lock-lifetime/SKILL.md) | Keep a Rust file lock alive for the protected operation. Verify a competing process sees contention until the lock owner releases it. | bulk | 52 | MIT |
+| [`rust-globset-path-separators`](../skills/rust-globset-path-separators/SKILL.md) | Match direct children and recursive paths explicitly with Rust globset. Check literal separators and verify both patterns against native Windows paths. | bulk | 52 | MIT |
 | [`rust-migration`](../skills/rust-migration/SKILL.md) | Plan, implement, or audit a port to Rust. Compare behavior with the original and verify compatibility, shipped artifacts, performance, and rollback. | bulk | 52 | MIT |
+| [`rust-ndarray-row-major-output`](../skills/rust-ndarray-row-major-output/SKILL.md) | Preserve row-major output from Rust ndarray views. Verify shape, strides, and element order after transposing or slicing a matrix. | bulk | 52 | MIT |
+| [`rust-petgraph-node-index-lifetimes`](../skills/rust-petgraph-node-index-lifetimes/SKILL.md) | Preserve Rust petgraph node lookups across removal. Reproduce compact graph index moves and verify stable indices without treating reusable slots as IDs. | bulk | 52 | MIT |
+| [`rust-rayon-par-bridge-order`](../skills/rust-rayon-par-bridge-order/SKILL.md) | Preserve source order when Rust Rayon par_bridge processes a sequential iterator. Retain input positions and verify the output under out-of-order completion. | bulk | 52 | MIT |
+| [`rust-reqwest-etag-revalidation`](../skills/rust-reqwest-etag-revalidation/SKILL.md) | Handle reqwest conditional GET responses using a stored ETag and JSON body. Reuse the representation on 304 and update the validator after a valid 200. | bulk | 52 | MIT |
+| [`rust-roxmltree-expanded-names`](../skills/rust-roxmltree-expanded-names/SKILL.md) | Match Rust XML elements and attributes by namespace URI and local name with roxmltree. Verify prefix aliases and unqualified attributes. | bulk | 52 | MIT |
+| [`rust-semver-prerelease-selection`](../skills/rust-semver-prerelease-selection/SKILL.md) | Select Rust semver prereleases for a named release line. Verify VersionReq admission for preview versions separately from version precedence. | bulk | 52 | MIT |
+| [`rust-serde-field-alias-conflicts`](../skills/rust-serde-field-alias-conflicts/SKILL.md) | Migrate renamed JSON fields in Rust Serde. Test alias collisions and accept agreeing old and new keys when the wire contract permits both. | bulk | 52 | MIT |
+| [`rust-slice-duplicate-key-ranges`](../skills/rust-slice-duplicate-key-ranges/SKILL.md) | Find every duplicate key or a bounded window in a Rust sorted slice. Use partition_point to preserve interval boundaries and verify equal-key order. | bulk | 52 | MIT |
+| [`rust-tokio-child-timeout-cleanup`](../skills/rust-tokio-child-timeout-cleanup/SKILL.md) | Clean up a Tokio child process after an elapsed wait. Preserve ownership, request termination, and verify exit with a local Windows fixture. | bulk | 52 | MIT |
+| [`rust-tower-service-readiness`](../skills/rust-tower-service-readiness/SKILL.md) | Repair Tower middleware that polls one Rust service handle and calls a clone. Keep readiness, backpressure reservations, and calls on the same service instance. | bulk | 52 | MIT |
 | [`saas-authorization`](../skills/saas-authorization/SKILL.md) | Adding sign-in, a role, a route that touches data, API tokens, a webhook or job, or 'is this secure': who may do what in a multi-tenant SaaS. | bulk | 52 | MIT |
 | [`tauri-development`](../skills/tauri-development/SKILL.md) | Build, debug, or package Tauri v2 desktop apps. Trace frontend calls through Rust commands, scope window permissions, and verify the packaged app. | bulk | 52 | MIT |
 | [`effect-smol-effect-development`](../skills/effect-smol-effect-development/SKILL.md) | Implement or review Effect integrations using targeted repository API guidance and version-matched runtime or type checks. | bulk | 51 | MIT |

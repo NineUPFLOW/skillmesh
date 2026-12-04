@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/terraform-azure/SKILL.md
-  source_commit: 00a4cf931d73804619de50f776cf406a85a77844
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/00a4cf931d73804619de50f776cf406a85a77844/skills/terraform-azure"
+  source_commit: 9e05ce648f142a2231fa2f616bb0928f535e0fd7
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/9e05ce648f142a2231fa2f616bb0928f535e0fd7/skills/terraform-azure"
   upstream_name: terraform-azure
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-02T21:18:07Z"
+  synced_at: "2026-12-04T21:17:51Z"
   upstream_category: devops
 ---
 
@@ -409,12 +409,12 @@ resource "azurerm_key_vault_secret" "sql_password" {
 
 ## Contents
 
-- [SQL Database](https://github.com/sickn33/agentic-awesome-skills/blob/00a4cf931d73804619de50f776cf406a85a77844/skills/terraform-azure/references/details.md)
-- [Outputs](https://github.com/sickn33/agentic-awesome-skills/blob/00a4cf931d73804619de50f776cf406a85a77844/skills/terraform-azure/references/details.md)
-- [Terraform Workflow Commands](https://github.com/sickn33/agentic-awesome-skills/blob/00a4cf931d73804619de50f776cf406a85a77844/skills/terraform-azure/references/details.md)
-- [Module Structure](https://github.com/sickn33/agentic-awesome-skills/blob/00a4cf931d73804619de50f776cf406a85a77844/skills/terraform-azure/references/details.md)
-- [Troubleshooting](https://github.com/sickn33/agentic-awesome-skills/blob/00a4cf931d73804619de50f776cf406a85a77844/skills/terraform-azure/references/details.md)
-- [Related Skills](https://github.com/sickn33/agentic-awesome-skills/blob/00a4cf931d73804619de50f776cf406a85a77844/skills/terraform-azure/references/details.md)
+- [SQL Database](https://github.com/sickn33/agentic-awesome-skills/blob/9e05ce648f142a2231fa2f616bb0928f535e0fd7/skills/terraform-azure/references/details.md)
+- [Outputs](https://github.com/sickn33/agentic-awesome-skills/blob/9e05ce648f142a2231fa2f616bb0928f535e0fd7/skills/terraform-azure/references/details.md)
+- [Terraform Workflow Commands](https://github.com/sickn33/agentic-awesome-skills/blob/9e05ce648f142a2231fa2f616bb0928f535e0fd7/skills/terraform-azure/references/details.md)
+- [Module Structure](https://github.com/sickn33/agentic-awesome-skills/blob/9e05ce648f142a2231fa2f616bb0928f535e0fd7/skills/terraform-azure/references/details.md)
+- [Troubleshooting](https://github.com/sickn33/agentic-awesome-skills/blob/9e05ce648f142a2231fa2f616bb0928f535e0fd7/skills/terraform-azure/references/details.md)
+- [Related Skills](https://github.com/sickn33/agentic-awesome-skills/blob/9e05ce648f142a2231fa2f616bb0928f535e0fd7/skills/terraform-azure/references/details.md)
 
 ## When to Use
 

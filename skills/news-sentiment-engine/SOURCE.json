@@ -4,13 +4,13 @@
   "source_id": "agentic-awesome-skills",
   "source": "sickn33/agentic-awesome-skills",
   "source_path": "skills/news-sentiment-engine/SKILL.md",
-  "source_commit": "00a4cf931d73804619de50f776cf406a85a77844",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/00a4cf931d73804619de50f776cf406a85a77844/skills/news-sentiment-engine",
+  "source_commit": "9e05ce648f142a2231fa2f616bb0928f535e0fd7",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/9e05ce648f142a2231fa2f616bb0928f535e0fd7/skills/news-sentiment-engine",
   "license": "MIT",
   "attribution": "sickn33 / AAS contributors",
   "tier": "bulk",
   "upstream_name": "news-sentiment-engine",
-  "digest": "652ded067ec61b16bc57eb8940986f5c11fc1370ec1a0bf7efacb939efdf5eb9",
+  "digest": "bb092cb50edab2877b7fef64576853543386ada63da39c8b257829dd62af6632",
   "support_files": [],
-  "synced_at": "2026-12-02T21:18:23Z"
+  "synced_at": "2026-12-04T21:17:56Z"
 }

@@ -4,13 +4,13 @@
   "source_id": "agentic-awesome-skills",
   "source": "sickn33/agentic-awesome-skills",
   "source_path": "skills/kubernetes-hardening/SKILL.md",
-  "source_commit": "00a4cf931d73804619de50f776cf406a85a77844",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/00a4cf931d73804619de50f776cf406a85a77844/skills/kubernetes-hardening",
+  "source_commit": "9e05ce648f142a2231fa2f616bb0928f535e0fd7",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/9e05ce648f142a2231fa2f616bb0928f535e0fd7/skills/kubernetes-hardening",
   "license": "MIT",
   "attribution": "sickn33 / AAS contributors",
   "tier": "bulk",
   "upstream_name": "kubernetes-hardening",
-  "digest": "a3cb1ed915c134edbe23b342a91a4cf1bdc888a8b3e5e5af74345d717cf4cf73",
+  "digest": "8ec986f41a2d7c50f9c6addbeb6f2acc8a42570c39204d6509cf8dc8f1dc1ee7",
   "support_files": [],
-  "synced_at": "2026-12-02T21:18:21Z"
+  "synced_at": "2026-12-04T21:17:56Z"
 }

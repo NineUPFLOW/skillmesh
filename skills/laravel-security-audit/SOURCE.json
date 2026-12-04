@@ -4,13 +4,13 @@
   "source_id": "agentic-awesome-skills",
   "source": "sickn33/agentic-awesome-skills",
   "source_path": "skills/laravel-security-audit/SKILL.md",
-  "source_commit": "00a4cf931d73804619de50f776cf406a85a77844",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/00a4cf931d73804619de50f776cf406a85a77844/skills/laravel-security-audit",
+  "source_commit": "9e05ce648f142a2231fa2f616bb0928f535e0fd7",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/9e05ce648f142a2231fa2f616bb0928f535e0fd7/skills/laravel-security-audit",
   "license": "MIT",
   "attribution": "sickn33 / AAS contributors",
   "tier": "bulk",
   "upstream_name": "laravel-security-audit",
-  "digest": "f78a61b012f92ff47025699278fcc233c124823923d2d5d4d30fe790b1cbc6d3",
+  "digest": "fb116cebe0f179e748e5344a9f190ce039fba2384f7007bae2010a7ed4da564c",
   "support_files": [],
-  "synced_at": "2026-12-02T21:18:21Z"
+  "synced_at": "2026-12-04T21:17:56Z"
 }

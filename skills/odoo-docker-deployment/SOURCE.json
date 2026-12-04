@@ -4,13 +4,13 @@
   "source_id": "agentic-awesome-skills",
   "source": "sickn33/agentic-awesome-skills",
   "source_path": "skills/odoo-docker-deployment/SKILL.md",
-  "source_commit": "00a4cf931d73804619de50f776cf406a85a77844",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/00a4cf931d73804619de50f776cf406a85a77844/skills/odoo-docker-deployment",
+  "source_commit": "9e05ce648f142a2231fa2f616bb0928f535e0fd7",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/9e05ce648f142a2231fa2f616bb0928f535e0fd7/skills/odoo-docker-deployment",
   "license": "MIT",
   "attribution": "sickn33 / AAS contributors",
   "tier": "bulk",
   "upstream_name": "odoo-docker-deployment",
-  "digest": "c1021a22bbb3ec1863cab1ec78c079418425394aa5696ad392d6fa827653170c",
+  "digest": "8d3a4cc4e2bde066b1766a493b6d57afc27a056b5c1a1720c21e7476623fee18",
   "support_files": [],
-  "synced_at": "2026-12-02T21:18:23Z"
+  "synced_at": "2026-12-04T21:17:56Z"
 }

@@ -10,13 +10,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/yao-meta-skill/SKILL.md
-  source_commit: 00a4cf931d73804619de50f776cf406a85a77844
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/00a4cf931d73804619de50f776cf406a85a77844/skills/yao-meta-skill"
+  source_commit: 9e05ce648f142a2231fa2f616bb0928f535e0fd7
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/9e05ce648f142a2231fa2f616bb0928f535e0fd7/skills/yao-meta-skill"
   upstream_name: yao-meta-skill
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-02T21:18:07Z"
+  synced_at: "2026-12-04T21:17:51Z"
   upstream_category: skill-authoring
   upstream_tags: skill-authoring, agent-skills, evaluation, packaging
 ---
@@ -39,7 +39,7 @@ _Source: [yaojingang/yao-meta-skill](https://github.com/yaojingang/yao-meta-skil
 ## Modes
 
 - `Scaffold`: exploratory/personal. `Production`: team reuse. `Library`: shared infrastructure. `Governed`: high-trust, policy-sensitive, or release-critical.
-- Rules: [Method](https://github.com/sickn33/agentic-awesome-skills/blob/00a4cf931d73804619de50f776cf406a85a77844/skills/yao-meta-skill/references/skill-engineering-method.md), [Operating Modes](https://github.com/sickn33/agentic-awesome-skills/blob/00a4cf931d73804619de50f776cf406a85a77844/skills/yao-meta-skill/references/operating-modes.md), [Resource Boundaries](https://github.com/sickn33/agentic-awesome-skills/blob/00a4cf931d73804619de50f776cf406a85a77844/skills/yao-meta-skill/references/resource-boundaries.md).
+- Rules: [Method](https://github.com/sickn33/agentic-awesome-skills/blob/9e05ce648f142a2231fa2f616bb0928f535e0fd7/skills/yao-meta-skill/references/skill-engineering-method.md), [Operating Modes](https://github.com/sickn33/agentic-awesome-skills/blob/9e05ce648f142a2231fa2f616bb0928f535e0fd7/skills/yao-meta-skill/references/operating-modes.md), [Resource Boundaries](https://github.com/sickn33/agentic-awesome-skills/blob/9e05ce648f142a2231fa2f616bb0928f535e0fd7/skills/yao-meta-skill/references/resource-boundaries.md).
 
 ## Compact Workflow
 
@@ -49,7 +49,7 @@ _Source: [yaojingang/yao-meta-skill](https://github.com/yaojingang/yao-meta-skil
 4. Write `description` early, test route quality, then add only earned folders and gates.
 5. Add output-risk, artifact-design, prompt-quality, system-model, and next directions only when useful.
 
-Playbooks: [Method](https://github.com/sickn33/agentic-awesome-skills/blob/00a4cf931d73804619de50f776cf406a85a77844/skills/yao-meta-skill/references/skill-engineering-method.md), [Intent](https://github.com/sickn33/agentic-awesome-skills/blob/00a4cf931d73804619de50f776cf406a85a77844/skills/yao-meta-skill/references/intent-dialogue.md), [Skill IR](https://github.com/sickn33/agentic-awesome-skills/blob/00a4cf931d73804619de50f776cf406a85a77844/skills/yao-meta-skill/references/skill-ir-method.md), [Output Eval](https://github.com/sickn33/agentic-awesome-skills/blob/00a4cf931d73804619de50f776cf406a85a77844/skills/yao-meta-skill/references/output-eval-method.md), [Review Studio](https://github.com/sickn33/agentic-awesome-skills/blob/00a4cf931d73804619de50f776cf406a85a77844/skills/yao-meta-skill/references/review-studio-method.md).
+Playbooks: [Method](https://github.com/sickn33/agentic-awesome-skills/blob/9e05ce648f142a2231fa2f616bb0928f535e0fd7/skills/yao-meta-skill/references/skill-engineering-method.md), [Intent](https://github.com/sickn33/agentic-awesome-skills/blob/9e05ce648f142a2231fa2f616bb0928f535e0fd7/skills/yao-meta-skill/references/intent-dialogue.md), [Skill IR](https://github.com/sickn33/agentic-awesome-skills/blob/9e05ce648f142a2231fa2f616bb0928f535e0fd7/skills/yao-meta-skill/references/skill-ir-method.md), [Output Eval](https://github.com/sickn33/agentic-awesome-skills/blob/9e05ce648f142a2231fa2f616bb0928f535e0fd7/skills/yao-meta-skill/references/output-eval-method.md), [Review Studio](https://github.com/sickn33/agentic-awesome-skills/blob/9e05ce648f142a2231fa2f616bb0928f535e0fd7/skills/yao-meta-skill/references/review-studio-method.md).
 
 ## Catalog Distribution Boundary
 
@@ -77,7 +77,7 @@ Preserve audit labels literally when they apply: `file-backed fixture`, `input_f
 
 - Start from the user's work/outcome before structure.
 - Ask only for missing information that changes the result; reuse answers already provided.
-- In Chinese, sound soft and companion-like; use [Intent Dialogue](https://github.com/sickn33/agentic-awesome-skills/blob/00a4cf931d73804619de50f776cf406a85a77844/skills/yao-meta-skill/references/intent-dialogue.md).
+- In Chinese, sound soft and companion-like; use [Intent Dialogue](https://github.com/sickn33/agentic-awesome-skills/blob/9e05ce648f142a2231fa2f616bb0928f535e0fd7/skills/yao-meta-skill/references/intent-dialogue.md).
 
 ## Output Contract
 
@@ -95,7 +95,7 @@ an installer, telemetry pipeline or permanent user memory unless requested.
 
 ## Reference Map
 
-Primary: [Method](https://github.com/sickn33/agentic-awesome-skills/blob/00a4cf931d73804619de50f776cf406a85a77844/skills/yao-meta-skill/references/skill-engineering-method.md), [Artifact Design](https://github.com/sickn33/agentic-awesome-skills/blob/00a4cf931d73804619de50f776cf406a85a77844/skills/yao-meta-skill/references/artifact-design-doctrine.md), [Systems Thinking](https://github.com/sickn33/agentic-awesome-skills/blob/00a4cf931d73804619de50f776cf406a85a77844/skills/yao-meta-skill/references/systems-thinking-doctrine.md), [Governance](https://github.com/sickn33/agentic-awesome-skills/blob/00a4cf931d73804619de50f776cf406a85a77844/skills/yao-meta-skill/references/governance.md), [SkillOps Decision](https://github.com/sickn33/agentic-awesome-skills/blob/00a4cf931d73804619de50f776cf406a85a77844/skills/yao-meta-skill/references/skillops-decision-policy.md).
+Primary: [Method](https://github.com/sickn33/agentic-awesome-skills/blob/9e05ce648f142a2231fa2f616bb0928f535e0fd7/skills/yao-meta-skill/references/skill-engineering-method.md), [Artifact Design](https://github.com/sickn33/agentic-awesome-skills/blob/9e05ce648f142a2231fa2f616bb0928f535e0fd7/skills/yao-meta-skill/references/artifact-design-doctrine.md), [Systems Thinking](https://github.com/sickn33/agentic-awesome-skills/blob/9e05ce648f142a2231fa2f616bb0928f535e0fd7/skills/yao-meta-skill/references/systems-thinking-doctrine.md), [Governance](https://github.com/sickn33/agentic-awesome-skills/blob/9e05ce648f142a2231fa2f616bb0928f535e0fd7/skills/yao-meta-skill/references/governance.md), [SkillOps Decision](https://github.com/sickn33/agentic-awesome-skills/blob/9e05ce648f142a2231fa2f616bb0928f535e0fd7/skills/yao-meta-skill/references/skillops-decision-policy.md).
 
 
 ## Limitations

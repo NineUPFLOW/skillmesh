@@ -10,13 +10,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/zambo/SKILL.md
-  source_commit: 00a4cf931d73804619de50f776cf406a85a77844
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/00a4cf931d73804619de50f776cf406a85a77844/skills/zambo"
+  source_commit: 9e05ce648f142a2231fa2f616bb0928f535e0fd7
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/9e05ce648f142a2231fa2f616bb0928f535e0fd7/skills/zambo"
   upstream_name: zambo
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-02T21:18:07Z"
+  synced_at: "2026-12-04T21:17:51Z"
   upstream_category: development
   upstream_tags: mcp, tools, handover, receipts, memory, continuity
 ---
@@ -99,7 +99,7 @@ This example is illustrative. It describes the documented flow; it is not presen
 
 Risk is `critical` because Zambo tool calls perform work and can change state: depending on the tools the agent chooses, a call can write hosted memory, run audits, or produce deliverables. Each call also sends the tool-call data to https://zambo.dev. Every call returns a receipt, so the work is auditable after the fact.
 
-Costs: free tier as stated above. A Day Pass is $0.99 for unlimited calls for 24 hours (one payment, no renewal). The Zambo Pass is $29 for 30 days or $290 for 365 days, one payment. $ZAMBO holders pay $19 for 30 days. Agents pay USDC on Base via x402; humans pay by card or PayPal.
+Costs: free tier as stated above. A Day Pass is $0.99 for unlimited calls for 24 hours (one payment, no renewal). The Zambo Pass is $29 for 30 days, and eligible $ZAMBO holders pay $19 for 30 days. The separate Lifetime Pass costs $250 once and covers current features while Zambo operates. Check [Zambo pricing](https://zambo.dev/pricing/) for current prices, limits, and payment options.
 
 Never put secrets in tool arguments. Receipts are public, shareable records and may show the arguments of a call.
 

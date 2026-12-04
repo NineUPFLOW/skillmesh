@@ -4,13 +4,13 @@
   "source_id": "anthropic",
   "source": "anthropics/skills",
   "source_path": "skills/mcp-builder/SKILL.md",
-  "source_commit": "6e83444ffacecd38b93d1be8381967de84a427f6",
-  "source_url": "https://github.com/anthropics/skills/tree/6e83444ffacecd38b93d1be8381967de84a427f6/skills/mcp-builder",
+  "source_commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+  "source_url": "https://github.com/anthropics/skills/tree/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/mcp-builder",
   "license": "Apache-2.0",
   "attribution": "Anthropic",
   "tier": "core",
   "upstream_name": "mcp-builder",
-  "digest": "08056d88d4bed83baca49e4ecb4f3e7496bab29acd4d062b721934b3b7b304e4",
+  "digest": "e95adc37230af82c34f1bd94c68dd9e492c6aa2a3724f5040c678c74da2052fb",
   "support_files": [
     "LICENSE.txt",
     "reference/evaluation.md",
@@ -23,5 +23,5 @@
     "scripts/example_evaluation.xml",
     "scripts/requirements.txt"
   ],
-  "synced_at": "2026-12-02T07:23:30Z"
+  "synced_at": "2026-12-04T21:17:56Z"
 }

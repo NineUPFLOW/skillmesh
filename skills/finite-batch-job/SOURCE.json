@@ -1,0 +1,16 @@
+{
+  "id": "finite-batch-job",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/finite-batch-job/SKILL.md",
+  "source_commit": "9e05ce648f142a2231fa2f616bb0928f535e0fd7",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/9e05ce648f142a2231fa2f616bb0928f535e0fd7/skills/finite-batch-job",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "finite-batch-job",
+  "digest": "0c878d003e04000bdd0f7e37848a454d323a4b32893c1ae00b621d37dc180455",
+  "support_files": [],
+  "synced_at": "2026-12-04T21:17:55Z"
+}

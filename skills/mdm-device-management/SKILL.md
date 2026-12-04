@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/mdm-device-management/SKILL.md
-  source_commit: 00a4cf931d73804619de50f776cf406a85a77844
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/00a4cf931d73804619de50f776cf406a85a77844/skills/mdm-device-management"
+  source_commit: 9e05ce648f142a2231fa2f616bb0928f535e0fd7
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/9e05ce648f142a2231fa2f616bb0928f535e0fd7/skills/mdm-device-management"
   upstream_name: mdm-device-management
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-02T21:18:06Z"
+  synced_at: "2026-12-04T21:17:51Z"
   upstream_category: devops
 ---
 
@@ -385,12 +385,12 @@ New-NetFirewallRule -DisplayName "Allow RDP from VPN" `
 
 ## Contents
 
-- [6. Security Policies — Cross-Platform](https://github.com/sickn33/agentic-awesome-skills/blob/00a4cf931d73804619de50f776cf406a85a77844/skills/mdm-device-management/references/details.md)
-- [7. Software Deployment](https://github.com/sickn33/agentic-awesome-skills/blob/00a4cf931d73804619de50f776cf406a85a77844/skills/mdm-device-management/references/details.md)
-- [8. Compliance Checks with osquery](https://github.com/sickn33/agentic-awesome-skills/blob/00a4cf931d73804619de50f776cf406a85a77844/skills/mdm-device-management/references/details.md)
-- [9. Remote Wipe & Lock](https://github.com/sickn33/agentic-awesome-skills/blob/00a4cf931d73804619de50f776cf406a85a77844/skills/mdm-device-management/references/details.md)
-- [10. Onboarding Automation — Zero-Touch Enrollment](https://github.com/sickn33/agentic-awesome-skills/blob/00a4cf931d73804619de50f776cf406a85a77844/skills/mdm-device-management/references/details.md)
-- [Quick Reference](https://github.com/sickn33/agentic-awesome-skills/blob/00a4cf931d73804619de50f776cf406a85a77844/skills/mdm-device-management/references/details.md)
+- [6. Security Policies — Cross-Platform](https://github.com/sickn33/agentic-awesome-skills/blob/9e05ce648f142a2231fa2f616bb0928f535e0fd7/skills/mdm-device-management/references/details.md)
+- [7. Software Deployment](https://github.com/sickn33/agentic-awesome-skills/blob/9e05ce648f142a2231fa2f616bb0928f535e0fd7/skills/mdm-device-management/references/details.md)
+- [8. Compliance Checks with osquery](https://github.com/sickn33/agentic-awesome-skills/blob/9e05ce648f142a2231fa2f616bb0928f535e0fd7/skills/mdm-device-management/references/details.md)
+- [9. Remote Wipe & Lock](https://github.com/sickn33/agentic-awesome-skills/blob/9e05ce648f142a2231fa2f616bb0928f535e0fd7/skills/mdm-device-management/references/details.md)
+- [10. Onboarding Automation — Zero-Touch Enrollment](https://github.com/sickn33/agentic-awesome-skills/blob/9e05ce648f142a2231fa2f616bb0928f535e0fd7/skills/mdm-device-management/references/details.md)
+- [Quick Reference](https://github.com/sickn33/agentic-awesome-skills/blob/9e05ce648f142a2231fa2f616bb0928f535e0fd7/skills/mdm-device-management/references/details.md)
 
 ## When to Use
 

@@ -4,13 +4,13 @@
   "source_id": "agentic-awesome-skills",
   "source": "sickn33/agentic-awesome-skills",
   "source_path": "skills/ghidra-reverse/SKILL.md",
-  "source_commit": "00a4cf931d73804619de50f776cf406a85a77844",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/00a4cf931d73804619de50f776cf406a85a77844/skills/ghidra-reverse",
+  "source_commit": "9e05ce648f142a2231fa2f616bb0928f535e0fd7",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/9e05ce648f142a2231fa2f616bb0928f535e0fd7/skills/ghidra-reverse",
   "license": "MIT",
   "attribution": "sickn33 / AAS contributors",
   "tier": "bulk",
   "upstream_name": "ghidra-reverse",
-  "digest": "edbaf6d48bf6a09f5ff9c4b09a805d6e6dac7eba6ea36f69a86614bca5956ee2",
+  "digest": "e51b746d540613c8cd904e70f66dcae4e208518593641c90c24dec5202cbc845",
   "support_files": [],
-  "synced_at": "2026-12-02T21:18:19Z"
+  "synced_at": "2026-12-04T21:17:55Z"
 }

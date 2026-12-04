@@ -4,13 +4,13 @@
   "source_id": "agentic-awesome-skills",
   "source": "sickn33/agentic-awesome-skills",
   "source_path": "skills/apify-youtube-transcript-scraper/SKILL.md",
-  "source_commit": "00a4cf931d73804619de50f776cf406a85a77844",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/00a4cf931d73804619de50f776cf406a85a77844/skills/apify-youtube-transcript-scraper",
+  "source_commit": "9e05ce648f142a2231fa2f616bb0928f535e0fd7",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/9e05ce648f142a2231fa2f616bb0928f535e0fd7/skills/apify-youtube-transcript-scraper",
   "license": "MIT",
   "attribution": "sickn33 / AAS contributors",
   "tier": "bulk",
   "upstream_name": "apify-youtube-transcript-scraper",
-  "digest": "e5547e412b0b1828588451f5da9a7cae4754dfc19212042dc2eadf59d3e6aeee",
+  "digest": "7f2737ec272613e742c06d1c2ac7de6ee703a81cecab4f3f6a242322842c339c",
   "support_files": [],
-  "synced_at": "2026-12-02T21:18:14Z"
+  "synced_at": "2026-12-04T21:17:54Z"
 }

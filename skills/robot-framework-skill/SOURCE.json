@@ -4,13 +4,13 @@
   "source_id": "agentic-awesome-skills",
   "source": "sickn33/agentic-awesome-skills",
   "source_path": "skills/robot-framework-skill/SKILL.md",
-  "source_commit": "00a4cf931d73804619de50f776cf406a85a77844",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/00a4cf931d73804619de50f776cf406a85a77844/skills/robot-framework-skill",
+  "source_commit": "9e05ce648f142a2231fa2f616bb0928f535e0fd7",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/9e05ce648f142a2231fa2f616bb0928f535e0fd7/skills/robot-framework-skill",
   "license": "MIT",
   "attribution": "sickn33 / AAS contributors",
   "tier": "bulk",
   "upstream_name": "robot-framework-skill",
-  "digest": "3f490ab84d4132ce2efbb06ee4e4ec0a36a932229a0ae106e642206c005f662c",
+  "digest": "cda758c6bbe3349306914bbcedfca4cfae9b42ad47daec855999ae2fa2eead57",
   "support_files": [],
-  "synced_at": "2026-12-02T21:18:27Z"
+  "synced_at": "2026-12-04T21:17:56Z"
 }

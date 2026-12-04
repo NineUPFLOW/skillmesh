@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: davila7/claude-code-templates
   source_path: cli-tool/components/skills/scientific/cirq/SKILL.md
-  source_commit: b3f7377ed6802ba4c944b577562b3a8beb4cb8b0
-  source_url: "https://github.com/davila7/claude-code-templates/tree/b3f7377ed6802ba4c944b577562b3a8beb4cb8b0/cli-tool/components/skills/scientific/cirq"
+  source_commit: 6c4e8d621e509e2be982764886afd0fcfe4d1f0c
+  source_url: "https://github.com/davila7/claude-code-templates/tree/6c4e8d621e509e2be982764886afd0fcfe4d1f0c/cli-tool/components/skills/scientific/cirq"
   upstream_name: cirq
   upstream_license: MIT
   attribution: davila7
   tier: community
-  synced_at: "2026-12-04T04:06:42Z"
+  synced_at: "2026-12-04T21:17:36Z"
 ---
 
 # Cirq - Quantum Computing with Python
@@ -100,7 +100,7 @@ for params, result in zip(sweep, results):
 
 ### Circuit Building
 For comprehensive information about building quantum circuits, including qubits, gates, operations, custom gates, and circuit patterns, see:
-- **[references/building.md](https://github.com/davila7/claude-code-templates/blob/b3f7377ed6802ba4c944b577562b3a8beb4cb8b0/cli-tool/components/skills/scientific/cirq/references/building.md)** - Complete guide to circuit construction
+- **[references/building.md](https://github.com/davila7/claude-code-templates/blob/6c4e8d621e509e2be982764886afd0fcfe4d1f0c/cli-tool/components/skills/scientific/cirq/references/building.md)** - Complete guide to circuit construction
 
 Common topics:
 - Qubit types (GridQubit, LineQubit, NamedQubit)
@@ -114,7 +114,7 @@ Common topics:
 
 ### Simulation
 For detailed information about simulating quantum circuits, including exact simulation, noisy simulation, parameter sweeps, and the Quantum Virtual Machine, see:
-- **[references/simulation.md](https://github.com/davila7/claude-code-templates/blob/b3f7377ed6802ba4c944b577562b3a8beb4cb8b0/cli-tool/components/skills/scientific/cirq/references/simulation.md)** - Complete guide to quantum simulation
+- **[references/simulation.md](https://github.com/davila7/claude-code-templates/blob/6c4e8d621e509e2be982764886afd0fcfe4d1f0c/cli-tool/components/skills/scientific/cirq/references/simulation.md)** - Complete guide to quantum simulation
 
 Common topics:
 - Exact simulation (state vector, density matrix)
@@ -128,7 +128,7 @@ Common topics:
 
 ### Circuit Transformation
 For information about optimizing, compiling, and manipulating quantum circuits, see:
-- **[references/transformation.md](https://github.com/davila7/claude-code-templates/blob/b3f7377ed6802ba4c944b577562b3a8beb4cb8b0/cli-tool/components/skills/scientific/cirq/references/transformation.md)** - Complete guide to circuit transformations
+- **[references/transformation.md](https://github.com/davila7/claude-code-templates/blob/6c4e8d621e509e2be982764886afd0fcfe4d1f0c/cli-tool/components/skills/scientific/cirq/references/transformation.md)** - Complete guide to circuit transformations
 
 Common topics:
 - Transformer framework
@@ -141,7 +141,7 @@ Common topics:
 
 ### Hardware Integration
 For information about running circuits on real quantum hardware from various providers, see:
-- **[references/hardware.md](https://github.com/davila7/claude-code-templates/blob/b3f7377ed6802ba4c944b577562b3a8beb4cb8b0/cli-tool/components/skills/scientific/cirq/references/hardware.md)** - Complete guide to hardware integration
+- **[references/hardware.md](https://github.com/davila7/claude-code-templates/blob/6c4e8d621e509e2be982764886afd0fcfe4d1f0c/cli-tool/components/skills/scientific/cirq/references/hardware.md)** - Complete guide to hardware integration
 
 Supported providers:
 - **Google Quantum AI** (cirq-google) - Sycamore, Weber processors
@@ -154,7 +154,7 @@ Topics include device representation, qubit selection, authentication, job manag
 
 ### Noise Modeling
 For information about modeling noise, noisy simulation, characterization, and error mitigation, see:
-- **[references/noise.md](https://github.com/davila7/claude-code-templates/blob/b3f7377ed6802ba4c944b577562b3a8beb4cb8b0/cli-tool/components/skills/scientific/cirq/references/noise.md)** - Complete guide to noise modeling
+- **[references/noise.md](https://github.com/davila7/claude-code-templates/blob/6c4e8d621e509e2be982764886afd0fcfe4d1f0c/cli-tool/components/skills/scientific/cirq/references/noise.md)** - Complete guide to noise modeling
 
 Common topics:
 - Noise channels (depolarizing, amplitude damping, phase damping)
@@ -167,7 +167,7 @@ Common topics:
 
 ### Quantum Experiments
 For information about designing experiments, parameter sweeps, data collection, and using the ReCirq framework, see:
-- **[references/experiments.md](https://github.com/davila7/claude-code-templates/blob/b3f7377ed6802ba4c944b577562b3a8beb4cb8b0/cli-tool/components/skills/scientific/cirq/references/experiments.md)** - Complete guide to quantum experiments
+- **[references/experiments.md](https://github.com/davila7/claude-code-templates/blob/6c4e8d621e509e2be982764886afd0fcfe4d1f0c/cli-tool/components/skills/scientific/cirq/references/experiments.md)** - Complete guide to quantum experiments
 
 Common topics:
 - Experiment design patterns

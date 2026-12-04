@@ -4,13 +4,13 @@
   "source_id": "agentic-awesome-skills",
   "source": "sickn33/agentic-awesome-skills",
   "source_path": "skills/multi-agent-task-orchestrator/SKILL.md",
-  "source_commit": "00a4cf931d73804619de50f776cf406a85a77844",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/00a4cf931d73804619de50f776cf406a85a77844/skills/multi-agent-task-orchestrator",
+  "source_commit": "9e05ce648f142a2231fa2f616bb0928f535e0fd7",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/9e05ce648f142a2231fa2f616bb0928f535e0fd7/skills/multi-agent-task-orchestrator",
   "license": "MIT",
   "attribution": "sickn33 / AAS contributors",
   "tier": "bulk",
   "upstream_name": "multi-agent-task-orchestrator",
-  "digest": "b9cf5013948fcbefc1caebae4ce8cdd5895d828dda9db3b12c52719ace02c2f0",
+  "digest": "4e71b728a32d4b4951311f5999248d6369de725f713f9c065e17972019c3b9c0",
   "support_files": [],
-  "synced_at": "2026-12-02T21:18:22Z"
+  "synced_at": "2026-12-04T21:17:56Z"
 }

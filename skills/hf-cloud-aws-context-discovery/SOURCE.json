@@ -4,13 +4,13 @@
   "source_id": "agentic-awesome-skills",
   "source": "sickn33/agentic-awesome-skills",
   "source_path": "skills/hf-cloud-aws-context-discovery/SKILL.md",
-  "source_commit": "00a4cf931d73804619de50f776cf406a85a77844",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/00a4cf931d73804619de50f776cf406a85a77844/skills/hf-cloud-aws-context-discovery",
+  "source_commit": "9e05ce648f142a2231fa2f616bb0928f535e0fd7",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/9e05ce648f142a2231fa2f616bb0928f535e0fd7/skills/hf-cloud-aws-context-discovery",
   "license": "Apache-2.0",
   "attribution": "sickn33 / AAS contributors",
   "tier": "bulk",
   "upstream_name": "hf-cloud-aws-context-discovery",
-  "digest": "32f6e930bdd72a1b58bdb09d7f41d41dd59cc54b902e223a90da9b1e41b0065b",
+  "digest": "a04292726bdb66e8b123603ab1ce449a51d53fa6a17274dc6347eb20d17bf34a",
   "support_files": [],
-  "synced_at": "2026-12-02T21:18:20Z"
+  "synced_at": "2026-12-04T21:17:56Z"
 }

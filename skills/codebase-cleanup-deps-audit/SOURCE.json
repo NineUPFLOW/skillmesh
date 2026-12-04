@@ -4,13 +4,13 @@
   "source_id": "agentic-awesome-skills",
   "source": "sickn33/agentic-awesome-skills",
   "source_path": "skills/codebase-cleanup-deps-audit/SKILL.md",
-  "source_commit": "00a4cf931d73804619de50f776cf406a85a77844",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/00a4cf931d73804619de50f776cf406a85a77844/skills/codebase-cleanup-deps-audit",
+  "source_commit": "9e05ce648f142a2231fa2f616bb0928f535e0fd7",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/9e05ce648f142a2231fa2f616bb0928f535e0fd7/skills/codebase-cleanup-deps-audit",
   "license": "MIT",
   "attribution": "sickn33 / AAS contributors",
   "tier": "bulk",
   "upstream_name": "codebase-cleanup-deps-audit",
-  "digest": "6049c28aa7f0c68bf91ef59eb0407b8778caf1ea8dfe2181a254f66bebcf8449",
+  "digest": "547233ebb9204860e00844a8f96d021a3c416163ce724acbbad101a6123e47a1",
   "support_files": [],
-  "synced_at": "2026-12-02T21:18:16Z"
+  "synced_at": "2026-12-04T21:17:55Z"
 }

@@ -2,7 +2,7 @@
 
 > AppSec, threat modeling, pentesting, secrets, supply chain and compliance hardening.
 
-[Back to the catalog](../README.md) · 265 skills
+[Back to the catalog](../README.md) · 273 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -231,11 +231,17 @@
 | [`laravel-security-audit`](../skills/laravel-security-audit/SKILL.md) | Security auditor for Laravel applications. Analyzes code for vulnerabilities, misconfigurations, and insecure practices using OWASP standards and Laravel security best practices. | bulk | 54 | MIT |
 | [`npm-package-exports-audit`](../skills/npm-package-exports-audit/SKILL.md) | Audit packed npm tarballs and package.json exports across ESM, CommonJS, and TypeScript consumers to catch missing entrypoints, condition ordering bugs, and declaration mismatches. | bulk | 54 | MIT |
 | [`nullclear-firewall`](../skills/nullclear-firewall/SKILL.md) | Audit EVM and Solana tokens, inspect proxies and bytecode, decode calldata or EIP-712 permits, and simulate transactions pre-sign via NullClear. | bulk | 54 | MIT |
+| [`post-quantum-crypto-audit`](../skills/post-quantum-crypto-audit/SKILL.md) | Audit or migrate cryptography in a codebase. Trace quantum exposure and legacy crypto, then verify NIST-aligned replacements, compatibility, and performance. | bulk | 54 | MIT |
+| [`post-quantum-crypto-research`](../skills/post-quantum-crypto-research/SKILL.md) | Search and verify current post-quantum standards, research, advisories, and library support. Refresh the local post-quantum audit skill with sourced changes. | bulk | 54 | MIT |
+| [`stripe-supabase-billing-guard`](../skills/stripe-supabase-billing-guard/SKILL.md) | Review and harden Stripe webhooks, Postgres/Supabase billing migrations, RLS, SECURITY DEFINER RPCs, and streaming LLM credit holds against leaks and replay drift. | bulk | 54 | MIT |
 | [`vibe-security-guard`](../skills/vibe-security-guard/SKILL.md) | Run a 16-rule pre-launch static security checklist for AI-generated Next.js, Supabase, Stripe, and Node/Python web apps before deployment. | bulk | 54 | MIT |
 | [`hunt-sharepoint`](../skills/hunt-sharepoint/SKILL.md) | Hunt Microsoft SharePoint Server (2013/2016/2019/Subscription Edition) on-prem farms | bulk | 53 | MIT |
 | [`security-audit-static`](../skills/security-audit-static/SKILL.md) | Only when a security audit is asked for (ship-check asks by name; a release proposes one, never runs it): a static audit of AI-built code against its documented trust boundaries. | bulk | 53 | MIT |
 | [`vmware-vcenter-attack`](../skills/vmware-vcenter-attack/SKILL.md) | VMware vSphere / vCenter Server external attack matrix | bulk | 53 | MIT |
 | [`frontend-security-coder`](../skills/frontend-security-coder/SKILL.md) | Expert in secure frontend coding practices specializing in XSS prevention, output sanitization, and client-side security patterns. | bulk | 52 | MIT |
+| [`git-lfs-pointer-payload-audit`](../skills/git-lfs-pointer-payload-audit/SKILL.md) | Check the declared size and SHA-256 of a Git LFS v1 pointer against an explicitly supplied local payload without fetching it. | bulk | 52 | MIT |
+| [`git-tree-path-portability-audit`](../skills/git-tree-path-portability-audit/SKILL.md) | Find case and naming conflicts in a committed Git tree before a Windows, Linux, or macOS checkout changes what is visible. | bulk | 52 | MIT |
+| [`llm-api-purity-check`](../skills/llm-api-purity-check/SKILL.md) | Audit third-party LLM API proxies and gateways locally for hidden prompt injection, model substitution, broken Prompt Caching, unexpected thinking-signature behavior, and token bil | bulk | 52 | MIT |
 | [`local-legal-seo-audit`](../skills/local-legal-seo-audit/SKILL.md) | Audit and improve local SEO for law firms, attorneys, forensic experts and legal/professional services sites with local presence, focusing on GBP, directories, E-E-A-T and practice | bulk | 52 | MIT |
 | [`network-engineer`](../skills/network-engineer/SKILL.md) | Expert network engineer specializing in modern cloud networking, security architectures, and performance optimization. | bulk | 52 | MIT |
 | [`pagespeed-enhancer`](../skills/pagespeed-enhancer/SKILL.md) | Scan, audit, and fix web performance issues across all four Lighthouse/PageSpeed Insights pillars — Performance, Accessibility, Best Practices, and SEO — in structured batches. | bulk | 52 | MIT |
@@ -247,10 +253,12 @@
 | [`skill-security-audit`](../skills/skill-security-audit/SKILL.md) | Audit an Agent Skill, MCP server, connector, or desktop extension before installation by tracing code, dependencies, permissions, credentials, data flow, and irreversible actions. | bulk | 52 | CC0-1.0 |
 | [`vibe-shield`](../skills/vibe-shield/SKILL.md) | Audit Next.js, React, Express, Hono, Supabase SQL, Stripe webhooks, and SKILL.md or MCP configs across 92 static security and prompt-injection rules. | bulk | 52 | MIT |
 | [`wordpress`](../skills/wordpress/SKILL.md) | WordPress development workflow covering theme development, plugin creation, WooCommerce integration, performance optimization, and security hardening. Includes WordPress 7.0 featur | bulk | 52 | MIT |
+| [`zip-filename-encoding-audit`](../skills/zip-filename-encoding-audit/SKILL.md) | Inspect bounded ZIP central-directory filename bytes for UTF-8 flag errors, Unicode path extra-field conflicts, and decoded-name collisions. | bulk | 52 | MIT |
 | [`cyber-audit`](../skills/cyber-audit/SKILL.md) | Run read-only exposure checks for security advisories and write a structured local audit report. | bulk | 51 | MIT |
 | [`hugging-face-jobs`](../skills/hugging-face-jobs/SKILL.md) | Run workloads on Hugging Face Jobs with managed CPUs, GPUs, TPUs, secrets, and Hub persistence. | bulk | 51 | Apache-2.0 |
 | [`hunt-cicd`](../skills/hunt-cicd/SKILL.md) | Hunt CI/CD pipeline vulnerabilities | bulk | 51 | MIT |
 | [`performance-audit-static`](../skills/performance-audit-static/SKILL.md) | Only when a performance audit is asked for (ship-check asks by name; a release proposes, never runs it): static audit of N+1 queries, over-fetching, indexes, caching. | bulk | 51 | MIT |
+| [`gmail-privacy-shield`](../skills/gmail-privacy-shield/SKILL.md) | Classify minimal Gmail metadata for sensitive messages and suspicious instructions before approving any message body read. | bulk | 50 | MIT |
 | [`accesslint-audit`](../skills/accesslint-audit/SKILL.md) | Find and fix WCAG 2.2 accessibility issues. Two modes — report (sweep a codebase or page, produce a prioritized written report, no edits) and fix (audit→edit→verify loop on a targe | bulk | 49 | MIT |
 | [`accesslint-diff`](../skills/accesslint-diff/SKILL.md) | Diff a live page's accessibility violations against a baseline — by default compares uncommitted changes (stash-based), or pass --branch [name] to diff against a branch. Reports on | bulk | 49 | MIT |
 | [`accesslint-scan`](../skills/accesslint-scan/SKILL.md) | Audit a live page for accessibility issues, locate each WCAG violation precisely, and return a selector-grounded fix worklist without editing. | bulk | 49 | MIT |

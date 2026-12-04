@@ -1,0 +1,16 @@
+{
+  "id": "gmail-privacy-shield",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/gmail-privacy-shield/SKILL.md",
+  "source_commit": "9e05ce648f142a2231fa2f616bb0928f535e0fd7",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/9e05ce648f142a2231fa2f616bb0928f535e0fd7/skills/gmail-privacy-shield",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "gmail-privacy-shield",
+  "digest": "435c1d7b28e3691166a6b98ae635c3dfe4986385cf277901b5cee1094c7526b9",
+  "support_files": [],
+  "synced_at": "2026-12-04T21:17:55Z"
+}

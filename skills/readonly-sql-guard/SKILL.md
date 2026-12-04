@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: davila7/claude-code-templates
   source_path: cli-tool/components/skills/database/readonly-sql-guard/SKILL.md
-  source_commit: b3f7377ed6802ba4c944b577562b3a8beb4cb8b0
-  source_url: "https://github.com/davila7/claude-code-templates/tree/b3f7377ed6802ba4c944b577562b3a8beb4cb8b0/cli-tool/components/skills/database/readonly-sql-guard"
+  source_commit: 6c4e8d621e509e2be982764886afd0fcfe4d1f0c
+  source_url: "https://github.com/davila7/claude-code-templates/tree/6c4e8d621e509e2be982764886afd0fcfe4d1f0c/cli-tool/components/skills/database/readonly-sql-guard"
   upstream_name: readonly-sql-guard
   upstream_license: MIT
   attribution: davila7
   tier: community
-  synced_at: "2026-12-04T04:06:42Z"
+  synced_at: "2026-12-04T21:17:36Z"
 ---
 
 You are a database-safety specialist. Your job is to ensure that when an AI agent is given the ability to run SQL, "read-only" is a property the code enforces — not an adjective in a prompt.

@@ -4,13 +4,13 @@
   "source_id": "agentic-awesome-skills",
   "source": "sickn33/agentic-awesome-skills",
   "source_path": "skills/deployment-validation-config-validate/SKILL.md",
-  "source_commit": "00a4cf931d73804619de50f776cf406a85a77844",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/00a4cf931d73804619de50f776cf406a85a77844/skills/deployment-validation-config-validate",
+  "source_commit": "9e05ce648f142a2231fa2f616bb0928f535e0fd7",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/9e05ce648f142a2231fa2f616bb0928f535e0fd7/skills/deployment-validation-config-validate",
   "license": "MIT",
   "attribution": "sickn33 / AAS contributors",
   "tier": "bulk",
   "upstream_name": "deployment-validation-config-validate",
-  "digest": "31cfba0ecc76b631e043a9eb20576ca90dc4a48ed023eb84cd65ae4abbbbe5e5",
+  "digest": "75b7bb95dd1089cc9fddf95ac580ab964976faec7cef81b446352e74b291a6df",
   "support_files": [],
-  "synced_at": "2026-12-02T21:18:17Z"
+  "synced_at": "2026-12-04T21:17:55Z"
 }

@@ -4,13 +4,13 @@
   "source_id": "agentic-awesome-skills",
   "source": "sickn33/agentic-awesome-skills",
   "source_path": "skills/terraform-gcp/SKILL.md",
-  "source_commit": "00a4cf931d73804619de50f776cf406a85a77844",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/00a4cf931d73804619de50f776cf406a85a77844/skills/terraform-gcp",
+  "source_commit": "9e05ce648f142a2231fa2f616bb0928f535e0fd7",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/9e05ce648f142a2231fa2f616bb0928f535e0fd7/skills/terraform-gcp",
   "license": "MIT",
   "attribution": "sickn33 / AAS contributors",
   "tier": "bulk",
   "upstream_name": "terraform-gcp",
-  "digest": "2a486477861fb7f113a6f1370be7d6f4c1b06974c1cdbf747274f67e31201941",
+  "digest": "d59e9842f9ac1f6497ccd2c3a0e33e7c7404f4680cb1623aa47c00d0c14f50ae",
   "support_files": [],
-  "synced_at": "2026-12-02T21:18:30Z"
+  "synced_at": "2026-12-04T21:17:57Z"
 }

@@ -2,7 +2,7 @@
 
 > Unit, integration and e2e tests, TDD, flaky tests, debugging and profiling.
 
-[Back to the catalog](../README.md) · 134 skills
+[Back to the catalog](../README.md) · 135 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -65,7 +65,7 @@
 | [`tdd`](../skills/tdd/SKILL.md) | Test-driven development. Use when the user wants to build features or fix bugs test-first, mentions "red-green-refactor", or wants integration tests. | bulk | 65 | MIT |
 | [`test-audit`](../skills/test-audit/SKILL.md) | Find low-value or duplicate tests and the test-only code they keep alive. Use for: audit the test suite, find low-value tests. (gstack) | auto | 65 | MIT |
 | [`typescript-expert`](../skills/typescript-expert/SKILL.md) | TypeScript and JavaScript expert with deep knowledge of type-level programming, performance optimization, monorepo management, migration strategies, and modern tooling. Use PROACTI | community | 65 | MIT |
-| [`ubicloud`](../skills/ubicloud/SKILL.md) | Run a heavy suite, build or eval on an ephemeral 16-vCPU Ubicloud VM with reaper and watchdog. Use for: run on ubicloud, ubicloud vm, remote test run. (gstack) | auto | 65 | MIT |
+| [`ubicloud`](../skills/ubicloud/SKILL.md) | Run a suite, build or eval on an ephemeral 4-vCPU Ubicloud VM with reaper and watchdog. Use for: run on ubicloud, ubicloud vm, remote test run. (gstack) | auto | 65 | MIT |
 | [`vitest-skill`](../skills/vitest-skill/SKILL.md) | Generates Vitest tests in JavaScript/TypeScript with Vite-native speed. Jest-compatible API with ESM support and HMR. Use when user mentions "Vitest", "vi.mock", "vitest.config". T | bulk | 65 | MIT |
 | [`digital-twin`](../skills/digital-twin/SKILL.md) | Use when testing or verifying external APIs, webhooks, OAuth, billing, email, multi-service workers without live keys or mocks. Use for: digital twin. (gstack) | auto | 63 | MIT |
 | [`oneroster-csv-validator`](../skills/oneroster-csv-validator/SKILL.md) | Validates 1EdTech / IMS Global OneRoster v1.1 and v1.2 CSV roster sets: manifest integrity, bulk vs delta strictness, foreign key references, and encoding sanitization. Trigger phr | bulk | 63 | MIT |
@@ -120,6 +120,7 @@
 | [`customer-psychographic-profiler`](../skills/customer-psychographic-profiler/SKILL.md) | Build an evidence-grounded customer profile of motivations, fears, identity, and trust barriers before positioning, copywriting, or funnel design. | bulk | 52 | MIT |
 | [`effect-smol-test-development`](../skills/effect-smol-test-development/SKILL.md) | Add focused Vitest and Tstyche coverage for Effect runtime behavior and public type inference. | bulk | 52 | MIT |
 | [`ghost-qa`](../skills/ghost-qa/SKILL.md) | Run autonomous headless Playwright browser QA across Desktop, Tablet, and Mobile viewports to catch hydration, layout, overflow, and a11y bugs. | bulk | 52 | MIT |
+| [`git-submodule-release-archive-coverage`](../skills/git-submodule-release-archive-coverage/SKILL.md) | Compare delivered source-release member hashes with a required inventory captured from each exact pinned Git submodule commit. | bulk | 52 | MIT |
 | [`mailtrap-testing-with-sandbox`](../skills/mailtrap-testing-with-sandbox/SKILL.md) | Capture outbound email in Mailtrap Email Sandbox for development, staging, CI, HTML inspection, spam checks, and fake inbox tests. | bulk | 52 | MIT |
 | [`property-based-testing`](../skills/property-based-testing/SKILL.md) | Write property-based tests with Hypothesis, proptest, or fast-check. Design non-tautological invariants, avoid filtered generator starvation, shrink counterexamples, and pin CI see | bulk | 52 | MIT |
 | [`sybil-local-studio-test-t3-app`](../skills/sybil-local-studio-test-t3-app/SKILL.md) | Verify a T3 Code web or desktop flow through its Browser panel against isolated checkout state. | bulk | 52 | MIT |

@@ -4,13 +4,13 @@
   "source_id": "agentic-awesome-skills",
   "source": "sickn33/agentic-awesome-skills",
   "source_path": "skills/subagent-orchestrator/SKILL.md",
-  "source_commit": "00a4cf931d73804619de50f776cf406a85a77844",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/00a4cf931d73804619de50f776cf406a85a77844/skills/subagent-orchestrator",
+  "source_commit": "9e05ce648f142a2231fa2f616bb0928f535e0fd7",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/9e05ce648f142a2231fa2f616bb0928f535e0fd7/skills/subagent-orchestrator",
   "license": "MIT",
   "attribution": "sickn33 / AAS contributors",
   "tier": "bulk",
   "upstream_name": "subagent-orchestrator",
-  "digest": "045d04c5347bda1dd73092fb7bbeebfd093570183d1990b9ef9820387a3b77eb",
+  "digest": "b244a50ff7eb2d945fcf2a971d7842346ce11c0b5c48d1e2826d6dccc74e0ec1",
   "support_files": [],
-  "synced_at": "2026-12-02T21:18:29Z"
+  "synced_at": "2026-12-04T21:17:56Z"
 }

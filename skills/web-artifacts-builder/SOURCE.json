@@ -4,17 +4,17 @@
   "source_id": "anthropic",
   "source": "anthropics/skills",
   "source_path": "skills/web-artifacts-builder/SKILL.md",
-  "source_commit": "6e83444ffacecd38b93d1be8381967de84a427f6",
-  "source_url": "https://github.com/anthropics/skills/tree/6e83444ffacecd38b93d1be8381967de84a427f6/skills/web-artifacts-builder",
+  "source_commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+  "source_url": "https://github.com/anthropics/skills/tree/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/web-artifacts-builder",
   "license": "Apache-2.0",
   "attribution": "Anthropic",
   "tier": "core",
   "upstream_name": "web-artifacts-builder",
-  "digest": "dfa6d98a7d29badf0d12a012097ce48bd9c53428c4943acb23e9c999b7cffe4b",
+  "digest": "367a3717760d597074b253807839fa4276ce49beda2b4de3b6cc49cb1f5c216b",
   "support_files": [
     "LICENSE.txt",
     "scripts/bundle-artifact.sh",
     "scripts/init-artifact.sh"
   ],
-  "synced_at": "2026-12-02T07:23:36Z"
+  "synced_at": "2026-12-04T21:17:57Z"
 }

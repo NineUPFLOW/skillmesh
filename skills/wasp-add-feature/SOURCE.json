@@ -1,0 +1,16 @@
+{
+  "id": "wasp-add-feature",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/wasp-add-feature/SKILL.md",
+  "source_commit": "9e05ce648f142a2231fa2f616bb0928f535e0fd7",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/9e05ce648f142a2231fa2f616bb0928f535e0fd7/skills/wasp-add-feature",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "wasp-add-feature",
+  "digest": "881df1d7b6435a728c41bd1f36feda33d9f447c485083844a3143b24612c8339",
+  "support_files": [],
+  "synced_at": "2026-12-04T21:17:57Z"
+}

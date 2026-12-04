@@ -2,7 +2,7 @@
 
 > CI/CD, containers, Kubernetes, Terraform, observability and incident response.
 
-[Back to the catalog](../README.md) · 331 skills
+[Back to the catalog](../README.md) · 332 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -121,6 +121,7 @@
 | [`block-storage`](../skills/block-storage/SKILL.md) | Manage block storage volumes and LVM. Configure cloud block storage and local disks. Use when managing disk storage. | bulk | 65 | MIT |
 | [`canary`](../skills/canary/SKILL.md) | Post-deploy canary monitoring. Use for: monitor after deploy, canary check. (gstack) | auto | 65 | MIT |
 | [`cdn-setup`](../skills/cdn-setup/SKILL.md) | Configure CDNs for content delivery. Set up CloudFront, Cloudflare, and Fastly. Use when optimizing global content delivery. | bulk | 65 | MIT |
+| [`ci-audit`](../skills/ci-audit/SKILL.md) | Audit GitHub Actions workflows, runner spend, cache reuse, concurrency, and VM defaults. Use for: ci audit, audit github actions, ci cost audit. (gstack) | auto | 65 | MIT |
 | [`ci-cd-and-automation`](../skills/ci-cd-and-automation/SKILL.md) | Automates CI/CD pipeline setup. Use when setting up or modifying build and deployment pipelines. Use when you need to automate quality gates, configure test runners in CI, or estab | bulk | 65 | MIT |
 | [`cloud-devops`](../skills/cloud-devops/SKILL.md) | Cloud infrastructure and DevOps workflow covering AWS, Azure, GCP, Kubernetes, Terraform, CI/CD, monitoring, and cloud-native development. | community | 65 | MIT |
 | [`cloudflare-r2`](../skills/cloudflare-r2/SKILL.md) | Manage Cloudflare R2 buckets, lifecycle, and signed URLs. Use for low-egress object storage and media delivery. | bulk | 65 | MIT |

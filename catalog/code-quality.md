@@ -2,7 +2,7 @@
 
 > Code review, refactoring, linting, static analysis and maintainability.
 
-[Back to the catalog](../README.md) · 131 skills
+[Back to the catalog](../README.md) · 135 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -73,6 +73,7 @@
 | [`plan-ceo-review`](../skills/plan-ceo-review/SKILL.md) | CEO/founder-mode plan review. Use for: think bigger, expand scope, strategy review. (gstack) | auto | 59 | MIT |
 | [`review`](../skills/review/SKILL.md) | Use when you review a diff before it lands: local changes, a branch or a PR. Use for: review my changes, look over my diff, review this pr. (gstack) | auto | 59 | MIT |
 | [`screen-adverse-media`](../skills/screen-adverse-media/SKILL.md) | Screen a person or organisation for adverse media coverage, PEP status, and sanctions exposure — corroboration-gated, returns "review" never "guilty". Use when the user asks to scr | bulk | 59 | Apache-2.0 |
+| [`ai-code-review-triage`](../skills/ai-code-review-triage/SKILL.md) | Review AI-authored pull requests when line-by-line reading no longer scales; separate defect detection, product-context checks, and scoped human sign-off. | bulk | 58 | MIT |
 | [`ask-copilot`](../skills/ask-copilot/SKILL.md) | Use GitHub Copilot CLI in non-interactive mode to ask questions, review code, or generate snippets without manual interaction. | bulk | 58 | MIT |
 | [`code-review-sensei`](../skills/code-review-sensei/SKILL.md) | Expert code reviewer that catches bugs, security issues, performance problems, and design flaws with actionable fix suggestions. | bulk | 58 | MIT |
 | [`debate-review`](../skills/debate-review/SKILL.md) | Two-model debate review of a GitHub PR, GitLab MR, Azure DevOps PR, or local working tree, posted as inline comments or printed. Use for any PR/MR review request, or a local review | bulk | 58 | MIT |
@@ -100,7 +101,6 @@
 | [`macos-menubar-tuist-app`](../skills/macos-menubar-tuist-app/SKILL.md) | Build, refactor, or review SwiftUI macOS menubar apps that use Tuist. | bulk | 53 | MIT |
 | [`maintain-codex-wiki`](../skills/maintain-codex-wiki/SKILL.md) | Maintain a review-first engineering wiki with provenance, citation-aware queries, explicit capture and promotion, and deterministic checks. | bulk | 53 | MIT |
 | [`ship-check`](../skills/ship-check/SKILL.md) | Assemble a ship-readiness review from existing evidence, with bounded static findings, test gaps, sign-off decisions and release artifacts. | bulk | 53 | MIT |
-| [`ai-code-review-triage`](../skills/ai-code-review-triage/SKILL.md) | Review AI-authored pull requests when line-by-line reading no longer scales; separate defect detection, product-context checks, and scoped human sign-off. | bulk | 52 | MIT |
 | [`architect-review`](../skills/architect-review/SKILL.md) | Master software architect specializing in modern architecture | bulk | 52 | MIT |
 | [`ast-grep-codemods`](../skills/ast-grep-codemods/SKILL.md) | Search and refactor code structurally with ast-grep (Tree-sitter AST rules). Replace multi-line call sites without corrupting comments or strings, preview diffs first, and verify Y | bulk | 52 | MIT |
 | [`biome-toolchain`](../skills/biome-toolchain/SKILL.md) | Configure, run, and migrate JS/TS projects to Biome v2 formatting and linting. Separate safe from unsafe fixes, scope overrides, run biome ci, and pair with tsc for type-aware chec | bulk | 52 | MIT |
@@ -123,10 +123,14 @@
 | [`logistics-exception-management`](../skills/logistics-exception-management/SKILL.md) | Triage freight delays, damage, shortages, loss and carrier disputes; prepare evidence, recovery options and communications with jurisdiction-specific review. | bulk | 51 | MIT |
 | [`aas-review-stack`](../skills/aas-review-stack/SKILL.md) | Review AAS stack manifests, preview plans and selection evidence in Workbench without applying changes. | bulk | 50 | MIT |
 | [`nerdzao-elite`](../skills/nerdzao-elite/SKILL.md) | Software engineering and product design workflow and Senior Product Designer. Full workflow with planning, architecture, TDD, clean code, and pixel-perfect UX validation. | bulk | 50 | MIT |
+| [`a2a-card-lint`](../skills/a2a-card-lint/SKILL.md) | Lint an A2A card before publishing its discovery URL. | bulk | 49 | MIT |
+| [`acp-feed-lint`](../skills/acp-feed-lint/SKILL.md) | Lint an ACP product feed before uploading it. | bulk | 49 | MIT |
+| [`agent-storefront-lint`](../skills/agent-storefront-lint/SKILL.md) | Lint storefront discovery documents and advertised free routes before release. | bulk | 49 | MIT |
 | [`gha-security-review`](../skills/gha-security-review/SKILL.md) | Review GitHub Actions workflows for exploitable vulnerabilities with concrete attack paths and harmless proof-of-concept sketches. Require explicit authorization for active testing | bulk | 49 | MIT |
 | [`gstack-plan`](../skills/gstack-plan/SKILL.md) | Use before building a feature: challenge the scope, then review architecture, code quality, tests and performance, and end with a plan to build. (gstack) | auto | 49 | MIT |
 | [`permission-manager`](../skills/permission-manager/SKILL.md) | Manage opencode permissions: review always-allow lists, suggest safe read-only commands, configure permission patterns | bulk | 49 | MIT |
 | [`styleseed-design-review`](../skills/styleseed-design-review/SKILL.md) | Reviews UI/frontend code and tells you exactly why it "looks AI-generated" — then how to fix it. | bulk | 49 | MIT |
+| [`webmcp-lint`](../skills/webmcp-lint/SKILL.md) | Lint WebMCP registration evidence before deploying a page. | bulk | 49 | MIT |
 | [`analyze-project`](../skills/analyze-project/SKILL.md) | Forensic root cause analyzer for Antigravity sessions. Classifies scope deltas, rework patterns, root causes, hotspots, and recommends prompt and workflow improvements. | bulk | 47 | MIT |
 | [`code-refactoring-refactor-clean`](../skills/code-refactoring-refactor-clean/SKILL.md) | You are a code refactoring expert specializing in clean code principles, SOLID design patterns, and modern software engineering best practices. Analyze and refactor the provided co | bulk | 47 | MIT |
 | [`codebase-cleanup-refactor-clean`](../skills/codebase-cleanup-refactor-clean/SKILL.md) | You are a code refactoring expert specializing in clean code principles, SOLID design patterns, and modern software engineering best practices. Analyze and refactor the provided co | bulk | 47 | MIT |

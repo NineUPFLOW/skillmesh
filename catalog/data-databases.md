@@ -2,7 +2,7 @@
 
 > SQL, schema design, migrations, analytics engineering and data pipelines.
 
-[Back to the catalog](../README.md) · 179 skills
+[Back to the catalog](../README.md) · 181 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -162,6 +162,8 @@
 | [`effect-smol-changesets`](../skills/effect-smol-changesets/SKILL.md) | Audit Effect package changes for consumer-visible impacts and record the appropriate changeset and migration notes. | bulk | 52 | MIT |
 | [`effect-smol-migration-guidance`](../skills/effect-smol-migration-guidance/SKILL.md) | Keep Effect v3-to-v4 migration annotations and generated guidance aligned with verified public API replacements. | bulk | 52 | MIT |
 | [`framework-migration-legacy-modernize`](../skills/framework-migration-legacy-modernize/SKILL.md) | Orchestrate a comprehensive legacy system modernization using the strangler fig pattern, enabling gradual replacement of outdated components while maintaining continuous business o | bulk | 52 | MIT |
+| [`rust-sqlx-migration-checksums`](../skills/rust-sqlx-migration-checksums/SKILL.md) | Repair SQLx migration checksum mismatches. Recover the applied SQL text, add a new migration, and verify both upgrade and fresh SQLite databases. | bulk | 52 | MIT |
+| [`rust-sqlx-nullable-scalar-lookups`](../skills/rust-sqlx-nullable-scalar-lookups/SKILL.md) | Preserve missing rows, SQL NULL, and concrete values in Rust SQLx scalar lookups. Trace nested Option through SQLite queries and test the caller's decisions. | bulk | 52 | MIT |
 | [`sqlalchemy-alembic`](../skills/sqlalchemy-alembic/SKILL.md) | Build typed SQLAlchemy 2.x models, async sessions, and safe Alembic migrations. Prevent async MissingGreenlet lazy loads, enforce constraint naming conventions, and audit autogener | bulk | 52 | MIT |
 | [`sqlite-development`](../skills/sqlite-development/SKILL.md) | Design, debug, and migrate production SQLite databases. Configure WAL concurrency, enforce foreign keys and STRICT tables, sync FTS5 indexes, and rebuild schemas safely. | bulk | 52 | MIT |
 | [`drizzle-migration-conflict`](../skills/drizzle-migration-conflict/SKILL.md) | Diagnose, repair, and prevent Drizzle Kit migration conflicts involving generated SQL, snapshots, journals, merge queues, and team workflows. | bulk | 51 | Apache-2.0 |

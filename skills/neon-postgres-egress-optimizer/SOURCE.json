@@ -4,13 +4,13 @@
   "source_id": "agentic-awesome-skills",
   "source": "sickn33/agentic-awesome-skills",
   "source_path": "skills/neon-postgres-egress-optimizer/SKILL.md",
-  "source_commit": "00a4cf931d73804619de50f776cf406a85a77844",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/00a4cf931d73804619de50f776cf406a85a77844/skills/neon-postgres-egress-optimizer",
+  "source_commit": "9e05ce648f142a2231fa2f616bb0928f535e0fd7",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/9e05ce648f142a2231fa2f616bb0928f535e0fd7/skills/neon-postgres-egress-optimizer",
   "license": "Apache-2.0",
   "attribution": "sickn33 / AAS contributors",
   "tier": "bulk",
   "upstream_name": "neon-postgres-egress-optimizer",
-  "digest": "89ebee6653ab91ea5b47a30e2c7ba236c954f2010d3d5d66d0f38bd2be4c3aa6",
+  "digest": "e0f55e2df14469277f466e34bd4287416c9f3e3dbc5eb92967342e37740f15f4",
   "support_files": [],
-  "synced_at": "2026-12-02T21:18:23Z"
+  "synced_at": "2026-12-04T21:17:56Z"
 }

@@ -1,0 +1,16 @@
+{
+  "id": "agent-storefront-lint",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/agent-storefront-lint/SKILL.md",
+  "source_commit": "9e05ce648f142a2231fa2f616bb0928f535e0fd7",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/9e05ce648f142a2231fa2f616bb0928f535e0fd7/skills/agent-storefront-lint",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "agent-storefront-lint",
+  "digest": "cbc8be7ba52181b8f58fe42846e67df7bf1f7332691056f7e6287ed06494acf6",
+  "support_files": [],
+  "synced_at": "2026-12-04T21:17:54Z"
+}

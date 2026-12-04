@@ -4,15 +4,15 @@
   "source_id": "anthropic",
   "source": "anthropics/skills",
   "source_path": "skills/brand-guidelines/SKILL.md",
-  "source_commit": "6e83444ffacecd38b93d1be8381967de84a427f6",
-  "source_url": "https://github.com/anthropics/skills/tree/6e83444ffacecd38b93d1be8381967de84a427f6/skills/brand-guidelines",
+  "source_commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+  "source_url": "https://github.com/anthropics/skills/tree/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/brand-guidelines",
   "license": "Apache-2.0",
   "attribution": "Anthropic",
   "tier": "core",
   "upstream_name": "brand-guidelines",
-  "digest": "a55359c27cf855c619084ac993ae4e02a939a370400b166c7c3d73ff23d118ed",
+  "digest": "23197dd409b109ae1b1e7dd444e4f6225af28571268c6ab2a9e5a23fe857d6cc",
   "support_files": [
     "LICENSE.txt"
   ],
-  "synced_at": "2026-12-02T07:23:22Z"
+  "synced_at": "2026-12-04T21:17:55Z"
 }

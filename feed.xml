@@ -6,6 +6,90 @@
     <description>Freshly synced skills from the skillmesh catalog.</description>
     <lastBuildDate>Fri, 04 Dec 2026 00:00:00 +0000</lastBuildDate>
     <item>
+      <title>pdf</title>
+      <link>https://github.com/NineUPFLOW/skillmesh/tree/main/skills/pdf</link>
+      <guid>https://github.com/NineUPFLOW/skillmesh/tree/main/skills/pdf</guid>
+      <description>Use this skill whenever the user wants to do anything with PDF files. This includes reading or extracting text/tables from PDFs, combining or merging multiple PDFs into one, splitting PDFs apart, rotating pages, adding watermarks, creating new PDFs, filling PDF forms, encrypting/decrypting PDFs, extracting images, and OCR on scanned PDFs to make them searchable. If the user mentions a .pdf file or asks to produce one, use this skill.</description>
+    </item>
+    <item>
+      <title>web-artifacts-builder</title>
+      <link>https://github.com/NineUPFLOW/skillmesh/tree/main/skills/web-artifacts-builder</link>
+      <guid>https://github.com/NineUPFLOW/skillmesh/tree/main/skills/web-artifacts-builder</guid>
+      <description>Suite of tools for creating elaborate, multi-component claude.ai HTML artifacts using modern frontend web technologies (React, Tailwind CSS, shadcn/ui). Use for complex artifacts requiring state management, routing, or shadcn/ui components - not for simple single-file HTML/JSX artifacts.</description>
+    </item>
+    <item>
+      <title>algorithmic-art</title>
+      <link>https://github.com/NineUPFLOW/skillmesh/tree/main/skills/algorithmic-art</link>
+      <guid>https://github.com/NineUPFLOW/skillmesh/tree/main/skills/algorithmic-art</guid>
+      <description>Creating algorithmic art using p5.js with seeded randomness and interactive parameter exploration. Use this when users request creating art using code, generative art, algorithmic art, flow fields, or particle systems. Create original algorithmic art rather than copying existing artists' work to avoid copyright violations.</description>
+    </item>
+    <item>
+      <title>pptx</title>
+      <link>https://github.com/NineUPFLOW/skillmesh/tree/main/skills/pptx</link>
+      <guid>https://github.com/NineUPFLOW/skillmesh/tree/main/skills/pptx</guid>
+      <description>Use this skill any time a .pptx or .potx file is involved in any way — as input, output, or both. This includes: creating slide decks, pitch decks, or presentations; reading, parsing, or extracting text from any .pptx or .potx file (even if the extracted content will be used elsewhere, like in an email or summary); editing, modifying, or updating existing presentations; combining or splitting slide files; working with templates (.potx), layouts, speaker notes, or comments. Trigger whenever the user mentions "deck," "slides," "presentation," or references a .pptx or .potx filename, regardless of what they plan to do with the content afterward. If a .pptx or .potx file needs to be opened, created, or touched, use this skill.</description>
+    </item>
+    <item>
+      <title>slack-gif-creator</title>
+      <link>https://github.com/NineUPFLOW/skillmesh/tree/main/skills/slack-gif-creator</link>
+      <guid>https://github.com/NineUPFLOW/skillmesh/tree/main/skills/slack-gif-creator</guid>
+      <description>Knowledge and utilities for creating animated GIFs optimized for Slack. Provides constraints, validation tools, and animation concepts. Use when users request animated GIFs for Slack like "make me a GIF of X doing Y for Slack.</description>
+    </item>
+    <item>
+      <title>docx</title>
+      <link>https://github.com/NineUPFLOW/skillmesh/tree/main/skills/docx</link>
+      <guid>https://github.com/NineUPFLOW/skillmesh/tree/main/skills/docx</guid>
+      <description>Use this skill whenever the user wants to create, read, edit, or manipulate Word documents (.docx files) or Word templates (.dotx files). Triggers include: any mention of 'Word doc', 'word document', '.docx', '.dotx', or requests to produce professional documents with formatting like tables of contents, headings, page numbers, or letterheads. Also use when extracting or reorganizing content from .docx or .dotx files, inserting or replacing images in documents, performing find-and-replace in Word files, working with tracked changes or comments, or converting content into a polished Word document. If the user asks for a 'report', 'memo', 'letter', 'template', or similar deliverable as a Word or .docx file, use this skill. Do NOT use for PDFs, spreadsheets, Google Docs, or general coding tasks unrelated to document generation.</description>
+    </item>
+    <item>
+      <title>webapp-testing</title>
+      <link>https://github.com/NineUPFLOW/skillmesh/tree/main/skills/webapp-testing</link>
+      <guid>https://github.com/NineUPFLOW/skillmesh/tree/main/skills/webapp-testing</guid>
+      <description>Toolkit for interacting with and testing local web applications using Playwright. Supports verifying frontend functionality, debugging UI behavior, capturing browser screenshots, and viewing browser logs.</description>
+    </item>
+    <item>
+      <title>mcp-builder</title>
+      <link>https://github.com/NineUPFLOW/skillmesh/tree/main/skills/mcp-builder</link>
+      <guid>https://github.com/NineUPFLOW/skillmesh/tree/main/skills/mcp-builder</guid>
+      <description>Guide for creating high-quality MCP (Model Context Protocol) servers that enable LLMs to interact with external services through well-designed tools. Use when building MCP servers to integrate external APIs or services, whether in Python (FastMCP) or Node/TypeScript (MCP SDK).</description>
+    </item>
+    <item>
+      <title>xlsx</title>
+      <link>https://github.com/NineUPFLOW/skillmesh/tree/main/skills/xlsx</link>
+      <guid>https://github.com/NineUPFLOW/skillmesh/tree/main/skills/xlsx</guid>
+      <description>Use this skill any time a spreadsheet file is the primary input or output. This means any task where the user wants to: open, read, edit, or fix an existing .xlsx, .xlsm, .xltx, .csv, or .tsv file (e.g., adding columns, computing formulas, formatting, charting, cleaning messy data); create a new spreadsheet from scratch or from other data sources; or convert between tabular file formats. Trigger especially when the user references a spreadsheet file by name or path — even casually (like "the xlsx in my downloads") — and wants something done to it or produced from it. Also trigger for cleaning or restructuring messy tabular data files (malformed rows, misplaced headers, junk data) into proper spreadsheets. The deliverable must be a spreadsheet file. Do NOT trigger when the primary deliverable is a Word document, HTML report, standalone Python script, database pipeline, or Google Sheets API integration, even if tabular data is involved.</description>
+    </item>
+    <item>
+      <title>brand-guidelines</title>
+      <link>https://github.com/NineUPFLOW/skillmesh/tree/main/skills/brand-guidelines</link>
+      <guid>https://github.com/NineUPFLOW/skillmesh/tree/main/skills/brand-guidelines</guid>
+      <description>Applies Anthropic's official brand colors and typography to any sort of artifact that may benefit from having Anthropic's look-and-feel. Use it when brand colors or style guidelines, visual formatting, or company design standards apply.</description>
+    </item>
+    <item>
+      <title>canvas-design</title>
+      <link>https://github.com/NineUPFLOW/skillmesh/tree/main/skills/canvas-design</link>
+      <guid>https://github.com/NineUPFLOW/skillmesh/tree/main/skills/canvas-design</guid>
+      <description>Create beautiful visual art in .png and .pdf documents using design philosophy. You should use this skill when the user asks to create a poster, piece of art, design, or other static piece. Create original visual designs, never copying existing artists' work to avoid copyright violations.</description>
+    </item>
+    <item>
+      <title>claude-api</title>
+      <link>https://github.com/NineUPFLOW/skillmesh/tree/main/skills/claude-api</link>
+      <guid>https://github.com/NineUPFLOW/skillmesh/tree/main/skills/claude-api</guid>
+      <description>Reference for the Claude API / Anthropic SDK — model ids, pricing, params, streaming, tool use, MCP, agents, caching, token counting, model migration. TRIGGER — read BEFORE opening the target file; don't skip because it "looks like a one-liner" — whenever: the prompt names Claude/Anthropic in any form (Claude, Anthropic, Fable, Opus, Sonnet, Haiku, `anthropic`, `@anthropic-ai`, `claude-*`, `us.anthropic.*`, `[1m]`); the user asks about an LLM (pricing/model choice/limits/caching) — never answer from memory; OR the task is LLM-shaped with provider unstated (agent/MCP/tool-definition/multi-agent/RAG/LLM-judge/computer-use; generate/summarize/extract/classify/rewrite/converse over NL; debugging refusals/cutoffs/streaming/tool-calls/tokens).</description>
+    </item>
+    <item>
+      <title>academy-guide</title>
+      <link>https://github.com/NineUPFLOW/skillmesh/tree/main/skills/academy-guide</link>
+      <guid>https://github.com/NineUPFLOW/skillmesh/tree/main/skills/academy-guide</guid>
+      <description>Stop and check this skill before finishing any reply to a question about how to use Claude or a Claude product — it recommends matching courses, tutorials, and use cases from Claude Academy (academy.claude.com), Anthropic's learning hub. Trigger on: "how do I", "how can I", "getting started with", "what can Claude do", "teach me", "learn to use"; questions about artifacts, projects, skills, plugins, connectors, MCP; requests about rolling Claude out to a team, class, or organization; and any ask for training materials, onboarding content, or learning resources. Use it when the user is learning how to use a feature or product — not when they are mid-task and just want the task done. This skill composes with other skills: after consulting product documentation to answer how a Claude feature works, also check here for a matching course or tutorial — a docs-grounded answer and an Academy recommendation belong together. Only recommend on a strong match; never invent Academy content.</description>
+    </item>
+    <item>
+      <title>internal-comms</title>
+      <link>https://github.com/NineUPFLOW/skillmesh/tree/main/skills/internal-comms</link>
+      <guid>https://github.com/NineUPFLOW/skillmesh/tree/main/skills/internal-comms</guid>
+      <description>A set of resources to help me write all kinds of internal communications, using the formats that my company likes to use. Claude should use this skill whenever asked to write some sort of internal communications (status reports, leadership updates, 3P updates, company newsletters, FAQs, incident reports, project updates, etc.).</description>
+    </item>
+    <item>
       <title>ab-test-setup</title>
       <link>https://github.com/NineUPFLOW/skillmesh/tree/main/skills/ab-test-setup</link>
       <guid>https://github.com/NineUPFLOW/skillmesh/tree/main/skills/ab-test-setup</guid>
@@ -100,90 +184,6 @@
       <link>https://github.com/NineUPFLOW/skillmesh/tree/main/skills/c4-architecture</link>
       <guid>https://github.com/NineUPFLOW/skillmesh/tree/main/skills/c4-architecture</guid>
       <description>Generate architecture documentation using C4 model Mermaid diagrams. Use when asked to create architecture diagrams, document system architecture, visualize software structure, create C4 diagrams, or generate context/container/component/deployment diagrams. Triggers include "architecture diagram", "C4 diagram", "system context", "container diagram", "component diagram", "deployment diagram", "document architecture", "visualize architecture".</description>
-    </item>
-    <item>
-      <title>ceo-advisor</title>
-      <link>https://github.com/NineUPFLOW/skillmesh/tree/main/skills/ceo-advisor</link>
-      <guid>https://github.com/NineUPFLOW/skillmesh/tree/main/skills/ceo-advisor</guid>
-      <description>Executive leadership guidance for strategic decision-making, organizational development, and stakeholder management. Includes strategy analyzer, financial scenario modeling, board governance frameworks, and investor relations playbooks. Use when planning strategy, preparing board presentations, managing investors, developing organizational culture, making executive decisions, or when user mentions CEO, strategic planning, board meetings, investor updates, organizational leadership, or executive strategy.</description>
-    </item>
-    <item>
-      <title>cirq</title>
-      <link>https://github.com/NineUPFLOW/skillmesh/tree/main/skills/cirq</link>
-      <guid>https://github.com/NineUPFLOW/skillmesh/tree/main/skills/cirq</guid>
-      <description>Quantum computing framework for building, simulating, optimizing, and executing quantum circuits. Use this skill when working with quantum algorithms, quantum circuit design, quantum simulation (noiseless or noisy), running on quantum hardware (Google, IonQ, AQT, Pasqal), circuit optimization and compilation, noise modeling and characterization, or quantum experiments and benchmarking (VQE, QAOA, QPE, randomized benchmarking).</description>
-    </item>
-    <item>
-      <title>commit</title>
-      <link>https://github.com/NineUPFLOW/skillmesh/tree/main/skills/commit</link>
-      <guid>https://github.com/NineUPFLOW/skillmesh/tree/main/skills/commit</guid>
-      <description>Create commit messages following Sentry conventions. Use when committing code changes, writing commit messages, or formatting git history. Follows conventional commits with Sentry-specific issue references.</description>
-    </item>
-    <item>
-      <title>cto-advisor</title>
-      <link>https://github.com/NineUPFLOW/skillmesh/tree/main/skills/cto-advisor</link>
-      <guid>https://github.com/NineUPFLOW/skillmesh/tree/main/skills/cto-advisor</guid>
-      <description>Technical leadership guidance for engineering teams, architecture decisions, and technology strategy. Includes tech debt analyzer, team scaling calculator, engineering metrics frameworks, technology evaluation tools, and ADR templates. Use when assessing technical debt, scaling engineering teams, evaluating technologies, making architecture decisions, establishing engineering metrics, or when user mentions CTO, tech debt, technical debt, team scaling, architecture decisions, technology evaluation, engineering metrics, DORA metrics, or technology strategy.</description>
-    </item>
-    <item>
-      <title>daily-meeting-update</title>
-      <link>https://github.com/NineUPFLOW/skillmesh/tree/main/skills/daily-meeting-update</link>
-      <guid>https://github.com/NineUPFLOW/skillmesh/tree/main/skills/daily-meeting-update</guid>
-      <description>Interactive daily standup/meeting update generator. Use when user says 'daily', 'standup', 'scrum update', 'status update', 'what did I do yesterday', 'prepare for meeting', 'morning update', or 'team sync'. Pulls activity from GitHub, Jira, and Claude Code session history. Conducts 4-question interview (yesterday, today, blockers, discussion topics) and generates formatted Markdown update.</description>
-    </item>
-    <item>
-      <title>data-processing-nemo-curator</title>
-      <link>https://github.com/NineUPFLOW/skillmesh/tree/main/skills/data-processing-nemo-curator</link>
-      <guid>https://github.com/NineUPFLOW/skillmesh/tree/main/skills/data-processing-nemo-curator</guid>
-      <description>GPU-accelerated data curation for LLM training. Supports text/image/video/audio. Features fuzzy deduplication (16× faster), quality filtering (30+ heuristics), semantic deduplication, PII redaction, NSFW detection. Scales across GPUs with RAPIDS. Use for preparing high-quality training datasets, cleaning web data, or deduplicating large corpora.</description>
-    </item>
-    <item>
-      <title>data-processing-ray-data</title>
-      <link>https://github.com/NineUPFLOW/skillmesh/tree/main/skills/data-processing-ray-data</link>
-      <guid>https://github.com/NineUPFLOW/skillmesh/tree/main/skills/data-processing-ray-data</guid>
-      <description>Scalable data processing for ML workloads. Streaming execution across CPU/GPU, supports Parquet/CSV/JSON/images. Integrates with Ray Train, PyTorch, TensorFlow. Scales from single machine to 100s of nodes. Use for batch inference, data preprocessing, multi-modal data loading, or distributed ETL pipelines.</description>
-    </item>
-    <item>
-      <title>distributed-training-megatron-core</title>
-      <link>https://github.com/NineUPFLOW/skillmesh/tree/main/skills/distributed-training-megatron-core</link>
-      <guid>https://github.com/NineUPFLOW/skillmesh/tree/main/skills/distributed-training-megatron-core</guid>
-      <description>Trains large language models (2B-462B parameters) using NVIDIA Megatron-Core with advanced parallelism strategies. Use when training models >1B parameters, need maximum GPU efficiency (47% MFU on H100), or require tensor/pipeline/sequence/context/expert parallelism. Production-ready framework used for Nemotron, LLaMA, DeepSeek.</description>
-    </item>
-    <item>
-      <title>distributed-training-pytorch-lightning</title>
-      <link>https://github.com/NineUPFLOW/skillmesh/tree/main/skills/distributed-training-pytorch-lightning</link>
-      <guid>https://github.com/NineUPFLOW/skillmesh/tree/main/skills/distributed-training-pytorch-lightning</guid>
-      <description>High-level PyTorch framework with Trainer class, automatic distributed training (DDP/FSDP/DeepSpeed), callbacks system, and minimal boilerplate. Scales from laptop to supercomputer with same code. Use when you want clean training loops with built-in best practices.</description>
-    </item>
-    <item>
-      <title>distributed-training-ray-train</title>
-      <link>https://github.com/NineUPFLOW/skillmesh/tree/main/skills/distributed-training-ray-train</link>
-      <guid>https://github.com/NineUPFLOW/skillmesh/tree/main/skills/distributed-training-ray-train</guid>
-      <description>Distributed training orchestration across clusters. Scales PyTorch/TensorFlow/HuggingFace from laptop to 1000s of nodes. Built-in hyperparameter tuning with Ray Tune, fault tolerance, elastic scaling. Use when training massive models across multiple machines or running distributed hyperparameter sweeps.</description>
-    </item>
-    <item>
-      <title>email-composer</title>
-      <link>https://github.com/NineUPFLOW/skillmesh/tree/main/skills/email-composer</link>
-      <guid>https://github.com/NineUPFLOW/skillmesh/tree/main/skills/email-composer</guid>
-      <description>Draft professional emails for various contexts including business, technical, and customer communication. Use when the user needs help writing emails or composing professional messages.</description>
-    </item>
-    <item>
-      <title>emerging-techniques-long-context</title>
-      <link>https://github.com/NineUPFLOW/skillmesh/tree/main/skills/emerging-techniques-long-context</link>
-      <guid>https://github.com/NineUPFLOW/skillmesh/tree/main/skills/emerging-techniques-long-context</guid>
-      <description>Extend context windows of transformer models using RoPE, YaRN, ALiBi, and position interpolation techniques. Use when processing long documents (32k-128k+ tokens), extending pre-trained models beyond original context limits, or implementing efficient positional encodings. Covers rotary embeddings, attention biases, interpolation methods, and extrapolation strategies for LLMs.</description>
-    </item>
-    <item>
-      <title>emerging-techniques-model-merging</title>
-      <link>https://github.com/NineUPFLOW/skillmesh/tree/main/skills/emerging-techniques-model-merging</link>
-      <guid>https://github.com/NineUPFLOW/skillmesh/tree/main/skills/emerging-techniques-model-merging</guid>
-      <description>Merge multiple fine-tuned models using mergekit to combine capabilities without retraining. Use when creating specialized models by blending domain-specific expertise (math + coding + chat), improving performance beyond single models, or experimenting rapidly with model variants. Covers SLERP, TIES-Merging, DARE, Task Arithmetic, linear merging, and production deployment strategies.</description>
-    </item>
-    <item>
-      <title>emerging-techniques-model-pruning</title>
-      <link>https://github.com/NineUPFLOW/skillmesh/tree/main/skills/emerging-techniques-model-pruning</link>
-      <guid>https://github.com/NineUPFLOW/skillmesh/tree/main/skills/emerging-techniques-model-pruning</guid>
-      <description>Reduce LLM size and accelerate inference using pruning techniques like Wanda and SparseGPT. Use when compressing models without retraining, achieving 50% sparsity with minimal accuracy loss, or enabling faster inference on hardware accelerators. Covers unstructured pruning, structured pruning, N:M sparsity, magnitude pruning, and one-shot methods.</description>
     </item>
   </channel>
 </rss>

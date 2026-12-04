@@ -2,7 +2,7 @@
 
 > PRDs, roadmaps, user stories, prioritisation and product discovery.
 
-[Back to the catalog](../README.md) · 36 skills
+[Back to the catalog](../README.md) · 37 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -38,6 +38,7 @@
 | [`value-proposition`](../skills/value-proposition/SKILL.md) | Creating or testing a value proposition: the 6-part form (Who, Why, What before, How, What after, Alternatives). | bulk | 52 | MIT |
 | [`product-engineering-start-here`](../skills/product-engineering-start-here/SKILL.md) | Where to start, and what comes next, along the product lifecycle: from a new idea, new evidence, an agreed change, a bug or a release to the next step and the skill that does it. S | bulk | 51 | MIT |
 | [`implement`](../skills/implement/SKILL.md) | Implement a piece of work based on a PRD or set of issues. | bulk | 49 | MIT |
+| [`x402-cors-and-tags-check`](../skills/x402-cors-and-tags-check/SKILL.md) | Check that x402 CORS headers and resource tags fit client requirements. | bulk | 49 | MIT |
 | [`it-manager-hospital`](../skills/it-manager-hospital/SKILL.md) | World-class Hospital IT Management Advisor specializing in clinical safety, digital maturity (HIMSS/ONA/JCI), and HIS/PEP ecosystems. | bulk | 47 | MIT |
 | [`it-manager-pro`](../skills/it-manager-pro/SKILL.md) | Elite IT Management Advisor specializing in data-driven strategy, executive communication, and human-centric leadership for the 2026 digital era. | bulk | 47 | MIT |
 | [`product-engineering-propose`](../skills/product-engineering-propose/SKILL.md) | I have an idea', 'is this worth building', 'what next': research it and propose what to build, with sources and key screens to review. Not for agreed changes or bugs. | bulk | 47 | MIT |

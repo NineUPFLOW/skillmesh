@@ -4,13 +4,13 @@
   "source_id": "agentic-awesome-skills",
   "source": "sickn33/agentic-awesome-skills",
   "source_path": "skills/stac-catalog-validation/SKILL.md",
-  "source_commit": "00a4cf931d73804619de50f776cf406a85a77844",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/00a4cf931d73804619de50f776cf406a85a77844/skills/stac-catalog-validation",
+  "source_commit": "9e05ce648f142a2231fa2f616bb0928f535e0fd7",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/9e05ce648f142a2231fa2f616bb0928f535e0fd7/skills/stac-catalog-validation",
   "license": "MIT",
   "attribution": "sickn33 / AAS contributors",
   "tier": "bulk",
   "upstream_name": "stac-catalog-validation",
-  "digest": "c3c06fd2cf5e4dee8476c4ccda78eacb97204025fab90dbf3ae8ddefd4e5a907",
+  "digest": "a4d50862eaf60f4ebfb42947385af6354b9a06f8bd94df81f1edd41e002fc1c1",
   "support_files": [],
-  "synced_at": "2026-12-02T21:18:29Z"
+  "synced_at": "2026-12-04T21:17:56Z"
 }

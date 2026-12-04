@@ -1,28 +1,28 @@
 {
   "generated_at": "2026-12-04T00:00:00Z",
-  "skills": 3837,
+  "skills": 3882,
   "categories": 34,
   "sources": 10,
   "by_tier": {
-    "bulk": 2615,
+    "bulk": 2659,
     "community": 836,
     "core": 307,
-    "auto": 79
+    "auto": 80
   },
   "by_category": {
-    "productivity": 367,
-    "devops-cloud": 331,
-    "agents-orchestration": 310,
-    "marketing-seo": 289,
-    "security": 265,
-    "apis-backend": 226,
-    "data-databases": 179,
-    "frontend-web": 164,
+    "productivity": 369,
+    "devops-cloud": 332,
+    "agents-orchestration": 313,
+    "marketing-seo": 290,
+    "security": 273,
+    "apis-backend": 243,
+    "data-databases": 181,
+    "frontend-web": 166,
     "research-analysis": 163,
     "prompt-engineering": 144,
     "llm-ops": 138,
-    "testing-debugging": 134,
-    "code-quality": 131,
+    "code-quality": 135,
+    "testing-debugging": 135,
     "workflow-automation": 129,
     "business-ops": 124,
     "writing-content": 105,
@@ -32,21 +32,21 @@
     "mobile": 61,
     "branding-design": 57,
     "social-media": 37,
-    "product-management": 36,
+    "product-management": 37,
     "legal-compliance": 35,
-    "finance-accounting": 29,
+    "finance-accounting": 30,
     "ecommerce": 27,
     "education": 26,
     "sales-leadgen": 22,
+    "web3": 18,
     "trading-investing": 16,
-    "web3": 16,
     "hr-recruiting": 16,
     "game-development": 12,
     "digital-products": 11,
     "translation": 6
   },
   "by_license": {
-    "MIT": 3663,
+    "MIT": 3708,
     "Apache-2.0": 127,
     "MIT-0": 29,
     "CC-BY-4.0": 10,
@@ -56,18 +56,18 @@
     "Apache-2.0 OR MIT": 1
   },
   "by_source": {
-    "sickn33/agentic-awesome-skills": 2615,
+    "sickn33/agentic-awesome-skills": 2659,
     "davila7/claude-code-templates": 836,
     "wshobson/agents": 185,
     "OpenHands/extensions": 92,
-    "garrytan/gstack": 67,
+    "garrytan/gstack": 68,
     "anthropics/skills": 15,
     "obra/superpowers": 15,
     "DietrichGebert/ponytail": 6,
     "nextlevelbuilder/ui-ux-pro-max-skill": 5,
     "addyosmani/agent-skills": 1
   },
-  "total_skill_bytes": 34596245,
+  "total_skill_bytes": 34803765,
   "github": {
     "repo": "NineUPFLOW/skillmesh",
     "stars": 0,
@@ -79,5 +79,5 @@
     "pushed_at": "2026-12-04T04:29:44Z",
     "checked_at": "2026-12-04T14:42:06Z"
   },
-  "version": "1.34.3837"
+  "version": "1.34.3882"
 }

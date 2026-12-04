@@ -1,0 +1,16 @@
+{
+  "id": "git-lfs-pointer-payload-audit",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/git-lfs-pointer-payload-audit/SKILL.md",
+  "source_commit": "9e05ce648f142a2231fa2f616bb0928f535e0fd7",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/9e05ce648f142a2231fa2f616bb0928f535e0fd7/skills/git-lfs-pointer-payload-audit",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "git-lfs-pointer-payload-audit",
+  "digest": "968a4f721d5945892366bbb69dda32b226025b5a650e1c7265ebcbf05664001a",
+  "support_files": [],
+  "synced_at": "2026-12-04T21:17:55Z"
+}

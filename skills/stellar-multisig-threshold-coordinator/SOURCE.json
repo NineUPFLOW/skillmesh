@@ -4,13 +4,13 @@
   "source_id": "agentic-awesome-skills",
   "source": "sickn33/agentic-awesome-skills",
   "source_path": "skills/stellar-multisig-threshold-coordinator/SKILL.md",
-  "source_commit": "00a4cf931d73804619de50f776cf406a85a77844",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/00a4cf931d73804619de50f776cf406a85a77844/skills/stellar-multisig-threshold-coordinator",
+  "source_commit": "9e05ce648f142a2231fa2f616bb0928f535e0fd7",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/9e05ce648f142a2231fa2f616bb0928f535e0fd7/skills/stellar-multisig-threshold-coordinator",
   "license": "MIT",
   "attribution": "sickn33 / AAS contributors",
   "tier": "bulk",
   "upstream_name": "stellar-multisig-threshold-coordinator",
-  "digest": "b23a76e6e7a803ea36df5329ccecdd45ac2a435723ddbcbd66d6d2ba9d708fc4",
+  "digest": "bc96bb989128e44cac288019f6459e02f8fe3fb551798cf596bf0a4c892d5057",
   "support_files": [],
-  "synced_at": "2026-12-02T21:18:29Z"
+  "synced_at": "2026-12-04T21:17:56Z"
 }

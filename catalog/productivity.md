@@ -2,7 +2,7 @@
 
 > Note-taking, task management, personal knowledge and focus systems.
 
-[Back to the catalog](../README.md) · 367 skills
+[Back to the catalog](../README.md) · 369 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -122,7 +122,6 @@
 | [`project-memory-log`](../skills/project-memory-log/SKILL.md) | Maintain one operation log and one deduplicated document catalog for long-running projects. Use when resuming project work or tracing durable document changes across sessions. | bulk | 66 | MIT |
 | [`build-check`](../skills/build-check/SKILL.md) | Use when coding: run the checks and tests /gstack-ship picks until green. Use for: run the checks, make the tests pass, make it green. (gstack) | auto | 65 | MIT |
 | [`churn-prevention`](../skills/churn-prevention/SKILL.md) | Reduce voluntary and involuntary churn with cancel flows, save offers, dunning, win-back tactics, and retention strategy. Use when users are cancelling, failed payments are rising, | bulk | 65 | MIT |
-| [`context-restore`](../skills/context-restore/SKILL.md) | Restore working context saved earlier by /context-save. Use for: resume where i left off, restore context, where was i. (gstack) | auto | 65 | MIT |
 | [`context-save`](../skills/context-save/SKILL.md) | Save working context. Use for: save progress, save state, save my work, context save. (gstack) | auto | 65 | MIT |
 | [`datamol`](../skills/datamol/SKILL.md) | Pythonic wrapper around RDKit with simplified interface and sensible defaults. Preferred for standard drug discovery: SMILES parsing, standardization, descriptors, fingerprints, cl | community | 65 | MIT |
 | [`diagram`](../skills/diagram/SKILL.md) | Turn English or mermaid into a diagram triplet: source, editable .excalidraw file, and rendered SVG + PNG. Use for: make a diagram, draw a diagram. (gstack) | auto | 65 | MIT |
@@ -155,6 +154,7 @@
 | [`domain-driven-design`](../skills/domain-driven-design/SKILL.md) | Plan and route Domain-Driven Design work from strategic modeling to tactical implementation and evented architecture patterns. | community | 64 | MIT |
 | [`plc-program-design`](../skills/plc-program-design/SKILL.md) | Use when designing a PLC program or verifying AI-written PLC code: five gated stages — action matrix, IO list, module split, SCL state machines, four-gate acceptance. | bulk | 64 | MIT |
 | [`context-management-context-save`](../skills/context-management-context-save/SKILL.md) | Use when working with context management context save | bulk | 63 | MIT |
+| [`context-restore`](../skills/context-restore/SKILL.md) | Restore working context from /context-save. Use for: resume where i left off, restore context, where was i. (gstack) | auto | 63 | MIT |
 | [`deslop`](../skills/deslop/SKILL.md) | Remove AI-generated code slop from a branch. Use when cleaning up AI-generated code, removing unnecessary comments, defensive checks, or type casts. Checks diff against main and fi | community | 63 | MIT |
 | [`fp-types-ref`](../skills/fp-types-ref/SKILL.md) | Quick reference for fp-ts types. Use when user asks which type to use, needs Option/Either/Task decision help, or wants fp-ts imports. | bulk | 63 | MIT |
 | [`marlin-bed-leveling`](../skills/marlin-bed-leveling/SKILL.md) | Calibrates Marlin 2.x 3D printer firmware bed leveling: Unified Bed Leveling (UBL), Bilinear ABL, M420 S1 post-homing, Z-probe offsets, G26 mesh prints, and EEPROM slots. Trigger p | bulk | 63 | MIT |
@@ -208,6 +208,7 @@
 | [`compile-knowledge`](../skills/compile-knowledge/SKILL.md) | Compile durable, non-obvious findings into an interlinked markdown knowledge store — atomic files, [[wiki-links]], a maintained index — so an agent gets smarter across sessions ins | bulk | 58 | MIT |
 | [`context-optimization`](../skills/context-optimization/SKILL.md) | Context optimization extends the effective capacity of limited context windows through strategic compression, masking, caching, and partitioning. The goal is not to magically incre | bulk | 58 | MIT |
 | [`extract-document-data`](../skills/extract-document-data/SKILL.md) | Extract structured, grounded fields from documents — values cite their page, missing values abstain instead of hallucinating. Use for parsing invoices, payslips, statements, contra | bulk | 58 | Apache-2.0 |
+| [`finite-batch-job`](../skills/finite-batch-job/SKILL.md) | Turn a long list of identical items into a scheduled job that processes a quota per run, logs each run and switches itself off when the queue is empty. | bulk | 58 | MIT |
 | [`odoo-manufacturing-advisor`](../skills/odoo-manufacturing-advisor/SKILL.md) | Expert guide for Odoo Manufacturing: Bills of Materials (BoM), Work Centers, routings, MRP planning, and production order workflows. | bulk | 58 | MIT |
 | [`odoo-purchase-workflow`](../skills/odoo-purchase-workflow/SKILL.md) | Expert guide for Odoo Purchase: RFQ → PO → Receipt → Vendor Bill workflow, purchase agreements, vendor price lists, and 3-way matching. | bulk | 58 | MIT |
 | [`odoo-upgrade-advisor`](../skills/odoo-upgrade-advisor/SKILL.md) | Step-by-step Odoo version upgrade advisor: pre-upgrade checklist, community vs enterprise upgrade path, OCA module compatibility, and post-upgrade validation. | bulk | 58 | MIT |
@@ -354,6 +355,7 @@
 | [`read-all-adrs`](../skills/read-all-adrs/SKILL.md) | Read every ADR in a project before summarizing architectural context or decisions. | bulk | 49 | MIT |
 | [`weightloss-analyzer`](../skills/weightloss-analyzer/SKILL.md) | 分析减肥数据、计算代谢率、追踪能量缺口、管理减肥阶段 | bulk | 49 | MIT |
 | [`windows-shell-reliability`](../skills/windows-shell-reliability/SKILL.md) | Reliable command execution on Windows: paths, encoding, and common binary pitfalls. | bulk | 49 | MIT |
+| [`x402-bazaar-check`](../skills/x402-bazaar-check/SKILL.md) | Check x402 Bazaar discovery metadata before expecting a resource listing. | bulk | 49 | MIT |
 | [`app-lifecycle`](../skills/app-lifecycle/SKILL.md) | Planning a SaaS stage, 'what's next', 'where are we', calling a stage done: the detailed path from an idea to production, each stage with its done-when. | bulk | 47 | MIT |
 | [`carrier-relationship-management`](../skills/carrier-relationship-management/SKILL.md) | Codified expertise for managing carrier portfolios, negotiating freight rates, tracking carrier performance, allocating freight, and maintaining strategic carrier relationships. | bulk | 47 | MIT |
 | [`conductor-manage`](../skills/conductor-manage/SKILL.md) | Manage track lifecycle: archive, restore, delete, rename, and cleanup | bulk | 47 | MIT |

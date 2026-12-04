@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: anthropics/skills
   source_path: skills/algorithmic-art/SKILL.md
-  source_commit: 6e83444ffacecd38b93d1be8381967de84a427f6
-  source_url: "https://github.com/anthropics/skills/tree/6e83444ffacecd38b93d1be8381967de84a427f6/skills/algorithmic-art"
+  source_commit: c82f95bc9d46711013adb11f692bcd915f559ce0
+  source_url: "https://github.com/anthropics/skills/tree/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/algorithmic-art"
   upstream_name: algorithmic-art
   upstream_license: Apache-2.0
   attribution: Anthropic
   tier: core
-  synced_at: "2026-12-02T07:23:04Z"
+  synced_at: "2026-12-04T21:17:30Z"
 ---
 
 Algorithmic philosophies are computational aesthetic movements that are then expressed through code. Output .md files (philosophy), .html files (interactive viewer), and .js files (generative algorithms).

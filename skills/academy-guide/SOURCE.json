@@ -4,15 +4,15 @@
   "source_id": "anthropic",
   "source": "anthropics/skills",
   "source_path": "skills/academy-guide/SKILL.md",
-  "source_commit": "6e83444ffacecd38b93d1be8381967de84a427f6",
-  "source_url": "https://github.com/anthropics/skills/tree/6e83444ffacecd38b93d1be8381967de84a427f6/skills/academy-guide",
+  "source_commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+  "source_url": "https://github.com/anthropics/skills/tree/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/academy-guide",
   "license": "Apache-2.0",
   "attribution": "Anthropic",
   "tier": "core",
   "upstream_name": "academy-guide",
-  "digest": "5f004a0727ee77abfa6d4676785a00f3ec14dcf0e10de7b874a2499885102b4a",
+  "digest": "e32917318e0c47cdf00d9ba7eed773e68e5bc161a7f845db42cb619b5596652a",
   "support_files": [
     "LICENSE.txt"
   ],
-  "synced_at": "2026-12-02T07:23:20Z"
+  "synced_at": "2026-12-04T21:17:54Z"
 }

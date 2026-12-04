@@ -2,7 +2,7 @@
 
 > Multi-agent systems, delegation, handoffs, subagents, MCP servers and agent runtimes.
 
-[Back to the catalog](../README.md) · 310 skills
+[Back to the catalog](../README.md) · 313 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -296,6 +296,8 @@
 | [`kimi-delegate`](../skills/kimi-delegate/SKILL.md) | Delegate coding tasks to the Kimi Code CLI (`kimi`) only when the user explicitly requests it, while the orchestrator retains review and landing responsibility. | bulk | 49 | MIT |
 | [`loop-library`](../skills/loop-library/SKILL.md) | Find, compare, adapt, and design bounded AI-agent feedback loops with explicit checks, stop rules, guardrails, and handoffs. | bulk | 49 | MIT |
 | [`loopy`](../skills/loopy/SKILL.md) | Discover, find, compare, audit, repair, adapt, craft, run, debrief, and prepare repeatable AI-agent loops for publication. | bulk | 49 | MIT |
+| [`mcp-registry-lint`](../skills/mcp-registry-lint/SKILL.md) | Lint an MCP Registry manifest before publication. | bulk | 49 | MIT |
+| [`mcp-wire-check`](../skills/mcp-wire-check/SKILL.md) | Check MCP initialization and tool listing before integrating an endpoint. | bulk | 49 | MIT |
 | [`moyu`](../skills/moyu/SKILL.md) | Anti-over-engineering guardrail that activates when an AI coding agent expands scope, adds abstractions, or changes files the user did not request. | bulk | 49 | MIT |
 | [`omp-delegate`](../skills/omp-delegate/SKILL.md) | Delegate coding tasks to Oh My Pi (`omp`) only when the user explicitly requests it, while the orchestrator retains review and landing responsibility. | bulk | 49 | MIT |
 | [`opencode-delegate`](../skills/opencode-delegate/SKILL.md) | Delegate coding tasks to the OpenCode CLI only when the user explicitly requests it, while the orchestrator retains review and landing responsibility. | bulk | 49 | MIT |
@@ -307,6 +309,7 @@
 | [`tool-use-guardian`](../skills/tool-use-guardian/SKILL.md) | Triage tool failures, validate responses and resume bounded workflows using replay-safe retries and explicit handling of unknown write outcomes. | bulk | 49 | MIT |
 | [`vibe-delegate`](../skills/vibe-delegate/SKILL.md) | Delegate coding tasks to the Mistral Vibe CLI (`vibe`) only when the user explicitly requests it, while the orchestrator retains review and landing responsibility. | bulk | 49 | MIT |
 | [`warp-delegate`](../skills/warp-delegate/SKILL.md) | Delegate coding tasks to the Warp Agent CLI (`oz`) only when the user explicitly requests it, while the orchestrator retains review and landing responsibility. | bulk | 49 | MIT |
+| [`x402-wire-watch`](../skills/x402-wire-watch/SKILL.md) | Check x402, MCP or A2A header budgets and status drift against a baseline. | bulk | 49 | MIT |
 | [`zcode-delegate`](../skills/zcode-delegate/SKILL.md) | Delegate coding tasks to the Z.AI ZCode CLI only when the user explicitly requests it, while the orchestrator retains review and landing responsibility. | bulk | 49 | MIT |
 | [`infinite-gratitude`](../skills/infinite-gratitude/SKILL.md) | Plan and synthesize multi-perspective research; use parallel agents only when authorized and verify findings against sources. | bulk | 48 | MIT |
 | [`delegation`](../skills/delegation/SKILL.md) | Before spawning a subagent or dispatching a build, review or research, and before trusting its report: the brief, the delegate, parallel runs, the handoff. | bulk | 47 | MIT |

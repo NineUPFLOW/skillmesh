@@ -1,0 +1,16 @@
+{
+  "id": "rust-serde-field-alias-conflicts",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/rust-serde-field-alias-conflicts/SKILL.md",
+  "source_commit": "9e05ce648f142a2231fa2f616bb0928f535e0fd7",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/9e05ce648f142a2231fa2f616bb0928f535e0fd7/skills/rust-serde-field-alias-conflicts",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "rust-serde-field-alias-conflicts",
+  "digest": "e6824dacfcb0f679eeba3ca65938432f246c35411ea544b9de5477e1af7c7913",
+  "support_files": [],
+  "synced_at": "2026-12-04T21:17:56Z"
+}

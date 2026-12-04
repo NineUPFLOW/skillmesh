@@ -1,0 +1,16 @@
+{
+  "id": "llm-api-purity-check",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/llm-api-purity-check/SKILL.md",
+  "source_commit": "9e05ce648f142a2231fa2f616bb0928f535e0fd7",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/9e05ce648f142a2231fa2f616bb0928f535e0fd7/skills/llm-api-purity-check",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "llm-api-purity-check",
+  "digest": "5cd9024aa7b06caa1386edbe5bc8e8b5a556bf571b383f9c70d74da8792f3567",
+  "support_files": [],
+  "synced_at": "2026-12-04T21:17:56Z"
+}

@@ -4,13 +4,13 @@
   "source_id": "anthropic",
   "source": "anthropics/skills",
   "source_path": "skills/internal-comms/SKILL.md",
-  "source_commit": "6e83444ffacecd38b93d1be8381967de84a427f6",
-  "source_url": "https://github.com/anthropics/skills/tree/6e83444ffacecd38b93d1be8381967de84a427f6/skills/internal-comms",
+  "source_commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+  "source_url": "https://github.com/anthropics/skills/tree/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/internal-comms",
   "license": "Apache-2.0",
   "attribution": "Anthropic",
   "tier": "core",
   "upstream_name": "internal-comms",
-  "digest": "39eec3a9562e2effaeeffab019d292438771caf94a2c538d7505939246de4fd3",
+  "digest": "544a93e24278c14325cd9cc0bbf473d142aac93076a2b622617b1c88ed213871",
   "support_files": [
     "LICENSE.txt",
     "examples/3p-updates.md",
@@ -18,5 +18,5 @@
     "examples/faq-answers.md",
     "examples/general-comms.md"
   ],
-  "synced_at": "2026-12-02T07:23:28Z"
+  "synced_at": "2026-12-04T21:17:56Z"
 }

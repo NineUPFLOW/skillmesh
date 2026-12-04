@@ -4,13 +4,13 @@
   "source_id": "anthropic",
   "source": "anthropics/skills",
   "source_path": "skills/canvas-design/SKILL.md",
-  "source_commit": "6e83444ffacecd38b93d1be8381967de84a427f6",
-  "source_url": "https://github.com/anthropics/skills/tree/6e83444ffacecd38b93d1be8381967de84a427f6/skills/canvas-design",
+  "source_commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+  "source_url": "https://github.com/anthropics/skills/tree/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/canvas-design",
   "license": "Apache-2.0",
   "attribution": "Anthropic",
   "tier": "core",
   "upstream_name": "canvas-design",
-  "digest": "eb9a918332c3689bab457effbbc2449578d545be728095d5c9e6878e5c56beb7",
+  "digest": "7c5ac894229be7bc9e4dd034c1e7adb9248dec39313a71de2933a8169bf7f517",
   "support_files": [
     "LICENSE.txt",
     "canvas-fonts/ArsenalSC-OFL.txt",
@@ -41,5 +41,5 @@
     "canvas-fonts/WorkSans-OFL.txt",
     "canvas-fonts/YoungSerif-OFL.txt"
   ],
-  "synced_at": "2026-12-02T07:23:22Z"
+  "synced_at": "2026-12-04T21:17:55Z"
 }
