@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/development/bash-pro/SKILL.md",
-  "source_commit": "592c28d43df53b9878db5243b85b35f5dce44b82",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/592c28d43df53b9878db5243b85b35f5dce44b82/cli-tool/components/skills/development/bash-pro",
+  "source_commit": "b3f7377ed6802ba4c944b577562b3a8beb4cb8b0",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/b3f7377ed6802ba4c944b577562b3a8beb4cb8b0/cli-tool/components/skills/development/bash-pro",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "bash-pro",
-  "digest": "f0f9ac3b9ae90ca93dd4a0b69f826f86596c83f71b1f10a2e295e9c9cb9cc5da",
+  "digest": "356b08bb00b402cfeac637c321b03ad8dd1918e39967b797d90efc834bb6d304",
   "support_files": [],
-  "synced_at": "2026-12-03T21:17:59Z"
+  "synced_at": "2026-12-04T04:06:48Z"
 }

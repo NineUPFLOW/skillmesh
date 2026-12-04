@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/scientific/citation-management/SKILL.md",
-  "source_commit": "592c28d43df53b9878db5243b85b35f5dce44b82",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/592c28d43df53b9878db5243b85b35f5dce44b82/cli-tool/components/skills/scientific/citation-management",
+  "source_commit": "b3f7377ed6802ba4c944b577562b3a8beb4cb8b0",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/b3f7377ed6802ba4c944b577562b3a8beb4cb8b0/cli-tool/components/skills/scientific/citation-management",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "citation-management",
-  "digest": "9f8ea32fddde44a337258513635b3d8ea2d70f10f06fe225d69b71637e670735",
+  "digest": "1f626b5f28204ffe0cfeab25c37200858800025473d919638899795a19e20d94",
   "support_files": [],
-  "synced_at": "2026-12-03T21:17:59Z"
+  "synced_at": "2026-12-04T04:06:48Z"
 }

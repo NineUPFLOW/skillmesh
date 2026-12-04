@@ -1,6 +1,6 @@
 ---
 name: ubicloud
-description: "Run a heavy suite, build or eval on an ephemeral 16-vCPU Ubicloud VM: TTL-named VMs, a reaper, quota preflight and a hang watchdog. Use for: run on ubicloud, ubicloud vm, remote test run. (gstack)"
+description: "Run a heavy suite, build or eval on an ephemeral 16-vCPU Ubicloud VM with reaper and watchdog. Use for: run on ubicloud, ubicloud vm, remote test run. (gstack)"
 license: MIT
 allowed-tools:
   - Bash
@@ -12,13 +12,13 @@ metadata:
   origin: upstream
   source: garrytan/gstack
   source_path: ubicloud/SKILL.md
-  source_commit: 3acc02fe3f55a3af0ce6a07043e43709f893f4aa
-  source_url: "https://github.com/garrytan/gstack/tree/3acc02fe3f55a3af0ce6a07043e43709f893f4aa/ubicloud"
+  source_commit: e5e186c120b73fb1019e0f7816c97b10ef73fa3e
+  source_url: "https://github.com/garrytan/gstack/tree/e5e186c120b73fb1019e0f7816c97b10ef73fa3e/ubicloud"
   upstream_name: ubicloud
   upstream_license: MIT
   attribution: garrytan
   tier: auto
-  synced_at: "2026-12-03T21:17:58Z"
+  synced_at: "2026-12-04T04:06:48Z"
   upstream_tags: run on ubicloud, ubicloud vm, remote test run, full suite on a vm
 ---
 

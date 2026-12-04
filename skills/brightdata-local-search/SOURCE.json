@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/development/brightdata-local-search/SKILL.md",
-  "source_commit": "592c28d43df53b9878db5243b85b35f5dce44b82",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/592c28d43df53b9878db5243b85b35f5dce44b82/cli-tool/components/skills/development/brightdata-local-search",
+  "source_commit": "b3f7377ed6802ba4c944b577562b3a8beb4cb8b0",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/b3f7377ed6802ba4c944b577562b3a8beb4cb8b0/cli-tool/components/skills/development/brightdata-local-search",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "brightdata-local-search",
-  "digest": "58c1e8951aeacafcfb89ac1fdee7bdee9d10b187634cfcf8e3899a45d8d07f36",
+  "digest": "7d69f47f5661d6facf88bb04852ef7eebbf81446470b6a29f43bd9b4d1649277",
   "support_files": [],
-  "synced_at": "2026-12-03T21:17:59Z"
+  "synced_at": "2026-12-04T04:06:48Z"
 }

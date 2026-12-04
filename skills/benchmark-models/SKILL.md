@@ -17,13 +17,13 @@ metadata:
   origin: upstream
   source: garrytan/gstack
   source_path: benchmark-models/SKILL.md
-  source_commit: 3acc02fe3f55a3af0ce6a07043e43709f893f4aa
-  source_url: "https://github.com/garrytan/gstack/tree/3acc02fe3f55a3af0ce6a07043e43709f893f4aa/benchmark-models"
+  source_commit: e5e186c120b73fb1019e0f7816c97b10ef73fa3e
+  source_url: "https://github.com/garrytan/gstack/tree/e5e186c120b73fb1019e0f7816c97b10ef73fa3e/benchmark-models"
   upstream_name: benchmark-models
   upstream_license: MIT
   attribution: garrytan
   tier: auto
-  synced_at: "2026-12-03T21:17:58Z"
+  synced_at: "2026-12-04T04:06:48Z"
   upstream_tags: cross model benchmark, compare claude gpt gemini, benchmark skill across models, which model should I use
 ---
 

@@ -22,6 +22,7 @@
 | [`rayden-use`](../skills/rayden-use/SKILL.md) | Build and maintain Rayden UI components and screens in Figma via Figma MCP with full design token enforcement | bulk | 60 | MIT |
 | [`check-identity-pack`](../skills/check-identity-pack/SKILL.md) | Run an AFP 100-point or AUSTRAC safe-harbour identity check over a set of documents, and report exactly what's missing. Use when the user asks to check identity documents, verify s | bulk | 58 | Apache-2.0 |
 | [`codebase-aware-ui-prompts`](../skills/codebase-aware-ui-prompts/SKILL.md) | Transform product requirements into precise, architecture-preserving UI implementation prompts for Cursor, Claude Code, v0, Lovable, and Stitch without duplicating packages or brea | bulk | 58 | MIT |
+| [`design-consultation`](../skills/design-consultation/SKILL.md) | Design consultation: researches your space, proposes a complete design system, and previews fonts and colors. Use for: design system, create a brand. (gstack) | auto | 58 | MIT |
 | [`devlog-poster`](../skills/devlog-poster/SKILL.md) | Summarize single or multi-repo git commits into multi-platform Build-in-Public devlogs, 4-slide visual cards, and daily/weekly work reports. | bulk | 58 | MIT |
 | [`brand-vibes`](../skills/brand-vibes/SKILL.md) | Apply a company's design language to a site from 66 brand profiles, or extract a brand's DNA into semantic tokens for Tailwind, CSS variables or shadcn. | bulk | 56 | MIT |
 | [`web-project-brainstorming`](../skills/web-project-brainstorming/SKILL.md) | Masterclass framework for brainstorming web development projects and page designs. Outlines structural phases for concept, UX flow, styling aesthetics, technical architecture, and | bulk | 56 | MIT |
@@ -61,7 +62,6 @@
 | [`variant`](../skills/variant/SKILL.md) | Builds multiple variants of a component you're working on and helps you iterate and pick one. | bulk | 52 | MIT |
 | [`visual-emotion-engineer`](../skills/visual-emotion-engineer/SKILL.md) | Create a visual direction brief for color, typography, imagery, and hierarchy when design must support a defined emotion, culture, and accessibility needs. | bulk | 52 | MIT |
 | [`identity-federation`](../skills/identity-federation/SKILL.md) | Authorized assessment of federated identity systems: SAML, OIDC, OAuth2 flows, SSO misconfiguration, and token-confusion issues. | bulk | 49 | MIT |
-| [`design-consultation`](../skills/design-consultation/SKILL.md) | Design consultation: understands your product, researches the landscape, proposes a complete design system (aesthetic, typography, color, layout, spacing, motion), and generates fo | auto | 48 | MIT |
 | [`uxui-principles`](../skills/uxui-principles/SKILL.md) | Evaluate interfaces against 168 research-backed UX/UI principles, detect antipatterns, and inject UX context into AI coding sessions. | bulk | 48 | MIT |
 
 ```bash

@@ -1,6 +1,6 @@
 ---
 name: digital-twin
-description: "Use when testing or verifying external APIs, webhooks, OAuth, billing, email, workers, or multi-service integration/E2E flows without live keys or mocks. Use for: e2e test for api, digital twin. (gstack)"
+description: "Use when testing or verifying external APIs, webhooks, OAuth, billing, email, multi-service workers without live keys or mocks. Use for: digital twin. (gstack)"
 license: MIT
 allowed-tools:
   - Bash
@@ -12,8 +12,8 @@ allowed-tools:
   - AskUserQuestion
   - Bash(~/.claude/skills/gstack/bin/gstack-skill-load: "*)"
 triggers:
-  - e2e test for api
   - digital twin
+  - e2e test for api
   - tests without a live key
   - e2e test a webhook twin
   - end-to-end test a webhook fake
@@ -22,14 +22,14 @@ metadata:
   origin: upstream
   source: garrytan/gstack
   source_path: digital-twin/SKILL.md
-  source_commit: 3acc02fe3f55a3af0ce6a07043e43709f893f4aa
-  source_url: "https://github.com/garrytan/gstack/tree/3acc02fe3f55a3af0ce6a07043e43709f893f4aa/digital-twin"
+  source_commit: e5e186c120b73fb1019e0f7816c97b10ef73fa3e
+  source_url: "https://github.com/garrytan/gstack/tree/e5e186c120b73fb1019e0f7816c97b10ef73fa3e/digital-twin"
   upstream_name: digital-twin
   upstream_license: MIT
   attribution: garrytan
   tier: auto
-  synced_at: "2026-12-03T21:17:58Z"
-  upstream_tags: e2e test for api, digital twin, tests without a live key, e2e test a webhook twin, end-to-end test a webhook fake
+  synced_at: "2026-12-04T04:06:48Z"
+  upstream_tags: digital twin, e2e test for api, tests without a live key, e2e test a webhook twin, end-to-end test a webhook fake
 ---
 
 <!-- AUTO-GENERATED from SKILL.md.tmpl — do not edit directly -->

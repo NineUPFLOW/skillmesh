@@ -1,6 +1,6 @@
 ---
 name: design-review
-description: "Designer's eye QA: finds visual inconsistency, spacing issues, hierarchy problems, AI slop patterns, and slow interactions — then fixes them; --build checks UI while you build it. Use for: visual design audit, design qa. (gstack)"
+description: "Designer's eye QA: finds and fixes visual, spacing, hierarchy issues; --build checks UI while you build it. Use for: visual design audit, design qa. (gstack)"
 license: MIT
 allowed-tools:
   - Bash
@@ -18,13 +18,13 @@ metadata:
   origin: upstream
   source: garrytan/gstack
   source_path: design-review/SKILL.md
-  source_commit: 3acc02fe3f55a3af0ce6a07043e43709f893f4aa
-  source_url: "https://github.com/garrytan/gstack/tree/3acc02fe3f55a3af0ce6a07043e43709f893f4aa/design-review"
+  source_commit: e5e186c120b73fb1019e0f7816c97b10ef73fa3e
+  source_url: "https://github.com/garrytan/gstack/tree/e5e186c120b73fb1019e0f7816c97b10ef73fa3e/design-review"
   upstream_name: design-review
   upstream_license: MIT
   attribution: garrytan
   tier: auto
-  synced_at: "2026-12-03T21:17:58Z"
+  synced_at: "2026-12-04T04:06:48Z"
   upstream_tags: visual design audit, design qa, fix design issues, check the UI I am building
 ---
 

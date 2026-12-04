@@ -2,7 +2,7 @@
 
 > REST, GraphQL, gRPC, auth, queues, microservices and server-side architecture.
 
-[Back to the catalog](../README.md) · 225 skills
+[Back to the catalog](../README.md) · 226 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -71,6 +71,7 @@
 | [`frontend-to-backend-requirements`](../skills/frontend-to-backend-requirements/SKILL.md) | Document frontend data needs for backend developers. Use when frontend needs to communicate API requirements to backend, or user says 'backend requirements', 'what data do I need', | community | 69 | MIT |
 | [`using-neon`](../skills/using-neon/SKILL.md) | Guides and best practices for working with Neon Serverless Postgres. Covers getting started, local development with Neon, choosing a connection method, Neon features, authenticatio | community | 69 | MIT |
 | [`api-security-best-practices`](../skills/api-security-best-practices/SKILL.md) | Implement secure API design patterns including authentication, authorization, input validation, rate limiting, and protection against common API vulnerabilities | community | 68 | MIT |
+| [`post-quantum-cryptography-check`](../skills/post-quantum-cryptography-check/SKILL.md) | Read-only check of whether a project's public site, API or MCP endpoint is ready for post-quantum cryptography and protected in transit, with a level from 0 to 4 and what to do nex | community | 68 | MIT |
 | [`search`](../skills/search/SKILL.md) | Search Google via Bright Data SERP API. Returns structured JSON results with title, link, and description. Requires BRIGHTDATA_API_KEY and BRIGHTDATA_UNLOCKER_ZONE environment vari | community | 68 | MIT |
 | [`temporal-golang-pro`](../skills/temporal-golang-pro/SKILL.md) | Use when building durable distributed systems with Temporal Go SDK. Covers deterministic workflow rules, mTLS worker configs, and advanced patterns. | bulk | 68 | MIT |
 | [`bullmq-specialist`](../skills/bullmq-specialist/SKILL.md) | BullMQ expert for Redis-backed job queues, background processing, and reliable async execution in Node.js/TypeScript applications. Use when: bullmq, bull queue, redis queue, backgr | community | 67 | MIT |

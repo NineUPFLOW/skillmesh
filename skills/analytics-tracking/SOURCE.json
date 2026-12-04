@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/business-marketing/analytics-tracking/SKILL.md",
-  "source_commit": "592c28d43df53b9878db5243b85b35f5dce44b82",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/592c28d43df53b9878db5243b85b35f5dce44b82/cli-tool/components/skills/business-marketing/analytics-tracking",
+  "source_commit": "b3f7377ed6802ba4c944b577562b3a8beb4cb8b0",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/b3f7377ed6802ba4c944b577562b3a8beb4cb8b0/cli-tool/components/skills/business-marketing/analytics-tracking",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "analytics-tracking",
-  "digest": "1b5b11cdfd9bc15ca64b5b671bec5f7f68a104f0e74deddeb7fd3c48099c2a6c",
+  "digest": "ed0070cc43efcd1372690db5bb0fc406c6da3dd345b059725a9813b10b21a2c4",
   "support_files": [],
-  "synced_at": "2026-12-03T21:17:59Z"
+  "synced_at": "2026-12-04T04:06:48Z"
 }

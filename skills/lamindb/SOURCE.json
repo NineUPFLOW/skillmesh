@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/scientific/lamindb/SKILL.md",
-  "source_commit": "592c28d43df53b9878db5243b85b35f5dce44b82",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/592c28d43df53b9878db5243b85b35f5dce44b82/cli-tool/components/skills/scientific/lamindb",
+  "source_commit": "b3f7377ed6802ba4c944b577562b3a8beb4cb8b0",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/b3f7377ed6802ba4c944b577562b3a8beb4cb8b0/cli-tool/components/skills/scientific/lamindb",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "lamindb",
-  "digest": "12d3cb2110ccba7ad183e69575c8e1248d7619ee708dbf5d987d515f896c34d5",
+  "digest": "cbfb224f9e645c1c77fa705fbdc3d19b6660fa51133b33f9fa049fd797eb499e",
   "support_files": [],
-  "synced_at": "2026-12-03T21:17:59Z"
+  "synced_at": "2026-12-04T04:06:49Z"
 }

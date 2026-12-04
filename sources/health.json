@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-03T21:17:59Z",
+  "checked_at": "2026-12-04T04:06:49Z",
   "sources": [
     {
       "id": "addyosmani-agent-skills",
@@ -9,7 +9,7 @@
       "skipped": 25,
       "fetched": 0,
       "error": null,
-      "checked_at": "2026-12-03T21:17:58Z",
+      "checked_at": "2026-12-04T04:06:48Z",
       "commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
       "candidates": 26
     },
@@ -21,7 +21,7 @@
       "skipped": 502,
       "fetched": 0,
       "error": null,
-      "checked_at": "2026-12-03T21:17:51Z",
+      "checked_at": "2026-12-04T04:06:43Z",
       "commit": "00a4cf931d73804619de50f776cf406a85a77844",
       "candidates": 3117
     },
@@ -33,7 +33,7 @@
       "skipped": 4,
       "fetched": 0,
       "error": null,
-      "checked_at": "2026-12-03T21:17:37Z",
+      "checked_at": "2026-12-04T04:06:33Z",
       "commit": "6e83444ffacecd38b93d1be8381967de84a427f6",
       "candidates": 19
     },
@@ -41,13 +41,13 @@
       "id": "claude-code-templates",
       "repo": "davila7/claude-code-templates",
       "status": "ok",
-      "skills": 835,
+      "skills": 836,
       "skipped": 94,
       "fetched": 0,
       "error": null,
-      "checked_at": "2026-12-03T21:17:41Z",
-      "commit": "592c28d43df53b9878db5243b85b35f5dce44b82",
-      "candidates": 929
+      "checked_at": "2026-12-04T04:06:36Z",
+      "commit": "b3f7377ed6802ba4c944b577562b3a8beb4cb8b0",
+      "candidates": 930
     },
     {
       "id": "dietrichgebert-ponytail",
@@ -57,7 +57,7 @@
       "skipped": 0,
       "fetched": 0,
       "error": null,
-      "checked_at": "2026-12-03T21:17:54Z",
+      "checked_at": "2026-12-04T04:06:45Z",
       "commit": "ebd8654c2c627f721eb8f9c0d1bd4090a29f9e10",
       "candidates": 0
     },
@@ -69,8 +69,8 @@
       "skipped": 4,
       "fetched": 0,
       "error": null,
-      "checked_at": "2026-12-03T21:17:56Z",
-      "commit": "3acc02fe3f55a3af0ce6a07043e43709f893f4aa",
+      "checked_at": "2026-12-04T04:06:46Z",
+      "commit": "e5e186c120b73fb1019e0f7816c97b10ef73fa3e",
       "candidates": 71
     },
     {
@@ -81,7 +81,7 @@
       "skipped": 8,
       "fetched": 0,
       "error": null,
-      "checked_at": "2026-12-03T21:17:55Z",
+      "checked_at": "2026-12-04T04:06:45Z",
       "commit": "eceaaca451febd5d6928f7edde90809ad20d7831",
       "candidates": 13
     },
@@ -93,7 +93,7 @@
       "skipped": 0,
       "fetched": 0,
       "error": null,
-      "checked_at": "2026-12-03T21:17:36Z",
+      "checked_at": "2026-12-04T04:06:32Z",
       "commit": "1d1109d8b42f5b8c539eaf86f900b674d57a0425",
       "candidates": 92
     },
@@ -105,7 +105,7 @@
       "skipped": 0,
       "fetched": 0,
       "error": null,
-      "checked_at": "2026-12-03T21:17:39Z",
+      "checked_at": "2026-12-04T04:06:34Z",
       "commit": "22f0b463e7a5e579904dd6211a520321035526f7",
       "candidates": 0
     },
@@ -117,7 +117,7 @@
       "skipped": 0,
       "fetched": 0,
       "error": null,
-      "checked_at": "2026-12-03T21:17:40Z",
+      "checked_at": "2026-12-04T04:06:35Z",
       "commit": "e66c24f24d475dff3d34cc3042038b4003ced44e",
       "candidates": 185
     }

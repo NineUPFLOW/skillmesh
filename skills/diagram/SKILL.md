@@ -1,6 +1,6 @@
 ---
 name: diagram
-description: "Turn an English description (or mermaid source) into a diagram triplet: the source, an editable .excalidraw file you can open on excalidraw.com, and rendered SVG + PNG. Use for: make a diagram, draw a diagram. (gstack)"
+description: "Turn English or mermaid into a diagram triplet: source, editable .excalidraw file, and rendered SVG + PNG. Use for: make a diagram, draw a diagram. (gstack)"
 license: MIT
 allowed-tools:
   - Bash
@@ -20,13 +20,13 @@ metadata:
   origin: upstream
   source: garrytan/gstack
   source_path: diagram/SKILL.md
-  source_commit: 3acc02fe3f55a3af0ce6a07043e43709f893f4aa
-  source_url: "https://github.com/garrytan/gstack/tree/3acc02fe3f55a3af0ce6a07043e43709f893f4aa/diagram"
+  source_commit: e5e186c120b73fb1019e0f7816c97b10ef73fa3e
+  source_url: "https://github.com/garrytan/gstack/tree/e5e186c120b73fb1019e0f7816c97b10ef73fa3e/diagram"
   upstream_name: diagram
   upstream_license: MIT
   attribution: garrytan
   tier: auto
-  synced_at: "2026-12-03T21:17:58Z"
+  synced_at: "2026-12-04T04:06:48Z"
   upstream_tags: make a diagram, draw a diagram, create a flowchart, diagram this, visualize this flow, architecture diagram
 ---
 

@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: davila7/claude-code-templates
   source_path: cli-tool/components/skills/creative-design/game-development/SKILL.md
-  source_commit: 592c28d43df53b9878db5243b85b35f5dce44b82
-  source_url: "https://github.com/davila7/claude-code-templates/tree/592c28d43df53b9878db5243b85b35f5dce44b82/cli-tool/components/skills/creative-design/game-development"
+  source_commit: b3f7377ed6802ba4c944b577562b3a8beb4cb8b0
+  source_url: "https://github.com/davila7/claude-code-templates/tree/b3f7377ed6802ba4c944b577562b3a8beb4cb8b0/cli-tool/components/skills/creative-design/game-development"
   upstream_name: game-development
   upstream_license: MIT
   attribution: davila7
   tier: community
-  synced_at: "2026-12-03T21:17:51Z"
+  synced_at: "2026-12-04T04:06:42Z"
 ---
 
 # Game Development
@@ -44,16 +44,16 @@ Each file is self-contained. Load it with the Read tool when the task touches it
 
 | When the task involves... | Read |
 |---------------------------|------|
-| Browser games: framework choice, WebGPU/WebGL, asset loading, audio unlock, PWA | [references/web-games.md](https://github.com/davila7/claude-code-templates/blob/592c28d43df53b9878db5243b85b35f5dce44b82/cli-tool/components/skills/creative-design/game-development/references/web-games.md) |
-| iOS/Android: touch input, battery, thermals, store rules | [references/mobile-games.md](https://github.com/davila7/claude-code-templates/blob/592c28d43df53b9878db5243b85b35f5dce44b82/cli-tool/components/skills/creative-design/game-development/references/mobile-games.md) |
-| PC/console: engine choice (Unity, Godot, Unreal), Steam, controllers, certification | [references/pc-games.md](https://github.com/davila7/claude-code-templates/blob/592c28d43df53b9878db5243b85b35f5dce44b82/cli-tool/components/skills/creative-design/game-development/references/pc-games.md) |
-| VR/AR: comfort, frame rate, interaction, world scale | [references/vr-ar.md](https://github.com/davila7/claude-code-templates/blob/592c28d43df53b9878db5243b85b35f5dce44b82/cli-tool/components/skills/creative-design/game-development/references/vr-ar.md) |
-| 2D: sprites, tilemaps, 2D physics, cameras, platformer feel | [references/2d-games.md](https://github.com/davila7/claude-code-templates/blob/592c28d43df53b9878db5243b85b35f5dce44b82/cli-tool/components/skills/creative-design/game-development/references/2d-games.md) |
-| 3D: rendering, shaders, lighting, LOD, 3D cameras | [references/3d-games.md](https://github.com/davila7/claude-code-templates/blob/592c28d43df53b9878db5243b85b35f5dce44b82/cli-tool/components/skills/creative-design/game-development/references/3d-games.md) |
-| Design: core loop, GDD, difficulty, progression, rewards | [references/game-design.md](https://github.com/davila7/claude-code-templates/blob/592c28d43df53b9878db5243b85b35f5dce44b82/cli-tool/components/skills/creative-design/game-development/references/game-design.md) |
-| Online play: architecture, netcode, lag compensation, anti-cheat | [references/multiplayer.md](https://github.com/davila7/claude-code-templates/blob/592c28d43df53b9878db5243b85b35f5dce44b82/cli-tool/components/skills/creative-design/game-development/references/multiplayer.md) |
-| Visual style, asset pipeline, animation, naming | [references/game-art.md](https://github.com/davila7/claude-code-templates/blob/592c28d43df53b9878db5243b85b35f5dce44b82/cli-tool/components/skills/creative-design/game-development/references/game-art.md) |
-| Sound design, music systems, mixing, spatial audio | [references/game-audio.md](https://github.com/davila7/claude-code-templates/blob/592c28d43df53b9878db5243b85b35f5dce44b82/cli-tool/components/skills/creative-design/game-development/references/game-audio.md) |
+| Browser games: framework choice, WebGPU/WebGL, asset loading, audio unlock, PWA | [references/web-games.md](https://github.com/davila7/claude-code-templates/blob/b3f7377ed6802ba4c944b577562b3a8beb4cb8b0/cli-tool/components/skills/creative-design/game-development/references/web-games.md) |
+| iOS/Android: touch input, battery, thermals, store rules | [references/mobile-games.md](https://github.com/davila7/claude-code-templates/blob/b3f7377ed6802ba4c944b577562b3a8beb4cb8b0/cli-tool/components/skills/creative-design/game-development/references/mobile-games.md) |
+| PC/console: engine choice (Unity, Godot, Unreal), Steam, controllers, certification | [references/pc-games.md](https://github.com/davila7/claude-code-templates/blob/b3f7377ed6802ba4c944b577562b3a8beb4cb8b0/cli-tool/components/skills/creative-design/game-development/references/pc-games.md) |
+| VR/AR: comfort, frame rate, interaction, world scale | [references/vr-ar.md](https://github.com/davila7/claude-code-templates/blob/b3f7377ed6802ba4c944b577562b3a8beb4cb8b0/cli-tool/components/skills/creative-design/game-development/references/vr-ar.md) |
+| 2D: sprites, tilemaps, 2D physics, cameras, platformer feel | [references/2d-games.md](https://github.com/davila7/claude-code-templates/blob/b3f7377ed6802ba4c944b577562b3a8beb4cb8b0/cli-tool/components/skills/creative-design/game-development/references/2d-games.md) |
+| 3D: rendering, shaders, lighting, LOD, 3D cameras | [references/3d-games.md](https://github.com/davila7/claude-code-templates/blob/b3f7377ed6802ba4c944b577562b3a8beb4cb8b0/cli-tool/components/skills/creative-design/game-development/references/3d-games.md) |
+| Design: core loop, GDD, difficulty, progression, rewards | [references/game-design.md](https://github.com/davila7/claude-code-templates/blob/b3f7377ed6802ba4c944b577562b3a8beb4cb8b0/cli-tool/components/skills/creative-design/game-development/references/game-design.md) |
+| Online play: architecture, netcode, lag compensation, anti-cheat | [references/multiplayer.md](https://github.com/davila7/claude-code-templates/blob/b3f7377ed6802ba4c944b577562b3a8beb4cb8b0/cli-tool/components/skills/creative-design/game-development/references/multiplayer.md) |
+| Visual style, asset pipeline, animation, naming | [references/game-art.md](https://github.com/davila7/claude-code-templates/blob/b3f7377ed6802ba4c944b577562b3a8beb4cb8b0/cli-tool/components/skills/creative-design/game-development/references/game-art.md) |
+| Sound design, music systems, mixing, spatial audio | [references/game-audio.md](https://github.com/davila7/claude-code-templates/blob/b3f7377ed6802ba4c944b577562b3a8beb4cb8b0/cli-tool/components/skills/creative-design/game-development/references/game-audio.md) |
 
 Examples:
 - "Browser 2D platformer": `web-games.md`, then `2d-games.md`; `game-design.md` for level pacing.
