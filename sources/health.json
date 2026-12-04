@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-04T04:06:49Z",
+  "checked_at": "2026-12-04T04:29:01Z",
   "sources": [
     {
       "id": "addyosmani-agent-skills",
@@ -9,7 +9,7 @@
       "skipped": 25,
       "fetched": 0,
       "error": null,
-      "checked_at": "2026-12-04T04:06:48Z",
+      "checked_at": "2026-12-04T04:29:00Z",
       "commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
       "candidates": 26
     },
@@ -21,7 +21,7 @@
       "skipped": 502,
       "fetched": 0,
       "error": null,
-      "checked_at": "2026-12-04T04:06:43Z",
+      "checked_at": "2026-12-04T04:28:56Z",
       "commit": "00a4cf931d73804619de50f776cf406a85a77844",
       "candidates": 3117
     },
@@ -33,19 +33,19 @@
       "skipped": 4,
       "fetched": 0,
       "error": null,
-      "checked_at": "2026-12-04T04:06:33Z",
+      "checked_at": "2026-12-04T04:28:54Z",
       "commit": "6e83444ffacecd38b93d1be8381967de84a427f6",
       "candidates": 19
     },
     {
       "id": "claude-code-templates",
       "repo": "davila7/claude-code-templates",
-      "status": "ok",
+      "status": "cached",
       "skills": 836,
       "skipped": 94,
       "fetched": 0,
       "error": null,
-      "checked_at": "2026-12-04T04:06:36Z",
+      "checked_at": "2026-12-04T04:28:55Z",
       "commit": "b3f7377ed6802ba4c944b577562b3a8beb4cb8b0",
       "candidates": 930
     },
@@ -57,7 +57,7 @@
       "skipped": 0,
       "fetched": 0,
       "error": null,
-      "checked_at": "2026-12-04T04:06:45Z",
+      "checked_at": "2026-12-04T04:28:58Z",
       "commit": "ebd8654c2c627f721eb8f9c0d1bd4090a29f9e10",
       "candidates": 0
     },
@@ -69,20 +69,20 @@
       "skipped": 4,
       "fetched": 0,
       "error": null,
-      "checked_at": "2026-12-04T04:06:46Z",
-      "commit": "e5e186c120b73fb1019e0f7816c97b10ef73fa3e",
+      "checked_at": "2026-12-04T04:28:59Z",
+      "commit": "04ee64ba757da5c430a19cb95d2723c9b35b0c10",
       "candidates": 71
     },
     {
       "id": "nextlevelbuilder-ui-ux-pro-max-skill",
       "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
-      "status": "cached",
+      "status": "ok",
       "skills": 5,
       "skipped": 8,
       "fetched": 0,
       "error": null,
-      "checked_at": "2026-12-04T04:06:45Z",
-      "commit": "eceaaca451febd5d6928f7edde90809ad20d7831",
+      "checked_at": "2026-12-04T04:28:59Z",
+      "commit": "49ae5120aa9109ff6463ec267d07b5f6ad444513",
       "candidates": 13
     },
     {
@@ -93,7 +93,7 @@
       "skipped": 0,
       "fetched": 0,
       "error": null,
-      "checked_at": "2026-12-04T04:06:32Z",
+      "checked_at": "2026-12-04T04:28:53Z",
       "commit": "1d1109d8b42f5b8c539eaf86f900b674d57a0425",
       "candidates": 92
     },
@@ -105,7 +105,7 @@
       "skipped": 0,
       "fetched": 0,
       "error": null,
-      "checked_at": "2026-12-04T04:06:34Z",
+      "checked_at": "2026-12-04T04:28:54Z",
       "commit": "22f0b463e7a5e579904dd6211a520321035526f7",
       "candidates": 0
     },
@@ -117,7 +117,7 @@
       "skipped": 0,
       "fetched": 0,
       "error": null,
-      "checked_at": "2026-12-04T04:06:35Z",
+      "checked_at": "2026-12-04T04:28:55Z",
       "commit": "e66c24f24d475dff3d34cc3042038b4003ced44e",
       "candidates": 185
     }
