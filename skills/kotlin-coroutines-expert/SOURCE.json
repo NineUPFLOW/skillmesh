@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/development/kotlin-coroutines-expert/SKILL.md",
-  "source_commit": "e7d2e4b27ed678da180fbd1f14d7452bb20750d4",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/e7d2e4b27ed678da180fbd1f14d7452bb20750d4/cli-tool/components/skills/development/kotlin-coroutines-expert",
+  "source_commit": "d783d513a3d7d5005b96d55258634e68594d97f5",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/d783d513a3d7d5005b96d55258634e68594d97f5/cli-tool/components/skills/development/kotlin-coroutines-expert",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "kotlin-coroutines-expert",
-  "digest": "04400ca6881e183f2bec77ea1a2cfa70a95e91326d38fa80dd3e3c909b3ed694",
+  "digest": "8b4514f35a4d08ba0f82b476fb48c756e9d2b211d1ae14c70529774feb182613",
   "support_files": [],
-  "synced_at": "2026-12-05T11:45:26Z"
+  "synced_at": "2026-12-05T21:17:39Z"
 }

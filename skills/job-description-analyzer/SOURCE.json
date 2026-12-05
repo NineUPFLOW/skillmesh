@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/career/job-description-analyzer/SKILL.md",
-  "source_commit": "e7d2e4b27ed678da180fbd1f14d7452bb20750d4",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/e7d2e4b27ed678da180fbd1f14d7452bb20750d4/cli-tool/components/skills/career/job-description-analyzer",
+  "source_commit": "d783d513a3d7d5005b96d55258634e68594d97f5",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/d783d513a3d7d5005b96d55258634e68594d97f5/cli-tool/components/skills/career/job-description-analyzer",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "job-description-analyzer",
-  "digest": "3071022e0834fda2d2479c2010e65584311e0f1fb7fea77e80224c5a26874778",
+  "digest": "6335c3a4e046ca16c2dccf37866797bb684a84891bb906afcef647534576e018",
   "support_files": [],
-  "synced_at": "2026-12-05T11:45:26Z"
+  "synced_at": "2026-12-05T21:17:39Z"
 }

@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/ai-research/evaluation-lm-evaluation-harness/SKILL.md",
-  "source_commit": "e7d2e4b27ed678da180fbd1f14d7452bb20750d4",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/e7d2e4b27ed678da180fbd1f14d7452bb20750d4/cli-tool/components/skills/ai-research/evaluation-lm-evaluation-harness",
+  "source_commit": "d783d513a3d7d5005b96d55258634e68594d97f5",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/d783d513a3d7d5005b96d55258634e68594d97f5/cli-tool/components/skills/ai-research/evaluation-lm-evaluation-harness",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "evaluation-lm-evaluation-harness",
-  "digest": "f18a09d7af1f2edbf9b0cea421b4dde7bd2617b63eaa7cd8aaaefcae25f8a896",
+  "digest": "b14c6aa34570632c5f01309287ebced80b784b081870546049d23275b4cf7354",
   "support_files": [],
-  "synced_at": "2026-12-05T11:45:24Z"
+  "synced_at": "2026-12-05T21:17:39Z"
 }

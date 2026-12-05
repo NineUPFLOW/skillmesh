@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/ai-research/infrastructure-skypilot/SKILL.md",
-  "source_commit": "e7d2e4b27ed678da180fbd1f14d7452bb20750d4",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/e7d2e4b27ed678da180fbd1f14d7452bb20750d4/cli-tool/components/skills/ai-research/infrastructure-skypilot",
+  "source_commit": "d783d513a3d7d5005b96d55258634e68594d97f5",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/d783d513a3d7d5005b96d55258634e68594d97f5/cli-tool/components/skills/ai-research/infrastructure-skypilot",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "infrastructure-skypilot",
-  "digest": "8d71b06b05c22bcb72abbd0c2c6ce063cf7fb2891be0ad3dfcaf7de80343acb2",
+  "digest": "e788603f601295455faeb0d0856f68bd6df76cb9e9f97248d710254ed09f10e8",
   "support_files": [],
-  "synced_at": "2026-12-05T11:45:26Z"
+  "synced_at": "2026-12-05T21:17:39Z"
 }

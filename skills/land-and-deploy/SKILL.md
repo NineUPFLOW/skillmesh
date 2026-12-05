@@ -15,13 +15,13 @@ metadata:
   origin: upstream
   source: garrytan/gstack
   source_path: land-and-deploy/SKILL.md
-  source_commit: 9e3a7ddfa51a013ca26c2921597309cdfa91d4b0
-  source_url: "https://github.com/garrytan/gstack/tree/9e3a7ddfa51a013ca26c2921597309cdfa91d4b0/land-and-deploy"
+  source_commit: dad59d4833424b31a07823ec9870a8bed4404fca
+  source_url: "https://github.com/garrytan/gstack/tree/dad59d4833424b31a07823ec9870a8bed4404fca/land-and-deploy"
   upstream_name: land-and-deploy
   upstream_license: MIT
   attribution: garrytan
   tier: auto
-  synced_at: "2026-12-05T11:45:20Z"
+  synced_at: "2026-12-05T21:17:38Z"
   upstream_tags: merge and deploy, land the pr, ship to production
 ---
 
@@ -276,8 +276,8 @@ only a red `required=n` check can pass Step 3.5. Exit 2 (`PR_WAIT_REFUSED`): sho
 ## Step 3.4: VERSION drift detection (workspace-aware ship)
 
 ```bash
-BRANCH_VERSION=$(git show "$PR_HEAD:VERSION" 2>/dev/null | tr -d '\r\n[:space:]')
-BASE_VERSION=$(git show "$BASE_SHA:VERSION" 2>/dev/null | tr -d '\r\n[:space:]')
+IFS=$'\t' read -r BRANCH_VERSION BRANCH_VPATH < <(~/.claude/skills/gstack/bin/gstack-version-bump at --with-path "$PR_HEAD" 2>/dev/null)
+IFS=$'\t' read -r BASE_VERSION BASE_VPATH < <(~/.claude/skills/gstack/bin/gstack-version-bump at --with-path "$BASE_SHA" 2>/dev/null)
 git fetch -q origin "$BASE_BRANCH"
 read -r MODE CL < <(~/.claude/skills/gstack/bin/gstack-ship-policy show-effective --base "$BASE_BRANCH" --json |
   jq -r 'select(.valid).policy | "\(.queue_mode) \(.changelog)"')
@@ -298,6 +298,7 @@ elif [ "$MODE" = stamp-at-merge ]; then
   [ "$V" = one ] && { [ -z "$H" ] || [ "$H" = "$(echo $BRANCH_VERSION ${B%% *})" ]; } && R=ok || R="STOP stamp stale"
 elif [ "$V" = low ]; then R="STOP base is at or above it"
 elif [ -z "$MODE" ]; then R="unavailable: no policy"
+elif [ "$Q" = ok ] && [ "$BRANCH_VPATH" != "$BASE_VPATH" ]; then R="unavailable: version source moved"
 else R=$Q; fi
 echo "VERSION_CHECK: $R ($MODE: $BRANCH_VERSION, base $BASE_VERSION)"
 ```

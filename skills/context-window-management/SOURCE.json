@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/ai-research/context-window-management/SKILL.md",
-  "source_commit": "e7d2e4b27ed678da180fbd1f14d7452bb20750d4",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/e7d2e4b27ed678da180fbd1f14d7452bb20750d4/cli-tool/components/skills/ai-research/context-window-management",
+  "source_commit": "d783d513a3d7d5005b96d55258634e68594d97f5",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/d783d513a3d7d5005b96d55258634e68594d97f5/cli-tool/components/skills/ai-research/context-window-management",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "context-window-management",
-  "digest": "69a45d6b88915eebbc996aaf5774574b3848e065a47a912ad9e7b5552c865f6b",
+  "digest": "0c96bf53d88ea81b4b4f4d5ff36bdb671c7db4bc4e2a4445bfdf9db4f1863671",
   "support_files": [],
-  "synced_at": "2026-12-05T11:45:23Z"
+  "synced_at": "2026-12-05T21:17:39Z"
 }

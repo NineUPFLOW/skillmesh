@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/development/gh-fix-ci/SKILL.md",
-  "source_commit": "e7d2e4b27ed678da180fbd1f14d7452bb20750d4",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/e7d2e4b27ed678da180fbd1f14d7452bb20750d4/cli-tool/components/skills/development/gh-fix-ci",
+  "source_commit": "d783d513a3d7d5005b96d55258634e68594d97f5",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/d783d513a3d7d5005b96d55258634e68594d97f5/cli-tool/components/skills/development/gh-fix-ci",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "gh-fix-ci",
-  "digest": "debb95b8da8409211d60c4851664f02b94e971b6e13e8440922b15e1d4bcbc94",
+  "digest": "8abe59202d5820017106f8308bed711a2c3389499633e21b19602802a244bf8e",
   "support_files": [],
-  "synced_at": "2026-12-05T11:45:24Z"
+  "synced_at": "2026-12-05T21:17:39Z"
 }

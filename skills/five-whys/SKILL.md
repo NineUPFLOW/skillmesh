@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: davila7/claude-code-templates
   source_path: cli-tool/components/skills/productivity/five-whys/SKILL.md
-  source_commit: e7d2e4b27ed678da180fbd1f14d7452bb20750d4
-  source_url: "https://github.com/davila7/claude-code-templates/tree/e7d2e4b27ed678da180fbd1f14d7452bb20750d4/cli-tool/components/skills/productivity/five-whys"
+  source_commit: d783d513a3d7d5005b96d55258634e68594d97f5
+  source_url: "https://github.com/davila7/claude-code-templates/tree/d783d513a3d7d5005b96d55258634e68594d97f5/cli-tool/components/skills/productivity/five-whys"
   upstream_name: five-whys
   upstream_license: MIT
   attribution: davila7
   tier: community
-  synced_at: "2026-12-05T11:45:03Z"
+  synced_at: "2026-12-05T21:17:34Z"
 ---
 
 # Five Whys
@@ -67,7 +67,7 @@ For each root cause:
 - Stopping at a cause nobody can change (for example "the vendor was down") without asking why there was no fallback.
 - Treating `hypothesis` rows as findings in the summary.
 
-Worked example: [references/example.md](https://github.com/davila7/claude-code-templates/blob/e7d2e4b27ed678da180fbd1f14d7452bb20750d4/cli-tool/components/skills/productivity/five-whys/references/example.md).
+Worked example: [references/example.md](https://github.com/davila7/claude-code-templates/blob/d783d513a3d7d5005b96d55258634e68594d97f5/cli-tool/components/skills/productivity/five-whys/references/example.md).
 
 ## Checklist
 

@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/business-marketing/copywriting/SKILL.md",
-  "source_commit": "e7d2e4b27ed678da180fbd1f14d7452bb20750d4",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/e7d2e4b27ed678da180fbd1f14d7452bb20750d4/cli-tool/components/skills/business-marketing/copywriting",
+  "source_commit": "d783d513a3d7d5005b96d55258634e68594d97f5",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/d783d513a3d7d5005b96d55258634e68594d97f5/cli-tool/components/skills/business-marketing/copywriting",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "copywriting",
-  "digest": "6d5c097d5aa4138bb373e79a158cc4b7d914278d7883c4fe9b53e26d129bbb02",
+  "digest": "247f7097aa5c42c20cfe6e3be9704a2ba60db79a39d495d0d32dad48d6894ad0",
   "support_files": [],
-  "synced_at": "2026-12-05T11:45:23Z"
+  "synced_at": "2026-12-05T21:17:39Z"
 }

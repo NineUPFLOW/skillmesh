@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/ai-research/distributed-training-megatron-core/SKILL.md",
-  "source_commit": "e7d2e4b27ed678da180fbd1f14d7452bb20750d4",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/e7d2e4b27ed678da180fbd1f14d7452bb20750d4/cli-tool/components/skills/ai-research/distributed-training-megatron-core",
+  "source_commit": "d783d513a3d7d5005b96d55258634e68594d97f5",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/d783d513a3d7d5005b96d55258634e68594d97f5/cli-tool/components/skills/ai-research/distributed-training-megatron-core",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "distributed-training-megatron-core",
-  "digest": "9c0d2eee0b1cbf8ad0084aa00a0049bf345c045dad194f8dd5915fdd77cca6d4",
+  "digest": "7128305d4425448f29040d68f4468384e332aa0dcff9f269ccc7fb0c158bf84e",
   "support_files": [],
-  "synced_at": "2026-12-05T11:45:23Z"
+  "synced_at": "2026-12-05T21:17:39Z"
 }

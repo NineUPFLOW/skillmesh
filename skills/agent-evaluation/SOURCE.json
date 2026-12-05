@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/ai-research/agent-evaluation/SKILL.md",
-  "source_commit": "e7d2e4b27ed678da180fbd1f14d7452bb20750d4",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/e7d2e4b27ed678da180fbd1f14d7452bb20750d4/cli-tool/components/skills/ai-research/agent-evaluation",
+  "source_commit": "d783d513a3d7d5005b96d55258634e68594d97f5",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/d783d513a3d7d5005b96d55258634e68594d97f5/cli-tool/components/skills/ai-research/agent-evaluation",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "agent-evaluation",
-  "digest": "d1e19b496f22e4a82b926eb4a24e713de05b9ef2b0ccae30bcb28752caee09de",
+  "digest": "2f90e318c7048bdd3ae2083e978a67b67a811df24a2cac3980fd7120e6c1be0d",
   "support_files": [],
-  "synced_at": "2026-12-05T11:45:21Z"
+  "synced_at": "2026-12-05T21:17:39Z"
 }

@@ -7,13 +7,13 @@ metadata:
   origin: upstream
   source: davila7/claude-code-templates
   source_path: cli-tool/components/skills/scientific/paper-2-web/SKILL.md
-  source_commit: e7d2e4b27ed678da180fbd1f14d7452bb20750d4
-  source_url: "https://github.com/davila7/claude-code-templates/tree/e7d2e4b27ed678da180fbd1f14d7452bb20750d4/cli-tool/components/skills/scientific/paper-2-web"
+  source_commit: d783d513a3d7d5005b96d55258634e68594d97f5
+  source_url: "https://github.com/davila7/claude-code-templates/tree/d783d513a3d7d5005b96d55258634e68594d97f5/cli-tool/components/skills/scientific/paper-2-web"
   upstream_name: paper-2-web
   upstream_license: MIT
   attribution: davila7
   tier: community
-  synced_at: "2026-12-05T11:45:03Z"
+  synced_at: "2026-12-05T21:17:34Z"
 ---
 
 # Paper2All: Academic Paper Transformation Pipeline

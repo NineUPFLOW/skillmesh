@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/scientific/biomni/SKILL.md",
-  "source_commit": "e7d2e4b27ed678da180fbd1f14d7452bb20750d4",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/e7d2e4b27ed678da180fbd1f14d7452bb20750d4/cli-tool/components/skills/scientific/biomni",
+  "source_commit": "d783d513a3d7d5005b96d55258634e68594d97f5",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/d783d513a3d7d5005b96d55258634e68594d97f5/cli-tool/components/skills/scientific/biomni",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "biomni",
-  "digest": "9ec9205bf71c2388d415754f7d401602d734a168081a8be9b0fcc9e347e7cdca",
+  "digest": "4b7da647a60f4569ebf27ddff9172d4521635e61e5349aabff8227b6a4b9e20d",
   "support_files": [],
-  "synced_at": "2026-12-05T11:45:22Z"
+  "synced_at": "2026-12-05T21:17:39Z"
 }

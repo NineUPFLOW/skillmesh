@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/web-development/zustand-store-ts/SKILL.md",
-  "source_commit": "e7d2e4b27ed678da180fbd1f14d7452bb20750d4",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/e7d2e4b27ed678da180fbd1f14d7452bb20750d4/cli-tool/components/skills/web-development/zustand-store-ts",
+  "source_commit": "d783d513a3d7d5005b96d55258634e68594d97f5",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/d783d513a3d7d5005b96d55258634e68594d97f5/cli-tool/components/skills/web-development/zustand-store-ts",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "zustand-store-ts",
-  "digest": "50ffaa67b495f96e92c15245e6ca5dceaacd7970ad00743796791b942db4e6ce",
+  "digest": "4f0b75d199dc7640d8460e32bcad30e56c47782bd89cd12b2b8f65667bb30421",
   "support_files": [],
-  "synced_at": "2026-12-05T11:45:32Z"
+  "synced_at": "2026-12-05T21:17:39Z"
 }

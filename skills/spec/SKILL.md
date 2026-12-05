@@ -21,13 +21,13 @@ metadata:
   origin: upstream
   source: garrytan/gstack
   source_path: spec/SKILL.md
-  source_commit: 9e3a7ddfa51a013ca26c2921597309cdfa91d4b0
-  source_url: "https://github.com/garrytan/gstack/tree/9e3a7ddfa51a013ca26c2921597309cdfa91d4b0/spec"
+  source_commit: dad59d4833424b31a07823ec9870a8bed4404fca
+  source_url: "https://github.com/garrytan/gstack/tree/dad59d4833424b31a07823ec9870a8bed4404fca/spec"
   upstream_name: spec
   upstream_license: MIT
   attribution: garrytan
   tier: auto
-  synced_at: "2026-12-05T11:45:20Z"
+  synced_at: "2026-12-05T21:17:38Z"
   upstream_tags: spec this out, file an issue, write up a ticket, turn this into an issue, make this a github issue, turn this into a backlog item
 ---
 
@@ -240,7 +240,7 @@ relevant file yourself rather than asking which one to look at.
 Mapping the user's request to evidence:
 
 - **Concrete file/symbol mentioned** (e.g., "the dashboard is slow", "auth.ts fails"):
-  Grep for the symbol, Read the file, cite `path:line` in your first question.
+  Grep for the symbol, Read the file, cite the repo-relative path and relevant symbol or section in your first question.
 - **Project-level prompt** (e.g., "rethink our auth strategy", "we need rate
   limiting"): Read the project structure — `package.json`/`go.mod`/`Cargo.toml`,
   the relevant top-level directory, any existing `docs/<topic>.md`. Cite what you
@@ -311,9 +311,12 @@ not just the mechanics.
 
 ### 2. Verified Current State
 
-Document what exists today before proposing changes. Cite specific files, line
-numbers, and observed behavior. Include a verification date if the state could
-drift.
+Document the behavior you verified. Cite repo-relative paths and add a symbol or
+section name when it helps the reader find the relevant logic. When exact code
+is evidence, link to the line or range at an accessible commit (for example,
+`https://github.com/OWNER/REPO/blob/FULL_SHA/path/to/file#L10-L14`). If the
+code is local-only, use the path and symbol or section. Bare line numbers drift.
+Include a verification date if the state could change.
 
 ### 3. Audit Tables for Landscape Context
 
@@ -366,13 +369,13 @@ not descriptions. Close enough that the implementer makes zero design decisions.
 
 ### 9. File Reference Table
 
-Full paths from repo root. Line numbers when referencing specific logic.
+Use the same reference conventions as Verified Current State.
 
 ```
 | File                        | Change                         |
 |-----------------------------|--------------------------------|
 | `src/services/order.py`     | Add expiry check               |
-| `src/services/order.py:42`  | Fix null handling in get_by_id |
+| `src/services/order.py` (`get_by_id`)  | Fix null handling in get_by_id |
 | `tests/test_order.py`       | New tests for expiry           |
 ```
 
@@ -428,7 +431,7 @@ stakeholder perspective — who is affected and why they care.]
 ## Current State
 
 [Verified description of current behavior. Audit table if this affects one member
-of a family. File paths and line numbers. Verification date if state could drift.]
+of a family. Repo-relative paths, with symbols or sections where useful. Link exact evidence at an accessible commit. Verification date if state could drift.]
 
 ## Proposed Change
 
@@ -474,7 +477,7 @@ left for the implementer.]
 
 | File | Change |
 |------|--------|
-| `path/to/file:line` | What changes here |
+| `path/to/file` (symbol or section if useful) | What changes here |
 
 ## Out of Scope
 
@@ -515,7 +518,7 @@ Add to the standard template:
 ```
 ## Full Inventory
 
-[Every instance — file paths, line numbers, code snippets. Exact count, not
+[Every instance — repo-relative path, symbol or section where useful, and a commit-pinned line link when citing exact code at an accessible revision. Exact count, not
 "about N." Table format.]
 
 ## What's Working Well (Do Not Touch)

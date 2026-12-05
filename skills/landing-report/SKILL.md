@@ -12,13 +12,13 @@ metadata:
   origin: upstream
   source: garrytan/gstack
   source_path: landing-report/SKILL.md
-  source_commit: 9e3a7ddfa51a013ca26c2921597309cdfa91d4b0
-  source_url: "https://github.com/garrytan/gstack/tree/9e3a7ddfa51a013ca26c2921597309cdfa91d4b0/landing-report"
+  source_commit: dad59d4833424b31a07823ec9870a8bed4404fca
+  source_url: "https://github.com/garrytan/gstack/tree/dad59d4833424b31a07823ec9870a8bed4404fca/landing-report"
   upstream_name: landing-report
   upstream_license: MIT
   attribution: garrytan
   tier: auto
-  synced_at: "2026-12-05T11:45:20Z"
+  synced_at: "2026-12-05T21:17:38Z"
   upstream_tags: landing report, version queue, ship queue, what version comes next, show open PR versions
 ---
 
@@ -90,10 +90,10 @@ echo "Base branch: $BASE_BRANCH"
 ## Step 2: Read current state
 
 ```bash
-CURRENT_VERSION=$(cat VERSION 2>/dev/null | tr -d '[:space:]' || echo "0.0.0.0")
+CURRENT_VERSION=$(~/.claude/skills/gstack/bin/gstack-version-bump at HEAD 2>/dev/null) || CURRENT_VERSION=0.0.0.0
 git fetch origin "$BASE_BRANCH" --quiet 2>/dev/null || true
-BASE_VERSION=$(git show "origin/$BASE_BRANCH:VERSION" 2>/dev/null | tr -d '[:space:]' || echo "$CURRENT_VERSION")
-echo "origin/$BASE_BRANCH VERSION: $BASE_VERSION"
+BASE_VERSION=$(~/.claude/skills/gstack/bin/gstack-version-bump at "origin/$BASE_BRANCH" 2>/dev/null) || BASE_VERSION=
+echo "origin/$BASE_BRANCH VERSION: ${BASE_VERSION:-unreadable}"
 echo "branch HEAD VERSION: $CURRENT_VERSION"
 ```
 
@@ -109,7 +109,7 @@ for LEVEL in micro patch minor major; do
   bun --no-env-file --config=/dev/null run ~/.claude/skills/gstack/bin/gstack-next-version \
     --base "$BASE_BRANCH" \
     --bump "$LEVEL" \
-    --current-version "$BASE_VERSION" \
+    ${BASE_VERSION:+--current-version} ${BASE_VERSION:+"$BASE_VERSION"} \
     > "$LANDING_DIR/$LEVEL.json" 2>/dev/null \
     || echo '{"offline":true}' > "$LANDING_DIR/$LEVEL.json" \
     || { rm -- "$LANDING_DIR"/{micro,patch,minor,major}.json 2>/dev/null; rmdir -- "$LANDING_DIR" 2>/dev/null || printf 'landing-report: cleanup left %s\n' "$LANDING_DIR" >&2; exit 1; }

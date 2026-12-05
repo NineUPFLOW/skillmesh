@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/ai-research/optimization-hqq/SKILL.md",
-  "source_commit": "e7d2e4b27ed678da180fbd1f14d7452bb20750d4",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/e7d2e4b27ed678da180fbd1f14d7452bb20750d4/cli-tool/components/skills/ai-research/optimization-hqq",
+  "source_commit": "d783d513a3d7d5005b96d55258634e68594d97f5",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/d783d513a3d7d5005b96d55258634e68594d97f5/cli-tool/components/skills/ai-research/optimization-hqq",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "optimization-hqq",
-  "digest": "f0bee7d046651f7476b56ab7ad579dae1cf673d956eeeab8c53c770b5accebee",
+  "digest": "41841261a1ff3c74eb6920995bdfef9fdc107852dbe156e00bd3d8949ddba801",
   "support_files": [],
-  "synced_at": "2026-12-05T11:45:28Z"
+  "synced_at": "2026-12-05T21:17:39Z"
 }

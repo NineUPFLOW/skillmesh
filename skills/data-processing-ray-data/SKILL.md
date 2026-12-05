@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: davila7/claude-code-templates
   source_path: cli-tool/components/skills/ai-research/data-processing-ray-data/SKILL.md
-  source_commit: e7d2e4b27ed678da180fbd1f14d7452bb20750d4
-  source_url: "https://github.com/davila7/claude-code-templates/tree/e7d2e4b27ed678da180fbd1f14d7452bb20750d4/cli-tool/components/skills/ai-research/data-processing-ray-data"
+  source_commit: d783d513a3d7d5005b96d55258634e68594d97f5
+  source_url: "https://github.com/davila7/claude-code-templates/tree/d783d513a3d7d5005b96d55258634e68594d97f5/cli-tool/components/skills/ai-research/data-processing-ray-data"
   upstream_name: data-processing-ray-data
   upstream_license: MIT
   attribution: davila7
   tier: community
-  synced_at: "2026-12-05T11:45:03Z"
+  synced_at: "2026-12-05T21:17:34Z"
 ---
 
 # Ray Data - Scalable ML Data Processing
@@ -319,8 +319,8 @@ for features, labels in tf_ds:
 
 ## References
 
-- **[Transformations Guide](https://github.com/davila7/claude-code-templates/blob/e7d2e4b27ed678da180fbd1f14d7452bb20750d4/cli-tool/components/skills/ai-research/data-processing-ray-data/references/transformations.md)** - Map, filter, groupby operations
-- **[Integration Guide](https://github.com/davila7/claude-code-templates/blob/e7d2e4b27ed678da180fbd1f14d7452bb20750d4/cli-tool/components/skills/ai-research/data-processing-ray-data/references/integration.md)** - Ray Train, PyTorch, TensorFlow
+- **[Transformations Guide](https://github.com/davila7/claude-code-templates/blob/d783d513a3d7d5005b96d55258634e68594d97f5/cli-tool/components/skills/ai-research/data-processing-ray-data/references/transformations.md)** - Map, filter, groupby operations
+- **[Integration Guide](https://github.com/davila7/claude-code-templates/blob/d783d513a3d7d5005b96d55258634e68594d97f5/cli-tool/components/skills/ai-research/data-processing-ray-data/references/integration.md)** - Ray Train, PyTorch, TensorFlow
 
 ## Resources
 

@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: nextlevelbuilder/ui-ux-pro-max-skill
   source_path: ".claude/skills/slides/SKILL.md"
-  source_commit: 81926e821c58e2fd2072db285ff21ae68c19d01f
-  source_url: "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/tree/81926e821c58e2fd2072db285ff21ae68c19d01f/.claude/skills/slides"
+  source_commit: d13dcbe5d2ebc8c31b9bc140614fe3ca55e2634f
+  source_url: "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/tree/d13dcbe5d2ebc8c31b9bc140614fe3ca55e2634f/.claude/skills/slides"
   upstream_name: slides
   upstream_license: MIT
   attribution: nextlevelbuilder
   tier: auto
-  synced_at: "2026-12-05T11:45:19Z"
+  synced_at: "2026-12-05T21:17:37Z"
 ---
 
 # Slides
