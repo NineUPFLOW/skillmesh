@@ -3,60 +3,60 @@
     "repo": "addyosmani/agent-skills",
     "commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
     "skills": 1,
-    "synced_at": "2026-12-05T21:17:38Z"
+    "synced_at": "2026-12-05T22:16:59Z"
   },
   "agentic-awesome-skills": {
     "repo": "sickn33/agentic-awesome-skills",
     "commit": "87b76a6084fa1f194041f2bf931451a248c8a662",
     "skills": 2680,
-    "synced_at": "2026-12-05T21:17:34Z"
+    "synced_at": "2026-12-05T22:16:55Z"
   },
   "anthropic": {
     "repo": "anthropics/skills",
     "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
     "skills": 15,
-    "synced_at": "2026-12-05T21:17:27Z"
+    "synced_at": "2026-12-05T22:16:52Z"
   },
   "claude-code-templates": {
     "repo": "davila7/claude-code-templates",
     "commit": "d783d513a3d7d5005b96d55258634e68594d97f5",
     "skills": 836,
-    "synced_at": "2026-12-05T21:17:29Z"
+    "synced_at": "2026-12-05T22:16:54Z"
   },
   "dietrichgebert-ponytail": {
     "repo": "DietrichGebert/ponytail",
     "commit": "ebd8654c2c627f721eb8f9c0d1bd4090a29f9e10",
     "skills": 6,
-    "synced_at": "2026-12-05T21:17:36Z"
+    "synced_at": "2026-12-05T22:16:56Z"
   },
   "garrytan-gstack": {
     "repo": "garrytan/gstack",
-    "commit": "dad59d4833424b31a07823ec9870a8bed4404fca",
+    "commit": "f9962760bae53f20ff67ef2db874ae693477dc8e",
     "skills": 68,
-    "synced_at": "2026-12-05T21:17:37Z"
+    "synced_at": "2026-12-05T22:16:57Z"
   },
   "nextlevelbuilder-ui-ux-pro-max-skill": {
     "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
     "commit": "d13dcbe5d2ebc8c31b9bc140614fe3ca55e2634f",
     "skills": 5,
-    "synced_at": "2026-12-05T21:17:37Z"
+    "synced_at": "2026-12-05T22:16:57Z"
   },
   "openhands": {
     "repo": "OpenHands/extensions",
     "commit": "133cb242f74f61bc1c631aa8f251a2f9d5cc0836",
     "skills": 92,
-    "synced_at": "2026-12-05T21:17:26Z"
+    "synced_at": "2026-12-05T22:16:51Z"
   },
   "superpowers": {
     "repo": "obra/superpowers",
     "commit": "22f0b463e7a5e579904dd6211a520321035526f7",
     "skills": 15,
-    "synced_at": "2026-12-05T21:17:28Z"
+    "synced_at": "2026-12-05T22:16:52Z"
   },
   "wshobson": {
     "repo": "wshobson/agents",
     "commit": "e66c24f24d475dff3d34cc3042038b4003ced44e",
     "skills": 185,
-    "synced_at": "2026-12-05T21:17:29Z"
+    "synced_at": "2026-12-05T22:16:53Z"
   }
 }

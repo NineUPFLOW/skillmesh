@@ -4,13 +4,13 @@
   "source_id": "garrytan-gstack",
   "source": "garrytan/gstack",
   "source_path": "test/fixtures/context-bill/tree-a/alpha/SKILL.md",
-  "source_commit": "dad59d4833424b31a07823ec9870a8bed4404fca",
-  "source_url": "https://github.com/garrytan/gstack/tree/dad59d4833424b31a07823ec9870a8bed4404fca/test/fixtures/context-bill/tree-a/alpha",
+  "source_commit": "f9962760bae53f20ff67ef2db874ae693477dc8e",
+  "source_url": "https://github.com/garrytan/gstack/tree/f9962760bae53f20ff67ef2db874ae693477dc8e/test/fixtures/context-bill/tree-a/alpha",
   "license": "MIT",
   "attribution": "garrytan",
   "tier": "auto",
   "upstream_name": "alpha",
-  "digest": "d1a0719a183ae4e73926389d1dd26e8de85e86ca7ab4deeb8ae32160e762e8ef",
+  "digest": "9acc42e3bacfa98a0840a937db31873d3c89d7d6494ed75a640bc7fa7a683e57",
   "support_files": [],
-  "synced_at": "2026-12-05T21:17:39Z"
+  "synced_at": "2026-12-05T22:16:59Z"
 }

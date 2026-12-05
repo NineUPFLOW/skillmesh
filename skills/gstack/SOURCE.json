@@ -4,13 +4,13 @@
   "source_id": "garrytan-gstack",
   "source": "garrytan/gstack",
   "source_path": "capy/skill/gstack/SKILL.md",
-  "source_commit": "dad59d4833424b31a07823ec9870a8bed4404fca",
-  "source_url": "https://github.com/garrytan/gstack/tree/dad59d4833424b31a07823ec9870a8bed4404fca/capy/skill/gstack",
+  "source_commit": "f9962760bae53f20ff67ef2db874ae693477dc8e",
+  "source_url": "https://github.com/garrytan/gstack/tree/f9962760bae53f20ff67ef2db874ae693477dc8e/capy/skill/gstack",
   "license": "MIT",
   "attribution": "garrytan",
   "tier": "auto",
   "upstream_name": "gstack",
-  "digest": "b2f25f4d67ae726a6638a34726d52e6d1a499842c7130c6103bb61cba559e060",
+  "digest": "15b69b716513e1a47c19586674765a2fd97f7e613f22864f61f7b0686f059a3e",
   "support_files": [],
-  "synced_at": "2026-12-05T21:17:39Z"
+  "synced_at": "2026-12-05T22:16:59Z"
 }

@@ -17,13 +17,13 @@ metadata:
   origin: upstream
   source: garrytan/gstack
   source_path: setup-deploy/SKILL.md
-  source_commit: dad59d4833424b31a07823ec9870a8bed4404fca
-  source_url: "https://github.com/garrytan/gstack/tree/dad59d4833424b31a07823ec9870a8bed4404fca/setup-deploy"
+  source_commit: f9962760bae53f20ff67ef2db874ae693477dc8e
+  source_url: "https://github.com/garrytan/gstack/tree/f9962760bae53f20ff67ef2db874ae693477dc8e/setup-deploy"
   upstream_name: setup-deploy
   upstream_license: MIT
   attribution: garrytan
   tier: auto
-  synced_at: "2026-12-05T21:17:38Z"
+  synced_at: "2026-12-05T22:16:59Z"
   upstream_tags: configure deploy, setup deployment, set deploy platform
 ---
 
