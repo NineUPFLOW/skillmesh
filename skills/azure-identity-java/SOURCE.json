@@ -4,13 +4,13 @@
   "source_id": "agentic-awesome-skills",
   "source": "sickn33/agentic-awesome-skills",
   "source_path": "skills/azure-identity-java/SKILL.md",
-  "source_commit": "9e05ce648f142a2231fa2f616bb0928f535e0fd7",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/9e05ce648f142a2231fa2f616bb0928f535e0fd7/skills/azure-identity-java",
+  "source_commit": "87b76a6084fa1f194041f2bf931451a248c8a662",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/87b76a6084fa1f194041f2bf931451a248c8a662/skills/azure-identity-java",
   "license": "MIT",
   "attribution": "sickn33 / AAS contributors",
   "tier": "bulk",
   "upstream_name": "azure-identity-java",
-  "digest": "9d1d8d18e69d97aa0496b1da50cd26720525b357e3f3f2505bd5e4ad7573fb3d",
+  "digest": "b4a881f79f72f74ee3272027fe6163f6afa37b02a730ddf4731616dd51f2462d",
   "support_files": [],
-  "synced_at": "2026-12-04T21:17:54Z"
+  "synced_at": "2026-12-05T11:45:22Z"
 }

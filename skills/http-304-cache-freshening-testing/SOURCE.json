@@ -1,0 +1,16 @@
+{
+  "id": "http-304-cache-freshening-testing",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/http-304-cache-freshening-testing/SKILL.md",
+  "source_commit": "87b76a6084fa1f194041f2bf931451a248c8a662",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/87b76a6084fa1f194041f2bf931451a248c8a662/skills/http-304-cache-freshening-testing",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "http-304-cache-freshening-testing",
+  "digest": "84fa05cea3279b8776531f76885c50149918e925f8c5f0bc60d56e9a34efa837",
+  "support_files": [],
+  "synced_at": "2026-12-05T11:45:26Z"
+}

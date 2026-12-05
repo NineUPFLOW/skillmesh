@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/enterprise-communication/regulatory-affairs-head/SKILL.md",
-  "source_commit": "6c4e8d621e509e2be982764886afd0fcfe4d1f0c",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/6c4e8d621e509e2be982764886afd0fcfe4d1f0c/cli-tool/components/skills/enterprise-communication/regulatory-affairs-head",
+  "source_commit": "e7d2e4b27ed678da180fbd1f14d7452bb20750d4",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/e7d2e4b27ed678da180fbd1f14d7452bb20750d4/cli-tool/components/skills/enterprise-communication/regulatory-affairs-head",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "regulatory-affairs-head",
-  "digest": "147812d4e23203b5cfc07d3fbbc6b73a4024565df870417ebbf577ae09f19e02",
+  "digest": "77b25b7569853cb9a321214ca9989899f6a044f1bc6db6dbea71b13a8b58a50f",
   "support_files": [],
-  "synced_at": "2026-12-04T21:17:56Z"
+  "synced_at": "2026-12-05T11:45:29Z"
 }

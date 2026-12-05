@@ -4,13 +4,13 @@
   "source_id": "agentic-awesome-skills",
   "source": "sickn33/agentic-awesome-skills",
   "source_path": "skills/llm-caching/SKILL.md",
-  "source_commit": "9e05ce648f142a2231fa2f616bb0928f535e0fd7",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/9e05ce648f142a2231fa2f616bb0928f535e0fd7/skills/llm-caching",
+  "source_commit": "87b76a6084fa1f194041f2bf931451a248c8a662",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/87b76a6084fa1f194041f2bf931451a248c8a662/skills/llm-caching",
   "license": "MIT",
   "attribution": "sickn33 / AAS contributors",
   "tier": "bulk",
   "upstream_name": "llm-caching",
-  "digest": "573b9909ca86b29abc71f44549dd157a8e52f0201184e28631e88d7224d99f4a",
+  "digest": "30e0028f4a5fd5c5b456648f3e635804c397e6cca378f636970c5a2c5eb159fe",
   "support_files": [],
-  "synced_at": "2026-12-04T21:17:56Z"
+  "synced_at": "2026-12-05T11:45:27Z"
 }

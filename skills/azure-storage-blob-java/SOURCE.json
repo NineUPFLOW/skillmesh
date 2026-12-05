@@ -4,13 +4,13 @@
   "source_id": "agentic-awesome-skills",
   "source": "sickn33/agentic-awesome-skills",
   "source_path": "skills/azure-storage-blob-java/SKILL.md",
-  "source_commit": "9e05ce648f142a2231fa2f616bb0928f535e0fd7",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/9e05ce648f142a2231fa2f616bb0928f535e0fd7/skills/azure-storage-blob-java",
+  "source_commit": "87b76a6084fa1f194041f2bf931451a248c8a662",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/87b76a6084fa1f194041f2bf931451a248c8a662/skills/azure-storage-blob-java",
   "license": "MIT",
   "attribution": "sickn33 / AAS contributors",
   "tier": "bulk",
   "upstream_name": "azure-storage-blob-java",
-  "digest": "644254b849d884335c911b96886b6c3a837d4775bd15cd47cbf29287e7031fe4",
+  "digest": "583b17fe278bb0c034e862a86227442cdcb1b01cb3bce6972418db42726c3829",
   "support_files": [],
-  "synced_at": "2026-12-04T21:17:55Z"
+  "synced_at": "2026-12-05T11:45:22Z"
 }

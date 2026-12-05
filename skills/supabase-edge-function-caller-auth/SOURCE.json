@@ -4,13 +4,13 @@
   "source_id": "agentic-awesome-skills",
   "source": "sickn33/agentic-awesome-skills",
   "source_path": "skills/supabase-edge-function-caller-auth/SKILL.md",
-  "source_commit": "9e05ce648f142a2231fa2f616bb0928f535e0fd7",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/9e05ce648f142a2231fa2f616bb0928f535e0fd7/skills/supabase-edge-function-caller-auth",
+  "source_commit": "87b76a6084fa1f194041f2bf931451a248c8a662",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/87b76a6084fa1f194041f2bf931451a248c8a662/skills/supabase-edge-function-caller-auth",
   "license": "MIT",
   "attribution": "sickn33 / AAS contributors",
   "tier": "bulk",
   "upstream_name": "supabase-edge-function-caller-auth",
-  "digest": "89cdcd56e2df9f15b007b4790bd6635c7c98efea52a96d32363e4a6c9c0362f2",
+  "digest": "43b59c3050a01e17748fdecfdf178167e2742b2d8e3bd7bdc611c4b57709481d",
   "support_files": [],
-  "synced_at": "2026-12-04T21:17:56Z"
+  "synced_at": "2026-12-05T11:45:31Z"
 }

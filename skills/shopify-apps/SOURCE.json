@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/web-development/shopify-apps/SKILL.md",
-  "source_commit": "6c4e8d621e509e2be982764886afd0fcfe4d1f0c",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/6c4e8d621e509e2be982764886afd0fcfe4d1f0c/cli-tool/components/skills/web-development/shopify-apps",
+  "source_commit": "e7d2e4b27ed678da180fbd1f14d7452bb20750d4",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/e7d2e4b27ed678da180fbd1f14d7452bb20750d4/cli-tool/components/skills/web-development/shopify-apps",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "shopify-apps",
-  "digest": "11e3029ac29a2077378bc5f8229133bfe2590df8149eeb1c2c4da127521f1f73",
+  "digest": "a3573a24b0fb224ce0924e25e59dba74c6d103c7cc94aa6328553e7463eee966",
   "support_files": [],
-  "synced_at": "2026-12-04T21:17:56Z"
+  "synced_at": "2026-12-05T11:45:30Z"
 }

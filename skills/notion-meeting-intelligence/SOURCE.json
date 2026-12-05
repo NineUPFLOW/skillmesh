@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/productivity/notion-meeting-intelligence/SKILL.md",
-  "source_commit": "6c4e8d621e509e2be982764886afd0fcfe4d1f0c",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/6c4e8d621e509e2be982764886afd0fcfe4d1f0c/cli-tool/components/skills/productivity/notion-meeting-intelligence",
+  "source_commit": "e7d2e4b27ed678da180fbd1f14d7452bb20750d4",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/e7d2e4b27ed678da180fbd1f14d7452bb20750d4/cli-tool/components/skills/productivity/notion-meeting-intelligence",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "notion-meeting-intelligence",
-  "digest": "0e360811bcae634c51cae4ff9f1cd5a09255cf418e05ea682b918263529d8746",
+  "digest": "d8558c28b217aba58d0439f0fb44135e7d32f96cd17569db573bb383a9505cd9",
   "support_files": [],
-  "synced_at": "2026-12-04T21:17:56Z"
+  "synced_at": "2026-12-05T11:45:27Z"
 }

@@ -11,13 +11,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/lovable-cleanup/SKILL.md
-  source_commit: 9e05ce648f142a2231fa2f616bb0928f535e0fd7
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/9e05ce648f142a2231fa2f616bb0928f535e0fd7/skills/lovable-cleanup"
+  source_commit: 87b76a6084fa1f194041f2bf931451a248c8a662
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/87b76a6084fa1f194041f2bf931451a248c8a662/skills/lovable-cleanup"
   upstream_name: lovable-cleanup
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-04T21:17:51Z"
+  synced_at: "2026-12-05T11:45:17Z"
   upstream_tags: lovable, cleanup, vite, react, shadcn, devtools, vercel, favicon
 ---
 
@@ -311,7 +311,7 @@ and that can remain visible after cleanup through browser or CDN caching. Handle
 the four steps — replace the path, link all icon flavours, keep unversioned icon
 URLs revalidatable, and verify after deploy — then purge the confirmed Vercel
 project cache only if the live response stays stale. Full commands/JSON live in
-[references/favicon-vercel-cleanup.md](https://github.com/sickn33/agentic-awesome-skills/blob/9e05ce648f142a2231fa2f616bb0928f535e0fd7/skills/lovable-cleanup/references/favicon-vercel-cleanup.md).
+[references/favicon-vercel-cleanup.md](https://github.com/sickn33/agentic-awesome-skills/blob/87b76a6084fa1f194041f2bf931451a248c8a662/skills/lovable-cleanup/references/favicon-vercel-cleanup.md).
 
 ---
 

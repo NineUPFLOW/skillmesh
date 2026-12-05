@@ -4,13 +4,13 @@
   "source_id": "agentic-awesome-skills",
   "source": "sickn33/agentic-awesome-skills",
   "source_path": "skills/framework-migration-deps-upgrade/SKILL.md",
-  "source_commit": "9e05ce648f142a2231fa2f616bb0928f535e0fd7",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/9e05ce648f142a2231fa2f616bb0928f535e0fd7/skills/framework-migration-deps-upgrade",
+  "source_commit": "87b76a6084fa1f194041f2bf931451a248c8a662",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/87b76a6084fa1f194041f2bf931451a248c8a662/skills/framework-migration-deps-upgrade",
   "license": "MIT",
   "attribution": "sickn33 / AAS contributors",
   "tier": "bulk",
   "upstream_name": "framework-migration-deps-upgrade",
-  "digest": "205f43e30c65eda05e43b34f9e68ceb2e445da03f9451b10b4d4cd1c8dfd60ba",
+  "digest": "6c8bb2c157ed74f7211bbc98b9ab8895df309eda96ed9fff9755145911e8ba79",
   "support_files": [],
-  "synced_at": "2026-12-04T21:17:55Z"
+  "synced_at": "2026-12-05T11:45:24Z"
 }

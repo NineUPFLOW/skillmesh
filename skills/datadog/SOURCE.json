@@ -4,17 +4,17 @@
   "source_id": "openhands",
   "source": "OpenHands/extensions",
   "source_path": "skills/datadog/SKILL.md",
-  "source_commit": "1d1109d8b42f5b8c539eaf86f900b674d57a0425",
-  "source_url": "https://github.com/OpenHands/extensions/tree/1d1109d8b42f5b8c539eaf86f900b674d57a0425/skills/datadog",
+  "source_commit": "133cb242f74f61bc1c631aa8f251a2f9d5cc0836",
+  "source_url": "https://github.com/OpenHands/extensions/tree/133cb242f74f61bc1c631aa8f251a2f9d5cc0836/skills/datadog",
   "license": "MIT",
   "attribution": "OpenHands",
   "tier": "core",
   "upstream_name": "datadog",
-  "digest": "abd185117273e5de7c35b7c8e157981b9f259c274139494969ac8b02cd085306",
+  "digest": "6ac9a3276c365e474a141e25d6ba61bc2b730f028424de4fc114a97b372b9b72",
   "support_files": [
     ".plugin/plugin.json",
     "README.md",
     "references/windows.md"
   ],
-  "synced_at": "2026-12-02T07:23:24Z"
+  "synced_at": "2026-12-05T11:45:23Z"
 }

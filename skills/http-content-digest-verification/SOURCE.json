@@ -1,0 +1,16 @@
+{
+  "id": "http-content-digest-verification",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/http-content-digest-verification/SKILL.md",
+  "source_commit": "87b76a6084fa1f194041f2bf931451a248c8a662",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/87b76a6084fa1f194041f2bf931451a248c8a662/skills/http-content-digest-verification",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "http-content-digest-verification",
+  "digest": "94868c9143702a34cb4e3d9506981528553df5726a9193e16d975e93cd83de45",
+  "support_files": [],
+  "synced_at": "2026-12-05T11:45:26Z"
+}

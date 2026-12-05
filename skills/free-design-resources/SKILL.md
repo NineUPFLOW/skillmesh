@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/free-design-resources/SKILL.md
-  source_commit: 9e05ce648f142a2231fa2f616bb0928f535e0fd7
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/9e05ce648f142a2231fa2f616bb0928f535e0fd7/skills/free-design-resources"
+  source_commit: 87b76a6084fa1f194041f2bf931451a248c8a662
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/87b76a6084fa1f194041f2bf931451a248c8a662/skills/free-design-resources"
   upstream_name: free-design-resources
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-04T21:17:51Z"
+  synced_at: "2026-12-05T11:45:17Z"
   upstream_category: design
   upstream_tags: sme, design-tools, free-licences, fonts, icons, images, templates, accessibility, cost, csv, sql, notion
 ---
@@ -489,4 +489,4 @@ posts, and we keep paying for tools we barely use.
   action and target; existing explicit authorization does not need to be repeated.
 
 
-See the [Common Pitfalls](https://github.com/sickn33/agentic-awesome-skills/blob/9e05ce648f142a2231fa2f616bb0928f535e0fd7/skills/free-design-resources/references/common-pitfalls.md) reference for the full guidance.
+See the [Common Pitfalls](https://github.com/sickn33/agentic-awesome-skills/blob/87b76a6084fa1f194041f2bf931451a248c8a662/skills/free-design-resources/references/common-pitfalls.md) reference for the full guidance.

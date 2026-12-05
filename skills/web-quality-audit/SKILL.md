@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: davila7/claude-code-templates
   source_path: cli-tool/components/skills/development/web-quality-audit/SKILL.md
-  source_commit: 6c4e8d621e509e2be982764886afd0fcfe4d1f0c
-  source_url: "https://github.com/davila7/claude-code-templates/tree/6c4e8d621e509e2be982764886afd0fcfe4d1f0c/cli-tool/components/skills/development/web-quality-audit"
+  source_commit: e7d2e4b27ed678da180fbd1f14d7452bb20750d4
+  source_url: "https://github.com/davila7/claude-code-templates/tree/e7d2e4b27ed678da180fbd1f14d7452bb20750d4/cli-tool/components/skills/development/web-quality-audit"
   upstream_name: web-quality-audit
   upstream_license: MIT
   attribution: davila7
   tier: community
-  synced_at: "2026-12-04T21:17:36Z"
+  synced_at: "2026-12-05T11:45:03Z"
 ---
 
 # Web quality audit
@@ -171,8 +171,8 @@ When performing an audit, structure findings as:
 ## References
 
 For detailed guidelines on specific areas:
-- [Performance Optimization](https://github.com/davila7/claude-code-templates/blob/6c4e8d621e509e2be982764886afd0fcfe4d1f0c/cli-tool/components/skills/development/performance/SKILL.md)
-- [Core Web Vitals](https://github.com/davila7/claude-code-templates/blob/6c4e8d621e509e2be982764886afd0fcfe4d1f0c/cli-tool/components/skills/development/core-web-vitals/SKILL.md)
-- [Accessibility](https://github.com/davila7/claude-code-templates/blob/6c4e8d621e509e2be982764886afd0fcfe4d1f0c/cli-tool/components/skills/development/accessibility/SKILL.md)
-- [SEO](https://github.com/davila7/claude-code-templates/blob/6c4e8d621e509e2be982764886afd0fcfe4d1f0c/cli-tool/components/skills/development/seo/SKILL.md)
-- [Best Practices](https://github.com/davila7/claude-code-templates/blob/6c4e8d621e509e2be982764886afd0fcfe4d1f0c/cli-tool/components/skills/development/best-practices/SKILL.md)
+- [Performance Optimization](https://github.com/davila7/claude-code-templates/blob/e7d2e4b27ed678da180fbd1f14d7452bb20750d4/cli-tool/components/skills/development/performance/SKILL.md)
+- [Core Web Vitals](https://github.com/davila7/claude-code-templates/blob/e7d2e4b27ed678da180fbd1f14d7452bb20750d4/cli-tool/components/skills/development/core-web-vitals/SKILL.md)
+- [Accessibility](https://github.com/davila7/claude-code-templates/blob/e7d2e4b27ed678da180fbd1f14d7452bb20750d4/cli-tool/components/skills/development/accessibility/SKILL.md)
+- [SEO](https://github.com/davila7/claude-code-templates/blob/e7d2e4b27ed678da180fbd1f14d7452bb20750d4/cli-tool/components/skills/development/seo/SKILL.md)
+- [Best Practices](https://github.com/davila7/claude-code-templates/blob/e7d2e4b27ed678da180fbd1f14d7452bb20750d4/cli-tool/components/skills/development/best-practices/SKILL.md)

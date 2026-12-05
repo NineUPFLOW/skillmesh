@@ -2,7 +2,7 @@
 
 > Process design, SOPs, vendor management, support and internal tooling.
 
-[Back to the catalog](../README.md) · 124 skills
+[Back to the catalog](../README.md) · 125 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -119,6 +119,7 @@
 | [`shark`](../skills/shark/SKILL.md) | Pitch a business idea to a Shark Tank-style panel of Claude sub-agent investors who grill it, hear a founder agent answer, and each go IN or OUT with a practice offer. | bulk | 60 | MIT |
 | [`crossframe-org`](../skills/crossframe-org/SKILL.md) | Use when CrossFrame Suite routes explicit Chinese analysis of teams, projects, organizations, responsibility chains, feedback write-back, repair, or retrospectives. | bulk | 59 | MIT |
 | [`lex`](../skills/lex/SKILL.md) | Structured research aid for cross-jurisdictional legal context (US, EU, CA) and contract scaffolding. | bulk | 56 | MIT |
+| [`mimikflow-hot-leads-rundown`](../skills/mimikflow-hot-leads-rundown/SKILL.md) | Morning sales brief from a MimikFlow account over its MCP server: hot leads and their dated signals, who to call, drafts to approve, replies waiting, meetings. Read-only. | bulk | 56 | MIT |
 | [`chat-widget`](../skills/chat-widget/SKILL.md) | Build a real-time support chat system with a floating widget for users and an admin dashboard for support staff. Use when the user wants live chat, customer support chat, real-time | bulk | 54 | MIT |
 | [`darpa-audit`](../skills/darpa-audit/SKILL.md) | Stress-test a startup or product idea against the Heilmeier Catechism before you build: 5 forcing prompts, assumption labels, and a SURVIVES or DOES NOT SURVIVE verdict. | bulk | 54 | MIT |
 | [`harvey-specter`](../skills/harvey-specter/SKILL.md) | Prepare negotiations, difficult conversations, and leadership replies with evidence, clear boundaries, relationship-aware tone, and Harvey Specter-inspired composure. | bulk | 54 | MIT |

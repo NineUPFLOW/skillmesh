@@ -10,13 +10,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/generate-nanobanana/SKILL.md
-  source_commit: 9e05ce648f142a2231fa2f616bb0928f535e0fd7
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/9e05ce648f142a2231fa2f616bb0928f535e0fd7/skills/generate-nanobanana"
+  source_commit: 87b76a6084fa1f194041f2bf931451a248c8a662
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/87b76a6084fa1f194041f2bf931451a248c8a662/skills/generate-nanobanana"
   upstream_name: generate-nanobanana
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-04T21:17:51Z"
+  synced_at: "2026-12-05T11:45:17Z"
   upstream_category: media
   upstream_tags: nanobanana, gemini, google-ai-studio, image-generation, video-generation
 ---
@@ -44,10 +44,10 @@ Pick the model for the job and read its reference file under [`references/`](ref
 
 | Task | Model | Model ID | Reference |
 | --- | --- | --- | --- |
-| Image (draft) | Nano Banana 2 Lite | `gemini-3.1-flash-lite-image` | [`references/gemini-3.1-flash-lite-image.md`](https://github.com/sickn33/agentic-awesome-skills/blob/9e05ce648f142a2231fa2f616bb0928f535e0fd7/skills/generate-nanobanana/references/gemini-3.1-flash-lite-image.md) |
-| Image (standard) | Nano Banana 2 | `gemini-3.1-flash-image` | [`references/gemini-3.1-flash-image.md`](https://github.com/sickn33/agentic-awesome-skills/blob/9e05ce648f142a2231fa2f616bb0928f535e0fd7/skills/generate-nanobanana/references/gemini-3.1-flash-image.md) |
-| Image (quality, multi-image fusion) | Nano Banana Pro | `gemini-3-pro-image` | [`references/gemini-3-pro-image.md`](https://github.com/sickn33/agentic-awesome-skills/blob/9e05ce648f142a2231fa2f616bb0928f535e0fd7/skills/generate-nanobanana/references/gemini-3-pro-image.md) |
-| Video | Gemini Omni Flash | `gemini-omni-flash-preview` | [`references/gemini-omni-flash-preview.md`](https://github.com/sickn33/agentic-awesome-skills/blob/9e05ce648f142a2231fa2f616bb0928f535e0fd7/skills/generate-nanobanana/references/gemini-omni-flash-preview.md) |
+| Image (draft) | Nano Banana 2 Lite | `gemini-3.1-flash-lite-image` | [`references/gemini-3.1-flash-lite-image.md`](https://github.com/sickn33/agentic-awesome-skills/blob/87b76a6084fa1f194041f2bf931451a248c8a662/skills/generate-nanobanana/references/gemini-3.1-flash-lite-image.md) |
+| Image (standard) | Nano Banana 2 | `gemini-3.1-flash-image` | [`references/gemini-3.1-flash-image.md`](https://github.com/sickn33/agentic-awesome-skills/blob/87b76a6084fa1f194041f2bf931451a248c8a662/skills/generate-nanobanana/references/gemini-3.1-flash-image.md) |
+| Image (quality, multi-image fusion) | Nano Banana Pro | `gemini-3-pro-image` | [`references/gemini-3-pro-image.md`](https://github.com/sickn33/agentic-awesome-skills/blob/87b76a6084fa1f194041f2bf931451a248c8a662/skills/generate-nanobanana/references/gemini-3-pro-image.md) |
+| Video | Gemini Omni Flash | `gemini-omni-flash-preview` | [`references/gemini-omni-flash-preview.md`](https://github.com/sickn33/agentic-awesome-skills/blob/87b76a6084fa1f194041f2bf931451a248c8a662/skills/generate-nanobanana/references/gemini-omni-flash-preview.md) |
 
 All four models are called through the **Interactions API** (`client.interactions.create(...)`, REST `POST /v1beta/interactions`) — see each reference file for the exact shape, including reference-image input and, for video, large-output retrieval. Every call is billable; see Step 3.
 

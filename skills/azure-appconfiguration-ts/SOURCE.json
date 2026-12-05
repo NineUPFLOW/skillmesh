@@ -4,13 +4,13 @@
   "source_id": "agentic-awesome-skills",
   "source": "sickn33/agentic-awesome-skills",
   "source_path": "skills/azure-appconfiguration-ts/SKILL.md",
-  "source_commit": "9e05ce648f142a2231fa2f616bb0928f535e0fd7",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/9e05ce648f142a2231fa2f616bb0928f535e0fd7/skills/azure-appconfiguration-ts",
+  "source_commit": "87b76a6084fa1f194041f2bf931451a248c8a662",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/87b76a6084fa1f194041f2bf931451a248c8a662/skills/azure-appconfiguration-ts",
   "license": "MIT",
   "attribution": "sickn33 / AAS contributors",
   "tier": "bulk",
   "upstream_name": "azure-appconfiguration-ts",
-  "digest": "5d00667427bafce148569554caa82de298c7660bcc6db9d631f3df22f1787bfa",
+  "digest": "217a45fd43f8c9416878914b03b83fa1e3533f79c619419acc63213ba1cf62a6",
   "support_files": [],
-  "synced_at": "2026-12-04T21:17:54Z"
+  "synced_at": "2026-12-05T11:45:22Z"
 }

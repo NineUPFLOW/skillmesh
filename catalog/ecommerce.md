@@ -2,7 +2,7 @@
 
 > Shopify, product pages, checkout, pricing and marketplace operations.
 
-[Back to the catalog](../README.md) · 27 skills
+[Back to the catalog](../README.md) · 28 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -19,6 +19,7 @@
 | [`doom-pay`](../skills/doom-pay/SKILL.md) | Add self-custodial DOOM and wDOOM checkout links with DoomPay, then verify payment receipts on Doomsday Network Layer-1 or Base Mainnet. | bulk | 60 | MIT |
 | [`odoo-ecommerce-configurator`](../skills/odoo-ecommerce-configurator/SKILL.md) | Expert guide for Odoo eCommerce and Website: product catalog, payment providers, shipping methods, SEO, and order-to-fulfillment workflow. | bulk | 60 | MIT |
 | [`odoo-inventory-optimizer`](../skills/odoo-inventory-optimizer/SKILL.md) | Expert guide for Odoo Inventory: stock valuation (FIFO/AVCO), reordering rules, putaway strategies, routes, and multi-warehouse configuration. | bulk | 60 | MIT |
+| [`vietqr-emv-offline`](../skills/vietqr-emv-offline/SKILL.md) | Generate, decode, verify, and render offline EMVCo / Napas 247 VietQR payment payloads and SVG QR codes for 57 Vietnamese banks using zero-dependency pure Python. | bulk | 58 | MIT |
 | [`buywhere-product-catalog`](../skills/buywhere-product-catalog/SKILL.md) | Use BuyWhere's MCP and API surfaces to add product search, price comparison, and deal discovery to AI shopping agents. | bulk | 56 | MIT |
 | [`etsy-search-listings`](../skills/etsy-search-listings/SKILL.md) | Fetch live Etsy search listing rows for a keyword, market phrase, or category via Apify Actor publicrecords/etsy-search-scraper (MCP). Needs an Apify token; Actor run is billed. | bulk | 56 | MIT |
 | [`etsy-shop-sales-history`](../skills/etsy-shop-sales-history/SKILL.md) | Read Etsy shop sales counters, deltas, and breakout flags from Apify Actor publicrecords/etsy-shop-velocity (MCP panel snapshot). Needs an Apify token; Actor run is billed. | bulk | 56 | MIT |

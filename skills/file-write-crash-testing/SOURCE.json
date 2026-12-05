@@ -1,0 +1,16 @@
+{
+  "id": "file-write-crash-testing",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/file-write-crash-testing/SKILL.md",
+  "source_commit": "87b76a6084fa1f194041f2bf931451a248c8a662",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/87b76a6084fa1f194041f2bf931451a248c8a662/skills/file-write-crash-testing",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "file-write-crash-testing",
+  "digest": "dd0818da9ecd25d7b921c90762fc0078c0401ea32d510277a725ecfaf161c6e7",
+  "support_files": [],
+  "synced_at": "2026-12-05T11:45:24Z"
+}

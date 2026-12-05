@@ -8,13 +8,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/azure-ai-projects-py/SKILL.md
-  source_commit: 9e05ce648f142a2231fa2f616bb0928f535e0fd7
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/9e05ce648f142a2231fa2f616bb0928f535e0fd7/skills/azure-ai-projects-py"
+  source_commit: 87b76a6084fa1f194041f2bf931451a248c8a662
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/87b76a6084fa1f194041f2bf931451a248c8a662/skills/azure-ai-projects-py"
   upstream_name: azure-ai-projects-py
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-04T21:17:50Z"
+  synced_at: "2026-12-05T11:45:17Z"
 ---
 
 # Azure AI Projects Python SDK
@@ -76,10 +76,10 @@ Input rows must have consistent schemas; agent mode uses sample outputs without 
 
 ## References
 
-- [Agent operations](https://github.com/sickn33/agentic-awesome-skills/blob/9e05ce648f142a2231fa2f616bb0928f535e0fd7/skills/azure-ai-projects-py/references/agents.md) and [tool boundaries](https://github.com/sickn33/agentic-awesome-skills/blob/9e05ce648f142a2231fa2f616bb0928f535e0fd7/skills/azure-ai-projects-py/references/tools.md)
-- [Evaluation](https://github.com/sickn33/agentic-awesome-skills/blob/9e05ce648f142a2231fa2f616bb0928f535e0fd7/skills/azure-ai-projects-py/references/evaluation.md), [built-ins](https://github.com/sickn33/agentic-awesome-skills/blob/9e05ce648f142a2231fa2f616bb0928f535e0fd7/skills/azure-ai-projects-py/references/built-in-evaluators.md), [custom evaluators](https://github.com/sickn33/agentic-awesome-skills/blob/9e05ce648f142a2231fa2f616bb0928f535e0fd7/skills/azure-ai-projects-py/references/custom-evaluators.md)
-- [Connections](https://github.com/sickn33/agentic-awesome-skills/blob/9e05ce648f142a2231fa2f616bb0928f535e0fd7/skills/azure-ai-projects-py/references/connections.md), [deployments](https://github.com/sickn33/agentic-awesome-skills/blob/9e05ce648f142a2231fa2f616bb0928f535e0fd7/skills/azure-ai-projects-py/references/deployments.md), [datasets/indexes](https://github.com/sickn33/agentic-awesome-skills/blob/9e05ce648f142a2231fa2f616bb0928f535e0fd7/skills/azure-ai-projects-py/references/datasets-indexes.md)
-- [Async patterns](https://github.com/sickn33/agentic-awesome-skills/blob/9e05ce648f142a2231fa2f616bb0928f535e0fd7/skills/azure-ai-projects-py/references/async-patterns.md), [checked API snapshot](https://github.com/sickn33/agentic-awesome-skills/blob/9e05ce648f142a2231fa2f616bb0928f535e0fd7/skills/azure-ai-projects-py/references/api-reference.md)
+- [Agent operations](https://github.com/sickn33/agentic-awesome-skills/blob/87b76a6084fa1f194041f2bf931451a248c8a662/skills/azure-ai-projects-py/references/agents.md) and [tool boundaries](https://github.com/sickn33/agentic-awesome-skills/blob/87b76a6084fa1f194041f2bf931451a248c8a662/skills/azure-ai-projects-py/references/tools.md)
+- [Evaluation](https://github.com/sickn33/agentic-awesome-skills/blob/87b76a6084fa1f194041f2bf931451a248c8a662/skills/azure-ai-projects-py/references/evaluation.md), [built-ins](https://github.com/sickn33/agentic-awesome-skills/blob/87b76a6084fa1f194041f2bf931451a248c8a662/skills/azure-ai-projects-py/references/built-in-evaluators.md), [custom evaluators](https://github.com/sickn33/agentic-awesome-skills/blob/87b76a6084fa1f194041f2bf931451a248c8a662/skills/azure-ai-projects-py/references/custom-evaluators.md)
+- [Connections](https://github.com/sickn33/agentic-awesome-skills/blob/87b76a6084fa1f194041f2bf931451a248c8a662/skills/azure-ai-projects-py/references/connections.md), [deployments](https://github.com/sickn33/agentic-awesome-skills/blob/87b76a6084fa1f194041f2bf931451a248c8a662/skills/azure-ai-projects-py/references/deployments.md), [datasets/indexes](https://github.com/sickn33/agentic-awesome-skills/blob/87b76a6084fa1f194041f2bf931451a248c8a662/skills/azure-ai-projects-py/references/datasets-indexes.md)
+- [Async patterns](https://github.com/sickn33/agentic-awesome-skills/blob/87b76a6084fa1f194041f2bf931451a248c8a662/skills/azure-ai-projects-py/references/async-patterns.md), [checked API snapshot](https://github.com/sickn33/agentic-awesome-skills/blob/87b76a6084fa1f194041f2bf931451a248c8a662/skills/azure-ai-projects-py/references/api-reference.md)
 
 ## Limitations
 

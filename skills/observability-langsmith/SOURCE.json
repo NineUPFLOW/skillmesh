@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/ai-research/observability-langsmith/SKILL.md",
-  "source_commit": "6c4e8d621e509e2be982764886afd0fcfe4d1f0c",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/6c4e8d621e509e2be982764886afd0fcfe4d1f0c/cli-tool/components/skills/ai-research/observability-langsmith",
+  "source_commit": "e7d2e4b27ed678da180fbd1f14d7452bb20750d4",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/e7d2e4b27ed678da180fbd1f14d7452bb20750d4/cli-tool/components/skills/ai-research/observability-langsmith",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "observability-langsmith",
-  "digest": "a5198793007a96ea92e9e99334776a8a1b87e0458ed783de0b1df93883baf05d",
+  "digest": "2a2cb38a66924cff033b8839e0481d47fdbbda96c301ce38857dd6e4aefd1ffb",
   "support_files": [],
-  "synced_at": "2026-12-04T21:17:56Z"
+  "synced_at": "2026-12-05T11:45:27Z"
 }

@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: OpenHands/extensions
   source_path: skills/canvas-extension-api/SKILL.md
-  source_commit: 1d1109d8b42f5b8c539eaf86f900b674d57a0425
-  source_url: "https://github.com/OpenHands/extensions/tree/1d1109d8b42f5b8c539eaf86f900b674d57a0425/skills/canvas-extension-api"
+  source_commit: 133cb242f74f61bc1c631aa8f251a2f9d5cc0836
+  source_url: "https://github.com/OpenHands/extensions/tree/133cb242f74f61bc1c631aa8f251a2f9d5cc0836/skills/canvas-extension-api"
   upstream_name: canvas-extension-api
   upstream_license: MIT
   attribution: OpenHands
   tier: core
-  synced_at: "2026-12-02T07:23:02Z"
+  synced_at: "2026-12-05T11:44:57Z"
 ---
 
 # Canvas Extensions API
@@ -207,7 +207,7 @@ Assume activation, mounting, and disposal may happen repeatedly during hot enabl
 
 Render within the supplied `container`; do not replace unrelated Canvas DOM. Scope CSS under an app-specific root class. Prefer Canvas CSS variables with sensible fallbacks rather than copying host implementation classes.
 
-Read `references/native-design.md` before styling an App page. It covers the core rule (reuse tokens, not host internals), the three implementation paths (dependency-free, Tailwind-bundled, existing CSS), the Tailwind v4 theme mapping to host variables, layout and density conventions, copy-ready component recipes, the raw scoped CSS alternative, and a mount-safe style helper. Treat it as the authoritative design reference for Apps.
+Read `references/native-design.md` before styling an App page. It covers the core rule (reuse tokens, not host internals), designing for dark and light color themes, App icon requirements, the three implementation paths (dependency-free, Tailwind-bundled, existing CSS), the Tailwind v4 theme mapping to host variables, layout and density conventions, copy-ready component recipes, the raw scoped CSS alternative, and a mount-safe style helper. Treat it as the authoritative design reference for Apps.
 
 Provide:
 

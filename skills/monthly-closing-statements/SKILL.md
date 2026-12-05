@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/monthly-closing-statements/SKILL.md
-  source_commit: 9e05ce648f142a2231fa2f616bb0928f535e0fd7
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/9e05ce648f142a2231fa2f616bb0928f535e0fd7/skills/monthly-closing-statements"
+  source_commit: 87b76a6084fa1f194041f2bf931451a248c8a662
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/87b76a6084fa1f194041f2bf931451a248c8a662/skills/monthly-closing-statements"
   upstream_name: monthly-closing-statements
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-04T21:17:51Z"
+  synced_at: "2026-12-05T11:45:17Z"
   upstream_category: business
   upstream_tags: sme, accounting, audit, finance, database, csv, notion, sql, closing
 ---
@@ -487,7 +487,7 @@ Month-end takes us ten days and we still find mistakes in the numbers afterwards
   if you must, but keep the record open.
 
 
-See the [Related Skills](https://github.com/sickn33/agentic-awesome-skills/blob/9e05ce648f142a2231fa2f616bb0928f535e0fd7/skills/monthly-closing-statements/references/related-skills.md) reference for the full guidance.
+See the [Related Skills](https://github.com/sickn33/agentic-awesome-skills/blob/87b76a6084fa1f194041f2bf931451a248c8a662/skills/monthly-closing-statements/references/related-skills.md) reference for the full guidance.
 
 
 ### Measurement and contract limits

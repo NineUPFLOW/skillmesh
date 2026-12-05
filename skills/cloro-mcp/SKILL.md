@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/cloro-mcp/SKILL.md
-  source_commit: 9e05ce648f142a2231fa2f616bb0928f535e0fd7
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/9e05ce648f142a2231fa2f616bb0928f535e0fd7/skills/cloro-mcp"
+  source_commit: 87b76a6084fa1f194041f2bf931451a248c8a662
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/87b76a6084fa1f194041f2bf931451a248c8a662/skills/cloro-mcp"
   upstream_name: cloro-mcp
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-04T21:17:50Z"
+  synced_at: "2026-12-05T11:45:17Z"
   upstream_category: mcp
   upstream_tags: mcp, ai-search, serp, geo, citations, chatgpt, gemini, bing, meta-ai
 ---
@@ -32,7 +32,7 @@ if a brand, page or domain appears in an answer, and which sources an answer
 cites.
 
 The server requires a cloro account. Each call uses credits from that account.
-The Free plan gives 500 credits a month.
+The Free plan gives up to 3,000 free credits a month.
 
 Other search skills in this catalog return web results for research. This skill
 returns what AI answers show to users, so it is for AI visibility checks and

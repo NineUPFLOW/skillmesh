@@ -2,7 +2,7 @@
 
 > Model serving, fine-tuning, inference cost, evals, observability and guardrails.
 
-[Back to the catalog](../README.md) · 138 skills
+[Back to the catalog](../README.md) · 139 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -94,6 +94,7 @@
 | [`observability-and-instrumentation`](../skills/observability-and-instrumentation/SKILL.md) | Instruments code so production behavior is visible and diagnosable. Use when adding logging, metrics, tracing, or alerting. Use when shipping any feature that runs in production an | bulk | 65 | MIT |
 | [`pymc`](../skills/pymc/SKILL.md) | Bayesian modeling with PyMC. Build hierarchical models, MCMC (NUTS), variational inference, LOO/WAIC comparison, posterior checks, for probabilistic programming and inference. | community | 65 | MIT |
 | [`hugging-face-community-evals`](../skills/hugging-face-community-evals/SKILL.md) | Run evaluations for Hugging Face Hub models using inspect-ai and lighteval on local hardware. Use for backend selection, local GPU evals, and choosing between vLLM / Transformers / | bulk | 64 | Apache-2.0 |
+| [`rust-tracing-async-spans`](../skills/rust-tracing-async-spans/SKILL.md) | Use when Rust tracing assigns async events to the wrong request, a span guard crosses await, or spawned work loses its expected span parent. | bulk | 64 | MIT |
 | [`runaway-stopper`](../skills/runaway-stopper/SKILL.md) | Find runaway Capy threads and subagents, stop or rotate them safely, and prevent repeats. Use for: find runaway threads, stop runaway jobs. (gstack) | auto | 63 | MIT |
 | [`observability-engineer`](../skills/observability-engineer/SKILL.md) | Build production-ready monitoring, logging, and tracing systems. Implements comprehensive observability strategies, SLI/SLO management, and incident response workflows. | community | 62 | MIT |
 | [`score-eval`](../skills/score-eval/SKILL.md) | Use when scoring an evaluation diff against a supplied rubric and baseline fixture: retain evidence for detected/fixed findings and report unscorable or unexecuted checks. | bulk | 62 | MIT |

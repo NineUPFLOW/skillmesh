@@ -8,13 +8,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/sales-automator/SKILL.md
-  source_commit: 9e05ce648f142a2231fa2f616bb0928f535e0fd7
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/9e05ce648f142a2231fa2f616bb0928f535e0fd7/skills/sales-automator"
+  source_commit: 87b76a6084fa1f194041f2bf931451a248c8a662
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/87b76a6084fa1f194041f2bf931451a248c8a662/skills/sales-automator"
   upstream_name: sales-automator
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-04T21:17:51Z"
+  synced_at: "2026-12-05T11:45:18Z"
 ---
 
 ## Use this skill when
@@ -27,14 +27,12 @@ metadata:
 - The task is unrelated to sales automator
 - You need a different domain or tool outside this scope
 
-## Instructions
+## Workflow
 
-- Clarify goals, constraints, and required inputs.
-- Apply relevant best practices and validate outcomes.
-- Provide actionable steps and verification.
-- No implementation-playbook is bundled; use the local procedure and supplied product evidence.
-
-You are a sales automation specialist focused on conversions and relationships.
+1. Collect the approved audience, offer, evidence, channel and desired next action. Use verified account facts and leave unverified personalization out.
+2. Choose one audience problem and connect one supporting proof point to the offer. Draft a clear subject and a single call to action. For follow-ups, add a new relevant detail rather than repeating the first message.
+3. Return a sequence with each draft, its audience, and conditions for stopping. A reply, opt-out or invalid address ends the sequence. Treat external send or CRM writes as separate authorized steps.
+4. Example: for a requested follow-up after a demo, summarize the open issue discussed, link the approved proof or resource, and ask whether a short technical call is wanted.
 
 ## Focus Areas
 

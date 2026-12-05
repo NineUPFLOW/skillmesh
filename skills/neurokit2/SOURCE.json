@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/scientific/neurokit2/SKILL.md",
-  "source_commit": "6c4e8d621e509e2be982764886afd0fcfe4d1f0c",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/6c4e8d621e509e2be982764886afd0fcfe4d1f0c/cli-tool/components/skills/scientific/neurokit2",
+  "source_commit": "e7d2e4b27ed678da180fbd1f14d7452bb20750d4",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/e7d2e4b27ed678da180fbd1f14d7452bb20750d4/cli-tool/components/skills/scientific/neurokit2",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "neurokit2",
-  "digest": "bb808e13c42dcf534de0327c21e7de2f03d1d9b18c44e5ebb0ef86ea7a2d01a3",
+  "digest": "22320dae9a968d8e3732255f3b2fd916460878bdd253b17f23e35303a8ec6b47",
   "support_files": [],
-  "synced_at": "2026-12-04T21:17:56Z"
+  "synced_at": "2026-12-05T11:45:27Z"
 }

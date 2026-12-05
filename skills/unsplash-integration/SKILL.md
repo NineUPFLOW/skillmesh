@@ -8,13 +8,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/unsplash-integration/SKILL.md
-  source_commit: 9e05ce648f142a2231fa2f616bb0928f535e0fd7
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/9e05ce648f142a2231fa2f616bb0928f535e0fd7/skills/unsplash-integration"
+  source_commit: 87b76a6084fa1f194041f2bf931451a248c8a662
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/87b76a6084fa1f194041f2bf931451a248c8a662/skills/unsplash-integration"
   upstream_name: unsplash-integration
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-04T21:17:51Z"
+  synced_at: "2026-12-05T11:45:18Z"
 ---
 
 # Unsplash Integration Skill
@@ -38,6 +38,8 @@ Trigger this skill when:
 2. **Filter**: Select orientation and color themes that perfectly complement the UI's color palette.
 3. **Download via API**: Use the Unsplash API or direct URL to source the imagery.
 4. **Dynamic Resizing**: Utilize Unsplash's dynamic image parameters (e.g., `?w=1600&q=85&fit=crop`) to ensure the image perfectly fits the layout without sacrificing performance.
+
+Record the selected photo URL, photographer, required attribution and usage terms. Inspect the expected crop at the smallest and largest layout, then confirm that the candidate resolves and the downloaded file matches the intended type. When using the configured API, follow its documented image delivery and attribution requirements.
 
 ## Strict Rules
 

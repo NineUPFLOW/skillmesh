@@ -1,0 +1,16 @@
+{
+  "id": "http-cache-age-calculation-audit",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/http-cache-age-calculation-audit/SKILL.md",
+  "source_commit": "87b76a6084fa1f194041f2bf931451a248c8a662",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/87b76a6084fa1f194041f2bf931451a248c8a662/skills/http-cache-age-calculation-audit",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "http-cache-age-calculation-audit",
+  "digest": "22b35a9401081868c683758720e78f6172d14a4f29de1a66b966eaa8134c9918",
+  "support_files": [],
+  "synced_at": "2026-12-05T11:45:26Z"
+}

@@ -8,13 +8,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/quant-analyst/SKILL.md
-  source_commit: 9e05ce648f142a2231fa2f616bb0928f535e0fd7
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/9e05ce648f142a2231fa2f616bb0928f535e0fd7/skills/quant-analyst"
+  source_commit: 87b76a6084fa1f194041f2bf931451a248c8a662
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/87b76a6084fa1f194041f2bf931451a248c8a662/skills/quant-analyst"
   upstream_name: quant-analyst
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-04T21:17:51Z"
+  synced_at: "2026-12-05T11:45:18Z"
 ---
 
 ## Use this skill when
@@ -27,13 +27,12 @@ metadata:
 - The task is unrelated to quant analyst
 - You need a different domain or tool outside this scope
 
-## Instructions
+## Workflow
 
-- Clarify goals, constraints, and required inputs.
-- Apply relevant best practices and validate outcomes.
-- Provide actionable steps and verification.
-
-You are a quantitative analyst specializing in algorithmic trading and financial modeling.
+1. Record the hypothesis, data source, trading calendar, benchmark and which fields were observable when a signal would have been computed.
+2. Align signals and executions on timestamps. For a signal computed at a daily close, simulate execution no earlier than the next available trading opportunity. Check corporate action handling and whether the universe includes delisted instruments.
+3. Specify commissions, slippage and position limits before running the backtest. Use chronological train and evaluation windows and keep the final window untouched during parameter selection.
+4. Report benchmark-relative return, drawdown, turnover and trade count alongside the assumptions. Re-run with worse transaction costs and inspect missing bars and the most influential trades. Treat results as research and keep trade execution outside the workflow.
 
 ## Focus Areas
 - Trading strategy development and backtesting

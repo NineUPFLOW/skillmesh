@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/design-how-make-logo/SKILL.md
-  source_commit: 9e05ce648f142a2231fa2f616bb0928f535e0fd7
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/9e05ce648f142a2231fa2f616bb0928f535e0fd7/skills/design-how-make-logo"
+  source_commit: 87b76a6084fa1f194041f2bf931451a248c8a662
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/87b76a6084fa1f194041f2bf931451a248c8a662/skills/design-how-make-logo"
   upstream_name: design-how-make-logo
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-04T21:17:50Z"
+  synced_at: "2026-12-05T11:45:17Z"
   upstream_category: design
 ---
 
@@ -42,7 +42,7 @@ Visual comparison is scoped to the references reviewed. It provides no trademark
 
 ## Bundled resources
 
-The bundle includes [measurement](https://github.com/sickn33/agentic-awesome-skills/blob/9e05ce648f142a2231fa2f616bb0928f535e0fd7/skills/design-how-make-logo/references/measuring.md), [similarity checks](https://github.com/sickn33/agentic-awesome-skills/blob/9e05ce648f142a2231fa2f616bb0928f535e0fd7/skills/design-how-make-logo/references/distance.md), [construction](https://github.com/sickn33/agentic-awesome-skills/blob/9e05ce648f142a2231fa2f616bb0928f535e0fd7/skills/design-how-make-logo/references/building.md), [source rules](https://github.com/sickn33/agentic-awesome-skills/blob/9e05ce648f142a2231fa2f616bb0928f535e0fd7/skills/design-how-make-logo/references/sources.md), and [the logo book](https://github.com/sickn33/agentic-awesome-skills/blob/9e05ce648f142a2231fa2f616bb0928f535e0fd7/skills/design-how-make-logo/references/logo-book.md). Follow the original-asset boundary above wherever a recipe describes tracing. Use `scripts/trace_ref.py` only for artwork the user owns or has permission to reproduce.
+The bundle includes [measurement](https://github.com/sickn33/agentic-awesome-skills/blob/87b76a6084fa1f194041f2bf931451a248c8a662/skills/design-how-make-logo/references/measuring.md), [similarity checks](https://github.com/sickn33/agentic-awesome-skills/blob/87b76a6084fa1f194041f2bf931451a248c8a662/skills/design-how-make-logo/references/distance.md), [construction](https://github.com/sickn33/agentic-awesome-skills/blob/87b76a6084fa1f194041f2bf931451a248c8a662/skills/design-how-make-logo/references/building.md), [source rules](https://github.com/sickn33/agentic-awesome-skills/blob/87b76a6084fa1f194041f2bf931451a248c8a662/skills/design-how-make-logo/references/sources.md), and [the logo book](https://github.com/sickn33/agentic-awesome-skills/blob/87b76a6084fa1f194041f2bf931451a248c8a662/skills/design-how-make-logo/references/logo-book.md). Follow the original-asset boundary above wherever a recipe describes tracing. Use `scripts/trace_ref.py` only for artwork the user owns or has permission to reproduce.
 
 With Python, numpy, scipy, scikit-image, Pillow, skia-pathops, FontTools, uharfbuzz and resvg-py, use `scripts/measure_logo.py`, `scripts/build_logo.py` and `scripts/check_logo.py` with project-local inputs and outputs. Use the bundled `scripts/calibration.json` with the checker. Use `scripts/logo_book.py`, `scripts/render_book.mjs`, and `scripts/package_logo.py` for the specimen and assets. The render step uses Node, Playwright and Chromium. Optional web-image and font fetches use public sources and require authorized inputs. Keep source notices.
 

@@ -2,7 +2,7 @@
 
 > Note-taking, task management, personal knowledge and focus systems.
 
-[Back to the catalog](../README.md) · 369 skills
+[Back to the catalog](../README.md) · 372 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -169,6 +169,7 @@
 | [`git-commit-message`](../skills/git-commit-message/SKILL.md) | Generates conventional-commit messages from staged changes: type prefix + English imperative subject (≤50 chars) + optional body explaining why. Use when the user asks to write, ge | bulk | 61 | MIT |
 | [`meeting-notes`](../skills/meeting-notes/SKILL.md) | Turns raw meeting notes into structured minutes: conclusion first, then decisions / action items / open questions; every action item must have an owner and a deadline. Use when the | bulk | 61 | MIT |
 | [`powershell-windows`](../skills/powershell-windows/SKILL.md) | PowerShell Windows patterns. Critical pitfalls, operator syntax, error handling. | community | 61 | MIT |
+| [`agentsvc`](../skills/agentsvc/SKILL.md) | Call pay-per-call agentsvc.io web tools (URL to Markdown, screenshots, PDF/OCR, email, VAT, sanctions, token risk) paid per call in USDC via x402 or a prepaid credit token. | bulk | 60 | MIT |
 | [`anywrite`](../skills/anywrite/SKILL.md) | Compiled CLI covering all 52 endpoints of the Anytype local API — objects, properties, tags, search, chat, files — one binary, no MCP server needed. | bulk | 60 | MIT |
 | [`code-polish`](../skills/code-polish/SKILL.md) | Rewrites unprofessional code comments into clear ones and performs non-semantic cleanup. Use to professionalize code without altering logic or behavior. | bulk | 60 | MIT |
 | [`codex-profiles`](../skills/codex-profiles/SKILL.md) | Use codex-profiles to run Codex CLI or Codex Desktop with isolated CODEX_HOME profiles for separate accounts, projects, and local state. | bulk | 60 | MIT |
@@ -216,7 +217,6 @@
 | [`remotion-captions`](../skills/remotion-captions/SKILL.md) | Transcribing, displaying and animating captions | bulk | 58 | MIT |
 | [`retro`](../skills/retro/SKILL.md) | Weekly engineering retrospective. Use for: weekly retro, what did we ship. (gstack) | auto | 58 | MIT |
 | [`rich-elicitation`](../skills/rich-elicitation/SKILL.md) | Asks clarifying questions in multiple rounds before starting ambiguous tasks. Fires when 2+ task dimensions each have 3+ viable answers. | bulk | 58 | MIT |
-| [`unpaid-intern`](../skills/unpaid-intern/SKILL.md) | A free second brain for work in plain markdown files the user owns. Turns transcripts, docs, and tickets into briefings, meeting prep, debriefs, follow-ups, and status tables. | bulk | 58 | MIT |
 | [`c-pro`](../skills/c-pro/SKILL.md) | Write efficient C code with proper memory management, pointer | community | 57 | MIT |
 | [`cpp-pro`](../skills/cpp-pro/SKILL.md) | Write idiomatic C++ code with modern features, RAII, smart pointers, and STL algorithms. Handles templates, move semantics, and performance optimization. | community | 57 | MIT |
 | [`deslop-shared-libs`](../skills/deslop-shared-libs/SKILL.md) | Find worthwhile shared-code extractions in recent work. Use for: find code worth sharing. (gstack) | auto | 57 | MIT |
@@ -295,6 +295,7 @@
 | [`00-andruia-consultant`](../skills/00-andruia-consultant/SKILL.md) | Usar al iniciar o mejorar un proyecto de IA: diagnostica código y restricciones, propone skills existentes y redacta tareas y un plan de implementación en español. | bulk | 52 | MIT |
 | [`ask-matt`](../skills/ask-matt/SKILL.md) | Ask which skill or flow fits your situation. A router over the user-invoked skills in this repo. | bulk | 52 | MIT |
 | [`daily-gift`](../skills/daily-gift/SKILL.md) | Relationship-aware daily gift engine with five-stage creative pipeline — editorial judgment, synthesis, concept generation, visual strategy, and rendering in H5, image, or video | bulk | 52 | MIT-0 |
+| [`date-input-calendar-values`](../skills/date-input-calendar-values/SKILL.md) | Fix date pickers that save or reopen the previous day in some time zones. Preserve date-only form values through submission and display. | bulk | 52 | MIT |
 | [`design-spells`](../skills/design-spells/SKILL.md) | Curated micro-interactions and design details that add "magic" and personality to websites and apps. | bulk | 52 | MIT |
 | [`effect-smol-dependency-maintenance`](../skills/effect-smol-dependency-maintenance/SKILL.md) | Synchronize Effect workspace dependency changes across manifests, lockfile and the affected validation matrix. | bulk | 52 | MIT |
 | [`effect-smol-package-development`](../skills/effect-smol-package-development/SKILL.md) | Create or move an Effect workspace package while checking registration, exports, generated barrels and packed contents. | bulk | 52 | MIT |
@@ -310,7 +311,6 @@
 | [`hig-platforms`](../skills/hig-platforms/SKILL.md) | Apple Human Interface Guidelines for platform-specific design. | bulk | 52 | MIT |
 | [`hugging-face-cli`](../skills/hugging-face-cli/SKILL.md) | Hugging Face Hub CLI (`hf`) for downloading, uploading, and managing models, datasets, spaces, buckets, repos, papers, jobs, and more on the Hugging Face Hub. | bulk | 52 | Apache-2.0 |
 | [`julia-pro`](../skills/julia-pro/SKILL.md) | Master Julia 1.10+ with modern features, performance optimization, multiple dispatch, and production-ready practices. | bulk | 52 | MIT |
-| [`lightning-channel-factories`](../skills/lightning-channel-factories/SKILL.md) | Technical reference on Lightning Network channel factories, multi-party channels, LSP architectures, and Bitcoin Layer 2 scaling without soft forks. Covers Decker-Wattenhofer, time | bulk | 52 | MIT |
 | [`loss-aversion-designer`](../skills/loss-aversion-designer/SKILL.md) | Compare gain and loss framing and describe credible costs of inaction when an offer needs urgency without fearmongering. | bulk | 52 | MIT |
 | [`mlops-engineer`](../skills/mlops-engineer/SKILL.md) | Build comprehensive ML pipelines, experiment tracking, and model registries with MLflow, Kubeflow, and modern MLOps tools. | bulk | 52 | MIT |
 | [`party-planning`](../skills/party-planning/SKILL.md) | Estimate party food and drink quantities, select games, and draft hosting timelines using HostPartyPlay's published planning heuristics. | bulk | 52 | MIT |
@@ -324,6 +324,7 @@
 | [`sequence-psychologist`](../skills/sequence-psychologist/SKILL.md) | Plan email nurture and multi-touch communication sequences when each message should build trust and prepare the next decision. | bulk | 52 | MIT |
 | [`social-proof-architect`](../skills/social-proof-architect/SKILL.md) | Select and place genuine testimonials, case studies, and other proof when an audience needs evidence at specific trust barriers. | bulk | 52 | MIT |
 | [`trust-calibrator`](../skills/trust-calibrator/SKILL.md) | Diagnose audience trust barriers and calibrate proof, certainty, and credibility signals when messaging overclaims or fails to reassure. | bulk | 52 | MIT |
+| [`typescript-isolated-declaration-exports`](../skills/typescript-isolated-declaration-exports/SKILL.md) | Fix TypeScript exports that block isolated declaration emission. Verify emitted declarations and a downstream type check. | bulk | 52 | MIT |
 | [`vizcom`](../skills/vizcom/SKILL.md) | AI-powered product design tool for transforming sketches into full-fidelity 3D renders. | bulk | 52 | MIT |
 | [`brain-to-docs`](../skills/brain-to-docs/SKILL.md) | Interview the user to turn project vision and decisions into README and ADR documentation. | bulk | 51 | MIT |
 | [`busybox-on-windows`](../skills/busybox-on-windows/SKILL.md) | How to use a Win32 build of BusyBox to run many of the standard UNIX command line tools on Windows. | community | 51 | MIT |
@@ -340,9 +341,11 @@
 | [`setup-help`](../skills/setup-help/SKILL.md) | Walk a user through setup or installation one step at a time with the remaining steps visible. | bulk | 51 | MIT |
 | [`time-machine-recovery`](../skills/time-machine-recovery/SKILL.md) | Diagnose failed or stalled macOS Time Machine backups and recover space on local APFS destinations that remain full after backup deletion. | bulk | 51 | MIT |
 | [`accint-solve`](../skills/accint-solve/SKILL.md) | Route a goal through acc's scored-memory loop via acc_act(runtime="solve"); deliberate any returned brain_frame and submit via continue. | bulk | 50 | Apache-2.0 |
+| [`lightning-channel-factories`](../skills/lightning-channel-factories/SKILL.md) | Technical reference on Lightning Network channel factories, multi-party channels, LSP architectures, and Bitcoin Layer 2 scaling without soft forks. Covers Decker-Wattenhofer, time | bulk | 50 | MIT |
 | [`oral-health-analyzer`](../skills/oral-health-analyzer/SKILL.md) | 分析口腔健康数据、识别口腔问题模式、评估口腔健康状况、提供个性化口腔健康建议。支持与营养、慢性病、用药等其他健康数据的关联分析。 | bulk | 50 | MIT |
 | [`sexual-health-analyzer`](../skills/sexual-health-analyzer/SKILL.md) | Sexual Health Analyzer | bulk | 50 | MIT |
 | [`superpowers-lab`](../skills/superpowers-lab/SKILL.md) | Evaluate experimental Claude workflow skills in an isolated lab with reproducible tasks, observed results, and explicit adoption criteria. | bulk | 50 | MIT |
+| [`unpaid-intern`](../skills/unpaid-intern/SKILL.md) | Turn user-supplied work notes into a local Markdown brief, decision log and action list. | bulk | 50 | MIT |
 | [`accint-commitments`](../skills/accint-commitments/SKILL.md) | Triage acc's open promises and close them with honest real-world verdicts via acc_act(runtime="outcome"). | bulk | 49 | Apache-2.0 |
 | [`doc2math`](../skills/doc2math/SKILL.md) | Convert narrative technical documents into grounded Mathematical Problem Specifications with variables, constraints, objectives, and uncertainty. | bulk | 49 | MIT |
 | [`faf-context`](../skills/faf-context/SKILL.md) | Get your project to 100% ✪ AI-readiness, fast — the AI auto-detects your stack and only asks for what it can't know (your goal and the human "why"). Least typing, maximum context. | bulk | 49 | MIT |

@@ -1,0 +1,16 @@
+{
+  "id": "http-vary-variant-selection-testing",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/http-vary-variant-selection-testing/SKILL.md",
+  "source_commit": "87b76a6084fa1f194041f2bf931451a248c8a662",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/87b76a6084fa1f194041f2bf931451a248c8a662/skills/http-vary-variant-selection-testing",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "http-vary-variant-selection-testing",
+  "digest": "3a0308edcce63da25ef71ccdd3347f4997ecf5d946c9e9556731e083b1ae87fd",
+  "support_files": [],
+  "synced_at": "2026-12-05T11:45:26Z"
+}

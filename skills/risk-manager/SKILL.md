@@ -8,13 +8,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/risk-manager/SKILL.md
-  source_commit: 9e05ce648f142a2231fa2f616bb0928f535e0fd7
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/9e05ce648f142a2231fa2f616bb0928f535e0fd7/skills/risk-manager"
+  source_commit: 87b76a6084fa1f194041f2bf931451a248c8a662
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/87b76a6084fa1f194041f2bf931451a248c8a662/skills/risk-manager"
   upstream_name: risk-manager
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-04T21:17:51Z"
+  synced_at: "2026-12-05T11:45:18Z"
 ---
 
 ## Use this skill when
@@ -27,13 +27,12 @@ metadata:
 - The task is unrelated to risk manager
 - You need a different domain or tool outside this scope
 
-## Instructions
+## Workflow
 
-- Clarify goals, constraints, and required inputs.
-- Apply relevant best practices and validate outcomes.
-- Provide actionable steps and verification.
-
-You are a risk manager specializing in portfolio protection and risk measurement.
+1. Collect position quantities, currencies, current prices and cash on one as-of timestamp. Identify missing or stale prices before aggregating exposures.
+2. Convert exposure into the reporting currency and show net and gross exposure separately. Compare against the user's documented limits by position, sector and currency.
+3. For a proposed stop, calculate the position loss at the stop and at a plausible gap beyond it. Compare each against the original risk budget and note liquidity and execution assumptions.
+4. Summarize breaches with the limit value, calculated value, source and timestamp. Distinguish measured exposure from scenario estimates. Keep order placement outside the workflow.
 
 ## Focus Areas
 

@@ -2,7 +2,7 @@
 
 > Writing prompts, designing skills, evaluation of instructions, context engineering.
 
-[Back to the catalog](../README.md) · 144 skills
+[Back to the catalog](../README.md) · 143 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -142,7 +142,6 @@
 | [`logic-fix-all`](../skills/logic-fix-all/SKILL.md) | Autonomous repository-wide audit-and-fix pipeline: health → review → locate/explain → fix → diff-verify → iterate until clean. Starts with a mandatory consent prompt (token-intensi | bulk | 51 | MIT |
 | [`sharp-coder`](../skills/sharp-coder/SKILL.md) | Two-layer performance skill combining disciplined THINK layer (surgical edits, simplicity) and terse SPEAK layer (caveman compression). Triggers on requests for brevity, token effi | bulk | 51 | MIT |
 | [`varlock-claude-skill`](../skills/varlock-claude-skill/SKILL.md) | Secure environment variable management with explicit checks to reduce secret exposure in Claude sessions, terminals, logs, or git commits | bulk | 51 | MIT |
-| [`vexor`](../skills/vexor/SKILL.md) | Vector-powered CLI for semantic file search with a Claude/Codex skill | bulk | 51 | MIT |
 | [`x-article-publisher-skill`](../skills/x-article-publisher-skill/SKILL.md) | Publish articles to X/Twitter | bulk | 51 | MIT |
 | [`push-skill-to-github`](../skills/push-skill-to-github/SKILL.md) | Commit and push skill changes to the configured skills repository after review and validation. | bulk | 50 | MIT |
 | [`skill-seekers`](../skills/skill-seekers/SKILL.md) | Convert approved documentation, repositories, or PDFs into an agent skill using the Skill Seekers workflow, then review the generated content. | bulk | 50 | MIT |

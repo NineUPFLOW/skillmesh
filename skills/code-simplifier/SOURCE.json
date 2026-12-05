@@ -4,13 +4,13 @@
   "source_id": "openhands",
   "source": "OpenHands/extensions",
   "source_path": "skills/code-simplifier/SKILL.md",
-  "source_commit": "1d1109d8b42f5b8c539eaf86f900b674d57a0425",
-  "source_url": "https://github.com/OpenHands/extensions/tree/1d1109d8b42f5b8c539eaf86f900b674d57a0425/skills/code-simplifier",
+  "source_commit": "133cb242f74f61bc1c631aa8f251a2f9d5cc0836",
+  "source_url": "https://github.com/OpenHands/extensions/tree/133cb242f74f61bc1c631aa8f251a2f9d5cc0836/skills/code-simplifier",
   "license": "MIT",
   "attribution": "OpenHands",
   "tier": "core",
   "upstream_name": "code-simplifier",
-  "digest": "8601164078d7d158dd315bb77eb31ccf454a3600b7bc7db871266c69f833865c",
+  "digest": "0f815409082e3ed0b76130f9ad61c6c7b8877628b7540d21925c0b1f65c09788",
   "support_files": [
     ".plugin/plugin.json",
     "README.md",
@@ -19,5 +19,5 @@
     "references/code-reuse-review.md",
     "references/efficiency-review.md"
   ],
-  "synced_at": "2026-12-02T07:23:23Z"
+  "synced_at": "2026-12-05T11:45:23Z"
 }

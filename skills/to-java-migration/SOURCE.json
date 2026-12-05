@@ -4,16 +4,16 @@
   "source_id": "openhands",
   "source": "OpenHands/extensions",
   "source_path": "plugins/cobol-modernization/skills/to-java-migration/SKILL.md",
-  "source_commit": "1d1109d8b42f5b8c539eaf86f900b674d57a0425",
-  "source_url": "https://github.com/OpenHands/extensions/tree/1d1109d8b42f5b8c539eaf86f900b674d57a0425/plugins/cobol-modernization/skills/to-java-migration",
+  "source_commit": "133cb242f74f61bc1c631aa8f251a2f9d5cc0836",
+  "source_url": "https://github.com/OpenHands/extensions/tree/133cb242f74f61bc1c631aa8f251a2f9d5cc0836/plugins/cobol-modernization/skills/to-java-migration",
   "license": "MIT",
   "attribution": "OpenHands",
   "tier": "core",
   "upstream_name": "to-java-migration",
-  "digest": "2675c03160c3c4ae0ddef63bb00809b6f09b41277cb483879152aa6027c42679",
+  "digest": "6d2e325209119b4dda2c0a036620a4b04d2dfaac11d784ba575c833abb6fe59a",
   "support_files": [
     "references/cobol-to-java-example.md",
     "references/datatype-mappings.md"
   ],
-  "synced_at": "2026-12-02T07:23:35Z"
+  "synced_at": "2026-12-05T11:45:32Z"
 }

@@ -16,13 +16,13 @@ metadata:
   origin: upstream
   source: garrytan/gstack
   source_path: ios-clean/SKILL.md
-  source_commit: 56045fc83e70eca0d6c3e048f1c6584db0fbd453
-  source_url: "https://github.com/garrytan/gstack/tree/56045fc83e70eca0d6c3e048f1c6584db0fbd453/ios-clean"
+  source_commit: 9e3a7ddfa51a013ca26c2921597309cdfa91d4b0
+  source_url: "https://github.com/garrytan/gstack/tree/9e3a7ddfa51a013ca26c2921597309cdfa91d4b0/ios-clean"
   upstream_name: ios-clean
   upstream_license: MIT
   attribution: garrytan
   tier: auto
-  synced_at: "2026-12-04T21:17:54Z"
+  synced_at: "2026-12-05T11:45:20Z"
   upstream_tags: clean the ios debug bridge, remove debugbridge, strip the gstack ios instrumentation
 ---
 

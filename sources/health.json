@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-04T21:17:57Z",
+  "checked_at": "2026-12-05T11:45:32Z",
   "sources": [
     {
       "id": "addyosmani-agent-skills",
@@ -9,7 +9,7 @@
       "skipped": 25,
       "fetched": 0,
       "error": null,
-      "checked_at": "2026-12-04T21:17:54Z",
+      "checked_at": "2026-12-05T11:45:20Z",
       "commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
       "candidates": 26
     },
@@ -17,23 +17,23 @@
       "id": "agentic-awesome-skills",
       "repo": "sickn33/agentic-awesome-skills",
       "status": "ok",
-      "skills": 2659,
+      "skills": 2680,
       "skipped": 502,
       "fetched": 0,
       "error": null,
-      "checked_at": "2026-12-04T21:17:36Z",
-      "commit": "9e05ce648f142a2231fa2f616bb0928f535e0fd7",
-      "candidates": 3161
+      "checked_at": "2026-12-05T11:45:03Z",
+      "commit": "87b76a6084fa1f194041f2bf931451a248c8a662",
+      "candidates": 3182
     },
     {
       "id": "anthropic",
       "repo": "anthropics/skills",
-      "status": "ok",
+      "status": "cached",
       "skills": 15,
       "skipped": 4,
       "fetched": 0,
       "error": null,
-      "checked_at": "2026-12-04T21:17:29Z",
+      "checked_at": "2026-12-05T11:44:57Z",
       "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
       "candidates": 19
     },
@@ -45,8 +45,8 @@
       "skipped": 94,
       "fetched": 0,
       "error": null,
-      "checked_at": "2026-12-04T21:17:31Z",
-      "commit": "6c4e8d621e509e2be982764886afd0fcfe4d1f0c",
+      "checked_at": "2026-12-05T11:44:59Z",
+      "commit": "e7d2e4b27ed678da180fbd1f14d7452bb20750d4",
       "candidates": 930
     },
     {
@@ -57,7 +57,7 @@
       "skipped": 0,
       "fetched": 0,
       "error": null,
-      "checked_at": "2026-12-04T21:17:51Z",
+      "checked_at": "2026-12-05T11:45:18Z",
       "commit": "ebd8654c2c627f721eb8f9c0d1bd4090a29f9e10",
       "candidates": 0
     },
@@ -69,8 +69,8 @@
       "skipped": 4,
       "fetched": 0,
       "error": null,
-      "checked_at": "2026-12-04T21:17:53Z",
-      "commit": "56045fc83e70eca0d6c3e048f1c6584db0fbd453",
+      "checked_at": "2026-12-05T11:45:19Z",
+      "commit": "9e3a7ddfa51a013ca26c2921597309cdfa91d4b0",
       "candidates": 72
     },
     {
@@ -81,20 +81,20 @@
       "skipped": 8,
       "fetched": 0,
       "error": null,
-      "checked_at": "2026-12-04T21:17:52Z",
-      "commit": "6bebbb93e759b849b259e86804f1b281aacd3ddc",
+      "checked_at": "2026-12-05T11:45:18Z",
+      "commit": "81926e821c58e2fd2072db285ff21ae68c19d01f",
       "candidates": 13
     },
     {
       "id": "openhands",
       "repo": "OpenHands/extensions",
-      "status": "cached",
+      "status": "ok",
       "skills": 92,
       "skipped": 0,
       "fetched": 0,
       "error": null,
-      "checked_at": "2026-12-04T21:17:28Z",
-      "commit": "1d1109d8b42f5b8c539eaf86f900b674d57a0425",
+      "checked_at": "2026-12-05T11:44:55Z",
+      "commit": "133cb242f74f61bc1c631aa8f251a2f9d5cc0836",
       "candidates": 92
     },
     {
@@ -105,7 +105,7 @@
       "skipped": 0,
       "fetched": 0,
       "error": null,
-      "checked_at": "2026-12-04T21:17:30Z",
+      "checked_at": "2026-12-05T11:44:57Z",
       "commit": "22f0b463e7a5e579904dd6211a520321035526f7",
       "candidates": 0
     },
@@ -117,7 +117,7 @@
       "skipped": 0,
       "fetched": 0,
       "error": null,
-      "checked_at": "2026-12-04T21:17:31Z",
+      "checked_at": "2026-12-05T11:44:58Z",
       "commit": "e66c24f24d475dff3d34cc3042038b4003ced44e",
       "candidates": 185
     }

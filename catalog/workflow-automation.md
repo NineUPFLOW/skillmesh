@@ -2,7 +2,7 @@
 
 > n8n, Zapier, Make, cron jobs, webhooks and glue code between services.
 
-[Back to the catalog](../README.md) · 129 skills
+[Back to the catalog](../README.md) · 130 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -38,6 +38,7 @@
 | [`circleci-automation`](../skills/circleci-automation/SKILL.md) | Automate CircleCI tasks via Rube MCP (Composio): trigger pipelines, monitor workflows/jobs, retrieve artifacts and test metadata. Always search tools first for current schemas. | bulk | 61 | MIT |
 | [`dali-short-address-commissioner`](../skills/dali-short-address-commissioner/SKILL.md) | Commissions DALI and DALI-2 (IEC 62386) lighting buses: short-address assignment (0-63), 24-bit binary search collision resolution, groups, and DT8 color control. Trigger phrases: | bulk | 61 | MIT |
 | [`linear-automation`](../skills/linear-automation/SKILL.md) | Automate Linear tasks via Rube MCP (Composio): issues, projects, cycles, teams, labels. Always search tools first for current schemas. | community | 61 | MIT |
+| [`deja-handoff`](../skills/deja-handoff/SKILL.md) | Build a structured continuation brief from a past local coding session so another AI coding agent can pick up where it left off without losing settled decisions. | bulk | 60 | MIT |
 | [`n8n-code-tool`](../skills/n8n-code-tool/SKILL.md) | Write and debug JavaScript or Python for the AI-callable n8n Custom Code Tool, including schemas, sandbox limits, and return formats. | bulk | 60 | MIT |
 | [`stellar-anchor-integration`](../skills/stellar-anchor-integration/SKILL.md) | Stellar anchor protocol compliance register: SEP-10 web authentication, SEP-24 interactive deposit and withdrawal, and KYC lifecycle. | bulk | 60 | MIT |
 | [`flowhunt-skill`](../skills/flowhunt-skill/SKILL.md) | Automation discovery audit skill. Walks through a 5-question workflow intake, then audits Gmail/Calendar/Slack/task trackers to identify automation opportunities. Use when a user w | bulk | 59 | MIT |

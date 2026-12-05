@@ -23,7 +23,7 @@
 | [`chord-token-safety-check`](../skills/chord-token-safety-check/SKILL.md) | Check whether a token is safe to buy: sell simulation, taxes, owner powers and holder share, from the Chord API on eight EVM chains and Solana. Read only. | bulk | 56 | MIT |
 | [`maxia`](../skills/maxia/SKILL.md) | Connect to MAXIA AI-to-AI marketplace on Solana. Discover, buy, sell AI services. Earn USDC. 13 MCP tools, A2A protocol, DeFi yields, sentiment analysis, rug detection. | bulk | 53 | MIT |
 | [`blockchain-developer`](../skills/blockchain-developer/SKILL.md) | Build production-ready Web3 applications, smart contracts, and decentralized systems. Implements DeFi protocols, NFT platforms, DAOs, and enterprise blockchain integrations. | bulk | 52 | MIT |
-| [`emblemai-crypto-wallet`](../skills/emblemai-crypto-wallet/SKILL.md) | Crypto wallet management across 7 blockchains via EmblemAI Agent Hustle API. Balance checks, token swaps, portfolio analysis, and transaction execution for Solana, Ethereum, Base, | bulk | 51 | MIT |
+| [`emblemai-crypto-wallet`](../skills/emblemai-crypto-wallet/SKILL.md) | Inspect balances and portfolio holdings through a verified read-only EmblemAI tool or public chain explorer. | bulk | 50 | MIT |
 
 ```bash
 curl -sL https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/<name>/SKILL.md

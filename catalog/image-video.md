@@ -98,11 +98,11 @@
 | [`magic-animator`](../skills/magic-animator/SKILL.md) | AI-powered animation tool for creating motion in logos, UI, icons, and social media assets. | bulk | 52 | MIT |
 | [`soundza`](../skills/soundza/SKILL.md) | Find, audition and add free sound effects, ambience or music to a game, video or app with Soundza, or generate a new sound effect from a prompt, over MCP or a REST API. | bulk | 52 | MIT |
 | [`ui-motion`](../skills/ui-motion/SKILL.md) | Apply a named StyleSeed motion to a component — either one of the 5 personality seeds (Spring/Silk/Snap/Float/Pulse × entrance/exit/hover/press/layout) or a distinctive keyword mov | bulk | 52 | MIT |
-| [`video-content-extractor`](../skills/video-content-extractor/SKILL.md) | Extract key frames from MP4 videos at configurable intervals, run Tesseract OCR, and generate structured Markdown reports with video metadata and timestamped text transcripts. | bulk | 52 | MIT |
 | [`video-router`](../skills/video-router/SKILL.md) | Route a video-production brief to generation, deterministic composition, supplied-footage editing, or an automatic cross-modal plan before production begins. | bulk | 52 | MIT |
 | [`fal-audio`](../skills/fal-audio/SKILL.md) | Text-to-speech and speech-to-text using fal.ai audio models | bulk | 51 | MIT |
 | [`fal-image-edit`](../skills/fal-image-edit/SKILL.md) | AI-powered image editing with style transfer and object removal | bulk | 51 | MIT |
 | [`fal-upscale`](../skills/fal-upscale/SKILL.md) | Upscale and enhance image and video resolution using AI | bulk | 51 | MIT |
+| [`video-content-extractor`](../skills/video-content-extractor/SKILL.md) | Extract key frames from MP4 videos at configurable intervals, run Tesseract OCR, and generate structured Markdown reports with video metadata and timestamped text transcripts. | bulk | 50 | MIT |
 | [`film-crew`](../skills/film-crew/SKILL.md) | Turn a one-line AI video idea into a shot list and per-shot, model-ready prompts via a film crew (director, DP, gaffer, editor, script supervisor). Also fixes failing video prompts | bulk | 49 | MIT |
 | [`stability-ai`](../skills/stability-ai/SKILL.md) | Geracao de imagens via Stability AI (SD3.5, Ultra, Core). Text-to-image, img2img, inpainting, upscale, remove-bg, search-replace. 15 estilos artisticos. | bulk | 49 | MIT |
 | [`screenstudio-alt`](../skills/screenstudio-alt/SKILL.md) | Open-source headless Screen Studio alternative: auto speed-up of idle, auto-zoom on click clusters, keystroke overlay chips, smoothed synthetic cursor, and 9:16 vertical export tha | bulk | 48 | MIT |

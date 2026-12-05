@@ -2,7 +2,7 @@
 
 > CI/CD, containers, Kubernetes, Terraform, observability and incident response.
 
-[Back to the catalog](../README.md) · 332 skills
+[Back to the catalog](../README.md) · 331 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -121,7 +121,6 @@
 | [`block-storage`](../skills/block-storage/SKILL.md) | Manage block storage volumes and LVM. Configure cloud block storage and local disks. Use when managing disk storage. | bulk | 65 | MIT |
 | [`canary`](../skills/canary/SKILL.md) | Post-deploy canary monitoring. Use for: monitor after deploy, canary check. (gstack) | auto | 65 | MIT |
 | [`cdn-setup`](../skills/cdn-setup/SKILL.md) | Configure CDNs for content delivery. Set up CloudFront, Cloudflare, and Fastly. Use when optimizing global content delivery. | bulk | 65 | MIT |
-| [`ci-audit`](../skills/ci-audit/SKILL.md) | Audit GitHub Actions workflows, runner spend, cache reuse, concurrency, and VM defaults. Use for: ci audit, audit github actions, ci cost audit. (gstack) | auto | 65 | MIT |
 | [`ci-cd-and-automation`](../skills/ci-cd-and-automation/SKILL.md) | Automates CI/CD pipeline setup. Use when setting up or modifying build and deployment pipelines. Use when you need to automate quality gates, configure test runners in CI, or estab | bulk | 65 | MIT |
 | [`cloud-devops`](../skills/cloud-devops/SKILL.md) | Cloud infrastructure and DevOps workflow covering AWS, Azure, GCP, Kubernetes, Terraform, CI/CD, monitoring, and cloud-native development. | community | 65 | MIT |
 | [`cloudflare-r2`](../skills/cloudflare-r2/SKILL.md) | Manage Cloudflare R2 buckets, lifecycle, and signed URLs. Use for low-egress object storage and media delivery. | bulk | 65 | MIT |
@@ -169,6 +168,7 @@
 | [`incident-response-incident-response`](../skills/incident-response-incident-response/SKILL.md) | Use when working with incident response incident response | bulk | 62 | MIT |
 | [`kubernetes-architect`](../skills/kubernetes-architect/SKILL.md) | Expert Kubernetes architect specializing in cloud-native infrastructure, advanced GitOps workflows (ArgoCD/Flux), and enterprise container orchestration. | community | 62 | MIT |
 | [`terraform-specialist`](../skills/terraform-specialist/SKILL.md) | Expert Terraform/OpenTofu specialist mastering advanced IaC automation, state management, and enterprise infrastructure patterns. | community | 62 | MIT |
+| [`ci-audit`](../skills/ci-audit/SKILL.md) | Audit GitHub Actions workflows, runner spend, cache reuse, concurrency, and VM defaults. Use for: ci audit, audit github actions, ci cost audit. (gstack) | auto | 61 | MIT |
 | [`deployment-procedures`](../skills/deployment-procedures/SKILL.md) | Production deployment principles and decision-making. Safe deployment workflows, rollback strategies, and verification. Teaches thinking, not scripts. | community | 61 | MIT |
 | [`supply-chain-guard`](../skills/supply-chain-guard/SKILL.md) | Detect and remediate software supply chain attacks in npm, PyPI, crates.io, GitHub Actions, and CI/CD pipelines by scanning for known compromised packages, malicious versions, file | community | 61 | MIT |
 | [`ai-pipeline-orchestration`](../skills/ai-pipeline-orchestration/SKILL.md) | Orchestrate AI/ML pipelines for data ingestion, model training, batch inference, and RAG indexing using Prefect, Airflow, or Dagster. | bulk | 60 | MIT |
@@ -313,7 +313,6 @@
 | [`terraform-skill`](../skills/terraform-skill/SKILL.md) | Terraform infrastructure as code best practices | bulk | 53 | MIT |
 | [`vibecode-production-qa-validator`](../skills/vibecode-production-qa-validator/SKILL.md) | 13-phase production QA for fullstack Next.js apps: build verification, SEO tags, OG images, favicon, route regression, API auth, page speed, lazy load, vulnerability scan, UI/UX ca | bulk | 53 | MIT |
 | [`agentic-actions-auditor`](../skills/agentic-actions-auditor/SKILL.md) | Audits GitHub Actions workflows for security vulnerabilities in AI agent integrations including Claude Code Action, Gemini CLI, OpenAI Codex, and GitHub AI Inference. Detects attac | bulk | 52 | MIT |
-| [`auri-core`](../skills/auri-core/SKILL.md) | Auri: assistente de voz inteligente (Alexa + modelo Claude configurado e verificado). Visao do produto, persona Vitoria Neural, stack AWS, modelo Free/Pro/Business/Enterprise, road | bulk | 52 | MIT |
 | [`aws-sst-development`](../skills/aws-sst-development/SKILL.md) | SST v4 (Ion) expert for managing AWS resources as code with the Pulumi-backed framework. | bulk | 52 | MIT |
 | [`deployment-engineer`](../skills/deployment-engineer/SKILL.md) | Expert deployment engineer specializing in modern CI/CD pipelines, GitOps workflows, and advanced deployment automation. | bulk | 52 | MIT |
 | [`devops-troubleshooter`](../skills/devops-troubleshooter/SKILL.md) | Expert DevOps troubleshooter specializing in rapid incident response, advanced debugging, and modern observability. | bulk | 52 | MIT |

@@ -32,11 +32,11 @@
 | [`idea-os`](../skills/idea-os/SKILL.md) | Five-phase pipeline (triage → clarify → research → PRD → plan) that turns a raw idea into four linked files: clarifying questions, deep research, a PRD with non-goals and metrics, | bulk | 52 | MIT |
 | [`market-segments`](../skills/market-segments/SKILL.md) | Exploring customer segments, audiences or new markets: 3-5 segments with their jobs, pains and product fit. | bulk | 52 | MIT |
 | [`product-engineering-competitor-analysis`](../skills/product-engineering-competitor-analysis/SKILL.md) | Competitive research or a competitive brief: competitors and substitutes, their strengths and weaknesses, where to differentiate. | bulk | 52 | MIT |
-| [`product-manager`](../skills/product-manager/SKILL.md) | Guide product strategy, discovery, prioritization and metrics; upstream templates and formula collections are external prerequisites. | bulk | 52 | MIT |
 | [`to-prd`](../skills/to-prd/SKILL.md) | Turn the current conversation into a PRD and publish it to the project issue tracker — no interview, just synthesis of what you've already discussed. | bulk | 52 | MIT |
 | [`value-curve`](../skills/value-curve/SKILL.md) | Comparing a product with competitors or choosing what to be best at: a value curve on one segment's top needs, plus price. | bulk | 52 | MIT |
 | [`value-proposition`](../skills/value-proposition/SKILL.md) | Creating or testing a value proposition: the 6-part form (Who, Why, What before, How, What after, Alternatives). | bulk | 52 | MIT |
 | [`product-engineering-start-here`](../skills/product-engineering-start-here/SKILL.md) | Where to start, and what comes next, along the product lifecycle: from a new idea, new evidence, an agreed change, a bug or a release to the next step and the skill that does it. S | bulk | 51 | MIT |
+| [`product-manager`](../skills/product-manager/SKILL.md) | Review product decisions, discovery evidence and requirements, and turn them into measurable experiments or delivery plans. | bulk | 50 | MIT |
 | [`implement`](../skills/implement/SKILL.md) | Implement a piece of work based on a PRD or set of issues. | bulk | 49 | MIT |
 | [`x402-cors-and-tags-check`](../skills/x402-cors-and-tags-check/SKILL.md) | Check that x402 CORS headers and resource tags fit client requirements. | bulk | 49 | MIT |
 | [`it-manager-hospital`](../skills/it-manager-hospital/SKILL.md) | World-class Hospital IT Management Advisor specializing in clinical safety, digital maturity (HIMSS/ONA/JCI), and HIS/PEP ecosystems. | bulk | 47 | MIT |

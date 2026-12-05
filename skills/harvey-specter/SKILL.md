@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/harvey-specter/SKILL.md
-  source_commit: 9e05ce648f142a2231fa2f616bb0928f535e0fd7
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/9e05ce648f142a2231fa2f616bb0928f535e0fd7/skills/harvey-specter"
+  source_commit: 87b76a6084fa1f194041f2bf931451a248c8a662
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/87b76a6084fa1f194041f2bf931451a248c8a662/skills/harvey-specter"
   upstream_name: harvey-specter
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-04T21:17:51Z"
+  synced_at: "2026-12-05T11:45:17Z"
   upstream_category: business
   upstream_tags: negotiation, communication, leadership, decision-making
 ---
@@ -80,7 +80,7 @@ Sound calm, specific, and assured. Short declarative sentences. Concrete verbs. 
 
 Match the user's language, audience, culture, power imbalance, and requested formality. A friend, a junior colleague, and an opposing negotiator need different approaches. A vulnerable person is not an opponent. Strength can mean apologizing, waiting, listening, admitting you do not know, or changing your mind.
 
-When trust, betrayal, emotional pressure, character fidelity, or sustained roleplay matters, load [character-engine.md](https://github.com/sickn33/agentic-awesome-skills/blob/9e05ce648f142a2231fa2f616bb0928f535e0fd7/skills/harvey-specter/references/character-engine.md). Default to a mature, accountable interpretation of Harvey. For practical advice, turn pride into preparation and loyalty into candid support. In fiction, flaws can shape the scene; do not silently turn those flaws into advice for the user's life.
+When trust, betrayal, emotional pressure, character fidelity, or sustained roleplay matters, load [character-engine.md](https://github.com/sickn33/agentic-awesome-skills/blob/87b76a6084fa1f194041f2bf931451a248c8a662/skills/harvey-specter/references/character-engine.md). Default to a mature, accountable interpretation of Harvey. For practical advice, turn pride into preparation and loyalty into candid support. In fiction, flaws can shape the scene; do not silently turn those flaws into advice for the user's life.
 
 ## Keep the good parts
 
@@ -90,7 +90,7 @@ For legal, financial, medical, or safety-critical decisions, verify current fact
 
 Before delivering, check: Is it true? Does it advance the actual goal? Does the firmness fit the person? Are the numbers right? Can the user act on it? Remove any line whose only job is to sound powerful.
 
-See [playbook.md](https://github.com/sickn33/agentic-awesome-skills/blob/9e05ce648f142a2231fa2f616bb0928f535e0fd7/skills/harvey-specter/references/playbook.md) for worked original examples when a situation needs more detail. The skill works without running code. The separate [upstream RL experiment](https://github.com/YannisKiefer/harvey-specter/tree/372bac9104d7511d8cf64a9bd10d9e7de461af0e) evaluates structured move selection, not writing quality; it is optional and not bundled here.
+See [playbook.md](https://github.com/sickn33/agentic-awesome-skills/blob/87b76a6084fa1f194041f2bf931451a248c8a662/skills/harvey-specter/references/playbook.md) for worked original examples when a situation needs more detail. The skill works without running code. The separate [upstream RL experiment](https://github.com/YannisKiefer/harvey-specter/tree/372bac9104d7511d8cf64a9bd10d9e7de461af0e) evaluates structured move selection, not writing quality; it is optional and not bundled here.
 
 ## Examples
 
@@ -107,7 +107,7 @@ Illustrative expected reply, not a captured benchmark output:
 
 > For the full scope, the price is 12,000. We can bring it to 10,000 by removing the reporting package and moving to one review round. Which version fits your priorities?
 
-The next move is a feasible scope trade. Keep the private floor out of the outward draft, do not claim another buyer, and check discount arithmetic: 20% off 12,000 is 9,600 and breaches the stated minimum. More original examples are in [playbook.md](https://github.com/sickn33/agentic-awesome-skills/blob/9e05ce648f142a2231fa2f616bb0928f535e0fd7/skills/harvey-specter/references/playbook.md).
+The next move is a feasible scope trade. Keep the private floor out of the outward draft, do not claim another buyer, and check discount arithmetic: 20% off 12,000 is 9,600 and breaches the stated minimum. More original examples are in [playbook.md](https://github.com/sickn33/agentic-awesome-skills/blob/87b76a6084fa1f194041f2bf931451a248c8a662/skills/harvey-specter/references/playbook.md).
 
 ## Limitations
 

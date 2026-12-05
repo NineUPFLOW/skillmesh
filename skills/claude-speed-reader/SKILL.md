@@ -8,13 +8,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/claude-speed-reader/SKILL.md
-  source_commit: 9e05ce648f142a2231fa2f616bb0928f535e0fd7
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/9e05ce648f142a2231fa2f616bb0928f535e0fd7/skills/claude-speed-reader"
+  source_commit: 87b76a6084fa1f194041f2bf931451a248c8a662
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/87b76a6084fa1f194041f2bf931451a248c8a662/skills/claude-speed-reader"
   upstream_name: claude-speed-reader
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-04T21:17:50Z"
+  synced_at: "2026-12-05T11:45:17Z"
 ---
 
 # Claude Speed Reader
@@ -42,6 +42,8 @@ custom text. Other hosts may not implement that slash command.
 
 RSVP presentation rate is not proof of comprehension. This skill does not guarantee
 600 WPM reading ability and does not install browser assets automatically.
+
+For a local fallback, ask for a target words-per-minute rate and divide 60,000 by that rate to compute the interval in milliseconds. Prepare a local viewer with adjustable speed, pause, restart and keyboard access. Render supplied words as text (for example via `textContent`) without inserting user text into an HTML or script template. Test play, pause and restart with a short sample before opening or delivering the viewer. Keep the original text available for reference.
 
 ## Example
 

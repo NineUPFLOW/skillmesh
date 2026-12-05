@@ -8,13 +8,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/iconsax-library/SKILL.md
-  source_commit: 9e05ce648f142a2231fa2f616bb0928f535e0fd7
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/9e05ce648f142a2231fa2f616bb0928f535e0fd7/skills/iconsax-library"
+  source_commit: 87b76a6084fa1f194041f2bf931451a248c8a662
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/87b76a6084fa1f194041f2bf931451a248c8a662/skills/iconsax-library"
   upstream_name: iconsax-library
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-04T21:17:51Z"
+  synced_at: "2026-12-05T11:45:17Z"
 ---
 
 # Iconsax Library Skill
@@ -41,6 +41,8 @@ Trigger this skill when:
    - `Two-tone`: For highly branded, colorful, and distinct aesthetics.
 3. **Search or Generate**: Find the existing icon, or if it doesn't exist, use [Iconsax AI](https://app.iconsax.io/ai) to generate a custom variation that perfectly matches the chosen style.
 4. **Integration**: Implementation using SVGs or web components, ensuring precise alignment and sizing.
+
+Before integrating, verify the license for the specific icon source and retain required notices. Use a consistent size and stroke in the existing icon component. Mark purely decorative icons hidden from assistive technology and ensure icon-only buttons get accessible names. Check the smallest rendered size and all interactive states.
 
 ## Strict Rules
 

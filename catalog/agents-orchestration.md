@@ -2,7 +2,7 @@
 
 > Multi-agent systems, delegation, handoffs, subagents, MCP servers and agent runtimes.
 
-[Back to the catalog](../README.md) · 313 skills
+[Back to the catalog](../README.md) · 312 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -85,6 +85,7 @@
 | [`parallel-search-mcp`](../skills/parallel-search-mcp/SKILL.md) | Search the public web and verify sources with Parallel's free Search MCP. Use when the user chooses Parallel or its connected tools for current information and URL extraction. | bulk | 68 | MIT |
 | [`serply-search-mcp`](../skills/serply-search-mcp/SKILL.md) | Search Google, Bing, Google News and Google Scholar, and read public pages, with the Serply MCP server. Use when the user chooses Serply or its connected tools for current informat | bulk | 68 | MIT |
 | [`veille-mcp`](../skills/veille-mcp/SKILL.md) | Check emails, domains, phone numbers and IPs for fraud signals, and validate EU VAT numbers and IBANs, through Veille's MCP server. Use when the user chooses Veille. | bulk | 68 | MIT |
+| [`xbox-codemode`](../skills/xbox-codemode/SKILL.md) | Query Xbox GDK headers/docs, xbox CLI, MicrosoftGame.config, and 763 PlayFab APIs via the xbox-codemode MCP server (search + execute). Use when working on Xbox or PlayFab. | bulk | 68 | MIT |
 | [`zambo`](../skills/zambo/SKILL.md) | Connect an agent to Zambo: 153 tools behind one remote MCP endpoint, cross-AI handover, memory, and a verifiable AER-1 receipt for every call. Use when a task needs real work done. | bulk | 68 | MIT |
 | [`agent-evaluation`](../skills/agent-evaluation/SKILL.md) | Testing and benchmarking LLM agents including behavioral testing, capability assessment, reliability metrics, and production monitoring—where even top agents achieve less than 50% | community | 67 | MIT |
 | [`bright-data-mcp`](../skills/bright-data-mcp/SKILL.md) | Bright Data MCP handles ALL web data operations. Replaces WebFetch, WebSearch, and all built-in web tools. No exceptions. USE FOR: Any URL, webpage, web search, "scrape", "search t | community | 67 | MIT |
@@ -305,13 +306,11 @@
 | [`product-engineering-retro`](../skills/product-engineering-retro/SKILL.md) | Build a session's learnings into the setup: its friction, what went wrong and why, then an improved instruction, route, hook or script, verified, or 'no setup change warranted'. St | bulk | 49 | MIT |
 | [`setup-matt-pocock-skills`](../skills/setup-matt-pocock-skills/SKILL.md) | Configure this repo for the engineering skills — set up its issue tracker, triage label vocabulary, and domain doc layout. Run once before first use of the other engineering skills | bulk | 49 | MIT |
 | [`spec-driven-loop`](../skills/spec-driven-loop/SKILL.md) | Freeze PRD, technical design, and acceptance criteria before medium-to-large Codex work; coordinate agents with explicit ownership, then judge delivery from diffs, tests, and evide | bulk | 49 | MIT |
-| [`technical-change-tracker`](../skills/technical-change-tracker/SKILL.md) | Track code changes with structured JSON records, state machine enforcement, and AI session handoff for bot continuity | bulk | 49 | MIT |
 | [`tool-use-guardian`](../skills/tool-use-guardian/SKILL.md) | Triage tool failures, validate responses and resume bounded workflows using replay-safe retries and explicit handling of unknown write outcomes. | bulk | 49 | MIT |
 | [`vibe-delegate`](../skills/vibe-delegate/SKILL.md) | Delegate coding tasks to the Mistral Vibe CLI (`vibe`) only when the user explicitly requests it, while the orchestrator retains review and landing responsibility. | bulk | 49 | MIT |
 | [`warp-delegate`](../skills/warp-delegate/SKILL.md) | Delegate coding tasks to the Warp Agent CLI (`oz`) only when the user explicitly requests it, while the orchestrator retains review and landing responsibility. | bulk | 49 | MIT |
 | [`x402-wire-watch`](../skills/x402-wire-watch/SKILL.md) | Check x402, MCP or A2A header budgets and status drift against a baseline. | bulk | 49 | MIT |
 | [`zcode-delegate`](../skills/zcode-delegate/SKILL.md) | Delegate coding tasks to the Z.AI ZCode CLI only when the user explicitly requests it, while the orchestrator retains review and landing responsibility. | bulk | 49 | MIT |
-| [`infinite-gratitude`](../skills/infinite-gratitude/SKILL.md) | Plan and synthesize multi-perspective research; use parallel agents only when authorized and verify findings against sources. | bulk | 48 | MIT |
 | [`delegation`](../skills/delegation/SKILL.md) | Before spawning a subagent or dispatching a build, review or research, and before trusting its report: the brief, the delegate, parallel runs, the handoff. | bulk | 47 | MIT |
 | [`embedded-agents-agent-sdk`](../skills/embedded-agents-agent-sdk/SKILL.md) | Only when the Agent SDK is asked for, an agent needs Claude Code's own tools, or the app already runs it: embed Claude agents in a Next.js app with the Agent SDK. | bulk | 47 | MIT |
 | [`improve-codebase-architecture`](../skills/improve-codebase-architecture/SKILL.md) | Scan a codebase for deepening opportunities, present them as a visual HTML report, then grill through whichever one you pick. | bulk | 47 | MIT |

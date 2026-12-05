@@ -2,7 +2,7 @@
 
 > SQL, schema design, migrations, analytics engineering and data pipelines.
 
-[Back to the catalog](../README.md) · 181 skills
+[Back to the catalog](../README.md) · 182 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -92,6 +92,7 @@
 | [`bigquery-basics`](../skills/bigquery-basics/SKILL.md) | Manages datasets, tables, and jobs in BigQuery, and integrates with BigQuery ML and Gemini for advanced data analytics and AI-driven insights. Use for SQL queries, resource managem | community | 64 | MIT |
 | [`featured-tool-schema-generator`](../skills/featured-tool-schema-generator/SKILL.md) | Featured Tool Schema Generator. Use when working with tool page URL and visible tool capabilities. | bulk | 64 | MIT |
 | [`local-schema-builder`](../skills/local-schema-builder/SKILL.md) | Local Schema Builder. Use when working with business facts, page URL and actual address or service area. | bulk | 64 | MIT |
+| [`pyarrow-parquet-datasets`](../skills/pyarrow-parquet-datasets/SKILL.md) | Use when Python Parquet datasets lose columns after schema changes, alter zero-padded Hive partition IDs, or scan unexpected files in PyArrow. | bulk | 64 | MIT |
 | [`sqlx-sqlite-transactions`](../skills/sqlx-sqlite-transactions/SKILL.md) | Use when Rust SQLx writes survive a SQLite rollback, an operation hangs on a small pool, or multiple statements must commit together. | bulk | 64 | MIT |
 | [`seo-schema`](../skills/seo-schema/SKILL.md) | Detect, validate, and generate Schema.org structured data. JSON-LD format preferred. Use when user says "schema", "structured data", "rich results", "JSON-LD", or "markup". | bulk | 63 | MIT |
 | [`data-engineer`](../skills/data-engineer/SKILL.md) | Build scalable data pipelines, modern data warehouses, and real-time streaming architectures. Implements Apache Spark, dbt, Airflow, and cloud-native data platforms. | community | 62 | MIT |
@@ -112,7 +113,6 @@
 | [`postgres-readonly-queries`](../skills/postgres-readonly-queries/SKILL.md) | Execute safe read-only SQL queries against PostgreSQL databases with multi-connection support and defense-in-depth write protection. | bulk | 60 | Apache-2.0 |
 | [`sql-sentinel`](../skills/sql-sentinel/SKILL.md) | Audit SQL for the cost & performance anti-patterns that burn warehouse credits. Scores warehouse health 0-100 and outputs a prioritized cost-reduction plan for BigQuery, Snowflake, | bulk | 60 | MIT |
 | [`tweetapi`](../skills/tweetapi/SKILL.md) | Look up public Twitter/X profiles, tweets, search results, lists, communities and Spaces with TweetAPI's REST API or hosted MCP server. Read-only: no posting or account access. | bulk | 60 | MIT |
-| [`us-watchlist-alerts`](../skills/us-watchlist-alerts/SKILL.md) | Free US stock watchlists, price alerts and daily briefs; no API key, NYSE-holiday aware. Informational only, never places trades. | bulk | 60 | MIT |
 | [`cloud-sql-basics`](../skills/cloud-sql-basics/SKILL.md) | Creates and manages Cloud SQL instances for MySQL, PostgreSQL, and SQL Server. Handles backups, high availability, and secure connectivity for relational database workloads on Goog | community | 59 | MIT |
 | [`alloydb-basics`](../skills/alloydb-basics/SKILL.md) | Manages clusters, instances, and backups for AlloyDB for PostgreSQL, and integrates with AlloyDB MCP tools for automated database operations including AI-powered search and vector | community | 58 | MIT |
 | [`autorekt`](../skills/autorekt/SKILL.md) | Read live market data with the autorekt CLI before answering questions about prices, market moves, liquidity, positioning, options or prediction-market odds | bulk | 58 | MIT |
@@ -173,6 +173,7 @@
 | [`weather-data-reproducibility`](../skills/weather-data-reproducibility/SKILL.md) | Record and verify provenance manifests for weather-data inputs and derived artifacts, including object identity, selections, software versions, transformations, and hashes. | bulk | 51 | MIT |
 | [`weather-model-data-fetching`](../skills/weather-model-data-fetching/SKILL.md) | Retrieve numerical weather prediction data from public AWS S3 and HTTP archives using GRIB2 inventories, byte ranges, Herbie, provider fallbacks, and verified caching. | bulk | 51 | MIT |
 | [`database-migrations-migration-observability`](../skills/database-migrations-migration-observability/SKILL.md) | Migration monitoring, CDC, and observability infrastructure | bulk | 50 | MIT |
+| [`us-watchlist-alerts`](../skills/us-watchlist-alerts/SKILL.md) | Evaluate a US equity watchlist against user-defined price thresholds and report timestamped observations. | bulk | 50 | MIT |
 | [`database-security`](../skills/database-security/SKILL.md) | Authorized database security assessment across PostgreSQL, MySQL, MSSQL, MongoDB, and Redis: exposure, authorization gaps, UDF/command execution paths, and misconfiguration review. | bulk | 49 | MIT |
 | [`weather-data-lifecycle-management`](../skills/weather-data-lifecycle-management/SKILL.md) | Manage ownership, retention, and cleanup of downloaded weather data across one-shot jobs, interactive viewers, caches, failures, and cancellation. | bulk | 49 | MIT |
 | [`weather-observation-fetching`](../skills/weather-observation-fetching/SKILL.md) | Retrieve surface and upper-air weather observations from authoritative APIs and archives with station identity, time, units, and quality flags preserved. | bulk | 49 | MIT |

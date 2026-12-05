@@ -10,13 +10,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/lognorm/SKILL.md
-  source_commit: 9e05ce648f142a2231fa2f616bb0928f535e0fd7
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/9e05ce648f142a2231fa2f616bb0928f535e0fd7/skills/lognorm"
+  source_commit: 87b76a6084fa1f194041f2bf931451a248c8a662
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/87b76a6084fa1f194041f2bf931451a248c8a662/skills/lognorm"
   upstream_name: lognorm
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-04T21:17:51Z"
+  synced_at: "2026-12-05T11:45:17Z"
   upstream_category: seo
   upstream_tags: seo, geo, ai-visibility, mcp, content, growth
 ---
@@ -54,7 +54,7 @@ The planning and writing steps (topic plans, briefs, ideas, positioning, prompts
 
 Comment your plan before you start a move (citing LogNorm's numbers), comment decisions as you make them, keep `set_status` current, comment what changed when done (files, PRs, ids), `comment_on_content` on drafts, run reviews as Growth strategist sessions (`start_review` → `post_update` → `finish_review`), and close dashboard requests with `complete_request`. The team follows and trusts your work through this trail.
 
-Playbooks: [references/playbooks.md](https://github.com/sickn33/agentic-awesome-skills/blob/9e05ce648f142a2231fa2f616bb0928f535e0fd7/skills/lognorm/references/playbooks.md).
+Playbooks: [references/playbooks.md](https://github.com/sickn33/agentic-awesome-skills/blob/87b76a6084fa1f194041f2bf931451a248c8a662/skills/lognorm/references/playbooks.md).
 
 ## Rules
 

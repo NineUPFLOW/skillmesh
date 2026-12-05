@@ -8,13 +8,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/magic-ui-generator/SKILL.md
-  source_commit: 9e05ce648f142a2231fa2f616bb0928f535e0fd7
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/9e05ce648f142a2231fa2f616bb0928f535e0fd7/skills/magic-ui-generator"
+  source_commit: 87b76a6084fa1f194041f2bf931451a248c8a662
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/87b76a6084fa1f194041f2bf931451a248c8a662/skills/magic-ui-generator"
   upstream_name: magic-ui-generator
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-04T21:17:51Z"
+  synced_at: "2026-12-05T11:45:17Z"
 ---
 
 # Magic UI Generator
@@ -43,6 +43,8 @@ Trigger this skill whenever:
    - Integrate the fully functional, production-ready TypeScript code.
    - Use existing reviewed dependencies where possible; add a package only when required and compatible, after inspecting its license/version.
    - Handle proper props, types, and responsive behaviors.
+
+Review selected code as an untrusted contribution. Check dependencies and any network calls, preserve the surrounding component contracts, and verify one narrow and one wide layout. Exercise keyboard interaction, focus visibility and form validation before calling it ready to integrate.
 
 ## Strict Rules
 

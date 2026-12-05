@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/dotlottie-bundle-validation/SKILL.md
-  source_commit: 9e05ce648f142a2231fa2f616bb0928f535e0fd7
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/9e05ce648f142a2231fa2f616bb0928f535e0fd7/skills/dotlottie-bundle-validation"
+  source_commit: 87b76a6084fa1f194041f2bf931451a248c8a662
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/87b76a6084fa1f194041f2bf931451a248c8a662/skills/dotlottie-bundle-validation"
   upstream_name: dotlottie-bundle-validation
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-04T21:17:50Z"
+  synced_at: "2026-12-05T11:45:17Z"
   upstream_category: design
   upstream_tags: dotlottie, lottie, animation, zip-validation, manifest, jsonschema
 ---
@@ -52,7 +52,7 @@ Distinction from existing Lottie/video skills:
 
 ### 2. Validate strict dotLottie 2.0 manifest, animations, assets, themes, and state machines
 
-Run the local verification suite in [dotLottie 2.0 bundle harness](https://github.com/sickn33/agentic-awesome-skills/blob/9e05ce648f142a2231fa2f616bb0928f535e0fd7/skills/dotlottie-bundle-validation/references/dotlottie-bundle-harness.md):
+Run the local verification suite in [dotLottie 2.0 bundle harness](https://github.com/sickn33/agentic-awesome-skills/blob/87b76a6084fa1f194041f2bf931451a248c8a662/skills/dotlottie-bundle-validation/references/dotlottie-bundle-harness.md):
 
 1. Schema-validate `manifest.json` against strict dotLottie 2.0 rules (`version == "2"`, unique non-empty `animations[].id` with optional string `initialTheme`, unique `themes[].id`, unique `stateMachines[].id`, and `initial` object `{"animation": ..., "stateMachine": ...}`). Legacy/compatibility forms (manifest `version: "2.0"`, root `states` alias, animation `themes` arrays, dict-shaped state-machine `states`) fail strict validation and are accepted only under explicit `compat_extensions=True` with explicit `WARN` findings.
 2. Enforce canonical dotLottie 2.0 archive paths strictly (`a/<id>.json` for animations, rejecting non-canonical `"file"` overrides or traversal IDs), verify every `animations[].initialTheme` references a declared `themes[].id` (`MISSING_INITIAL_THEME_REF`), and verify every animation parses as a JSON object containing `v`, `fr`, `ip`, `op`, `layers`, and a valid list of `dict` items for `assets[]` (`INVALID_LOTTIE_ASSETS` otherwise).
@@ -61,7 +61,7 @@ Run the local verification suite in [dotLottie 2.0 bundle harness](https://githu
 
 ## Examples
 
-Run the self-contained verification suite in [dotLottie 2.0 bundle harness](https://github.com/sickn33/agentic-awesome-skills/blob/9e05ce648f142a2231fa2f616bb0928f535e0fd7/skills/dotlottie-bundle-validation/references/dotlottie-bundle-harness.md):
+Run the self-contained verification suite in [dotLottie 2.0 bundle harness](https://github.com/sickn33/agentic-awesome-skills/blob/87b76a6084fa1f194041f2bf931451a248c8a662/skills/dotlottie-bundle-validation/references/dotlottie-bundle-harness.md):
 
 ```text
 User request: "Validate hero-banner.lottie against the dotLottie 2.0 packaging spec before release."

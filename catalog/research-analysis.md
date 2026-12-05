@@ -2,7 +2,7 @@
 
 > Literature review, competitive analysis, data analysis and evidence gathering.
 
-[Back to the catalog](../README.md) · 163 skills
+[Back to the catalog](../README.md) · 165 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -74,6 +74,7 @@
 | [`matplotlib`](../skills/matplotlib/SKILL.md) | Foundational plotting library. Create line plots, scatter, bar, histograms, heatmaps, 3D, subplots, export PNG/PDF/SVG, for scientific visualization and publication figures. | community | 65 | MIT |
 | [`otif-analysis`](../skills/otif-analysis/SKILL.md) | Audit delivery performance from order-level data - compute the OTIF metric ladder (tolerant to strict), find where lateness concentrates, and quantify the gap between the reported | community | 65 | MIT |
 | [`scikit-bio`](../skills/scikit-bio/SKILL.md) | Biological data toolkit. Sequence analysis, alignments, phylogenetic trees, diversity metrics (alpha/beta, UniFrac), ordination (PCoA), PERMANOVA, FASTA/Newick I/O, for microbiome | community | 65 | MIT |
+| [`a2a`](../skills/a2a/SKILL.md) | Turn articles and research notes into distinct mixed-media editorial illustrations. Use when the user wants visual metaphors, conceptual article art, or research covers. | bulk | 64 | MIT |
 | [`competitor-summary-report-creator`](../skills/competitor-summary-report-creator/SKILL.md) | Competitor Summary Report Creator. Use when working with competitor names or URLs and evidence to summarize. | bulk | 64 | MIT |
 | [`context7-auto-research`](../skills/context7-auto-research/SKILL.md) | Automatically fetch latest library/framework documentation for Claude Code via Context7 API | community | 64 | MIT |
 | [`domain-comparison-report-tool`](../skills/domain-comparison-report-tool/SKILL.md) | Domain Comparison Report Tool. Use when working with two or more domains with dated comparable metrics. | bulk | 64 | MIT |
@@ -153,6 +154,7 @@
 | [`pi-web-search`](../skills/pi-web-search/SKILL.md) | Give Pi Agents a safe web-search and fetch workflow using the installed pi-web-access package. | bulk | 51 | MIT |
 | [`startup-business-analyst-market-opportunity`](../skills/startup-business-analyst-market-opportunity/SKILL.md) | Generate comprehensive market opportunity analysis with TAM/SAM/SOM calculations | bulk | 51 | MIT |
 | [`survey-generator`](../skills/survey-generator/SKILL.md) | Generate source-backed AI/ML survey paper artifacts with curated bibliographies and Fireworks/Kimi HTML rendering. | bulk | 51 | MIT |
+| [`infinite-gratitude`](../skills/infinite-gratitude/SKILL.md) | Coordinate bounded research across distinct lines of inquiry, then reconcile evidence into a single report. | bulk | 50 | MIT |
 | [`skin-health-analyzer`](../skills/skin-health-analyzer/SKILL.md) | Analyze skin health data, identify skin problem patterns, assess skin health status. Supports correlation analysis with nutrition, chronic diseases, and medication data. | bulk | 50 | MIT |
 | [`competitor-tracking`](../skills/competitor-tracking/SKILL.md) | Systematic competitor analysis for developer tools. Track features, pricing, positioning, content strategy, and community sentiment for direct and indirect competitors. | bulk | 49 | MIT |
 | [`entropy-box`](../skills/entropy-box/SKILL.md) | Entropy Box knowledge-compiler for embodied-AI: turns bounded requirements into grounded workflows via Solution Consult, Search, Lookup, and Evidence. Do not use it to control phys | bulk | 49 | CC-BY-4.0 |

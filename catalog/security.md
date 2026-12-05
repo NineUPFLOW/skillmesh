@@ -2,7 +2,7 @@
 
 > AppSec, threat modeling, pentesting, secrets, supply chain and compliance hardening.
 
-[Back to the catalog](../README.md) · 273 skills
+[Back to the catalog](../README.md) · 275 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -238,9 +238,11 @@
 | [`hunt-sharepoint`](../skills/hunt-sharepoint/SKILL.md) | Hunt Microsoft SharePoint Server (2013/2016/2019/Subscription Edition) on-prem farms | bulk | 53 | MIT |
 | [`security-audit-static`](../skills/security-audit-static/SKILL.md) | Only when a security audit is asked for (ship-check asks by name; a release proposes one, never runs it): a static audit of AI-built code against its documented trust boundaries. | bulk | 53 | MIT |
 | [`vmware-vcenter-attack`](../skills/vmware-vcenter-attack/SKILL.md) | VMware vSphere / vCenter Server external attack matrix | bulk | 53 | MIT |
+| [`email-deliverability-gate`](../skills/email-deliverability-gate/SKILL.md) | Audit draft emails for unfilled placeholders, invalid recipient signals, deceptive Re:/Fwd: prefixes, spam triggers, and binding commitments before draft staging. | bulk | 52 | MIT |
 | [`frontend-security-coder`](../skills/frontend-security-coder/SKILL.md) | Expert in secure frontend coding practices specializing in XSS prevention, output sanitization, and client-side security patterns. | bulk | 52 | MIT |
 | [`git-lfs-pointer-payload-audit`](../skills/git-lfs-pointer-payload-audit/SKILL.md) | Check the declared size and SHA-256 of a Git LFS v1 pointer against an explicitly supplied local payload without fetching it. | bulk | 52 | MIT |
 | [`git-tree-path-portability-audit`](../skills/git-tree-path-portability-audit/SKILL.md) | Find case and naming conflicts in a committed Git tree before a Windows, Linux, or macOS checkout changes what is visible. | bulk | 52 | MIT |
+| [`http-cache-age-calculation-audit`](../skills/http-cache-age-calculation-audit/SKILL.md) | Recompute a cache's current age from bounded Date, Age, transit, and residency evidence for the RFC 9111 conservative profile. | bulk | 52 | MIT |
 | [`llm-api-purity-check`](../skills/llm-api-purity-check/SKILL.md) | Audit third-party LLM API proxies and gateways locally for hidden prompt injection, model substitution, broken Prompt Caching, unexpected thinking-signature behavior, and token bil | bulk | 52 | MIT |
 | [`local-legal-seo-audit`](../skills/local-legal-seo-audit/SKILL.md) | Audit and improve local SEO for law firms, attorneys, forensic experts and legal/professional services sites with local presence, focusing on GBP, directories, E-E-A-T and practice | bulk | 52 | MIT |
 | [`network-engineer`](../skills/network-engineer/SKILL.md) | Expert network engineer specializing in modern cloud networking, security architectures, and performance optimization. | bulk | 52 | MIT |

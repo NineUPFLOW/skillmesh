@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/duckdb-analytics/SKILL.md
-  source_commit: 9e05ce648f142a2231fa2f616bb0928f535e0fd7
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/9e05ce648f142a2231fa2f616bb0928f535e0fd7/skills/duckdb-analytics"
+  source_commit: 87b76a6084fa1f194041f2bf931451a248c8a662
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/87b76a6084fa1f194041f2bf931451a248c8a662/skills/duckdb-analytics"
   upstream_name: duckdb-analytics
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-04T21:17:51Z"
+  synced_at: "2026-12-05T11:45:17Z"
   upstream_category: data
   upstream_tags: duckdb, parquet, arrow, polars, analytics, sql
 ---
@@ -54,7 +54,7 @@ Identify the DuckDB version (`duckdb.__version__` or `SELECT version()`), host l
 
 > Query a Hive-partitioned Parquet order dataset, prove DuckDB prunes unneeded partition files, and join Polars DataFrames across isolated cursors without extra Arrow copies.
 
-Run the [worked Parquet and Polars test](https://github.com/sickn33/agentic-awesome-skills/blob/9e05ce648f142a2231fa2f616bb0928f535e0fd7/skills/duckdb-analytics/references/parquet-and-polars.md) to verify `EXPLAIN` file pruning (`Scanning Files: 2/4`), zero-warning `sql(..., params=...).pl()` output, and cursor-local registration isolation.
+Run the [worked Parquet and Polars test](https://github.com/sickn33/agentic-awesome-skills/blob/87b76a6084fa1f194041f2bf931451a248c8a662/skills/duckdb-analytics/references/parquet-and-polars.md) to verify `EXPLAIN` file pruning (`Scanning Files: 2/4`), zero-warning `sql(..., params=...).pl()` output, and cursor-local registration isolation.
 
 ## Limitations
 

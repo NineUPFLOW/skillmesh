@@ -1,41 +1,41 @@
 {
-  "generated_at": "2026-12-04T00:00:00Z",
-  "skills": 3882,
+  "generated_at": "2026-12-05T00:00:00Z",
+  "skills": 3903,
   "categories": 34,
   "sources": 10,
   "by_tier": {
-    "bulk": 2659,
+    "bulk": 2680,
     "community": 836,
     "core": 307,
     "auto": 80
   },
   "by_category": {
-    "productivity": 369,
-    "devops-cloud": 332,
-    "agents-orchestration": 313,
+    "productivity": 372,
+    "devops-cloud": 331,
+    "agents-orchestration": 312,
     "marketing-seo": 290,
-    "security": 273,
-    "apis-backend": 243,
-    "data-databases": 181,
+    "security": 275,
+    "apis-backend": 247,
+    "data-databases": 182,
     "frontend-web": 166,
-    "research-analysis": 163,
-    "prompt-engineering": 144,
-    "llm-ops": 138,
+    "research-analysis": 165,
+    "prompt-engineering": 143,
+    "testing-debugging": 139,
+    "llm-ops": 139,
     "code-quality": 135,
-    "testing-debugging": 135,
-    "workflow-automation": 129,
-    "business-ops": 124,
-    "writing-content": 105,
+    "workflow-automation": 130,
+    "business-ops": 125,
+    "writing-content": 106,
     "image-video": 101,
-    "ux-ui-design": 67,
-    "technical-docs": 63,
+    "ux-ui-design": 68,
+    "technical-docs": 65,
     "mobile": 61,
     "branding-design": 57,
     "social-media": 37,
     "product-management": 37,
     "legal-compliance": 35,
     "finance-accounting": 30,
-    "ecommerce": 27,
+    "ecommerce": 28,
     "education": 26,
     "sales-leadgen": 22,
     "web3": 18,
@@ -46,7 +46,7 @@
     "translation": 6
   },
   "by_license": {
-    "MIT": 3708,
+    "MIT": 3729,
     "Apache-2.0": 127,
     "MIT-0": 29,
     "CC-BY-4.0": 10,
@@ -56,7 +56,7 @@
     "Apache-2.0 OR MIT": 1
   },
   "by_source": {
-    "sickn33/agentic-awesome-skills": 2659,
+    "sickn33/agentic-awesome-skills": 2680,
     "davila7/claude-code-templates": 836,
     "wshobson/agents": 185,
     "OpenHands/extensions": 92,
@@ -67,7 +67,7 @@
     "nextlevelbuilder/ui-ux-pro-max-skill": 5,
     "addyosmani/agent-skills": 1
   },
-  "total_skill_bytes": 34803765,
+  "total_skill_bytes": 34896190,
   "github": {
     "repo": "NineUPFLOW/skillmesh",
     "stars": 0,
@@ -79,5 +79,5 @@
     "pushed_at": "2026-12-04T21:18:49Z",
     "checked_at": "2026-12-05T00:51:34Z"
   },
-  "version": "1.34.3882"
+  "version": "1.34.3903"
 }

@@ -4,13 +4,13 @@
   "source_id": "openhands",
   "source": "OpenHands/extensions",
   "source_path": "skills/github-issue-to-pr/SKILL.md",
-  "source_commit": "1d1109d8b42f5b8c539eaf86f900b674d57a0425",
-  "source_url": "https://github.com/OpenHands/extensions/tree/1d1109d8b42f5b8c539eaf86f900b674d57a0425/skills/github-issue-to-pr",
+  "source_commit": "133cb242f74f61bc1c631aa8f251a2f9d5cc0836",
+  "source_url": "https://github.com/OpenHands/extensions/tree/133cb242f74f61bc1c631aa8f251a2f9d5cc0836/skills/github-issue-to-pr",
   "license": "MIT",
   "attribution": "OpenHands",
   "tier": "core",
   "upstream_name": "github-issue-to-pr",
-  "digest": "4059b3f750f35029e3a0298d1a75b9b4809fa074affcfac220accc857aed952e",
+  "digest": "46e0de329468231bd6a334aa96651aa51b2e44b9bc5579fee0a369b6161b9159",
   "support_files": [
     ".plugin/plugin.json",
     "README.md",
@@ -21,5 +21,5 @@
     "scripts/main.py",
     "scripts/worker.py"
   ],
-  "synced_at": "2026-12-02T07:23:26Z"
+  "synced_at": "2026-12-05T11:45:25Z"
 }

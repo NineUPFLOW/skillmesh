@@ -2,7 +2,7 @@
 
 > REST, GraphQL, gRPC, auth, queues, microservices and server-side architecture.
 
-[Back to the catalog](../README.md) · 243 skills
+[Back to the catalog](../README.md) · 247 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -120,6 +120,8 @@
 | [`grpc-golang`](../skills/grpc-golang/SKILL.md) | Build production-ready gRPC services in Go with mTLS, streaming, and observability. Use when designing Protobuf contracts with Buf or implementing secure service-to-service transpo | bulk | 64 | MIT |
 | [`keenable-search`](../skills/keenable-search/SKILL.md) | Web search for agents using the Keenable API. Works without an API key through the free public endpoint; KEENABLE_API_KEY unlocks the keyed endpoint | community | 64 | MIT |
 | [`rust-cargo-feature-unification`](../skills/rust-cargo-feature-unification/SKILL.md) | Use when a Rust workspace builds but a package fails on its own, a dependency feature appears unexpectedly, or CI needs reliable Cargo feature checks. | bulk | 64 | MIT |
+| [`rust-cargo-package-verification`](../skills/rust-cargo-package-verification/SKILL.md) | Use when a Rust crate builds in its checkout but cargo package fails, compile-time assets are missing, or a release must verify the actual crate archive. | bulk | 64 | MIT |
+| [`rust-loom-atomic-publication`](../skills/rust-loom-atomic-publication/SKILL.md) | Use when a Rust reader sees a ready flag but stale data, or when atomic ordering needs a reproducible Loom model instead of a scheduling stress loop. | bulk | 64 | MIT |
 | [`rust-tokio-cancellation-safe-io`](../skills/rust-tokio-cancellation-safe-io/SKILL.md) | Use when retries after a Tokio select! or timeout corrupt framed reads or writes because an interrupted operation already consumed bytes. | bulk | 64 | MIT |
 | [`rust-tree-sitter-queries`](../skills/rust-tree-sitter-queries/SKILL.md) | Use when a native Tree-sitter query captures nested syntax unexpectedly, a grammar update breaks a pattern, or Rust capture offsets corrupt UTF-8 text. | bulk | 64 | MIT |
 | [`rust-yrs-shared-map-identity`](../skills/rust-yrs-shared-map-identity/SKILL.md) | Use when Rust Yrs replicas converge but lose offline edits after creating nested shared maps independently, or when designing shared map initialization. | bulk | 64 | MIT |
@@ -138,6 +140,7 @@
 | [`java-pro`](../skills/java-pro/SKILL.md) | Master Java 21+ with modern features like virtual threads, pattern matching, and Spring Boot 3.x. Expert in the latest Java ecosystem including GraalVM, Project Loom, and cloud-nat | community | 62 | MIT |
 | [`python-pro`](../skills/python-pro/SKILL.md) | Master Python 3.12+ with modern features, async programming, performance optimization, and production-ready practices. Expert in the latest Python ecosystem including uv, ruff, pyd | community | 62 | MIT |
 | [`rust-pro`](../skills/rust-pro/SKILL.md) | Master Rust 1.75+ with modern async patterns, advanced type system features, and production-ready systems programming. | community | 62 | MIT |
+| [`rust-serde-partial-updates`](../skills/rust-serde-partial-updates/SKILL.md) | Preserve omitted, null, and supplied fields in Rust Serde JSON partial updates. Use when a missing property must leave state intact and an explicit null must clear it. | bulk | 62 | MIT |
 | [`dream-queue`](../skills/dream-queue/SKILL.md) | End-of-day review that turns the project's real state into a short, prioritized plan for tomorrow morning. Invoke it before writing any end-of-day summary, wrap-up, handoff or next | community | 61 | MIT |
 | [`api-rate-limit-handler`](../skills/api-rate-limit-handler/SKILL.md) | Implement bounded, idempotency-aware API throttling, backoff, and retry handling for 429 and transient 5xx responses. | bulk | 60 | MIT |
 | [`connection-auth-rules`](../skills/connection-auth-rules/SKILL.md) | Build a Connection Auth Rules for a Monte Carlo connection type. Fetches live connector schemas and transform steps from the apollo-agent repo. | bulk | 60 | MIT |
@@ -215,6 +218,7 @@
 | [`rust-arc-swap-snapshot-reads`](../skills/rust-arc-swap-snapshot-reads/SKILL.md) | Keep related Rust ArcSwap configuration reads in one generation. Reproduce a mixed snapshot and verify reload behavior for old and new readers. | bulk | 52 | MIT |
 | [`rust-binary-record-byte-order`](../skills/rust-binary-record-byte-order/SKILL.md) | Decode fixed-width Rust binary records with the format's byte order. Diagnose bytemuck alignment errors and verify unaligned payloads and partial words. | bulk | 52 | MIT |
 | [`rust-clap-config-precedence`](../skills/rust-clap-config-precedence/SKILL.md) | Keep Rust Clap parser defaults from overriding file configuration. Use ArgMatches value sources to preserve explicit flags, false values, and documented setting precedence. | bulk | 52 | MIT |
+| [`rust-criterion-fresh-inputs`](../skills/rust-criterion-fresh-inputs/SKILL.md) | Fix Rust Criterion benchmarks that reuse mutated input across iterations. Keep per-iteration setup outside timing and verify the work starts from the intended state. | bulk | 52 | MIT |
 | [`rust-csv-logical-records`](../skills/rust-csv-logical-records/SKILL.md) | Fix Rust CSV imports that split quoted records across physical lines. Parse the original stream with the csv crate and report record positions on validation errors. | bulk | 52 | MIT |
 | [`rust-dashmap-guard-scope`](../skills/rust-dashmap-guard-scope/SKILL.md) | Diagnose Rust DashMap write contention caused by a held guard. Verify same-shard keys and preserve atomic updates with the entry API. | bulk | 52 | MIT |
 | [`rust-file-lock-lifetime`](../skills/rust-file-lock-lifetime/SKILL.md) | Keep a Rust file lock alive for the protected operation. Verify a competing process sees contention until the lock owner releases it. | bulk | 52 | MIT |

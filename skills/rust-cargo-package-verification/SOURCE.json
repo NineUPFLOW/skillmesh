@@ -1,0 +1,16 @@
+{
+  "id": "rust-cargo-package-verification",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/rust-cargo-package-verification/SKILL.md",
+  "source_commit": "87b76a6084fa1f194041f2bf931451a248c8a662",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/87b76a6084fa1f194041f2bf931451a248c8a662/skills/rust-cargo-package-verification",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "rust-cargo-package-verification",
+  "digest": "df346ebc722d693fea8810c858a86c823b87280e839bdc4a00c9e2d2b856658d",
+  "support_files": [],
+  "synced_at": "2026-12-05T11:45:29Z"
+}

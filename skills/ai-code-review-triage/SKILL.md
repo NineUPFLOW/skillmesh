@@ -10,13 +10,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/ai-code-review-triage/SKILL.md
-  source_commit: 9e05ce648f142a2231fa2f616bb0928f535e0fd7
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/9e05ce648f142a2231fa2f616bb0928f535e0fd7/skills/ai-code-review-triage"
+  source_commit: 87b76a6084fa1f194041f2bf931451a248c8a662
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/87b76a6084fa1f194041f2bf931451a248c8a662/skills/ai-code-review-triage"
   upstream_name: ai-code-review-triage
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-04T21:17:50Z"
+  synced_at: "2026-12-05T11:45:17Z"
   upstream_category: development
   upstream_tags: code-review, pull-requests, ai-agents, approval
 ---
@@ -54,7 +54,7 @@ Use for reviews of AI-authored changes, especially when the context, risk, or ca
 
 The goal is objective defects, found without relying on a human reading every line.
 
-- **Spawn a fresh-context reviewer.** Use your agent's sub-agent or task feature to start a reviewer that has *not* seen the conversation that produced the code (in Claude Code, the Agent tool; for other agents see [references/subagents.md](https://github.com/sickn33/agentic-awesome-skills/blob/9e05ce648f142a2231fa2f616bb0928f535e0fd7/skills/ai-code-review-triage/references/subagents.md)). Give it only the diff, the files it touches, and the stated intent from Step 0. When delegation is authorized, use the same approved workspace and scope. If an independent reviewer is unavailable, state that limitation and continue the checks you can verify.
+- **Spawn a fresh-context reviewer.** Use your agent's sub-agent or task feature to start a reviewer that has *not* seen the conversation that produced the code (in Claude Code, the Agent tool; for other agents see [references/subagents.md](https://github.com/sickn33/agentic-awesome-skills/blob/87b76a6084fa1f194041f2bf931451a248c8a662/skills/ai-code-review-triage/references/subagents.md)). Give it only the diff, the files it touches, and the stated intent from Step 0. When delegation is authorized, use the same approved workspace and scope. If an independent reviewer is unavailable, state that limitation and continue the checks you can verify.
 - **Keep the prompt neutral.** Ask it to find bugs and give a concrete failure scenario for each one. Don't tell it which parts the author believes are fine.
 - **Record the reviewer.** Findings from the authoring session are useful evidence. Describe them as self-review and identify the independent pass separately when available.
 - **Make findings reproducible.** Run existing tests, linters, and type checks. For a behavioral bug, use a focused local regression or explain the evidence. For security findings, check the defensive control and its supported behavior, without developing an exploit. Mark findings `CONFIRMED` when reproduced and `PLAUSIBLE` when not. Don't present plausible findings as confirmed.

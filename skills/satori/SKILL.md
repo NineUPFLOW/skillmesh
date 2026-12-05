@@ -10,13 +10,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/satori/SKILL.md
-  source_commit: 9e05ce648f142a2231fa2f616bb0928f535e0fd7
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/9e05ce648f142a2231fa2f616bb0928f535e0fd7/skills/satori"
+  source_commit: 87b76a6084fa1f194041f2bf931451a248c8a662
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/87b76a6084fa1f194041f2bf931451a248c8a662/skills/satori"
   upstream_name: satori
   upstream_license: Apache-2.0
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-04T21:17:51Z"
+  synced_at: "2026-12-05T11:45:18Z"
   upstream_category: personal-development
   upstream_tags: mental-health, psychology, wisdom, philosophy, ifs, stoicism, jungian, conversation
 ---
@@ -45,6 +45,8 @@ For this standalone entry:
 1. **One lens per turn** to maintain conversational clarity without overwhelming the user
 2. Offer supportive reflection without diagnosing or asserting a clinical condition.
 3. When immediate danger or a crisis is present, prioritize appropriate urgent human support.
+
+In a reflective turn, ask what the person wants from the conversation. Summarize the situation in their terms and check that you understood. Ask one open question about what they noticed, valued or needed. Offer a small next step only if they want one. For example, when a user is unsure about a career change, ask which part of their current work they most want to keep and use the answer to compare concrete options. Do not retain or export sensitive details without their consent.
 
 ## Examples
 

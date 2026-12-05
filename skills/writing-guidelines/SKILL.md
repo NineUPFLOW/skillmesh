@@ -8,13 +8,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/writing-guidelines/SKILL.md
-  source_commit: 9e05ce648f142a2231fa2f616bb0928f535e0fd7
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/9e05ce648f142a2231fa2f616bb0928f535e0fd7/skills/writing-guidelines"
+  source_commit: 87b76a6084fa1f194041f2bf931451a248c8a662
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/87b76a6084fa1f194041f2bf931451a248c8a662/skills/writing-guidelines"
   upstream_name: writing-guidelines
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-04T21:17:51Z"
+  synced_at: "2026-12-05T11:45:18Z"
 ---
 
 ## When to Use
@@ -31,6 +31,12 @@ Review files for compliance with Writing Guidelines.
 2. Read the specified files (or prompt user for files/pattern)
 3. Check against all rules in the fetched guidelines
 4. Output findings in the terse `file:line` format
+
+## Baseline review
+
+Identify the reader, the action the document supports and the terminology already used in the project. Compare headings with the content that follows them. Flag sentences that obscure the actor, actions without their prerequisites, links with unclear destinations, and UI labels that differ from the product. For each issue cite a line, explain the consequence and propose a small rewrite that preserves the factual meaning.
+
+When the upstream source is unavailable, report the baseline findings and identify the upstream criteria you could not check.
 
 ## Guidelines Source
 

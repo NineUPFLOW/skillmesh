@@ -2,7 +2,7 @@
 
 > READMEs, API references, architecture decision records and docs sites.
 
-[Back to the catalog](../README.md) · 63 skills
+[Back to the catalog](../README.md) · 65 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -61,6 +61,8 @@
 | [`effect-smol-ai-docs`](../skills/effect-smol-ai-docs/SKILL.md) | Update Effect AI documentation sources and verify generated LLMS.md, examples and coverage. | bulk | 51 | MIT |
 | [`google-docs-automation`](../skills/google-docs-automation/SKILL.md) | Read and edit Google Docs through an available authenticated connector or reviewed API integration, with scoped changes and read-back verification. | bulk | 51 | Apache-2.0 |
 | [`user-thoughts`](../skills/user-thoughts/SKILL.md) | Persist user decisions and project constraints to mdbase across sessions. Use on explicit /user-thoughts or /ustht requests, or within previously authorized project-memory capture | bulk | 51 | MIT |
+| [`technical-change-tracker`](../skills/technical-change-tracker/SKILL.md) | Track versioned technical changes using primary release notes and repository diffs. | bulk | 50 | MIT |
+| [`vexor`](../skills/vexor/SKILL.md) | Locate code or documentation by intent with an existing Vexor CLI and verify candidate files against the repository. | bulk | 50 | MIT |
 | [`docs-generator`](../skills/docs-generator/SKILL.md) | Generate technical deliverables from completed analysis: reverse-engineering reports, penetration-test reports, CTF write-ups, and signature-analysis documentation with evidence-ba | bulk | 49 | MIT |
 | [`docs-guard`](../skills/docs-guard/SKILL.md) | Review generated or changed documentation before it ships, including READMEs, API references, docstrings, changelogs, tutorials, and documentation sites. | bulk | 49 | MIT |
 | [`postman-openapi-converter`](../skills/postman-openapi-converter/SKILL.md) | Convert OpenAPI 3.x or Swagger 2.0 specs (YAML or JSON) into complete, import-ready Postman Collection v2.1 JSON files. | bulk | 49 | MIT |

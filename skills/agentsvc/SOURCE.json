@@ -1,0 +1,16 @@
+{
+  "id": "agentsvc",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/agentsvc/SKILL.md",
+  "source_commit": "87b76a6084fa1f194041f2bf931451a248c8a662",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/87b76a6084fa1f194041f2bf931451a248c8a662/skills/agentsvc",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "agentsvc",
+  "digest": "1bfc7c63cbc8478ceba605e67810ed9c0641760d3adf0bb68ab109d1ee0fee9e",
+  "support_files": [],
+  "synced_at": "2026-12-05T11:45:22Z"
+}

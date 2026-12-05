@@ -24,13 +24,13 @@ metadata:
   origin: upstream
   source: garrytan/gstack
   source_path: document-generate/SKILL.md
-  source_commit: 56045fc83e70eca0d6c3e048f1c6584db0fbd453
-  source_url: "https://github.com/garrytan/gstack/tree/56045fc83e70eca0d6c3e048f1c6584db0fbd453/document-generate"
+  source_commit: 9e3a7ddfa51a013ca26c2921597309cdfa91d4b0
+  source_url: "https://github.com/garrytan/gstack/tree/9e3a7ddfa51a013ca26c2921597309cdfa91d4b0/document-generate"
   upstream_name: document-generate
   upstream_license: MIT
   attribution: garrytan
   tier: auto
-  synced_at: "2026-12-04T21:17:54Z"
+  synced_at: "2026-12-05T11:45:20Z"
   upstream_tags: write docs for this, generate documentation, document this feature, create a tutorial, write a how-to, explain this module, docs for this project
 ---
 

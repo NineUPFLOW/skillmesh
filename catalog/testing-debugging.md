@@ -2,7 +2,7 @@
 
 > Unit, integration and e2e tests, TDD, flaky tests, debugging and profiling.
 
-[Back to the catalog](../README.md) · 135 skills
+[Back to the catalog](../README.md) · 139 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -116,17 +116,21 @@
 | [`tdd-workflows-tdd-red`](../skills/tdd-workflows-tdd-red/SKILL.md) | Generate failing tests for the TDD red phase to define expected behavior and edge cases. | bulk | 54 | MIT |
 | [`derive-tests`](../skills/derive-tests/SKILL.md) | What should we test' or a coverage map: derive the coverage map and missing tests from docs and code; check mode reports staleness. | bulk | 53 | MIT |
 | [`dwarf-expert`](../skills/dwarf-expert/SKILL.md) | Provides expertise for analyzing DWARF debug files and understanding the DWARF debug format/standard (v3-v5). Triggers when understanding DWARF information, interacting with DWARF | bulk | 53 | MIT |
-| [`awt-e2e-testing`](../skills/awt-e2e-testing/SKILL.md) | AI-powered E2E web testing — eyes and hands for AI coding tools. Declarative YAML scenarios, Playwright execution, visual matching (OpenCV + OCR), platform auto-detection (Flutter/ | bulk | 52 | MIT |
 | [`customer-psychographic-profiler`](../skills/customer-psychographic-profiler/SKILL.md) | Build an evidence-grounded customer profile of motivations, fears, identity, and trust barriers before positioning, copywriting, or funnel design. | bulk | 52 | MIT |
 | [`effect-smol-test-development`](../skills/effect-smol-test-development/SKILL.md) | Add focused Vitest and Tstyche coverage for Effect runtime behavior and public type inference. | bulk | 52 | MIT |
+| [`file-write-crash-testing`](../skills/file-write-crash-testing/SKILL.md) | Test whether an interrupted state-file update leaves readable old or new data. Reproduce truncation and verify staged replacement in a child process. | bulk | 52 | MIT |
 | [`ghost-qa`](../skills/ghost-qa/SKILL.md) | Run autonomous headless Playwright browser QA across Desktop, Tablet, and Mobile viewports to catch hydration, layout, overflow, and a11y bugs. | bulk | 52 | MIT |
 | [`git-submodule-release-archive-coverage`](../skills/git-submodule-release-archive-coverage/SKILL.md) | Compare delivered source-release member hashes with a required inventory captured from each exact pinned Git submodule commit. | bulk | 52 | MIT |
+| [`http-304-cache-freshening-testing`](../skills/http-304-cache-freshening-testing/SKILL.md) | Verify which eligible stored responses receive a 304 Cache-Control update while retaining their captured body bytes. | bulk | 52 | MIT |
+| [`http-precondition-order-testing`](../skills/http-precondition-order-testing/SKILL.md) | Check RFC 9110 precondition order for controlled GET, HEAD, and PATCH cases, including stale writes and competing validators. | bulk | 52 | MIT |
+| [`http-vary-variant-selection-testing`](../skills/http-vary-variant-selection-testing/SKILL.md) | Check saved requests and a stored response's Vary fields for incorrect variant matching, including absent fields and the wildcard rule. | bulk | 52 | MIT |
 | [`mailtrap-testing-with-sandbox`](../skills/mailtrap-testing-with-sandbox/SKILL.md) | Capture outbound email in Mailtrap Email Sandbox for development, staging, CI, HTML inspection, spam checks, and fake inbox tests. | bulk | 52 | MIT |
 | [`property-based-testing`](../skills/property-based-testing/SKILL.md) | Write property-based tests with Hypothesis, proptest, or fast-check. Design non-tautological invariants, avoid filtered generator starvation, shrink counterexamples, and pin CI see | bulk | 52 | MIT |
 | [`sybil-local-studio-test-t3-app`](../skills/sybil-local-studio-test-t3-app/SKILL.md) | Verify a T3 Code web or desktop flow through its Browser panel against isolated checkout state. | bulk | 52 | MIT |
 | [`test-automator`](../skills/test-automator/SKILL.md) | Master AI-powered test automation with modern frameworks, self-healing tests, and comprehensive quality engineering. Build scalable testing strategies with advanced CI/CD integrati | bulk | 52 | MIT |
 | [`test-framework-migration-skill`](../skills/test-framework-migration-skill/SKILL.md) | Migrates and converts test automation scripts between Selenium, Playwright, Puppeteer, and Cypress. | bulk | 52 | MIT |
 | [`test-harness`](../skills/test-harness/SKILL.md) | Writing or running tests, proving a fix, a red or flaky run, a fix that didn't land, 'is it verified', 'run the gate': tests where green means something. | bulk | 52 | MIT |
+| [`awt-e2e-testing`](../skills/awt-e2e-testing/SKILL.md) | Specify and verify a browser scenario for a configured AI Watch Tester or Playwright runner. | bulk | 50 | MIT |
 | [`javascript-typescript-typescript-scaffold`](../skills/javascript-typescript-typescript-scaffold/SKILL.md) | Scaffold TypeScript projects with build tooling, type checking, testing, and configuration. | bulk | 50 | MIT |
 | [`test-guard`](../skills/test-guard/SKILL.md) | Review generated or changed test code against universal testing rules before it ships or is presented for approval. | bulk | 49 | MIT |
 | [`wjttc-tester`](../skills/wjttc-tester/SKILL.md) | F1-inspired test EXECUTOR + reporter. Runs a test plan, finds and reproduces bugs, audits suite signal integrity, then files a WJTTC report (Brake/Engine/Aero/Tyre/Pit) with a tier | bulk | 49 | MIT |

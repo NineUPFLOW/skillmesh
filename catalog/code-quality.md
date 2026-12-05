@@ -112,7 +112,6 @@
 | [`git-pr-review`](../skills/git-pr-review/SKILL.md) | Generate a concise and structured PR description from commit history with minimal token usage | bulk | 52 | MIT |
 | [`hig-components-controls`](../skills/hig-components-controls/SKILL.md) | Choose and review Apple selection and input controls: toggles, segmented controls, sliders, pickers, steppers, text fields, labels and keyboard behavior. | bulk | 52 | MIT |
 | [`legacy-modernizer`](../skills/legacy-modernizer/SKILL.md) | Refactor legacy codebases, migrate outdated frameworks, and implement gradual modernization. Handles technical debt, dependency updates, and backward compatibility. | bulk | 52 | MIT |
-| [`lightning-architecture-review`](../skills/lightning-architecture-review/SKILL.md) | Review Bitcoin Lightning Network protocol designs, compare channel factory approaches, and analyze Layer 2 scaling tradeoffs. Covers trust models, on-chain footprint, consensus req | bulk | 52 | MIT |
 | [`poka-yoke`](../skills/poka-yoke/SKILL.md) | Mistake-proof code, config and process: make the wrong action impossible or self-announcing rather than documented. | bulk | 52 | MIT |
 | [`review-and-simplify-changes`](../skills/review-and-simplify-changes/SKILL.md) | Review a git diff or explicit file scope for reuse, code quality, efficiency, clarity, and standards issues, then optionally apply safe Codex-driven fixes. | bulk | 52 | MIT |
 | [`simplify-code`](../skills/simplify-code/SKILL.md) | Review a diff for clarity and safe simplifications, then optionally apply low-risk fixes. | bulk | 52 | MIT |
@@ -122,6 +121,7 @@
 | [`gstack-review`](../skills/gstack-review/SKILL.md) | ALWAYS read first for any branch, diff, or PR review — read-only, git diff, or custom output format included: find real bugs, skip false alarms. (gstack) | auto | 51 | MIT |
 | [`logistics-exception-management`](../skills/logistics-exception-management/SKILL.md) | Triage freight delays, damage, shortages, loss and carrier disputes; prepare evidence, recovery options and communications with jurisdiction-specific review. | bulk | 51 | MIT |
 | [`aas-review-stack`](../skills/aas-review-stack/SKILL.md) | Review AAS stack manifests, preview plans and selection evidence in Workbench without applying changes. | bulk | 50 | MIT |
+| [`lightning-architecture-review`](../skills/lightning-architecture-review/SKILL.md) | Review Bitcoin Lightning Network protocol designs, compare channel factory approaches, and analyze Layer 2 scaling tradeoffs. Covers trust models, on-chain footprint, consensus req | bulk | 50 | MIT |
 | [`nerdzao-elite`](../skills/nerdzao-elite/SKILL.md) | Software engineering and product design workflow and Senior Product Designer. Full workflow with planning, architecture, TDD, clean code, and pixel-perfect UX validation. | bulk | 50 | MIT |
 | [`a2a-card-lint`](../skills/a2a-card-lint/SKILL.md) | Lint an A2A card before publishing its discovery URL. | bulk | 49 | MIT |
 | [`acp-feed-lint`](../skills/acp-feed-lint/SKILL.md) | Lint an ACP product feed before uploading it. | bulk | 49 | MIT |

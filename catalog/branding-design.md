@@ -61,8 +61,8 @@
 | [`teardown`](../skills/teardown/SKILL.md) | Creates technical illustrations of physical objects and of how things work, such as display pixels or interface layers, with coherent views, fine linework and part fills. | bulk | 52 | MIT |
 | [`variant`](../skills/variant/SKILL.md) | Builds multiple variants of a component you're working on and helps you iterate and pick one. | bulk | 52 | MIT |
 | [`visual-emotion-engineer`](../skills/visual-emotion-engineer/SKILL.md) | Create a visual direction brief for color, typography, imagery, and hierarchy when design must support a defined emotion, culture, and accessibility needs. | bulk | 52 | MIT |
+| [`uxui-principles`](../skills/uxui-principles/SKILL.md) | Audit a concrete user flow for usability and accessibility with reproducible findings and targeted remediation. | bulk | 50 | MIT |
 | [`identity-federation`](../skills/identity-federation/SKILL.md) | Authorized assessment of federated identity systems: SAML, OIDC, OAuth2 flows, SSO misconfiguration, and token-confusion issues. | bulk | 49 | MIT |
-| [`uxui-principles`](../skills/uxui-principles/SKILL.md) | Evaluate interfaces against 168 research-backed UX/UI principles, detect antipatterns, and inject UX context into AI coding sessions. | bulk | 48 | MIT |
 
 ```bash
 curl -sL https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/<name>/SKILL.md

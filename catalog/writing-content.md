@@ -2,7 +2,7 @@
 
 > Long-form writing, editing, storytelling, copy and content repurposing.
 
-[Back to the catalog](../README.md) · 105 skills
+[Back to the catalog](../README.md) · 106 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -92,6 +92,7 @@
 | [`copywriting-psychologist`](../skills/copywriting-psychologist/SKILL.md) | Write or revise conversion copy using audience awareness, motivations, and credible proof when ads, landing pages, or sales messages feel generic. | bulk | 52 | MIT |
 | [`headline-psychologist`](../skills/headline-psychologist/SKILL.md) | Draft and compare audience-aware headlines when copy needs clearer relevance and curiosity without clickbait or unsupported promises. | bulk | 52 | MIT |
 | [`hig-components-content`](../skills/hig-components-content/SKILL.md) | Apple Human Interface Guidelines for content display components. | bulk | 52 | MIT |
+| [`http-content-digest-verification`](../skills/http-content-digest-verification/SKILL.md) | Check Content-Digest and Repr-Digest independently against the correct saved HTTP byte sequences, including partial responses. | bulk | 52 | MIT |
 | [`hyperframes`](../skills/hyperframes/SKILL.md) | Create and review editable HTML-to-video projects with the HyperFrames timeline, composition and rendering contract. | bulk | 52 | Apache-2.0 |
 | [`hyperframes-cli`](../skills/hyperframes-cli/SKILL.md) | Scaffold, inspect, preview and render HyperFrames projects; use local or explicitly authorized hosted workflows. | bulk | 52 | Apache-2.0 |
 | [`remotion-to-hyperframes`](../skills/remotion-to-hyperframes/SKILL.md) | Migrate Remotion or other animation code and footage into HyperFrames, recording editability and frame comparison limits. | bulk | 52 | Apache-2.0 |

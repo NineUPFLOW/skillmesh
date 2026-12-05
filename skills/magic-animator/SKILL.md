@@ -8,13 +8,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/magic-animator/SKILL.md
-  source_commit: 9e05ce648f142a2231fa2f616bb0928f535e0fd7
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/9e05ce648f142a2231fa2f616bb0928f535e0fd7/skills/magic-animator"
+  source_commit: 87b76a6084fa1f194041f2bf931451a248c8a662
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/87b76a6084fa1f194041f2bf931451a248c8a662/skills/magic-animator"
   upstream_name: magic-animator
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-04T21:17:51Z"
+  synced_at: "2026-12-05T11:45:17Z"
 ---
 
 # Magic Animator Skill
@@ -39,6 +39,8 @@ Trigger this skill when:
 3. **Animate**: Use the **AI Animation Assistant** via chat-based prompts to request specific, premium motion (e.g., "Make it feel like a high-end luxury brand reveal" or "Give it a kinetic, elastic pop").
 4. **Refine**: If available, edit keyframes for further polish, ensuring easing curves feel natural and high-end.
 5. **Export & Integrate**: Export the final animation as **Lottie (JSON)** for web/mobile performance, or **GIF/MP4** for social.
+
+Define a target duration, loop behavior, display size and reduced-motion behavior before generating. Review the first and last frame to check loop seams. Open the exported asset in the target renderer and verify transparency, dimensions and playback. If the required export is unavailable, document the format that was actually produced.
 
 ## Strict Rules
 
