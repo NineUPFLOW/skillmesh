@@ -4,13 +4,13 @@
   "source_id": "agentic-awesome-skills",
   "source": "sickn33/agentic-awesome-skills",
   "source_path": "skills/azure-eventgrid-py/SKILL.md",
-  "source_commit": "87b76a6084fa1f194041f2bf931451a248c8a662",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/87b76a6084fa1f194041f2bf931451a248c8a662/skills/azure-eventgrid-py",
+  "source_commit": "c191c42cb7eb0fdfc07d6492baf7d40dc88f8526",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/c191c42cb7eb0fdfc07d6492baf7d40dc88f8526/skills/azure-eventgrid-py",
   "license": "MIT",
   "attribution": "sickn33 / AAS contributors",
   "tier": "bulk",
   "upstream_name": "azure-eventgrid-py",
-  "digest": "fd0503bb6109c74d6cdeeeb7f8ba890969843d06d5b0880eb1159abe456aaed8",
+  "digest": "65ba2ba99f62afcaeea4fca108d88ad0067b0238b3b7a0bff564cb8179a9a228",
   "support_files": [],
-  "synced_at": "2026-12-05T11:45:22Z"
+  "synced_at": "2026-12-06T11:43:10Z"
 }

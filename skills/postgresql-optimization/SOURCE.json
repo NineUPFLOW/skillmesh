@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/database/postgresql-optimization/SKILL.md",
-  "source_commit": "d783d513a3d7d5005b96d55258634e68594d97f5",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/d783d513a3d7d5005b96d55258634e68594d97f5/cli-tool/components/skills/database/postgresql-optimization",
+  "source_commit": "28ca40e4858b33fd711d7765e0ea174e3d1e6f7c",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/28ca40e4858b33fd711d7765e0ea174e3d1e6f7c/cli-tool/components/skills/database/postgresql-optimization",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "postgresql-optimization",
-  "digest": "5dfb6dec6bf82ab527a8804201112acff5365d4ef78e4f3ae3635e68e98a16c7",
+  "digest": "27d079e90300b30b72073ebccf538527faf6a9887f3fcf389c7f3947bc9c415c",
   "support_files": [],
-  "synced_at": "2026-12-05T21:17:39Z"
+  "synced_at": "2026-12-06T11:43:16Z"
 }

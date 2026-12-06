@@ -4,13 +4,13 @@
   "source_id": "agentic-awesome-skills",
   "source": "sickn33/agentic-awesome-skills",
   "source_path": "skills/azure-monitor-ingestion-java/SKILL.md",
-  "source_commit": "87b76a6084fa1f194041f2bf931451a248c8a662",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/87b76a6084fa1f194041f2bf931451a248c8a662/skills/azure-monitor-ingestion-java",
+  "source_commit": "c191c42cb7eb0fdfc07d6492baf7d40dc88f8526",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/c191c42cb7eb0fdfc07d6492baf7d40dc88f8526/skills/azure-monitor-ingestion-java",
   "license": "MIT",
   "attribution": "sickn33 / AAS contributors",
   "tier": "bulk",
   "upstream_name": "azure-monitor-ingestion-java",
-  "digest": "76debf6f1ec51226e9d21125aadb28fb42d2f61afd22e98fed74d93f27f74623",
+  "digest": "6159754ee3346fda12b1f789e81bf0fb8c2431c95451ceb181f012f55223291d",
   "support_files": [],
-  "synced_at": "2026-12-05T11:45:22Z"
+  "synced_at": "2026-12-06T11:43:10Z"
 }

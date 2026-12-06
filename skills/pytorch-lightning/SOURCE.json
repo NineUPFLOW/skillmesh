@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/scientific/pytorch-lightning/SKILL.md",
-  "source_commit": "d783d513a3d7d5005b96d55258634e68594d97f5",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/d783d513a3d7d5005b96d55258634e68594d97f5/cli-tool/components/skills/scientific/pytorch-lightning",
+  "source_commit": "28ca40e4858b33fd711d7765e0ea174e3d1e6f7c",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/28ca40e4858b33fd711d7765e0ea174e3d1e6f7c/cli-tool/components/skills/scientific/pytorch-lightning",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "pytorch-lightning",
-  "digest": "4e6793d079166c04c58584d056d9739e287336b1e3630fff15d87fa55ef0e1bd",
+  "digest": "065d9e4b51f972d5acfdded9ace3f5cbe6e467e535e8b7246db2d7c92594c813",
   "support_files": [],
-  "synced_at": "2026-12-05T21:17:39Z"
+  "synced_at": "2026-12-06T11:43:16Z"
 }

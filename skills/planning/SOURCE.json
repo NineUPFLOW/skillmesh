@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/ai-maestro/planning/SKILL.md",
-  "source_commit": "d783d513a3d7d5005b96d55258634e68594d97f5",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/d783d513a3d7d5005b96d55258634e68594d97f5/cli-tool/components/skills/ai-maestro/planning",
+  "source_commit": "28ca40e4858b33fd711d7765e0ea174e3d1e6f7c",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/28ca40e4858b33fd711d7765e0ea174e3d1e6f7c/cli-tool/components/skills/ai-maestro/planning",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "planning",
-  "digest": "f6dfa916e23616c3d4b063f09cf5d14ad187f917dd045620ae84f0675bb92e65",
+  "digest": "c866207250a1294dd4ae85dda00eef47bc6c1e2a6128d386c375fbe5356ef980",
   "support_files": [],
-  "synced_at": "2026-12-05T21:17:39Z"
+  "synced_at": "2026-12-06T11:43:16Z"
 }

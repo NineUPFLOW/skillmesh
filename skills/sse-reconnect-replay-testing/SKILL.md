@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/sse-reconnect-replay-testing/SKILL.md
-  source_commit: 87b76a6084fa1f194041f2bf931451a248c8a662
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/87b76a6084fa1f194041f2bf931451a248c8a662/skills/sse-reconnect-replay-testing"
+  source_commit: c191c42cb7eb0fdfc07d6492baf7d40dc88f8526
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/c191c42cb7eb0fdfc07d6492baf7d40dc88f8526/skills/sse-reconnect-replay-testing"
   upstream_name: sse-reconnect-replay-testing
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-05T11:45:18Z"
+  synced_at: "2026-12-06T11:43:06Z"
   upstream_category: testing
   upstream_tags: sse, server-sent-events, eventsource, replay, testing, reliability
 ---
@@ -54,7 +54,7 @@ Distinction from existing streaming skills:
 
 ### 2. Test reconnect, replay anomalies, and frame parsing edge cases
 
-Execute the loopback harness in [SSE replay harness](https://github.com/sickn33/agentic-awesome-skills/blob/87b76a6084fa1f194041f2bf931451a248c8a662/skills/sse-reconnect-replay-testing/references/sse-replay-harness.md):
+Execute the loopback harness in [SSE replay harness](https://github.com/sickn33/agentic-awesome-skills/blob/c191c42cb7eb0fdfc07d6492baf7d40dc88f8526/skills/sse-reconnect-replay-testing/references/sse-replay-harness.md):
 
 1. **Controlled disconnect & `Last-Event-ID` header assertion:** Drop the TCP socket immediately after sending event `id: 2`. Verify the reconnect HTTP request carries `Last-Event-ID: 2` and cleanly delivers `1, 2, 3, 4`.
 2. **Broken replay vs. sequence anomalies:** Detect duplicate restarts (`1, 2, 1, 2, 3, 4` when a server ignores `Last-Event-ID`), gaps (`1, 2, 4`), and out-of-order delivery (`1, 2, 4, 3`).
@@ -68,7 +68,7 @@ Verify exact received `(id, event, data)` sequences and request headers. Disclos
 
 ## Examples
 
-Run the self-contained loopback suite from [SSE replay harness](https://github.com/sickn33/agentic-awesome-skills/blob/87b76a6084fa1f194041f2bf931451a248c8a662/skills/sse-reconnect-replay-testing/references/sse-replay-harness.md):
+Run the self-contained loopback suite from [SSE replay harness](https://github.com/sickn33/agentic-awesome-skills/blob/c191c42cb7eb0fdfc07d6492baf7d40dc88f8526/skills/sse-reconnect-replay-testing/references/sse-replay-harness.md):
 
 ```text
 User request: "Test whether our SSE endpoint safely resumes after disconnect without duplicating or losing events."

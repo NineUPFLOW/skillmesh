@@ -10,13 +10,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/webly/SKILL.md
-  source_commit: 87b76a6084fa1f194041f2bf931451a248c8a662
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/87b76a6084fa1f194041f2bf931451a248c8a662/skills/webly"
+  source_commit: c191c42cb7eb0fdfc07d6492baf7d40dc88f8526
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/c191c42cb7eb0fdfc07d6492baf7d40dc88f8526/skills/webly"
   upstream_name: webly
   upstream_license: Apache-2.0
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-05T11:45:18Z"
+  synced_at: "2026-12-06T11:43:06Z"
   upstream_category: devops
   upstream_tags: deploy, static-site, hosting, publish, file-sharing, mcp
 ---
@@ -416,7 +416,7 @@ folder's linked one, if `doctor` shows a link) rather than creating a second
 one. After `create_website` for a project on disk, run `webly link
 <websiteId>` in the project folder so later sessions find it.
 
-Read [references/mcp-and-domains.md](https://github.com/sickn33/agentic-awesome-skills/blob/87b76a6084fa1f194041f2bf931451a248c8a662/skills/webly/references/mcp-and-domains.md) for the full signed-in MCP workflow: workspaces, REST without MCP, editing/deploying static and React sites, `check_head` quality gate, `publish_website` approval rules, vanity namespaces, forms, git access, duplicating/moving sites, and custom domain DNS setup.
+Read [references/mcp-and-domains.md](https://github.com/sickn33/agentic-awesome-skills/blob/c191c42cb7eb0fdfc07d6492baf7d40dc88f8526/skills/webly/references/mcp-and-domains.md) for the full signed-in MCP workflow: workspaces, REST without MCP, editing/deploying static and React sites, `check_head` quality gate, `publish_website` approval rules, vanity namespaces, forms, git access, duplicating/moving sites, and custom domain DNS setup.
 
 ## Rules
 

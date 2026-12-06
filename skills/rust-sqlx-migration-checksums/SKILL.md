@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/rust-sqlx-migration-checksums/SKILL.md
-  source_commit: 87b76a6084fa1f194041f2bf931451a248c8a662
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/87b76a6084fa1f194041f2bf931451a248c8a662/skills/rust-sqlx-migration-checksums"
+  source_commit: c191c42cb7eb0fdfc07d6492baf7d40dc88f8526
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/c191c42cb7eb0fdfc07d6492baf7d40dc88f8526/skills/rust-sqlx-migration-checksums"
   upstream_name: rust-sqlx-migration-checksums
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-05T11:45:18Z"
+  synced_at: "2026-12-06T11:43:06Z"
   upstream_category: database
   upstream_tags: rust, sqlx, sqlite, migrations, checksums
 ---
@@ -57,7 +57,7 @@ metadata:
 
 ## Example
 
-Run [Restore migration history and add a version](https://github.com/sickn33/agentic-awesome-skills/blob/87b76a6084fa1f194041f2bf931451a248c8a662/skills/rust-sqlx-migration-checksums/references/restore-history-and-add-a-version.md). It verifies a checksum mismatch for a comment-only edit, then checks a forward migration on upgrade and fresh-install paths.
+Run [Restore migration history and add a version](https://github.com/sickn33/agentic-awesome-skills/blob/c191c42cb7eb0fdfc07d6492baf7d40dc88f8526/skills/rust-sqlx-migration-checksums/references/restore-history-and-add-a-version.md). It verifies a checksum mismatch for a comment-only edit, then checks a forward migration on upgrade and fresh-install paths.
 
 ## Limitations
 

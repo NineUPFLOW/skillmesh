@@ -2,7 +2,7 @@
 
 > iOS, Android, React Native, Flutter and mobile release workflows.
 
-[Back to the catalog](../README.md) · 61 skills
+[Back to the catalog](../README.md) · 64 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -51,6 +51,8 @@
 | [`android-cli`](../skills/android-cli/SKILL.md) | Orchestrates Android development tasks including project creation, deployment, SDK management, and environment diagnostics using the `android` command-line tool. | bulk | 53 | MIT |
 | [`macos-reverse`](../skills/macos-reverse/SKILL.md) | Authorized macOS and Mach-O reverse engineering: codesign inspection, Objective-C/Swift recovery, endpoint-security surfaces, and Apple-platform malware analysis. | bulk | 53 | MIT |
 | [`swiftui-liquid-glass`](../skills/swiftui-liquid-glass/SKILL.md) | Implement or review SwiftUI Liquid Glass APIs with correct fallbacks and modifier order. | bulk | 53 | MIT |
+| [`android-app-link-association-audit`](../skills/android-app-link-association-audit/SKILL.md) | Compare saved Android App Link filters and local Digital Asset Links statements with the final release application ID and signing fingerprint. | bulk | 52 | MIT |
+| [`android-split-install-coverage-audit`](../skills/android-split-install-coverage-audit/SKILL.md) | Compare a saved device-targeted APK selection with the expected base, required module and single-ABI coverage for a release fixture. | bulk | 52 | MIT |
 | [`ios-debugger-agent`](../skills/ios-debugger-agent/SKILL.md) | Debug the current iOS project on a booted simulator with XcodeBuildMCP. | bulk | 52 | MIT |
 | [`ios-developer`](../skills/ios-developer/SKILL.md) | Develop native iOS applications with Swift/SwiftUI. Masters iOS 18, SwiftUI, UIKit integration, Core Data, networking, and App Store optimization. | bulk | 52 | MIT |
 | [`mobile-developer`](../skills/mobile-developer/SKILL.md) | Develop React Native, Flutter, or native mobile apps with modern architecture patterns. Masters cross-platform development, native integrations, offline sync, and app store optimiz | bulk | 52 | MIT |
@@ -64,6 +66,7 @@
 | [`expo-ui-jetpack-compose`](../skills/expo-ui-jetpack-compose/SKILL.md) | Build Android-native Expo SDK 55 UI with Jetpack Compose views/modifiers, Host sizing and platform-specific integration. | bulk | 50 | MIT |
 | [`expo-ui-swift-ui`](../skills/expo-ui-swift-ui/SKILL.md) | Build iOS-native Expo SDK 55 UI with SwiftUI views/modifiers, Host/RNHostView embedding and native rebuild prerequisites. | bulk | 49 | MIT |
 | [`react-native-skills`](../skills/react-native-skills/SKILL.md) | Review React Native and Expo rendering, lists, animations, navigation and native UI against project versions and measured behavior. | bulk | 49 | MIT |
+| [`android-apk-split-signing-consistency-audit`](../skills/android-apk-split-signing-consistency-audit/SKILL.md) | Check captured APK package names, version codes and verified signer SHA-256 sets for one split install session and selected API level. | bulk | 47 | MIT |
 | [`swiftui-expert-skill`](../skills/swiftui-expert-skill/SKILL.md) | Write, review, and refactor SwiftUI for iOS or macOS, covering data flow, view composition, performance, identity, environment, localization, animation, API migration, and Instrume | bulk | 47 | MIT |
 | [`expo-observe`](../skills/expo-observe/SKILL.md) | Set up and query EAS Observe for Expo apps, including root integration, interactive markers, route metrics, CLI summaries, traces, logs, and performance diagnosis. | bulk | 45 | MIT |
 | [`android-dev`](../skills/android-dev/SKILL.md) | Production-grade Android app development guide covering native (Kotlin/Java), cross-platform (Flutter, RN, KMM), and hybrid architectures. | bulk | 44 | MIT |

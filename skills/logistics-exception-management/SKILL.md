@@ -8,13 +8,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/logistics-exception-management/SKILL.md
-  source_commit: 87b76a6084fa1f194041f2bf931451a248c8a662
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/87b76a6084fa1f194041f2bf931451a248c8a662/skills/logistics-exception-management"
+  source_commit: c191c42cb7eb0fdfc07d6492baf7d40dc88f8526
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/c191c42cb7eb0fdfc07d6492baf7d40dc88f8526/skills/logistics-exception-management"
   upstream_name: logistics-exception-management
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-05T11:45:17Z"
+  synced_at: "2026-12-06T11:43:05Z"
 ---
 
 # Logistics Exception Management
@@ -43,9 +43,9 @@ Use for freight delays, damage, shortages, misdelivery, loss, carrier disputes a
 
 ## References
 
-- [Decision frameworks](https://github.com/sickn33/agentic-awesome-skills/blob/87b76a6084fa1f194041f2bf931451a248c8a662/skills/logistics-exception-management/references/decision-frameworks.md): triage, costs, deadline register and mode-specific verification.
-- [Edge cases](https://github.com/sickn33/agentic-awesome-skills/blob/87b76a6084fa1f194041f2bf931451a248c8a662/skills/logistics-exception-management/references/edge-cases.md): twelve complex scenarios with evidence and decision boundaries.
-- [Communication templates](https://github.com/sickn33/agentic-awesome-skills/blob/87b76a6084fa1f194041f2bf931451a248c8a662/skills/logistics-exception-management/references/communication-templates.md): drafts for carriers, customers and internal decision-makers.
+- [Decision frameworks](https://github.com/sickn33/agentic-awesome-skills/blob/c191c42cb7eb0fdfc07d6492baf7d40dc88f8526/skills/logistics-exception-management/references/decision-frameworks.md): triage, costs, deadline register and mode-specific verification.
+- [Edge cases](https://github.com/sickn33/agentic-awesome-skills/blob/c191c42cb7eb0fdfc07d6492baf7d40dc88f8526/skills/logistics-exception-management/references/edge-cases.md): twelve complex scenarios with evidence and decision boundaries.
+- [Communication templates](https://github.com/sickn33/agentic-awesome-skills/blob/c191c42cb7eb0fdfc07d6492baf7d40dc88f8526/skills/logistics-exception-management/references/communication-templates.md): drafts for carriers, customers and internal decision-makers.
 
 ## Limitations
 

@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/ai-research/behavioral-modes/SKILL.md",
-  "source_commit": "d783d513a3d7d5005b96d55258634e68594d97f5",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/d783d513a3d7d5005b96d55258634e68594d97f5/cli-tool/components/skills/ai-research/behavioral-modes",
+  "source_commit": "28ca40e4858b33fd711d7765e0ea174e3d1e6f7c",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/28ca40e4858b33fd711d7765e0ea174e3d1e6f7c/cli-tool/components/skills/ai-research/behavioral-modes",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "behavioral-modes",
-  "digest": "29811e9a945afaf5d1f50fb2647b2d5bedeadf0a21248dacf94e007ea77f3078",
+  "digest": "cfcc3acf6e515521c05c9a20b1cc1e6a740990c9ee1095e7e8c95106a15a5c4c",
   "support_files": [],
-  "synced_at": "2026-12-05T21:17:39Z"
+  "synced_at": "2026-12-06T11:43:10Z"
 }

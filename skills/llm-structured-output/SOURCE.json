@@ -4,13 +4,13 @@
   "source_id": "agentic-awesome-skills",
   "source": "sickn33/agentic-awesome-skills",
   "source_path": "skills/llm-structured-output/SKILL.md",
-  "source_commit": "87b76a6084fa1f194041f2bf931451a248c8a662",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/87b76a6084fa1f194041f2bf931451a248c8a662/skills/llm-structured-output",
+  "source_commit": "c191c42cb7eb0fdfc07d6492baf7d40dc88f8526",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/c191c42cb7eb0fdfc07d6492baf7d40dc88f8526/skills/llm-structured-output",
   "license": "MIT",
   "attribution": "sickn33 / AAS contributors",
   "tier": "bulk",
   "upstream_name": "llm-structured-output",
-  "digest": "8a9b3f391328519e23eac81e142403818381fa7b046da12f5332f8510df8a695",
+  "digest": "aacac61aa4326ea588f2f87329d46181c35c31f4325f52c41761b3588307c494",
   "support_files": [],
-  "synced_at": "2026-12-05T11:45:27Z"
+  "synced_at": "2026-12-06T11:43:14Z"
 }

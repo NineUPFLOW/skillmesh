@@ -4,17 +4,17 @@
   "source_id": "openhands",
   "source": "OpenHands/extensions",
   "source_path": "skills/slack-standup-digest/SKILL.md",
-  "source_commit": "133cb242f74f61bc1c631aa8f251a2f9d5cc0836",
-  "source_url": "https://github.com/OpenHands/extensions/tree/133cb242f74f61bc1c631aa8f251a2f9d5cc0836/skills/slack-standup-digest",
+  "source_commit": "fc9ff13a13e5cd588348ccc369b2b9ff37f53785",
+  "source_url": "https://github.com/OpenHands/extensions/tree/fc9ff13a13e5cd588348ccc369b2b9ff37f53785/skills/slack-standup-digest",
   "license": "MIT",
   "attribution": "OpenHands",
   "tier": "core",
   "upstream_name": "slack-standup-digest",
-  "digest": "786eada00c8d68a9a039086379eb258b19739d8b4b491224ada77f13fd6a2597",
+  "digest": "8db49bf77bb18636a3ffcb5277539c145a062ec28ca43485351302dd5a6b961f",
   "support_files": [
     ".plugin/plugin.json",
     "README.md",
     "commands/standup-digest-setup.md"
   ],
-  "synced_at": "2026-12-05T11:45:30Z"
+  "synced_at": "2026-12-06T11:43:18Z"
 }

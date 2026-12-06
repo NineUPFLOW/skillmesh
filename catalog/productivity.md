@@ -2,7 +2,7 @@
 
 > Note-taking, task management, personal knowledge and focus systems.
 
-[Back to the catalog](../README.md) · 372 skills
+[Back to the catalog](../README.md) · 381 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -164,6 +164,7 @@
 | [`kernel-prompt`](../skills/kernel-prompt/SKILL.md) | Use when composing or improving an LLM prompt or agent instruction. Asks one round of questions, then returns only the prompt; never performs the task. | bulk | 62 | MIT |
 | [`mcd-secret-menu-lab`](../skills/mcd-secret-menu-lab/SKILL.md) | Plan McDonald's China recipe combinations using an authorized MCP connection for current store menus, prices and nutrition. Use for recreating food hacks or exploring combinations | bulk | 62 | MIT |
 | [`threejs-interaction`](../skills/threejs-interaction/SKILL.md) | Three.js interaction - raycasting, controls, mouse/touch input, object selection. Use when handling user input, implementing click detection, adding camera controls, or creating in | bulk | 62 | MIT |
+| [`xlsx-formula-cache-verification`](../skills/xlsx-formula-cache-verification/SKILL.md) | Verify the cached results of XLSX formulas for readers that do not recalculate. Use when exported spreadsheets show stale values, zeros, or blanks. | bulk | 62 | MIT |
 | [`context-restore`](../skills/context-restore/SKILL.md) | Restore working context from /context-save. Use for: resume where i left off, restore context, where was i. (gstack) | auto | 61 | MIT |
 | [`deadline-prep`](../skills/deadline-prep/SKILL.md) | Generate a structured demo outline from your session's change log and git history. Reads .claude/critical_log_changes.csv and git log to produce presentation-ready talking points f | community | 61 | MIT |
 | [`git-commit-message`](../skills/git-commit-message/SKILL.md) | Generates conventional-commit messages from staged changes: type prefix + English imperative subject (≤50 chars) + optional body explaining why. Use when the user asks to write, ge | bulk | 61 | MIT |
@@ -175,6 +176,7 @@
 | [`codex-profiles`](../skills/codex-profiles/SKILL.md) | Use codex-profiles to run Codex CLI or Codex Desktop with isolated CODEX_HOME profiles for separate accounts, projects, and local state. | bulk | 60 | MIT |
 | [`community-building`](../skills/community-building/SKILL.md) | When the user wants to build, grow, or improve a developer community on Discord, Slack, or forums. | bulk | 60 | MIT |
 | [`court`](../skills/court/SKILL.md) | Put an idea on trial: a prosecutor and a defense Claude argue, 12 juror sub-agents vote independently, and a judge reads the verdict and the changes that would flip it. | bulk | 60 | MIT |
+| [`create-design-md`](../skills/create-design-md/SKILL.md) | Create or update DESIGN.md from an existing product repository or public site, grounding design tokens and guidance in observed evidence. | bulk | 60 | MIT |
 | [`fact-check-x-unified`](../skills/fact-check-x-unified/SKILL.md) | Fact-Check-X 流程编排能力，依次组织各方答案汇总、各方答案聚合（未核验）、权威核验后的最终答案和各方答案测评，生成可打开、可审计、可迁移的阶段产物与完整报告包。 | bulk | 60 | Apache-2.0 |
 | [`fp-data-transforms`](../skills/fp-data-transforms/SKILL.md) | Everyday data transformations using functional patterns - arrays, objects, grouping, aggregation, and null-safe access | bulk | 60 | MIT |
 | [`github-issue-creator`](../skills/github-issue-creator/SKILL.md) | Turn error logs, screenshots, voice notes, and rough bug reports into crisp, developer-ready GitHub issues with repro steps, impact, and evidence. | bulk | 60 | MIT |
@@ -276,6 +278,7 @@
 | [`oss-hunter`](../skills/oss-hunter/SKILL.md) | Automatically hunt for high-impact OSS contribution opportunities in trending repositories. | bulk | 54 | MIT |
 | [`pptx-deck-creation`](../skills/pptx-deck-creation/SKILL.md) | Create editable, production-ready PPTX decks with narrative planning, explicit layout specs, asset guidance, and quality checks. | bulk | 54 | MIT |
 | [`scarf-single-cell`](../skills/scarf-single-cell/SKILL.md) | Analyze single-cell RNA-seq at million-cell scale with Scarf: out-of-core Zarr stores on disk or object storage, provenance-tracked artifacts, audited QC, clustering, markers and d | bulk | 54 | BSD-3-Clause |
+| [`session-reels`](../skills/session-reels/SKILL.md) | Turn selected local Claude Code sessions into a private swipeable reel feed with reviewed MP4 export. | bulk | 54 | MIT |
 | [`threejs-fundamentals`](../skills/threejs-fundamentals/SKILL.md) | Three.js scene setup, cameras, renderer, Object3D hierarchy, coordinate systems. Use when setting up 3D scenes, creating cameras, configuring renderers, managing object hierarchies | bulk | 54 | MIT |
 | [`threejs-geometry`](../skills/threejs-geometry/SKILL.md) | Three.js geometry creation - built-in shapes, BufferGeometry, custom geometry, instancing. Use when creating 3D shapes, working with vertices, building custom meshes, or optimizing | bulk | 54 | MIT |
 | [`threejs-loaders`](../skills/threejs-loaders/SKILL.md) | Three.js asset loading - GLTF, textures, images, models, async patterns. Use when loading 3D models, textures, HDR environments, or managing loading progress. | bulk | 54 | MIT |
@@ -294,13 +297,16 @@
 | [`infinity`](../skills/infinity/SKILL.md) | Enforces a strict input boundary protocol (detect, classify, filter, verify) to ensure untrusted data never reaches business logic raw. | bulk | 53 | MIT |
 | [`00-andruia-consultant`](../skills/00-andruia-consultant/SKILL.md) | Usar al iniciar o mejorar un proyecto de IA: diagnostica código y restricciones, propone skills existentes y redacta tareas y un plan de implementación en español. | bulk | 52 | MIT |
 | [`ask-matt`](../skills/ask-matt/SKILL.md) | Ask which skill or flow fits your situation. A router over the user-invoked skills in this repo. | bulk | 52 | MIT |
+| [`create-canvas`](../skills/create-canvas/SKILL.md) | Build a freeform, pannable and zoomable canvas for comparing live previews, designs, or other ideas. | bulk | 52 | MIT |
 | [`daily-gift`](../skills/daily-gift/SKILL.md) | Relationship-aware daily gift engine with five-stage creative pipeline — editorial judgment, synthesis, concept generation, visual strategy, and rendering in H5, image, or video | bulk | 52 | MIT-0 |
 | [`date-input-calendar-values`](../skills/date-input-calendar-values/SKILL.md) | Fix date pickers that save or reopen the previous day in some time zones. Preserve date-only form values through submission and display. | bulk | 52 | MIT |
 | [`design-spells`](../skills/design-spells/SKILL.md) | Curated micro-interactions and design details that add "magic" and personality to websites and apps. | bulk | 52 | MIT |
 | [`effect-smol-dependency-maintenance`](../skills/effect-smol-dependency-maintenance/SKILL.md) | Synchronize Effect workspace dependency changes across manifests, lockfile and the affected validation matrix. | bulk | 52 | MIT |
 | [`effect-smol-package-development`](../skills/effect-smol-package-development/SKILL.md) | Create or move an Effect workspace package while checking registration, exports, generated barrels and packed contents. | bulk | 52 | MIT |
 | [`effect-smol-vendored-assets`](../skills/effect-smol-vendored-assets/SKILL.md) | Refresh Effect vendored assets with pinned sources, retained notices, deterministic generation and verified consumer impact. | bulk | 52 | MIT |
+| [`email-crm-contact-scorer`](../skills/email-crm-contact-scorer/SKILL.md) | Deduplicate Gmail sender exports, strip automated bots and internal teammates, score Tier 1-4 relationships, and prepare CRM data for controlled import. | bulk | 52 | MIT |
 | [`error-detective`](../skills/error-detective/SKILL.md) | Search logs and codebases for error patterns, stack traces, and anomalies. Correlates errors across systems and identifies root causes. | bulk | 52 | MIT |
+| [`filming-software`](../skills/filming-software/SKILL.md) | Create cinematic software product films from real screens, using planned camera moves, hard cuts, and frame-by-frame MP4 rendering. | bulk | 52 | MIT |
 | [`hig-components-dialogs`](../skills/hig-components-dialogs/SKILL.md) | Apple HIG guidance for presentation components including alerts, action sheets, popovers, sheets, and digit entry views. | bulk | 52 | MIT |
 | [`hig-components-layout`](../skills/hig-components-layout/SKILL.md) | Apple Human Interface Guidelines for layout and navigation components. | bulk | 52 | MIT |
 | [`hig-components-menus`](../skills/hig-components-menus/SKILL.md) | Design Apple-platform menus, buttons, toolbars and disclosure controls using the appropriate platform conventions, command hierarchy and accessible interactions. | bulk | 52 | MIT |
@@ -318,6 +324,9 @@
 | [`posix-shell-pro`](../skills/posix-shell-pro/SKILL.md) | Expert in strict POSIX sh scripting for maximum portability across Unix-like systems. Specializes in shell scripts that run on any POSIX-compliant shell (dash, ash, sh, bash --posi | bulk | 52 | MIT |
 | [`ppl-personal-crm`](../skills/ppl-personal-crm/SKILL.md) | Uses the ppl personal CRM over MCP to prepare for conversations, recall facts about people, log interactions and manage relationship follow-ups. | bulk | 52 | MIT |
 | [`price-psychology-strategist`](../skills/price-psychology-strategist/SKILL.md) | Design pricing presentation, anchors, and tiers when an offer needs clearer value and fairness without misleading comparisons. | bulk | 52 | MIT |
+| [`python-csv-newline-preservation`](../skills/python-csv-newline-preservation/SKILL.md) | Fix extra blank rows and altered multiline fields in Python CSV files. Verify Windows newline handling with raw bytes and parsed records. | bulk | 52 | MIT |
+| [`python-subprocess-pipe-capture`](../skills/python-subprocess-pipe-capture/SKILL.md) | Fix Python subprocess capture that stalls on full output pipes or loses diagnostics at a timeout. Drain both streams and reap the owned child. | bulk | 52 | MIT |
+| [`python-zip-resource-lifetimes`](../skills/python-zip-resource-lifetimes/SKILL.md) | Fix Python package resource paths that disappear after importlib.resources.as_file exits. Verify filesystem consumers against a real zip import. | bulk | 52 | MIT |
 | [`ralph-loop-yylo`](../skills/ralph-loop-yylo/SKILL.md) | Execute exactly one explicitly assigned YYLO Ledger task through the Ralph loop to a validated queued commit. Use only when the user explicitly requests ralph-loop-yylo. | bulk | 52 | MIT |
 | [`returns-reverse-logistics`](../skills/returns-reverse-logistics/SKILL.md) | Codified expertise for returns authorisation, receipt and inspection, disposition decisions, refund processing, fraud detection, and warranty claims management. | bulk | 52 | MIT |
 | [`satori`](../skills/satori/SKILL.md) | Use supportive, non-diagnostic reflection informed by Satori's philosophical and psychological lenses. | bulk | 52 | Apache-2.0 |

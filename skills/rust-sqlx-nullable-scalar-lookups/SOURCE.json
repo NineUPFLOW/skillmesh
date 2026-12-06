@@ -4,13 +4,13 @@
   "source_id": "agentic-awesome-skills",
   "source": "sickn33/agentic-awesome-skills",
   "source_path": "skills/rust-sqlx-nullable-scalar-lookups/SKILL.md",
-  "source_commit": "87b76a6084fa1f194041f2bf931451a248c8a662",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/87b76a6084fa1f194041f2bf931451a248c8a662/skills/rust-sqlx-nullable-scalar-lookups",
+  "source_commit": "c191c42cb7eb0fdfc07d6492baf7d40dc88f8526",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/c191c42cb7eb0fdfc07d6492baf7d40dc88f8526/skills/rust-sqlx-nullable-scalar-lookups",
   "license": "MIT",
   "attribution": "sickn33 / AAS contributors",
   "tier": "bulk",
   "upstream_name": "rust-sqlx-nullable-scalar-lookups",
-  "digest": "e2f629517789deeaa6be723efb9219352e2854ee13f5ceedaf8df39676ebfc26",
+  "digest": "00b588f50121156e5a94dd34b87a9bf63c931c061ab1a81923ecebbf86c598ad",
   "support_files": [],
-  "synced_at": "2026-12-05T11:45:29Z"
+  "synced_at": "2026-12-06T11:43:17Z"
 }

@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: davila7/claude-code-templates
   source_path: cli-tool/components/skills/ai-research/voice-agents/SKILL.md
-  source_commit: d783d513a3d7d5005b96d55258634e68594d97f5
-  source_url: "https://github.com/davila7/claude-code-templates/tree/d783d513a3d7d5005b96d55258634e68594d97f5/cli-tool/components/skills/ai-research/voice-agents"
+  source_commit: 28ca40e4858b33fd711d7765e0ea174e3d1e6f7c
+  source_url: "https://github.com/davila7/claude-code-templates/tree/28ca40e4858b33fd711d7765e0ea174e3d1e6f7c/cli-tool/components/skills/ai-research/voice-agents"
   upstream_name: voice-agents
   upstream_license: MIT
   attribution: davila7
   tier: community
-  synced_at: "2026-12-05T21:17:34Z"
+  synced_at: "2026-12-06T11:42:52Z"
 ---
 
 # Voice Agents

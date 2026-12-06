@@ -4,13 +4,13 @@
   "source_id": "agentic-awesome-skills",
   "source": "sickn33/agentic-awesome-skills",
   "source_path": "skills/n8n-subworkflows/SKILL.md",
-  "source_commit": "87b76a6084fa1f194041f2bf931451a248c8a662",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/87b76a6084fa1f194041f2bf931451a248c8a662/skills/n8n-subworkflows",
+  "source_commit": "c191c42cb7eb0fdfc07d6492baf7d40dc88f8526",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/c191c42cb7eb0fdfc07d6492baf7d40dc88f8526/skills/n8n-subworkflows",
   "license": "MIT",
   "attribution": "sickn33 / AAS contributors",
   "tier": "bulk",
   "upstream_name": "n8n-subworkflows",
-  "digest": "be86e05b2393ef98e23bfb835c12da5c4237ecf016d086d35cc21efa0ea6af11",
+  "digest": "ad055d02441d10a6947d086ce537acc909a77538bfaac854aa903150d579c587",
   "support_files": [],
-  "synced_at": "2026-12-05T11:45:27Z"
+  "synced_at": "2026-12-06T11:43:15Z"
 }

@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/netcdf-cf-time-audit/SKILL.md
-  source_commit: 87b76a6084fa1f194041f2bf931451a248c8a662
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/87b76a6084fa1f194041f2bf931451a248c8a662/skills/netcdf-cf-time-audit"
+  source_commit: c191c42cb7eb0fdfc07d6492baf7d40dc88f8526
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/c191c42cb7eb0fdfc07d6492baf7d40dc88f8526/skills/netcdf-cf-time-audit"
   upstream_name: netcdf-cf-time-audit
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-05T11:45:17Z"
+  synced_at: "2026-12-06T11:43:05Z"
   upstream_category: data
   upstream_tags: netcdf, cf-conventions, xarray, cftime, climate, time-coordinates
 ---
@@ -53,7 +53,7 @@ Distinction from existing weather and scientific-data skills:
 
 ### 2. Decode strictly with `CFDatetimeCoder(use_cftime=True)` and verify monotonicity & exact tuples
 
-Run the local verification suite in [NetCDF CF time audit harness](https://github.com/sickn33/agentic-awesome-skills/blob/87b76a6084fa1f194041f2bf931451a248c8a662/skills/netcdf-cf-time-audit/references/netcdf-cf-time-harness.md):
+Run the local verification suite in [NetCDF CF time audit harness](https://github.com/sickn33/agentic-awesome-skills/blob/c191c42cb7eb0fdfc07d6492baf7d40dc88f8526/skills/netcdf-cf-time-audit/references/netcdf-cf-time-harness.md):
 
 1. **Monotonic coordinate validation:** Assert strictly monotonic increasing (or explicitly permitted monotonic decreasing) time values; reject constant duplicates or time reversals (`INVALID_TIME_ORDER`).
 2. **Exact decoded `(year, month, day, hour, minute, second, microsecond)` comparison & tuples:** Compare exact `cftime` timestamps including fractional-second `microsecond` precision between `cftime.num2date` and `xr.coders.CFDatetimeCoder(use_cftime=True)`, catching `xarray` decoding errors as structured `FAIL` findings rather than uncaught exceptions.
@@ -63,7 +63,7 @@ Run the local verification suite in [NetCDF CF time audit harness](https://githu
 
 ## Examples
 
-Run the self-contained verification suite in [NetCDF CF time audit harness](https://github.com/sickn33/agentic-awesome-skills/blob/87b76a6084fa1f194041f2bf931451a248c8a662/skills/netcdf-cf-time-audit/references/netcdf-cf-time-harness.md):
+Run the self-contained verification suite in [NetCDF CF time audit harness](https://github.com/sickn33/agentic-awesome-skills/blob/c191c42cb7eb0fdfc07d6492baf7d40dc88f8526/skills/netcdf-cf-time-audit/references/netcdf-cf-time-harness.md):
 
 ```text
 User request: "Audit our 360_day climate NetCDF output to make sure Feb 30 decodes accurately and time_bnds match."

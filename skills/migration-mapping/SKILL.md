@@ -8,13 +8,13 @@ metadata:
   origin: upstream
   source: OpenHands/extensions
   source_path: plugins/migration-scoring/skills/migration-mapping/SKILL.md
-  source_commit: 133cb242f74f61bc1c631aa8f251a2f9d5cc0836
-  source_url: "https://github.com/OpenHands/extensions/tree/133cb242f74f61bc1c631aa8f251a2f9d5cc0836/plugins/migration-scoring/skills/migration-mapping"
+  source_commit: fc9ff13a13e5cd588348ccc369b2b9ff37f53785
+  source_url: "https://github.com/OpenHands/extensions/tree/fc9ff13a13e5cd588348ccc369b2b9ff37f53785/plugins/migration-scoring/skills/migration-mapping"
   upstream_name: migration-mapping
   upstream_license: MIT
   attribution: OpenHands
   tier: core
-  synced_at: "2026-12-05T11:44:57Z"
+  synced_at: "2026-12-06T11:42:45Z"
   upstream_tags: migration mapping, source target mapping, file mapping
 ---
 

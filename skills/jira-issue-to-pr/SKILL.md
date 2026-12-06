@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: OpenHands/extensions
   source_path: skills/jira-issue-to-pr/SKILL.md
-  source_commit: 133cb242f74f61bc1c631aa8f251a2f9d5cc0836
-  source_url: "https://github.com/OpenHands/extensions/tree/133cb242f74f61bc1c631aa8f251a2f9d5cc0836/skills/jira-issue-to-pr"
+  source_commit: fc9ff13a13e5cd588348ccc369b2b9ff37f53785
+  source_url: "https://github.com/OpenHands/extensions/tree/fc9ff13a13e5cd588348ccc369b2b9ff37f53785/skills/jira-issue-to-pr"
   upstream_name: jira-issue-to-pr
   upstream_license: MIT
   attribution: OpenHands
   tier: core
-  synced_at: "2026-12-05T11:44:57Z"
+  synced_at: "2026-12-06T11:42:45Z"
 ---
 
 # Jira → Pull Request Automation (GitHub, GitLab, Bitbucket)

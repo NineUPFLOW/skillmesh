@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/social-media-setup/SKILL.md
-  source_commit: 87b76a6084fa1f194041f2bf931451a248c8a662
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/87b76a6084fa1f194041f2bf931451a248c8a662/skills/social-media-setup"
+  source_commit: c191c42cb7eb0fdfc07d6492baf7d40dc88f8526
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/c191c42cb7eb0fdfc07d6492baf7d40dc88f8526/skills/social-media-setup"
   upstream_name: social-media-setup
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-05T11:45:18Z"
+  synced_at: "2026-12-06T11:43:06Z"
   upstream_category: business
   upstream_tags: sme, social-media, facebook, linkedin, tiktok, facebook-page, content-calendar, profile, cadence, brand-voice, csv, sql
 ---
@@ -480,4 +480,4 @@ want to be on TikTok because our competitor is. Nobody here has ever posted on i
   wording.
 
 
-See the [Security & Safety Notes](https://github.com/sickn33/agentic-awesome-skills/blob/87b76a6084fa1f194041f2bf931451a248c8a662/skills/social-media-setup/references/security-safety-notes.md) reference for the full guidance.
+See the [Security & Safety Notes](https://github.com/sickn33/agentic-awesome-skills/blob/c191c42cb7eb0fdfc07d6492baf7d40dc88f8526/skills/social-media-setup/references/security-safety-notes.md) reference for the full guidance.

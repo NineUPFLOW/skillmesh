@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/development/hook-development/SKILL.md",
-  "source_commit": "d783d513a3d7d5005b96d55258634e68594d97f5",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/d783d513a3d7d5005b96d55258634e68594d97f5/cli-tool/components/skills/development/hook-development",
+  "source_commit": "28ca40e4858b33fd711d7765e0ea174e3d1e6f7c",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/28ca40e4858b33fd711d7765e0ea174e3d1e6f7c/cli-tool/components/skills/development/hook-development",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "Hook Development",
-  "digest": "aede6e432ac3b2099721a13f1a74b58d27f4736a3c9da9d59111014d462fcad2",
+  "digest": "e4769efca6d76e5493216574d220796c00b3b674ec1f8619b012237388afc80c",
   "support_files": [],
-  "synced_at": "2026-12-05T21:17:39Z"
+  "synced_at": "2026-12-06T11:43:14Z"
 }

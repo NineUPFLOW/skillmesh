@@ -4,13 +4,13 @@
   "source_id": "agentic-awesome-skills",
   "source": "sickn33/agentic-awesome-skills",
   "source_path": "skills/rust-slice-duplicate-key-ranges/SKILL.md",
-  "source_commit": "87b76a6084fa1f194041f2bf931451a248c8a662",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/87b76a6084fa1f194041f2bf931451a248c8a662/skills/rust-slice-duplicate-key-ranges",
+  "source_commit": "c191c42cb7eb0fdfc07d6492baf7d40dc88f8526",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/c191c42cb7eb0fdfc07d6492baf7d40dc88f8526/skills/rust-slice-duplicate-key-ranges",
   "license": "MIT",
   "attribution": "sickn33 / AAS contributors",
   "tier": "bulk",
   "upstream_name": "rust-slice-duplicate-key-ranges",
-  "digest": "af8a759fafa1aee08c304064ed0c921f212442c2f67286c2d4e7d97ddeb8e485",
+  "digest": "7bad9386a5e0d88389b52a4fc55024d197dfe3efbc9b99b812372298e5bd8c35",
   "support_files": [],
-  "synced_at": "2026-12-05T11:45:29Z"
+  "synced_at": "2026-12-06T11:43:17Z"
 }

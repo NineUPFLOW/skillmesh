@@ -4,13 +4,13 @@
   "source_id": "agentic-awesome-skills",
   "source": "sickn33/agentic-awesome-skills",
   "source_path": "skills/rust-sqlx-migration-checksums/SKILL.md",
-  "source_commit": "87b76a6084fa1f194041f2bf931451a248c8a662",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/87b76a6084fa1f194041f2bf931451a248c8a662/skills/rust-sqlx-migration-checksums",
+  "source_commit": "c191c42cb7eb0fdfc07d6492baf7d40dc88f8526",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/c191c42cb7eb0fdfc07d6492baf7d40dc88f8526/skills/rust-sqlx-migration-checksums",
   "license": "MIT",
   "attribution": "sickn33 / AAS contributors",
   "tier": "bulk",
   "upstream_name": "rust-sqlx-migration-checksums",
-  "digest": "3fbc034302bf5ef4eb7e6d9d996dbba2b54ddfb5f59fe4ae0d38d2aa5ad04ae7",
+  "digest": "4dee22a329bf3d6743558062bb89178deb34d847d261ebf26836b941f39ecf62",
   "support_files": [],
-  "synced_at": "2026-12-05T11:45:29Z"
+  "synced_at": "2026-12-06T11:43:17Z"
 }

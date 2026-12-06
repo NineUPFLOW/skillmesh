@@ -4,13 +4,13 @@
   "source_id": "agentic-awesome-skills",
   "source": "sickn33/agentic-awesome-skills",
   "source_path": "skills/ssh-configuration/SKILL.md",
-  "source_commit": "87b76a6084fa1f194041f2bf931451a248c8a662",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/87b76a6084fa1f194041f2bf931451a248c8a662/skills/ssh-configuration",
+  "source_commit": "c191c42cb7eb0fdfc07d6492baf7d40dc88f8526",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/c191c42cb7eb0fdfc07d6492baf7d40dc88f8526/skills/ssh-configuration",
   "license": "MIT",
   "attribution": "sickn33 / AAS contributors",
   "tier": "bulk",
   "upstream_name": "ssh-configuration",
-  "digest": "5cff931f1d7c0bc966296d34b629525554494f8a220d05022cb8bdaf60406408",
+  "digest": "642ed19ed5d0a7368b4c59f130a1521772925fb87623f997d80e01964392a219",
   "support_files": [],
-  "synced_at": "2026-12-05T11:45:31Z"
+  "synced_at": "2026-12-06T11:43:18Z"
 }

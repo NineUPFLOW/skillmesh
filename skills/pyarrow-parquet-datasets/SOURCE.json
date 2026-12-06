@@ -4,13 +4,13 @@
   "source_id": "agentic-awesome-skills",
   "source": "sickn33/agentic-awesome-skills",
   "source_path": "skills/pyarrow-parquet-datasets/SKILL.md",
-  "source_commit": "87b76a6084fa1f194041f2bf931451a248c8a662",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/87b76a6084fa1f194041f2bf931451a248c8a662/skills/pyarrow-parquet-datasets",
+  "source_commit": "c191c42cb7eb0fdfc07d6492baf7d40dc88f8526",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/c191c42cb7eb0fdfc07d6492baf7d40dc88f8526/skills/pyarrow-parquet-datasets",
   "license": "MIT",
   "attribution": "sickn33 / AAS contributors",
   "tier": "bulk",
   "upstream_name": "pyarrow-parquet-datasets",
-  "digest": "f3d7fe44fb9a9edd5264b89649e83056b6c5209cf54b6efb15bb6b2ae67edb85",
+  "digest": "2d5676d0d2be2cb1377b6c86b8f7215814f4223ec52e21b7dbd5d2be3162c554",
   "support_files": [],
-  "synced_at": "2026-12-05T11:45:29Z"
+  "synced_at": "2026-12-06T11:43:16Z"
 }

@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/ai-research/data-processing-nemo-curator/SKILL.md",
-  "source_commit": "d783d513a3d7d5005b96d55258634e68594d97f5",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/d783d513a3d7d5005b96d55258634e68594d97f5/cli-tool/components/skills/ai-research/data-processing-nemo-curator",
+  "source_commit": "28ca40e4858b33fd711d7765e0ea174e3d1e6f7c",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/28ca40e4858b33fd711d7765e0ea174e3d1e6f7c/cli-tool/components/skills/ai-research/data-processing-nemo-curator",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "data-processing-nemo-curator",
-  "digest": "348cb90ffd8d9a5df5b6fd7458de7c4653add3ea06f2146a766f3c40994d356a",
+  "digest": "3eecf6459366212b52d932d03154efc99f2a739cefdd65ea06ada32e79dc156d",
   "support_files": [],
-  "synced_at": "2026-12-05T21:17:39Z"
+  "synced_at": "2026-12-06T11:43:11Z"
 }

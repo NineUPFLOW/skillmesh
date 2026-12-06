@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/multi-layer-seo-governance/SKILL.md
-  source_commit: 87b76a6084fa1f194041f2bf931451a248c8a662
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/87b76a6084fa1f194041f2bf931451a248c8a662/skills/multi-layer-seo-governance"
+  source_commit: c191c42cb7eb0fdfc07d6492baf7d40dc88f8526
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/c191c42cb7eb0fdfc07d6492baf7d40dc88f8526/skills/multi-layer-seo-governance"
   upstream_name: multi-layer-seo-governance
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-05T11:45:17Z"
+  synced_at: "2026-12-06T11:43:05Z"
   upstream_category: development
   upstream_tags: seo, technical-seo, ssr, architecture, governance
 ---
@@ -64,7 +64,7 @@ Use one consistent 4-layer taxonomy across ownership maps, PR descriptions, and 
 | `fe` | Detail-page canonicals, JSON-LD, SSR HTTP status mapping, H1, internal link formatting, snippet/thumbnail controls | Client-only patches invisible to crawlers; SPA links bypass edge redirects |
 | `data` | CMS/backstage title & description templates, variable placeholders, entity images/copy | Missing content misfiled as code bugs; unreplaced `${Var}` placeholders leak to HTML |
 
-Check the repository's existing ownership map before editing. **If none exists, note it in the summary and ask whether to create one from [references/ownership-map.template.md](https://github.com/sickn33/agentic-awesome-skills/blob/87b76a6084fa1f194041f2bf931451a248c8a662/skills/multi-layer-seo-governance/references/ownership-map.template.md)—do not generate unsolicited repo docs during a small fix.**
+Check the repository's existing ownership map before editing. **If none exists, note it in the summary and ask whether to create one from [references/ownership-map.template.md](https://github.com/sickn33/agentic-awesome-skills/blob/c191c42cb7eb0fdfc07d6492baf7d40dc88f8526/skills/multi-layer-seo-governance/references/ownership-map.template.md)—do not generate unsolicited repo docs during a small fix.**
 
 **Cross-layer patching rule:**
 - **Default:** If a signal originates in another layer or repository, write a **cross-team handoff specification** instead of patching the wrong layer.
@@ -129,7 +129,7 @@ Verify:
 3. Non-200 pages (`404` / `503`) return the expected status, `noindex` without homepage metadata leakage on `404`, and `Retry-After` on `503`.
 4. All cited code paths are verified via direct file read (`file:line @ commit`) before delivery.
 
-For external audit reports or organic traffic investigations, load and follow [references/audit-triage.md](https://github.com/sickn33/agentic-awesome-skills/blob/87b76a6084fa1f194041f2bf931451a248c8a662/skills/multi-layer-seo-governance/references/audit-triage.md) end-to-end (4-stage triage + 4-gate pre-delivery check).
+For external audit reports or organic traffic investigations, load and follow [references/audit-triage.md](https://github.com/sickn33/agentic-awesome-skills/blob/c191c42cb7eb0fdfc07d6492baf7d40dc88f8526/skills/multi-layer-seo-governance/references/audit-triage.md) end-to-end (4-stage triage + 4-gate pre-delivery check).
 
 ## Examples
 

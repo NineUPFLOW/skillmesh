@@ -1,0 +1,16 @@
+{
+  "id": "gltf-primitive-topology-index-audit",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/gltf-primitive-topology-index-audit/SKILL.md",
+  "source_commit": "c191c42cb7eb0fdfc07d6492baf7d40dc88f8526",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/c191c42cb7eb0fdfc07d6492baf7d40dc88f8526/skills/gltf-primitive-topology-index-audit",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "gltf-primitive-topology-index-audit",
+  "digest": "2d675e421c731bf66467718697eea906ad7db7b1f6be588b274a0ae1a8627a99",
+  "support_files": [],
+  "synced_at": "2026-12-06T11:43:14Z"
+}

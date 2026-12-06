@@ -4,16 +4,16 @@
   "source_id": "openhands",
   "source": "OpenHands/extensions",
   "source_path": "skills/flarglebargle/SKILL.md",
-  "source_commit": "133cb242f74f61bc1c631aa8f251a2f9d5cc0836",
-  "source_url": "https://github.com/OpenHands/extensions/tree/133cb242f74f61bc1c631aa8f251a2f9d5cc0836/skills/flarglebargle",
+  "source_commit": "fc9ff13a13e5cd588348ccc369b2b9ff37f53785",
+  "source_url": "https://github.com/OpenHands/extensions/tree/fc9ff13a13e5cd588348ccc369b2b9ff37f53785/skills/flarglebargle",
   "license": "MIT",
   "attribution": "OpenHands",
   "tier": "core",
   "upstream_name": "flarglebargle",
-  "digest": "33d2b36924af75823af8bec8786bd19c295c22d0785bab91daf2def2884d5d33",
+  "digest": "119101e574bd23198f73a92c27954b7199feca1c4120e5e5a90f7f918f9c9b80",
   "support_files": [
     ".plugin/plugin.json",
     "README.md"
   ],
-  "synced_at": "2026-12-05T11:45:24Z"
+  "synced_at": "2026-12-06T11:43:12Z"
 }

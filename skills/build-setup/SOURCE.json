@@ -4,15 +4,15 @@
   "source_id": "openhands",
   "source": "OpenHands/extensions",
   "source_path": "plugins/cobol-modernization/skills/build-setup/SKILL.md",
-  "source_commit": "133cb242f74f61bc1c631aa8f251a2f9d5cc0836",
-  "source_url": "https://github.com/OpenHands/extensions/tree/133cb242f74f61bc1c631aa8f251a2f9d5cc0836/plugins/cobol-modernization/skills/build-setup",
+  "source_commit": "fc9ff13a13e5cd588348ccc369b2b9ff37f53785",
+  "source_url": "https://github.com/OpenHands/extensions/tree/fc9ff13a13e5cd588348ccc369b2b9ff37f53785/plugins/cobol-modernization/skills/build-setup",
   "license": "MIT",
   "attribution": "OpenHands",
   "tier": "core",
   "upstream_name": "build-setup",
-  "digest": "91ea9ec09c3f65425060d35fdbd7f46f31fd455b36216e33b51fdd550cec58db",
+  "digest": "08e13f54e07bfad5635835433c5942db38a323f5c224b77e501cf4fa5048e975",
   "support_files": [
     "scripts/install-gnucobol.sh"
   ],
-  "synced_at": "2026-12-05T11:45:22Z"
+  "synced_at": "2026-12-06T11:43:11Z"
 }

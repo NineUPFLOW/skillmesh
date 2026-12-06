@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/creative-design/marp-slide/SKILL.md",
-  "source_commit": "d783d513a3d7d5005b96d55258634e68594d97f5",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/d783d513a3d7d5005b96d55258634e68594d97f5/cli-tool/components/skills/creative-design/marp-slide",
+  "source_commit": "28ca40e4858b33fd711d7765e0ea174e3d1e6f7c",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/28ca40e4858b33fd711d7765e0ea174e3d1e6f7c/cli-tool/components/skills/creative-design/marp-slide",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "marp-slide",
-  "digest": "9beeb17f39302c680c1b0c3a93d6c8a79373a7c4e71c40e89f98e7fa7bb51a3e",
+  "digest": "eb203bc946c53ff4c37a1c13081ee44d908a4aa6de5555b7482c5ea07f2504be",
   "support_files": [],
-  "synced_at": "2026-12-05T21:17:39Z"
+  "synced_at": "2026-12-06T11:43:15Z"
 }

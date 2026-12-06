@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: davila7/claude-code-templates
   source_path: cli-tool/components/skills/creative-design/executing-marketing-campaigns/SKILL.md
-  source_commit: d783d513a3d7d5005b96d55258634e68594d97f5
-  source_url: "https://github.com/davila7/claude-code-templates/tree/d783d513a3d7d5005b96d55258634e68594d97f5/cli-tool/components/skills/creative-design/executing-marketing-campaigns"
+  source_commit: 28ca40e4858b33fd711d7765e0ea174e3d1e6f7c
+  source_url: "https://github.com/davila7/claude-code-templates/tree/28ca40e4858b33fd711d7765e0ea174e3d1e6f7c/cli-tool/components/skills/creative-design/executing-marketing-campaigns"
   upstream_name: executing-marketing-campaigns
   upstream_license: MIT
   attribution: davila7
   tier: community
-  synced_at: "2026-12-05T21:17:34Z"
+  synced_at: "2026-12-06T11:42:52Z"
 ---
 
 # Executing Marketing Campaigns
@@ -21,13 +21,13 @@ This Skill helps marketing teams plan campaigns, develop messaging, manage execu
 
 ## Quick Navigation
 
-- **Campaign Planning**: See [campaigns.md](https://github.com/davila7/claude-code-templates/blob/d783d513a3d7d5005b96d55258634e68594d97f5/cli-tool/components/skills/creative-design/executing-marketing-campaigns/reference/campaigns.md) for structured campaign development
-- **Content Creation**: See [content.md](https://github.com/davila7/claude-code-templates/blob/d783d513a3d7d5005b96d55258634e68594d97f5/cli-tool/components/skills/creative-design/executing-marketing-campaigns/reference/content.md) for copywriting guidelines and templates
-- **Social Media**: See [social_media.md](https://github.com/davila7/claude-code-templates/blob/d783d513a3d7d5005b96d55258634e68594d97f5/cli-tool/components/skills/creative-design/executing-marketing-campaigns/reference/social_media.md) for platform-specific strategies
-- **Email Marketing**: See [email.md](https://github.com/davila7/claude-code-templates/blob/d783d513a3d7d5005b96d55258634e68594d97f5/cli-tool/components/skills/creative-design/executing-marketing-campaigns/reference/email.md) for email templates and best practices
-- **Analytics & Measurement**: See [analytics.md](https://github.com/davila7/claude-code-templates/blob/d783d513a3d7d5005b96d55258634e68594d97f5/cli-tool/components/skills/creative-design/executing-marketing-campaigns/reference/analytics.md) for KPIs and reporting
-- **Brand Guidelines**: See [brand.md](https://github.com/davila7/claude-code-templates/blob/d783d513a3d7d5005b96d55258634e68594d97f5/cli-tool/components/skills/creative-design/executing-marketing-campaigns/reference/brand.md) for company voice and visual standards
-- **Templates & Tools**: See [templates.md](https://github.com/davila7/claude-code-templates/blob/d783d513a3d7d5005b96d55258634e68594d97f5/cli-tool/components/skills/creative-design/executing-marketing-campaigns/reference/templates.md) for ready-to-use templates
+- **Campaign Planning**: See [campaigns.md](https://github.com/davila7/claude-code-templates/blob/28ca40e4858b33fd711d7765e0ea174e3d1e6f7c/cli-tool/components/skills/creative-design/executing-marketing-campaigns/reference/campaigns.md) for structured campaign development
+- **Content Creation**: See [content.md](https://github.com/davila7/claude-code-templates/blob/28ca40e4858b33fd711d7765e0ea174e3d1e6f7c/cli-tool/components/skills/creative-design/executing-marketing-campaigns/reference/content.md) for copywriting guidelines and templates
+- **Social Media**: See [social_media.md](https://github.com/davila7/claude-code-templates/blob/28ca40e4858b33fd711d7765e0ea174e3d1e6f7c/cli-tool/components/skills/creative-design/executing-marketing-campaigns/reference/social_media.md) for platform-specific strategies
+- **Email Marketing**: See [email.md](https://github.com/davila7/claude-code-templates/blob/28ca40e4858b33fd711d7765e0ea174e3d1e6f7c/cli-tool/components/skills/creative-design/executing-marketing-campaigns/reference/email.md) for email templates and best practices
+- **Analytics & Measurement**: See [analytics.md](https://github.com/davila7/claude-code-templates/blob/28ca40e4858b33fd711d7765e0ea174e3d1e6f7c/cli-tool/components/skills/creative-design/executing-marketing-campaigns/reference/analytics.md) for KPIs and reporting
+- **Brand Guidelines**: See [brand.md](https://github.com/davila7/claude-code-templates/blob/28ca40e4858b33fd711d7765e0ea174e3d1e6f7c/cli-tool/components/skills/creative-design/executing-marketing-campaigns/reference/brand.md) for company voice and visual standards
+- **Templates & Tools**: See [templates.md](https://github.com/davila7/claude-code-templates/blob/28ca40e4858b33fd711d7765e0ea174e3d1e6f7c/cli-tool/components/skills/creative-design/executing-marketing-campaigns/reference/templates.md) for ready-to-use templates
 
 ## Core Principles
 
@@ -63,7 +63,7 @@ When developing a marketing campaign, follow this structured approach:
 4. **Create Campaign Assets**
    - Refine messaging for each channel
    - Create copy, visuals, and interactive elements
-   - Ensure brand consistency (see [brand.md](https://github.com/davila7/claude-code-templates/blob/d783d513a3d7d5005b96d55258634e68594d97f5/cli-tool/components/skills/creative-design/executing-marketing-campaigns/reference/brand.md))
+   - Ensure brand consistency (see [brand.md](https://github.com/davila7/claude-code-templates/blob/28ca40e4858b33fd711d7765e0ea174e3d1e6f7c/cli-tool/components/skills/creative-design/executing-marketing-campaigns/reference/brand.md))
    - Develop email sequences, social posts, landing pages as needed
 
 5. **Plan Campaign Execution**
@@ -124,9 +124,9 @@ When developing a marketing campaign, follow this structured approach:
 
 ## Next Steps
 
-1. Start with [campaigns.md](https://github.com/davila7/claude-code-templates/blob/d783d513a3d7d5005b96d55258634e68594d97f5/cli-tool/components/skills/creative-design/executing-marketing-campaigns/reference/campaigns.md) if you're planning a new campaign
-2. Use [content.md](https://github.com/davila7/claude-code-templates/blob/d783d513a3d7d5005b96d55258634e68594d97f5/cli-tool/components/skills/creative-design/executing-marketing-campaigns/reference/content.md) for copywriting and messaging
-3. Reference [templates.md](https://github.com/davila7/claude-code-templates/blob/d783d513a3d7d5005b96d55258634e68594d97f5/cli-tool/components/skills/creative-design/executing-marketing-campaigns/reference/templates.md) for ready-to-use formats
-4. Check [analytics.md](https://github.com/davila7/claude-code-templates/blob/d783d513a3d7d5005b96d55258634e68594d97f5/cli-tool/components/skills/creative-design/executing-marketing-campaigns/reference/analytics.md) to set up measurement
+1. Start with [campaigns.md](https://github.com/davila7/claude-code-templates/blob/28ca40e4858b33fd711d7765e0ea174e3d1e6f7c/cli-tool/components/skills/creative-design/executing-marketing-campaigns/reference/campaigns.md) if you're planning a new campaign
+2. Use [content.md](https://github.com/davila7/claude-code-templates/blob/28ca40e4858b33fd711d7765e0ea174e3d1e6f7c/cli-tool/components/skills/creative-design/executing-marketing-campaigns/reference/content.md) for copywriting and messaging
+3. Reference [templates.md](https://github.com/davila7/claude-code-templates/blob/28ca40e4858b33fd711d7765e0ea174e3d1e6f7c/cli-tool/components/skills/creative-design/executing-marketing-campaigns/reference/templates.md) for ready-to-use formats
+4. Check [analytics.md](https://github.com/davila7/claude-code-templates/blob/28ca40e4858b33fd711d7765e0ea174e3d1e6f7c/cli-tool/components/skills/creative-design/executing-marketing-campaigns/reference/analytics.md) to set up measurement
 
 **Note**: Always verify current marketing performance, budget constraints, and competitive landscape before starting. This Skill provides frameworks and best practices but should be adapted to your company's specific situation.

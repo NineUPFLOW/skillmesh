@@ -4,16 +4,16 @@
   "source_id": "openhands",
   "source": "OpenHands/extensions",
   "source_path": "skills/jupyter/SKILL.md",
-  "source_commit": "133cb242f74f61bc1c631aa8f251a2f9d5cc0836",
-  "source_url": "https://github.com/OpenHands/extensions/tree/133cb242f74f61bc1c631aa8f251a2f9d5cc0836/skills/jupyter",
+  "source_commit": "fc9ff13a13e5cd588348ccc369b2b9ff37f53785",
+  "source_url": "https://github.com/OpenHands/extensions/tree/fc9ff13a13e5cd588348ccc369b2b9ff37f53785/skills/jupyter",
   "license": "MIT",
   "attribution": "OpenHands",
   "tier": "core",
   "upstream_name": "jupyter",
-  "digest": "b4511e496dd0fae680a18c3c998dbb613247d1d3b12889de603f786b93d56137",
+  "digest": "b910b7c1ca9007c420f5ff45133d37f43e5991055dcf6ad3d0d6cafddac1c49e",
   "support_files": [
     ".plugin/plugin.json",
     "README.md"
   ],
-  "synced_at": "2026-12-05T11:45:26Z"
+  "synced_at": "2026-12-06T11:43:14Z"
 }

@@ -2,7 +2,7 @@
 
 > CI/CD, containers, Kubernetes, Terraform, observability and incident response.
 
-[Back to the catalog](../README.md) · 331 skills
+[Back to the catalog](../README.md) · 334 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -317,6 +317,8 @@
 | [`deployment-engineer`](../skills/deployment-engineer/SKILL.md) | Expert deployment engineer specializing in modern CI/CD pipelines, GitOps workflows, and advanced deployment automation. | bulk | 52 | MIT |
 | [`devops-troubleshooter`](../skills/devops-troubleshooter/SKILL.md) | Expert DevOps troubleshooter specializing in rapid incident response, advanced debugging, and modern observability. | bulk | 52 | MIT |
 | [`hybrid-cloud-architect`](../skills/hybrid-cloud-architect/SKILL.md) | Expert hybrid cloud architect specializing in complex multi-cloud solutions across AWS/Azure/GCP and private clouds (OpenStack/VMware). | bulk | 52 | MIT |
+| [`kubernetes-endpointslice-readiness-audit`](../skills/kubernetes-endpointslice-readiness-audit/SKILL.md) | Compare saved EndpointSlice ready, serving and terminating values for one Service and interpret publishNotReadyAddresses explicitly. | bulk | 52 | MIT |
+| [`kubernetes-node-drain-inventory-review`](../skills/kubernetes-node-drain-inventory-review/SKILL.md) | Review a saved Kubernetes node inventory for mirror pods, DaemonSets, ownerless workloads and emptyDir data before planned maintenance. | bulk | 52 | MIT |
 | [`seo-forensic-incident-response`](../skills/seo-forensic-incident-response/SKILL.md) | Investigate sudden drops in organic traffic or rankings and run a structured forensic SEO incident response with triage, root-cause analysis and recovery plan. | bulk | 52 | MIT |
 | [`solidping`](../skills/solidping/SKILL.md) | Run SolidPing uptime monitoring through its hosted MCP server: list and diagnose checks, read results and incidents, create checks across 40+ types, and manage status pages. | bulk | 52 | MIT |
 | [`uptime-monitoring`](../skills/uptime-monitoring/SKILL.md) | Publishing an app, adding /health or a cron job, 'set up monitoring', 'is it down': content checks, a second location, heartbeats, a tested alert route; Staygreen by default. | bulk | 52 | MIT |
@@ -333,6 +335,7 @@
 | [`microsoft-azure-webjobs-extensions-authentication-events-dotnet`](../skills/microsoft-azure-webjobs-extensions-authentication-events-dotnet/SKILL.md) | Microsoft Entra Authentication Events SDK for .NET. Azure Functions triggers for custom authentication extensions. | bulk | 48 | MIT |
 | [`error-diagnostics-error-trace`](../skills/error-diagnostics-error-trace/SKILL.md) | You are an error tracking and observability expert specializing in implementing comprehensive error monitoring solutions. Set up error tracking systems, configure alerts, implement | bulk | 47 | MIT |
 | [`incident-response-smart-fix`](../skills/incident-response-smart-fix/SKILL.md) | Investigate production issues, reproduce root causes, implement scoped fixes, and verify recovery using tests and observability. | bulk | 47 | MIT |
+| [`kubernetes-pdb-eviction-feasibility-review`](../skills/kubernetes-pdb-eviction-feasibility-review/SKILL.md) | Review a saved Kubernetes PodDisruptionBudget snapshot for percentage rounding, stale observedGeneration and inconsistent disruption allowance. | bulk | 47 | MIT |
 | [`observability-monitoring-slo-implement`](../skills/observability-monitoring-slo-implement/SKILL.md) | You are an SLO (Service Level Objective) expert specializing in implementing reliability standards and error budget-based engineering practices. Design comprehensive SLO frameworks | bulk | 47 | MIT |
 | [`remote-gpu-trainer`](../skills/remote-gpu-trainer/SKILL.md) | Deploy, monitor, and debug long GPU jobs on RENTED/remote instances (AutoDL, RunPod, vast.ai, Lambda, Slurm, K8s): teardown/billing safety, spot resilience, resumable checkpointing | bulk | 47 | MIT |
 | [`deployment-validation-config-validate`](../skills/deployment-validation-config-validate/SKILL.md) | Validate application configurations with schemas, configuration tests, and checks for security and environment consistency. | bulk | 45 | MIT |

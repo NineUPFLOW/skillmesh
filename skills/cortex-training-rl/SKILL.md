@@ -14,13 +14,13 @@ metadata:
   origin: upstream
   source: OpenHands/extensions
   source_path: skills/cortex-training-rl/SKILL.md
-  source_commit: 133cb242f74f61bc1c631aa8f251a2f9d5cc0836
-  source_url: "https://github.com/OpenHands/extensions/tree/133cb242f74f61bc1c631aa8f251a2f9d5cc0836/skills/cortex-training-rl"
+  source_commit: fc9ff13a13e5cd588348ccc369b2b9ff37f53785
+  source_url: "https://github.com/OpenHands/extensions/tree/fc9ff13a13e5cd588348ccc369b2b9ff37f53785/skills/cortex-training-rl"
   upstream_name: cortex-training-rl
   upstream_license: MIT
   attribution: OpenHands
   tier: core
-  synced_at: "2026-12-05T11:44:57Z"
+  synced_at: "2026-12-06T11:42:45Z"
   upstream_tags: "/cortex-training-rl, cortex training, cortex-training, arctic platform, arctic-platform, codescout, harbor"
 ---
 
@@ -117,7 +117,7 @@ tmux -L "$RUN_NAME" new-session -d -s train \
 
 To evaluate during training, append `trainer.eval_before_train=true trainer.eval_interval=10` to the launcher command: the model is evaluated on `EVAL_HARBOR_TASKS` before the first step and every 10 steps after it, and each evaluation prints `eval/all/avg_score` in the log. The launcher runs no evaluation by default.
 
-Before it provisions GPUs, the launcher runs the first training task once in its sandbox with an agent that does nothing. If the sandbox, the Dockerfile replay, or the verifier fails, it exits with the cause and no Cortex job is created; see [references/troubleshooting.md](https://github.com/OpenHands/extensions/blob/133cb242f74f61bc1c631aa8f251a2f9d5cc0836/skills/cortex-training-rl/references/troubleshooting.md).
+Before it provisions GPUs, the launcher runs the first training task once in its sandbox with an agent that does nothing. If the sandbox, the Dockerfile replay, or the verifier fails, it exits with the cause and no Cortex job is created; see [references/troubleshooting.md](https://github.com/OpenHands/extensions/blob/fc9ff13a13e5cd588348ccc369b2b9ff37f53785/skills/cortex-training-rl/references/troubleshooting.md).
 
 Optional environment variables to target any OpenHands configuration or Harbor sandbox:
 - `OPENHANDS_TOOLS`: comma-separated OpenHands tools (e.g. `terminal,task_tracker`). The Harbor recipe has no `file_editor`, because it would edit the driver's filesystem instead of the sandbox's.
@@ -150,7 +150,7 @@ sed 's/\x1b\[[0-9;]*m//g' "$CKPT_DIR/$RUN_NAME.log" | grep -oE "'reward/avg_raw_
 
 The run ends by itself after `trainer.max_training_steps`, and the launcher cancels its Cortex job; don't stop it to finish it.
 
-The `references/` files sit next to this `SKILL.md`. Use [references/monitoring.md](https://github.com/OpenHands/extensions/blob/133cb242f74f61bc1c631aa8f251a2f9d5cc0836/skills/cortex-training-rl/references/monitoring.md) to check job state, print 10-step reward means, count `.error` files, and generate `$CKPT_DIR/reward_graph.svg` with its snippet, which needs only Python's standard library. Use [references/troubleshooting.md](https://github.com/OpenHands/extensions/blob/133cb242f74f61bc1c631aa8f251a2f9d5cc0836/skills/cortex-training-rl/references/troubleshooting.md) if steps finish in seconds or rewards drop to 0.
+The `references/` files sit next to this `SKILL.md`. Use [references/monitoring.md](https://github.com/OpenHands/extensions/blob/fc9ff13a13e5cd588348ccc369b2b9ff37f53785/skills/cortex-training-rl/references/monitoring.md) to check job state, print 10-step reward means, count `.error` files, and generate `$CKPT_DIR/reward_graph.svg` with its snippet, which needs only Python's standard library. Use [references/troubleshooting.md](https://github.com/OpenHands/extensions/blob/fc9ff13a13e5cd588348ccc369b2b9ff37f53785/skills/cortex-training-rl/references/troubleshooting.md) if steps finish in seconds or rewards drop to 0.
 
 ### 5. Stop and clean up
 

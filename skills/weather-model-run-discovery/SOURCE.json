@@ -4,13 +4,13 @@
   "source_id": "agentic-awesome-skills",
   "source": "sickn33/agentic-awesome-skills",
   "source_path": "skills/weather-model-run-discovery/SKILL.md",
-  "source_commit": "87b76a6084fa1f194041f2bf931451a248c8a662",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/87b76a6084fa1f194041f2bf931451a248c8a662/skills/weather-model-run-discovery",
+  "source_commit": "c191c42cb7eb0fdfc07d6492baf7d40dc88f8526",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/c191c42cb7eb0fdfc07d6492baf7d40dc88f8526/skills/weather-model-run-discovery",
   "license": "MIT",
   "attribution": "sickn33 / AAS contributors",
   "tier": "bulk",
   "upstream_name": "weather-model-run-discovery",
-  "digest": "c82f4b39e2c55b4f820339abf37e916925f2599008bcfd7e826d0c11b4e3785b",
+  "digest": "52b2222b99d0fe552008d9e3c9f80bc53147049637deaa3367d2edde21343c01",
   "support_files": [],
-  "synced_at": "2026-12-05T11:45:32Z"
+  "synced_at": "2026-12-06T11:43:19Z"
 }

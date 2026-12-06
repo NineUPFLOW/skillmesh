@@ -7,13 +7,13 @@ metadata:
   origin: upstream
   source: OpenHands/extensions
   source_path: skills/code-review/SKILL.md
-  source_commit: 133cb242f74f61bc1c631aa8f251a2f9d5cc0836
-  source_url: "https://github.com/OpenHands/extensions/tree/133cb242f74f61bc1c631aa8f251a2f9d5cc0836/skills/code-review"
+  source_commit: fc9ff13a13e5cd588348ccc369b2b9ff37f53785
+  source_url: "https://github.com/OpenHands/extensions/tree/fc9ff13a13e5cd588348ccc369b2b9ff37f53785/skills/code-review"
   upstream_name: code-review
   upstream_license: MIT
   attribution: OpenHands
   tier: core
-  synced_at: "2026-12-05T11:44:57Z"
+  synced_at: "2026-12-06T11:42:45Z"
   upstream_tags: "/codereview, /codereview-roasted"
 ---
 
@@ -144,7 +144,7 @@ For a new dependency or version bump, inspect the exact released artifact and it
 provenance. Do not approve a third-party version published less than seven days
 ago. First-party packages maintained by the repository's organization are exempt
 from the waiting period but still require compatibility and release-order review.
-Use [the supply-chain checklist](https://github.com/OpenHands/extensions/blob/133cb242f74f61bc1c631aa8f251a2f9d5cc0836/skills/code-review/references/supply-chain-security.md) for the
+Use [the supply-chain checklist](https://github.com/OpenHands/extensions/blob/fc9ff13a13e5cd588348ccc369b2b9ff37f53785/skills/code-review/references/supply-chain-security.md) for the
 risk-based checks.
 
 For a PR that only updates GitHub Actions, verify that current-head CI actually
@@ -153,7 +153,7 @@ updated action that was never exercised.
 
 ## Risk and Safety Evaluation and output
 
-Read [the risk evaluation framework](https://github.com/OpenHands/extensions/blob/133cb242f74f61bc1c631aa8f251a2f9d5cc0836/skills/code-review/references/risk-evaluation.md). Risk informs
+Read [the risk evaluation framework](https://github.com/OpenHands/extensions/blob/fc9ff13a13e5cd588348ccc369b2b9ff37f53785/skills/code-review/references/risk-evaluation.md). Risk informs
 escalation; it is not itself a defect. A large or unfamiliar change may need human
 review even when no concrete bug is proven, but it should not receive fabricated
 findings.

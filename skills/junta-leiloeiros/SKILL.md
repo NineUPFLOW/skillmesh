@@ -10,13 +10,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/junta-leiloeiros/SKILL.md
-  source_commit: 87b76a6084fa1f194041f2bf931451a248c8a662
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/87b76a6084fa1f194041f2bf931451a248c8a662/skills/junta-leiloeiros"
+  source_commit: c191c42cb7eb0fdfc07d6492baf7d40dc88f8526
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/c191c42cb7eb0fdfc07d6492baf7d40dc88f8526/skills/junta-leiloeiros"
   upstream_name: junta-leiloeiros
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-05T11:45:17Z"
+  synced_at: "2026-12-06T11:43:05Z"
   upstream_tags: scraping, brazilian-data, auctioneers, api
 ---
 
@@ -96,8 +96,8 @@ sem matrícula podem repetir; identidade não é inferida só pelo nome.
 `scripts/web_scraper_fallback.py --estado SP --allow-collect` usa somente o parser
 local revisado, sem executar outra skill por caminho pessoal, subprocesso ou modelo
 externo. Não promete extração inteligente completa. Veja
-[rotas históricas](https://github.com/sickn33/agentic-awesome-skills/blob/87b76a6084fa1f194041f2bf931451a248c8a662/skills/junta-leiloeiros/references/juntas_urls.md), [schema](https://github.com/sickn33/agentic-awesome-skills/blob/87b76a6084fa1f194041f2bf931451a248c8a662/skills/junta-leiloeiros/references/schema.md) e
-[limites jurídicos](https://github.com/sickn33/agentic-awesome-skills/blob/87b76a6084fa1f194041f2bf931451a248c8a662/skills/junta-leiloeiros/references/legal.md).
+[rotas históricas](https://github.com/sickn33/agentic-awesome-skills/blob/c191c42cb7eb0fdfc07d6492baf7d40dc88f8526/skills/junta-leiloeiros/references/juntas_urls.md), [schema](https://github.com/sickn33/agentic-awesome-skills/blob/c191c42cb7eb0fdfc07d6492baf7d40dc88f8526/skills/junta-leiloeiros/references/schema.md) e
+[limites jurídicos](https://github.com/sickn33/agentic-awesome-skills/blob/c191c42cb7eb0fdfc07d6492baf7d40dc88f8526/skills/junta-leiloeiros/references/legal.md).
 
 ## Limitations
 

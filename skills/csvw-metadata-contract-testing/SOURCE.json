@@ -1,0 +1,16 @@
+{
+  "id": "csvw-metadata-contract-testing",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/csvw-metadata-contract-testing/SKILL.md",
+  "source_commit": "c191c42cb7eb0fdfc07d6492baf7d40dc88f8526",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/c191c42cb7eb0fdfc07d6492baf7d40dc88f8526/skills/csvw-metadata-contract-testing",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "csvw-metadata-contract-testing",
+  "digest": "7863b7f655b629a15539d1580458f95ac96f351289b7c1e6fbb5cbd9006fedc4",
+  "support_files": [],
+  "synced_at": "2026-12-06T11:43:11Z"
+}

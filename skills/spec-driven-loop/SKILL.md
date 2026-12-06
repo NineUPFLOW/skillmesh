@@ -10,13 +10,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/spec-driven-loop/SKILL.md
-  source_commit: 87b76a6084fa1f194041f2bf931451a248c8a662
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/87b76a6084fa1f194041f2bf931451a248c8a662/skills/spec-driven-loop"
+  source_commit: c191c42cb7eb0fdfc07d6492baf7d40dc88f8526
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/c191c42cb7eb0fdfc07d6492baf7d40dc88f8526/skills/spec-driven-loop"
   upstream_name: spec-driven-loop
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-05T11:45:18Z"
+  synced_at: "2026-12-06T11:43:06Z"
   upstream_category: development
   upstream_tags: codex, spec-driven-development, multi-agent, agent-orchestration, acceptance-testing
 ---
@@ -67,7 +67,7 @@ Keep each fact in one authoritative document and reference its stable ID elsewhe
 - `AGENT_PLAN.md`: who performs approved implementation work; owns dependencies, file ownership, validation, and agent task contracts.
 - `LOOP.md`: current recoverable execution state and append-only loop history; owns attempts, evidence, judgments, rework, risks, and next action.
 
-Read [references/document-templates.md](https://github.com/sickn33/agentic-awesome-skills/blob/87b76a6084fa1f194041f2bf931451a248c8a662/skills/spec-driven-loop/references/document-templates.md) when creating or updating these five documents. Read [references/agent-and-judge-contracts.md](https://github.com/sickn33/agentic-awesome-skills/blob/87b76a6084fa1f194041f2bf931451a248c8a662/skills/spec-driven-loop/references/agent-and-judge-contracts.md) before assigning implementation tasks, integrating agent work, judging acceptance, or issuing rework.
+Read [references/document-templates.md](https://github.com/sickn33/agentic-awesome-skills/blob/c191c42cb7eb0fdfc07d6492baf7d40dc88f8526/skills/spec-driven-loop/references/document-templates.md) when creating or updating these five documents. Read [references/agent-and-judge-contracts.md](https://github.com/sickn33/agentic-awesome-skills/blob/c191c42cb7eb0fdfc07d6492baf7d40dc88f8526/skills/spec-driven-loop/references/agent-and-judge-contracts.md) before assigning implementation tasks, integrating agent work, judging acceptance, or issuing rework.
 
 ## 1. Inspect the Current System
 
@@ -179,7 +179,7 @@ Each loop records its Loop ID, objective, FR/AC IDs, assignments, dependencies, 
 
 ## 8. Execute Approved Work
 
-Give each subagent only the context required by its task contract. Require the completion-report format from [references/agent-and-judge-contracts.md](https://github.com/sickn33/agentic-awesome-skills/blob/87b76a6084fa1f194041f2bf931451a248c8a662/skills/spec-driven-loop/references/agent-and-judge-contracts.md). Treat contract deviations, new blockers, interface changes, and ownership conflicts as stop-and-report events.
+Give each subagent only the context required by its task contract. Require the completion-report format from [references/agent-and-judge-contracts.md](https://github.com/sickn33/agentic-awesome-skills/blob/c191c42cb7eb0fdfc07d6492baf7d40dc88f8526/skills/spec-driven-loop/references/agent-and-judge-contracts.md). Treat contract deviations, new blockers, interface changes, and ownership conflicts as stop-and-report events.
 
 Integrate in dependency order. Inspect actual changes instead of relying on summaries. Keep `LOOP.md` current with files, checks, results, evidence, risks, and status.
 

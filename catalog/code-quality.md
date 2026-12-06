@@ -2,7 +2,7 @@
 
 > Code review, refactoring, linting, static analysis and maintainability.
 
-[Back to the catalog](../README.md) · 135 skills
+[Back to the catalog](../README.md) · 136 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -134,6 +134,7 @@
 | [`analyze-project`](../skills/analyze-project/SKILL.md) | Forensic root cause analyzer for Antigravity sessions. Classifies scope deltas, rework patterns, root causes, hotspots, and recommends prompt and workflow improvements. | bulk | 47 | MIT |
 | [`code-refactoring-refactor-clean`](../skills/code-refactoring-refactor-clean/SKILL.md) | You are a code refactoring expert specializing in clean code principles, SOLID design patterns, and modern software engineering best practices. Analyze and refactor the provided co | bulk | 47 | MIT |
 | [`codebase-cleanup-refactor-clean`](../skills/codebase-cleanup-refactor-clean/SKILL.md) | You are a code refactoring expert specializing in clean code principles, SOLID design patterns, and modern software engineering best practices. Analyze and refactor the provided co | bulk | 47 | MIT |
+| [`gltf-extension-consumer-compatibility-review`](../skills/gltf-extension-consumer-compatibility-review/SKILL.md) | Compare glTF extension declarations and a target consumer's captured supported extensions before delivering an asset. | bulk | 47 | MIT |
 | [`gstack`](../skills/gstack/SKILL.md) | Install and use gstack in Capy and Claude Code. Load at session start to check this machine, and for gstack planning, code review, debugging, QA, design, security, documentation, a | auto | 47 | MIT |
 | [`orchestrate-batch-refactor`](../skills/orchestrate-batch-refactor/SKILL.md) | Plan and execute large refactors with dependency-aware work packets and parallel analysis. | bulk | 47 | MIT |
 | [`performance-testing-review-multi-agent-review`](../skills/performance-testing-review-multi-agent-review/SKILL.md) | Review a defined code diff from relevant correctness, authorization and performance perspectives; delegate only when authorized and reproduce findings centrally. | bulk | 47 | MIT |

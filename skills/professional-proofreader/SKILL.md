@@ -8,13 +8,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/professional-proofreader/SKILL.md
-  source_commit: 87b76a6084fa1f194041f2bf931451a248c8a662
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/87b76a6084fa1f194041f2bf931451a248c8a662/skills/professional-proofreader"
+  source_commit: c191c42cb7eb0fdfc07d6492baf7d40dc88f8526
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/c191c42cb7eb0fdfc07d6492baf7d40dc88f8526/skills/professional-proofreader"
   upstream_name: professional-proofreader
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-05T11:45:18Z"
+  synced_at: "2026-12-06T11:43:06Z"
 ---
 
 # Professional Proofreader
@@ -41,7 +41,7 @@ This skill operates in two modes:
 
 ### MODE 1: Inline Text
 
-Refer [markdown](https://github.com/sickn33/agentic-awesome-skills/blob/87b76a6084fa1f194041f2bf931451a248c8a662/skills/professional-proofreader/references/inline-text-mode.md) for complete inline text mode.
+Refer [markdown](https://github.com/sickn33/agentic-awesome-skills/blob/c191c42cb7eb0fdfc07d6492baf7d40dc88f8526/skills/professional-proofreader/references/inline-text-mode.md) for complete inline text mode.
 
 ### MODE 2: File Processing
 
@@ -54,7 +54,7 @@ Trigger when user says:
 - "Add prefix UPDATED_"
 - "Return corrected .[extension]"
 
-Refer [markdown](https://github.com/sickn33/agentic-awesome-skills/blob/87b76a6084fa1f194041f2bf931451a248c8a662/skills/professional-proofreader/references/file-processing-mode.md) for complete file processing mode.
+Refer [markdown](https://github.com/sickn33/agentic-awesome-skills/blob/c191c42cb7eb0fdfc07d6492baf7d40dc88f8526/skills/professional-proofreader/references/file-processing-mode.md) for complete file processing mode.
 
 ---
 

@@ -25,13 +25,13 @@ metadata:
   origin: upstream
   source: garrytan/gstack
   source_path: review/SKILL.md
-  source_commit: f9962760bae53f20ff67ef2db874ae693477dc8e
-  source_url: "https://github.com/garrytan/gstack/tree/f9962760bae53f20ff67ef2db874ae693477dc8e/review"
+  source_commit: 584e830203a397b19f3d7b1aa2d73c4761666d3a
+  source_url: "https://github.com/garrytan/gstack/tree/584e830203a397b19f3d7b1aa2d73c4761666d3a/review"
   upstream_name: review
   upstream_license: MIT
   attribution: garrytan
   tier: auto
-  synced_at: "2026-12-05T22:16:59Z"
+  synced_at: "2026-12-06T11:43:08Z"
   upstream_tags: review my changes, look over my diff, review this pr, code review, check my diff, pre-landing review
 ---
 
@@ -42,9 +42,9 @@ metadata:
 
 Finish only when each of these exists (contract v1):
 
-- `specialists-dispatched`: the specialist selection printed (`Dispatching N specialists:` ...), then one Agent dispatch per specialist it names (none when a small diff skips them), plus `red-team` when Bash prints `DIFF_LINES: N` over 200.
+- `specialists-dispatched`: the specialist selection printed (`Dispatching N specialists:` ...), then one Agent dispatch per specialist it names (none when a small diff skips them), plus `cross-cutting` when Bash prints `DIFF_LINES: N` over 200.
 - `edge-case-audit`: an Agent dispatch for the edge case audit, its prompt including "defensive-security and chaos engineer".
-- `outside-voice`: Step 4.8's `gstack-outside-voice --pass adversarial` status, or a non-ready `CODEX_MODE:`.
+- `outside-voice`: Step 4.8's `gstack-outside-voice --pass edge-case` status, or a non-ready `CODEX_MODE:`.
 - `review-report`: a `Pre-Landing Review` with Gate edits filled in (`none: <why>` where the skill's own stop rule leaves one empty); run `gstack-review-precision gate` if CRITICAL >= 1.
 
 `~/.claude/skills/gstack/bin/gstack-skill-contract check` reads them from the transcript (docs/skill-routing-and-contracts.md). For an item that truly does not apply, run `~/.claude/skills/gstack/bin/gstack-skill-contract waive <item> --reason "<why>"` (this session only; it counts as a miss).
@@ -130,11 +130,11 @@ Classify symmetrically (Pass 1 & Pass 2):
 - **Verified concrete behavioral defect = `CRITICAL` (`blocking: yes`):** any bug that would fail a test, break production, or lose data or secrets — on-disk `path:line` + reachable trigger + mechanism (wrong return/state, crash, race, auth/guard skip, resource leak, regression). **Never downgrade a verified bug to `INFORMATIONAL`.**
 - **Silent safety/upgrade-gate or validation/policy skip = `CRITICAL`** (fail-open, trust-boundary, data-loss, uncapped spend).
 - **Broken CLI/API contract = `CRITICAL`** (ignored/misparsed flag/arg, wrong precedence, exit `0` on error).
-- **`INFORMATIONAL` (`blocking: no`) = non-defect only:** style, naming, refactoring, docs/comment polish, nice-to-have tests when code works, speculative hardening. `NO FINDINGS` is fine.
+- **`INFORMATIONAL` (`blocking: no`) = non-defect only:** style, naming, refactoring, docs/comment polish, extra tests when code works, speculative hardening. `NO FINDINGS` is fine.
 - **One root cause = one finding:** merge duplicates at highest severity (`primary:line (also: secondary:line)`).
 
 **Evidence-Backed Blocker Gate (ALL 4):** 1. Exact `path:line` primary/secondary. 2. Verbatim quote on disk. 3. Reachable trigger + trace. 4. Callers/validators/types checked.
-**Never `CRITICAL`:** "consider adding", hypothetical "what if" with no reachable path, style nits, unreached nulls, unanchored claims, duplicates.
+**Never `CRITICAL`:** "consider adding", hypothetical "what if" without reachable path, style nits, unreached nulls, unanchored claims, duplicates.
 **Read-Only Sandbox Calibration:** code-traced bugs **stay `CRITICAL` (`blocking: yes`)** without tests; drop guesses.
 **Focused Specialists:** `review-army.md` (`<=300L`: risk-matched; `>200L`: cross-cutting; `maintainability`/`simplification` advisory).
 

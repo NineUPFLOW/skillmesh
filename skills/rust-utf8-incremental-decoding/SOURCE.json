@@ -1,0 +1,16 @@
+{
+  "id": "rust-utf8-incremental-decoding",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/rust-utf8-incremental-decoding/SKILL.md",
+  "source_commit": "c191c42cb7eb0fdfc07d6492baf7d40dc88f8526",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/c191c42cb7eb0fdfc07d6492baf7d40dc88f8526/skills/rust-utf8-incremental-decoding",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "rust-utf8-incremental-decoding",
+  "digest": "16493ee11af011dc7e9c06cd71666cddaec80f9ee35f01a6035f1bff97e09183",
+  "support_files": [],
+  "synced_at": "2026-12-06T11:43:17Z"
+}

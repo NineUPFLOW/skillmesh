@@ -17,13 +17,13 @@ metadata:
   origin: upstream
   source: garrytan/gstack
   source_path: devex-review/SKILL.md
-  source_commit: f9962760bae53f20ff67ef2db874ae693477dc8e
-  source_url: "https://github.com/garrytan/gstack/tree/f9962760bae53f20ff67ef2db874ae693477dc8e/devex-review"
+  source_commit: 584e830203a397b19f3d7b1aa2d73c4761666d3a
+  source_url: "https://github.com/garrytan/gstack/tree/584e830203a397b19f3d7b1aa2d73c4761666d3a/devex-review"
   upstream_name: devex-review
   upstream_license: MIT
   attribution: garrytan
   tier: auto
-  synced_at: "2026-12-05T22:16:59Z"
+  synced_at: "2026-12-06T11:43:08Z"
   upstream_tags: live dx audit, test developer experience, measure onboarding time
 ---
 
@@ -645,7 +645,7 @@ success for a newer failure. Ship metrics are not review records.
 | Eng Review | `review` or `plan-eng-review` | (DIFF) or (PLAN) |
 | CEO Review | `plan-ceo-review` | — |
 | Design Review | `plan-design-review` or `design-review-lite` | (FULL) or (LITE) |
-| Adversarial | `adversarial-review` or legacy `codex-review` | — |
+| Adversarial | `adversarial-review`, `edge-case-audit`, or legacy `codex-review` | — |
 | Outside Voice | `codex-plan-review` from CEO or Eng review | — |
 
 Keep each record's host, source, outside_provider, outside_status and phase.
@@ -660,7 +660,7 @@ and outside_status; retain partial coverage. These details do not clear Eng Revi
 
 **2. Check freshness before choosing a verdict.**
 
-- **Content-first rule:** For `review`, `adversarial-review`, `codex-review`,
+- **Content-first rule:** For `review`, `edge-case-audit`, `adversarial-review`, `codex-review`,
   ship-stage reviews and `design-review-lite`, use `review_freshness.status`
   and show its `reason`. CURRENT means a completed clean review whose start and
   end content fingerprints equal the current `---WTREE---` fingerprint.
@@ -671,7 +671,7 @@ and outside_status; retain partial coverage. These details do not clear Eng Revi
   coverage. Unknown coverage is not a pass.
 - **Plan records** (plan-ceo-review, plan-eng-review, plan-design-review and
   codex-plan-review) use the 7-day window, not the working-tree fingerprint.
-  If `plan_sha256` is present, you may compare the plan file and report a mismatch.
+  If `plan_sha256` is set, compare the plan file and report a mismatch.
   Compare the recorded commit with `---HEAD---`; if different, run
   `git rev-list --count STORED_COMMIT..HEAD` and report
   "Note: {skill} review from {date} may be stale — {N} commits since review".
@@ -684,8 +684,8 @@ and its missing, stale or open-issue reason. If `skip_eng_review` is true, show
 "SKIPPED (global)" for Eng Review and CLEARED for this dashboard.
 Eng Review is required by default; `gstack-config set skip_eng_review true` disables that requirement.
 
-Other rows provide context, not a substitute for Eng Review:
-- Recommend CEO Review for product/business or scope decisions, not routine fixes or cleanup.
+Other rows add context, not a substitute for Eng Review:
+- Recommend CEO Review for product/scope decisions, not routine fixes.
 - Recommend Design Review for UI/UX work, not backend, infrastructure or prompt-only work.
 - Adversarial review always includes a native pass. Available, enabled outside
   challenges supplement it; diffs of 200+ lines also get the structured P1 gate.

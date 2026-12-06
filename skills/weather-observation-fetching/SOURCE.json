@@ -4,13 +4,13 @@
   "source_id": "agentic-awesome-skills",
   "source": "sickn33/agentic-awesome-skills",
   "source_path": "skills/weather-observation-fetching/SKILL.md",
-  "source_commit": "87b76a6084fa1f194041f2bf931451a248c8a662",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/87b76a6084fa1f194041f2bf931451a248c8a662/skills/weather-observation-fetching",
+  "source_commit": "c191c42cb7eb0fdfc07d6492baf7d40dc88f8526",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/c191c42cb7eb0fdfc07d6492baf7d40dc88f8526/skills/weather-observation-fetching",
   "license": "MIT",
   "attribution": "sickn33 / AAS contributors",
   "tier": "bulk",
   "upstream_name": "weather-observation-fetching",
-  "digest": "ce345079cd7b902d09b8bc605076293ebdf8694d43dbe486a0cc91b0296f7e59",
+  "digest": "4d5fac3025295fb5f22aa3fd8cced7f9215bc4e1ee1c6a8660d8df72739147a9",
   "support_files": [],
-  "synced_at": "2026-12-05T11:45:32Z"
+  "synced_at": "2026-12-06T11:43:19Z"
 }

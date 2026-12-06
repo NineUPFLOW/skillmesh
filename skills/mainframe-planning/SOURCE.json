@@ -4,13 +4,13 @@
   "source_id": "openhands",
   "source": "OpenHands/extensions",
   "source_path": "plugins/cobol-modernization/skills/mainframe-planning/SKILL.md",
-  "source_commit": "133cb242f74f61bc1c631aa8f251a2f9d5cc0836",
-  "source_url": "https://github.com/OpenHands/extensions/tree/133cb242f74f61bc1c631aa8f251a2f9d5cc0836/plugins/cobol-modernization/skills/mainframe-planning",
+  "source_commit": "fc9ff13a13e5cd588348ccc369b2b9ff37f53785",
+  "source_url": "https://github.com/OpenHands/extensions/tree/fc9ff13a13e5cd588348ccc369b2b9ff37f53785/plugins/cobol-modernization/skills/mainframe-planning",
   "license": "MIT",
   "attribution": "OpenHands",
   "tier": "core",
   "upstream_name": "mainframe-planning",
-  "digest": "63cc22682d9d7d874ea1f0ed59008a8b0605f88c29f709c33a630d0d59caf3c4",
+  "digest": "685d24fdb3e4ed46cdb3e1b6ec583494be17480a5939c63f621ba9ff9cf25618",
   "support_files": [],
-  "synced_at": "2026-12-05T11:45:27Z"
+  "synced_at": "2026-12-06T11:43:15Z"
 }

@@ -2,7 +2,7 @@
 
 > Unit, integration and e2e tests, TDD, flaky tests, debugging and profiling.
 
-[Back to the catalog](../README.md) · 139 skills
+[Back to the catalog](../README.md) · 152 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -116,26 +116,39 @@
 | [`tdd-workflows-tdd-red`](../skills/tdd-workflows-tdd-red/SKILL.md) | Generate failing tests for the TDD red phase to define expected behavior and edge cases. | bulk | 54 | MIT |
 | [`derive-tests`](../skills/derive-tests/SKILL.md) | What should we test' or a coverage map: derive the coverage map and missing tests from docs and code; check mode reports staleness. | bulk | 53 | MIT |
 | [`dwarf-expert`](../skills/dwarf-expert/SKILL.md) | Provides expertise for analyzing DWARF debug files and understanding the DWARF debug format/standard (v3-v5). Triggers when understanding DWARF information, interacting with DWARF | bulk | 53 | MIT |
+| [`asyncapi-v3-operation-contract-testing`](../skills/asyncapi-v3-operation-contract-testing/SKILL.md) | Verify one AsyncAPI 3.0.0 operation's declared channel message references and check that each supplied JSON payload matches exactly one message. | bulk | 52 | MIT |
+| [`cmake-install-relocatability-testing`](../skills/cmake-install-relocatability-testing/SKILL.md) | Verify that a fresh CMake consumer resolves an installed target under a moved prefix, builds independently and produces the expected output. | bulk | 52 | MIT |
+| [`csvw-metadata-contract-testing`](../skills/csvw-metadata-contract-testing/SKILL.md) | Check two saved CSVW-profile tables for required typed cells, duplicate primary keys and unmatched or ambiguous foreign keys. | bulk | 52 | MIT |
 | [`customer-psychographic-profiler`](../skills/customer-psychographic-profiler/SKILL.md) | Build an evidence-grounded customer profile of motivations, fears, identity, and trust barriers before positioning, copywriting, or funnel design. | bulk | 52 | MIT |
 | [`effect-smol-test-development`](../skills/effect-smol-test-development/SKILL.md) | Add focused Vitest and Tstyche coverage for Effect runtime behavior and public type inference. | bulk | 52 | MIT |
 | [`file-write-crash-testing`](../skills/file-write-crash-testing/SKILL.md) | Test whether an interrupted state-file update leaves readable old or new data. Reproduce truncation and verify staged replacement in a child process. | bulk | 52 | MIT |
 | [`ghost-qa`](../skills/ghost-qa/SKILL.md) | Run autonomous headless Playwright browser QA across Desktop, Tablet, and Mobile viewports to catch hydration, layout, overflow, and a11y bugs. | bulk | 52 | MIT |
+| [`git-archive-attribute-verification`](../skills/git-archive-attribute-verification/SKILL.md) | Fix Git source archives that include excluded files or omit required ones. Test committed export attributes against archive members from the release ref. | bulk | 52 | MIT |
 | [`git-submodule-release-archive-coverage`](../skills/git-submodule-release-archive-coverage/SKILL.md) | Compare delivered source-release member hashes with a required inventory captured from each exact pinned Git submodule commit. | bulk | 52 | MIT |
+| [`hls-webvtt-timestamp-mapping-testing`](../skills/hls-webvtt-timestamp-mapping-testing/SKILL.md) | Map saved WebVTT cue starts and ends to expected 90 kHz MPEG-TS ticks with the RFC 8216 default and 33-bit wrap. | bulk | 52 | MIT |
 | [`http-304-cache-freshening-testing`](../skills/http-304-cache-freshening-testing/SKILL.md) | Verify which eligible stored responses receive a 304 Cache-Control update while retaining their captured body bytes. | bulk | 52 | MIT |
 | [`http-precondition-order-testing`](../skills/http-precondition-order-testing/SKILL.md) | Check RFC 9110 precondition order for controlled GET, HEAD, and PATCH cases, including stale writes and competing validators. | bulk | 52 | MIT |
 | [`http-vary-variant-selection-testing`](../skills/http-vary-variant-selection-testing/SKILL.md) | Check saved requests and a stored response's Vary fields for incorrect variant matching, including absent fields and the wildcard rule. | bulk | 52 | MIT |
+| [`ime-composition-form-testing`](../skills/ime-composition-form-testing/SKILL.md) | Replay scoped browser composition and Enter events to catch early submission, duplicate submission, or loss of committed text. | bulk | 52 | MIT |
 | [`mailtrap-testing-with-sandbox`](../skills/mailtrap-testing-with-sandbox/SKILL.md) | Capture outbound email in Mailtrap Email Sandbox for development, staging, CI, HTML inspection, spam checks, and fake inbox tests. | bulk | 52 | MIT |
+| [`messageformat2-variable-contract-testing`](../skills/messageformat2-variable-contract-testing/SKILL.md) | Use a pinned MessageFormat 2 formatter to verify caller variables, built-in plural selection, rendered text and diagnostics offline. | bulk | 52 | MIT |
+| [`mqtt5-session-recovery-testing`](../skills/mqtt5-session-recovery-testing/SKILL.md) | Compare one saved MQTT 5 CONNACK with known pre-reconnect session state and expected project fixture delivery IDs. | bulk | 52 | MIT |
+| [`pkg-config-static-link-closure-testing`](../skills/pkg-config-static-link-closure-testing/SKILL.md) | Check emitted public and static library flags and verify a separate consumer links against a package's declared private dependency closure. | bulk | 52 | MIT |
 | [`property-based-testing`](../skills/property-based-testing/SKILL.md) | Write property-based tests with Hypothesis, proptest, or fast-check. Design non-tautological invariants, avoid filtered generator starvation, shrink counterexamples, and pin CI see | bulk | 52 | MIT |
+| [`shacl-core-validation-regression-testing`](../skills/shacl-core-validation-regression-testing/SKILL.md) | Run pinned offline SHACL Core fixtures and assert exact focus nodes, paths and constraint components for selected RDF contract failures. | bulk | 52 | MIT |
 | [`sybil-local-studio-test-t3-app`](../skills/sybil-local-studio-test-t3-app/SKILL.md) | Verify a T3 Code web or desktop flow through its Browser panel against isolated checkout state. | bulk | 52 | MIT |
 | [`test-automator`](../skills/test-automator/SKILL.md) | Master AI-powered test automation with modern frameworks, self-healing tests, and comprehensive quality engineering. Build scalable testing strategies with advanced CI/CD integrati | bulk | 52 | MIT |
 | [`test-framework-migration-skill`](../skills/test-framework-migration-skill/SKILL.md) | Migrates and converts test automation scripts between Selenium, Playwright, Puppeteer, and Cypress. | bulk | 52 | MIT |
 | [`test-harness`](../skills/test-harness/SKILL.md) | Writing or running tests, proving a fix, a red or flaky run, a fix that didn't land, 'is it verified', 'run the gate': tests where green means something. | bulk | 52 | MIT |
+| [`tus-upload-offset-recovery-testing`](../skills/tus-upload-offset-recovery-testing/SKILL.md) | Replay saved tus 1.0.0 HEAD and PATCH evidence to verify offset readback, accepted chunks and stale-offset conflict preservation. | bulk | 52 | MIT |
+| [`unicode-grapheme-limit-testing`](../skills/unicode-grapheme-limit-testing/SKILL.md) | Compare form and API character-limit decisions using extended grapheme clusters and a pinned Intl.Segmenter baseline. | bulk | 52 | MIT |
 | [`awt-e2e-testing`](../skills/awt-e2e-testing/SKILL.md) | Specify and verify a browser scenario for a configured AI Watch Tester or Playwright runner. | bulk | 50 | MIT |
 | [`javascript-typescript-typescript-scaffold`](../skills/javascript-typescript-typescript-scaffold/SKILL.md) | Scaffold TypeScript projects with build tooling, type checking, testing, and configuration. | bulk | 50 | MIT |
 | [`test-guard`](../skills/test-guard/SKILL.md) | Review generated or changed test code against universal testing rules before it ships or is presented for approval. | bulk | 49 | MIT |
 | [`wjttc-tester`](../skills/wjttc-tester/SKILL.md) | F1-inspired test EXECUTOR + reporter. Runs a test plan, finds and reproduces bugs, audits suite signal integrity, then files a WJTTC report (Brake/Engine/Aero/Tyre/Pit) with a tier | bulk | 49 | MIT |
 | [`yes-md`](../skills/yes-md/SKILL.md) | 6-layer AI governance: safety gates, evidence-based debugging, anti-slack detection, and machine-enforced hooks. Makes AI safe, thorough, and honest. | bulk | 49 | MIT |
 | [`distributed-debugging-debug-trace`](../skills/distributed-debugging-debug-trace/SKILL.md) | You are a debugging expert specializing in setting up comprehensive debugging environments, distributed tracing, and diagnostic tools. Configure debugging workflows, implement trac | bulk | 47 | MIT |
+| [`elf-runpath-dependency-resolution-testing`](../skills/elf-runpath-dependency-resolution-testing/SKILL.md) | Check saved ELF DT_NEEDED and DT_RUNPATH evidence for a glibc fixture whose direct shared dependency cannot locate its own helper. | bulk | 47 | MIT |
 | [`error-debugging-error-analysis`](../skills/error-debugging-error-analysis/SKILL.md) | You are an expert error analysis specialist with deep expertise in debugging distributed systems, analyzing production incidents, and implementing comprehensive observability solut | bulk | 47 | MIT |
 | [`error-debugging-error-trace`](../skills/error-debugging-error-trace/SKILL.md) | You are an error tracking and observability expert specializing in implementing comprehensive error monitoring solutions. Set up error tracking systems, configure alerts, implement | bulk | 47 | MIT |
 | [`public-relations`](../skills/public-relations/SKILL.md) | When the user wants help with public relations, earned media, press coverage, journalist outreach, or media strategy (not pull requests). | bulk | 47 | MIT |

@@ -2,7 +2,7 @@
 
 > Market analysis, backtesting, portfolio construction and risk management.
 
-[Back to the catalog](../README.md) · 16 skills
+[Back to the catalog](../README.md) · 17 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -18,6 +18,7 @@
 | [`alpha-vantage`](../skills/alpha-vantage/SKILL.md) | Access 20+ years of global financial data: equities, options, forex, crypto, commodities, economic indicators, and 50+ technical indicators. | bulk | 60 | MIT |
 | [`design-shotgun`](../skills/design-shotgun/SKILL.md) | Design shotgun: generate AI design variants, open a comparison board, get feedback, iterate. Use for: explore design variants, build working versions. (gstack) | auto | 58 | MIT |
 | [`quant-backtest-guard`](../skills/quant-backtest-guard/SKILL.md) | Audit Python quantitative trading backtests statically for look-ahead bias, full-sample leakage, zero friction, and crypto perp funding omissions. | bulk | 54 | MIT |
+| [`python-argparse-forwarded-options`](../skills/python-argparse-forwarded-options/SKILL.md) | Fix Python argparse wrappers that consume options meant for a child command. Verify option ownership and preserve the forwarded argument vector. | bulk | 52 | MIT |
 | [`quant-analyst`](../skills/quant-analyst/SKILL.md) | Build financial models, backtest trading strategies, and analyze market data. Implements risk metrics, portfolio optimization, and statistical arbitrage. | bulk | 52 | MIT |
 | [`risk-manager`](../skills/risk-manager/SKILL.md) | Monitor portfolio risk, R-multiples, and position limits. Creates hedging strategies, calculates expectancy, and analyzes proposed stop-loss levels. | bulk | 52 | MIT |
 | [`yield-intelligence`](../skills/yield-intelligence/SKILL.md) | Passive income portfolio analysis — activate when user asks about dividend yields, Treasury rates, REIT income, monthly passive income goals, or portfolio yield optimization. Scans | bulk | 51 | MIT |

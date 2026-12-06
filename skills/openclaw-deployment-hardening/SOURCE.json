@@ -4,13 +4,13 @@
   "source_id": "agentic-awesome-skills",
   "source": "sickn33/agentic-awesome-skills",
   "source_path": "skills/openclaw-deployment-hardening/SKILL.md",
-  "source_commit": "87b76a6084fa1f194041f2bf931451a248c8a662",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/87b76a6084fa1f194041f2bf931451a248c8a662/skills/openclaw-deployment-hardening",
+  "source_commit": "c191c42cb7eb0fdfc07d6492baf7d40dc88f8526",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/c191c42cb7eb0fdfc07d6492baf7d40dc88f8526/skills/openclaw-deployment-hardening",
   "license": "MIT",
   "attribution": "sickn33 / AAS contributors",
   "tier": "bulk",
   "upstream_name": "openclaw-deployment-hardening",
-  "digest": "6ef12cf8f1943e185cf92e5aa5aa830effc69246a3ebb0cf48c54eb13698978c",
+  "digest": "c01ffd7f0fa7ddd39832ea46b85663195c086f313806c258260d4b6056f1ac5f",
   "support_files": [],
-  "synced_at": "2026-12-05T11:45:28Z"
+  "synced_at": "2026-12-06T11:43:15Z"
 }

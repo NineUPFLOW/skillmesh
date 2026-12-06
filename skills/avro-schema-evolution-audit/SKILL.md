@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/avro-schema-evolution-audit/SKILL.md
-  source_commit: 87b76a6084fa1f194041f2bf931451a248c8a662
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/87b76a6084fa1f194041f2bf931451a248c8a662/skills/avro-schema-evolution-audit"
+  source_commit: c191c42cb7eb0fdfc07d6492baf7d40dc88f8526
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/c191c42cb7eb0fdfc07d6492baf7d40dc88f8526/skills/avro-schema-evolution-audit"
   upstream_name: avro-schema-evolution-audit
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-05T11:45:17Z"
+  synced_at: "2026-12-06T11:43:05Z"
   upstream_category: data
   upstream_tags: avro, schema-evolution, serialization, compatibility, fastavro, testing
 ---
@@ -53,7 +53,7 @@ Distinction from existing data and event-sourcing skills:
 
 ### 2. Test both evolution directions and union branches
 
-Run the local verification suite in [avro evolution harness](https://github.com/sickn33/agentic-awesome-skills/blob/87b76a6084fa1f194041f2bf931451a248c8a662/skills/avro-schema-evolution-audit/references/avro-evolution-harness.md):
+Run the local verification suite in [avro evolution harness](https://github.com/sickn33/agentic-awesome-skills/blob/c191c42cb7eb0fdfc07d6492baf7d40dc88f8526/skills/avro-schema-evolution-audit/references/avro-evolution-harness.md):
 
 1. **Field addition & removal:**
    - Added reader field with valid `default`: decodes old writer bytes with exact default (**backward compatible**).
@@ -81,7 +81,7 @@ Explicitly note:
 
 ## Examples
 
-Run the self-contained suite in [avro evolution harness](https://github.com/sickn33/agentic-awesome-skills/blob/87b76a6084fa1f194041f2bf931451a248c8a662/skills/avro-schema-evolution-audit/references/avro-evolution-harness.md):
+Run the self-contained suite in [avro evolution harness](https://github.com/sickn33/agentic-awesome-skills/blob/c191c42cb7eb0fdfc07d6492baf7d40dc88f8526/skills/avro-schema-evolution-audit/references/avro-evolution-harness.md):
 
 ```text
 User request: "Check whether adding 'currency' and renaming 'amount' breaks our order-event Avro consumers."

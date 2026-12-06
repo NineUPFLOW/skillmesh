@@ -4,13 +4,13 @@
   "source_id": "openhands",
   "source": "OpenHands/extensions",
   "source_path": "plugins/magic-test/skills/magic-word/SKILL.md",
-  "source_commit": "133cb242f74f61bc1c631aa8f251a2f9d5cc0836",
-  "source_url": "https://github.com/OpenHands/extensions/tree/133cb242f74f61bc1c631aa8f251a2f9d5cc0836/plugins/magic-test/skills/magic-word",
+  "source_commit": "fc9ff13a13e5cd588348ccc369b2b9ff37f53785",
+  "source_url": "https://github.com/OpenHands/extensions/tree/fc9ff13a13e5cd588348ccc369b2b9ff37f53785/plugins/magic-test/skills/magic-word",
   "license": "MIT",
   "attribution": "OpenHands",
   "tier": "core",
   "upstream_name": "magic-word",
-  "digest": "53b1c34ecb1b0eac6367e09f40161f7cbbcb6d6b8a14c7d85825a8505d19ef76",
+  "digest": "deb321d34adde5c055bc6c7919bf151babbde35b0409b85e3ed1ad56b70a7a88",
   "support_files": [],
-  "synced_at": "2026-12-05T11:45:27Z"
+  "synced_at": "2026-12-06T11:43:15Z"
 }

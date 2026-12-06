@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/gbp-local-seo-intent/SKILL.md
-  source_commit: 87b76a6084fa1f194041f2bf931451a248c8a662
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/87b76a6084fa1f194041f2bf931451a248c8a662/skills/gbp-local-seo-intent"
+  source_commit: c191c42cb7eb0fdfc07d6492baf7d40dc88f8526
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/c191c42cb7eb0fdfc07d6492baf7d40dc88f8526/skills/gbp-local-seo-intent"
   upstream_name: gbp-local-seo-intent
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-05T11:45:17Z"
+  synced_at: "2026-12-06T11:43:05Z"
   upstream_category: business
   upstream_tags: sme, gbp, google-business-profile, local-seo, local-pack, map-pack, intent, categories, services, reviews, posts, photos
 ---
@@ -439,7 +439,7 @@ video of the shopfront.
 > Want the CSV, SQL DDL, JSON Schema and Notion mapping for this?
 
 
-See the [Best Practices](https://github.com/sickn33/agentic-awesome-skills/blob/87b76a6084fa1f194041f2bf931451a248c8a662/skills/gbp-local-seo-intent/references/best-practices.md) reference for the full guidance.
+See the [Best Practices](https://github.com/sickn33/agentic-awesome-skills/blob/c191c42cb7eb0fdfc07d6492baf7d40dc88f8526/skills/gbp-local-seo-intent/references/best-practices.md) reference for the full guidance.
 
 ## Limitations
 
@@ -467,4 +467,4 @@ See the [Best Practices](https://github.com/sickn33/agentic-awesome-skills/blob/
   and closer proximity - not that they did something the business cannot do.
 
 
-See the [Security & Safety Notes](https://github.com/sickn33/agentic-awesome-skills/blob/87b76a6084fa1f194041f2bf931451a248c8a662/skills/gbp-local-seo-intent/references/security-safety-notes.md) reference for the full guidance.
+See the [Security & Safety Notes](https://github.com/sickn33/agentic-awesome-skills/blob/c191c42cb7eb0fdfc07d6492baf7d40dc88f8526/skills/gbp-local-seo-intent/references/security-safety-notes.md) reference for the full guidance.

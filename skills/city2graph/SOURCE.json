@@ -1,0 +1,16 @@
+{
+  "id": "city2graph",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/city2graph/SKILL.md",
+  "source_commit": "c191c42cb7eb0fdfc07d6492baf7d40dc88f8526",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/c191c42cb7eb0fdfc07d6492baf7d40dc88f8526/skills/city2graph",
+  "license": "BSD-3-Clause",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "city2graph",
+  "digest": "2018dd27231b445c76997aa14c99d2fa16773ea6a077262eb99b4080aa885fb3",
+  "support_files": [],
+  "synced_at": "2026-12-06T11:43:11Z"
+}

@@ -2,7 +2,7 @@
 
 > Translation, localisation, i18n, terminology and transcreation.
 
-[Back to the catalog](../README.md) · 6 skills
+[Back to the catalog](../README.md) · 7 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -12,6 +12,7 @@
 | [`i18n-localization`](../skills/i18n-localization/SKILL.md) | Internationalization and localization patterns. Detecting hardcoded strings, managing translations, locale files, RTL support. | community | 65 | MIT |
 | [`odoo-l10n-compliance`](../skills/odoo-l10n-compliance/SKILL.md) | Country-specific Odoo localization: tax configuration, e-invoicing (CFDI, FatturaPA, SAF-T), fiscal reporting, and country chart of accounts setup. | bulk | 58 | MIT |
 | [`azure-ai-translation-ts`](../skills/azure-ai-translation-ts/SKILL.md) | Text and document translation with REST-style clients. | bulk | 55 | MIT |
+| [`hls-subtitle-rendition-group-audit`](../skills/hls-subtitle-rendition-group-audit/SKILL.md) | Inspect a bounded HLS master playlist for missing subtitle rendition attributes, default conflicts and dangling SUBTITLES groups. | bulk | 52 | MIT |
 
 ```bash
 curl -sL https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/<name>/SKILL.md

@@ -1,0 +1,16 @@
+{
+  "id": "shacl-core-validation-regression-testing",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/shacl-core-validation-regression-testing/SKILL.md",
+  "source_commit": "c191c42cb7eb0fdfc07d6492baf7d40dc88f8526",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/c191c42cb7eb0fdfc07d6492baf7d40dc88f8526/skills/shacl-core-validation-regression-testing",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "shacl-core-validation-regression-testing",
+  "digest": "c9eb1a6ba5268cfd14cfbab8eb53d9878147438910079ba6baf47ba97b262d2c",
+  "support_files": [],
+  "synced_at": "2026-12-06T11:43:17Z"
+}

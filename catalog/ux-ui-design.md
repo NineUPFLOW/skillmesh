@@ -2,7 +2,7 @@
 
 > User research, wireframes, interaction design, usability and design critique.
 
-[Back to the catalog](../README.md) · 68 skills
+[Back to the catalog](../README.md) · 71 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -30,6 +30,7 @@
 | [`radix-ui-design-system`](../skills/radix-ui-design-system/SKILL.md) | Build accessible design systems with Radix UI primitives. Headless component customization, theming strategies, and compound component patterns for production-grade UI libraries. | bulk | 58 | MIT |
 | [`accessibility-compliance-accessibility-audit`](../skills/accessibility-compliance-accessibility-audit/SKILL.md) | Audit pages and user journeys against a declared WCAG scope. Use when identifying keyboard, screen-reader, focus or contrast barriers and planning verified remediation. | bulk | 57 | MIT |
 | [`avalonia-layout-zafiro`](../skills/avalonia-layout-zafiro/SKILL.md) | Guidelines for modern Avalonia UI layout using Zafiro.Avalonia, emphasizing shared styles, generic components, and avoiding XAML redundancy. | community | 56 | MIT |
+| [`improve-ui`](../skills/improve-ui/SKILL.md) | Audit an existing interface against its own design evidence and write implementation plans for verified problems without editing product source. | bulk | 56 | MIT |
 | [`obsess`](../skills/obsess/SKILL.md) | Perfectionist mode for one target: checked attempts on a UI detail or hot path, keeps the best version, stops on a budget. Only on explicit /obsess. | bulk | 56 | MIT |
 | [`building-native-ui`](../skills/building-native-ui/SKILL.md) | Complete guide for building beautiful apps with Expo Router. Covers fundamentals, styling, components, navigation, animations, patterns, and native tabs. | bulk | 55 | MIT |
 | [`product-design`](../skills/product-design/SKILL.md) | Design de produto nivel Apple — sistemas visuais, UX flows, acessibilidade, linguagem visual proprietaria, design tokens, prototipagem e handoff. Cobre Figma, design systems, tipog | bulk | 55 | MIT |
@@ -44,11 +45,13 @@
 | [`accessible-list-reordering`](../skills/accessible-list-reordering/SKILL.md) | Add click and keyboard alternatives to list dragging. Verify order, boundary controls, focus and status after each move. | bulk | 52 | MIT |
 | [`antigravity-design-expert`](../skills/antigravity-design-expert/SKILL.md) | Core UI/UX engineering skill for building highly interactive, spatial, weightless, and glassmorphism-based web interfaces using GSAP and 3D CSS. | bulk | 52 | MIT |
 | [`design-ux`](../skills/design-ux/SKILL.md) | UX / usability audit — heuristic evaluation of INTERACTIVE UIs (not just visual polish). Load with design when a UI "feels off", "sucks to use", is hard to learn, needs an instruct | bulk | 52 | MIT |
+| [`device-frames`](../skills/device-frames/SKILL.md) | Frame screenshots, recordings, webpages, or live UI in dimensionally plausible phone, tablet, laptop, and monitor hardware. | bulk | 52 | MIT |
 | [`figma-designer`](../skills/figma-designer/SKILL.md) | Create structured Figma screens and libraries with ELAYA spacing, radius, semantic color variables, text styles, auto layout, and component states. | bulk | 52 | MIT |
 | [`hig-components-status`](../skills/hig-components-status/SKILL.md) | Apple HIG guidance for status and progress UI components including progress indicators, status bars, and activity rings. | bulk | 52 | MIT |
 | [`hig-patterns`](../skills/hig-patterns/SKILL.md) | Apple Human Interface Guidelines interaction and UX patterns. | bulk | 52 | MIT |
 | [`iconsax-library`](../skills/iconsax-library/SKILL.md) | Extensive icon library and AI-driven icon generation skill for premium UI/UX design. | bulk | 52 | MIT |
 | [`magic-ui-generator`](../skills/magic-ui-generator/SKILL.md) | Utilizes Magic by 21st.dev to generate, compare, and integrate multiple production-ready UI component variations. | bulk | 52 | MIT |
+| [`photographing-software`](../skills/photographing-software/SKILL.md) | Create photographic software visuals by compositing real UI into device screens with a physical camera, realistic lighting, and readable detail. | bulk | 52 | MIT |
 | [`sam-altman`](../skills/sam-altman/SKILL.md) | Persona fictícia inspirada em temas públicos associados a Sam Altman; sem representação, citações verificadas ou acesso interno. | bulk | 52 | MIT |
 | [`ui-a11y`](../skills/ui-a11y/SKILL.md) | Audit a component or page for accessibility issues and fix them | bulk | 52 | MIT |
 | [`ui-pattern`](../skills/ui-pattern/SKILL.md) | Generate a composed UI pattern (card layout, list, form section, grid, etc.) using design system primitives | bulk | 52 | MIT |

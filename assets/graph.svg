@@ -4,70 +4,70 @@
   <text x="28" y="54" font-family="ui-monospace, Menlo, monospace" font-size="10" fill="#4d5348">EDGES ARE COMPUTED NEIGHBOUR LINKS · NODE AREA IS SKILL COUNT</text>
   <g stroke="#c6f24e" stroke-linecap="round" fill="none">
     <path d="M707.5 135.8 Q686.2 112.7 600.0 107.0" stroke-opacity="0.50" stroke-width="2.40"/>
-    <path d="M707.5 135.8 Q770.6 151.4 786.2 214.5" stroke-opacity="0.44" stroke-width="2.13"/>
-    <path d="M815.0 322.0 Q724.9 197.1 600.0 107.0" stroke-opacity="0.40" stroke-width="1.96"/>
-    <path d="M786.2 214.5 Q600.0 322.0 413.8 429.5" stroke-opacity="0.38" stroke-width="1.87"/>
-    <path d="M786.2 214.5 Q633.0 355.0 492.5 508.2" stroke-opacity="0.35" stroke-width="1.73"/>
-    <path d="M600.0 107.0 Q701.8 253.2 786.2 429.5" stroke-opacity="0.31" stroke-width="1.55"/>
-    <path d="M786.2 214.5 Q719.2 145.7 600.0 107.0" stroke-opacity="0.30" stroke-width="1.51"/>
-    <path d="M600.0 107.0 Q600.0 322.0 600.0 537.0" stroke-opacity="0.29" stroke-width="1.48"/>
-    <path d="M815.0 322.0 Q776.3 202.8 707.5 135.8" stroke-opacity="0.28" stroke-width="1.42"/>
-    <path d="M707.5 135.8 Q707.5 304.6 707.5 508.2" stroke-opacity="0.27" stroke-width="1.37"/>
-    <path d="M815.0 322.0 Q791.9 343.3 786.2 429.5" stroke-opacity="0.25" stroke-width="1.30"/>
-    <path d="M707.5 508.2 Q531.2 423.8 385.0 322.0" stroke-opacity="0.25" stroke-width="1.28"/>
-    <path d="M385.0 322.0 Q475.1 446.9 600.0 537.0" stroke-opacity="0.24" stroke-width="1.24"/>
-    <path d="M492.5 508.2 Q615.6 462.5 786.2 429.5" stroke-opacity="0.24" stroke-width="1.22"/>
-    <path d="M492.5 508.2 Q548.6 316.3 600.0 107.0" stroke-opacity="0.23" stroke-width="1.19"/>
-    <path d="M707.5 135.8 Q567.0 289.0 413.8 429.5" stroke-opacity="0.23" stroke-width="1.17"/>
-    <path d="M600.0 107.0 Q578.7 130.1 492.5 135.8" stroke-opacity="0.23" stroke-width="1.17"/>
-    <path d="M385.0 322.0 Q509.9 231.9 600.0 107.0" stroke-opacity="0.22" stroke-width="1.14"/>
-    <path d="M786.2 429.5 Q667.0 468.2 600.0 537.0" stroke-opacity="0.22" stroke-width="1.13"/>
-    <path d="M707.5 508.2 Q740.5 337.6 786.2 214.5" stroke-opacity="0.22" stroke-width="1.13"/>
-    <path d="M707.5 135.8 Q584.4 181.5 413.8 214.5" stroke-opacity="0.21" stroke-width="1.10"/>
-    <path d="M600.0 537.0 Q543.9 345.1 492.5 135.8" stroke-opacity="0.21" stroke-width="1.08"/>
-    <path d="M786.2 214.5 Q786.2 291.8 786.2 429.5" stroke-opacity="0.21" stroke-width="1.08"/>
-    <path d="M815.0 322.0 Q690.1 412.1 600.0 537.0" stroke-opacity="0.20" stroke-width="1.07"/>
-    <path d="M786.2 429.5 Q645.7 276.3 492.5 135.8" stroke-opacity="0.20" stroke-width="1.05"/>
-    <path d="M815.0 322.0 Q638.7 406.4 492.5 508.2" stroke-opacity="0.20" stroke-width="1.05"/>
-    <path d="M707.5 135.8 Q630.2 135.8 492.5 135.8" stroke-opacity="0.20" stroke-width="1.05"/>
-    <path d="M707.5 508.2 Q656.1 298.9 600.0 107.0" stroke-opacity="0.20" stroke-width="1.05"/>
-    <path d="M413.8 214.5 Q533.0 175.8 600.0 107.0" stroke-opacity="0.20" stroke-width="1.04"/>
-    <path d="M815.0 322.0 Q809.3 235.8 786.2 214.5" stroke-opacity="0.19" stroke-width="1.02"/>
+    <path d="M707.5 135.8 Q770.6 151.4 786.2 214.5" stroke-opacity="0.42" stroke-width="2.05"/>
+    <path d="M815.0 322.0 Q724.9 197.1 600.0 107.0" stroke-opacity="0.40" stroke-width="1.94"/>
+    <path d="M786.2 214.5 Q740.5 337.6 707.5 508.2" stroke-opacity="0.38" stroke-width="1.87"/>
+    <path d="M786.2 214.5 Q617.4 214.5 413.8 214.5" stroke-opacity="0.35" stroke-width="1.72"/>
+    <path d="M786.2 214.5 Q719.2 145.7 600.0 107.0" stroke-opacity="0.31" stroke-width="1.54"/>
+    <path d="M600.0 107.0 Q701.8 253.2 786.2 429.5" stroke-opacity="0.31" stroke-width="1.53"/>
+    <path d="M600.0 107.0 Q509.9 231.9 385.0 322.0" stroke-opacity="0.29" stroke-width="1.46"/>
+    <path d="M815.0 322.0 Q776.3 202.8 707.5 135.8" stroke-opacity="0.27" stroke-width="1.38"/>
+    <path d="M707.5 135.8 Q651.4 327.7 600.0 537.0" stroke-opacity="0.27" stroke-width="1.37"/>
+    <path d="M707.5 135.8 Q707.5 304.6 707.5 508.2" stroke-opacity="0.26" stroke-width="1.32"/>
+    <path d="M815.0 322.0 Q791.9 343.3 786.2 429.5" stroke-opacity="0.25" stroke-width="1.28"/>
+    <path d="M600.0 537.0 Q543.9 345.1 492.5 135.8" stroke-opacity="0.24" stroke-width="1.25"/>
+    <path d="M600.0 107.0 Q515.6 283.3 413.8 429.5" stroke-opacity="0.24" stroke-width="1.23"/>
+    <path d="M413.8 214.5 Q600.0 322.0 786.2 429.5" stroke-opacity="0.23" stroke-width="1.20"/>
+    <path d="M492.5 135.8 Q453.8 255.0 385.0 322.0" stroke-opacity="0.23" stroke-width="1.20"/>
+    <path d="M413.8 214.5 Q533.0 175.8 600.0 107.0" stroke-opacity="0.23" stroke-width="1.20"/>
+    <path d="M600.0 537.0 Q684.4 360.7 786.2 214.5" stroke-opacity="0.22" stroke-width="1.15"/>
+    <path d="M492.5 135.8 Q578.7 130.1 600.0 107.0" stroke-opacity="0.22" stroke-width="1.15"/>
+    <path d="M786.2 429.5 Q576.9 378.1 385.0 322.0" stroke-opacity="0.22" stroke-width="1.13"/>
+    <path d="M492.5 508.2 Q548.6 316.3 600.0 107.0" stroke-opacity="0.22" stroke-width="1.13"/>
+    <path d="M707.5 135.8 Q600.0 322.0 492.5 508.2" stroke-opacity="0.21" stroke-width="1.09"/>
+    <path d="M707.5 135.8 Q567.0 289.0 413.8 429.5" stroke-opacity="0.21" stroke-width="1.09"/>
+    <path d="M786.2 214.5 Q786.2 291.8 786.2 429.5" stroke-opacity="0.20" stroke-width="1.07"/>
+    <path d="M385.0 322.0 Q390.7 408.2 413.8 429.5" stroke-opacity="0.20" stroke-width="1.06"/>
+    <path d="M815.0 322.0 Q600.0 322.0 385.0 322.0" stroke-opacity="0.20" stroke-width="1.06"/>
+    <path d="M600.0 537.0 Q600.0 322.0 600.0 107.0" stroke-opacity="0.20" stroke-width="1.06"/>
+    <path d="M786.2 429.5 Q582.6 429.5 413.8 429.5" stroke-opacity="0.20" stroke-width="1.04"/>
+    <path d="M815.0 322.0 Q623.1 265.9 413.8 214.5" stroke-opacity="0.20" stroke-width="1.03"/>
+    <path d="M815.0 322.0 Q809.3 235.8 786.2 214.5" stroke-opacity="0.19" stroke-width="1.01"/>
   </g>
   <circle cx="600.0" cy="107.0" r="28.0" fill="#12160f" stroke="#c6f24e" stroke-opacity="0.85" stroke-width="1.5"/>
   <circle cx="600.0" cy="107.0" r="21.0" fill="#c6f24e" fill-opacity="0.10"/>
-  <text x="642.0" y="111.0" text-anchor="start" font-family="ui-monospace, Menlo, monospace" font-size="11" fill="#a4ab98">Productivity<tspan fill="#5f665a" dx="6">372</tspan></text>
-  <circle cx="707.5" cy="135.8" r="24.3" fill="#12160f" stroke="#c6f24e" stroke-opacity="0.85" stroke-width="1.5"/>
-  <circle cx="707.5" cy="135.8" r="17.3" fill="#c6f24e" fill-opacity="0.10"/>
-  <text x="745.8" y="139.8" text-anchor="start" font-family="ui-monospace, Menlo, monospace" font-size="11" fill="#a4ab98">APIs &amp; Backend<tspan fill="#5f665a" dx="6">247</tspan></text>
-  <circle cx="786.2" cy="214.5" r="26.9" fill="#12160f" stroke="#c6f24e" stroke-opacity="0.85" stroke-width="1.5"/>
-  <circle cx="786.2" cy="214.5" r="19.9" fill="#c6f24e" fill-opacity="0.10"/>
-  <text x="827.1" y="218.5" text-anchor="start" font-family="ui-monospace, Menlo, monospace" font-size="11" fill="#a4ab98">DevOps &amp; Cloud<tspan fill="#5f665a" dx="6">331</tspan></text>
-  <circle cx="815.0" cy="322.0" r="26.3" fill="#12160f" stroke="#c6f24e" stroke-opacity="0.85" stroke-width="1.5"/>
-  <circle cx="815.0" cy="322.0" r="19.3" fill="#c6f24e" fill-opacity="0.10"/>
-  <text x="855.3" y="326.0" text-anchor="start" font-family="ui-monospace, Menlo, monospace" font-size="11" fill="#a4ab98">Agents &amp; Orchestration<tspan fill="#5f665a" dx="6">312</tspan></text>
-  <circle cx="786.2" cy="429.5" r="20.4" fill="#12160f" stroke="#c6f24e" stroke-opacity="0.85" stroke-width="1.5"/>
-  <circle cx="786.2" cy="429.5" r="13.4" fill="#c6f24e" fill-opacity="0.10"/>
-  <text x="820.6" y="433.5" text-anchor="start" font-family="ui-monospace, Menlo, monospace" font-size="11" fill="#a4ab98">Prompt &amp; Skill Engineer…<tspan fill="#5f665a" dx="6">143</tspan></text>
-  <circle cx="707.5" cy="508.2" r="22.0" fill="#12160f" stroke="#c6f24e" stroke-opacity="0.85" stroke-width="1.5"/>
-  <circle cx="707.5" cy="508.2" r="15.0" fill="#c6f24e" fill-opacity="0.10"/>
-  <text x="743.5" y="512.2" text-anchor="start" font-family="ui-monospace, Menlo, monospace" font-size="11" fill="#a4ab98">Data &amp; Databases<tspan fill="#5f665a" dx="6">182</tspan></text>
-  <circle cx="600.0" cy="537.0" r="21.3" fill="#12160f" stroke="#c6f24e" stroke-opacity="0.85" stroke-width="1.5"/>
-  <circle cx="600.0" cy="537.0" r="14.3" fill="#c6f24e" fill-opacity="0.10"/>
-  <text x="635.3" y="541.0" text-anchor="start" font-family="ui-monospace, Menlo, monospace" font-size="11" fill="#a4ab98">Research &amp; Analysis<tspan fill="#5f665a" dx="6">165</tspan></text>
-  <circle cx="492.5" cy="508.2" r="20.2" fill="#12160f" stroke="#c6f24e" stroke-opacity="0.85" stroke-width="1.5"/>
-  <circle cx="492.5" cy="508.2" r="13.2" fill="#c6f24e" fill-opacity="0.10"/>
-  <text x="458.3" y="512.2" text-anchor="end" font-family="ui-monospace, Menlo, monospace" font-size="11" fill="#a4ab98">LLM Ops<tspan fill="#5f665a" dx="6">139</tspan></text>
-  <circle cx="413.8" cy="429.5" r="25.2" fill="#12160f" stroke="#c6f24e" stroke-opacity="0.85" stroke-width="1.5"/>
-  <circle cx="413.8" cy="429.5" r="18.2" fill="#c6f24e" fill-opacity="0.10"/>
-  <text x="374.6" y="433.5" text-anchor="end" font-family="ui-monospace, Menlo, monospace" font-size="11" fill="#a4ab98">Security<tspan fill="#5f665a" dx="6">275</tspan></text>
-  <circle cx="385.0" cy="322.0" r="25.7" fill="#12160f" stroke="#c6f24e" stroke-opacity="0.85" stroke-width="1.5"/>
-  <circle cx="385.0" cy="322.0" r="18.7" fill="#c6f24e" fill-opacity="0.10"/>
-  <text x="345.3" y="326.0" text-anchor="end" font-family="ui-monospace, Menlo, monospace" font-size="11" fill="#a4ab98">Marketing &amp; SEO<tspan fill="#5f665a" dx="6">290</tspan></text>
-  <circle cx="413.8" cy="214.5" r="21.4" fill="#12160f" stroke="#c6f24e" stroke-opacity="0.85" stroke-width="1.5"/>
-  <circle cx="413.8" cy="214.5" r="14.4" fill="#c6f24e" fill-opacity="0.10"/>
-  <text x="378.4" y="218.5" text-anchor="end" font-family="ui-monospace, Menlo, monospace" font-size="11" fill="#a4ab98">Frontend &amp; Web Apps<tspan fill="#5f665a" dx="6">166</tspan></text>
-  <circle cx="492.5" cy="135.8" r="20.2" fill="#12160f" stroke="#c6f24e" stroke-opacity="0.85" stroke-width="1.5"/>
-  <circle cx="492.5" cy="135.8" r="13.2" fill="#c6f24e" fill-opacity="0.10"/>
-  <text x="458.3" y="139.8" text-anchor="end" font-family="ui-monospace, Menlo, monospace" font-size="11" fill="#a4ab98">Testing &amp; Debugging<tspan fill="#5f665a" dx="6">139</tspan></text>
+  <text x="642.0" y="111.0" text-anchor="start" font-family="ui-monospace, Menlo, monospace" font-size="11" fill="#a4ab98">Productivity<tspan fill="#5f665a" dx="6">381</tspan></text>
+  <circle cx="707.5" cy="135.8" r="24.5" fill="#12160f" stroke="#c6f24e" stroke-opacity="0.85" stroke-width="1.5"/>
+  <circle cx="707.5" cy="135.8" r="17.5" fill="#c6f24e" fill-opacity="0.10"/>
+  <text x="746.0" y="139.8" text-anchor="start" font-family="ui-monospace, Menlo, monospace" font-size="11" fill="#a4ab98">APIs &amp; Backend<tspan fill="#5f665a" dx="6">258</tspan></text>
+  <circle cx="786.2" cy="214.5" r="26.7" fill="#12160f" stroke="#c6f24e" stroke-opacity="0.85" stroke-width="1.5"/>
+  <circle cx="786.2" cy="214.5" r="19.7" fill="#c6f24e" fill-opacity="0.10"/>
+  <text x="826.9" y="218.5" text-anchor="start" font-family="ui-monospace, Menlo, monospace" font-size="11" fill="#a4ab98">DevOps &amp; Cloud<tspan fill="#5f665a" dx="6">334</tspan></text>
+  <circle cx="815.0" cy="322.0" r="26.2" fill="#12160f" stroke="#c6f24e" stroke-opacity="0.85" stroke-width="1.5"/>
+  <circle cx="815.0" cy="322.0" r="19.2" fill="#c6f24e" fill-opacity="0.10"/>
+  <text x="855.2" y="326.0" text-anchor="start" font-family="ui-monospace, Menlo, monospace" font-size="11" fill="#a4ab98">Agents &amp; Orchestration<tspan fill="#5f665a" dx="6">314</tspan></text>
+  <circle cx="786.2" cy="429.5" r="20.3" fill="#12160f" stroke="#c6f24e" stroke-opacity="0.85" stroke-width="1.5"/>
+  <circle cx="786.2" cy="429.5" r="13.3" fill="#c6f24e" fill-opacity="0.10"/>
+  <text x="820.4" y="433.5" text-anchor="start" font-family="ui-monospace, Menlo, monospace" font-size="11" fill="#a4ab98">Prompt &amp; Skill Engineer…<tspan fill="#5f665a" dx="6">143</tspan></text>
+  <circle cx="707.5" cy="508.2" r="25.4" fill="#12160f" stroke="#c6f24e" stroke-opacity="0.85" stroke-width="1.5"/>
+  <circle cx="707.5" cy="508.2" r="18.4" fill="#c6f24e" fill-opacity="0.10"/>
+  <text x="746.9" y="512.2" text-anchor="start" font-family="ui-monospace, Menlo, monospace" font-size="11" fill="#a4ab98">Security<tspan fill="#5f665a" dx="6">287</tspan></text>
+  <circle cx="600.0" cy="537.0" r="21.9" fill="#12160f" stroke="#c6f24e" stroke-opacity="0.85" stroke-width="1.5"/>
+  <circle cx="600.0" cy="537.0" r="14.9" fill="#c6f24e" fill-opacity="0.10"/>
+  <text x="635.9" y="541.0" text-anchor="start" font-family="ui-monospace, Menlo, monospace" font-size="11" fill="#a4ab98">Data &amp; Databases<tspan fill="#5f665a" dx="6">185</tspan></text>
+  <circle cx="492.5" cy="508.2" r="21.4" fill="#12160f" stroke="#c6f24e" stroke-opacity="0.85" stroke-width="1.5"/>
+  <circle cx="492.5" cy="508.2" r="14.4" fill="#c6f24e" fill-opacity="0.10"/>
+  <text x="457.1" y="512.2" text-anchor="end" font-family="ui-monospace, Menlo, monospace" font-size="11" fill="#a4ab98">Frontend &amp; Web Apps<tspan fill="#5f665a" dx="6">172</tspan></text>
+  <circle cx="413.8" cy="429.5" r="20.6" fill="#12160f" stroke="#c6f24e" stroke-opacity="0.85" stroke-width="1.5"/>
+  <circle cx="413.8" cy="429.5" r="13.6" fill="#c6f24e" fill-opacity="0.10"/>
+  <text x="379.2" y="433.5" text-anchor="end" font-family="ui-monospace, Menlo, monospace" font-size="11" fill="#a4ab98">Testing &amp; Debugging<tspan fill="#5f665a" dx="6">152</tspan></text>
+  <circle cx="385.0" cy="322.0" r="21.2" fill="#12160f" stroke="#c6f24e" stroke-opacity="0.85" stroke-width="1.5"/>
+  <circle cx="385.0" cy="322.0" r="14.2" fill="#c6f24e" fill-opacity="0.10"/>
+  <text x="349.8" y="326.0" text-anchor="end" font-family="ui-monospace, Menlo, monospace" font-size="11" fill="#a4ab98">Research &amp; Analysis<tspan fill="#5f665a" dx="6">165</tspan></text>
+  <circle cx="413.8" cy="214.5" r="20.1" fill="#12160f" stroke="#c6f24e" stroke-opacity="0.85" stroke-width="1.5"/>
+  <circle cx="413.8" cy="214.5" r="13.1" fill="#c6f24e" fill-opacity="0.10"/>
+  <text x="379.7" y="218.5" text-anchor="end" font-family="ui-monospace, Menlo, monospace" font-size="11" fill="#a4ab98">LLM Ops<tspan fill="#5f665a" dx="6">139</tspan></text>
+  <circle cx="492.5" cy="135.8" r="25.4" fill="#12160f" stroke="#c6f24e" stroke-opacity="0.85" stroke-width="1.5"/>
+  <circle cx="492.5" cy="135.8" r="18.4" fill="#c6f24e" fill-opacity="0.10"/>
+  <text x="453.1" y="139.8" text-anchor="end" font-family="ui-monospace, Menlo, monospace" font-size="11" fill="#a4ab98">Marketing &amp; SEO<tspan fill="#5f665a" dx="6">290</tspan></text>
 </svg>

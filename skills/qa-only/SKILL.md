@@ -15,13 +15,13 @@ metadata:
   origin: upstream
   source: garrytan/gstack
   source_path: qa-only/SKILL.md
-  source_commit: f9962760bae53f20ff67ef2db874ae693477dc8e
-  source_url: "https://github.com/garrytan/gstack/tree/f9962760bae53f20ff67ef2db874ae693477dc8e/qa-only"
+  source_commit: 584e830203a397b19f3d7b1aa2d73c4761666d3a
+  source_url: "https://github.com/garrytan/gstack/tree/584e830203a397b19f3d7b1aa2d73c4761666d3a/qa-only"
   upstream_name: qa-only
   upstream_license: MIT
   attribution: garrytan
   tier: auto
-  synced_at: "2026-12-05T22:16:59Z"
+  synced_at: "2026-12-06T11:43:08Z"
   upstream_tags: qa report only, just report bugs, test but dont fix
 ---
 

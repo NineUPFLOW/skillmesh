@@ -2,7 +2,7 @@
 
 > Brand identity, visual systems, typography, illustration and design ops.
 
-[Back to the catalog](../README.md) · 57 skills
+[Back to the catalog](../README.md) · 58 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -24,6 +24,7 @@
 | [`codebase-aware-ui-prompts`](../skills/codebase-aware-ui-prompts/SKILL.md) | Transform product requirements into precise, architecture-preserving UI implementation prompts for Cursor, Claude Code, v0, Lovable, and Stitch without duplicating packages or brea | bulk | 58 | MIT |
 | [`design-consultation`](../skills/design-consultation/SKILL.md) | Design consultation: researches your space, proposes a complete design system, and previews fonts and colors. Use for: design system, create a brand. (gstack) | auto | 58 | MIT |
 | [`devlog-poster`](../skills/devlog-poster/SKILL.md) | Summarize single or multi-repo git commits into multi-platform Build-in-Public devlogs, 4-slide visual cards, and daily/weekly work reports. | bulk | 58 | MIT |
+| [`extract-taste`](../skills/extract-taste/SKILL.md) | Measure typography, color, spacing, and motion from permitted visual references and turn those patterns into an original editable canvas. | bulk | 58 | MIT |
 | [`brand-vibes`](../skills/brand-vibes/SKILL.md) | Apply a company's design language to a site from 66 brand profiles, or extract a brand's DNA into semantic tokens for Tailwind, CSS variables or shadcn. | bulk | 56 | MIT |
 | [`web-project-brainstorming`](../skills/web-project-brainstorming/SKILL.md) | Masterclass framework for brainstorming web development projects and page designs. Outlines structural phases for concept, UX flow, styling aesthetics, technical architecture, and | bulk | 56 | MIT |
 | [`apify-brand-reputation-monitoring`](../skills/apify-brand-reputation-monitoring/SKILL.md) | Scrape reviews, ratings, and brand mentions from multiple platforms using Apify Actors. | bulk | 55 | MIT |

@@ -2,7 +2,7 @@
 
 > React, Vue, Svelte, Next.js, CSS, accessibility and browser performance.
 
-[Back to the catalog](../README.md) · 166 skills
+[Back to the catalog](../README.md) · 172 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -146,11 +146,16 @@
 | [`break-ui`](../skills/break-ui/SKILL.md) | Stress-test a component with realistic worst-case data through a development-only fixture toggle and report verified failures. | bulk | 52 | MIT |
 | [`ckw-design`](../skills/ckw-design/SKILL.md) | Frontend design entry point: direction, design system, visual philosophy. Use whenever building or touching the look of any web UI (components, pages, dashboards, React/Vue/HTML-CS | bulk | 52 | MIT |
 | [`clerk-production`](../skills/clerk-production/SKILL.md) | Setting up or changing Clerk sign-in, organizations, roles or billing on Next.js, or sign-in that does nothing or lands wrong: Clerk in production. | bulk | 52 | MIT |
+| [`component-canvas`](../skills/component-canvas/SKILL.md) | Build an interactive pan-and-zoom canvas for a project's live UI components and their variants. | bulk | 52 | MIT |
+| [`css-custom-property-invalid-values`](../skills/css-custom-property-invalid-values/SKILL.md) | Diagnose CSS layouts and themes that lose styles after custom property substitution. Verify typed registration, inheritance, and fallbacks in a real browser. | bulk | 52 | MIT |
 | [`design-thinking`](../skills/design-thinking/SKILL.md) | Direction and intent for frontend design. Use with design when defining purpose, tone, domain, color world, and review bar; includes cross-domain lens from cinema, architecture, ma | bulk | 52 | MIT |
 | [`find-animation-opportunities`](../skills/find-animation-opportunities/SKILL.md) | Propose purposeful motion opportunities from a read-only codebase review, with evidence and explicit exclusions. | bulk | 52 | MIT |
 | [`fixing-metadata`](../skills/fixing-metadata/SKILL.md) | Audit and fix HTML metadata including page titles, meta descriptions, canonical URLs, Open Graph tags, Twitter cards, favicons, JSON-LD structured data, and robots directives. | bulk | 52 | MIT |
 | [`frontend-developer`](../skills/frontend-developer/SKILL.md) | Build React components, implement responsive layouts, and handle client-side state management. Masters React 19, Next.js 15, and modern frontend architecture. | bulk | 52 | MIT |
+| [`html-dialog-confirmation-result`](../skills/html-dialog-confirmation-result/SKILL.md) | Fix reusable HTML dialogs that apply stale confirmation after a value-less close. Verify the current result, pending action, and focus across repeated opens. | bulk | 52 | MIT |
+| [`inline-svg-fragment-ids`](../skills/inline-svg-fragment-ids/SKILL.md) | Fix repeated inline SVG instances that share clip paths, masks, or gradients. Verify per-instance IDs and rendered output when icons interfere. | bulk | 52 | MIT |
 | [`pick-ui-library`](../skills/pick-ui-library/SKILL.md) | Choose a frontend library from Emil Kowalski’s curated list after checking the project’s existing stack and requirements. | bulk | 52 | MIT |
+| [`responsive-table-scroll-boundaries`](../skills/responsive-table-scroll-boundaries/SKILL.md) | Fix wide data tables that make the whole page scroll sideways. Preserve key controls and verify local table scrolling at narrow viewport widths. | bulk | 52 | MIT |
 | [`ui-component`](../skills/ui-component/SKILL.md) | Generate a new UI component following the StyleSeed design conventions | bulk | 52 | MIT |
 | [`ask-sonner`](../skills/ask-sonner/SKILL.md) | Set up and troubleshoot Sonner React toasts, including promises, loading states, updates, styling, theming, and placement. | bulk | 51 | MIT |
 | [`emil-design-eng`](../skills/emil-design-eng/SKILL.md) | Design and review polished UI with Emil Kowalski’s guidance on animation, interaction feedback, component craft, and accessibility. | bulk | 51 | MIT |
@@ -164,6 +169,7 @@
 | [`cinematic-ui-ux`](../skills/cinematic-ui-ux/SKILL.md) | Build high-performance cinematic web experiences with GSAP 3.12+, Lenis smooth scroll, canvas frame scrubbing, kinetic typography, and WCAG 2.2 motion accessibility. | bulk | 47 | MIT |
 | [`emil-ui-prototype`](../skills/emil-ui-prototype/SKILL.md) | Build distinct UI variants behind a development-only picker and integrate the variant the user selects. | bulk | 47 | MIT |
 | [`frontend-slides`](../skills/frontend-slides/SKILL.md) | Create stunning, animation-rich HTML presentations from scratch or by converting PowerPoint files. | bulk | 47 | MIT |
+| [`html-form-submit-intent`](../skills/html-form-submit-intent/SKILL.md) | Preserve which HTML submit button was used when clicks, Enter, or a scripted submit choose different actions on the same form. | bulk | 47 | MIT |
 | [`improve-animations`](../skills/improve-animations/SKILL.md) | Audit existing motion and write prioritized implementation plans with exact evidence, scope, and verification steps. | bulk | 47 | MIT |
 | [`react-flow-architect`](../skills/react-flow-architect/SKILL.md) | Build production-ready ReactFlow applications with hierarchical navigation, performance optimization, and advanced state management. | bulk | 47 | MIT |
 | [`review-animations`](../skills/review-animations/SKILL.md) | Review motion code against a craft, performance, accessibility, and interaction-quality standard with evidence. | bulk | 47 | MIT |

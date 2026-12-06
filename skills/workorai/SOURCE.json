@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/career/workorai/SKILL.md",
-  "source_commit": "d783d513a3d7d5005b96d55258634e68594d97f5",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/d783d513a3d7d5005b96d55258634e68594d97f5/cli-tool/components/skills/career/workorai",
+  "source_commit": "28ca40e4858b33fd711d7765e0ea174e3d1e6f7c",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/28ca40e4858b33fd711d7765e0ea174e3d1e6f7c/cli-tool/components/skills/career/workorai",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "workorai",
-  "digest": "96647419da3e2a02186f3c8b1cf18f8bf239e66725c249227a455ec33db77ff0",
+  "digest": "6e2f44382d26a623fe80776fd7bbc437b8d373b3d33acbe15edb086bdf2c79e8",
   "support_files": [],
-  "synced_at": "2026-12-05T21:17:39Z"
+  "synced_at": "2026-12-06T11:43:19Z"
 }

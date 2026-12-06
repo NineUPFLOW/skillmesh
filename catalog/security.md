@@ -2,7 +2,7 @@
 
 > AppSec, threat modeling, pentesting, secrets, supply chain and compliance hardening.
 
-[Back to the catalog](../README.md) · 275 skills
+[Back to the catalog](../README.md) · 287 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -94,6 +94,7 @@
 | [`hunt-oauth`](../skills/hunt-oauth/SKILL.md) | Hunting skill for oauth vulnerabilities. Built from 19 public bug bounty reports. Use when hunting oauth on any target. | bulk | 63 | MIT |
 | [`marketplace-rbac-audit`](../skills/marketplace-rbac-audit/SKILL.md) | Audit multi-role marketplace authorization across roles, resource ownership, tenant boundaries, and order-state transitions; use when access rules need evidence, not UI assumptions | bulk | 62 | MIT |
 | [`supply-chain-risk-auditor`](../skills/supply-chain-risk-auditor/SKILL.md) | Identifies dependencies at heightened risk of exploitation or takeover. Use when assessing supply chain attack surface, evaluating dependency health, or scoping security engagement | bulk | 62 | MIT |
+| [`port`](../skills/port/SKILL.md) | Plan capped migration slices, track trunk drift, verify base syncs, and run isolated mutation audits for large rewrites. Use for /port. (gstack) | auto | 61 | MIT |
 | [`zeroize-audit`](../skills/zeroize-audit/SKILL.md) | Detects missing zeroization of sensitive data in source code and identifies zeroization removed by compiler optimizations, with assembly-level analysis, and control-flow verificati | bulk | 61 | MIT |
 | [`agenttrace-session-audit`](../skills/agenttrace-session-audit/SKILL.md) | Audit local AI coding-agent sessions with agenttrace for cost, tool failures, latency, anomalies, health, diffs, and CI gates. | bulk | 60 | MIT |
 | [`agy-auto`](../skills/agy-auto/SKILL.md) | Configure agy-auto PreToolUse security gate to run Antigravity CLI (agy) unattended with layered policy controls instead of --dangerously-skip-permissions. | bulk | 60 | MIT |
@@ -169,6 +170,7 @@
 | [`linux-hardening`](../skills/linux-hardening/SKILL.md) | Apply CIS benchmarks and secure Linux servers. | bulk | 60 | MIT |
 | [`llm-app-security`](../skills/llm-app-security/SKILL.md) | Secure LLM-powered applications with input validation, output controls, tenant isolation, and abuse prevention. | bulk | 60 | MIT |
 | [`m365-entra-attack`](../skills/m365-entra-attack/SKILL.md) | Microsoft 365 / Entra ID red-team attack chain | bulk | 60 | MIT |
+| [`mcp-config-guard`](../skills/mcp-config-guard/SKILL.md) | Statically audit MCP client configs and AI agent rule files for hardcoded secrets, unpinned packages, insecure HTTP endpoints, missing timeouts, and prompt injection. | bulk | 60 | MIT |
 | [`mcp-dependency-drift-audit`](../skills/mcp-dependency-drift-audit/SKILL.md) | Statically audit MCP configs for mutable npm/npx package references before approval or CI, without executing discovered MCP servers. | bulk | 60 | MIT |
 | [`mcp-server-security`](../skills/mcp-server-security/SKILL.md) | Secure Model Context Protocol (MCP) servers with transport encryption, tool authorization, input validation, and audit logging for safe AI agent integrations. | bulk | 60 | MIT |
 | [`meme-coin-audit`](../skills/meme-coin-audit/SKILL.md) | Meme coin and token security audit | bulk | 60 | MIT |
@@ -242,12 +244,22 @@
 | [`frontend-security-coder`](../skills/frontend-security-coder/SKILL.md) | Expert in secure frontend coding practices specializing in XSS prevention, output sanitization, and client-side security patterns. | bulk | 52 | MIT |
 | [`git-lfs-pointer-payload-audit`](../skills/git-lfs-pointer-payload-audit/SKILL.md) | Check the declared size and SHA-256 of a Git LFS v1 pointer against an explicitly supplied local payload without fetching it. | bulk | 52 | MIT |
 | [`git-tree-path-portability-audit`](../skills/git-tree-path-portability-audit/SKILL.md) | Find case and naming conflicts in a committed Git tree before a Windows, Linux, or macOS checkout changes what is visible. | bulk | 52 | MIT |
+| [`gltf-accessor-buffer-span-audit`](../skills/gltf-accessor-buffer-span-audit/SKILL.md) | Check a non-sparse glTF accessor's byte range and alignment before decoding packed or interleaved SCALAR and VEC elements. | bulk | 52 | MIT |
+| [`gltf-animation-sampler-timing-audit`](../skills/gltf-animation-sampler-timing-audit/SKILL.md) | Check decoded glTF transform key times and sampler output cardinality for STEP, LINEAR and CUBICSPLINE. | bulk | 52 | MIT |
+| [`gltf-glb-chunk-layout-audit`](../skills/gltf-glb-chunk-layout-audit/SKILL.md) | Verify a captured GLB 2 header and chunk boundaries before an asset is passed to a loader. | bulk | 52 | MIT |
+| [`gltf-material-uv-binding-audit`](../skills/gltf-material-uv-binding-audit/SKILL.md) | Check whether the primitive supplies the effective TEXCOORD attribute for each staged texture binding. | bulk | 52 | MIT |
+| [`gltf-primitive-topology-index-audit`](../skills/gltf-primitive-topology-index-audit/SKILL.md) | Check an indexed TRIANGLES primitive for invalid index values, incomplete groups and reserved primitive restart sentinels. | bulk | 52 | MIT |
+| [`gltf-skin-inverse-bind-alignment-audit`](../skills/gltf-skin-inverse-bind-alignment-audit/SKILL.md) | Check an inverse-bind accessor's type, coverage of the joint list and affine fourth rows in a captured skin. | bulk | 52 | MIT |
+| [`gltf-sparse-accessor-override-audit`](../skills/gltf-sparse-accessor-override-audit/SKILL.md) | Replay decoded SCALAR sparse overrides and compare the observed elements after the loader applies them. | bulk | 52 | MIT |
 | [`http-cache-age-calculation-audit`](../skills/http-cache-age-calculation-audit/SKILL.md) | Recompute a cache's current age from bounded Date, Age, transit, and residency evidence for the RFC 9111 conservative profile. | bulk | 52 | MIT |
 | [`llm-api-purity-check`](../skills/llm-api-purity-check/SKILL.md) | Audit third-party LLM API proxies and gateways locally for hidden prompt injection, model substitution, broken Prompt Caching, unexpected thinking-signature behavior, and token bil | bulk | 52 | MIT |
 | [`local-legal-seo-audit`](../skills/local-legal-seo-audit/SKILL.md) | Audit and improve local SEO for law firms, attorneys, forensic experts and legal/professional services sites with local presence, focusing on GBP, directories, E-E-A-T and practice | bulk | 52 | MIT |
 | [`network-engineer`](../skills/network-engineer/SKILL.md) | Expert network engineer specializing in modern cloud networking, security architectures, and performance optimization. | bulk | 52 | MIT |
+| [`opentimelineio-edit-range-audit`](../skills/opentimelineio-edit-range-audit/SKILL.md) | Compare an OpenTimelineIO clip's requested source range with the available media using bounded exact rational-time evidence. | bulk | 52 | MIT |
 | [`pagespeed-enhancer`](../skills/pagespeed-enhancer/SKILL.md) | Scan, audit, and fix web performance issues across all four Lighthouse/PageSpeed Insights pillars — Performance, Accessibility, Best Practices, and SEO — in structured batches. | bulk | 52 | MIT |
 | [`project-skill-audit`](../skills/project-skill-audit/SKILL.md) | Audit a project and recommend the highest-value skills to add or update. | bulk | 52 | MIT |
+| [`s3-multipart-checksum-audit`](../skills/s3-multipart-checksum-audit/SKILL.md) | Recompute S3 SHA-256 COMPOSITE checksum evidence using explicitly selected ordered local part bytes and canonical Base64 digests. | bulk | 52 | MIT |
+| [`s3-multipart-completion-manifest-audit`](../skills/s3-multipart-completion-manifest-audit/SKILL.md) | Compare one saved S3 multipart completion manifest against acknowledged part numbers, latest ETags and minimum nonfinal part sizes. | bulk | 52 | MIT |
 | [`security-auditor`](../skills/security-auditor/SKILL.md) | Expert security auditor specializing in DevSecOps, comprehensive cybersecurity, and compliance frameworks. | bulk | 52 | MIT |
 | [`security-bluebook-builder`](../skills/security-bluebook-builder/SKILL.md) | Build a minimal but real security policy for sensitive apps. The output is a single, coherent Blue Book document using MUST/SHOULD/CAN language, with explicit assumptions, scope, a | bulk | 52 | MIT |
 | [`security-scanning-security-dependencies`](../skills/security-scanning-security-dependencies/SKILL.md) | You are a security expert specializing in dependency vulnerability analysis, SBOM generation, and supply chain security. Scan project dependencies across multiple ecosystems to ide | bulk | 52 | MIT |

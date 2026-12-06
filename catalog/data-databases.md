@@ -2,7 +2,7 @@
 
 > SQL, schema design, migrations, analytics engineering and data pipelines.
 
-[Back to the catalog](../README.md) · 182 skills
+[Back to the catalog](../README.md) · 185 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -57,6 +57,7 @@
 | [`claude-opus-4-5-migration`](../skills/claude-opus-4-5-migration/SKILL.md) | Migrate prompts and code from Claude Sonnet 4.0, Sonnet 4.5, or Opus 4.1 to Opus 4.5. Use when the user wants to update their codebase, prompts, or API calls to use Opus 4.5. Handl | community | 69 | MIT |
 | [`gene-database`](../skills/gene-database/SKILL.md) | Query NCBI Gene via E-utilities/Datasets API. Search by symbol/ID, retrieve gene info (RefSeqs, GO, locations, phenotypes), batch lookups, for gene annotation and functional analys | community | 68 | MIT |
 | [`gridpin-offline-geocoding`](../skills/gridpin-offline-geocoding/SKILL.md) | Geocode or reverse-geocode addresses locally with the gridpin CLI: no API key, addresses stay on the machine. Use for one address or a CSV in a covered country. | bulk | 68 | Apache-2.0 |
+| [`pinnfeed-pinnacle-odds`](../skills/pinnfeed-pinnacle-odds/SKILL.md) | Read Pinnacle prematch and live odds, no-vig fair prices, price drops and closing lines through the PinnFeed REST API or hosted MCP server. Use when the user chooses PinnFeed. | bulk | 68 | MIT |
 | [`postgres-schema-design`](../skills/postgres-schema-design/SKILL.md) | Comprehensive PostgreSQL-specific table design reference covering data types, indexing, constraints, performance patterns, and advanced features | community | 68 | MIT |
 | [`postgresql`](../skills/postgresql/SKILL.md) | Design a PostgreSQL-specific schema. Covers best-practices, data types, indexing, constraints, performance patterns, and advanced features | community | 68 | MIT |
 | [`saas-multi-tenant`](../skills/saas-multi-tenant/SKILL.md) | Design and implement multi-tenant SaaS architectures with row-level security, tenant-scoped queries, shared-schema isolation, and safe cross-tenant admin patterns in PostgreSQL and | community | 68 | MIT |
@@ -106,6 +107,7 @@
 | [`apify-reddit-scraper`](../skills/apify-reddit-scraper/SKILL.md) | Scrape Reddit posts, comments, subreddits and users with the harshmaur/reddit-scraper Apify Actor. No Reddit API key. Keyword search, date windows, full threads. | bulk | 60 | MIT |
 | [`apify-tiktok-scraper`](../skills/apify-tiktok-scraper/SKILL.md) | Research TikTok videos, profiles, hashtags, comments and followers with engagement statistics through the harshmaur/tiktok-scraper Apify Actor. No TikTok login. | bulk | 60 | MIT |
 | [`apify-youtube-transcript-scraper`](../skills/apify-youtube-transcript-scraper/SKILL.md) | Get YouTube captions, timestamped quotations, SRT/VTT and translated transcripts for videos, channels and playlists through the harshmaur/youtube-transcript-scraper Apify Actor. | bulk | 60 | MIT |
+| [`city2graph`](../skills/city2graph/SKILL.md) | Build, combine, and analyse urban and spatial networks in Python with City2Graph: streets, morphology, GTFS/OSM transit, OD flows, proximity, and PyG. | bulk | 60 | BSD-3-Clause |
 | [`claimable-postgres`](../skills/claimable-postgres/SKILL.md) | Provision instant temporary Postgres databases via Claimable Postgres by Neon (neon.new) with no login, signup, or credit card. Supports REST API, CLI, and SDK. | bulk | 60 | Apache-2.0 |
 | [`glasser`](../skills/glasser/SKILL.md) | Search, inspect, and run third-party data APIs through one CLI when the environment has no suitable integration. | bulk | 60 | MIT |
 | [`lumify-odds`](../skills/lumify-odds/SKILL.md) | Lumify's hosted sports MCP/REST API for sportsbook odds, line-movement history, public betting splits, and player props across MLB, NFL, NBA, NHL, soccer, tennis, NCAAF, NCAAB. Rea | bulk | 60 | MIT |
@@ -162,6 +164,7 @@
 | [`effect-smol-changesets`](../skills/effect-smol-changesets/SKILL.md) | Audit Effect package changes for consumer-visible impacts and record the appropriate changeset and migration notes. | bulk | 52 | MIT |
 | [`effect-smol-migration-guidance`](../skills/effect-smol-migration-guidance/SKILL.md) | Keep Effect v3-to-v4 migration annotations and generated guidance aligned with verified public API replacements. | bulk | 52 | MIT |
 | [`framework-migration-legacy-modernize`](../skills/framework-migration-legacy-modernize/SKILL.md) | Orchestrate a comprehensive legacy system modernization using the strangler fig pattern, enabling gradual replacement of outdated components while maintaining continuous business o | bulk | 52 | MIT |
+| [`pyiceberg-schema-field-identity`](../skills/pyiceberg-schema-field-identity/SKILL.md) | Evolve Apache Iceberg columns with PyIceberg while preserving field IDs and historical values. Verify renames against real reads across schema versions. | bulk | 52 | MIT |
 | [`rust-sqlx-migration-checksums`](../skills/rust-sqlx-migration-checksums/SKILL.md) | Repair SQLx migration checksum mismatches. Recover the applied SQL text, add a new migration, and verify both upgrade and fresh SQLite databases. | bulk | 52 | MIT |
 | [`rust-sqlx-nullable-scalar-lookups`](../skills/rust-sqlx-nullable-scalar-lookups/SKILL.md) | Preserve missing rows, SQL NULL, and concrete values in Rust SQLx scalar lookups. Trace nested Option through SQLite queries and test the caller's decisions. | bulk | 52 | MIT |
 | [`sqlalchemy-alembic`](../skills/sqlalchemy-alembic/SKILL.md) | Build typed SQLAlchemy 2.x models, async sessions, and safe Alembic migrations. Prevent async MissingGreenlet lazy loads, enforce constraint naming conventions, and audit autogener | bulk | 52 | MIT |

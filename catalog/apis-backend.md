@@ -2,7 +2,7 @@
 
 > REST, GraphQL, gRPC, auth, queues, microservices and server-side architecture.
 
-[Back to the catalog](../README.md) · 247 skills
+[Back to the catalog](../README.md) · 258 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -211,17 +211,26 @@
 | [`axum-development`](../skills/axum-development/SKILL.md) | Build, structure, and test Rust HTTP services with Axum and Tower. Handle extractor ordering, typed AppState sub-states, IntoResponse errors, middleware layer order, and portless o | bulk | 52 | MIT |
 | [`backend-security-coder`](../skills/backend-security-coder/SKILL.md) | Expert in secure backend coding practices specializing in input validation, authentication, and API security. Use PROACTIVELY for backend security implementations or security code | bulk | 52 | MIT |
 | [`comfyui-gateway`](../skills/comfyui-gateway/SKILL.md) | REST API gateway for ComfyUI servers. Workflow management, job queuing, webhooks, caching, auth, rate limiting, and image delivery (URL + base64). | bulk | 52 | MIT |
+| [`gltf-morph-target-order-compatibility`](../skills/gltf-morph-target-order-compatibility/SKILL.md) | Compare primitive target counts and mesh or node weights, then detect reordered product-defined morph target labels. | bulk | 52 | MIT |
+| [`gltf-node-hierarchy-scene-audit`](../skills/gltf-node-hierarchy-scene-audit/SKILL.md) | Detect node cycles, multiple parents and scene roots that have parents in a captured glTF hierarchy. | bulk | 52 | MIT |
 | [`go-rod-master`](../skills/go-rod-master/SKILL.md) | Comprehensive guide for browser automation and web scraping with go-rod (Chrome DevTools Protocol) including stealth anti-bot-detection patterns. | bulk | 52 | MIT |
 | [`mcp-server`](../skills/mcp-server/SKILL.md) | Before adding a remote MCP server or tool to a web product, adding OAuth to it, or listing it in a directory: ship it right the first time, tests included. | bulk | 52 | MIT |
 | [`minecraft-bukkit-pro`](../skills/minecraft-bukkit-pro/SKILL.md) | Master Minecraft server plugin development with Bukkit, Spigot, and Paper APIs. | bulk | 52 | MIT |
 | [`python-development`](../skills/python-development/SKILL.md) | You are a Python project architecture expert specializing in scaffolding production-ready Python applications. Generate complete project structures with modern tooling (uv, FastAPI | bulk | 52 | MIT |
+| [`python-multiprocessing-queue-drain`](../skills/python-multiprocessing-queue-drain/SKILL.md) | Fix Python multiprocessing workers that hang at shutdown or lose queued results. Drain result queues while producers run and verify completion before joining. | bulk | 52 | MIT |
 | [`rust-arc-swap-snapshot-reads`](../skills/rust-arc-swap-snapshot-reads/SKILL.md) | Keep related Rust ArcSwap configuration reads in one generation. Reproduce a mixed snapshot and verify reload behavior for old and new readers. | bulk | 52 | MIT |
 | [`rust-binary-record-byte-order`](../skills/rust-binary-record-byte-order/SKILL.md) | Decode fixed-width Rust binary records with the format's byte order. Diagnose bytemuck alignment errors and verify unaligned payloads and partial words. | bulk | 52 | MIT |
+| [`rust-bufread-bounded-records`](../skills/rust-bufread-bounded-records/SKILL.md) | Bound newline-delimited Rust BufRead records before accumulation. Verify the exact byte limit, delimiter handling, EOF, and oversized-record policy. | bulk | 52 | MIT |
+| [`rust-bufwriter-finalization`](../skills/rust-bufwriter-finalization/SKILL.md) | Surface Rust BufWriter errors before reporting output success. Check explicit flush, recover buffered bytes, and keep writer completion separate from durability. | bulk | 52 | MIT |
+| [`rust-c-ffi-struct-layout-testing`](../skills/rust-c-ffi-struct-layout-testing/SKILL.md) | Compare independently measured C and repr(C) Rust struct size, alignment and named member offsets for one exact target. | bulk | 52 | MIT |
+| [`rust-cargo-patch-resolution`](../skills/rust-cargo-patch-resolution/SKILL.md) | Verify which Rust dependency Cargo selects after adding a patch. Reproduce lockfile retention and confirm the selected source with metadata and behavior. | bulk | 52 | MIT |
+| [`rust-child-stdin-eof`](../skills/rust-child-stdin-eof/SKILL.md) | Fix Rust child processes that wait for EOF after the parent takes ChildStdin. Close the owned write pipe and verify process exit and captured output. | bulk | 52 | MIT |
 | [`rust-clap-config-precedence`](../skills/rust-clap-config-precedence/SKILL.md) | Keep Rust Clap parser defaults from overriding file configuration. Use ArgMatches value sources to preserve explicit flags, false values, and documented setting precedence. | bulk | 52 | MIT |
 | [`rust-criterion-fresh-inputs`](../skills/rust-criterion-fresh-inputs/SKILL.md) | Fix Rust Criterion benchmarks that reuse mutated input across iterations. Keep per-iteration setup outside timing and verify the work starts from the intended state. | bulk | 52 | MIT |
 | [`rust-csv-logical-records`](../skills/rust-csv-logical-records/SKILL.md) | Fix Rust CSV imports that split quoted records across physical lines. Parse the original stream with the csv crate and report record positions on validation errors. | bulk | 52 | MIT |
 | [`rust-dashmap-guard-scope`](../skills/rust-dashmap-guard-scope/SKILL.md) | Diagnose Rust DashMap write contention caused by a held guard. Verify same-shard keys and preserve atomic updates with the entry API. | bulk | 52 | MIT |
 | [`rust-file-lock-lifetime`](../skills/rust-file-lock-lifetime/SKILL.md) | Keep a Rust file lock alive for the protected operation. Verify a competing process sees contention until the lock owner releases it. | bulk | 52 | MIT |
+| [`rust-flate2-gzip-members`](../skills/rust-flate2-gzip-members/SKILL.md) | Diagnose truncated Rust gzip imports with flate2. Decode all concatenated members, verify later trailers, and keep following bytes when a gzip member is part of a larger format. | bulk | 52 | MIT |
 | [`rust-globset-path-separators`](../skills/rust-globset-path-separators/SKILL.md) | Match direct children and recursive paths explicitly with Rust globset. Check literal separators and verify both patterns against native Windows paths. | bulk | 52 | MIT |
 | [`rust-migration`](../skills/rust-migration/SKILL.md) | Plan, implement, or audit a port to Rust. Compare behavior with the original and verify compatibility, shipped artifacts, performance, and rollback. | bulk | 52 | MIT |
 | [`rust-ndarray-row-major-output`](../skills/rust-ndarray-row-major-output/SKILL.md) | Preserve row-major output from Rust ndarray views. Verify shape, strides, and element order after transposing or slicing a matrix. | bulk | 52 | MIT |
@@ -234,6 +243,8 @@
 | [`rust-slice-duplicate-key-ranges`](../skills/rust-slice-duplicate-key-ranges/SKILL.md) | Find every duplicate key or a bounded window in a Rust sorted slice. Use partition_point to preserve interval boundaries and verify equal-key order. | bulk | 52 | MIT |
 | [`rust-tokio-child-timeout-cleanup`](../skills/rust-tokio-child-timeout-cleanup/SKILL.md) | Clean up a Tokio child process after an elapsed wait. Preserve ownership, request termination, and verify exit with a local Windows fixture. | bulk | 52 | MIT |
 | [`rust-tower-service-readiness`](../skills/rust-tower-service-readiness/SKILL.md) | Repair Tower middleware that polls one Rust service handle and calls a clone. Keep readiness, backpressure reservations, and calls on the same service instance. | bulk | 52 | MIT |
+| [`rust-utf8-incremental-decoding`](../skills/rust-utf8-incremental-decoding/SKILL.md) | Decode Rust UTF-8 across byte chunks without corrupting split characters. Verify decoder state, malformed input, and unfinished sequences at EOF. | bulk | 52 | MIT |
+| [`rust-vectored-short-writes`](../skills/rust-vectored-short-writes/SKILL.md) | Repair Rust vectored writes that silently emit only part of a frame. Advance IoSlice buffers across short writes and handle interruption and zero progress. | bulk | 52 | MIT |
 | [`saas-authorization`](../skills/saas-authorization/SKILL.md) | Adding sign-in, a role, a route that touches data, API tokens, a webhook or job, or 'is this secure': who may do what in a multi-tenant SaaS. | bulk | 52 | MIT |
 | [`tauri-development`](../skills/tauri-development/SKILL.md) | Build, debug, or package Tauri v2 desktop apps. Trace frontend calls through Rust commands, scope window permissions, and verify the packaged app. | bulk | 52 | MIT |
 | [`effect-smol-effect-development`](../skills/effect-smol-effect-development/SKILL.md) | Implement or review Effect integrations using targeted repository API guidance and version-matched runtime or type checks. | bulk | 51 | MIT |

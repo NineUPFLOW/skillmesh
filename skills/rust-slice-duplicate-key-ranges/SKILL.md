@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/rust-slice-duplicate-key-ranges/SKILL.md
-  source_commit: 87b76a6084fa1f194041f2bf931451a248c8a662
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/87b76a6084fa1f194041f2bf931451a248c8a662/skills/rust-slice-duplicate-key-ranges"
+  source_commit: c191c42cb7eb0fdfc07d6492baf7d40dc88f8526
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/c191c42cb7eb0fdfc07d6492baf7d40dc88f8526/skills/rust-slice-duplicate-key-ranges"
   upstream_name: rust-slice-duplicate-key-ranges
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-05T11:45:18Z"
+  synced_at: "2026-12-06T11:43:06Z"
   upstream_category: development
   upstream_tags: rust, slice, binary-search, partition-point, bounds
 ---
@@ -57,7 +57,7 @@ metadata:
 
 ## Example
 
-[Find every event at a tick](https://github.com/sickn33/agentic-awesome-skills/blob/87b76a6084fa1f194041f2bf931451a248c8a662/skills/rust-slice-duplicate-key-ranges/references/find-every-event-at-a-tick.md) reproduces the missing duplicates when a single binary-search hit becomes a one-element slice. Two partition points recover all matching events, including repeated maximum keys.
+[Find every event at a tick](https://github.com/sickn33/agentic-awesome-skills/blob/c191c42cb7eb0fdfc07d6492baf7d40dc88f8526/skills/rust-slice-duplicate-key-ranges/references/find-every-event-at-a-tick.md) reproduces the missing duplicates when a single binary-search hit becomes a one-element slice. Two partition points recover all matching events, including repeated maximum keys.
 
 ## Limitations
 

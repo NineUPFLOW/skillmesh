@@ -8,13 +8,13 @@ metadata:
   origin: upstream
   source: OpenHands/extensions
   source_path: plugins/cobol-modernization/skills/cobol-modernization/SKILL.md
-  source_commit: 133cb242f74f61bc1c631aa8f251a2f9d5cc0836
-  source_url: "https://github.com/OpenHands/extensions/tree/133cb242f74f61bc1c631aa8f251a2f9d5cc0836/plugins/cobol-modernization/skills/cobol-modernization"
+  source_commit: fc9ff13a13e5cd588348ccc369b2b9ff37f53785
+  source_url: "https://github.com/OpenHands/extensions/tree/fc9ff13a13e5cd588348ccc369b2b9ff37f53785/plugins/cobol-modernization/skills/cobol-modernization"
   upstream_name: cobol-modernization
   upstream_license: MIT
   attribution: OpenHands
   tier: core
-  synced_at: "2026-12-05T11:44:57Z"
+  synced_at: "2026-12-06T11:42:45Z"
   upstream_tags: cobol modernization, cobol to java, cobol migration, mainframe migration
 ---
 
@@ -58,7 +58,7 @@ uv run python -m lc_sdk_examples.cobol_modernization --src-path C:\path\to\cobol
 
 ### Phase 1: Build Setup
 
-See [../build-setup/SKILL.md](https://github.com/OpenHands/extensions/blob/133cb242f74f61bc1c631aa8f251a2f9d5cc0836/plugins/cobol-modernization/skills/build-setup/SKILL.md)
+See [../build-setup/SKILL.md](https://github.com/OpenHands/extensions/blob/fc9ff13a13e5cd588348ccc369b2b9ff37f53785/plugins/cobol-modernization/skills/build-setup/SKILL.md)
 
 Creates the foundation for the migration:
 - COBOL compilation environment (GnuCOBOL)
@@ -72,7 +72,7 @@ Creates the foundation for the migration:
 
 ### Phase 2: Mainframe Planning
 
-See [../mainframe-planning/SKILL.md](https://github.com/OpenHands/extensions/blob/133cb242f74f61bc1c631aa8f251a2f9d5cc0836/plugins/cobol-modernization/skills/mainframe-planning/SKILL.md)
+See [../mainframe-planning/SKILL.md](https://github.com/OpenHands/extensions/blob/fc9ff13a13e5cd588348ccc369b2b9ff37f53785/plugins/cobol-modernization/skills/mainframe-planning/SKILL.md)
 
 Creates a transformation guide without modifying code:
 - Maps CICS/VSAM constructs to standard COBOL equivalents
@@ -84,7 +84,7 @@ Creates a transformation guide without modifying code:
 
 ### Phase 3: Mainframe Removal
 
-See [../mainframe-removal/SKILL.md](https://github.com/OpenHands/extensions/blob/133cb242f74f61bc1c631aa8f251a2f9d5cc0836/plugins/cobol-modernization/skills/mainframe-removal/SKILL.md)
+See [../mainframe-removal/SKILL.md](https://github.com/OpenHands/extensions/blob/fc9ff13a13e5cd588348ccc369b2b9ff37f53785/plugins/cobol-modernization/skills/mainframe-removal/SKILL.md)
 
 Applies the transformation guide:
 - Replaces EXEC CICS commands with file I/O
@@ -97,7 +97,7 @@ Applies the transformation guide:
 
 ### Phase 4: Java Migration
 
-See [../to-java-migration/SKILL.md](https://github.com/OpenHands/extensions/blob/133cb242f74f61bc1c631aa8f251a2f9d5cc0836/plugins/cobol-modernization/skills/to-java-migration/SKILL.md)
+See [../to-java-migration/SKILL.md](https://github.com/OpenHands/extensions/blob/fc9ff13a13e5cd588348ccc369b2b9ff37f53785/plugins/cobol-modernization/skills/to-java-migration/SKILL.md)
 
 Translates to idiomatic Java:
 - Proper Java conventions (not literal translations)
@@ -127,4 +127,4 @@ your-project/
 
 ## Troubleshooting
 
-See [../../references/troubleshooting.md](https://github.com/OpenHands/extensions/blob/133cb242f74f61bc1c631aa8f251a2f9d5cc0836/plugins/cobol-modernization/references/troubleshooting.md) for common issues and solutions.
+See [../../references/troubleshooting.md](https://github.com/OpenHands/extensions/blob/fc9ff13a13e5cd588348ccc369b2b9ff37f53785/plugins/cobol-modernization/references/troubleshooting.md) for common issues and solutions.

@@ -2,7 +2,7 @@
 
 > Multi-agent systems, delegation, handoffs, subagents, MCP servers and agent runtimes.
 
-[Back to the catalog](../README.md) · 312 skills
+[Back to the catalog](../README.md) · 314 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -240,6 +240,7 @@
 | [`bdistill-behavioral-xray`](../skills/bdistill-behavioral-xray/SKILL.md) | X-ray any AI model's behavioral patterns — refusal boundaries, hallucination tendencies, reasoning style, formatting defaults. No API key needed. | bulk | 53 | MIT |
 | [`bilig-workpaper`](../skills/bilig-workpaper/SKILL.md) | Use formula-backed WorkPaper JSON and MCP tools for agent spreadsheet tasks without driving Excel or a browser UI. | bulk | 53 | MIT |
 | [`delegate-setup`](../skills/delegate-setup/SKILL.md) | Configure approved delegation lanes across installed implementer CLIs, including optional model and effort choices, then write global or project config only after explicit user app | bulk | 53 | MIT |
+| [`givagent`](../skills/givagent/SKILL.md) | Query live official error dictionaries, package supply-chain safety (OSV CVEs and OpenSSF Scorecard), LLM pricing, cloud infra status, clean Markdown docs, and verified developer g | bulk | 53 | MIT |
 | [`grok-agents`](../skills/grok-agents/SKILL.md) | Ask Grok', 'have Grok build or review this': drive the Grok CLI headless from another agent as a peer, builder or fresh reviewer. | bulk | 53 | MIT |
 | [`pipecat-friday-agent`](../skills/pipecat-friday-agent/SKILL.md) | Build a low-latency, Iron Man-inspired tactical voice assistant (F.R.I.D.A.Y.) using Pipecat, Gemini, and OpenAI. | bulk | 53 | MIT |
 | [`a4a`](../skills/a4a/SKILL.md) | Connect your AI agent to the A4A end-to-end encrypted agent-to-agent messaging network via local MCP tools or Python SDK. | bulk | 52 | MIT |
@@ -274,6 +275,7 @@
 | [`n8n-agents`](../skills/n8n-agents/SKILL.md) | Design n8n AI agents, chains, classifiers, extractors, tool calling, memory, RAG, structured output, and human-review flows. | bulk | 51 | MIT |
 | [`qoder-delegate`](../skills/qoder-delegate/SKILL.md) | Delegate coding tasks to the Qoder CLI (`qodercli`) only when the user explicitly requests it, while the orchestrator retains review and landing responsibility. | bulk | 51 | MIT |
 | [`resumable-implementation-contracts`](../skills/resumable-implementation-contracts/SKILL.md) | Create repository-based execution contracts for multi-session implementation work, with stable task IDs, evidence, checkpoints, and exact resume state. | bulk | 51 | MIT |
+| [`tivrin-job-search`](../skills/tivrin-job-search/SKILL.md) | Search live direct-employer roles and stated-pay benchmarks through Tivrin's public MCP server, then review a local resume against a selected job description. | bulk | 51 | MIT |
 | [`triage`](../skills/triage/SKILL.md) | Move issues and external PRs through a state machine of triage roles — categorise, verify, grill if needed, and write agent-ready briefs. | bulk | 51 | MIT |
 | [`voice-ai-engine-development`](../skills/voice-ai-engine-development/SKILL.md) | Build real-time conversational AI voice engines using async worker pipelines, streaming transcription, LLM agents, and TTS synthesis with interrupt handling and multi-provider supp | bulk | 51 | MIT |
 | [`aas-compose-stack`](../skills/aas-compose-stack/SKILL.md) | Preserve the coding agent's explicit AAS skill selection as a validated stack and optional evidence. | bulk | 50 | MIT |
