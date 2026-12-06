@@ -4,17 +4,17 @@
   "source_id": "openhands",
   "source": "OpenHands/extensions",
   "source_path": "skills/ticket-to-code-change/SKILL.md",
-  "source_commit": "fc9ff13a13e5cd588348ccc369b2b9ff37f53785",
-  "source_url": "https://github.com/OpenHands/extensions/tree/fc9ff13a13e5cd588348ccc369b2b9ff37f53785/skills/ticket-to-code-change",
+  "source_commit": "76c7aa6fdc45bbc6e8e4f93a38370886f44d690b",
+  "source_url": "https://github.com/OpenHands/extensions/tree/76c7aa6fdc45bbc6e8e4f93a38370886f44d690b/skills/ticket-to-code-change",
   "license": "MIT",
   "attribution": "OpenHands",
   "tier": "core",
   "upstream_name": "ticket-to-code-change",
-  "digest": "e974840644a134a85c483ff0ae98c30684753dd337bda4b196104d707a3d1500",
+  "digest": "5da5fa6c5233d21220d45655cd5b8e3474c974841c7a5801acd2fd533ed8ddf0",
   "support_files": [
     ".plugin/plugin.json",
     "README.md",
     "commands/ticket-to-code-change-setup.md"
   ],
-  "synced_at": "2026-12-06T11:43:18Z"
+  "synced_at": "2026-12-06T12:06:29Z"
 }

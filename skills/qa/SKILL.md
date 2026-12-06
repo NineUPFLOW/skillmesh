@@ -18,13 +18,13 @@ metadata:
   origin: upstream
   source: garrytan/gstack
   source_path: qa/SKILL.md
-  source_commit: 584e830203a397b19f3d7b1aa2d73c4761666d3a
-  source_url: "https://github.com/garrytan/gstack/tree/584e830203a397b19f3d7b1aa2d73c4761666d3a/qa"
+  source_commit: a6c0dbe596abf5154476e2ccbb9d47c4601070df
+  source_url: "https://github.com/garrytan/gstack/tree/a6c0dbe596abf5154476e2ccbb9d47c4601070df/qa"
   upstream_name: qa
   upstream_license: MIT
   attribution: garrytan
   tier: auto
-  synced_at: "2026-12-06T11:43:08Z"
+  synced_at: "2026-12-06T12:06:19Z"
   upstream_tags: qa test this, find bugs on site, test the site, worst-case data
 ---
 

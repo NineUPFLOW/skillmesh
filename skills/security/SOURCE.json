@@ -4,16 +4,16 @@
   "source_id": "openhands",
   "source": "OpenHands/extensions",
   "source_path": "skills/security/SKILL.md",
-  "source_commit": "fc9ff13a13e5cd588348ccc369b2b9ff37f53785",
-  "source_url": "https://github.com/OpenHands/extensions/tree/fc9ff13a13e5cd588348ccc369b2b9ff37f53785/skills/security",
+  "source_commit": "76c7aa6fdc45bbc6e8e4f93a38370886f44d690b",
+  "source_url": "https://github.com/OpenHands/extensions/tree/76c7aa6fdc45bbc6e8e4f93a38370886f44d690b/skills/security",
   "license": "MIT",
   "attribution": "OpenHands",
   "tier": "core",
   "upstream_name": "security",
-  "digest": "e9c84d55f4c58fb075abb7c14acd8b8fa4a89400c3b6dbc26c6e070335916bf4",
+  "digest": "862267ec30961791dfc77a8f67c4ea1c606ac04490e079bb19744417d5431b0d",
   "support_files": [
     ".plugin/plugin.json",
     "README.md"
   ],
-  "synced_at": "2026-12-06T11:43:17Z"
+  "synced_at": "2026-12-06T12:06:27Z"
 }

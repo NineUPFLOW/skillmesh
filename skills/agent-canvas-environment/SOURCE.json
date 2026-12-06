@@ -4,16 +4,16 @@
   "source_id": "openhands",
   "source": "OpenHands/extensions",
   "source_path": "skills/agent-canvas-environment/SKILL.md",
-  "source_commit": "fc9ff13a13e5cd588348ccc369b2b9ff37f53785",
-  "source_url": "https://github.com/OpenHands/extensions/tree/fc9ff13a13e5cd588348ccc369b2b9ff37f53785/skills/agent-canvas-environment",
+  "source_commit": "76c7aa6fdc45bbc6e8e4f93a38370886f44d690b",
+  "source_url": "https://github.com/OpenHands/extensions/tree/76c7aa6fdc45bbc6e8e4f93a38370886f44d690b/skills/agent-canvas-environment",
   "license": "MIT",
   "attribution": "OpenHands",
   "tier": "core",
   "upstream_name": "agent-canvas-environment",
-  "digest": "a403ec7e78b4931e4d4b3c9463aeb7a3312cfbf697aa719781ce39c28d85a592",
+  "digest": "02b5ff1453111e05e58a30205f9143bcce198466ce1c15f69d626b2c43e92f48",
   "support_files": [
     ".plugin/plugin.json",
     "README.md"
   ],
-  "synced_at": "2026-12-06T11:43:10Z"
+  "synced_at": "2026-12-06T12:06:20Z"
 }
