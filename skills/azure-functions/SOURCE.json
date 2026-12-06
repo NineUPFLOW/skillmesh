@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/development/azure-functions/SKILL.md",
-  "source_commit": "28ca40e4858b33fd711d7765e0ea174e3d1e6f7c",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/28ca40e4858b33fd711d7765e0ea174e3d1e6f7c/cli-tool/components/skills/development/azure-functions",
+  "source_commit": "f878669f683c5d1f75c3efb1eee86384467ce7f0",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/f878669f683c5d1f75c3efb1eee86384467ce7f0/cli-tool/components/skills/development/azure-functions",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "azure-functions",
-  "digest": "c19bb6aa380654bc8ef975917e066cb17cf723b17e9d2554047b335af3afa030",
+  "digest": "c6b9b792efd6719af488e40c256554c5a744e598da221949a9c75008a1dd8721",
   "support_files": [],
-  "synced_at": "2026-12-06T11:43:10Z"
+  "synced_at": "2026-12-06T21:18:13Z"
 }

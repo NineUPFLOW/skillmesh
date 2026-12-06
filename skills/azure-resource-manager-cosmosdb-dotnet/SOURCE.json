@@ -4,13 +4,13 @@
   "source_id": "agentic-awesome-skills",
   "source": "sickn33/agentic-awesome-skills",
   "source_path": "skills/azure-resource-manager-cosmosdb-dotnet/SKILL.md",
-  "source_commit": "c191c42cb7eb0fdfc07d6492baf7d40dc88f8526",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/c191c42cb7eb0fdfc07d6492baf7d40dc88f8526/skills/azure-resource-manager-cosmosdb-dotnet",
+  "source_commit": "548044633bf7c1b2b426447cb79cb27139df3cd7",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/548044633bf7c1b2b426447cb79cb27139df3cd7/skills/azure-resource-manager-cosmosdb-dotnet",
   "license": "MIT",
   "attribution": "sickn33 / AAS contributors",
   "tier": "bulk",
   "upstream_name": "azure-resource-manager-cosmosdb-dotnet",
-  "digest": "6ef08fb20cb47c52acb2766d01a86d5fcaeec80afadfe5d734230f7ce424cef3",
+  "digest": "0265153df93e1bbbbd9f657e4e0e80babd78fb71fecb123b8b0ca6ed31764ce2",
   "support_files": [],
-  "synced_at": "2026-12-06T11:43:10Z"
+  "synced_at": "2026-12-06T21:18:13Z"
 }

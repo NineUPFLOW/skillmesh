@@ -4,13 +4,13 @@
   "source_id": "agentic-awesome-skills",
   "source": "sickn33/agentic-awesome-skills",
   "source_path": "skills/azure-postgres-ts/SKILL.md",
-  "source_commit": "c191c42cb7eb0fdfc07d6492baf7d40dc88f8526",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/c191c42cb7eb0fdfc07d6492baf7d40dc88f8526/skills/azure-postgres-ts",
+  "source_commit": "548044633bf7c1b2b426447cb79cb27139df3cd7",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/548044633bf7c1b2b426447cb79cb27139df3cd7/skills/azure-postgres-ts",
   "license": "MIT",
   "attribution": "sickn33 / AAS contributors",
   "tier": "bulk",
   "upstream_name": "azure-postgres-ts",
-  "digest": "e1ee0d1e88c09904af642d73002011cd103b50a910925eade90ee24bf1461590",
+  "digest": "ecf8d69e41292e4835627d1e3799134060d57eb5490c5f35f459b5812fb4175d",
   "support_files": [],
-  "synced_at": "2026-12-06T11:43:10Z"
+  "synced_at": "2026-12-06T21:18:13Z"
 }

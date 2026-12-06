@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/ai-research/post-training-simpo/SKILL.md",
-  "source_commit": "28ca40e4858b33fd711d7765e0ea174e3d1e6f7c",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/28ca40e4858b33fd711d7765e0ea174e3d1e6f7c/cli-tool/components/skills/ai-research/post-training-simpo",
+  "source_commit": "f878669f683c5d1f75c3efb1eee86384467ce7f0",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/f878669f683c5d1f75c3efb1eee86384467ce7f0/cli-tool/components/skills/ai-research/post-training-simpo",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "post-training-simpo",
-  "digest": "38848998af9cdf0612a2bf4e9ac53683fe769858deab5365d10661ee0baffcae",
+  "digest": "559e97cae1efb02913d4565d86001da2aad25e6e788414a89611c0e7b89c2bfe",
   "support_files": [],
-  "synced_at": "2026-12-06T11:43:16Z"
+  "synced_at": "2026-12-06T21:18:14Z"
 }

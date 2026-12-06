@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/security/google-cloud-auth/SKILL.md",
-  "source_commit": "28ca40e4858b33fd711d7765e0ea174e3d1e6f7c",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/28ca40e4858b33fd711d7765e0ea174e3d1e6f7c/cli-tool/components/skills/security/google-cloud-auth",
+  "source_commit": "f878669f683c5d1f75c3efb1eee86384467ce7f0",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/f878669f683c5d1f75c3efb1eee86384467ce7f0/cli-tool/components/skills/security/google-cloud-auth",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "google-cloud-auth",
-  "digest": "f0cb7f865affc8592e68d3cd92aaa3f7de9f65a4800bf450c5ff327033eea5a1",
+  "digest": "abea35fb64df75c0142ddb4e06aef9ca688ba8ed0dd6032a7b33cb568e7291f7",
   "support_files": [],
-  "synced_at": "2026-12-06T11:43:14Z"
+  "synced_at": "2026-12-06T21:18:14Z"
 }

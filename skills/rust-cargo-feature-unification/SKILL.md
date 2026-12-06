@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/rust-cargo-feature-unification/SKILL.md
-  source_commit: c191c42cb7eb0fdfc07d6492baf7d40dc88f8526
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/c191c42cb7eb0fdfc07d6492baf7d40dc88f8526/skills/rust-cargo-feature-unification"
+  source_commit: 548044633bf7c1b2b426447cb79cb27139df3cd7
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/548044633bf7c1b2b426447cb79cb27139df3cd7/skills/rust-cargo-feature-unification"
   upstream_name: rust-cargo-feature-unification
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-06T11:43:06Z"
+  synced_at: "2026-12-06T21:18:07Z"
   upstream_category: development
   upstream_tags: rust, cargo, cargo-features, workspace, dependency-resolution, ci
 ---
@@ -61,7 +61,7 @@ cargo check -p worker --locked
 
 ## Example
 
-Run the [three-package workspace fixture](https://github.com/sickn33/agentic-awesome-skills/blob/c191c42cb7eb0fdfc07d6492baf7d40dc88f8526/skills/rust-cargo-feature-unification/references/workspace-masks-missing-feature.md). It verifies that a sibling's feature request masks a missing declaration and that the corrected worker checks and runs on its own.
+Run the [three-package workspace fixture](https://github.com/sickn33/agentic-awesome-skills/blob/548044633bf7c1b2b426447cb79cb27139df3cd7/skills/rust-cargo-feature-unification/references/workspace-masks-missing-feature.md). It verifies that a sibling's feature request masks a missing declaration and that the corrected worker checks and runs on its own.
 
 ## Limitations
 

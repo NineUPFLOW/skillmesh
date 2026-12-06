@@ -4,13 +4,13 @@
   "source_id": "agentic-awesome-skills",
   "source": "sickn33/agentic-awesome-skills",
   "source_path": "skills/diagnose-android-overheating/SKILL.md",
-  "source_commit": "c191c42cb7eb0fdfc07d6492baf7d40dc88f8526",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/c191c42cb7eb0fdfc07d6492baf7d40dc88f8526/skills/diagnose-android-overheating",
+  "source_commit": "548044633bf7c1b2b426447cb79cb27139df3cd7",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/548044633bf7c1b2b426447cb79cb27139df3cd7/skills/diagnose-android-overheating",
   "license": "MIT",
   "attribution": "sickn33 / AAS contributors",
   "tier": "bulk",
   "upstream_name": "diagnose-android-overheating",
-  "digest": "61d855e469b4002802593367a1fc8d13cf5e84345701cad9193bccaca5a0a809",
+  "digest": "fbee8bb11bd543cebc32e0b15af9aaaf4167f73e9d8c3685254a5c5847881835",
   "support_files": [],
-  "synced_at": "2026-12-06T11:43:12Z"
+  "synced_at": "2026-12-06T21:18:13Z"
 }

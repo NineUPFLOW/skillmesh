@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/workflow-automation/rote/SKILL.md",
-  "source_commit": "28ca40e4858b33fd711d7765e0ea174e3d1e6f7c",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/28ca40e4858b33fd711d7765e0ea174e3d1e6f7c/cli-tool/components/skills/workflow-automation/rote",
+  "source_commit": "f878669f683c5d1f75c3efb1eee86384467ce7f0",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/f878669f683c5d1f75c3efb1eee86384467ce7f0/cli-tool/components/skills/workflow-automation/rote",
   "license": "Apache-2.0",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "rote",
-  "digest": "b309098578708291abf21d48a8bb1c21c39e2cb3e02f5c60a00935d7c44357ea",
+  "digest": "5464693f242643266d981edc1d103bfebb0f1ec6d94cb9628ab37f8b7db02f53",
   "support_files": [],
-  "synced_at": "2026-12-06T11:43:17Z"
+  "synced_at": "2026-12-06T21:18:15Z"
 }

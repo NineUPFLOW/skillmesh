@@ -8,13 +8,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/expo-observe/SKILL.md
-  source_commit: c191c42cb7eb0fdfc07d6492baf7d40dc88f8526
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/c191c42cb7eb0fdfc07d6492baf7d40dc88f8526/skills/expo-observe"
+  source_commit: 548044633bf7c1b2b426447cb79cb27139df3cd7
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/548044633bf7c1b2b426447cb79cb27139df3cd7/skills/expo-observe"
   upstream_name: expo-observe
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-06T11:43:05Z"
+  synced_at: "2026-12-06T21:18:07Z"
 ---
 
 # EAS Observe
@@ -31,9 +31,9 @@ EAS Observe tracks startup, navigation, and custom-event performance from produc
 
 The three reference files in `./references/` cover the three things people typically need this skill for:
 
-- **Adding EAS Observe to a project** → [`./references/setup.md`](https://github.com/sickn33/agentic-awesome-skills/blob/c191c42cb7eb0fdfc07d6492baf7d40dc88f8526/skills/expo-observe/references/setup.md). Install, wrap the root layout (`AppMetricsRoot` on SDK 55, `ObserveRoot` on SDK 56+), call `markInteractive()` (global on SDK 55, via the `useObserve()` hook on SDK 56+), and optional per-route navigation metrics through the Expo Router / React Navigation integrations.
-- **Querying metrics from the terminal** → [`./references/queries.md`](https://github.com/sickn33/agentic-awesome-skills/blob/c191c42cb7eb0fdfc07d6492baf7d40dc88f8526/skills/expo-observe/references/queries.md). The five `eas observe:*` commands — `metrics-summary`, `metrics`, `routes`, `events`, `versions` — with flags, table layouts, JSON shapes, and common workflows.
-- **Reading a dashboard or CLI output** → [`./references/metrics.md`](https://github.com/sickn33/agentic-awesome-skills/blob/c191c42cb7eb0fdfc07d6492baf7d40dc88f8526/skills/expo-observe/references/metrics.md). Target thresholds per metric, what the TTI `frameRate.*` params mean, and diagnostic patterns for telling slow-but-smooth startup apart from main-thread contention or hard blocks.
+- **Adding EAS Observe to a project** → [`./references/setup.md`](https://github.com/sickn33/agentic-awesome-skills/blob/548044633bf7c1b2b426447cb79cb27139df3cd7/skills/expo-observe/references/setup.md). Install, wrap the root layout (`AppMetricsRoot` on SDK 55, `ObserveRoot` on SDK 56+), call `markInteractive()` (global on SDK 55, via the `useObserve()` hook on SDK 56+), and optional per-route navigation metrics through the Expo Router / React Navigation integrations.
+- **Querying metrics from the terminal** → [`./references/queries.md`](https://github.com/sickn33/agentic-awesome-skills/blob/548044633bf7c1b2b426447cb79cb27139df3cd7/skills/expo-observe/references/queries.md). The five `eas observe:*` commands — `metrics-summary`, `metrics`, `routes`, `events`, `versions` — with flags, table layouts, JSON shapes, and common workflows.
+- **Reading a dashboard or CLI output** → [`./references/metrics.md`](https://github.com/sickn33/agentic-awesome-skills/blob/548044633bf7c1b2b426447cb79cb27139df3cd7/skills/expo-observe/references/metrics.md). Target thresholds per metric, what the TTI `frameRate.*` params mean, and diagnostic patterns for telling slow-but-smooth startup apart from main-thread contention or hard blocks.
 
 ## Quick links to the docs
 

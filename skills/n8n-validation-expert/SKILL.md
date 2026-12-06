@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: davila7/claude-code-templates
   source_path: cli-tool/components/skills/workflow-automation/n8n/n8n-validation-expert/SKILL.md
-  source_commit: 28ca40e4858b33fd711d7765e0ea174e3d1e6f7c
-  source_url: "https://github.com/davila7/claude-code-templates/tree/28ca40e4858b33fd711d7765e0ea174e3d1e6f7c/cli-tool/components/skills/workflow-automation/n8n/n8n-validation-expert"
+  source_commit: f878669f683c5d1f75c3efb1eee86384467ce7f0
+  source_url: "https://github.com/davila7/claude-code-templates/tree/f878669f683c5d1f75c3efb1eee86384467ce7f0/cli-tool/components/skills/workflow-automation/n8n/n8n-validation-expert"
   upstream_name: n8n-validation-expert
   upstream_license: MIT
   attribution: davila7
   tier: community
-  synced_at: "2026-12-06T11:42:52Z"
+  synced_at: "2026-12-06T21:17:43Z"
 ---
 
 # n8n Validation Expert

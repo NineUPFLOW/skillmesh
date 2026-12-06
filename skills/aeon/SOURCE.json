@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/scientific/aeon/SKILL.md",
-  "source_commit": "28ca40e4858b33fd711d7765e0ea174e3d1e6f7c",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/28ca40e4858b33fd711d7765e0ea174e3d1e6f7c/cli-tool/components/skills/scientific/aeon",
+  "source_commit": "f878669f683c5d1f75c3efb1eee86384467ce7f0",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/f878669f683c5d1f75c3efb1eee86384467ce7f0/cli-tool/components/skills/scientific/aeon",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "aeon",
-  "digest": "263aee3f9850abdcf47df5aa56908889d6689cbcb92167f369c5ebd008e3c936",
+  "digest": "d87353d3abe3818e5ff83768e60fe0a9b1c5db8fabcac3c2dbab47bd0703c71e",
   "support_files": [],
-  "synced_at": "2026-12-06T11:43:09Z"
+  "synced_at": "2026-12-06T21:18:13Z"
 }

@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/rust-globset-path-separators/SKILL.md
-  source_commit: c191c42cb7eb0fdfc07d6492baf7d40dc88f8526
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/c191c42cb7eb0fdfc07d6492baf7d40dc88f8526/skills/rust-globset-path-separators"
+  source_commit: 548044633bf7c1b2b426447cb79cb27139df3cd7
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/548044633bf7c1b2b426447cb79cb27139df3cd7/skills/rust-globset-path-separators"
   upstream_name: rust-globset-path-separators
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-06T11:43:06Z"
+  synced_at: "2026-12-06T21:18:07Z"
   upstream_category: development
   upstream_tags: rust, globset, path, glob, windows
 ---
@@ -57,7 +57,7 @@ metadata:
 
 ## Example
 
-[Distinguish direct and recursive assets](https://github.com/sickn33/agentic-awesome-skills/blob/c191c42cb7eb0fdfc07d6492baf7d40dc88f8526/skills/rust-globset-path-separators/references/distinguish-direct-and-recursive-assets.md) shows a direct-child glob mistakenly selecting a nested image. Enabling literal separators confines the direct matcher while the recursive matcher still selects both images.
+[Distinguish direct and recursive assets](https://github.com/sickn33/agentic-awesome-skills/blob/548044633bf7c1b2b426447cb79cb27139df3cd7/skills/rust-globset-path-separators/references/distinguish-direct-and-recursive-assets.md) shows a direct-child glob mistakenly selecting a nested image. Enabling literal separators confines the direct matcher while the recursive matcher still selects both images.
 
 ## Limitations
 

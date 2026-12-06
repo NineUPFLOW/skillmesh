@@ -4,13 +4,13 @@
   "source_id": "agentic-awesome-skills",
   "source": "sickn33/agentic-awesome-skills",
   "source_path": "skills/gcp-cloud-sql/SKILL.md",
-  "source_commit": "c191c42cb7eb0fdfc07d6492baf7d40dc88f8526",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/c191c42cb7eb0fdfc07d6492baf7d40dc88f8526/skills/gcp-cloud-sql",
+  "source_commit": "548044633bf7c1b2b426447cb79cb27139df3cd7",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/548044633bf7c1b2b426447cb79cb27139df3cd7/skills/gcp-cloud-sql",
   "license": "MIT",
   "attribution": "sickn33 / AAS contributors",
   "tier": "bulk",
   "upstream_name": "gcp-cloud-sql",
-  "digest": "d0862c24db18aece917f7386f543de762c2018928bcbc45121e2e85ef1236e09",
+  "digest": "e9afc9ce9f71d9f2198ec39dd21f4caa5c92b923819827ccf719af41c221c001",
   "support_files": [],
-  "synced_at": "2026-12-06T11:43:12Z"
+  "synced_at": "2026-12-06T21:18:14Z"
 }

@@ -4,13 +4,13 @@
   "source_id": "agentic-awesome-skills",
   "source": "sickn33/agentic-awesome-skills",
   "source_path": "skills/llm-inference-scaling/SKILL.md",
-  "source_commit": "c191c42cb7eb0fdfc07d6492baf7d40dc88f8526",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/c191c42cb7eb0fdfc07d6492baf7d40dc88f8526/skills/llm-inference-scaling",
+  "source_commit": "548044633bf7c1b2b426447cb79cb27139df3cd7",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/548044633bf7c1b2b426447cb79cb27139df3cd7/skills/llm-inference-scaling",
   "license": "MIT",
   "attribution": "sickn33 / AAS contributors",
   "tier": "bulk",
   "upstream_name": "llm-inference-scaling",
-  "digest": "51299b75a95f5f16c3dfa43745a4dac3fec011a5c45c59d80e172125f110c3a0",
+  "digest": "9bd2caa807fecb62491ddcd36d4b533f80c400a1325581483cb716c54e49fbc3",
   "support_files": [],
-  "synced_at": "2026-12-06T11:43:14Z"
+  "synced_at": "2026-12-06T21:18:14Z"
 }

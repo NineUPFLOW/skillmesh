@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/feature-flags/SKILL.md
-  source_commit: c191c42cb7eb0fdfc07d6492baf7d40dc88f8526
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/c191c42cb7eb0fdfc07d6492baf7d40dc88f8526/skills/feature-flags"
+  source_commit: 548044633bf7c1b2b426447cb79cb27139df3cd7
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/548044633bf7c1b2b426447cb79cb27139df3cd7/skills/feature-flags"
   upstream_name: feature-flags
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-06T11:43:05Z"
+  synced_at: "2026-12-06T21:18:07Z"
   upstream_category: devops
 ---
 
@@ -403,10 +403,10 @@ def test_new_checkout(feature_flags):
 
 ## Contents
 
-- [Monitoring and Analytics](https://github.com/sickn33/agentic-awesome-skills/blob/c191c42cb7eb0fdfc07d6492baf7d40dc88f8526/skills/feature-flags/references/details.md)
-- [Common Issues](https://github.com/sickn33/agentic-awesome-skills/blob/c191c42cb7eb0fdfc07d6492baf7d40dc88f8526/skills/feature-flags/references/details.md)
-- [Best Practices](https://github.com/sickn33/agentic-awesome-skills/blob/c191c42cb7eb0fdfc07d6492baf7d40dc88f8526/skills/feature-flags/references/details.md)
-- [Related Skills](https://github.com/sickn33/agentic-awesome-skills/blob/c191c42cb7eb0fdfc07d6492baf7d40dc88f8526/skills/feature-flags/references/details.md)
+- [Monitoring and Analytics](https://github.com/sickn33/agentic-awesome-skills/blob/548044633bf7c1b2b426447cb79cb27139df3cd7/skills/feature-flags/references/details.md)
+- [Common Issues](https://github.com/sickn33/agentic-awesome-skills/blob/548044633bf7c1b2b426447cb79cb27139df3cd7/skills/feature-flags/references/details.md)
+- [Best Practices](https://github.com/sickn33/agentic-awesome-skills/blob/548044633bf7c1b2b426447cb79cb27139df3cd7/skills/feature-flags/references/details.md)
+- [Related Skills](https://github.com/sickn33/agentic-awesome-skills/blob/548044633bf7c1b2b426447cb79cb27139df3cd7/skills/feature-flags/references/details.md)
 
 ## When to Use This Skill
 

@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/enterprise-communication/isms-audit-expert/SKILL.md",
-  "source_commit": "28ca40e4858b33fd711d7765e0ea174e3d1e6f7c",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/28ca40e4858b33fd711d7765e0ea174e3d1e6f7c/cli-tool/components/skills/enterprise-communication/isms-audit-expert",
+  "source_commit": "f878669f683c5d1f75c3efb1eee86384467ce7f0",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/f878669f683c5d1f75c3efb1eee86384467ce7f0/cli-tool/components/skills/enterprise-communication/isms-audit-expert",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "isms-audit-expert",
-  "digest": "e2d85ddcf088865febc03cf13de2751fa7be30c6d8a4e4120d7b4dc61daad4f4",
+  "digest": "e5d3c1bb999ea697deabb7f53a9b2791f5415b357c696cc2103591ee591a5f67",
   "support_files": [],
-  "synced_at": "2026-12-06T11:43:14Z"
+  "synced_at": "2026-12-06T21:18:14Z"
 }

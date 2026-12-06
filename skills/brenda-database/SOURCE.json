@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/scientific/brenda-database/SKILL.md",
-  "source_commit": "28ca40e4858b33fd711d7765e0ea174e3d1e6f7c",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/28ca40e4858b33fd711d7765e0ea174e3d1e6f7c/cli-tool/components/skills/scientific/brenda-database",
+  "source_commit": "f878669f683c5d1f75c3efb1eee86384467ce7f0",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/f878669f683c5d1f75c3efb1eee86384467ce7f0/cli-tool/components/skills/scientific/brenda-database",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "brenda-database",
-  "digest": "55ae221f08e9a4bc66282e8b7934773655378441fac35218cabb9e2ec887d2f3",
+  "digest": "9b3e7fbce4444c993ce626f6d55ee3bb1dbbbcc824dc23a99f18d0c707bee7d9",
   "support_files": [],
-  "synced_at": "2026-12-06T11:43:10Z"
+  "synced_at": "2026-12-06T21:18:13Z"
 }

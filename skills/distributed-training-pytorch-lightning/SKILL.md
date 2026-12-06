@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: davila7/claude-code-templates
   source_path: cli-tool/components/skills/ai-research/distributed-training-pytorch-lightning/SKILL.md
-  source_commit: 28ca40e4858b33fd711d7765e0ea174e3d1e6f7c
-  source_url: "https://github.com/davila7/claude-code-templates/tree/28ca40e4858b33fd711d7765e0ea174e3d1e6f7c/cli-tool/components/skills/ai-research/distributed-training-pytorch-lightning"
+  source_commit: f878669f683c5d1f75c3efb1eee86384467ce7f0
+  source_url: "https://github.com/davila7/claude-code-templates/tree/f878669f683c5d1f75c3efb1eee86384467ce7f0/cli-tool/components/skills/ai-research/distributed-training-pytorch-lightning"
   upstream_name: distributed-training-pytorch-lightning
   upstream_license: MIT
   attribution: davila7
   tier: community
-  synced_at: "2026-12-06T11:42:52Z"
+  synced_at: "2026-12-06T21:17:43Z"
 ---
 
 # PyTorch Lightning - High-Level Training Framework
@@ -320,11 +320,11 @@ trainer = L.Trainer(accelerator='gpu', devices=1)
 
 ## Advanced topics
 
-**Callbacks**: See [references/callbacks.md](https://github.com/davila7/claude-code-templates/blob/28ca40e4858b33fd711d7765e0ea174e3d1e6f7c/cli-tool/components/skills/ai-research/distributed-training-pytorch-lightning/references/callbacks.md) for EarlyStopping, ModelCheckpoint, custom callbacks, and callback hooks.
+**Callbacks**: See [references/callbacks.md](https://github.com/davila7/claude-code-templates/blob/f878669f683c5d1f75c3efb1eee86384467ce7f0/cli-tool/components/skills/ai-research/distributed-training-pytorch-lightning/references/callbacks.md) for EarlyStopping, ModelCheckpoint, custom callbacks, and callback hooks.
 
-**Distributed strategies**: See [references/distributed.md](https://github.com/davila7/claude-code-templates/blob/28ca40e4858b33fd711d7765e0ea174e3d1e6f7c/cli-tool/components/skills/ai-research/distributed-training-pytorch-lightning/references/distributed.md) for DDP, FSDP, DeepSpeed ZeRO integration, multi-node setup.
+**Distributed strategies**: See [references/distributed.md](https://github.com/davila7/claude-code-templates/blob/f878669f683c5d1f75c3efb1eee86384467ce7f0/cli-tool/components/skills/ai-research/distributed-training-pytorch-lightning/references/distributed.md) for DDP, FSDP, DeepSpeed ZeRO integration, multi-node setup.
 
-**Hyperparameter tuning**: See [references/hyperparameter-tuning.md](https://github.com/davila7/claude-code-templates/blob/28ca40e4858b33fd711d7765e0ea174e3d1e6f7c/cli-tool/components/skills/ai-research/distributed-training-pytorch-lightning/references/hyperparameter-tuning.md) for integration with Optuna, Ray Tune, and WandB sweeps.
+**Hyperparameter tuning**: See [references/hyperparameter-tuning.md](https://github.com/davila7/claude-code-templates/blob/f878669f683c5d1f75c3efb1eee86384467ce7f0/cli-tool/components/skills/ai-research/distributed-training-pytorch-lightning/references/hyperparameter-tuning.md) for integration with Optuna, Ray Tune, and WandB sweeps.
 
 ## Hardware requirements
 

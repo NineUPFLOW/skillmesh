@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/rust-file-lock-lifetime/SKILL.md
-  source_commit: c191c42cb7eb0fdfc07d6492baf7d40dc88f8526
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/c191c42cb7eb0fdfc07d6492baf7d40dc88f8526/skills/rust-file-lock-lifetime"
+  source_commit: 548044633bf7c1b2b426447cb79cb27139df3cd7
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/548044633bf7c1b2b426447cb79cb27139df3cd7/skills/rust-file-lock-lifetime"
   upstream_name: rust-file-lock-lifetime
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-06T11:43:06Z"
+  synced_at: "2026-12-06T21:18:07Z"
   upstream_category: development
   upstream_tags: rust, files, locking, windows, testing
 ---
@@ -44,7 +44,7 @@ metadata:
 
 ## Example
 
-Run [Test the lock with another process](https://github.com/sickn33/agentic-awesome-skills/blob/c191c42cb7eb0fdfc07d6492baf7d40dc88f8526/skills/rust-file-lock-lifetime/references/test-the-lock-with-another-process.md). The fixture reproduces a lock released at a helper boundary, then verifies contention while the correct owning handle remains live.
+Run [Test the lock with another process](https://github.com/sickn33/agentic-awesome-skills/blob/548044633bf7c1b2b426447cb79cb27139df3cd7/skills/rust-file-lock-lifetime/references/test-the-lock-with-another-process.md). The fixture reproduces a lock released at a helper boundary, then verifies contention while the correct owning handle remains live.
 
 ## Limitations
 

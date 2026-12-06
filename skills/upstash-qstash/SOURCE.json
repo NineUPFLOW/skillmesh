@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/web-development/upstash-qstash/SKILL.md",
-  "source_commit": "28ca40e4858b33fd711d7765e0ea174e3d1e6f7c",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/28ca40e4858b33fd711d7765e0ea174e3d1e6f7c/cli-tool/components/skills/web-development/upstash-qstash",
+  "source_commit": "f878669f683c5d1f75c3efb1eee86384467ce7f0",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/f878669f683c5d1f75c3efb1eee86384467ce7f0/cli-tool/components/skills/web-development/upstash-qstash",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "upstash-qstash",
-  "digest": "b4befb0b0b97ec2844d34d7db946afc715606db1234651b8883c1aef764b2e71",
+  "digest": "04c87c674e71849aa64ef1b4a2d3ddcbefd50493e36638d876be14685b2b6d14",
   "support_files": [],
-  "synced_at": "2026-12-06T11:43:19Z"
+  "synced_at": "2026-12-06T21:18:15Z"
 }

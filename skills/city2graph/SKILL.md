@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/city2graph/SKILL.md
-  source_commit: c191c42cb7eb0fdfc07d6492baf7d40dc88f8526
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/c191c42cb7eb0fdfc07d6492baf7d40dc88f8526/skills/city2graph"
+  source_commit: 548044633bf7c1b2b426447cb79cb27139df3cd7
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/548044633bf7c1b2b426447cb79cb27139df3cd7/skills/city2graph"
   upstream_name: city2graph
   upstream_license: BSD-3-Clause
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-06T11:43:05Z"
+  synced_at: "2026-12-06T21:18:07Z"
   upstream_category: data
   upstream_tags: geospatial, urban-analytics, graph-neural-networks, gtfs, overture-maps, python
 ---
@@ -53,14 +53,14 @@ City2Graph has eight modules, and each has one reference file. All functions are
 
 | Starting point | Load | Before building a graph | Read |
 | :--- | :--- | :--- | :--- |
-| Roads, buildings, parcels, zones, or facilities in any GIS file or table | `gpd.read_file(...)` | `.to_crs(<projected CRS>)`, and `.explode(ignore_index=True)` for roads | [data](https://github.com/sickn33/agentic-awesome-skills/blob/c191c42cb7eb0fdfc07d6492baf7d40dc88f8526/skills/city2graph/references/data.md) |
-| **Overture Maps**, open data worldwide: roads, buildings, places, land use, water, administrative areas | `load_overture_data(area=..., types=[...])` | `process_overture_segments(...)` for roads | [data](https://github.com/sickn33/agentic-awesome-skills/blob/c191c42cb7eb0fdfc07d6492baf7d40dc88f8526/skills/city2graph/references/data.md) |
-| GTFS feed | `load_gtfs("feed.zip")` | Choose one date and a time window | [transportation](https://github.com/sickn33/agentic-awesome-skills/blob/c191c42cb7eb0fdfc07d6492baf7d40dc88f8526/skills/city2graph/references/transportation.md) |
-| Public transport without a feed, from OpenStreetMap | `load_osm_transport(place_name=..., modes=[...])` | Read the assumptions in `get_gtfs_summary(con)` | [transportation](https://github.com/sickn33/agentic-awesome-skills/blob/c191c42cb7eb0fdfc07d6492baf7d40dc88f8526/skills/city2graph/references/transportation.md) |
-| Planned routes in tables | `create_gtfs({...}, headway_secs=...)` | Give stops in running order | [transportation](https://github.com/sickn33/agentic-awesome-skills/blob/c191c42cb7eb0fdfc07d6492baf7d40dc88f8526/skills/city2graph/references/transportation.md) |
-| Shared bikes or scooters | `load_gbfs("folder/")` | Build points from the station table | [transportation](https://github.com/sickn33/agentic-awesome-skills/blob/c191c42cb7eb0fdfc07d6492baf7d40dc88f8526/skills/city2graph/references/transportation.md) |
-| Origin-destination table or matrix | `pd.read_csv(...)` | Matching zone polygons or points | [mobility](https://github.com/sickn33/agentic-awesome-skills/blob/c191c42cb7eb0fdfc07d6492baf7d40dc88f8526/skills/city2graph/references/mobility.md) |
-| A spatial NetworkX graph | `nx_to_gdf(graph)` | Confirm the CRS | [utils](https://github.com/sickn33/agentic-awesome-skills/blob/c191c42cb7eb0fdfc07d6492baf7d40dc88f8526/skills/city2graph/references/utils.md) |
+| Roads, buildings, parcels, zones, or facilities in any GIS file or table | `gpd.read_file(...)` | `.to_crs(<projected CRS>)`, and `.explode(ignore_index=True)` for roads | [data](https://github.com/sickn33/agentic-awesome-skills/blob/548044633bf7c1b2b426447cb79cb27139df3cd7/skills/city2graph/references/data.md) |
+| **Overture Maps**, open data worldwide: roads, buildings, places, land use, water, administrative areas | `load_overture_data(area=..., types=[...])` | `process_overture_segments(...)` for roads | [data](https://github.com/sickn33/agentic-awesome-skills/blob/548044633bf7c1b2b426447cb79cb27139df3cd7/skills/city2graph/references/data.md) |
+| GTFS feed | `load_gtfs("feed.zip")` | Choose one date and a time window | [transportation](https://github.com/sickn33/agentic-awesome-skills/blob/548044633bf7c1b2b426447cb79cb27139df3cd7/skills/city2graph/references/transportation.md) |
+| Public transport without a feed, from OpenStreetMap | `load_osm_transport(place_name=..., modes=[...])` | Read the assumptions in `get_gtfs_summary(con)` | [transportation](https://github.com/sickn33/agentic-awesome-skills/blob/548044633bf7c1b2b426447cb79cb27139df3cd7/skills/city2graph/references/transportation.md) |
+| Planned routes in tables | `create_gtfs({...}, headway_secs=...)` | Give stops in running order | [transportation](https://github.com/sickn33/agentic-awesome-skills/blob/548044633bf7c1b2b426447cb79cb27139df3cd7/skills/city2graph/references/transportation.md) |
+| Shared bikes or scooters | `load_gbfs("folder/")` | Build points from the station table | [transportation](https://github.com/sickn33/agentic-awesome-skills/blob/548044633bf7c1b2b426447cb79cb27139df3cd7/skills/city2graph/references/transportation.md) |
+| Origin-destination table or matrix | `pd.read_csv(...)` | Matching zone polygons or points | [mobility](https://github.com/sickn33/agentic-awesome-skills/blob/548044633bf7c1b2b426447cb79cb27139df3cd7/skills/city2graph/references/mobility.md) |
+| A spatial NetworkX graph | `nx_to_gdf(graph)` | Confirm the CRS | [utils](https://github.com/sickn33/agentic-awesome-skills/blob/548044633bf7c1b2b426447cb79cb27139df3cd7/skills/city2graph/references/utils.md) |
 
 Sources can be mixed, for example local facilities on Overture streets with an agency GTFS feed. Reproject everything to the same CRS first.
 
@@ -68,30 +68,30 @@ Sources can be mixed, for example local facilities on Overture streets with an a
 
 | Relation | Function | Read |
 | :--- | :--- | :--- |
-| Streets that meet at junctions | `segments_to_graph` | [morphology](https://github.com/sickn33/agentic-awesome-skills/blob/c191c42cb7eb0fdfc07d6492baf7d40dc88f8526/skills/city2graph/references/morphology.md) |
-| Buildings, the space around them, and streets | `morphological_graph`, `morphological_graphs` for several radii | [morphology](https://github.com/sickn33/agentic-awesome-skills/blob/c191c42cb7eb0fdfc07d6492baf7d40dc88f8526/skills/city2graph/references/morphology.md) |
-| Streets as nodes | `dual_graph` | [utils](https://github.com/sickn33/agentic-awesome-skills/blob/c191c42cb7eb0fdfc07d6492baf7d40dc88f8526/skills/city2graph/references/utils.md) |
-| Stops linked by services | `travel_summary_graph` | [transportation](https://github.com/sickn33/agentic-awesome-skills/blob/c191c42cb7eb0fdfc07d6492baf7d40dc88f8526/skills/city2graph/references/transportation.md) |
-| Movement between places | `od_matrix_to_graph` | [mobility](https://github.com/sickn33/agentic-awesome-skills/blob/c191c42cb7eb0fdfc07d6492baf7d40dc88f8526/skills/city2graph/references/mobility.md) |
-| Zones or parcels that share a border | `contiguity_graph` | [proximity](https://github.com/sickn33/agentic-awesome-skills/blob/c191c42cb7eb0fdfc07d6492baf7d40dc88f8526/skills/city2graph/references/proximity.md) |
-| Points near each other, by straight line or along streets | `knn_graph`, `fixed_radius_graph`, `delaunay_graph`, `gabriel_graph`, `relative_neighborhood_graph`, `euclidean_minimum_spanning_tree`, `waxman_graph` | [proximity](https://github.com/sickn33/agentic-awesome-skills/blob/c191c42cb7eb0fdfc07d6492baf7d40dc88f8526/skills/city2graph/references/proximity.md) |
-| Features of different layers near each other | `bridge_nodes` | [proximity](https://github.com/sickn33/agentic-awesome-skills/blob/c191c42cb7eb0fdfc07d6492baf7d40dc88f8526/skills/city2graph/references/proximity.md) |
-| Points inside polygons | `group_nodes` | [proximity](https://github.com/sickn33/agentic-awesome-skills/blob/c191c42cb7eb0fdfc07d6492baf7d40dc88f8526/skills/city2graph/references/proximity.md) |
-| Indirect links through other layers | `add_metapaths`, `add_metapaths_by_weight` | [metapath](https://github.com/sickn33/agentic-awesome-skills/blob/c191c42cb7eb0fdfc07d6492baf7d40dc88f8526/skills/city2graph/references/metapath.md) |
+| Streets that meet at junctions | `segments_to_graph` | [morphology](https://github.com/sickn33/agentic-awesome-skills/blob/548044633bf7c1b2b426447cb79cb27139df3cd7/skills/city2graph/references/morphology.md) |
+| Buildings, the space around them, and streets | `morphological_graph`, `morphological_graphs` for several radii | [morphology](https://github.com/sickn33/agentic-awesome-skills/blob/548044633bf7c1b2b426447cb79cb27139df3cd7/skills/city2graph/references/morphology.md) |
+| Streets as nodes | `dual_graph` | [utils](https://github.com/sickn33/agentic-awesome-skills/blob/548044633bf7c1b2b426447cb79cb27139df3cd7/skills/city2graph/references/utils.md) |
+| Stops linked by services | `travel_summary_graph` | [transportation](https://github.com/sickn33/agentic-awesome-skills/blob/548044633bf7c1b2b426447cb79cb27139df3cd7/skills/city2graph/references/transportation.md) |
+| Movement between places | `od_matrix_to_graph` | [mobility](https://github.com/sickn33/agentic-awesome-skills/blob/548044633bf7c1b2b426447cb79cb27139df3cd7/skills/city2graph/references/mobility.md) |
+| Zones or parcels that share a border | `contiguity_graph` | [proximity](https://github.com/sickn33/agentic-awesome-skills/blob/548044633bf7c1b2b426447cb79cb27139df3cd7/skills/city2graph/references/proximity.md) |
+| Points near each other, by straight line or along streets | `knn_graph`, `fixed_radius_graph`, `delaunay_graph`, `gabriel_graph`, `relative_neighborhood_graph`, `euclidean_minimum_spanning_tree`, `waxman_graph` | [proximity](https://github.com/sickn33/agentic-awesome-skills/blob/548044633bf7c1b2b426447cb79cb27139df3cd7/skills/city2graph/references/proximity.md) |
+| Features of different layers near each other | `bridge_nodes` | [proximity](https://github.com/sickn33/agentic-awesome-skills/blob/548044633bf7c1b2b426447cb79cb27139df3cd7/skills/city2graph/references/proximity.md) |
+| Points inside polygons | `group_nodes` | [proximity](https://github.com/sickn33/agentic-awesome-skills/blob/548044633bf7c1b2b426447cb79cb27139df3cd7/skills/city2graph/references/proximity.md) |
+| Indirect links through other layers | `add_metapaths`, `add_metapaths_by_weight` | [metapath](https://github.com/sickn33/agentic-awesome-skills/blob/548044633bf7c1b2b426447cb79cb27139df3cd7/skills/city2graph/references/metapath.md) |
 
 ### 3. Analysis or output
 
 | Question or target | Function | Read |
 | :--- | :--- | :--- |
-| How far, or how long, to the nearest facilities? | `network_costs` (table), `network_cost_matrix` (sparse) | [utils](https://github.com/sickn33/agentic-awesome-skills/blob/c191c42cb7eb0fdfc07d6492baf7d40dc88f8526/skills/city2graph/references/utils.md) |
-| What can be reached within a distance or time? | `create_isochrone` | [utils](https://github.com/sickn33/agentic-awesome-skills/blob/c191c42cb7eb0fdfc07d6492baf7d40dc88f8526/skills/city2graph/references/utils.md) |
-| The same by walking and public transport | Layers joined with `bridge_nodes`, then the two rows above | [transportation](https://github.com/sickn33/agentic-awesome-skills/blob/c191c42cb7eb0fdfc07d6492baf7d40dc88f8526/skills/city2graph/references/transportation.md) |
-| Which streets, stops, or zones matter most? | `gdf_to_nx`, a NetworkX measure, then `nx_to_gdf` | [utils](https://github.com/sickn33/agentic-awesome-skills/blob/c191c42cb7eb0fdfc07d6492baf7d40dc88f8526/skills/city2graph/references/utils.md) |
-| What changes after a closure, a new line, or a new facility? | Edit the rows, run the same analysis again, compare | [utils](https://github.com/sickn33/agentic-awesome-skills/blob/c191c42cb7eb0fdfc07d6492baf7d40dc88f8526/skills/city2graph/references/utils.md), [transportation](https://github.com/sickn33/agentic-awesome-skills/blob/c191c42cb7eb0fdfc07d6492baf7d40dc88f8526/skills/city2graph/references/transportation.md) |
-| Which part of the network is connected or nearby? | `remove_isolated_components`, `clip_graph`, `filter_graph_by_distance` | [utils](https://github.com/sickn33/agentic-awesome-skills/blob/c191c42cb7eb0fdfc07d6492baf7d40dc88f8526/skills/city2graph/references/utils.md) |
-| GIS file or map | `edges.reset_index().to_file(...)`, `.plot()`, `plot_graph` | [utils](https://github.com/sickn33/agentic-awesome-skills/blob/c191c42cb7eb0fdfc07d6492baf7d40dc88f8526/skills/city2graph/references/utils.md) |
-| NetworkX or rustworkx | `gdf_to_nx`, `nx_to_rx`, and the reverse functions | [utils](https://github.com/sickn33/agentic-awesome-skills/blob/c191c42cb7eb0fdfc07d6492baf7d40dc88f8526/skills/city2graph/references/utils.md) |
-| PyTorch Geometric | `gdf_to_pyg`, `pyg_to_gdf` | [graph](https://github.com/sickn33/agentic-awesome-skills/blob/c191c42cb7eb0fdfc07d6492baf7d40dc88f8526/skills/city2graph/references/graph.md) |
+| How far, or how long, to the nearest facilities? | `network_costs` (table), `network_cost_matrix` (sparse) | [utils](https://github.com/sickn33/agentic-awesome-skills/blob/548044633bf7c1b2b426447cb79cb27139df3cd7/skills/city2graph/references/utils.md) |
+| What can be reached within a distance or time? | `create_isochrone` | [utils](https://github.com/sickn33/agentic-awesome-skills/blob/548044633bf7c1b2b426447cb79cb27139df3cd7/skills/city2graph/references/utils.md) |
+| The same by walking and public transport | Layers joined with `bridge_nodes`, then the two rows above | [transportation](https://github.com/sickn33/agentic-awesome-skills/blob/548044633bf7c1b2b426447cb79cb27139df3cd7/skills/city2graph/references/transportation.md) |
+| Which streets, stops, or zones matter most? | `gdf_to_nx`, a NetworkX measure, then `nx_to_gdf` | [utils](https://github.com/sickn33/agentic-awesome-skills/blob/548044633bf7c1b2b426447cb79cb27139df3cd7/skills/city2graph/references/utils.md) |
+| What changes after a closure, a new line, or a new facility? | Edit the rows, run the same analysis again, compare | [utils](https://github.com/sickn33/agentic-awesome-skills/blob/548044633bf7c1b2b426447cb79cb27139df3cd7/skills/city2graph/references/utils.md), [transportation](https://github.com/sickn33/agentic-awesome-skills/blob/548044633bf7c1b2b426447cb79cb27139df3cd7/skills/city2graph/references/transportation.md) |
+| Which part of the network is connected or nearby? | `remove_isolated_components`, `clip_graph`, `filter_graph_by_distance` | [utils](https://github.com/sickn33/agentic-awesome-skills/blob/548044633bf7c1b2b426447cb79cb27139df3cd7/skills/city2graph/references/utils.md) |
+| GIS file or map | `edges.reset_index().to_file(...)`, `.plot()`, `plot_graph` | [utils](https://github.com/sickn33/agentic-awesome-skills/blob/548044633bf7c1b2b426447cb79cb27139df3cd7/skills/city2graph/references/utils.md) |
+| NetworkX or rustworkx | `gdf_to_nx`, `nx_to_rx`, and the reverse functions | [utils](https://github.com/sickn33/agentic-awesome-skills/blob/548044633bf7c1b2b426447cb79cb27139df3cd7/skills/city2graph/references/utils.md) |
+| PyTorch Geometric | `gdf_to_pyg`, `pyg_to_gdf` | [graph](https://github.com/sickn33/agentic-awesome-skills/blob/548044633bf7c1b2b426447cb79cb27139df3cd7/skills/city2graph/references/graph.md) |
 
 Each reference lists every function of its module with parameters, defaults, and return values, followed by tested examples. Open only the ones that the task needs.
 
@@ -232,7 +232,7 @@ These mistakes raise no error and give plausible numbers.
 | Mistake | What happens | Do this |
 | :--- | :--- | :--- |
 | `segments_to_graph(roads)` or `directed=True` without `oneway_col` | Every street becomes one-way in its drawn direction | `directed=False` for walking, `oneway_col=` for driving |
-| `oneway` from `process_overture_segments` taken as complete | Some motorways and trunk roads are two-way | Correct it as in [data](https://github.com/sickn33/agentic-awesome-skills/blob/c191c42cb7eb0fdfc07d6492baf7d40dc88f8526/skills/city2graph/references/data.md) |
+| `oneway` from `process_overture_segments` taken as complete | Some motorways and trunk roads are two-way | Correct it as in [data](https://github.com/sickn33/agentic-awesome-skills/blob/548044633bf7c1b2b426447cb79cb27139df3cd7/skills/city2graph/references/data.md) |
 | `create_isochrone(nodes=, edges=)` for driving | One-way streets are ignored | Pass `graph=c2g.gdf_to_nx(nodes, edges, directed=True, multigraph=True)` |
 | Misspelt `edge_attr` in `create_isochrone` | Length is used as the cost | Copy the column name from `edges.columns` |
 | MultiLineString roads | Those streets disappear | `.explode(ignore_index=True)` |
@@ -242,9 +242,9 @@ These mistakes raise no error and give plausible numbers.
 | `.area` or `.length` of nodes from `morphological_graph` | The result is 0, because node geometry is a centre point | `.set_geometry("tessellation_geometry")` or `"segment_geometry"` |
 | `bridge_nodes` or `knn_graph` with lines or polygons | Distance is measured to centroids, so the closest street can be wrong | `gpd.sjoin_nearest` for the closest line or polygon |
 | `gdf_to_nx` without `multigraph=True` on streets | Parallel streets collapse into one | Pass `multigraph=True` |
-| `travel_time_sec` from `travel_summary_graph` as journey time | Waiting and changing lines are free | Add platforms and waits as in [transportation](https://github.com/sickn33/agentic-awesome-skills/blob/c191c42cb7eb0fdfc07d6492baf7d40dc88f8526/skills/city2graph/references/transportation.md) |
+| `travel_time_sec` from `travel_summary_graph` as journey time | Waiting and changing lines are free | Add platforms and waits as in [transportation](https://github.com/sickn33/agentic-awesome-skills/blob/548044633bf7c1b2b426447cb79cb27139df3cd7/skills/city2graph/references/transportation.md) |
 | Text or boolean columns in `node_feature_cols` | The feature is skipped | Encode as float and check `data.x.shape` |
-| A flow table taken at its name | House moves or round trips are reported as commuting | Compare inflow with outflow as in [mobility](https://github.com/sickn33/agentic-awesome-skills/blob/c191c42cb7eb0fdfc07d6492baf7d40dc88f8526/skills/city2graph/references/mobility.md) |
+| A flow table taken at its name | House moves or round trips are reported as commuting | Compare inflow with outflow as in [mobility](https://github.com/sickn33/agentic-awesome-skills/blob/548044633bf7c1b2b426447cb79cb27139df3cd7/skills/city2graph/references/mobility.md) |
 | Data clipped to the study area | Values near the edge are too low or too high | Use a margin, then keep the study area |
 
 Also state the CRS, speeds, date and time window, data source and release, and any filled values. Results from generated timetables describe a model of the network and need that label.

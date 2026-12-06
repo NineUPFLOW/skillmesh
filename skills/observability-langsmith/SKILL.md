@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: davila7/claude-code-templates
   source_path: cli-tool/components/skills/ai-research/observability-langsmith/SKILL.md
-  source_commit: 28ca40e4858b33fd711d7765e0ea174e3d1e6f7c
-  source_url: "https://github.com/davila7/claude-code-templates/tree/28ca40e4858b33fd711d7765e0ea174e3d1e6f7c/cli-tool/components/skills/ai-research/observability-langsmith"
+  source_commit: f878669f683c5d1f75c3efb1eee86384467ce7f0
+  source_url: "https://github.com/davila7/claude-code-templates/tree/f878669f683c5d1f75c3efb1eee86384467ce7f0/cli-tool/components/skills/ai-research/observability-langsmith"
   upstream_name: observability-langsmith
   upstream_license: MIT
   attribution: davila7
   tier: community
-  synced_at: "2026-12-06T11:42:52Z"
+  synced_at: "2026-12-06T21:17:43Z"
 ---
 
 # LangSmith - LLM Observability Platform
@@ -417,8 +417,8 @@ def my_function(data):
 
 ## References
 
-- **[Advanced Usage](https://github.com/davila7/claude-code-templates/blob/28ca40e4858b33fd711d7765e0ea174e3d1e6f7c/cli-tool/components/skills/ai-research/observability-langsmith/references/advanced-usage.md)** - Custom evaluators, distributed tracing, hub prompts
-- **[Troubleshooting](https://github.com/davila7/claude-code-templates/blob/28ca40e4858b33fd711d7765e0ea174e3d1e6f7c/cli-tool/components/skills/ai-research/observability-langsmith/references/troubleshooting.md)** - Common issues, debugging, performance
+- **[Advanced Usage](https://github.com/davila7/claude-code-templates/blob/f878669f683c5d1f75c3efb1eee86384467ce7f0/cli-tool/components/skills/ai-research/observability-langsmith/references/advanced-usage.md)** - Custom evaluators, distributed tracing, hub prompts
+- **[Troubleshooting](https://github.com/davila7/claude-code-templates/blob/f878669f683c5d1f75c3efb1eee86384467ce7f0/cli-tool/components/skills/ai-research/observability-langsmith/references/troubleshooting.md)** - Common issues, debugging, performance
 
 ## Resources
 

@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/rust-c-ffi-struct-layout-testing/SKILL.md
-  source_commit: c191c42cb7eb0fdfc07d6492baf7d40dc88f8526
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/c191c42cb7eb0fdfc07d6492baf7d40dc88f8526/skills/rust-c-ffi-struct-layout-testing"
+  source_commit: 548044633bf7c1b2b426447cb79cb27139df3cd7
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/548044633bf7c1b2b426447cb79cb27139df3cd7/skills/rust-c-ffi-struct-layout-testing"
   upstream_name: rust-c-ffi-struct-layout-testing
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-06T11:43:06Z"
+  synced_at: "2026-12-06T21:18:07Z"
   upstream_category: development
   upstream_tags: rust, ffi, abi
 ---
@@ -33,7 +33,7 @@ Check a public C record against its Rust declaration using size, alignment and m
 
 ## Prerequisites
 
-Supply matching target and compiler evidence for one standard-layout C struct and its Rust repr(C) counterpart. The documented probe profile uses C11 and Rust 1.85.0 with offset_of!. The harness uses Python 3.12 and its standard library. Use [the verification reference](https://github.com/sickn33/agentic-awesome-skills/blob/c191c42cb7eb0fdfc07d6492baf7d40dc88f8526/skills/rust-c-ffi-struct-layout-testing/references/verification.md) for the input contract and runnable block.
+Supply matching target and compiler evidence for one standard-layout C struct and its Rust repr(C) counterpart. The documented probe profile uses C11 and Rust 1.85.0 with offset_of!. The harness uses Python 3.12 and its standard library. Use [the verification reference](https://github.com/sickn33/agentic-awesome-skills/blob/548044633bf7c1b2b426447cb79cb27139df3cd7/skills/rust-c-ffi-struct-layout-testing/references/verification.md) for the input contract and runnable block.
 
 ## How It Works
 

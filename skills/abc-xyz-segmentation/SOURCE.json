@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/operations/abc-xyz-segmentation/SKILL.md",
-  "source_commit": "28ca40e4858b33fd711d7765e0ea174e3d1e6f7c",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/28ca40e4858b33fd711d7765e0ea174e3d1e6f7c/cli-tool/components/skills/operations/abc-xyz-segmentation",
+  "source_commit": "f878669f683c5d1f75c3efb1eee86384467ce7f0",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/f878669f683c5d1f75c3efb1eee86384467ce7f0/cli-tool/components/skills/operations/abc-xyz-segmentation",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "abc-xyz-segmentation",
-  "digest": "7ac0494205fe41fa50a02639c640878bfecfdae69b6240ebe8bb69a347721e84",
+  "digest": "424ecb0688c9acc5be6032088b1be0d2d79bfb2445b110af520b578ea4a9fb86",
   "support_files": [],
-  "synced_at": "2026-12-06T11:43:09Z"
+  "synced_at": "2026-12-06T21:18:13Z"
 }

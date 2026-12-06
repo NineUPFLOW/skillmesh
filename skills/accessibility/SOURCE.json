@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/development/accessibility/SKILL.md",
-  "source_commit": "28ca40e4858b33fd711d7765e0ea174e3d1e6f7c",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/28ca40e4858b33fd711d7765e0ea174e3d1e6f7c/cli-tool/components/skills/development/accessibility",
+  "source_commit": "f878669f683c5d1f75c3efb1eee86384467ce7f0",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/f878669f683c5d1f75c3efb1eee86384467ce7f0/cli-tool/components/skills/development/accessibility",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "accessibility",
-  "digest": "73fdeb30e975e33bfa728543c2c1ac0f61702fbf820980cd4092991fc292e80a",
+  "digest": "f93f62820107c70f66f451affc655931f55f89b7cba732ffe835fe6e9f21ebe3",
   "support_files": [],
-  "synced_at": "2026-12-06T11:43:09Z"
+  "synced_at": "2026-12-06T21:18:13Z"
 }

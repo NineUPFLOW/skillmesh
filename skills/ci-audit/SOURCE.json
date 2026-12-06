@@ -4,13 +4,13 @@
   "source_id": "garrytan-gstack",
   "source": "garrytan/gstack",
   "source_path": "ci-audit/SKILL.md",
-  "source_commit": "a6c0dbe596abf5154476e2ccbb9d47c4601070df",
-  "source_url": "https://github.com/garrytan/gstack/tree/a6c0dbe596abf5154476e2ccbb9d47c4601070df/ci-audit",
+  "source_commit": "abc65156c6695cefc618ef84c8be0a8d10cff679",
+  "source_url": "https://github.com/garrytan/gstack/tree/abc65156c6695cefc618ef84c8be0a8d10cff679/ci-audit",
   "license": "MIT",
   "attribution": "garrytan",
   "tier": "auto",
   "upstream_name": "ci-audit",
-  "digest": "8a1fb0dd51ab1fb172c702db8ba46bca47e0c8a05eb1b83c0f4adb5b0349e78b",
+  "digest": "423d38f7f9073c6eabc5ab0dfadb96e2fa1302a44eb208228588ee2bc1d3b3c9",
   "support_files": [],
-  "synced_at": "2026-12-06T12:06:21Z"
+  "synced_at": "2026-12-06T21:18:13Z"
 }

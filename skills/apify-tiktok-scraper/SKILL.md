@@ -10,13 +10,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/apify-tiktok-scraper/SKILL.md
-  source_commit: c191c42cb7eb0fdfc07d6492baf7d40dc88f8526
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/c191c42cb7eb0fdfc07d6492baf7d40dc88f8526/skills/apify-tiktok-scraper"
+  source_commit: 548044633bf7c1b2b426447cb79cb27139df3cd7
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/548044633bf7c1b2b426447cb79cb27139df3cd7/skills/apify-tiktok-scraper"
   upstream_name: apify-tiktok-scraper
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-06T11:43:05Z"
+  synced_at: "2026-12-06T21:18:07Z"
   upstream_category: data
   upstream_tags: tiktok, apify, videos, comments, creator-research
 ---
@@ -198,7 +198,7 @@ See <https://github.com/apify/mcpc>.
 - **Fewer videos than asked** → some feeds return fewer rows than requested, or the selected filters reduce the result count. Try narrower keywords or tags.
 - **No `aiAnalysis` on rows** → the account is on the Apify free plan. AI options need a paid plan.
 - **Unexpected profile charges** → each entry in `profiles`, and each account from `"/user"` search, adds one `profile` row at $0.004.
-- More detail: [references/gotchas.md](https://github.com/sickn33/agentic-awesome-skills/blob/c191c42cb7eb0fdfc07d6492baf7d40dc88f8526/skills/apify-tiktok-scraper/references/gotchas.md).
+- More detail: [references/gotchas.md](https://github.com/sickn33/agentic-awesome-skills/blob/548044633bf7c1b2b426447cb79cb27139df3cd7/skills/apify-tiktok-scraper/references/gotchas.md).
 
 ## Limitations
 

@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/rust-semver-prerelease-selection/SKILL.md
-  source_commit: c191c42cb7eb0fdfc07d6492baf7d40dc88f8526
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/c191c42cb7eb0fdfc07d6492baf7d40dc88f8526/skills/rust-semver-prerelease-selection"
+  source_commit: 548044633bf7c1b2b426447cb79cb27139df3cd7
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/548044633bf7c1b2b426447cb79cb27139df3cd7/skills/rust-semver-prerelease-selection"
   upstream_name: rust-semver-prerelease-selection
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-06T11:43:06Z"
+  synced_at: "2026-12-06T21:18:07Z"
   upstream_category: development
   upstream_tags: rust, semver, versionreq, prerelease, version-selection
 ---
@@ -57,7 +57,7 @@ metadata:
 
 ## Example
 
-[Test the selected release](https://github.com/sickn33/agentic-awesome-skills/blob/c191c42cb7eb0fdfc07d6492baf7d40dc88f8526/skills/rust-semver-prerelease-selection/references/test-the-selected-release.md) shows an old prerelease comparator silently leaving the preview channel on a stable fallback. A requirement for the intended release line selects the correct preview and still prefers its final release when available.
+[Test the selected release](https://github.com/sickn33/agentic-awesome-skills/blob/548044633bf7c1b2b426447cb79cb27139df3cd7/skills/rust-semver-prerelease-selection/references/test-the-selected-release.md) shows an old prerelease comparator silently leaving the preview channel on a stable fallback. A requirement for the intended release line selects the correct preview and still prefers its final release when available.
 
 ## Limitations
 

@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/security/file-path-traversal/SKILL.md",
-  "source_commit": "28ca40e4858b33fd711d7765e0ea174e3d1e6f7c",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/28ca40e4858b33fd711d7765e0ea174e3d1e6f7c/cli-tool/components/skills/security/file-path-traversal",
+  "source_commit": "f878669f683c5d1f75c3efb1eee86384467ce7f0",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/f878669f683c5d1f75c3efb1eee86384467ce7f0/cli-tool/components/skills/security/file-path-traversal",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "File Path Traversal Testing",
-  "digest": "7f0ba1bae45cdcd7c3e12255e9bf70f4e0499eeb8ba45d5706d93369f795b21d",
+  "digest": "ddfa6b9d76a6f01977752b0fe89a2094d66dd9f5a9eeaa7d8fc379ece6dc4b63",
   "support_files": [],
-  "synced_at": "2026-12-06T11:43:12Z"
+  "synced_at": "2026-12-06T21:18:14Z"
 }

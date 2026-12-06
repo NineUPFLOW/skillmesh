@@ -4,13 +4,13 @@
   "source_id": "garrytan-gstack",
   "source": "garrytan/gstack",
   "source_path": "context-restore/SKILL.md",
-  "source_commit": "a6c0dbe596abf5154476e2ccbb9d47c4601070df",
-  "source_url": "https://github.com/garrytan/gstack/tree/a6c0dbe596abf5154476e2ccbb9d47c4601070df/context-restore",
+  "source_commit": "abc65156c6695cefc618ef84c8be0a8d10cff679",
+  "source_url": "https://github.com/garrytan/gstack/tree/abc65156c6695cefc618ef84c8be0a8d10cff679/context-restore",
   "license": "MIT",
   "attribution": "garrytan",
   "tier": "auto",
   "upstream_name": "context-restore",
-  "digest": "313fd890a86f82472a1bab1e51070bdfa4e30f4479b2166a29bb0b23911f15b2",
+  "digest": "5998c06c2ff8a6408311bcc91449b1f854fa31af989b0bdcd06340dbfef5fa3c",
   "support_files": [],
-  "synced_at": "2026-12-06T12:06:21Z"
+  "synced_at": "2026-12-06T21:18:13Z"
 }

@@ -18,13 +18,13 @@ metadata:
   origin: upstream
   source: garrytan/gstack
   source_path: design-consultation/SKILL.md
-  source_commit: a6c0dbe596abf5154476e2ccbb9d47c4601070df
-  source_url: "https://github.com/garrytan/gstack/tree/a6c0dbe596abf5154476e2ccbb9d47c4601070df/design-consultation"
+  source_commit: abc65156c6695cefc618ef84c8be0a8d10cff679
+  source_url: "https://github.com/garrytan/gstack/tree/abc65156c6695cefc618ef84c8be0a8d10cff679/design-consultation"
   upstream_name: design-consultation
   upstream_license: MIT
   attribution: garrytan
   tier: auto
-  synced_at: "2026-12-06T12:06:19Z"
+  synced_at: "2026-12-06T21:18:12Z"
   upstream_tags: design system, create a brand, design from scratch
 ---
 
@@ -415,7 +415,15 @@ Then Read the `SAVED=` file.
 
 If Aside is not `READY` but `$B` resolved, run `$B goto <url>`, `$B snapshot -i`, `$B screenshot <path>`; confirm URLs with AskUserQuestion first.
 
-Assess fonts, palette, layout, density and aesthetic from site screenshots and snapshots.
+For quantitative type, color, hover, and spacing measurements on any confirmed URL, bind the driver chosen above (`--engine aside` when Aside is `READY` and confirmed, or `--engine browse --browse-bin "$B"` when running headless; or `image <file> <out>` for a reference screenshot):
+
+```bash
+bun --no-env-file --config=/dev/null run ~/.claude/skills/gstack/bin/gstack-design-measure.ts site "https://example-site.com" "$(mktemp -d "${TMPDIR:-/tmp}/design-measure-XXXXXX")" --engine aside
+```
+
+When running headless (`$B`), replace `--engine aside` with `--engine browse --browse-bin "$B"`.
+
+Assess fonts, palette, layout, density and aesthetic from site screenshots, snapshots, and measured digests.
 
 If a site shows a sign-in wall or a bot check, skip it and note why — never ask the user to sign in to a competitor's site for research.
 

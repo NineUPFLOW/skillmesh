@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/rust-arc-swap-snapshot-reads/SKILL.md
-  source_commit: c191c42cb7eb0fdfc07d6492baf7d40dc88f8526
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/c191c42cb7eb0fdfc07d6492baf7d40dc88f8526/skills/rust-arc-swap-snapshot-reads"
+  source_commit: 548044633bf7c1b2b426447cb79cb27139df3cd7
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/548044633bf7c1b2b426447cb79cb27139df3cd7/skills/rust-arc-swap-snapshot-reads"
   upstream_name: rust-arc-swap-snapshot-reads
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-06T11:43:06Z"
+  synced_at: "2026-12-06T21:18:07Z"
   upstream_category: development
   upstream_tags: rust, arc-swap, snapshots, configuration, testing
 ---
@@ -44,7 +44,7 @@ metadata:
 
 ## Example
 
-Run [Keep one config generation](https://github.com/sickn33/agentic-awesome-skills/blob/c191c42cb7eb0fdfc07d6492baf7d40dc88f8526/skills/rust-arc-swap-snapshot-reads/references/keep-one-config-generation.md). Two loads mix the old mode and new batch size. Holding one owned snapshot makes the original operation consistent and still lets later operations see the new configuration.
+Run [Keep one config generation](https://github.com/sickn33/agentic-awesome-skills/blob/548044633bf7c1b2b426447cb79cb27139df3cd7/skills/rust-arc-swap-snapshot-reads/references/keep-one-config-generation.md). Two loads mix the old mode and new batch size. Holding one owned snapshot makes the original operation consistent and still lets later operations see the new configuration.
 
 ## Limitations
 

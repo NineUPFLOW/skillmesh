@@ -8,13 +8,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/hugging-face-trackio/SKILL.md
-  source_commit: c191c42cb7eb0fdfc07d6492baf7d40dc88f8526
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/c191c42cb7eb0fdfc07d6492baf7d40dc88f8526/skills/hugging-face-trackio"
+  source_commit: 548044633bf7c1b2b426447cb79cb27139df3cd7
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/548044633bf7c1b2b426447cb79cb27139df3cd7/skills/hugging-face-trackio"
   upstream_name: hugging-face-trackio
   upstream_license: Apache-2.0
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-06T11:43:05Z"
+  synced_at: "2026-12-06T21:18:07Z"
 ---
 
 # Trackio - Experiment Tracking for ML Training
@@ -25,9 +25,9 @@ Trackio is an experiment tracking library for logging and visualizing ML trainin
 
 | Task | Interface | Reference |
 |------|-----------|-----------|
-| **Logging metrics** during training | Python API | [references/logging_metrics.md](https://github.com/sickn33/agentic-awesome-skills/blob/c191c42cb7eb0fdfc07d6492baf7d40dc88f8526/skills/hugging-face-trackio/references/logging_metrics.md) |
-| **Firing alerts** for training diagnostics | Python API | [references/alerts.md](https://github.com/sickn33/agentic-awesome-skills/blob/c191c42cb7eb0fdfc07d6492baf7d40dc88f8526/skills/hugging-face-trackio/references/alerts.md) |
-| **Retrieving metrics & alerts** after/during training | CLI | [references/retrieving_metrics.md](https://github.com/sickn33/agentic-awesome-skills/blob/c191c42cb7eb0fdfc07d6492baf7d40dc88f8526/skills/hugging-face-trackio/references/retrieving_metrics.md) |
+| **Logging metrics** during training | Python API | [references/logging_metrics.md](https://github.com/sickn33/agentic-awesome-skills/blob/548044633bf7c1b2b426447cb79cb27139df3cd7/skills/hugging-face-trackio/references/logging_metrics.md) |
+| **Firing alerts** for training diagnostics | Python API | [references/alerts.md](https://github.com/sickn33/agentic-awesome-skills/blob/548044633bf7c1b2b426447cb79cb27139df3cd7/skills/hugging-face-trackio/references/alerts.md) |
+| **Retrieving metrics & alerts** after/during training | CLI | [references/retrieving_metrics.md](https://github.com/sickn33/agentic-awesome-skills/blob/548044633bf7c1b2b426447cb79cb27139df3cd7/skills/hugging-face-trackio/references/retrieving_metrics.md) |
 
 ## When to Use Each
 
@@ -41,7 +41,7 @@ Use `import trackio` in your training scripts to log metrics:
 
 **Key concept**: Use local persistent storage by default. An authorized space_id can deploy or update a remote Space and transfer experiment data; verify destination visibility and storage persistence first.
 
-→ See [references/logging_metrics.md](https://github.com/sickn33/agentic-awesome-skills/blob/c191c42cb7eb0fdfc07d6492baf7d40dc88f8526/skills/hugging-face-trackio/references/logging_metrics.md) for setup, TRL integration, and configuration options.
+→ See [references/logging_metrics.md](https://github.com/sickn33/agentic-awesome-skills/blob/548044633bf7c1b2b426447cb79cb27139df3cd7/skills/hugging-face-trackio/references/logging_metrics.md) for setup, TRL integration, and configuration options.
 
 ### Python API → Alerts
 
@@ -53,7 +53,7 @@ Insert `trackio.alert()` calls in training code to flag important events — lik
 
 **Key concept for LLM agents**: Alerts are the primary mechanism for autonomous experiment iteration. An agent should insert alerts into training code for diagnostic conditions (loss spikes, NaN gradients, low accuracy, training stalls). Since alerts are printed to the terminal, an agent that is watching the training script's output will see them automatically. For background or detached runs, the agent can poll via CLI instead.
 
-→ See [references/alerts.md](https://github.com/sickn33/agentic-awesome-skills/blob/c191c42cb7eb0fdfc07d6492baf7d40dc88f8526/skills/hugging-face-trackio/references/alerts.md) for the full alerts API, webhook setup, and autonomous agent workflows.
+→ See [references/alerts.md](https://github.com/sickn33/agentic-awesome-skills/blob/548044633bf7c1b2b426447cb79cb27139df3cd7/skills/hugging-face-trackio/references/alerts.md) for the full alerts API, webhook setup, and autonomous agent workflows.
 
 ### CLI → Retrieving
 
@@ -67,7 +67,7 @@ Use the `trackio` command to query logged metrics and alerts:
 
 **Key concept**: Add `--json` for programmatic output suitable for automation and LLM agents.
 
-→ See [references/retrieving_metrics.md](https://github.com/sickn33/agentic-awesome-skills/blob/c191c42cb7eb0fdfc07d6492baf7d40dc88f8526/skills/hugging-face-trackio/references/retrieving_metrics.md) for all commands, workflows, and JSON output formats.
+→ See [references/retrieving_metrics.md](https://github.com/sickn33/agentic-awesome-skills/blob/548044633bf7c1b2b426447cb79cb27139df3cd7/skills/hugging-face-trackio/references/retrieving_metrics.md) for all commands, workflows, and JSON output formats.
 
 ## Minimal Logging Setup
 

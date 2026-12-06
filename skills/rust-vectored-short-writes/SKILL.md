@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/rust-vectored-short-writes/SKILL.md
-  source_commit: c191c42cb7eb0fdfc07d6492baf7d40dc88f8526
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/c191c42cb7eb0fdfc07d6492baf7d40dc88f8526/skills/rust-vectored-short-writes"
+  source_commit: 548044633bf7c1b2b426447cb79cb27139df3cd7
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/548044633bf7c1b2b426447cb79cb27139df3cd7/skills/rust-vectored-short-writes"
   upstream_name: rust-vectored-short-writes
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-06T11:43:06Z"
+  synced_at: "2026-12-06T21:18:07Z"
   upstream_category: development
   upstream_tags: rust, io, vectored-writes, framing
 ---
@@ -58,7 +58,7 @@ metadata:
 
 ## Example
 
-Run [Resume across buffer boundaries](https://github.com/sickn33/agentic-awesome-skills/blob/c191c42cb7eb0fdfc07d6492baf7d40dc88f8526/skills/rust-vectored-short-writes/references/resume-across-buffer-boundaries.md). One successful call emits three of seven bytes. The loop checks interruption, exact bytes, empty input, and zero progress.
+Run [Resume across buffer boundaries](https://github.com/sickn33/agentic-awesome-skills/blob/548044633bf7c1b2b426447cb79cb27139df3cd7/skills/rust-vectored-short-writes/references/resume-across-buffer-boundaries.md). One successful call emits three of seven bytes. The loop checks interruption, exact bytes, empty input, and zero progress.
 
 ## Limitations
 
