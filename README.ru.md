@@ -5,7 +5,7 @@
 <h1 align="center">skillmesh</h1>
 
 <p align="center">Самообновляемая сеть навыков для ИИ-агентов.<br>
-<sub>навыков — 3,972 · категорий — 34 · источников — 10 · пересобирается каждую ночь</sub></p>
+<sub>навыков — 3,973 · категорий — 34 · источников — 10 · пересобирается каждую ночь</sub></p>
 
 <p align="center">
   <a href="stats.json"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FNineUPFLOW%2Fskillmesh%2Fmain%2Fstats.json&query=%24.skills&label=skills&style=flat-square&color=c6f24e&labelColor=0a0b09" alt="skills"></a>
@@ -29,7 +29,7 @@
 загружает, когда задача совпала. Без SDK, без сервера, без привязки к вендору. Подойдёт
 любому агенту, который умеет читать файлы.
 
-В skillmesh таких навыков 3,972 в 34 категориях из 10
+В skillmesh таких навыков 3,973 в 34 категориях из 10
 репозиториев-источников. У каждого записан коммит, из которого он пришёл, лицензия и
 результат проверки — видно, что именно вы копируете.
 
@@ -68,7 +68,7 @@ Claude Code может забрать весь каталог из этого р
 ```
 
 Codex и другие агенты, которые читают `plugin.json`, могут смотреть на
-`.codex-plugin/plugin.json`. Версия каталога — `1.34.3972`, она растёт вместе с ним.
+`.codex-plugin/plugin.json`. Версия каталога — `1.34.3973`, она растёт вместе с ним.
 
 ## Каталог
 
@@ -81,7 +81,7 @@ Codex и другие агенты, которые читают `plugin.json`, �
 
 | | |
 | --- | --- |
-| **Навыков** | 3,972 |
+| **Навыков** | 3,973 |
 | **Категорий** | 34 |
 | **Источников** | 10 |
 | **Обновлено** | 2026-12-06 |
@@ -140,7 +140,7 @@ Codex и другие агенты, которые читают `plugin.json`, �
 оптимизации запросов, даже если вы не знаете их названий.
 
 Ничего не размечено вручную: граф пересчитывается на каждой сборке, поэтому покрывает
-все 3,972 навыков, а не только те, которые кто-то не забыл связать.
+все 3,973 навыков, а не только те, которые кто-то не забыл связать.
 
 <p align="center"><img src="assets/graph.svg" width="100%" alt="Карта категорий: двенадцать самых связанных категорий по кругу, рёбра — вычисленные связи соседства, размер узла — число навыков"></p>
 
@@ -152,7 +152,7 @@ Codex и другие агенты, которые читают `plugin.json`, �
 | [davila7/claude-code-templates](https://github.com/davila7/claude-code-templates) | `███░░░░░░░` 836 | MIT, CC-BY-4.0 +1 |
 | [wshobson/agents](https://github.com/wshobson/agents) | `█░░░░░░░░░` 185 | MIT |
 | [OpenHands/extensions](https://github.com/OpenHands/extensions) | `█░░░░░░░░░` 92 | MIT, Apache-2.0 |
-| [garrytan/gstack](https://github.com/garrytan/gstack) | `█░░░░░░░░░` 69 | MIT |
+| [garrytan/gstack](https://github.com/garrytan/gstack) | `█░░░░░░░░░` 70 | MIT |
 | [anthropics/skills](https://github.com/anthropics/skills) | `█░░░░░░░░░` 15 | Apache-2.0 |
 | [obra/superpowers](https://github.com/obra/superpowers) | `█░░░░░░░░░` 15 | MIT |
 | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | `█░░░░░░░░░` 6 | MIT |
@@ -191,7 +191,7 @@ Apache-2.0, BSD, ISC, CC0 или CC-BY. Копилефт, source-available, пр
 | 🧩 [UX/UI-дизайн](catalog/ux-ui-design.md) | `███░░░░░░░░░░░` 71 | Исследования, вайрфреймы, взаимодействие, юзабилити и дизайн-критика. |
 | 📚 [Документация](catalog/technical-docs.md) | `██░░░░░░░░░░░░` 65 | README, справочники API, ADR и сайты документации. |
 | 📱 [Мобильная разработка](catalog/mobile.md) | `██░░░░░░░░░░░░` 64 | iOS, Android, React Native, Flutter и релизные процессы. |
-| 🎨 [Брендинг и дизайн](catalog/branding-design.md) | `██░░░░░░░░░░░░` 58 | Айдентика, визуальные системы, типографика, иллюстрация и дизайн-операции. |
+| 🎨 [Брендинг и дизайн](catalog/branding-design.md) | `██░░░░░░░░░░░░` 59 | Айдентика, визуальные системы, типографика, иллюстрация и дизайн-операции. |
 | 💬 [Соцсети](catalog/social-media.md) | `█░░░░░░░░░░░░░` 37 | Посты, треды, планирование, работа с сообществом и площадки. |
 | 🗺️ [Продукт-менеджмент](catalog/product-management.md) | `█░░░░░░░░░░░░░` 37 | PRD, роадмапы, пользовательские истории, приоритизация и дискавери. |
 | ⚖️ [Право и комплаенс](catalog/legal-compliance.md) | `█░░░░░░░░░░░░░` 35 | Договоры, приватность, GDPR, политики и карты требований. |

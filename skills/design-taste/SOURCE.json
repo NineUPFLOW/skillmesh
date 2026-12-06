@@ -1,0 +1,16 @@
+{
+  "id": "design-taste",
+  "origin": "upstream",
+  "source_id": "garrytan-gstack",
+  "source": "garrytan/gstack",
+  "source_path": "design-taste/SKILL.md",
+  "source_commit": "09a8d1f003698511d8b1be6ff0b018cb86e4dc5f",
+  "source_url": "https://github.com/garrytan/gstack/tree/09a8d1f003698511d8b1be6ff0b018cb86e4dc5f/design-taste",
+  "license": "MIT",
+  "attribution": "garrytan",
+  "tier": "auto",
+  "upstream_name": "design-taste",
+  "digest": "ec3ba55886c41ceea83e0fc67f0b3a82c61d8f3b875c2a107712383bfbb4a10c",
+  "support_files": [],
+  "synced_at": "2026-12-06T22:22:31Z"
+}

@@ -18,13 +18,13 @@ metadata:
   origin: upstream
   source: garrytan/gstack
   source_path: design-consultation/SKILL.md
-  source_commit: abc65156c6695cefc618ef84c8be0a8d10cff679
-  source_url: "https://github.com/garrytan/gstack/tree/abc65156c6695cefc618ef84c8be0a8d10cff679/design-consultation"
+  source_commit: 09a8d1f003698511d8b1be6ff0b018cb86e4dc5f
+  source_url: "https://github.com/garrytan/gstack/tree/09a8d1f003698511d8b1be6ff0b018cb86e4dc5f/design-consultation"
   upstream_name: design-consultation
   upstream_license: MIT
   attribution: garrytan
   tier: auto
-  synced_at: "2026-12-06T21:18:12Z"
+  synced_at: "2026-12-06T22:22:31Z"
   upstream_tags: design system, create a brand, design from scratch
 ---
 
@@ -422,6 +422,8 @@ bun --no-env-file --config=/dev/null run ~/.claude/skills/gstack/bin/gstack-desi
 ```
 
 When running headless (`$B`), replace `--engine aside` with `--engine browse --browse-bin "$B"`.
+
+**Reference URL or screenshot taste extraction:** When the user gives a reference URL or screenshot to match or extract taste from (or invokes `/design-taste`), measure it with `gstack-design-measure.ts site|image`, build an interactive specimen canvas with `~/.claude/skills/gstack/design/assets/taste-canvas.js`, and verify fidelity with `gstack-design-measure.ts check <artifact> --digest <digest.json|palette.json>`.
 
 Assess fonts, palette, layout, density and aesthetic from site screenshots, snapshots, and measured digests.
 

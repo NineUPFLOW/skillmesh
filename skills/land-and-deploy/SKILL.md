@@ -15,13 +15,13 @@ metadata:
   origin: upstream
   source: garrytan/gstack
   source_path: land-and-deploy/SKILL.md
-  source_commit: abc65156c6695cefc618ef84c8be0a8d10cff679
-  source_url: "https://github.com/garrytan/gstack/tree/abc65156c6695cefc618ef84c8be0a8d10cff679/land-and-deploy"
+  source_commit: 09a8d1f003698511d8b1be6ff0b018cb86e4dc5f
+  source_url: "https://github.com/garrytan/gstack/tree/09a8d1f003698511d8b1be6ff0b018cb86e4dc5f/land-and-deploy"
   upstream_name: land-and-deploy
   upstream_license: MIT
   attribution: garrytan
   tier: auto
-  synced_at: "2026-12-06T21:18:12Z"
+  synced_at: "2026-12-06T22:22:31Z"
   upstream_tags: merge and deploy, land the pr, ship to production
 ---
 

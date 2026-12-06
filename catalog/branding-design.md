@@ -2,7 +2,7 @@
 
 > Brand identity, visual systems, typography, illustration and design ops.
 
-[Back to the catalog](../README.md) · 58 skills
+[Back to the catalog](../README.md) · 59 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -29,6 +29,7 @@
 | [`web-project-brainstorming`](../skills/web-project-brainstorming/SKILL.md) | Masterclass framework for brainstorming web development projects and page designs. Outlines structural phases for concept, UX flow, styling aesthetics, technical architecture, and | bulk | 56 | MIT |
 | [`apify-brand-reputation-monitoring`](../skills/apify-brand-reputation-monitoring/SKILL.md) | Scrape reviews, ratings, and brand mentions from multiple platforms using Apify Actors. | bulk | 55 | MIT |
 | [`design`](../skills/design/SKILL.md) | Comprehensive design skill: brand identity, design tokens, UI styling, logo generation (55 styles, Gemini, Atlas Cloud, MuAPI, or UberLLM AI), corporate identity program (50 delive | auto | 55 | MIT |
+| [`design-taste`](../skills/design-taste/SKILL.md) | Measure a URL or image into a taste specimen canvas with verified tokens and DESIGN.md. (gstack) | auto | 55 | MIT |
 | [`agent-reels`](../skills/agent-reels/SKILL.md) | Find animation and video references on 1human, consult a human-agent shared library, and contribute public creations only with prior owner permission. | bulk | 54 | MIT |
 | [`better-writing`](../skills/better-writing/SKILL.md) | Writes and reviews interface copy, from labels and errors to empty states and confirmations, so it matches the product's voice and tells people what to do next. | bulk | 54 | MIT |
 | [`design-md`](../skills/design-md/SKILL.md) | Analyze Stitch projects and synthesize a semantic design system into DESIGN.md files | bulk | 54 | MIT |

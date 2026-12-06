@@ -5,7 +5,7 @@
 <h1 align="center">skillmesh</h1>
 
 <p align="center">A self-updating mesh of skills for AI agents.<br>
-<sub>3,972 skills · 34 categories · 10 upstream repositories · rebuilt every night</sub></p>
+<sub>3,973 skills · 34 categories · 10 upstream repositories · rebuilt every night</sub></p>
 
 <p align="center">
   <a href="stats.json"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FNineUPFLOW%2Fskillmesh%2Fmain%2Fstats.json&query=%24.skills&label=skills&style=flat-square&color=c6f24e&labelColor=0a0b09" alt="skills"></a>
@@ -29,7 +29,7 @@ A skill is a folder with a `SKILL.md` inside: YAML frontmatter plus instructions
 loads when a task matches. No SDK, no server, no vendor lock-in. Any agent that can read a
 file can use one.
 
-skillmesh keeps 3,972 of them in 34 categories, pulled from 10
+skillmesh keeps 3,973 of them in 34 categories, pulled from 10
 upstream repositories. Every skill carries the commit it came from, a licence record and a
 validation result, so you can trust what you copy.
 
@@ -68,7 +68,7 @@ Claude Code can take the whole catalog from this repository:
 ```
 
 Codex and other agents that read a `plugin.json` can point at `.codex-plugin/plugin.json`.
-The catalog version is `1.34.3972` and it moves as the catalog grows.
+The catalog version is `1.34.3973` and it moves as the catalog grows.
 
 ## The catalogue
 
@@ -81,7 +81,7 @@ the panel.
 
 | | |
 | --- | --- |
-| **Skills** | 3,972 |
+| **Skills** | 3,973 |
 | **Categories** | 34 |
 | **Sources** | 10 |
 | **Rebuilt** | 2026-12-06 |
@@ -141,7 +141,7 @@ description overlap — and the three closest ones are written into `index.json`
 schema can lead to migrations, indexing and query tuning without you knowing the names.
 
 Nothing is hand-curated: the graph is recomputed on every build, which is why it covers
-all 3,972 skills rather than the ones somebody remembered to cross-link.
+all 3,973 skills rather than the ones somebody remembered to cross-link.
 
 <p align="center"><img src="assets/graph.svg" width="100%" alt="Category map: the twelve best-connected categories drawn in a ring, linked by computed neighbour edges, node size showing skill count"></p>
 
@@ -153,7 +153,7 @@ all 3,972 skills rather than the ones somebody remembered to cross-link.
 | [davila7/claude-code-templates](https://github.com/davila7/claude-code-templates) | `███░░░░░░░` 836 | MIT, CC-BY-4.0 +1 |
 | [wshobson/agents](https://github.com/wshobson/agents) | `█░░░░░░░░░` 185 | MIT |
 | [OpenHands/extensions](https://github.com/OpenHands/extensions) | `█░░░░░░░░░` 92 | MIT, Apache-2.0 |
-| [garrytan/gstack](https://github.com/garrytan/gstack) | `█░░░░░░░░░` 69 | MIT |
+| [garrytan/gstack](https://github.com/garrytan/gstack) | `█░░░░░░░░░` 70 | MIT |
 | [anthropics/skills](https://github.com/anthropics/skills) | `█░░░░░░░░░` 15 | Apache-2.0 |
 | [obra/superpowers](https://github.com/obra/superpowers) | `█░░░░░░░░░` 15 | MIT |
 | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | `█░░░░░░░░░` 6 | MIT |
@@ -192,7 +192,7 @@ paid marketplaces or from sites that disallow crawling.
 | 🧩 [UX & UI Design](catalog/ux-ui-design.md) | `███░░░░░░░░░░░` 71 | User research, wireframes, interaction design, usability and design critique. |
 | 📚 [Technical Documentation](catalog/technical-docs.md) | `██░░░░░░░░░░░░` 65 | READMEs, API references, architecture decision records and docs sites. |
 | 📱 [Mobile Development](catalog/mobile.md) | `██░░░░░░░░░░░░` 64 | iOS, Android, React Native, Flutter and mobile release workflows. |
-| 🎨 [Branding & Design](catalog/branding-design.md) | `██░░░░░░░░░░░░` 58 | Brand identity, visual systems, typography, illustration and design ops. |
+| 🎨 [Branding & Design](catalog/branding-design.md) | `██░░░░░░░░░░░░` 59 | Brand identity, visual systems, typography, illustration and design ops. |
 | 💬 [Social Media](catalog/social-media.md) | `█░░░░░░░░░░░░░` 37 | Posts, threads, scheduling, community management and platform playbooks. |
 | 🗺️ [Product Management](catalog/product-management.md) | `█░░░░░░░░░░░░░` 37 | PRDs, roadmaps, user stories, prioritisation and product discovery. |
 | ⚖️ [Legal & Compliance](catalog/legal-compliance.md) | `█░░░░░░░░░░░░░` 35 | Contracts, privacy, GDPR, policy drafting and regulatory mapping. |

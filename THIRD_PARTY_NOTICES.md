@@ -10,7 +10,7 @@ catalog tooling, the site and the skills marked `origin: skillmesh` are MIT lice
 | [davila7/claude-code-templates](https://github.com/davila7/claude-code-templates) | 836 | Apache-2.0, CC-BY-4.0, MIT | davila7 |
 | [wshobson/agents](https://github.com/wshobson/agents) | 185 | MIT | wshobson |
 | [OpenHands/extensions](https://github.com/OpenHands/extensions) | 92 | Apache-2.0, MIT | OpenHands |
-| [garrytan/gstack](https://github.com/garrytan/gstack) | 69 | MIT | garrytan |
+| [garrytan/gstack](https://github.com/garrytan/gstack) | 70 | MIT | garrytan |
 | [anthropics/skills](https://github.com/anthropics/skills) | 15 | Apache-2.0 | Anthropic |
 | [obra/superpowers](https://github.com/obra/superpowers) | 15 | MIT | Jesse Vincent (obra) |
 | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | 6 | MIT | DietrichGebert |
