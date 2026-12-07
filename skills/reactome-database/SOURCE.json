@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/scientific/reactome-database/SKILL.md",
-  "source_commit": "f878669f683c5d1f75c3efb1eee86384467ce7f0",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/f878669f683c5d1f75c3efb1eee86384467ce7f0/cli-tool/components/skills/scientific/reactome-database",
+  "source_commit": "c4901015d985919a0403cd4c2c3ad122535f05c5",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/c4901015d985919a0403cd4c2c3ad122535f05c5/cli-tool/components/skills/scientific/reactome-database",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "reactome-database",
-  "digest": "c8806f0ebb6fd964002532c9d28f288d9cc50af3aa5dbd5ad5621d431ebf4d97",
+  "digest": "e4386d47c6d4a0c5ad42810e813b845c850ddd449c44cc2bc5fb9d3ccd3dd52b",
   "support_files": [],
-  "synced_at": "2026-12-06T21:18:15Z"
+  "synced_at": "2026-12-07T13:05:10Z"
 }

@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/creative-design/patentfig/SKILL.md",
-  "source_commit": "f878669f683c5d1f75c3efb1eee86384467ce7f0",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/f878669f683c5d1f75c3efb1eee86384467ce7f0/cli-tool/components/skills/creative-design/patentfig",
+  "source_commit": "c4901015d985919a0403cd4c2c3ad122535f05c5",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/c4901015d985919a0403cd4c2c3ad122535f05c5/cli-tool/components/skills/creative-design/patentfig",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "patentfig",
-  "digest": "1ce1fa8d0d1cbd3991d76b358938805b27c7e7cb25dda425e0a942a3deeee594",
+  "digest": "56345a5872835e47bc1df165857bbcbf50c34c502f30dfc7300d302ab0613604",
   "support_files": [],
-  "synced_at": "2026-12-06T21:18:14Z"
+  "synced_at": "2026-12-07T13:05:10Z"
 }

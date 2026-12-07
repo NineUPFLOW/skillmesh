@@ -4,13 +4,13 @@
   "source_id": "agentic-awesome-skills",
   "source": "sickn33/agentic-awesome-skills",
   "source_path": "skills/rust-cargo-patch-resolution/SKILL.md",
-  "source_commit": "548044633bf7c1b2b426447cb79cb27139df3cd7",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/548044633bf7c1b2b426447cb79cb27139df3cd7/skills/rust-cargo-patch-resolution",
+  "source_commit": "4f100670bac7eaaa43d11912a860df53db0e66a4",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4f100670bac7eaaa43d11912a860df53db0e66a4/skills/rust-cargo-patch-resolution",
   "license": "MIT",
   "attribution": "sickn33 / AAS contributors",
   "tier": "bulk",
   "upstream_name": "rust-cargo-patch-resolution",
-  "digest": "9811903cb93be93a885ae4b702efd32679973fdd8e2fb859b8107ce1d0b4cc59",
+  "digest": "c905e95a9f74198835714a86089df9362cc59c669dbb4388de445138ddc79141",
   "support_files": [],
-  "synced_at": "2026-12-06T21:18:15Z"
+  "synced_at": "2026-12-07T13:05:11Z"
 }

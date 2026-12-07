@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/doordash/doordash-group-orders/SKILL.md",
-  "source_commit": "f878669f683c5d1f75c3efb1eee86384467ce7f0",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/f878669f683c5d1f75c3efb1eee86384467ce7f0/cli-tool/components/skills/doordash/doordash-group-orders",
+  "source_commit": "c4901015d985919a0403cd4c2c3ad122535f05c5",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/c4901015d985919a0403cd4c2c3ad122535f05c5/cli-tool/components/skills/doordash/doordash-group-orders",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "doordash-group-orders",
-  "digest": "1afea534ea54e30d37f3f63e10f377dde9f0317adc499cca1c2569f8a2394f37",
+  "digest": "a551bf387e02a6bbfe209e7319d14ee25a1249f55e2bf68ac3f16fec0bfa8379",
   "support_files": [],
-  "synced_at": "2026-12-06T21:18:13Z"
+  "synced_at": "2026-12-07T13:05:09Z"
 }

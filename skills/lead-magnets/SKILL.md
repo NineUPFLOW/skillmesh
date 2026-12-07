@@ -8,13 +8,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/lead-magnets/SKILL.md
-  source_commit: 548044633bf7c1b2b426447cb79cb27139df3cd7
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/548044633bf7c1b2b426447cb79cb27139df3cd7/skills/lead-magnets"
+  source_commit: 4f100670bac7eaaa43d11912a860df53db0e66a4
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/4f100670bac7eaaa43d11912a860df53db0e66a4/skills/lead-magnets"
   upstream_name: lead-magnets
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-06T21:18:07Z"
+  synced_at: "2026-12-07T13:05:02Z"
 ---
 
 # Lead Magnets
@@ -99,7 +99,7 @@ Gather this context (ask if not provided):
 | Resource library | Ongoing value, return visits | High | Ongoing |
 | Free trial/community access | Product experience | Varies | Varies |
 
-**For detailed creation guidance per format**: See [references/format-guide.md](https://github.com/sickn33/agentic-awesome-skills/blob/548044633bf7c1b2b426447cb79cb27139df3cd7/skills/lead-magnets/references/format-guide.md)
+**For detailed creation guidance per format**: See [references/format-guide.md](https://github.com/sickn33/agentic-awesome-skills/blob/4f100670bac7eaaa43d11912a860df53db0e66a4/skills/lead-magnets/references/format-guide.md)
 
 ---
 
@@ -251,7 +251,7 @@ Don't waste the thank you page. After they've converted:
 | **Email engagement** | Content relevance | 30-50% open, 2-5% click |
 | **Time to conversion** | Nurture effectiveness | Track by lead magnet source |
 
-**For detailed benchmarks by format and industry**: See [references/benchmarks.md](https://github.com/sickn33/agentic-awesome-skills/blob/548044633bf7c1b2b426447cb79cb27139df3cd7/skills/lead-magnets/references/benchmarks.md)
+**For detailed benchmarks by format and industry**: See [references/benchmarks.md](https://github.com/sickn33/agentic-awesome-skills/blob/4f100670bac7eaaa43d11912a860df53db0e66a4/skills/lead-magnets/references/benchmarks.md)
 
 ### A/B Testing Ideas
 

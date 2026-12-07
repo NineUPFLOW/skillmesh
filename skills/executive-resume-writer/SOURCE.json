@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/career/executive-resume-writer/SKILL.md",
-  "source_commit": "f878669f683c5d1f75c3efb1eee86384467ce7f0",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/f878669f683c5d1f75c3efb1eee86384467ce7f0/cli-tool/components/skills/career/executive-resume-writer",
+  "source_commit": "c4901015d985919a0403cd4c2c3ad122535f05c5",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/c4901015d985919a0403cd4c2c3ad122535f05c5/cli-tool/components/skills/career/executive-resume-writer",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "executive-resume-writer",
-  "digest": "3a57edc198f1416745d1c0c40e8f2ed743e38610c200cbc8fecaf683a9db9685",
+  "digest": "3456632ff311b825ee5d0103b6d73dacab152d29c3737fa5ad179b827c4ed25b",
   "support_files": [],
-  "synced_at": "2026-12-06T21:18:14Z"
+  "synced_at": "2026-12-07T13:05:09Z"
 }

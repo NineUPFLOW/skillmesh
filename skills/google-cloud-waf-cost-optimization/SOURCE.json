@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/development/google-cloud-waf-cost-optimization/SKILL.md",
-  "source_commit": "f878669f683c5d1f75c3efb1eee86384467ce7f0",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/f878669f683c5d1f75c3efb1eee86384467ce7f0/cli-tool/components/skills/development/google-cloud-waf-cost-optimization",
+  "source_commit": "c4901015d985919a0403cd4c2c3ad122535f05c5",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/c4901015d985919a0403cd4c2c3ad122535f05c5/cli-tool/components/skills/development/google-cloud-waf-cost-optimization",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "google-cloud-waf-cost-optimization",
-  "digest": "185844ce7489713548435492d2dac7ac265180c40371211945916dd434758827",
+  "digest": "a56fbbde941e8098334905531c664363c588c906a18a2c9c326e1b94382fe13b",
   "support_files": [],
-  "synced_at": "2026-12-06T21:18:14Z"
+  "synced_at": "2026-12-07T13:05:10Z"
 }

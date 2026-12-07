@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/scientific/metabolomics-workbench-database/SKILL.md",
-  "source_commit": "f878669f683c5d1f75c3efb1eee86384467ce7f0",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/f878669f683c5d1f75c3efb1eee86384467ce7f0/cli-tool/components/skills/scientific/metabolomics-workbench-database",
+  "source_commit": "c4901015d985919a0403cd4c2c3ad122535f05c5",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/c4901015d985919a0403cd4c2c3ad122535f05c5/cli-tool/components/skills/scientific/metabolomics-workbench-database",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "metabolomics-workbench-database",
-  "digest": "47723863511a7c80b4627e00b9aad5eb266ec531b75ac190ebd83a10b99238e0",
+  "digest": "8afd0b333e6222b0ce5cfff2ce740b78bf0b64363909153fd896a23f5de8e27f",
   "support_files": [],
-  "synced_at": "2026-12-06T21:18:14Z"
+  "synced_at": "2026-12-07T13:05:10Z"
 }

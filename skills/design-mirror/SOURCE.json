@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/web-data/design-mirror/SKILL.md",
-  "source_commit": "f878669f683c5d1f75c3efb1eee86384467ce7f0",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/f878669f683c5d1f75c3efb1eee86384467ce7f0/cli-tool/components/skills/web-data/design-mirror",
+  "source_commit": "c4901015d985919a0403cd4c2c3ad122535f05c5",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/c4901015d985919a0403cd4c2c3ad122535f05c5/cli-tool/components/skills/web-data/design-mirror",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "design-mirror",
-  "digest": "01dfa0de402bfeacf05e6d7f5facac7faed0fbcaea03febd458dd563d5176bb7",
+  "digest": "743bfd74cf53260d83e173cbfc8cd175190264f10654db426192cea9c33bcfa5",
   "support_files": [],
-  "synced_at": "2026-12-06T21:18:13Z"
+  "synced_at": "2026-12-07T13:05:09Z"
 }

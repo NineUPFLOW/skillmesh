@@ -10,13 +10,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/deja-handoff/SKILL.md
-  source_commit: 548044633bf7c1b2b426447cb79cb27139df3cd7
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/548044633bf7c1b2b426447cb79cb27139df3cd7/skills/deja-handoff"
+  source_commit: 4f100670bac7eaaa43d11912a860df53db0e66a4
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/4f100670bac7eaaa43d11912a860df53db0e66a4/skills/deja-handoff"
   upstream_name: deja-handoff
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-06T21:18:07Z"
+  synced_at: "2026-12-07T13:05:02Z"
   upstream_category: workflow-automation
   upstream_tags: agent-memory, handoff, session-history, claude-code, codex, cursor, mcp, cli
 ---

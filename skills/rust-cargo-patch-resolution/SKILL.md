@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/rust-cargo-patch-resolution/SKILL.md
-  source_commit: 548044633bf7c1b2b426447cb79cb27139df3cd7
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/548044633bf7c1b2b426447cb79cb27139df3cd7/skills/rust-cargo-patch-resolution"
+  source_commit: 4f100670bac7eaaa43d11912a860df53db0e66a4
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/4f100670bac7eaaa43d11912a860df53db0e66a4/skills/rust-cargo-patch-resolution"
   upstream_name: rust-cargo-patch-resolution
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-06T21:18:07Z"
+  synced_at: "2026-12-07T13:05:02Z"
   upstream_category: development
   upstream_tags: rust, cargo, dependencies, lockfile, testing
 ---
@@ -44,7 +44,7 @@ metadata:
 
 ## Example
 
-Run [Verify the selected patch](https://github.com/sickn33/agentic-awesome-skills/blob/548044633bf7c1b2b426447cb79cb27139df3cd7/skills/rust-cargo-patch-resolution/references/verify-the-selected-patch.md). A synthetic workspace locks its baseline and then adds two local patch candidates. The compatible candidate stays unused until a targeted lockfile update. Locked metadata and runtime output both show the selected source.
+Run [Verify the selected patch](https://github.com/sickn33/agentic-awesome-skills/blob/4f100670bac7eaaa43d11912a860df53db0e66a4/skills/rust-cargo-patch-resolution/references/verify-the-selected-patch.md). A synthetic workspace locks its baseline and then adds two local patch candidates. The compatible candidate stays unused until a targeted lockfile update. Locked metadata and runtime output both show the selected source.
 
 ## Limitations
 

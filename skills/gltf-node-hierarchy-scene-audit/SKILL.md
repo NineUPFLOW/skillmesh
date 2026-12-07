@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/gltf-node-hierarchy-scene-audit/SKILL.md
-  source_commit: 548044633bf7c1b2b426447cb79cb27139df3cd7
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/548044633bf7c1b2b426447cb79cb27139df3cd7/skills/gltf-node-hierarchy-scene-audit"
+  source_commit: 4f100670bac7eaaa43d11912a860df53db0e66a4
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/4f100670bac7eaaa43d11912a860df53db0e66a4/skills/gltf-node-hierarchy-scene-audit"
   upstream_name: gltf-node-hierarchy-scene-audit
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-06T21:18:07Z"
+  synced_at: "2026-12-07T13:05:02Z"
   upstream_category: development
   upstream_tags: gltf, validation, offline
 ---
@@ -33,7 +33,7 @@ Detect node cycles, multiple parents and scene roots that have parents in a capt
 
 ## Prerequisites
 
-Use Python 3.12 and the standard library with a small authorized local capture. Prepare [the verification block](https://github.com/sickn33/agentic-awesome-skills/blob/548044633bf7c1b2b426447cb79cb27139df3cd7/skills/gltf-node-hierarchy-scene-audit/references/verification.md) and inspect the supported inputs before execution.
+Use Python 3.12 and the standard library with a small authorized local capture. Prepare [the verification block](https://github.com/sickn33/agentic-awesome-skills/blob/4f100670bac7eaaa43d11912a860df53db0e66a4/skills/gltf-node-hierarchy-scene-audit/references/verification.md) and inspect the supported inputs before execution.
 
 ## How It Works
 

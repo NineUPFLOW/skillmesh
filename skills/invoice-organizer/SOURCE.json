@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/productivity/invoice-organizer/SKILL.md",
-  "source_commit": "f878669f683c5d1f75c3efb1eee86384467ce7f0",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/f878669f683c5d1f75c3efb1eee86384467ce7f0/cli-tool/components/skills/productivity/invoice-organizer",
+  "source_commit": "c4901015d985919a0403cd4c2c3ad122535f05c5",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/c4901015d985919a0403cd4c2c3ad122535f05c5/cli-tool/components/skills/productivity/invoice-organizer",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "invoice-organizer",
-  "digest": "caac32f9f79f0eda178854f1ceb5b88db0180112efde2065dfbc137692ff0437",
+  "digest": "e6b0375f28cd374269a3ec0d8257b0c7af71f010d1a8f3f42d6b32cceb7eca1f",
   "support_files": [],
-  "synced_at": "2026-12-06T21:18:14Z"
+  "synced_at": "2026-12-07T13:05:10Z"
 }

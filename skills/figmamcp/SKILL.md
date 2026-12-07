@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: davila7/claude-code-templates
   source_path: cli-tool/components/skills/creative-design/figmamcp/SKILL.md
-  source_commit: f878669f683c5d1f75c3efb1eee86384467ce7f0
-  source_url: "https://github.com/davila7/claude-code-templates/tree/f878669f683c5d1f75c3efb1eee86384467ce7f0/cli-tool/components/skills/creative-design/figmamcp"
+  source_commit: c4901015d985919a0403cd4c2c3ad122535f05c5
+  source_url: "https://github.com/davila7/claude-code-templates/tree/c4901015d985919a0403cd4c2c3ad122535f05c5/cli-tool/components/skills/creative-design/figmamcp"
   upstream_name: figmamcp
   upstream_license: MIT
   attribution: davila7
   tier: community
-  synced_at: "2026-12-06T21:17:43Z"
+  synced_at: "2026-12-07T13:04:38Z"
 ---
 
 # figmamcp
@@ -27,9 +27,9 @@ figmamcp lets an agent read and edit a live Figma document through a plugin that
 
 Load the one you need:
 
-- **[references/constraints.md](https://github.com/davila7/claude-code-templates/blob/f878669f683c5d1f75c3efb1eee86384467ce7f0/cli-tool/components/skills/creative-design/figmamcp/references/constraints.md)** — the hard rules the plugin enforces (scope locking, name verification, no implicit selection, batch validation, URL IDs) and what to do when a constraint forbids the request.
-- **[references/error-playbook.md](https://github.com/davila7/claude-code-templates/blob/f878669f683c5d1f75c3efb1eee86384467ce7f0/cli-tool/components/skills/creative-design/figmamcp/references/error-playbook.md)** — every structured error code and its correct recovery.
-- **[references/workflows.md](https://github.com/davila7/claude-code-templates/blob/f878669f683c5d1f75c3efb1eee86384467ce7f0/cli-tool/components/skills/creative-design/figmamcp/references/workflows.md)** — the discover-before-acting pattern and canonical recipes (find-and-update text, create-in-frame, edit-by-URL, bulk text replacement).
-- **[references/tool-selection.md](https://github.com/davila7/claude-code-templates/blob/f878669f683c5d1f75c3efb1eee86384467ce7f0/cli-tool/components/skills/creative-design/figmamcp/references/tool-selection.md)** — choosing among overlapping tools, `node_info` field selection (fast vs slow), batch vs single, and streaming progress.
+- **[references/constraints.md](https://github.com/davila7/claude-code-templates/blob/c4901015d985919a0403cd4c2c3ad122535f05c5/cli-tool/components/skills/creative-design/figmamcp/references/constraints.md)** — the hard rules the plugin enforces (scope locking, name verification, no implicit selection, batch validation, URL IDs) and what to do when a constraint forbids the request.
+- **[references/error-playbook.md](https://github.com/davila7/claude-code-templates/blob/c4901015d985919a0403cd4c2c3ad122535f05c5/cli-tool/components/skills/creative-design/figmamcp/references/error-playbook.md)** — every structured error code and its correct recovery.
+- **[references/workflows.md](https://github.com/davila7/claude-code-templates/blob/c4901015d985919a0403cd4c2c3ad122535f05c5/cli-tool/components/skills/creative-design/figmamcp/references/workflows.md)** — the discover-before-acting pattern and canonical recipes (find-and-update text, create-in-frame, edit-by-URL, bulk text replacement).
+- **[references/tool-selection.md](https://github.com/davila7/claude-code-templates/blob/c4901015d985919a0403cd4c2c3ad122535f05c5/cli-tool/components/skills/creative-design/figmamcp/references/tool-selection.md)** — choosing among overlapping tools, `node_info` field selection (fast vs slow), batch vs single, and streaming progress.
 
 The same content is available over the MCP connection as resources under `figmamcp://guide/*`.

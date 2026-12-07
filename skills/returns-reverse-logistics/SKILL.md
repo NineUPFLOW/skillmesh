@@ -8,13 +8,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/returns-reverse-logistics/SKILL.md
-  source_commit: 548044633bf7c1b2b426447cb79cb27139df3cd7
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/548044633bf7c1b2b426447cb79cb27139df3cd7/skills/returns-reverse-logistics"
+  source_commit: 4f100670bac7eaaa43d11912a860df53db0e66a4
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/4f100670bac7eaaa43d11912a860df53db0e66a4/skills/returns-reverse-logistics"
   upstream_name: returns-reverse-logistics
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-06T21:18:07Z"
+  synced_at: "2026-12-07T13:05:02Z"
 ---
 
 # Returns & Reverse Logistics
@@ -109,9 +109,9 @@ revenue from contribution profit. Set local targets from measured operations.
 
 ## References
 
-- [Decision frameworks](https://github.com/sickn33/agentic-awesome-skills/blob/548044633bf7c1b2b426447cb79cb27139df3cd7/skills/returns-reverse-logistics/references/decision-frameworks.md)
-- [Twenty edge cases](https://github.com/sickn33/agentic-awesome-skills/blob/548044633bf7c1b2b426447cb79cb27139df3cd7/skills/returns-reverse-logistics/references/edge-cases.md)
-- [Draft communication templates](https://github.com/sickn33/agentic-awesome-skills/blob/548044633bf7c1b2b426447cb79cb27139df3cd7/skills/returns-reverse-logistics/references/communication-templates.md)
+- [Decision frameworks](https://github.com/sickn33/agentic-awesome-skills/blob/4f100670bac7eaaa43d11912a860df53db0e66a4/skills/returns-reverse-logistics/references/decision-frameworks.md)
+- [Twenty edge cases](https://github.com/sickn33/agentic-awesome-skills/blob/4f100670bac7eaaa43d11912a860df53db0e66a4/skills/returns-reverse-logistics/references/edge-cases.md)
+- [Draft communication templates](https://github.com/sickn33/agentic-awesome-skills/blob/4f100670bac7eaaa43d11912a860df53db0e66a4/skills/returns-reverse-logistics/references/communication-templates.md)
 
 ## Limitations
 

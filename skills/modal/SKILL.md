@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: davila7/claude-code-templates
   source_path: cli-tool/components/skills/scientific/modal/SKILL.md
-  source_commit: f878669f683c5d1f75c3efb1eee86384467ce7f0
-  source_url: "https://github.com/davila7/claude-code-templates/tree/f878669f683c5d1f75c3efb1eee86384467ce7f0/cli-tool/components/skills/scientific/modal"
+  source_commit: c4901015d985919a0403cd4c2c3ad122535f05c5
+  source_url: "https://github.com/davila7/claude-code-templates/tree/c4901015d985919a0403cd4c2c3ad122535f05c5/cli-tool/components/skills/scientific/modal"
   upstream_name: modal
   upstream_license: MIT
   attribution: davila7
   tier: community
-  synced_at: "2026-12-06T21:17:43Z"
+  synced_at: "2026-12-07T13:04:39Z"
 ---
 
 # Modal

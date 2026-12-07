@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: davila7/claude-code-templates
   source_path: cli-tool/components/skills/development/seo/SKILL.md
-  source_commit: f878669f683c5d1f75c3efb1eee86384467ce7f0
-  source_url: "https://github.com/davila7/claude-code-templates/tree/f878669f683c5d1f75c3efb1eee86384467ce7f0/cli-tool/components/skills/development/seo"
+  source_commit: c4901015d985919a0403cd4c2c3ad122535f05c5
+  source_url: "https://github.com/davila7/claude-code-templates/tree/c4901015d985919a0403cd4c2c3ad122535f05c5/cli-tool/components/skills/development/seo"
   upstream_name: seo
   upstream_license: MIT
   attribution: davila7
   tier: community
-  synced_at: "2026-12-06T21:17:43Z"
+  synced_at: "2026-12-07T13:04:38Z"
 ---
 
 # SEO optimization
@@ -28,7 +28,7 @@ Search ranking factors (approximate influence):
 | Content quality & relevance | ~40% | Partial (structure) |
 | Backlinks & authority | ~25% | ✗ |
 | Technical SEO | ~15% | ✓ |
-| Page experience (Core Web Vitals) | ~10% | See [Core Web Vitals](https://github.com/davila7/claude-code-templates/blob/f878669f683c5d1f75c3efb1eee86384467ce7f0/cli-tool/components/skills/development/core-web-vitals/SKILL.md) |
+| Page experience (Core Web Vitals) | ~10% | See [Core Web Vitals](https://github.com/davila7/claude-code-templates/blob/c4901015d985919a0403cd4c2c3ad122535f05c5/cli-tool/components/skills/development/core-web-vitals/SKILL.md) |
 | On-page SEO | ~10% | ✓ |
 
 ---
@@ -517,5 +517,5 @@ body {
 
 - [Google Search Central](https://developers.google.com/search)
 - [Schema.org](https://schema.org/)
-- [Core Web Vitals](https://github.com/davila7/claude-code-templates/blob/f878669f683c5d1f75c3efb1eee86384467ce7f0/cli-tool/components/skills/development/core-web-vitals/SKILL.md)
-- [Web Quality Audit](https://github.com/davila7/claude-code-templates/blob/f878669f683c5d1f75c3efb1eee86384467ce7f0/cli-tool/components/skills/development/web-quality-audit/SKILL.md)
+- [Core Web Vitals](https://github.com/davila7/claude-code-templates/blob/c4901015d985919a0403cd4c2c3ad122535f05c5/cli-tool/components/skills/development/core-web-vitals/SKILL.md)
+- [Web Quality Audit](https://github.com/davila7/claude-code-templates/blob/c4901015d985919a0403cd4c2c3ad122535f05c5/cli-tool/components/skills/development/web-quality-audit/SKILL.md)

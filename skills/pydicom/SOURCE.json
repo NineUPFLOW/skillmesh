@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/scientific/pydicom/SKILL.md",
-  "source_commit": "f878669f683c5d1f75c3efb1eee86384467ce7f0",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/f878669f683c5d1f75c3efb1eee86384467ce7f0/cli-tool/components/skills/scientific/pydicom",
+  "source_commit": "c4901015d985919a0403cd4c2c3ad122535f05c5",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/c4901015d985919a0403cd4c2c3ad122535f05c5/cli-tool/components/skills/scientific/pydicom",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "pydicom",
-  "digest": "8fc19dc4e4a98ec7fed8b59d9bfa6161428bfcf525e5fd56d9787949c33176f4",
+  "digest": "51d5abcc089be96acc7c7907957935f2d53e350041f264f4241c49aee374f84d",
   "support_files": [],
-  "synced_at": "2026-12-06T21:18:15Z"
+  "synced_at": "2026-12-07T13:05:10Z"
 }

@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/python-zip-resource-lifetimes/SKILL.md
-  source_commit: 548044633bf7c1b2b426447cb79cb27139df3cd7
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/548044633bf7c1b2b426447cb79cb27139df3cd7/skills/python-zip-resource-lifetimes"
+  source_commit: 4f100670bac7eaaa43d11912a860df53db0e66a4
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/4f100670bac7eaaa43d11912a860df53db0e66a4/skills/python-zip-resource-lifetimes"
   upstream_name: python-zip-resource-lifetimes
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-06T21:18:07Z"
+  synced_at: "2026-12-07T13:05:02Z"
   upstream_category: development
   upstream_tags: python, packaging, zipimport, importlib, resources
 ---
@@ -54,7 +54,7 @@ Identify the actual package loader, packaging layout, and Python version. Locate
 
 ## Example
 
-Run the [zip resource lifetime fixture](https://github.com/sickn33/agentic-awesome-skills/blob/548044633bf7c1b2b426447cb79cb27139df3cd7/skills/python-zip-resource-lifetimes/references/read-the-resource-before-cleanup.md). It reproduces a lost path after context exit and returns a parsed value that remains usable.
+Run the [zip resource lifetime fixture](https://github.com/sickn33/agentic-awesome-skills/blob/4f100670bac7eaaa43d11912a860df53db0e66a4/skills/python-zip-resource-lifetimes/references/read-the-resource-before-cleanup.md). It reproduces a lost path after context exit and returns a parsed value that remains usable.
 
 ## Limitations
 

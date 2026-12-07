@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/python-csv-newline-preservation/SKILL.md
-  source_commit: 548044633bf7c1b2b426447cb79cb27139df3cd7
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/548044633bf7c1b2b426447cb79cb27139df3cd7/skills/python-csv-newline-preservation"
+  source_commit: 4f100670bac7eaaa43d11912a860df53db0e66a4
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/4f100670bac7eaaa43d11912a860df53db0e66a4/skills/python-csv-newline-preservation"
   upstream_name: python-csv-newline-preservation
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-06T21:18:07Z"
+  synced_at: "2026-12-07T13:05:02Z"
   upstream_category: data-ai
   upstream_tags: python, csv, windows, serialization, data-integrity
 ---
@@ -57,7 +57,7 @@ Give the `csv` parser and writer control of record boundaries. Test both the fil
 
 ## Example
 
-[Preserve CRLF in a CSV round trip](https://github.com/sickn33/agentic-awesome-skills/blob/548044633bf7c1b2b426447cb79cb27139df3cd7/skills/python-csv-newline-preservation/references/preserve-crlf-in-a-csv-round-trip.md) shows the extra-CR writer failure, the reader-only normalization failure and the corrected file.
+[Preserve CRLF in a CSV round trip](https://github.com/sickn33/agentic-awesome-skills/blob/4f100670bac7eaaa43d11912a860df53db0e66a4/skills/python-csv-newline-preservation/references/preserve-crlf-in-a-csv-round-trip.md) shows the extra-CR writer failure, the reader-only normalization failure and the corrected file.
 
 ## Limitations
 

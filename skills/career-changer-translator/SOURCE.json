@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/career/career-changer-translator/SKILL.md",
-  "source_commit": "f878669f683c5d1f75c3efb1eee86384467ce7f0",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/f878669f683c5d1f75c3efb1eee86384467ce7f0/cli-tool/components/skills/career/career-changer-translator",
+  "source_commit": "c4901015d985919a0403cd4c2c3ad122535f05c5",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/c4901015d985919a0403cd4c2c3ad122535f05c5/cli-tool/components/skills/career/career-changer-translator",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "career-changer-translator",
-  "digest": "ec65d4e7baa5c737f8b79411f3cc254ac947d3590370f0261b6b0d0dc66db882",
+  "digest": "e145b02f269a4d063269e631edd137180d72a6a21abd3d876af601cab4f1caec",
   "support_files": [],
-  "synced_at": "2026-12-06T21:18:13Z"
+  "synced_at": "2026-12-07T13:05:09Z"
 }

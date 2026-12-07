@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: davila7/claude-code-templates
   source_path: cli-tool/components/skills/development/pudu-task-telemetry/SKILL.md
-  source_commit: f878669f683c5d1f75c3efb1eee86384467ce7f0
-  source_url: "https://github.com/davila7/claude-code-templates/tree/f878669f683c5d1f75c3efb1eee86384467ce7f0/cli-tool/components/skills/development/pudu-task-telemetry"
+  source_commit: c4901015d985919a0403cd4c2c3ad122535f05c5
+  source_url: "https://github.com/davila7/claude-code-templates/tree/c4901015d985919a0403cd4c2c3ad122535f05c5/cli-tool/components/skills/development/pudu-task-telemetry"
   upstream_name: pudu-task-telemetry
   upstream_license: MIT
   attribution: davila7
   tier: community
-  synced_at: "2026-12-06T21:17:43Z"
+  synced_at: "2026-12-07T13:04:38Z"
 ---
 
 # Pudu Task Telemetry
@@ -34,7 +34,7 @@ node .claude/skills/pudu-task-telemetry/scripts/pudu-task.mjs doctor --repo . --
 
 Requires Node.js >=20, Pudu AI on PATH, and a running Ollama server. Diagnose
 missing dependencies without installing packages, downloading models, or changing
-global settings. Read [setup.md](https://github.com/davila7/claude-code-templates/blob/f878669f683c5d1f75c3efb1eee86384467ce7f0/cli-tool/components/skills/development/pudu-task-telemetry/references/setup.md) for configuration and the
+global settings. Read [setup.md](https://github.com/davila7/claude-code-templates/blob/c4901015d985919a0403cd4c2c3ad122535f05c5/cli-tool/components/skills/development/pudu-task-telemetry/references/setup.md) for configuration and the
 separate server-side local-only prerequisite. A loopback URL alone does not
 prove that the server cannot forward a request to cloud inference.
 
@@ -47,13 +47,13 @@ node .claude/skills/pudu-task-telemetry/scripts/pudu-task.mjs recommend --repo .
 Prefer installed models that fit the task's context and hardware. A Pudu hardware
 score is not a quality score. Without a comparable verified suite, recommendations
 return `needs_selection`; select a model explicitly for a pilot. Read
-[model-selection.md](https://github.com/davila7/claude-code-templates/blob/f878669f683c5d1f75c3efb1eee86384467ce7f0/cli-tool/components/skills/development/pudu-task-telemetry/references/model-selection.md) before using `--model auto`
+[model-selection.md](https://github.com/davila7/claude-code-templates/blob/c4901015d985919a0403cd4c2c3ad122535f05c5/cli-tool/components/skills/development/pudu-task-telemetry/references/model-selection.md) before using `--model auto`
 or interpreting comparisons. Do not invent model IDs or claim a universal winner.
 
 ## 3. Execute a bounded subtask
 
 Prepare a task description file and a request JSON containing only the context
-needed for the subtask. See [examples.md](https://github.com/davila7/claude-code-templates/blob/f878669f683c5d1f75c3efb1eee86384467ce7f0/cli-tool/components/skills/development/pudu-task-telemetry/references/examples.md) for exact input
+needed for the subtask. See [examples.md](https://github.com/davila7/claude-code-templates/blob/c4901015d985919a0403cd4c2c3ad122535f05c5/cli-tool/components/skills/development/pudu-task-telemetry/references/examples.md) for exact input
 formats and commands. Never pass sensitive prompt text as CLI arguments.
 
 Start a task, then use the returned UUID and an installed model:
@@ -94,7 +94,7 @@ status/source, and missing measurements. Separate Pudu `llama-bench` evidence
 from the actual Ollama call. CPU and memory are system-wide. GPU, power,
 temperature, swap and model RSS are unavailable in this implementation.
 
-Read [telemetry-contract.md](https://github.com/davila7/claude-code-templates/blob/f878669f683c5d1f75c3efb1eee86384467ce7f0/cli-tool/components/skills/development/pudu-task-telemetry/references/telemetry-contract.md) for units, limits,
+Read [telemetry-contract.md](https://github.com/davila7/claude-code-templates/blob/c4901015d985919a0403cd4c2c3ad122535f05c5/cli-tool/components/skills/development/pudu-task-telemetry/references/telemetry-contract.md) for units, limits,
 exit codes, storage, and comparison semantics. Do not infer cost savings,
 model intelligence, context occupancy, or complete host-session token usage.
 

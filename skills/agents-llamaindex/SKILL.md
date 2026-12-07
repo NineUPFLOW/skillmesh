@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: davila7/claude-code-templates
   source_path: cli-tool/components/skills/ai-research/agents-llamaindex/SKILL.md
-  source_commit: f878669f683c5d1f75c3efb1eee86384467ce7f0
-  source_url: "https://github.com/davila7/claude-code-templates/tree/f878669f683c5d1f75c3efb1eee86384467ce7f0/cli-tool/components/skills/ai-research/agents-llamaindex"
+  source_commit: c4901015d985919a0403cd4c2c3ad122535f05c5
+  source_url: "https://github.com/davila7/claude-code-templates/tree/c4901015d985919a0403cd4c2c3ad122535f05c5/cli-tool/components/skills/ai-research/agents-llamaindex"
   upstream_name: agents-llamaindex
   upstream_license: MIT
   attribution: davila7
   tier: community
-  synced_at: "2026-12-06T21:17:43Z"
+  synced_at: "2026-12-07T13:04:38Z"
 ---
 
 # LlamaIndex - Data Framework for LLM Applications
@@ -559,9 +559,9 @@ while True:
 
 ## References
 
-- **[Query Engines Guide](https://github.com/davila7/claude-code-templates/blob/f878669f683c5d1f75c3efb1eee86384467ce7f0/cli-tool/components/skills/ai-research/agents-llamaindex/references/query_engines.md)** - Query modes, customization, streaming
-- **[Agents Guide](https://github.com/davila7/claude-code-templates/blob/f878669f683c5d1f75c3efb1eee86384467ce7f0/cli-tool/components/skills/ai-research/agents-llamaindex/references/agents.md)** - Tool creation, RAG agents, multi-step reasoning
-- **[Data Connectors Guide](https://github.com/davila7/claude-code-templates/blob/f878669f683c5d1f75c3efb1eee86384467ce7f0/cli-tool/components/skills/ai-research/agents-llamaindex/references/data_connectors.md)** - 300+ connectors, custom loaders
+- **[Query Engines Guide](https://github.com/davila7/claude-code-templates/blob/c4901015d985919a0403cd4c2c3ad122535f05c5/cli-tool/components/skills/ai-research/agents-llamaindex/references/query_engines.md)** - Query modes, customization, streaming
+- **[Agents Guide](https://github.com/davila7/claude-code-templates/blob/c4901015d985919a0403cd4c2c3ad122535f05c5/cli-tool/components/skills/ai-research/agents-llamaindex/references/agents.md)** - Tool creation, RAG agents, multi-step reasoning
+- **[Data Connectors Guide](https://github.com/davila7/claude-code-templates/blob/c4901015d985919a0403cd4c2c3ad122535f05c5/cli-tool/components/skills/ai-research/agents-llamaindex/references/data_connectors.md)** - 300+ connectors, custom loaders
 
 ## Resources
 

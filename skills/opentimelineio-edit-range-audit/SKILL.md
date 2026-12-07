@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/opentimelineio-edit-range-audit/SKILL.md
-  source_commit: 548044633bf7c1b2b426447cb79cb27139df3cd7
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/548044633bf7c1b2b426447cb79cb27139df3cd7/skills/opentimelineio-edit-range-audit"
+  source_commit: 4f100670bac7eaaa43d11912a860df53db0e66a4
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/4f100670bac7eaaa43d11912a860df53db0e66a4/skills/opentimelineio-edit-range-audit"
   upstream_name: opentimelineio-edit-range-audit
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-06T21:18:07Z"
+  synced_at: "2026-12-07T13:05:02Z"
   upstream_category: development
   upstream_tags: opentimelineio, media, validation
 ---
@@ -33,7 +33,7 @@ Review proposed trims with a reproducible range oracle. Preserve missing media e
 
 ## Prerequisites
 
-Capture source_range and available_range from an authorized OpenTimelineIO 0.17.0 fixture. Convert frame positions and rates to the explicit rational profile. The harness uses Python 3.12 and its standard library. Use [the verification reference](https://github.com/sickn33/agentic-awesome-skills/blob/548044633bf7c1b2b426447cb79cb27139df3cd7/skills/opentimelineio-edit-range-audit/references/verification.md) for the input contract and runnable block.
+Capture source_range and available_range from an authorized OpenTimelineIO 0.17.0 fixture. Convert frame positions and rates to the explicit rational profile. The harness uses Python 3.12 and its standard library. Use [the verification reference](https://github.com/sickn33/agentic-awesome-skills/blob/4f100670bac7eaaa43d11912a860df53db0e66a4/skills/opentimelineio-edit-range-audit/references/verification.md) for the input contract and runnable block.
 
 ## How It Works
 

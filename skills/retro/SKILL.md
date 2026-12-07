@@ -15,13 +15,13 @@ metadata:
   origin: upstream
   source: garrytan/gstack
   source_path: retro/SKILL.md
-  source_commit: 09a8d1f003698511d8b1be6ff0b018cb86e4dc5f
-  source_url: "https://github.com/garrytan/gstack/tree/09a8d1f003698511d8b1be6ff0b018cb86e4dc5f/retro"
+  source_commit: 18febd270ae57c0d2e1c9926873e47838d15e60a
+  source_url: "https://github.com/garrytan/gstack/tree/18febd270ae57c0d2e1c9926873e47838d15e60a/retro"
   upstream_name: retro
   upstream_license: MIT
   attribution: garrytan
   tier: auto
-  synced_at: "2026-12-06T22:22:31Z"
+  synced_at: "2026-12-07T13:05:08Z"
   upstream_tags: weekly retro, what did we ship, engineering retrospective
 ---
 
@@ -200,12 +200,12 @@ Remember whether the fetch succeeded — the stale-base guard in Step 1 only BLO
 
 ### Step 1: Gather Metrics (one command)
 
-Run `gstack-retro-metrics` with the detected base branch and computed start:
+Run `gstack-retro-metrics` with the detected base branch and computed start (when Step 0.5's fetch succeeded, pass `--today "<today>"` so 48h follow-up settlement measures against at least the start of `<today>` while keeping same-day commits in the window; omit `--today` when offline or fetch failed):
 
 ```bash
 _RM="$HOME/.claude/skills/gstack/bin/gstack-retro-metrics"
 [ -x "$_RM" ] || _RM=".claude/skills/gstack/bin/gstack-retro-metrics"
-"$_RM" --base "<default>" --since "<since>" \
+"$_RM" --base "<default>" --since "<since>" --today "<today>" \
   || echo "RETRO_METRICS: unavailable — stale install (read the helper source for manual computation)"
 ```
 
@@ -250,6 +250,7 @@ Also check `RETRO_REF`: if it is not `origin/<default>` (local-only repo, missin
 | `TEAM_STREAK` / `USER_STREAK` | Consecutive commit days with anchor date (Step 11) |
 | `RETRO_CONTEXT` / `GREPTILE_HISTORY` / `REVIEW_BOT_HISTORY` / `TODOS_FILE` / `SKILL_USAGE_LOG` / `EUREKA_LOG` | Presence of optional inputs |
 | `FRICTION` / `FRICTION_SOURCES` | Friction by skill, top 3 (`questions=absent`: untracked) |
+| `SECOND_LOOK_REVERTS` / `SECOND_LOOK_REVERT` / `SECOND_LOOK_FOLLOWUPS_48H` / `SECOND_LOOK_FOLLOWUP_FILE` | Explicit linked reverts (target verified on ref) separated from unlabeled 48h same-file production follow-up clues (`unavailable` when history or the 48h window is incomplete) |
 
 **Optional inputs** (Read each file the script marks `present`):
 
@@ -287,6 +288,7 @@ Use the analyzed ref in the commit-count label (not always `main`). Test health 
 | Avg raw LOC/session-hour | N |
 | Bot signal | N% per bot (Y catches, Z FPs) |
 | Test Health | N test files · M changed this period · K regression test commits |
+| Changes worth a second look | X explicit linked reverts · Y/Z settled commits touched again in 48h (clues only) |
 
 Lead with user-visible features, then commit and logical-SLOC metrics; raw LOC
 is only context, not impact.
@@ -359,6 +361,12 @@ Show the `HOTSPOT` lines (top 10 most-changed files). Flag:
 - Files changed 5+ times (churn hotspots)
 - Test files vs production files in the hotspot list
 - VERSION/CHANGELOG frequency (version discipline indicator)
+
+### Step 6.5: Changes worth a second look
+
+Step 1 passed `--today "<today>"` when Step 0.5's fetch succeeded (and omitted it offline so a stale ref stays anchored to its latest commit). Keep the two `SECOND_LOOK_*` signals separate, preserve `unavailable (...)` wording verbatim (never write 0 for it), never call 48h follow-ups a defect rate, and never guess token counts from git:
+- **Explicit linked reverts** (`SECOND_LOOK_REVERTS`, plus any `SECOND_LOOK_REVERT:` rows): commits that explicitly reversed an earlier change verified on `RETRO_REF`.
+- **48h same-file follow-ups** (`SECOND_LOOK_FOLLOWUPS_48H`, plus top `SECOND_LOOK_FOLLOWUP_FILE:` rows): settled production commits touched again within 48h (excluding unsettled commits in the trailing 48h). Frame strictly as unlabeled clues worth a glance — planned multi-PR iterations and shared registries land here too.
 
 ### Step 7: PR Size Distribution
 

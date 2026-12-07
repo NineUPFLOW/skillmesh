@@ -10,13 +10,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/pixeltable/SKILL.md
-  source_commit: 548044633bf7c1b2b426447cb79cb27139df3cd7
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/548044633bf7c1b2b426447cb79cb27139df3cd7/skills/pixeltable"
+  source_commit: 4f100670bac7eaaa43d11912a860df53db0e66a4
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/4f100670bac7eaaa43d11912a860df53db0e66a4/skills/pixeltable"
   upstream_name: pixeltable
   upstream_license: Apache-2.0
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-06T21:18:07Z"
+  synced_at: "2026-12-07T13:05:02Z"
   upstream_category: databases
   upstream_tags: pixeltable, multimodal, embeddings, rag, computed-columns, vector-search
 ---
@@ -60,22 +60,22 @@ Within an agreed Pixeltable implementation, prefer the following native patterns
 4. **A separate vector database.** In an app, `__indexes__ = [pxt.EmbeddingIndex(...)]` on the model. In a notebook, `t.add_embedding_index(col, embedding=fn)`. Search with `.similarity(string=query)`.
 5. **`while not done:` agent loops.** Insert a row. The computed-column chain runs.
 
-Details: [anti-patterns.md](https://github.com/sickn33/agentic-awesome-skills/blob/548044633bf7c1b2b426447cb79cb27139df3cd7/skills/pixeltable/references/anti-patterns.md).
+Details: [anti-patterns.md](https://github.com/sickn33/agentic-awesome-skills/blob/4f100670bac7eaaa43d11912a860df53db0e66a4/skills/pixeltable/references/anti-patterns.md).
 
 ### Step 2: Know what a computed column does not do
 
 Pixeltable is a transactional database for multimodal values. `Image`, `Video`, `Audio`, `Document`, and `Array` columns take files and arrays directly. A computed column runs when its row arrives, inside that same atomic operation, and is stored. An embedding index embeds new and changed rows. An iterator view splits a row into chunks, frames, segments, or pages and stays current as the base table changes.
 
-A computed column is recomputed only when its own row's inputs change. It does not run when other rows change or when the clock changes, and it does not write to another table. There are no foreign keys, CHECK constraints, or multi-statement transactions. The translation for each of those gaps is in [conventional-design.md](https://github.com/sickn33/agentic-awesome-skills/blob/548044633bf7c1b2b426447cb79cb27139df3cd7/skills/pixeltable/references/conventional-design.md).
+A computed column is recomputed only when its own row's inputs change. It does not run when other rows change or when the clock changes, and it does not write to another table. There are no foreign keys, CHECK constraints, or multi-statement transactions. The translation for each of those gaps is in [conventional-design.md](https://github.com/sickn33/agentic-awesome-skills/blob/4f100670bac7eaaa43d11912a860df53db0e66a4/skills/pixeltable/references/conventional-design.md).
 
 ### Step 3: Build from a spec in phases
 
 Work through these phases in order. Each phase ends with a check. Start the next one only when it passes.
 
-1. **Separate what the spec requires from how it proposes to build it.** Meet the outcomes, input files, API and report contracts, and acceptance scenarios. The spec's tables, columns, types, SQL, workers, queues, status columns, cron jobs, scripts, and metrics tables are a conventional design. Translate that design with [conventional-design.md](https://github.com/sickn33/agentic-awesome-skills/blob/548044633bf7c1b2b426447cb79cb27139df3cd7/skills/pixeltable/references/conventional-design.md). Do not copy it. "A nightly job writes `metrics_daily`" asks for the metrics, not for that table. `handles TEXT -- comma-separated` describes the input file, not the column type. A slow step behind an HTTP request is a route with `background=True`, whose job URL is the status to poll. Keep a list of departures from the spec's design for the report.
+1. **Separate what the spec requires from how it proposes to build it.** Meet the outcomes, input files, API and report contracts, and acceptance scenarios. The spec's tables, columns, types, SQL, workers, queues, status columns, cron jobs, scripts, and metrics tables are a conventional design. Translate that design with [conventional-design.md](https://github.com/sickn33/agentic-awesome-skills/blob/4f100670bac7eaaa43d11912a860df53db0e66a4/skills/pixeltable/references/conventional-design.md). Do not copy it. "A nightly job writes `metrics_daily`" asks for the metrics, not for that table. `handles TEXT -- comma-separated` describes the input file, not the column type. A slow step behind an HTTP request is a route with `background=True`, whose job URL is the status to poll. Keep a list of departures from the spec's design for the report.
 2. **Look at the data before creating a table.** Read the sample files with plain Python: types, nulls, time zones, formats, duplicates. Do not load them into the project's tables yet.
-3. **Design the schema in `app.py`.** Entities, primary keys, types, nullability, and whether each value is stored, computed from its row, or queried across rows: [schema-design.md](https://github.com/sickn33/agentic-awesome-skills/blob/548044633bf7c1b2b426447cb79cb27139df3cd7/skills/pixeltable/references/schema-design.md). An aggregate per base row over a view, such as each video's mean frame score, goes in a second table keyed like the base, with a `@pxt.query` column. Run `pxt guide AREA` (`tables`, `serving`, `providers`, `json`, and the other areas) before writing each part.
-4. **Write derived values as expressions.** A UDF is for one step that has no expression form: [expressions.md](https://github.com/sickn33/agentic-awesome-skills/blob/548044633bf7c1b2b426447cb79cb27139df3cd7/skills/pixeltable/references/expressions.md). Before writing one, run `pxt functions --search <task>` and `pxt functions --on <Type>`. Python's own operations do not apply to a column: no f-strings, `str()`, `is None`, `and`, `or`, or `not`.
+3. **Design the schema in `app.py`.** Entities, primary keys, types, nullability, and whether each value is stored, computed from its row, or queried across rows: [schema-design.md](https://github.com/sickn33/agentic-awesome-skills/blob/4f100670bac7eaaa43d11912a860df53db0e66a4/skills/pixeltable/references/schema-design.md). An aggregate per base row over a view, such as each video's mean frame score, goes in a second table keyed like the base, with a `@pxt.query` column. Run `pxt guide AREA` (`tables`, `serving`, `providers`, `json`, and the other areas) before writing each part.
+4. **Write derived values as expressions.** A UDF is for one step that has no expression form: [expressions.md](https://github.com/sickn33/agentic-awesome-skills/blob/4f100670bac7eaaa43d11912a860df53db0e66a4/skills/pixeltable/references/expressions.md). Before writing one, run `pxt functions --search <task>` and `pxt functions --on <Type>`. Python's own operations do not apply to a column: no f-strings, `str()`, `is None`, `and`, `or`, or `not`.
 5. **Get the design clean before any table exists.** `pxt schema check` and `pxt lint` import project Python. That is code execution, not a sandbox. Statically review `app.py` and its imports first, then run only approved commands in a restricted environment without unrelated credentials. Run `pxt schema check app.py`, then `pxt lint` on `app.py` and the scripts (`pxt lint app.py load.py`). A separate model reviews the files against the rules that `pxt guide review` prints. A review takes several minutes: give `pxt lint` a command timeout of 10 minutes. It uses the coding-agent reviewer already available to the process. Do not ask for a new provider key. Fix each finding and run `pxt lint` again, until it reports none, or until the fix of each remaining finding does not work in this release (say what you tried). A finding stands even when the spec describes the flagged design. Until this step passes, do not write the project's catalog directory. Try a model call with `pxt.eval_udf()`, and try tables in a scratch directory (`pxt schema update app.py my_app_dev`) that you drop afterwards. Insert only a few rows there. Every inserted row runs the paid model columns again.
 6. **Create the tables and load a small sample.** Run `pxt schema update app.py my_app` and insert a few rows. Check `pxt errors my_app/docs`, and compare a few results with an independent calculation. Fix key, type, and nullability problems now.
 7. **Load everything, serve it, and run the spec's acceptance scenarios.** Run each report, query, and request in the spec, and check the results against the data.
@@ -83,10 +83,10 @@ Work through these phases in order. Each phase ends with a check. Start the next
 
 ### Step 4: Change a project that already has data
 
-The catalog contains the user's data. Show the plan and ask before you drop, revert, pass `--allow-destructive`, or add or recompute a paid model column on existing rows. [safe-changes.md](https://github.com/sickn33/agentic-awesome-skills/blob/548044633bf7c1b2b426447cb79cb27139df3cd7/skills/pixeltable/references/safe-changes.md).
+The catalog contains the user's data. Show the plan and ask before you drop, revert, pass `--allow-destructive`, or add or recompute a paid model column on existing rows. [safe-changes.md](https://github.com/sickn33/agentic-awesome-skills/blob/4f100670bac7eaaa43d11912a860df53db0e66a4/skills/pixeltable/references/safe-changes.md).
 
 1. Edit `app.py` and the scripts, then run `pxt lint` on the changed files and fix its findings before applying anything.
-2. Read the plan with `pxt schema diff app.py my_app`. Additive changes apply directly. For a destructive or unsupported change, follow [safe-changes.md](https://github.com/sickn33/agentic-awesome-skills/blob/548044633bf7c1b2b426447cb79cb27139df3cd7/skills/pixeltable/references/safe-changes.md) and ask first.
+2. Read the plan with `pxt schema diff app.py my_app`. Additive changes apply directly. For a destructive or unsupported change, follow [safe-changes.md](https://github.com/sickn33/agentic-awesome-skills/blob/4f100670bac7eaaa43d11912a860df53db0e66a4/skills/pixeltable/references/safe-changes.md) and ask first.
 3. Apply it with `pxt schema update`, run the spec's acceptance scenarios again, and report as in phase 8.
 
 ### Step 5: Run the commands
@@ -170,11 +170,11 @@ Apps use `app.py` plus `pxt schema update` and `pxt service update`, with indexe
 
 | Need | Open |
 |------|------|
-| Turn a spec's workers, queues, and status columns into tables and columns | [conventional-design.md](https://github.com/sickn33/agentic-awesome-skills/blob/548044633bf7c1b2b426447cb79cb27139df3cd7/skills/pixeltable/references/conventional-design.md) |
-| Keys, types, nullability, references, history | [schema-design.md](https://github.com/sickn33/agentic-awesome-skills/blob/548044633bf7c1b2b426447cb79cb27139df3cd7/skills/pixeltable/references/schema-design.md) |
-| Expressions, and when to write a UDF | [expressions.md](https://github.com/sickn33/agentic-awesome-skills/blob/548044633bf7c1b2b426447cb79cb27139df3cd7/skills/pixeltable/references/expressions.md) |
-| Drops, recomputes, schema changes on a project with data | [safe-changes.md](https://github.com/sickn33/agentic-awesome-skills/blob/548044633bf7c1b2b426447cb79cb27139df3cd7/skills/pixeltable/references/safe-changes.md) |
-| Wrong stack | [anti-patterns.md](https://github.com/sickn33/agentic-awesome-skills/blob/548044633bf7c1b2b426447cb79cb27139df3cd7/skills/pixeltable/references/anti-patterns.md) |
+| Turn a spec's workers, queues, and status columns into tables and columns | [conventional-design.md](https://github.com/sickn33/agentic-awesome-skills/blob/4f100670bac7eaaa43d11912a860df53db0e66a4/skills/pixeltable/references/conventional-design.md) |
+| Keys, types, nullability, references, history | [schema-design.md](https://github.com/sickn33/agentic-awesome-skills/blob/4f100670bac7eaaa43d11912a860df53db0e66a4/skills/pixeltable/references/schema-design.md) |
+| Expressions, and when to write a UDF | [expressions.md](https://github.com/sickn33/agentic-awesome-skills/blob/4f100670bac7eaaa43d11912a860df53db0e66a4/skills/pixeltable/references/expressions.md) |
+| Drops, recomputes, schema changes on a project with data | [safe-changes.md](https://github.com/sickn33/agentic-awesome-skills/blob/4f100670bac7eaaa43d11912a860df53db0e66a4/skills/pixeltable/references/safe-changes.md) |
+| Wrong stack | [anti-patterns.md](https://github.com/sickn33/agentic-awesome-skills/blob/4f100670bac7eaaa43d11912a860df53db0e66a4/skills/pixeltable/references/anti-patterns.md) |
 | How this release behaves in one area | `pxt guide` lists the areas; `pxt guide tables` prints one |
 | What a function or a command takes | `pxt functions --search <text>`, `pxt functions --on <Type>`, `pxt COMMAND --help` |
 

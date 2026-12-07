@@ -8,13 +8,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/customs-trade-compliance/SKILL.md
-  source_commit: 548044633bf7c1b2b426447cb79cb27139df3cd7
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/548044633bf7c1b2b426447cb79cb27139df3cd7/skills/customs-trade-compliance"
+  source_commit: 4f100670bac7eaaa43d11912a860df53db0e66a4
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/4f100670bac7eaaa43d11912a860df53db0e66a4/skills/customs-trade-compliance"
   upstream_name: customs-trade-compliance
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-06T21:18:07Z"
+  synced_at: "2026-12-07T13:05:01Z"
 ---
 
 # Customs & Trade Compliance
@@ -110,9 +110,9 @@ alone. Do not promise duty savings, licences, refunds or penalty mitigation.
 
 ## References
 
-- [Decision frameworks and primary sources](https://github.com/sickn33/agentic-awesome-skills/blob/548044633bf7c1b2b426447cb79cb27139df3cd7/skills/customs-trade-compliance/references/decision-frameworks.md)
-- [Ten edge cases](https://github.com/sickn33/agentic-awesome-skills/blob/548044633bf7c1b2b426447cb79cb27139df3cd7/skills/customs-trade-compliance/references/edge-cases.md)
-- [Draft communication templates](https://github.com/sickn33/agentic-awesome-skills/blob/548044633bf7c1b2b426447cb79cb27139df3cd7/skills/customs-trade-compliance/references/communication-templates.md)
+- [Decision frameworks and primary sources](https://github.com/sickn33/agentic-awesome-skills/blob/4f100670bac7eaaa43d11912a860df53db0e66a4/skills/customs-trade-compliance/references/decision-frameworks.md)
+- [Ten edge cases](https://github.com/sickn33/agentic-awesome-skills/blob/4f100670bac7eaaa43d11912a860df53db0e66a4/skills/customs-trade-compliance/references/edge-cases.md)
+- [Draft communication templates](https://github.com/sickn33/agentic-awesome-skills/blob/4f100670bac7eaaa43d11912a860df53db0e66a4/skills/customs-trade-compliance/references/communication-templates.md)
 
 ## Limitations
 

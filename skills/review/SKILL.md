@@ -25,13 +25,13 @@ metadata:
   origin: upstream
   source: garrytan/gstack
   source_path: review/SKILL.md
-  source_commit: 09a8d1f003698511d8b1be6ff0b018cb86e4dc5f
-  source_url: "https://github.com/garrytan/gstack/tree/09a8d1f003698511d8b1be6ff0b018cb86e4dc5f/review"
+  source_commit: 18febd270ae57c0d2e1c9926873e47838d15e60a
+  source_url: "https://github.com/garrytan/gstack/tree/18febd270ae57c0d2e1c9926873e47838d15e60a/review"
   upstream_name: review
   upstream_license: MIT
   attribution: garrytan
   tier: auto
-  synced_at: "2026-12-06T22:22:31Z"
+  synced_at: "2026-12-07T13:05:08Z"
   upstream_tags: review my changes, look over my diff, review this pr, code review, check my diff, pre-landing review
 ---
 
@@ -42,7 +42,7 @@ metadata:
 
 Finish only when each of these exists (contract v1):
 
-- `specialists-dispatched`: the specialist selection printed (`Dispatching N specialists:` ...), then one Agent dispatch per specialist it names (none when a small diff skips them), plus `cross-cutting` when Bash prints `DIFF_LINES: N` over 200.
+- `specialists-dispatched`: unless inline (below), the specialist selection printed (`Dispatching N specialists:` ...), then one Agent dispatch per specialist it names (none when a small diff skips them), plus `cross-cutting` when `DIFF_LINES: N` > 200.
 - `edge-case-audit`: an Agent dispatch for the edge case audit, its prompt including "defensive-security and chaos engineer" (or inline single-pass when low-risk and `PROD_DIFF_LINES: N` < 100, `DIFF_LINES: N` < 500).
 - `outside-voice`: Step 4.8's `gstack-outside-voice --pass edge-case` status, or a non-ready `CODEX_MODE:`.
 - `review-report`: a `Pre-Landing Review` with Gate edits filled in (`none: <why>` where the skill's own stop rule leaves one empty); run `gstack-review-precision gate` if CRITICAL >= 1.

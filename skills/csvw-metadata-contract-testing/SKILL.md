@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/csvw-metadata-contract-testing/SKILL.md
-  source_commit: 548044633bf7c1b2b426447cb79cb27139df3cd7
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/548044633bf7c1b2b426447cb79cb27139df3cd7/skills/csvw-metadata-contract-testing"
+  source_commit: 4f100670bac7eaaa43d11912a860df53db0e66a4
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/4f100670bac7eaaa43d11912a860df53db0e66a4/skills/csvw-metadata-contract-testing"
   upstream_name: csvw-metadata-contract-testing
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-06T21:18:07Z"
+  synced_at: "2026-12-07T13:05:01Z"
   upstream_category: development
   upstream_tags: csvw, data-quality, tabular
 ---
@@ -33,7 +33,7 @@ Catch typed cell and key regressions before a tabular export is converted to RDF
 
 ## Prerequisites
 
-Supply two local CSV strings and their reviewed projected CSVW 2015 column, datatype, null, primary-key and foreign-key metadata. The harness uses Python 3.12 and its standard library. Use [the verification reference](https://github.com/sickn33/agentic-awesome-skills/blob/548044633bf7c1b2b426447cb79cb27139df3cd7/skills/csvw-metadata-contract-testing/references/verification.md) for the input contract and runnable block.
+Supply two local CSV strings and their reviewed projected CSVW 2015 column, datatype, null, primary-key and foreign-key metadata. The harness uses Python 3.12 and its standard library. Use [the verification reference](https://github.com/sickn33/agentic-awesome-skills/blob/4f100670bac7eaaa43d11912a860df53db0e66a4/skills/csvw-metadata-contract-testing/references/verification.md) for the input contract and runnable block.
 
 ## How It Works
 

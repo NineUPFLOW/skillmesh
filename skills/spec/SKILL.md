@@ -21,13 +21,13 @@ metadata:
   origin: upstream
   source: garrytan/gstack
   source_path: spec/SKILL.md
-  source_commit: 09a8d1f003698511d8b1be6ff0b018cb86e4dc5f
-  source_url: "https://github.com/garrytan/gstack/tree/09a8d1f003698511d8b1be6ff0b018cb86e4dc5f/spec"
+  source_commit: 18febd270ae57c0d2e1c9926873e47838d15e60a
+  source_url: "https://github.com/garrytan/gstack/tree/18febd270ae57c0d2e1c9926873e47838d15e60a/spec"
   upstream_name: spec
   upstream_license: MIT
   attribution: garrytan
   tier: auto
-  synced_at: "2026-12-06T22:22:31Z"
+  synced_at: "2026-12-07T13:05:08Z"
   upstream_tags: spec this out, file an issue, write up a ticket, turn this into an issue, make this a github issue, turn this into a backlog item
 ---
 
@@ -289,6 +289,7 @@ gate, file, archive, or spawn from this summary:
 - **End every message with your questions.** Last thing the user reads.
 - **Call out assumptions explicitly.** "I'm assuming this only affects the admin
   role — is that right?"
+- **Check the converse on one-way rules:** On "only when X" / "if X then Y" rules, ask if the reverse holds: when X is true, must Y happen, or would doing nothing vacuously satisfy the rule? Raise a question + vacuous counterexample if underspecified; skip and never rewrite to iff when other gates or one-way discretion are explicit.
 - **Reference specific code when you can.** Don't ask "does this touch the
   database?" — look at the code and ask "this needs a new column on `orders` —
   or is a separate table better?"

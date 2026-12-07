@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/html-dialog-confirmation-result/SKILL.md
-  source_commit: 548044633bf7c1b2b426447cb79cb27139df3cd7
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/548044633bf7c1b2b426447cb79cb27139df3cd7/skills/html-dialog-confirmation-result"
+  source_commit: 4f100670bac7eaaa43d11912a860df53db0e66a4
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/4f100670bac7eaaa43d11912a860df53db0e66a4/skills/html-dialog-confirmation-result"
   upstream_name: html-dialog-confirmation-result
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-06T21:18:07Z"
+  synced_at: "2026-12-07T13:05:02Z"
   upstream_category: development
   upstream_tags: html, accessibility, dialogs, browser-testing
 ---
@@ -46,7 +46,7 @@ Keep a native dialog's result tied to the request that opened it. A dismissal ca
 
 ## Examples
 
-Run [the reusable confirmation fixture](https://github.com/sickn33/agentic-awesome-skills/blob/548044633bf7c1b2b426447cb79cb27139df3cd7/skills/html-dialog-confirmation-result/references/verify-dialog-results.md) to check repeated opens, Escape, an explicit Cancel button, a scripted close request, and focus recovery.
+Run [the reusable confirmation fixture](https://github.com/sickn33/agentic-awesome-skills/blob/4f100670bac7eaaa43d11912a860df53db0e66a4/skills/html-dialog-confirmation-result/references/verify-dialog-results.md) to check repeated opens, Escape, an explicit Cancel button, a scripted close request, and focus recovery.
 
 ## Limitations
 

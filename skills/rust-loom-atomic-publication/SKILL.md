@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/rust-loom-atomic-publication/SKILL.md
-  source_commit: 548044633bf7c1b2b426447cb79cb27139df3cd7
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/548044633bf7c1b2b426447cb79cb27139df3cd7/skills/rust-loom-atomic-publication"
+  source_commit: 4f100670bac7eaaa43d11912a860df53db0e66a4
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/4f100670bac7eaaa43d11912a860df53db0e66a4/skills/rust-loom-atomic-publication"
   upstream_name: rust-loom-atomic-publication
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-06T21:18:07Z"
+  synced_at: "2026-12-07T13:05:02Z"
   upstream_category: development
   upstream_tags: rust, loom, atomics, concurrency, memory-ordering, testing
 ---
@@ -60,7 +60,7 @@ Reader check   if ready=true, value must be 42
 
 ## Example
 
-Run the [one-shot publication fixture](https://github.com/sickn33/agentic-awesome-skills/blob/548044633bf7c1b2b426447cb79cb27139df3cd7/skills/rust-loom-atomic-publication/references/stale-value-after-ready.md). It checks relaxed, one-sided, and paired release/acquire variants with the same data and expected observation.
+Run the [one-shot publication fixture](https://github.com/sickn33/agentic-awesome-skills/blob/4f100670bac7eaaa43d11912a860df53db0e66a4/skills/rust-loom-atomic-publication/references/stale-value-after-ready.md). It checks relaxed, one-sided, and paired release/acquire variants with the same data and expected observation.
 
 ## Limitations
 
