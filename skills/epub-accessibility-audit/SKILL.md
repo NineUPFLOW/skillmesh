@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/epub-accessibility-audit/SKILL.md
-  source_commit: 4f100670bac7eaaa43d11912a860df53db0e66a4
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/4f100670bac7eaaa43d11912a860df53db0e66a4/skills/epub-accessibility-audit"
+  source_commit: 286110ba21ec88c52ba7f59a69d5bbe4c0d18cc5
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/286110ba21ec88c52ba7f59a69d5bbe4c0d18cc5/skills/epub-accessibility-audit"
   upstream_name: epub-accessibility-audit
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-07T13:05:02Z"
+  synced_at: "2026-12-07T21:18:03Z"
   upstream_category: development
   upstream_tags: epub, epubcheck, accessibility, epub-a11y, validation, publishing
 ---
@@ -51,7 +51,7 @@ Distinction from existing accessibility skills:
 
 ### 2. Run EPUBCheck and EPUB Accessibility 1.1 inspection separately
 
-Run the local verification suite in [EPUB accessibility audit harness](https://github.com/sickn33/agentic-awesome-skills/blob/4f100670bac7eaaa43d11912a860df53db0e66a4/skills/epub-accessibility-audit/references/epub-accessibility-harness.md):
+Run the local verification suite in [EPUB accessibility audit harness](https://github.com/sickn33/agentic-awesome-skills/blob/286110ba21ec88c52ba7f59a69d5bbe4c0d18cc5/skills/epub-accessibility-audit/references/epub-accessibility-harness.md):
 
 1. **Structural & spec check (`EPUBCheck 5.4.0` when `run_epubcheck=True`):** Run `java -jar epubcheck.jar <file.epub> --json <report.json>` (`45s` timeout), handling missing report files, corrupt JSON, or subprocess/JVM failures gracefully without uncaught exceptions, to validate OCF `mimetype`, `container.xml`, `package.opf` version `3.0`, manifest file existence, spine reading order, and nav links. The default is bounded Python-only inspection for untrusted `.epub` archives. Use it (`run_epubcheck=False` / `inspect_epub_python_only`) so the external Java JVM is **never** invoked; structural checks report `structural_status="NOT_TESTED"` (`structural_valid=None`, `epubcheck_errors=None`) distinctly from EPUBCheck pass/fail.
 2. **Accessibility metadata (`EPUB Accessibility 1.1` §2.2 spec vs. recommended vs. project policy):** Parse `package.opf` with XXE-disabled `lxml.etree.XMLParser(resolve_entities=False, no_network=True)` while separating:
@@ -70,7 +70,7 @@ Always emit distinct sections in the audit output:
 
 ## Examples
 
-Run the self-contained verification suite in [EPUB accessibility audit harness](https://github.com/sickn33/agentic-awesome-skills/blob/4f100670bac7eaaa43d11912a860df53db0e66a4/skills/epub-accessibility-audit/references/epub-accessibility-harness.md):
+Run the self-contained verification suite in [EPUB accessibility audit harness](https://github.com/sickn33/agentic-awesome-skills/blob/286110ba21ec88c52ba7f59a69d5bbe4c0d18cc5/skills/epub-accessibility-audit/references/epub-accessibility-harness.md):
 
 ```text
 User request: "Audit release.epub for EPUB 3.3 structural errors, broken TOC #fragment links, and EPUB Accessibility 1.1 metadata."

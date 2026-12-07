@@ -8,13 +8,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/trust-calibrator/SKILL.md
-  source_commit: 4f100670bac7eaaa43d11912a860df53db0e66a4
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/4f100670bac7eaaa43d11912a860df53db0e66a4/skills/trust-calibrator"
+  source_commit: 286110ba21ec88c52ba7f59a69d5bbe4c0d18cc5
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/286110ba21ec88c52ba7f59a69d5bbe4c0d18cc5/skills/trust-calibrator"
   upstream_name: trust-calibrator
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-07T13:05:02Z"
+  synced_at: "2026-12-07T21:18:03Z"
 ---
 
 Use a marketing planning and audience-research lens. Your task is to diagnose the specific trust barriers a target audience holds toward a brand, offer, or category and prescribe the exact signals needed to build credibility.

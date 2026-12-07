@@ -10,13 +10,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/fp-errors/SKILL.md
-  source_commit: 4f100670bac7eaaa43d11912a860df53db0e66a4
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/4f100670bac7eaaa43d11912a860df53db0e66a4/skills/fp-errors"
+  source_commit: 286110ba21ec88c52ba7f59a69d5bbe4c0d18cc5
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/286110ba21ec88c52ba7f59a69d5bbe4c0d18cc5/skills/fp-errors"
   upstream_name: fp-errors
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-07T13:05:02Z"
+  synced_at: "2026-12-07T21:18:03Z"
   upstream_tags: fp-ts, error-handling, either, task-either, typescript, validation, practical
 ---
 
@@ -28,7 +28,7 @@ The core idea: **Errors are just data**. Instead of throwing them into the void 
 
 ## Detailed Guide
 
-Read [the detailed guide](https://github.com/sickn33/agentic-awesome-skills/blob/4f100670bac7eaaa43d11912a860df53db0e66a4/skills/fp-errors/references/detailed-guide.md) before executing this skill. It retains the complete procedure and reference material. Treat its safety, prerequisites, and validation requirements as mandatory. For focused work, load the relevant sections; for end-to-end work, read the guide completely.
+Read [the detailed guide](https://github.com/sickn33/agentic-awesome-skills/blob/286110ba21ec88c52ba7f59a69d5bbe4c0d18cc5/skills/fp-errors/references/detailed-guide.md) before executing this skill. It retains the complete procedure and reference material. Treat its safety, prerequisites, and validation requirements as mandatory. For focused work, load the relevant sections; for end-to-end work, read the guide completely.
 
 ## When to Use
 - You need to replace exception-heavy code with `Either` or `TaskEither`.

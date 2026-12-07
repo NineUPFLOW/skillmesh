@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/sqlite-development/SKILL.md
-  source_commit: 4f100670bac7eaaa43d11912a860df53db0e66a4
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/4f100670bac7eaaa43d11912a860df53db0e66a4/skills/sqlite-development"
+  source_commit: 286110ba21ec88c52ba7f59a69d5bbe4c0d18cc5
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/286110ba21ec88c52ba7f59a69d5bbe4c0d18cc5/skills/sqlite-development"
   upstream_name: sqlite-development
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-07T13:05:02Z"
+  synced_at: "2026-12-07T21:18:03Z"
   upstream_category: database
   upstream_tags: sqlite, sql, wal, fts5, migrations
 ---
@@ -55,7 +55,7 @@ Identify the SQLite library version (`sqlite3.sqlite_version` or `SELECT sqlite_
 
 > An application using SQLite silently stored orphan rows, accepted string prices in an integer column, and hit `SQLITE_BUSY` under concurrent writes.
 
-Run the [worked WAL concurrency and integrity test](https://github.com/sickn33/agentic-awesome-skills/blob/4f100670bac7eaaa43d11912a860df53db0e66a4/skills/sqlite-development/references/wal-concurrency-and-fk.md) to reproduce each failure mode and verify per-connection `foreign_keys`, `STRICT` tables, and `BEGIN IMMEDIATE` serialization under WAL mode.
+Run the [worked WAL concurrency and integrity test](https://github.com/sickn33/agentic-awesome-skills/blob/286110ba21ec88c52ba7f59a69d5bbe4c0d18cc5/skills/sqlite-development/references/wal-concurrency-and-fk.md) to reproduce each failure mode and verify per-connection `foreign_keys`, `STRICT` tables, and `BEGIN IMMEDIATE` serialization under WAL mode.
 
 ## Limitations
 

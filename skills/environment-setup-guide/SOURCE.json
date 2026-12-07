@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/development/environment-setup-guide/SKILL.md",
-  "source_commit": "c4901015d985919a0403cd4c2c3ad122535f05c5",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/c4901015d985919a0403cd4c2c3ad122535f05c5/cli-tool/components/skills/development/environment-setup-guide",
+  "source_commit": "b0fc9e2358eda206570a01f4e016e0ead277233e",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/b0fc9e2358eda206570a01f4e016e0ead277233e/cli-tool/components/skills/development/environment-setup-guide",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "environment-setup-guide",
-  "digest": "0124671abb53f928c351e63eacba3264a3ee398544044eb3b772069d178b54b8",
+  "digest": "d0fea5f8fbce2fad69e1ae94bb5e052f84dfea8246969231b47d335914ff9def",
   "support_files": [],
-  "synced_at": "2026-12-07T13:05:09Z"
+  "synced_at": "2026-12-07T21:18:07Z"
 }

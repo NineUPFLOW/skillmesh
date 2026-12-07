@@ -4,13 +4,13 @@
   "source_id": "agentic-awesome-skills",
   "source": "sickn33/agentic-awesome-skills",
   "source_path": "skills/pyiceberg-schema-field-identity/SKILL.md",
-  "source_commit": "4f100670bac7eaaa43d11912a860df53db0e66a4",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/4f100670bac7eaaa43d11912a860df53db0e66a4/skills/pyiceberg-schema-field-identity",
+  "source_commit": "286110ba21ec88c52ba7f59a69d5bbe4c0d18cc5",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/286110ba21ec88c52ba7f59a69d5bbe4c0d18cc5/skills/pyiceberg-schema-field-identity",
   "license": "MIT",
   "attribution": "sickn33 / AAS contributors",
   "tier": "bulk",
   "upstream_name": "pyiceberg-schema-field-identity",
-  "digest": "1c7533e0a55cd5c71f4260abfe4483c906c162721a9eedcdefbda82bd21e850e",
+  "digest": "7e1ab22cf39058c9aa2e31c8d19614fc6af713dddafa70659265867eaf8b8b3b",
   "support_files": [],
-  "synced_at": "2026-12-07T13:05:10Z"
+  "synced_at": "2026-12-07T21:18:08Z"
 }

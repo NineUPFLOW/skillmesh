@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/ai-research/inference-serving-vllm/SKILL.md",
-  "source_commit": "c4901015d985919a0403cd4c2c3ad122535f05c5",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/c4901015d985919a0403cd4c2c3ad122535f05c5/cli-tool/components/skills/ai-research/inference-serving-vllm",
+  "source_commit": "b0fc9e2358eda206570a01f4e016e0ead277233e",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/b0fc9e2358eda206570a01f4e016e0ead277233e/cli-tool/components/skills/ai-research/inference-serving-vllm",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "inference-serving-vllm",
-  "digest": "d01dbf39ca7c7d3f7662ae6c351e00bcbfd4d0c686fc07806627ef2d35adc947",
+  "digest": "30b811dddfbd5a2e39c0d800dfaeb581d397f8a93dcdcb9ef13d689fb7b19948",
   "support_files": [],
-  "synced_at": "2026-12-07T13:05:10Z"
+  "synced_at": "2026-12-07T21:18:08Z"
 }

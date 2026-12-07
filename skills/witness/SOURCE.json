@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/development/witness/SKILL.md",
-  "source_commit": "c4901015d985919a0403cd4c2c3ad122535f05c5",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/c4901015d985919a0403cd4c2c3ad122535f05c5/cli-tool/components/skills/development/witness",
+  "source_commit": "b0fc9e2358eda206570a01f4e016e0ead277233e",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/b0fc9e2358eda206570a01f4e016e0ead277233e/cli-tool/components/skills/development/witness",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "witness",
-  "digest": "7ed787693f203dd944a1a317222edeefa9eca73c5371fd019d2ccccbe6cd0288",
+  "digest": "37f8b08181782588e1e0658a8ce432cea51a71b4a74c17aa14e4f4426dcb9e19",
   "support_files": [],
-  "synced_at": "2026-12-07T13:05:11Z"
+  "synced_at": "2026-12-07T21:18:09Z"
 }

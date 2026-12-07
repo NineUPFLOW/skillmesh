@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/development/zapier-workflows/SKILL.md",
-  "source_commit": "c4901015d985919a0403cd4c2c3ad122535f05c5",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/c4901015d985919a0403cd4c2c3ad122535f05c5/cli-tool/components/skills/development/zapier-workflows",
+  "source_commit": "b0fc9e2358eda206570a01f4e016e0ead277233e",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/b0fc9e2358eda206570a01f4e016e0ead277233e/cli-tool/components/skills/development/zapier-workflows",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "zapier-workflows",
-  "digest": "9b1e3663606c5e7b26ccb01c876e5858748ae2e987dd9cdf792ea854a2ac5aa9",
+  "digest": "1b043443cd5a20f3c3aa19268bab64abbdbfd92e8d010064936e8cb5b37e05f5",
   "support_files": [],
-  "synced_at": "2026-12-07T13:05:11Z"
+  "synced_at": "2026-12-07T21:18:09Z"
 }

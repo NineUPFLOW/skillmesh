@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/scientific/cellxgene-census/SKILL.md",
-  "source_commit": "c4901015d985919a0403cd4c2c3ad122535f05c5",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/c4901015d985919a0403cd4c2c3ad122535f05c5/cli-tool/components/skills/scientific/cellxgene-census",
+  "source_commit": "b0fc9e2358eda206570a01f4e016e0ead277233e",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/b0fc9e2358eda206570a01f4e016e0ead277233e/cli-tool/components/skills/scientific/cellxgene-census",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "cellxgene-census",
-  "digest": "ad9b6d48340b8de11df989aa2e5de7348ee44d1ef948303e667fe45a320c24c1",
+  "digest": "fa147a4744a6308fdeb66080aa41ef7b0434f3b2a9530076c730a57d34623c53",
   "support_files": [],
-  "synced_at": "2026-12-07T13:05:09Z"
+  "synced_at": "2026-12-07T21:18:07Z"
 }

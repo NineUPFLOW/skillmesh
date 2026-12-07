@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/rust-csv-logical-records/SKILL.md
-  source_commit: 4f100670bac7eaaa43d11912a860df53db0e66a4
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/4f100670bac7eaaa43d11912a860df53db0e66a4/skills/rust-csv-logical-records"
+  source_commit: 286110ba21ec88c52ba7f59a69d5bbe4c0d18cc5
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/286110ba21ec88c52ba7f59a69d5bbe4c0d18cc5/skills/rust-csv-logical-records"
   upstream_name: rust-csv-logical-records
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-07T13:05:02Z"
+  synced_at: "2026-12-07T21:18:03Z"
   upstream_category: development
   upstream_tags: rust, csv, parsing, data-import
 ---
@@ -57,7 +57,7 @@ metadata:
 
 ## Example
 
-Run [Read quoted multiline CSV](https://github.com/sickn33/agentic-awesome-skills/blob/4f100670bac7eaaa43d11912a860df53db0e66a4/skills/rust-csv-logical-records/references/read-quoted-multiline-csv.md). It reproduces data loss in physical-line splitting, verifies the decoded fields, and locates a later field-count error.
+Run [Read quoted multiline CSV](https://github.com/sickn33/agentic-awesome-skills/blob/286110ba21ec88c52ba7f59a69d5bbe4c0d18cc5/skills/rust-csv-logical-records/references/read-quoted-multiline-csv.md). It reproduces data loss in physical-line splitting, verifies the decoded fields, and locates a later field-count error.
 
 ## Limitations
 

@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: davila7/claude-code-templates
   source_path: cli-tool/components/skills/workflow-automation/rote/SKILL.md
-  source_commit: c4901015d985919a0403cd4c2c3ad122535f05c5
-  source_url: "https://github.com/davila7/claude-code-templates/tree/c4901015d985919a0403cd4c2c3ad122535f05c5/cli-tool/components/skills/workflow-automation/rote"
+  source_commit: b0fc9e2358eda206570a01f4e016e0ead277233e
+  source_url: "https://github.com/davila7/claude-code-templates/tree/b0fc9e2358eda206570a01f4e016e0ead277233e/cli-tool/components/skills/workflow-automation/rote"
   upstream_name: rote
   upstream_license: Apache-2.0
   attribution: davila7
   tier: community
-  synced_at: "2026-12-07T13:04:39Z"
+  synced_at: "2026-12-07T21:17:41Z"
 ---
 
 # rote: compile a skill into a deterministic pipeline

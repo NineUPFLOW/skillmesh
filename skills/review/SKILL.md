@@ -25,13 +25,13 @@ metadata:
   origin: upstream
   source: garrytan/gstack
   source_path: review/SKILL.md
-  source_commit: 18febd270ae57c0d2e1c9926873e47838d15e60a
-  source_url: "https://github.com/garrytan/gstack/tree/18febd270ae57c0d2e1c9926873e47838d15e60a/review"
+  source_commit: 06d80616bb16e3ebdf1092d9558a081d44dbd515
+  source_url: "https://github.com/garrytan/gstack/tree/06d80616bb16e3ebdf1092d9558a081d44dbd515/review"
   upstream_name: review
   upstream_license: MIT
   attribution: garrytan
   tier: auto
-  synced_at: "2026-12-07T13:05:08Z"
+  synced_at: "2026-12-07T21:18:06Z"
   upstream_tags: review my changes, look over my diff, review this pr, code review, check my diff, pre-landing review
 ---
 
@@ -108,7 +108,7 @@ sections. Read a section in full before doing its step; do not work from memory.
 ## Step 1: Check branch
 1. No diff: print **"Nothing to review — you're on the base branch or have no changes against it."** & stop.
 2. Run `git fetch origin <base> --quiet && echo "BASE_REFRESH: fresh" || echo "BASE_REFRESH: stale $(git rev-parse --short origin/<base> 2>/dev/null || git rev-parse --short <base>)"`, then `DIFF_BASE=$(git merge-base origin/<base> HEAD 2>/dev/null || git merge-base <base> HEAD) && git diff "$DIFF_BASE" --stat`. `stale` is not an empty diff: continue; report `Base coverage: stale at <revision>`.
-3. **Inline fast path** (not `--deep`/`--all-specialists`/`--<specialist>`/"full review"/"structured review"/"P1 gate"): **before reading diff/code**, `gstack-review-log --start review` + `--start edge-case-audit`; recompute `DIFF_BASE`; `gstack-review-precision select --diff-base "$DIFF_BASE" --markers`. On `single-pass-inline`, **skip `STOP` reads** (keep `edge-case-audit.md` if needed; interactive: 4.7 smoke): Step 3 read, `gstack-gate-diff <base>`, review + `EDGE-CASE AUDIT (inline):`, run `gstack-codex-probe preflight --native-review 2>/dev/null || gstack-review-precision preflight --host claude` (`edge-case-audit.md` if `ready`/`unverified`/fail), `--finish` `edge-case-audit` (`"source":"in-host"`) + `review`.
+3. **Inline fast path** (not `--deep`/`--all-specialists`/`--<specialist>`/"full review"/"structured review"/"P1 gate"): **before reading diff/code**, `gstack-review-log --start review` + `--start edge-case-audit`; recompute `DIFF_BASE`; `gstack-review-precision select --diff-base "$DIFF_BASE" --markers`. On `single-pass-inline`, **skip `STOP` reads** (keep `edge-case-audit.md` if needed; interactive: 4.7 smoke): Step 3, `gstack-gate-diff "$DIFF_BASE"`, review, `EDGE-CASE AUDIT (inline):`, run `gstack-codex-probe preflight --native-review 2>/dev/null || gstack-review-precision preflight --host claude` (`edge-case-audit.md` if `ready`/`unverified`/fail), `--finish` `edge-case-audit` (`"source":"in-host"`) + `review`.
 4. `gstack-contributor-mode detect` (`--contributor`): on `CONTRIBUTOR_MODE: on`, apply Steps 4–5 & log 5.8.
 
 ## Step 1.5: Scope Drift Detection

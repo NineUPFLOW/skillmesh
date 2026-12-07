@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/design-how-design-system-boss/SKILL.md
-  source_commit: 4f100670bac7eaaa43d11912a860df53db0e66a4
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/4f100670bac7eaaa43d11912a860df53db0e66a4/skills/design-how-design-system-boss"
+  source_commit: 286110ba21ec88c52ba7f59a69d5bbe4c0d18cc5
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/286110ba21ec88c52ba7f59a69d5bbe4c0d18cc5/skills/design-how-design-system-boss"
   upstream_name: design-how-design-system-boss
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-07T13:05:02Z"
+  synced_at: "2026-12-07T21:18:03Z"
   upstream_category: design
 ---
 
@@ -51,7 +51,7 @@ Requires an existing UI. A broad cleanup request carries no permission for a who
 
 ## Bundled resources
 
-Read a bundled playbook before routing: [build](https://github.com/sickn33/agentic-awesome-skills/blob/4f100670bac7eaaa43d11912a860df53db0e66a4/skills/design-how-design-system-boss/playbooks/build.md), [migrate](https://github.com/sickn33/agentic-awesome-skills/blob/4f100670bac7eaaa43d11912a860df53db0e66a4/skills/design-how-design-system-boss/playbooks/migrate.md), [component](https://github.com/sickn33/agentic-awesome-skills/blob/4f100670bac7eaaa43d11912a860df53db0e66a4/skills/design-how-design-system-boss/playbooks/component.md), or [review](https://github.com/sickn33/agentic-awesome-skills/blob/4f100670bac7eaaa43d11912a860df53db0e66a4/skills/design-how-design-system-boss/playbooks/review.md). Playbooks refer to the AAS sibling IDs installed with the Design.how pack. For shared definitions and taste settings, use the copies shipped with `design-how-build-design-system`. Use delegation only when the current host and user authorize it.
+Read a bundled playbook before routing: [build](https://github.com/sickn33/agentic-awesome-skills/blob/286110ba21ec88c52ba7f59a69d5bbe4c0d18cc5/skills/design-how-design-system-boss/playbooks/build.md), [migrate](https://github.com/sickn33/agentic-awesome-skills/blob/286110ba21ec88c52ba7f59a69d5bbe4c0d18cc5/skills/design-how-design-system-boss/playbooks/migrate.md), [component](https://github.com/sickn33/agentic-awesome-skills/blob/286110ba21ec88c52ba7f59a69d5bbe4c0d18cc5/skills/design-how-design-system-boss/playbooks/component.md), or [review](https://github.com/sickn33/agentic-awesome-skills/blob/286110ba21ec88c52ba7f59a69d5bbe4c0d18cc5/skills/design-how-design-system-boss/playbooks/review.md). Playbooks refer to the AAS sibling IDs installed with the Design.how pack. For shared definitions and taste settings, use the copies shipped with `design-how-build-design-system`. Use delegation only when the current host and user authorize it.
 
 ## Source
 

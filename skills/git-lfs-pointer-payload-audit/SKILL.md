@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/git-lfs-pointer-payload-audit/SKILL.md
-  source_commit: 4f100670bac7eaaa43d11912a860df53db0e66a4
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/4f100670bac7eaaa43d11912a860df53db0e66a4/skills/git-lfs-pointer-payload-audit"
+  source_commit: 286110ba21ec88c52ba7f59a69d5bbe4c0d18cc5
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/286110ba21ec88c52ba7f59a69d5bbe4c0d18cc5/skills/git-lfs-pointer-payload-audit"
   upstream_name: git-lfs-pointer-payload-audit
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-07T13:05:02Z"
+  synced_at: "2026-12-07T21:18:03Z"
   upstream_category: development
   upstream_tags: git-lfs, integrity, release
 ---
@@ -33,7 +33,7 @@ Verify a small Git LFS pointer against local candidate bytes. Distinguish an inv
 
 ## Prerequisites
 
-Supply an approved local canonical v1 pointer and optionally one approved local payload. The harness uses Python 3.12 and its standard library. Use [the verification reference](https://github.com/sickn33/agentic-awesome-skills/blob/4f100670bac7eaaa43d11912a860df53db0e66a4/skills/git-lfs-pointer-payload-audit/references/verification.md) for the input contract and runnable block.
+Supply an approved local canonical v1 pointer and optionally one approved local payload. The harness uses Python 3.12 and its standard library. Use [the verification reference](https://github.com/sickn33/agentic-awesome-skills/blob/286110ba21ec88c52ba7f59a69d5bbe4c0d18cc5/skills/git-lfs-pointer-payload-audit/references/verification.md) for the input contract and runnable block.
 
 ## How It Works
 

@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/design-how-make-font/SKILL.md
-  source_commit: 4f100670bac7eaaa43d11912a860df53db0e66a4
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/4f100670bac7eaaa43d11912a860df53db0e66a4/skills/design-how-make-font"
+  source_commit: 286110ba21ec88c52ba7f59a69d5bbe4c0d18cc5
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/286110ba21ec88c52ba7f59a69d5bbe4c0d18cc5/skills/design-how-make-font"
   upstream_name: design-how-make-font
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-07T13:05:02Z"
+  synced_at: "2026-12-07T21:18:03Z"
   upstream_category: design
 ---
 
@@ -48,7 +48,7 @@ Use Python in a project-local environment with FontTools, Brotli, uharfbuzz, num
 1. Run `scripts/measure_font.py` or `scripts/measure_image.py` for the permitted aggregate inputs. Use `scripts/make_targets.py` to build the targets and `scripts/find_foundation.py` to shortlist allowed base fonts.
 2. Run `scripts/fit_font.py` and `scripts/space_font.py` on the approved base. Pass input and output paths explicitly. Review the fit and spacing logs.
 3. Use `scripts/package.py`, `scripts/check_font.py`, `scripts/font_book.py`, and `scripts/render_book.mjs` for the package, verification and type specimen. Start each CLI with its help before assembling the pipeline. The license check accepts HTTP(S) URLs on the OFL site and the legacy SIL OFL page.
-4. The bundle includes [measuring](https://github.com/sickn33/agentic-awesome-skills/blob/4f100670bac7eaaa43d11912a860df53db0e66a4/skills/design-how-make-font/references/measuring.md), [foundation](https://github.com/sickn33/agentic-awesome-skills/blob/4f100670bac7eaaa43d11912a860df53db0e66a4/skills/design-how-make-font/references/foundation.md), [fitting](https://github.com/sickn33/agentic-awesome-skills/blob/4f100670bac7eaaa43d11912a860df53db0e66a4/skills/design-how-make-font/references/fitting.md), [spacing](https://github.com/sickn33/agentic-awesome-skills/blob/4f100670bac7eaaa43d11912a860df53db0e66a4/skills/design-how-make-font/references/spacing.md), [licensing](https://github.com/sickn33/agentic-awesome-skills/blob/4f100670bac7eaaa43d11912a860df53db0e66a4/skills/design-how-make-font/references/licensing.md), [checks](https://github.com/sickn33/agentic-awesome-skills/blob/4f100670bac7eaaa43d11912a860df53db0e66a4/skills/design-how-make-font/references/checks.md), and [font book](https://github.com/sickn33/agentic-awesome-skills/blob/4f100670bac7eaaa43d11912a860df53db0e66a4/skills/design-how-make-font/references/font-book.md) instructions.
+4. The bundle includes [measuring](https://github.com/sickn33/agentic-awesome-skills/blob/286110ba21ec88c52ba7f59a69d5bbe4c0d18cc5/skills/design-how-make-font/references/measuring.md), [foundation](https://github.com/sickn33/agentic-awesome-skills/blob/286110ba21ec88c52ba7f59a69d5bbe4c0d18cc5/skills/design-how-make-font/references/foundation.md), [fitting](https://github.com/sickn33/agentic-awesome-skills/blob/286110ba21ec88c52ba7f59a69d5bbe4c0d18cc5/skills/design-how-make-font/references/fitting.md), [spacing](https://github.com/sickn33/agentic-awesome-skills/blob/286110ba21ec88c52ba7f59a69d5bbe4c0d18cc5/skills/design-how-make-font/references/spacing.md), [licensing](https://github.com/sickn33/agentic-awesome-skills/blob/286110ba21ec88c52ba7f59a69d5bbe4c0d18cc5/skills/design-how-make-font/references/licensing.md), [checks](https://github.com/sickn33/agentic-awesome-skills/blob/286110ba21ec88c52ba7f59a69d5bbe4c0d18cc5/skills/design-how-make-font/references/checks.md), and [font book](https://github.com/sickn33/agentic-awesome-skills/blob/286110ba21ec88c52ba7f59a69d5bbe4c0d18cc5/skills/design-how-make-font/references/font-book.md) instructions.
 
 ## Source
 

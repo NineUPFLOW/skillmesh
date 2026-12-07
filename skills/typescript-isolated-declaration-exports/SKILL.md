@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/typescript-isolated-declaration-exports/SKILL.md
-  source_commit: 4f100670bac7eaaa43d11912a860df53db0e66a4
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/4f100670bac7eaaa43d11912a860df53db0e66a4/skills/typescript-isolated-declaration-exports"
+  source_commit: 286110ba21ec88c52ba7f59a69d5bbe4c0d18cc5
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/286110ba21ec88c52ba7f59a69d5bbe4c0d18cc5/skills/typescript-isolated-declaration-exports"
   upstream_name: typescript-isolated-declaration-exports
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-07T13:05:02Z"
+  synced_at: "2026-12-07T21:18:03Z"
   upstream_category: development
   upstream_tags: typescript, declaration-files, libraries, build, compatibility
 ---
@@ -56,7 +56,7 @@ Give public exports enough type information to support declaration generation ac
 
 ## Example
 
-[Emit declarations for an annotated export](https://github.com/sickn33/agentic-awesome-skills/blob/4f100670bac7eaaa43d11912a860df53db0e66a4/skills/typescript-isolated-declaration-exports/references/compile-the-declaration-consumer.md) compares ordinary and isolated emission for the same function and compiles a consumer of the corrected declaration.
+[Emit declarations for an annotated export](https://github.com/sickn33/agentic-awesome-skills/blob/286110ba21ec88c52ba7f59a69d5bbe4c0d18cc5/skills/typescript-isolated-declaration-exports/references/compile-the-declaration-consumer.md) compares ordinary and isolated emission for the same function and compiles a consumer of the corrected declaration.
 
 ## Limitations
 

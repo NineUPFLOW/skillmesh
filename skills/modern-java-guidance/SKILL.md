@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/modern-java-guidance/SKILL.md
-  source_commit: 4f100670bac7eaaa43d11912a860df53db0e66a4
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/4f100670bac7eaaa43d11912a860df53db0e66a4/skills/modern-java-guidance"
+  source_commit: 286110ba21ec88c52ba7f59a69d5bbe4c0d18cc5
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/286110ba21ec88c52ba7f59a69d5bbe4c0d18cc5/skills/modern-java-guidance"
   upstream_name: modern-java-guidance
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-07T13:05:02Z"
+  synced_at: "2026-12-07T21:18:03Z"
   upstream_category: development
   upstream_tags: java, spring-boot, java-21, spring-security, cli
 ---
@@ -50,7 +50,7 @@ Inspect `pom.xml`, `build.gradle(.kts)`, `gradle/libs.versions.toml`, or `.java-
 
 ### 2. Perform the task
 
-Use [references/java-21-25-core.md](https://github.com/sickn33/agentic-awesome-skills/blob/4f100670bac7eaaa43d11912a860df53db0e66a4/skills/modern-java-guidance/references/java-21-25-core.md) and [references/spring-boot-3x.md](https://github.com/sickn33/agentic-awesome-skills/blob/4f100670bac7eaaa43d11912a860df53db0e66a4/skills/modern-java-guidance/references/spring-boot-3x.md) (or `mjg search` / `mjg retrieve`) when writing or updating Java classes. Preserve public/legacy APIs and keep bounded thread pools for CPU-bound tasks.
+Use [references/java-21-25-core.md](https://github.com/sickn33/agentic-awesome-skills/blob/286110ba21ec88c52ba7f59a69d5bbe4c0d18cc5/skills/modern-java-guidance/references/java-21-25-core.md) and [references/spring-boot-3x.md](https://github.com/sickn33/agentic-awesome-skills/blob/286110ba21ec88c52ba7f59a69d5bbe4c0d18cc5/skills/modern-java-guidance/references/spring-boot-3x.md) (or `mjg search` / `mjg retrieve`) when writing or updating Java classes. Preserve public/legacy APIs and keep bounded thread pools for CPU-bound tasks.
 
 ### 3. Verify the result
 

@@ -8,13 +8,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/attack-chain/SKILL.md
-  source_commit: 4f100670bac7eaaa43d11912a860df53db0e66a4
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/4f100670bac7eaaa43d11912a860df53db0e66a4/skills/attack-chain"
+  source_commit: 286110ba21ec88c52ba7f59a69d5bbe4c0d18cc5
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/286110ba21ec88c52ba7f59a69d5bbe4c0d18cc5/skills/attack-chain"
   upstream_name: attack-chain
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-07T13:05:01Z"
+  synced_at: "2026-12-07T21:18:02Z"
 ---
 
 > **⚠️ AUTHORIZED USE ONLY**
@@ -111,7 +111,7 @@ attack-chain/SKILL.md（本文件）
 
 
 For detailed phase methodology, toolchains, and playbooks, refer to:
-- [Attack Chain Phases & Playbooks](https://github.com/sickn33/agentic-awesome-skills/blob/4f100670bac7eaaa43d11912a860df53db0e66a4/skills/attack-chain/references/phases.md)
+- [Attack Chain Phases & Playbooks](https://github.com/sickn33/agentic-awesome-skills/blob/286110ba21ec88c52ba7f59a69d5bbe4c0d18cc5/skills/attack-chain/references/phases.md)
 
 ## 红队行动铁律
 

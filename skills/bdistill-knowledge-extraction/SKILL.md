@@ -10,13 +10,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/bdistill-knowledge-extraction/SKILL.md
-  source_commit: 4f100670bac7eaaa43d11912a860df53db0e66a4
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/4f100670bac7eaaa43d11912a860df53db0e66a4/skills/bdistill-knowledge-extraction"
+  source_commit: 286110ba21ec88c52ba7f59a69d5bbe4c0d18cc5
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/286110ba21ec88c52ba7f59a69d5bbe4c0d18cc5/skills/bdistill-knowledge-extraction"
   upstream_name: bdistill-knowledge-extraction
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-07T13:05:01Z"
+  synced_at: "2026-12-07T21:18:02Z"
   upstream_category: ai-research
   upstream_tags: ai, knowledge-extraction, domain-specific, data-moat, mcp, reference-data
 ---

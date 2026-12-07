@@ -14,13 +14,13 @@ metadata:
   origin: upstream
   source: garrytan/gstack
   source_path: skillify/SKILL.md
-  source_commit: 18febd270ae57c0d2e1c9926873e47838d15e60a
-  source_url: "https://github.com/garrytan/gstack/tree/18febd270ae57c0d2e1c9926873e47838d15e60a/skillify"
+  source_commit: 06d80616bb16e3ebdf1092d9558a081d44dbd515
+  source_url: "https://github.com/garrytan/gstack/tree/06d80616bb16e3ebdf1092d9558a081d44dbd515/skillify"
   upstream_name: skillify
   upstream_license: MIT
   attribution: garrytan
   tier: auto
-  synced_at: "2026-12-07T13:05:08Z"
+  synced_at: "2026-12-07T21:18:06Z"
   upstream_tags: skillify, codify this scrape, save this scrape, make this permanent
 ---
 

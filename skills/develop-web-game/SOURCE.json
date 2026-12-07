@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/creative-design/develop-web-game/SKILL.md",
-  "source_commit": "c4901015d985919a0403cd4c2c3ad122535f05c5",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/c4901015d985919a0403cd4c2c3ad122535f05c5/cli-tool/components/skills/creative-design/develop-web-game",
+  "source_commit": "b0fc9e2358eda206570a01f4e016e0ead277233e",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/b0fc9e2358eda206570a01f4e016e0ead277233e/cli-tool/components/skills/creative-design/develop-web-game",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "develop-web-game",
-  "digest": "7bf602a307da13f5cc379067989cc83bc22e7572bc8b951252ad277bd8e20c2a",
+  "digest": "a17dcc8631f20c274b0ca63bf0120ae54f6ff3f1807a8747924bf478cccadbe3",
   "support_files": [],
-  "synced_at": "2026-12-07T13:05:09Z"
+  "synced_at": "2026-12-07T21:18:07Z"
 }

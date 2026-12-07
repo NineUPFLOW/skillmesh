@@ -10,13 +10,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/design-token-contrast/SKILL.md
-  source_commit: 4f100670bac7eaaa43d11912a860df53db0e66a4
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/4f100670bac7eaaa43d11912a860df53db0e66a4/skills/design-token-contrast"
+  source_commit: 286110ba21ec88c52ba7f59a69d5bbe4c0d18cc5
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/286110ba21ec88c52ba7f59a69d5bbe4c0d18cc5/skills/design-token-contrast"
   upstream_name: design-token-contrast
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-07T13:05:02Z"
+  synced_at: "2026-12-07T21:18:03Z"
   upstream_category: frontend
   upstream_tags: accessibility, wcag, contrast, design-tokens, css, dark-mode
 ---
@@ -27,7 +27,7 @@ metadata:
 
 Measures contrast on the **tokens**, not on screens: a problem fixed in a token is fixed
 everywhere it is used. A Node checker, shipped as source in
-[references/contraste-checker.md](https://github.com/sickn33/agentic-awesome-skills/blob/4f100670bac7eaaa43d11912a860df53db0e66a4/skills/design-token-contrast/references/contraste-checker.md), reads the CSS custom properties
+[references/contraste-checker.md](https://github.com/sickn33/agentic-awesome-skills/blob/286110ba21ec88c52ba7f59a69d5bbe4c0d18cc5/skills/design-token-contrast/references/contraste-checker.md), reads the CSS custom properties
 of the project, pairs text tokens with background tokens, measures each pair in the light theme
 and in dark mode, and, for every pair that fails, proposes the color with the same hue and the
 nearest lightness that passes. It also proposes **one value per token** that passes against every
@@ -47,7 +47,7 @@ components and graphics such as input borders, icons and focus rings **3:1** (1.
 ### Step 1: Run the measurement
 
 The checker ships as source, not as a committed script: save the JavaScript block in
-[references/contraste-checker.md](https://github.com/sickn33/agentic-awesome-skills/blob/4f100670bac7eaaa43d11912a860df53db0e66a4/skills/design-token-contrast/references/contraste-checker.md) as `contraste.mjs` in a
+[references/contraste-checker.md](https://github.com/sickn33/agentic-awesome-skills/blob/286110ba21ec88c52ba7f59a69d5bbe4c0d18cc5/skills/design-token-contrast/references/contraste-checker.md) as `contraste.mjs` in a
 scratch directory (no dependencies, Node 18+), then run it:
 
 ```bash

@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/git-archive-attribute-verification/SKILL.md
-  source_commit: 4f100670bac7eaaa43d11912a860df53db0e66a4
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/4f100670bac7eaaa43d11912a860df53db0e66a4/skills/git-archive-attribute-verification"
+  source_commit: 286110ba21ec88c52ba7f59a69d5bbe4c0d18cc5
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/286110ba21ec88c52ba7f59a69d5bbe4c0d18cc5/skills/git-archive-attribute-verification"
   upstream_name: git-archive-attribute-verification
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-07T13:05:02Z"
+  synced_at: "2026-12-07T21:18:03Z"
   upstream_category: development
   upstream_tags: git, gitattributes, archive, release, packaging
 ---
@@ -56,7 +56,7 @@ Verify the source archive from the immutable release ref and the flags the publi
 
 ## Example
 
-[Compare committed and working-tree attributes](https://github.com/sickn33/agentic-awesome-skills/blob/4f100670bac7eaaa43d11912a860df53db0e66a4/skills/git-archive-attribute-verification/references/compare-release-and-working-tree-archives.md) creates a local synthetic commit and proves how uncommitted attributes can mask the release error.
+[Compare committed and working-tree attributes](https://github.com/sickn33/agentic-awesome-skills/blob/286110ba21ec88c52ba7f59a69d5bbe4c0d18cc5/skills/git-archive-attribute-verification/references/compare-release-and-working-tree-archives.md) creates a local synthetic commit and proves how uncommitted attributes can mask the release error.
 
 ## Limitations
 

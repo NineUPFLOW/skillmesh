@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/scientific/cosmic-database/SKILL.md",
-  "source_commit": "c4901015d985919a0403cd4c2c3ad122535f05c5",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/c4901015d985919a0403cd4c2c3ad122535f05c5/cli-tool/components/skills/scientific/cosmic-database",
+  "source_commit": "b0fc9e2358eda206570a01f4e016e0ead277233e",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/b0fc9e2358eda206570a01f4e016e0ead277233e/cli-tool/components/skills/scientific/cosmic-database",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "cosmic-database",
-  "digest": "bba09c9769eef3233e01bf080135c89c03871406ed0b78816daaf2c6213f03bb",
+  "digest": "5c176c5425257cf6842535bcdd870bb7255ba6b07330f8f4c2339bfff2e24afd",
   "support_files": [],
-  "synced_at": "2026-12-07T13:05:09Z"
+  "synced_at": "2026-12-07T21:18:07Z"
 }

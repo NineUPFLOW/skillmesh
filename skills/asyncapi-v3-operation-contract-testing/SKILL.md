@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/asyncapi-v3-operation-contract-testing/SKILL.md
-  source_commit: 4f100670bac7eaaa43d11912a860df53db0e66a4
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/4f100670bac7eaaa43d11912a860df53db0e66a4/skills/asyncapi-v3-operation-contract-testing"
+  source_commit: 286110ba21ec88c52ba7f59a69d5bbe4c0d18cc5
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/286110ba21ec88c52ba7f59a69d5bbe4c0d18cc5/skills/asyncapi-v3-operation-contract-testing"
   upstream_name: asyncapi-v3-operation-contract-testing
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-07T13:05:01Z"
+  synced_at: "2026-12-07T21:18:02Z"
   upstream_category: development
   upstream_tags: asyncapi, events, contracts
 ---
@@ -33,7 +33,7 @@ Review one event operation's declared message contract and detect cross-channel 
 
 ## Prerequisites
 
-Supply a minimal local AsyncAPI 3.0.0 JSON document for one selected operation and a bounded array of representative JSON payloads. The harness uses Python 3.12 and its standard library. Use [the verification reference](https://github.com/sickn33/agentic-awesome-skills/blob/4f100670bac7eaaa43d11912a860df53db0e66a4/skills/asyncapi-v3-operation-contract-testing/references/verification.md) for the input contract and runnable block.
+Supply a minimal local AsyncAPI 3.0.0 JSON document for one selected operation and a bounded array of representative JSON payloads. The harness uses Python 3.12 and its standard library. Use [the verification reference](https://github.com/sickn33/agentic-awesome-skills/blob/286110ba21ec88c52ba7f59a69d5bbe4c0d18cc5/skills/asyncapi-v3-operation-contract-testing/references/verification.md) for the input contract and runnable block.
 
 ## How It Works
 

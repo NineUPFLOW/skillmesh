@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/design-token-alias-validation/SKILL.md
-  source_commit: 4f100670bac7eaaa43d11912a860df53db0e66a4
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/4f100670bac7eaaa43d11912a860df53db0e66a4/skills/design-token-alias-validation"
+  source_commit: 286110ba21ec88c52ba7f59a69d5bbe4c0d18cc5
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/286110ba21ec88c52ba7f59a69d5bbe4c0d18cc5/skills/design-token-alias-validation"
   upstream_name: design-token-alias-validation
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-07T13:05:02Z"
+  synced_at: "2026-12-07T21:18:03Z"
   upstream_category: design
   upstream_tags: design-tokens, dtcg, json-pointer, aliases, validation, design-systems
 ---
@@ -57,7 +57,7 @@ This validator explicitly implements and documents the following DTCG `2025.10` 
 
 ### 2. Validate alias chains, cycles, and inherited types
 
-Run the local verification suite in [DTCG alias validation harness](https://github.com/sickn33/agentic-awesome-skills/blob/4f100670bac7eaaa43d11912a860df53db0e66a4/skills/design-token-alias-validation/references/dtcg-alias-validation-harness.md):
+Run the local verification suite in [DTCG alias validation harness](https://github.com/sickn33/agentic-awesome-skills/blob/286110ba21ec88c52ba7f59a69d5bbe4c0d18cc5/skills/design-token-alias-validation/references/dtcg-alias-validation-harness.md):
 
 1. Parse JSON cleanly (`INVALID_INPUT` on invalid JSON or non-object root).
 2. Expand `$extends` group inheritance with visited-path tracking and recursion bounds (`CIRCULAR_EXTENDS` / `MISSING_ALIAS_TARGET` / `RESOLUTION_DEPTH_EXCEEDED`).
@@ -70,7 +70,7 @@ Run the local verification suite in [DTCG alias validation harness](https://gith
 
 ## Examples
 
-Run the self-contained verification suite in [DTCG alias validation harness](https://github.com/sickn33/agentic-awesome-skills/blob/4f100670bac7eaaa43d11912a860df53db0e66a4/skills/design-token-alias-validation/references/dtcg-alias-validation-harness.md):
+Run the self-contained verification suite in [DTCG alias validation harness](https://github.com/sickn33/agentic-awesome-skills/blob/286110ba21ec88c52ba7f59a69d5bbe4c0d18cc5/skills/design-token-alias-validation/references/dtcg-alias-validation-harness.md):
 
 ```text
 User request: "Audit our tokens.json for DTCG 2025.10 curly-brace and JSON Pointer alias errors and type mismatches."

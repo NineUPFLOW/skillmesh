@@ -12,13 +12,13 @@ metadata:
   origin: upstream
   source: garrytan/gstack
   source_path: landing-report/SKILL.md
-  source_commit: 18febd270ae57c0d2e1c9926873e47838d15e60a
-  source_url: "https://github.com/garrytan/gstack/tree/18febd270ae57c0d2e1c9926873e47838d15e60a/landing-report"
+  source_commit: 06d80616bb16e3ebdf1092d9558a081d44dbd515
+  source_url: "https://github.com/garrytan/gstack/tree/06d80616bb16e3ebdf1092d9558a081d44dbd515/landing-report"
   upstream_name: landing-report
   upstream_license: MIT
   attribution: garrytan
   tier: auto
-  synced_at: "2026-12-07T13:05:08Z"
+  synced_at: "2026-12-07T21:18:06Z"
   upstream_tags: landing report, version queue, ship queue, what version comes next, show open PR versions
 ---
 

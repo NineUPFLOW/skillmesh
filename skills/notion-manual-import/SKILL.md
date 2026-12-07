@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/notion-manual-import/SKILL.md
-  source_commit: 4f100670bac7eaaa43d11912a860df53db0e66a4
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/4f100670bac7eaaa43d11912a860df53db0e66a4/skills/notion-manual-import"
+  source_commit: 286110ba21ec88c52ba7f59a69d5bbe4c0d18cc5
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/286110ba21ec88c52ba7f59a69d5bbe4c0d18cc5/skills/notion-manual-import"
   upstream_name: notion-manual-import
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-07T13:05:02Z"
+  synced_at: "2026-12-07T21:18:03Z"
   upstream_category: business
   upstream_tags: notion, csv, import, manual, operations, template, helper
 ---
@@ -289,7 +289,7 @@ stop - a header built from a guess imports as a wall of Text that the user then 
 fix by hand.
 
 
-See the [Input Modules](https://github.com/sickn33/agentic-awesome-skills/blob/4f100670bac7eaaa43d11912a860df53db0e66a4/skills/notion-manual-import/references/input-modules.md) reference for the full guidance.
+See the [Input Modules](https://github.com/sickn33/agentic-awesome-skills/blob/286110ba21ec88c52ba7f59a69d5bbe4c0d18cc5/skills/notion-manual-import/references/input-modules.md) reference for the full guidance.
 
 ## Select Options
 
@@ -364,7 +364,7 @@ Tax Record,Tax Type,Tax Period,Tax Period Start,Tax Period End,Tax Collected on 
 | Tax ID | Text | Preserve source identifiers; optional separate generated Unique ID |
 
 
-See the [Best Practices](https://github.com/sickn33/agentic-awesome-skills/blob/4f100670bac7eaaa43d11912a860df53db0e66a4/skills/notion-manual-import/references/best-practices.md) reference for the full guidance.
+See the [Best Practices](https://github.com/sickn33/agentic-awesome-skills/blob/286110ba21ec88c52ba7f59a69d5bbe4c0d18cc5/skills/notion-manual-import/references/best-practices.md) reference for the full guidance.
 
 ## Limitations
 
@@ -381,4 +381,4 @@ See the [Best Practices](https://github.com/sickn33/agentic-awesome-skills/blob/
   real decisions.
 
 
-See the [Security & Safety Notes](https://github.com/sickn33/agentic-awesome-skills/blob/4f100670bac7eaaa43d11912a860df53db0e66a4/skills/notion-manual-import/references/security-safety-notes.md) reference for the full guidance.
+See the [Security & Safety Notes](https://github.com/sickn33/agentic-awesome-skills/blob/286110ba21ec88c52ba7f59a69d5bbe4c0d18cc5/skills/notion-manual-import/references/security-safety-notes.md) reference for the full guidance.

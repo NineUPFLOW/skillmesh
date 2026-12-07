@@ -8,13 +8,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/hasdata-cli/SKILL.md
-  source_commit: 4f100670bac7eaaa43d11912a860df53db0e66a4
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/4f100670bac7eaaa43d11912a860df53db0e66a4/skills/hasdata-cli"
+  source_commit: 286110ba21ec88c52ba7f59a69d5bbe4c0d18cc5
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/286110ba21ec88c52ba7f59a69d5bbe4c0d18cc5/skills/hasdata-cli"
   upstream_name: hasdata-cli
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-07T13:05:02Z"
+  synced_at: "2026-12-07T21:18:03Z"
 ---
 
 # hasdata
@@ -158,16 +158,16 @@ For real-estate / e-commerce results, the array shape is API-specific — read a
 
 ## References
 
-- [`references/enrichment.md`](https://github.com/sickn33/agentic-awesome-skills/blob/4f100670bac7eaaa43d11912a860df53db0e66a4/skills/hasdata-cli/references/enrichment.md) — **person and company enrichment** (LinkedIn lookup, emails, HQ/funding/news, CSV-row enrichment, reverse-lookup) — the highest-leverage cross-API workflows
-- [`references/search.md`](https://github.com/sickn33/agentic-awesome-skills/blob/4f100670bac7eaaa43d11912a860df53db0e66a4/skills/hasdata-cli/references/search.md) — Google SERP / Bing / News / Trends flag catalog
-- [`references/web-scraping.md`](https://github.com/sickn33/agentic-awesome-skills/blob/4f100670bac7eaaa43d11912a860df53db0e66a4/skills/hasdata-cli/references/web-scraping.md) — `web-scraping` flags, JS scenarios, AI extraction
-- [`references/real-estate.md`](https://github.com/sickn33/agentic-awesome-skills/blob/4f100670bac7eaaa43d11912a860df53db0e66a4/skills/hasdata-cli/references/real-estate.md) — Zillow / Redfin filters and bracketed params
-- [`references/travel.md`](https://github.com/sickn33/agentic-awesome-skills/blob/4f100670bac7eaaa43d11912a860df53db0e66a4/skills/hasdata-cli/references/travel.md) — Airbnb / Booking / Google Flights (lodging + transport)
-- [`references/ecommerce.md`](https://github.com/sickn33/agentic-awesome-skills/blob/4f100670bac7eaaa43d11912a860df53db0e66a4/skills/hasdata-cli/references/ecommerce.md) — Amazon / Shopify
-- [`references/local-business.md`](https://github.com/sickn33/agentic-awesome-skills/blob/4f100670bac7eaaa43d11912a860df53db0e66a4/skills/hasdata-cli/references/local-business.md) — Maps (search/place/reviews/photos/posts) / Yelp / YellowPages
-- [`references/jobs.md`](https://github.com/sickn33/agentic-awesome-skills/blob/4f100670bac7eaaa43d11912a860df53db0e66a4/skills/hasdata-cli/references/jobs.md) — Indeed / Glassdoor
-- [`references/youtube.md`](https://github.com/sickn33/agentic-awesome-skills/blob/4f100670bac7eaaa43d11912a860df53db0e66a4/skills/hasdata-cli/references/youtube.md) — search / video / channel / transcript
-- [`references/all-commands.md`](https://github.com/sickn33/agentic-awesome-skills/blob/4f100670bac7eaaa43d11912a860df53db0e66a4/skills/hasdata-cli/references/all-commands.md) — full subcommand index with credit costs
+- [`references/enrichment.md`](https://github.com/sickn33/agentic-awesome-skills/blob/286110ba21ec88c52ba7f59a69d5bbe4c0d18cc5/skills/hasdata-cli/references/enrichment.md) — **person and company enrichment** (LinkedIn lookup, emails, HQ/funding/news, CSV-row enrichment, reverse-lookup) — the highest-leverage cross-API workflows
+- [`references/search.md`](https://github.com/sickn33/agentic-awesome-skills/blob/286110ba21ec88c52ba7f59a69d5bbe4c0d18cc5/skills/hasdata-cli/references/search.md) — Google SERP / Bing / News / Trends flag catalog
+- [`references/web-scraping.md`](https://github.com/sickn33/agentic-awesome-skills/blob/286110ba21ec88c52ba7f59a69d5bbe4c0d18cc5/skills/hasdata-cli/references/web-scraping.md) — `web-scraping` flags, JS scenarios, AI extraction
+- [`references/real-estate.md`](https://github.com/sickn33/agentic-awesome-skills/blob/286110ba21ec88c52ba7f59a69d5bbe4c0d18cc5/skills/hasdata-cli/references/real-estate.md) — Zillow / Redfin filters and bracketed params
+- [`references/travel.md`](https://github.com/sickn33/agentic-awesome-skills/blob/286110ba21ec88c52ba7f59a69d5bbe4c0d18cc5/skills/hasdata-cli/references/travel.md) — Airbnb / Booking / Google Flights (lodging + transport)
+- [`references/ecommerce.md`](https://github.com/sickn33/agentic-awesome-skills/blob/286110ba21ec88c52ba7f59a69d5bbe4c0d18cc5/skills/hasdata-cli/references/ecommerce.md) — Amazon / Shopify
+- [`references/local-business.md`](https://github.com/sickn33/agentic-awesome-skills/blob/286110ba21ec88c52ba7f59a69d5bbe4c0d18cc5/skills/hasdata-cli/references/local-business.md) — Maps (search/place/reviews/photos/posts) / Yelp / YellowPages
+- [`references/jobs.md`](https://github.com/sickn33/agentic-awesome-skills/blob/286110ba21ec88c52ba7f59a69d5bbe4c0d18cc5/skills/hasdata-cli/references/jobs.md) — Indeed / Glassdoor
+- [`references/youtube.md`](https://github.com/sickn33/agentic-awesome-skills/blob/286110ba21ec88c52ba7f59a69d5bbe4c0d18cc5/skills/hasdata-cli/references/youtube.md) — search / video / channel / transcript
+- [`references/all-commands.md`](https://github.com/sickn33/agentic-awesome-skills/blob/286110ba21ec88c52ba7f59a69d5bbe4c0d18cc5/skills/hasdata-cli/references/all-commands.md) — full subcommand index with credit costs
 
 
 ## Limitations

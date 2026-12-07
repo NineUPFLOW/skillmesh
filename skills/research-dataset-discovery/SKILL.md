@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/research-dataset-discovery/SKILL.md
-  source_commit: 4f100670bac7eaaa43d11912a860df53db0e66a4
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/4f100670bac7eaaa43d11912a860df53db0e66a4/skills/research-dataset-discovery"
+  source_commit: 286110ba21ec88c52ba7f59a69d5bbe4c0d18cc5
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/286110ba21ec88c52ba7f59a69d5bbe4c0d18cc5/skills/research-dataset-discovery"
   upstream_name: research-dataset-discovery
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-07T13:05:02Z"
+  synced_at: "2026-12-07T21:18:03Z"
   upstream_category: data
   upstream_tags: datasets, research, science, weather, climate, open-data, stac, datacite, zenodo
 ---
@@ -79,11 +79,11 @@ Query authoritative primary registries directly rather than relying on undocumen
 | Government, economics & policy | Active CKAN v3 portals (`open.canada.ca`), `data.europa.eu`, World Bank API, FRED, US Census, Eurostat, OECD | Verify active endpoint; legacy `catalog.data.gov/api/3/action/package_search` returns `404` |
 | ML benchmarks & multimodal corpora | Hugging Face Hub API, OpenML, UCI ML Repository | Check `gated` flags, commit `sha`, and upstream dataset provenance |
 
-See [registry metadata API patterns](https://github.com/sickn33/agentic-awesome-skills/blob/4f100670bac7eaaa43d11912a860df53db0e66a4/skills/research-dataset-discovery/references/registry-apis.md) for verified endpoints, pagination controls, and exact JSON response paths.
+See [registry metadata API patterns](https://github.com/sickn33/agentic-awesome-skills/blob/286110ba21ec88c52ba7f59a69d5bbe4c0d18cc5/skills/research-dataset-discovery/references/registry-apis.md) for verified endpoints, pagination controls, and exact JSON response paths.
 
 ## Step 3: Probe metadata safely and avoid catalog traps
 
-- **Run bounded metadata-only queries:** Use the [bounded GET helper](https://github.com/sickn33/agentic-awesome-skills/blob/4f100670bac7eaaa43d11912a860df53db0e66a4/skills/research-dataset-discovery/references/registry-apis.md) for public JSON probes and set small page limits (`page[size]`, `rows`, `limit`). Use `HeadObject` or STAC `/collections/<id>` to inspect schemas and object metadata.
+- **Run bounded metadata-only queries:** Use the [bounded GET helper](https://github.com/sickn33/agentic-awesome-skills/blob/286110ba21ec88c52ba7f59a69d5bbe4c0d18cc5/skills/research-dataset-discovery/references/registry-apis.md) for public JSON probes and set small page limits (`page[size]`, `rows`, `limit`). Use `HeadObject` or STAC `/collections/<id>` to inspect schemas and object metadata.
 - **Normalize bounding-box axis order:** STAC `bbox` and NASA CMR query `bounding_box` use `[west, south, east, north]`, whereas NASA CMR JSON response `boxes` strings return `"south west north east"` and Copernicus CDS `area` expects `[north, west, south, east]`. Validate latitude/longitude ranges and explicit antimeridian handling before comparing spatial boxes.
 - **Verify temporal coverage:** Use the registry's coverage field or the provider's documented observation interval. Keep publication dates as citation metadata. An explicitly open end can be evaluated up to retrieval time. For NASA CMR, confirm `EndsAtPresentFlag` in UMM-C when `time_end` is absent. Leave coverage unverified when the source cannot establish a bound.
 - **Pin immutable dataset versions:** Record Zenodo version `doi` alongside `conceptdoi`, Dryad `versionNumber`, Hugging Face commit `sha`, NASA CMR `concept_id` + `version_id`, or STAC collection and item identifiers.
@@ -123,7 +123,7 @@ Illustrative shortlist:
   trend consistency) and temporal_coverage_gap (no archive coverage back to 2010-01-01).
 ```
 
-Note: The example above is an illustrative selection summary; execute live API probes at request time to record exact pinned versions and current availability. Run the [worked candidate normalization and contract-evaluation tests](https://github.com/sickn33/agentic-awesome-skills/blob/4f100670bac7eaaa43d11912a860df53db0e66a4/skills/research-dataset-discovery/references/candidate-evaluation-tests.md) to verify bounding-box axis conversions, heterogeneous catalog normalizers, and contract-rejection logic offline.
+Note: The example above is an illustrative selection summary; execute live API probes at request time to record exact pinned versions and current availability. Run the [worked candidate normalization and contract-evaluation tests](https://github.com/sickn33/agentic-awesome-skills/blob/286110ba21ec88c52ba7f59a69d5bbe4c0d18cc5/skills/research-dataset-discovery/references/candidate-evaluation-tests.md) to verify bounding-box axis conversions, heterogeneous catalog normalizers, and contract-rejection logic offline.
 
 ## Limitations
 

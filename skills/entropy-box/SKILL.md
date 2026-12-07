@@ -11,13 +11,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/entropy-box/SKILL.md
-  source_commit: 4f100670bac7eaaa43d11912a860df53db0e66a4
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/4f100670bac7eaaa43d11912a860df53db0e66a4/skills/entropy-box"
+  source_commit: 286110ba21ec88c52ba7f59a69d5bbe4c0d18cc5
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/286110ba21ec88c52ba7f59a69d5bbe4c0d18cc5/skills/entropy-box"
   upstream_name: entropy-box
   upstream_license: CC-BY-4.0
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-07T13:05:02Z"
+  synced_at: "2026-12-07T21:18:03Z"
   upstream_category: research
   upstream_tags: robotics, embodied-ai, knowledge-graph, knowledge-compiler, research
 ---
@@ -110,7 +110,7 @@ them. A mobile manipulator, for example, may require perception, localization,
 navigation, planning, manipulation, motion control, safety, simulation, and system
 infrastructure.
 
-Read [references/panorama.md](https://github.com/sickn33/agentic-awesome-skills/blob/4f100670bac7eaaa43d11912a860df53db0e66a4/skills/entropy-box/references/panorama.md) when mapping a field, traversing
+Read [references/panorama.md](https://github.com/sickn33/agentic-awesome-skills/blob/286110ba21ec88c52ba7f59a69d5bbe4c0d18cc5/skills/entropy-box/references/panorama.md) when mapping a field, traversing
 graph layers, or producing a capability landscape.
 
 ## Route each question correctly
@@ -248,7 +248,7 @@ Evidence for selection rationale, comparisons, deployment failures, and benchmar
 claims. If a name lookup is ambiguous, inspect candidates rather than silently choosing
 the first match.
 
-Read [references/api.md](https://github.com/sickn33/agentic-awesome-skills/blob/4f100670bac7eaaa43d11912a860df53db0e66a4/skills/entropy-box/references/api.md) only for direct API or MCP work.
+Read [references/api.md](https://github.com/sickn33/agentic-awesome-skills/blob/286110ba21ec88c52ba7f59a69d5bbe4c0d18cc5/skills/entropy-box/references/api.md) only for direct API or MCP work.
 
 Preserve exact IDs, names, source URLs, provenance fields, constraints, and negative
 results. Distinguish directly retrieved evidence from the agent's inference and final
@@ -293,7 +293,7 @@ explaining or applying the system, preserve these distinctions:
 - Agents assist research and assembly, while deterministic admission and validation
   protect the persistent substrate.
 
-Read [references/knowledge-compiler.md](https://github.com/sickn33/agentic-awesome-skills/blob/4f100670bac7eaaa43d11912a860df53db0e66a4/skills/entropy-box/references/knowledge-compiler.md) when the user
+Read [references/knowledge-compiler.md](https://github.com/sickn33/agentic-awesome-skills/blob/286110ba21ec88c52ba7f59a69d5bbe4c0d18cc5/skills/entropy-box/references/knowledge-compiler.md) when the user
 asks what Entropy Box is, how it is built, how it differs from RAG or a conventional
 knowledge graph, or how to design similar infrastructure.
 

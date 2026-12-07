@@ -8,13 +8,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/hig-technologies/SKILL.md
-  source_commit: 4f100670bac7eaaa43d11912a860df53db0e66a4
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/4f100670bac7eaaa43d11912a860df53db0e66a4/skills/hig-technologies"
+  source_commit: 286110ba21ec88c52ba7f59a69d5bbe4c0d18cc5
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/286110ba21ec88c52ba7f59a69d5bbe4c0d18cc5/skills/hig-technologies"
   upstream_name: hig-technologies
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-07T13:05:02Z"
+  synced_at: "2026-12-07T21:18:03Z"
 ---
 
 # Apple HIG: Technologies
@@ -77,34 +77,34 @@ If `.claude/apple-design-context.md` exists in the authorized workspace, use it 
 
 | Reference | Topic | Key content |
 |---|---|---|
-| [siri.md](https://github.com/sickn33/agentic-awesome-skills/blob/4f100670bac7eaaa43d11912a860df53db0e66a4/skills/hig-technologies/references/siri.md) | Siri | Intents, shortcuts, voice interaction, App Shortcuts |
-| [apple-pay.md](https://github.com/sickn33/agentic-awesome-skills/blob/4f100670bac7eaaa43d11912a860df53db0e66a4/skills/hig-technologies/references/apple-pay.md) | Apple Pay | Payment buttons, checkout flow, security |
-| [tap-to-pay-on-iphone.md](https://github.com/sickn33/agentic-awesome-skills/blob/4f100670bac7eaaa43d11912a860df53db0e66a4/skills/hig-technologies/references/tap-to-pay-on-iphone.md) | Tap to Pay | Merchant flows, contactless payment |
-| [in-app-purchase.md](https://github.com/sickn33/agentic-awesome-skills/blob/4f100670bac7eaaa43d11912a860df53db0e66a4/skills/hig-technologies/references/in-app-purchase.md) | In-app purchase | Subscriptions, one-time purchases, transparency |
-| [healthkit.md](https://github.com/sickn33/agentic-awesome-skills/blob/4f100670bac7eaaa43d11912a860df53db0e66a4/skills/hig-technologies/references/healthkit.md) | HealthKit | Health data access, privacy, permissions |
-| [carekit.md](https://github.com/sickn33/agentic-awesome-skills/blob/4f100670bac7eaaa43d11912a860df53db0e66a4/skills/hig-technologies/references/carekit.md) | CareKit | Care plans, tasks, health management |
-| [researchkit.md](https://github.com/sickn33/agentic-awesome-skills/blob/4f100670bac7eaaa43d11912a860df53db0e66a4/skills/hig-technologies/references/researchkit.md) | ResearchKit | Studies, informed consent, data collection |
-| [homekit.md](https://github.com/sickn33/agentic-awesome-skills/blob/4f100670bac7eaaa43d11912a860df53db0e66a4/skills/hig-technologies/references/homekit.md) | HomeKit | Smart home control, device state, scenes |
-| [augmented-reality.md](https://github.com/sickn33/agentic-awesome-skills/blob/4f100670bac7eaaa43d11912a860df53db0e66a4/skills/hig-technologies/references/augmented-reality.md) | ARKit | Spatial context, surface detection, setup |
-| [machine-learning.md](https://github.com/sickn33/agentic-awesome-skills/blob/4f100670bac7eaaa43d11912a860df53db0e66a4/skills/hig-technologies/references/machine-learning.md) | Core ML | Predictions, smart features, confidence handling |
-| [generative-ai.md](https://github.com/sickn33/agentic-awesome-skills/blob/4f100670bac7eaaa43d11912a860df53db0e66a4/skills/hig-technologies/references/generative-ai.md) | Generative AI | Attribution, editing, responsible AI, uncertainty |
-| [icloud.md](https://github.com/sickn33/agentic-awesome-skills/blob/4f100670bac7eaaa43d11912a860df53db0e66a4/skills/hig-technologies/references/icloud.md) | iCloud | CloudKit, cross-device sync, conflict resolution |
-| [sign-in-with-apple.md](https://github.com/sickn33/agentic-awesome-skills/blob/4f100670bac7eaaa43d11912a860df53db0e66a4/skills/hig-technologies/references/sign-in-with-apple.md) | Sign in with Apple | Authentication, privacy, button styles |
-| [id-verifier.md](https://github.com/sickn33/agentic-awesome-skills/blob/4f100670bac7eaaa43d11912a860df53db0e66a4/skills/hig-technologies/references/id-verifier.md) | ID Verifier | Supported mobile identity verification and privacy |
-| [shareplay.md](https://github.com/sickn33/agentic-awesome-skills/blob/4f100670bac7eaaa43d11912a860df53db0e66a4/skills/hig-technologies/references/shareplay.md) | SharePlay | Shared experiences, participant presence |
-| [airplay.md](https://github.com/sickn33/agentic-awesome-skills/blob/4f100670bac7eaaa43d11912a860df53db0e66a4/skills/hig-technologies/references/airplay.md) | AirPlay | Media streaming, Now Playing, wireless display |
-| [carplay.md](https://github.com/sickn33/agentic-awesome-skills/blob/4f100670bac7eaaa43d11912a860df53db0e66a4/skills/hig-technologies/references/carplay.md) | CarPlay | Driver safety, permitted app types, large targets |
-| [game-center.md](https://github.com/sickn33/agentic-awesome-skills/blob/4f100670bac7eaaa43d11912a860df53db0e66a4/skills/hig-technologies/references/game-center.md) | Game Center | Achievements, leaderboards, multiplayer |
-| [voiceover.md](https://github.com/sickn33/agentic-awesome-skills/blob/4f100670bac7eaaa43d11912a860df53db0e66a4/skills/hig-technologies/references/voiceover.md) | VoiceOver | Screen reader, labels, traits, accessibility |
-| [wallet.md](https://github.com/sickn33/agentic-awesome-skills/blob/4f100670bac7eaaa43d11912a860df53db0e66a4/skills/hig-technologies/references/wallet.md) | Wallet | Passes, tickets, loyalty cards |
-| [nfc.md](https://github.com/sickn33/agentic-awesome-skills/blob/4f100670bac7eaaa43d11912a860df53db0e66a4/skills/hig-technologies/references/nfc.md) | NFC | Tag reading, quick interactions, App Clips |
-| [maps.md](https://github.com/sickn33/agentic-awesome-skills/blob/4f100670bac7eaaa43d11912a860df53db0e66a4/skills/hig-technologies/references/maps.md) | Maps | Location display, annotations, directions |
-| [mac-catalyst.md](https://github.com/sickn33/agentic-awesome-skills/blob/4f100670bac7eaaa43d11912a860df53db0e66a4/skills/hig-technologies/references/mac-catalyst.md) | Mac Catalyst | iPad to Mac, menu bar, keyboard, pointer |
-| [live-photos.md](https://github.com/sickn33/agentic-awesome-skills/blob/4f100670bac7eaaa43d11912a860df53db0e66a4/skills/hig-technologies/references/live-photos.md) | Live Photos | Motion capture, playback, editing |
-| [imessage-apps-and-stickers.md](https://github.com/sickn33/agentic-awesome-skills/blob/4f100670bac7eaaa43d11912a860df53db0e66a4/skills/hig-technologies/references/imessage-apps-and-stickers.md) | iMessage apps | Messages extension, stickers, compact UI |
-| [shazamkit.md](https://github.com/sickn33/agentic-awesome-skills/blob/4f100670bac7eaaa43d11912a860df53db0e66a4/skills/hig-technologies/references/shazamkit.md) | ShazamKit | Audio recognition, music identification |
-| [always-on.md](https://github.com/sickn33/agentic-awesome-skills/blob/4f100670bac7eaaa43d11912a860df53db0e66a4/skills/hig-technologies/references/always-on.md) | Always-on display | Dimmed state, power efficiency, reduced updates |
-| [photo-editing.md](https://github.com/sickn33/agentic-awesome-skills/blob/4f100670bac7eaaa43d11912a860df53db0e66a4/skills/hig-technologies/references/photo-editing.md) | Photo editing | System photo editor, filters, adjustments |
+| [siri.md](https://github.com/sickn33/agentic-awesome-skills/blob/286110ba21ec88c52ba7f59a69d5bbe4c0d18cc5/skills/hig-technologies/references/siri.md) | Siri | Intents, shortcuts, voice interaction, App Shortcuts |
+| [apple-pay.md](https://github.com/sickn33/agentic-awesome-skills/blob/286110ba21ec88c52ba7f59a69d5bbe4c0d18cc5/skills/hig-technologies/references/apple-pay.md) | Apple Pay | Payment buttons, checkout flow, security |
+| [tap-to-pay-on-iphone.md](https://github.com/sickn33/agentic-awesome-skills/blob/286110ba21ec88c52ba7f59a69d5bbe4c0d18cc5/skills/hig-technologies/references/tap-to-pay-on-iphone.md) | Tap to Pay | Merchant flows, contactless payment |
+| [in-app-purchase.md](https://github.com/sickn33/agentic-awesome-skills/blob/286110ba21ec88c52ba7f59a69d5bbe4c0d18cc5/skills/hig-technologies/references/in-app-purchase.md) | In-app purchase | Subscriptions, one-time purchases, transparency |
+| [healthkit.md](https://github.com/sickn33/agentic-awesome-skills/blob/286110ba21ec88c52ba7f59a69d5bbe4c0d18cc5/skills/hig-technologies/references/healthkit.md) | HealthKit | Health data access, privacy, permissions |
+| [carekit.md](https://github.com/sickn33/agentic-awesome-skills/blob/286110ba21ec88c52ba7f59a69d5bbe4c0d18cc5/skills/hig-technologies/references/carekit.md) | CareKit | Care plans, tasks, health management |
+| [researchkit.md](https://github.com/sickn33/agentic-awesome-skills/blob/286110ba21ec88c52ba7f59a69d5bbe4c0d18cc5/skills/hig-technologies/references/researchkit.md) | ResearchKit | Studies, informed consent, data collection |
+| [homekit.md](https://github.com/sickn33/agentic-awesome-skills/blob/286110ba21ec88c52ba7f59a69d5bbe4c0d18cc5/skills/hig-technologies/references/homekit.md) | HomeKit | Smart home control, device state, scenes |
+| [augmented-reality.md](https://github.com/sickn33/agentic-awesome-skills/blob/286110ba21ec88c52ba7f59a69d5bbe4c0d18cc5/skills/hig-technologies/references/augmented-reality.md) | ARKit | Spatial context, surface detection, setup |
+| [machine-learning.md](https://github.com/sickn33/agentic-awesome-skills/blob/286110ba21ec88c52ba7f59a69d5bbe4c0d18cc5/skills/hig-technologies/references/machine-learning.md) | Core ML | Predictions, smart features, confidence handling |
+| [generative-ai.md](https://github.com/sickn33/agentic-awesome-skills/blob/286110ba21ec88c52ba7f59a69d5bbe4c0d18cc5/skills/hig-technologies/references/generative-ai.md) | Generative AI | Attribution, editing, responsible AI, uncertainty |
+| [icloud.md](https://github.com/sickn33/agentic-awesome-skills/blob/286110ba21ec88c52ba7f59a69d5bbe4c0d18cc5/skills/hig-technologies/references/icloud.md) | iCloud | CloudKit, cross-device sync, conflict resolution |
+| [sign-in-with-apple.md](https://github.com/sickn33/agentic-awesome-skills/blob/286110ba21ec88c52ba7f59a69d5bbe4c0d18cc5/skills/hig-technologies/references/sign-in-with-apple.md) | Sign in with Apple | Authentication, privacy, button styles |
+| [id-verifier.md](https://github.com/sickn33/agentic-awesome-skills/blob/286110ba21ec88c52ba7f59a69d5bbe4c0d18cc5/skills/hig-technologies/references/id-verifier.md) | ID Verifier | Supported mobile identity verification and privacy |
+| [shareplay.md](https://github.com/sickn33/agentic-awesome-skills/blob/286110ba21ec88c52ba7f59a69d5bbe4c0d18cc5/skills/hig-technologies/references/shareplay.md) | SharePlay | Shared experiences, participant presence |
+| [airplay.md](https://github.com/sickn33/agentic-awesome-skills/blob/286110ba21ec88c52ba7f59a69d5bbe4c0d18cc5/skills/hig-technologies/references/airplay.md) | AirPlay | Media streaming, Now Playing, wireless display |
+| [carplay.md](https://github.com/sickn33/agentic-awesome-skills/blob/286110ba21ec88c52ba7f59a69d5bbe4c0d18cc5/skills/hig-technologies/references/carplay.md) | CarPlay | Driver safety, permitted app types, large targets |
+| [game-center.md](https://github.com/sickn33/agentic-awesome-skills/blob/286110ba21ec88c52ba7f59a69d5bbe4c0d18cc5/skills/hig-technologies/references/game-center.md) | Game Center | Achievements, leaderboards, multiplayer |
+| [voiceover.md](https://github.com/sickn33/agentic-awesome-skills/blob/286110ba21ec88c52ba7f59a69d5bbe4c0d18cc5/skills/hig-technologies/references/voiceover.md) | VoiceOver | Screen reader, labels, traits, accessibility |
+| [wallet.md](https://github.com/sickn33/agentic-awesome-skills/blob/286110ba21ec88c52ba7f59a69d5bbe4c0d18cc5/skills/hig-technologies/references/wallet.md) | Wallet | Passes, tickets, loyalty cards |
+| [nfc.md](https://github.com/sickn33/agentic-awesome-skills/blob/286110ba21ec88c52ba7f59a69d5bbe4c0d18cc5/skills/hig-technologies/references/nfc.md) | NFC | Tag reading, quick interactions, App Clips |
+| [maps.md](https://github.com/sickn33/agentic-awesome-skills/blob/286110ba21ec88c52ba7f59a69d5bbe4c0d18cc5/skills/hig-technologies/references/maps.md) | Maps | Location display, annotations, directions |
+| [mac-catalyst.md](https://github.com/sickn33/agentic-awesome-skills/blob/286110ba21ec88c52ba7f59a69d5bbe4c0d18cc5/skills/hig-technologies/references/mac-catalyst.md) | Mac Catalyst | iPad to Mac, menu bar, keyboard, pointer |
+| [live-photos.md](https://github.com/sickn33/agentic-awesome-skills/blob/286110ba21ec88c52ba7f59a69d5bbe4c0d18cc5/skills/hig-technologies/references/live-photos.md) | Live Photos | Motion capture, playback, editing |
+| [imessage-apps-and-stickers.md](https://github.com/sickn33/agentic-awesome-skills/blob/286110ba21ec88c52ba7f59a69d5bbe4c0d18cc5/skills/hig-technologies/references/imessage-apps-and-stickers.md) | iMessage apps | Messages extension, stickers, compact UI |
+| [shazamkit.md](https://github.com/sickn33/agentic-awesome-skills/blob/286110ba21ec88c52ba7f59a69d5bbe4c0d18cc5/skills/hig-technologies/references/shazamkit.md) | ShazamKit | Audio recognition, music identification |
+| [always-on.md](https://github.com/sickn33/agentic-awesome-skills/blob/286110ba21ec88c52ba7f59a69d5bbe4c0d18cc5/skills/hig-technologies/references/always-on.md) | Always-on display | Dimmed state, power efficiency, reduced updates |
+| [photo-editing.md](https://github.com/sickn33/agentic-awesome-skills/blob/286110ba21ec88c52ba7f59a69d5bbe4c0d18cc5/skills/hig-technologies/references/photo-editing.md) | Photo editing | System photo editor, filters, adjustments |
 
 ## Output Format
 

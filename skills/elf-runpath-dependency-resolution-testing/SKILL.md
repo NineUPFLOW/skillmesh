@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/elf-runpath-dependency-resolution-testing/SKILL.md
-  source_commit: 4f100670bac7eaaa43d11912a860df53db0e66a4
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/4f100670bac7eaaa43d11912a860df53db0e66a4/skills/elf-runpath-dependency-resolution-testing"
+  source_commit: 286110ba21ec88c52ba7f59a69d5bbe4c0d18cc5
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/286110ba21ec88c52ba7f59a69d5bbe4c0d18cc5/skills/elf-runpath-dependency-resolution-testing"
   upstream_name: elf-runpath-dependency-resolution-testing
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-07T13:05:02Z"
+  synced_at: "2026-12-07T21:18:03Z"
   upstream_category: development
   upstream_tags: elf, glibc, native
 ---
@@ -33,7 +33,7 @@ Locate which referring object lacks a candidate in its own RUNPATH after link su
 
 ## Prerequisites
 
-Supply saved ELF dynamic tag metadata for a closed Linux glibc fixture. The observed profile uses glibc 2.41 and GNU readelf 2.44. The harness uses Python 3.12 and its standard library. Use [the verification reference](https://github.com/sickn33/agentic-awesome-skills/blob/4f100670bac7eaaa43d11912a860df53db0e66a4/skills/elf-runpath-dependency-resolution-testing/references/verification.md) for the input contract and runnable block.
+Supply saved ELF dynamic tag metadata for a closed Linux glibc fixture. The observed profile uses glibc 2.41 and GNU readelf 2.44. The harness uses Python 3.12 and its standard library. Use [the verification reference](https://github.com/sickn33/agentic-awesome-skills/blob/286110ba21ec88c52ba7f59a69d5bbe4c0d18cc5/skills/elf-runpath-dependency-resolution-testing/references/verification.md) for the input contract and runnable block.
 
 ## How It Works
 

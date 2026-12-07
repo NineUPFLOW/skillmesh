@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/saascity-launch-audit/SKILL.md
-  source_commit: 4f100670bac7eaaa43d11912a860df53db0e66a4
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/4f100670bac7eaaa43d11912a860df53db0e66a4/skills/saascity-launch-audit"
+  source_commit: 286110ba21ec88c52ba7f59a69d5bbe4c0d18cc5
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/286110ba21ec88c52ba7f59a69d5bbe4c0d18cc5/skills/saascity-launch-audit"
   upstream_name: saascity-launch-audit
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-07T13:05:02Z"
+  synced_at: "2026-12-07T21:18:03Z"
   upstream_category: marketing
   upstream_tags: marketing, seo, launch, directories, backlinks, mcp
 ---
@@ -55,7 +55,7 @@ Distinct from existing catalog skills:
 }
 ```
 
-- See [references/mcp-tools.md](https://github.com/sickn33/agentic-awesome-skills/blob/4f100670bac7eaaa43d11912a860df53db0e66a4/skills/saascity-launch-audit/references/mcp-tools.md) for full tool schemas and arguments.
+- See [references/mcp-tools.md](https://github.com/sickn33/agentic-awesome-skills/blob/286110ba21ec88c52ba7f59a69d5bbe4c0d18cc5/skills/saascity-launch-audit/references/mcp-tools.md) for full tool schemas and arguments.
 
 ## How It Works
 

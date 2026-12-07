@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/post-quantum-crypto-research/SKILL.md
-  source_commit: 4f100670bac7eaaa43d11912a860df53db0e66a4
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/4f100670bac7eaaa43d11912a860df53db0e66a4/skills/post-quantum-crypto-research"
+  source_commit: 286110ba21ec88c52ba7f59a69d5bbe4c0d18cc5
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/286110ba21ec88c52ba7f59a69d5bbe4c0d18cc5/skills/post-quantum-crypto-research"
   upstream_name: post-quantum-crypto-research
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-07T13:05:02Z"
+  synced_at: "2026-12-07T21:18:03Z"
   upstream_category: security
   upstream_tags: security, cryptography, post-quantum, standards, advisories, research
 ---
@@ -49,7 +49,7 @@ Run fresh web research when invoked. Produce a dated account of what changed and
 - Open the underlying documents and compare publication, revision, and verification dates. Record standard status, material assumptions, explicit scope, and whether the claim affects a deployed parameter set or specific implementation.
 - Use the publisher or registry for normative status, a vendor for its product, and independent expertise when assessing research impact. Resolve conflicting sources at the level of the specific claim. Classify unresolved claims as watch items.
 - Translate evidence into actions. A final standard can change a recommendation. A scoped advisory can trigger a version or configuration check. A theoretical result can change the watch list or the urgency of agility work.
-- Record the layers that remain unverified, such as downstream backports, a validated module, peer support, or real deployment. Read the [verification and update procedure](https://github.com/sickn33/agentic-awesome-skills/blob/4f100670bac7eaaa43d11912a860df53db0e66a4/skills/post-quantum-crypto-research/references/verification-and-update.md).
+- Record the layers that remain unverified, such as downstream backports, a validated module, peer support, or real deployment. Read the [verification and update procedure](https://github.com/sickn33/agentic-awesome-skills/blob/286110ba21ec88c52ba7f59a69d5bbe4c0d18cc5/skills/post-quantum-crypto-research/references/verification-and-update.md).
 
 ## 3. Update the audit skill and verify the diff
 
@@ -66,7 +66,7 @@ cryptography. Assess the joint industry statement and refresh the audit
 skill where the primary sources change a recommendation or follow-up.
 ```
 
-[Refresh a stale baseline](https://github.com/sickn33/agentic-awesome-skills/blob/4f100670bac7eaaa43d11912a860df53db0e66a4/skills/post-quantum-crypto-research/references/refresh-a-stale-baseline.md) walks through a published standard, a protocol status change, and the joint statement using verified December 2026 evidence.
+[Refresh a stale baseline](https://github.com/sickn33/agentic-awesome-skills/blob/286110ba21ec88c52ba7f59a69d5bbe4c0d18cc5/skills/post-quantum-crypto-research/references/refresh-a-stale-baseline.md) walks through a published standard, a protocol status change, and the joint statement using verified December 2026 evidence.
 
 ## Limitations
 

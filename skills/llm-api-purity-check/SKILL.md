@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/llm-api-purity-check/SKILL.md
-  source_commit: 4f100670bac7eaaa43d11912a860df53db0e66a4
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/4f100670bac7eaaa43d11912a860df53db0e66a4/skills/llm-api-purity-check"
+  source_commit: 286110ba21ec88c52ba7f59a69d5bbe4c0d18cc5
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/286110ba21ec88c52ba7f59a69d5bbe4c0d18cc5/skills/llm-api-purity-check"
   upstream_name: llm-api-purity-check
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-07T13:05:02Z"
+  synced_at: "2026-12-07T21:18:03Z"
   upstream_category: security
   upstream_tags: llm-security, api-gateway, prompt-injection, prompt-caching, fingerprinting, audit
 ---
@@ -63,7 +63,7 @@ Distinction from existing related skills:
 2. Keep the workflow offline until a reviewed runner or egress control rejects redirects and restricts credentialed requests to the approved HTTPS origin. Use a disposable environment without ambient provider credentials and an explicit, revocable key issued by the approved relay. Limit requests and token spend before starting.
 3. Inspect the installed version's options without credentials. Listing bundled reference models is offline. The npm 1.3.0 and pinned source 1.4.0 command surfaces differ, including Markdown reporting. Compare like versions.
 
-See the [CLI and interpretation guide](https://github.com/sickn33/agentic-awesome-skills/blob/4f100670bac7eaaa43d11912a860df53db0e66a4/skills/llm-api-purity-check/references/cli-and-interpretation.md) for diagnostic categories and evidence boundaries.
+See the [CLI and interpretation guide](https://github.com/sickn33/agentic-awesome-skills/blob/286110ba21ec88c52ba7f59a69d5bbe4c0d18cc5/skills/llm-api-purity-check/references/cli-and-interpretation.md) for diagnostic categories and evidence boundaries.
 
 ### 3. Verify and interpret results without false positives
 
@@ -93,7 +93,7 @@ An operator reports zero cache hits on repeated synthetic inputs. Record the rou
 ## Sources and related skills
 
 - Upstream repository (pinned revision): [`yiios/llm-api-purity-check`](https://github.com/yiios/llm-api-purity-check/tree/e15901a8ca4ffed288246b7184896df0890185a5) (`v1.4.0`, MIT)
-- Upstream license & notices: [LICENSE](LICENSE) and [Third-Party Notices](https://github.com/sickn33/agentic-awesome-skills/blob/4f100670bac7eaaa43d11912a860df53db0e66a4/skills/llm-api-purity-check/references/third-party-notices.md)
-- Detailed CLI & JSON reference: [CLI Reference and JSON Interpretation Guide](https://github.com/sickn33/agentic-awesome-skills/blob/4f100670bac7eaaa43d11912a860df53db0e66a4/skills/llm-api-purity-check/references/cli-and-interpretation.md)
+- Upstream license & notices: [LICENSE](LICENSE) and [Third-Party Notices](https://github.com/sickn33/agentic-awesome-skills/blob/286110ba21ec88c52ba7f59a69d5bbe4c0d18cc5/skills/llm-api-purity-check/references/third-party-notices.md)
+- Detailed CLI & JSON reference: [CLI Reference and JSON Interpretation Guide](https://github.com/sickn33/agentic-awesome-skills/blob/286110ba21ec88c52ba7f59a69d5bbe4c0d18cc5/skills/llm-api-purity-check/references/cli-and-interpretation.md)
 - Optional browser-based hosted verifier (separate from local CLI): [AIAPIPK Detect](https://www.aiapipk.com/detect/)
 - Related skills in this catalog: `llm-gateway`, `llm-caching`, `llm-security`, `llm-app-security`, `api-security-testing`
