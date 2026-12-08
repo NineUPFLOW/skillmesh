@@ -8,13 +8,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/terraform-skill/SKILL.md
-  source_commit: cd623eb167685db8cbeafbd4c32c4e47864fa512
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/cd623eb167685db8cbeafbd4c32c4e47864fa512/skills/terraform-skill"
+  source_commit: 47d22040d88742a90a5dd2cf5713cdd16677b3ce
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/47d22040d88742a90a5dd2cf5713cdd16677b3ce/skills/terraform-skill"
   upstream_name: terraform-skill
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-08T14:12:48Z"
+  synced_at: "2026-12-08T14:37:12Z"
 ---
 
 # Terraform Skill for Claude
@@ -23,7 +23,7 @@ Comprehensive Terraform and OpenTofu guidance covering testing, modules, CI/CD, 
 
 ## Detailed Guide
 
-Read [the detailed guide](https://github.com/sickn33/agentic-awesome-skills/blob/cd623eb167685db8cbeafbd4c32c4e47864fa512/skills/terraform-skill/references/detailed-guide.md) before executing this skill. It retains the complete procedure and reference material. Treat its safety, prerequisites, and validation requirements as mandatory. For focused work, load the relevant sections; for end-to-end work, read the guide completely.
+Read [the detailed guide](https://github.com/sickn33/agentic-awesome-skills/blob/47d22040d88742a90a5dd2cf5713cdd16677b3ce/skills/terraform-skill/references/detailed-guide.md) before executing this skill. It retains the complete procedure and reference material. Treat its safety, prerequisites, and validation requirements as mandatory. For focused work, load the relevant sections; for end-to-end work, read the guide completely.
 
 ## When to Use This Skill
 

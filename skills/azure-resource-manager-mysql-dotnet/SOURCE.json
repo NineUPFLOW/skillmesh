@@ -4,13 +4,13 @@
   "source_id": "agentic-awesome-skills",
   "source": "sickn33/agentic-awesome-skills",
   "source_path": "skills/azure-resource-manager-mysql-dotnet/SKILL.md",
-  "source_commit": "cd623eb167685db8cbeafbd4c32c4e47864fa512",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/cd623eb167685db8cbeafbd4c32c4e47864fa512/skills/azure-resource-manager-mysql-dotnet",
+  "source_commit": "47d22040d88742a90a5dd2cf5713cdd16677b3ce",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/47d22040d88742a90a5dd2cf5713cdd16677b3ce/skills/azure-resource-manager-mysql-dotnet",
   "license": "MIT",
   "attribution": "sickn33 / AAS contributors",
   "tier": "bulk",
   "upstream_name": "azure-resource-manager-mysql-dotnet",
-  "digest": "bb01cd812954ea04cc6b6d0e2a62d97b072300d85bed737cc811ca996279d07b",
+  "digest": "e455ecace000c16ed3e8c0ed9f2537813497b25100a25cf5fc51179554840431",
   "support_files": [],
-  "synced_at": "2026-12-08T14:12:52Z"
+  "synced_at": "2026-12-08T14:37:16Z"
 }

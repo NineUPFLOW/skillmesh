@@ -4,13 +4,13 @@
   "source_id": "agentic-awesome-skills",
   "source": "sickn33/agentic-awesome-skills",
   "source_path": "skills/azure-search-documents-ts/SKILL.md",
-  "source_commit": "cd623eb167685db8cbeafbd4c32c4e47864fa512",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/cd623eb167685db8cbeafbd4c32c4e47864fa512/skills/azure-search-documents-ts",
+  "source_commit": "47d22040d88742a90a5dd2cf5713cdd16677b3ce",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/47d22040d88742a90a5dd2cf5713cdd16677b3ce/skills/azure-search-documents-ts",
   "license": "MIT",
   "attribution": "sickn33 / AAS contributors",
   "tier": "bulk",
   "upstream_name": "azure-search-documents-ts",
-  "digest": "7a7a01b20428ee1d194f9e966a32926b9089eb128d2e24eb3bff8c714260cd9b",
+  "digest": "01029d49eec15ee2952011ac7db6e34b274fc9df239857f1cc8827430c40d7cf",
   "support_files": [],
-  "synced_at": "2026-12-08T14:12:52Z"
+  "synced_at": "2026-12-08T14:37:16Z"
 }

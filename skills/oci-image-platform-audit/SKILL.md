@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/oci-image-platform-audit/SKILL.md
-  source_commit: cd623eb167685db8cbeafbd4c32c4e47864fa512
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/cd623eb167685db8cbeafbd4c32c4e47864fa512/skills/oci-image-platform-audit"
+  source_commit: 47d22040d88742a90a5dd2cf5713cdd16677b3ce
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/47d22040d88742a90a5dd2cf5713cdd16677b3ce/skills/oci-image-platform-audit"
   upstream_name: oci-image-platform-audit
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-08T14:12:48Z"
+  synced_at: "2026-12-08T14:37:12Z"
   upstream_category: devops
   upstream_tags: oci, container-image, multi-arch, platform, digest, audit
 ---
@@ -54,7 +54,7 @@ Distinction from existing container and gateway skills:
 
 ### 2. Audit image manifests, blobs, and platform alignment
 
-Run the local suite in [OCI platform audit harness](https://github.com/sickn33/agentic-awesome-skills/blob/cd623eb167685db8cbeafbd4c32c4e47864fa512/skills/oci-image-platform-audit/references/oci-platform-audit-harness.md):
+Run the local suite in [OCI platform audit harness](https://github.com/sickn33/agentic-awesome-skills/blob/47d22040d88742a90a5dd2cf5713cdd16677b3ce/skills/oci-image-platform-audit/references/oci-platform-audit-harness.md):
 
 1. **Blob existence, byte size, and SHA-256 digest:** Verify every referenced manifest, config, and layer blob exists inside `blobs/sha256/` as a contained regular file, stays within its declared read-boundary byte limit (`4 MiB` for JSON metadata, `64 MiB` bounded streaming read for layers and artifact payloads), matches `descriptor.size`, and hashes to the declared `sha256` digest.
 2. **Verified image manifests vs. non-image artifacts:** Inspect `manifest.mediaType`, `config.mediaType` (`application/vnd.oci.empty.v1+json` or custom `artifactType`), and `platform` (`unknown/unknown` Buildx attestation pattern) after verifying the artifact manifest's referenced `config` (when present) and `layers` blobs, so valid non-image descriptors are classified cleanly as `non_image_artifacts` without failing image config-arch checks, while missing or corrupted artifact blobs fail the audit.
@@ -67,7 +67,7 @@ State explicitly in every audit report that matching `sha256` digests verify **i
 
 ## Examples
 
-Run the self-contained verification suite in [OCI platform audit harness](https://github.com/sickn33/agentic-awesome-skills/blob/cd623eb167685db8cbeafbd4c32c4e47864fa512/skills/oci-image-platform-audit/references/oci-platform-audit-harness.md):
+Run the self-contained verification suite in [OCI platform audit harness](https://github.com/sickn33/agentic-awesome-skills/blob/47d22040d88742a90a5dd2cf5713cdd16677b3ce/skills/oci-image-platform-audit/references/oci-platform-audit-harness.md):
 
 ```text
 User request: "Check our exported multi-arch OCI directory before pushing to ECR."

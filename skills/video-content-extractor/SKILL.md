@@ -10,13 +10,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/video-content-extractor/SKILL.md
-  source_commit: cd623eb167685db8cbeafbd4c32c4e47864fa512
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/cd623eb167685db8cbeafbd4c32c4e47864fa512/skills/video-content-extractor"
+  source_commit: 47d22040d88742a90a5dd2cf5713cdd16677b3ce
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/47d22040d88742a90a5dd2cf5713cdd16677b3ce/skills/video-content-extractor"
   upstream_name: video-content-extractor
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-08T14:12:48Z"
+  synced_at: "2026-12-08T14:37:12Z"
   upstream_category: media-processing
   upstream_tags: video, ocr, ffmpeg, tesseract, frame-extraction, media
 ---

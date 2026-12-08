@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/chartquery-mcp/SKILL.md
-  source_commit: cd623eb167685db8cbeafbd4c32c4e47864fa512
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/cd623eb167685db8cbeafbd4c32c4e47864fa512/skills/chartquery-mcp"
+  source_commit: 47d22040d88742a90a5dd2cf5713cdd16677b3ce
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/47d22040d88742a90a5dd2cf5713cdd16677b3ce/skills/chartquery-mcp"
   upstream_name: chartquery-mcp
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-08T14:12:47Z"
+  synced_at: "2026-12-08T14:37:12Z"
   upstream_category: mcp
   upstream_tags: mcp, charts, diagrams, qr-code, barcode, zpl, labels
 ---

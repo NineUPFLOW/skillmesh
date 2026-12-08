@@ -4,13 +4,13 @@
   "source_id": "agentic-awesome-skills",
   "source": "sickn33/agentic-awesome-skills",
   "source_path": "skills/prometheus-alert-rule-testing/SKILL.md",
-  "source_commit": "cd623eb167685db8cbeafbd4c32c4e47864fa512",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/cd623eb167685db8cbeafbd4c32c4e47864fa512/skills/prometheus-alert-rule-testing",
+  "source_commit": "47d22040d88742a90a5dd2cf5713cdd16677b3ce",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/47d22040d88742a90a5dd2cf5713cdd16677b3ce/skills/prometheus-alert-rule-testing",
   "license": "MIT",
   "attribution": "sickn33 / AAS contributors",
   "tier": "bulk",
   "upstream_name": "prometheus-alert-rule-testing",
-  "digest": "94c5c1a996ae68d7366120d0ee6b2aa0bbfcc3147b9d5bcb965ec11b36f3c8a5",
+  "digest": "a6901424cd74d7d34abf68aa7c01245d29a8ef917621748b59d25783bd91ac8a",
   "support_files": [],
-  "synced_at": "2026-12-08T14:12:53Z"
+  "synced_at": "2026-12-08T14:37:16Z"
 }

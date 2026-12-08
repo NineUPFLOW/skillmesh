@@ -4,13 +4,13 @@
   "source_id": "agentic-awesome-skills",
   "source": "sickn33/agentic-awesome-skills",
   "source_path": "skills/kubernetes-crd-storage-version-audit/SKILL.md",
-  "source_commit": "cd623eb167685db8cbeafbd4c32c4e47864fa512",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/cd623eb167685db8cbeafbd4c32c4e47864fa512/skills/kubernetes-crd-storage-version-audit",
+  "source_commit": "47d22040d88742a90a5dd2cf5713cdd16677b3ce",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/47d22040d88742a90a5dd2cf5713cdd16677b3ce/skills/kubernetes-crd-storage-version-audit",
   "license": "MIT",
   "attribution": "sickn33 / AAS contributors",
   "tier": "bulk",
   "upstream_name": "kubernetes-crd-storage-version-audit",
-  "digest": "6a9131b654203479b2d9444dfa4f817687a6c1f5a0a2882ceb859bbcb53e65a8",
+  "digest": "ada1fccf58b82f7bbf2c4d439b1263fd577912180b41e0e78488f6a432cb8ac1",
   "support_files": [],
-  "synced_at": "2026-12-08T14:12:52Z"
+  "synced_at": "2026-12-08T14:37:16Z"
 }

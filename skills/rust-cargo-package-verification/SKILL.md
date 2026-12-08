@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/rust-cargo-package-verification/SKILL.md
-  source_commit: cd623eb167685db8cbeafbd4c32c4e47864fa512
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/cd623eb167685db8cbeafbd4c32c4e47864fa512/skills/rust-cargo-package-verification"
+  source_commit: 47d22040d88742a90a5dd2cf5713cdd16677b3ce
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/47d22040d88742a90a5dd2cf5713cdd16677b3ce/skills/rust-cargo-package-verification"
   upstream_name: rust-cargo-package-verification
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-08T14:12:48Z"
+  synced_at: "2026-12-08T14:37:12Z"
   upstream_category: development
   upstream_tags: rust, cargo, packaging, crates, include-str, release-verification
 ---
@@ -59,7 +59,7 @@ cargo package --locked
 
 ## Example
 
-Run the [offline missing-asset fixture](https://github.com/sickn33/agentic-awesome-skills/blob/cd623eb167685db8cbeafbd4c32c4e47864fa512/skills/rust-cargo-package-verification/references/missing-compile-time-asset.md). It shows an ordinary build passing, the archive verification failing, and the packaged crate building and testing after one allowlist change.
+Run the [offline missing-asset fixture](https://github.com/sickn33/agentic-awesome-skills/blob/47d22040d88742a90a5dd2cf5713cdd16677b3ce/skills/rust-cargo-package-verification/references/missing-compile-time-asset.md). It shows an ordinary build passing, the archive verification failing, and the packaged crate building and testing after one allowlist change.
 
 ## Limitations
 

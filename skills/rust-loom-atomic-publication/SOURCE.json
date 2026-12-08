@@ -4,13 +4,13 @@
   "source_id": "agentic-awesome-skills",
   "source": "sickn33/agentic-awesome-skills",
   "source_path": "skills/rust-loom-atomic-publication/SKILL.md",
-  "source_commit": "cd623eb167685db8cbeafbd4c32c4e47864fa512",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/cd623eb167685db8cbeafbd4c32c4e47864fa512/skills/rust-loom-atomic-publication",
+  "source_commit": "47d22040d88742a90a5dd2cf5713cdd16677b3ce",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/47d22040d88742a90a5dd2cf5713cdd16677b3ce/skills/rust-loom-atomic-publication",
   "license": "MIT",
   "attribution": "sickn33 / AAS contributors",
   "tier": "bulk",
   "upstream_name": "rust-loom-atomic-publication",
-  "digest": "caa06b2c73b157e16418b4c8f01e5725e7493da7e3d0d0d6847c4e8d3a12ea95",
+  "digest": "b38d6f70f1aaff93d818c820d5ef3f0a3deddedf95982df8927bf7c23216206d",
   "support_files": [],
-  "synced_at": "2026-12-08T14:12:53Z"
+  "synced_at": "2026-12-08T14:37:16Z"
 }

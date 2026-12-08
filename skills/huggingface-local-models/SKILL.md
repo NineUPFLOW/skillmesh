@@ -8,13 +8,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/huggingface-local-models/SKILL.md
-  source_commit: cd623eb167685db8cbeafbd4c32c4e47864fa512
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/cd623eb167685db8cbeafbd4c32c4e47864fa512/skills/huggingface-local-models"
+  source_commit: 47d22040d88742a90a5dd2cf5713cdd16677b3ce
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/47d22040d88742a90a5dd2cf5713cdd16677b3ce/skills/huggingface-local-models"
   upstream_name: huggingface-local-models
   upstream_license: Apache-2.0
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-08T14:12:48Z"
+  synced_at: "2026-12-08T14:37:12Z"
 ---
 
 # Hugging Face Local Models
@@ -125,9 +125,9 @@ Serve on loopback by default. This endpoint example has no authentication and mu
 
 ## Load References
 
-- Read [hub-discovery.md](https://github.com/sickn33/agentic-awesome-skills/blob/cd623eb167685db8cbeafbd4c32c4e47864fa512/skills/huggingface-local-models/references/hub-discovery.md) for URL-first workflows, model search, tree API extraction, and command reconstruction.
-- Read [quantization.md](https://github.com/sickn33/agentic-awesome-skills/blob/cd623eb167685db8cbeafbd4c32c4e47864fa512/skills/huggingface-local-models/references/quantization.md) for format tables, model scaling, quality tradeoffs, and `imatrix`.
-- Read [hardware.md](https://github.com/sickn33/agentic-awesome-skills/blob/cd623eb167685db8cbeafbd4c32c4e47864fa512/skills/huggingface-local-models/references/hardware.md) for Metal, CUDA, ROCm, or CPU build and acceleration details.
+- Read [hub-discovery.md](https://github.com/sickn33/agentic-awesome-skills/blob/47d22040d88742a90a5dd2cf5713cdd16677b3ce/skills/huggingface-local-models/references/hub-discovery.md) for URL-first workflows, model search, tree API extraction, and command reconstruction.
+- Read [quantization.md](https://github.com/sickn33/agentic-awesome-skills/blob/47d22040d88742a90a5dd2cf5713cdd16677b3ce/skills/huggingface-local-models/references/quantization.md) for format tables, model scaling, quality tradeoffs, and `imatrix`.
+- Read [hardware.md](https://github.com/sickn33/agentic-awesome-skills/blob/47d22040d88742a90a5dd2cf5713cdd16677b3ce/skills/huggingface-local-models/references/hardware.md) for Metal, CUDA, ROCm, or CPU build and acceleration details.
 
 ## Resources
 

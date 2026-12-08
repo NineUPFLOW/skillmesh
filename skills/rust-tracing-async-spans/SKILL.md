@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/rust-tracing-async-spans/SKILL.md
-  source_commit: cd623eb167685db8cbeafbd4c32c4e47864fa512
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/cd623eb167685db8cbeafbd4c32c4e47864fa512/skills/rust-tracing-async-spans"
+  source_commit: 47d22040d88742a90a5dd2cf5713cdd16677b3ce
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/47d22040d88742a90a5dd2cf5713cdd16677b3ce/skills/rust-tracing-async-spans"
   upstream_name: rust-tracing-async-spans
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-08T14:12:48Z"
+  synced_at: "2026-12-08T14:37:12Z"
   upstream_category: development
   upstream_tags: rust, tracing, tokio, spans, observability, async
 ---
@@ -61,7 +61,7 @@ let record = load_record(record_id).instrument(span).await?;
 
 ## Example
 
-Run the [structured parent-check fixture](https://github.com/sickn33/agentic-awesome-skills/blob/cd623eb167685db8cbeafbd4c32c4e47864fa512/skills/rust-tracing-async-spans/references/async-span-parent-leak.md). It observes the misplaced event and verifies that instrumenting the future restores its expected parent.
+Run the [structured parent-check fixture](https://github.com/sickn33/agentic-awesome-skills/blob/47d22040d88742a90a5dd2cf5713cdd16677b3ce/skills/rust-tracing-async-spans/references/async-span-parent-leak.md). It observes the misplaced event and verifies that instrumenting the future restores its expected parent.
 
 ## Limitations
 

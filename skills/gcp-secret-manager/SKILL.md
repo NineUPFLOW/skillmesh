@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/gcp-secret-manager/SKILL.md
-  source_commit: cd623eb167685db8cbeafbd4c32c4e47864fa512
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/cd623eb167685db8cbeafbd4c32c4e47864fa512/skills/gcp-secret-manager"
+  source_commit: 47d22040d88742a90a5dd2cf5713cdd16677b3ce
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/47d22040d88742a90a5dd2cf5713cdd16677b3ce/skills/gcp-secret-manager"
   upstream_name: gcp-secret-manager
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-08T14:12:48Z"
+  synced_at: "2026-12-08T14:37:12Z"
   upstream_category: security
 ---
 
@@ -387,11 +387,11 @@ main().catch(() => { console.error("Secret access failed"); process.exitCode = 1
 
 ## Contents
 
-- [Secret Rotation with Cloud Functions](https://github.com/sickn33/agentic-awesome-skills/blob/cd623eb167685db8cbeafbd4c32c4e47864fa512/skills/gcp-secret-manager/references/details.md)
-- [Terraform Configuration](https://github.com/sickn33/agentic-awesome-skills/blob/cd623eb167685db8cbeafbd4c32c4e47864fa512/skills/gcp-secret-manager/references/details.md)
-- [Troubleshooting](https://github.com/sickn33/agentic-awesome-skills/blob/cd623eb167685db8cbeafbd4c32c4e47864fa512/skills/gcp-secret-manager/references/details.md)
-- [Best Practices](https://github.com/sickn33/agentic-awesome-skills/blob/cd623eb167685db8cbeafbd4c32c4e47864fa512/skills/gcp-secret-manager/references/details.md)
-- [Related Skills](https://github.com/sickn33/agentic-awesome-skills/blob/cd623eb167685db8cbeafbd4c32c4e47864fa512/skills/gcp-secret-manager/references/details.md)
+- [Secret Rotation with Cloud Functions](https://github.com/sickn33/agentic-awesome-skills/blob/47d22040d88742a90a5dd2cf5713cdd16677b3ce/skills/gcp-secret-manager/references/details.md)
+- [Terraform Configuration](https://github.com/sickn33/agentic-awesome-skills/blob/47d22040d88742a90a5dd2cf5713cdd16677b3ce/skills/gcp-secret-manager/references/details.md)
+- [Troubleshooting](https://github.com/sickn33/agentic-awesome-skills/blob/47d22040d88742a90a5dd2cf5713cdd16677b3ce/skills/gcp-secret-manager/references/details.md)
+- [Best Practices](https://github.com/sickn33/agentic-awesome-skills/blob/47d22040d88742a90a5dd2cf5713cdd16677b3ce/skills/gcp-secret-manager/references/details.md)
+- [Related Skills](https://github.com/sickn33/agentic-awesome-skills/blob/47d22040d88742a90a5dd2cf5713cdd16677b3ce/skills/gcp-secret-manager/references/details.md)
 
 ## When to Use This Skill
 

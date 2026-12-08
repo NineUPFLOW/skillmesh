@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/supply-chain-attack-recon/SKILL.md
-  source_commit: cd623eb167685db8cbeafbd4c32c4e47864fa512
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/cd623eb167685db8cbeafbd4c32c4e47864fa512/skills/supply-chain-attack-recon"
+  source_commit: 47d22040d88742a90a5dd2cf5713cdd16677b3ce
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/47d22040d88742a90a5dd2cf5713cdd16677b3ce/skills/supply-chain-attack-recon"
   upstream_name: supply-chain-attack-recon
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-08T14:12:48Z"
+  synced_at: "2026-12-08T14:37:12Z"
   upstream_category: security
 ---
 
@@ -414,14 +414,14 @@ Reference: polyfill.io was compromised in 2024 to serve malicious payloads. A de
 
 ## Contents
 
-- [Severity scoring guidance](https://github.com/sickn33/agentic-awesome-skills/blob/cd623eb167685db8cbeafbd4c32c4e47864fa512/skills/supply-chain-attack-recon/references/details.md)
-- [Anti-patterns](https://github.com/sickn33/agentic-awesome-skills/blob/cd623eb167685db8cbeafbd4c32c4e47864fa512/skills/supply-chain-attack-recon/references/details.md)
-- [What constitutes a deliverable finding](https://github.com/sickn33/agentic-awesome-skills/blob/cd623eb167685db8cbeafbd4c32c4e47864fa512/skills/supply-chain-attack-recon/references/details.md)
-- [Bridge to neighboring skills](https://github.com/sickn33/agentic-awesome-skills/blob/cd623eb167685db8cbeafbd4c32c4e47864fa512/skills/supply-chain-attack-recon/references/details.md)
-- [External-only boundary check](https://github.com/sickn33/agentic-awesome-skills/blob/cd623eb167685db8cbeafbd4c32c4e47864fa512/skills/supply-chain-attack-recon/references/details.md)
-- [Real-world references](https://github.com/sickn33/agentic-awesome-skills/blob/cd623eb167685db8cbeafbd4c32c4e47864fa512/skills/supply-chain-attack-recon/references/details.md)
-- [Disclosed-case catalogue (citations)](https://github.com/sickn33/agentic-awesome-skills/blob/cd623eb167685db8cbeafbd4c32c4e47864fa512/skills/supply-chain-attack-recon/references/details.md)
-- [Related Skills & Chains](https://github.com/sickn33/agentic-awesome-skills/blob/cd623eb167685db8cbeafbd4c32c4e47864fa512/skills/supply-chain-attack-recon/references/details.md)
+- [Severity scoring guidance](https://github.com/sickn33/agentic-awesome-skills/blob/47d22040d88742a90a5dd2cf5713cdd16677b3ce/skills/supply-chain-attack-recon/references/details.md)
+- [Anti-patterns](https://github.com/sickn33/agentic-awesome-skills/blob/47d22040d88742a90a5dd2cf5713cdd16677b3ce/skills/supply-chain-attack-recon/references/details.md)
+- [What constitutes a deliverable finding](https://github.com/sickn33/agentic-awesome-skills/blob/47d22040d88742a90a5dd2cf5713cdd16677b3ce/skills/supply-chain-attack-recon/references/details.md)
+- [Bridge to neighboring skills](https://github.com/sickn33/agentic-awesome-skills/blob/47d22040d88742a90a5dd2cf5713cdd16677b3ce/skills/supply-chain-attack-recon/references/details.md)
+- [External-only boundary check](https://github.com/sickn33/agentic-awesome-skills/blob/47d22040d88742a90a5dd2cf5713cdd16677b3ce/skills/supply-chain-attack-recon/references/details.md)
+- [Real-world references](https://github.com/sickn33/agentic-awesome-skills/blob/47d22040d88742a90a5dd2cf5713cdd16677b3ce/skills/supply-chain-attack-recon/references/details.md)
+- [Disclosed-case catalogue (citations)](https://github.com/sickn33/agentic-awesome-skills/blob/47d22040d88742a90a5dd2cf5713cdd16677b3ce/skills/supply-chain-attack-recon/references/details.md)
+- [Related Skills & Chains](https://github.com/sickn33/agentic-awesome-skills/blob/47d22040d88742a90a5dd2cf5713cdd16677b3ce/skills/supply-chain-attack-recon/references/details.md)
 
 ## Limitations
 

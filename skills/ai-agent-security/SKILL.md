@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/ai-agent-security/SKILL.md
-  source_commit: cd623eb167685db8cbeafbd4c32c4e47864fa512
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/cd623eb167685db8cbeafbd4c32c4e47864fa512/skills/ai-agent-security"
+  source_commit: 47d22040d88742a90a5dd2cf5713cdd16677b3ce
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/47d22040d88742a90a5dd2cf5713cdd16677b3ce/skills/ai-agent-security"
   upstream_name: ai-agent-security
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-08T14:12:47Z"
+  synced_at: "2026-12-08T14:37:12Z"
   upstream_category: security
 ---
 
@@ -358,16 +358,16 @@ class ToolGatekeeper:
 
 ## Contents
 
-- [Permission Boundaries](https://github.com/sickn33/agentic-awesome-skills/blob/cd623eb167685db8cbeafbd4c32c4e47864fa512/skills/ai-agent-security/references/details.md)
-- [Output Filtering](https://github.com/sickn33/agentic-awesome-skills/blob/cd623eb167685db8cbeafbd4c32c4e47864fa512/skills/ai-agent-security/references/details.md)
-- [Audit Logging](https://github.com/sickn33/agentic-awesome-skills/blob/cd623eb167685db8cbeafbd4c32c4e47864fa512/skills/ai-agent-security/references/details.md)
-- [Rate Limiting and Abuse Prevention](https://github.com/sickn33/agentic-awesome-skills/blob/cd623eb167685db8cbeafbd4c32c4e47864fa512/skills/ai-agent-security/references/details.md)
-- [Kill Switches and Circuit Breakers](https://github.com/sickn33/agentic-awesome-skills/blob/cd623eb167685db8cbeafbd4c32c4e47864fa512/skills/ai-agent-security/references/details.md)
-- [Red Team Checklist](https://github.com/sickn33/agentic-awesome-skills/blob/cd623eb167685db8cbeafbd4c32c4e47864fa512/skills/ai-agent-security/references/details.md)
-- [Incident Response Playbook](https://github.com/sickn33/agentic-awesome-skills/blob/cd623eb167685db8cbeafbd4c32c4e47864fa512/skills/ai-agent-security/references/details.md)
-- [Troubleshooting](https://github.com/sickn33/agentic-awesome-skills/blob/cd623eb167685db8cbeafbd4c32c4e47864fa512/skills/ai-agent-security/references/details.md)
-- [Best Practices](https://github.com/sickn33/agentic-awesome-skills/blob/cd623eb167685db8cbeafbd4c32c4e47864fa512/skills/ai-agent-security/references/details.md)
-- [Related Skills](https://github.com/sickn33/agentic-awesome-skills/blob/cd623eb167685db8cbeafbd4c32c4e47864fa512/skills/ai-agent-security/references/details.md)
+- [Permission Boundaries](https://github.com/sickn33/agentic-awesome-skills/blob/47d22040d88742a90a5dd2cf5713cdd16677b3ce/skills/ai-agent-security/references/details.md)
+- [Output Filtering](https://github.com/sickn33/agentic-awesome-skills/blob/47d22040d88742a90a5dd2cf5713cdd16677b3ce/skills/ai-agent-security/references/details.md)
+- [Audit Logging](https://github.com/sickn33/agentic-awesome-skills/blob/47d22040d88742a90a5dd2cf5713cdd16677b3ce/skills/ai-agent-security/references/details.md)
+- [Rate Limiting and Abuse Prevention](https://github.com/sickn33/agentic-awesome-skills/blob/47d22040d88742a90a5dd2cf5713cdd16677b3ce/skills/ai-agent-security/references/details.md)
+- [Kill Switches and Circuit Breakers](https://github.com/sickn33/agentic-awesome-skills/blob/47d22040d88742a90a5dd2cf5713cdd16677b3ce/skills/ai-agent-security/references/details.md)
+- [Red Team Checklist](https://github.com/sickn33/agentic-awesome-skills/blob/47d22040d88742a90a5dd2cf5713cdd16677b3ce/skills/ai-agent-security/references/details.md)
+- [Incident Response Playbook](https://github.com/sickn33/agentic-awesome-skills/blob/47d22040d88742a90a5dd2cf5713cdd16677b3ce/skills/ai-agent-security/references/details.md)
+- [Troubleshooting](https://github.com/sickn33/agentic-awesome-skills/blob/47d22040d88742a90a5dd2cf5713cdd16677b3ce/skills/ai-agent-security/references/details.md)
+- [Best Practices](https://github.com/sickn33/agentic-awesome-skills/blob/47d22040d88742a90a5dd2cf5713cdd16677b3ce/skills/ai-agent-security/references/details.md)
+- [Related Skills](https://github.com/sickn33/agentic-awesome-skills/blob/47d22040d88742a90a5dd2cf5713cdd16677b3ce/skills/ai-agent-security/references/details.md)
 
 ## When to Use This Skill
 

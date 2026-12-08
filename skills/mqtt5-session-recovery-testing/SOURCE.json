@@ -4,13 +4,13 @@
   "source_id": "agentic-awesome-skills",
   "source": "sickn33/agentic-awesome-skills",
   "source_path": "skills/mqtt5-session-recovery-testing/SKILL.md",
-  "source_commit": "cd623eb167685db8cbeafbd4c32c4e47864fa512",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/cd623eb167685db8cbeafbd4c32c4e47864fa512/skills/mqtt5-session-recovery-testing",
+  "source_commit": "47d22040d88742a90a5dd2cf5713cdd16677b3ce",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/47d22040d88742a90a5dd2cf5713cdd16677b3ce/skills/mqtt5-session-recovery-testing",
   "license": "MIT",
   "attribution": "sickn33 / AAS contributors",
   "tier": "bulk",
   "upstream_name": "mqtt5-session-recovery-testing",
-  "digest": "e3ac338580c46ce2a7e5ce491a0aac27c69d4bbbbf0d8552cccf313dc8dde73c",
+  "digest": "2dd90ec2c1c120c051f1d3b5c9be39e7dd33600bae7e6a7ec12ba323bd1bcc1a",
   "support_files": [],
-  "synced_at": "2026-12-08T14:12:53Z"
+  "synced_at": "2026-12-08T14:37:16Z"
 }

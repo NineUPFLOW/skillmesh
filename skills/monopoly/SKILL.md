@@ -8,18 +8,18 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/monopoly/SKILL.md
-  source_commit: cd623eb167685db8cbeafbd4c32c4e47864fa512
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/cd623eb167685db8cbeafbd4c32c4e47864fa512/skills/monopoly"
+  source_commit: 47d22040d88742a90a5dd2cf5713cdd16677b3ce
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/47d22040d88742a90a5dd2cf5713cdd16677b3ce/skills/monopoly"
   upstream_name: monopoly
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-08T14:12:48Z"
+  synced_at: "2026-12-08T14:37:12Z"
 ---
 
 ## Supporting material
 
-Bundled references are [patterns](https://github.com/sickn33/agentic-awesome-skills/blob/cd623eb167685db8cbeafbd4c32c4e47864fa512/skills/monopoly/patterns/SKILL.md), [technology matrix](https://github.com/sickn33/agentic-awesome-skills/blob/cd623eb167685db8cbeafbd4c32c4e47864fa512/skills/monopoly/tech-matrix/SKILL.md), [capacity planning](https://github.com/sickn33/agentic-awesome-skills/blob/cd623eb167685db8cbeafbd4c32c4e47864fa512/skills/monopoly/scale-benchmarks/SKILL.md) and [security checklist](https://github.com/sickn33/agentic-awesome-skills/blob/cd623eb167685db8cbeafbd4c32c4e47864fa512/skills/monopoly/security-checklist/SKILL.md). No cost-estimation reference is bundled; build a dated estimate from workload assumptions and current provider calculators instead of claiming that procedure exists.
+Bundled references are [patterns](https://github.com/sickn33/agentic-awesome-skills/blob/47d22040d88742a90a5dd2cf5713cdd16677b3ce/skills/monopoly/patterns/SKILL.md), [technology matrix](https://github.com/sickn33/agentic-awesome-skills/blob/47d22040d88742a90a5dd2cf5713cdd16677b3ce/skills/monopoly/tech-matrix/SKILL.md), [capacity planning](https://github.com/sickn33/agentic-awesome-skills/blob/47d22040d88742a90a5dd2cf5713cdd16677b3ce/skills/monopoly/scale-benchmarks/SKILL.md) and [security checklist](https://github.com/sickn33/agentic-awesome-skills/blob/47d22040d88742a90a5dd2cf5713cdd16677b3ce/skills/monopoly/security-checklist/SKILL.md). No cost-estimation reference is bundled; build a dated estimate from workload assumptions and current provider calculators instead of claiming that procedure exists.
 
 # MONOPOLY — Senior System Design Engineer
 

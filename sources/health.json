@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-08T14:12:53Z",
+  "checked_at": "2026-12-08T14:37:17Z",
   "sources": [
     {
       "id": "addyosmani-agent-skills",
@@ -9,7 +9,7 @@
       "skipped": 25,
       "fetched": 0,
       "error": null,
-      "checked_at": "2026-12-08T14:12:51Z",
+      "checked_at": "2026-12-08T14:37:15Z",
       "commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
       "candidates": 26
     },
@@ -21,8 +21,8 @@
       "skipped": 502,
       "fetched": 0,
       "error": null,
-      "checked_at": "2026-12-08T14:12:27Z",
-      "commit": "cd623eb167685db8cbeafbd4c32c4e47864fa512",
+      "checked_at": "2026-12-08T14:36:57Z",
+      "commit": "47d22040d88742a90a5dd2cf5713cdd16677b3ce",
       "candidates": 3250
     },
     {
@@ -33,7 +33,7 @@
       "skipped": 4,
       "fetched": 0,
       "error": null,
-      "checked_at": "2026-12-08T14:12:24Z",
+      "checked_at": "2026-12-08T14:36:54Z",
       "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
       "candidates": 19
     },
@@ -45,7 +45,7 @@
       "skipped": 94,
       "fetched": 0,
       "error": null,
-      "checked_at": "2026-12-08T14:12:26Z",
+      "checked_at": "2026-12-08T14:36:56Z",
       "commit": "ac80012c31537c54408833f907c9aa034d9dab38",
       "candidates": 930
     },
@@ -57,7 +57,7 @@
       "skipped": 0,
       "fetched": 0,
       "error": null,
-      "checked_at": "2026-12-08T14:12:48Z",
+      "checked_at": "2026-12-08T14:37:12Z",
       "commit": "ebd8654c2c627f721eb8f9c0d1bd4090a29f9e10",
       "candidates": 0
     },
@@ -69,19 +69,19 @@
       "skipped": 4,
       "fetched": 0,
       "error": null,
-      "checked_at": "2026-12-08T14:12:50Z",
-      "commit": "a244ab74b72fe5db11f9a39e35f36c61d9a519f7",
+      "checked_at": "2026-12-08T14:37:14Z",
+      "commit": "e6533213a7dbe7367b9178447af7f79e6492d9cc",
       "candidates": 74
     },
     {
       "id": "nextlevelbuilder-ui-ux-pro-max-skill",
       "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
-      "status": "ok",
+      "status": "cached",
       "skills": 5,
       "skipped": 8,
       "fetched": 0,
       "error": null,
-      "checked_at": "2026-12-08T14:12:49Z",
+      "checked_at": "2026-12-08T14:37:13Z",
       "commit": "a3cceff753ff78e86908584bf1c36e4fbfb4365b",
       "candidates": 13
     },
@@ -93,7 +93,7 @@
       "skipped": 0,
       "fetched": 0,
       "error": null,
-      "checked_at": "2026-12-08T14:12:23Z",
+      "checked_at": "2026-12-08T14:36:54Z",
       "commit": "4e685ca3295a97219989815b2318f6a87ad7a2ac",
       "candidates": 92
     },
@@ -105,7 +105,7 @@
       "skipped": 0,
       "fetched": 0,
       "error": null,
-      "checked_at": "2026-12-08T14:12:25Z",
+      "checked_at": "2026-12-08T14:36:55Z",
       "commit": "22f0b463e7a5e579904dd6211a520321035526f7",
       "candidates": 0
     },
@@ -117,7 +117,7 @@
       "skipped": 0,
       "fetched": 0,
       "error": null,
-      "checked_at": "2026-12-08T14:12:25Z",
+      "checked_at": "2026-12-08T14:36:56Z",
       "commit": "e66c24f24d475dff3d34cc3042038b4003ced44e",
       "candidates": 185
     }

@@ -4,13 +4,13 @@
   "source_id": "garrytan-gstack",
   "source": "garrytan/gstack",
   "source_path": "test-audit/SKILL.md",
-  "source_commit": "a244ab74b72fe5db11f9a39e35f36c61d9a519f7",
-  "source_url": "https://github.com/garrytan/gstack/tree/a244ab74b72fe5db11f9a39e35f36c61d9a519f7/test-audit",
+  "source_commit": "e6533213a7dbe7367b9178447af7f79e6492d9cc",
+  "source_url": "https://github.com/garrytan/gstack/tree/e6533213a7dbe7367b9178447af7f79e6492d9cc/test-audit",
   "license": "MIT",
   "attribution": "garrytan",
   "tier": "auto",
   "upstream_name": "test-audit",
-  "digest": "6d97945bcd884e92d1fea1c069ca0e8668a7e5571f0f45d3dffd7c5e85c68a75",
+  "digest": "707590f4f9cb38c0ed16d0bd51c0de741175a15673befddbdfac5f8d1a319304",
   "support_files": [],
-  "synced_at": "2026-12-08T14:12:53Z"
+  "synced_at": "2026-12-08T14:37:16Z"
 }

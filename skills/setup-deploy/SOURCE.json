@@ -4,13 +4,13 @@
   "source_id": "garrytan-gstack",
   "source": "garrytan/gstack",
   "source_path": "setup-deploy/SKILL.md",
-  "source_commit": "a244ab74b72fe5db11f9a39e35f36c61d9a519f7",
-  "source_url": "https://github.com/garrytan/gstack/tree/a244ab74b72fe5db11f9a39e35f36c61d9a519f7/setup-deploy",
+  "source_commit": "e6533213a7dbe7367b9178447af7f79e6492d9cc",
+  "source_url": "https://github.com/garrytan/gstack/tree/e6533213a7dbe7367b9178447af7f79e6492d9cc/setup-deploy",
   "license": "MIT",
   "attribution": "garrytan",
   "tier": "auto",
   "upstream_name": "setup-deploy",
-  "digest": "ef4f91b93a4b7007244dd13b731baae5867f7508feb887cf5931b15a810d4c38",
+  "digest": "38f8105042853f330d84315326f16347ec1543d6782aced63b70ff25dba1e12c",
   "support_files": [],
-  "synced_at": "2026-12-08T14:12:53Z"
+  "synced_at": "2026-12-08T14:37:16Z"
 }

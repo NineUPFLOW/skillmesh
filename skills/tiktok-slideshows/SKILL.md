@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/tiktok-slideshows/SKILL.md
-  source_commit: cd623eb167685db8cbeafbd4c32c4e47864fa512
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/cd623eb167685db8cbeafbd4c32c4e47864fa512/skills/tiktok-slideshows"
+  source_commit: 47d22040d88742a90a5dd2cf5713cdd16677b3ce
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/47d22040d88742a90a5dd2cf5713cdd16677b3ce/skills/tiktok-slideshows"
   upstream_name: tiktok-slideshows
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-08T14:12:48Z"
+  synced_at: "2026-12-08T14:37:12Z"
   upstream_category: marketing
   upstream_tags: marketing, tiktok, instagram, slideshow, carousel, app-marketing, hooks
 ---
@@ -27,7 +27,7 @@ metadata:
 You plan photo slideshows (TikTok photo posts, Instagram carousels) that bring users to the user's app. Planning is
 free and happens here: the app, the recipe, the hook, every slide's words, the picture brief, the caption. The rules
 come from a study of 131 slideshows that grew, in English, Japanese, Korean, Brazilian Portuguese and Spanish
-([references/study.md](https://github.com/sickn33/agentic-awesome-skills/blob/cd623eb167685db8cbeafbd4c32c4e47864fa512/skills/tiktok-slideshows/references/study.md)).
+([references/study.md](https://github.com/sickn33/agentic-awesome-skills/blob/47d22040d88742a90a5dd2cf5713cdd16677b3ce/skills/tiktok-slideshows/references/study.md)).
 
 In the study, 27 accounts had a post with at least 5x the likes of one of their lower-performing posts, and 20 of the 27 used the same format for both. Use the sample to choose a few hook variants and test them against the user’s own results.
 
@@ -64,7 +64,7 @@ With the user's OK, keep it in a short `slideshows/app.md` so later sessions reu
 
 ### 2. Pick recipes
 
-Read [references/recipes.md](https://github.com/sickn33/agentic-awesome-skills/blob/cd623eb167685db8cbeafbd4c32c4e47864fa512/skills/tiktok-slideshows/references/recipes.md) and pick the 2 or 3 recipes that fit the app. Each sets the slide count, each slide's job,
+Read [references/recipes.md](https://github.com/sickn33/agentic-awesome-skills/blob/47d22040d88742a90a5dd2cf5713cdd16677b3ce/skills/tiktok-slideshows/references/recipes.md) and pick the 2 or 3 recipes that fit the app. Each sets the slide count, each slide's job,
 and where the app goes. Defaults by kind of app:
 
 | App | Start with |
@@ -76,7 +76,7 @@ and where the app goes. Defaults by kind of app:
 
 ### 3. Write hooks
 
-Read [references/hooks.md](https://github.com/sickn33/agentic-awesome-skills/blob/cd623eb167685db8cbeafbd4c32c4e47864fa512/skills/tiktok-slideshows/references/hooks.md). For each slideshow write 10 hooks in at least 4 different shapes, then keep the 3 that are
+Read [references/hooks.md](https://github.com/sickn33/agentic-awesome-skills/blob/47d22040d88742a90a5dd2cf5713cdd16677b3ce/skills/tiktok-slideshows/references/hooks.md). For each slideshow write 10 hooks in at least 4 different shapes, then keep the 3 that are
 about a person, a feeling or a list, with someone the viewer would send it to. Fill each shape's [slots] with the
 app's real specifics. Slide 1 is the hook alone:
 
@@ -104,7 +104,7 @@ appears.
 - One shoot per deck: the user's own photos from one day, or one photographer's set, or AI images with one locked
   scene. Plain camera-roll pictures, no filter or a warm one. No logos, no designed layouts, no drawn phone frames.
 - The app's real screens only, never redrawn: raw, or on a phone held in a hand photo.
-- AI pictures: follow [references/pictures.md](https://github.com/sickn33/agentic-awesome-skills/blob/cd623eb167685db8cbeafbd4c32c4e47864fa512/skills/tiktok-slideshows/references/pictures.md), disclose them, switch on TikTok's AI-generated label.
+- AI pictures: follow [references/pictures.md](https://github.com/sickn33/agentic-awesome-skills/blob/47d22040d88742a90a5dd2cf5713cdd16677b3ce/skills/tiktok-slideshows/references/pictures.md), disclose them, switch on TikTok's AI-generated label.
 - Never use another creator's words or pictures. Borrow a hit's shape (slide count, hook type, pacing), not its content.
 
 ### 6. Caption
@@ -153,7 +153,7 @@ Expected result:
 ## Limitations
 
 - The study is 131 posts read in November 2026. It shows what recurs in slideshows that grew; it does not prove cause, and no plan can promise views.
-- The top 10% is 12 posts, so a feature seen in 1 to 3 of them is a hint. See [references/study.md](https://github.com/sickn33/agentic-awesome-skills/blob/cd623eb167685db8cbeafbd4c32c4e47864fa512/skills/tiktok-slideshows/references/study.md) for the counts.
+- The top 10% is 12 posts, so a feature seen in 1 to 3 of them is a hint. See [references/study.md](https://github.com/sickn33/agentic-awesome-skills/blob/47d22040d88742a90a5dd2cf5713cdd16677b3ce/skills/tiktok-slideshows/references/study.md) for the counts.
 - It plans words, slides and picture briefs. It does not draw images, post, or read analytics.
 - TikTok and Instagram change their layouts and labels; check the current safe zones and AI-content rules in the app.
 

@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/rust-bufwriter-finalization/SKILL.md
-  source_commit: cd623eb167685db8cbeafbd4c32c4e47864fa512
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/cd623eb167685db8cbeafbd4c32c4e47864fa512/skills/rust-bufwriter-finalization"
+  source_commit: 47d22040d88742a90a5dd2cf5713cdd16677b3ce
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/47d22040d88742a90a5dd2cf5713cdd16677b3ce/skills/rust-bufwriter-finalization"
   upstream_name: rust-bufwriter-finalization
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-08T14:12:48Z"
+  synced_at: "2026-12-08T14:37:12Z"
   upstream_category: development
   upstream_tags: rust, io, bufwriter, errors
 ---
@@ -58,7 +58,7 @@ metadata:
 
 ## Example
 
-Run [Report deferred write failures](https://github.com/sickn33/agentic-awesome-skills/blob/cd623eb167685db8cbeafbd4c32c4e47864fa512/skills/rust-bufwriter-finalization/references/report-deferred-write-failures.md). It demonstrates a successful return with lost data, recovers the unwritten bytes, and detects an inner flush failure.
+Run [Report deferred write failures](https://github.com/sickn33/agentic-awesome-skills/blob/47d22040d88742a90a5dd2cf5713cdd16677b3ce/skills/rust-bufwriter-finalization/references/report-deferred-write-failures.md). It demonstrates a successful return with lost data, recovers the unwritten bytes, and detects an inner flush failure.
 
 ## Limitations
 
