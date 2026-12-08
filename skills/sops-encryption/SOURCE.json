@@ -4,13 +4,13 @@
   "source_id": "agentic-awesome-skills",
   "source": "sickn33/agentic-awesome-skills",
   "source_path": "skills/sops-encryption/SKILL.md",
-  "source_commit": "286110ba21ec88c52ba7f59a69d5bbe4c0d18cc5",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/286110ba21ec88c52ba7f59a69d5bbe4c0d18cc5/skills/sops-encryption",
+  "source_commit": "cd623eb167685db8cbeafbd4c32c4e47864fa512",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/cd623eb167685db8cbeafbd4c32c4e47864fa512/skills/sops-encryption",
   "license": "MIT",
   "attribution": "sickn33 / AAS contributors",
   "tier": "bulk",
   "upstream_name": "sops-encryption",
-  "digest": "daa39d036da0800041212315614c2829167424c5100e50e7b8e0348306c136cb",
+  "digest": "86c5c6f40205a897de208470d70a6cc4b251ca6c72d2f3f2290987c7334856e6",
   "support_files": [],
-  "synced_at": "2026-12-07T21:18:08Z"
+  "synced_at": "2026-12-08T14:12:53Z"
 }

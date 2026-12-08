@@ -8,13 +8,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/accesslint-scan/SKILL.md
-  source_commit: 286110ba21ec88c52ba7f59a69d5bbe4c0d18cc5
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/286110ba21ec88c52ba7f59a69d5bbe4c0d18cc5/skills/accesslint-scan"
+  source_commit: cd623eb167685db8cbeafbd4c32c4e47864fa512
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/cd623eb167685db8cbeafbd4c32c4e47864fa512/skills/accesslint-scan"
   upstream_name: accesslint-scan
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-07T21:18:02Z"
+  synced_at: "2026-12-08T14:12:47Z"
 ---
 
 Audit a live page and report what's broken and where. Locate; don't fix. If no URL in `$ARGUMENTS`, ask for one.

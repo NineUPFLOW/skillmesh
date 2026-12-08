@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: nextlevelbuilder/ui-ux-pro-max-skill
   source_path: ".claude/skills/ui-styling/SKILL.md"
-  source_commit: ad81b313fe9708039bde40a286605540bab736e9
-  source_url: "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/tree/ad81b313fe9708039bde40a286605540bab736e9/.claude/skills/ui-styling"
+  source_commit: a3cceff753ff78e86908584bf1c36e4fbfb4365b
+  source_url: "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/tree/a3cceff753ff78e86908584bf1c36e4fbfb4365b/.claude/skills/ui-styling"
   upstream_name: ui-styling
   upstream_license: MIT
   attribution: nextlevelbuilder
   tier: auto
-  synced_at: "2026-12-07T13:05:05Z"
+  synced_at: "2026-12-08T14:12:50Z"
 ---
 
 # UI Styling Skill

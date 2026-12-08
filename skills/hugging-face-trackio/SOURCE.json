@@ -4,13 +4,13 @@
   "source_id": "agentic-awesome-skills",
   "source": "sickn33/agentic-awesome-skills",
   "source_path": "skills/hugging-face-trackio/SKILL.md",
-  "source_commit": "286110ba21ec88c52ba7f59a69d5bbe4c0d18cc5",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/286110ba21ec88c52ba7f59a69d5bbe4c0d18cc5/skills/hugging-face-trackio",
+  "source_commit": "cd623eb167685db8cbeafbd4c32c4e47864fa512",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/cd623eb167685db8cbeafbd4c32c4e47864fa512/skills/hugging-face-trackio",
   "license": "Apache-2.0",
   "attribution": "sickn33 / AAS contributors",
   "tier": "bulk",
   "upstream_name": "hugging-face-trackio",
-  "digest": "6b210d6a7ed44d9bbb701a3a8e35cacf9c8a93751f4dbb631321ca4bd85c69c0",
+  "digest": "4464d84ae8fed83b8612b4eed4b6af55dc56dfa7126db23858d516b2b13ec66a",
   "support_files": [],
-  "synced_at": "2026-12-07T21:18:07Z"
+  "synced_at": "2026-12-08T14:12:52Z"
 }

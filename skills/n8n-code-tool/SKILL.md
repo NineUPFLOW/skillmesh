@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/n8n-code-tool/SKILL.md
-  source_commit: 286110ba21ec88c52ba7f59a69d5bbe4c0d18cc5
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/286110ba21ec88c52ba7f59a69d5bbe4c0d18cc5/skills/n8n-code-tool"
+  source_commit: cd623eb167685db8cbeafbd4c32c4e47864fa512
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/cd623eb167685db8cbeafbd4c32c4e47864fa512/skills/n8n-code-tool"
   upstream_name: n8n-code-tool
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-07T21:18:03Z"
+  synced_at: "2026-12-08T14:12:48Z"
 ---
 
 # n8n Custom Code Tool
@@ -126,7 +126,7 @@ Schema is defined via either:
 
 **Best for**: production tools with multiple typed parameters (calculators, API wrappers, anything with numeric fields the LLM tends to stringify).
 
-**See**: [references/INPUT_SCHEMA.md](https://github.com/sickn33/agentic-awesome-skills/blob/286110ba21ec88c52ba7f59a69d5bbe4c0d18cc5/skills/n8n-code-tool/references/INPUT_SCHEMA.md) for complete schema setup.
+**See**: [references/INPUT_SCHEMA.md](https://github.com/sickn33/agentic-awesome-skills/blob/cd623eb167685db8cbeafbd4c32c4e47864fa512/skills/n8n-code-tool/references/INPUT_SCHEMA.md) for complete schema setup.
 
 ---
 
@@ -246,7 +246,7 @@ monthly cost, total credit cost, or loan breakdown.
 
 **Fix**: either (a) include a concrete JSON example in the description, or (b) switch to `specifyInputSchema: true` so the LLM gets a typed schema.
 
-**See**: [references/ERROR_PATTERNS.md](https://github.com/sickn33/agentic-awesome-skills/blob/286110ba21ec88c52ba7f59a69d5bbe4c0d18cc5/skills/n8n-code-tool/references/ERROR_PATTERNS.md) for full catalog with reproductions.
+**See**: [references/ERROR_PATTERNS.md](https://github.com/sickn33/agentic-awesome-skills/blob/cd623eb167685db8cbeafbd4c32c4e47864fa512/skills/n8n-code-tool/references/ERROR_PATTERNS.md) for full catalog with reproductions.
 
 ---
 
@@ -350,8 +350,8 @@ Before deploying a Code Tool:
 
 ## Additional Resources
 
-- [references/INPUT_SCHEMA.md](https://github.com/sickn33/agentic-awesome-skills/blob/286110ba21ec88c52ba7f59a69d5bbe4c0d18cc5/skills/n8n-code-tool/references/INPUT_SCHEMA.md) — structured input (DynamicStructuredTool) in depth
-- [references/ERROR_PATTERNS.md](https://github.com/sickn33/agentic-awesome-skills/blob/286110ba21ec88c52ba7f59a69d5bbe4c0d18cc5/skills/n8n-code-tool/references/ERROR_PATTERNS.md) — full error catalog with causes and fixes
+- [references/INPUT_SCHEMA.md](https://github.com/sickn33/agentic-awesome-skills/blob/cd623eb167685db8cbeafbd4c32c4e47864fa512/skills/n8n-code-tool/references/INPUT_SCHEMA.md) — structured input (DynamicStructuredTool) in depth
+- [references/ERROR_PATTERNS.md](https://github.com/sickn33/agentic-awesome-skills/blob/cd623eb167685db8cbeafbd4c32c4e47864fa512/skills/n8n-code-tool/references/ERROR_PATTERNS.md) — full error catalog with causes and fixes
 
 ### Official sources
 - [n8n Custom Code Tool docs](https://docs.n8n.io/integrations/builtin/cluster-nodes/sub-nodes/n8n-nodes-langchain.toolcode/)

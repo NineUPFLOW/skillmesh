@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/fact-check-x-unified/SKILL.md
-  source_commit: 286110ba21ec88c52ba7f59a69d5bbe4c0d18cc5
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/286110ba21ec88c52ba7f59a69d5bbe4c0d18cc5/skills/fact-check-x-unified"
+  source_commit: cd623eb167685db8cbeafbd4c32c4e47864fa512
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/cd623eb167685db8cbeafbd4c32c4e47864fa512/skills/fact-check-x-unified"
   upstream_name: fact-check-x-unified
   upstream_license: Apache-2.0
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-07T21:18:03Z"
+  synced_at: "2026-12-08T14:12:48Z"
 ---
 
 ## When to Use
@@ -176,7 +176,7 @@ python3 tests/smoke_test.py
 # quick_validate.py 属于可选宿主工具，未随 AAS 分发；仅在当前宿主确实存在且已审查时使用。
 ```
 
-完整标准见 [验收标准](https://github.com/sickn33/agentic-awesome-skills/blob/286110ba21ec88c52ba7f59a69d5bbe4c0d18cc5/skills/fact-check-x-unified/references/acceptance-criteria.md) 和 [编排契约](https://github.com/sickn33/agentic-awesome-skills/blob/286110ba21ec88c52ba7f59a69d5bbe4c0d18cc5/skills/fact-check-x-unified/references/contracts.md)。
+完整标准见 [验收标准](https://github.com/sickn33/agentic-awesome-skills/blob/cd623eb167685db8cbeafbd4c32c4e47864fa512/skills/fact-check-x-unified/references/acceptance-criteria.md) 和 [编排契约](https://github.com/sickn33/agentic-awesome-skills/blob/cd623eb167685db8cbeafbd4c32c4e47864fa512/skills/fact-check-x-unified/references/contracts.md)。
 
 
 ## Examples

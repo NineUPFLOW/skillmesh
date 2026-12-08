@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/bb-methodology/SKILL.md
-  source_commit: 286110ba21ec88c52ba7f59a69d5bbe4c0d18cc5
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/286110ba21ec88c52ba7f59a69d5bbe4c0d18cc5/skills/bb-methodology"
+  source_commit: cd623eb167685db8cbeafbd4c32c4e47864fa512
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/cd623eb167685db8cbeafbd4c32c4e47864fa512/skills/bb-methodology"
   upstream_name: bb-methodology
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-07T21:18:02Z"
+  synced_at: "2026-12-08T14:12:47Z"
   upstream_category: security
 ---
 
@@ -398,9 +398,9 @@ Reassess the tested surface and any specific missed evidence against the scope, 
 
 ## Contents
 
-- [PART 4: METHODOLOGY DISCIPLINE (False-Positive Prevention)](https://github.com/sickn33/agentic-awesome-skills/blob/286110ba21ec88c52ba7f59a69d5bbe4c0d18cc5/skills/bb-methodology/references/details.md)
-- [Related Skills & Chains](https://github.com/sickn33/agentic-awesome-skills/blob/286110ba21ec88c52ba7f59a69d5bbe4c0d18cc5/skills/bb-methodology/references/details.md)
-- [Operator Notes (Claude-BugHunter)](https://github.com/sickn33/agentic-awesome-skills/blob/286110ba21ec88c52ba7f59a69d5bbe4c0d18cc5/skills/bb-methodology/references/details.md)
+- [PART 4: METHODOLOGY DISCIPLINE (False-Positive Prevention)](https://github.com/sickn33/agentic-awesome-skills/blob/cd623eb167685db8cbeafbd4c32c4e47864fa512/skills/bb-methodology/references/details.md)
+- [Related Skills & Chains](https://github.com/sickn33/agentic-awesome-skills/blob/cd623eb167685db8cbeafbd4c32c4e47864fa512/skills/bb-methodology/references/details.md)
+- [Operator Notes (Claude-BugHunter)](https://github.com/sickn33/agentic-awesome-skills/blob/cd623eb167685db8cbeafbd4c32c4e47864fa512/skills/bb-methodology/references/details.md)
 
 ## When to Use
 

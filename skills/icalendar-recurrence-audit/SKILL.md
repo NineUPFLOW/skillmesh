@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/icalendar-recurrence-audit/SKILL.md
-  source_commit: 286110ba21ec88c52ba7f59a69d5bbe4c0d18cc5
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/286110ba21ec88c52ba7f59a69d5bbe4c0d18cc5/skills/icalendar-recurrence-audit"
+  source_commit: cd623eb167685db8cbeafbd4c32c4e47864fa512
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/cd623eb167685db8cbeafbd4c32c4e47864fa512/skills/icalendar-recurrence-audit"
   upstream_name: icalendar-recurrence-audit
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-07T21:18:03Z"
+  synced_at: "2026-12-08T14:12:48Z"
   upstream_category: data
   upstream_tags: icalendar, ics, rfc5545, recurrence, rrule, timezone, dst, testing
 ---
@@ -62,7 +62,7 @@ Run `recurring_ical_events.of(cal, skip_bad_series=False).paginate(page_size=...
 4. **All-day events (`VALUE=DATE` -> `datetime.date`):** Record `kind = "all_day"` and `utc_iso = None` without attempting `.astimezone()`.
 5. **Bounded execution:** `max_occurrences` bounds **total inspected occurrences (active + cancelled)**; when more occurrences exist inside the window, mark `truncated = True` and stop inspecting before scanning further pages.
 
-See [icalendar recurrence harness](https://github.com/sickn33/agentic-awesome-skills/blob/286110ba21ec88c52ba7f59a69d5bbe4c0d18cc5/skills/icalendar-recurrence-audit/references/icalendar-recurrence-harness.md) for the runnable `pytest` audit module and synthetic fixtures.
+See [icalendar recurrence harness](https://github.com/sickn33/agentic-awesome-skills/blob/cd623eb167685db8cbeafbd4c32c4e47864fa512/skills/icalendar-recurrence-audit/references/icalendar-recurrence-harness.md) for the runnable `pytest` audit module and synthetic fixtures.
 
 ### 3. Verify counts, cancellations, and byte preservation
 
@@ -70,7 +70,7 @@ Confirm expected active occurrence timestamps (`local_iso` and `utc_iso`), expec
 
 ## Examples
 
-Run the offline fixture suite in [icalendar recurrence harness](https://github.com/sickn33/agentic-awesome-skills/blob/286110ba21ec88c52ba7f59a69d5bbe4c0d18cc5/skills/icalendar-recurrence-audit/references/icalendar-recurrence-harness.md):
+Run the offline fixture suite in [icalendar recurrence harness](https://github.com/sickn33/agentic-awesome-skills/blob/cd623eb167685db8cbeafbd4c32c4e47864fa512/skills/icalendar-recurrence-audit/references/icalendar-recurrence-harness.md):
 
 ```text
 User request: "Audit our standup-series.ics across March and November 2026 DST transitions before import."

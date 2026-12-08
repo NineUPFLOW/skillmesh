@@ -8,13 +8,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/sales-enablement/SKILL.md
-  source_commit: 286110ba21ec88c52ba7f59a69d5bbe4c0d18cc5
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/286110ba21ec88c52ba7f59a69d5bbe4c0d18cc5/skills/sales-enablement"
+  source_commit: cd623eb167685db8cbeafbd4c32c4e47864fa512
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/cd623eb167685db8cbeafbd4c32c4e47864fa512/skills/sales-enablement"
   upstream_name: sales-enablement
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-07T21:18:03Z"
+  synced_at: "2026-12-08T14:12:48Z"
 ---
 
 # Sales Enablement
@@ -107,7 +107,7 @@ Every claim connects to revenue, efficiency, or risk reduction. Features mean no
 | Economic buyer | ROI, payback period, total cost, risk | Technical details, implementation specifics |
 | Champion | Internal selling points, quick wins, peer proof | Deep technical or financial detail |
 
-**For full slide-by-slide guidance**: See [references/deck-frameworks.md](https://github.com/sickn33/agentic-awesome-skills/blob/286110ba21ec88c52ba7f59a69d5bbe4c0d18cc5/skills/sales-enablement/references/deck-frameworks.md)
+**For full slide-by-slide guidance**: See [references/deck-frameworks.md](https://github.com/sickn33/agentic-awesome-skills/blob/cd623eb167685db8cbeafbd4c32c4e47864fa512/skills/sales-enablement/references/deck-frameworks.md)
 
 ---
 
@@ -134,7 +134,7 @@ Every claim connects to revenue, efficiency, or risk reduction. Features mean no
 - Include your logo, website, and a specific contact (not info@).
 - Match your brand but keep it clean — this is a sales tool, not a brand piece.
 
-**For templates by use case**: See [references/one-pager-templates.md](https://github.com/sickn33/agentic-awesome-skills/blob/286110ba21ec88c52ba7f59a69d5bbe4c0d18cc5/skills/sales-enablement/references/one-pager-templates.md)
+**For templates by use case**: See [references/one-pager-templates.md](https://github.com/sickn33/agentic-awesome-skills/blob/cd623eb167685db8cbeafbd4c32c4e47864fa512/skills/sales-enablement/references/one-pager-templates.md)
 
 ---
 
@@ -166,7 +166,7 @@ For each objection, document:
 - **Quick-reference table** for live calls — objection, one-line response, proof point. Fits on one screen.
 - **Detailed doc** for prep and training — full context, talk tracks, role-play scenarios.
 
-**For the full objection library**: See [references/objection-library.md](https://github.com/sickn33/agentic-awesome-skills/blob/286110ba21ec88c52ba7f59a69d5bbe4c0d18cc5/skills/sales-enablement/references/objection-library.md)
+**For the full objection library**: See [references/objection-library.md](https://github.com/sickn33/agentic-awesome-skills/blob/cd623eb167685db8cbeafbd4c32c4e47864fa512/skills/sales-enablement/references/objection-library.md)
 
 ---
 
@@ -232,7 +232,7 @@ For each objection, document:
 - **Customize to their use case.** Use their terminology, their data (if possible), their workflow.
 - **Leave time for questions.** A demo where the prospect doesn't talk is a demo that doesn't close.
 
-**For full script templates**: See [references/demo-scripts.md](https://github.com/sickn33/agentic-awesome-skills/blob/286110ba21ec88c52ba7f59a69d5bbe4c0d18cc5/skills/sales-enablement/references/demo-scripts.md)
+**For full script templates**: See [references/demo-scripts.md](https://github.com/sickn33/agentic-awesome-skills/blob/cd623eb167685db8cbeafbd4c32c4e47864fa512/skills/sales-enablement/references/demo-scripts.md)
 
 ---
 

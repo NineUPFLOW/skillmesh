@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/tauri-development/SKILL.md
-  source_commit: 286110ba21ec88c52ba7f59a69d5bbe4c0d18cc5
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/286110ba21ec88c52ba7f59a69d5bbe4c0d18cc5/skills/tauri-development"
+  source_commit: cd623eb167685db8cbeafbd4c32c4e47864fa512
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/cd623eb167685db8cbeafbd4c32c4e47864fa512/skills/tauri-development"
   upstream_name: tauri-development
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-07T21:18:03Z"
+  synced_at: "2026-12-08T14:12:48Z"
   upstream_category: development
   upstream_tags: tauri, rust, desktop, ipc, packaging
 ---
@@ -54,7 +54,7 @@ Identify the Tauri major version, package manager, Rust toolchain, target OS and
 
 > The desktop app previews a page-size setting. Verify that the webview sends the expected key and that Rust returns a usable error for a value outside the supported range.
 
-Use the [worked command and IPC test](https://github.com/sickn33/agentic-awesome-skills/blob/286110ba21ec88c52ba7f59a69d5bbe4c0d18cc5/skills/tauri-development/references/command-ipc.md) to check a successful invocation, a rejected value, and a mismatched argument key through Tauri's command handler.
+Use the [worked command and IPC test](https://github.com/sickn33/agentic-awesome-skills/blob/cd623eb167685db8cbeafbd4c32c4e47864fa512/skills/tauri-development/references/command-ipc.md) to check a successful invocation, a rejected value, and a mismatched argument key through Tauri's command handler.
 
 ## Limitations
 

@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/rust-yrs-shared-map-identity/SKILL.md
-  source_commit: 286110ba21ec88c52ba7f59a69d5bbe4c0d18cc5
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/286110ba21ec88c52ba7f59a69d5bbe4c0d18cc5/skills/rust-yrs-shared-map-identity"
+  source_commit: cd623eb167685db8cbeafbd4c32c4e47864fa512
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/cd623eb167685db8cbeafbd4c32c4e47864fa512/skills/rust-yrs-shared-map-identity"
   upstream_name: rust-yrs-shared-map-identity
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-07T21:18:03Z"
+  synced_at: "2026-12-08T14:12:48Z"
   upstream_category: development
   upstream_tags: rust, yrs, yjs, crdt, offline-sync, shared-map
 ---
@@ -60,7 +60,7 @@ After sync  replicas agree on one visible notes map
 
 ## Example
 
-Run the [two-replica fixture](https://github.com/sickn33/agentic-awesome-skills/blob/286110ba21ec88c52ba7f59a69d5bbe4c0d18cc5/skills/rust-yrs-shared-map-identity/references/concurrent-nested-map-creation.md). It checks independent nested creation, edits to a named root, and edits to a nested map initialized once and shared.
+Run the [two-replica fixture](https://github.com/sickn33/agentic-awesome-skills/blob/cd623eb167685db8cbeafbd4c32c4e47864fa512/skills/rust-yrs-shared-map-identity/references/concurrent-nested-map-creation.md). It checks independent nested creation, edits to a named root, and edits to a nested map initialized once and shared.
 
 ## Limitations
 

@@ -10,13 +10,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/famulor-skill/SKILL.md
-  source_commit: 286110ba21ec88c52ba7f59a69d5bbe4c0d18cc5
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/286110ba21ec88c52ba7f59a69d5bbe4c0d18cc5/skills/famulor-skill"
+  source_commit: cd623eb167685db8cbeafbd4c32c4e47864fa512
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/cd623eb167685db8cbeafbd4c32c4e47864fa512/skills/famulor-skill"
   upstream_name: famulor-skill
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-07T21:18:03Z"
+  synced_at: "2026-12-08T14:12:48Z"
   upstream_category: api-integration
   upstream_tags: famulor, mcp, voice-ai, communication, automation
 ---
@@ -58,19 +58,19 @@ Read the linked reference only for the relevant group. Each reference records th
 
 | Toolset | Use for | Current tools | Reference |
 | --- | --- | ---: | --- |
-| `assistants` | Assistants, versions, models, voices, reusable tools, bookings, tests, and integrations | 56 | [assistants](https://github.com/sickn33/agentic-awesome-skills/blob/286110ba21ec88c52ba7f59a69d5bbe4c0d18cc5/skills/famulor-skill/references/toolsets/assistants.md) |
-| `calls` | Calls, unified history, transcripts, QA, callbacks, and live control | 15 | [calls](https://github.com/sickn33/agentic-awesome-skills/blob/286110ba21ec88c52ba7f59a69d5bbe4c0d18cc5/skills/famulor-skill/references/toolsets/calls.md) |
-| `campaigns` | Campaigns, Audience contacts, leads, segments, consent, suppression, and outbound limits | 34 | [campaigns](https://github.com/sickn33/agentic-awesome-skills/blob/286110ba21ec88c52ba7f59a69d5bbe4c0d18cc5/skills/famulor-skill/references/toolsets/campaigns.md) |
-| `messaging` | WhatsApp, Messenger, email, Slack, connectors, templates, and sender profiles | 44 | [messaging](https://github.com/sickn33/agentic-awesome-skills/blob/286110ba21ec88c52ba7f59a69d5bbe4c0d18cc5/skills/famulor-skill/references/toolsets/messaging.md) |
-| `telephony` | Phone numbers, SIP trunks, caller IDs, carriers, and number verification | 27 | [telephony](https://github.com/sickn33/agentic-awesome-skills/blob/286110ba21ec88c52ba7f59a69d5bbe4c0d18cc5/skills/famulor-skill/references/toolsets/telephony.md) |
-| `knowledge` | Knowledge bases, documents, FAQs, websites, and connected drives | 20 | [knowledge](https://github.com/sickn33/agentic-awesome-skills/blob/286110ba21ec88c52ba7f59a69d5bbe4c0d18cc5/skills/famulor-skill/references/toolsets/knowledge.md) |
-| `dashboards` | Dashboards, analytics, widgets, and layout | 19 | [dashboards](https://github.com/sickn33/agentic-awesome-skills/blob/286110ba21ec88c52ba7f59a69d5bbe4c0d18cc5/skills/famulor-skill/references/toolsets/dashboards.md) |
-| `automations` | Automations, connections, CRM sync, routines, and runs | 28 | [automations](https://github.com/sickn33/agentic-awesome-skills/blob/286110ba21ec88c52ba7f59a69d5bbe4c0d18cc5/skills/famulor-skill/references/toolsets/automations.md) |
-| `billing` | Balance, usage, transactions, invoices, billing recovery, and referrals | 7 | [billing](https://github.com/sickn33/agentic-awesome-skills/blob/286110ba21ec88c52ba7f59a69d5bbe4c0d18cc5/skills/famulor-skill/references/toolsets/billing.md) |
-| `settings` | Account, workspaces, API keys, retention, memory, domains, and sessions | 20 | [settings](https://github.com/sickn33/agentic-awesome-skills/blob/286110ba21ec88c52ba7f59a69d5bbe4c0d18cc5/skills/famulor-skill/references/toolsets/settings.md) |
-| `platform` | Authorized white-label reseller customer administration | 6 | [platform](https://github.com/sickn33/agentic-awesome-skills/blob/286110ba21ec88c52ba7f59a69d5bbe4c0d18cc5/skills/famulor-skill/references/toolsets/platform.md) |
-| `migration` | Previewing and importing supported Famulor 1.0 resources | 2 | [migration](https://github.com/sickn33/agentic-awesome-skills/blob/286110ba21ec88c52ba7f59a69d5bbe4c0d18cc5/skills/famulor-skill/references/toolsets/migration.md) |
-| `tasks` | Durable exports, simulations, crawls, and campaign preparation | 4 | [tasks](https://github.com/sickn33/agentic-awesome-skills/blob/286110ba21ec88c52ba7f59a69d5bbe4c0d18cc5/skills/famulor-skill/references/toolsets/tasks.md) |
+| `assistants` | Assistants, versions, models, voices, reusable tools, bookings, tests, and integrations | 56 | [assistants](https://github.com/sickn33/agentic-awesome-skills/blob/cd623eb167685db8cbeafbd4c32c4e47864fa512/skills/famulor-skill/references/toolsets/assistants.md) |
+| `calls` | Calls, unified history, transcripts, QA, callbacks, and live control | 15 | [calls](https://github.com/sickn33/agentic-awesome-skills/blob/cd623eb167685db8cbeafbd4c32c4e47864fa512/skills/famulor-skill/references/toolsets/calls.md) |
+| `campaigns` | Campaigns, Audience contacts, leads, segments, consent, suppression, and outbound limits | 34 | [campaigns](https://github.com/sickn33/agentic-awesome-skills/blob/cd623eb167685db8cbeafbd4c32c4e47864fa512/skills/famulor-skill/references/toolsets/campaigns.md) |
+| `messaging` | WhatsApp, Messenger, email, Slack, connectors, templates, and sender profiles | 44 | [messaging](https://github.com/sickn33/agentic-awesome-skills/blob/cd623eb167685db8cbeafbd4c32c4e47864fa512/skills/famulor-skill/references/toolsets/messaging.md) |
+| `telephony` | Phone numbers, SIP trunks, caller IDs, carriers, and number verification | 27 | [telephony](https://github.com/sickn33/agentic-awesome-skills/blob/cd623eb167685db8cbeafbd4c32c4e47864fa512/skills/famulor-skill/references/toolsets/telephony.md) |
+| `knowledge` | Knowledge bases, documents, FAQs, websites, and connected drives | 20 | [knowledge](https://github.com/sickn33/agentic-awesome-skills/blob/cd623eb167685db8cbeafbd4c32c4e47864fa512/skills/famulor-skill/references/toolsets/knowledge.md) |
+| `dashboards` | Dashboards, analytics, widgets, and layout | 19 | [dashboards](https://github.com/sickn33/agentic-awesome-skills/blob/cd623eb167685db8cbeafbd4c32c4e47864fa512/skills/famulor-skill/references/toolsets/dashboards.md) |
+| `automations` | Automations, connections, CRM sync, routines, and runs | 28 | [automations](https://github.com/sickn33/agentic-awesome-skills/blob/cd623eb167685db8cbeafbd4c32c4e47864fa512/skills/famulor-skill/references/toolsets/automations.md) |
+| `billing` | Balance, usage, transactions, invoices, billing recovery, and referrals | 7 | [billing](https://github.com/sickn33/agentic-awesome-skills/blob/cd623eb167685db8cbeafbd4c32c4e47864fa512/skills/famulor-skill/references/toolsets/billing.md) |
+| `settings` | Account, workspaces, API keys, retention, memory, domains, and sessions | 20 | [settings](https://github.com/sickn33/agentic-awesome-skills/blob/cd623eb167685db8cbeafbd4c32c4e47864fa512/skills/famulor-skill/references/toolsets/settings.md) |
+| `platform` | Authorized white-label reseller customer administration | 6 | [platform](https://github.com/sickn33/agentic-awesome-skills/blob/cd623eb167685db8cbeafbd4c32c4e47864fa512/skills/famulor-skill/references/toolsets/platform.md) |
+| `migration` | Previewing and importing supported Famulor 1.0 resources | 2 | [migration](https://github.com/sickn33/agentic-awesome-skills/blob/cd623eb167685db8cbeafbd4c32c4e47864fa512/skills/famulor-skill/references/toolsets/migration.md) |
+| `tasks` | Durable exports, simulations, crawls, and campaign preparation | 4 | [tasks](https://github.com/sickn33/agentic-awesome-skills/blob/cd623eb167685db8cbeafbd4c32c4e47864fa512/skills/famulor-skill/references/toolsets/tasks.md) |
 
 The dated snapshot contains 282 tool entries; this is not a live availability guarantee. `list_mcp_toolsets` can report the groups visible to the current credential. The public `assistant-history` directory profile is intentionally limited to 11 read-only tools; use it only when the user specifically wants that restricted connection.
 
@@ -83,7 +83,7 @@ The dated snapshot contains 282 tool entries; this is not a live availability gu
 5. Before an external or difficult-to-reverse effect, ensure the user has explicitly authorized the exact target and action. If the current request already supplies that authorization, do not ask again.
 6. Verify the result with the corresponding read tool or returned status. For asynchronous work, follow the MCP task handle until it completes or needs user input.
 
-For assistant onboarding or prompt design, read [assistant design](https://github.com/sickn33/agentic-awesome-skills/blob/286110ba21ec88c52ba7f59a69d5bbe4c0d18cc5/skills/famulor-skill/references/assistant-design.md). Use live models, voices, languages, prompt templates, and tool schemas instead of fixed IDs or provider assumptions.
+For assistant onboarding or prompt design, read [assistant design](https://github.com/sickn33/agentic-awesome-skills/blob/cd623eb167685db8cbeafbd4c32c4e47864fa512/skills/famulor-skill/references/assistant-design.md). Use live models, voices, languages, prompt templates, and tool schemas instead of fixed IDs or provider assumptions.
 
 ## Safety and authorization
 

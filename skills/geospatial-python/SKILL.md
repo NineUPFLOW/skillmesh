@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/geospatial-python/SKILL.md
-  source_commit: 286110ba21ec88c52ba7f59a69d5bbe4c0d18cc5
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/286110ba21ec88c52ba7f59a69d5bbe4c0d18cc5/skills/geospatial-python"
+  source_commit: cd623eb167685db8cbeafbd4c32c4e47864fa512
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/cd623eb167685db8cbeafbd4c32c4e47864fa512/skills/geospatial-python"
   upstream_name: geospatial-python
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-07T21:18:03Z"
+  synced_at: "2026-12-08T14:12:48Z"
   upstream_category: science
   upstream_tags: geospatial, geopandas, shapely, pyproj, rasterio, gis, crs
 ---
@@ -48,7 +48,7 @@ Identify installed versions of `geopandas`, `shapely`, `pyproj`, and `rasterio`,
 
 > A pipeline computed polygon areas directly in `EPSG:4326`, encountered a self-intersecting bowtie polygon, and sampled a projected GeoTIFF using unaligned WGS84 coordinates.
 
-Run the [worked CRS, geometry repair, and raster alignment test](https://github.com/sickn33/agentic-awesome-skills/blob/286110ba21ec88c52ba7f59a69d5bbe4c0d18cc5/skills/geospatial-python/references/crs-and-projection.md) to reproduce the geographic-area warning, verify metric reprojection to 1.0 km², repair the bowtie with `make_valid`, and align vector coordinates to an in-memory GeoTIFF before sampling.
+Run the [worked CRS, geometry repair, and raster alignment test](https://github.com/sickn33/agentic-awesome-skills/blob/cd623eb167685db8cbeafbd4c32c4e47864fa512/skills/geospatial-python/references/crs-and-projection.md) to reproduce the geographic-area warning, verify metric reprojection to 1.0 km², repair the bowtie with `make_valid`, and align vector coordinates to an in-memory GeoTIFF before sampling.
 
 ## Limitations
 

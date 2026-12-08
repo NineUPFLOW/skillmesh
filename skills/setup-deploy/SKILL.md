@@ -17,13 +17,13 @@ metadata:
   origin: upstream
   source: garrytan/gstack
   source_path: setup-deploy/SKILL.md
-  source_commit: c20f493498a461c8b07243d80acc61173a870978
-  source_url: "https://github.com/garrytan/gstack/tree/c20f493498a461c8b07243d80acc61173a870978/setup-deploy"
+  source_commit: a244ab74b72fe5db11f9a39e35f36c61d9a519f7
+  source_url: "https://github.com/garrytan/gstack/tree/a244ab74b72fe5db11f9a39e35f36c61d9a519f7/setup-deploy"
   upstream_name: setup-deploy
   upstream_license: MIT
   attribution: garrytan
   tier: auto
-  synced_at: "2026-12-08T04:20:54Z"
+  synced_at: "2026-12-08T14:12:51Z"
   upstream_tags: configure deploy, setup deployment, set deploy platform
 ---
 
@@ -32,7 +32,7 @@ metadata:
 
 ## Shared preamble (load first)
 
-This skill follows gstack shared preamble `61e2cb24e415` (Claims Need Evidence, ground rules, state root, completion status and AskUserQuestion pointer). A section or subsection here with a shared heading replaces the shared one. Unless the next line loaded that file: if your Read of that file, headed by this id, is still in context, do not read it again; otherwise Read `~/.claude/skills/gstack/setup-deploy/sections/preamble.md` in full before the command below.
+This skill follows gstack shared preamble `e9d45b034bd7` (Claims Need Evidence, ground rules, state root, completion status and AskUserQuestion pointer). A section or subsection here with a shared heading replaces the shared one. Unless the next line loaded that file: if your Read of that file, headed by this id, is still in context, do not read it again; otherwise Read `~/.claude/skills/gstack/setup-deploy/sections/preamble.md` in full before the command below.
 
 !`~/.claude/skills/gstack/bin/gstack-skill-load preamble ~/.claude/skills/gstack/setup-deploy/sections/preamble.md`
 

@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/hls-subtitle-rendition-group-audit/SKILL.md
-  source_commit: 286110ba21ec88c52ba7f59a69d5bbe4c0d18cc5
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/286110ba21ec88c52ba7f59a69d5bbe4c0d18cc5/skills/hls-subtitle-rendition-group-audit"
+  source_commit: cd623eb167685db8cbeafbd4c32c4e47864fa512
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/cd623eb167685db8cbeafbd4c32c4e47864fa512/skills/hls-subtitle-rendition-group-audit"
   upstream_name: hls-subtitle-rendition-group-audit
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-07T21:18:03Z"
+  synced_at: "2026-12-08T14:12:48Z"
   upstream_category: development
   upstream_tags: hls, subtitles, media
 ---
@@ -33,7 +33,7 @@ Check that a playlist exposes the intended subtitle group and that its selected 
 
 ## Prerequisites
 
-Supply one authorized saved UTF-8 HLS Master Playlist with its rendition and variant lines. The harness uses Python 3.12 and its standard library. Use [the verification reference](https://github.com/sickn33/agentic-awesome-skills/blob/286110ba21ec88c52ba7f59a69d5bbe4c0d18cc5/skills/hls-subtitle-rendition-group-audit/references/verification.md) for the input contract and runnable block.
+Supply one authorized saved UTF-8 HLS Master Playlist with its rendition and variant lines. The harness uses Python 3.12 and its standard library. Use [the verification reference](https://github.com/sickn33/agentic-awesome-skills/blob/cd623eb167685db8cbeafbd4c32c4e47864fa512/skills/hls-subtitle-rendition-group-audit/references/verification.md) for the input contract and runnable block.
 
 ## How It Works
 

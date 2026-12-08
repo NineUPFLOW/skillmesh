@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/rust-utf8-incremental-decoding/SKILL.md
-  source_commit: 286110ba21ec88c52ba7f59a69d5bbe4c0d18cc5
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/286110ba21ec88c52ba7f59a69d5bbe4c0d18cc5/skills/rust-utf8-incremental-decoding"
+  source_commit: cd623eb167685db8cbeafbd4c32c4e47864fa512
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/cd623eb167685db8cbeafbd4c32c4e47864fa512/skills/rust-utf8-incremental-decoding"
   upstream_name: rust-utf8-incremental-decoding
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-07T21:18:03Z"
+  synced_at: "2026-12-08T14:12:48Z"
   upstream_category: development
   upstream_tags: rust, utf-8, encoding, streaming, testing
 ---
@@ -44,7 +44,7 @@ metadata:
 
 ## Example
 
-Run [Decode across byte chunks](https://github.com/sickn33/agentic-awesome-skills/blob/286110ba21ec88c52ba7f59a69d5bbe4c0d18cc5/skills/rust-utf8-incremental-decoding/references/decode-across-byte-chunks.md). Independent chunk decoding corrupts valid text. An incremental decoder preserves it for every tested chunk size, rejects malformed UTF-8, and detects a truncated final sequence.
+Run [Decode across byte chunks](https://github.com/sickn33/agentic-awesome-skills/blob/cd623eb167685db8cbeafbd4c32c4e47864fa512/skills/rust-utf8-incremental-decoding/references/decode-across-byte-chunks.md). Independent chunk decoding corrupts valid text. An incremental decoder preserves it for every tested chunk size, rejects malformed UTF-8, and detects a truncated final sequence.
 
 ## Limitations
 

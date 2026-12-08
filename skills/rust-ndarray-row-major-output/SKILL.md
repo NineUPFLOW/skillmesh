@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/rust-ndarray-row-major-output/SKILL.md
-  source_commit: 286110ba21ec88c52ba7f59a69d5bbe4c0d18cc5
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/286110ba21ec88c52ba7f59a69d5bbe4c0d18cc5/skills/rust-ndarray-row-major-output"
+  source_commit: cd623eb167685db8cbeafbd4c32c4e47864fa512
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/cd623eb167685db8cbeafbd4c32c4e47864fa512/skills/rust-ndarray-row-major-output"
   upstream_name: rust-ndarray-row-major-output
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-07T21:18:03Z"
+  synced_at: "2026-12-08T14:12:48Z"
   upstream_category: development
   upstream_tags: rust, ndarray, array-layout, row-major, strides
 ---
@@ -57,7 +57,7 @@ metadata:
 
 ## Example
 
-[Serialize the logical matrix](https://github.com/sickn33/agentic-awesome-skills/blob/286110ba21ec88c52ba7f59a69d5bbe4c0d18cc5/skills/rust-ndarray-row-major-output/references/serialize-the-logical-matrix.md) reproduces the wrong values for a contiguous transpose and verifies the correct row-major output for standard, transposed, and stepped views.
+[Serialize the logical matrix](https://github.com/sickn33/agentic-awesome-skills/blob/cd623eb167685db8cbeafbd4c32c4e47864fa512/skills/rust-ndarray-row-major-output/references/serialize-the-logical-matrix.md) reproduces the wrong values for a contiguous transpose and verifies the correct row-major output for standard, transposed, and stepped views.
 
 ## Limitations
 

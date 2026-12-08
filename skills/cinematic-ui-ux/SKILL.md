@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/cinematic-ui-ux/SKILL.md
-  source_commit: 286110ba21ec88c52ba7f59a69d5bbe4c0d18cc5
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/286110ba21ec88c52ba7f59a69d5bbe4c0d18cc5/skills/cinematic-ui-ux"
+  source_commit: cd623eb167685db8cbeafbd4c32c4e47864fa512
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/cd623eb167685db8cbeafbd4c32c4e47864fa512/skills/cinematic-ui-ux"
   upstream_name: cinematic-ui-ux
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-07T21:18:03Z"
+  synced_at: "2026-12-08T14:12:47Z"
   upstream_category: frontend
 ---
 
@@ -137,24 +137,24 @@ These checks describe the intended implementation in the references. Validate th
 
 ## 6. Reference Document Index
 
-- [lenis-scroll-systems.md](https://github.com/sickn33/agentic-awesome-skills/blob/286110ba21ec88c52ba7f59a69d5bbe4c0d18cc5/skills/cinematic-ui-ux/references/lenis-scroll-systems.md)
-- [page-transitions.md](https://github.com/sickn33/agentic-awesome-skills/blob/286110ba21ec88c52ba7f59a69d5bbe4c0d18cc5/skills/cinematic-ui-ux/references/page-transitions.md)
-- [cinematic-media.md](https://github.com/sickn33/agentic-awesome-skills/blob/286110ba21ec88c52ba7f59a69d5bbe4c0d18cc5/skills/cinematic-ui-ux/references/cinematic-media.md)
-- [gsap-engineering.md](https://github.com/sickn33/agentic-awesome-skills/blob/286110ba21ec88c52ba7f59a69d5bbe4c0d18cc5/skills/cinematic-ui-ux/references/gsap-engineering.md)
-- [micro-interactions.md](https://github.com/sickn33/agentic-awesome-skills/blob/286110ba21ec88c52ba7f59a69d5bbe4c0d18cc5/skills/cinematic-ui-ux/references/micro-interactions.md)
-- [kinetic-typography.md](https://github.com/sickn33/agentic-awesome-skills/blob/286110ba21ec88c52ba7f59a69d5bbe4c0d18cc5/skills/cinematic-ui-ux/references/kinetic-typography.md)
-- [couture-motion-language.md](https://github.com/sickn33/agentic-awesome-skills/blob/286110ba21ec88c52ba7f59a69d5bbe4c0d18cc5/skills/cinematic-ui-ux/references/couture-motion-language.md)
-- [motion-direction.md](https://github.com/sickn33/agentic-awesome-skills/blob/286110ba21ec88c52ba7f59a69d5bbe4c0d18cc5/skills/cinematic-ui-ux/references/motion-direction.md)
-- [motion-tokens.md](https://github.com/sickn33/agentic-awesome-skills/blob/286110ba21ec88c52ba7f59a69d5bbe4c0d18cc5/skills/cinematic-ui-ux/references/motion-tokens.md)
-- [responsive-motion.md](https://github.com/sickn33/agentic-awesome-skills/blob/286110ba21ec88c52ba7f59a69d5bbe4c0d18cc5/skills/cinematic-ui-ux/references/responsive-motion.md)
-- [motion-accessibility.md](https://github.com/sickn33/agentic-awesome-skills/blob/286110ba21ec88c52ba7f59a69d5bbe4c0d18cc5/skills/cinematic-ui-ux/references/motion-accessibility.md)
-- [animation-performance.md](https://github.com/sickn33/agentic-awesome-skills/blob/286110ba21ec88c52ba7f59a69d5bbe4c0d18cc5/skills/cinematic-ui-ux/references/animation-performance.md)
-- [production-patterns.md](https://github.com/sickn33/agentic-awesome-skills/blob/286110ba21ec88c52ba7f59a69d5bbe4c0d18cc5/skills/cinematic-ui-ux/references/production-patterns.md)
-- [qa-and-validation.md](https://github.com/sickn33/agentic-awesome-skills/blob/286110ba21ec88c52ba7f59a69d5bbe4c0d18cc5/skills/cinematic-ui-ux/references/qa-and-validation.md)
-- [cinematic-portfolio.md](https://github.com/sickn33/agentic-awesome-skills/blob/286110ba21ec88c52ba7f59a69d5bbe4c0d18cc5/skills/cinematic-ui-ux/references/example-cinematic-portfolio.md)
-- [couture-campaign.md](https://github.com/sickn33/agentic-awesome-skills/blob/286110ba21ec88c52ba7f59a69d5bbe4c0d18cc5/skills/cinematic-ui-ux/references/example-couture-campaign.md)
-- [luxury-product-story.md](https://github.com/sickn33/agentic-awesome-skills/blob/286110ba21ec88c52ba7f59a69d5bbe4c0d18cc5/skills/cinematic-ui-ux/references/example-luxury-product-story.md)
-- [scroll-driven-editorial.md](https://github.com/sickn33/agentic-awesome-skills/blob/286110ba21ec88c52ba7f59a69d5bbe4c0d18cc5/skills/cinematic-ui-ux/references/example-scroll-driven-editorial.md)
+- [lenis-scroll-systems.md](https://github.com/sickn33/agentic-awesome-skills/blob/cd623eb167685db8cbeafbd4c32c4e47864fa512/skills/cinematic-ui-ux/references/lenis-scroll-systems.md)
+- [page-transitions.md](https://github.com/sickn33/agentic-awesome-skills/blob/cd623eb167685db8cbeafbd4c32c4e47864fa512/skills/cinematic-ui-ux/references/page-transitions.md)
+- [cinematic-media.md](https://github.com/sickn33/agentic-awesome-skills/blob/cd623eb167685db8cbeafbd4c32c4e47864fa512/skills/cinematic-ui-ux/references/cinematic-media.md)
+- [gsap-engineering.md](https://github.com/sickn33/agentic-awesome-skills/blob/cd623eb167685db8cbeafbd4c32c4e47864fa512/skills/cinematic-ui-ux/references/gsap-engineering.md)
+- [micro-interactions.md](https://github.com/sickn33/agentic-awesome-skills/blob/cd623eb167685db8cbeafbd4c32c4e47864fa512/skills/cinematic-ui-ux/references/micro-interactions.md)
+- [kinetic-typography.md](https://github.com/sickn33/agentic-awesome-skills/blob/cd623eb167685db8cbeafbd4c32c4e47864fa512/skills/cinematic-ui-ux/references/kinetic-typography.md)
+- [couture-motion-language.md](https://github.com/sickn33/agentic-awesome-skills/blob/cd623eb167685db8cbeafbd4c32c4e47864fa512/skills/cinematic-ui-ux/references/couture-motion-language.md)
+- [motion-direction.md](https://github.com/sickn33/agentic-awesome-skills/blob/cd623eb167685db8cbeafbd4c32c4e47864fa512/skills/cinematic-ui-ux/references/motion-direction.md)
+- [motion-tokens.md](https://github.com/sickn33/agentic-awesome-skills/blob/cd623eb167685db8cbeafbd4c32c4e47864fa512/skills/cinematic-ui-ux/references/motion-tokens.md)
+- [responsive-motion.md](https://github.com/sickn33/agentic-awesome-skills/blob/cd623eb167685db8cbeafbd4c32c4e47864fa512/skills/cinematic-ui-ux/references/responsive-motion.md)
+- [motion-accessibility.md](https://github.com/sickn33/agentic-awesome-skills/blob/cd623eb167685db8cbeafbd4c32c4e47864fa512/skills/cinematic-ui-ux/references/motion-accessibility.md)
+- [animation-performance.md](https://github.com/sickn33/agentic-awesome-skills/blob/cd623eb167685db8cbeafbd4c32c4e47864fa512/skills/cinematic-ui-ux/references/animation-performance.md)
+- [production-patterns.md](https://github.com/sickn33/agentic-awesome-skills/blob/cd623eb167685db8cbeafbd4c32c4e47864fa512/skills/cinematic-ui-ux/references/production-patterns.md)
+- [qa-and-validation.md](https://github.com/sickn33/agentic-awesome-skills/blob/cd623eb167685db8cbeafbd4c32c4e47864fa512/skills/cinematic-ui-ux/references/qa-and-validation.md)
+- [cinematic-portfolio.md](https://github.com/sickn33/agentic-awesome-skills/blob/cd623eb167685db8cbeafbd4c32c4e47864fa512/skills/cinematic-ui-ux/references/example-cinematic-portfolio.md)
+- [couture-campaign.md](https://github.com/sickn33/agentic-awesome-skills/blob/cd623eb167685db8cbeafbd4c32c4e47864fa512/skills/cinematic-ui-ux/references/example-couture-campaign.md)
+- [luxury-product-story.md](https://github.com/sickn33/agentic-awesome-skills/blob/cd623eb167685db8cbeafbd4c32c4e47864fa512/skills/cinematic-ui-ux/references/example-luxury-product-story.md)
+- [scroll-driven-editorial.md](https://github.com/sickn33/agentic-awesome-skills/blob/cd623eb167685db8cbeafbd4c32c4e47864fa512/skills/cinematic-ui-ux/references/example-scroll-driven-editorial.md)
 
 ## Overview
 

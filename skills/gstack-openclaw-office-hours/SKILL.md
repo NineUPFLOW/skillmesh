@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: garrytan/gstack
   source_path: openclaw/skills/gstack-openclaw-office-hours/SKILL.md
-  source_commit: c20f493498a461c8b07243d80acc61173a870978
-  source_url: "https://github.com/garrytan/gstack/tree/c20f493498a461c8b07243d80acc61173a870978/openclaw/skills/gstack-openclaw-office-hours"
+  source_commit: a244ab74b72fe5db11f9a39e35f36c61d9a519f7
+  source_url: "https://github.com/garrytan/gstack/tree/a244ab74b72fe5db11f9a39e35f36c61d9a519f7/openclaw/skills/gstack-openclaw-office-hours"
   upstream_name: gstack-openclaw-office-hours
   upstream_license: MIT
   attribution: garrytan
   tier: auto
-  synced_at: "2026-12-08T04:20:54Z"
+  synced_at: "2026-12-08T14:12:51Z"
 ---
 
 # YC Office Hours

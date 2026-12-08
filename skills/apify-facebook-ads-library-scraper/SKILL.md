@@ -10,13 +10,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/apify-facebook-ads-library-scraper/SKILL.md
-  source_commit: 286110ba21ec88c52ba7f59a69d5bbe4c0d18cc5
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/286110ba21ec88c52ba7f59a69d5bbe4c0d18cc5/skills/apify-facebook-ads-library-scraper"
+  source_commit: cd623eb167685db8cbeafbd4c32c4e47864fa512
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/cd623eb167685db8cbeafbd4c32c4e47864fa512/skills/apify-facebook-ads-library-scraper"
   upstream_name: apify-facebook-ads-library-scraper
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-07T21:18:02Z"
+  synced_at: "2026-12-08T14:12:47Z"
   upstream_category: data
   upstream_tags: facebook, meta-ad-library, apify, ad-transparency, research
 ---
@@ -194,7 +194,7 @@ See <https://github.com/apify/mcpc>.
 - **The same ad several times** → versions of one ad. Group by `collation_id`.
 - **Page filters did nothing** → the `scrapePageAds.*` fields apply to Page URLs only. For a search URL, set the filters in the URL.
 - **Fewer ads than `count`** → the advertiser or keyword has no more ads with those filters, or `limitPerSource` stopped each URL first.
-- More detail: [references/gotchas.md](https://github.com/sickn33/agentic-awesome-skills/blob/286110ba21ec88c52ba7f59a69d5bbe4c0d18cc5/skills/apify-facebook-ads-library-scraper/references/gotchas.md).
+- More detail: [references/gotchas.md](https://github.com/sickn33/agentic-awesome-skills/blob/cd623eb167685db8cbeafbd4c32c4e47864fa512/skills/apify-facebook-ads-library-scraper/references/gotchas.md).
 
 ## Limitations
 

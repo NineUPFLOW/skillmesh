@@ -10,13 +10,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/a2a/SKILL.md
-  source_commit: 286110ba21ec88c52ba7f59a69d5bbe4c0d18cc5
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/286110ba21ec88c52ba7f59a69d5bbe4c0d18cc5/skills/a2a"
+  source_commit: cd623eb167685db8cbeafbd4c32c4e47864fa512
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/cd623eb167685db8cbeafbd4c32c4e47864fa512/skills/a2a"
   upstream_name: a2a
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-07T21:18:02Z"
+  synced_at: "2026-12-08T14:12:47Z"
   upstream_category: creative
   upstream_tags: editorial-illustration, visual-metaphors, mixed-media, image-generation
 ---
@@ -113,7 +113,7 @@ Avoid generic AI advertising aesthetics, stock-photo layouts, excessive decorati
 
 # 2. Visual style library
 
-Read the [A–J visual style library](https://github.com/sickn33/agentic-awesome-skills/blob/286110ba21ec88c52ba7f59a69d5bbe4c0d18cc5/skills/a2a/references/visual-styles.md) before selecting a primary style or writing image prompts.
+Read the [A–J visual style library](https://github.com/sickn33/agentic-awesome-skills/blob/cd623eb167685db8cbeafbd4c32c4e47864fa512/skills/a2a/references/visual-styles.md) before selecting a primary style or writing image prompts.
 
 ---
 
@@ -477,4 +477,4 @@ Use the configured image tool on the art brief, generated prompt, and references
 
 - [Article to Art source at the imported revision](https://github.com/stlin256/article-to-art/blob/c18f172d385f5e38bc2b8c60ad8a432a3439fac9/skills/a2a/SKILL.md)
 - [MIT license](LICENSE)
-- [A–J style library](https://github.com/sickn33/agentic-awesome-skills/blob/286110ba21ec88c52ba7f59a69d5bbe4c0d18cc5/skills/a2a/references/visual-styles.md)
+- [A–J style library](https://github.com/sickn33/agentic-awesome-skills/blob/cd623eb167685db8cbeafbd4c32c4e47864fa512/skills/a2a/references/visual-styles.md)

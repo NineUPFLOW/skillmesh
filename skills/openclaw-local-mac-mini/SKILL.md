@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/openclaw-local-mac-mini/SKILL.md
-  source_commit: 286110ba21ec88c52ba7f59a69d5bbe4c0d18cc5
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/286110ba21ec88c52ba7f59a69d5bbe4c0d18cc5/skills/openclaw-local-mac-mini"
+  source_commit: cd623eb167685db8cbeafbd4c32c4e47864fa512
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/cd623eb167685db8cbeafbd4c32c4e47864fa512/skills/openclaw-local-mac-mini"
   upstream_name: openclaw-local-mac-mini
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-07T21:18:03Z"
+  synced_at: "2026-12-08T14:12:48Z"
   upstream_category: devops
 ---
 
@@ -51,7 +51,7 @@ openclaw dashboard
 
 ## Host Reliability
 
-Use [host and operational checks](https://github.com/sickn33/agentic-awesome-skills/blob/286110ba21ec88c52ba7f59a69d5bbe4c0d18cc5/skills/openclaw-local-mac-mini/references/details.md). Preserve FileVault and screen locking. FileVault may require an interactive unlock after reboot; test this with the user's recovery plan before claiming unattended availability. Review any power setting with its previous value and restore path; do not create an admin service account, disable screen security, or enable broad firewall access as a default.
+Use [host and operational checks](https://github.com/sickn33/agentic-awesome-skills/blob/cd623eb167685db8cbeafbd4c32c4e47864fa512/skills/openclaw-local-mac-mini/references/details.md). Preserve FileVault and screen locking. FileVault may require an interactive unlock after reboot; test this with the user's recovery plan before claiming unattended availability. Review any power setting with its previous value and restore path; do not create an admin service account, disable screen security, or enable broad firewall access as a default.
 
 For Docker, use only the selected release's actual supported Compose files. Pin images, bind approved ports to loopback, keep volumes/backups explicit and verify the macOS container runtime starts in the intended user session. Do not add optional Redis/Ollama services without a demonstrated need; Linux containers on macOS do not imply native Apple GPU acceleration. Never remove volumes as routine troubleshooting.
 
