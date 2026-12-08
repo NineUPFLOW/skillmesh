@@ -8,13 +8,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/ai-seo/SKILL.md
-  source_commit: b7600641e2fbd2bd26047dff96784291da563fbc
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/b7600641e2fbd2bd26047dff96784291da563fbc/skills/ai-seo"
+  source_commit: 595eabf38537b79382c29f56f585cfc69e9052c9
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/595eabf38537b79382c29f56f585cfc69e9052c9/skills/ai-seo"
   upstream_name: ai-seo
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-08T15:55:26Z"
+  synced_at: "2026-12-08T21:18:03Z"
 ---
 
 # AI SEO
@@ -70,7 +70,7 @@ Gather this context (ask if not provided):
 | **Copilot** | Bing-powered AI search | Bing index + authoritative sources |
 | **Claude** | Optional web search | Verify the current mode and official provider documentation |
 
-For a deep dive on how each platform selects sources and what to optimize per platform, see [references/platform-ranking-factors.md](https://github.com/sickn33/agentic-awesome-skills/blob/b7600641e2fbd2bd26047dff96784291da563fbc/skills/ai-seo/references/platform-ranking-factors.md).
+For a deep dive on how each platform selects sources and what to optimize per platform, see [references/platform-ranking-factors.md](https://github.com/sickn33/agentic-awesome-skills/blob/595eabf38537b79382c29f56f585cfc69e9052c9/skills/ai-seo/references/platform-ranking-factors.md).
 
 ### Key Difference from Traditional SEO
 
@@ -157,7 +157,7 @@ AI systems extract passages, not pages. Every key claim should work as a standal
 - **FAQ blocks** for common questions
 - **Statistic blocks** with cited sources
 
-For detailed templates for each block type, see [references/content-patterns.md](https://github.com/sickn33/agentic-awesome-skills/blob/b7600641e2fbd2bd26047dff96784291da563fbc/skills/ai-seo/references/content-patterns.md).
+For detailed templates for each block type, see [references/content-patterns.md](https://github.com/sickn33/agentic-awesome-skills/blob/595eabf38537b79382c29f56f585cfc69e9052c9/skills/ai-seo/references/content-patterns.md).
 
 **Structural rules:**
 - Lead every section with a direct answer (don't bury it)

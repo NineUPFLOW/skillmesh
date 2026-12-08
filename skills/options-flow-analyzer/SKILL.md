@@ -10,13 +10,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/options-flow-analyzer/SKILL.md
-  source_commit: b7600641e2fbd2bd26047dff96784291da563fbc
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/b7600641e2fbd2bd26047dff96784291da563fbc/skills/options-flow-analyzer"
+  source_commit: 595eabf38537b79382c29f56f585cfc69e9052c9
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/595eabf38537b79382c29f56f585cfc69e9052c9/skills/options-flow-analyzer"
   upstream_name: options-flow-analyzer
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-08T15:55:26Z"
+  synced_at: "2026-12-08T21:18:04Z"
   upstream_category: finance
   upstream_tags: options, sentiment-analysis, trading, polygon, market-analysis
 ---

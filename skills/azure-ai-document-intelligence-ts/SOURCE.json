@@ -4,13 +4,13 @@
   "source_id": "agentic-awesome-skills",
   "source": "sickn33/agentic-awesome-skills",
   "source_path": "skills/azure-ai-document-intelligence-ts/SKILL.md",
-  "source_commit": "b7600641e2fbd2bd26047dff96784291da563fbc",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/b7600641e2fbd2bd26047dff96784291da563fbc/skills/azure-ai-document-intelligence-ts",
+  "source_commit": "595eabf38537b79382c29f56f585cfc69e9052c9",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/595eabf38537b79382c29f56f585cfc69e9052c9/skills/azure-ai-document-intelligence-ts",
   "license": "MIT",
   "attribution": "sickn33 / AAS contributors",
   "tier": "bulk",
   "upstream_name": "azure-ai-document-intelligence-ts",
-  "digest": "007bccd918e59fb05c7c2dae413fc781f40ad2db8e6863227bf123fa0ebbe2d9",
+  "digest": "9b5fc47b44e91d20c0ad948f44948adfaf27db422fa0dea8432741ca5eab2b86",
   "support_files": [],
-  "synced_at": "2026-12-08T15:55:35Z"
+  "synced_at": "2026-12-08T21:18:11Z"
 }

@@ -8,13 +8,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/hugging-face-model-trainer/SKILL.md
-  source_commit: b7600641e2fbd2bd26047dff96784291da563fbc
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/b7600641e2fbd2bd26047dff96784291da563fbc/skills/hugging-face-model-trainer"
+  source_commit: 595eabf38537b79382c29f56f585cfc69e9052c9
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/595eabf38537b79382c29f56f585cfc69e9052c9/skills/hugging-face-model-trainer"
   upstream_name: hugging-face-model-trainer
   upstream_license: Apache-2.0
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-08T15:55:26Z"
+  synced_at: "2026-12-08T21:18:04Z"
 ---
 
 # Hugging Face Model Training
@@ -24,7 +24,7 @@ metadata:
 Use for planning and running language-model SFT, DPO or GRPO training with
 TRL or Unsloth, and for preparing GGUF conversion. The bundled Unsloth example
 is a text-training example; it is not an implementation of vision training or
-streaming support. Read [the detailed guide](https://github.com/sickn33/agentic-awesome-skills/blob/b7600641e2fbd2bd26047dff96784291da563fbc/skills/hugging-face-model-trainer/references/detailed-guide.md) and
+streaming support. Read [the detailed guide](https://github.com/sickn33/agentic-awesome-skills/blob/595eabf38537b79382c29f56f585cfc69e9052c9/skills/hugging-face-model-trainer/references/detailed-guide.md) and
 only the method-specific references needed for the task.
 
 ## Before Execution

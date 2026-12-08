@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/rust-criterion-fresh-inputs/SKILL.md
-  source_commit: b7600641e2fbd2bd26047dff96784291da563fbc
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/b7600641e2fbd2bd26047dff96784291da563fbc/skills/rust-criterion-fresh-inputs"
+  source_commit: 595eabf38537b79382c29f56f585cfc69e9052c9
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/595eabf38537b79382c29f56f585cfc69e9052c9/skills/rust-criterion-fresh-inputs"
   upstream_name: rust-criterion-fresh-inputs
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-08T15:55:26Z"
+  synced_at: "2026-12-08T21:18:04Z"
   upstream_category: development
   upstream_tags: rust, criterion, benchmarking, performance
 ---
@@ -57,7 +57,7 @@ metadata:
 
 ## Example
 
-Run [Verify a fresh input for each sort](https://github.com/sickn33/agentic-awesome-skills/blob/b7600641e2fbd2bd26047dff96784291da563fbc/skills/rust-criterion-fresh-inputs/references/verify-fresh-sort-input.md). The reused-input benchmark fails during warm-up. The batched benchmark verifies freshly prepared data throughout the run.
+Run [Verify a fresh input for each sort](https://github.com/sickn33/agentic-awesome-skills/blob/595eabf38537b79382c29f56f585cfc69e9052c9/skills/rust-criterion-fresh-inputs/references/verify-fresh-sort-input.md). The reused-input benchmark fails during warm-up. The batched benchmark verifies freshly prepared data throughout the run.
 
 ## Limitations
 

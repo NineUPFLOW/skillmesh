@@ -4,13 +4,13 @@
   "source_id": "agentic-awesome-skills",
   "source": "sickn33/agentic-awesome-skills",
   "source_path": "skills/dependency-scanning/SKILL.md",
-  "source_commit": "b7600641e2fbd2bd26047dff96784291da563fbc",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/b7600641e2fbd2bd26047dff96784291da563fbc/skills/dependency-scanning",
+  "source_commit": "595eabf38537b79382c29f56f585cfc69e9052c9",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/595eabf38537b79382c29f56f585cfc69e9052c9/skills/dependency-scanning",
   "license": "MIT",
   "attribution": "sickn33 / AAS contributors",
   "tier": "bulk",
   "upstream_name": "dependency-scanning",
-  "digest": "fc7ea27925150f4e3c21ac8404a76a9713d5db6778810f686575ef4d0b2bc846",
+  "digest": "a2d5ac8cad247404c46b5611b3f6d0ec7b63688a8f24ba2d943ccf7249fb5342",
   "support_files": [],
-  "synced_at": "2026-12-08T15:55:38Z"
+  "synced_at": "2026-12-08T21:18:13Z"
 }

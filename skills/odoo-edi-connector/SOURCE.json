@@ -4,13 +4,13 @@
   "source_id": "agentic-awesome-skills",
   "source": "sickn33/agentic-awesome-skills",
   "source_path": "skills/odoo-edi-connector/SKILL.md",
-  "source_commit": "b7600641e2fbd2bd26047dff96784291da563fbc",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/b7600641e2fbd2bd26047dff96784291da563fbc/skills/odoo-edi-connector",
+  "source_commit": "595eabf38537b79382c29f56f585cfc69e9052c9",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/595eabf38537b79382c29f56f585cfc69e9052c9/skills/odoo-edi-connector",
   "license": "MIT",
   "attribution": "sickn33 / AAS contributors",
   "tier": "bulk",
   "upstream_name": "odoo-edi-connector",
-  "digest": "e261aef236e6c8589fee944b7fb044961d64b0868a61ee81081dc69727756eb5",
+  "digest": "19d464855fbba046d4be9549f6e66b60c7dea3e0029081b825b6c4086991c1a1",
   "support_files": [],
-  "synced_at": "2026-12-08T15:55:44Z"
+  "synced_at": "2026-12-08T21:18:18Z"
 }

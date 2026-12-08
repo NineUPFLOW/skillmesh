@@ -4,17 +4,17 @@
   "source_id": "wshobson",
   "source": "wshobson/agents",
   "source_path": "plugins/ui-design/skills/interaction-design/SKILL.md",
-  "source_commit": "01dd4a35b1eda4f95961ff64e0d45e250c1586bb",
-  "source_url": "https://github.com/wshobson/agents/tree/01dd4a35b1eda4f95961ff64e0d45e250c1586bb/plugins/ui-design/skills/interaction-design",
+  "source_commit": "31c8c6b062bfdd68486c5af0792d050ea0157213",
+  "source_url": "https://github.com/wshobson/agents/tree/31c8c6b062bfdd68486c5af0792d050ea0157213/plugins/ui-design/skills/interaction-design",
   "license": "MIT",
   "attribution": "wshobson",
   "tier": "core",
   "upstream_name": "interaction-design",
-  "digest": "b3810c18ec67fd63a65435f3d39e2d7de317070b8882913ce2343818e04aa49a",
+  "digest": "88520e180aaa21c555c7003b923b2c210124615331ea7f31d3238be2f28f312c",
   "support_files": [
     "references/animation-libraries.md",
     "references/microinteraction-patterns.md",
     "references/scroll-animations.md"
   ],
-  "synced_at": "2026-12-08T15:55:41Z"
+  "synced_at": "2026-12-08T21:18:16Z"
 }

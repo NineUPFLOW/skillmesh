@@ -4,13 +4,13 @@
   "source_id": "agentic-awesome-skills",
   "source": "sickn33/agentic-awesome-skills",
   "source_path": "skills/rust-reqwest-etag-revalidation/SKILL.md",
-  "source_commit": "b7600641e2fbd2bd26047dff96784291da563fbc",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/b7600641e2fbd2bd26047dff96784291da563fbc/skills/rust-reqwest-etag-revalidation",
+  "source_commit": "595eabf38537b79382c29f56f585cfc69e9052c9",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/595eabf38537b79382c29f56f585cfc69e9052c9/skills/rust-reqwest-etag-revalidation",
   "license": "MIT",
   "attribution": "sickn33 / AAS contributors",
   "tier": "bulk",
   "upstream_name": "rust-reqwest-etag-revalidation",
-  "digest": "0391448455315d26817a13a60786b3edbc4495ae2c65c62fb010b8d94bfbffa9",
+  "digest": "5f1ad058d30e725ee1133892b192bd6a8ac0ac58d9ab0cfedd9b55084f664c8e",
   "support_files": [],
-  "synced_at": "2026-12-08T15:55:48Z"
+  "synced_at": "2026-12-08T21:18:22Z"
 }

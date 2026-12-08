@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-08T15:55:53Z",
+  "checked_at": "2026-12-08T21:18:26Z",
   "sources": [
     {
       "id": "addyosmani-agent-skills",
@@ -9,7 +9,7 @@
       "skipped": 25,
       "fetched": 0,
       "error": null,
-      "checked_at": "2026-12-08T15:55:30Z",
+      "checked_at": "2026-12-08T21:18:07Z",
       "commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
       "candidates": 26
     },
@@ -17,13 +17,13 @@
       "id": "agentic-awesome-skills",
       "repo": "sickn33/agentic-awesome-skills",
       "status": "ok",
-      "skills": 2748,
-      "skipped": 502,
+      "skills": 2749,
+      "skipped": 503,
       "fetched": 0,
       "error": null,
-      "checked_at": "2026-12-08T15:55:12Z",
-      "commit": "b7600641e2fbd2bd26047dff96784291da563fbc",
-      "candidates": 3250
+      "checked_at": "2026-12-08T21:17:49Z",
+      "commit": "595eabf38537b79382c29f56f585cfc69e9052c9",
+      "candidates": 3252
     },
     {
       "id": "anthropic",
@@ -33,7 +33,7 @@
       "skipped": 4,
       "fetched": 0,
       "error": null,
-      "checked_at": "2026-12-08T15:55:07Z",
+      "checked_at": "2026-12-08T21:17:45Z",
       "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
       "candidates": 19
     },
@@ -45,7 +45,7 @@
       "skipped": 94,
       "fetched": 0,
       "error": null,
-      "checked_at": "2026-12-08T15:55:10Z",
+      "checked_at": "2026-12-08T21:17:48Z",
       "commit": "ac80012c31537c54408833f907c9aa034d9dab38",
       "candidates": 930
     },
@@ -57,7 +57,7 @@
       "skipped": 0,
       "fetched": 0,
       "error": null,
-      "checked_at": "2026-12-08T15:55:27Z",
+      "checked_at": "2026-12-08T21:18:04Z",
       "commit": "ebd8654c2c627f721eb8f9c0d1bd4090a29f9e10",
       "candidates": 0
     },
@@ -69,20 +69,20 @@
       "skipped": 4,
       "fetched": 0,
       "error": null,
-      "checked_at": "2026-12-08T15:55:28Z",
-      "commit": "003404ec81cba5eef47bf2b156c999032b362486",
+      "checked_at": "2026-12-08T21:18:06Z",
+      "commit": "2457eab6ce7e12ff68c0083543e0454d0859cb32",
       "candidates": 74
     },
     {
       "id": "nextlevelbuilder-ui-ux-pro-max-skill",
       "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
-      "status": "cached",
+      "status": "ok",
       "skills": 5,
       "skipped": 8,
       "fetched": 0,
       "error": null,
-      "checked_at": "2026-12-08T15:55:28Z",
-      "commit": "a3cceff753ff78e86908584bf1c36e4fbfb4365b",
+      "checked_at": "2026-12-08T21:18:05Z",
+      "commit": "dcb7d30481a199b2c34d8b55316a2e5b44c6fcc7",
       "candidates": 13
     },
     {
@@ -93,7 +93,7 @@
       "skipped": 0,
       "fetched": 0,
       "error": null,
-      "checked_at": "2026-12-08T15:55:06Z",
+      "checked_at": "2026-12-08T21:17:45Z",
       "commit": "4e685ca3295a97219989815b2318f6a87ad7a2ac",
       "candidates": 92
     },
@@ -105,8 +105,8 @@
       "skipped": 26,
       "fetched": 0,
       "error": null,
-      "checked_at": "2026-12-08T15:55:31Z",
-      "commit": "9196bd73e0dd7c6b949ace432922ed1fbc1236e8",
+      "checked_at": "2026-12-08T21:18:08Z",
+      "commit": "49856f1bd23ef89abe15fb738167083a20e0e159",
       "candidates": 27
     },
     {
@@ -117,7 +117,7 @@
       "skipped": 0,
       "fetched": 0,
       "error": null,
-      "checked_at": "2026-12-08T15:55:08Z",
+      "checked_at": "2026-12-08T21:17:46Z",
       "commit": "22f0b463e7a5e579904dd6211a520321035526f7",
       "candidates": 0
     },
@@ -129,8 +129,8 @@
       "skipped": 14,
       "fetched": 0,
       "error": null,
-      "checked_at": "2026-12-08T15:55:32Z",
-      "commit": "2169963d0d5ce7064ba278e8ead8aaf89b8d4b27",
+      "checked_at": "2026-12-08T21:18:09Z",
+      "commit": "0714da95abbb43b5158215275f6e5583562152e8",
       "candidates": 47
     },
     {
@@ -141,8 +141,8 @@
       "skipped": 0,
       "fetched": 0,
       "error": null,
-      "checked_at": "2026-12-08T15:55:09Z",
-      "commit": "01dd4a35b1eda4f95961ff64e0d45e250c1586bb",
+      "checked_at": "2026-12-08T21:17:47Z",
+      "commit": "31c8c6b062bfdd68486c5af0792d050ea0157213",
       "candidates": 185
     }
   ]

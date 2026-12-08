@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/html-form-submit-intent/SKILL.md
-  source_commit: b7600641e2fbd2bd26047dff96784291da563fbc
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/b7600641e2fbd2bd26047dff96784291da563fbc/skills/html-form-submit-intent"
+  source_commit: 595eabf38537b79382c29f56f585cfc69e9052c9
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/595eabf38537b79382c29f56f585cfc69e9052c9/skills/html-form-submit-intent"
   upstream_name: html-form-submit-intent
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-08T15:55:26Z"
+  synced_at: "2026-12-08T21:18:04Z"
   upstream_category: development
   upstream_tags: html, forms, accessibility, playwright
 ---
@@ -47,7 +47,7 @@ Keep the action and submitted payload aligned when a form offers choices such as
 
 ## Verify the behavior
 
-Exercise the real form in a browser. Compare the submitter, recorded data, and whether validation blocked the event for each button, Enter in a field, and scripted submission. Include an invalid value and a case without a submitter. Run [the offline multi-action form fixture](https://github.com/sickn33/agentic-awesome-skills/blob/b7600641e2fbd2bd26047dff96784291da563fbc/skills/html-form-submit-intent/references/verify-submit-intent.md) for a small example of those checks.
+Exercise the real form in a browser. Compare the submitter, recorded data, and whether validation blocked the event for each button, Enter in a field, and scripted submission. Include an invalid value and a case without a submitter. Run [the offline multi-action form fixture](https://github.com/sickn33/agentic-awesome-skills/blob/595eabf38537b79382c29f56f585cfc69e9052c9/skills/html-form-submit-intent/references/verify-submit-intent.md) for a small example of those checks.
 
 ## Limitations
 

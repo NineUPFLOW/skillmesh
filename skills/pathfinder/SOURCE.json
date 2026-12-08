@@ -4,13 +4,13 @@
   "source_id": "thedotmack-claude-mem",
   "source": "thedotmack/claude-mem",
   "source_path": "plugin/skills/pathfinder/SKILL.md",
-  "source_commit": "2169963d0d5ce7064ba278e8ead8aaf89b8d4b27",
-  "source_url": "https://github.com/thedotmack/claude-mem/tree/2169963d0d5ce7064ba278e8ead8aaf89b8d4b27/plugin/skills/pathfinder",
+  "source_commit": "0714da95abbb43b5158215275f6e5583562152e8",
+  "source_url": "https://github.com/thedotmack/claude-mem/tree/0714da95abbb43b5158215275f6e5583562152e8/plugin/skills/pathfinder",
   "license": "Apache-2.0",
   "attribution": "thedotmack",
   "tier": "auto",
   "upstream_name": "pathfinder",
-  "digest": "54e62a7afd9b6f4149ee1463e98950cc22b855b5e4ee9d544330a2e2de67b2a0",
+  "digest": "38591b8821e6caddd8f740eb95c806fefffe14ecc6aa364361d356c102faa490",
   "support_files": [],
-  "synced_at": "2026-12-08T15:55:44Z"
+  "synced_at": "2026-12-08T21:18:18Z"
 }

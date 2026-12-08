@@ -4,15 +4,15 @@
   "source_id": "wshobson",
   "source": "wshobson/agents",
   "source_path": "plugins/llm-finetuning/skills/checkpoint-promotion/SKILL.md",
-  "source_commit": "01dd4a35b1eda4f95961ff64e0d45e250c1586bb",
-  "source_url": "https://github.com/wshobson/agents/tree/01dd4a35b1eda4f95961ff64e0d45e250c1586bb/plugins/llm-finetuning/skills/checkpoint-promotion",
+  "source_commit": "31c8c6b062bfdd68486c5af0792d050ea0157213",
+  "source_url": "https://github.com/wshobson/agents/tree/31c8c6b062bfdd68486c5af0792d050ea0157213/plugins/llm-finetuning/skills/checkpoint-promotion",
   "license": "MIT",
   "attribution": "wshobson",
   "tier": "core",
   "upstream_name": "checkpoint-promotion",
-  "digest": "9f0d9eea23b38148d44816c27c2a05d9fb292ebfc497bad4ae178240f079b588",
+  "digest": "4f1cf24440a3945bda966abe65f3c502e2d4bbc628648fff0dfb0259607ac631",
   "support_files": [
     "references/gate-templates.md"
   ],
-  "synced_at": "2026-12-08T15:55:36Z"
+  "synced_at": "2026-12-08T21:18:12Z"
 }

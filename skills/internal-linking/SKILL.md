@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/internal-linking/SKILL.md
-  source_commit: b7600641e2fbd2bd26047dff96784291da563fbc
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/b7600641e2fbd2bd26047dff96784291da563fbc/skills/internal-linking"
+  source_commit: 595eabf38537b79382c29f56f585cfc69e9052c9
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/595eabf38537b79382c29f56f585cfc69e9052c9/skills/internal-linking"
   upstream_name: internal-linking
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-08T15:55:26Z"
+  synced_at: "2026-12-08T21:18:04Z"
   upstream_category: marketing
 ---
 
@@ -51,7 +51,7 @@ SITE URL:    production origin, to normalize absolute links
 
 Copy `scripts/internal-link-graph.mjs` from this skill folder into the repo's `scripts/` (full source below) and run it from the repo root. Adjust `routeOf()` if the repo maps files to URLs differently.
 
-Use the [bundled analyzer](https://github.com/sickn33/agentic-awesome-skills/blob/b7600641e2fbd2bd26047dff96784291da563fbc/skills/internal-linking/scripts/internal-link-graph.mjs) with Node. It reads the current project's local route files and emits JSON. The graph uses static links and approximate framework routes. Confirm dynamic and CMS-generated pages separately.
+Use the [bundled analyzer](https://github.com/sickn33/agentic-awesome-skills/blob/595eabf38537b79382c29f56f585cfc69e9052c9/skills/internal-linking/scripts/internal-link-graph.mjs) with Node. It reads the current project's local route files and emits JSON. The graph uses static links and approximate framework routes. Confirm dynamic and CMS-generated pages separately.
 
 If money pages are generated from a data file (for example `/use-cases/[slug]` built from `data/use-cases.ts`), add those routes to the graph by hand; the script only sees file-backed pages.
 

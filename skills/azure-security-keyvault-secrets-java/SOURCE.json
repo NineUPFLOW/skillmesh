@@ -4,13 +4,13 @@
   "source_id": "agentic-awesome-skills",
   "source": "sickn33/agentic-awesome-skills",
   "source_path": "skills/azure-security-keyvault-secrets-java/SKILL.md",
-  "source_commit": "b7600641e2fbd2bd26047dff96784291da563fbc",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/b7600641e2fbd2bd26047dff96784291da563fbc/skills/azure-security-keyvault-secrets-java",
+  "source_commit": "595eabf38537b79382c29f56f585cfc69e9052c9",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/595eabf38537b79382c29f56f585cfc69e9052c9/skills/azure-security-keyvault-secrets-java",
   "license": "MIT",
   "attribution": "sickn33 / AAS contributors",
   "tier": "bulk",
   "upstream_name": "azure-security-keyvault-secrets-java",
-  "digest": "32a46052e69040bcf81cdb855d52f71fb412f31afd219967defe42eff47638e4",
+  "digest": "586cfef722fddd336f22af4d1bc9d16f9f71974e100d219dc1b8be13cf0ec461",
   "support_files": [],
-  "synced_at": "2026-12-08T15:55:35Z"
+  "synced_at": "2026-12-08T21:18:11Z"
 }

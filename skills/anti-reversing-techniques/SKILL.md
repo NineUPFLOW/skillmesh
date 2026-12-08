@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: wshobson/agents
   source_path: plugins/reverse-engineering/skills/anti-reversing-techniques/SKILL.md
-  source_commit: 01dd4a35b1eda4f95961ff64e0d45e250c1586bb
-  source_url: "https://github.com/wshobson/agents/tree/01dd4a35b1eda4f95961ff64e0d45e250c1586bb/plugins/reverse-engineering/skills/anti-reversing-techniques"
+  source_commit: 31c8c6b062bfdd68486c5af0792d050ea0157213
+  source_url: "https://github.com/wshobson/agents/tree/31c8c6b062bfdd68486c5af0792d050ea0157213/plugins/reverse-engineering/skills/anti-reversing-techniques"
   upstream_name: anti-reversing-techniques
   upstream_license: MIT
   attribution: wshobson
   tier: core
-  synced_at: "2026-12-08T15:55:10Z"
+  synced_at: "2026-12-08T21:17:48Z"
 ---
 
 > **AUTHORIZED USE ONLY**: This skill contains dual-use security techniques. Before proceeding with any bypass or analysis:
@@ -27,7 +27,7 @@ metadata:
 
 Understanding protection mechanisms encountered during authorized software analysis, security research, and malware analysis. This knowledge helps analysts bypass protections to complete legitimate analysis tasks.
 
-For advanced techniques, see [references/advanced-techniques.md](https://github.com/wshobson/agents/blob/01dd4a35b1eda4f95961ff64e0d45e250c1586bb/plugins/reverse-engineering/skills/anti-reversing-techniques/references/advanced-techniques.md)
+For advanced techniques, see [references/advanced-techniques.md](https://github.com/wshobson/agents/blob/31c8c6b062bfdd68486c5af0792d050ea0157213/plugins/reverse-engineering/skills/anti-reversing-techniques/references/advanced-techniques.md)
 
 ---
 

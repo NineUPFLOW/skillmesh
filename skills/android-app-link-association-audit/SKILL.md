@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/android-app-link-association-audit/SKILL.md
-  source_commit: b7600641e2fbd2bd26047dff96784291da563fbc
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/b7600641e2fbd2bd26047dff96784291da563fbc/skills/android-app-link-association-audit"
+  source_commit: 595eabf38537b79382c29f56f585cfc69e9052c9
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/595eabf38537b79382c29f56f585cfc69e9052c9/skills/android-app-link-association-audit"
   upstream_name: android-app-link-association-audit
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-08T15:55:26Z"
+  synced_at: "2026-12-08T21:18:03Z"
   upstream_category: development
   upstream_tags: android, app-links, release
 ---
@@ -33,7 +33,7 @@ Check that each intended literal HTTPS host has a saved association statement ma
 
 ## Prerequisites
 
-Supply projected released manifest filters and saved assetlinks.json statements per host, plus the shipped app ID and public SHA-256 signing fingerprint. The harness uses Python 3.12 and its standard library. Use [the verification reference](https://github.com/sickn33/agentic-awesome-skills/blob/b7600641e2fbd2bd26047dff96784291da563fbc/skills/android-app-link-association-audit/references/verification.md) for the input contract and runnable block.
+Supply projected released manifest filters and saved assetlinks.json statements per host, plus the shipped app ID and public SHA-256 signing fingerprint. The harness uses Python 3.12 and its standard library. Use [the verification reference](https://github.com/sickn33/agentic-awesome-skills/blob/595eabf38537b79382c29f56f585cfc69e9052c9/skills/android-app-link-association-audit/references/verification.md) for the input contract and runnable block.
 
 ## How It Works
 

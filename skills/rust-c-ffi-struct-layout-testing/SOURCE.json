@@ -4,13 +4,13 @@
   "source_id": "agentic-awesome-skills",
   "source": "sickn33/agentic-awesome-skills",
   "source_path": "skills/rust-c-ffi-struct-layout-testing/SKILL.md",
-  "source_commit": "b7600641e2fbd2bd26047dff96784291da563fbc",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/b7600641e2fbd2bd26047dff96784291da563fbc/skills/rust-c-ffi-struct-layout-testing",
+  "source_commit": "595eabf38537b79382c29f56f585cfc69e9052c9",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/595eabf38537b79382c29f56f585cfc69e9052c9/skills/rust-c-ffi-struct-layout-testing",
   "license": "MIT",
   "attribution": "sickn33 / AAS contributors",
   "tier": "bulk",
   "upstream_name": "rust-c-ffi-struct-layout-testing",
-  "digest": "5ede3f1bdbddf0ef6c503778088239c6771c223241705dfa63da779c96c4f0f8",
+  "digest": "b99d8f152abf8dcc0dd34e869722bee88052b381e97556b80b088a4333ff1566",
   "support_files": [],
-  "synced_at": "2026-12-08T15:55:48Z"
+  "synced_at": "2026-12-08T21:18:22Z"
 }

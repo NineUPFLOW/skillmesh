@@ -8,13 +8,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/cold-email/SKILL.md
-  source_commit: b7600641e2fbd2bd26047dff96784291da563fbc
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/b7600641e2fbd2bd26047dff96784291da563fbc/skills/cold-email"
+  source_commit: 595eabf38537b79382c29f56f585cfc69e9052c9
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/595eabf38537b79382c29f56f585cfc69e9052c9/skills/cold-email"
   upstream_name: cold-email
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-08T15:55:26Z"
+  synced_at: "2026-12-08T21:18:03Z"
 ---
 
 # Cold Email Writing
@@ -59,7 +59,7 @@ Cold email is ruthlessly short. If a sentence doesn't move the reader toward rep
 
 If you remove the personalized opening and the email still makes sense, the personalization isn't working. The observation should naturally lead into why you're reaching out.
 
-See [personalization.md](https://github.com/sickn33/agentic-awesome-skills/blob/b7600641e2fbd2bd26047dff96784291da563fbc/skills/cold-email/references/personalization.md) for the 4-level system and research signals.
+See [personalization.md](https://github.com/sickn33/agentic-awesome-skills/blob/595eabf38537b79382c29f56f585cfc69e9052c9/skills/cold-email/references/personalization.md) for the 4-level system and research signals.
 
 ### Lead with their world, not yours
 
@@ -101,7 +101,7 @@ There's no single right structure. Choose a framework that fits the situation, o
 - **Trigger → Insight → Ask** — Congrats on X. That usually creates Y challenge. We've helped similar companies with that. Curious?
 - **Story → Bridge → Ask** — [Similar company] had [problem]. They [solved it this way]. Relevant to you?
 
-For the full catalog of frameworks with examples, see [frameworks.md](https://github.com/sickn33/agentic-awesome-skills/blob/b7600641e2fbd2bd26047dff96784291da563fbc/skills/cold-email/references/frameworks.md).
+For the full catalog of frameworks with examples, see [frameworks.md](https://github.com/sickn33/agentic-awesome-skills/blob/595eabf38537b79382c29f56f585cfc69e9052c9/skills/cold-email/references/frameworks.md).
 
 ---
 
@@ -113,7 +113,7 @@ Short, clear, truthful and relevant. The subject line's only job is to get the e
 - Should honestly describe the topic without implying a colleague relationship ("reply rates," "hiring ops," "Q2 forecast")
 - No product pitches, no urgency, no emojis, no prospect's first name
 
-See [subject-lines.md](https://github.com/sickn33/agentic-awesome-skills/blob/b7600641e2fbd2bd26047dff96784291da563fbc/skills/cold-email/references/subject-lines.md) for imported historical hypotheses and measurement limitations.
+See [subject-lines.md](https://github.com/sickn33/agentic-awesome-skills/blob/595eabf38537b79382c29f56f585cfc69e9052c9/skills/cold-email/references/subject-lines.md) for imported historical hypotheses and measurement limitations.
 
 ---
 
@@ -125,7 +125,7 @@ Each follow-up should add something new — a different angle, fresh proof, a us
 - Each email should stand alone (they may not have read the previous ones)
 - The breakup email is your last touch — honor it
 
-See [follow-up-sequences.md](https://github.com/sickn33/agentic-awesome-skills/blob/b7600641e2fbd2bd26047dff96784291da563fbc/skills/cold-email/references/follow-up-sequences.md) for cadence, angle rotation, and breakup email templates.
+See [follow-up-sequences.md](https://github.com/sickn33/agentic-awesome-skills/blob/595eabf38537b79382c29f56f585cfc69e9052c9/skills/cold-email/references/follow-up-sequences.md) for cadence, angle rotation, and breakup email templates.
 
 ---
 
@@ -158,11 +158,11 @@ Before presenting, gut-check:
 
 The references contain performance data if you need to make informed choices:
 
-- [benchmarks.md](https://github.com/sickn33/agentic-awesome-skills/blob/b7600641e2fbd2bd26047dff96784291da563fbc/skills/cold-email/references/benchmarks.md) — Reply rates, conversion funnels, expert methods, common mistakes
-- [personalization.md](https://github.com/sickn33/agentic-awesome-skills/blob/b7600641e2fbd2bd26047dff96784291da563fbc/skills/cold-email/references/personalization.md) — 4-level personalization system, research signals
-- [subject-lines.md](https://github.com/sickn33/agentic-awesome-skills/blob/b7600641e2fbd2bd26047dff96784291da563fbc/skills/cold-email/references/subject-lines.md) — Subject line data and optimization
-- [follow-up-sequences.md](https://github.com/sickn33/agentic-awesome-skills/blob/b7600641e2fbd2bd26047dff96784291da563fbc/skills/cold-email/references/follow-up-sequences.md) — Cadence, angles, breakup emails
-- [frameworks.md](https://github.com/sickn33/agentic-awesome-skills/blob/b7600641e2fbd2bd26047dff96784291da563fbc/skills/cold-email/references/frameworks.md) — All copywriting frameworks with examples
+- [benchmarks.md](https://github.com/sickn33/agentic-awesome-skills/blob/595eabf38537b79382c29f56f585cfc69e9052c9/skills/cold-email/references/benchmarks.md) — Reply rates, conversion funnels, expert methods, common mistakes
+- [personalization.md](https://github.com/sickn33/agentic-awesome-skills/blob/595eabf38537b79382c29f56f585cfc69e9052c9/skills/cold-email/references/personalization.md) — 4-level personalization system, research signals
+- [subject-lines.md](https://github.com/sickn33/agentic-awesome-skills/blob/595eabf38537b79382c29f56f585cfc69e9052c9/skills/cold-email/references/subject-lines.md) — Subject line data and optimization
+- [follow-up-sequences.md](https://github.com/sickn33/agentic-awesome-skills/blob/595eabf38537b79382c29f56f585cfc69e9052c9/skills/cold-email/references/follow-up-sequences.md) — Cadence, angles, breakup emails
+- [frameworks.md](https://github.com/sickn33/agentic-awesome-skills/blob/595eabf38537b79382c29f56f585cfc69e9052c9/skills/cold-email/references/frameworks.md) — All copywriting frameworks with examples
 
 Use this data to inform your writing — not as a checklist to satisfy.
 

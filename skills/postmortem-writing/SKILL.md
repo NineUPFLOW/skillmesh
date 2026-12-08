@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: wshobson/agents
   source_path: plugins/incident-response/skills/postmortem-writing/SKILL.md
-  source_commit: 01dd4a35b1eda4f95961ff64e0d45e250c1586bb
-  source_url: "https://github.com/wshobson/agents/tree/01dd4a35b1eda4f95961ff64e0d45e250c1586bb/plugins/incident-response/skills/postmortem-writing"
+  source_commit: 31c8c6b062bfdd68486c5af0792d050ea0157213
+  source_url: "https://github.com/wshobson/agents/tree/31c8c6b062bfdd68486c5af0792d050ea0157213/plugins/incident-response/skills/postmortem-writing"
   upstream_name: postmortem-writing
   upstream_license: MIT
   attribution: wshobson
   tier: core
-  synced_at: "2026-12-08T15:55:10Z"
+  synced_at: "2026-12-08T21:17:48Z"
 ---
 
 # Postmortem Writing
@@ -66,7 +66,11 @@ Quarterly: Review patterns across incidents
 
 Full template library and detailed worked examples live in `references/details.md`. Read that file when you need the concrete templates.
 
+Worked cases for confirmed and unconfirmed causes, with expected output, are in `references/acceptance-examples.md`.
+
 ### Template 2: 5 Whys Analysis
+
+Example for a confirmed cause: every step has evidence. When the cause is not confirmed, follow the Do's below.
 
 ```markdown
 # 5 Whys Analysis: [Incident]
@@ -213,13 +217,14 @@ Don't full-flush cache in production; use targeted invalidation.
 
 ## Anti-Patterns to Avoid
 
-| Anti-Pattern            | Problem                    | Better Approach                 |
-| ----------------------- | -------------------------- | ------------------------------- |
-| **Blame game**          | Shuts down learning        | Focus on systems                |
-| **Shallow analysis**    | Doesn't prevent recurrence | Ask "why" 5 times               |
-| **No action items**     | Waste of time              | Always have concrete next steps |
-| **Unrealistic actions** | Never completed            | Scope to achievable tasks       |
-| **No follow-up**        | Actions forgotten          | Track in ticketing system       |
+| Anti-Pattern             | Problem                    | Better Approach                     |
+| ------------------------ | -------------------------- | ----------------------------------- |
+| **Blame game**           | Shuts down learning        | Focus on systems                    |
+| **Shallow analysis**     | Doesn't prevent recurrence | Ask "why" until the evidence stops  |
+| **Theory as root cause** | Fixes the wrong thing      | Say "not yet confirmed" until it is |
+| **No action items**      | Waste of time              | Always have concrete next steps     |
+| **Unrealistic actions**  | Never completed            | Scope to achievable tasks           |
+| **No follow-up**         | Actions forgotten          | Track in ticketing system           |
 
 ## Best Practices
 
@@ -230,6 +235,7 @@ Don't full-flush cache in production; use targeted invalidation.
 - **Include graphs** - Visual evidence
 - **Assign owners** - No orphan action items
 - **Share widely** - Organizational learning
+- **Only state a confirmed root cause** - Only confirmed causes go in Root Cause and the 5 Whys. A cause is confirmed when it was reproduced or a single change isolated it. With competing theories, or two fixes that landed together, write "Root cause: not yet confirmed", list each hypothesis with evidence for and against, stop the 5 Whys at the last step the evidence supports, and add an action item to confirm. Never present a theory, or a mix of theories, as the cause. Keep recovery actions (what was done and when) in the timeline, separate from the cause, and don't credit an action for recovery because it happened nearby.
 
 ### Don'ts
 

@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: wshobson/agents
   source_path: plugins/python-development/skills/python-testing-patterns/SKILL.md
-  source_commit: 01dd4a35b1eda4f95961ff64e0d45e250c1586bb
-  source_url: "https://github.com/wshobson/agents/tree/01dd4a35b1eda4f95961ff64e0d45e250c1586bb/plugins/python-development/skills/python-testing-patterns"
+  source_commit: 31c8c6b062bfdd68486c5af0792d050ea0157213
+  source_url: "https://github.com/wshobson/agents/tree/31c8c6b062bfdd68486c5af0792d050ea0157213/plugins/python-development/skills/python-testing-patterns"
   upstream_name: python-testing-patterns
   upstream_license: MIT
   attribution: wshobson
   tier: core
-  synced_at: "2026-12-08T15:55:10Z"
+  synced_at: "2026-12-08T21:17:48Z"
 ---
 
 # Python Testing Patterns
@@ -287,4 +287,4 @@ pytest --cov=myapp --cov-fail-under=80 tests/
 pytest --cov=myapp --cov-report=term-missing tests/
 ```
 
-For advanced patterns (async testing, monkeypatching, property-based testing, database testing, CI/CD integration, and configuration), see [references/advanced-patterns.md](https://github.com/wshobson/agents/blob/01dd4a35b1eda4f95961ff64e0d45e250c1586bb/plugins/python-development/skills/python-testing-patterns/references/advanced-patterns.md)
+For advanced patterns (async testing, monkeypatching, property-based testing, database testing, CI/CD integration, and configuration), see [references/advanced-patterns.md](https://github.com/wshobson/agents/blob/31c8c6b062bfdd68486c5af0792d050ea0157213/plugins/python-development/skills/python-testing-patterns/references/advanced-patterns.md)

@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/rust-tree-sitter-queries/SKILL.md
-  source_commit: b7600641e2fbd2bd26047dff96784291da563fbc
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/b7600641e2fbd2bd26047dff96784291da563fbc/skills/rust-tree-sitter-queries"
+  source_commit: 595eabf38537b79382c29f56f585cfc69e9052c9
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/595eabf38537b79382c29f56f585cfc69e9052c9/skills/rust-tree-sitter-queries"
   upstream_name: rust-tree-sitter-queries
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-08T15:55:26Z"
+  synced_at: "2026-12-08T21:18:04Z"
   upstream_category: development
   upstream_tags: rust, tree-sitter, ast, queries, syntax-analysis, utf-8
 ---
@@ -60,7 +60,7 @@ metadata:
 
 ## Example
 
-Run the [top-level capture fixture](https://github.com/sickn33/agentic-awesome-skills/blob/b7600641e2fbd2bd26047dff96784291da563fbc/skills/rust-tree-sitter-queries/references/top-level-captures-and-byte-ranges.md). It contrasts an unrestricted query with one matching declarations directly under the file root.
+Run the [top-level capture fixture](https://github.com/sickn33/agentic-awesome-skills/blob/595eabf38537b79382c29f56f585cfc69e9052c9/skills/rust-tree-sitter-queries/references/top-level-captures-and-byte-ranges.md). It contrasts an unrestricted query with one matching declarations directly under the file root.
 
 ## Limitations
 

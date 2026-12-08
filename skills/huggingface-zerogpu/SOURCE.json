@@ -4,13 +4,13 @@
   "source_id": "agentic-awesome-skills",
   "source": "sickn33/agentic-awesome-skills",
   "source_path": "skills/huggingface-zerogpu/SKILL.md",
-  "source_commit": "b7600641e2fbd2bd26047dff96784291da563fbc",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/b7600641e2fbd2bd26047dff96784291da563fbc/skills/huggingface-zerogpu",
+  "source_commit": "595eabf38537b79382c29f56f585cfc69e9052c9",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/595eabf38537b79382c29f56f585cfc69e9052c9/skills/huggingface-zerogpu",
   "license": "Apache-2.0",
   "attribution": "sickn33 / AAS contributors",
   "tier": "bulk",
   "upstream_name": "huggingface-zerogpu",
-  "digest": "77f54fdab97d066c56a113f06ecaebdcb5c537ed0752b4c5c970c16aebc6b8bc",
+  "digest": "2bdb30254e3df7764af046fdc75fc3276299474f5be71178adf0f7c89e616a7d",
   "support_files": [],
-  "synced_at": "2026-12-08T15:55:40Z"
+  "synced_at": "2026-12-08T21:18:15Z"
 }

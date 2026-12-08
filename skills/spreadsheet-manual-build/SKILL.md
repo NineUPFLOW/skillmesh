@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/spreadsheet-manual-build/SKILL.md
-  source_commit: b7600641e2fbd2bd26047dff96784291da563fbc
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/b7600641e2fbd2bd26047dff96784291da563fbc/skills/spreadsheet-manual-build"
+  source_commit: 595eabf38537b79382c29f56f585cfc69e9052c9
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/595eabf38537b79382c29f56f585cfc69e9052c9/skills/spreadsheet-manual-build"
   upstream_name: spreadsheet-manual-build
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-08T15:55:27Z"
+  synced_at: "2026-12-08T21:18:04Z"
   upstream_category: business
   upstream_tags: spreadsheet, excel, xlsx, workbook, manual, operations, template, helper
 ---
@@ -479,7 +479,7 @@ Employee ID,Employee Name,Leave Type,Start Date,End Date,Days,Reason,Status,Appr
 ```
 
 
-See the [Best Practices](https://github.com/sickn33/agentic-awesome-skills/blob/b7600641e2fbd2bd26047dff96784291da563fbc/skills/spreadsheet-manual-build/references/best-practices.md) reference for the full guidance.
+See the [Best Practices](https://github.com/sickn33/agentic-awesome-skills/blob/595eabf38537b79382c29f56f585cfc69e9052c9/skills/spreadsheet-manual-build/references/best-practices.md) reference for the full guidance.
 
 ## Limitations
 
@@ -493,7 +493,7 @@ See the [Best Practices](https://github.com/sickn33/agentic-awesome-skills/blob/
 - Legal, tax and payroll review is still required before a register drives real decisions.
 
 
-See the [Security & Safety Notes](https://github.com/sickn33/agentic-awesome-skills/blob/b7600641e2fbd2bd26047dff96784291da563fbc/skills/spreadsheet-manual-build/references/security-safety-notes.md) reference for the full guidance.
+See the [Security & Safety Notes](https://github.com/sickn33/agentic-awesome-skills/blob/595eabf38537b79382c29f56f585cfc69e9052c9/skills/spreadsheet-manual-build/references/security-safety-notes.md) reference for the full guidance.
 
 ## File fidelity and verification
 

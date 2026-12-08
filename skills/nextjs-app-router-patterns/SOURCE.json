@@ -4,15 +4,15 @@
   "source_id": "wshobson",
   "source": "wshobson/agents",
   "source_path": "plugins/frontend-mobile-development/skills/nextjs-app-router-patterns/SKILL.md",
-  "source_commit": "01dd4a35b1eda4f95961ff64e0d45e250c1586bb",
-  "source_url": "https://github.com/wshobson/agents/tree/01dd4a35b1eda4f95961ff64e0d45e250c1586bb/plugins/frontend-mobile-development/skills/nextjs-app-router-patterns",
+  "source_commit": "31c8c6b062bfdd68486c5af0792d050ea0157213",
+  "source_url": "https://github.com/wshobson/agents/tree/31c8c6b062bfdd68486c5af0792d050ea0157213/plugins/frontend-mobile-development/skills/nextjs-app-router-patterns",
   "license": "MIT",
   "attribution": "wshobson",
   "tier": "core",
   "upstream_name": "nextjs-app-router-patterns",
-  "digest": "4833f6418eb4d1b9c590686e8e2ae8b2e7e25aa9b5c4a2da945be1ddef4f076a",
+  "digest": "8c693b75e266a67ec9825e7b8b1ea27c1fc53f1101fb89f158661ee9fe444537",
   "support_files": [
     "references/details.md"
   ],
-  "synced_at": "2026-12-08T15:55:43Z"
+  "synced_at": "2026-12-08T21:18:18Z"
 }

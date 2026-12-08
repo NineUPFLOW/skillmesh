@@ -1,0 +1,16 @@
+{
+  "id": "osint-recon-opsec",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/osint-recon-opsec/SKILL.md",
+  "source_commit": "595eabf38537b79382c29f56f585cfc69e9052c9",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/595eabf38537b79382c29f56f585cfc69e9052c9/skills/osint-recon-opsec",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "osint-recon-opsec",
+  "digest": "3079fbcf71f002f8e2166f771d24bc87d7b33b05573ec1e0fbdbc3a12255bc9c",
+  "support_files": [],
+  "synced_at": "2026-12-08T21:18:18Z"
+}

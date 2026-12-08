@@ -4,13 +4,13 @@
   "source_id": "agentic-awesome-skills",
   "source": "sickn33/agentic-awesome-skills",
   "source_path": "skills/pydantic-models-py/SKILL.md",
-  "source_commit": "b7600641e2fbd2bd26047dff96784291da563fbc",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/b7600641e2fbd2bd26047dff96784291da563fbc/skills/pydantic-models-py",
+  "source_commit": "595eabf38537b79382c29f56f585cfc69e9052c9",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/595eabf38537b79382c29f56f585cfc69e9052c9/skills/pydantic-models-py",
   "license": "MIT",
   "attribution": "sickn33 / AAS contributors",
   "tier": "bulk",
   "upstream_name": "pydantic-models-py",
-  "digest": "9e5e6cdd6f917904a698b8e1c7284fbce467651e055ab8850052ddb4a8f4091d",
+  "digest": "cd864da3649ff719217ab30e2f0fad828837094d044e8c4128b82e923b9e881b",
   "support_files": [],
-  "synced_at": "2026-12-08T15:55:46Z"
+  "synced_at": "2026-12-08T21:18:20Z"
 }

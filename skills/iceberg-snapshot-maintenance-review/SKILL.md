@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/iceberg-snapshot-maintenance-review/SKILL.md
-  source_commit: b7600641e2fbd2bd26047dff96784291da563fbc
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/b7600641e2fbd2bd26047dff96784291da563fbc/skills/iceberg-snapshot-maintenance-review"
+  source_commit: 595eabf38537b79382c29f56f585cfc69e9052c9
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/595eabf38537b79382c29f56f585cfc69e9052c9/skills/iceberg-snapshot-maintenance-review"
   upstream_name: iceberg-snapshot-maintenance-review
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-08T15:55:26Z"
+  synced_at: "2026-12-08T21:18:04Z"
   upstream_category: data
   upstream_tags: apache-iceberg, snapshot-retention, lakehouse, metadata-audit, governance
 ---
@@ -63,7 +63,7 @@ This skill evaluates supplied metadata only and **never executes** snapshot expi
 
 ### 2. Evaluate per-reference protection vs. contiguous surviving ancestry
 
-Apply the retention rules documented in [retention spec semantics](https://github.com/sickn33/agentic-awesome-skills/blob/b7600641e2fbd2bd26047dff96784291da563fbc/skills/iceberg-snapshot-maintenance-review/references/retention-spec-semantics.md):
+Apply the retention rules documented in [retention spec semantics](https://github.com/sickn33/agentic-awesome-skills/blob/595eabf38537b79382c29f56f585cfc69e9052c9/skills/iceberg-snapshot-maintenance-review/references/retention-spec-semantics.md):
 
 1. **Reference type & expiry (`max-ref-age-ms`):** Validate `type in {"branch", "tag"}` (and `"main"` is always a `"branch"`) **before** evaluating expiry so malformed refs cannot pass as expired. `main` **never expires** regardless of `max-ref-age-ms`. Non-`main` refs expire only when snapshot age strictly exceeds `max-ref-age-ms` (`age > max_ref_age_ms`).
 2. **Per-reference retention reasons:**
@@ -71,7 +71,7 @@ Apply the retention rules documented in [retention spec semantics](https://githu
    - An active **branch** walks `parent-snapshot-id` from its head, protecting at least `min-snapshots-to-keep` consecutive reachable ancestors present in `snapshots[]` plus consecutive ancestors within `max-snapshot-age-ms` (`age <= max_snapshot_age_ms`).
 3. **Union & contiguous surviving `main` ancestry:** Take the **union** of snapshots protected by all active branches and tags (`retained_snapshots`). Compute `surviving_main_ancestry` by walking `main`'s parent chain from its head and stopping before the first ancestor **not** in the retained union — so an older `main` parent kept alive by an active tag or diverging branch remains included. **`surviving_main_ancestry` models contiguous retained lineage in `snapshots[]` only**, not guaranteed timestamp-based time travel (`AS OF TIMESTAMP`), which also depends on `snapshot-log` history and physical data/manifest file availability.
 
-See [snapshot retention harness](https://github.com/sickn33/agentic-awesome-skills/blob/b7600641e2fbd2bd26047dff96784291da563fbc/skills/iceberg-snapshot-maintenance-review/references/snapshot-retention-harness.md) for the runnable `pytest` / CLI reference analyzer and synthetic fixtures.
+See [snapshot retention harness](https://github.com/sickn33/agentic-awesome-skills/blob/595eabf38537b79382c29f56f585cfc69e9052c9/skills/iceberg-snapshot-maintenance-review/references/snapshot-retention-harness.md) for the runnable `pytest` / CLI reference analyzer and synthetic fixtures.
 
 ### 3. Separate spec estimates from engine behavior
 
@@ -83,7 +83,7 @@ Report results in three distinct sections:
 
 ## Examples
 
-Run the read-only retention analyzer in [snapshot retention harness](https://github.com/sickn33/agentic-awesome-skills/blob/b7600641e2fbd2bd26047dff96784291da563fbc/skills/iceberg-snapshot-maintenance-review/references/snapshot-retention-harness.md):
+Run the read-only retention analyzer in [snapshot retention harness](https://github.com/sickn33/agentic-awesome-skills/blob/595eabf38537b79382c29f56f585cfc69e9052c9/skills/iceberg-snapshot-maintenance-review/references/snapshot-retention-harness.md):
 
 ```text
 User request: "Why does main snapshot 1 still survive with our tag, and is our 7-day rollback window intact?"

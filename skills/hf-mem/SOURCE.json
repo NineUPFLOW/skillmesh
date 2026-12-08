@@ -4,13 +4,13 @@
   "source_id": "agentic-awesome-skills",
   "source": "sickn33/agentic-awesome-skills",
   "source_path": "skills/hf-mem/SKILL.md",
-  "source_commit": "b7600641e2fbd2bd26047dff96784291da563fbc",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/b7600641e2fbd2bd26047dff96784291da563fbc/skills/hf-mem",
+  "source_commit": "595eabf38537b79382c29f56f585cfc69e9052c9",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/595eabf38537b79382c29f56f585cfc69e9052c9/skills/hf-mem",
   "license": "Apache-2.0",
   "attribution": "sickn33 / AAS contributors",
   "tier": "bulk",
   "upstream_name": "hf-mem",
-  "digest": "547e5c198539351f65d1446224da4dbb3c24a3d70b2ac7619a5c5d3b7d2b58d4",
+  "digest": "13b7ddbc5d9c5a97eb6e8c87b60817afa2b03cbe2d1dc986466f0b1968ee09a5",
   "support_files": [],
-  "synced_at": "2026-12-08T15:55:40Z"
+  "synced_at": "2026-12-08T21:18:15Z"
 }

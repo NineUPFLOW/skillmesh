@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/onnx-opset-compatibility-audit/SKILL.md
-  source_commit: b7600641e2fbd2bd26047dff96784291da563fbc
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/b7600641e2fbd2bd26047dff96784291da563fbc/skills/onnx-opset-compatibility-audit"
+  source_commit: 595eabf38537b79382c29f56f585cfc69e9052c9
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/595eabf38537b79382c29f56f585cfc69e9052c9/skills/onnx-opset-compatibility-audit"
   upstream_name: onnx-opset-compatibility-audit
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-08T15:55:26Z"
+  synced_at: "2026-12-08T21:18:04Z"
   upstream_category: data
   upstream_tags: onnx, onnxruntime, opset, compatibility, ml-inference, verification
 ---
@@ -55,7 +55,7 @@ Distinction from existing ML serving and deployment skills:
 
 ### 2. Instantiate pinned ONNX Runtime session and separate inference/numerical status
 
-Run the local verification suite in [ONNX opset compatibility harness](https://github.com/sickn33/agentic-awesome-skills/blob/b7600641e2fbd2bd26047dff96784291da563fbc/skills/onnx-opset-compatibility-audit/references/onnx-opset-audit-harness.md):
+Run the local verification suite in [ONNX opset compatibility harness](https://github.com/sickn33/agentic-awesome-skills/blob/595eabf38537b79382c29f56f585cfc69e9052c9/skills/onnx-opset-compatibility-audit/references/onnx-opset-audit-harness.md):
 
 1. **Session creation (`CPUExecutionProvider`):** Attempt `onnxruntime.InferenceSession(model_bytes, providers=["CPUExecutionProvider"])`. Observe that `ir_version=10, opset=99` passes `onnx.checker` yet fails `InferenceSession`, proving graph validity is not runtime compatibility.
 2. **Unsupported IR & custom operator domain checks:** Reject `ir_version=99` and custom domains (`com.example.custom`) that fail session creation unless registered; classify non-default execution provider demands separately.
@@ -63,7 +63,7 @@ Run the local verification suite in [ONNX opset compatibility harness](https://g
 
 ## Examples
 
-Run the self-contained verification suite in [ONNX opset compatibility harness](https://github.com/sickn33/agentic-awesome-skills/blob/b7600641e2fbd2bd26047dff96784291da563fbc/skills/onnx-opset-compatibility-audit/references/onnx-opset-audit-harness.md):
+Run the self-contained verification suite in [ONNX opset compatibility harness](https://github.com/sickn33/agentic-awesome-skills/blob/595eabf38537b79382c29f56f585cfc69e9052c9/skills/onnx-opset-compatibility-audit/references/onnx-opset-audit-harness.md):
 
 ```text
 User request: "Verify our exported Relu+Linear ONNX graph passes checker, loads in ONNX Runtime 1.31.0, and matches expected values."

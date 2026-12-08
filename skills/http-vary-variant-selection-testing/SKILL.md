@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/http-vary-variant-selection-testing/SKILL.md
-  source_commit: b7600641e2fbd2bd26047dff96784291da563fbc
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/b7600641e2fbd2bd26047dff96784291da563fbc/skills/http-vary-variant-selection-testing"
+  source_commit: 595eabf38537b79382c29f56f585cfc69e9052c9
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/595eabf38537b79382c29f56f585cfc69e9052c9/skills/http-vary-variant-selection-testing"
   upstream_name: http-vary-variant-selection-testing
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-08T15:55:26Z"
+  synced_at: "2026-12-08T21:18:04Z"
   upstream_category: development
   upstream_tags: http, cache, testing
 ---
@@ -33,7 +33,7 @@ Compare two captured requests against the fields nominated by Vary. Report when 
 
 ## Prerequisites
 
-Provide comparable requests for one cache key, the stored response's parsed Vary list, and the result of the variant matcher. The harness uses Python 3.12 and its standard library. Use [the verification reference](https://github.com/sickn33/agentic-awesome-skills/blob/b7600641e2fbd2bd26047dff96784291da563fbc/skills/http-vary-variant-selection-testing/references/verification.md) for the input contract and runnable block.
+Provide comparable requests for one cache key, the stored response's parsed Vary list, and the result of the variant matcher. The harness uses Python 3.12 and its standard library. Use [the verification reference](https://github.com/sickn33/agentic-awesome-skills/blob/595eabf38537b79382c29f56f585cfc69e9052c9/skills/http-vary-variant-selection-testing/references/verification.md) for the input contract and runnable block.
 
 ## How It Works
 

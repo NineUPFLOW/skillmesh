@@ -2,7 +2,7 @@
 
 > AppSec, threat modeling, pentesting, secrets, supply chain and compliance hardening.
 
-[Back to the catalog](../README.md) · 288 skills
+[Back to the catalog](../README.md) · 289 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -179,6 +179,7 @@
 | [`model-supply-chain-security`](../skills/model-supply-chain-security/SKILL.md) | Secure the AI model supply chain with artifact signing, provenance attestation, SBOM workflows, dependency controls, and trusted model promotion. | bulk | 60 | MIT |
 | [`netapi`](../skills/netapi/SKILL.md) | Check domains and IPs against a free compromised feed, find newly registered lookalike domains, and get TLD stats and Top 1M ranks from NetAPI, with no API key. | bulk | 60 | MIT |
 | [`okta-attack`](../skills/okta-attack/SKILL.md) | Okta-as-IdP red-team attack chain | bulk | 60 | MIT |
+| [`osint-recon-opsec`](../skills/osint-recon-opsec/SKILL.md) | Audit personal or organizational digital exposure from a handle, domain, contact detail, or file and verify OPSEC fixes for profiles, breaches, PDFs, and metadata. | bulk | 60 | MIT |
 | [`penetration-testing`](../skills/penetration-testing/SKILL.md) | Perform basic penetration testing and security assessments. | bulk | 60 | MIT |
 | [`production-audit`](../skills/production-audit/SKILL.md) | Audit a shipped repo for production-readiness gaps across RLS, webhooks, secrets, grants, Stripe idempotency, mobile UX, and deployment health. | bulk | 60 | MIT |
 | [`prompt-injection-defense`](../skills/prompt-injection-defense/SKILL.md) | Defend AI systems against prompt injection and indirect prompt attacks using input controls, tool permissions, output validation, and isolation boundaries. | bulk | 60 | MIT |

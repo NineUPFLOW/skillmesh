@@ -4,13 +4,13 @@
   "source_id": "agentic-awesome-skills",
   "source": "sickn33/agentic-awesome-skills",
   "source_path": "skills/redis-cli/SKILL.md",
-  "source_commit": "b7600641e2fbd2bd26047dff96784291da563fbc",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/b7600641e2fbd2bd26047dff96784291da563fbc/skills/redis-cli",
+  "source_commit": "595eabf38537b79382c29f56f585cfc69e9052c9",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/595eabf38537b79382c29f56f585cfc69e9052c9/skills/redis-cli",
   "license": "Apache-2.0",
   "attribution": "sickn33 / AAS contributors",
   "tier": "bulk",
   "upstream_name": "redis-cli",
-  "digest": "7e769081dc0d3721802b777ab32e37b23b7b6cef7d85f2b2b3ca723dd6ea6760",
+  "digest": "3c57d3427a1ba13ca9135ef35686204deb4451456c54cba2680fcbe99009f58b",
   "support_files": [],
-  "synced_at": "2026-12-08T15:55:48Z"
+  "synced_at": "2026-12-08T21:18:21Z"
 }

@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: wshobson/agents
   source_path: plugins/incident-response/skills/incident-runbook-templates/SKILL.md
-  source_commit: 01dd4a35b1eda4f95961ff64e0d45e250c1586bb
-  source_url: "https://github.com/wshobson/agents/tree/01dd4a35b1eda4f95961ff64e0d45e250c1586bb/plugins/incident-response/skills/incident-runbook-templates"
+  source_commit: 31c8c6b062bfdd68486c5af0792d050ea0157213
+  source_url: "https://github.com/wshobson/agents/tree/31c8c6b062bfdd68486c5af0792d050ea0157213/plugins/incident-response/skills/incident-runbook-templates"
   upstream_name: incident-runbook-templates
   upstream_license: MIT
   attribution: wshobson
   tier: core
-  synced_at: "2026-12-08T15:55:10Z"
+  synced_at: "2026-12-08T21:17:48Z"
 ---
 
 # Incident Runbook Templates
@@ -57,6 +57,8 @@ Production-ready templates for incident response runbooks covering detection, tr
 
 Detailed pattern documentation lives in `references/details.md`. Read that file when the navigation tier above is insufficient.
 
+Worked cases for confirmed and unconfirmed causes, with expected notices, are in `references/acceptance-examples.md`.
+
 ## Best Practices
 
 ### Do's
@@ -65,6 +67,7 @@ Detailed pattern documentation lives in `references/details.md`. Read that file 
 - **Include rollback steps** - Always have an escape hatch
 - **Document assumptions** - What must be true for steps to work
 - **Link to dashboards** - Quick access during stress
+- **Only state a confirmed root cause** - In status updates and resolution notices, name a cause only when it was reproduced or a single change isolated it. Otherwise write "Root Cause: not yet confirmed" and list the open theories and say what will confirm each. Keep recovery actions in their own list, separate from the cause. Don't name a cause or credit an action because a rollback or failover coincided with recovery.
 
 ### Don'ts
 - **Don't assume knowledge** - Write for 3 AM brain

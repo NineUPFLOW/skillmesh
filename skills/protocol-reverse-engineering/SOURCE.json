@@ -4,16 +4,16 @@
   "source_id": "wshobson",
   "source": "wshobson/agents",
   "source_path": "plugins/reverse-engineering/skills/protocol-reverse-engineering/SKILL.md",
-  "source_commit": "01dd4a35b1eda4f95961ff64e0d45e250c1586bb",
-  "source_url": "https://github.com/wshobson/agents/tree/01dd4a35b1eda4f95961ff64e0d45e250c1586bb/plugins/reverse-engineering/skills/protocol-reverse-engineering",
+  "source_commit": "31c8c6b062bfdd68486c5af0792d050ea0157213",
+  "source_url": "https://github.com/wshobson/agents/tree/31c8c6b062bfdd68486c5af0792d050ea0157213/plugins/reverse-engineering/skills/protocol-reverse-engineering",
   "license": "MIT",
   "attribution": "wshobson",
   "tier": "core",
   "upstream_name": "protocol-reverse-engineering",
-  "digest": "511b60128465ffa8fc2d0fd80e2561dd8b89b96e0683d8712ce82318d92118d8",
+  "digest": "faad843ab4f235af226b277e607288da59e68aeab5182cdbc335a91e70cb5493",
   "support_files": [
     "references/binary-encryption-analysis.md",
     "references/protocol-documentation.md"
   ],
-  "synced_at": "2026-12-08T15:55:46Z"
+  "synced_at": "2026-12-08T21:18:20Z"
 }

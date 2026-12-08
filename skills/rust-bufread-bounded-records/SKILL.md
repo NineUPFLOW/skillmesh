@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/rust-bufread-bounded-records/SKILL.md
-  source_commit: b7600641e2fbd2bd26047dff96784291da563fbc
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/b7600641e2fbd2bd26047dff96784291da563fbc/skills/rust-bufread-bounded-records"
+  source_commit: 595eabf38537b79382c29f56f585cfc69e9052c9
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/595eabf38537b79382c29f56f585cfc69e9052c9/skills/rust-bufread-bounded-records"
   upstream_name: rust-bufread-bounded-records
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-08T15:55:26Z"
+  synced_at: "2026-12-08T21:18:04Z"
   upstream_category: development
   upstream_tags: rust, io, bufread, parsing, testing
 ---
@@ -44,7 +44,7 @@ metadata:
 
 ## Example
 
-Run [Read one bounded record](https://github.com/sickn33/agentic-awesome-skills/blob/b7600641e2fbd2bd26047dff96784291da563fbc/skills/rust-bufread-bounded-records/references/read-one-bounded-record.md). The legacy length check accumulates 32 KiB. The bounded reader stops after nine bytes for an eight-byte payload limit and distinguishes blank, exact-size, and unterminated records.
+Run [Read one bounded record](https://github.com/sickn33/agentic-awesome-skills/blob/595eabf38537b79382c29f56f585cfc69e9052c9/skills/rust-bufread-bounded-records/references/read-one-bounded-record.md). The legacy length check accumulates 32 KiB. The bounded reader stops after nine bytes for an eight-byte payload limit and distinguishes blank, exact-size, and unterminated records.
 
 ## Limitations
 

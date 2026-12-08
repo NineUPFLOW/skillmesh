@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: wshobson/agents
   source_path: plugins/review-agent-governance/skills/review-agent-setup/SKILL.md
-  source_commit: 01dd4a35b1eda4f95961ff64e0d45e250c1586bb
-  source_url: "https://github.com/wshobson/agents/tree/01dd4a35b1eda4f95961ff64e0d45e250c1586bb/plugins/review-agent-governance/skills/review-agent-setup"
+  source_commit: 31c8c6b062bfdd68486c5af0792d050ea0157213
+  source_url: "https://github.com/wshobson/agents/tree/31c8c6b062bfdd68486c5af0792d050ea0157213/plugins/review-agent-governance/skills/review-agent-setup"
   upstream_name: review-agent-setup
   upstream_license: MIT
   attribution: wshobson
   tier: core
-  synced_at: "2026-12-08T15:55:10Z"
+  synced_at: "2026-12-08T21:17:48Z"
 ---
 
 # review-agent-governance — Setup
@@ -64,12 +64,12 @@ echo "/review-receipts/" >> .gitignore
 echo "/review-governance.key" >> .gitignore
 echo "/.review-approved" >> .gitignore
 if [ ! -e ./review-governance.key ]; then
-  d=$(mktemp -d) && npx protect-mcp@0.32.4 init --dir "$d" && mv "$d/keys/gateway.json" ./review-governance.key
+  d=$(mktemp -d) && npx protect-mcp@0.32.5 init --dir "$d" && mv "$d/keys/gateway.json" ./review-governance.key
 fi
 chmod 600 ./review-governance.key
 ```
 
-protect-mcp 0.32.4 `sign` does not create the key, so the last command creates
+protect-mcp 0.32.5 `sign` does not create the key, so the last command creates
 it, and it never replaces an existing key. Without a key, the receipts are
 unsigned. To rotate the key, archive `./review-governance.key` and
 `./review-receipts/receipts.jsonl` first, then run the command again. Give auditors the `publicKey`

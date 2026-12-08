@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/web3-transaction-relayer-pool/SKILL.md
-  source_commit: b7600641e2fbd2bd26047dff96784291da563fbc
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/b7600641e2fbd2bd26047dff96784291da563fbc/skills/web3-transaction-relayer-pool"
+  source_commit: 595eabf38537b79382c29f56f585cfc69e9052c9
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/595eabf38537b79382c29f56f585cfc69e9052c9/skills/web3-transaction-relayer-pool"
   upstream_name: web3-transaction-relayer-pool
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-08T15:55:27Z"
+  synced_at: "2026-12-08T21:18:04Z"
   upstream_category: engineering
   upstream_tags: web3, relayer, gasless, meta-transactions, stellar, infrastructure
 ---

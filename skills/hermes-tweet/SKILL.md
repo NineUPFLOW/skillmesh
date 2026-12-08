@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: wshobson/agents
   source_path: plugins/hermes-tweet/skills/hermes-tweet/SKILL.md
-  source_commit: 01dd4a35b1eda4f95961ff64e0d45e250c1586bb
-  source_url: "https://github.com/wshobson/agents/tree/01dd4a35b1eda4f95961ff64e0d45e250c1586bb/plugins/hermes-tweet/skills/hermes-tweet"
+  source_commit: 31c8c6b062bfdd68486c5af0792d050ea0157213
+  source_url: "https://github.com/wshobson/agents/tree/31c8c6b062bfdd68486c5af0792d050ea0157213/plugins/hermes-tweet/skills/hermes-tweet"
   upstream_name: hermes-tweet
   upstream_license: MIT
   attribution: wshobson
   tier: core
-  synced_at: "2026-12-08T15:55:10Z"
+  synced_at: "2026-12-08T21:17:48Z"
 ---
 
 # Hermes Tweet
@@ -71,7 +71,7 @@ Ask for these inputs before selecting routes:
 3. Use `tweet_action` for private or state-changing routes only after explicit approval.
 4. Keep API keys in environment variables or the Hermes runtime env file.
 5. Do not paste credentials into prompts, issues, PR comments, or tool inputs.
-6. Load [workflow patterns](https://github.com/wshobson/agents/blob/01dd4a35b1eda4f95961ff64e0d45e250c1586bb/plugins/hermes-tweet/skills/hermes-tweet/references/workflows.md) when the user asks for a
+6. Load [workflow patterns](https://github.com/wshobson/agents/blob/31c8c6b062bfdd68486c5af0792d050ea0157213/plugins/hermes-tweet/skills/hermes-tweet/references/workflows.md) when the user asks for a
    campaign, monitor, support, or giveaway workflow instead of a single read.
 
 ## Tool Model
@@ -159,6 +159,6 @@ The social-publishing plugin complements Hermes Tweet for broad multi-platform
 publishing. Hermes Tweet is focused on the Hermes Agent X/Twitter toolset and its
 read-first, approval-gated operating model.
 
-See [the endpoint and approval contract](https://github.com/wshobson/agents/blob/01dd4a35b1eda4f95961ff64e0d45e250c1586bb/plugins/hermes-tweet/skills/hermes-tweet/references/endpoint-contract.md) when a
+See [the endpoint and approval contract](https://github.com/wshobson/agents/blob/31c8c6b062bfdd68486c5af0792d050ea0157213/plugins/hermes-tweet/skills/hermes-tweet/references/endpoint-contract.md) when a
 route boundary is unclear. See the official guide at
 https://github.com/Xquik-dev/hermes-tweet#readme.

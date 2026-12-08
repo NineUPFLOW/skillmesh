@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/pyarrow-parquet-datasets/SKILL.md
-  source_commit: b7600641e2fbd2bd26047dff96784291da563fbc
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/b7600641e2fbd2bd26047dff96784291da563fbc/skills/pyarrow-parquet-datasets"
+  source_commit: 595eabf38537b79382c29f56f585cfc69e9052c9
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/595eabf38537b79382c29f56f585cfc69e9052c9/skills/pyarrow-parquet-datasets"
   upstream_name: pyarrow-parquet-datasets
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-08T15:55:26Z"
+  synced_at: "2026-12-08T21:18:04Z"
   upstream_category: data
   upstream_tags: pyarrow, parquet, hive-partitioning, schema-evolution, data-engineering
 ---
@@ -54,7 +54,7 @@ metadata:
 
 ## Example
 
-Run the [mixed-schema Hive partition reproduction](https://github.com/sickn33/agentic-awesome-skills/blob/b7600641e2fbd2bd26047dff96784291da563fbc/skills/pyarrow-parquet-datasets/references/mixed-schema-hive-partitions.md) against two temporary Parquet files.
+Run the [mixed-schema Hive partition reproduction](https://github.com/sickn33/agentic-awesome-skills/blob/595eabf38537b79382c29f56f585cfc69e9052c9/skills/pyarrow-parquet-datasets/references/mixed-schema-hive-partitions.md) against two temporary Parquet files.
 
 ```text
 Input files     station_id=001/old.parquet and station_id=010/new.parquet

@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: thedotmack/claude-mem
   source_path: plugin/skills/release/SKILL.md
-  source_commit: 2169963d0d5ce7064ba278e8ead8aaf89b8d4b27
-  source_url: "https://github.com/thedotmack/claude-mem/tree/2169963d0d5ce7064ba278e8ead8aaf89b8d4b27/plugin/skills/release"
+  source_commit: 0714da95abbb43b5158215275f6e5583562152e8
+  source_url: "https://github.com/thedotmack/claude-mem/tree/0714da95abbb43b5158215275f6e5583562152e8/plugin/skills/release"
   upstream_name: release
   upstream_license: Apache-2.0
   attribution: thedotmack
   tier: auto
-  synced_at: "2026-12-08T15:55:33Z"
+  synced_at: "2026-12-08T21:18:10Z"
 ---
 
 # Release

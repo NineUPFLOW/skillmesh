@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: garrytan/gstack
   source_path: freeze/SKILL.md
-  source_commit: 003404ec81cba5eef47bf2b156c999032b362486
-  source_url: "https://github.com/garrytan/gstack/tree/003404ec81cba5eef47bf2b156c999032b362486/freeze"
+  source_commit: 2457eab6ce7e12ff68c0083543e0454d0859cb32
+  source_url: "https://github.com/garrytan/gstack/tree/2457eab6ce7e12ff68c0083543e0454d0859cb32/freeze"
   upstream_name: freeze
   upstream_license: MIT
   attribution: garrytan
   tier: auto
-  synced_at: "2026-12-08T15:55:30Z"
+  synced_at: "2026-12-08T21:18:07Z"
   upstream_tags: freeze edits to directory, lock editing scope, restrict file changes
 ---
 

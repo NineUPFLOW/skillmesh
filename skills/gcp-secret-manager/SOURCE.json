@@ -4,13 +4,13 @@
   "source_id": "agentic-awesome-skills",
   "source": "sickn33/agentic-awesome-skills",
   "source_path": "skills/gcp-secret-manager/SKILL.md",
-  "source_commit": "b7600641e2fbd2bd26047dff96784291da563fbc",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/b7600641e2fbd2bd26047dff96784291da563fbc/skills/gcp-secret-manager",
+  "source_commit": "595eabf38537b79382c29f56f585cfc69e9052c9",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/595eabf38537b79382c29f56f585cfc69e9052c9/skills/gcp-secret-manager",
   "license": "MIT",
   "attribution": "sickn33 / AAS contributors",
   "tier": "bulk",
   "upstream_name": "gcp-secret-manager",
-  "digest": "d1506bb6b3be4eb44535ad07e2f605b74f9a1877962b45d60b5025d890b796a2",
+  "digest": "adf4b9d4b19df9a0157a792169a806b0880044002bb5c8f81a32c9ae717e0663",
   "support_files": [],
-  "synced_at": "2026-12-08T15:55:39Z"
+  "synced_at": "2026-12-08T21:18:14Z"
 }

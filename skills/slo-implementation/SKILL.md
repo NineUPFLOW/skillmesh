@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: wshobson/agents
   source_path: plugins/observability-monitoring/skills/slo-implementation/SKILL.md
-  source_commit: 01dd4a35b1eda4f95961ff64e0d45e250c1586bb
-  source_url: "https://github.com/wshobson/agents/tree/01dd4a35b1eda4f95961ff64e0d45e250c1586bb/plugins/observability-monitoring/skills/slo-implementation"
+  source_commit: 31c8c6b062bfdd68486c5af0792d050ea0157213
+  source_url: "https://github.com/wshobson/agents/tree/31c8c6b062bfdd68486c5af0792d050ea0157213/plugins/observability-monitoring/skills/slo-implementation"
   upstream_name: slo-implementation
   upstream_license: MIT
   attribution: wshobson
   tier: core
-  synced_at: "2026-12-08T15:55:10Z"
+  synced_at: "2026-12-08T21:17:48Z"
 ---
 
 # SLO Implementation
@@ -94,26 +94,9 @@ sum(storage_writes_total)
 - Cost of reliability
 - Competitor benchmarks
 
-**Example SLOs:**
+Keep measured values, proposed targets, and approved targets apart. A target is approved only when the notes or a review agreed that number; silence is not approval. Otherwise record current SLI values, mark any target as proposed, and mark error budgets, burn-rate alerts, and paging as pending. Never adopt the example figures in `references/details.md` (99.9% availability, 99% of requests under 500ms) or a number inferred from current performance as the SLO. See `references/acceptance-examples.md` for worked cases.
 
-```yaml
-slos:
-  - name: api_availability
-    target: 99.9
-    window: 28d
-    sli: |
-      sum(rate(http_requests_total{status!~"5.."}[28d]))
-      /
-      sum(rate(http_requests_total[28d]))
-
-  - name: api_latency_p95
-    target: 99
-    window: 28d
-    sli: |
-      sum(rate(http_request_duration_seconds_bucket{le="0.5"}[28d]))
-      /
-      sum(rate(http_request_duration_seconds_count[28d]))
-```
+Example SLO definitions (illustration only) are in `references/details.md`.
 
 ## Error Budget Calculation
 

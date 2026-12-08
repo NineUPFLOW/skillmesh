@@ -4,13 +4,13 @@
   "source_id": "agentic-awesome-skills",
   "source": "sickn33/agentic-awesome-skills",
   "source_path": "skills/s3-multipart-completion-manifest-audit/SKILL.md",
-  "source_commit": "b7600641e2fbd2bd26047dff96784291da563fbc",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/b7600641e2fbd2bd26047dff96784291da563fbc/skills/s3-multipart-completion-manifest-audit",
+  "source_commit": "595eabf38537b79382c29f56f585cfc69e9052c9",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/595eabf38537b79382c29f56f585cfc69e9052c9/skills/s3-multipart-completion-manifest-audit",
   "license": "MIT",
   "attribution": "sickn33 / AAS contributors",
   "tier": "bulk",
   "upstream_name": "s3-multipart-completion-manifest-audit",
-  "digest": "6bcd91e71760ad3d4bae937ac3e8733ef24d57c69612aba7dc31d3490f9ce9be",
+  "digest": "7d051d3f41134a0e049fab8d3e3a8dd68899cee8025427555865399e0a7104d8",
   "support_files": [],
-  "synced_at": "2026-12-08T15:55:48Z"
+  "synced_at": "2026-12-08T21:18:22Z"
 }

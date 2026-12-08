@@ -7,13 +7,13 @@ metadata:
   origin: upstream
   source: wshobson/agents
   source_path: plugins/startup-business-analyst/skills/startup-metrics-framework/SKILL.md
-  source_commit: 01dd4a35b1eda4f95961ff64e0d45e250c1586bb
-  source_url: "https://github.com/wshobson/agents/tree/01dd4a35b1eda4f95961ff64e0d45e250c1586bb/plugins/startup-business-analyst/skills/startup-metrics-framework"
+  source_commit: 31c8c6b062bfdd68486c5af0792d050ea0157213
+  source_url: "https://github.com/wshobson/agents/tree/31c8c6b062bfdd68486c5af0792d050ea0157213/plugins/startup-business-analyst/skills/startup-metrics-framework"
   upstream_name: startup-metrics-framework
   upstream_license: MIT
   attribution: wshobson
   tier: core
-  synced_at: "2026-12-08T15:55:10Z"
+  synced_at: "2026-12-08T21:17:48Z"
 ---
 
 # Startup Metrics Framework
@@ -24,7 +24,7 @@ Comprehensive guide to tracking, calculating, and optimizing key performance met
 
 Track the right metrics at the right stage. Focus on unit economics, growth efficiency, and cash management metrics that matter for fundraising and operational excellence.
 
-For every startup analysis, first read [universal revenue, unit-economics, and cash metrics](https://github.com/wshobson/agents/blob/01dd4a35b1eda4f95961ff64e0d45e250c1586bb/plugins/startup-business-analyst/skills/startup-metrics-framework/references/universal-and-saas-metrics.md); also apply its SaaS section when relevant.
+For every startup analysis, first read [universal revenue, unit-economics, and cash metrics](https://github.com/wshobson/agents/blob/31c8c6b062bfdd68486c5af0792d050ea0157213/plugins/startup-business-analyst/skills/startup-metrics-framework/references/universal-and-saas-metrics.md); also apply its SaaS section when relevant.
 
 ## Marketplace Metrics
 

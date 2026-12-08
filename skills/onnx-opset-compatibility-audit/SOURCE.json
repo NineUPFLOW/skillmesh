@@ -4,13 +4,13 @@
   "source_id": "agentic-awesome-skills",
   "source": "sickn33/agentic-awesome-skills",
   "source_path": "skills/onnx-opset-compatibility-audit/SKILL.md",
-  "source_commit": "b7600641e2fbd2bd26047dff96784291da563fbc",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/b7600641e2fbd2bd26047dff96784291da563fbc/skills/onnx-opset-compatibility-audit",
+  "source_commit": "595eabf38537b79382c29f56f585cfc69e9052c9",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/595eabf38537b79382c29f56f585cfc69e9052c9/skills/onnx-opset-compatibility-audit",
   "license": "MIT",
   "attribution": "sickn33 / AAS contributors",
   "tier": "bulk",
   "upstream_name": "onnx-opset-compatibility-audit",
-  "digest": "c3a76753f4c210ec8c6919f60451d5a6d3d8c7327fcccc029d4e551c6adde9bd",
+  "digest": "ced8ea074e742fb90dc5ba4a30164e39cc8bd28b9d29486a09eb9587b7a27ff5",
   "support_files": [],
-  "synced_at": "2026-12-08T15:55:44Z"
+  "synced_at": "2026-12-08T21:18:18Z"
 }

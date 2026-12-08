@@ -4,15 +4,15 @@
   "source_id": "wshobson",
   "source": "wshobson/agents",
   "source_path": "plugins/llm-application-dev/skills/hybrid-search-implementation/SKILL.md",
-  "source_commit": "01dd4a35b1eda4f95961ff64e0d45e250c1586bb",
-  "source_url": "https://github.com/wshobson/agents/tree/01dd4a35b1eda4f95961ff64e0d45e250c1586bb/plugins/llm-application-dev/skills/hybrid-search-implementation",
+  "source_commit": "31c8c6b062bfdd68486c5af0792d050ea0157213",
+  "source_url": "https://github.com/wshobson/agents/tree/31c8c6b062bfdd68486c5af0792d050ea0157213/plugins/llm-application-dev/skills/hybrid-search-implementation",
   "license": "MIT",
   "attribution": "wshobson",
   "tier": "core",
   "upstream_name": "hybrid-search-implementation",
-  "digest": "61d805b26318fe45079705c28ad025c2f80ee17f4add7843a0c86a2a2f54419c",
+  "digest": "2cdfcf946fbdaac81fa2cb0687e25ac55a70a68423d10ec79db22379a3df0c22",
   "support_files": [
     "references/details.md"
   ],
-  "synced_at": "2026-12-08T15:55:41Z"
+  "synced_at": "2026-12-08T21:18:15Z"
 }

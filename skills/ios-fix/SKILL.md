@@ -17,13 +17,13 @@ metadata:
   origin: upstream
   source: garrytan/gstack
   source_path: ios-fix/SKILL.md
-  source_commit: 003404ec81cba5eef47bf2b156c999032b362486
-  source_url: "https://github.com/garrytan/gstack/tree/003404ec81cba5eef47bf2b156c999032b362486/ios-fix"
+  source_commit: 2457eab6ce7e12ff68c0083543e0454d0859cb32
+  source_url: "https://github.com/garrytan/gstack/tree/2457eab6ce7e12ff68c0083543e0454d0859cb32/ios-fix"
   upstream_name: ios-fix
   upstream_license: MIT
   attribution: garrytan
   tier: auto
-  synced_at: "2026-12-08T15:55:30Z"
+  synced_at: "2026-12-08T21:18:07Z"
   upstream_tags: fix this ios bug, patch the iphone app, auto-fix the ios issue
 ---
 

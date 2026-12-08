@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/unicode-grapheme-limit-testing/SKILL.md
-  source_commit: b7600641e2fbd2bd26047dff96784291da563fbc
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/b7600641e2fbd2bd26047dff96784291da563fbc/skills/unicode-grapheme-limit-testing"
+  source_commit: 595eabf38537b79382c29f56f585cfc69e9052c9
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/595eabf38537b79382c29f56f585cfc69e9052c9/skills/unicode-grapheme-limit-testing"
   upstream_name: unicode-grapheme-limit-testing
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-08T15:55:27Z"
+  synced_at: "2026-12-08T21:18:04Z"
   upstream_category: development
   upstream_tags: unicode, forms, testing
 ---
@@ -33,7 +33,7 @@ Check that two validation boundaries count the same well-formed text with the sa
 
 ## Prerequisites
 
-Supply one bounded original string, its configured limit, and the count and acceptance observed at both boundaries. Use Node 24.22.3 with ICU 78.3 and Unicode 17.0 for the observed baseline. Use [the verification reference](https://github.com/sickn33/agentic-awesome-skills/blob/b7600641e2fbd2bd26047dff96784291da563fbc/skills/unicode-grapheme-limit-testing/references/verification.md) for the input contract and runnable block.
+Supply one bounded original string, its configured limit, and the count and acceptance observed at both boundaries. Use Node 24.22.3 with ICU 78.3 and Unicode 17.0 for the observed baseline. Use [the verification reference](https://github.com/sickn33/agentic-awesome-skills/blob/595eabf38537b79382c29f56f585cfc69e9052c9/skills/unicode-grapheme-limit-testing/references/verification.md) for the input contract and runnable block.
 
 ## How It Works
 

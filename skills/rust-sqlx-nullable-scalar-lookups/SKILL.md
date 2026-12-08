@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/rust-sqlx-nullable-scalar-lookups/SKILL.md
-  source_commit: b7600641e2fbd2bd26047dff96784291da563fbc
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/b7600641e2fbd2bd26047dff96784291da563fbc/skills/rust-sqlx-nullable-scalar-lookups"
+  source_commit: 595eabf38537b79382c29f56f585cfc69e9052c9
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/595eabf38537b79382c29f56f585cfc69e9052c9/skills/rust-sqlx-nullable-scalar-lookups"
   upstream_name: rust-sqlx-nullable-scalar-lookups
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-08T15:55:26Z"
+  synced_at: "2026-12-08T21:18:04Z"
   upstream_category: database
   upstream_tags: rust, sqlx, sqlite, None, option, row-cardinality
 ---
@@ -64,7 +64,7 @@ Use a named enum when it makes those meanings clear to downstream code. If the p
 
 ## Example
 
-[Preserve missing rows and null values](https://github.com/sickn33/agentic-awesome-skills/blob/b7600641e2fbd2bd26047dff96784291da563fbc/skills/rust-sqlx-nullable-scalar-lookups/references/preserve-missing-and-null.md) runs a synthetic schedule lookup on a single SQLite connection. The same assertions catch a flattened result and confirm a three-way mapping.
+[Preserve missing rows and null values](https://github.com/sickn33/agentic-awesome-skills/blob/595eabf38537b79382c29f56f585cfc69e9052c9/skills/rust-sqlx-nullable-scalar-lookups/references/preserve-missing-and-null.md) runs a synthetic schedule lookup on a single SQLite connection. The same assertions catch a flattened result and confirm a three-way mapping.
 
 ## Limitations
 

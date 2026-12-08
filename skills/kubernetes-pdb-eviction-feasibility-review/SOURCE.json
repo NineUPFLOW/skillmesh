@@ -4,13 +4,13 @@
   "source_id": "agentic-awesome-skills",
   "source": "sickn33/agentic-awesome-skills",
   "source_path": "skills/kubernetes-pdb-eviction-feasibility-review/SKILL.md",
-  "source_commit": "b7600641e2fbd2bd26047dff96784291da563fbc",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/b7600641e2fbd2bd26047dff96784291da563fbc/skills/kubernetes-pdb-eviction-feasibility-review",
+  "source_commit": "595eabf38537b79382c29f56f585cfc69e9052c9",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/595eabf38537b79382c29f56f585cfc69e9052c9/skills/kubernetes-pdb-eviction-feasibility-review",
   "license": "MIT",
   "attribution": "sickn33 / AAS contributors",
   "tier": "bulk",
   "upstream_name": "kubernetes-pdb-eviction-feasibility-review",
-  "digest": "33ac4f3f150c965193e0c9c6dc7300c3ec5c81ec882773a885fae88dfe74d720",
+  "digest": "0f73ba63a62a4e4b06ca23b6f0caa24f9e6e78f4f9c0d93869f3dc865ebe36f7",
   "support_files": [],
-  "synced_at": "2026-12-08T15:55:42Z"
+  "synced_at": "2026-12-08T21:18:16Z"
 }

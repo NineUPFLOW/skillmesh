@@ -18,13 +18,13 @@ metadata:
   origin: upstream
   source: garrytan/gstack
   source_path: autoplan/SKILL.md
-  source_commit: 003404ec81cba5eef47bf2b156c999032b362486
-  source_url: "https://github.com/garrytan/gstack/tree/003404ec81cba5eef47bf2b156c999032b362486/autoplan"
+  source_commit: 2457eab6ce7e12ff68c0083543e0454d0859cb32
+  source_url: "https://github.com/garrytan/gstack/tree/2457eab6ce7e12ff68c0083543e0454d0859cb32/autoplan"
   upstream_name: autoplan
   upstream_license: MIT
   attribution: garrytan
   tier: auto
-  synced_at: "2026-12-08T15:55:30Z"
+  synced_at: "2026-12-08T21:18:07Z"
   upstream_tags: run all reviews, automatic review pipeline, auto plan review
 ---
 
@@ -96,7 +96,7 @@ sections. Read a section in full before doing its step; do not work from memory.
 
 ## The 6 Decision Principles & Classification
 
-1. **Completeness** (cover edge cases) · 2. **Boil lakes** (blast radius <1d, <5 files, no new infra) · 3. **Pragmatic** (cleaner equivalent) · 4. **DRY** (reuse) · 5. **Explicit over clever** · 6. **Bias toward action**. Tiebreakers: **CEO** P1+P2, **Eng** P5+P3, **Design** P5+P1.
+1. **Completeness** (cover real cases & tests, not speculative precision) · 2. **Boil lakes** (blast radius <1d, <5 files, no new infra) · 3. **Fewer moving parts** (subtract first; simpler mechanism at equal coverage) · 4. **DRY** (reuse) · 5. **Explicit over clever** · 6. **Bias toward action**. Tiebreakers: **CEO** P1+P2+P3, **Eng** P5+P3, **Design** P5+P1.
 
 - **Mechanical:** one clearly right answer; auto-decide silently.
 - **Taste:** close approaches, borderline scope (3–5 files), or Codex disagreements; auto-decide and surface as `d<n>` at Phase 4.

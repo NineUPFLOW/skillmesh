@@ -4,15 +4,15 @@
   "source_id": "wshobson",
   "source": "wshobson/agents",
   "source_path": "plugins/cloud-infrastructure/skills/service-mesh-observability/SKILL.md",
-  "source_commit": "01dd4a35b1eda4f95961ff64e0d45e250c1586bb",
-  "source_url": "https://github.com/wshobson/agents/tree/01dd4a35b1eda4f95961ff64e0d45e250c1586bb/plugins/cloud-infrastructure/skills/service-mesh-observability",
+  "source_commit": "31c8c6b062bfdd68486c5af0792d050ea0157213",
+  "source_url": "https://github.com/wshobson/agents/tree/31c8c6b062bfdd68486c5af0792d050ea0157213/plugins/cloud-infrastructure/skills/service-mesh-observability",
   "license": "MIT",
   "attribution": "wshobson",
   "tier": "core",
   "upstream_name": "service-mesh-observability",
-  "digest": "9d005ed09698e18073e9ab2f56b11fcdf9d341692283706d1453b2d02dc8dd18",
+  "digest": "9dca6ed54ebe3692f4205e0c8c5fcec32741574a40b8993b6ea33ecf903f48a3",
   "support_files": [
     "references/details.md"
   ],
-  "synced_at": "2026-12-08T15:55:49Z"
+  "synced_at": "2026-12-08T21:18:22Z"
 }
