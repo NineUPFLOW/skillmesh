@@ -4,16 +4,16 @@
   "source_id": "openhands",
   "source": "OpenHands/extensions",
   "source_path": "skills/spark-version-upgrade/SKILL.md",
-  "source_commit": "76c7aa6fdc45bbc6e8e4f93a38370886f44d690b",
-  "source_url": "https://github.com/OpenHands/extensions/tree/76c7aa6fdc45bbc6e8e4f93a38370886f44d690b/skills/spark-version-upgrade",
+  "source_commit": "4e685ca3295a97219989815b2318f6a87ad7a2ac",
+  "source_url": "https://github.com/OpenHands/extensions/tree/4e685ca3295a97219989815b2318f6a87ad7a2ac/skills/spark-version-upgrade",
   "license": "MIT",
   "attribution": "OpenHands",
   "tier": "core",
   "upstream_name": "spark-version-upgrade",
-  "digest": "d7aa2501c14aafde826cd104ae873a54d416fe3fb7680904b05f8c86da6dd895",
+  "digest": "54343744017c4ce109e06469df788b992f6bf0f0b14ff41f18182b340b77b2d1",
   "support_files": [
     ".plugin/plugin.json",
     "README.md"
   ],
-  "synced_at": "2026-12-06T12:06:28Z"
+  "synced_at": "2026-12-08T04:21:01Z"
 }

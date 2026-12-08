@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/development/moodle-external-api-development/SKILL.md",
-  "source_commit": "b0fc9e2358eda206570a01f4e016e0ead277233e",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/b0fc9e2358eda206570a01f4e016e0ead277233e/cli-tool/components/skills/development/moodle-external-api-development",
+  "source_commit": "ac80012c31537c54408833f907c9aa034d9dab38",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/ac80012c31537c54408833f907c9aa034d9dab38/cli-tool/components/skills/development/moodle-external-api-development",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "moodle-external-api-development",
-  "digest": "28a7d17f5a9aff1bdb08eeda7ee1d98839f659907a0c56b03ed229e3e3b502dd",
+  "digest": "4948406bb5ebfc1bb88ff1ac999481e91f85fb7a2912683976e844a1e62769d1",
   "support_files": [],
-  "synced_at": "2026-12-07T21:18:08Z"
+  "synced_at": "2026-12-08T04:20:59Z"
 }

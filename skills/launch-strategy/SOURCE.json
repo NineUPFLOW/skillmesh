@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/business-marketing/launch-strategy/SKILL.md",
-  "source_commit": "b0fc9e2358eda206570a01f4e016e0ead277233e",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/b0fc9e2358eda206570a01f4e016e0ead277233e/cli-tool/components/skills/business-marketing/launch-strategy",
+  "source_commit": "ac80012c31537c54408833f907c9aa034d9dab38",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/ac80012c31537c54408833f907c9aa034d9dab38/cli-tool/components/skills/business-marketing/launch-strategy",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "launch-strategy",
-  "digest": "159eb14f801501467767be179c79785d1669e888fe1586688501f0ea92cce77d",
+  "digest": "ddba068ebf58bc545f079862b46666f542b2669edd521c50fa59c8ccb84efa4c",
   "support_files": [],
-  "synced_at": "2026-12-07T21:18:08Z"
+  "synced_at": "2026-12-08T04:20:59Z"
 }

@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/business-marketing/x-twitter-scraper/SKILL.md",
-  "source_commit": "b0fc9e2358eda206570a01f4e016e0ead277233e",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/b0fc9e2358eda206570a01f4e016e0ead277233e/cli-tool/components/skills/business-marketing/x-twitter-scraper",
+  "source_commit": "ac80012c31537c54408833f907c9aa034d9dab38",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/ac80012c31537c54408833f907c9aa034d9dab38/cli-tool/components/skills/business-marketing/x-twitter-scraper",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "x-twitter-scraper",
-  "digest": "ad544d37c62f5d51dca00e04f15e22948cc513af26454e36f8006a9fa59266b2",
+  "digest": "42c6b8f825013f30ce3f5c000e020a0a6c6415b55ad7d2a7de3d10544af6a168",
   "support_files": [],
-  "synced_at": "2026-12-07T21:18:09Z"
+  "synced_at": "2026-12-08T04:21:02Z"
 }

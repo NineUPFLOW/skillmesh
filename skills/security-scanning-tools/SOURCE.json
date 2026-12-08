@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/security/scanning-tools/SKILL.md",
-  "source_commit": "b0fc9e2358eda206570a01f4e016e0ead277233e",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/b0fc9e2358eda206570a01f4e016e0ead277233e/cli-tool/components/skills/security/scanning-tools",
+  "source_commit": "ac80012c31537c54408833f907c9aa034d9dab38",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/ac80012c31537c54408833f907c9aa034d9dab38/cli-tool/components/skills/security/scanning-tools",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "Security Scanning Tools",
-  "digest": "e8b28f85fd125356fad5920b9fcddb054ee9b5bc88c3a9bc8ac54dc38146a818",
+  "digest": "603b6858cb954ea56f3eb388157645aa05779ba39d917abdb116f9d4b44d9f07",
   "support_files": [],
-  "synced_at": "2026-12-07T21:18:08Z"
+  "synced_at": "2026-12-08T04:21:00Z"
 }

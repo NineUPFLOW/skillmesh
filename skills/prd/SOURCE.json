@@ -4,17 +4,17 @@
   "source_id": "openhands",
   "source": "OpenHands/extensions",
   "source_path": "skills/prd/SKILL.md",
-  "source_commit": "76c7aa6fdc45bbc6e8e4f93a38370886f44d690b",
-  "source_url": "https://github.com/OpenHands/extensions/tree/76c7aa6fdc45bbc6e8e4f93a38370886f44d690b/skills/prd",
+  "source_commit": "4e685ca3295a97219989815b2318f6a87ad7a2ac",
+  "source_url": "https://github.com/OpenHands/extensions/tree/4e685ca3295a97219989815b2318f6a87ad7a2ac/skills/prd",
   "license": "MIT",
   "attribution": "OpenHands",
   "tier": "core",
   "upstream_name": "prd",
-  "digest": "25c86045161de53494253be4b31535e47149b77ef3fd11755e89e7a2e2287afc",
+  "digest": "93c1b6eb6e589a5c337bde4ab10ce4b8915ad6a03af501d314a8e3385251ec2e",
   "support_files": [
     ".plugin/plugin.json",
     "README.md",
     "commands/prd.md"
   ],
-  "synced_at": "2026-12-06T12:06:26Z"
+  "synced_at": "2026-12-08T04:21:00Z"
 }

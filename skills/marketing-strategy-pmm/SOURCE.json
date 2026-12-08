@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/business-marketing/marketing-strategy-pmm/SKILL.md",
-  "source_commit": "b0fc9e2358eda206570a01f4e016e0ead277233e",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/b0fc9e2358eda206570a01f4e016e0ead277233e/cli-tool/components/skills/business-marketing/marketing-strategy-pmm",
+  "source_commit": "ac80012c31537c54408833f907c9aa034d9dab38",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/ac80012c31537c54408833f907c9aa034d9dab38/cli-tool/components/skills/business-marketing/marketing-strategy-pmm",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "marketing-strategy-pmm",
-  "digest": "522e9135cb2bbfbe5929758a5ddaea89775e7a769fa331b9314d07c21f609804",
+  "digest": "865506a04066ed31628f50f59c207b3246dbeaf1423dcc798a46d27a72aff1e7",
   "support_files": [],
-  "synced_at": "2026-12-07T21:18:08Z"
+  "synced_at": "2026-12-08T04:20:59Z"
 }

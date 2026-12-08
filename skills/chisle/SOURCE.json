@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/productivity/chisle/SKILL.md",
-  "source_commit": "b0fc9e2358eda206570a01f4e016e0ead277233e",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/b0fc9e2358eda206570a01f4e016e0ead277233e/cli-tool/components/skills/productivity/chisle",
+  "source_commit": "ac80012c31537c54408833f907c9aa034d9dab38",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/ac80012c31537c54408833f907c9aa034d9dab38/cli-tool/components/skills/productivity/chisle",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "chisle",
-  "digest": "47690c2e9ea3ef6dd2299ea1cdae4ad473713ea4f0cd4cdd2f106d89abc090da",
+  "digest": "99d97fdc0f1c194ca9b32707d503bbb4b56f6c2af05003e55392109b14bd415b",
   "support_files": [],
-  "synced_at": "2026-12-07T21:18:07Z"
+  "synced_at": "2026-12-08T04:20:56Z"
 }

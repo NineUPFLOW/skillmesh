@@ -4,17 +4,17 @@
   "source_id": "openhands",
   "source": "OpenHands/extensions",
   "source_path": "skills/linear/SKILL.md",
-  "source_commit": "76c7aa6fdc45bbc6e8e4f93a38370886f44d690b",
-  "source_url": "https://github.com/OpenHands/extensions/tree/76c7aa6fdc45bbc6e8e4f93a38370886f44d690b/skills/linear",
+  "source_commit": "4e685ca3295a97219989815b2318f6a87ad7a2ac",
+  "source_url": "https://github.com/OpenHands/extensions/tree/4e685ca3295a97219989815b2318f6a87ad7a2ac/skills/linear",
   "license": "MIT",
   "attribution": "OpenHands",
   "tier": "core",
   "upstream_name": "linear",
-  "digest": "0a3f0273df75524f36e1d4e7b7dea283e9fb47285f5eeb4f31bc0dca818b88cb",
+  "digest": "49ef8966c28b21b78ef72a66a40213ea6ff762d0d3f0329b59026ff087c62e66",
   "support_files": [
     ".plugin/plugin.json",
     "README.md",
     "references/windows.md"
   ],
-  "synced_at": "2026-12-06T12:06:25Z"
+  "synced_at": "2026-12-08T04:20:59Z"
 }

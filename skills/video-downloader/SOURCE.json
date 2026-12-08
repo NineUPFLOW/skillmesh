@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/media/video-downloader/SKILL.md",
-  "source_commit": "b0fc9e2358eda206570a01f4e016e0ead277233e",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/b0fc9e2358eda206570a01f4e016e0ead277233e/cli-tool/components/skills/media/video-downloader",
+  "source_commit": "ac80012c31537c54408833f907c9aa034d9dab38",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/ac80012c31537c54408833f907c9aa034d9dab38/cli-tool/components/skills/media/video-downloader",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "video-downloader",
-  "digest": "658a83edda783e88b7dbc97c31d8ff930c118922b5c760dde87d361a809640ea",
+  "digest": "30f08878f16e62424b95d9a97739fd68c32f2fd57c3f1123904f71db654622fd",
   "support_files": [],
-  "synced_at": "2026-12-07T21:18:09Z"
+  "synced_at": "2026-12-08T04:21:02Z"
 }

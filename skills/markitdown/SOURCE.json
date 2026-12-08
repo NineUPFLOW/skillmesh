@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/scientific/markitdown/SKILL.md",
-  "source_commit": "b0fc9e2358eda206570a01f4e016e0ead277233e",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/b0fc9e2358eda206570a01f4e016e0ead277233e/cli-tool/components/skills/scientific/markitdown",
+  "source_commit": "ac80012c31537c54408833f907c9aa034d9dab38",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/ac80012c31537c54408833f907c9aa034d9dab38/cli-tool/components/skills/scientific/markitdown",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "markitdown",
-  "digest": "b2dc9b55921c9c549d717d1c035b9043ddee69cc7298b3e822f9bb4c45be37e7",
+  "digest": "e3834942608ae4477d1b88be862d44200938f57ad958aab167dc8331f36c6a0a",
   "support_files": [],
-  "synced_at": "2026-12-07T21:18:08Z"
+  "synced_at": "2026-12-08T04:20:59Z"
 }

@@ -4,17 +4,17 @@
   "source_id": "openhands",
   "source": "OpenHands/extensions",
   "source_path": "skills/add-javadoc/SKILL.md",
-  "source_commit": "76c7aa6fdc45bbc6e8e4f93a38370886f44d690b",
-  "source_url": "https://github.com/OpenHands/extensions/tree/76c7aa6fdc45bbc6e8e4f93a38370886f44d690b/skills/add-javadoc",
+  "source_commit": "4e685ca3295a97219989815b2318f6a87ad7a2ac",
+  "source_url": "https://github.com/OpenHands/extensions/tree/4e685ca3295a97219989815b2318f6a87ad7a2ac/skills/add-javadoc",
   "license": "MIT",
   "attribution": "OpenHands",
   "tier": "core",
   "upstream_name": "add-javadoc",
-  "digest": "a2d3596a487aa8dbfb14c102490b35e09d955d0615f8ab75caea83549af6d15d",
+  "digest": "12a3fb2ba7f2c155656c4cea4f29f43254a9d6509c0c4524396b1a87448a5778",
   "support_files": [
     ".plugin/plugin.json",
     "README.md",
     "references/example.md"
   ],
-  "synced_at": "2026-12-06T12:06:20Z"
+  "synced_at": "2026-12-08T04:20:55Z"
 }

@@ -4,15 +4,15 @@
   "source_id": "openhands",
   "source": "OpenHands/extensions",
   "source_path": "plugins/cobol-modernization/skills/mainframe-removal/SKILL.md",
-  "source_commit": "76c7aa6fdc45bbc6e8e4f93a38370886f44d690b",
-  "source_url": "https://github.com/OpenHands/extensions/tree/76c7aa6fdc45bbc6e8e4f93a38370886f44d690b/plugins/cobol-modernization/skills/mainframe-removal",
+  "source_commit": "4e685ca3295a97219989815b2318f6a87ad7a2ac",
+  "source_url": "https://github.com/OpenHands/extensions/tree/4e685ca3295a97219989815b2318f6a87ad7a2ac/plugins/cobol-modernization/skills/mainframe-removal",
   "license": "MIT",
   "attribution": "OpenHands",
   "tier": "core",
   "upstream_name": "mainframe-removal",
-  "digest": "dd30808d322a322dc7f89e6af1ae55006fa344a059581d0b1dedd74d958e04ae",
+  "digest": "172dbfd5a347d6b60b4d7bd0cbafe0a218806339e6aaf0fbc3cbed3bf68c991c",
   "support_files": [
     "references/cics-transformation-examples.md"
   ],
-  "synced_at": "2026-12-06T12:06:25Z"
+  "synced_at": "2026-12-08T04:20:59Z"
 }

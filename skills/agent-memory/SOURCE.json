@@ -4,17 +4,17 @@
   "source_id": "openhands",
   "source": "OpenHands/extensions",
   "source_path": "skills/agent-memory/SKILL.md",
-  "source_commit": "76c7aa6fdc45bbc6e8e4f93a38370886f44d690b",
-  "source_url": "https://github.com/OpenHands/extensions/tree/76c7aa6fdc45bbc6e8e4f93a38370886f44d690b/skills/agent-memory",
+  "source_commit": "4e685ca3295a97219989815b2318f6a87ad7a2ac",
+  "source_url": "https://github.com/OpenHands/extensions/tree/4e685ca3295a97219989815b2318f6a87ad7a2ac/skills/agent-memory",
   "license": "MIT",
   "attribution": "OpenHands",
   "tier": "core",
   "upstream_name": "agent-memory",
-  "digest": "dad6e826c27d35fa11b9809bd6e55952ed7c9e0696141f623d779bfa7e35dbc7",
+  "digest": "f02ff84fcb213a81748585b0b5ca9480048717b6fbb1b5249ee68bff34558528",
   "support_files": [
     ".plugin/plugin.json",
     "README.md",
     "commands/remember.md"
   ],
-  "synced_at": "2026-12-06T12:06:20Z"
+  "synced_at": "2026-12-08T04:20:55Z"
 }

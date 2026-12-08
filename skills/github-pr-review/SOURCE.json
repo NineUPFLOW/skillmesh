@@ -4,18 +4,18 @@
   "source_id": "openhands",
   "source": "OpenHands/extensions",
   "source_path": "skills/github-pr-review/SKILL.md",
-  "source_commit": "76c7aa6fdc45bbc6e8e4f93a38370886f44d690b",
-  "source_url": "https://github.com/OpenHands/extensions/tree/76c7aa6fdc45bbc6e8e4f93a38370886f44d690b/skills/github-pr-review",
+  "source_commit": "4e685ca3295a97219989815b2318f6a87ad7a2ac",
+  "source_url": "https://github.com/OpenHands/extensions/tree/4e685ca3295a97219989815b2318f6a87ad7a2ac/skills/github-pr-review",
   "license": "MIT",
   "attribution": "OpenHands",
   "tier": "core",
   "upstream_name": "github-pr-review",
-  "digest": "42e8272b858afa1e6c520a6536433dd8008029874ded3e83e1cee3a95ad96f15",
+  "digest": "e39ee6e56bcea5375d3c65b0e740b3ec614f7f52c08874bd745402dda3a2097c",
   "support_files": [
     ".plugin/plugin.json",
     "README.md",
     "commands/github-pr-review.md",
     "references/windows.md"
   ],
-  "synced_at": "2026-12-06T12:06:23Z"
+  "synced_at": "2026-12-08T04:20:58Z"
 }

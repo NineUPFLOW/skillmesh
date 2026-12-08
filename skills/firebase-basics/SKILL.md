@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: davila7/claude-code-templates
   source_path: cli-tool/components/skills/development/firebase-basics/SKILL.md
-  source_commit: b0fc9e2358eda206570a01f4e016e0ead277233e
-  source_url: "https://github.com/davila7/claude-code-templates/tree/b0fc9e2358eda206570a01f4e016e0ead277233e/cli-tool/components/skills/development/firebase-basics"
+  source_commit: ac80012c31537c54408833f907c9aa034d9dab38
+  source_url: "https://github.com/davila7/claude-code-templates/tree/ac80012c31537c54408833f907c9aa034d9dab38/cli-tool/components/skills/development/firebase-basics"
   upstream_name: firebase-basics
   upstream_license: MIT
   attribution: davila7
   tier: community
-  synced_at: "2026-12-07T21:17:41Z"
+  synced_at: "2026-12-08T04:20:50Z"
 ---
 
 # Firebase Basics
@@ -102,13 +102,13 @@ set up your environment:
 
 ## Reference directory
 
-- [Firebase core concepts](https://github.com/davila7/claude-code-templates/blob/b0fc9e2358eda206570a01f4e016e0ead277233e/cli-tool/components/skills/development/firebase-basics/references/core-concepts.md)
-- [Firebase CLI usage](https://github.com/davila7/claude-code-templates/blob/b0fc9e2358eda206570a01f4e016e0ead277233e/cli-tool/components/skills/development/firebase-basics/references/cli-usage.md)
-- [Firebase client library usage](https://github.com/davila7/claude-code-templates/blob/b0fc9e2358eda206570a01f4e016e0ead277233e/cli-tool/components/skills/development/firebase-basics/references/client-library-usage.md)
-- [Firebase CLI and MCP server](https://github.com/davila7/claude-code-templates/blob/b0fc9e2358eda206570a01f4e016e0ead277233e/cli-tool/components/skills/development/firebase-basics/references/mcp-usage.md)
-- [Firebase IaC usage](https://github.com/davila7/claude-code-templates/blob/b0fc9e2358eda206570a01f4e016e0ead277233e/cli-tool/components/skills/development/firebase-basics/references/iac-usage.md)
-- [Firebase security-related features](https://github.com/davila7/claude-code-templates/blob/b0fc9e2358eda206570a01f4e016e0ead277233e/cli-tool/components/skills/development/firebase-basics/references/iam-security.md)
-- [Additional Published Skills](https://github.com/davila7/claude-code-templates/blob/b0fc9e2358eda206570a01f4e016e0ead277233e/cli-tool/components/skills/development/firebase-basics/references/additional-skills.md)
+- [Firebase core concepts](https://github.com/davila7/claude-code-templates/blob/ac80012c31537c54408833f907c9aa034d9dab38/cli-tool/components/skills/development/firebase-basics/references/core-concepts.md)
+- [Firebase CLI usage](https://github.com/davila7/claude-code-templates/blob/ac80012c31537c54408833f907c9aa034d9dab38/cli-tool/components/skills/development/firebase-basics/references/cli-usage.md)
+- [Firebase client library usage](https://github.com/davila7/claude-code-templates/blob/ac80012c31537c54408833f907c9aa034d9dab38/cli-tool/components/skills/development/firebase-basics/references/client-library-usage.md)
+- [Firebase CLI and MCP server](https://github.com/davila7/claude-code-templates/blob/ac80012c31537c54408833f907c9aa034d9dab38/cli-tool/components/skills/development/firebase-basics/references/mcp-usage.md)
+- [Firebase IaC usage](https://github.com/davila7/claude-code-templates/blob/ac80012c31537c54408833f907c9aa034d9dab38/cli-tool/components/skills/development/firebase-basics/references/iac-usage.md)
+- [Firebase security-related features](https://github.com/davila7/claude-code-templates/blob/ac80012c31537c54408833f907c9aa034d9dab38/cli-tool/components/skills/development/firebase-basics/references/iam-security.md)
+- [Additional Published Skills](https://github.com/davila7/claude-code-templates/blob/ac80012c31537c54408833f907c9aa034d9dab38/cli-tool/components/skills/development/firebase-basics/references/additional-skills.md)
 
 If you need product information that's not found in these references, check the
 other skills for Firebase that you have installed, or use the `search_documents`

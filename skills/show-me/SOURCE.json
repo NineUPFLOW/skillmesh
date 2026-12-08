@@ -4,16 +4,16 @@
   "source_id": "openhands",
   "source": "OpenHands/extensions",
   "source_path": "skills/show-me/SKILL.md",
-  "source_commit": "76c7aa6fdc45bbc6e8e4f93a38370886f44d690b",
-  "source_url": "https://github.com/OpenHands/extensions/tree/76c7aa6fdc45bbc6e8e4f93a38370886f44d690b/skills/show-me",
+  "source_commit": "4e685ca3295a97219989815b2318f6a87ad7a2ac",
+  "source_url": "https://github.com/OpenHands/extensions/tree/4e685ca3295a97219989815b2318f6a87ad7a2ac/skills/show-me",
   "license": "Apache-2.0",
   "attribution": "OpenHands",
   "tier": "core",
   "upstream_name": "show-me",
-  "digest": "45d879269bfc74e7475e80a18e12775b51f129363ed724cf59d70cb4166a49c8",
+  "digest": "db0c1d10216587aa1338faef5b7113b91ec07b9bc43b10f7cb09f76dff1f8380",
   "support_files": [
     ".plugin/plugin.json",
     "README.md"
   ],
-  "synced_at": "2026-12-06T12:06:27Z"
+  "synced_at": "2026-12-08T04:21:01Z"
 }

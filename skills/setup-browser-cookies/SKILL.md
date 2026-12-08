@@ -13,13 +13,13 @@ metadata:
   origin: upstream
   source: garrytan/gstack
   source_path: setup-browser-cookies/SKILL.md
-  source_commit: 06d80616bb16e3ebdf1092d9558a081d44dbd515
-  source_url: "https://github.com/garrytan/gstack/tree/06d80616bb16e3ebdf1092d9558a081d44dbd515/setup-browser-cookies"
+  source_commit: c20f493498a461c8b07243d80acc61173a870978
+  source_url: "https://github.com/garrytan/gstack/tree/c20f493498a461c8b07243d80acc61173a870978/setup-browser-cookies"
   upstream_name: setup-browser-cookies
   upstream_license: MIT
   attribution: garrytan
   tier: auto
-  synced_at: "2026-12-07T21:18:06Z"
+  synced_at: "2026-12-08T04:20:54Z"
   upstream_tags: import browser cookies, login to test site, setup authenticated session
 ---
 

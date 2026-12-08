@@ -4,13 +4,13 @@
   "source_id": "openhands",
   "source": "OpenHands/extensions",
   "source_path": "skills/openhands-automation/SKILL.md",
-  "source_commit": "76c7aa6fdc45bbc6e8e4f93a38370886f44d690b",
-  "source_url": "https://github.com/OpenHands/extensions/tree/76c7aa6fdc45bbc6e8e4f93a38370886f44d690b/skills/openhands-automation",
+  "source_commit": "4e685ca3295a97219989815b2318f6a87ad7a2ac",
+  "source_url": "https://github.com/OpenHands/extensions/tree/4e685ca3295a97219989815b2318f6a87ad7a2ac/skills/openhands-automation",
   "license": "MIT",
   "attribution": "OpenHands",
   "tier": "core",
   "upstream_name": "openhands-automation",
-  "digest": "711454c9cee90a9fdac7ed42d78ce14032bfb2d2c8bc117ffb66d5e9cb1288db",
+  "digest": "d7ff04cc7ba550092595feaa8be0ca9e0b9c16355369fa5a3475014471fbede6",
   "support_files": [
     ".plugin/plugin.json",
     "README.md",
@@ -20,5 +20,5 @@
     "references/security.md",
     "references/windows.md"
   ],
-  "synced_at": "2026-12-06T12:06:26Z"
+  "synced_at": "2026-12-08T04:21:00Z"
 }

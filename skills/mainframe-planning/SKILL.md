@@ -8,13 +8,13 @@ metadata:
   origin: upstream
   source: OpenHands/extensions
   source_path: plugins/cobol-modernization/skills/mainframe-planning/SKILL.md
-  source_commit: 76c7aa6fdc45bbc6e8e4f93a38370886f44d690b
-  source_url: "https://github.com/OpenHands/extensions/tree/76c7aa6fdc45bbc6e8e4f93a38370886f44d690b/plugins/cobol-modernization/skills/mainframe-planning"
+  source_commit: 4e685ca3295a97219989815b2318f6a87ad7a2ac
+  source_url: "https://github.com/OpenHands/extensions/tree/4e685ca3295a97219989815b2318f6a87ad7a2ac/plugins/cobol-modernization/skills/mainframe-planning"
   upstream_name: mainframe-planning
   upstream_license: MIT
   attribution: OpenHands
   tier: core
-  synced_at: "2026-12-06T12:06:11Z"
+  synced_at: "2026-12-08T04:20:45Z"
   upstream_tags: mainframe planning, cics replacement, cobol transformation guide, mainframe dependency
 ---
 

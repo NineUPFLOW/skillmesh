@@ -4,13 +4,13 @@
   "source_id": "openhands",
   "source": "OpenHands/extensions",
   "source_path": "skills/openhands-api/SKILL.md",
-  "source_commit": "76c7aa6fdc45bbc6e8e4f93a38370886f44d690b",
-  "source_url": "https://github.com/OpenHands/extensions/tree/76c7aa6fdc45bbc6e8e4f93a38370886f44d690b/skills/openhands-api",
+  "source_commit": "4e685ca3295a97219989815b2318f6a87ad7a2ac",
+  "source_url": "https://github.com/OpenHands/extensions/tree/4e685ca3295a97219989815b2318f6a87ad7a2ac/skills/openhands-api",
   "license": "MIT",
   "attribution": "OpenHands",
   "tier": "core",
   "upstream_name": "openhands-api",
-  "digest": "6cde0a061625af03fc94190408f7f525d0b2fb7d53eb2690e40913ce109e333d",
+  "digest": "d34f644eb0edbc0a82947953e6c94d9152b78a75463b24cd9ec03ab85d40826a",
   "support_files": [
     ".plugin/plugin.json",
     "README.md",
@@ -21,5 +21,5 @@
     "scripts/openhands_api.py",
     "scripts/openhands_api.ts"
   ],
-  "synced_at": "2026-12-06T12:06:26Z"
+  "synced_at": "2026-12-08T04:20:59Z"
 }

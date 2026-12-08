@@ -15,13 +15,13 @@ metadata:
   origin: upstream
   source: garrytan/gstack
   source_path: port/SKILL.md
-  source_commit: 06d80616bb16e3ebdf1092d9558a081d44dbd515
-  source_url: "https://github.com/garrytan/gstack/tree/06d80616bb16e3ebdf1092d9558a081d44dbd515/port"
+  source_commit: c20f493498a461c8b07243d80acc61173a870978
+  source_url: "https://github.com/garrytan/gstack/tree/c20f493498a461c8b07243d80acc61173a870978/port"
   upstream_name: port
   upstream_license: MIT
   attribution: garrytan
   tier: auto
-  synced_at: "2026-12-07T21:18:06Z"
+  synced_at: "2026-12-08T04:20:54Z"
   upstream_tags: plan port slices, check port status, sync port trunk, mutation audit port, check rewrite slice
 ---
 
@@ -94,13 +94,13 @@ Manage large language or engine ports against a reference implementation using `
    ```bash
    ~/.claude/skills/gstack/bin/gstack-port plan --base origin/main
    ```
-   Inspect the full slice table, strict-slice flags, dependency order, and mutually exclusive slice-cut recipes.
-   The plan is a **draft**: it is computed statically and every slice is `unverified`. No slice is landable until it passes the repository's typecheck/build **and** a runtime check (its own test or parity suite, not `tsc` or another typechecker alone).
-   Configure `commands.verify_cmd` to run a runtime test or parity suite (plus an additional fast boot/smoke check in `commands.smoke_cmd` if helpful), then prove and repair the order:
+   Inspect the slice table, strict flags, dependency order, and mutually exclusive cut recipes.
+   The static plan is an `unverified` **draft**: no slice is landable until it passes typecheck/build **and** a runtime test or parity suite (not `tsc` or a typechecker alone).
+   Configure `commands.verify_cmd` with that runtime test/parity suite (plus optional `commands.smoke_cmd`), then verify and repair slice order:
    ```bash
    ~/.claude/skills/gstack/bin/gstack-port plan --base origin/main --verify --allow-repo-commands --write plan.json
    ```
-   If `verify_cmd` looks compile-only/typecheck-only and `smoke_cmd` runs no tests, `plan --verify` emits a `PORT_VERIFY_NO_TESTS` warning (set `commands.verify_skips_tests: true` only when intentionally skipping runtime tests). It runs the commands on each slice stacked on the earlier ones and, on a failure, moves files or file parts between slices until all pass; only then is a slice `verified`. Nothing raises the cap, not the repair and not `plan_hints`; work that passes in no order exits `1` (`PORT_SLICE_VERIFY_FAILED`). A run that stops early is never `ok`: it reports "verified up to slice N of M" with `status=verify_incomplete` and `first_unverified_slice`, and only slices with `ready_to_cut: true` may be cut. Resume with `--verify-resume plan.json`; track landing against the same file with `status --plan plan.json`.
+   Compile-only `verify_cmd` without tests in `smoke_cmd` warns `PORT_VERIFY_NO_TESTS` (opt out only via `commands.verify_skips_tests: true`). It checks each slice stacked on earlier ones, moving files or parts until all pass (`verified`). For hub interfaces or cycles, use `commands.edges_cmd` (or local `--edges-cmd`; refused under `--ci`) to feed exact JSONL `from -> to` edges (`trunk`/`base` spans) for bottom-up SCC packing. Nothing raises the cap (`edges_cmd`, repair, or `plan_hints`): oversized cycles exit `1` (`PORT_SLICE_SCC_OVERSIZED`) and unpassable work exits `1` (`PORT_SLICE_VERIFY_FAILED`). Early stops are never `ok` (`status=verify_incomplete`, `first_unverified_slice`); cut only `ready_to_cut: true` slices. Resume with `--verify-resume plan.json`; track landing with `status --plan plan.json`.
 3. **Gate a submitted slice PR** (size, strict rules, and executed parity in a clean detached worktree):
    ```bash
    ~/.claude/skills/gstack/bin/gstack-port check-slice --base origin/main --head HEAD --run-parity --allow-repo-commands

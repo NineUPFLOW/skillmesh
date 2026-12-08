@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: davila7/claude-code-templates
   source_path: cli-tool/components/skills/development/frontend-dev-guidelines/SKILL.md
-  source_commit: b0fc9e2358eda206570a01f4e016e0ead277233e
-  source_url: "https://github.com/davila7/claude-code-templates/tree/b0fc9e2358eda206570a01f4e016e0ead277233e/cli-tool/components/skills/development/frontend-dev-guidelines"
+  source_commit: ac80012c31537c54408833f907c9aa034d9dab38
+  source_url: "https://github.com/davila7/claude-code-templates/tree/ac80012c31537c54408833f907c9aa034d9dab38/cli-tool/components/skills/development/frontend-dev-guidelines"
   upstream_name: frontend-dev-guidelines
   upstream_license: MIT
   attribution: davila7
   tier: community
-  synced_at: "2026-12-07T21:17:41Z"
+  synced_at: "2026-12-08T04:20:50Z"
 ---
 
 # Frontend Development Guidelines
@@ -75,7 +75,7 @@ Creating a feature? Set up this structure:
 | `~components` | `src/components` | `import { SuspenseLoader } from '~components/SuspenseLoader'` |
 | `~features` | `src/features` | `import { authApi } from '~features/auth'` |
 
-Defined in: [vite.config.ts](https://github.com/davila7/claude-code-templates/blob/b0fc9e2358eda206570a01f4e016e0ead277233e/cli-tool/components/skills/vite.config.ts) lines 180-185
+Defined in: [vite.config.ts](https://github.com/davila7/claude-code-templates/blob/ac80012c31537c54408833f907c9aa034d9dab38/cli-tool/components/skills/vite.config.ts) lines 180-185
 
 ---
 
@@ -125,7 +125,7 @@ import type { Post } from '~types/post';
 - Use SuspenseLoader component (with fade animation)
 - Component structure: Props → Hooks → Handlers → Render → Export
 
-**[📖 Complete Guide: resources/component-patterns.md](https://github.com/davila7/claude-code-templates/blob/b0fc9e2358eda206570a01f4e016e0ead277233e/cli-tool/components/skills/development/frontend-dev-guidelines/resources/component-patterns.md)**
+**[📖 Complete Guide: resources/component-patterns.md](https://github.com/davila7/claude-code-templates/blob/ac80012c31537c54408833f907c9aa034d9dab38/cli-tool/components/skills/development/frontend-dev-guidelines/resources/component-patterns.md)**
 
 ---
 
@@ -143,7 +143,7 @@ import type { Post } from '~types/post';
 - Centralized methods per feature
 - Route format: `/form/route` (NOT `/api/form/route`)
 
-**[📖 Complete Guide: resources/data-fetching.md](https://github.com/davila7/claude-code-templates/blob/b0fc9e2358eda206570a01f4e016e0ead277233e/cli-tool/components/skills/development/frontend-dev-guidelines/resources/data-fetching.md)**
+**[📖 Complete Guide: resources/data-fetching.md](https://github.com/davila7/claude-code-templates/blob/ac80012c31537c54408833f907c9aa034d9dab38/cli-tool/components/skills/development/frontend-dev-guidelines/resources/data-fetching.md)**
 
 ---
 
@@ -164,7 +164,7 @@ features/
     types/        # TypeScript types
 ```
 
-**[📖 Complete Guide: resources/file-organization.md](https://github.com/davila7/claude-code-templates/blob/b0fc9e2358eda206570a01f4e016e0ead277233e/cli-tool/components/skills/development/frontend-dev-guidelines/resources/file-organization.md)**
+**[📖 Complete Guide: resources/file-organization.md](https://github.com/davila7/claude-code-templates/blob/ac80012c31537c54408833f907c9aa034d9dab38/cli-tool/components/skills/development/frontend-dev-guidelines/resources/file-organization.md)**
 
 ---
 
@@ -185,7 +185,7 @@ features/
 <Grid xs={12} md={6}>             // ❌ Old syntax
 ```
 
-**[📖 Complete Guide: resources/styling-guide.md](https://github.com/davila7/claude-code-templates/blob/b0fc9e2358eda206570a01f4e016e0ead277233e/cli-tool/components/skills/development/frontend-dev-guidelines/resources/styling-guide.md)**
+**[📖 Complete Guide: resources/styling-guide.md](https://github.com/davila7/claude-code-templates/blob/ac80012c31537c54408833f907c9aa034d9dab38/cli-tool/components/skills/development/frontend-dev-guidelines/resources/styling-guide.md)**
 
 ---
 
@@ -210,7 +210,7 @@ export const Route = createFileRoute('/my-route/')({
 });
 ```
 
-**[📖 Complete Guide: resources/routing-guide.md](https://github.com/davila7/claude-code-templates/blob/b0fc9e2358eda206570a01f4e016e0ead277233e/cli-tool/components/skills/development/frontend-dev-guidelines/resources/routing-guide.md)**
+**[📖 Complete Guide: resources/routing-guide.md](https://github.com/davila7/claude-code-templates/blob/ac80012c31537c54408833f907c9aa034d9dab38/cli-tool/components/skills/development/frontend-dev-guidelines/resources/routing-guide.md)**
 
 ---
 
@@ -237,7 +237,7 @@ if (isLoading) {
 - NEVER `react-toastify`
 - TanStack Query `onError` callbacks
 
-**[📖 Complete Guide: resources/loading-and-error-states.md](https://github.com/davila7/claude-code-templates/blob/b0fc9e2358eda206570a01f4e016e0ead277233e/cli-tool/components/skills/development/frontend-dev-guidelines/resources/loading-and-error-states.md)**
+**[📖 Complete Guide: resources/loading-and-error-states.md](https://github.com/davila7/claude-code-templates/blob/ac80012c31537c54408833f907c9aa034d9dab38/cli-tool/components/skills/development/frontend-dev-guidelines/resources/loading-and-error-states.md)**
 
 ---
 
@@ -250,7 +250,7 @@ if (isLoading) {
 - Debounced search (300-500ms)
 - Memory leak prevention (cleanup in useEffect)
 
-**[📖 Complete Guide: resources/performance.md](https://github.com/davila7/claude-code-templates/blob/b0fc9e2358eda206570a01f4e016e0ead277233e/cli-tool/components/skills/development/frontend-dev-guidelines/resources/performance.md)**
+**[📖 Complete Guide: resources/performance.md](https://github.com/davila7/claude-code-templates/blob/ac80012c31537c54408833f907c9aa034d9dab38/cli-tool/components/skills/development/frontend-dev-guidelines/resources/performance.md)**
 
 ---
 
@@ -262,7 +262,7 @@ if (isLoading) {
 - Type imports: `import type { User } from '~types/user'`
 - Component prop interfaces with JSDoc
 
-**[📖 Complete Guide: resources/typescript-standards.md](https://github.com/davila7/claude-code-templates/blob/b0fc9e2358eda206570a01f4e016e0ead277233e/cli-tool/components/skills/development/frontend-dev-guidelines/resources/typescript-standards.md)**
+**[📖 Complete Guide: resources/typescript-standards.md](https://github.com/davila7/claude-code-templates/blob/ac80012c31537c54408833f907c9aa034d9dab38/cli-tool/components/skills/development/frontend-dev-guidelines/resources/typescript-standards.md)**
 
 ---
 
@@ -275,7 +275,7 @@ if (isLoading) {
 - `useAuth` hook for current user
 - Mutation patterns with cache invalidation
 
-**[📖 Complete Guide: resources/common-patterns.md](https://github.com/davila7/claude-code-templates/blob/b0fc9e2358eda206570a01f4e016e0ead277233e/cli-tool/components/skills/development/frontend-dev-guidelines/resources/common-patterns.md)**
+**[📖 Complete Guide: resources/common-patterns.md](https://github.com/davila7/claude-code-templates/blob/ac80012c31537c54408833f907c9aa034d9dab38/cli-tool/components/skills/development/frontend-dev-guidelines/resources/common-patterns.md)**
 
 ---
 
@@ -289,7 +289,7 @@ if (isLoading) {
 - Suspense + useSuspenseQuery
 - Form with validation
 
-**[📖 Complete Guide: resources/complete-examples.md](https://github.com/davila7/claude-code-templates/blob/b0fc9e2358eda206570a01f4e016e0ead277233e/cli-tool/components/skills/development/frontend-dev-guidelines/resources/complete-examples.md)**
+**[📖 Complete Guide: resources/complete-examples.md](https://github.com/davila7/claude-code-templates/blob/ac80012c31537c54408833f907c9aa034d9dab38/cli-tool/components/skills/development/frontend-dev-guidelines/resources/complete-examples.md)**
 
 ---
 
@@ -297,16 +297,16 @@ if (isLoading) {
 
 | Need to... | Read this resource |
 |------------|-------------------|
-| Create a component | [component-patterns.md](https://github.com/davila7/claude-code-templates/blob/b0fc9e2358eda206570a01f4e016e0ead277233e/cli-tool/components/skills/development/frontend-dev-guidelines/resources/component-patterns.md) |
-| Fetch data | [data-fetching.md](https://github.com/davila7/claude-code-templates/blob/b0fc9e2358eda206570a01f4e016e0ead277233e/cli-tool/components/skills/development/frontend-dev-guidelines/resources/data-fetching.md) |
-| Organize files/folders | [file-organization.md](https://github.com/davila7/claude-code-templates/blob/b0fc9e2358eda206570a01f4e016e0ead277233e/cli-tool/components/skills/development/frontend-dev-guidelines/resources/file-organization.md) |
-| Style components | [styling-guide.md](https://github.com/davila7/claude-code-templates/blob/b0fc9e2358eda206570a01f4e016e0ead277233e/cli-tool/components/skills/development/frontend-dev-guidelines/resources/styling-guide.md) |
-| Set up routing | [routing-guide.md](https://github.com/davila7/claude-code-templates/blob/b0fc9e2358eda206570a01f4e016e0ead277233e/cli-tool/components/skills/development/frontend-dev-guidelines/resources/routing-guide.md) |
-| Handle loading/errors | [loading-and-error-states.md](https://github.com/davila7/claude-code-templates/blob/b0fc9e2358eda206570a01f4e016e0ead277233e/cli-tool/components/skills/development/frontend-dev-guidelines/resources/loading-and-error-states.md) |
-| Optimize performance | [performance.md](https://github.com/davila7/claude-code-templates/blob/b0fc9e2358eda206570a01f4e016e0ead277233e/cli-tool/components/skills/development/frontend-dev-guidelines/resources/performance.md) |
-| TypeScript types | [typescript-standards.md](https://github.com/davila7/claude-code-templates/blob/b0fc9e2358eda206570a01f4e016e0ead277233e/cli-tool/components/skills/development/frontend-dev-guidelines/resources/typescript-standards.md) |
-| Forms/Auth/DataGrid | [common-patterns.md](https://github.com/davila7/claude-code-templates/blob/b0fc9e2358eda206570a01f4e016e0ead277233e/cli-tool/components/skills/development/frontend-dev-guidelines/resources/common-patterns.md) |
-| See full examples | [complete-examples.md](https://github.com/davila7/claude-code-templates/blob/b0fc9e2358eda206570a01f4e016e0ead277233e/cli-tool/components/skills/development/frontend-dev-guidelines/resources/complete-examples.md) |
+| Create a component | [component-patterns.md](https://github.com/davila7/claude-code-templates/blob/ac80012c31537c54408833f907c9aa034d9dab38/cli-tool/components/skills/development/frontend-dev-guidelines/resources/component-patterns.md) |
+| Fetch data | [data-fetching.md](https://github.com/davila7/claude-code-templates/blob/ac80012c31537c54408833f907c9aa034d9dab38/cli-tool/components/skills/development/frontend-dev-guidelines/resources/data-fetching.md) |
+| Organize files/folders | [file-organization.md](https://github.com/davila7/claude-code-templates/blob/ac80012c31537c54408833f907c9aa034d9dab38/cli-tool/components/skills/development/frontend-dev-guidelines/resources/file-organization.md) |
+| Style components | [styling-guide.md](https://github.com/davila7/claude-code-templates/blob/ac80012c31537c54408833f907c9aa034d9dab38/cli-tool/components/skills/development/frontend-dev-guidelines/resources/styling-guide.md) |
+| Set up routing | [routing-guide.md](https://github.com/davila7/claude-code-templates/blob/ac80012c31537c54408833f907c9aa034d9dab38/cli-tool/components/skills/development/frontend-dev-guidelines/resources/routing-guide.md) |
+| Handle loading/errors | [loading-and-error-states.md](https://github.com/davila7/claude-code-templates/blob/ac80012c31537c54408833f907c9aa034d9dab38/cli-tool/components/skills/development/frontend-dev-guidelines/resources/loading-and-error-states.md) |
+| Optimize performance | [performance.md](https://github.com/davila7/claude-code-templates/blob/ac80012c31537c54408833f907c9aa034d9dab38/cli-tool/components/skills/development/frontend-dev-guidelines/resources/performance.md) |
+| TypeScript types | [typescript-standards.md](https://github.com/davila7/claude-code-templates/blob/ac80012c31537c54408833f907c9aa034d9dab38/cli-tool/components/skills/development/frontend-dev-guidelines/resources/typescript-standards.md) |
+| Forms/Auth/DataGrid | [common-patterns.md](https://github.com/davila7/claude-code-templates/blob/ac80012c31537c54408833f907c9aa034d9dab38/cli-tool/components/skills/development/frontend-dev-guidelines/resources/common-patterns.md) |
+| See full examples | [complete-examples.md](https://github.com/davila7/claude-code-templates/blob/ac80012c31537c54408833f907c9aa034d9dab38/cli-tool/components/skills/development/frontend-dev-guidelines/resources/complete-examples.md) |
 
 ---
 
@@ -397,7 +397,7 @@ export const MyComponent: React.FC<MyComponentProps> = ({ id, onAction }) => {
 export default MyComponent;
 ```
 
-For complete examples, see [resources/complete-examples.md](https://github.com/davila7/claude-code-templates/blob/b0fc9e2358eda206570a01f4e016e0ead277233e/cli-tool/components/skills/development/frontend-dev-guidelines/resources/complete-examples.md)
+For complete examples, see [resources/complete-examples.md](https://github.com/davila7/claude-code-templates/blob/ac80012c31537c54408833f907c9aa034d9dab38/cli-tool/components/skills/development/frontend-dev-guidelines/resources/complete-examples.md)
 
 ---
 
