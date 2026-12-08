@@ -4,13 +4,13 @@
   "source_id": "agentic-awesome-skills",
   "source": "sickn33/agentic-awesome-skills",
   "source_path": "skills/azure-resource-manager-postgresql-dotnet/SKILL.md",
-  "source_commit": "47d22040d88742a90a5dd2cf5713cdd16677b3ce",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/47d22040d88742a90a5dd2cf5713cdd16677b3ce/skills/azure-resource-manager-postgresql-dotnet",
+  "source_commit": "b7600641e2fbd2bd26047dff96784291da563fbc",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/b7600641e2fbd2bd26047dff96784291da563fbc/skills/azure-resource-manager-postgresql-dotnet",
   "license": "MIT",
   "attribution": "sickn33 / AAS contributors",
   "tier": "bulk",
   "upstream_name": "azure-resource-manager-postgresql-dotnet",
-  "digest": "9f6e43f2a9b7812a1f11401bd5fe38c63f417d5ffa6d981d7c6b520dfef227cb",
+  "digest": "6295f5846a3e221c01f8fc564f96358671d197592a0a8cea31e8ea1c2fc05e03",
   "support_files": [],
-  "synced_at": "2026-12-08T14:37:16Z"
+  "synced_at": "2026-12-08T15:55:35Z"
 }

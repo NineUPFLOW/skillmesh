@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: wshobson/agents
   source_path: plugins/accessibility-compliance/skills/screen-reader-testing/SKILL.md
-  source_commit: e66c24f24d475dff3d34cc3042038b4003ced44e
-  source_url: "https://github.com/wshobson/agents/tree/e66c24f24d475dff3d34cc3042038b4003ced44e/plugins/accessibility-compliance/skills/screen-reader-testing"
+  source_commit: 01dd4a35b1eda4f95961ff64e0d45e250c1586bb
+  source_url: "https://github.com/wshobson/agents/tree/01dd4a35b1eda4f95961ff64e0d45e250c1586bb/plugins/accessibility-compliance/skills/screen-reader-testing"
   upstream_name: screen-reader-testing
   upstream_license: MIT
   attribution: wshobson
   tier: core
-  synced_at: "2026-12-02T21:17:39Z"
+  synced_at: "2026-12-08T15:55:10Z"
 ---
 
 # Screen Reader Testing
@@ -62,13 +62,13 @@ Comprehensive Coverage:
 | **Focus/Forms**    | Interact with controls | Filling forms     |
 | **Application**    | Custom widgets         | ARIA applications |
 
-Before testing on macOS, read [VoiceOver setup, commands, and checklists](https://github.com/wshobson/agents/blob/e66c24f24d475dff3d34cc3042038b4003ced44e/plugins/accessibility-compliance/skills/screen-reader-testing/references/voiceover.md).
+Before testing on macOS, read [VoiceOver setup, commands, and checklists](https://github.com/wshobson/agents/blob/01dd4a35b1eda4f95961ff64e0d45e250c1586bb/plugins/accessibility-compliance/skills/screen-reader-testing/references/voiceover.md).
 
-For the required iOS Safari coverage, read [VoiceOver touch setup and gestures](https://github.com/wshobson/agents/blob/e66c24f24d475dff3d34cc3042038b4003ced44e/plugins/accessibility-compliance/skills/screen-reader-testing/references/voiceover-ios.md).
+For the required iOS Safari coverage, read [VoiceOver touch setup and gestures](https://github.com/wshobson/agents/blob/01dd4a35b1eda4f95961ff64e0d45e250c1586bb/plugins/accessibility-compliance/skills/screen-reader-testing/references/voiceover-ios.md).
 
-Before testing with NVDA, read [NVDA setup, modes, commands, and test scripts](https://github.com/wshobson/agents/blob/e66c24f24d475dff3d34cc3042038b4003ced44e/plugins/accessibility-compliance/skills/screen-reader-testing/references/nvda.md).
+Before testing with NVDA, read [NVDA setup, modes, commands, and test scripts](https://github.com/wshobson/agents/blob/01dd4a35b1eda4f95961ff64e0d45e250c1586bb/plugins/accessibility-compliance/skills/screen-reader-testing/references/nvda.md).
 
-Before testing with JAWS or TalkBack, read [platform setup and commands](https://github.com/wshobson/agents/blob/e66c24f24d475dff3d34cc3042038b4003ced44e/plugins/accessibility-compliance/skills/screen-reader-testing/references/jaws-talkback.md).
+Before testing with JAWS or TalkBack, read [platform setup and commands](https://github.com/wshobson/agents/blob/01dd4a35b1eda4f95961ff64e0d45e250c1586bb/plugins/accessibility-compliance/skills/screen-reader-testing/references/jaws-talkback.md).
 
 ## Common Test Scenarios
 

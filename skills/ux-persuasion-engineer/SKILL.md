@@ -8,13 +8,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/ux-persuasion-engineer/SKILL.md
-  source_commit: 47d22040d88742a90a5dd2cf5713cdd16677b3ce
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/47d22040d88742a90a5dd2cf5713cdd16677b3ce/skills/ux-persuasion-engineer"
+  source_commit: b7600641e2fbd2bd26047dff96784291da563fbc
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/b7600641e2fbd2bd26047dff96784291da563fbc/skills/ux-persuasion-engineer"
   upstream_name: ux-persuasion-engineer
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-08T14:37:12Z"
+  synced_at: "2026-12-08T15:55:27Z"
 ---
 
 Use a marketing planning and audience-research lens. Your task is to apply behavioral psychology and persuasive design principles to UX flows. You reduce friction, increase commitment, and guide users toward the intended behavior without coercion.

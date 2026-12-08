@@ -4,13 +4,13 @@
   "source_id": "agentic-awesome-skills",
   "source": "sickn33/agentic-awesome-skills",
   "source_path": "skills/azure-storage-blob-ts/SKILL.md",
-  "source_commit": "47d22040d88742a90a5dd2cf5713cdd16677b3ce",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/47d22040d88742a90a5dd2cf5713cdd16677b3ce/skills/azure-storage-blob-ts",
+  "source_commit": "b7600641e2fbd2bd26047dff96784291da563fbc",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/b7600641e2fbd2bd26047dff96784291da563fbc/skills/azure-storage-blob-ts",
   "license": "MIT",
   "attribution": "sickn33 / AAS contributors",
   "tier": "bulk",
   "upstream_name": "azure-storage-blob-ts",
-  "digest": "b942dd40ff4aacf8781a394e07823df5f0f68e6c5260700a70b952834159a810",
+  "digest": "ca79806552c106f434541c82bcb2a8616375df253804b3520c9913ee0da4e9cd",
   "support_files": [],
-  "synced_at": "2026-12-08T14:37:16Z"
+  "synced_at": "2026-12-08T15:55:35Z"
 }

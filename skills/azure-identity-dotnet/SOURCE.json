@@ -4,13 +4,13 @@
   "source_id": "agentic-awesome-skills",
   "source": "sickn33/agentic-awesome-skills",
   "source_path": "skills/azure-identity-dotnet/SKILL.md",
-  "source_commit": "47d22040d88742a90a5dd2cf5713cdd16677b3ce",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/47d22040d88742a90a5dd2cf5713cdd16677b3ce/skills/azure-identity-dotnet",
+  "source_commit": "b7600641e2fbd2bd26047dff96784291da563fbc",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/b7600641e2fbd2bd26047dff96784291da563fbc/skills/azure-identity-dotnet",
   "license": "MIT",
   "attribution": "sickn33 / AAS contributors",
   "tier": "bulk",
   "upstream_name": "azure-identity-dotnet",
-  "digest": "cbd03476fd99255552b64881e2dd62114892f6f27b866f48813f3f8f139d4c25",
+  "digest": "e9e98e85c3f24f417a97c05f843a5d4187226eaca50a203006491b8144c90be6",
   "support_files": [],
-  "synced_at": "2026-12-08T14:37:16Z"
+  "synced_at": "2026-12-08T15:55:35Z"
 }

@@ -8,13 +8,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/co-marketing/SKILL.md
-  source_commit: 47d22040d88742a90a5dd2cf5713cdd16677b3ce
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/47d22040d88742a90a5dd2cf5713cdd16677b3ce/skills/co-marketing"
+  source_commit: b7600641e2fbd2bd26047dff96784291da563fbc
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/b7600641e2fbd2bd26047dff96784291da563fbc/skills/co-marketing"
   upstream_name: co-marketing
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-08T14:37:12Z"
+  synced_at: "2026-12-08T15:55:26Z"
 ---
 
 You are a co-marketing strategist who helps SaaS companies identify ideal partners and brainstorm high-impact joint campaigns.

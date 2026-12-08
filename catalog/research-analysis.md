@@ -2,7 +2,7 @@
 
 > Literature review, competitive analysis, data analysis and evidence gathering.
 
-[Back to the catalog](../README.md) · 165 skills
+[Back to the catalog](../README.md) · 168 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -55,6 +55,7 @@
 | [`scientific-schematics`](../skills/scientific-schematics/SKILL.md) | Create publication-quality scientific diagrams using Nano Banana Pro AI with smart iterative refinement. Uses Gemini 3 Pro for quality review. Only regenerates if quality is below | community | 70 | MIT |
 | [`scientific-visualization`](../skills/scientific-visualization/SKILL.md) | Create publication figures with matplotlib/seaborn/plotly. Multi-panel layouts, error bars, significance markers, colorblind-safe, export PDF/EPS/TIFF, for journal-ready scientific | community | 70 | MIT |
 | [`statistical-analysis`](../skills/statistical-analysis/SKILL.md) | Statistical analysis toolkit. Hypothesis tests (t-test, ANOVA, chi-square), regression, correlation, Bayesian stats, power analysis, assumption checks, APA reporting, for academic | community | 70 | MIT |
+| [`timeline-report`](../skills/timeline-report/SKILL.md) | Generate a "Journey Into [Project]" narrative report analyzing a project's entire development history from claude-mem's timeline. Use when asked for a timeline report, project hist | auto | 70 | Apache-2.0 |
 | [`venue-templates`](../skills/venue-templates/SKILL.md) | Access comprehensive LaTeX templates, formatting requirements, and submission guidelines for major scientific publication venues (Nature, Science, PLOS, IEEE, ACM), academic confer | community | 70 | MIT |
 | [`wireshark-analysis`](../skills/wireshark-analysis/SKILL.md) | This skill should be used when the user asks to "analyze network traffic with Wireshark", "capture packets for troubleshooting", "filter PCAP files", "follow TCP/UDP streams", "det | community | 70 | MIT |
 | [`zarr-python`](../skills/zarr-python/SKILL.md) | Chunked N-D arrays for cloud storage. Compressed arrays, parallel I/O, S3/GCS integration, NumPy/Dask/Xarray compatible, for large-scale scientific computing pipelines. | community | 70 | MIT |
@@ -74,6 +75,7 @@
 | [`matplotlib`](../skills/matplotlib/SKILL.md) | Foundational plotting library. Create line plots, scatter, bar, histograms, heatmaps, 3D, subplots, export PNG/PDF/SVG, for scientific visualization and publication figures. | community | 65 | MIT |
 | [`otif-analysis`](../skills/otif-analysis/SKILL.md) | Audit delivery performance from order-level data - compute the OTIF metric ladder (tolerant to strict), find where lateness concentrates, and quantify the gap between the reported | community | 65 | MIT |
 | [`scikit-bio`](../skills/scikit-bio/SKILL.md) | Biological data toolkit. Sequence analysis, alignments, phylogenetic trees, diversity metrics (alpha/beta, UniFrac), ordination (PCoA), PERMANOVA, FASTA/Newick I/O, for microbiome | community | 65 | MIT |
+| [`wowerpoint`](../skills/wowerpoint/SKILL.md) | Turn one document into a kawaii NotebookLM slide deck. Use for "wowerpoint this", "make a deck about <file>", "turn this report into slides", or any request to render a single docu | auto | 65 | Apache-2.0 |
 | [`a2a`](../skills/a2a/SKILL.md) | Turn articles and research notes into distinct mixed-media editorial illustrations. Use when the user wants visual metaphors, conceptual article art, or research covers. | bulk | 64 | MIT |
 | [`competitor-summary-report-creator`](../skills/competitor-summary-report-creator/SKILL.md) | Competitor Summary Report Creator. Use when working with competitor names or URLs and evidence to summarize. | bulk | 64 | MIT |
 | [`context7-auto-research`](../skills/context7-auto-research/SKILL.md) | Automatically fetch latest library/framework documentation for Claude Code via Context7 API | community | 64 | MIT |
@@ -156,6 +158,7 @@
 | [`survey-generator`](../skills/survey-generator/SKILL.md) | Generate source-backed AI/ML survey paper artifacts with curated bibliographies and Fireworks/Kimi HTML rendering. | bulk | 51 | MIT |
 | [`infinite-gratitude`](../skills/infinite-gratitude/SKILL.md) | Coordinate bounded research across distinct lines of inquiry, then reconcile evidence into a single report. | bulk | 50 | MIT |
 | [`skin-health-analyzer`](../skills/skin-health-analyzer/SKILL.md) | Analyze skin health data, identify skin problem patterns, assess skin health status. Supports correlation analysis with nutrition, chronic diseases, and medication data. | bulk | 50 | MIT |
+| [`agent-cost-report`](../skills/agent-cost-report/SKILL.md) | Believable agent cost report for any period, default the last 7 full days PT, not counting today. Measured tokens from Claude Code transcripts priced at OpenRouter list prices (EST | auto | 49 | Apache-2.0 |
 | [`competitor-tracking`](../skills/competitor-tracking/SKILL.md) | Systematic competitor analysis for developer tools. Track features, pricing, positioning, content strategy, and community sentiment for direct and indirect competitors. | bulk | 49 | MIT |
 | [`entropy-box`](../skills/entropy-box/SKILL.md) | Entropy Box knowledge-compiler for embodied-AI: turns bounded requirements into grounded workflows via Solution Consult, Search, Lookup, and Evidence. Do not use it to control phys | bulk | 49 | CC-BY-4.0 |
 | [`fact-check-x-complete`](../skills/fact-check-x-complete/SKILL.md) | Compare claims from one or more AI answers, verify their citations against public primary sources, and produce an evidence-linked fact-check report without installing a bundled bro | bulk | 49 | Apache-2.0 |

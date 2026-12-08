@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: wshobson/agents
   source_path: plugins/documentation-standards/skills/grounded-vault/SKILL.md
-  source_commit: e66c24f24d475dff3d34cc3042038b4003ced44e
-  source_url: "https://github.com/wshobson/agents/tree/e66c24f24d475dff3d34cc3042038b4003ced44e/plugins/documentation-standards/skills/grounded-vault"
+  source_commit: 01dd4a35b1eda4f95961ff64e0d45e250c1586bb
+  source_url: "https://github.com/wshobson/agents/tree/01dd4a35b1eda4f95961ff64e0d45e250c1586bb/plugins/documentation-standards/skills/grounded-vault"
   upstream_name: grounded-vault
   upstream_license: MIT
   attribution: wshobson
   tier: core
-  synced_at: "2026-12-02T21:17:39Z"
+  synced_at: "2026-12-08T15:55:10Z"
 ---
 
 # Grounded Vault
@@ -53,13 +53,13 @@ Every `wiki/` page opens with a header block:
 ```markdown
 # Authentication architecture
 
-> Raw: [raw/notes/auth-v1.md](https://github.com/wshobson/agents/blob/e66c24f24d475dff3d34cc3042038b4003ced44e/plugins/documentation-standards/skills/raw/notes/auth-v1.md), [raw/adr/0007-jwt.md](https://github.com/wshobson/agents/blob/e66c24f24d475dff3d34cc3042038b4003ced44e/plugins/documentation-standards/skills/raw/adr/0007-jwt.md)
+> Raw: [raw/notes/auth-v1.md](https://github.com/wshobson/agents/blob/01dd4a35b1eda4f95961ff64e0d45e250c1586bb/plugins/documentation-standards/skills/raw/notes/auth-v1.md), [raw/adr/0007-jwt.md](https://github.com/wshobson/agents/blob/01dd4a35b1eda4f95961ff64e0d45e250c1586bb/plugins/documentation-standards/skills/raw/adr/0007-jwt.md)
 > Fingerprint: git:5b237fa
 > Monitored: src/auth/jwt.ts, src/auth/session.ts, package.json
 > Status: Current
 ```
 
-- `Raw:` lists every source the page was compiled from. Inline claims link to their specific source as well: `Tokens expire after 15 minutes ([raw/adr/0007-jwt.md](https://github.com/wshobson/agents/blob/e66c24f24d475dff3d34cc3042038b4003ced44e/plugins/documentation-standards/skills/raw/adr/0007-jwt.md)).`
+- `Raw:` lists every source the page was compiled from. Inline claims link to their specific source as well: `Tokens expire after 15 minutes ([raw/adr/0007-jwt.md](https://github.com/wshobson/agents/blob/01dd4a35b1eda4f95961ff64e0d45e250c1586bb/plugins/documentation-standards/skills/raw/adr/0007-jwt.md)).`
 - `Fingerprint:` is the short commit hash the page was compiled against.
 - `Monitored:` lists the code paths the page describes. A change to any of them after the fingerprint means the page may be stale.
 - `Status:` is `Current`, `Outdated` (monitored code moved on), or `Disputed` (a newer source contradicts the page).

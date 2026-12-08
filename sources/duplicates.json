@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T14:37:17Z",
+  "generated_at": "2026-12-08T15:55:53Z",
   "duplicates": [
     {
       "slug": "3d-web-experience",
@@ -29,6 +29,30 @@
       "slug": "address-github-comments",
       "kept": "claude-code-templates:address-github-comments",
       "dropped": "sickn33/agentic-awesome-skills:skills/address-github-comments/SKILL.md",
+      "same_content": false
+    },
+    {
+      "slug": "agent-cost-report",
+      "kept": "thedotmack/claude-mem:claude-mem-cursor/skills/agent-cost-report/SKILL.md",
+      "dropped": "thedotmack/claude-mem:claude-mem-grok-bot/skills/agent-cost-report/SKILL.md",
+      "same_content": false
+    },
+    {
+      "slug": "agent-cost-report",
+      "kept": "thedotmack/claude-mem:claude-mem-cursor/skills/agent-cost-report/SKILL.md",
+      "dropped": "thedotmack/claude-mem:cowork/skills/agent-cost-report/SKILL.md",
+      "same_content": false
+    },
+    {
+      "slug": "agent-cost-report",
+      "kept": "thedotmack/claude-mem:claude-mem-cursor/skills/agent-cost-report/SKILL.md",
+      "dropped": "thedotmack/claude-mem:openclaw/skills/agent-cost-report/SKILL.md",
+      "same_content": false
+    },
+    {
+      "slug": "agent-cost-report",
+      "kept": "thedotmack/claude-mem:claude-mem-cursor/skills/agent-cost-report/SKILL.md",
+      "dropped": "thedotmack/claude-mem:plugin/skills/agent-cost-report/SKILL.md",
       "same_content": false
     },
     {
@@ -476,6 +500,12 @@
       "same_content": false
     },
     {
+      "slug": "build",
+      "kept": "agentic-awesome-skills:build",
+      "dropped": "thedotmack/claude-mem:plugin/skills/build/SKILL.md",
+      "same_content": false
+    },
+    {
       "slug": "bullmq-specialist",
       "kept": "claude-code-templates:bullmq-specialist",
       "dropped": "sickn33/agentic-awesome-skills:skills/bullmq-specialist/SKILL.md",
@@ -593,6 +623,12 @@
       "slug": "claude-d3js-skill",
       "kept": "claude-code-templates:claude-d3js-skill",
       "dropped": "sickn33/agentic-awesome-skills:skills/claude-d3js-skill/SKILL.md",
+      "same_content": false
+    },
+    {
+      "slug": "claude-mem-install",
+      "kept": "thedotmack/claude-mem:claude-mem-cursor/skills/install/SKILL.md",
+      "dropped": "thedotmack/claude-mem:claude-mem-grok-bot/skills/install/SKILL.md",
       "same_content": false
     },
     {
@@ -1430,6 +1466,12 @@
       "same_content": false
     },
     {
+      "slug": "handoff",
+      "kept": "agentic-awesome-skills:handoff",
+      "dropped": "thedotmack/claude-mem:plugin/skills/handoff/SKILL.md",
+      "same_content": false
+    },
+    {
       "slug": "haskell-pro",
       "kept": "claude-code-templates:haskell-pro",
       "dropped": "sickn33/agentic-awesome-skills:skills/haskell-pro/SKILL.md",
@@ -1499,6 +1541,18 @@
       "slug": "idor-testing",
       "kept": "claude-code-templates:idor-testing",
       "dropped": "sickn33/agentic-awesome-skills:skills/idor-testing/SKILL.md",
+      "same_content": false
+    },
+    {
+      "slug": "impeccable",
+      "kept": "pbakaus/impeccable:.agents/skills/impeccable/SKILL.md",
+      "dropped": "pbakaus/impeccable:.gemini/skills/impeccable/SKILL.md",
+      "same_content": false
+    },
+    {
+      "slug": "impeccable",
+      "kept": "pbakaus/impeccable:.agents/skills/impeccable/SKILL.md",
+      "dropped": "pbakaus/impeccable:workspace/custom-skills/impeccable/SKILL.md",
       "same_content": false
     },
     {
@@ -1799,6 +1853,24 @@
       "slug": "mcp-builder",
       "kept": "anthropic:mcp-builder",
       "dropped": "sickn33/agentic-awesome-skills:skills/mcp-builder/SKILL.md",
+      "same_content": false
+    },
+    {
+      "slug": "mem-search",
+      "kept": "thedotmack/claude-mem:claude-mem-cursor/skills/mem-search/SKILL.md",
+      "dropped": "thedotmack/claude-mem:claude-mem-grok-bot/skills/mem-search/SKILL.md",
+      "same_content": false
+    },
+    {
+      "slug": "mem-search",
+      "kept": "thedotmack/claude-mem:claude-mem-cursor/skills/mem-search/SKILL.md",
+      "dropped": "thedotmack/claude-mem:cowork/skills/mem-search/SKILL.md",
+      "same_content": false
+    },
+    {
+      "slug": "mem-search",
+      "kept": "thedotmack/claude-mem:claude-mem-cursor/skills/mem-search/SKILL.md",
+      "dropped": "thedotmack/claude-mem:plugin/skills/mem-search/SKILL.md",
       "same_content": false
     },
     {

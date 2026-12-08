@@ -4,16 +4,16 @@
   "source_id": "wshobson",
   "source": "wshobson/agents",
   "source_path": "plugins/frontend-mobile-development/skills/tailwind-design-system/SKILL.md",
-  "source_commit": "e66c24f24d475dff3d34cc3042038b4003ced44e",
-  "source_url": "https://github.com/wshobson/agents/tree/e66c24f24d475dff3d34cc3042038b4003ced44e/plugins/frontend-mobile-development/skills/tailwind-design-system",
+  "source_commit": "01dd4a35b1eda4f95961ff64e0d45e250c1586bb",
+  "source_url": "https://github.com/wshobson/agents/tree/01dd4a35b1eda4f95961ff64e0d45e250c1586bb/plugins/frontend-mobile-development/skills/tailwind-design-system",
   "license": "MIT",
   "attribution": "wshobson",
   "tier": "core",
   "upstream_name": "tailwind-design-system",
-  "digest": "e305a533b410981ce7f691a59791b25dc8196f4062727db8bc133659b7254891",
+  "digest": "0b715a3670bf8c64dc89fb91152c083ea8b97cc68bfcf11a9307a82aa20d8c60",
   "support_files": [
     "references/advanced-patterns.md",
     "references/details.md"
   ],
-  "synced_at": "2026-12-02T21:18:29Z"
+  "synced_at": "2026-12-08T15:55:51Z"
 }

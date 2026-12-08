@@ -4,13 +4,13 @@
   "source_id": "agentic-awesome-skills",
   "source": "sickn33/agentic-awesome-skills",
   "source_path": "skills/upstash-redis/SKILL.md",
-  "source_commit": "47d22040d88742a90a5dd2cf5713cdd16677b3ce",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/47d22040d88742a90a5dd2cf5713cdd16677b3ce/skills/upstash-redis",
+  "source_commit": "b7600641e2fbd2bd26047dff96784291da563fbc",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/b7600641e2fbd2bd26047dff96784291da563fbc/skills/upstash-redis",
   "license": "MIT",
   "attribution": "sickn33 / AAS contributors",
   "tier": "bulk",
   "upstream_name": "upstash-redis",
-  "digest": "a03aec92560d226359a75944768dc292968cfde9148c604b0da29e4d758d5fd5",
+  "digest": "64f3764c6a23dc154e20dad278d2b41b0ea04d230326ce7d2769f4425050af6d",
   "support_files": [],
-  "synced_at": "2026-12-08T14:37:17Z"
+  "synced_at": "2026-12-08T15:55:52Z"
 }

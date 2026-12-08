@@ -4,15 +4,15 @@
   "source_id": "wshobson",
   "source": "wshobson/agents",
   "source_path": "plugins/systems-programming/skills/memory-safety-patterns/SKILL.md",
-  "source_commit": "e66c24f24d475dff3d34cc3042038b4003ced44e",
-  "source_url": "https://github.com/wshobson/agents/tree/e66c24f24d475dff3d34cc3042038b4003ced44e/plugins/systems-programming/skills/memory-safety-patterns",
+  "source_commit": "01dd4a35b1eda4f95961ff64e0d45e250c1586bb",
+  "source_url": "https://github.com/wshobson/agents/tree/01dd4a35b1eda4f95961ff64e0d45e250c1586bb/plugins/systems-programming/skills/memory-safety-patterns",
   "license": "MIT",
   "attribution": "wshobson",
   "tier": "core",
   "upstream_name": "memory-safety-patterns",
-  "digest": "63110246f5d3586a936b6ccc190421e97eae0ff120b1b91037038f538a336c22",
+  "digest": "0058e7b917a750e44a8e3a430f47f5df75891393e481ed8eb50d78c5d93cc9f6",
   "support_files": [
     "references/details.md"
   ],
-  "synced_at": "2026-12-02T21:18:22Z"
+  "synced_at": "2026-12-08T15:55:42Z"
 }

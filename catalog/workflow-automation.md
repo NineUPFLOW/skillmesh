@@ -2,7 +2,7 @@
 
 > n8n, Zapier, Make, cron jobs, webhooks and glue code between services.
 
-[Back to the catalog](../README.md) · 130 skills
+[Back to the catalog](../README.md) · 132 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -136,6 +136,8 @@
 | [`smart-git-automation`](../skills/smart-git-automation/SKILL.md) | Smart change detection, auto branch naming, and streamlined commit/PR workflow | bulk | 49 | MIT |
 | [`cicd-automation-workflow-automate`](../skills/cicd-automation-workflow-automate/SKILL.md) | You are a workflow automation expert specializing in creating efficient CI/CD pipelines, GitHub Actions workflows, and automated development processes. Design and implement automat | bulk | 47 | MIT |
 | [`web-scraper`](../skills/web-scraper/SKILL.md) | Web scraping inteligente multi-estrategia. Extrai dados estruturados de paginas web (tabelas, listas, precos). Paginacao, monitoramento e export CSV/JSON. | bulk | 47 | MIT |
+| [`build-and-release`](../skills/build-and-release/SKILL.md) | Fully automate building and releasing a coding task. | auto | 34 | Apache-2.0 |
+| [`release`](../skills/release/SKILL.md) | Fully automate a release with version-bump and childhood. | auto | 26 | Apache-2.0 |
 
 ```bash
 curl -sL https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/<name>/SKILL.md

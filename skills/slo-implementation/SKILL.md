@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: wshobson/agents
   source_path: plugins/observability-monitoring/skills/slo-implementation/SKILL.md
-  source_commit: e66c24f24d475dff3d34cc3042038b4003ced44e
-  source_url: "https://github.com/wshobson/agents/tree/e66c24f24d475dff3d34cc3042038b4003ced44e/plugins/observability-monitoring/skills/slo-implementation"
+  source_commit: 01dd4a35b1eda4f95961ff64e0d45e250c1586bb
+  source_url: "https://github.com/wshobson/agents/tree/01dd4a35b1eda4f95961ff64e0d45e250c1586bb/plugins/observability-monitoring/skills/slo-implementation"
   upstream_name: slo-implementation
   upstream_license: MIT
   attribution: wshobson
   tier: core
-  synced_at: "2026-12-02T21:17:39Z"
+  synced_at: "2026-12-08T15:55:10Z"
 ---
 
 # SLO Implementation
@@ -183,13 +183,37 @@ groups:
         expr: |
           (sli:http_availability:ratio - 0.999) / (1 - 0.999) * 100
 
-      # Error budget burn rate
+      # Error budget burn rates for each alert window
       - record: slo:http_availability:burn_rate_5m
         expr: |
           (1 - (
-            sum(rate(http_requests_total{status!~"5.."}[5m]))
+            (sum(rate(http_requests_total{status!~"5.."}[5m])) or vector(0))
             /
             sum(rate(http_requests_total[5m]))
+          )) / (1 - 0.999)
+
+      - record: slo:http_availability:burn_rate_30m
+        expr: |
+          (1 - (
+            (sum(rate(http_requests_total{status!~"5.."}[30m])) or vector(0))
+            /
+            sum(rate(http_requests_total[30m]))
+          )) / (1 - 0.999)
+
+      - record: slo:http_availability:burn_rate_1h
+        expr: |
+          (1 - (
+            (sum(rate(http_requests_total{status!~"5.."}[1h])) or vector(0))
+            /
+            sum(rate(http_requests_total[1h]))
+          )) / (1 - 0.999)
+
+      - record: slo:http_availability:burn_rate_6h
+        expr: |
+          (1 - (
+            (sum(rate(http_requests_total{status!~"5.."}[6h])) or vector(0))
+            /
+            sum(rate(http_requests_total[6h]))
           )) / (1 - 0.999)
 ```
 

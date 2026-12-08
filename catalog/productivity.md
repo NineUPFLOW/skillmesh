@@ -2,7 +2,7 @@
 
 > Note-taking, task management, personal knowledge and focus systems.
 
-[Back to the catalog](../README.md) · 381 skills
+[Back to the catalog](../README.md) · 388 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -151,6 +151,7 @@
 | [`robius-widget-patterns`](../skills/robius-widget-patterns/SKILL.md) | CRITICAL: Use for Robius widget patterns. Triggers on: apply_over, TextOrImage, modal, 可复用, 模态, collapsible, drag drop, reusable widget, widget design, pageflip, 组件设计, 组件模式 | bulk | 65 | MIT |
 | [`torchdrug`](../skills/torchdrug/SKILL.md) | Graph-based drug discovery toolkit. Molecular property prediction (ADMET), protein modeling, knowledge graph reasoning, molecular generation, retrosynthesis, GNNs (GIN, GAT, SchNet | community | 65 | MIT |
 | [`domain-driven-design`](../skills/domain-driven-design/SKILL.md) | Plan and route Domain-Driven Design work from strategic modeling to tactical implementation and evented architecture patterns. | community | 64 | MIT |
+| [`owner-goals`](../skills/owner-goals/SKILL.md) | Map what the owner wants from the prompts they typed themselves (prompts an agent wrote are left out), then sort it into focus areas, asks and rules, each with dated quotes, and sa | auto | 64 | Apache-2.0 |
 | [`plc-program-design`](../skills/plc-program-design/SKILL.md) | Use when designing a PLC program or verifying AI-written PLC code: five gated stages — action matrix, IO list, module split, SCL state machines, four-gate acceptance. | bulk | 64 | MIT |
 | [`context-management-context-save`](../skills/context-management-context-save/SKILL.md) | Use when working with context management context save | bulk | 63 | MIT |
 | [`context-save`](../skills/context-save/SKILL.md) | Save working context. Use for: save progress, save state, save my work, context save. (gstack) | auto | 63 | MIT |
@@ -219,6 +220,7 @@
 | [`remotion-captions`](../skills/remotion-captions/SKILL.md) | Transcribing, displaying and animating captions | bulk | 58 | MIT |
 | [`retro`](../skills/retro/SKILL.md) | Weekly engineering retrospective. Use for: weekly retro, what did we ship. (gstack) | auto | 58 | MIT |
 | [`rich-elicitation`](../skills/rich-elicitation/SKILL.md) | Asks clarifying questions in multiple rounds before starting ambiguous tasks. Fires when 2+ task dimensions each have 3+ viable answers. | bulk | 58 | MIT |
+| [`screenpipe`](../skills/screenpipe/SKILL.md) | Search screen and audio history recorded by Screenpipe and optionally save selected context into claude-mem. Use when the user asks to recall desktop activity, a meeting, or someth | auto | 58 | Apache-2.0 |
 | [`c-pro`](../skills/c-pro/SKILL.md) | Write efficient C code with proper memory management, pointer | community | 57 | MIT |
 | [`cpp-pro`](../skills/cpp-pro/SKILL.md) | Write idiomatic C++ code with modern features, RAII, smart pointers, and STL algorithms. Handles templates, move semantics, and performance optimization. | community | 57 | MIT |
 | [`deslop-shared-libs`](../skills/deslop-shared-libs/SKILL.md) | Find worthwhile shared-code extractions in recent work. Use for: find code worth sharing. (gstack) | auto | 57 | MIT |
@@ -279,6 +281,7 @@
 | [`pptx-deck-creation`](../skills/pptx-deck-creation/SKILL.md) | Create editable, production-ready PPTX decks with narrative planning, explicit layout specs, asset guidance, and quality checks. | bulk | 54 | MIT |
 | [`scarf-single-cell`](../skills/scarf-single-cell/SKILL.md) | Analyze single-cell RNA-seq at million-cell scale with Scarf: out-of-core Zarr stores on disk or object storage, provenance-tracked artifacts, audited QC, clustering, markers and d | bulk | 54 | BSD-3-Clause |
 | [`session-reels`](../skills/session-reels/SKILL.md) | Turn selected local Claude Code sessions into a private swipeable reel feed with reviewed MP4 export. | bulk | 54 | MIT |
+| [`standup`](../skills/standup/SKILL.md) | Facilitate a read-only standup across git worktrees, branches, or PRs to compare changes and produce one consolidation plan. | auto | 54 | Apache-2.0 |
 | [`threejs-fundamentals`](../skills/threejs-fundamentals/SKILL.md) | Three.js scene setup, cameras, renderer, Object3D hierarchy, coordinate systems. Use when setting up 3D scenes, creating cameras, configuring renderers, managing object hierarchies | bulk | 54 | MIT |
 | [`threejs-geometry`](../skills/threejs-geometry/SKILL.md) | Three.js geometry creation - built-in shapes, BufferGeometry, custom geometry, instancing. Use when creating 3D shapes, working with vertices, building custom meshes, or optimizing | bulk | 54 | MIT |
 | [`threejs-loaders`](../skills/threejs-loaders/SKILL.md) | Three.js asset loading - GLTF, textures, images, models, async patterns. Use when loading 3D models, textures, HDR environments, or managing loading progress. | bulk | 54 | MIT |
@@ -301,6 +304,7 @@
 | [`daily-gift`](../skills/daily-gift/SKILL.md) | Relationship-aware daily gift engine with five-stage creative pipeline — editorial judgment, synthesis, concept generation, visual strategy, and rendering in H5, image, or video | bulk | 52 | MIT-0 |
 | [`date-input-calendar-values`](../skills/date-input-calendar-values/SKILL.md) | Fix date pickers that save or reopen the previous day in some time zones. Preserve date-only form values through submission and display. | bulk | 52 | MIT |
 | [`design-spells`](../skills/design-spells/SKILL.md) | Curated micro-interactions and design details that add "magic" and personality to websites and apps. | bulk | 52 | MIT |
+| [`do`](../skills/do/SKILL.md) | Execute a phased implementation plan using subagents. Use when asked to execute, run, or carry out a plan — especially one created by make-plan. | auto | 52 | Apache-2.0 |
 | [`effect-smol-dependency-maintenance`](../skills/effect-smol-dependency-maintenance/SKILL.md) | Synchronize Effect workspace dependency changes across manifests, lockfile and the affected validation matrix. | bulk | 52 | MIT |
 | [`effect-smol-package-development`](../skills/effect-smol-package-development/SKILL.md) | Create or move an Effect workspace package while checking registration, exports, generated barrels and packed contents. | bulk | 52 | MIT |
 | [`effect-smol-vendored-assets`](../skills/effect-smol-vendored-assets/SKILL.md) | Refresh Effect vendored assets with pinned sources, retained notices, deterministic generation and verified consumer impact. | bulk | 52 | MIT |
@@ -317,6 +321,7 @@
 | [`hig-platforms`](../skills/hig-platforms/SKILL.md) | Apple Human Interface Guidelines for platform-specific design. | bulk | 52 | MIT |
 | [`hugging-face-cli`](../skills/hugging-face-cli/SKILL.md) | Hugging Face Hub CLI (`hf`) for downloading, uploading, and managing models, datasets, spaces, buckets, repos, papers, jobs, and more on the Hugging Face Hub. | bulk | 52 | Apache-2.0 |
 | [`julia-pro`](../skills/julia-pro/SKILL.md) | Master Julia 1.10+ with modern features, performance optimization, multiple dispatch, and production-ready practices. | bulk | 52 | MIT |
+| [`learn-codebase`](../skills/learn-codebase/SKILL.md) | Prime a codebase by reading every source file in full. Use when starting work on a new or unfamiliar project, or when the user asks to "learn the codebase", "read the codebase", "p | auto | 52 | Apache-2.0 |
 | [`loss-aversion-designer`](../skills/loss-aversion-designer/SKILL.md) | Compare gain and loss framing and describe credible costs of inaction when an offer needs urgency without fearmongering. | bulk | 52 | MIT |
 | [`mlops-engineer`](../skills/mlops-engineer/SKILL.md) | Build comprehensive ML pipelines, experiment tracking, and model registries with MLflow, Kubeflow, and modern MLOps tools. | bulk | 52 | MIT |
 | [`party-planning`](../skills/party-planning/SKILL.md) | Estimate party food and drink quantities, select games, and draft hosting timelines using HostPartyPlay's published planning heuristics. | bulk | 52 | MIT |
@@ -343,8 +348,10 @@
 | [`fal-platform`](../skills/fal-platform/SKILL.md) | Platform APIs for model management, pricing, and usage tracking | bulk | 51 | MIT |
 | [`hackernews-frontpage`](../skills/hackernews-frontpage/SKILL.md) | Scrape the Hacker News front page (titles, points, comment counts). | auto | 51 | MIT |
 | [`hasdata`](../skills/hasdata/SKILL.md) | Use HasData APIs for web scraping and structured web data extraction. | bulk | 51 | MIT |
+| [`host-observer`](../skills/host-observer/SKILL.md) | Use this when fulfilling claude-mem observer jobs on Grok Bot: reply only skip_summary or one full observation XML, never prose. | auto | 51 | Apache-2.0 |
 | [`makepad-reference`](../skills/makepad-reference/SKILL.md) | Guide to diagnosing Makepad build, widget, redraw and layout issues against the exact runtime revision. | bulk | 51 | MIT |
 | [`markdown-rendering`](../skills/markdown-rendering/SKILL.md) | Open Markdown reliably in cmux panes and recover from blank rendered surfaces. | bulk | 51 | MIT |
+| [`mem-search`](../skills/mem-search/SKILL.md) | Use this when the user asks to search memory, "did we already solve this?", "how did we do X last time?", or wants work from previous sessions. | auto | 51 | Apache-2.0 |
 | [`plan-ledger-tasks-yylo`](../skills/plan-ledger-tasks-yylo/SKILL.md) | Create a concise Product Development Requirement and one or more implementation-sized YYLO Ledger tasks when the user explicitly asks to plan or register work. | bulk | 51 | MIT |
 | [`ponytail-help`](../skills/ponytail-help/SKILL.md) | Quick reference for ponytail's modes, skills, and commands. One-shot display. | auto | 51 | MIT |
 | [`setup-help`](../skills/setup-help/SKILL.md) | Walk a user through setup or installation one step at a time with the remaining steps visible. | bulk | 51 | MIT |

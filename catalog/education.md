@@ -2,7 +2,7 @@
 
 > Curriculum design, explanations, quizzes, tutoring and study systems.
 
-[Back to the catalog](../README.md) · 26 skills
+[Back to the catalog](../README.md) · 27 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -23,6 +23,7 @@
 | [`explain-like-socrates`](../skills/explain-like-socrates/SKILL.md) | Explains concepts using Socratic-style dialogue. Use when the user asks to explain, teach or help understand a concept like socrates. | bulk | 62 | MIT |
 | [`learn`](../skills/learn/SKILL.md) | Help a user learn a topic through adaptive tutoring, lesson planning, practice, retrieval checks, explanations, study guides, or exercises. Use when the user asks to learn, underst | bulk | 62 | MIT |
 | [`pytorch-lightning`](../skills/pytorch-lightning/SKILL.md) | Deep learning framework (PyTorch Lightning). Organize PyTorch code into LightningModules, configure Trainers for multi-GPU/TPU, implement data pipelines, callbacks, logging (W&B, T | community | 57 | MIT |
+| [`how-it-works`](../skills/how-it-works/SKILL.md) | Explain how claude-mem captures observations, when memory injection kicks in, and where data lives. Use when the user asks "how does claude-mem work?" or "what is this thing doing? | auto | 54 | Apache-2.0 |
 | [`onboard`](../skills/onboard/SKILL.md) | Decompose mixed project materials (code, docs, PDF/Excel/PPT) into a sourced overview and a goal-driven three-tier learning path, then teach it interactively. | bulk | 54 | MIT |
 | [`geoffrey-hinton`](../skills/geoffrey-hinton/SKILL.md) | Agente que simula Geoffrey Hinton — Godfather of Deep Learning, Prêmio Turing 2018, coautor do trabalho de 1986 que popularizou backpropagation e das Deep Belief Networks. | bulk | 52 | MIT |
 | [`logic-explain`](../skills/logic-explain/SKILL.md) | Explain what a specific piece of code actually does for a given input by producing a step-by-step execution trace (interprocedural, with name resolution and type transitions). | bulk | 52 | MIT |

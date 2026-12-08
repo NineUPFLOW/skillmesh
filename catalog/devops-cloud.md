@@ -2,7 +2,7 @@
 
 > CI/CD, containers, Kubernetes, Terraform, observability and incident response.
 
-[Back to the catalog](../README.md) · 334 skills
+[Back to the catalog](../README.md) · 336 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -333,11 +333,13 @@
 | [`monte-carlo-monitoring-advisor`](../skills/monte-carlo-monitoring-advisor/SKILL.md) | Analyze data coverage, create monitors for warehouse tables and AI agents. Covers coverage gaps, use-case analysis, data monitor creation, and agent observability. | bulk | 49 | Apache-2.0 |
 | [`openclaw-security-hardening`](../skills/openclaw-security-hardening/SKILL.md) | Harden OpenClaw self-hosted environments with baseline host controls, auth tightening, secret handling, network segmentation, and safe update/rollback workflows. | bulk | 49 | MIT |
 | [`microsoft-azure-webjobs-extensions-authentication-events-dotnet`](../skills/microsoft-azure-webjobs-extensions-authentication-events-dotnet/SKILL.md) | Microsoft Entra Authentication Events SDK for .NET. Azure Functions triggers for custom authentication extensions. | bulk | 48 | MIT |
+| [`version-bump`](../skills/version-bump/SKILL.md) | Maintainer release workflow for the thedotmack/claude-mem repository only. Handles version increments across package.json, marketplace.json, plugin.json manifests, build verificati | auto | 48 | Apache-2.0 |
 | [`error-diagnostics-error-trace`](../skills/error-diagnostics-error-trace/SKILL.md) | You are an error tracking and observability expert specializing in implementing comprehensive error monitoring solutions. Set up error tracking systems, configure alerts, implement | bulk | 47 | MIT |
 | [`incident-response-smart-fix`](../skills/incident-response-smart-fix/SKILL.md) | Investigate production issues, reproduce root causes, implement scoped fixes, and verify recovery using tests and observability. | bulk | 47 | MIT |
 | [`kubernetes-pdb-eviction-feasibility-review`](../skills/kubernetes-pdb-eviction-feasibility-review/SKILL.md) | Review a saved Kubernetes PodDisruptionBudget snapshot for percentage rounding, stale observedGeneration and inconsistent disruption allowance. | bulk | 47 | MIT |
 | [`observability-monitoring-slo-implement`](../skills/observability-monitoring-slo-implement/SKILL.md) | You are an SLO (Service Level Objective) expert specializing in implementing reliability standards and error budget-based engineering practices. Design comprehensive SLO frameworks | bulk | 47 | MIT |
 | [`remote-gpu-trainer`](../skills/remote-gpu-trainer/SKILL.md) | Deploy, monitor, and debug long GPU jobs on RENTED/remote instances (AutoDL, RunPod, vast.ai, Lambda, Slurm, K8s): teardown/billing safety, spot resilience, resumable checkpointing | bulk | 47 | MIT |
+| [`childhood`](../skills/childhood/SKILL.md) | Babysit a shipped release after merge, publication, or deployment. Verify published packages, production behavior, installed plugins, and late CI or user reports until the observat | auto | 45 | Apache-2.0 |
 | [`deployment-validation-config-validate`](../skills/deployment-validation-config-validate/SKILL.md) | Validate application configurations with schemas, configuration tests, and checks for security and environment consistency. | bulk | 45 | MIT |
 | [`azure-storage-file-share-ts`](../skills/azure-storage-file-share-ts/SKILL.md) | Azure File Share JavaScript/TypeScript SDK (@azure/storage-file-share) for SMB file share operations. | bulk | 44 | MIT |
 

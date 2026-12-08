@@ -15,13 +15,13 @@ metadata:
   origin: upstream
   source: garrytan/gstack
   source_path: ci-audit/SKILL.md
-  source_commit: e6533213a7dbe7367b9178447af7f79e6492d9cc
-  source_url: "https://github.com/garrytan/gstack/tree/e6533213a7dbe7367b9178447af7f79e6492d9cc/ci-audit"
+  source_commit: 003404ec81cba5eef47bf2b156c999032b362486
+  source_url: "https://github.com/garrytan/gstack/tree/003404ec81cba5eef47bf2b156c999032b362486/ci-audit"
   upstream_name: ci-audit
   upstream_license: MIT
   attribution: garrytan
   tier: auto
-  synced_at: "2026-12-08T14:37:15Z"
+  synced_at: "2026-12-08T15:55:30Z"
   upstream_tags: ci audit, audit github actions, ci cost audit, runner spend audit, check workflow concurrency
 ---
 

@@ -4,15 +4,15 @@
   "source_id": "wshobson",
   "source": "wshobson/agents",
   "source_path": "plugins/quantitative-trading/skills/backtesting-frameworks/SKILL.md",
-  "source_commit": "e66c24f24d475dff3d34cc3042038b4003ced44e",
-  "source_url": "https://github.com/wshobson/agents/tree/e66c24f24d475dff3d34cc3042038b4003ced44e/plugins/quantitative-trading/skills/backtesting-frameworks",
+  "source_commit": "01dd4a35b1eda4f95961ff64e0d45e250c1586bb",
+  "source_url": "https://github.com/wshobson/agents/tree/01dd4a35b1eda4f95961ff64e0d45e250c1586bb/plugins/quantitative-trading/skills/backtesting-frameworks",
   "license": "MIT",
   "attribution": "wshobson",
   "tier": "core",
   "upstream_name": "backtesting-frameworks",
-  "digest": "e7124edc25fd70a612302f470aee52254d8b7f09a8e15ae7395fbea4c0bf0ccf",
+  "digest": "8bfcc06dbb2d5154cee761629da69786cc12b23db2efd5871c6b54613a2b43f4",
   "support_files": [
     "references/details.md"
   ],
-  "synced_at": "2026-12-02T21:18:15Z"
+  "synced_at": "2026-12-08T15:55:35Z"
 }

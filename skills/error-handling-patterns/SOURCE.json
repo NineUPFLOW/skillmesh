@@ -4,15 +4,15 @@
   "source_id": "wshobson",
   "source": "wshobson/agents",
   "source_path": "plugins/developer-essentials/skills/error-handling-patterns/SKILL.md",
-  "source_commit": "e66c24f24d475dff3d34cc3042038b4003ced44e",
-  "source_url": "https://github.com/wshobson/agents/tree/e66c24f24d475dff3d34cc3042038b4003ced44e/plugins/developer-essentials/skills/error-handling-patterns",
+  "source_commit": "01dd4a35b1eda4f95961ff64e0d45e250c1586bb",
+  "source_url": "https://github.com/wshobson/agents/tree/01dd4a35b1eda4f95961ff64e0d45e250c1586bb/plugins/developer-essentials/skills/error-handling-patterns",
   "license": "MIT",
   "attribution": "wshobson",
   "tier": "core",
   "upstream_name": "error-handling-patterns",
-  "digest": "f797572191291588f9562402f60f2a38c9590db3684ae69540bb24f3a96bbe10",
+  "digest": "16f6c0fd6b8e90e5b5fbf871af4d20c3a16fe0547ccf075f433d748b25c30b04",
   "support_files": [
     "references/details.md"
   ],
-  "synced_at": "2026-12-02T21:18:18Z"
+  "synced_at": "2026-12-08T15:55:39Z"
 }

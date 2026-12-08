@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/ime-composition-form-testing/SKILL.md
-  source_commit: 47d22040d88742a90a5dd2cf5713cdd16677b3ce
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/47d22040d88742a90a5dd2cf5713cdd16677b3ce/skills/ime-composition-form-testing"
+  source_commit: b7600641e2fbd2bd26047dff96784291da563fbc
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/b7600641e2fbd2bd26047dff96784291da563fbc/skills/ime-composition-form-testing"
   upstream_name: ime-composition-form-testing
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-08T14:37:12Z"
+  synced_at: "2026-12-08T15:55:26Z"
   upstream_category: development
   upstream_tags: ime, forms, testing
 ---
@@ -33,7 +33,7 @@ Verify a form's product-defined Enter behavior across a captured composition tim
 
 ## Prerequisites
 
-Supply bounded synthetic or authorized observed events and an explicit submission transcript. Use Node 24.22.3 for the reference replay. Use [the verification reference](https://github.com/sickn33/agentic-awesome-skills/blob/47d22040d88742a90a5dd2cf5713cdd16677b3ce/skills/ime-composition-form-testing/references/verification.md) for the input contract and runnable block.
+Supply bounded synthetic or authorized observed events and an explicit submission transcript. Use Node 24.22.3 for the reference replay. Use [the verification reference](https://github.com/sickn33/agentic-awesome-skills/blob/b7600641e2fbd2bd26047dff96784291da563fbc/skills/ime-composition-form-testing/references/verification.md) for the input contract and runnable block.
 
 ## How It Works
 

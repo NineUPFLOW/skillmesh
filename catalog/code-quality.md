@@ -2,7 +2,7 @@
 
 > Code review, refactoring, linting, static analysis and maintainability.
 
-[Back to the catalog](../README.md) · 136 skills
+[Back to the catalog](../README.md) · 139 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -49,8 +49,10 @@
 | [`health`](../skills/health/SKILL.md) | Code quality dashboard. Use for: code health check, quality dashboard. (gstack) | auto | 65 | MIT |
 | [`medchem`](../skills/medchem/SKILL.md) | Medicinal chemistry filters. Apply drug-likeness rules (Lipinski, Veber), PAINS filters, structural alerts, complexity metrics, for compound prioritization and library filtering. | community | 65 | MIT |
 | [`peer-review`](../skills/peer-review/SKILL.md) | Systematic peer review toolkit. Evaluate methodology, statistics, design, reproducibility, ethics, figure integrity, reporting standards, for manuscript and grant review across dis | community | 65 | MIT |
+| [`request-progress`](../skills/request-progress/SKILL.md) | Group recent conversations into overall requests, review each one's progress from memory, sort each into one of the owner's focus areas and group each area's requests into sub focu | auto | 65 | Apache-2.0 |
 | [`codex-review`](../skills/codex-review/SKILL.md) | Professional code review with auto CHANGELOG generation, integrated with Codex AI | community | 64 | MIT |
 | [`review-response-generator`](../skills/review-response-generator/SKILL.md) | Review Response Generator. Use when working with review text and verified business context. | bulk | 64 | MIT |
+| [`babysit`](../skills/babysit/SKILL.md) | Watch a pull request or review cycle until it is ready to merge. Use when asked to babysit, monitor, or keep checking PR comments, reviews, and CI until all actionable issues are r | auto | 62 | Apache-2.0 |
 | [`closed-loop-delivery`](../skills/closed-loop-delivery/SKILL.md) | Use when a coding task must be completed against explicit acceptance criteria with minimal user re-intervention across implementation, review feedback, deployment, and runtime veri | bulk | 62 | MIT |
 | [`comprehensive-review-full-review`](../skills/comprehensive-review-full-review/SKILL.md) | Use when working with comprehensive review full review | bulk | 62 | MIT |
 | [`professional-proofreader`](../skills/professional-proofreader/SKILL.md) | Use when a user asks to "proofread", "review and correct", "fix grammar", "improve readability while keeping my voice", and to proofread a document file and save an updated version | bulk | 62 | MIT |
@@ -86,6 +88,7 @@
 | [`vibers-code-review`](../skills/vibers-code-review/SKILL.md) | Human review workflow for AI-generated GitHub projects with spec-based feedback, security review, and follow-up PRs from the Vibers service. | bulk | 58 | MIT |
 | [`gstack-openclaw-ceo-review`](../skills/gstack-openclaw-ceo-review/SKILL.md) | Use when asked to review a plan, challenge a proposal, run a CEO review, poke holes in an approach, think bigger about scope, or decide whether to expand or reduce the plan. | auto | 57 | MIT |
 | [`lint-and-validate`](../skills/lint-and-validate/SKILL.md) | Automatic quality control, linting, and static analysis procedures. Use after every code modification to ensure syntax correctness and project standards. Triggers onKeywords: lint, | community | 57 | MIT |
+| [`pathfinder`](../skills/pathfinder/SKILL.md) | Map a codebase into feature-grouped flowcharts, identify duplicated concerns across features, and propose a unified architecture. Use when asked to "find the ideal path," unify dup | auto | 57 | Apache-2.0 |
 | [`repo-native-refactor`](../skills/repo-native-refactor/SKILL.md) | Review diffs without editing, or perform evidence-based cleanup while preserving authorized behavior, public contracts, and domain ownership. | bulk | 56 | MIT |
 | [`case-review`](../skills/case-review/SKILL.md) | Quality-gate review of a reverse-engineering or assessment case package: scope readiness, Evidence-to-Finding-to-Path traceability, work-item coverage, timeline consistency, and ar | bulk | 55 | MIT |
 | [`code-refactoring-tech-debt`](../skills/code-refactoring-tech-debt/SKILL.md) | Identify technical debt from actual code and change history, estimate its impact, and prioritize bounded improvements with explicit assumptions. | bulk | 55 | MIT |

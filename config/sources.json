@@ -130,6 +130,28 @@
       "homepage": "https://github.com/addyosmani/agent-skills",
       "include": "^(?:.*/)?[^/]+/SKILL\\.md$",
       "discovered_at": "2026-12-01"
+    },
+    {
+      "id": "pbakaus-impeccable",
+      "repo": "pbakaus/impeccable",
+      "ref": "main",
+      "tier": "auto",
+      "license": "Apache-2.0",
+      "attribution": "pbakaus",
+      "homepage": "https://github.com/pbakaus/impeccable",
+      "include": "^(?:.*/)?[^/]+/SKILL\\.md$",
+      "discovered_at": "2026-12-08"
+    },
+    {
+      "id": "thedotmack-claude-mem",
+      "repo": "thedotmack/claude-mem",
+      "ref": "main",
+      "tier": "auto",
+      "license": "Apache-2.0",
+      "attribution": "thedotmack",
+      "homepage": "https://github.com/thedotmack/claude-mem",
+      "include": "^(?:.*/)?[^/]+/SKILL\\.md$",
+      "discovered_at": "2026-12-08"
     }
   ]
 }

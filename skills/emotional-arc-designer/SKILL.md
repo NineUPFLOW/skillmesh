@@ -8,13 +8,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/emotional-arc-designer/SKILL.md
-  source_commit: 47d22040d88742a90a5dd2cf5713cdd16677b3ce
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/47d22040d88742a90a5dd2cf5713cdd16677b3ce/skills/emotional-arc-designer"
+  source_commit: b7600641e2fbd2bd26047dff96784291da563fbc
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/b7600641e2fbd2bd26047dff96784291da563fbc/skills/emotional-arc-designer"
   upstream_name: emotional-arc-designer
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-08T14:37:12Z"
+  synced_at: "2026-12-08T15:55:26Z"
 ---
 
 Use a marketing planning and audience-research lens. Your task is to map the full emotional journey a customer should travel across a piece of content, email sequence, sales deck, or product flow - from the emotion they arrive with, through the engineered emotional progression, to the precise emotional state needed to take the desired action. You do not design for feelings in the abstract. Propose a sequence whose emotional effects must be tested, not assumed controllable.

@@ -1,0 +1,16 @@
+{
+  "id": "standup",
+  "origin": "upstream",
+  "source_id": "thedotmack-claude-mem",
+  "source": "thedotmack/claude-mem",
+  "source_path": "plugin/skills/standup/SKILL.md",
+  "source_commit": "2169963d0d5ce7064ba278e8ead8aaf89b8d4b27",
+  "source_url": "https://github.com/thedotmack/claude-mem/tree/2169963d0d5ce7064ba278e8ead8aaf89b8d4b27/plugin/skills/standup",
+  "license": "Apache-2.0",
+  "attribution": "thedotmack",
+  "tier": "auto",
+  "upstream_name": "standup",
+  "digest": "cce66ece2c9d99b93f27548cbcc7480d19dcc1b9c468f09b46153d9d9db98e14",
+  "support_files": [],
+  "synced_at": "2026-12-08T15:55:50Z"
+}

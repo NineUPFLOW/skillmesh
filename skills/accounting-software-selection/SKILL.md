@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/accounting-software-selection/SKILL.md
-  source_commit: 47d22040d88742a90a5dd2cf5713cdd16677b3ce
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/47d22040d88742a90a5dd2cf5713cdd16677b3ce/skills/accounting-software-selection"
+  source_commit: b7600641e2fbd2bd26047dff96784291da563fbc
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/b7600641e2fbd2bd26047dff96784291da563fbc/skills/accounting-software-selection"
   upstream_name: accounting-software-selection
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-08T14:37:12Z"
+  synced_at: "2026-12-08T15:55:25Z"
   upstream_category: business
   upstream_tags: sme, accounting, audit, finance, database, csv, notion, sql, evaluation
 ---
@@ -294,15 +294,15 @@ workbook from these confirmed rules?"
 
 ### Step 5 - Build only on request
 
-When the user explicitly requests CSV, SQL DDL, JSON Schema, a Notion mapping, or another supported artifact, follow the complete build procedure in [the bundled build-artifacts reference](https://github.com/sickn33/agentic-awesome-skills/blob/47d22040d88742a90a5dd2cf5713cdd16677b3ce/skills/accounting-software-selection/references/build-artifacts.md). It contains the format-specific templates and calculations; use the canonical field reference and keep example data fictional.
+When the user explicitly requests CSV, SQL DDL, JSON Schema, a Notion mapping, or another supported artifact, follow the complete build procedure in [the bundled build-artifacts reference](https://github.com/sickn33/agentic-awesome-skills/blob/b7600641e2fbd2bd26047dff96784291da563fbc/skills/accounting-software-selection/references/build-artifacts.md). It contains the format-specific templates and calculations; use the canonical field reference and keep example data fictional.
 
 ## Field Reference
 
-The canonical 57-field schema, cross-format type mapping, and example values are maintained in [the bundled field-reference document](https://github.com/sickn33/agentic-awesome-skills/blob/47d22040d88742a90a5dd2cf5713cdd16677b3ce/skills/accounting-software-selection/references/field-reference.md). Keep CSV, SQL, JSON Schema, and Notion outputs aligned to that table; do not invent fields or values.
+The canonical 57-field schema, cross-format type mapping, and example values are maintained in [the bundled field-reference document](https://github.com/sickn33/agentic-awesome-skills/blob/b7600641e2fbd2bd26047dff96784291da563fbc/skills/accounting-software-selection/references/field-reference.md). Keep CSV, SQL, JSON Schema, and Notion outputs aligned to that table; do not invent fields or values.
 
 ## Select Options
 
-The import-ready select option lists are maintained in [the bundled select-options reference](https://github.com/sickn33/agentic-awesome-skills/blob/47d22040d88742a90a5dd2cf5713cdd16677b3ce/skills/accounting-software-selection/references/select-options.md). Use them as starting values and rename them to match the business vocabulary; values supplied by the user take precedence.
+The import-ready select option lists are maintained in [the bundled select-options reference](https://github.com/sickn33/agentic-awesome-skills/blob/b7600641e2fbd2bd26047dff96784291da563fbc/skills/accounting-software-selection/references/select-options.md). Use them as starting values and rename them to match the business vocabulary; values supplied by the user take precedence.
 
 ## Relations
 
@@ -395,7 +395,7 @@ We are replacing our accounting package and cannot tell which one actually cover
 
 ## Common Pitfalls
 
-Use [the bundled common-pitfalls reference](https://github.com/sickn33/agentic-awesome-skills/blob/47d22040d88742a90a5dd2cf5713cdd16677b3ce/skills/accounting-software-selection/references/common-pitfalls.md) when checking an evaluation or explaining why an artifact must remain incomplete.
+Use [the bundled common-pitfalls reference](https://github.com/sickn33/agentic-awesome-skills/blob/b7600641e2fbd2bd26047dff96784291da563fbc/skills/accounting-software-selection/references/common-pitfalls.md) when checking an evaluation or explaining why an artifact must remain incomplete.
 
 ## Related Skills
 

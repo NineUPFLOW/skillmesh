@@ -4,16 +4,16 @@
   "source_id": "wshobson",
   "source": "wshobson/agents",
   "source_path": "plugins/developer-essentials/skills/code-review-excellence/SKILL.md",
-  "source_commit": "e66c24f24d475dff3d34cc3042038b4003ced44e",
-  "source_url": "https://github.com/wshobson/agents/tree/e66c24f24d475dff3d34cc3042038b4003ced44e/plugins/developer-essentials/skills/code-review-excellence",
+  "source_commit": "01dd4a35b1eda4f95961ff64e0d45e250c1586bb",
+  "source_url": "https://github.com/wshobson/agents/tree/01dd4a35b1eda4f95961ff64e0d45e250c1586bb/plugins/developer-essentials/skills/code-review-excellence",
   "license": "MIT",
   "attribution": "wshobson",
   "tier": "core",
   "upstream_name": "code-review-excellence",
-  "digest": "a0ebb9c34aef78b61ec3064244b6cdfc38c1ac6f7e85c41c799ccc59bea0f848",
+  "digest": "1938392c9dab3c28ef357e75451e78a318ebcbe146a5ab031b5d34eb2de5c041",
   "support_files": [
     "references/review-patterns.md",
     "references/review-techniques.md"
   ],
-  "synced_at": "2026-12-02T21:18:16Z"
+  "synced_at": "2026-12-08T15:55:36Z"
 }

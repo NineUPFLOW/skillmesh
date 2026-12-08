@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/python-multiprocessing-queue-drain/SKILL.md
-  source_commit: 47d22040d88742a90a5dd2cf5713cdd16677b3ce
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/47d22040d88742a90a5dd2cf5713cdd16677b3ce/skills/python-multiprocessing-queue-drain"
+  source_commit: b7600641e2fbd2bd26047dff96784291da563fbc
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/b7600641e2fbd2bd26047dff96784291da563fbc/skills/python-multiprocessing-queue-drain"
   upstream_name: python-multiprocessing-queue-drain
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-08T14:37:12Z"
+  synced_at: "2026-12-08T15:55:26Z"
   upstream_category: development
   upstream_tags: python, multiprocessing, queues, reliability
 ---
@@ -47,7 +47,7 @@ Diagnose an apparent shutdown hang when a parent waits for workers that have que
 
 ## Example
 
-Run the [two-producer shutdown fixture](https://github.com/sickn33/agentic-awesome-skills/blob/47d22040d88742a90a5dd2cf5713cdd16677b3ce/skills/python-multiprocessing-queue-drain/references/verify-drain-before-join.md). It reproduces an early join that cannot complete, verified draining followed by successful joins, and a worker exit with missing results.
+Run the [two-producer shutdown fixture](https://github.com/sickn33/agentic-awesome-skills/blob/b7600641e2fbd2bd26047dff96784291da563fbc/skills/python-multiprocessing-queue-drain/references/verify-drain-before-join.md). It reproduces an early join that cannot complete, verified draining followed by successful joins, and a worker exit with missing results.
 
 ## Limitations
 

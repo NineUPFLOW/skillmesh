@@ -2,7 +2,7 @@
 
 > Writing prompts, designing skills, evaluation of instructions, context engineering.
 
-[Back to the catalog](../README.md) · 143 skills
+[Back to the catalog](../README.md) · 144 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -147,6 +147,7 @@
 | [`skill-seekers`](../skills/skill-seekers/SKILL.md) | Convert approved documentation, repositories, or PDFs into an agent skill using the Skill Seekers workflow, then review the generated content. | bulk | 50 | MIT |
 | [`skill-suggester`](../skills/skill-suggester/SKILL.md) | Scan prompt history for recurring patterns and unmet needs, then propose new skills or command templates | bulk | 49 | MIT |
 | [`anti-sycophancy`](../skills/anti-sycophancy/SKILL.md) | Eliminate sycophantic agreement patterns in AI responses. Load via /skill anti-sycophancy. | bulk | 45 | MIT |
+| [`mem-setup`](../skills/mem-setup/SKILL.md) | This skill should be used when the user asks to "set up claude-mem", "pair claude-mem", "connect cmem", "add my cmem key", "set up cloud sync in Cowork" or in the Claude app, or pr | auto | 45 | Apache-2.0 |
 | [`linear-claude-skill`](../skills/linear-claude-skill/SKILL.md) | Manage Linear issues, projects, and teams | bulk | 44 | MIT |
 | [`sdk-dx`](../skills/sdk-dx/SKILL.md) | Design SDKs that developers love to use—APIs that feel native, error messages that guide, and experiences that reduce friction. This skill covers creating SDKs that drive adoption | bulk | 44 | MIT |
 

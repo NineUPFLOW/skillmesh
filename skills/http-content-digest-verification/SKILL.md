@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/http-content-digest-verification/SKILL.md
-  source_commit: 47d22040d88742a90a5dd2cf5713cdd16677b3ce
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/47d22040d88742a90a5dd2cf5713cdd16677b3ce/skills/http-content-digest-verification"
+  source_commit: b7600641e2fbd2bd26047dff96784291da563fbc
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/b7600641e2fbd2bd26047dff96784291da563fbc/skills/http-content-digest-verification"
   upstream_name: http-content-digest-verification
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-08T14:37:12Z"
+  synced_at: "2026-12-08T15:55:26Z"
   upstream_category: development
   upstream_tags: http, integrity, digest
 ---
@@ -33,7 +33,7 @@ Recompute a scoped digest field for each supplied byte sequence and report missi
 
 ## Prerequisites
 
-Supply an authorized saved message body after transfer decoding, still retaining applicable content coding, and optionally the full selected representation bytes. The harness uses Python 3.12 and its standard library. Use [the verification reference](https://github.com/sickn33/agentic-awesome-skills/blob/47d22040d88742a90a5dd2cf5713cdd16677b3ce/skills/http-content-digest-verification/references/verification.md) for the input contract and runnable block.
+Supply an authorized saved message body after transfer decoding, still retaining applicable content coding, and optionally the full selected representation bytes. The harness uses Python 3.12 and its standard library. Use [the verification reference](https://github.com/sickn33/agentic-awesome-skills/blob/b7600641e2fbd2bd26047dff96784291da563fbc/skills/http-content-digest-verification/references/verification.md) for the input contract and runnable block.
 
 ## How It Works
 

@@ -16,13 +16,13 @@ metadata:
   origin: upstream
   source: garrytan/gstack
   source_path: plan-design-review/SKILL.md
-  source_commit: e6533213a7dbe7367b9178447af7f79e6492d9cc
-  source_url: "https://github.com/garrytan/gstack/tree/e6533213a7dbe7367b9178447af7f79e6492d9cc/plan-design-review"
+  source_commit: 003404ec81cba5eef47bf2b156c999032b362486
+  source_url: "https://github.com/garrytan/gstack/tree/003404ec81cba5eef47bf2b156c999032b362486/plan-design-review"
   upstream_name: plan-design-review
   upstream_license: MIT
   attribution: garrytan
   tier: auto
-  synced_at: "2026-12-08T14:37:15Z"
+  synced_at: "2026-12-08T15:55:30Z"
   upstream_tags: design plan review, review ux plan, check design decisions
 ---
 
@@ -593,7 +593,7 @@ HARD RULES — first classify as MARKETING/LANDING PAGE vs APP UI vs HYBRID, the
 
 For each finding: what's wrong, what will happen if it ships unresolved, and the specific fix. Be opinionated. No hedging."
 
-Write the **complete prompt and context**, including actual plan/spec/source, to a private file. Substitute its shell-quoted path for `<prepared-prompt-file>`; never interpolate user text into shell source. Request severity (Critical, High, Medium or Low) per finding, a Recommendation: <action> because <reason> line, and `VERDICT: CLEAN` or `VERDICT: FINDINGS` as the last line.
+Write the **complete prompt and context**, including actual plan/spec/source, to a private file. Substitute its shell-quoted path for `<prepared-prompt-file>`; never interpolate user text into shell source. Request Critical/High/Medium/Low per finding, a Recommendation: <action> because <reason> line above `VERDICT`, and `VERDICT: CLEAN` or `VERDICT: FINDINGS` as the last line.
 
 ```bash
 # GSTACK_ACTIVE_HOST names the harness, never the model.

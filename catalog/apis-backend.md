@@ -2,7 +2,7 @@
 
 > REST, GraphQL, gRPC, auth, queues, microservices and server-side architecture.
 
-[Back to the catalog](../README.md) · 258 skills
+[Back to the catalog](../README.md) · 261 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -96,6 +96,7 @@
 | [`azure-storage-queue-py`](../skills/azure-storage-queue-py/SKILL.md) | Azure Queue Storage SDK for Python. Use for reliable message queuing, task distribution, and asynchronous processing. | bulk | 65 | MIT |
 | [`biopython`](../skills/biopython/SKILL.md) | Primary Python toolkit for molecular biology. Preferred for Python-based PubMed/NCBI queries (Bio.Entrez), sequence manipulation, file parsing (FASTA, GenBank, FASTQ, PDB), advance | community | 65 | MIT |
 | [`cc-skill-backend-patterns`](../skills/cc-skill-backend-patterns/SKILL.md) | Backend architecture patterns, API design, database optimization, and server-side best practices for Node.js, Express, and Next.js API routes. | community | 65 | MIT |
+| [`ccs-align`](../skills/ccs-align/SKILL.md) | Run the CCS Align seat's hourly breathing cycle — prove the local claude-mem worker is healthy, pull needle observations through search → timeline → get_observations, land them in | auto | 65 | Apache-2.0 |
 | [`commit-smart`](../skills/commit-smart/SKILL.md) | Analyze staged/unstaged changes and create semantic conventional commits with context about WHY, not just WHAT. Auto-detects commit type and scope from the diff. Supports optional | community | 65 | MIT |
 | [`convex`](../skills/convex/SKILL.md) | Convex reactive backend expert: schema design, TypeScript functions, real-time subscriptions, auth, file storage, scheduling, and deployment. | community | 65 | MIT |
 | [`dbos-golang`](../skills/dbos-golang/SKILL.md) | Guide for building reliable, fault-tolerant Go applications with DBOS durable workflows. Use when adding DBOS to existing Go code, creating workflows and steps, or using queues for | bulk | 65 | MIT |
@@ -109,6 +110,7 @@
 | [`hugging-face-trackio`](../skills/hugging-face-trackio/SKILL.md) | Track and visualize ML training experiments with Trackio. Use when logging metrics during training (Python API), firing alerts for training diagnostics, or retrieving/analyzing log | bulk | 65 | Apache-2.0 |
 | [`huggingface-tool-builder`](../skills/huggingface-tool-builder/SKILL.md) | Use this skill when the user wants to build tool/scripts or achieve a task where using data from the Hugging Face API would help. This is especially useful when chaining or combini | bulk | 65 | Apache-2.0 |
 | [`landing-report`](../skills/landing-report/SKILL.md) | Read-only queue dashboard for workspace-aware ship. Use for: landing report, version queue, ship queue. (gstack) | auto | 65 | MIT |
+| [`mode-creator`](../skills/mode-creator/SKILL.md) | Interactively create, install, activate, and verify custom claude-mem modes, including domain-specific observation types, concept tags, optional Telegram alerts, bot setup, worker | auto | 65 | Apache-2.0 |
 | [`nodejs-best-practices`](../skills/nodejs-best-practices/SKILL.md) | Node.js development principles and decision-making. Framework selection, async patterns, security, and architecture. Teaches thinking, not copying. | community | 65 | MIT |
 | [`redis-cli`](../skills/redis-cli/SKILL.md) | Redis command-line interface (redis-cli) reference and usage guide. Use this skill whenever the user mentions redis-cli, Redis CLI, or any task involving querying, inspecting, debu | bulk | 65 | Apache-2.0 |
 | [`robius-app-architecture`](../skills/robius-app-architecture/SKILL.md) | CRITICAL: Use for Robius app architecture patterns. Triggers on: Tokio, async, submit_async_request, 异步, 架构, SignalToUI, Cx::post_action, worker task, app structure, MatchEvent, ha | bulk | 65 | MIT |
@@ -153,6 +155,7 @@
 | [`soroban-storage-ttl-lifecycle`](../skills/soroban-storage-ttl-lifecycle/SKILL.md) | Soroban ledger state rent and TTL extension register: live state tracking, bump thresholds, rent fee reserves, and archive boundaries. | bulk | 60 | MIT |
 | [`upstash-ratelimit`](../skills/upstash-ratelimit/SKILL.md) | Add rate limiting to API routes, middleware, and edge functions with @upstash/ratelimit: sliding window, fixed window, and token bucket backed by Upstash Redis. | bulk | 60 | MIT |
 | [`upstash-redis`](../skills/upstash-redis/SKILL.md) | Use the @upstash/redis HTTP client for caching, sessions, counters, and Redis data structures from serverless and edge runtimes without connection pooling. | bulk | 60 | MIT |
+| [`community-sweep`](../skills/community-sweep/SKILL.md) | Land community pull requests as the contributor and answer community issues on thedotmack/claude-mem. Takes stock of every open PR (the owner's own included, except the ones the ow | auto | 58 | Apache-2.0 |
 | [`fastapi-router-py`](../skills/fastapi-router-py/SKILL.md) | Create FastAPI routers following established patterns with proper authentication, response models, and HTTP status codes. | bulk | 58 | MIT |
 | [`mac-api-connection-diagnostics`](../skills/mac-api-connection-diagnostics/SKILL.md) | Diagnose an API or website connection failure from a Mac with Kilobat's read-only JSON probes before changing application code or network settings. | bulk | 58 | MIT |
 | [`mailtrap-managing-contacts`](../skills/mailtrap-managing-contacts/SKILL.md) | Manage Mailtrap contacts, lists, segments, custom fields, imports, CRM syncs, and campaign audiences through the UI or API. | bulk | 58 | MIT |

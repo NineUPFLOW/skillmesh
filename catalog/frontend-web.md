@@ -2,7 +2,7 @@
 
 > React, Vue, Svelte, Next.js, CSS, accessibility and browser performance.
 
-[Back to the catalog](../README.md) · 172 skills
+[Back to the catalog](../README.md) · 173 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -87,6 +87,7 @@
 | [`odoo-automated-tests`](../skills/odoo-automated-tests/SKILL.md) | Write and run Odoo automated tests using TransactionCase, HttpCase, and browser tour tests. Covers test data setup, mocking, and CI integration. | bulk | 58 | MIT |
 | [`browser-automation`](../skills/browser-automation/SKILL.md) | Browser automation powers web testing, scraping, and AI agent interactions. The difference between a flaky script and a reliable system comes down to understanding selectors, waiti | community | 57 | MIT |
 | [`browser-extension-launch`](../skills/browser-extension-launch/SKILL.md) | Builds, tests, packages, and prepares Chrome extensions for store launch from a plain-language idea; use for new extensions, fixes, releases, and submission recovery. | bulk | 57 | MIT |
+| [`dashboard-chat-best-practices`](../skills/dashboard-chat-best-practices/SKILL.md) | Apply dashboard-grade chat UX patterns in the Eve chat template. Use when changing Next.js Cache Components/PPR behavior, static shell layout, Suspense bootstrap boundaries, theme | auto | 57 | Apache-2.0 |
 | [`react-patterns`](../skills/react-patterns/SKILL.md) | Modern React patterns and principles. Hooks, composition, performance, TypeScript best practices. | community | 57 | MIT |
 | [`atelier-ui`](../skills/atelier-ui/SKILL.md) | Route frontend builds across brand sites, app dashboards, and 3D scenes using 1-turn intake, WCAG AA palettes, anti-slop rules, and visual QA. | bulk | 56 | MIT |
 | [`c4-component`](../skills/c4-component/SKILL.md) | Expert C4 Component-level documentation specialist. Synthesizes C4 Code-level documentation into Component-level architecture, defining component boundaries, interfaces, and relati | bulk | 56 | MIT |

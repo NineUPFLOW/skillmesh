@@ -2,7 +2,7 @@
 
 > AppSec, threat modeling, pentesting, secrets, supply chain and compliance hardening.
 
-[Back to the catalog](../README.md) · 287 skills
+[Back to the catalog](../README.md) · 288 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -79,6 +79,7 @@
 | [`azure-keyvault-secrets-ts`](../skills/azure-keyvault-secrets-ts/SKILL.md) | Manage secrets using Azure Key Vault Secrets SDK for JavaScript (@azure/keyvault-secrets). Use when storing and retrieving application secrets or configuration values. | bulk | 65 | MIT |
 | [`azure-security-keyvault-secrets-java`](../skills/azure-security-keyvault-secrets-java/SKILL.md) | Azure Key Vault Secrets Java SDK for secret management. Use when storing, retrieving, or managing passwords, API keys, connection strings, or other sensitive configuration data. | bulk | 65 | MIT |
 | [`claude-settings-audit`](../skills/claude-settings-audit/SKILL.md) | Analyze a repository to generate recommended Claude Code settings.json permissions. Use when setting up a new project, auditing existing settings, or determining which read-only ba | bulk | 65 | MIT |
+| [`design-is`](../skills/design-is/SKILL.md) | Audit a design against Dieter Rams' ten "Good design is..." principles, then hand off a /make-plan prompt for one of three outcomes — new design, refine design, or redesign. Use wh | auto | 65 | Apache-2.0 |
 | [`ethical-hacking-methodology`](../skills/ethical-hacking-methodology/SKILL.md) | This skill should be used when the user asks to "learn ethical hacking", "understand penetration testing lifecycle", "perform reconnaissance", "conduct security scanning", "exploit | community | 65 | MIT |
 | [`metasploit-framework`](../skills/metasploit-framework/SKILL.md) | This skill should be used when the user asks to "use Metasploit for penetration testing", "exploit vulnerabilities with msfconsole", "create payloads with msfvenom", "perform post- | community | 65 | MIT |
 | [`security-and-hardening`](../skills/security-and-hardening/SKILL.md) | Hardens code against vulnerabilities. Use when handling user input, authentication, data storage, or external integrations. Use when building any feature that accepts untrusted dat | bulk | 65 | MIT |

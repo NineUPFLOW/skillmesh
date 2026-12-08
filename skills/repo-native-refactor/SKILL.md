@@ -10,13 +10,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/repo-native-refactor/SKILL.md
-  source_commit: 47d22040d88742a90a5dd2cf5713cdd16677b3ce
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/47d22040d88742a90a5dd2cf5713cdd16677b3ce/skills/repo-native-refactor"
+  source_commit: b7600641e2fbd2bd26047dff96784291da563fbc
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/b7600641e2fbd2bd26047dff96784291da563fbc/skills/repo-native-refactor"
   upstream_name: repo-native-refactor
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-08T14:37:12Z"
+  synced_at: "2026-12-08T15:55:26Z"
   upstream_category: development
   upstream_tags: repository-engineering, code-review, refactoring, public-contracts
 ---
@@ -55,7 +55,7 @@ This is a post-implementation audit and small cleanup skill. It is not permissio
 
 - **Review vs. Refactor Authority:** first establish the outcome: findings, edits, or both. Review-only means inspection and verification, no source edits. Authorized cleanup allows bounded corrections; don't ask approval again for routine choices.
 - **Change-set cleanup:** for a working tree, branch, commit range, feature, or bounded checkpoint. Work diff-first; read surrounding code only to understand ownership, contracts, and precedent.
-- **Repository rehabilitation:** only when explicitly requested across multiple domains. Read [repository rehabilitation](https://github.com/sickn33/agentic-awesome-skills/blob/47d22040d88742a90a5dd2cf5713cdd16677b3ce/skills/repo-native-refactor/references/repository-rehabilitation.md), build a short profile, and work in batches you can verify independently.
+- **Repository rehabilitation:** only when explicitly requested across multiple domains. Read [repository rehabilitation](https://github.com/sickn33/agentic-awesome-skills/blob/b7600641e2fbd2bd26047dff96784291da563fbc/skills/repo-native-refactor/references/repository-rehabilitation.md), build a short profile, and work in batches you can verify independently.
 
 ---
 
@@ -100,7 +100,7 @@ Inspect the authorized scope for:
 - Leaked unmanaged resources or missing atomic flush/sync calls.
 - Unnecessary boilerplate, dead code, or commentary narrating syntax.
 
-Read [finding taxonomy](https://github.com/sickn33/agentic-awesome-skills/blob/47d22040d88742a90a5dd2cf5713cdd16677b3ce/skills/repo-native-refactor/references/finding-taxonomy.md) for complex cases. Establish the smallest adequate correction before editing.
+Read [finding taxonomy](https://github.com/sickn33/agentic-awesome-skills/blob/b7600641e2fbd2bd26047dff96784291da563fbc/skills/repo-native-refactor/references/finding-taxonomy.md) for complex cases. Establish the smallest adequate correction before editing.
 
 ### 4. Classify risk and refactor
 Risk bands:
@@ -110,16 +110,16 @@ Risk bands:
 - **R3 - Semantic:** Errors, fallbacks, retries, serialization, transactions, async, or lifecycles.
 - **R4 - Critical Boundary:** Auth, permissions, crypto, data migrations, persistence durability.
 
-Read [semantic risk](https://github.com/sickn33/agentic-awesome-skills/blob/47d22040d88742a90a5dd2cf5713cdd16677b3ce/skills/repo-native-refactor/references/semantic-risk.md) for R2+ changes. Never mass-rewrite R3 or R4 behavior without explicit instructions and verified tests.
+Read [semantic risk](https://github.com/sickn33/agentic-awesome-skills/blob/b7600641e2fbd2bd26047dff96784291da563fbc/skills/repo-native-refactor/references/semantic-risk.md) for R2+ changes. Never mass-rewrite R3 or R4 behavior without explicit instructions and verified tests.
 
 ### 5. Audit code prose
-- When prose is in scope, treat comments, docstrings, CLI output, and error messages as distinct surfaces. Read [repository prose](https://github.com/sickn33/agentic-awesome-skills/blob/47d22040d88742a90a5dd2cf5713cdd16677b3ce/skills/repo-native-refactor/references/repository-prose.md) for that work.
+- When prose is in scope, treat comments, docstrings, CLI output, and error messages as distinct surfaces. Read [repository prose](https://github.com/sickn33/agentic-awesome-skills/blob/b7600641e2fbd2bd26047dff96784291da563fbc/skills/repo-native-refactor/references/repository-prose.md) for that work.
 - Delete comments that merely narrate obvious syntax or execution order.
 - Preserve and tighten comments that explain non-obvious invariants, protocol quirks, rounding, or hardware workarounds.
 - Never invent fictitious tickets, PR references, or production incident IDs.
 
 ### 6. Verify and review
-- Run the smallest repository-native checks that meaningfully exercise the change. For R3/R4 changes or weak test suites, read [error and reliability boundaries](https://github.com/sickn33/agentic-awesome-skills/blob/47d22040d88742a90a5dd2cf5713cdd16677b3ce/skills/repo-native-refactor/references/error-reliability.md) and [testing integrity](https://github.com/sickn33/agentic-awesome-skills/blob/47d22040d88742a90a5dd2cf5713cdd16677b3ce/skills/repo-native-refactor/references/testing-integrity.md).
+- Run the smallest repository-native checks that meaningfully exercise the change. For R3/R4 changes or weak test suites, read [error and reliability boundaries](https://github.com/sickn33/agentic-awesome-skills/blob/b7600641e2fbd2bd26047dff96784291da563fbc/skills/repo-native-refactor/references/error-reliability.md) and [testing integrity](https://github.com/sickn33/agentic-awesome-skills/blob/b7600641e2fbd2bd26047dff96784291da563fbc/skills/repo-native-refactor/references/testing-integrity.md).
 - Prioritize diff reviewability and coherence over raw line minimization; do not compress code into unreadable one-liners.
 - Distinguish intentional behavioral corrections from mechanical cleanup.
 - Review the final diff like a skeptical maintainer. Every line needs a reason. No contract changed without permission, no test got weaker, no dependency moved for nothing.
@@ -130,14 +130,14 @@ Read [semantic risk](https://github.com/sickn33/agentic-awesome-skills/blob/47d2
 
 Read supporting references only when the corresponding trigger occurs:
 
-- **[references/shared-contracts.md](https://github.com/sickn33/agentic-awesome-skills/blob/47d22040d88742a90a5dd2cf5713cdd16677b3ce/skills/repo-native-refactor/references/shared-contracts.md):** Canonical contract + evidence hierarchy. Read when touching any public interface or reconciling conflicts.
-- **[references/refactor-examples.md](https://github.com/sickn33/agentic-awesome-skills/blob/47d22040d88742a90a5dd2cf5713cdd16677b3ce/skills/repo-native-refactor/references/refactor-examples.md):** R0–R4 good/bad diffs. Read before rewriting a candidate finding.
-- **[references/finding-taxonomy.md](https://github.com/sickn33/agentic-awesome-skills/blob/47d22040d88742a90a5dd2cf5713cdd16677b3ce/skills/repo-native-refactor/references/finding-taxonomy.md):** Read for complex multi-smell diffs to name owner + consequence.
-- **[references/semantic-risk.md](https://github.com/sickn33/agentic-awesome-skills/blob/47d22040d88742a90a5dd2cf5713cdd16677b3ce/skills/repo-native-refactor/references/semantic-risk.md):** Read for R2+ changes, justification gate, and stop conditions.
-- **[references/repository-prose.md](https://github.com/sickn33/agentic-awesome-skills/blob/47d22040d88742a90a5dd2cf5713cdd16677b3ce/skills/repo-native-refactor/references/repository-prose.md):** Read when editing comments, docstrings, CLI output, or error messages.
-- **[references/error-reliability.md](https://github.com/sickn33/agentic-awesome-skills/blob/47d22040d88742a90a5dd2cf5713cdd16677b3ce/skills/repo-native-refactor/references/error-reliability.md) + [references/testing-integrity.md](https://github.com/sickn33/agentic-awesome-skills/blob/47d22040d88742a90a5dd2cf5713cdd16677b3ce/skills/repo-native-refactor/references/testing-integrity.md):** Read for R3/R4 or weak test suites.
-- **[references/deterministic-tooling.md](https://github.com/sickn33/agentic-awesome-skills/blob/47d22040d88742a90a5dd2cf5713cdd16677b3ce/skills/repo-native-refactor/references/deterministic-tooling.md):** Read before introducing new scanners or bulk-codemod tools.
-- **[references/repository-rehabilitation.md](https://github.com/sickn33/agentic-awesome-skills/blob/47d22040d88742a90a5dd2cf5713cdd16677b3ce/skills/repo-native-refactor/references/repository-rehabilitation.md):** Read only for explicitly requested multi-domain rehabilitation, in verifiable batches.
+- **[references/shared-contracts.md](https://github.com/sickn33/agentic-awesome-skills/blob/b7600641e2fbd2bd26047dff96784291da563fbc/skills/repo-native-refactor/references/shared-contracts.md):** Canonical contract + evidence hierarchy. Read when touching any public interface or reconciling conflicts.
+- **[references/refactor-examples.md](https://github.com/sickn33/agentic-awesome-skills/blob/b7600641e2fbd2bd26047dff96784291da563fbc/skills/repo-native-refactor/references/refactor-examples.md):** R0–R4 good/bad diffs. Read before rewriting a candidate finding.
+- **[references/finding-taxonomy.md](https://github.com/sickn33/agentic-awesome-skills/blob/b7600641e2fbd2bd26047dff96784291da563fbc/skills/repo-native-refactor/references/finding-taxonomy.md):** Read for complex multi-smell diffs to name owner + consequence.
+- **[references/semantic-risk.md](https://github.com/sickn33/agentic-awesome-skills/blob/b7600641e2fbd2bd26047dff96784291da563fbc/skills/repo-native-refactor/references/semantic-risk.md):** Read for R2+ changes, justification gate, and stop conditions.
+- **[references/repository-prose.md](https://github.com/sickn33/agentic-awesome-skills/blob/b7600641e2fbd2bd26047dff96784291da563fbc/skills/repo-native-refactor/references/repository-prose.md):** Read when editing comments, docstrings, CLI output, or error messages.
+- **[references/error-reliability.md](https://github.com/sickn33/agentic-awesome-skills/blob/b7600641e2fbd2bd26047dff96784291da563fbc/skills/repo-native-refactor/references/error-reliability.md) + [references/testing-integrity.md](https://github.com/sickn33/agentic-awesome-skills/blob/b7600641e2fbd2bd26047dff96784291da563fbc/skills/repo-native-refactor/references/testing-integrity.md):** Read for R3/R4 or weak test suites.
+- **[references/deterministic-tooling.md](https://github.com/sickn33/agentic-awesome-skills/blob/b7600641e2fbd2bd26047dff96784291da563fbc/skills/repo-native-refactor/references/deterministic-tooling.md):** Read before introducing new scanners or bulk-codemod tools.
+- **[references/repository-rehabilitation.md](https://github.com/sickn33/agentic-awesome-skills/blob/b7600641e2fbd2bd26047dff96784291da563fbc/skills/repo-native-refactor/references/repository-rehabilitation.md):** Read only for explicitly requested multi-domain rehabilitation, in verifiable batches.
 
 ---
 
@@ -226,5 +226,5 @@ authority does not authorize publishing, deploying, or changing external systems
 ## Source & License
 
 Adapted from [Natchannnn/repository-engineering-skills](https://github.com/Natchannnn/repository-engineering-skills/tree/e55b378158d5134a77af3b8dace4a2a1b17e41e2).
-The original MIT copyright notice and license are retained in [references/LICENSE.md](https://github.com/sickn33/agentic-awesome-skills/blob/47d22040d88742a90a5dd2cf5713cdd16677b3ce/skills/repo-native-refactor/references/LICENSE.md).
+The original MIT copyright notice and license are retained in [references/LICENSE.md](https://github.com/sickn33/agentic-awesome-skills/blob/b7600641e2fbd2bd26047dff96784291da563fbc/skills/repo-native-refactor/references/LICENSE.md).
 Collection adaptations add metadata, explicit triggers, interaction examples, limitations, and safety notes; the core workflow and supporting reference instructions are retained.

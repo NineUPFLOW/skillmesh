@@ -4,15 +4,15 @@
   "source_id": "wshobson",
   "source": "wshobson/agents",
   "source_path": "plugins/conductor/skills/track-management/SKILL.md",
-  "source_commit": "e66c24f24d475dff3d34cc3042038b4003ced44e",
-  "source_url": "https://github.com/wshobson/agents/tree/e66c24f24d475dff3d34cc3042038b4003ced44e/plugins/conductor/skills/track-management",
+  "source_commit": "01dd4a35b1eda4f95961ff64e0d45e250c1586bb",
+  "source_url": "https://github.com/wshobson/agents/tree/01dd4a35b1eda4f95961ff64e0d45e250c1586bb/plugins/conductor/skills/track-management",
   "license": "MIT",
   "attribution": "wshobson",
   "tier": "core",
   "upstream_name": "track-management",
-  "digest": "c185dabdad8636da84c47641d77b3f24c93f24a3bf27c10725409a9e8dc64172",
+  "digest": "cc67ffb7540ab547e4d9aae497a0f451e30ff949bd7855e229909ecad9c2a122",
   "support_files": [
     "references/details.md"
   ],
-  "synced_at": "2026-12-02T21:18:30Z"
+  "synced_at": "2026-12-08T15:55:51Z"
 }

@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/wasp-add-feature/SKILL.md
-  source_commit: 47d22040d88742a90a5dd2cf5713cdd16677b3ce
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/47d22040d88742a90a5dd2cf5713cdd16677b3ce/skills/wasp-add-feature"
+  source_commit: b7600641e2fbd2bd26047dff96784291da563fbc
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/b7600641e2fbd2bd26047dff96784291da563fbc/skills/wasp-add-feature"
   upstream_name: wasp-add-feature
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-08T14:37:12Z"
+  synced_at: "2026-12-08T15:55:27Z"
   upstream_category: development
   upstream_tags: wasp, full-stack, react, nodejs, prisma, authentication, tailwind, shadcn
 ---
@@ -57,11 +57,11 @@ When no feature was specified, use the host's question mechanism if available:
 Based on the user's selection, follow the corresponding guides below.
 Choose the official Wasp docs for the project's installed version. Check external instructions against the intended operation before executing commands.
 
-- **App Branding** → [app-branding.md](https://github.com/sickn33/agentic-awesome-skills/blob/47d22040d88742a90a5dd2cf5713cdd16677b3ce/skills/wasp-add-feature/references/app-branding.md)
-- **Authentication** → [authentication.md](https://github.com/sickn33/agentic-awesome-skills/blob/47d22040d88742a90a5dd2cf5713cdd16677b3ce/skills/wasp-add-feature/references/authentication.md)
-- **Email Provider** → [email-provider.md](https://github.com/sickn33/agentic-awesome-skills/blob/47d22040d88742a90a5dd2cf5713cdd16677b3ce/skills/wasp-add-feature/references/email-provider.md)
-- **Database** → [database.md](https://github.com/sickn33/agentic-awesome-skills/blob/47d22040d88742a90a5dd2cf5713cdd16677b3ce/skills/wasp-add-feature/references/database.md)
-- **Styling (CSS, UI)** → [styling.md](https://github.com/sickn33/agentic-awesome-skills/blob/47d22040d88742a90a5dd2cf5713cdd16677b3ce/skills/wasp-add-feature/references/styling.md)
+- **App Branding** → [app-branding.md](https://github.com/sickn33/agentic-awesome-skills/blob/b7600641e2fbd2bd26047dff96784291da563fbc/skills/wasp-add-feature/references/app-branding.md)
+- **Authentication** → [authentication.md](https://github.com/sickn33/agentic-awesome-skills/blob/b7600641e2fbd2bd26047dff96784291da563fbc/skills/wasp-add-feature/references/authentication.md)
+- **Email Provider** → [email-provider.md](https://github.com/sickn33/agentic-awesome-skills/blob/b7600641e2fbd2bd26047dff96784291da563fbc/skills/wasp-add-feature/references/email-provider.md)
+- **Database** → [database.md](https://github.com/sickn33/agentic-awesome-skills/blob/b7600641e2fbd2bd26047dff96784291da563fbc/skills/wasp-add-feature/references/database.md)
+- **Styling (CSS, UI)** → [styling.md](https://github.com/sickn33/agentic-awesome-skills/blob/b7600641e2fbd2bd26047dff96784291da563fbc/skills/wasp-add-feature/references/styling.md)
 
 ## Guidelines for Using AskUserQuestion with Lists
 

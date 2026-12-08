@@ -8,13 +8,13 @@ metadata:
   origin: upstream
   source: garrytan/gstack
   source_path: browser-skills/hackernews-frontpage/SKILL.md
-  source_commit: e6533213a7dbe7367b9178447af7f79e6492d9cc
-  source_url: "https://github.com/garrytan/gstack/tree/e6533213a7dbe7367b9178447af7f79e6492d9cc/browser-skills/hackernews-frontpage"
+  source_commit: 003404ec81cba5eef47bf2b156c999032b362486
+  source_url: "https://github.com/garrytan/gstack/tree/003404ec81cba5eef47bf2b156c999032b362486/browser-skills/hackernews-frontpage"
   upstream_name: hackernews-frontpage
   upstream_license: MIT
   attribution: garrytan
   tier: auto
-  synced_at: "2026-12-08T14:37:15Z"
+  synced_at: "2026-12-08T15:55:30Z"
   upstream_tags: scrape hacker news frontpage, scrape hn frontpage, get hn top stories, latest hacker news stories
 ---
 

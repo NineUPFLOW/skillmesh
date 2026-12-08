@@ -4,16 +4,16 @@
   "source_id": "wshobson",
   "source": "wshobson/agents",
   "source_path": "plugins/backend-development/skills/saga-orchestration/SKILL.md",
-  "source_commit": "e66c24f24d475dff3d34cc3042038b4003ced44e",
-  "source_url": "https://github.com/wshobson/agents/tree/e66c24f24d475dff3d34cc3042038b4003ced44e/plugins/backend-development/skills/saga-orchestration",
+  "source_commit": "01dd4a35b1eda4f95961ff64e0d45e250c1586bb",
+  "source_url": "https://github.com/wshobson/agents/tree/01dd4a35b1eda4f95961ff64e0d45e250c1586bb/plugins/backend-development/skills/saga-orchestration",
   "license": "MIT",
   "attribution": "wshobson",
   "tier": "core",
   "upstream_name": "saga-orchestration",
-  "digest": "f9b6d46c6da474925b8e9fdaea522213bf2efd9aa670db4bc7c367b74bf65f3f",
+  "digest": "07a744e29080a1a84bd6b75d64f479876fd4473d7ee8e712b68417ac289b3eea",
   "support_files": [
     "references/advanced-patterns.md",
     "references/details.md"
   ],
-  "synced_at": "2026-12-02T21:18:27Z"
+  "synced_at": "2026-12-08T15:55:48Z"
 }

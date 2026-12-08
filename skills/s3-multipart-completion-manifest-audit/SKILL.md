@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/s3-multipart-completion-manifest-audit/SKILL.md
-  source_commit: 47d22040d88742a90a5dd2cf5713cdd16677b3ce
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/47d22040d88742a90a5dd2cf5713cdd16677b3ce/skills/s3-multipart-completion-manifest-audit"
+  source_commit: b7600641e2fbd2bd26047dff96784291da563fbc
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/b7600641e2fbd2bd26047dff96784291da563fbc/skills/s3-multipart-completion-manifest-audit"
   upstream_name: s3-multipart-completion-manifest-audit
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-08T14:37:12Z"
+  synced_at: "2026-12-08T15:55:26Z"
   upstream_category: development
   upstream_tags: s3, uploads, storage
 ---
@@ -33,7 +33,7 @@ Review the proposed multipart completion request using only the receipt history 
 
 ## Prerequisites
 
-Supply ordered successful UploadPart receipts and the planned CompleteMultipartUpload part list for one general-purpose bucket upload. Use an independently ordered receipt record. The harness uses Python 3.12 and its standard library. Use [the verification reference](https://github.com/sickn33/agentic-awesome-skills/blob/47d22040d88742a90a5dd2cf5713cdd16677b3ce/skills/s3-multipart-completion-manifest-audit/references/verification.md) for the input contract and runnable block.
+Supply ordered successful UploadPart receipts and the planned CompleteMultipartUpload part list for one general-purpose bucket upload. Use an independently ordered receipt record. The harness uses Python 3.12 and its standard library. Use [the verification reference](https://github.com/sickn33/agentic-awesome-skills/blob/b7600641e2fbd2bd26047dff96784291da563fbc/skills/s3-multipart-completion-manifest-audit/references/verification.md) for the input contract and runnable block.
 
 ## How It Works
 

@@ -2,7 +2,7 @@
 
 > SQL, schema design, migrations, analytics engineering and data pipelines.
 
-[Back to the catalog](../README.md) · 185 skills
+[Back to the catalog](../README.md) · 187 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -90,6 +90,7 @@
 | [`zinc-database`](../skills/zinc-database/SKILL.md) | Access ZINC (230M+ purchasable compounds). Search by ZINC ID/SMILES, similarity searches, 3D-ready structures for docking, analog discovery, for virtual screening and drug discover | community | 65 | MIT |
 | [`ai-schema-generator`](../skills/ai-schema-generator/SKILL.md) | AI Schema Generator. Use when working with visible page content and page URL. | bulk | 64 | MIT |
 | [`ai-schema-markup-generator`](../skills/ai-schema-markup-generator/SKILL.md) | Schema Markup Generator. Use when working with entity type or page facts and canonical page URL. | bulk | 64 | MIT |
+| [`backup-setup`](../skills/backup-setup/SKILL.md) | Set up, check, or restore local claude-mem database snapshots. Use when the user says "set up backups", "back up my memories", "backup status", or "restore my database". | auto | 64 | Apache-2.0 |
 | [`bigquery-basics`](../skills/bigquery-basics/SKILL.md) | Manages datasets, tables, and jobs in BigQuery, and integrates with BigQuery ML and Gemini for advanced data analytics and AI-driven insights. Use for SQL queries, resource managem | community | 64 | MIT |
 | [`featured-tool-schema-generator`](../skills/featured-tool-schema-generator/SKILL.md) | Featured Tool Schema Generator. Use when working with tool page URL and visible tool capabilities. | bulk | 64 | MIT |
 | [`local-schema-builder`](../skills/local-schema-builder/SKILL.md) | Local Schema Builder. Use when working with business facts, page URL and actual address or service area. | bulk | 64 | MIT |
@@ -101,6 +102,7 @@
 | [`database-optimizer`](../skills/database-optimizer/SKILL.md) | Expert database optimizer specializing in modern performance tuning, query optimization, and scalable architectures. | community | 62 | MIT |
 | [`optim-agent`](../skills/optim-agent/SKILL.md) | Guide agent-driven parameter optimization for configurable systems with measurable objectives. Use for HPO, inference tuning, simulations, or RL/control experiments. | bulk | 62 | MIT |
 | [`sql-pro`](../skills/sql-pro/SKILL.md) | Master modern SQL with cloud-native databases, OLTP/OLAP optimization, and advanced query techniques. Expert in performance tuning, data modeling, and hybrid analytical systems. | community | 62 | MIT |
+| [`cloud-sync`](../skills/cloud-sync/SKILL.md) | Set up or check claude-mem cloud sync with cmem.ai Pro. Use when the user says "set up cloud sync", "sync my memories", "cmem pro", "cloud backup", "sync status", or wants their me | auto | 61 | Apache-2.0 |
 | [`drugbank-database`](../skills/drugbank-database/SKILL.md) | Access and analyze comprehensive drug information from the DrugBank database including drug properties, interactions, targets, pathways, chemical structures, and pharmacology data. | community | 61 | MIT |
 | [`apify-facebook-ads-library-scraper`](../skills/apify-facebook-ads-library-scraper/SKILL.md) | Research Meta Ad Library ads by advertiser or keyword with creative links, dates and disclosed reach or spend through the harshmaur/facebook-ads-library-scraper Apify Actor. | bulk | 60 | MIT |
 | [`apify-linkedin-jobs-scraper`](../skills/apify-linkedin-jobs-scraper/SKILL.md) | Search and export LinkedIn job postings with salary, seniority, recruiter and company fields using the harshmaur/linkedin-jobs-scraper Apify Actor. No LinkedIn login. | bulk | 60 | MIT |

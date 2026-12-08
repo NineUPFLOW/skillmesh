@@ -2,7 +2,7 @@
 
 > Model serving, fine-tuning, inference cost, evals, observability and guardrails.
 
-[Back to the catalog](../README.md) · 139 skills
+[Back to the catalog](../README.md) · 141 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -109,6 +109,7 @@
 | [`unsloth-finetuning`](../skills/unsloth-finetuning/SKILL.md) | Fine-tune and post-train LLMs with Unsloth Core on a single consumer GPU: VRAM sizing, LoRA/QLoRA, GRPO/DPO, chat-template correctness, and GGUF export. | bulk | 60 | Apache-2.0 |
 | [`llm-structured-output`](../skills/llm-structured-output/SKILL.md) | Get reliable JSON, enums, and typed objects from LLMs using response_format, tool_use, and schema-constrained decoding across OpenAI, Anthropic, and Google APIs. | bulk | 58 | MIT |
 | [`application-performance-performance-optimization`](../skills/application-performance-performance-optimization/SKILL.md) | Optimize end-to-end application performance with profiling, observability, and backend/frontend tuning. Use when coordinating performance optimization across the stack. | bulk | 57 | MIT |
+| [`claude-mem-install`](../skills/claude-mem-install/SKILL.md) | Use this when setting up claude-mem on Cursor: local or remote worker, local host-login observer or remote cmem.ai inference. | auto | 57 | Apache-2.0 |
 | [`eval-genius`](../skills/eval-genius/SKILL.md) | Decide whether an AI/LLM/agent/retrieval system needs an eval, where it fits in the dev process, which one to run, and how to read the result; then design, gate, judge, and defend | community | 57 | MIT |
 | [`llm-ops`](../skills/llm-ops/SKILL.md) | LLM Operations -- RAG, embeddings, vector databases, fine-tuning, prompt engineering avancado, custos de LLM, evals de qualidade e arquiteturas de IA para producao. | community | 57 | MIT |
 | [`ai-engineering-toolkit`](../skills/ai-engineering-toolkit/SKILL.md) | Overview of six AI engineering workflows: prompt evaluation (8-dimension scoring), context budget planning, RAG pipeline design, agent security audit (65-point checklist), eval har | bulk | 56 | MIT |
@@ -118,6 +119,7 @@
 | [`eval-plan`](../skills/eval-plan/SKILL.md) | Preregister a paid eval (bars, arms, decoys, stop rules), dry-run it at zero cost, then run a three-item priced pilot whose spend table gates approval. (gstack) | auto | 55 | MIT |
 | [`llm-security`](../skills/llm-security/SKILL.md) | Authorized security assessment of LLM applications and AI agents: prompt injection, tool abuse, RAG exposure, memory poisoning, system-prompt extraction, and agent-compliance engin | bulk | 55 | MIT |
 | [`ot-ics`](../skills/ot-ics/SKILL.md) | Authorized OT/ICS security assessment: Purdue-model zoning review, PLC/SCADA exposure, industrial protocol discovery, and passive-first evaluation discipline. | bulk | 55 | MIT |
+| [`smart-explore`](../skills/smart-explore/SKILL.md) | Token-optimized structural code search using tree-sitter AST parsing. Use instead of reading full files when you need to understand code structure, find functions, or explore a cod | auto | 55 | Apache-2.0 |
 | [`trl-training`](../skills/trl-training/SKILL.md) | Train and fine-tune transformer language models using TRL (Transformers Reinforcement Learning). Supports SFT, DPO, GRPO, KTO, RLOO and Reward Model training via CLI commands. | bulk | 55 | Apache-2.0 |
 | [`finetune-llm`](../skills/finetune-llm/SKILL.md) | Fine-tune or post-train an LLM against measured VRAM budgets: probe the GPU, pick the engine, hash the data, smoke test, train instrumented, verify with a neutral evaluator. | bulk | 54 | MIT |
 | [`geminiignore-finops`](../skills/geminiignore-finops/SKILL.md) | Configure and optimize .geminiignore files for AI context window efficiency and token cost reduction (FinOps). | bulk | 54 | MIT |

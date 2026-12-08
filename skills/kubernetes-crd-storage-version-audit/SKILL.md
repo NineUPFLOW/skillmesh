@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/kubernetes-crd-storage-version-audit/SKILL.md
-  source_commit: 47d22040d88742a90a5dd2cf5713cdd16677b3ce
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/47d22040d88742a90a5dd2cf5713cdd16677b3ce/skills/kubernetes-crd-storage-version-audit"
+  source_commit: b7600641e2fbd2bd26047dff96784291da563fbc
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/b7600641e2fbd2bd26047dff96784291da563fbc/skills/kubernetes-crd-storage-version-audit"
   upstream_name: kubernetes-crd-storage-version-audit
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-08T14:37:12Z"
+  synced_at: "2026-12-08T15:55:26Z"
   upstream_category: devops
   upstream_tags: kubernetes, crd, storage-version, migration, validation, audit
 ---
@@ -55,7 +55,7 @@ Distinction from existing Kubernetes skills:
 
 ### 2. Audit version flags, storedVersions, and conversion strategy
 
-Run the local verification suite in [CRD storage version audit harness](https://github.com/sickn33/agentic-awesome-skills/blob/47d22040d88742a90a5dd2cf5713cdd16677b3ce/skills/kubernetes-crd-storage-version-audit/references/crd-storage-audit-harness.md):
+Run the local verification suite in [CRD storage version audit harness](https://github.com/sickn33/agentic-awesome-skills/blob/b7600641e2fbd2bd26047dff96784291da563fbc/skills/kubernetes-crd-storage-version-audit/references/crd-storage-audit-harness.md):
 
 1. **Single storage version rule:** Verify both current and proposed CRDs have **exact count = 1** entry with `storage: true` and valid boolean `served` / `storage` fields across all `spec.versions`.
 2. **Stored versions vs. proposed & current specs:** Check **all** entries in current `status.storedVersions` against both `current.spec.versions` and `proposed.spec.versions` (not merely the removed-version set), and verify current `storage: true` appears in `status.storedVersions`. Any stored version absent from `proposed.spec.versions` (`REMOVED_STORED_VERSION` or `ORPHANED_STORED_VERSION`), absent from `current.spec.versions` (`STORED_VERSION_NOT_IN_CURRENT_SPEC`), or missing the current storage version (`INCONSISTENT_CURRENT_STORAGE_EVIDENCE`) must **FAIL**.
@@ -77,7 +77,7 @@ Report the ordered Kubernetes CRD storage migration sequence whenever an old ver
 
 ## Examples
 
-Run the self-contained verification suite in [CRD storage version audit harness](https://github.com/sickn33/agentic-awesome-skills/blob/47d22040d88742a90a5dd2cf5713cdd16677b3ce/skills/kubernetes-crd-storage-version-audit/references/crd-storage-audit-harness.md):
+Run the self-contained verification suite in [CRD storage version audit harness](https://github.com/sickn33/agentic-awesome-skills/blob/b7600641e2fbd2bd26047dff96784291da563fbc/skills/kubernetes-crd-storage-version-audit/references/crd-storage-audit-harness.md):
 
 ```text
 User request: "Can we safely drop v1beta1 from our Widget CRD manifest in this release PR?"

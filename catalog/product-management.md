@@ -2,7 +2,7 @@
 
 > PRDs, roadmaps, user stories, prioritisation and product discovery.
 
-[Back to the catalog](../README.md) · 37 skills
+[Back to the catalog](../README.md) · 38 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -12,6 +12,7 @@
 | [`github-issue-triage`](../skills/github-issue-triage/SKILL.md) | Prioritize open issues and establish acceptance criteria before marking them ready for development. | core | 71 | MIT |
 | [`jira`](../skills/jira/SKILL.md) | Use when the user mentions Jira issues (e.g., "PROJ-123"), asks about tickets, wants to create/view/update issues, check sprint status, or manage their Jira workflow. Triggers on k | community | 71 | MIT |
 | [`gitlab-prd-refiner`](../skills/gitlab-prd-refiner/SKILL.md) | This skill should be used when the user asks to "refine GitLab work items", "write PRD feedback on GitLab issues", or "set up GitLab requirements refinement". | core | 69 | MIT |
+| [`oh-my-issues`](../skills/oh-my-issues/SKILL.md) | Cluster a GitHub issue backlog by root cause into a small set of plan-master issues, redirect children with a standardized comment, and bundle architectural-fix PRs that close clus | auto | 65 | Apache-2.0 |
 | [`performance-optimization`](../skills/performance-optimization/SKILL.md) | Optimizes application performance. Use when performance requirements exist, when you suspect performance regressions, or when Core Web Vitals or load times need improvement. Use wh | bulk | 65 | MIT |
 | [`planning-and-task-breakdown`](../skills/planning-and-task-breakdown/SKILL.md) | Breaks work into ordered tasks. Use when you have a spec or clear requirements and need to break work into implementable tasks. Use when a task feels too large to start, when you n | bulk | 65 | MIT |
 | [`spec-driven-development`](../skills/spec-driven-development/SKILL.md) | Creates specs before coding. Use when starting a new project, feature, or significant change and no specification exists yet. Use when requirements are unclear, ambiguous, or only | bulk | 65 | MIT |

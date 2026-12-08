@@ -4,15 +4,15 @@
   "source_id": "wshobson",
   "source": "wshobson/agents",
   "source_path": "plugins/llm-application-dev/skills/llm-evaluation/SKILL.md",
-  "source_commit": "e66c24f24d475dff3d34cc3042038b4003ced44e",
-  "source_url": "https://github.com/wshobson/agents/tree/e66c24f24d475dff3d34cc3042038b4003ced44e/plugins/llm-application-dev/skills/llm-evaluation",
+  "source_commit": "01dd4a35b1eda4f95961ff64e0d45e250c1586bb",
+  "source_url": "https://github.com/wshobson/agents/tree/01dd4a35b1eda4f95961ff64e0d45e250c1586bb/plugins/llm-application-dev/skills/llm-evaluation",
   "license": "MIT",
   "attribution": "wshobson",
   "tier": "core",
   "upstream_name": "llm-evaluation",
-  "digest": "5582d11c6ed5b4439bddafe1f132a9c4302a2066956d744a23d8d054f295803e",
+  "digest": "d5d1ffc59570f6372f5375104f258c7fae8a72709d6ef20b83e0f076464735a3",
   "support_files": [
     "references/details.md"
   ],
-  "synced_at": "2026-12-02T21:18:21Z"
+  "synced_at": "2026-12-08T15:55:42Z"
 }

@@ -2,7 +2,7 @@
 
 > Info products, templates, licensing, launches and productized services.
 
-[Back to the catalog](../README.md) · 11 skills
+[Back to the catalog](../README.md) · 12 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -14,6 +14,7 @@
 | [`shipping-and-launch`](../skills/shipping-and-launch/SKILL.md) | Prepares production launches. Use when preparing to deploy to production. Use when you need a pre-launch checklist, when setting up monitoring, when planning a staged rollout, or w | bulk | 65 | MIT |
 | [`cloudformation-best-practices`](../skills/cloudformation-best-practices/SKILL.md) | CloudFormation template optimization, nested stacks, drift detection, and production-ready patterns. Use when writing or reviewing CF templates. | bulk | 64 | MIT |
 | [`outreach-email-template-generator`](../skills/outreach-email-template-generator/SKILL.md) | Outreach Email Template Generator. Use when working with recipient context, outreach purpose and genuine offer. | bulk | 64 | MIT |
+| [`eve-chat-template-eve`](../skills/eve-chat-template-eve/SKILL.md) | Work safely on Eve-specific internals in the Eve chat template. Use when changing the Eve agent, withEve routes, eveChannel auth, useEveAgent, ClientSession/SessionState, persisted | auto | 57 | Apache-2.0 |
 | [`eas-update-insights`](../skills/eas-update-insights/SKILL.md) | Check the health of published EAS Updates: crash rates, install/launch counts, unique users, payload size, and the split between embedded and OTA users per channel. | bulk | 55 | MIT |
 | [`speed`](../skills/speed/SKILL.md) | Launch RSVP speed reader for text | bulk | 51 | MIT |
 | [`itil-expert`](../skills/itil-expert/SKILL.md) | Expert advisor for ITIL 4 and ITIL 5 (2026 digital product paradigm), specialized in AI-native governance, sustainability, and value co-creation. | bulk | 47 | MIT |

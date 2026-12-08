@@ -4,15 +4,15 @@
   "source_id": "wshobson",
   "source": "wshobson/agents",
   "source_path": "plugins/javascript-typescript/skills/javascript-testing-patterns/SKILL.md",
-  "source_commit": "e66c24f24d475dff3d34cc3042038b4003ced44e",
-  "source_url": "https://github.com/wshobson/agents/tree/e66c24f24d475dff3d34cc3042038b4003ced44e/plugins/javascript-typescript/skills/javascript-testing-patterns",
+  "source_commit": "01dd4a35b1eda4f95961ff64e0d45e250c1586bb",
+  "source_url": "https://github.com/wshobson/agents/tree/01dd4a35b1eda4f95961ff64e0d45e250c1586bb/plugins/javascript-typescript/skills/javascript-testing-patterns",
   "license": "MIT",
   "attribution": "wshobson",
   "tier": "core",
   "upstream_name": "javascript-testing-patterns",
-  "digest": "da219250a5fe54120727cec9135f3c368bd32afd41ddd3402043d8e38307be8d",
+  "digest": "9b1bf309cad8cef1efe06b90f890054bf4a2f8ff3c7ea20ec98870fc0096dddd",
   "support_files": [
     "references/advanced-testing-patterns.md"
   ],
-  "synced_at": "2026-12-02T21:18:20Z"
+  "synced_at": "2026-12-08T15:55:41Z"
 }

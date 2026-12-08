@@ -2,7 +2,7 @@
 
 > Multi-agent systems, delegation, handoffs, subagents, MCP servers and agent runtimes.
 
-[Back to the catalog](../README.md) · 314 skills
+[Back to the catalog](../README.md) · 316 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -76,6 +76,7 @@
 | [`pydantic-ai`](../skills/pydantic-ai/SKILL.md) | Build production-ready AI agents with PydanticAI — type-safe tool use, structured outputs, dependency injection, and multi-model support. | community | 70 | MIT |
 | [`searchapi-search-mcp`](../skills/searchapi-search-mcp/SKILL.md) | Search Google (web, News, Scholar, Images), Bing, YouTube, Amazon and 100+ engines as structured results through the SearchApi MCP server. Use when the user chooses SearchApi or it | bulk | 70 | MIT |
 | [`tool-design`](../skills/tool-design/SKILL.md) | Build tools that agents can use effectively, including architectural reduction patterns. Use when creating new tools for agent systems, debugging tool-related failures or misuse, o | bulk | 70 | MIT |
+| [`weekly-digests`](../skills/weekly-digests/SKILL.md) | Generate a serial week-by-week narrative digest of a project's full claude-mem timeline. Splits the timeline into per-ISO-week files, then runs one consecutive subagent per week — | auto | 70 | Apache-2.0 |
 | [`command-creator`](../skills/command-creator/SKILL.md) | This skill should be used when creating a Claude Code slash command. Use when users ask to "create a command", "make a slash command", "add a command", or want to document a workfl | community | 69 | MIT |
 | [`asin-mcp`](../skills/asin-mcp/SKILL.md) | Find Amazon ASINs, read current offers and price history, and manage a price watchlist with target-price alerts through Asin's MCP server. Use when the user chooses Asin. | bulk | 68 | MIT |
 | [`autom-mcp`](../skills/autom-mcp/SKILL.md) | Get Google, Bing, Brave, DuckDuckGo and Yahoo results as JSON (web, news, maps, shopping, jobs, images, AI Mode) through Autom's MCP server. Use when the user chooses Autom. | bulk | 68 | MIT |
@@ -104,6 +105,7 @@
 | [`git-pr-workflows-git-workflow`](../skills/git-pr-workflows-git-workflow/SKILL.md) | Orchestrate review, tests, commits, branch pushes, and pull-request creation with parallel agents. Use when completed changes must move through validation into a PR or guarded merg | bulk | 65 | MIT |
 | [`healthcare-job-search`](../skills/healthcare-job-search/SKILL.md) | Find open US healthcare jobs (nursing, CNA, allied health, therapy, imaging, pharmacy, physicians and more) and the hourly pay employers post, using CareJobs.Now's free MCP server | community | 65 | MIT |
 | [`hosted-agents-v2-py`](../skills/hosted-agents-v2-py/SKILL.md) | Build hosted agents using Azure AI Projects SDK with HostedAgentDefinition. Use when creating container-based agents in Azure AI Foundry. | bulk | 65 | MIT |
+| [`knowledge-agent`](../skills/knowledge-agent/SKILL.md) | Build and query AI-powered knowledge bases from claude-mem observations. Use when users want to create focused "brains" from their observation history, ask questions about past wor | auto | 65 | Apache-2.0 |
 | [`loki-mode`](../skills/loki-mode/SKILL.md) | Multi-agent autonomous startup system for Claude Code. Triggers on "Loki Mode". Orchestrates 100+ specialized agents across engineering, QA, DevOps, security, data/ML, business ope | community | 65 | MIT |
 | [`lore`](../skills/lore/SKILL.md) | Markdown project memory for AI agents. Use for decisions, architecture, conventions, monorepo scopes, `.lore/`, or `lore` commands; not native `/init`/`/compact` or generic init/co | bulk | 65 | MIT |
 | [`pair-agent`](../skills/pair-agent/SKILL.md) | Pair a remote AI agent with your browser. Use for: pair with agent, connect remote agent. (gstack) | auto | 65 | MIT |

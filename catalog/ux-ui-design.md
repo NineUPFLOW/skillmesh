@@ -2,7 +2,7 @@
 
 > User research, wireframes, interaction design, usability and design critique.
 
-[Back to the catalog](../README.md) · 71 skills
+[Back to the catalog](../README.md) · 72 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -33,6 +33,7 @@
 | [`improve-ui`](../skills/improve-ui/SKILL.md) | Audit an existing interface against its own design evidence and write implementation plans for verified problems without editing product source. | bulk | 56 | MIT |
 | [`obsess`](../skills/obsess/SKILL.md) | Perfectionist mode for one target: checked attempts on a UI detail or hot path, keeps the best version, stops on a budget. Only on explicit /obsess. | bulk | 56 | MIT |
 | [`building-native-ui`](../skills/building-native-ui/SKILL.md) | Complete guide for building beautiful apps with Expo Router. Covers fundamentals, styling, components, navigation, animations, patterns, and native tabs. | bulk | 55 | MIT |
+| [`impeccable`](../skills/impeccable/SKILL.md) | Use when the user wants to design, redesign, shape, critique, audit, polish, simplify, harden, animate, or otherwise improve a frontend interface: websites, landing pages, dashboar | auto | 55 | Apache-2.0 |
 | [`product-design`](../skills/product-design/SKILL.md) | Design de produto nivel Apple — sistemas visuais, UX flows, acessibilidade, linguagem visual proprietaria, design tokens, prototipagem e handoff. Cobre Figma, design systems, tipog | bulk | 55 | MIT |
 | [`stitch-ui-design`](../skills/stitch-ui-design/SKILL.md) | Expert guidance for crafting effective prompts in Google Stitch, the AI-powered UI design tool by Google Labs. This skill helps create precise, actionable prompts that generate hig | bulk | 55 | MIT |
 | [`ui-setup`](../skills/ui-setup/SKILL.md) | Interactive setup wizard — guides you step-by-step to configure the design system for your project | bulk | 55 | MIT |

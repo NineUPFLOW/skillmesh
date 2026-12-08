@@ -4,15 +4,15 @@
   "source_id": "wshobson",
   "source": "wshobson/agents",
   "source_path": "plugins/framework-migration/skills/react-modernization/SKILL.md",
-  "source_commit": "e66c24f24d475dff3d34cc3042038b4003ced44e",
-  "source_url": "https://github.com/wshobson/agents/tree/e66c24f24d475dff3d34cc3042038b4003ced44e/plugins/framework-migration/skills/react-modernization",
+  "source_commit": "01dd4a35b1eda4f95961ff64e0d45e250c1586bb",
+  "source_url": "https://github.com/wshobson/agents/tree/01dd4a35b1eda4f95961ff64e0d45e250c1586bb/plugins/framework-migration/skills/react-modernization",
   "license": "MIT",
   "attribution": "wshobson",
   "tier": "core",
   "upstream_name": "react-modernization",
-  "digest": "971005bcb860cfa0c60f16839a77f03a9471616fff7464d8c4b2d798fd857113",
+  "digest": "be06d8b8bae7d733731e289e9dfabee097a4bace1a6552b97b38d3adf24e0dec",
   "support_files": [
     "references/details.md"
   ],
-  "synced_at": "2026-12-02T21:18:27Z"
+  "synced_at": "2026-12-08T15:55:47Z"
 }

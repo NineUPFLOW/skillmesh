@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/stac-catalog-validation/SKILL.md
-  source_commit: 47d22040d88742a90a5dd2cf5713cdd16677b3ce
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/47d22040d88742a90a5dd2cf5713cdd16677b3ce/skills/stac-catalog-validation"
+  source_commit: b7600641e2fbd2bd26047dff96784291da563fbc
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/b7600641e2fbd2bd26047dff96784291da563fbc/skills/stac-catalog-validation"
   upstream_name: stac-catalog-validation
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-08T14:37:12Z"
+  synced_at: "2026-12-08T15:55:27Z"
   upstream_category: data
   upstream_tags: stac, geospatial, metadata, json-schema, validation, earth-observation
 ---
@@ -53,11 +53,11 @@ This skill validates the **STAC metadata graph and contracts** wrapping geospati
 
 1. Parse JSON safely and verify the root document is a JSON object (`dict`). Return structured specification findings on malformed JSON, non-object documents, or `null` structural fields (`properties: null`, `links: null`, `assets: null`) rather than crashing.
 2. Inspect `stac_version` and `type` (`"Catalog"`, `"Collection"`, `"Feature"`). Treat unrecognized `stac_version` values as **unverified** rather than substituting a `1.0.0` or `1.1.0` schema.
-3. Note version-specific rules documented in [version and extension rules](https://github.com/sickn33/agentic-awesome-skills/blob/47d22040d88742a90a5dd2cf5713cdd16677b3ce/skills/stac-catalog-validation/references/stac-version-and-extensions.md):
+3. Note version-specific rules documented in [version and extension rules](https://github.com/sickn33/agentic-awesome-skills/blob/b7600641e2fbd2bd26047dff96784291da563fbc/skills/stac-catalog-validation/references/stac-version-and-extensions.md):
    - In STAC `1.1.0`, `bbox` is **prohibited** when `geometry` is `null`; in `1.0.0`, omitting `bbox` when `geometry` is `null` is recommended.
    - Common Asset Metadata (`bands`, `data_type`, `nodata`, `statistics`) moved into STAC `1.1.0` core, whereas `1.0.0` relies on `eo` / `raster` extensions (`eo:bands`, `raster:bands`).
    - Projection extension `v2.0.0` replaces deprecated `proj:epsg` with `proj:code` (e.g. `"EPSG:32610"`).
-4. Load official local JSON Schemas via `referencing.Registry` when full schema compliance is required. If running only the self-contained subset rules from [stac validation harness](https://github.com/sickn33/agentic-awesome-skills/blob/47d22040d88742a90a5dd2cf5713cdd16677b3ce/skills/stac-catalog-validation/references/stac-validation-harness.md), record extension checks explicitly as **partial checks** (`partial_checks`) and unpinned schemas as **unverified**.
+4. Load official local JSON Schemas via `referencing.Registry` when full schema compliance is required. If running only the self-contained subset rules from [stac validation harness](https://github.com/sickn33/agentic-awesome-skills/blob/b7600641e2fbd2bd26047dff96784291da563fbc/skills/stac-catalog-validation/references/stac-validation-harness.md), record extension checks explicitly as **partial checks** (`partial_checks`) and unpinned schemas as **unverified**.
 
 ### 2. Run layered checks and classify findings cleanly
 
@@ -83,7 +83,7 @@ Report exact counts for `spec_violations`, `consistency_findings`, `partial_chec
 
 ## Examples
 
-Run the self-contained offline STAC suite in [stac validation harness](https://github.com/sickn33/agentic-awesome-skills/blob/47d22040d88742a90a5dd2cf5713cdd16677b3ce/skills/stac-catalog-validation/references/stac-validation-harness.md):
+Run the self-contained offline STAC suite in [stac validation harness](https://github.com/sickn33/agentic-awesome-skills/blob/b7600641e2fbd2bd26047dff96784291da563fbc/skills/stac-catalog-validation/references/stac-validation-harness.md):
 
 ```text
 User request: "Validate our static STAC 1.1.0 collection and items before publishing."
