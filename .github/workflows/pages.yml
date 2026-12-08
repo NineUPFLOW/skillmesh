@@ -26,13 +26,13 @@ jobs:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           # Called from sync.yml this runs on the commit *before* the sync
           # commit; deploying that tree left the site one update behind.
           ref: main
-      - uses: actions/configure-pages@v5
-      - uses: actions/upload-pages-artifact@v3
+      - uses: actions/configure-pages@v6
+      - uses: actions/upload-pages-artifact@v5
         with:
           path: site
       - name: Wait for the artifact to be indexed
@@ -40,4 +40,4 @@ jobs:
         # artifact is not always there yet and the deploy dies with "Found 0".
         run: sleep 15
       - id: deployment
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5
