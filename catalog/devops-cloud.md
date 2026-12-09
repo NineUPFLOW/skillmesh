@@ -2,7 +2,7 @@
 
 > CI/CD, containers, Kubernetes, Terraform, observability and incident response.
 
-[Back to the catalog](../README.md) · 336 skills
+[Back to the catalog](../README.md) · 337 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -228,6 +228,7 @@
 | [`vllm-server`](../skills/vllm-server/SKILL.md) | Deploy and manage vLLM for high-throughput LLM inference. Configure continuous batching, tensor parallelism, quantization, and OpenAI-compatible API endpoints for production LLM se | bulk | 60 | MIT |
 | [`aws-cost-operations`](../skills/aws-cost-operations/SKILL.md) | AWS cost optimization, monitoring, and operational excellence expert. Use when analyzing AWS bills, estimating costs, setting up CloudWatch alarms, querying logs, auditing CloudTra | bulk | 59 | MIT |
 | [`brendangregg-use-tsa`](../skills/brendangregg-use-tsa/SKILL.md) | Methodical performance troubleshooting and root-cause analysis with Brendan Gregg's USE and TSA methods, plus evidence-backed RCA and postmortem reports. | bulk | 58 | MIT |
+| [`floo`](../skills/floo/SKILL.md) | Deploy and manage production web apps on Floo through its remote MCP server: hosting, Postgres, auth, scheduled jobs, storage, secrets, and logs. | bulk | 58 | MIT |
 | [`odoo-docker-deployment`](../skills/odoo-docker-deployment/SKILL.md) | Production-ready Docker and docker-compose setup for Odoo with PostgreSQL, persistent volumes, environment-based configuration, and Nginx reverse proxy. | bulk | 58 | MIT |
 | [`production-runtime-certification`](../skills/production-runtime-certification/SKILL.md) | Certify a deployed service with fresh evidence across source, CI, migrations, runtime health, readiness, and critical routes; use before declaring a release production-ready. | bulk | 58 | MIT |
 | [`bash-pro`](../skills/bash-pro/SKILL.md) | Master of defensive Bash scripting for production automation, CI/CD pipelines, and system utilities. Expert in safe, portable, and testable shell scripts. | community | 57 | MIT |

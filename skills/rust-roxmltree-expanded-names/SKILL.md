@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/rust-roxmltree-expanded-names/SKILL.md
-  source_commit: 595eabf38537b79382c29f56f585cfc69e9052c9
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/595eabf38537b79382c29f56f585cfc69e9052c9/skills/rust-roxmltree-expanded-names"
+  source_commit: 5ae700262fb751d7861fd292bc115d1bad66e477
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/5ae700262fb751d7861fd292bc115d1bad66e477/skills/rust-roxmltree-expanded-names"
   upstream_name: rust-roxmltree-expanded-names
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-08T21:18:04Z"
+  synced_at: "2026-12-09T16:24:25Z"
   upstream_category: development
   upstream_tags: rust, xml, roxmltree, namespaces, testing
 ---
@@ -44,7 +44,7 @@ metadata:
 
 ## Example
 
-Run [Match namespace and local name](https://github.com/sickn33/agentic-awesome-skills/blob/595eabf38537b79382c29f56f585cfc69e9052c9/skills/rust-roxmltree-expanded-names/references/match-namespace-and-local-name.md). The local-name scan includes unrelated records. The expanded-name scan selects the intended entries and keeps the unqualified label distinct from its qualified ID.
+Run [Match namespace and local name](https://github.com/sickn33/agentic-awesome-skills/blob/5ae700262fb751d7861fd292bc115d1bad66e477/skills/rust-roxmltree-expanded-names/references/match-namespace-and-local-name.md). The local-name scan includes unrelated records. The expanded-name scan selects the intended entries and keeps the unqualified label distinct from its qualified ID.
 
 ## Limitations
 

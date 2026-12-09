@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/scientific/scholar-evaluation/SKILL.md",
-  "source_commit": "4784cedb187af4b81530262e4eef49761afa390e",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/4784cedb187af4b81530262e4eef49761afa390e/cli-tool/components/skills/scientific/scholar-evaluation",
+  "source_commit": "ac52035dc8e0532d195b4a2a4b8b5b6e0c3cff35",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/ac52035dc8e0532d195b4a2a4b8b5b6e0c3cff35/cli-tool/components/skills/scientific/scholar-evaluation",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "scholar-evaluation",
-  "digest": "1b7b1c687aadf3b4a15a765e1db99438a4d078be1ce7fc746c17362f4ee31e41",
+  "digest": "3260ff559add04cd4c6ff7d17f22a5095f4c83ea6bac8c1a8260b73340244d59",
   "support_files": [],
-  "synced_at": "2026-12-09T01:18:01Z"
+  "synced_at": "2026-12-09T16:24:54Z"
 }

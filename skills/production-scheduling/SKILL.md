@@ -8,13 +8,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/production-scheduling/SKILL.md
-  source_commit: 595eabf38537b79382c29f56f585cfc69e9052c9
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/595eabf38537b79382c29f56f585cfc69e9052c9/skills/production-scheduling"
+  source_commit: 5ae700262fb751d7861fd292bc115d1bad66e477
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/5ae700262fb751d7861fd292bc115d1bad66e477/skills/production-scheduling"
   upstream_name: production-scheduling
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-08T21:18:04Z"
+  synced_at: "2026-12-09T16:24:25Z"
 ---
 
 # Production Scheduling
@@ -121,9 +121,9 @@ heuristic, solver-bounded or unverified.
 
 ## References
 
-- [Decision frameworks](https://github.com/sickn33/agentic-awesome-skills/blob/595eabf38537b79382c29f56f585cfc69e9052c9/skills/production-scheduling/references/decision-frameworks.md)
-- [Seventeen disruption scenarios](https://github.com/sickn33/agentic-awesome-skills/blob/595eabf38537b79382c29f56f585cfc69e9052c9/skills/production-scheduling/references/edge-cases.md)
-- [Draft communications](https://github.com/sickn33/agentic-awesome-skills/blob/595eabf38537b79382c29f56f585cfc69e9052c9/skills/production-scheduling/references/communication-templates.md)
+- [Decision frameworks](https://github.com/sickn33/agentic-awesome-skills/blob/5ae700262fb751d7861fd292bc115d1bad66e477/skills/production-scheduling/references/decision-frameworks.md)
+- [Seventeen disruption scenarios](https://github.com/sickn33/agentic-awesome-skills/blob/5ae700262fb751d7861fd292bc115d1bad66e477/skills/production-scheduling/references/edge-cases.md)
+- [Draft communications](https://github.com/sickn33/agentic-awesome-skills/blob/5ae700262fb751d7861fd292bc115d1bad66e477/skills/production-scheduling/references/communication-templates.md)
 
 ## Limitations
 

@@ -4,13 +4,13 @@
   "source_id": "agentic-awesome-skills",
   "source": "sickn33/agentic-awesome-skills",
   "source_path": "skills/claimable-postgres/SKILL.md",
-  "source_commit": "595eabf38537b79382c29f56f585cfc69e9052c9",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/595eabf38537b79382c29f56f585cfc69e9052c9/skills/claimable-postgres",
+  "source_commit": "5ae700262fb751d7861fd292bc115d1bad66e477",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/5ae700262fb751d7861fd292bc115d1bad66e477/skills/claimable-postgres",
   "license": "Apache-2.0",
   "attribution": "sickn33 / AAS contributors",
   "tier": "bulk",
   "upstream_name": "claimable-postgres",
-  "digest": "a626a5f6395d007d9fd8cb54d3a909be5e7443a9492e40cf7031cf58337b57a2",
+  "digest": "77ca3af8b1491767a1a6a7fbb161862a74eb945cf5c02ace14cf69deb138405f",
   "support_files": [],
-  "synced_at": "2026-12-08T21:18:12Z"
+  "synced_at": "2026-12-09T16:24:38Z"
 }

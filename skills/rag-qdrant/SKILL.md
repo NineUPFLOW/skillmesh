@@ -8,13 +8,13 @@ metadata:
   origin: upstream
   source: davila7/claude-code-templates
   source_path: cli-tool/components/skills/ai-research/rag-qdrant/SKILL.md
-  source_commit: 4784cedb187af4b81530262e4eef49761afa390e
-  source_url: "https://github.com/davila7/claude-code-templates/tree/4784cedb187af4b81530262e4eef49761afa390e/cli-tool/components/skills/ai-research/rag-qdrant"
+  source_commit: ac52035dc8e0532d195b4a2a4b8b5b6e0c3cff35
+  source_url: "https://github.com/davila7/claude-code-templates/tree/ac52035dc8e0532d195b4a2a4b8b5b6e0c3cff35/cli-tool/components/skills/ai-research/rag-qdrant"
   upstream_name: rag-qdrant
   upstream_license: MIT
   attribution: davila7
   tier: community
-  synced_at: "2026-12-09T01:17:55Z"
+  synced_at: "2026-12-09T16:23:56Z"
   upstream_tags: RAG, Vector Search, Qdrant, Semantic Search, Embeddings, Similarity Search, HNSW, Production, Distributed
 ---
 
@@ -490,8 +490,8 @@ client = QdrantClient(
 
 ## References
 
-- **[Advanced Usage](https://github.com/davila7/claude-code-templates/blob/4784cedb187af4b81530262e4eef49761afa390e/cli-tool/components/skills/ai-research/rag-qdrant/references/advanced-usage.md)** - Distributed mode, hybrid search, recommendations
-- **[Troubleshooting](https://github.com/davila7/claude-code-templates/blob/4784cedb187af4b81530262e4eef49761afa390e/cli-tool/components/skills/ai-research/rag-qdrant/references/troubleshooting.md)** - Common issues, debugging, performance tuning
+- **[Advanced Usage](https://github.com/davila7/claude-code-templates/blob/ac52035dc8e0532d195b4a2a4b8b5b6e0c3cff35/cli-tool/components/skills/ai-research/rag-qdrant/references/advanced-usage.md)** - Distributed mode, hybrid search, recommendations
+- **[Troubleshooting](https://github.com/davila7/claude-code-templates/blob/ac52035dc8e0532d195b4a2a4b8b5b6e0c3cff35/cli-tool/components/skills/ai-research/rag-qdrant/references/troubleshooting.md)** - Common issues, debugging, performance tuning
 
 ## Resources
 

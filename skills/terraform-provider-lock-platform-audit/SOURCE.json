@@ -4,13 +4,13 @@
   "source_id": "agentic-awesome-skills",
   "source": "sickn33/agentic-awesome-skills",
   "source_path": "skills/terraform-provider-lock-platform-audit/SKILL.md",
-  "source_commit": "595eabf38537b79382c29f56f585cfc69e9052c9",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/595eabf38537b79382c29f56f585cfc69e9052c9/skills/terraform-provider-lock-platform-audit",
+  "source_commit": "5ae700262fb751d7861fd292bc115d1bad66e477",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/5ae700262fb751d7861fd292bc115d1bad66e477/skills/terraform-provider-lock-platform-audit",
   "license": "MIT",
   "attribution": "sickn33 / AAS contributors",
   "tier": "bulk",
   "upstream_name": "terraform-provider-lock-platform-audit",
-  "digest": "4def62ee1a0306949574a916508d13b8ccc032f7a587ed4b2f0919803928b095",
+  "digest": "5d43a02395340472ab94c8bb144a61f7bf857bba0ab4c580f4cac2ad92377459",
   "support_files": [],
-  "synced_at": "2026-12-08T21:18:24Z"
+  "synced_at": "2026-12-09T16:24:58Z"
 }

@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/arm-templates/SKILL.md
-  source_commit: 595eabf38537b79382c29f56f585cfc69e9052c9
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/595eabf38537b79382c29f56f585cfc69e9052c9/skills/arm-templates"
+  source_commit: 5ae700262fb751d7861fd292bc115d1bad66e477
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/5ae700262fb751d7861fd292bc115d1bad66e477/skills/arm-templates"
   upstream_name: arm-templates
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-08T21:18:03Z"
+  synced_at: "2026-12-09T16:24:24Z"
   upstream_category: devops
 ---
 
@@ -424,9 +424,9 @@ az deployment group delete \
 
 ## Contents
 
-- [Linked and Nested Templates](https://github.com/sickn33/agentic-awesome-skills/blob/595eabf38537b79382c29f56f585cfc69e9052c9/skills/arm-templates/references/details.md)
-- [Troubleshooting](https://github.com/sickn33/agentic-awesome-skills/blob/595eabf38537b79382c29f56f585cfc69e9052c9/skills/arm-templates/references/details.md)
-- [Related Skills](https://github.com/sickn33/agentic-awesome-skills/blob/595eabf38537b79382c29f56f585cfc69e9052c9/skills/arm-templates/references/details.md)
+- [Linked and Nested Templates](https://github.com/sickn33/agentic-awesome-skills/blob/5ae700262fb751d7861fd292bc115d1bad66e477/skills/arm-templates/references/details.md)
+- [Troubleshooting](https://github.com/sickn33/agentic-awesome-skills/blob/5ae700262fb751d7861fd292bc115d1bad66e477/skills/arm-templates/references/details.md)
+- [Related Skills](https://github.com/sickn33/agentic-awesome-skills/blob/5ae700262fb751d7861fd292bc115d1bad66e477/skills/arm-templates/references/details.md)
 
 ## When to Use
 

@@ -4,13 +4,13 @@
   "source_id": "agentic-awesome-skills",
   "source": "sickn33/agentic-awesome-skills",
   "source_path": "skills/rust-tokio-cancellation-safe-io/SKILL.md",
-  "source_commit": "595eabf38537b79382c29f56f585cfc69e9052c9",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/595eabf38537b79382c29f56f585cfc69e9052c9/skills/rust-tokio-cancellation-safe-io",
+  "source_commit": "5ae700262fb751d7861fd292bc115d1bad66e477",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/5ae700262fb751d7861fd292bc115d1bad66e477/skills/rust-tokio-cancellation-safe-io",
   "license": "MIT",
   "attribution": "sickn33 / AAS contributors",
   "tier": "bulk",
   "upstream_name": "rust-tokio-cancellation-safe-io",
-  "digest": "88a0ee068a7b3f9416267c00e53b5fac8cca48b8970b4fa14de18c14414567da",
+  "digest": "3f1b604fd4fdc80084ab1aabff52aef1a859fc48ab9753983eadf727218bff1a",
   "support_files": [],
-  "synced_at": "2026-12-08T21:18:22Z"
+  "synced_at": "2026-12-09T16:24:54Z"
 }

@@ -1,0 +1,16 @@
+{
+  "id": "bagit-declaration-encoding-audit",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/bagit-declaration-encoding-audit/SKILL.md",
+  "source_commit": "5ae700262fb751d7861fd292bc115d1bad66e477",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/5ae700262fb751d7861fd292bc115d1bad66e477/skills/bagit-declaration-encoding-audit",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "bagit-declaration-encoding-audit",
+  "digest": "ec0575315bf927320d2e9be11daf5bdaaf2ddeea7411bfb6b3068fd375084751",
+  "support_files": [],
+  "synced_at": "2026-12-09T16:24:36Z"
+}

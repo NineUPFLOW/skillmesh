@@ -4,13 +4,13 @@
   "source_id": "openhands",
   "source": "OpenHands/extensions",
   "source_path": "skills/news-digest/SKILL.md",
-  "source_commit": "4e685ca3295a97219989815b2318f6a87ad7a2ac",
-  "source_url": "https://github.com/OpenHands/extensions/tree/4e685ca3295a97219989815b2318f6a87ad7a2ac/skills/news-digest",
+  "source_commit": "f51ce01c12b7f398f1217b8c3ce6267881ba93af",
+  "source_url": "https://github.com/OpenHands/extensions/tree/f51ce01c12b7f398f1217b8c3ce6267881ba93af/skills/news-digest",
   "license": "MIT",
   "attribution": "OpenHands",
   "tier": "core",
   "upstream_name": "news-digest",
-  "digest": "94a8ffff1d36d59d2a945eb62d3030df7ee4d14573b24a2e33941422793c6f48",
+  "digest": "149ee60a6b1abb7e1db4e2f1ba06c13968c971f62c7ab7be722acbb12952e2af",
   "support_files": [
     ".plugin/plugin.json",
     "README.md",
@@ -18,5 +18,5 @@
     "references/state-schema.md",
     "scripts/main.py"
   ],
-  "synced_at": "2026-12-08T04:20:59Z"
+  "synced_at": "2026-12-09T16:24:50Z"
 }

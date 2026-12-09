@@ -4,13 +4,13 @@
   "source_id": "openhands",
   "source": "OpenHands/extensions",
   "source_path": "skills/cortex-training-rl/SKILL.md",
-  "source_commit": "4e685ca3295a97219989815b2318f6a87ad7a2ac",
-  "source_url": "https://github.com/OpenHands/extensions/tree/4e685ca3295a97219989815b2318f6a87ad7a2ac/skills/cortex-training-rl",
+  "source_commit": "f51ce01c12b7f398f1217b8c3ce6267881ba93af",
+  "source_url": "https://github.com/OpenHands/extensions/tree/f51ce01c12b7f398f1217b8c3ce6267881ba93af/skills/cortex-training-rl",
   "license": "MIT",
   "attribution": "OpenHands",
   "tier": "core",
   "upstream_name": "cortex-training-rl",
-  "digest": "581cc37b1ea051d4d987a4c3a66637102c480d2131962a5b25e400f1fd3f08fe",
+  "digest": "76ccb37969c1d61995323a2b20ac6160a1bb712aa857841bc659a12f6d984f02",
   "support_files": [
     ".plugin/plugin.json",
     "README.md",
@@ -18,5 +18,5 @@
     "references/monitoring.md",
     "references/troubleshooting.md"
   ],
-  "synced_at": "2026-12-08T04:20:56Z"
+  "synced_at": "2026-12-09T16:24:39Z"
 }

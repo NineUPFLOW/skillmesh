@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/code-of-conduct/SKILL.md
-  source_commit: 595eabf38537b79382c29f56f585cfc69e9052c9
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/595eabf38537b79382c29f56f585cfc69e9052c9/skills/code-of-conduct"
+  source_commit: 5ae700262fb751d7861fd292bc115d1bad66e477
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/5ae700262fb751d7861fd292bc115d1bad66e477/skills/code-of-conduct"
   upstream_name: code-of-conduct
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-08T21:18:03Z"
+  synced_at: "2026-12-09T16:24:24Z"
   upstream_category: business
   upstream_tags: sme, code-of-conduct, policy, ethics, workplace, grievance, disciplinary, acknowledgement, training, compliance, csv, sql
 ---
@@ -466,7 +466,7 @@ nothing was recorded anywhere.
 
 ## Common Pitfalls
 
-See the [bundled common-pitfalls reference](https://github.com/sickn33/agentic-awesome-skills/blob/595eabf38537b79382c29f56f585cfc69e9052c9/skills/code-of-conduct/references/common-pitfalls.md) for review guidance.
+See the [bundled common-pitfalls reference](https://github.com/sickn33/agentic-awesome-skills/blob/5ae700262fb751d7861fd292bc115d1bad66e477/skills/code-of-conduct/references/common-pitfalls.md) for review guidance.
 
 ## Related Skills
 

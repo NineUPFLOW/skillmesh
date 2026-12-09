@@ -4,13 +4,13 @@
   "source_id": "agentic-awesome-skills",
   "source": "sickn33/agentic-awesome-skills",
   "source_path": "skills/azure-communication-common-java/SKILL.md",
-  "source_commit": "595eabf38537b79382c29f56f585cfc69e9052c9",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/595eabf38537b79382c29f56f585cfc69e9052c9/skills/azure-communication-common-java",
+  "source_commit": "5ae700262fb751d7861fd292bc115d1bad66e477",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/5ae700262fb751d7861fd292bc115d1bad66e477/skills/azure-communication-common-java",
   "license": "MIT",
   "attribution": "sickn33 / AAS contributors",
   "tier": "bulk",
   "upstream_name": "azure-communication-common-java",
-  "digest": "727096c9a8d49cc0a7af96026dd9eee9eb193ff62cbf433143882805931902b1",
+  "digest": "bce33a38d467050f7a8097569fc6e4bc92bb2c01a2b692c3cc712869e36118d7",
   "support_files": [],
-  "synced_at": "2026-12-08T21:18:11Z"
+  "synced_at": "2026-12-09T16:24:36Z"
 }

@@ -2,7 +2,7 @@
 
 > Unit, integration and e2e tests, TDD, flaky tests, debugging and profiling.
 
-[Back to the catalog](../README.md) · 152 skills
+[Back to the catalog](../README.md) · 161 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -117,6 +117,8 @@
 | [`derive-tests`](../skills/derive-tests/SKILL.md) | What should we test' or a coverage map: derive the coverage map and missing tests from docs and code; check mode reports staleness. | bulk | 53 | MIT |
 | [`dwarf-expert`](../skills/dwarf-expert/SKILL.md) | Provides expertise for analyzing DWARF debug files and understanding the DWARF debug format/standard (v3-v5). Triggers when understanding DWARF information, interacting with DWARF | bulk | 53 | MIT |
 | [`asyncapi-v3-operation-contract-testing`](../skills/asyncapi-v3-operation-contract-testing/SKILL.md) | Verify one AsyncAPI 3.0.0 operation's declared channel message references and check that each supplied JSON payload matches exactly one message. | bulk | 52 | MIT |
+| [`bagit-payload-manifest-coverage-audit`](../skills/bagit-payload-manifest-coverage-audit/SKILL.md) | Compare each parsed BagIt payload manifest with a bounded inventory of the payload files actually staged. | bulk | 52 | MIT |
+| [`bagit-tagmanifest-coverage-audit`](../skills/bagit-tagmanifest-coverage-audit/SKILL.md) | Check that a BagIt tag manifest covers each payload manifest and avoids forbidden payload or tag-manifest targets. | bulk | 52 | MIT |
 | [`cmake-install-relocatability-testing`](../skills/cmake-install-relocatability-testing/SKILL.md) | Verify that a fresh CMake consumer resolves an installed target under a moved prefix, builds independently and produces the expected output. | bulk | 52 | MIT |
 | [`csvw-metadata-contract-testing`](../skills/csvw-metadata-contract-testing/SKILL.md) | Check two saved CSVW-profile tables for required typed cells, duplicate primary keys and unmatched or ambiguous foreign keys. | bulk | 52 | MIT |
 | [`customer-psychographic-profiler`](../skills/customer-psychographic-profiler/SKILL.md) | Build an evidence-grounded customer profile of motivations, fears, identity, and trust barriers before positioning, copywriting, or funnel design. | bulk | 52 | MIT |
@@ -133,6 +135,9 @@
 | [`mailtrap-testing-with-sandbox`](../skills/mailtrap-testing-with-sandbox/SKILL.md) | Capture outbound email in Mailtrap Email Sandbox for development, staging, CI, HTML inspection, spam checks, and fake inbox tests. | bulk | 52 | MIT |
 | [`messageformat2-variable-contract-testing`](../skills/messageformat2-variable-contract-testing/SKILL.md) | Use a pinned MessageFormat 2 formatter to verify caller variables, built-in plural selection, rendered text and diagnostics offline. | bulk | 52 | MIT |
 | [`mqtt5-session-recovery-testing`](../skills/mqtt5-session-recovery-testing/SKILL.md) | Compare one saved MQTT 5 CONNACK with known pre-reconnect session state and expected project fixture delivery IDs. | bulk | 52 | MIT |
+| [`opentype-gvar-axis-coverage-audit`](../skills/opentype-gvar-axis-coverage-audit/SKILL.md) | Check that gvar agrees with fvar and maxp and its scaled glyph data offsets fit within the captured table. | bulk | 52 | MIT |
+| [`opentype-hmtx-metric-coverage-audit`](../skills/opentype-hmtx-metric-coverage-audit/SKILL.md) | Verify actual horizontal metric encoding and reused advance widths against selected glyph expectations. | bulk | 52 | MIT |
+| [`opentype-stat-axis-label-coverage`](../skills/opentype-stat-axis-label-coverage/SKILL.md) | Check STAT design-axis coverage and look up the name IDs referenced by captured AxisValue records. | bulk | 52 | MIT |
 | [`pkg-config-static-link-closure-testing`](../skills/pkg-config-static-link-closure-testing/SKILL.md) | Check emitted public and static library flags and verify a separate consumer links against a package's declared private dependency closure. | bulk | 52 | MIT |
 | [`property-based-testing`](../skills/property-based-testing/SKILL.md) | Write property-based tests with Hypothesis, proptest, or fast-check. Design non-tautological invariants, avoid filtered generator starvation, shrink counterexamples, and pin CI see | bulk | 52 | MIT |
 | [`shacl-core-validation-regression-testing`](../skills/shacl-core-validation-regression-testing/SKILL.md) | Run pinned offline SHACL Core fixtures and assert exact focus nodes, paths and constraint components for selected RDF contract failures. | bulk | 52 | MIT |
@@ -142,6 +147,8 @@
 | [`test-harness`](../skills/test-harness/SKILL.md) | Writing or running tests, proving a fix, a red or flaky run, a fix that didn't land, 'is it verified', 'run the gate': tests where green means something. | bulk | 52 | MIT |
 | [`tus-upload-offset-recovery-testing`](../skills/tus-upload-offset-recovery-testing/SKILL.md) | Replay saved tus 1.0.0 HEAD and PATCH evidence to verify offset readback, accepted chunks and stale-offset conflict preservation. | bulk | 52 | MIT |
 | [`unicode-grapheme-limit-testing`](../skills/unicode-grapheme-limit-testing/SKILL.md) | Compare form and API character-limit decisions using extended grapheme clusters and a pinned Intl.Segmenter baseline. | bulk | 52 | MIT |
+| [`xdg-desktop-id-precedence-testing`](../skills/xdg-desktop-id-precedence-testing/SKILL.md) | Resolve one desktop file ID across saved application-directory inventories and report same-layer aliases. | bulk | 52 | MIT |
+| [`xdg-icon-theme-fallback-testing`](../skills/xdg-icon-theme-fallback-testing/SKILL.md) | Check icon choice across captured theme inheritance, size candidates and hicolor fallback for one requested icon. | bulk | 52 | MIT |
 | [`awt-e2e-testing`](../skills/awt-e2e-testing/SKILL.md) | Specify and verify a browser scenario for a configured AI Watch Tester or Playwright runner. | bulk | 50 | MIT |
 | [`javascript-typescript-typescript-scaffold`](../skills/javascript-typescript-typescript-scaffold/SKILL.md) | Scaffold TypeScript projects with build tooling, type checking, testing, and configuration. | bulk | 50 | MIT |
 | [`test-guard`](../skills/test-guard/SKILL.md) | Review generated or changed test code against universal testing rules before it ships or is presented for approval. | bulk | 49 | MIT |
@@ -154,6 +161,8 @@
 | [`public-relations`](../skills/public-relations/SKILL.md) | When the user wants help with public relations, earned media, press coverage, journalist outreach, or media strategy (not pull requests). | bulk | 47 | MIT |
 | [`tdd-workflows-tdd-green`](../skills/tdd-workflows-tdd-green/SKILL.md) | Implement the minimal code needed to make failing tests pass in the TDD green phase. | bulk | 47 | MIT |
 | [`team-collaboration-issue`](../skills/team-collaboration-issue/SKILL.md) | You are a GitHub issue resolution expert specializing in systematic bug investigation, feature implementation, and collaborative development workflows. Your expertise spans issue t | bulk | 47 | MIT |
+| [`xdg-desktop-entry-localized-key-resolution-testing`](../skills/xdg-desktop-entry-localized-key-resolution-testing/SKILL.md) | Reproduce the localized key chosen for a captured LC_MESSAGES value using Desktop Entry 1.5 locale fallback order. | bulk | 47 | MIT |
+| [`xdg-mime-default-handler-resolution-testing`](../skills/xdg-mime-default-handler-resolution-testing/SKILL.md) | Reproduce a saved MIME default from ordered mimeapps lists and independently established installed and associated desktop IDs. | bulk | 47 | MIT |
 | [`brooks-sweep`](../skills/brooks-sweep/SKILL.md) | Full-sweep mode: runs a unified analysis across all quality dimensions — code decay, architecture, tech debt, and test quality — then applies fixes directly to the codebase. Safe c | bulk | 46 | MIT |
 | [`leiloeiro-risco`](../skills/leiloeiro-risco/SKILL.md) | Analise de risco em leiloes de imoveis. Score 40 pontos, riscos juridicos/financeiros/operacionais, stress test 4 cenarios e ROI ponderado por risco. | bulk | 46 | MIT |
 | [`brooks-test`](../skills/brooks-test/SKILL.md) | Review test-suite quality using established testing literature; identify brittleness, mock abuse, unclear fixtures, weak assertions, slow feedback, and maintenance risks. | bulk | 45 | MIT |

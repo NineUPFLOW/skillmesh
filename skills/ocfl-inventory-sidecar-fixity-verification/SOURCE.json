@@ -1,0 +1,16 @@
+{
+  "id": "ocfl-inventory-sidecar-fixity-verification",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/ocfl-inventory-sidecar-fixity-verification/SKILL.md",
+  "source_commit": "5ae700262fb751d7861fd292bc115d1bad66e477",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/5ae700262fb751d7861fd292bc115d1bad66e477/skills/ocfl-inventory-sidecar-fixity-verification",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "ocfl-inventory-sidecar-fixity-verification",
+  "digest": "c2afe5f5777deed53705e05d04d94f8268de4c7d53b1371fd777c31fc23d18bf",
+  "support_files": [],
+  "synced_at": "2026-12-09T16:24:51Z"
+}

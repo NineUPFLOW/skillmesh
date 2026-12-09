@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: davila7/claude-code-templates
   source_path: cli-tool/components/skills/ai-research/data-processing-nemo-curator/SKILL.md
-  source_commit: 4784cedb187af4b81530262e4eef49761afa390e
-  source_url: "https://github.com/davila7/claude-code-templates/tree/4784cedb187af4b81530262e4eef49761afa390e/cli-tool/components/skills/ai-research/data-processing-nemo-curator"
+  source_commit: ac52035dc8e0532d195b4a2a4b8b5b6e0c3cff35
+  source_url: "https://github.com/davila7/claude-code-templates/tree/ac52035dc8e0532d195b4a2a4b8b5b6e0c3cff35/cli-tool/components/skills/ai-research/data-processing-nemo-curator"
   upstream_name: data-processing-nemo-curator
   upstream_license: MIT
   attribution: davila7
   tier: community
-  synced_at: "2026-12-09T01:17:55Z"
+  synced_at: "2026-12-09T16:23:56Z"
 ---
 
 # NeMo Curator - GPU-Accelerated Data Curation
@@ -376,8 +376,8 @@ cluster.close()
 
 ## References
 
-- **[Filtering Guide](https://github.com/davila7/claude-code-templates/blob/4784cedb187af4b81530262e4eef49761afa390e/cli-tool/components/skills/ai-research/data-processing-nemo-curator/references/filtering.md)** - 30+ quality filters, heuristics
-- **[Deduplication Guide](https://github.com/davila7/claude-code-templates/blob/4784cedb187af4b81530262e4eef49761afa390e/cli-tool/components/skills/ai-research/data-processing-nemo-curator/references/deduplication.md)** - Exact, fuzzy, semantic methods
+- **[Filtering Guide](https://github.com/davila7/claude-code-templates/blob/ac52035dc8e0532d195b4a2a4b8b5b6e0c3cff35/cli-tool/components/skills/ai-research/data-processing-nemo-curator/references/filtering.md)** - 30+ quality filters, heuristics
+- **[Deduplication Guide](https://github.com/davila7/claude-code-templates/blob/ac52035dc8e0532d195b4a2a4b8b5b6e0c3cff35/cli-tool/components/skills/ai-research/data-processing-nemo-curator/references/deduplication.md)** - Exact, fuzzy, semantic methods
 
 ## Resources
 

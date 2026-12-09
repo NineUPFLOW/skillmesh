@@ -4,17 +4,17 @@
   "source_id": "openhands",
   "source": "OpenHands/extensions",
   "source_path": "skills/ssh/SKILL.md",
-  "source_commit": "4e685ca3295a97219989815b2318f6a87ad7a2ac",
-  "source_url": "https://github.com/OpenHands/extensions/tree/4e685ca3295a97219989815b2318f6a87ad7a2ac/skills/ssh",
+  "source_commit": "f51ce01c12b7f398f1217b8c3ce6267881ba93af",
+  "source_url": "https://github.com/OpenHands/extensions/tree/f51ce01c12b7f398f1217b8c3ce6267881ba93af/skills/ssh",
   "license": "MIT",
   "attribution": "OpenHands",
   "tier": "core",
   "upstream_name": "ssh",
-  "digest": "7cb2237e8680f26637467689acb326d8660c5c8859bf28fe7069af4e8d729580",
+  "digest": "b0909ee398bc229fc798a1bce9788522dcb2e674282cf928b87c2f253ae4b830",
   "support_files": [
     ".plugin/plugin.json",
     "README.md",
     "references/windows.md"
   ],
-  "synced_at": "2026-12-08T04:21:01Z"
+  "synced_at": "2026-12-09T16:24:58Z"
 }

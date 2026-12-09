@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/scientific/denario/SKILL.md",
-  "source_commit": "4784cedb187af4b81530262e4eef49761afa390e",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/4784cedb187af4b81530262e4eef49761afa390e/cli-tool/components/skills/scientific/denario",
+  "source_commit": "ac52035dc8e0532d195b4a2a4b8b5b6e0c3cff35",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/ac52035dc8e0532d195b4a2a4b8b5b6e0c3cff35/cli-tool/components/skills/scientific/denario",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "denario",
-  "digest": "70b09ee1556f8762140b82772e9e963df4f6321d060d696cf9ce23915b19a87e",
+  "digest": "73452df9298aa610440b573dfe7a5f1ce96a41a820f9fcf5f6595fd45489cf3c",
   "support_files": [],
-  "synced_at": "2026-12-09T01:18:01Z"
+  "synced_at": "2026-12-09T16:24:40Z"
 }

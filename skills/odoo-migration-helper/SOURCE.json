@@ -4,13 +4,13 @@
   "source_id": "agentic-awesome-skills",
   "source": "sickn33/agentic-awesome-skills",
   "source_path": "skills/odoo-migration-helper/SKILL.md",
-  "source_commit": "595eabf38537b79382c29f56f585cfc69e9052c9",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/595eabf38537b79382c29f56f585cfc69e9052c9/skills/odoo-migration-helper",
+  "source_commit": "5ae700262fb751d7861fd292bc115d1bad66e477",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/5ae700262fb751d7861fd292bc115d1bad66e477/skills/odoo-migration-helper",
   "license": "MIT",
   "attribution": "sickn33 / AAS contributors",
   "tier": "bulk",
   "upstream_name": "odoo-migration-helper",
-  "digest": "b30bc4ac6d5071926a3db22dd6615387738d099240a80ba32aee44ab5064dba6",
+  "digest": "2f8940738a7c85c1452edcc03968033e634e968e3b71ab6edc08da78e86497ec",
   "support_files": [],
-  "synced_at": "2026-12-08T21:18:18Z"
+  "synced_at": "2026-12-09T16:24:51Z"
 }

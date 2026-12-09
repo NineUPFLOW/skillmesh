@@ -4,13 +4,13 @@
   "source_id": "agentic-awesome-skills",
   "source": "sickn33/agentic-awesome-skills",
   "source_path": "skills/huggingface-local-models/SKILL.md",
-  "source_commit": "595eabf38537b79382c29f56f585cfc69e9052c9",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/595eabf38537b79382c29f56f585cfc69e9052c9/skills/huggingface-local-models",
+  "source_commit": "5ae700262fb751d7861fd292bc115d1bad66e477",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/5ae700262fb751d7861fd292bc115d1bad66e477/skills/huggingface-local-models",
   "license": "Apache-2.0",
   "attribution": "sickn33 / AAS contributors",
   "tier": "bulk",
   "upstream_name": "huggingface-local-models",
-  "digest": "a0ee7f890b37aa8f0fbb081e7a4cce644f4208c94369b23451c4f9ac5b46395d",
+  "digest": "bb840e2a89a2831f7ab082db6eda203cbc0dedf3d2d33b125089085af0d946ad",
   "support_files": [],
-  "synced_at": "2026-12-08T21:18:15Z"
+  "synced_at": "2026-12-09T16:24:47Z"
 }

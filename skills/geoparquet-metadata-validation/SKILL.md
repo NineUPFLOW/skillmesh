@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/geoparquet-metadata-validation/SKILL.md
-  source_commit: 595eabf38537b79382c29f56f585cfc69e9052c9
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/595eabf38537b79382c29f56f585cfc69e9052c9/skills/geoparquet-metadata-validation"
+  source_commit: 5ae700262fb751d7861fd292bc115d1bad66e477
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/5ae700262fb751d7861fd292bc115d1bad66e477/skills/geoparquet-metadata-validation"
   upstream_name: geoparquet-metadata-validation
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-08T21:18:03Z"
+  synced_at: "2026-12-09T16:24:24Z"
   upstream_category: data
   upstream_tags: geoparquet, parquet, pyarrow, geospatial, metadata, validation
 ---
@@ -51,7 +51,7 @@ Distinction from existing geospatial and Parquet skills:
 
 ### 2. Validate GeoParquet 1.1.0 column metadata vs. physical schema
 
-Run the local verification suite in [GeoParquet metadata harness](https://github.com/sickn33/agentic-awesome-skills/blob/595eabf38537b79382c29f56f585cfc69e9052c9/skills/geoparquet-metadata-validation/references/geoparquet-metadata-harness.md):
+Run the local verification suite in [GeoParquet metadata harness](https://github.com/sickn33/agentic-awesome-skills/blob/5ae700262fb751d7861fd292bc115d1bad66e477/skills/geoparquet-metadata-validation/references/geoparquet-metadata-harness.md):
 
 1. **`primary_column` consistency:** Assert `primary_column` is a non-empty string present in both `geo["columns"]` and the physical PyArrow `Schema.names`. Every declared key in `geo["columns"]` must also exist in the physical schema.
 2. **Physical schema compatibility by `encoding`:**
@@ -70,7 +70,7 @@ Every report explicitly classifies itself as **schema/footer metadata validation
 
 ## Examples
 
-Run the self-contained verification suite in [GeoParquet metadata harness](https://github.com/sickn33/agentic-awesome-skills/blob/595eabf38537b79382c29f56f585cfc69e9052c9/skills/geoparquet-metadata-validation/references/geoparquet-metadata-harness.md):
+Run the self-contained verification suite in [GeoParquet metadata harness](https://github.com/sickn33/agentic-awesome-skills/blob/5ae700262fb751d7861fd292bc115d1bad66e477/skills/geoparquet-metadata-validation/references/geoparquet-metadata-harness.md):
 
 ```text
 User request: "Audit our exported buildings.parquet file against GeoParquet 1.1.0 metadata rules."

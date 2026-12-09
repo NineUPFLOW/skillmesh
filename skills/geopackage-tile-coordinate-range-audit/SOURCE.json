@@ -1,0 +1,16 @@
+{
+  "id": "geopackage-tile-coordinate-range-audit",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/geopackage-tile-coordinate-range-audit/SKILL.md",
+  "source_commit": "5ae700262fb751d7861fd292bc115d1bad66e477",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/5ae700262fb751d7861fd292bc115d1bad66e477/skills/geopackage-tile-coordinate-range-audit",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "geopackage-tile-coordinate-range-audit",
+  "digest": "35ea6d95e3895784486e15eb4c9828c0a2874105499803f21034d7c2f28b9029",
+  "support_files": [],
+  "synced_at": "2026-12-09T16:24:42Z"
+}

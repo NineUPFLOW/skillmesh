@@ -1,0 +1,16 @@
+{
+  "id": "face-search",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/face-search/SKILL.md",
+  "source_commit": "5ae700262fb751d7861fd292bc115d1bad66e477",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/5ae700262fb751d7861fd292bc115d1bad66e477/skills/face-search",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "face-search",
+  "digest": "09216b6dbe8d22c2c307c56997d0601c7d9d52c59e8da54b9402b6abeec33e45",
+  "support_files": [],
+  "synced_at": "2026-12-09T16:24:41Z"
+}

@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/media/image-enhancer/SKILL.md",
-  "source_commit": "4784cedb187af4b81530262e4eef49761afa390e",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/4784cedb187af4b81530262e4eef49761afa390e/cli-tool/components/skills/media/image-enhancer",
+  "source_commit": "ac52035dc8e0532d195b4a2a4b8b5b6e0c3cff35",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/ac52035dc8e0532d195b4a2a4b8b5b6e0c3cff35/cli-tool/components/skills/media/image-enhancer",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "image-enhancer",
-  "digest": "2386dd00dcf94cecb2f5b75bf5028491af0a4175cf1b530db7e4328859730753",
+  "digest": "1299049524e18cabca59bfba34d194cba62b416a767de5a3017d579142ac9b1e",
   "support_files": [],
-  "synced_at": "2026-12-09T01:18:01Z"
+  "synced_at": "2026-12-09T16:24:47Z"
 }

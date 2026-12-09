@@ -4,13 +4,13 @@
   "source_id": "agentic-awesome-skills",
   "source": "sickn33/agentic-awesome-skills",
   "source_path": "skills/devcontainers-nix/SKILL.md",
-  "source_commit": "595eabf38537b79382c29f56f585cfc69e9052c9",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/595eabf38537b79382c29f56f585cfc69e9052c9/skills/devcontainers-nix",
+  "source_commit": "5ae700262fb751d7861fd292bc115d1bad66e477",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/5ae700262fb751d7861fd292bc115d1bad66e477/skills/devcontainers-nix",
   "license": "MIT",
   "attribution": "sickn33 / AAS contributors",
   "tier": "bulk",
   "upstream_name": "devcontainers-nix",
-  "digest": "8237cc5c88a8a19905789466ae3e2605edab51435e357facd3e08d8c835fe459",
+  "digest": "a3ae5271743a4de5f59ee30eb8ae80ab9ea49c5dbfc91d957f428ec029445a68",
   "support_files": [],
-  "synced_at": "2026-12-08T21:18:13Z"
+  "synced_at": "2026-12-09T16:24:40Z"
 }

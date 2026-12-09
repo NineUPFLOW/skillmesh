@@ -2,7 +2,7 @@
 
 > Process design, SOPs, vendor management, support and internal tooling.
 
-[Back to the catalog](../README.md) · 125 skills
+[Back to the catalog](../README.md) · 126 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -116,6 +116,7 @@
 | [`accounting-software-selection`](../skills/accounting-software-selection/SKILL.md) | Scores shortlisted accounting packages against 57 evidence-backed fields, emitted as CSV, SQL, JSON Schema or Notion on request. Use for choosing accounting software. | bulk | 61 | MIT |
 | [`anti-sleep`](../skills/anti-sleep/SKILL.md) | Keep a Mac awake with caffeinate during long builds, downloads, or supervised automation runs. | bulk | 60 | MIT |
 | [`notion-manual-import`](../skills/notion-manual-import/SKILL.md) | Notion Manual Import: the Notion step for any module - CSV, property mapping, import steps and verification for the field list the active module confirmed. Use whenever the user pi | bulk | 60 | MIT |
+| [`sales-profit-health-audit`](../skills/sales-profit-health-audit/SKILL.md) | Audit two adjacent 7-day e-commerce order windows for net sales, gross margin, AOV, refunds, channel comparison, and SKU exception flags. | bulk | 60 | MIT |
 | [`shark`](../skills/shark/SKILL.md) | Pitch a business idea to a Shark Tank-style panel of Claude sub-agent investors who grill it, hear a founder agent answer, and each go IN or OUT with a practice offer. | bulk | 60 | MIT |
 | [`crossframe-org`](../skills/crossframe-org/SKILL.md) | Use when CrossFrame Suite routes explicit Chinese analysis of teams, projects, organizations, responsibility chains, feedback write-back, repair, or retrospectives. | bulk | 59 | MIT |
 | [`lex`](../skills/lex/SKILL.md) | Structured research aid for cross-jurisdictional legal context (US, EU, CA) and contract scaffolding. | bulk | 56 | MIT |

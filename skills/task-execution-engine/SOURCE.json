@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/development/task-execution-engine/SKILL.md",
-  "source_commit": "4784cedb187af4b81530262e4eef49761afa390e",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/4784cedb187af4b81530262e4eef49761afa390e/cli-tool/components/skills/development/task-execution-engine",
+  "source_commit": "ac52035dc8e0532d195b4a2a4b8b5b6e0c3cff35",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/ac52035dc8e0532d195b4a2a4b8b5b6e0c3cff35/cli-tool/components/skills/development/task-execution-engine",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "task-execution-engine",
-  "digest": "dedd5d599fc831cedc14c04ed57ae1f010b0d9311be3b05798fa1a1dacb3d3d2",
+  "digest": "c3922da5cf65e7b0fd1ce3b6ff01281ff6ebc503a2f9e506c270e2fe0361bea3",
   "support_files": [],
-  "synced_at": "2026-12-09T01:18:01Z"
+  "synced_at": "2026-12-09T16:24:58Z"
 }

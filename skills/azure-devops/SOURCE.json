@@ -4,16 +4,16 @@
   "source_id": "openhands",
   "source": "OpenHands/extensions",
   "source_path": "skills/azure-devops/SKILL.md",
-  "source_commit": "4e685ca3295a97219989815b2318f6a87ad7a2ac",
-  "source_url": "https://github.com/OpenHands/extensions/tree/4e685ca3295a97219989815b2318f6a87ad7a2ac/skills/azure-devops",
+  "source_commit": "f51ce01c12b7f398f1217b8c3ce6267881ba93af",
+  "source_url": "https://github.com/OpenHands/extensions/tree/f51ce01c12b7f398f1217b8c3ce6267881ba93af/skills/azure-devops",
   "license": "MIT",
   "attribution": "OpenHands",
   "tier": "core",
   "upstream_name": "azure-devops",
-  "digest": "66763fcc3028387f5e4b238ec6755f5a208b5e6ac8d906e892a97ea773d7d8fc",
+  "digest": "33641dc9c1a376f32370434f3097fda9d09e4a11dda90e0415939755fc674322",
   "support_files": [
     ".plugin/plugin.json",
     "README.md"
   ],
-  "synced_at": "2026-12-08T04:20:56Z"
+  "synced_at": "2026-12-09T16:24:36Z"
 }

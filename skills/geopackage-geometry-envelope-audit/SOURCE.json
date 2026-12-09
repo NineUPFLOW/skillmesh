@@ -1,0 +1,16 @@
+{
+  "id": "geopackage-geometry-envelope-audit",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/geopackage-geometry-envelope-audit/SKILL.md",
+  "source_commit": "5ae700262fb751d7861fd292bc115d1bad66e477",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/5ae700262fb751d7861fd292bc115d1bad66e477/skills/geopackage-geometry-envelope-audit",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "geopackage-geometry-envelope-audit",
+  "digest": "91a8ee2c084b49ea64cf713eea4bf264a992bb44f0fab6e9effed87c83456c8d",
+  "support_files": [],
+  "synced_at": "2026-12-09T16:24:42Z"
+}

@@ -4,13 +4,13 @@
   "source_id": "agentic-awesome-skills",
   "source": "sickn33/agentic-awesome-skills",
   "source_path": "skills/llm-fine-tuning/SKILL.md",
-  "source_commit": "595eabf38537b79382c29f56f585cfc69e9052c9",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/595eabf38537b79382c29f56f585cfc69e9052c9/skills/llm-fine-tuning",
+  "source_commit": "5ae700262fb751d7861fd292bc115d1bad66e477",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/5ae700262fb751d7861fd292bc115d1bad66e477/skills/llm-fine-tuning",
   "license": "MIT",
   "attribution": "sickn33 / AAS contributors",
   "tier": "bulk",
   "upstream_name": "llm-fine-tuning",
-  "digest": "999826484f06b0d12c6f5b885cc167cc028aa42e689dea28b299aaa6473ba479",
+  "digest": "03c0248b7834f6b78f1579fafc61629774d0a46dfba7f89634e53649cac93496",
   "support_files": [],
-  "synced_at": "2026-12-08T21:18:16Z"
+  "synced_at": "2026-12-09T16:24:50Z"
 }

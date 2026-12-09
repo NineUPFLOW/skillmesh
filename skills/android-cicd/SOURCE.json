@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/development/android-cicd/SKILL.md",
-  "source_commit": "4784cedb187af4b81530262e4eef49761afa390e",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/4784cedb187af4b81530262e4eef49761afa390e/cli-tool/components/skills/development/android-cicd",
+  "source_commit": "ac52035dc8e0532d195b4a2a4b8b5b6e0c3cff35",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/ac52035dc8e0532d195b4a2a4b8b5b6e0c3cff35/cli-tool/components/skills/development/android-cicd",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "android-cicd",
-  "digest": "914db0f8bafddde557d4452180c5668544dd5a22968a4f996b619e6d068e2e15",
+  "digest": "1e44740e0c6c94421cc7ca0ccc39bbbb19d110d8f035a1c7f982af027fee61e8",
   "support_files": [],
-  "synced_at": "2026-12-09T01:18:01Z"
+  "synced_at": "2026-12-09T16:24:36Z"
 }

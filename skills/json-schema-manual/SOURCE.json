@@ -4,13 +4,13 @@
   "source_id": "agentic-awesome-skills",
   "source": "sickn33/agentic-awesome-skills",
   "source_path": "skills/json-schema-manual/SKILL.md",
-  "source_commit": "595eabf38537b79382c29f56f585cfc69e9052c9",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/595eabf38537b79382c29f56f585cfc69e9052c9/skills/json-schema-manual",
+  "source_commit": "5ae700262fb751d7861fd292bc115d1bad66e477",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/5ae700262fb751d7861fd292bc115d1bad66e477/skills/json-schema-manual",
   "license": "MIT",
   "attribution": "sickn33 / AAS contributors",
   "tier": "bulk",
   "upstream_name": "json-schema-manual",
-  "digest": "081019354884b8727424d6c1e547c740089ff57eebc1cf15c824aeec808de620",
+  "digest": "eeee563014ac8bcc67f4b696086c5af01efbc4e28e8d3979dd9af4079c58831d",
   "support_files": [],
-  "synced_at": "2026-12-08T21:18:16Z"
+  "synced_at": "2026-12-09T16:24:48Z"
 }

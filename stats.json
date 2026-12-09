@@ -1,41 +1,41 @@
 {
   "generated_at": "2026-12-09T00:00:00Z",
-  "skills": 4008,
+  "skills": 4063,
   "categories": 34,
   "sources": 12,
   "by_tier": {
-    "bulk": 2749,
+    "bulk": 2804,
     "community": 836,
     "core": 307,
     "auto": 116
   },
   "by_category": {
-    "productivity": 388,
-    "devops-cloud": 336,
+    "productivity": 392,
+    "devops-cloud": 337,
     "agents-orchestration": 316,
-    "marketing-seo": 290,
-    "security": 289,
+    "security": 313,
+    "marketing-seo": 291,
     "apis-backend": 261,
     "data-databases": 187,
     "frontend-web": 173,
-    "research-analysis": 168,
-    "testing-debugging": 152,
+    "research-analysis": 169,
+    "testing-debugging": 161,
     "prompt-engineering": 144,
+    "code-quality": 141,
     "llm-ops": 141,
-    "code-quality": 139,
-    "workflow-automation": 132,
-    "business-ops": 125,
+    "workflow-automation": 136,
+    "business-ops": 126,
     "writing-content": 106,
-    "image-video": 101,
+    "image-video": 104,
     "ux-ui-design": 72,
     "technical-docs": 66,
-    "mobile": 64,
-    "branding-design": 59,
+    "mobile": 65,
+    "branding-design": 60,
     "product-management": 38,
     "social-media": 37,
-    "legal-compliance": 35,
+    "legal-compliance": 36,
+    "ecommerce": 30,
     "finance-accounting": 30,
-    "ecommerce": 28,
     "education": 27,
     "sales-leadgen": 22,
     "web3": 18,
@@ -46,8 +46,8 @@
     "translation": 7
   },
   "by_license": {
-    "MIT": 3799,
-    "Apache-2.0": 161,
+    "MIT": 3852,
+    "Apache-2.0": 163,
     "MIT-0": 29,
     "CC-BY-4.0": 10,
     "BSD-3-Clause": 4,
@@ -56,7 +56,7 @@
     "Apache-2.0 OR MIT": 1
   },
   "by_source": {
-    "sickn33/agentic-awesome-skills": 2749,
+    "sickn33/agentic-awesome-skills": 2804,
     "davila7/claude-code-templates": 836,
     "wshobson/agents": 185,
     "OpenHands/extensions": 92,
@@ -69,7 +69,7 @@
     "addyosmani/agent-skills": 1,
     "pbakaus/impeccable": 1
   },
-  "total_skill_bytes": 35551073,
+  "total_skill_bytes": 35809717,
   "github": {
     "repo": "NineUPFLOW/skillmesh",
     "stars": 0,
@@ -81,5 +81,5 @@
     "pushed_at": "2026-12-09T01:18:54Z",
     "checked_at": "2026-12-09T03:36:44Z"
   },
-  "version": "1.34.4008"
+  "version": "1.34.4063"
 }

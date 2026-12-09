@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/codebase-aware-ui-prompts/SKILL.md
-  source_commit: 595eabf38537b79382c29f56f585cfc69e9052c9
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/595eabf38537b79382c29f56f585cfc69e9052c9/skills/codebase-aware-ui-prompts"
+  source_commit: 5ae700262fb751d7861fd292bc115d1bad66e477
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/5ae700262fb751d7861fd292bc115d1bad66e477/skills/codebase-aware-ui-prompts"
   upstream_name: codebase-aware-ui-prompts
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-08T21:18:03Z"
+  synced_at: "2026-12-09T16:24:24Z"
   upstream_category: design
 ---
 
@@ -65,7 +65,7 @@ Before writing an implementation prompt or generating UI code, inspect these sev
 6. **Form & Validation**: Detect `react-hook-form` + `zod` vs native form elements.
 7. **Testing & Quality Tooling**: Detect Playwright, Vitest, Jest, and existing accessibility test configurations.
 
-*See [references/codebase-discovery-protocol.md](https://github.com/sickn33/agentic-awesome-skills/blob/595eabf38537b79382c29f56f585cfc69e9052c9/skills/codebase-aware-ui-prompts/references/codebase-discovery-protocol.md) for detailed detection heuristics and the JSON audit output schema.*
+*See [references/codebase-discovery-protocol.md](https://github.com/sickn33/agentic-awesome-skills/blob/5ae700262fb751d7861fd292bc115d1bad66e477/skills/codebase-aware-ui-prompts/references/codebase-discovery-protocol.md) for detailed detection heuristics and the JSON audit output schema.*
 
 ---
 
@@ -78,7 +78,7 @@ Select the exact contract matching the execution environment:
 - **Full-Stack Application Builders (Lovable, Bolt.new)**: Requires multi-step route paths, mock API schemas, client state management, and network failure recovery.
 - **Design-to-Code Tools (Google Stitch)**: Requires 12-column responsive layout, typography hierarchy, high data-ink ratios, and multi-screen variants.
 
-*See [references/platform-prompt-contracts.md](https://github.com/sickn33/agentic-awesome-skills/blob/595eabf38537b79382c29f56f585cfc69e9052c9/skills/codebase-aware-ui-prompts/references/platform-prompt-contracts.md) for complete copy-ready prompt templates.*
+*See [references/platform-prompt-contracts.md](https://github.com/sickn33/agentic-awesome-skills/blob/5ae700262fb751d7861fd292bc115d1bad66e477/skills/codebase-aware-ui-prompts/references/platform-prompt-contracts.md) for complete copy-ready prompt templates.*
 
 ---
 
@@ -93,7 +93,7 @@ Do not demand that every component implement all interaction states. Apply state
 - **Popovers & Menus**: Closed, Opening, Opened (No focus trap; focus remains in document flow; light dismiss via Escape or click-outside; Arrow key navigation for menus).
 - **Multi-Step & Async Flows (Checkout, Uploader)**: Step In-Progress, Step Completed, Validation Blocked, Async Submitting, Network Offline, Final Success. (Natural Tab navigation preserved; no focus trapping in in-page forms).
 
-*See [references/ui-state-matrix.md](https://github.com/sickn33/agentic-awesome-skills/blob/595eabf38537b79382c29f56f585cfc69e9052c9/skills/codebase-aware-ui-prompts/references/ui-state-matrix.md) for visual specifications and WCAG 2.2 accessibility attributes.*
+*See [references/ui-state-matrix.md](https://github.com/sickn33/agentic-awesome-skills/blob/5ae700262fb751d7861fd292bc115d1bad66e477/skills/codebase-aware-ui-prompts/references/ui-state-matrix.md) for visual specifications and WCAG 2.2 accessibility attributes.*
 
 ---
 
@@ -107,7 +107,7 @@ Evaluate UI implementations across five independent tiers rather than relying so
 4. **Tier 4: Accessibility Verification (Automated + Semantic)**: Zero automated axe-core rule violations (syntax, labels, contrast ≥ 4.5:1); manual evaluation for WCAG 2.2 Level AA behavioral criteria (keyboard navigation without traps, screen reader clarity, modal-only focus containment).
 5. **Tier 5: Runtime Browser Validation**: Responsive across 375px, 768px, and 1280px without horizontal overflow; no unhandled console exceptions; CLS < 0.1.
 
-*See [references/ui-verification-rubric.md](https://github.com/sickn33/agentic-awesome-skills/blob/595eabf38537b79382c29f56f585cfc69e9052c9/skills/codebase-aware-ui-prompts/references/ui-verification-rubric.md) for evaluation rubrics and Playwright test fixtures.*
+*See [references/ui-verification-rubric.md](https://github.com/sickn33/agentic-awesome-skills/blob/5ae700262fb751d7861fd292bc115d1bad66e477/skills/codebase-aware-ui-prompts/references/ui-verification-rubric.md) for evaluation rubrics and Playwright test fixtures.*
 
 ---
 
@@ -215,7 +215,7 @@ When NOT to use:
 
 ## Reference Documents
 
-- [references/codebase-discovery-protocol.md](https://github.com/sickn33/agentic-awesome-skills/blob/595eabf38537b79382c29f56f585cfc69e9052c9/skills/codebase-aware-ui-prompts/references/codebase-discovery-protocol.md)
-- [references/platform-prompt-contracts.md](https://github.com/sickn33/agentic-awesome-skills/blob/595eabf38537b79382c29f56f585cfc69e9052c9/skills/codebase-aware-ui-prompts/references/platform-prompt-contracts.md)
-- [references/ui-state-matrix.md](https://github.com/sickn33/agentic-awesome-skills/blob/595eabf38537b79382c29f56f585cfc69e9052c9/skills/codebase-aware-ui-prompts/references/ui-state-matrix.md)
-- [references/ui-verification-rubric.md](https://github.com/sickn33/agentic-awesome-skills/blob/595eabf38537b79382c29f56f585cfc69e9052c9/skills/codebase-aware-ui-prompts/references/ui-verification-rubric.md)
+- [references/codebase-discovery-protocol.md](https://github.com/sickn33/agentic-awesome-skills/blob/5ae700262fb751d7861fd292bc115d1bad66e477/skills/codebase-aware-ui-prompts/references/codebase-discovery-protocol.md)
+- [references/platform-prompt-contracts.md](https://github.com/sickn33/agentic-awesome-skills/blob/5ae700262fb751d7861fd292bc115d1bad66e477/skills/codebase-aware-ui-prompts/references/platform-prompt-contracts.md)
+- [references/ui-state-matrix.md](https://github.com/sickn33/agentic-awesome-skills/blob/5ae700262fb751d7861fd292bc115d1bad66e477/skills/codebase-aware-ui-prompts/references/ui-state-matrix.md)
+- [references/ui-verification-rubric.md](https://github.com/sickn33/agentic-awesome-skills/blob/5ae700262fb751d7861fd292bc115d1bad66e477/skills/codebase-aware-ui-prompts/references/ui-verification-rubric.md)

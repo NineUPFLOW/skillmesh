@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/git-tree-path-portability-audit/SKILL.md
-  source_commit: 595eabf38537b79382c29f56f585cfc69e9052c9
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/595eabf38537b79382c29f56f585cfc69e9052c9/skills/git-tree-path-portability-audit"
+  source_commit: 5ae700262fb751d7861fd292bc115d1bad66e477
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/5ae700262fb751d7861fd292bc115d1bad66e477/skills/git-tree-path-portability-audit"
   upstream_name: git-tree-path-portability-audit
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-08T21:18:03Z"
+  synced_at: "2026-12-09T16:24:24Z"
   upstream_category: development
   upstream_tags: git, portability, release
 ---
@@ -33,7 +33,7 @@ Audit the bytes of an explicitly selected committed tree. Report exact collision
 
 ## Prerequisites
 
-Supply a NUL-delimited binary capture from Git 2.56.1. Use an authorized, hydrated local repository and an exact commit ID. The harness uses Python 3.12 and its standard library. Use [the verification reference](https://github.com/sickn33/agentic-awesome-skills/blob/595eabf38537b79382c29f56f585cfc69e9052c9/skills/git-tree-path-portability-audit/references/verification.md) for the input contract and runnable block.
+Supply a NUL-delimited binary capture from Git 2.56.1. Use an authorized, hydrated local repository and an exact commit ID. The harness uses Python 3.12 and its standard library. Use [the verification reference](https://github.com/sickn33/agentic-awesome-skills/blob/5ae700262fb751d7861fd292bc115d1bad66e477/skills/git-tree-path-portability-audit/references/verification.md) for the input contract and runnable block.
 
 ## How It Works
 

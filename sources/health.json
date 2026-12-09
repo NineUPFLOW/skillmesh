@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-09T01:18:01Z",
+  "checked_at": "2026-12-09T16:25:00Z",
   "sources": [
     {
       "id": "addyosmani-agent-skills",
@@ -9,21 +9,21 @@
       "skipped": 25,
       "fetched": 0,
       "error": null,
-      "checked_at": "2026-12-09T01:17:59Z",
+      "checked_at": "2026-12-09T16:24:29Z",
       "commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
       "candidates": 26
     },
     {
       "id": "agentic-awesome-skills",
       "repo": "sickn33/agentic-awesome-skills",
-      "status": "cached",
-      "skills": 2749,
+      "status": "ok",
+      "skills": 2804,
       "skipped": 503,
       "fetched": 0,
       "error": null,
-      "checked_at": "2026-12-09T01:17:55Z",
-      "commit": "595eabf38537b79382c29f56f585cfc69e9052c9",
-      "candidates": 3252
+      "checked_at": "2026-12-09T16:23:57Z",
+      "commit": "5ae700262fb751d7861fd292bc115d1bad66e477",
+      "candidates": 3307
     },
     {
       "id": "anthropic",
@@ -33,7 +33,7 @@
       "skipped": 4,
       "fetched": 0,
       "error": null,
-      "checked_at": "2026-12-09T01:17:49Z",
+      "checked_at": "2026-12-09T16:23:43Z",
       "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
       "candidates": 19
     },
@@ -45,8 +45,8 @@
       "skipped": 94,
       "fetched": 0,
       "error": null,
-      "checked_at": "2026-12-09T01:17:51Z",
-      "commit": "4784cedb187af4b81530262e4eef49761afa390e",
+      "checked_at": "2026-12-09T16:23:47Z",
+      "commit": "ac52035dc8e0532d195b4a2a4b8b5b6e0c3cff35",
       "candidates": 930
     },
     {
@@ -57,7 +57,7 @@
       "skipped": 0,
       "fetched": 0,
       "error": null,
-      "checked_at": "2026-12-09T01:17:57Z",
+      "checked_at": "2026-12-09T16:24:25Z",
       "commit": "ebd8654c2c627f721eb8f9c0d1bd4090a29f9e10",
       "candidates": 0
     },
@@ -69,32 +69,32 @@
       "skipped": 4,
       "fetched": 0,
       "error": null,
-      "checked_at": "2026-12-09T01:17:58Z",
-      "commit": "3c6eabbbd13198030e675ff5d9d4d9d65197b823",
+      "checked_at": "2026-12-09T16:24:27Z",
+      "commit": "7eecfa5dfe5b2fddbaa80a4407961c34f5a92fc7",
       "candidates": 74
     },
     {
       "id": "nextlevelbuilder-ui-ux-pro-max-skill",
       "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
-      "status": "ok",
+      "status": "cached",
       "skills": 5,
       "skipped": 8,
       "fetched": 0,
       "error": null,
-      "checked_at": "2026-12-09T01:17:57Z",
+      "checked_at": "2026-12-09T16:24:26Z",
       "commit": "9ea32acb021f2a8cc1389cc941f9219c75d16e8e",
       "candidates": 13
     },
     {
       "id": "openhands",
       "repo": "OpenHands/extensions",
-      "status": "cached",
+      "status": "ok",
       "skills": 92,
       "skipped": 0,
       "fetched": 0,
       "error": null,
-      "checked_at": "2026-12-09T01:17:49Z",
-      "commit": "4e685ca3295a97219989815b2318f6a87ad7a2ac",
+      "checked_at": "2026-12-09T16:23:41Z",
+      "commit": "f51ce01c12b7f398f1217b8c3ce6267881ba93af",
       "candidates": 92
     },
     {
@@ -105,8 +105,8 @@
       "skipped": 26,
       "fetched": 0,
       "error": null,
-      "checked_at": "2026-12-09T01:17:59Z",
-      "commit": "3e7440a7fd3aa2f611e2b5b06a1bf294cba7e934",
+      "checked_at": "2026-12-09T16:24:30Z",
+      "commit": "446a8aa66ce04ca9cfc5290c8b6352507cb57942",
       "candidates": 27
     },
     {
@@ -117,19 +117,19 @@
       "skipped": 0,
       "fetched": 0,
       "error": null,
-      "checked_at": "2026-12-09T01:17:50Z",
+      "checked_at": "2026-12-09T16:23:44Z",
       "commit": "22f0b463e7a5e579904dd6211a520321035526f7",
       "candidates": 0
     },
     {
       "id": "thedotmack-claude-mem",
       "repo": "thedotmack/claude-mem",
-      "status": "ok",
+      "status": "cached",
       "skills": 33,
       "skipped": 14,
       "fetched": 0,
       "error": null,
-      "checked_at": "2026-12-09T01:18:00Z",
+      "checked_at": "2026-12-09T16:24:32Z",
       "commit": "f8e3fb995fdd542a69e7fb08fee809a3ae575a10",
       "candidates": 47
     },
@@ -141,7 +141,7 @@
       "skipped": 0,
       "fetched": 0,
       "error": null,
-      "checked_at": "2026-12-09T01:17:51Z",
+      "checked_at": "2026-12-09T16:23:46Z",
       "commit": "31c8c6b062bfdd68486c5af0792d050ea0157213",
       "candidates": 185
     }

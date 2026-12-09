@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/scientific/gtars/SKILL.md",
-  "source_commit": "4784cedb187af4b81530262e4eef49761afa390e",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/4784cedb187af4b81530262e4eef49761afa390e/cli-tool/components/skills/scientific/gtars",
+  "source_commit": "ac52035dc8e0532d195b4a2a4b8b5b6e0c3cff35",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/ac52035dc8e0532d195b4a2a4b8b5b6e0c3cff35/cli-tool/components/skills/scientific/gtars",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "gtars",
-  "digest": "4e7c14cb6dbf45481d68f0a9996c2f9e112111952a74429ed38c3cd43c21ce45",
+  "digest": "c205199994ff7b4b21d1c3726d1e74ae2c21ab4695b31d28943e4a4de19c3b2e",
   "support_files": [],
-  "synced_at": "2026-12-09T01:18:01Z"
+  "synced_at": "2026-12-09T16:24:47Z"
 }

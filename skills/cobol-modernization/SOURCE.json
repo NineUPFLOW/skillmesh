@@ -4,13 +4,13 @@
   "source_id": "openhands",
   "source": "OpenHands/extensions",
   "source_path": "plugins/cobol-modernization/skills/cobol-modernization/SKILL.md",
-  "source_commit": "4e685ca3295a97219989815b2318f6a87ad7a2ac",
-  "source_url": "https://github.com/OpenHands/extensions/tree/4e685ca3295a97219989815b2318f6a87ad7a2ac/plugins/cobol-modernization/skills/cobol-modernization",
+  "source_commit": "f51ce01c12b7f398f1217b8c3ce6267881ba93af",
+  "source_url": "https://github.com/OpenHands/extensions/tree/f51ce01c12b7f398f1217b8c3ce6267881ba93af/plugins/cobol-modernization/skills/cobol-modernization",
   "license": "MIT",
   "attribution": "OpenHands",
   "tier": "core",
   "upstream_name": "cobol-modernization",
-  "digest": "c3eb5679bdeef12693aff0edfd53211a713205eac2583579bf433b8dbc105096",
+  "digest": "afaeab273729fc7f5b494aa3cb31dc6de3248a3171bf8b6c2ff3ae9409c690f0",
   "support_files": [],
-  "synced_at": "2026-12-08T04:20:56Z"
+  "synced_at": "2026-12-09T16:24:38Z"
 }

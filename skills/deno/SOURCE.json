@@ -4,17 +4,17 @@
   "source_id": "openhands",
   "source": "OpenHands/extensions",
   "source_path": "skills/deno/SKILL.md",
-  "source_commit": "4e685ca3295a97219989815b2318f6a87ad7a2ac",
-  "source_url": "https://github.com/OpenHands/extensions/tree/4e685ca3295a97219989815b2318f6a87ad7a2ac/skills/deno",
+  "source_commit": "f51ce01c12b7f398f1217b8c3ce6267881ba93af",
+  "source_url": "https://github.com/OpenHands/extensions/tree/f51ce01c12b7f398f1217b8c3ce6267881ba93af/skills/deno",
   "license": "MIT",
   "attribution": "OpenHands",
   "tier": "core",
   "upstream_name": "deno",
-  "digest": "c3418b852fc9d5908ff5700f1faada9ed9f233737b1fe6f899d72b335b5f04c0",
+  "digest": "7941c619a47f6998b62c2e0e4df63dc061a471d0e89ca75479c57ad7b777ef9f",
   "support_files": [
     ".plugin/plugin.json",
     "README.md",
     "references/README.md"
   ],
-  "synced_at": "2026-12-08T04:20:57Z"
+  "synced_at": "2026-12-09T16:24:40Z"
 }

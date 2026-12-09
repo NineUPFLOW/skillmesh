@@ -4,13 +4,13 @@
   "source_id": "agentic-awesome-skills",
   "source": "sickn33/agentic-awesome-skills",
   "source_path": "skills/duckdb-analytics/SKILL.md",
-  "source_commit": "595eabf38537b79382c29f56f585cfc69e9052c9",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/595eabf38537b79382c29f56f585cfc69e9052c9/skills/duckdb-analytics",
+  "source_commit": "5ae700262fb751d7861fd292bc115d1bad66e477",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/5ae700262fb751d7861fd292bc115d1bad66e477/skills/duckdb-analytics",
   "license": "MIT",
   "attribution": "sickn33 / AAS contributors",
   "tier": "bulk",
   "upstream_name": "duckdb-analytics",
-  "digest": "ae5d9d67c2828b0c946ec4db64b55175d9396d80c6224bfef3d074be314406d6",
+  "digest": "bff344d9a2ca48c8e48378f4d1efff50dd0f4c717de41e0a5296999d5a5a419b",
   "support_files": [],
-  "synced_at": "2026-12-08T21:18:14Z"
+  "synced_at": "2026-12-09T16:24:41Z"
 }

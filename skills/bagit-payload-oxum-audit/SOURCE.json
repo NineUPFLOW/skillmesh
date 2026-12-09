@@ -1,0 +1,16 @@
+{
+  "id": "bagit-payload-oxum-audit",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/bagit-payload-oxum-audit/SKILL.md",
+  "source_commit": "5ae700262fb751d7861fd292bc115d1bad66e477",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/5ae700262fb751d7861fd292bc115d1bad66e477/skills/bagit-payload-oxum-audit",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "bagit-payload-oxum-audit",
+  "digest": "06637e47242d0ae2f6f66411bda99a821637772ec7b285ff67e23971f8b94ddd",
+  "support_files": [],
+  "synced_at": "2026-12-09T16:24:36Z"
+}

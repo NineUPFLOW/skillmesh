@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/rust-rayon-par-bridge-order/SKILL.md
-  source_commit: 595eabf38537b79382c29f56f585cfc69e9052c9
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/595eabf38537b79382c29f56f585cfc69e9052c9/skills/rust-rayon-par-bridge-order"
+  source_commit: 5ae700262fb751d7861fd292bc115d1bad66e477
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/5ae700262fb751d7861fd292bc115d1bad66e477/skills/rust-rayon-par-bridge-order"
   upstream_name: rust-rayon-par-bridge-order
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-08T21:18:04Z"
+  synced_at: "2026-12-09T16:24:25Z"
   upstream_category: development
   upstream_tags: rust, rayon, par-bridge, concurrency, ordering
 ---
@@ -57,7 +57,7 @@ metadata:
 
 ## Example
 
-[Restore source order after a Rayon bridge](https://github.com/sickn33/agentic-awesome-skills/blob/595eabf38537b79382c29f56f585cfc69e9052c9/skills/rust-rayon-par-bridge-order/references/restore-source-order.md) waits for the second result before letting the first worker send. Publishing directly from the receiver reverses the two records. Sorting by original position restores the intended order.
+[Restore source order after a Rayon bridge](https://github.com/sickn33/agentic-awesome-skills/blob/5ae700262fb751d7861fd292bc115d1bad66e477/skills/rust-rayon-par-bridge-order/references/restore-source-order.md) waits for the second result before letting the first worker send. Publishing directly from the receiver reverses the two records. Sorting by original position restores the intended order.
 
 ## Limitations
 

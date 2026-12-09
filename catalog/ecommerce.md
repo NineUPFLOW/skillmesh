@@ -2,7 +2,7 @@
 
 > Shopify, product pages, checkout, pricing and marketplace operations.
 
-[Back to the catalog](../README.md) · 28 skills
+[Back to the catalog](../README.md) · 30 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -27,6 +27,7 @@
 | [`odoo-woocommerce-bridge`](../skills/odoo-woocommerce-bridge/SKILL.md) | Sync Odoo with WooCommerce: products, inventory, orders, and customers via WooCommerce REST API and Odoo external API. | bulk | 56 | MIT |
 | [`monetization`](../skills/monetization/SKILL.md) | Estrategia e implementacao de monetizacao para produtos digitais - Stripe, subscriptions, pricing experiments, freemium, upgrade flows, churn prevention, revenue optimization e mod | bulk | 55 | MIT |
 | [`woo-guard`](../skills/woo-guard/SKILL.md) | Review generated or changed WooCommerce extensions, payment and shipping integrations, checkout customizations, and order or product logic. | bulk | 54 | MIT |
+| [`ocfl-inventory-version-lineage-audit`](../skills/ocfl-inventory-version-lineage-audit/SKILL.md) | Compare OCFL 1.1 inventory version keys, actual directory names and head while preserving padding semantics. | bulk | 52 | MIT |
 | [`payment-integration`](../skills/payment-integration/SKILL.md) | Integrate Stripe, PayPal, and payment processors. Handles checkout flows, subscriptions, webhooks, and PCI compliance. Use PROACTIVELY when implementing payments, billing, or subsc | bulk | 52 | MIT |
 | [`scarcity-urgency-psychologist`](../skills/scarcity-urgency-psychologist/SKILL.md) | Design honest scarcity and urgency messaging when verified inventory, capacity, or deadlines justify a timely decision. | bulk | 52 | MIT |
 | [`stripe-automation`](../skills/stripe-automation/SKILL.md) | Automate Stripe tasks via Rube MCP (Composio): customers, charges, subscriptions, invoices, products, refunds. Always search tools first for current schemas. | bulk | 52 | MIT |
@@ -34,6 +35,7 @@
 | [`offers`](../skills/offers/SKILL.md) | When the user wants to design, construct, or improve an offer — the thing they actually sell — including value framing, bonus stacking, guarantee design, scarcity/urgency, naming, | bulk | 49 | MIT |
 | [`shopify-automation`](../skills/shopify-automation/SKILL.md) | Automate Shopify tasks via Rube MCP (Composio): products, orders, customers, inventory, collections. Always search tools first for current schemas. | bulk | 49 | MIT |
 | [`inventory-demand-planning`](../skills/inventory-demand-planning/SKILL.md) | Codified expertise for demand forecasting, safety stock optimisation, replenishment planning, and promotional lift estimation at multi-location retailers. | bulk | 47 | MIT |
+| [`ocfl-inventory-sidecar-fixity-verification`](../skills/ocfl-inventory-sidecar-fixity-verification/SKILL.md) | Verify a SHA-512 OCFL inventory sidecar against the exact staged inventory bytes, including line endings. | bulk | 47 | MIT |
 
 ```bash
 curl -sL https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/<name>/SKILL.md

@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: garrytan/gstack
   source_path: openclaw/skills/gstack-openclaw-ceo-review/SKILL.md
-  source_commit: 3c6eabbbd13198030e675ff5d9d4d9d65197b823
-  source_url: "https://github.com/garrytan/gstack/tree/3c6eabbbd13198030e675ff5d9d4d9d65197b823/openclaw/skills/gstack-openclaw-ceo-review"
+  source_commit: 7eecfa5dfe5b2fddbaa80a4407961c34f5a92fc7
+  source_url: "https://github.com/garrytan/gstack/tree/7eecfa5dfe5b2fddbaa80a4407961c34f5a92fc7/openclaw/skills/gstack-openclaw-ceo-review"
   upstream_name: gstack-openclaw-ceo-review
   upstream_license: MIT
   attribution: garrytan
   tier: auto
-  synced_at: "2026-12-09T01:17:59Z"
+  synced_at: "2026-12-09T16:24:29Z"
 ---
 
 # CEO Plan Review

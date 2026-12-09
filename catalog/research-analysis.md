@@ -2,7 +2,7 @@
 
 > Literature review, competitive analysis, data analysis and evidence gathering.
 
-[Back to the catalog](../README.md) · 168 skills
+[Back to the catalog](../README.md) · 169 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -98,6 +98,7 @@
 | [`jev-social`](../skills/jev-social/SKILL.md) | Run read-only, browser-grounded Instagram, TikTok, or LinkedIn research through Jev routing and socai CLI, returning source-linked evidence and reports. | bulk | 60 | MIT |
 | [`linkdigest-social-link-reader`](../skills/linkdigest-social-link-reader/SKILL.md) | Read one public Xiaohongshu, Douyin, TikTok, YouTube, X or WeChat article link into text an agent can use (transcript, image text, key points) via the LinkDigest API or MCP server. | bulk | 60 | MIT |
 | [`papers-skill`](../skills/papers-skill/SKILL.md) | Skill for academic research workflows: search Semantic Scholar (200M+ papers), inspect citations, download arXiv PDFs, and extract PDF text. Bundles a self-contained Python CLI. | bulk | 60 | MIT |
+| [`webrouter-browser`](../skills/webrouter-browser/SKILL.md) | Read pages that need JavaScript, clicks or the user's own sign-in through a local WebRouter browser session, using hosted extraction only for authorized public URLs. | bulk | 60 | MIT |
 | [`deep-research-framework`](../skills/deep-research-framework/SKILL.md) | Framework for deep research reports: define the question and tier sources first, cross-verify, then write conclusion-first reports with explicit uncertainty statements. Use when th | bulk | 59 | MIT |
 | [`performance-profiling`](../skills/performance-profiling/SKILL.md) | Performance profiling principles. Measurement, analysis, and optimization techniques. | community | 59 | MIT |
 | [`qa-only`](../skills/qa-only/SKILL.md) | Report browser/API/CLI/job/worker/webhook bugs. Use for: qa report only, just report bugs, test but dont fix. (gstack) | auto | 59 | MIT |

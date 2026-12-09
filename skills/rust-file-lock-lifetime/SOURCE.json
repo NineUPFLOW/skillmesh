@@ -4,13 +4,13 @@
   "source_id": "agentic-awesome-skills",
   "source": "sickn33/agentic-awesome-skills",
   "source_path": "skills/rust-file-lock-lifetime/SKILL.md",
-  "source_commit": "595eabf38537b79382c29f56f585cfc69e9052c9",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/595eabf38537b79382c29f56f585cfc69e9052c9/skills/rust-file-lock-lifetime",
+  "source_commit": "5ae700262fb751d7861fd292bc115d1bad66e477",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/5ae700262fb751d7861fd292bc115d1bad66e477/skills/rust-file-lock-lifetime",
   "license": "MIT",
   "attribution": "sickn33 / AAS contributors",
   "tier": "bulk",
   "upstream_name": "rust-file-lock-lifetime",
-  "digest": "4a39e743efc79cd43fdca2d96a6a2ae2f9238bb7823776bc6643ca2dd31f39f1",
+  "digest": "5731f678231ba013321736005b8c8371fd2d6b3a13be43293498d09f148d6c10",
   "support_files": [],
-  "synced_at": "2026-12-08T21:18:22Z"
+  "synced_at": "2026-12-09T16:24:54Z"
 }

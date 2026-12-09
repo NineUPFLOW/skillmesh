@@ -4,13 +4,13 @@
   "source_id": "agentic-awesome-skills",
   "source": "sickn33/agentic-awesome-skills",
   "source_path": "skills/gemini-interactions-api/SKILL.md",
-  "source_commit": "595eabf38537b79382c29f56f585cfc69e9052c9",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/595eabf38537b79382c29f56f585cfc69e9052c9/skills/gemini-interactions-api",
+  "source_commit": "5ae700262fb751d7861fd292bc115d1bad66e477",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/5ae700262fb751d7861fd292bc115d1bad66e477/skills/gemini-interactions-api",
   "license": "Apache-2.0",
   "attribution": "sickn33 / AAS contributors",
   "tier": "bulk",
   "upstream_name": "gemini-interactions-api",
-  "digest": "f9370b9fea64a9f01746157703feb81063cdf699ef6e62903b331439343dc51c",
+  "digest": "56f7713c891418e857918625c08cfd53628d32ab37050ff6d88485ced41b51e7",
   "support_files": [],
-  "synced_at": "2026-12-08T21:18:14Z"
+  "synced_at": "2026-12-09T16:24:42Z"
 }

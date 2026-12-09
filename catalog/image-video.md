@@ -2,7 +2,7 @@
 
 > Image generation, editing, video production, animation and audio.
 
-[Back to the catalog](../README.md) · 101 skills
+[Back to the catalog](../README.md) · 104 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -53,6 +53,7 @@
 | [`beatra`](../skills/beatra/SKILL.md) | Install and use the official AI Media Generator package, pinned by digest, for paid hosted work on the Beatra service. | bulk | 60 | MIT-0 |
 | [`beatra-ai-video-studio`](../skills/beatra-ai-video-studio/SKILL.md) | Install and use the official Beatra AI Video Studio package, pinned by digest, for paid text-to-video, image-to-video, and video edit or extend jobs on the hosted Beatra service. | bulk | 60 | MIT-0 |
 | [`ecommerce-listing-image-set`](../skills/ecommerce-listing-image-set/SKILL.md) | Install and use the official Ecommerce Product Images package, pinned by digest, for paid hosted work on the Beatra service. | bulk | 60 | MIT-0 |
+| [`face-search`](../skills/face-search/SKILL.md) | Find every photo a person appears in from one selfie with the SightRadar face search API. Use to index an event or gallery into a collection, then search it by selfie. | bulk | 60 | MIT |
 | [`martllm-media`](../skills/martllm-media/SKILL.md) | Generate images and videos through MartLLM's media API with live model discovery, a free price quote, a hard cost cap and bounded job polling. | bulk | 60 | MIT |
 | [`md2video-audio`](../skills/md2video-audio/SKILL.md) | Convert Markdown documents into narrated MP4 videos with synchronized visuals and voice narration. | bulk | 60 | Apache-2.0 |
 | [`minicut-film-studio`](../skills/minicut-film-studio/SKILL.md) | Install and use the official MiniCut film studio skill, pinned by commit, to make multi-shot AI short films with the paid MiniCut CLI. | bulk | 60 | MIT |
@@ -72,6 +73,8 @@
 | [`voiceover-narration-studio`](../skills/voiceover-narration-studio/SKILL.md) | Install and use the official AI Voiceover Generator package, pinned by digest, for paid hosted work on the Beatra service. | bulk | 60 | MIT-0 |
 | [`wechat-cover-maker`](../skills/wechat-cover-maker/SKILL.md) | Install and use the official WeChat Article Cover package, pinned by digest, for paid hosted work on the Beatra service. | bulk | 60 | MIT-0 |
 | [`zhongcao-cover-maker`](../skills/zhongcao-cover-maker/SKILL.md) | Install and use the official Xiaohongshu Cover Maker package, pinned by digest, for paid hosted work on the Beatra service. | bulk | 60 | MIT-0 |
+| [`chatcut-video-editor`](../skills/chatcut-video-editor/SKILL.md) | Connect to ChatCut's official MCP server and agent plugin (pinned by commit) to edit real footage by transcript, add styled captions and motion graphics, and export an editable mul | bulk | 58 | Apache-2.0 |
+| [`ffmpeg-lufs-voiceover-mastering`](../skills/ffmpeg-lufs-voiceover-mastering/SKILL.md) | Master voiceovers and optional BGM locally to -14 LUFS (-1.0 dBTP) with two-pass FFmpeg EBU R128 loudnorm, sidechain ducking, and final loudness verification. | bulk | 58 | MIT |
 | [`music-for-robots`](../skills/music-for-robots/SKILL.md) | Optional music-inspired creative exercise for multimodal agents. Ingests an unquantized acoustic MP3 composition by Michael Luchtan (Music For Robots) into a private temporary dire | bulk | 58 | MIT |
 | [`nsfw-ai-spicyapi`](../skills/nsfw-ai-spicyapi/SKILL.md) | Generate adult (18+) images, image-to-video clips and image edits through the SpicyAPI API, with a cost quote before every paid run and adults-only / consent rules. | bulk | 58 | MIT |
 | [`podcast-generation`](../skills/podcast-generation/SKILL.md) | Generate real audio narratives from text content using Azure OpenAI's Realtime API. | bulk | 58 | MIT |

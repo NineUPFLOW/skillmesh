@@ -1,0 +1,16 @@
+{
+  "id": "opentype-avar-segment-map-validation",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/opentype-avar-segment-map-validation/SKILL.md",
+  "source_commit": "5ae700262fb751d7861fd292bc115d1bad66e477",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/5ae700262fb751d7861fd292bc115d1bad66e477/skills/opentype-avar-segment-map-validation",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "opentype-avar-segment-map-validation",
+  "digest": "5eabff52e3f46e28a97348bc59e95e9dcae93349e852072bec94a5ec56d91e49",
+  "support_files": [],
+  "synced_at": "2026-12-09T16:24:52Z"
+}

@@ -2,7 +2,7 @@
 
 > SEO audits, content strategy, campaigns, analytics and growth experiments.
 
-[Back to the catalog](../README.md) · 290 skills
+[Back to the catalog](../README.md) · 291 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -44,6 +44,7 @@
 | [`keyword-density-checker`](../skills/keyword-density-checker/SKILL.md) | Keyword Density Checker. Use when working with text and target word or phrase. | bulk | 66 | MIT |
 | [`keyword-roi-calculator`](../skills/keyword-roi-calculator/SKILL.md) | Keyword ROI Calculator. Use when working with traffic estimate, conversion rate, value per conversion, margin and SEO cost for one period. | bulk | 66 | MIT |
 | [`organic-growth-forecast-tool`](../skills/organic-growth-forecast-tool/SKILL.md) | Organic Growth Forecast Tool. Use when working with dated traffic history or baseline with explicit growth assumptions. | bulk | 66 | MIT |
+| [`outlier-research`](../skills/outlier-research/SKILL.md) | Find posts that beat their creator's own median, explain what the standouts share, and map those patterns to the user's business. Use for content research or creator teardowns. | bulk | 66 | MIT |
 | [`ranking-progress-tracker`](../skills/ranking-progress-tracker/SKILL.md) | Ranking Progress Tracker. Use when working with dated keyword positions with engine, market and device. | bulk | 66 | MIT |
 | [`seo-health-score-calculator`](../skills/seo-health-score-calculator/SKILL.md) | SEO Health Score Calculator. Use when working with audit findings and a disclosed scoring rubric. | bulk | 66 | MIT |
 | [`traffic-potential-calculator`](../skills/traffic-potential-calculator/SKILL.md) | Traffic Potential Calculator. Use when working with search volume and explicit CTR assumptions for matching period and market. | bulk | 66 | MIT |

@@ -4,13 +4,13 @@
   "source_id": "agentic-awesome-skills",
   "source": "sickn33/agentic-awesome-skills",
   "source_path": "skills/systemd-services/SKILL.md",
-  "source_commit": "595eabf38537b79382c29f56f585cfc69e9052c9",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/595eabf38537b79382c29f56f585cfc69e9052c9/skills/systemd-services",
+  "source_commit": "5ae700262fb751d7861fd292bc115d1bad66e477",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/5ae700262fb751d7861fd292bc115d1bad66e477/skills/systemd-services",
   "license": "MIT",
   "attribution": "sickn33 / AAS contributors",
   "tier": "bulk",
   "upstream_name": "systemd-services",
-  "digest": "3989e65ac67f6147e51bb7c40b8fcfbfc55de4e29630a9038bc883d41794240f",
+  "digest": "cb847a532198190defa817c5fc3645bc0549ca3c9a6224a87f5d266e29855239",
   "support_files": [],
-  "synced_at": "2026-12-08T21:18:24Z"
+  "synced_at": "2026-12-09T16:24:58Z"
 }

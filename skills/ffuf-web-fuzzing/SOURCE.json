@@ -4,13 +4,13 @@
   "source_id": "agentic-awesome-skills",
   "source": "sickn33/agentic-awesome-skills",
   "source_path": "skills/ffuf-web-fuzzing/SKILL.md",
-  "source_commit": "595eabf38537b79382c29f56f585cfc69e9052c9",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/595eabf38537b79382c29f56f585cfc69e9052c9/skills/ffuf-web-fuzzing",
+  "source_commit": "5ae700262fb751d7861fd292bc115d1bad66e477",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/5ae700262fb751d7861fd292bc115d1bad66e477/skills/ffuf-web-fuzzing",
   "license": "MIT",
   "attribution": "sickn33 / AAS contributors",
   "tier": "bulk",
   "upstream_name": "ffuf-web-fuzzing",
-  "digest": "e126335a55a47048be3b15b6cb8eea53dc9f47d9f04c9ab43504fa653c9478ca",
+  "digest": "a0aa0e5b477e5965dbdb8ce27d094af4e15009de35405be83ecfea902be9e540",
   "support_files": [],
-  "synced_at": "2026-12-08T21:18:14Z"
+  "synced_at": "2026-12-09T16:24:41Z"
 }

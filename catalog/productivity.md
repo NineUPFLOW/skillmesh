@@ -2,7 +2,7 @@
 
 > Note-taking, task management, personal knowledge and focus systems.
 
-[Back to the catalog](../README.md) · 388 skills
+[Back to the catalog](../README.md) · 392 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -213,6 +213,7 @@
 | [`context-optimization`](../skills/context-optimization/SKILL.md) | Context optimization extends the effective capacity of limited context windows through strategic compression, masking, caching, and partitioning. The goal is not to magically incre | bulk | 58 | MIT |
 | [`extract-document-data`](../skills/extract-document-data/SKILL.md) | Extract structured, grounded fields from documents — values cite their page, missing values abstain instead of hallucinating. Use for parsing invoices, payslips, statements, contra | bulk | 58 | Apache-2.0 |
 | [`finite-batch-job`](../skills/finite-batch-job/SKILL.md) | Turn a long list of identical items into a scheduled job that processes a quota per run, logs each run and switches itself off when the queue is empty. | bulk | 58 | MIT |
+| [`luci`](../skills/luci/SKILL.md) | Search and summarize local desktop screen history, app activity, and bot-free meeting transcripts via the Luci CLI and ~/.Life notes. | bulk | 58 | MIT |
 | [`odoo-manufacturing-advisor`](../skills/odoo-manufacturing-advisor/SKILL.md) | Expert guide for Odoo Manufacturing: Bills of Materials (BoM), Work Centers, routings, MRP planning, and production order workflows. | bulk | 58 | MIT |
 | [`odoo-purchase-workflow`](../skills/odoo-purchase-workflow/SKILL.md) | Expert guide for Odoo Purchase: RFQ → PO → Receipt → Vendor Bill workflow, purchase agreements, vendor price lists, and 3-way matching. | bulk | 58 | MIT |
 | [`odoo-upgrade-advisor`](../skills/odoo-upgrade-advisor/SKILL.md) | Step-by-step Odoo version upgrade advisor: pre-upgrade checklist, community vs enterprise upgrade path, OCA module compatibility, and post-upgrade validation. | bulk | 58 | MIT |
@@ -300,6 +301,7 @@
 | [`infinity`](../skills/infinity/SKILL.md) | Enforces a strict input boundary protocol (detect, classify, filter, verify) to ensure untrusted data never reaches business logic raw. | bulk | 53 | MIT |
 | [`00-andruia-consultant`](../skills/00-andruia-consultant/SKILL.md) | Usar al iniciar o mejorar un proyecto de IA: diagnostica código y restricciones, propone skills existentes y redacta tareas y un plan de implementación en español. | bulk | 52 | MIT |
 | [`ask-matt`](../skills/ask-matt/SKILL.md) | Ask which skill or flow fits your situation. A router over the user-invoked skills in this repo. | bulk | 52 | MIT |
+| [`bagit-payload-fixity-verification`](../skills/bagit-payload-fixity-verification/SKILL.md) | Recompute SHA-256 or SHA-512 against the exact authorized bytes of one BagIt payload member. | bulk | 52 | MIT |
 | [`create-canvas`](../skills/create-canvas/SKILL.md) | Build a freeform, pannable and zoomable canvas for comparing live previews, designs, or other ideas. | bulk | 52 | MIT |
 | [`daily-gift`](../skills/daily-gift/SKILL.md) | Relationship-aware daily gift engine with five-stage creative pipeline — editorial judgment, synthesis, concept generation, visual strategy, and rendering in H5, image, or video | bulk | 52 | MIT-0 |
 | [`date-input-calendar-values`](../skills/date-input-calendar-values/SKILL.md) | Fix date pickers that save or reopen the previous day in some time zones. Preserve date-only form values through submission and display. | bulk | 52 | MIT |
@@ -324,6 +326,8 @@
 | [`learn-codebase`](../skills/learn-codebase/SKILL.md) | Prime a codebase by reading every source file in full. Use when starting work on a new or unfamiliar project, or when the user asks to "learn the codebase", "read the codebase", "p | auto | 52 | Apache-2.0 |
 | [`loss-aversion-designer`](../skills/loss-aversion-designer/SKILL.md) | Compare gain and loss framing and describe credible costs of inaction when an offer needs urgency without fearmongering. | bulk | 52 | MIT |
 | [`mlops-engineer`](../skills/mlops-engineer/SKILL.md) | Build comprehensive ML pipelines, experiment tracking, and model registries with MLflow, Kubeflow, and modern MLOps tools. | bulk | 52 | MIT |
+| [`opentype-avar-segment-map-validation`](../skills/opentype-avar-segment-map-validation/SKILL.md) | Verify OpenType avar 1.0 axis count, normalization anchors and non-retrograde mapping order. | bulk | 52 | MIT |
+| [`opentype-fvar-axis-instance-validation`](../skills/opentype-fvar-axis-instance-validation/SKILL.md) | Check variable font axis ranges and named-instance coordinates before shipping an editable font. | bulk | 52 | MIT |
 | [`party-planning`](../skills/party-planning/SKILL.md) | Estimate party food and drink quantities, select games, and draft hosting timelines using HostPartyPlay's published planning heuristics. | bulk | 52 | MIT |
 | [`pitch-psychologist`](../skills/pitch-psychologist/SKILL.md) | Structure pitches, decks, and talk tracks around audience beliefs, proof, and a clear decision when presentations need stronger progression. | bulk | 52 | MIT |
 | [`posix-shell-pro`](../skills/posix-shell-pro/SKILL.md) | Expert in strict POSIX sh scripting for maximum portability across Unix-like systems. Specializes in shell scripts that run on any POSIX-compliant shell (dash, ash, sh, bash --posi | bulk | 52 | MIT |

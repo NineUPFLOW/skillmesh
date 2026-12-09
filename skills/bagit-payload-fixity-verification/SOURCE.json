@@ -1,0 +1,16 @@
+{
+  "id": "bagit-payload-fixity-verification",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/bagit-payload-fixity-verification/SKILL.md",
+  "source_commit": "5ae700262fb751d7861fd292bc115d1bad66e477",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/5ae700262fb751d7861fd292bc115d1bad66e477/skills/bagit-payload-fixity-verification",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "bagit-payload-fixity-verification",
+  "digest": "ae97defba7bf2088487c10c2ebe4d13f59cfb4a557b7e0834f4c8bd38d5d51cf",
+  "support_files": [],
+  "synced_at": "2026-12-09T16:24:36Z"
+}

@@ -8,13 +8,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/hig-components-controls/SKILL.md
-  source_commit: 595eabf38537b79382c29f56f585cfc69e9052c9
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/595eabf38537b79382c29f56f585cfc69e9052c9/skills/hig-components-controls"
+  source_commit: 5ae700262fb751d7861fd292bc115d1bad66e477
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/5ae700262fb751d7861fd292bc115d1bad66e477/skills/hig-components-controls"
   upstream_name: hig-components-controls
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-08T21:18:04Z"
+  synced_at: "2026-12-09T16:24:24Z"
 ---
 
 # Apple HIG: Selection and Input Controls
@@ -49,20 +49,20 @@ Check for `.claude/apple-design-context.md` before asking questions. Use existin
 
 | Reference | Topic | Key content |
 |---|---|---|
-| [controls.md](https://github.com/sickn33/agentic-awesome-skills/blob/595eabf38537b79382c29f56f585cfc69e9052c9/skills/hig-components-controls/references/controls.md) | System controls | Control Center, Lock Screen and Action button controls |
-| [toggles.md](https://github.com/sickn33/agentic-awesome-skills/blob/595eabf38537b79382c29f56f585cfc69e9052c9/skills/hig-components-controls/references/toggles.md) | Toggles | On/off, immediate effect |
-| [segmented-controls.md](https://github.com/sickn33/agentic-awesome-skills/blob/595eabf38537b79382c29f56f585cfc69e9052c9/skills/hig-components-controls/references/segmented-controls.md) | Segmented controls | 2-5 options, equal weight |
-| [sliders.md](https://github.com/sickn33/agentic-awesome-skills/blob/595eabf38537b79382c29f56f585cfc69e9052c9/skills/hig-components-controls/references/sliders.md) | Sliders | Continuous range, min/max labels |
-| [steppers.md](https://github.com/sickn33/agentic-awesome-skills/blob/595eabf38537b79382c29f56f585cfc69e9052c9/skills/hig-components-controls/references/steppers.md) | Steppers | Fixed steps, bounded values |
-| [pickers.md](https://github.com/sickn33/agentic-awesome-skills/blob/595eabf38537b79382c29f56f585cfc69e9052c9/skills/hig-components-controls/references/pickers.md) | Pickers | Dates, times, long option sets |
-| [combo-boxes.md](https://github.com/sickn33/agentic-awesome-skills/blob/595eabf38537b79382c29f56f585cfc69e9052c9/skills/hig-components-controls/references/combo-boxes.md) | Combo boxes | macOS, type or select, custom values |
-| [text-fields.md](https://github.com/sickn33/agentic-awesome-skills/blob/595eabf38537b79382c29f56f585cfc69e9052c9/skills/hig-components-controls/references/text-fields.md) | Text fields | Short input, keyboard types, validation |
-| [text-views.md](https://github.com/sickn33/agentic-awesome-skills/blob/595eabf38537b79382c29f56f585cfc69e9052c9/skills/hig-components-controls/references/text-views.md) | Text views | Multi-line, comments, descriptions |
-| [labels.md](https://github.com/sickn33/agentic-awesome-skills/blob/595eabf38537b79382c29f56f585cfc69e9052c9/skills/hig-components-controls/references/labels.md) | Labels | Placement, VoiceOver support |
-| [token-fields.md](https://github.com/sickn33/agentic-awesome-skills/blob/595eabf38537b79382c29f56f585cfc69e9052c9/skills/hig-components-controls/references/token-fields.md) | Token fields | macOS, chips, tags, recipients |
-| [virtual-keyboards.md](https://github.com/sickn33/agentic-awesome-skills/blob/595eabf38537b79382c29f56f585cfc69e9052c9/skills/hig-components-controls/references/virtual-keyboards.md) | Virtual keyboards | Email, URL, number keyboard types |
-| [rating-indicators.md](https://github.com/sickn33/agentic-awesome-skills/blob/595eabf38537b79382c29f56f585cfc69e9052c9/skills/hig-components-controls/references/rating-indicators.md) | Rating indicators | Star ratings, display-only |
-| [gauges.md](https://github.com/sickn33/agentic-awesome-skills/blob/595eabf38537b79382c29f56f585cfc69e9052c9/skills/hig-components-controls/references/gauges.md) | Gauges | Level indicators, range display |
+| [controls.md](https://github.com/sickn33/agentic-awesome-skills/blob/5ae700262fb751d7861fd292bc115d1bad66e477/skills/hig-components-controls/references/controls.md) | System controls | Control Center, Lock Screen and Action button controls |
+| [toggles.md](https://github.com/sickn33/agentic-awesome-skills/blob/5ae700262fb751d7861fd292bc115d1bad66e477/skills/hig-components-controls/references/toggles.md) | Toggles | On/off, immediate effect |
+| [segmented-controls.md](https://github.com/sickn33/agentic-awesome-skills/blob/5ae700262fb751d7861fd292bc115d1bad66e477/skills/hig-components-controls/references/segmented-controls.md) | Segmented controls | 2-5 options, equal weight |
+| [sliders.md](https://github.com/sickn33/agentic-awesome-skills/blob/5ae700262fb751d7861fd292bc115d1bad66e477/skills/hig-components-controls/references/sliders.md) | Sliders | Continuous range, min/max labels |
+| [steppers.md](https://github.com/sickn33/agentic-awesome-skills/blob/5ae700262fb751d7861fd292bc115d1bad66e477/skills/hig-components-controls/references/steppers.md) | Steppers | Fixed steps, bounded values |
+| [pickers.md](https://github.com/sickn33/agentic-awesome-skills/blob/5ae700262fb751d7861fd292bc115d1bad66e477/skills/hig-components-controls/references/pickers.md) | Pickers | Dates, times, long option sets |
+| [combo-boxes.md](https://github.com/sickn33/agentic-awesome-skills/blob/5ae700262fb751d7861fd292bc115d1bad66e477/skills/hig-components-controls/references/combo-boxes.md) | Combo boxes | macOS, type or select, custom values |
+| [text-fields.md](https://github.com/sickn33/agentic-awesome-skills/blob/5ae700262fb751d7861fd292bc115d1bad66e477/skills/hig-components-controls/references/text-fields.md) | Text fields | Short input, keyboard types, validation |
+| [text-views.md](https://github.com/sickn33/agentic-awesome-skills/blob/5ae700262fb751d7861fd292bc115d1bad66e477/skills/hig-components-controls/references/text-views.md) | Text views | Multi-line, comments, descriptions |
+| [labels.md](https://github.com/sickn33/agentic-awesome-skills/blob/5ae700262fb751d7861fd292bc115d1bad66e477/skills/hig-components-controls/references/labels.md) | Labels | Placement, VoiceOver support |
+| [token-fields.md](https://github.com/sickn33/agentic-awesome-skills/blob/5ae700262fb751d7861fd292bc115d1bad66e477/skills/hig-components-controls/references/token-fields.md) | Token fields | macOS, chips, tags, recipients |
+| [virtual-keyboards.md](https://github.com/sickn33/agentic-awesome-skills/blob/5ae700262fb751d7861fd292bc115d1bad66e477/skills/hig-components-controls/references/virtual-keyboards.md) | Virtual keyboards | Email, URL, number keyboard types |
+| [rating-indicators.md](https://github.com/sickn33/agentic-awesome-skills/blob/5ae700262fb751d7861fd292bc115d1bad66e477/skills/hig-components-controls/references/rating-indicators.md) | Rating indicators | Star ratings, display-only |
+| [gauges.md](https://github.com/sickn33/agentic-awesome-skills/blob/5ae700262fb751d7861fd292bc115d1bad66e477/skills/hig-components-controls/references/gauges.md) | Gauges | Level indicators, range display |
 
 ## Output Format
 

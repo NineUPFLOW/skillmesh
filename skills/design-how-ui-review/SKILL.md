@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/design-how-ui-review/SKILL.md
-  source_commit: 595eabf38537b79382c29f56f585cfc69e9052c9
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/595eabf38537b79382c29f56f585cfc69e9052c9/skills/design-how-ui-review"
+  source_commit: 5ae700262fb751d7861fd292bc115d1bad66e477
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/5ae700262fb751d7861fd292bc115d1bad66e477/skills/design-how-ui-review"
   upstream_name: design-how-ui-review
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-08T21:18:03Z"
+  synced_at: "2026-12-09T16:24:24Z"
   upstream_category: design
 ---
 
@@ -42,7 +42,7 @@ A scoped audit gives no accessibility certification. Stay read-only on real acco
 
 ## Bundled resources
 
-Use the [bundled review criteria](https://github.com/sickn33/agentic-awesome-skills/blob/595eabf38537b79382c29f56f585cfc69e9052c9/skills/design-how-ui-review/references/criteria.md) for the visual, interaction, accessibility and responsive checks.
+Use the [bundled review criteria](https://github.com/sickn33/agentic-awesome-skills/blob/5ae700262fb751d7861fd292bc115d1bad66e477/skills/design-how-ui-review/references/criteria.md) for the visual, interaction, accessibility and responsive checks.
 
 ## Source
 

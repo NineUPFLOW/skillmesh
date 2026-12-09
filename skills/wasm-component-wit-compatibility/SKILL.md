@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/wasm-component-wit-compatibility/SKILL.md
-  source_commit: 595eabf38537b79382c29f56f585cfc69e9052c9
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/595eabf38537b79382c29f56f585cfc69e9052c9/skills/wasm-component-wit-compatibility"
+  source_commit: 5ae700262fb751d7861fd292bc115d1bad66e477
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/5ae700262fb751d7861fd292bc115d1bad66e477/skills/wasm-component-wit-compatibility"
   upstream_name: wasm-component-wit-compatibility
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-08T21:18:04Z"
+  synced_at: "2026-12-09T16:24:25Z"
   upstream_category: development
   upstream_tags: webassembly, wasm, component-model, wit, wasm-tools, compatibility
 ---
@@ -53,7 +53,7 @@ Audit direction defaults strictly to **`NEW_COMPONENT_ON_OLD_HOST`**:
 
 ### 2. Parse genuine WIT ASTs and binary components with `wasm-tools`
 
-Run the local verification suite in [WIT compatibility harness](https://github.com/sickn33/agentic-awesome-skills/blob/595eabf38537b79382c29f56f585cfc69e9052c9/skills/wasm-component-wit-compatibility/references/wit-compatibility-harness.md):
+Run the local verification suite in [WIT compatibility harness](https://github.com/sickn33/agentic-awesome-skills/blob/5ae700262fb751d7861fd292bc115d1bad66e477/skills/wasm-component-wit-compatibility/references/wit-compatibility-harness.md):
 
 1. Run `wasm-tools component wit <target> --json` (rejects invalid WIT/Wasm as `INVALID_INPUT` cleanly) to inspect resolved `packages`, `worlds`, `interfaces`, `types`, and `functions`.
 2. Run `wasm-tools component semver-check --prev <new-world> --new <old-world> <wit>` **only when both worlds live in the same `.wit` file/package source** (never substituting an unrelated third `.wit` fixture) to confirm official Component Model semver compatibility alongside structured AST diff diagnostics.
@@ -65,7 +65,7 @@ Always state explicitly that structural AST differences flag **conservative comp
 
 ## Examples
 
-Run the self-contained verification suite in [WIT compatibility harness](https://github.com/sickn33/agentic-awesome-skills/blob/595eabf38537b79382c29f56f585cfc69e9052c9/skills/wasm-component-wit-compatibility/references/wit-compatibility-harness.md):
+Run the self-contained verification suite in [WIT compatibility harness](https://github.com/sickn33/agentic-awesome-skills/blob/5ae700262fb751d7861fd292bc115d1bad66e477/skills/wasm-component-wit-compatibility/references/wit-compatibility-harness.md):
 
 ```text
 User request: "Check whether our plugin-v2 WIT world breaks hosts compiled against plugin-v1."

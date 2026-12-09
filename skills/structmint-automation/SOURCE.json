@@ -1,0 +1,16 @@
+{
+  "id": "structmint-automation",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/structmint-automation/SKILL.md",
+  "source_commit": "5ae700262fb751d7861fd292bc115d1bad66e477",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/5ae700262fb751d7861fd292bc115d1bad66e477/skills/structmint-automation",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "structmint-automation",
+  "digest": "fec235179d796e2308906df4bbfa1a31f876896649945962ee73e3575deaa688",
+  "support_files": [],
+  "synced_at": "2026-12-09T16:24:58Z"
+}

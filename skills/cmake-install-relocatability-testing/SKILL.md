@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/cmake-install-relocatability-testing/SKILL.md
-  source_commit: 595eabf38537b79382c29f56f585cfc69e9052c9
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/595eabf38537b79382c29f56f585cfc69e9052c9/skills/cmake-install-relocatability-testing"
+  source_commit: 5ae700262fb751d7861fd292bc115d1bad66e477
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/5ae700262fb751d7861fd292bc115d1bad66e477/skills/cmake-install-relocatability-testing"
   upstream_name: cmake-install-relocatability-testing
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-08T21:18:03Z"
+  synced_at: "2026-12-09T16:24:24Z"
   upstream_category: development
   upstream_tags: cmake, packaging, native
 ---
@@ -33,7 +33,7 @@ Test the consumer-facing package after relocating its install tree. Catch import
 
 ## Prerequisites
 
-Supply a trusted installed package, a separate minimal consumer and their saved evidence. The verified fixture uses CMake 3.31.6 and GCC 14.2.0 on Linux. The harness uses Python 3.12 and its standard library. Use [the verification reference](https://github.com/sickn33/agentic-awesome-skills/blob/595eabf38537b79382c29f56f585cfc69e9052c9/skills/cmake-install-relocatability-testing/references/verification.md) for the input contract and runnable block.
+Supply a trusted installed package, a separate minimal consumer and their saved evidence. The verified fixture uses CMake 3.31.6 and GCC 14.2.0 on Linux. The harness uses Python 3.12 and its standard library. Use [the verification reference](https://github.com/sickn33/agentic-awesome-skills/blob/5ae700262fb751d7861fd292bc115d1bad66e477/skills/cmake-install-relocatability-testing/references/verification.md) for the input contract and runnable block.
 
 ## How It Works
 

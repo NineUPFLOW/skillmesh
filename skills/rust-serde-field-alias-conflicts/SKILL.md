@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/rust-serde-field-alias-conflicts/SKILL.md
-  source_commit: 595eabf38537b79382c29f56f585cfc69e9052c9
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/595eabf38537b79382c29f56f585cfc69e9052c9/skills/rust-serde-field-alias-conflicts"
+  source_commit: 5ae700262fb751d7861fd292bc115d1bad66e477
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/5ae700262fb751d7861fd292bc115d1bad66e477/skills/rust-serde-field-alias-conflicts"
   upstream_name: rust-serde-field-alias-conflicts
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-08T21:18:04Z"
+  synced_at: "2026-12-09T16:24:25Z"
   upstream_category: development
   upstream_tags: rust, serde, serde-json, compatibility, field-alias
 ---
@@ -57,7 +57,7 @@ metadata:
 
 ## Example
 
-[Accept agreeing field names](https://github.com/sickn33/agentic-awesome-skills/blob/595eabf38537b79382c29f56f585cfc69e9052c9/skills/rust-serde-field-alias-conflicts/references/accept-agreeing-field-names.md) demonstrates a failing alias on a dual-written setting. It reads both names separately, checks their agreement, and emits only the canonical name.
+[Accept agreeing field names](https://github.com/sickn33/agentic-awesome-skills/blob/5ae700262fb751d7861fd292bc115d1bad66e477/skills/rust-serde-field-alias-conflicts/references/accept-agreeing-field-names.md) demonstrates a failing alias on a dual-written setting. It reads both names separately, checks their agreement, and emits only the canonical name.
 
 ## Limitations
 

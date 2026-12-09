@@ -9,20 +9,20 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/email-deliverability-gate/SKILL.md
-  source_commit: 595eabf38537b79382c29f56f585cfc69e9052c9
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/595eabf38537b79382c29f56f585cfc69e9052c9/skills/email-deliverability-gate"
+  source_commit: 5ae700262fb751d7861fd292bc115d1bad66e477
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/5ae700262fb751d7861fd292bc115d1bad66e477/skills/email-deliverability-gate"
   upstream_name: email-deliverability-gate
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-08T21:18:03Z"
+  synced_at: "2026-12-09T16:24:24Z"
   upstream_category: security
   upstream_tags: email, deliverability, cold-email, compliance, drafts
 ---
 
 # Email Deliverability Gate
 
-Adapted from [neutral-Stage/gmail-mcp-server](https://github.com/neutral-Stage/gmail-mcp-server/tree/90ea90311da2d5c4ca68ee511f65bfe6e1de60e0/skills/email-deliverability-gate) at commit `90ea90311da2d5c4ca68ee511f65bfe6e1de60e0` (MIT license retained in `LICENSE`). Because this markdown catalog intake excludes executable Python helpers, the deterministic scoring rules from `deliverability_gate.py` are documented inline and in [deliverability rubric reference](https://github.com/sickn33/agentic-awesome-skills/blob/595eabf38537b79382c29f56f585cfc69e9052c9/skills/email-deliverability-gate/references/deliverability-rubric.md).
+Adapted from [neutral-Stage/gmail-mcp-server](https://github.com/neutral-Stage/gmail-mcp-server/tree/90ea90311da2d5c4ca68ee511f65bfe6e1de60e0/skills/email-deliverability-gate) at commit `90ea90311da2d5c4ca68ee511f65bfe6e1de60e0` (MIT license retained in `LICENSE`). Because this markdown catalog intake excludes executable Python helpers, the deterministic scoring rules from `deliverability_gate.py` are documented inline and in [deliverability rubric reference](https://github.com/sickn33/agentic-awesome-skills/blob/5ae700262fb751d7861fd292bc115d1bad66e477/skills/email-deliverability-gate/references/deliverability-rubric.md).
 
 ## Overview
 
@@ -41,7 +41,7 @@ Compared with existing skills in this catalog:
 ## Prerequisites
 
 - User-supplied draft text (`to`, `subject`, `body`, `mode`: `"cold"` or `"reply"`, and optional recipient `verification_status`). Requires no OAuth credentials, network requests, or mailbox write permissions.
-- Consult [deliverability rubric reference](https://github.com/sickn33/agentic-awesome-skills/blob/595eabf38537b79382c29f56f585cfc69e9052c9/skills/email-deliverability-gate/references/deliverability-rubric.md) for all penalty weights and thresholds.
+- Consult [deliverability rubric reference](https://github.com/sickn33/agentic-awesome-skills/blob/5ae700262fb751d7861fd292bc115d1bad66e477/skills/email-deliverability-gate/references/deliverability-rubric.md) for all penalty weights and thresholds.
 
 ## How It Works
 
@@ -51,7 +51,7 @@ Collect `to`, `subject`, `body`, `mode` (`"cold"` or `"reply"`), and any supplie
 
 ### 2. Score blockers and warnings against the rubric
 
-Evaluate each draft starting from `100` using [deliverability rubric reference](https://github.com/sickn33/agentic-awesome-skills/blob/595eabf38537b79382c29f56f585cfc69e9052c9/skills/email-deliverability-gate/references/deliverability-rubric.md):
+Evaluate each draft starting from `100` using [deliverability rubric reference](https://github.com/sickn33/agentic-awesome-skills/blob/5ae700262fb751d7861fd292bc115d1bad66e477/skills/email-deliverability-gate/references/deliverability-rubric.md):
 
 1. Check blockers (`HOLD`): missing/malformed `to`, cold drafts marked `invalid`/`undeliverable`/`disposable`/`bounced`, unfilled placeholders (`{{...}}`, `[FIRST_NAME]`, `<NAME>`), blank subject/body, or deceptive `Re:`/`Fwd:` prefixes on cold outreach.
 2. Deduct warnings: unverified/catch-all cold recipients (`-10`), long or wordy subjects (`-6` to `-8`), ALL-CAPS or `!!`/`$$` punctuation (`-10` to `-12`), word-count drift outside `50–115` words (`-5` to `-15`), spam trigger phrases (`-8` each, max `-24`), AI clichés (`-6` each, max `-18`), `> 1` URL in cold copy (`-12`), missing `?` CTA (`-8`), missing opt-out phrasing (`-8`), or binding legal/pricing commitments (`-10`).

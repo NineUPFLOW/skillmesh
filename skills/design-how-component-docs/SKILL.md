@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/design-how-component-docs/SKILL.md
-  source_commit: 595eabf38537b79382c29f56f585cfc69e9052c9
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/595eabf38537b79382c29f56f585cfc69e9052c9/skills/design-how-component-docs"
+  source_commit: 5ae700262fb751d7861fd292bc115d1bad66e477
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/5ae700262fb751d7861fd292bc115d1bad66e477/skills/design-how-component-docs"
   upstream_name: design-how-component-docs
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-08T21:18:03Z"
+  synced_at: "2026-12-09T16:24:24Z"
   upstream_category: design
 ---
 
@@ -42,7 +42,7 @@ Covers a single component. Missing examples, tests or behavior stay visible as g
 
 ## Bundled resources
 
-Use the bundled [component-entry format](https://github.com/sickn33/agentic-awesome-skills/blob/595eabf38537b79382c29f56f585cfc69e9052c9/skills/design-how-component-docs/references/doc-format.md) for the anatomy, usage and behavior table.
+Use the bundled [component-entry format](https://github.com/sickn33/agentic-awesome-skills/blob/5ae700262fb751d7861fd292bc115d1bad66e477/skills/design-how-component-docs/references/doc-format.md) for the anatomy, usage and behavior table.
 
 ## Source
 

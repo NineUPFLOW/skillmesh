@@ -4,13 +4,13 @@
   "source_id": "agentic-awesome-skills",
   "source": "sickn33/agentic-awesome-skills",
   "source_path": "skills/extract-document-data/SKILL.md",
-  "source_commit": "595eabf38537b79382c29f56f585cfc69e9052c9",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/595eabf38537b79382c29f56f585cfc69e9052c9/skills/extract-document-data",
+  "source_commit": "5ae700262fb751d7861fd292bc115d1bad66e477",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/5ae700262fb751d7861fd292bc115d1bad66e477/skills/extract-document-data",
   "license": "Apache-2.0",
   "attribution": "sickn33 / AAS contributors",
   "tier": "bulk",
   "upstream_name": "extract-document-data",
-  "digest": "636f35d3993cf610b7c8734a4d52e8892048f0879c265b4d5db7afbd3efe22ab",
+  "digest": "e329e4a683887c835c61a682c7e262aaaea47275d6017436b0988101d2425942",
   "support_files": [],
-  "synced_at": "2026-12-08T21:18:14Z"
+  "synced_at": "2026-12-09T16:24:41Z"
 }

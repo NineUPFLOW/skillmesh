@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/python-argparse-forwarded-options/SKILL.md
-  source_commit: 595eabf38537b79382c29f56f585cfc69e9052c9
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/595eabf38537b79382c29f56f585cfc69e9052c9/skills/python-argparse-forwarded-options"
+  source_commit: 5ae700262fb751d7861fd292bc115d1bad66e477
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/5ae700262fb751d7861fd292bc115d1bad66e477/skills/python-argparse-forwarded-options"
   upstream_name: python-argparse-forwarded-options
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-08T21:18:04Z"
+  synced_at: "2026-12-09T16:24:25Z"
   upstream_category: development
   upstream_tags: python, argparse, cli, subprocess, compatibility
 ---
@@ -57,7 +57,7 @@ Make it clear which arguments belong to a wrapper and which go to the command it
 
 ## Example
 
-[Keep child flags and values intact](https://github.com/sickn33/agentic-awesome-skills/blob/595eabf38537b79382c29f56f585cfc69e9052c9/skills/python-argparse-forwarded-options/references/preserve-the-forwarded-argv.md) demonstrates a partial-parse collision and two fixes. The fixture compares argument lists without starting a child process.
+[Keep child flags and values intact](https://github.com/sickn33/agentic-awesome-skills/blob/5ae700262fb751d7861fd292bc115d1bad66e477/skills/python-argparse-forwarded-options/references/preserve-the-forwarded-argv.md) demonstrates a partial-parse collision and two fixes. The fixture compares argument lists without starting a child process.
 
 ## Limitations
 

@@ -1,0 +1,16 @@
+{
+  "id": "appstream-desktop-launchable-audit",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/appstream-desktop-launchable-audit/SKILL.md",
+  "source_commit": "5ae700262fb751d7861fd292bc115d1bad66e477",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/5ae700262fb751d7861fd292bc115d1bad66e477/skills/appstream-desktop-launchable-audit",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "appstream-desktop-launchable-audit",
+  "digest": "af703cc7cd55bf0380a6c7c5c2065c8306acdac75ccf576fb5d6d42515bd3b57",
+  "support_files": [],
+  "synced_at": "2026-12-09T16:24:36Z"
+}

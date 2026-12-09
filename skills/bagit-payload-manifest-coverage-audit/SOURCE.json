@@ -1,0 +1,16 @@
+{
+  "id": "bagit-payload-manifest-coverage-audit",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/bagit-payload-manifest-coverage-audit/SKILL.md",
+  "source_commit": "5ae700262fb751d7861fd292bc115d1bad66e477",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/5ae700262fb751d7861fd292bc115d1bad66e477/skills/bagit-payload-manifest-coverage-audit",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "bagit-payload-manifest-coverage-audit",
+  "digest": "a835469a6b4096e26b41ab939ea169a5b483ce004b591c4256dfe290c7c416c2",
+  "support_files": [],
+  "synced_at": "2026-12-09T16:24:36Z"
+}

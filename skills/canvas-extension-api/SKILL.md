@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: OpenHands/extensions
   source_path: skills/canvas-extension-api/SKILL.md
-  source_commit: 4e685ca3295a97219989815b2318f6a87ad7a2ac
-  source_url: "https://github.com/OpenHands/extensions/tree/4e685ca3295a97219989815b2318f6a87ad7a2ac/skills/canvas-extension-api"
+  source_commit: f51ce01c12b7f398f1217b8c3ce6267881ba93af
+  source_url: "https://github.com/OpenHands/extensions/tree/f51ce01c12b7f398f1217b8c3ce6267881ba93af/skills/canvas-extension-api"
   upstream_name: canvas-extension-api
   upstream_license: MIT
   attribution: OpenHands
   tier: core
-  synced_at: "2026-12-08T04:20:45Z"
+  synced_at: "2026-12-09T16:23:43Z"
 ---
 
 # Canvas Extensions API

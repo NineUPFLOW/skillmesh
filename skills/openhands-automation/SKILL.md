@@ -19,13 +19,13 @@ metadata:
   origin: upstream
   source: OpenHands/extensions
   source_path: skills/openhands-automation/SKILL.md
-  source_commit: 4e685ca3295a97219989815b2318f6a87ad7a2ac
-  source_url: "https://github.com/OpenHands/extensions/tree/4e685ca3295a97219989815b2318f6a87ad7a2ac/skills/openhands-automation"
+  source_commit: f51ce01c12b7f398f1217b8c3ce6267881ba93af
+  source_url: "https://github.com/OpenHands/extensions/tree/f51ce01c12b7f398f1217b8c3ce6267881ba93af/skills/openhands-automation"
   upstream_name: openhands-automation
   upstream_license: MIT
   attribution: OpenHands
   tier: core
-  synced_at: "2026-12-08T04:20:45Z"
+  synced_at: "2026-12-09T16:23:43Z"
   upstream_tags: "automation, automations, scheduled task, cron job, cron schedule, webhook, webhooks, event trigger, github event, pull request automation, issue automation, {'/automation': 'create'}"
 ---
 

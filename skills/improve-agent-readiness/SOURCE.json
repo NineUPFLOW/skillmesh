@@ -4,16 +4,16 @@
   "source_id": "openhands",
   "source": "OpenHands/extensions",
   "source_path": "plugins/onboarding/skills/improve-agent-readiness/SKILL.md",
-  "source_commit": "4e685ca3295a97219989815b2318f6a87ad7a2ac",
-  "source_url": "https://github.com/OpenHands/extensions/tree/4e685ca3295a97219989815b2318f6a87ad7a2ac/plugins/onboarding/skills/improve-agent-readiness",
+  "source_commit": "f51ce01c12b7f398f1217b8c3ce6267881ba93af",
+  "source_url": "https://github.com/OpenHands/extensions/tree/f51ce01c12b7f398f1217b8c3ce6267881ba93af/plugins/onboarding/skills/improve-agent-readiness",
   "license": "MIT",
   "attribution": "OpenHands",
   "tier": "core",
   "upstream_name": "improve-agent-readiness",
-  "digest": "512478df68709296386daac22aca6bf0db619997bfc6a38dac33186faa6ac919",
+  "digest": "9d5292f30fa92dc393d4a2ea1ef8fa4d085f3885c31772c07a918ad693d1f388",
   "support_files": [
     "README.md",
     "references/criteria.md"
   ],
-  "synced_at": "2026-12-08T04:20:58Z"
+  "synced_at": "2026-12-09T16:24:47Z"
 }

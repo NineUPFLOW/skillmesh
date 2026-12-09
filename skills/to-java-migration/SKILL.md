@@ -8,13 +8,13 @@ metadata:
   origin: upstream
   source: OpenHands/extensions
   source_path: plugins/cobol-modernization/skills/to-java-migration/SKILL.md
-  source_commit: 4e685ca3295a97219989815b2318f6a87ad7a2ac
-  source_url: "https://github.com/OpenHands/extensions/tree/4e685ca3295a97219989815b2318f6a87ad7a2ac/plugins/cobol-modernization/skills/to-java-migration"
+  source_commit: f51ce01c12b7f398f1217b8c3ce6267881ba93af
+  source_url: "https://github.com/OpenHands/extensions/tree/f51ce01c12b7f398f1217b8c3ce6267881ba93af/plugins/cobol-modernization/skills/to-java-migration"
   upstream_name: to-java-migration
   upstream_license: MIT
   attribution: OpenHands
   tier: core
-  synced_at: "2026-12-08T04:20:45Z"
+  synced_at: "2026-12-09T16:23:43Z"
   upstream_tags: cobol to java, cobol migration, cobol modernization, migrate cobol
 ---
 
@@ -56,8 +56,8 @@ If test fixtures exist (see `cobol-build-setup` skill):
 
 ## References
 
-- See [references/cobol-to-java-example.md](https://github.com/OpenHands/extensions/blob/4e685ca3295a97219989815b2318f6a87ad7a2ac/plugins/cobol-modernization/skills/to-java-migration/references/cobol-to-java-example.md) for a complete transformation example
-- See [references/datatype-mappings.md](https://github.com/OpenHands/extensions/blob/4e685ca3295a97219989815b2318f6a87ad7a2ac/plugins/cobol-modernization/skills/to-java-migration/references/datatype-mappings.md) for COBOL→Java type mappings
+- See [references/cobol-to-java-example.md](https://github.com/OpenHands/extensions/blob/f51ce01c12b7f398f1217b8c3ce6267881ba93af/plugins/cobol-modernization/skills/to-java-migration/references/cobol-to-java-example.md) for a complete transformation example
+- See [references/datatype-mappings.md](https://github.com/OpenHands/extensions/blob/f51ce01c12b7f398f1217b8c3ce6267881ba93af/plugins/cobol-modernization/skills/to-java-migration/references/datatype-mappings.md) for COBOL→Java type mappings
 
 ## Done When
 

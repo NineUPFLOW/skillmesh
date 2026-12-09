@@ -1,0 +1,16 @@
+{
+  "id": "xdg-dbus-activation-identity-audit",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/xdg-dbus-activation-identity-audit/SKILL.md",
+  "source_commit": "5ae700262fb751d7861fd292bc115d1bad66e477",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/5ae700262fb751d7861fd292bc115d1bad66e477/skills/xdg-dbus-activation-identity-audit",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "xdg-dbus-activation-identity-audit",
+  "digest": "66a04a07f7b2fc1b34b496b3f60cca4c59c1f20e39dd48f806509ddbdc8956e4",
+  "support_files": [],
+  "synced_at": "2026-12-09T16:25:00Z"
+}

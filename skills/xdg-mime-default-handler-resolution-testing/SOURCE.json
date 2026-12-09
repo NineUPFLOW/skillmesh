@@ -1,0 +1,16 @@
+{
+  "id": "xdg-mime-default-handler-resolution-testing",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/xdg-mime-default-handler-resolution-testing/SKILL.md",
+  "source_commit": "5ae700262fb751d7861fd292bc115d1bad66e477",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/5ae700262fb751d7861fd292bc115d1bad66e477/skills/xdg-mime-default-handler-resolution-testing",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "xdg-mime-default-handler-resolution-testing",
+  "digest": "de58c6b5267065c544c5d09e33c21f5bf5e4659fa3f3c14fc0d0b36a2b145cc0",
+  "support_files": [],
+  "synced_at": "2026-12-09T16:25:00Z"
+}

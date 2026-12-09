@@ -2,7 +2,7 @@
 
 > Brand identity, visual systems, typography, illustration and design ops.
 
-[Back to the catalog](../README.md) · 59 skills
+[Back to the catalog](../README.md) · 60 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -33,6 +33,7 @@
 | [`agent-reels`](../skills/agent-reels/SKILL.md) | Find animation and video references on 1human, consult a human-agent shared library, and contribute public creations only with prior owner permission. | bulk | 54 | MIT |
 | [`better-writing`](../skills/better-writing/SKILL.md) | Writes and reviews interface copy, from labels and errors to empty states and confirmations, so it matches the product's voice and tells people what to do next. | bulk | 54 | MIT |
 | [`design-md`](../skills/design-md/SKILL.md) | Analyze Stitch projects and synthesize a semantic design system into DESIGN.md files | bulk | 54 | MIT |
+| [`design-research-check`](../skills/design-research-check/SKILL.md) | Research real design references before redesigning a page that looks generic or AI-made, then build the chosen direction and check the render. | bulk | 54 | MIT |
 | [`design-token-alias-validation`](../skills/design-token-alias-validation/SKILL.md) | Audit DTCG 2025.10 design-token alias chains offline across curly-brace references, JSON Pointer $ref, $extends, group $type inheritance, cycles, missing targets, and type mismatch | bulk | 54 | MIT |
 | [`dotlottie-bundle-validation`](../skills/dotlottie-bundle-validation/SKILL.md) | Audit local dotLottie 2.0 (.lottie) ZIP archives offline for manifest schema, declared animations, image assets, themes, state machines, duplicate entries, and path safety. | bulk | 54 | MIT |
 | [`interface-review`](../skills/interface-review/SKILL.md) | Reviews a branch, pull request or uncommitted change for the interface problems it introduced or regressed, across accessibility, layout, writing, typography, color and UI. | bulk | 54 | MIT |

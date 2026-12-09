@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/post-quantum-crypto-audit/SKILL.md
-  source_commit: 595eabf38537b79382c29f56f585cfc69e9052c9
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/595eabf38537b79382c29f56f585cfc69e9052c9/skills/post-quantum-crypto-audit"
+  source_commit: 5ae700262fb751d7861fd292bc115d1bad66e477
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/5ae700262fb751d7861fd292bc115d1bad66e477/skills/post-quantum-crypto-audit"
   upstream_name: post-quantum-crypto-audit
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-08T21:18:04Z"
+  synced_at: "2026-12-09T16:24:25Z"
   upstream_category: security
   upstream_tags: security, cryptography, post-quantum, nist, migration, tls
 ---
@@ -35,11 +35,11 @@ Produce a source-backed cryptographic inventory and a prioritized migration. Sta
 ## Prerequisites
 
 - Identify repository scope, security policy, supported peers, and the runtime versions that matter. Treat production, managed services, and key stores as separate access scopes.
-- Read the [standards baseline](https://github.com/sickn33/agentic-awesome-skills/blob/595eabf38537b79382c29f56f585cfc69e9052c9/skills/post-quantum-crypto-audit/references/standards-baseline.md) before recommending a named algorithm, protocol binding, library version, or deadline. Recheck the relevant primary source when making a current recommendation or implementing a change.
+- Read the [standards baseline](https://github.com/sickn33/agentic-awesome-skills/blob/5ae700262fb751d7861fd292bc115d1bad66e477/skills/post-quantum-crypto-audit/references/standards-baseline.md) before recommending a named algorithm, protocol binding, library version, or deadline. Recheck the relevant primary source when making a current recommendation or implementing a change.
 
 ## 1. Build an evidence-backed inventory
 
-- Follow [inventory and migration checks](https://github.com/sickn33/agentic-awesome-skills/blob/595eabf38537b79382c29f56f585cfc69e9052c9/skills/post-quantum-crypto-audit/references/inventory-and-migration.md). Search source, dependency manifests and locks, configurations, infrastructure, and build inputs. Trace actual callers and the linked provider. Include delegated TLS termination and KMS when evidence is available.
+- Follow [inventory and migration checks](https://github.com/sickn33/agentic-awesome-skills/blob/5ae700262fb751d7861fd292bc115d1bad66e477/skills/post-quantum-crypto-audit/references/inventory-and-migration.md). Search source, dependency manifests and locks, configurations, infrastructure, and build inputs. Trace actual callers and the linked provider. Include delegated TLS termination and KMS when evidence is available.
 - Record purpose, location, algorithm and strength, protocol or format, runtime version, asset lifetime, peer constraints, and evidence. Mark findings as observed, configured, dependency-only, or unresolved.
 - Review results for reachability. An old algorithm name in a fixture, checksum, or compatibility reader has different impact from a deployed signing or encryption path.
 
@@ -65,7 +65,7 @@ Trace the deployed TLS and signing paths, rank the findings, and propose
 versioned replacements. Keep this pass read-only.
 ```
 
-[Verify a hybrid TLS rollout](https://github.com/sickn33/agentic-awesome-skills/blob/595eabf38537b79382c29f56f585cfc69e9052c9/skills/post-quantum-crypto-audit/references/verify-a-hybrid-tls-rollout.md) demonstrates a local group negotiation, an explicit compatibility exception, and required-mode rejection.
+[Verify a hybrid TLS rollout](https://github.com/sickn33/agentic-awesome-skills/blob/5ae700262fb751d7861fd292bc115d1bad66e477/skills/post-quantum-crypto-audit/references/verify-a-hybrid-tls-rollout.md) demonstrates a local group negotiation, an explicit compatibility exception, and required-mode rejection.
 
 ## Limitations
 

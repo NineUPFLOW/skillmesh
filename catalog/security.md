@@ -2,7 +2,7 @@
 
 > AppSec, threat modeling, pentesting, secrets, supply chain and compliance hardening.
 
-[Back to the catalog](../README.md) · 289 skills
+[Back to the catalog](../README.md) · 313 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -205,6 +205,7 @@
 | [`openclaw-deployment-hardening`](../skills/openclaw-deployment-hardening/SKILL.md) | Secure OpenClaw deployments with preflight hardening checks, CI/CD guardrails, container runtime restrictions, and post-deploy verification. | bulk | 58 | MIT |
 | [`supabase-edge-function-caller-auth`](../skills/supabase-edge-function-caller-auth/SKILL.md) | Audit and fix who can call each Supabase Edge Function: verify_jwt settings, withSupabase auth modes, role checks, webhook signatures and CORS, especially in Lovable/Bolt SPAs. | bulk | 58 | MIT |
 | [`container-security-hardening`](../skills/container-security-hardening/SKILL.md) | Harden Docker/container images and runtime deployments with secure base images, non-root users, CVE scanning, SBOM/signing, seccomp/AppArmor, and Kubernetes pod security controls. | bulk | 57 | MIT |
+| [`lintlang-audit`](../skills/lintlang-audit/SKILL.md) | Audit named agent instructions, tool definitions, and supported Python prompts with local LintLang checks; return finding codes and locations without changing files. | bulk | 57 | Apache-2.0 |
 | [`threat-modeling-expert`](../skills/threat-modeling-expert/SKILL.md) | Expert in threat modeling methodologies, security architecture review, and risk assessment. Masters STRIDE, PASTA, attack trees, and security requirement extraction. Use PROACTIVEL | community | 57 | MIT |
 | [`audit-skills`](../skills/audit-skills/SKILL.md) | Expert security auditor for AI Skills and Bundles. Performs non-intrusive static analysis to identify malicious patterns, data leaks, system stability risks, and obfuscated payload | bulk | 56 | MIT |
 | [`google-cloud-waf-security`](../skills/google-cloud-waf-security/SKILL.md) | Generates security-focused guidance for Google Cloud workloads based on the Google Cloud Well-Architected Framework (WAF). Use to evaluate a workload, identify security requirement | community | 56 | MIT |
@@ -219,7 +220,6 @@
 | [`firmware-analyst`](../skills/firmware-analyst/SKILL.md) | Expert firmware analyst specializing in embedded systems, IoT security, and hardware reverse engineering. | bulk | 55 | MIT |
 | [`firmware-pentest`](../skills/firmware-pentest/SKILL.md) | Firmware penetration testing following the OWASP FSTM nine-stage flow: extraction, EMBA automation, Firmadyne/QEMU emulation, AFL++ fuzzing, and hands-on exploitation in authorized | bulk | 55 | MIT |
 | [`frontend-mobile-security-xss-scan`](../skills/frontend-mobile-security-xss-scan/SKILL.md) | Inspect frontend code for XSS injection points, unsafe DOM manipulation, and missing sanitization. | bulk | 55 | MIT |
-| [`lintlang-audit`](../skills/lintlang-audit/SKILL.md) | Audit named agent instructions, tool definitions, and supported Python prompts with local LintLang checks; return finding codes and locations without changing files. | bulk | 55 | Apache-2.0 |
 | [`patch-diff-exploit`](../skills/patch-diff-exploit/SKILL.md) | Locate vulnerability fixes in vendor patches, diff binaries across versions, and build N-day PoCs. Attack-side complement to binary-diff for authorized research. | bulk | 55 | MIT |
 | [`pentest-tools`](../skills/pentest-tools/SKILL.md) | Operate 20+ penetration-testing tools (Nmap, Nuclei, SQLMap, FFUF, Hashcat, and more) through structured workflows with consistent output handling. | bulk | 55 | MIT |
 | [`supply-chain-security`](../skills/supply-chain-security/SKILL.md) | Software supply-chain security assessment: SBOM generation, SCA scanning, CI/CD pipeline review, container image audit, build integrity, dependency provenance, and vulnerability re | bulk | 55 | MIT |
@@ -242,8 +242,21 @@
 | [`hunt-sharepoint`](../skills/hunt-sharepoint/SKILL.md) | Hunt Microsoft SharePoint Server (2013/2016/2019/Subscription Edition) on-prem farms | bulk | 53 | MIT |
 | [`security-audit-static`](../skills/security-audit-static/SKILL.md) | Only when a security audit is asked for (ship-check asks by name; a release proposes one, never runs it): a static audit of AI-built code against its documented trust boundaries. | bulk | 53 | MIT |
 | [`vmware-vcenter-attack`](../skills/vmware-vcenter-attack/SKILL.md) | VMware vSphere / vCenter Server external attack matrix | bulk | 53 | MIT |
+| [`appstream-desktop-launchable-audit`](../skills/appstream-desktop-launchable-audit/SKILL.md) | Compare declared AppStream desktop-id launchables with the desktop files staged for the same release. | bulk | 52 | MIT |
+| [`bagit-declaration-encoding-audit`](../skills/bagit-declaration-encoding-audit/SKILL.md) | Check the two-line BagIt 1.0 declaration against a defined ASCII-compatible UTF-8 tag-file profile. | bulk | 52 | MIT |
+| [`bagit-payload-oxum-audit`](../skills/bagit-payload-oxum-audit/SKILL.md) | Recompute the payload's octet and stream counts and compare them with the supplied BagIt Payload-Oxum value. | bulk | 52 | MIT |
 | [`email-deliverability-gate`](../skills/email-deliverability-gate/SKILL.md) | Audit draft emails for unfilled placeholders, invalid recipient signals, deceptive Re:/Fwd: prefixes, spam triggers, and binding commitments before draft staging. | bulk | 52 | MIT |
+| [`flatpak-exported-desktop-artifact-audit`](../skills/flatpak-exported-desktop-artifact-audit/SKILL.md) | Compare staged Flatpak desktop and MetaInfo basenames with the selected application ID and export conventions. | bulk | 52 | MIT |
 | [`frontend-security-coder`](../skills/frontend-security-coder/SKILL.md) | Expert in secure frontend coding practices specializing in XSS prevention, output sanitization, and client-side security patterns. | bulk | 52 | MIT |
+| [`geopackage-contents-table-link-audit`](../skills/geopackage-contents-table-link-audit/SKILL.md) | Compare registered feature, tile and attribute tables with an independent inventory of locally staged SQL relations. | bulk | 52 | MIT |
+| [`geopackage-extension-registration-audit`](../skills/geopackage-extension-registration-audit/SKILL.md) | Compare selected expected extension registrations with the staged GeoPackage catalogue and detect ambiguous scopes. | bulk | 52 | MIT |
+| [`geopackage-geometry-envelope-audit`](../skills/geopackage-geometry-envelope-audit/SKILL.md) | Check the bounded GeoPackageBinary standard geometry header, SRS and envelope bounds from captured bytes. | bulk | 52 | MIT |
+| [`geopackage-header-conformance-audit`](../skills/geopackage-header-conformance-audit/SKILL.md) | Identify a staged GeoPackage 1.4.0 transfer by the exact SQLite signature and recorded application and user versions. | bulk | 52 | MIT |
+| [`geopackage-related-tables-mapping-audit`](../skills/geopackage-related-tables-mapping-audit/SKILL.md) | Detect mapping rows whose base or related IDs no longer exist in a captured GeoPackage relation. | bulk | 52 | MIT |
+| [`geopackage-rtree-id-envelope-audit`](../skills/geopackage-rtree-id-envelope-audit/SKILL.md) | Compare saved RTree rows with independently captured feature IDs and outward-compatible XY bounds. | bulk | 52 | MIT |
+| [`geopackage-srs-catalog-audit`](../skills/geopackage-srs-catalog-audit/SKILL.md) | Check required spatial reference rows, authority IDs and all SRS references in the selected GeoPackage capture. | bulk | 52 | MIT |
+| [`geopackage-tile-coordinate-range-audit`](../skills/geopackage-tile-coordinate-range-audit/SKILL.md) | Check tile row and column ranges and coordinate uniqueness for a staged offline raster pyramid. | bulk | 52 | MIT |
+| [`geopackage-tile-matrix-set-extent-audit`](../skills/geopackage-tile-matrix-set-extent-audit/SKILL.md) | Recompute GeoPackage tile matrix extents from matrix dimensions, tile dimensions and projected pixel sizes. | bulk | 52 | MIT |
 | [`git-lfs-pointer-payload-audit`](../skills/git-lfs-pointer-payload-audit/SKILL.md) | Check the declared size and SHA-256 of a Git LFS v1 pointer against an explicitly supplied local payload without fetching it. | bulk | 52 | MIT |
 | [`git-tree-path-portability-audit`](../skills/git-tree-path-portability-audit/SKILL.md) | Find case and naming conflicts in a committed Git tree before a Windows, Linux, or macOS checkout changes what is visible. | bulk | 52 | MIT |
 | [`gltf-accessor-buffer-span-audit`](../skills/gltf-accessor-buffer-span-audit/SKILL.md) | Check a non-sparse glTF accessor's byte range and alignment before decoding packed or interleaved SCALAR and VEC elements. | bulk | 52 | MIT |
@@ -257,7 +270,14 @@
 | [`llm-api-purity-check`](../skills/llm-api-purity-check/SKILL.md) | Audit third-party LLM API proxies and gateways locally for hidden prompt injection, model substitution, broken Prompt Caching, unexpected thinking-signature behavior, and token bil | bulk | 52 | MIT |
 | [`local-legal-seo-audit`](../skills/local-legal-seo-audit/SKILL.md) | Audit and improve local SEO for law firms, attorneys, forensic experts and legal/professional services sites with local presence, focusing on GBP, directories, E-E-A-T and practice | bulk | 52 | MIT |
 | [`network-engineer`](../skills/network-engineer/SKILL.md) | Expert network engineer specializing in modern cloud networking, security architectures, and performance optimization. | bulk | 52 | MIT |
+| [`ocfl-inventory-content-manifest-audit`](../skills/ocfl-inventory-content-manifest-audit/SKILL.md) | Resolve a selected OCFL version state by digest and detect contradictory logical or manifest path assignments. | bulk | 52 | MIT |
+| [`ocfl-object-root-declaration-audit`](../skills/ocfl-object-root-declaration-audit/SKILL.md) | Verify the OCFL 1.1 object root marker name and NAMASTE bytes before selecting inventory rules. | bulk | 52 | MIT |
 | [`opentimelineio-edit-range-audit`](../skills/opentimelineio-edit-range-audit/SKILL.md) | Compare an OpenTimelineIO clip's requested source range with the available media using bounded exact rational-time evidence. | bulk | 52 | MIT |
+| [`opentype-composite-glyph-reference-audit`](../skills/opentype-composite-glyph-reference-audit/SKILL.md) | Verify exported composite glyph references are acyclic and compare measured nesting depth with maxp. | bulk | 52 | MIT |
+| [`opentype-loca-glyph-offset-audit`](../skills/opentype-loca-glyph-offset-audit/SKILL.md) | Check short or long loca offsets against the exported TrueType glyph count and glyf byte span. | bulk | 52 | MIT |
+| [`opentype-name-platform-record-audit`](../skills/opentype-name-platform-record-audit/SKILL.md) | Verify exported UTF-16BE name records for a declared Windows language and naming contract. | bulk | 52 | MIT |
+| [`opentype-sfnt-table-checksum-audit`](../skills/opentype-sfnt-table-checksum-audit/SKILL.md) | Recompute one stored OpenType table checksum from its exact captured bytes and the selected directory record. | bulk | 52 | MIT |
+| [`opentype-sfnt-table-directory-audit`](../skills/opentype-sfnt-table-directory-audit/SKILL.md) | Verify table span ordering, alignment and plausible bounds from one exported single-font SFNT directory. | bulk | 52 | MIT |
 | [`pagespeed-enhancer`](../skills/pagespeed-enhancer/SKILL.md) | Scan, audit, and fix web performance issues across all four Lighthouse/PageSpeed Insights pillars — Performance, Accessibility, Best Practices, and SEO — in structured batches. | bulk | 52 | MIT |
 | [`project-skill-audit`](../skills/project-skill-audit/SKILL.md) | Audit a project and recommend the highest-value skills to add or update. | bulk | 52 | MIT |
 | [`s3-multipart-checksum-audit`](../skills/s3-multipart-checksum-audit/SKILL.md) | Recompute S3 SHA-256 COMPOSITE checksum evidence using explicitly selected ordered local part bytes and canonical Base64 digests. | bulk | 52 | MIT |
@@ -269,6 +289,9 @@
 | [`skill-security-audit`](../skills/skill-security-audit/SKILL.md) | Audit an Agent Skill, MCP server, connector, or desktop extension before installation by tracing code, dependencies, permissions, credentials, data flow, and irreversible actions. | bulk | 52 | CC0-1.0 |
 | [`vibe-shield`](../skills/vibe-shield/SKILL.md) | Audit Next.js, React, Express, Hono, Supabase SQL, Stripe webhooks, and SKILL.md or MCP configs across 92 static security and prompt-injection rules. | bulk | 52 | MIT |
 | [`wordpress`](../skills/wordpress/SKILL.md) | WordPress development workflow covering theme development, plugin creation, WooCommerce integration, performance optimization, and security hardening. Includes WordPress 7.0 featur | bulk | 52 | MIT |
+| [`xdg-autostart-entry-selection-audit`](../skills/xdg-autostart-entry-selection-audit/SKILL.md) | Compare captured session autostart selection against precedence, Hidden, desktop allow or deny lists and TryExec evidence. | bulk | 52 | MIT |
+| [`xdg-dbus-activation-identity-audit`](../skills/xdg-dbus-activation-identity-audit/SKILL.md) | Compare a captured D-Bus activatable desktop application's expected bus name, object path and interface. | bulk | 52 | MIT |
+| [`xdg-desktop-entry-exec-contract-audit`](../skills/xdg-desktop-entry-exec-contract-audit/SKILL.md) | Audit field-code placement and multiplicity in decoded Desktop Entry 1.5 Exec tokens before a launcher is released. | bulk | 52 | MIT |
 | [`zip-filename-encoding-audit`](../skills/zip-filename-encoding-audit/SKILL.md) | Inspect bounded ZIP central-directory filename bytes for UTF-8 flag errors, Unicode path extra-field conflicts, and decoded-name collisions. | bulk | 52 | MIT |
 | [`cyber-audit`](../skills/cyber-audit/SKILL.md) | Run read-only exposure checks for security advisories and write a structured local audit report. | bulk | 51 | MIT |
 | [`hugging-face-jobs`](../skills/hugging-face-jobs/SKILL.md) | Run workloads on Hugging Face Jobs with managed CPUs, GPUs, TPUs, secrets, and Hub persistence. | bulk | 51 | Apache-2.0 |
@@ -287,6 +310,7 @@
 | [`audit-context-building`](../skills/audit-context-building/SKILL.md) | Enables ultra-granular, line-by-line code analysis to build deep architectural context before vulnerability or bug finding. | bulk | 47 | MIT |
 | [`codebase-cleanup-deps-audit`](../skills/codebase-cleanup-deps-audit/SKILL.md) | You are a dependency security expert specializing in vulnerability scanning, license compliance, and supply chain security. Analyze project dependencies for known vulnerabilities, | bulk | 47 | MIT |
 | [`dependency-management-deps-audit`](../skills/dependency-management-deps-audit/SKILL.md) | You are a dependency security expert specializing in vulnerability scanning, license compliance, and supply chain security. Analyze project dependencies for known vulnerabilities, | bulk | 47 | MIT |
+| [`geopackage-feature-geometry-registration-audit`](../skills/geopackage-feature-geometry-registration-audit/SKILL.md) | Check that feature table geometry columns, declared SQL types, dimension flags and metadata SRS agree. | bulk | 47 | MIT |
 | [`linux-shell-scripting`](../skills/linux-shell-scripting/SKILL.md) | Provide production-ready shell script templates for common Linux system administration tasks including backups, monitoring, user management, log analysis, and automation. These scr | bulk | 47 | MIT |
 | [`offensive-osint`](../skills/offensive-osint/SKILL.md) | Operational arsenal for authorized external red-team and bug-bounty recon. | bulk | 47 | CC-BY-4.0 |
 | [`scanning-tools`](../skills/scanning-tools/SKILL.md) | Master essential security scanning tools for network discovery, vulnerability assessment, web application testing, wireless security, and compliance validation. This skill covers t | bulk | 47 | MIT |

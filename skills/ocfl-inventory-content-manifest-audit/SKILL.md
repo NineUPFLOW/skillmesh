@@ -1,0 +1,71 @@
+---
+name: ocfl-inventory-content-manifest-audit
+description: Resolve a selected OCFL version state by digest and detect contradictory logical or manifest path assignments.
+license: MIT
+risk: safe
+author: Koushik-Katkam
+date_added: 2026-12-05
+metadata:
+  origin: upstream
+  source: sickn33/agentic-awesome-skills
+  source_path: skills/ocfl-inventory-content-manifest-audit/SKILL.md
+  source_commit: 5ae700262fb751d7861fd292bc115d1bad66e477
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/5ae700262fb751d7861fd292bc115d1bad66e477/skills/ocfl-inventory-content-manifest-audit"
+  upstream_name: ocfl-inventory-content-manifest-audit
+  upstream_license: MIT
+  attribution: sickn33 / AAS contributors
+  tier: bulk
+  synced_at: "2026-12-09T16:24:25Z"
+  upstream_category: development
+  upstream_tags: preservation, validation, offline
+---
+
+# OCFL Inventory Content Manifest Audit
+
+## Overview
+
+Resolve a selected OCFL version state by digest and detect contradictory logical or manifest path assignments. Interpret findings within the stated evidence profile.
+
+## When to Use
+
+- Use when a version snapshot points to a digest that is absent from the object manifest or is not reconstructible as files.
+- Use the linked related guides for upstream creation or deployment workflows.
+
+## Prerequisites
+
+Use Python 3.12 and the standard library with a small authorized local capture. Prepare [the verification block](https://github.com/sickn33/agentic-awesome-skills/blob/5ae700262fb751d7861fd292bc115d1bad66e477/skills/ocfl-inventory-content-manifest-audit/references/verification.md) and inspect the supported inputs before execution.
+
+## How It Works
+
+### 1. Collect the evidence
+
+Supply manifest and one version state as lower-case SHA-512 keys mapped to path arrays, plus content_directory. Use portable logical and physical paths from a reviewed snapshot.
+
+### 2. Evaluate the records
+
+Check each state digest against the manifest. Validate the selected content path shape and identify duplicate paths or file-versus-directory conflicts.
+
+### 3. Verify the result
+
+Report the first relevant finding codes and locations. Preserve uncertainty from any missing observation. Retain the fixture input and expected output so the result can be independently replayed.
+
+## Examples
+
+> Check this release artifact because a version snapshot points to a digest that is absent from the object manifest or is not reconstructible as files.
+
+A state referencing a digest outside the manifest yields state_digest_absent_from_manifest. This is an illustrative result. Run `python -I verify.py --self-test` and compare the structured output.
+
+## Limitations
+
+- Does not access object files, verify presence or hash bytes. The chosen lower-case SHA-512 profile does not validate every permissible OCFL path or digest scheme.
+- A clean result applies to the supplied capture and selected profile.
+
+## Safety and side effects
+
+Read one explicitly selected, stable local evidence file. Use a reviewed capture with private paths and identifiers redacted as appropriate. The code makes no network requests and performs no writes or subprocess execution.
+
+## Sources and related skills
+
+- [OCFL 1.1 §3.5](https://ocfl.io/1.1/spec/)
+- [git-submodule-release-archive-coverage](https://github.com/sickn33/agentic-awesome-skills/blob/6c7b341823618ce04329bd675b5059e80235691e/skills/git-submodule-release-archive-coverage/SKILL.md)
+- [git-lfs-pointer-payload-audit](https://github.com/sickn33/agentic-awesome-skills/blob/6c7b341823618ce04329bd675b5059e80235691e/skills/git-lfs-pointer-payload-audit/SKILL.md)

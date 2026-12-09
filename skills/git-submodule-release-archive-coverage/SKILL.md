@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/git-submodule-release-archive-coverage/SKILL.md
-  source_commit: 595eabf38537b79382c29f56f585cfc69e9052c9
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/595eabf38537b79382c29f56f585cfc69e9052c9/skills/git-submodule-release-archive-coverage"
+  source_commit: 5ae700262fb751d7861fd292bc115d1bad66e477
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/5ae700262fb751d7861fd292bc115d1bad66e477/skills/git-submodule-release-archive-coverage"
   upstream_name: git-submodule-release-archive-coverage
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-08T21:18:03Z"
+  synced_at: "2026-12-09T16:24:24Z"
   upstream_category: development
   upstream_tags: git, archive, release
 ---
@@ -33,7 +33,7 @@ Verify that a release artifact contains required submodule files at their expect
 
 ## Prerequisites
 
-Supply a mode-160000 gitlink inventory, each required file inventory from that exact commit, and a trusted producer's archive member digest inventory. The harness uses Python 3.12 and its standard library. Use [the verification reference](https://github.com/sickn33/agentic-awesome-skills/blob/595eabf38537b79382c29f56f585cfc69e9052c9/skills/git-submodule-release-archive-coverage/references/verification.md) for the input contract and runnable block.
+Supply a mode-160000 gitlink inventory, each required file inventory from that exact commit, and a trusted producer's archive member digest inventory. The harness uses Python 3.12 and its standard library. Use [the verification reference](https://github.com/sickn33/agentic-awesome-skills/blob/5ae700262fb751d7861fd292bc115d1bad66e477/skills/git-submodule-release-archive-coverage/references/verification.md) for the input contract and runnable block.
 
 ## How It Works
 

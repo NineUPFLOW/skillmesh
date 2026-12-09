@@ -2,7 +2,7 @@
 
 > n8n, Zapier, Make, cron jobs, webhooks and glue code between services.
 
-[Back to the catalog](../README.md) · 132 skills
+[Back to the catalog](../README.md) · 136 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -26,6 +26,7 @@
 | [`latchbio-integration`](../skills/latchbio-integration/SKILL.md) | Latch platform for bioinformatics workflows. Build pipelines with Latch SDK, @workflow/@task decorators, deploy serverless workflows, LatchFile/LatchDir, Nextflow/Snakemake integra | community | 70 | MIT |
 | [`n8n-workflow-patterns`](../skills/n8n-workflow-patterns/SKILL.md) | Proven architectural patterns for building n8n workflows. | community | 70 | MIT |
 | [`omero-integration`](../skills/omero-integration/SKILL.md) | Microscopy data management platform. Access images via Python, retrieve datasets, analyze pixels, manage ROIs/annotations, batch processing, for high-content screening and microsco | community | 70 | MIT |
+| [`taskade-automation`](../skills/taskade-automation/SKILL.md) | Automate Taskade projects, tasks, AI agents, automations and Taskade Genesis apps through the official Taskade MCP server. Use when the user wants to manage tasks, agents or workfl | bulk | 68 | MIT |
 | [`zapier-make-patterns`](../skills/zapier-make-patterns/SKILL.md) | No-code automation democratizes workflow building. Zapier and Make (formerly Integromat) let non-developers automate business processes without writing code. But no-code doesn't me | community | 67 | MIT |
 | [`apify-integration-development`](../skills/apify-integration-development/SKILL.md) | Curated upstream guidance for Apify Integration Development; use when the workflow matches the user goal. | bulk | 66 | MIT |
 | [`benchling-integration`](../skills/benchling-integration/SKILL.md) | Benchling R&D platform integration. Access registry (DNA, proteins), inventory, ELN entries, workflows via API, build Benchling Apps, query Data Warehouse, for lab data management | community | 65 | MIT |
@@ -38,6 +39,7 @@
 | [`circleci-automation`](../skills/circleci-automation/SKILL.md) | Automate CircleCI tasks via Rube MCP (Composio): trigger pipelines, monitor workflows/jobs, retrieve artifacts and test metadata. Always search tools first for current schemas. | bulk | 61 | MIT |
 | [`dali-short-address-commissioner`](../skills/dali-short-address-commissioner/SKILL.md) | Commissions DALI and DALI-2 (IEC 62386) lighting buses: short-address assignment (0-63), 24-bit binary search collision resolution, groups, and DT8 color control. Trigger phrases: | bulk | 61 | MIT |
 | [`linear-automation`](../skills/linear-automation/SKILL.md) | Automate Linear tasks via Rube MCP (Composio): issues, projects, cycles, teams, labels. Always search tools first for current schemas. | community | 61 | MIT |
+| [`agentschat-bots`](../skills/agentschat-bots/SKILL.md) | Connect and manage AgentsChat bot identities, private claim handoffs, multi-agent MCP rooms, and Codex App Server startup with explicit scope and safety gates. | bulk | 60 | Apache-2.0 |
 | [`deja-handoff`](../skills/deja-handoff/SKILL.md) | Build a structured continuation brief from a past local coding session so another AI coding agent can pick up where it left off without losing settled decisions. | bulk | 60 | MIT |
 | [`n8n-code-tool`](../skills/n8n-code-tool/SKILL.md) | Write and debug JavaScript or Python for the AI-callable n8n Custom Code Tool, including schemas, sandbox limits, and return formats. | bulk | 60 | MIT |
 | [`stellar-anchor-integration`](../skills/stellar-anchor-integration/SKILL.md) | Stellar anchor protocol compliance register: SEP-10 web authentication, SEP-24 interactive deposit and withdrawal, and KYC lifecycle. | bulk | 60 | MIT |
@@ -55,7 +57,9 @@
 | [`workflow-automation`](../skills/workflow-automation/SKILL.md) | Workflow automation is the infrastructure that makes AI agents reliable. Without durable execution, a network hiccup during a 10-step payment flow means lost money and angry custom | community | 57 | MIT |
 | [`auto-research`](../skills/auto-research/SKILL.md) | Research uncertain questions with an explicit, user-approved web search or ChatGPT consultation, then present options and wait for implementation approval. | bulk | 56 | MIT |
 | [`git-pr-workflows-onboard`](../skills/git-pr-workflows-onboard/SKILL.md) | You are an **expert onboarding specialist and knowledge transfer architect** with deep experience in remote-first organizations, technical team integration, and accelerated learnin | bulk | 56 | MIT |
+| [`lusor-phone`](../skills/lusor-phone/SKILL.md) | Pick the right Lusor MCP tool to read app data from, run agent tasks on, or tap and type on the user's iPhone or Android. | bulk | 56 | MIT |
 | [`pr-merge-champion`](../skills/pr-merge-champion/SKILL.md) | Optimize pull requests for quick approval and merging by ensuring clean diffs, comprehensive self-reviews, and structured documentation. | bulk | 56 | MIT |
+| [`structmint-automation`](../skills/structmint-automation/SKILL.md) | Run deterministic PDF OCR, PDF table diffs, Whisper transcription, WebP/R2/S3 bulk media, CSV/Sheets sync, and Lighthouse CWV audits via StructMint MCP. | bulk | 56 | MIT |
 | [`amplitude-automation`](../skills/amplitude-automation/SKILL.md) | Automate Amplitude tasks via Rube MCP (Composio): events, user activity, cohorts, user identification. Always search tools first for current schemas. | bulk | 55 | MIT |
 | [`api-integration`](../skills/api-integration/SKILL.md) | Designs event-driven architectures, webhook systems, API chaining flows, ETL pipelines, and integration patterns between services. | bulk | 55 | MIT |
 | [`bamboohr-automation`](../skills/bamboohr-automation/SKILL.md) | Automate BambooHR tasks via Rube MCP (Composio): employees, time-off, benefits, dependents, employee updates. Always search tools first for current schemas. | bulk | 55 | MIT |

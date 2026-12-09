@@ -1,0 +1,16 @@
+{
+  "id": "geopackage-related-tables-mapping-audit",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/geopackage-related-tables-mapping-audit/SKILL.md",
+  "source_commit": "5ae700262fb751d7861fd292bc115d1bad66e477",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/5ae700262fb751d7861fd292bc115d1bad66e477/skills/geopackage-related-tables-mapping-audit",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "geopackage-related-tables-mapping-audit",
+  "digest": "c9b5d399e3eac5905f61be60146d644e14586dcdaec18aa7a664ab8d7e62140e",
+  "support_files": [],
+  "synced_at": "2026-12-09T16:24:42Z"
+}

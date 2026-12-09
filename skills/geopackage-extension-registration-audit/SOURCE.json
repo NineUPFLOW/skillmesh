@@ -1,0 +1,16 @@
+{
+  "id": "geopackage-extension-registration-audit",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/geopackage-extension-registration-audit/SKILL.md",
+  "source_commit": "5ae700262fb751d7861fd292bc115d1bad66e477",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/5ae700262fb751d7861fd292bc115d1bad66e477/skills/geopackage-extension-registration-audit",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "geopackage-extension-registration-audit",
+  "digest": "ac6e878b9ba0f438c59b91c6676147923c3388998812f79412cd4e76e2d8b1df",
+  "support_files": [],
+  "synced_at": "2026-12-09T16:24:42Z"
+}

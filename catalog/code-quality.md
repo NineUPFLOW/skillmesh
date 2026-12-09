@@ -2,7 +2,7 @@
 
 > Code review, refactoring, linting, static analysis and maintainability.
 
-[Back to the catalog](../README.md) · 139 skills
+[Back to the catalog](../README.md) · 141 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -106,12 +106,14 @@
 | [`ship-check`](../skills/ship-check/SKILL.md) | Assemble a ship-readiness review from existing evidence, with bounded static findings, test gaps, sign-off decisions and release artifacts. | bulk | 53 | MIT |
 | [`architect-review`](../skills/architect-review/SKILL.md) | Master software architect specializing in modern architecture | bulk | 52 | MIT |
 | [`ast-grep-codemods`](../skills/ast-grep-codemods/SKILL.md) | Search and refactor code structurally with ast-grep (Tree-sitter AST rules). Replace multi-line call sites without corrupting comments or strings, preview diffs first, and verify Y | bulk | 52 | MIT |
+| [`bagit-fetch-completeness-review`](../skills/bagit-fetch-completeness-review/SKILL.md) | Review which saved fetch.txt destinations remain unmaterialized and check the observed size against any declared length. | bulk | 52 | MIT |
 | [`biome-toolchain`](../skills/biome-toolchain/SKILL.md) | Configure, run, and migrate JS/TS projects to Biome v2 formatting and linting. Separate safe from unsafe fixes, scope overrides, run biome ci, and pair with tsc for type-aware chec | bulk | 52 | MIT |
 | [`clean-code-guard`](../skills/clean-code-guard/SKILL.md) | Review generated or changed production code with Clean Code, SOLID, DRY, KISS, YAGNI, and LLM-specific failure-mode checks. | bulk | 52 | MIT |
 | [`code-refactoring-context-restore`](../skills/code-refactoring-context-restore/SKILL.md) | Resume interrupted project work from a handoff and current checkout evidence; reconcile completed work, pending changes and existing user constraints. | bulk | 52 | MIT |
 | [`edr-bypass-re`](../skills/edr-bypass-re/SKILL.md) | Review EDR telemetry and known defense-evasion classes using offline evidence and controlled defensive coverage assessments. | bulk | 52 | MIT |
 | [`effect-smol-jsdocs`](../skills/effect-smol-jsdocs/SKILL.md) | Write or review Effect public JSDoc against declaration, implementation, call-site and doctest evidence. | bulk | 52 | MIT |
 | [`fix-review`](../skills/fix-review/SKILL.md) | Verify fix commits address audit findings without new bugs | bulk | 52 | MIT |
+| [`flatpak-sandbox-permission-delta-review`](../skills/flatpak-sandbox-permission-delta-review/SKILL.md) | Compare redacted effective Flatpak permission snapshots and surface new grants for review before a desktop release. | bulk | 52 | MIT |
 | [`git-pr-review`](../skills/git-pr-review/SKILL.md) | Generate a concise and structured PR description from commit history with minimal token usage | bulk | 52 | MIT |
 | [`hig-components-controls`](../skills/hig-components-controls/SKILL.md) | Choose and review Apple selection and input controls: toggles, segmented controls, sliders, pickers, steppers, text fields, labels and keyboard behavior. | bulk | 52 | MIT |
 | [`legacy-modernizer`](../skills/legacy-modernizer/SKILL.md) | Refactor legacy codebases, migrate outdated frameworks, and implement gradual modernization. Handles technical debt, dependency updates, and backward compatibility. | bulk | 52 | MIT |

@@ -1,0 +1,16 @@
+{
+  "id": "opentype-composite-glyph-reference-audit",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/opentype-composite-glyph-reference-audit/SKILL.md",
+  "source_commit": "5ae700262fb751d7861fd292bc115d1bad66e477",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/5ae700262fb751d7861fd292bc115d1bad66e477/skills/opentype-composite-glyph-reference-audit",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "opentype-composite-glyph-reference-audit",
+  "digest": "f4e6b4a3cb39e11e34e36e7fdbd23619b6d90b3707f198d238da793f9b137862",
+  "support_files": [],
+  "synced_at": "2026-12-09T16:24:52Z"
+}

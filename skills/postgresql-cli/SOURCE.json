@@ -4,13 +4,13 @@
   "source_id": "agentic-awesome-skills",
   "source": "sickn33/agentic-awesome-skills",
   "source_path": "skills/postgresql-cli/SKILL.md",
-  "source_commit": "595eabf38537b79382c29f56f585cfc69e9052c9",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/595eabf38537b79382c29f56f585cfc69e9052c9/skills/postgresql-cli",
+  "source_commit": "5ae700262fb751d7861fd292bc115d1bad66e477",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/5ae700262fb751d7861fd292bc115d1bad66e477/skills/postgresql-cli",
   "license": "Apache-2.0",
   "attribution": "sickn33 / AAS contributors",
   "tier": "bulk",
   "upstream_name": "postgresql-cli",
-  "digest": "6e3e29cd76f0a01989d13ed72d5133bf750c2a0a45b4e68aefafb0ceb8c195de",
+  "digest": "1f21a74199021bab30ea5ac7323239fa906eab90860eb2b1380e5c228167a385",
   "support_files": [],
-  "synced_at": "2026-12-08T21:18:19Z"
+  "synced_at": "2026-12-09T16:24:53Z"
 }

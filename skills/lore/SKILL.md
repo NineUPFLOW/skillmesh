@@ -10,13 +10,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/lore/SKILL.md
-  source_commit: 595eabf38537b79382c29f56f585cfc69e9052c9
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/595eabf38537b79382c29f56f585cfc69e9052c9/skills/lore"
+  source_commit: 5ae700262fb751d7861fd292bc115d1bad66e477
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/5ae700262fb751d7861fd292bc115d1bad66e477/skills/lore"
   upstream_name: lore
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-08T21:18:04Z"
+  synced_at: "2026-12-09T16:24:25Z"
   upstream_category: development
   upstream_tags: memory, knowledge-base, project-context, monorepo, markdown, conventions, adr, agent-skills
 ---
@@ -60,22 +60,22 @@ Once the skill is loaded for this session, certain commands may proactively prop
 - `sync` emits `[ALERT]` markers when an active entry conflicts with current code or with a candidate change.
 - `mirror` regenerates automatically during `compress` if `auto_mirror: true` is set in `.lore/.config.json`.
 
-Other commands (`init`, `query`, `history`) are always explicit — they need user intent. See [`references/workflows.md`](https://github.com/sickn33/agentic-awesome-skills/blob/595eabf38537b79382c29f56f585cfc69e9052c9/skills/lore/references/workflows.md) for when each workflow is used.
+Other commands (`init`, `query`, `history`) are always explicit — they need user intent. See [`references/workflows.md`](https://github.com/sickn33/agentic-awesome-skills/blob/5ae700262fb751d7861fd292bc115d1bad66e477/skills/lore/references/workflows.md) for when each workflow is used.
 
 ## Which command do I need?
 
 | User goal | Command | When | Procedure |
 |---|---|---|---|
-| First-time setup, or start over | `init` | One-time setup | [`references/workflows.md#init`](https://github.com/sickn33/agentic-awesome-skills/blob/595eabf38537b79382c29f56f585cfc69e9052c9/skills/lore/references/workflows.md#init--initialize-the-memory-bank), then `references/platform-mirrors.md` + `references/monorepo-detection.md` |
-| "Remember this change" after a feature / refactor / bug fix | `sync` | After a non-trivial change | [`references/workflows.md#sync`](https://github.com/sickn33/agentic-awesome-skills/blob/595eabf38537b79382c29f56f585cfc69e9052c9/skills/lore/references/workflows.md#sync--update-after-a-change), then `references/stale-new-markers.md` |
-| "What is the project convention / why was X chosen?" | `query` | Answer from memory | [`references/workflows.md#query`](https://github.com/sickn33/agentic-awesome-skills/blob/595eabf38537b79382c29f56f585cfc69e9052c9/skills/lore/references/workflows.md#query--answer-from-memory) |
-| "Is memory still accurate?" | `audit` | Memory may have drifted from reality | [`references/workflows.md#audit`](https://github.com/sickn33/agentic-awesome-skills/blob/595eabf38537b79382c29f56f585cfc69e9052c9/skills/lore/references/workflows.md#audit--check-memory-vs-reality), then `references/audit-template.md` |
-| "Summarize the memory bank" | `compress` | SUMMARY.md stale, or entries > 500 | [`references/workflows.md#compress`](https://github.com/sickn33/agentic-awesome-skills/blob/595eabf38537b79382c29f56f585cfc69e9052c9/skills/lore/references/workflows.md#compress--build-the-top-level-summary), then `references/summary-template.md` |
-| "Update CLAUDE.md / AGENTS.md / mirrors" | `mirror` | Explicit publish of mirror changes | [`references/workflows.md#mirror`](https://github.com/sickn33/agentic-awesome-skills/blob/595eabf38537b79382c29f56f585cfc69e9052c9/skills/lore/references/workflows.md#mirror--regenerate-platform-mirrors), then `references/platform-mirrors.md` |
-| "Why does this decision exist?" / "show the commits behind this" | `history` | Git story behind an entry | [`references/workflows.md#history`](https://github.com/sickn33/agentic-awesome-skills/blob/595eabf38537b79382c29f56f585cfc69e9052c9/skills/lore/references/workflows.md#history--show-git-commits-related-to-a-memory-entry), then `references/history-command.md` |
+| First-time setup, or start over | `init` | One-time setup | [`references/workflows.md#init`](https://github.com/sickn33/agentic-awesome-skills/blob/5ae700262fb751d7861fd292bc115d1bad66e477/skills/lore/references/workflows.md#init--initialize-the-memory-bank), then `references/platform-mirrors.md` + `references/monorepo-detection.md` |
+| "Remember this change" after a feature / refactor / bug fix | `sync` | After a non-trivial change | [`references/workflows.md#sync`](https://github.com/sickn33/agentic-awesome-skills/blob/5ae700262fb751d7861fd292bc115d1bad66e477/skills/lore/references/workflows.md#sync--update-after-a-change), then `references/stale-new-markers.md` |
+| "What is the project convention / why was X chosen?" | `query` | Answer from memory | [`references/workflows.md#query`](https://github.com/sickn33/agentic-awesome-skills/blob/5ae700262fb751d7861fd292bc115d1bad66e477/skills/lore/references/workflows.md#query--answer-from-memory) |
+| "Is memory still accurate?" | `audit` | Memory may have drifted from reality | [`references/workflows.md#audit`](https://github.com/sickn33/agentic-awesome-skills/blob/5ae700262fb751d7861fd292bc115d1bad66e477/skills/lore/references/workflows.md#audit--check-memory-vs-reality), then `references/audit-template.md` |
+| "Summarize the memory bank" | `compress` | SUMMARY.md stale, or entries > 500 | [`references/workflows.md#compress`](https://github.com/sickn33/agentic-awesome-skills/blob/5ae700262fb751d7861fd292bc115d1bad66e477/skills/lore/references/workflows.md#compress--build-the-top-level-summary), then `references/summary-template.md` |
+| "Update CLAUDE.md / AGENTS.md / mirrors" | `mirror` | Explicit publish of mirror changes | [`references/workflows.md#mirror`](https://github.com/sickn33/agentic-awesome-skills/blob/5ae700262fb751d7861fd292bc115d1bad66e477/skills/lore/references/workflows.md#mirror--regenerate-platform-mirrors), then `references/platform-mirrors.md` |
+| "Why does this decision exist?" / "show the commits behind this" | `history` | Git story behind an entry | [`references/workflows.md#history`](https://github.com/sickn33/agentic-awesome-skills/blob/5ae700262fb751d7861fd292bc115d1bad66e477/skills/lore/references/workflows.md#history--show-git-commits-related-to-a-memory-entry), then `references/history-command.md` |
 | Agent-native `/init` or `/compact` | do **not** trigger lore | — | Relationship to agent native commands |
 
-The step-by-step procedures for all seven commands live in [`references/workflows.md`](https://github.com/sickn33/agentic-awesome-skills/blob/595eabf38537b79382c29f56f585cfc69e9052c9/skills/lore/references/workflows.md) — load that file before executing any command.
+The step-by-step procedures for all seven commands live in [`references/workflows.md`](https://github.com/sickn33/agentic-awesome-skills/blob/5ae700262fb751d7861fd292bc115d1bad66e477/skills/lore/references/workflows.md) — load that file before executing any command.
 
 **Already have `.lore/`?** Adding a new scope is still `sync` — `init` is only for first-time setup or an explicit start-over. A change that introduces a new scope does not reinitialize the memory bank; `sync` creates the scope directories directly (see `references/workflows.md` sync step 2).
 
@@ -260,7 +260,7 @@ lore mirror    # Regenerate platform mirrors; content-based dedup skips unchange
 lore history   # Read-only. Git commits behind an entry / file / scope.
 ```
 
-Mirror regenerations validate each target's two-section structure first and report anomalies instead of overwriting; My notes is preserved verbatim (a user-requested wipe archives it to `.lore/.archive/` first). Full step-by-step procedures: [`references/workflows.md`](https://github.com/sickn33/agentic-awesome-skills/blob/595eabf38537b79382c29f56f585cfc69e9052c9/skills/lore/references/workflows.md).
+Mirror regenerations validate each target's two-section structure first and report anomalies instead of overwriting; My notes is preserved verbatim (a user-requested wipe archives it to `.lore/.archive/` first). Full step-by-step procedures: [`references/workflows.md`](https://github.com/sickn33/agentic-awesome-skills/blob/5ae700262fb751d7861fd292bc115d1bad66e477/skills/lore/references/workflows.md).
 
 Only `query` and `history` are pure read; the other five write files (`init`/`sync` → `.lore/*.md`, `compress` → `SUMMARY.md`, `mirror` → platform files, `audit` → `.lore/audit/audit-<date>.md`). Canonical writes follow `sync_trust`; mirror writes follow `auto_mirror` (compress) or `sync_updates_mirror` (sync), otherwise requiring confirmation.
 
