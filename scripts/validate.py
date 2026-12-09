@@ -176,7 +176,7 @@ def main() -> int:
     for pin in (read_json(CONFIG_DIR / "featured.json", {}) or {}).get("skills", []):
         if pin not in present:
             all_warnings.append(f"featured: {pin}: pinned skill does not exist")
-    dirs = sorted(p for p in SKILLS_DIR.iterdir() if p.is_dir() and not p.name.startswith("."))
+    dirs = sorted((p for p in SKILLS_DIR.iterdir() if p.is_dir() and not p.name.startswith(".")), key=lambda p: p.name)
     for d in dirs:
         errors, warnings = validate_skill(d)
         all_errors.extend(errors)

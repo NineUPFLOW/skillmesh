@@ -29,7 +29,7 @@ def main() -> int:
 
     out = pathlib.Path(args.out_dir) / f"skillmesh-{args.tag}.zip"
     with zipfile.ZipFile(out, "w", zipfile.ZIP_DEFLATED, compresslevel=9) as archive:
-        for path in sorted((ROOT / "skills").rglob("*")):
+        for path in sorted((ROOT / "skills").rglob("*"), key=lambda p: p.parts):
             if path.is_file():
                 archive.write(path, path.relative_to(ROOT).as_posix())
         for name in TOP_LEVEL:
