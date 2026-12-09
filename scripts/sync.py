@@ -51,8 +51,9 @@ SUPPORT_EXTS = {
     ".gif", ".webp", ".proto", ".graphql", ".tf", ".dockerfile",
 }
 MAX_SUPPORT_FILE = 256 * 1024
-MAX_SUPPORT_TOTAL = 1024 * 1024
-MAX_SUPPORT_FILES = 60
+# Large enough for the biggest upstream skill (claude-api: ~120 files, ~2.7 MB).
+MAX_SUPPORT_TOTAL = 4 * 1024 * 1024
+MAX_SUPPORT_FILES = 160
 
 PRESERVED_KEYS = ("compatibility", "allowed-tools", "triggers", "tools", "risk",
                   "author", "version", "date_added")
@@ -258,6 +259,7 @@ def list_support_files(tree: list[dict], skill_path: str, source: dict) -> list[
         if size == 0 or size > MAX_SUPPORT_FILE:
             continue
         if len(picked) >= MAX_SUPPORT_FILES or total + size > MAX_SUPPORT_TOTAL:
+            log(f"warning: {source['repo']}:{skill_path}: support files capped at {len(picked)}")
             break
         picked.append({"path": p, "rel": rel, "size": size})
         total += size
@@ -286,12 +288,14 @@ def download_support(pool: futures.ThreadPoolExecutor, skill: dict, dest: Path) 
     return sorted(written)
 
 
-def clean_dir(dest: Path) -> None:
-    for child in dest.iterdir():
-        if child.is_dir():
-            shutil.rmtree(child)
-        else:
-            child.unlink()
+def prune_support(dest: Path, keep: set[str]) -> None:
+    """Delete files an earlier sync wrote that the skill no longer ships."""
+    for path in sorted(dest.rglob("*"), key=lambda p: len(p.parts), reverse=True):
+        rel = path.relative_to(dest).as_posix()
+        if path.is_file() and rel not in keep and rel not in ("SKILL.md", "SOURCE.json"):
+            path.unlink()
+        elif path.is_dir() and not any(path.iterdir()):
+            path.rmdir()
 
 
 def main() -> int:
@@ -480,7 +484,10 @@ def main() -> int:
         dest.mkdir(parents=True, exist_ok=True)
         if not same_text:
             write_text(dest / "SKILL.md", skill["text"])
-        support_written = download_support(support_pool, skill, dest)
+        prune_support(dest, {item["rel"] for item in skill["support"]})
+        download_support(support_pool, skill, dest)
+        # A failed download keeps the copy from the previous sync, so list what is on disk.
+        support_written = sorted(i["rel"] for i in skill["support"] if (dest / i["rel"]).is_file())
         write_json(dest / "SOURCE.json", {
             "id": slug,
             "origin": "upstream",
