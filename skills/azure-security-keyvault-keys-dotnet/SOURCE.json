@@ -4,13 +4,13 @@
   "source_id": "agentic-awesome-skills",
   "source": "sickn33/agentic-awesome-skills",
   "source_path": "skills/azure-security-keyvault-keys-dotnet/SKILL.md",
-  "source_commit": "5ae700262fb751d7861fd292bc115d1bad66e477",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/5ae700262fb751d7861fd292bc115d1bad66e477/skills/azure-security-keyvault-keys-dotnet",
+  "source_commit": "2bca02e09c507dde1d94a2b1393deecd528d1218",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/2bca02e09c507dde1d94a2b1393deecd528d1218/skills/azure-security-keyvault-keys-dotnet",
   "license": "MIT",
   "attribution": "sickn33 / AAS contributors",
   "tier": "bulk",
   "upstream_name": "azure-security-keyvault-keys-dotnet",
-  "digest": "cfef9ffcaf9ec0e3f78405e042ff8ac93c8a0d78b5009b9a792de2429f4fb5f5",
+  "digest": "54100aa2e03221eca88575df5fb8c9ecfe2c11c3fd5bca8bcdf15e849948b3f3",
   "support_files": [],
-  "synced_at": "2026-12-09T16:24:36Z"
+  "synced_at": "2026-12-09T21:17:59Z"
 }

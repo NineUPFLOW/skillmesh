@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/scientific/opentrons-integration/SKILL.md",
-  "source_commit": "ac52035dc8e0532d195b4a2a4b8b5b6e0c3cff35",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/ac52035dc8e0532d195b4a2a4b8b5b6e0c3cff35/cli-tool/components/skills/scientific/opentrons-integration",
+  "source_commit": "db3b367dd961e4e52f0febbd788ba32661a6c8f8",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/db3b367dd961e4e52f0febbd788ba32661a6c8f8/cli-tool/components/skills/scientific/opentrons-integration",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "opentrons-integration",
-  "digest": "559c52a013cef89bc6474e87727b271f0ea7938105ea45caeed49d6cd6f50b39",
+  "digest": "86684a1e0363498fc341911c31de1f08603f70e0c30978264c347ce61e836c49",
   "support_files": [],
-  "synced_at": "2026-12-09T16:24:52Z"
+  "synced_at": "2026-12-09T21:18:00Z"
 }

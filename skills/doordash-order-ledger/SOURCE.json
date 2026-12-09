@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/doordash/doordash-order-ledger/SKILL.md",
-  "source_commit": "ac52035dc8e0532d195b4a2a4b8b5b6e0c3cff35",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/ac52035dc8e0532d195b4a2a4b8b5b6e0c3cff35/cli-tool/components/skills/doordash/doordash-order-ledger",
+  "source_commit": "db3b367dd961e4e52f0febbd788ba32661a6c8f8",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/db3b367dd961e4e52f0febbd788ba32661a6c8f8/cli-tool/components/skills/doordash/doordash-order-ledger",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "doordash-order-ledger",
-  "digest": "247d5bea03f1bd97fbcc98c34f866f249836bc981fd14b789f9e01f5d5258fde",
+  "digest": "479e6a33a03a9348956059ed32532af8fcd25a54e37200fd36715f20687d8de9",
   "support_files": [],
-  "synced_at": "2026-12-09T16:24:41Z"
+  "synced_at": "2026-12-09T21:17:59Z"
 }

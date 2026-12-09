@@ -8,13 +8,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/pipedrive-automation/SKILL.md
-  source_commit: 5ae700262fb751d7861fd292bc115d1bad66e477
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/5ae700262fb751d7861fd292bc115d1bad66e477/skills/pipedrive-automation"
+  source_commit: 2bca02e09c507dde1d94a2b1393deecd528d1218
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/2bca02e09c507dde1d94a2b1393deecd528d1218/skills/pipedrive-automation"
   upstream_name: pipedrive-automation
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-09T16:24:25Z"
+  synced_at: "2026-12-09T21:17:54Z"
 ---
 
 # Pipedrive Automation via Rube MCP

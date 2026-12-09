@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/rust-petgraph-node-index-lifetimes/SKILL.md
-  source_commit: 5ae700262fb751d7861fd292bc115d1bad66e477
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/5ae700262fb751d7861fd292bc115d1bad66e477/skills/rust-petgraph-node-index-lifetimes"
+  source_commit: 2bca02e09c507dde1d94a2b1393deecd528d1218
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/2bca02e09c507dde1d94a2b1393deecd528d1218/skills/rust-petgraph-node-index-lifetimes"
   upstream_name: rust-petgraph-node-index-lifetimes
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-09T16:24:25Z"
+  synced_at: "2026-12-09T21:17:54Z"
   upstream_category: development
   upstream_tags: rust, petgraph, stable-graph, node-index, identity
 ---
@@ -57,7 +57,7 @@ metadata:
 
 ## Example
 
-[Remove a node with external lookups](https://github.com/sickn33/agentic-awesome-skills/blob/5ae700262fb751d7861fd292bc115d1bad66e477/skills/rust-petgraph-node-index-lifetimes/references/remove-a-node-with-external-lookups.md) reproduces a moved node in a compact graph. It switches the graph representation and verifies both preservation of a retained node and reuse of the removed slot.
+[Remove a node with external lookups](https://github.com/sickn33/agentic-awesome-skills/blob/2bca02e09c507dde1d94a2b1393deecd528d1218/skills/rust-petgraph-node-index-lifetimes/references/remove-a-node-with-external-lookups.md) reproduces a moved node in a compact graph. It switches the graph representation and verifies both preservation of a retained node and reuse of the removed slot.
 
 ## Limitations
 

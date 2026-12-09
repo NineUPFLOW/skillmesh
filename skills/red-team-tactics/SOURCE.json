@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/security/red-team-tactics/SKILL.md",
-  "source_commit": "ac52035dc8e0532d195b4a2a4b8b5b6e0c3cff35",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/ac52035dc8e0532d195b4a2a4b8b5b6e0c3cff35/cli-tool/components/skills/security/red-team-tactics",
+  "source_commit": "db3b367dd961e4e52f0febbd788ba32661a6c8f8",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/db3b367dd961e4e52f0febbd788ba32661a6c8f8/cli-tool/components/skills/security/red-team-tactics",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "red-team-tactics",
-  "digest": "50748279a70539ffe5a7a1ccd2f9537004854a988886364930f712c39662f9e9",
+  "digest": "c6626583e943ab9d3bd9583d15b2f174ac07b27e7d9e6202ab99399e0ca2c7ea",
   "support_files": [],
-  "synced_at": "2026-12-09T16:24:53Z"
+  "synced_at": "2026-12-09T21:18:00Z"
 }

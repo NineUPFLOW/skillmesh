@@ -4,13 +4,13 @@
   "source_id": "agentic-awesome-skills",
   "source": "sickn33/agentic-awesome-skills",
   "source_path": "skills/azure-cosmos-py/SKILL.md",
-  "source_commit": "5ae700262fb751d7861fd292bc115d1bad66e477",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/5ae700262fb751d7861fd292bc115d1bad66e477/skills/azure-cosmos-py",
+  "source_commit": "2bca02e09c507dde1d94a2b1393deecd528d1218",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/2bca02e09c507dde1d94a2b1393deecd528d1218/skills/azure-cosmos-py",
   "license": "MIT",
   "attribution": "sickn33 / AAS contributors",
   "tier": "bulk",
   "upstream_name": "azure-cosmos-py",
-  "digest": "79d99cb439b0f60837bab130cb2d1399acad719aa294266be4efe9465cafd9a0",
+  "digest": "f040edbecd81a69292c8286aadf96db681ce92a3943379e35edd15c7eb2450b6",
   "support_files": [],
-  "synced_at": "2026-12-09T16:24:36Z"
+  "synced_at": "2026-12-09T21:17:59Z"
 }

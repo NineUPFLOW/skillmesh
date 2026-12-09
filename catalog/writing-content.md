@@ -2,7 +2,7 @@
 
 > Long-form writing, editing, storytelling, copy and content repurposing.
 
-[Back to the catalog](../README.md) · 106 skills
+[Back to the catalog](../README.md) · 107 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -58,6 +58,7 @@
 | [`content-strategy`](../skills/content-strategy/SKILL.md) | Plan a content strategy, topic clusters, editorial roadmap, and content mix for traffic, authority, and lead generation. Use when deciding what to publish, what topics to prioritiz | bulk | 61 | MIT |
 | [`story-bible-continuity`](../skills/story-bible-continuity/SKILL.md) | Deterministic continuity check for long manuscripts against a story bible: name drift, age arithmetic, era anachronisms, unpaid foreshadowing, POV leaks. Use for continuity checks | bulk | 61 | Apache-2.0 |
 | [`tech-writing-proofread`](../skills/tech-writing-proofread/SKILL.md) | Proofreads English technical writing for typos, grammar, punctuation, terminology consistency, jargon, and structure; returns an itemized Original → Suggestion → Reason list withou | bulk | 61 | MIT |
+| [`antislop-prose-supreme`](../skills/antislop-prose-supreme/SKILL.md) | Polish Italian or English non-fiction prose without losing meaning: audit AI-slop patterns, build a falsifiable voice profile, run layered edits, and verify changes with a bundled | bulk | 60 | MIT |
 | [`article-illustrations`](../skills/article-illustrations/SKILL.md) | Generate hand-drawn 16:9 article illustrations with the Grav character IP, sparse annotations, and absurd but clear visual metaphors. | bulk | 60 | MIT |
 | [`devrel-content`](../skills/devrel-content/SKILL.md) | When the user wants to create technical content for developers including blog posts, tutorials, and documentation. | bulk | 60 | MIT |
 | [`email-issue-fixer`](../skills/email-issue-fixer/SKILL.md) | Fix small email mistakes without touching the writer's voice, and strip tracking parameters from links on request. Always returns the corrected draft plus a change list. | bulk | 60 | MIT |

@@ -4,13 +4,13 @@
   "source_id": "agentic-awesome-skills",
   "source": "sickn33/agentic-awesome-skills",
   "source_path": "skills/azure-mgmt-mongodbatlas-dotnet/SKILL.md",
-  "source_commit": "5ae700262fb751d7861fd292bc115d1bad66e477",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/5ae700262fb751d7861fd292bc115d1bad66e477/skills/azure-mgmt-mongodbatlas-dotnet",
+  "source_commit": "2bca02e09c507dde1d94a2b1393deecd528d1218",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/2bca02e09c507dde1d94a2b1393deecd528d1218/skills/azure-mgmt-mongodbatlas-dotnet",
   "license": "MIT",
   "attribution": "sickn33 / AAS contributors",
   "tier": "bulk",
   "upstream_name": "azure-mgmt-mongodbatlas-dotnet",
-  "digest": "a4d615cfee3021289858cb767b9065bb37a12b30dc0d08a697d11acc2b002fec",
+  "digest": "630283bee43ef4b9dc6518cbe9db2ab66dd4a1cdb387ffae7c16b0c8a1161fc9",
   "support_files": [],
-  "synced_at": "2026-12-09T16:24:36Z"
+  "synced_at": "2026-12-09T21:17:59Z"
 }

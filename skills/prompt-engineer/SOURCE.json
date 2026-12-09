@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/ai-research/prompt-engineer/SKILL.md",
-  "source_commit": "ac52035dc8e0532d195b4a2a4b8b5b6e0c3cff35",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/ac52035dc8e0532d195b4a2a4b8b5b6e0c3cff35/cli-tool/components/skills/ai-research/prompt-engineer",
+  "source_commit": "db3b367dd961e4e52f0febbd788ba32661a6c8f8",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/db3b367dd961e4e52f0febbd788ba32661a6c8f8/cli-tool/components/skills/ai-research/prompt-engineer",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "prompt-engineer",
-  "digest": "7b7a38e78417de927bbe2ac9cfc24a671499a2b070c410b838a1bd31c7fdae31",
+  "digest": "ee11631ee3901723e409be3991cce8dcccb919edc453562b6236696e7f57eb8f",
   "support_files": [],
-  "synced_at": "2026-12-09T16:24:53Z"
+  "synced_at": "2026-12-09T21:18:00Z"
 }

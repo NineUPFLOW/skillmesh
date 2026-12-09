@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/development/render-deploy/SKILL.md",
-  "source_commit": "ac52035dc8e0532d195b4a2a4b8b5b6e0c3cff35",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/ac52035dc8e0532d195b4a2a4b8b5b6e0c3cff35/cli-tool/components/skills/development/render-deploy",
+  "source_commit": "db3b367dd961e4e52f0febbd788ba32661a6c8f8",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/db3b367dd961e4e52f0febbd788ba32661a6c8f8/cli-tool/components/skills/development/render-deploy",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "render-deploy",
-  "digest": "d417f3387252146c1c01b8c36a6c79d6f26c2d25883fbbb395909818c1cc33a9",
+  "digest": "49403d36a996a0032c5099ec7017c021bc00ab5dfe5dea37aa3003564feb3373",
   "support_files": [],
-  "synced_at": "2026-12-09T16:24:53Z"
+  "synced_at": "2026-12-09T21:18:00Z"
 }

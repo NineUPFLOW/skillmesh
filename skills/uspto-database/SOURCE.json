@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/scientific/uspto-database/SKILL.md",
-  "source_commit": "ac52035dc8e0532d195b4a2a4b8b5b6e0c3cff35",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/ac52035dc8e0532d195b4a2a4b8b5b6e0c3cff35/cli-tool/components/skills/scientific/uspto-database",
+  "source_commit": "db3b367dd961e4e52f0febbd788ba32661a6c8f8",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/db3b367dd961e4e52f0febbd788ba32661a6c8f8/cli-tool/components/skills/scientific/uspto-database",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "uspto-database",
-  "digest": "0eeae002f3241e6c32be853dc327a85221541a0866d826865bd5b71ac4d40c1a",
+  "digest": "010104d6fa20f66884b4ba46550221008f44e44d1518aa4e49d9ee5421ba65b0",
   "support_files": [],
-  "synced_at": "2026-12-09T16:25:00Z"
+  "synced_at": "2026-12-09T21:18:01Z"
 }

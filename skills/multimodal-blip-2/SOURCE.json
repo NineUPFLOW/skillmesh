@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/ai-research/multimodal-blip-2/SKILL.md",
-  "source_commit": "ac52035dc8e0532d195b4a2a4b8b5b6e0c3cff35",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/ac52035dc8e0532d195b4a2a4b8b5b6e0c3cff35/cli-tool/components/skills/ai-research/multimodal-blip-2",
+  "source_commit": "db3b367dd961e4e52f0febbd788ba32661a6c8f8",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/db3b367dd961e4e52f0febbd788ba32661a6c8f8/cli-tool/components/skills/ai-research/multimodal-blip-2",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "multimodal-blip-2",
-  "digest": "faabf0c19b205d078711a248df6157c6f97b197a88b32d0171a615c029ea3a43",
+  "digest": "b9e515f415da70ff67d222ecee389f192ebf90858fa45873c64a80b2db5af1f5",
   "support_files": [],
-  "synced_at": "2026-12-09T16:24:50Z"
+  "synced_at": "2026-12-09T21:18:00Z"
 }

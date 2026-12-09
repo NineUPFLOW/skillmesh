@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/web-development/zod-validation-expert/SKILL.md",
-  "source_commit": "ac52035dc8e0532d195b4a2a4b8b5b6e0c3cff35",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/ac52035dc8e0532d195b4a2a4b8b5b6e0c3cff35/cli-tool/components/skills/web-development/zod-validation-expert",
+  "source_commit": "db3b367dd961e4e52f0febbd788ba32661a6c8f8",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/db3b367dd961e4e52f0febbd788ba32661a6c8f8/cli-tool/components/skills/web-development/zod-validation-expert",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "zod-validation-expert",
-  "digest": "bff5c524ae92d4287ba44eefe648bbda28f9f26cf665bc662f202c186e0baba8",
+  "digest": "c2a0e3063fe758e9d0f9dafac6de3d83eafbabf9023bf3a97ca4d64328113d19",
   "support_files": [],
-  "synced_at": "2026-12-09T16:25:00Z"
+  "synced_at": "2026-12-09T21:18:01Z"
 }

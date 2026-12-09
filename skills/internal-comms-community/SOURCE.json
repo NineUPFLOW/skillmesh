@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/enterprise-communication/internal-comms-community/SKILL.md",
-  "source_commit": "ac52035dc8e0532d195b4a2a4b8b5b6e0c3cff35",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/ac52035dc8e0532d195b4a2a4b8b5b6e0c3cff35/cli-tool/components/skills/enterprise-communication/internal-comms-community",
+  "source_commit": "db3b367dd961e4e52f0febbd788ba32661a6c8f8",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/db3b367dd961e4e52f0febbd788ba32661a6c8f8/cli-tool/components/skills/enterprise-communication/internal-comms-community",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "internal-comms-community",
-  "digest": "159bba4fe8c65c897b5c61f6991b98304bd1fac6081391ccf0ae61db5ef5804a",
+  "digest": "883b4a14fa9615f10a63110c984f5048b53fba1f33bf32de84c1c41b7dd17a0e",
   "support_files": [],
-  "synced_at": "2026-12-09T16:24:48Z"
+  "synced_at": "2026-12-09T21:18:00Z"
 }

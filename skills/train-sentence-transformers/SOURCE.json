@@ -4,13 +4,13 @@
   "source_id": "agentic-awesome-skills",
   "source": "sickn33/agentic-awesome-skills",
   "source_path": "skills/train-sentence-transformers/SKILL.md",
-  "source_commit": "5ae700262fb751d7861fd292bc115d1bad66e477",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/5ae700262fb751d7861fd292bc115d1bad66e477/skills/train-sentence-transformers",
+  "source_commit": "2bca02e09c507dde1d94a2b1393deecd528d1218",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/2bca02e09c507dde1d94a2b1393deecd528d1218/skills/train-sentence-transformers",
   "license": "Apache-2.0",
   "attribution": "sickn33 / AAS contributors",
   "tier": "bulk",
   "upstream_name": "train-sentence-transformers",
-  "digest": "586f5f7038f51a7ee63a8e7033a6d4463c1a53e327d678e56bf6d67123024521",
+  "digest": "f0517a62cf3ca1bbf2a17e7fe3a2ee168b343a332249327cce5b2d3b20b008ac",
   "support_files": [],
-  "synced_at": "2026-12-09T16:24:59Z"
+  "synced_at": "2026-12-09T21:18:01Z"
 }

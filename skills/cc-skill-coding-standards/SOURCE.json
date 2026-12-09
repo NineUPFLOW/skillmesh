@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/development/cc-skill-coding-standards/SKILL.md",
-  "source_commit": "ac52035dc8e0532d195b4a2a4b8b5b6e0c3cff35",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/ac52035dc8e0532d195b4a2a4b8b5b6e0c3cff35/cli-tool/components/skills/development/cc-skill-coding-standards",
+  "source_commit": "db3b367dd961e4e52f0febbd788ba32661a6c8f8",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/db3b367dd961e4e52f0febbd788ba32661a6c8f8/cli-tool/components/skills/development/cc-skill-coding-standards",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "cc-skill-coding-standards",
-  "digest": "5d45a0c64e985840a68688eeb70b90dd54253ee1d66339154bb20c7cd7c10693",
+  "digest": "f67e83edc993776d723ec170e23af0999ea867a6ff35b0a04c5c1eddc855b182",
   "support_files": [],
-  "synced_at": "2026-12-09T16:24:38Z"
+  "synced_at": "2026-12-09T21:17:59Z"
 }

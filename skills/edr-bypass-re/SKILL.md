@@ -8,13 +8,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/edr-bypass-re/SKILL.md
-  source_commit: 5ae700262fb751d7861fd292bc115d1bad66e477
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/5ae700262fb751d7861fd292bc115d1bad66e477/skills/edr-bypass-re"
+  source_commit: 2bca02e09c507dde1d94a2b1393deecd528d1218
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/2bca02e09c507dde1d94a2b1393deecd528d1218/skills/edr-bypass-re"
   upstream_name: edr-bypass-re
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-09T16:24:24Z"
+  synced_at: "2026-12-09T21:17:54Z"
 ---
 
 # EDR telemetry coverage review
@@ -53,9 +53,9 @@ A memory image differs from the matching on-disk module: document the acquisitio
 
 ## References
 
-- [Hook evidence review](https://github.com/sickn33/agentic-awesome-skills/blob/5ae700262fb751d7861fd292bc115d1bad66e477/skills/edr-bypass-re/references/hook-survey.md)
-- [Unhook and syscall technique classification](https://github.com/sickn33/agentic-awesome-skills/blob/5ae700262fb751d7861fd292bc115d1bad66e477/skills/edr-bypass-re/references/unhook-techniques.md)
-- [Telemetry integrity review](https://github.com/sickn33/agentic-awesome-skills/blob/5ae700262fb751d7861fd292bc115d1bad66e477/skills/edr-bypass-re/references/telemetry-blinding.md)
+- [Hook evidence review](https://github.com/sickn33/agentic-awesome-skills/blob/2bca02e09c507dde1d94a2b1393deecd528d1218/skills/edr-bypass-re/references/hook-survey.md)
+- [Unhook and syscall technique classification](https://github.com/sickn33/agentic-awesome-skills/blob/2bca02e09c507dde1d94a2b1393deecd528d1218/skills/edr-bypass-re/references/unhook-techniques.md)
+- [Telemetry integrity review](https://github.com/sickn33/agentic-awesome-skills/blob/2bca02e09c507dde1d94a2b1393deecd528d1218/skills/edr-bypass-re/references/telemetry-blinding.md)
 
 ## Limitations
 

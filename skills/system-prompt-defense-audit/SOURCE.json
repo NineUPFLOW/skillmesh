@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/security/system-prompt-defense-audit/SKILL.md",
-  "source_commit": "ac52035dc8e0532d195b4a2a4b8b5b6e0c3cff35",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/ac52035dc8e0532d195b4a2a4b8b5b6e0c3cff35/cli-tool/components/skills/security/system-prompt-defense-audit",
+  "source_commit": "db3b367dd961e4e52f0febbd788ba32661a6c8f8",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/db3b367dd961e4e52f0febbd788ba32661a6c8f8/cli-tool/components/skills/security/system-prompt-defense-audit",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "system-prompt-defense-audit",
-  "digest": "88a98b8c86ea1d7715f0b8d7076ce3318f767efce79604c0a3d590085813c8b1",
+  "digest": "b49d60b6180974e4d8f2af9c527eafe753cb55b2ba046293131ed32dee3c78f6",
   "support_files": [],
-  "synced_at": "2026-12-09T16:24:58Z"
+  "synced_at": "2026-12-09T21:18:01Z"
 }

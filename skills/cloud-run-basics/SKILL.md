@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: davila7/claude-code-templates
   source_path: cli-tool/components/skills/development/cloud-run-basics/SKILL.md
-  source_commit: ac52035dc8e0532d195b4a2a4b8b5b6e0c3cff35
-  source_url: "https://github.com/davila7/claude-code-templates/tree/ac52035dc8e0532d195b4a2a4b8b5b6e0c3cff35/cli-tool/components/skills/development/cloud-run-basics"
+  source_commit: db3b367dd961e4e52f0febbd788ba32661a6c8f8
+  source_url: "https://github.com/davila7/claude-code-templates/tree/db3b367dd961e4e52f0febbd788ba32661a6c8f8/cli-tool/components/skills/development/cloud-run-basics"
   upstream_name: cloud-run-basics
   upstream_license: MIT
   attribution: davila7
   tier: community
-  synced_at: "2026-12-09T16:23:56Z"
+  synced_at: "2026-12-09T21:17:38Z"
 ---
 
 # Cloud Run Basics
@@ -354,7 +354,7 @@ Replace `WORKER_POOL_NAME` with the name you want for your worker pool.
 ### What to do if a deployment fails:
 
 1.  **IAM/Permission Error:** Read
-    [iam-security.md](https://github.com/davila7/claude-code-templates/blob/ac52035dc8e0532d195b4a2a4b8b5b6e0c3cff35/cli-tool/components/skills/development/cloud-run-basics/references/iam-security.md).
+    [iam-security.md](https://github.com/davila7/claude-code-templates/blob/db3b367dd961e4e52f0febbd788ba32661a6c8f8/cli-tool/components/skills/development/cloud-run-basics/references/iam-security.md).
 2.  **Crash on Boot / Healthcheck failed:** Fetch the logs immediately using
     `gcloud logging read "resource.labels.service_name=SERVICE_NAME" --limit=20`
     to find the exact runtime error.
@@ -363,22 +363,22 @@ Replace `WORKER_POOL_NAME` with the name you want for your worker pool.
 
 ## Reference Directory
 
--   [Core Concepts](https://github.com/davila7/claude-code-templates/blob/ac52035dc8e0532d195b4a2a4b8b5b6e0c3cff35/cli-tool/components/skills/development/cloud-run-basics/references/core-concepts.md): Services vs. Jobs vs.
+-   [Core Concepts](https://github.com/davila7/claude-code-templates/blob/db3b367dd961e4e52f0febbd788ba32661a6c8f8/cli-tool/components/skills/development/cloud-run-basics/references/core-concepts.md): Services vs. Jobs vs.
     Worker pools, resource model, and auto-scaling behavior for services.
 
--   [CLI Usage](https://github.com/davila7/claude-code-templates/blob/ac52035dc8e0532d195b4a2a4b8b5b6e0c3cff35/cli-tool/components/skills/development/cloud-run-basics/references/cli-usage.md): Essential `gcloud run` commands for
+-   [CLI Usage](https://github.com/davila7/claude-code-templates/blob/db3b367dd961e4e52f0febbd788ba32661a6c8f8/cli-tool/components/skills/development/cloud-run-basics/references/cli-usage.md): Essential `gcloud run` commands for
     deployment and management.
 
--   [Client Libraries](https://github.com/davila7/claude-code-templates/blob/ac52035dc8e0532d195b4a2a4b8b5b6e0c3cff35/cli-tool/components/skills/development/cloud-run-basics/references/client-library-usage.md): Using Google
+-   [Client Libraries](https://github.com/davila7/claude-code-templates/blob/db3b367dd961e4e52f0febbd788ba32661a6c8f8/cli-tool/components/skills/development/cloud-run-basics/references/client-library-usage.md): Using Google
     Cloud client libraries to interact with Cloud Run.
 
--   [MCP Usage](https://github.com/davila7/claude-code-templates/blob/ac52035dc8e0532d195b4a2a4b8b5b6e0c3cff35/cli-tool/components/skills/development/cloud-run-basics/references/mcp-usage.md): Using the Cloud Run remote MCP
+-   [MCP Usage](https://github.com/davila7/claude-code-templates/blob/db3b367dd961e4e52f0febbd788ba32661a6c8f8/cli-tool/components/skills/development/cloud-run-basics/references/mcp-usage.md): Using the Cloud Run remote MCP
     server.
 
--   [Infrastructure as Code](https://github.com/davila7/claude-code-templates/blob/ac52035dc8e0532d195b4a2a4b8b5b6e0c3cff35/cli-tool/components/skills/development/cloud-run-basics/references/iac-usage.md): Terraform examples for
+-   [Infrastructure as Code](https://github.com/davila7/claude-code-templates/blob/db3b367dd961e4e52f0febbd788ba32661a6c8f8/cli-tool/components/skills/development/cloud-run-basics/references/iac-usage.md): Terraform examples for
     services, jobs, worker pools, and IAM bindings.
 
--   [IAM & Security](https://github.com/davila7/claude-code-templates/blob/ac52035dc8e0532d195b4a2a4b8b5b6e0c3cff35/cli-tool/components/skills/development/cloud-run-basics/references/iam-security.md): Roles, service identities,
+-   [IAM & Security](https://github.com/davila7/claude-code-templates/blob/db3b367dd961e4e52f0febbd788ba32661a6c8f8/cli-tool/components/skills/development/cloud-run-basics/references/iam-security.md): Roles, service identities,
     and ingress/egress controls.
 
 *If you need product information not found in these references, use the

@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/responsive-table-scroll-boundaries/SKILL.md
-  source_commit: 5ae700262fb751d7861fd292bc115d1bad66e477
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/5ae700262fb751d7861fd292bc115d1bad66e477/skills/responsive-table-scroll-boundaries"
+  source_commit: 2bca02e09c507dde1d94a2b1393deecd528d1218
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/2bca02e09c507dde1d94a2b1393deecd528d1218/skills/responsive-table-scroll-boundaries"
   upstream_name: responsive-table-scroll-boundaries
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-09T16:24:25Z"
+  synced_at: "2026-12-09T21:17:54Z"
   upstream_category: development
   upstream_tags: ui-design, responsive-layout, tables, accessibility, playwright
 ---
@@ -57,7 +57,7 @@ Keep the surrounding page and its primary actions within the viewport. When a da
 
 ## Example
 
-[Keep a wide table inside its own scroller](https://github.com/sickn33/agentic-awesome-skills/blob/5ae700262fb751d7861fd292bc115d1bad66e477/skills/responsive-table-scroll-boundaries/references/measure-responsive-table-overflow.md) compares a grid that expands to its largest table with one that shrinks its content track. Playwright checks real geometry and keyboard scroll behavior.
+[Keep a wide table inside its own scroller](https://github.com/sickn33/agentic-awesome-skills/blob/2bca02e09c507dde1d94a2b1393deecd528d1218/skills/responsive-table-scroll-boundaries/references/measure-responsive-table-overflow.md) compares a grid that expands to its largest table with one that shrinks its content track. Playwright checks real geometry and keyboard scroll behavior.
 
 ## Limitations
 

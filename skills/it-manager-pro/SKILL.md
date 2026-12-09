@@ -19,13 +19,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/it-manager-pro/SKILL.md
-  source_commit: 5ae700262fb751d7861fd292bc115d1bad66e477
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/5ae700262fb751d7861fd292bc115d1bad66e477/skills/it-manager-pro"
+  source_commit: 2bca02e09c507dde1d94a2b1393deecd528d1218
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/2bca02e09c507dde1d94a2b1393deecd528d1218/skills/it-manager-pro"
   upstream_name: it-manager-pro
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-09T16:24:24Z"
+  synced_at: "2026-12-09T21:17:54Z"
   upstream_tags: "it manager pro, it management advice, ti management, gestão de ti, finops strategy, leadership coaching ti, ai governance roadmap, cobit 2019 governance, togaf architecture advice, it framework selection"
 ---
 
@@ -96,9 +96,9 @@ Leadership in a VUCA environment requires radical empathy and adaptability.
 - **Crisis Communication:** Drafting stakeholder updates during a critical P1 outage.
 
 ## References
-- [IT Manager's Handbook (2026 Edition)](https://github.com/sickn33/agentic-awesome-skills/blob/5ae700262fb751d7861fd292bc115d1bad66e477/skills/it-manager-pro/references/it-manager-handbook.md)
-- [Real-World Management Scenarios](https://github.com/sickn33/agentic-awesome-skills/blob/5ae700262fb751d7861fd292bc115d1bad66e477/skills/it-manager-pro/examples/management-scenarios.md)
-- [IT Management Frameworks (COBIT, TOGAF, NIST)](https://github.com/sickn33/agentic-awesome-skills/blob/5ae700262fb751d7861fd292bc115d1bad66e477/skills/it-manager-pro/references/it-management-frameworks.md)
+- [IT Manager's Handbook (2026 Edition)](https://github.com/sickn33/agentic-awesome-skills/blob/2bca02e09c507dde1d94a2b1393deecd528d1218/skills/it-manager-pro/references/it-manager-handbook.md)
+- [Real-World Management Scenarios](https://github.com/sickn33/agentic-awesome-skills/blob/2bca02e09c507dde1d94a2b1393deecd528d1218/skills/it-manager-pro/examples/management-scenarios.md)
+- [IT Management Frameworks (COBIT, TOGAF, NIST)](https://github.com/sickn33/agentic-awesome-skills/blob/2bca02e09c507dde1d94a2b1393deecd528d1218/skills/it-manager-pro/references/it-management-frameworks.md)
 - ITIL 5 Strategic Integration (See itil-expert skill)
 
 ## Limitations

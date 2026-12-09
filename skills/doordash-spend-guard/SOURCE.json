@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/doordash/doordash-spend-guard/SKILL.md",
-  "source_commit": "ac52035dc8e0532d195b4a2a4b8b5b6e0c3cff35",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/ac52035dc8e0532d195b4a2a4b8b5b6e0c3cff35/cli-tool/components/skills/doordash/doordash-spend-guard",
+  "source_commit": "db3b367dd961e4e52f0febbd788ba32661a6c8f8",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/db3b367dd961e4e52f0febbd788ba32661a6c8f8/cli-tool/components/skills/doordash/doordash-spend-guard",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "doordash-spend-guard",
-  "digest": "9182b99915ddc529ee4279ba58857e0e4a0bdad69893ec695b44f04774ee094a",
+  "digest": "483e466e458e7e704e4d93dc104c07370e0b2e544681a141b7f426bc21bac4ba",
   "support_files": [],
-  "synced_at": "2026-12-09T16:24:41Z"
+  "synced_at": "2026-12-09T21:17:59Z"
 }

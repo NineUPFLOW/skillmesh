@@ -10,13 +10,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/footval-value-and-compare-players/SKILL.md
-  source_commit: 5ae700262fb751d7861fd292bc115d1bad66e477
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/5ae700262fb751d7861fd292bc115d1bad66e477/skills/footval-value-and-compare-players"
+  source_commit: 2bca02e09c507dde1d94a2b1393deecd528d1218
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/2bca02e09c507dde1d94a2b1393deecd528d1218/skills/footval-value-and-compare-players"
   upstream_name: footval-value-and-compare-players
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-09T16:24:24Z"
+  synced_at: "2026-12-09T21:17:54Z"
   upstream_category: data
   upstream_tags: footval, football, soccer, player-valuation, transfer-value, mcp
 ---
@@ -25,7 +25,7 @@ metadata:
 
 Tools: `get_player` (one profile), `compare_players` (2–4 players), and `search_football` only
 when a name is ambiguous or partial — `get_player` and `compare_players` take plain names
-directly. Full argument list: [`references/tools.md`](https://github.com/sickn33/agentic-awesome-skills/blob/5ae700262fb751d7861fd292bc115d1bad66e477/skills/footval-value-and-compare-players/references/tools.md).
+directly. Full argument list: [`references/tools.md`](https://github.com/sickn33/agentic-awesome-skills/blob/2bca02e09c507dde1d94a2b1393deecd528d1218/skills/footval-value-and-compare-players/references/tools.md).
 
 ## When to Use
 

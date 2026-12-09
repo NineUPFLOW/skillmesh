@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/development/cpp-pro/SKILL.md",
-  "source_commit": "ac52035dc8e0532d195b4a2a4b8b5b6e0c3cff35",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/ac52035dc8e0532d195b4a2a4b8b5b6e0c3cff35/cli-tool/components/skills/development/cpp-pro",
+  "source_commit": "db3b367dd961e4e52f0febbd788ba32661a6c8f8",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/db3b367dd961e4e52f0febbd788ba32661a6c8f8/cli-tool/components/skills/development/cpp-pro",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "cpp-pro",
-  "digest": "14da7947d9a3f49a08df5d9afa5af1ad94f9239db65a313d5ef7f5971d728b2f",
+  "digest": "99491601cf75b8009fa9a6a960d41fa120e0c0a11993ee20bf83b750b0abeb47",
   "support_files": [],
-  "synced_at": "2026-12-09T16:24:39Z"
+  "synced_at": "2026-12-09T21:17:59Z"
 }

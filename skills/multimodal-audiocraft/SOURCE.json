@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/ai-research/multimodal-audiocraft/SKILL.md",
-  "source_commit": "ac52035dc8e0532d195b4a2a4b8b5b6e0c3cff35",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/ac52035dc8e0532d195b4a2a4b8b5b6e0c3cff35/cli-tool/components/skills/ai-research/multimodal-audiocraft",
+  "source_commit": "db3b367dd961e4e52f0febbd788ba32661a6c8f8",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/db3b367dd961e4e52f0febbd788ba32661a6c8f8/cli-tool/components/skills/ai-research/multimodal-audiocraft",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "multimodal-audiocraft",
-  "digest": "859c01207e2f99b3f9dfa1b8a3d1de512e273b62dbf75a1424530cf2af13c710",
+  "digest": "c803f1ae8ff255e240347e861978c501b3470906c054a98d81950793f69f8074",
   "support_files": [],
-  "synced_at": "2026-12-09T16:24:50Z"
+  "synced_at": "2026-12-09T21:18:00Z"
 }

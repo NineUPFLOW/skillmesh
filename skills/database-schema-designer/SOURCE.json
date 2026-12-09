@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/development/database-schema-designer/SKILL.md",
-  "source_commit": "ac52035dc8e0532d195b4a2a4b8b5b6e0c3cff35",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/ac52035dc8e0532d195b4a2a4b8b5b6e0c3cff35/cli-tool/components/skills/development/database-schema-designer",
+  "source_commit": "db3b367dd961e4e52f0febbd788ba32661a6c8f8",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/db3b367dd961e4e52f0febbd788ba32661a6c8f8/cli-tool/components/skills/development/database-schema-designer",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "database-schema-designer",
-  "digest": "259caec68f435833f83a0bf6830801d86069b244d3b7811347d80d40503c0d1f",
+  "digest": "aa4d3bb886dd76ba12d837601681f5ab359a051ff2f1ba03cbabbf2963b7f76e",
   "support_files": [],
-  "synced_at": "2026-12-09T16:24:40Z"
+  "synced_at": "2026-12-09T21:17:59Z"
 }

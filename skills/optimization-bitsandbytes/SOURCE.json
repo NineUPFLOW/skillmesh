@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/ai-research/optimization-bitsandbytes/SKILL.md",
-  "source_commit": "ac52035dc8e0532d195b4a2a4b8b5b6e0c3cff35",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/ac52035dc8e0532d195b4a2a4b8b5b6e0c3cff35/cli-tool/components/skills/ai-research/optimization-bitsandbytes",
+  "source_commit": "db3b367dd961e4e52f0febbd788ba32661a6c8f8",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/db3b367dd961e4e52f0febbd788ba32661a6c8f8/cli-tool/components/skills/ai-research/optimization-bitsandbytes",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "optimization-bitsandbytes",
-  "digest": "171d79b245e7851a5f94f47f0fc7404748c8b85818ee2f128ce65a81d9adf6c1",
+  "digest": "c2161c017b98ec91f6b537451c562eae49a2bcad160d914e3a2f3572ce90b7b1",
   "support_files": [],
-  "synced_at": "2026-12-09T16:24:52Z"
+  "synced_at": "2026-12-09T21:18:00Z"
 }

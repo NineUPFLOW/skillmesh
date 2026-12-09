@@ -24,13 +24,13 @@ metadata:
   origin: upstream
   source: garrytan/gstack
   source_path: plan-tune/SKILL.md
-  source_commit: 1126031ac726777e51cd1523109c540450fe957d
-  source_url: "https://github.com/garrytan/gstack/tree/1126031ac726777e51cd1523109c540450fe957d/plan-tune"
+  source_commit: f4b424ad0684fc72227cdfc1c30cd9fe119601ce
+  source_url: "https://github.com/garrytan/gstack/tree/f4b424ad0684fc72227cdfc1c30cd9fe119601ce/plan-tune"
   upstream_name: plan-tune
   upstream_license: MIT
   attribution: garrytan
   tier: auto
-  synced_at: "2026-12-09T17:44:26Z"
+  synced_at: "2026-12-09T21:17:56Z"
   upstream_tags: tune questions, stop asking me that, too many questions, show my profile, show my vibe, developer profile, turn off question tuning
 ---
 

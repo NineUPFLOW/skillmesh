@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/business-marketing/cto-advisor/SKILL.md",
-  "source_commit": "ac52035dc8e0532d195b4a2a4b8b5b6e0c3cff35",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/ac52035dc8e0532d195b4a2a4b8b5b6e0c3cff35/cli-tool/components/skills/business-marketing/cto-advisor",
+  "source_commit": "db3b367dd961e4e52f0febbd788ba32661a6c8f8",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/db3b367dd961e4e52f0febbd788ba32661a6c8f8/cli-tool/components/skills/business-marketing/cto-advisor",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "cto-advisor",
-  "digest": "c4990e6e489ebf6cbd1a97b480b58c422199cd6443e48570e7fbf161b0c70440",
+  "digest": "b49d1da1b1df6451c88cb439bc6bf95d6659f21cb8f797fece19d85543e8838a",
   "support_files": [],
-  "synced_at": "2026-12-09T16:24:39Z"
+  "synced_at": "2026-12-09T21:17:59Z"
 }

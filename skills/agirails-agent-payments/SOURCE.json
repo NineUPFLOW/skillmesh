@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/development/agirails-agent-payments/SKILL.md",
-  "source_commit": "ac52035dc8e0532d195b4a2a4b8b5b6e0c3cff35",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/ac52035dc8e0532d195b4a2a4b8b5b6e0c3cff35/cli-tool/components/skills/development/agirails-agent-payments",
+  "source_commit": "db3b367dd961e4e52f0febbd788ba32661a6c8f8",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/db3b367dd961e4e52f0febbd788ba32661a6c8f8/cli-tool/components/skills/development/agirails-agent-payments",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "agirails-agent-payments",
-  "digest": "6783a6176c10eb5d96859e6f964dff1cd97e717380cc903c8016a6f4387e5478",
+  "digest": "d35237ec5b30ecb831dc808599fcb0325b87053831d7c38a057bfa30185ac3fa",
   "support_files": [],
-  "synced_at": "2026-12-09T16:24:35Z"
+  "synced_at": "2026-12-09T21:17:58Z"
 }

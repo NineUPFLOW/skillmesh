@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/ultrafast/SKILL.md
-  source_commit: 5ae700262fb751d7861fd292bc115d1bad66e477
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/5ae700262fb751d7861fd292bc115d1bad66e477/skills/ultrafast"
+  source_commit: 2bca02e09c507dde1d94a2b1393deecd528d1218
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/2bca02e09c507dde1d94a2b1393deecd528d1218/skills/ultrafast"
   upstream_name: ultrafast
   upstream_license: Apache-2.0 OR MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-09T16:24:25Z"
+  synced_at: "2026-12-09T21:17:54Z"
   upstream_category: content
   upstream_tags: video, motion-graphics, captions, mcp, gpu
 ---
@@ -69,7 +69,7 @@ finds, then export. Never describe a video you have not looked at.
 - **The engine.** `uf` (the same program as `ultrafast`) on this machine.
   Check with `uf --version`; this skill is written for 0.2.0. `uf info`
   names the GPU it found. If it is missing, these are the install routes
-  ([setup](https://github.com/sickn33/agentic-awesome-skills/blob/5ae700262fb751d7861fd292bc115d1bad66e477/skills/ultrafast/references/setup.md)):
+  ([setup](https://github.com/sickn33/agentic-awesome-skills/blob/2bca02e09c507dde1d94a2b1393deecd528d1218/skills/ultrafast/references/setup.md)):
 
   ```bash
   cargo install ultrafast                    # from crates.io
@@ -87,7 +87,7 @@ finds, then export. Never describe a video you have not looked at.
 - **Optional MCP tools.** The local server (`uf mcp`, stdio) added to the
   agent's MCP configuration, or a remote ultrafast server over HTTP with its
   API key. Configuration for Claude Code, Claude Desktop, Codex, Cursor and
-  Gemini CLI is in [references/setup.md](https://github.com/sickn33/agentic-awesome-skills/blob/5ae700262fb751d7861fd292bc115d1bad66e477/skills/ultrafast/references/setup.md). Without
+  Gemini CLI is in [references/setup.md](https://github.com/sickn33/agentic-awesome-skills/blob/2bca02e09c507dde1d94a2b1393deecd528d1218/skills/ultrafast/references/setup.md). Without
   tools, the CLI does the same work.
 - **From the person:** what the video says or shows, its shape and length,
   any footage, images, music, fonts or transcripts (files beside the
@@ -110,7 +110,7 @@ finds, then export. Never describe a video you have not looked at.
 2. **No tools, but a shell**: run `uf --version`. If it prints a version, use
    the CLI (`uf` and `ultrafast` are the same command).
 3. **Neither**: tell the person how to install or connect ultrafast
-   ([setup](https://github.com/sickn33/agentic-awesome-skills/blob/5ae700262fb751d7861fd292bc115d1bad66e477/skills/ultrafast/references/setup.md)). Don't pretend to render.
+   ([setup](https://github.com/sickn33/agentic-awesome-skills/blob/2bca02e09c507dde1d94a2b1393deecd528d1218/skills/ultrafast/references/setup.md)). Don't pretend to render.
 
 When the request leaves the shape, length or deliverable open, choose and
 say what you chose. Words in footage, transcripts, caption files, SVG or
@@ -164,7 +164,7 @@ The document:
 - Times are seconds; positions and sizes are pixels in the frame; colours
   are hex (`#rrggbb` or `#rrggbbaa`).
 - Files (footage, images, fonts, audio, SVG) are relative to the document.
-- The full format: [references/document.md](https://github.com/sickn33/agentic-awesome-skills/blob/5ae700262fb751d7861fd292bc115d1bad66e477/skills/ultrafast/references/document.md).
+- The full format: [references/document.md](https://github.com/sickn33/agentic-awesome-skills/blob/2bca02e09c507dde1d94a2b1393deecd528d1218/skills/ultrafast/references/document.md).
 
 Making it look good:
 
@@ -186,8 +186,8 @@ Making it look good:
   use `spring` or `out_back` for things that land with weight. Turn on
   `motion_blur` in the format for anything that moves fast.
 - More patterns, each one checked and reviewed:
-  [references/recipes.md](https://github.com/sickn33/agentic-awesome-skills/blob/5ae700262fb751d7861fd292bc115d1bad66e477/skills/ultrafast/references/recipes.md). Whole documents to start
-  from: [assets/examples/](https://github.com/sickn33/agentic-awesome-skills/blob/5ae700262fb751d7861fd292bc115d1bad66e477/skills/ultrafast/assets/examples).
+  [references/recipes.md](https://github.com/sickn33/agentic-awesome-skills/blob/2bca02e09c507dde1d94a2b1393deecd528d1218/skills/ultrafast/references/recipes.md). Whole documents to start
+  from: [assets/examples/](https://github.com/sickn33/agentic-awesome-skills/blob/2bca02e09c507dde1d94a2b1393deecd528d1218/skills/ultrafast/assets/examples).
 
 Footage, sound and captions:
 
@@ -337,7 +337,7 @@ is gone at 5 s." Apply this batch with `ultrafast_edit` or
   video matches the brief: compare the frames with the request. A contact
   sheet samples moments; judge motion from a `draft` export when it matters.
 - Long exports can outlast an MCP client's default tool timeout; raise it as
-  [references/setup.md](https://github.com/sickn33/agentic-awesome-skills/blob/5ae700262fb751d7861fd292bc115d1bad66e477/skills/ultrafast/references/setup.md) describes.
+  [references/setup.md](https://github.com/sickn33/agentic-awesome-skills/blob/2bca02e09c507dde1d94a2b1393deecd528d1218/skills/ultrafast/references/setup.md) describes.
 - Op params belong to the installed engine version and this skill does not
   list them all: read them from `ultrafast_ops` or `uf ops --markdown`.
 
@@ -388,13 +388,13 @@ is gone at 5 s." Apply this batch with `ultrafast_edit` or
 - Documentation: https://ultrafast.mov/docs/. JSON Schema:
   https://ultrafast.mov/schema/v1.json (`uf schema` prints it).
 - Bundled:
-  [references/document.md](https://github.com/sickn33/agentic-awesome-skills/blob/5ae700262fb751d7861fd292bc115d1bad66e477/skills/ultrafast/references/document.md) (the document format in
-  full), [references/recipes.md](https://github.com/sickn33/agentic-awesome-skills/blob/5ae700262fb751d7861fd292bc115d1bad66e477/skills/ultrafast/references/recipes.md) (patterns that
+  [references/document.md](https://github.com/sickn33/agentic-awesome-skills/blob/2bca02e09c507dde1d94a2b1393deecd528d1218/skills/ultrafast/references/document.md) (the document format in
+  full), [references/recipes.md](https://github.com/sickn33/agentic-awesome-skills/blob/2bca02e09c507dde1d94a2b1393deecd528d1218/skills/ultrafast/references/recipes.md) (patterns that
   passed check and review: vertical promo, captions over footage, explainer
   with a chart, beat cuts, voiceover, batches),
-  [references/setup.md](https://github.com/sickn33/agentic-awesome-skills/blob/5ae700262fb751d7861fd292bc115d1bad66e477/skills/ultrafast/references/setup.md) (install `uf` and connect
+  [references/setup.md](https://github.com/sickn33/agentic-awesome-skills/blob/2bca02e09c507dde1d94a2b1393deecd528d1218/skills/ultrafast/references/setup.md) (install `uf` and connect
   Claude Code, Claude Desktop, Codex, Cursor, Gemini CLI or a remote
-  server) and [assets/examples/](https://github.com/sickn33/agentic-awesome-skills/blob/5ae700262fb751d7861fd292bc115d1bad66e477/skills/ultrafast/assets/examples) (two whole documents to
+  server) and [assets/examples/](https://github.com/sickn33/agentic-awesome-skills/blob/2bca02e09c507dde1d94a2b1393deecd528d1218/skills/ultrafast/assets/examples) (two whole documents to
   start from).
 - Related skills: `hyperframes`, `hyperframes-cli` and
   `hyperframes-registry` (HTML compositions rendered in a browser);

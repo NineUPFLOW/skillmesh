@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/development/csharp-pro/SKILL.md",
-  "source_commit": "ac52035dc8e0532d195b4a2a4b8b5b6e0c3cff35",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/ac52035dc8e0532d195b4a2a4b8b5b6e0c3cff35/cli-tool/components/skills/development/csharp-pro",
+  "source_commit": "db3b367dd961e4e52f0febbd788ba32661a6c8f8",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/db3b367dd961e4e52f0febbd788ba32661a6c8f8/cli-tool/components/skills/development/csharp-pro",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "csharp-pro",
-  "digest": "9fd014566eeb725ab38ebb019f6844c10eb43e9c298475187bb37d8c4ffc5c6b",
+  "digest": "c0f6d9d417da9840c3c07ff9a6cf0ab02f44db3aa8e6b5ac25d40266e2a6a60f",
   "support_files": [],
-  "synced_at": "2026-12-09T16:24:39Z"
+  "synced_at": "2026-12-09T21:17:59Z"
 }

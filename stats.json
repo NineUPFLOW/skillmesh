@@ -1,31 +1,31 @@
 {
   "generated_at": "2026-12-09T00:00:00Z",
-  "skills": 4063,
+  "skills": 4066,
   "categories": 34,
   "sources": 12,
   "by_tier": {
-    "bulk": 2804,
+    "bulk": 2807,
     "community": 836,
     "core": 307,
     "auto": 116
   },
   "by_category": {
     "productivity": 392,
-    "devops-cloud": 337,
+    "devops-cloud": 338,
     "agents-orchestration": 316,
     "security": 313,
     "marketing-seo": 291,
     "apis-backend": 261,
     "data-databases": 187,
     "frontend-web": 173,
-    "research-analysis": 169,
+    "research-analysis": 170,
     "testing-debugging": 161,
     "prompt-engineering": 144,
     "code-quality": 141,
     "llm-ops": 141,
     "workflow-automation": 136,
     "business-ops": 126,
-    "writing-content": 106,
+    "writing-content": 107,
     "image-video": 104,
     "ux-ui-design": 72,
     "technical-docs": 66,
@@ -46,7 +46,7 @@
     "translation": 7
   },
   "by_license": {
-    "MIT": 3852,
+    "MIT": 3855,
     "Apache-2.0": 163,
     "MIT-0": 29,
     "CC-BY-4.0": 10,
@@ -56,7 +56,7 @@
     "Apache-2.0 OR MIT": 1
   },
   "by_source": {
-    "sickn33/agentic-awesome-skills": 2804,
+    "sickn33/agentic-awesome-skills": 2807,
     "davila7/claude-code-templates": 836,
     "wshobson/agents": 185,
     "OpenHands/extensions": 92,
@@ -69,7 +69,7 @@
     "addyosmani/agent-skills": 1,
     "pbakaus/impeccable": 1
   },
-  "total_skill_bytes": 35809884,
+  "total_skill_bytes": 35852733,
   "github": {
     "repo": "NineUPFLOW/skillmesh",
     "stars": 0,
@@ -81,5 +81,5 @@
     "pushed_at": "2026-12-09T17:51:49Z",
     "checked_at": "2026-12-09T20:43:18Z"
   },
-  "version": "1.34.4063"
+  "version": "1.34.4066"
 }

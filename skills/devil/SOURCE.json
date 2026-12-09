@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/productivity/devil/SKILL.md",
-  "source_commit": "ac52035dc8e0532d195b4a2a4b8b5b6e0c3cff35",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/ac52035dc8e0532d195b4a2a4b8b5b6e0c3cff35/cli-tool/components/skills/productivity/devil",
+  "source_commit": "db3b367dd961e4e52f0febbd788ba32661a6c8f8",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/db3b367dd961e4e52f0febbd788ba32661a6c8f8/cli-tool/components/skills/productivity/devil",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "devil",
-  "digest": "3c49aaec9ba909609a2b43f94b2a84127e16e4ff508bfc10f92f3d4de1700ede",
+  "digest": "a5442e08695599ec4e0fa935c15d02919eb5e3c082b28d6ee5e983347c0ef207",
   "support_files": [],
-  "synced_at": "2026-12-09T16:24:40Z"
+  "synced_at": "2026-12-09T21:17:59Z"
 }

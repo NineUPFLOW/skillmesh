@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/security/smtp-penetration-testing/SKILL.md",
-  "source_commit": "ac52035dc8e0532d195b4a2a4b8b5b6e0c3cff35",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/ac52035dc8e0532d195b4a2a4b8b5b6e0c3cff35/cli-tool/components/skills/security/smtp-penetration-testing",
+  "source_commit": "db3b367dd961e4e52f0febbd788ba32661a6c8f8",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/db3b367dd961e4e52f0febbd788ba32661a6c8f8/cli-tool/components/skills/security/smtp-penetration-testing",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "smtp-penetration-testing",
-  "digest": "ca78ae4e7b49f389d35cb07e26f70eb6d5674524b5bb3d802f2775109f9cc6a1",
+  "digest": "c5f5148f847cbb422077ccdf38e6c4e332939b67b8a9abe5c3f7d2cd29d29af2",
   "support_files": [],
-  "synced_at": "2026-12-09T16:24:57Z"
+  "synced_at": "2026-12-09T21:18:01Z"
 }

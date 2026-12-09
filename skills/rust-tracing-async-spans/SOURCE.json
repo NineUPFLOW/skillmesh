@@ -4,13 +4,13 @@
   "source_id": "agentic-awesome-skills",
   "source": "sickn33/agentic-awesome-skills",
   "source_path": "skills/rust-tracing-async-spans/SKILL.md",
-  "source_commit": "5ae700262fb751d7861fd292bc115d1bad66e477",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/5ae700262fb751d7861fd292bc115d1bad66e477/skills/rust-tracing-async-spans",
+  "source_commit": "2bca02e09c507dde1d94a2b1393deecd528d1218",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/2bca02e09c507dde1d94a2b1393deecd528d1218/skills/rust-tracing-async-spans",
   "license": "MIT",
   "attribution": "sickn33 / AAS contributors",
   "tier": "bulk",
   "upstream_name": "rust-tracing-async-spans",
-  "digest": "e65e2218d7e5b2f7232ed3e339e72c682e8d35aa4f21c3fbcfef3a87d6ec8da6",
+  "digest": "b2397594a8dbeefcc2fb4d8d509bcabb55fbf64eac5cbad746dc8adef89934fa",
   "support_files": [],
-  "synced_at": "2026-12-09T16:24:54Z"
+  "synced_at": "2026-12-09T21:18:00Z"
 }

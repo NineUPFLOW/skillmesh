@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/development/claude-opus-4-5-migration/SKILL.md",
-  "source_commit": "ac52035dc8e0532d195b4a2a4b8b5b6e0c3cff35",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/ac52035dc8e0532d195b4a2a4b8b5b6e0c3cff35/cli-tool/components/skills/development/claude-opus-4-5-migration",
+  "source_commit": "db3b367dd961e4e52f0febbd788ba32661a6c8f8",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/db3b367dd961e4e52f0febbd788ba32661a6c8f8/cli-tool/components/skills/development/claude-opus-4-5-migration",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "claude-opus-4-5-migration",
-  "digest": "36ca5d1e7d04c583af9def6e1cb84fbe6c75372369446f46c3fd6cd8c0f57a11",
+  "digest": "d5c5a4ca6ca3ea6ff9f68bb5880926e6e4f08431ea179049e869d2c7a86aaf87",
   "support_files": [],
-  "synced_at": "2026-12-09T16:24:38Z"
+  "synced_at": "2026-12-09T21:17:59Z"
 }

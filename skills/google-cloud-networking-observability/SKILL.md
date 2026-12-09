@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: davila7/claude-code-templates
   source_path: cli-tool/components/skills/development/google-cloud-networking-observability/SKILL.md
-  source_commit: ac52035dc8e0532d195b4a2a4b8b5b6e0c3cff35
-  source_url: "https://github.com/davila7/claude-code-templates/tree/ac52035dc8e0532d195b4a2a4b8b5b6e0c3cff35/cli-tool/components/skills/development/google-cloud-networking-observability"
+  source_commit: db3b367dd961e4e52f0febbd788ba32661a6c8f8
+  source_url: "https://github.com/davila7/claude-code-templates/tree/db3b367dd961e4e52f0febbd788ba32661a6c8f8/cli-tool/components/skills/development/google-cloud-networking-observability"
   upstream_name: google-cloud-networking-observability
   upstream_license: MIT
   attribution: davila7
   tier: community
-  synced_at: "2026-12-09T16:23:57Z"
+  synced_at: "2026-12-09T21:17:38Z"
 ---
 
 # Google Cloud Networking Observability Expert
@@ -62,17 +62,17 @@ metadata:
 ### 1. Tool Selection & Discovery
 
 -   **MCP Servers First**: Use
-    [Cloud Monitoring MCP](https://github.com/davila7/claude-code-templates/blob/ac52035dc8e0532d195b4a2a4b8b5b6e0c3cff35/cli-tool/components/skills/development/google-cloud-networking-observability/references/mcp-usage.md#cloud-monitoring-mcp),
-    [BigQuery MCP](https://github.com/davila7/claude-code-templates/blob/ac52035dc8e0532d195b4a2a4b8b5b6e0c3cff35/cli-tool/components/skills/development/google-cloud-networking-observability/references/mcp-usage.md#bigquery-mcp), or
-    [Cloud Logging MCP](https://github.com/davila7/claude-code-templates/blob/ac52035dc8e0532d195b4a2a4b8b5b6e0c3cff35/cli-tool/components/skills/development/google-cloud-networking-observability/references/mcp-usage.md#cloud-logging-mcp).
+    [Cloud Monitoring MCP](https://github.com/davila7/claude-code-templates/blob/db3b367dd961e4e52f0febbd788ba32661a6c8f8/cli-tool/components/skills/development/google-cloud-networking-observability/references/mcp-usage.md#cloud-monitoring-mcp),
+    [BigQuery MCP](https://github.com/davila7/claude-code-templates/blob/db3b367dd961e4e52f0febbd788ba32661a6c8f8/cli-tool/components/skills/development/google-cloud-networking-observability/references/mcp-usage.md#bigquery-mcp), or
+    [Cloud Logging MCP](https://github.com/davila7/claude-code-templates/blob/db3b367dd961e4e52f0febbd788ba32661a6c8f8/cli-tool/components/skills/development/google-cloud-networking-observability/references/mcp-usage.md#cloud-logging-mcp).
 -   **Resource Discovery**: If a user-specified resource (for example, NAT
     gateway, VPN tunnel) is not found in metrics/logs:
     1.  Use `run_shell_command` with `gcloud` to list resources in the project.
-    2.  Search [Cloud Logging MCP](https://github.com/davila7/claude-code-templates/blob/ac52035dc8e0532d195b4a2a4b8b5b6e0c3cff35/cli-tool/components/skills/development/google-cloud-networking-observability/references/mcp-usage.md#cloud-logging-mcp)
+    2.  Search [Cloud Logging MCP](https://github.com/davila7/claude-code-templates/blob/db3b367dd961e4e52f0febbd788ba32661a6c8f8/cli-tool/components/skills/development/google-cloud-networking-observability/references/mcp-usage.md#cloud-logging-mcp)
         for the resource name to find correct labels.
 -   **CLI Fallback**: Use `gcloud` or `bq` only if MCP servers are unavailable.
     DO NOT use gcloud monitoring; it is restricted. Immediately use the curl
-    templates in [metrics-analysis.md](https://github.com/davila7/claude-code-templates/blob/ac52035dc8e0532d195b4a2a4b8b5b6e0c3cff35/cli-tool/components/skills/development/google-cloud-networking-observability/references/metrics-analysis.md).
+    templates in [metrics-analysis.md](https://github.com/davila7/claude-code-templates/blob/db3b367dd961e4e52f0febbd788ba32661a6c8f8/cli-tool/components/skills/development/google-cloud-networking-observability/references/metrics-analysis.md).
 
 ### 2. Schema Verification & Error Recovery
 
@@ -90,17 +90,17 @@ For detailed SQL patterns, field definitions, and advanced troubleshooting, read
 the corresponding reference file:
 
 -   **Threat Log Analysis**:
-    [references/threat-analysis.md](https://github.com/davila7/claude-code-templates/blob/ac52035dc8e0532d195b4a2a4b8b5b6e0c3cff35/cli-tool/components/skills/development/google-cloud-networking-observability/references/threat-analysis.md)
+    [references/threat-analysis.md](https://github.com/davila7/claude-code-templates/blob/db3b367dd961e4e52f0febbd788ba32661a6c8f8/cli-tool/components/skills/development/google-cloud-networking-observability/references/threat-analysis.md)
 -   **VPC Flow Analysis**:
-    [references/vpc-flow-analysis.md](https://github.com/davila7/claude-code-templates/blob/ac52035dc8e0532d195b4a2a4b8b5b6e0c3cff35/cli-tool/components/skills/development/google-cloud-networking-observability/references/vpc-flow-analysis.md)
+    [references/vpc-flow-analysis.md](https://github.com/davila7/claude-code-templates/blob/db3b367dd961e4e52f0febbd788ba32661a6c8f8/cli-tool/components/skills/development/google-cloud-networking-observability/references/vpc-flow-analysis.md)
 -   **Cloud NAT Analysis**:
-    [references/cloud-nat-analysis.md](https://github.com/davila7/claude-code-templates/blob/ac52035dc8e0532d195b4a2a4b8b5b6e0c3cff35/cli-tool/components/skills/development/google-cloud-networking-observability/references/cloud-nat-analysis.md)
+    [references/cloud-nat-analysis.md](https://github.com/davila7/claude-code-templates/blob/db3b367dd961e4e52f0febbd788ba32661a6c8f8/cli-tool/components/skills/development/google-cloud-networking-observability/references/cloud-nat-analysis.md)
 -   **Firewall Rule Analysis**:
-    [references/firewall-analysis.md](https://github.com/davila7/claude-code-templates/blob/ac52035dc8e0532d195b4a2a4b8b5b6e0c3cff35/cli-tool/components/skills/development/google-cloud-networking-observability/references/firewall-analysis.md)
+    [references/firewall-analysis.md](https://github.com/davila7/claude-code-templates/blob/db3b367dd961e4e52f0febbd788ba32661a6c8f8/cli-tool/components/skills/development/google-cloud-networking-observability/references/firewall-analysis.md)
 -   **Networking Metrics**:
-    [references/metrics-analysis.md](https://github.com/davila7/claude-code-templates/blob/ac52035dc8e0532d195b4a2a4b8b5b6e0c3cff35/cli-tool/components/skills/development/google-cloud-networking-observability/references/metrics-analysis.md)
+    [references/metrics-analysis.md](https://github.com/davila7/claude-code-templates/blob/db3b367dd961e4e52f0febbd788ba32661a6c8f8/cli-tool/components/skills/development/google-cloud-networking-observability/references/metrics-analysis.md)
 -   **Connectivity Test Analysis**:
-    [references/connectivity-tests.md](https://github.com/davila7/claude-code-templates/blob/ac52035dc8e0532d195b4a2a4b8b5b6e0c3cff35/cli-tool/components/skills/development/google-cloud-networking-observability/references/connectivity-tests.md)
+    [references/connectivity-tests.md](https://github.com/davila7/claude-code-templates/blob/db3b367dd961e4e52f0febbd788ba32661a6c8f8/cli-tool/components/skills/development/google-cloud-networking-observability/references/connectivity-tests.md)
 
 ## Boundaries (CRITICAL)
 

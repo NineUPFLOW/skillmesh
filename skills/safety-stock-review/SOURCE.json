@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/operations/safety-stock-review/SKILL.md",
-  "source_commit": "ac52035dc8e0532d195b4a2a4b8b5b6e0c3cff35",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/ac52035dc8e0532d195b4a2a4b8b5b6e0c3cff35/cli-tool/components/skills/operations/safety-stock-review",
+  "source_commit": "db3b367dd961e4e52f0febbd788ba32661a6c8f8",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/db3b367dd961e4e52f0febbd788ba32661a6c8f8/cli-tool/components/skills/operations/safety-stock-review",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "safety-stock-review",
-  "digest": "4b862c525a361ba68327f5efd1a17ab3b5752d9198318a208712cf921dbc14b5",
+  "digest": "51809c4a7857db04c3bc3d2ca79ada1f61c0cbfca14b53286703d1db704acae2",
   "support_files": [],
-  "synced_at": "2026-12-09T16:24:54Z"
+  "synced_at": "2026-12-09T21:18:00Z"
 }

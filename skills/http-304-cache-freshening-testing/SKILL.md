@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/http-304-cache-freshening-testing/SKILL.md
-  source_commit: 5ae700262fb751d7861fd292bc115d1bad66e477
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/5ae700262fb751d7861fd292bc115d1bad66e477/skills/http-304-cache-freshening-testing"
+  source_commit: 2bca02e09c507dde1d94a2b1393deecd528d1218
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/2bca02e09c507dde1d94a2b1393deecd528d1218/skills/http-304-cache-freshening-testing"
   upstream_name: http-304-cache-freshening-testing
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-09T16:24:24Z"
+  synced_at: "2026-12-09T21:17:54Z"
   upstream_category: development
   upstream_tags: http, cache, revalidation
 ---
@@ -33,7 +33,7 @@ Check a strongly validated 304 against a before-and-after snapshot of eligible s
 
 ## Prerequisites
 
-Provide saved stored-response records, the 304 strong ETag and Cache-Control value, and the observed post-update records. The harness uses Python 3.12 and its standard library. Use [the verification reference](https://github.com/sickn33/agentic-awesome-skills/blob/5ae700262fb751d7861fd292bc115d1bad66e477/skills/http-304-cache-freshening-testing/references/verification.md) for the input contract and runnable block.
+Provide saved stored-response records, the 304 strong ETag and Cache-Control value, and the observed post-update records. The harness uses Python 3.12 and its standard library. Use [the verification reference](https://github.com/sickn33/agentic-awesome-skills/blob/2bca02e09c507dde1d94a2b1393deecd528d1218/skills/http-304-cache-freshening-testing/references/verification.md) for the input contract and runnable block.
 
 ## How It Works
 

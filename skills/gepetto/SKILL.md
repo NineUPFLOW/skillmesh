@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: davila7/claude-code-templates
   source_path: cli-tool/components/skills/ai-research/gepetto/SKILL.md
-  source_commit: ac52035dc8e0532d195b4a2a4b8b5b6e0c3cff35
-  source_url: "https://github.com/davila7/claude-code-templates/tree/ac52035dc8e0532d195b4a2a4b8b5b6e0c3cff35/cli-tool/components/skills/ai-research/gepetto"
+  source_commit: db3b367dd961e4e52f0febbd788ba32661a6c8f8
+  source_url: "https://github.com/davila7/claude-code-templates/tree/db3b367dd961e4e52f0febbd788ba32661a6c8f8/cli-tool/components/skills/ai-research/gepetto"
   upstream_name: gepetto
   upstream_license: MIT
   attribution: davila7
   tier: community
-  synced_at: "2026-12-09T16:23:56Z"
+  synced_at: "2026-12-09T21:17:38Z"
 ---
 
 # Gepetto
@@ -127,7 +127,7 @@ Step {N} complete: {summary}
 
 ### 4. Research Decision
 
-See [research-protocol.md](https://github.com/davila7/claude-code-templates/blob/ac52035dc8e0532d195b4a2a4b8b5b6e0c3cff35/cli-tool/components/skills/ai-research/gepetto/references/research-protocol.md).
+See [research-protocol.md](https://github.com/davila7/claude-code-templates/blob/db3b367dd961e4e52f0febbd788ba32661a6c8f8/cli-tool/components/skills/ai-research/gepetto/references/research-protocol.md).
 
 1. Read the spec file
 2. Extract potential research topics (technologies, patterns, integrations)
@@ -137,7 +137,7 @@ See [research-protocol.md](https://github.com/davila7/claude-code-templates/blob
 
 ### 5. Execute Research
 
-See [research-protocol.md](https://github.com/davila7/claude-code-templates/blob/ac52035dc8e0532d195b4a2a4b8b5b6e0c3cff35/cli-tool/components/skills/ai-research/gepetto/references/research-protocol.md).
+See [research-protocol.md](https://github.com/davila7/claude-code-templates/blob/db3b367dd961e4e52f0febbd788ba32661a6c8f8/cli-tool/components/skills/ai-research/gepetto/references/research-protocol.md).
 
 Based on decisions from step 4, launch research subagents:
 - **Codebase research:** `Task(subagent_type=Explore)`
@@ -151,7 +151,7 @@ Skip this step entirely if user chose no research in step 4.
 
 ### 6. Detailed Interview
 
-See [interview-protocol.md](https://github.com/davila7/claude-code-templates/blob/ac52035dc8e0532d195b4a2a4b8b5b6e0c3cff35/cli-tool/components/skills/ai-research/gepetto/references/interview-protocol.md)
+See [interview-protocol.md](https://github.com/davila7/claude-code-templates/blob/db3b367dd961e4e52f0febbd788ba32661a6c8f8/cli-tool/components/skills/ai-research/gepetto/references/interview-protocol.md)
 
 Run in main context (AskUserQuestion requires it). The interview should be informed by:
 - The initial spec
@@ -178,7 +178,7 @@ Create detailed plan → `<planning_dir>/claude-plan.md`
 
 ### 10. External Review
 
-See [external-review.md](https://github.com/davila7/claude-code-templates/blob/ac52035dc8e0532d195b4a2a4b8b5b6e0c3cff35/cli-tool/components/skills/ai-research/gepetto/references/external-review.md)
+See [external-review.md](https://github.com/davila7/claude-code-templates/blob/db3b367dd961e4e52f0febbd788ba32661a6c8f8/cli-tool/components/skills/ai-research/gepetto/references/external-review.md)
 
 Launch TWO subagents in parallel to review the plan:
 1. **Gemini** via Bash
@@ -216,7 +216,7 @@ Wait for user confirmation before proceeding.
 
 ### 13. Create Section Index
 
-See [section-index.md](https://github.com/davila7/claude-code-templates/blob/ac52035dc8e0532d195b4a2a4b8b5b6e0c3cff35/cli-tool/components/skills/ai-research/gepetto/references/section-index.md)
+See [section-index.md](https://github.com/davila7/claude-code-templates/blob/db3b367dd961e4e52f0febbd788ba32661a6c8f8/cli-tool/components/skills/ai-research/gepetto/references/section-index.md)
 
 Read `claude-plan.md`. Identify natural section boundaries and create `<planning_dir>/sections/index.md`.
 
@@ -226,7 +226,7 @@ Write `index.md` before proceeding to section file creation.
 
 ### 14. Write Section Files — Parallel Subagents
 
-See [section-splitting.md](https://github.com/davila7/claude-code-templates/blob/ac52035dc8e0532d195b4a2a4b8b5b6e0c3cff35/cli-tool/components/skills/ai-research/gepetto/references/section-splitting.md)
+See [section-splitting.md](https://github.com/davila7/claude-code-templates/blob/db3b367dd961e4e52f0febbd788ba32661a6c8f8/cli-tool/components/skills/ai-research/gepetto/references/section-splitting.md)
 
 **Launch parallel subagents** - one Task per section for maximum efficiency:
 

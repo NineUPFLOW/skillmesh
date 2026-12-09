@@ -17,13 +17,13 @@ metadata:
   origin: upstream
   source: garrytan/gstack
   source_path: sync-gbrain/SKILL.md
-  source_commit: 1126031ac726777e51cd1523109c540450fe957d
-  source_url: "https://github.com/garrytan/gstack/tree/1126031ac726777e51cd1523109c540450fe957d/sync-gbrain"
+  source_commit: f4b424ad0684fc72227cdfc1c30cd9fe119601ce
+  source_url: "https://github.com/garrytan/gstack/tree/f4b424ad0684fc72227cdfc1c30cd9fe119601ce/sync-gbrain"
   upstream_name: sync-gbrain
   upstream_license: MIT
   attribution: garrytan
   tier: auto
-  synced_at: "2026-12-09T17:44:26Z"
+  synced_at: "2026-12-09T21:17:56Z"
   upstream_tags: sync gbrain, refresh gbrain, reindex repo, update gbrain
 ---
 

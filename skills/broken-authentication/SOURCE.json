@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/security/broken-authentication/SKILL.md",
-  "source_commit": "ac52035dc8e0532d195b4a2a4b8b5b6e0c3cff35",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/ac52035dc8e0532d195b4a2a4b8b5b6e0c3cff35/cli-tool/components/skills/security/broken-authentication",
+  "source_commit": "db3b367dd961e4e52f0febbd788ba32661a6c8f8",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/db3b367dd961e4e52f0febbd788ba32661a6c8f8/cli-tool/components/skills/security/broken-authentication",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "broken-authentication",
-  "digest": "ef5759bfa9dccf9ee25c603af67d64ba545beb467237204ec2d5a3a749e336a4",
+  "digest": "bbd044ec99d942a60cbc309049a8fcb1a554750b4f54ff0b39cefd42718d4257",
   "support_files": [],
-  "synced_at": "2026-12-09T16:24:37Z"
+  "synced_at": "2026-12-09T21:17:59Z"
 }

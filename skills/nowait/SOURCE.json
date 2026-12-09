@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/productivity/nowait/SKILL.md",
-  "source_commit": "ac52035dc8e0532d195b4a2a4b8b5b6e0c3cff35",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/ac52035dc8e0532d195b4a2a4b8b5b6e0c3cff35/cli-tool/components/skills/productivity/nowait",
+  "source_commit": "db3b367dd961e4e52f0febbd788ba32661a6c8f8",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/db3b367dd961e4e52f0febbd788ba32661a6c8f8/cli-tool/components/skills/productivity/nowait",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "nowait",
-  "digest": "ca370570f7d336a09eec74eb65706d6e80b69723d7e28fa7d3cfce4578db8dd5",
+  "digest": "cc3196cff75feddd1dd8bf5a0bf3004608883a9baf41055660e5f9494c98acb3",
   "support_files": [],
-  "synced_at": "2026-12-09T16:24:51Z"
+  "synced_at": "2026-12-09T21:18:00Z"
 }

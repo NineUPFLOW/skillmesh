@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/terraform-provider-lock-platform-audit/SKILL.md
-  source_commit: 5ae700262fb751d7861fd292bc115d1bad66e477
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/5ae700262fb751d7861fd292bc115d1bad66e477/skills/terraform-provider-lock-platform-audit"
+  source_commit: 2bca02e09c507dde1d94a2b1393deecd528d1218
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/2bca02e09c507dde1d94a2b1393deecd528d1218/skills/terraform-provider-lock-platform-audit"
   upstream_name: terraform-provider-lock-platform-audit
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-09T16:24:25Z"
+  synced_at: "2026-12-09T21:17:54Z"
   upstream_category: devops
   upstream_tags: terraform, lockfile, providers, multi-platform, checksums, audit
 ---
@@ -54,7 +54,7 @@ Distinction from existing IaC skills:
 
 ### 2. Exercise real `terraform providers lock -fs-mirror=...` in isolated temp workspaces
 
-Run the local verification suite in [Terraform lockfile platform audit harness](https://github.com/sickn33/agentic-awesome-skills/blob/5ae700262fb751d7861fd292bc115d1bad66e477/skills/terraform-provider-lock-platform-audit/references/terraform-lock-audit-harness.md):
+Run the local verification suite in [Terraform lockfile platform audit harness](https://github.com/sickn33/agentic-awesome-skills/blob/2bca02e09c507dde1d94a2b1393deecd528d1218/skills/terraform-provider-lock-platform-audit/references/terraform-lock-audit-harness.md):
 
 1. **Multi-platform lock generation & parity check:** Copy the trusted synthetic `versions.tf` and candidate `.terraform.lock.hcl` into isolated temporary directories (stripped `TF_*` environment, `local.tfrc` disabling checkpoint calls), execute `terraform providers lock -no-color -fs-mirror=<mirror> -platform=<p1> ...` (`30s` timeout), verify the generated provider set matches `required_providers` (`GENERATED_PROVIDER_MISMATCH`), require non-empty generated hashes, and compare the generated `h1:` hash set against the candidate lockfile.
 2. **Missing CI platform package:** Omit one required platform (`darwin_arm64`) from the filesystem mirror and confirm `terraform providers lock` exits non-zero (`MISSING_PLATFORM_PACKAGE`).
@@ -63,7 +63,7 @@ Run the local verification suite in [Terraform lockfile platform audit harness](
 
 ## Examples
 
-Run the self-contained verification suite in [Terraform lockfile platform audit harness](https://github.com/sickn33/agentic-awesome-skills/blob/5ae700262fb751d7861fd292bc115d1bad66e477/skills/terraform-provider-lock-platform-audit/references/terraform-lock-audit-harness.md):
+Run the self-contained verification suite in [Terraform lockfile platform audit harness](https://github.com/sickn33/agentic-awesome-skills/blob/2bca02e09c507dde1d94a2b1393deecd528d1218/skills/terraform-provider-lock-platform-audit/references/terraform-lock-audit-harness.md):
 
 ```text
 User request: "Verify our .terraform.lock.hcl matches our mirror packages across linux_amd64, darwin_arm64, and windows_amd64."

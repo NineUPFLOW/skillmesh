@@ -2,7 +2,7 @@
 
 > Literature review, competitive analysis, data analysis and evidence gathering.
 
-[Back to the catalog](../README.md) · 169 skills
+[Back to the catalog](../README.md) · 170 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -93,6 +93,7 @@
 | [`wiki-researcher`](../skills/wiki-researcher/SKILL.md) | You are an expert software engineer and systems analyst. Use when user asks "how does X work" with expectation of depth, user wants to understand a complex system spanning many fil | bulk | 62 | MIT |
 | [`hypothesis-generation`](../skills/hypothesis-generation/SKILL.md) | Generate testable hypotheses. Formulate from observations, design experiments, explore competing explanations, develop predictions, propose mechanisms, for scientific inquiry acros | community | 61 | MIT |
 | [`build`](../skills/build/SKILL.md) | Use when developing a major feature: research the project, create a phased implementation plan, track progress and verify phase outcomes before declaring completion. | bulk | 60 | MIT |
+| [`compilative-thesis-supreme`](../skills/compilative-thesis-supreme/SKILL.md) | Plan, research, synthesize, draft, or review a compilative thesis, literature review, qualitative study, or theoretical thesis: source matrices, thematic synthesis, evidence-backed | bulk | 60 | MIT |
 | [`constant-time-analysis`](../skills/constant-time-analysis/SKILL.md) | Analyze cryptographic code to detect operations that leak secret data through execution timing variations. | bulk | 60 | MIT |
 | [`gemini-deep-research`](../skills/gemini-deep-research/SKILL.md) | Run autonomous multi-step research with Google's Gemini Deep Research Agent: kick off a query, poll progress, and collect a cited report for market analysis or literature reviews. | bulk | 60 | Apache-2.0 |
 | [`jev-social`](../skills/jev-social/SKILL.md) | Run read-only, browser-grounded Instagram, TikTok, or LinkedIn research through Jev routing and socai CLI, returning source-linked evidence and reports. | bulk | 60 | MIT |

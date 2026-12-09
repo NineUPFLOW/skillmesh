@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: davila7/claude-code-templates
   source_path: cli-tool/components/skills/scientific/plotly/SKILL.md
-  source_commit: ac52035dc8e0532d195b4a2a4b8b5b6e0c3cff35
-  source_url: "https://github.com/davila7/claude-code-templates/tree/ac52035dc8e0532d195b4a2a4b8b5b6e0c3cff35/cli-tool/components/skills/scientific/plotly"
+  source_commit: db3b367dd961e4e52f0febbd788ba32661a6c8f8
+  source_url: "https://github.com/davila7/claude-code-templates/tree/db3b367dd961e4e52f0febbd788ba32661a6c8f8/cli-tool/components/skills/scientific/plotly"
   upstream_name: plotly
   upstream_license: MIT
   attribution: davila7
   tier: community
-  synced_at: "2026-12-09T16:23:57Z"
+  synced_at: "2026-12-09T21:17:38Z"
 ---
 
 # Plotly
@@ -49,7 +49,7 @@ For quick, standard visualizations with sensible defaults:
 - Need automatic color encoding and legends
 - Want minimal code (1-5 lines)
 
-See [reference/plotly-express.md](https://github.com/davila7/claude-code-templates/blob/ac52035dc8e0532d195b4a2a4b8b5b6e0c3cff35/cli-tool/components/skills/scientific/plotly/reference/plotly-express.md) for complete guide.
+See [reference/plotly-express.md](https://github.com/davila7/claude-code-templates/blob/db3b367dd961e4e52f0febbd788ba32661a6c8f8/cli-tool/components/skills/scientific/plotly/reference/plotly-express.md) for complete guide.
 
 ### Use Graph Objects (go)
 For fine-grained control and custom visualizations:
@@ -58,7 +58,7 @@ For fine-grained control and custom visualizations:
 - Need precise control over individual components
 - Creating specialized visualizations with custom shapes and annotations
 
-See [reference/graph-objects.md](https://github.com/davila7/claude-code-templates/blob/ac52035dc8e0532d195b4a2a4b8b5b6e0c3cff35/cli-tool/components/skills/scientific/plotly/reference/graph-objects.md) for complete guide.
+See [reference/graph-objects.md](https://github.com/davila7/claude-code-templates/blob/db3b367dd961e4e52f0febbd788ba32661a6c8f8/cli-tool/components/skills/scientific/plotly/reference/graph-objects.md) for complete guide.
 
 **Note:** Plotly Express returns graph objects Figure, so you can combine approaches:
 ```python
@@ -87,7 +87,7 @@ Plotly supports 40+ chart types organized into categories:
 
 **Specialized:** sunburst, treemap, sankey, parallel coordinates, gauge
 
-For detailed examples and usage of all chart types, see [reference/chart-types.md](https://github.com/davila7/claude-code-templates/blob/ac52035dc8e0532d195b4a2a4b8b5b6e0c3cff35/cli-tool/components/skills/scientific/plotly/reference/chart-types.md).
+For detailed examples and usage of all chart types, see [reference/chart-types.md](https://github.com/davila7/claude-code-templates/blob/db3b367dd961e4e52f0febbd788ba32661a6c8f8/cli-tool/components/skills/scientific/plotly/reference/chart-types.md).
 
 ### 2. Layouts and Styling
 
@@ -114,7 +114,7 @@ fig = px.scatter(df, x='x', y='y', template='plotly_dark')
 - Margins and sizing
 - Annotations and shapes
 
-For complete layout and styling options, see [reference/layouts-styling.md](https://github.com/davila7/claude-code-templates/blob/ac52035dc8e0532d195b4a2a4b8b5b6e0c3cff35/cli-tool/components/skills/scientific/plotly/reference/layouts-styling.md).
+For complete layout and styling options, see [reference/layouts-styling.md](https://github.com/davila7/claude-code-templates/blob/db3b367dd961e4e52f0febbd788ba32661a6c8f8/cli-tool/components/skills/scientific/plotly/reference/layouts-styling.md).
 
 ### 3. Interactivity
 
@@ -140,7 +140,7 @@ fig.update_xaxes(rangeslider_visible=True)
 fig = px.scatter(df, x='x', y='y', animation_frame='year')
 ```
 
-For complete interactivity guide, see [reference/export-interactivity.md](https://github.com/davila7/claude-code-templates/blob/ac52035dc8e0532d195b4a2a4b8b5b6e0c3cff35/cli-tool/components/skills/scientific/plotly/reference/export-interactivity.md).
+For complete interactivity guide, see [reference/export-interactivity.md](https://github.com/davila7/claude-code-templates/blob/db3b367dd961e4e52f0febbd788ba32661a6c8f8/cli-tool/components/skills/scientific/plotly/reference/export-interactivity.md).
 
 ### 4. Export Options
 
@@ -161,7 +161,7 @@ fig.write_image('chart.pdf')   # PDF
 fig.write_image('chart.svg')   # SVG
 ```
 
-For complete export options, see [reference/export-interactivity.md](https://github.com/davila7/claude-code-templates/blob/ac52035dc8e0532d195b4a2a4b8b5b6e0c3cff35/cli-tool/components/skills/scientific/plotly/reference/export-interactivity.md).
+For complete export options, see [reference/export-interactivity.md](https://github.com/davila7/claude-code-templates/blob/db3b367dd961e4e52f0febbd788ba32661a6c8f8/cli-tool/components/skills/scientific/plotly/reference/export-interactivity.md).
 
 ## Common Workflows
 
@@ -260,11 +260,11 @@ app.run_server(debug=True)
 
 ## Reference Files
 
-- **[plotly-express.md](https://github.com/davila7/claude-code-templates/blob/ac52035dc8e0532d195b4a2a4b8b5b6e0c3cff35/cli-tool/components/skills/scientific/plotly/reference/plotly-express.md)** - High-level API for quick visualizations
-- **[graph-objects.md](https://github.com/davila7/claude-code-templates/blob/ac52035dc8e0532d195b4a2a4b8b5b6e0c3cff35/cli-tool/components/skills/scientific/plotly/reference/graph-objects.md)** - Low-level API for fine-grained control
-- **[chart-types.md](https://github.com/davila7/claude-code-templates/blob/ac52035dc8e0532d195b4a2a4b8b5b6e0c3cff35/cli-tool/components/skills/scientific/plotly/reference/chart-types.md)** - Complete catalog of 40+ chart types with examples
-- **[layouts-styling.md](https://github.com/davila7/claude-code-templates/blob/ac52035dc8e0532d195b4a2a4b8b5b6e0c3cff35/cli-tool/components/skills/scientific/plotly/reference/layouts-styling.md)** - Subplots, templates, colors, customization
-- **[export-interactivity.md](https://github.com/davila7/claude-code-templates/blob/ac52035dc8e0532d195b4a2a4b8b5b6e0c3cff35/cli-tool/components/skills/scientific/plotly/reference/export-interactivity.md)** - Export options and interactive features
+- **[plotly-express.md](https://github.com/davila7/claude-code-templates/blob/db3b367dd961e4e52f0febbd788ba32661a6c8f8/cli-tool/components/skills/scientific/plotly/reference/plotly-express.md)** - High-level API for quick visualizations
+- **[graph-objects.md](https://github.com/davila7/claude-code-templates/blob/db3b367dd961e4e52f0febbd788ba32661a6c8f8/cli-tool/components/skills/scientific/plotly/reference/graph-objects.md)** - Low-level API for fine-grained control
+- **[chart-types.md](https://github.com/davila7/claude-code-templates/blob/db3b367dd961e4e52f0febbd788ba32661a6c8f8/cli-tool/components/skills/scientific/plotly/reference/chart-types.md)** - Complete catalog of 40+ chart types with examples
+- **[layouts-styling.md](https://github.com/davila7/claude-code-templates/blob/db3b367dd961e4e52f0febbd788ba32661a6c8f8/cli-tool/components/skills/scientific/plotly/reference/layouts-styling.md)** - Subplots, templates, colors, customization
+- **[export-interactivity.md](https://github.com/davila7/claude-code-templates/blob/db3b367dd961e4e52f0febbd788ba32661a6c8f8/cli-tool/components/skills/scientific/plotly/reference/export-interactivity.md)** - Export options and interactive features
 
 ## Additional Resources
 

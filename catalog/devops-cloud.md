@@ -2,7 +2,7 @@
 
 > CI/CD, containers, Kubernetes, Terraform, observability and incident response.
 
-[Back to the catalog](../README.md) · 337 skills
+[Back to the catalog](../README.md) · 338 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -168,7 +168,7 @@
 | [`incident-response-incident-response`](../skills/incident-response-incident-response/SKILL.md) | Use when working with incident response incident response | bulk | 62 | MIT |
 | [`kubernetes-architect`](../skills/kubernetes-architect/SKILL.md) | Expert Kubernetes architect specializing in cloud-native infrastructure, advanced GitOps workflows (ArgoCD/Flux), and enterprise container orchestration. | community | 62 | MIT |
 | [`terraform-specialist`](../skills/terraform-specialist/SKILL.md) | Expert Terraform/OpenTofu specialist mastering advanced IaC automation, state management, and enterprise infrastructure patterns. | community | 62 | MIT |
-| [`ci-audit`](../skills/ci-audit/SKILL.md) | Audit GitHub Actions workflows, runner spend, cache reuse, concurrency, and VM defaults. Use for: ci audit, audit github actions, ci cost audit. (gstack) | auto | 61 | MIT |
+| [`ci-audit`](../skills/ci-audit/SKILL.md) | Audit GitHub Actions speed, critical path, runner spend, cache, concurrency, and VM defaults. Use for: ci audit, ci speed, why is ci slow. (gstack) | auto | 61 | MIT |
 | [`deployment-procedures`](../skills/deployment-procedures/SKILL.md) | Production deployment principles and decision-making. Safe deployment workflows, rollback strategies, and verification. Teaches thinking, not scripts. | community | 61 | MIT |
 | [`supply-chain-guard`](../skills/supply-chain-guard/SKILL.md) | Detect and remediate software supply chain attacks in npm, PyPI, crates.io, GitHub Actions, and CI/CD pipelines by scanning for known compromised packages, malicious versions, file | community | 61 | MIT |
 | [`ai-pipeline-orchestration`](../skills/ai-pipeline-orchestration/SKILL.md) | Orchestrate AI/ML pipelines for data ingestion, model training, batch inference, and RAG indexing using Prefect, Airflow, or Dagster. | bulk | 60 | MIT |
@@ -320,6 +320,7 @@
 | [`hybrid-cloud-architect`](../skills/hybrid-cloud-architect/SKILL.md) | Expert hybrid cloud architect specializing in complex multi-cloud solutions across AWS/Azure/GCP and private clouds (OpenStack/VMware). | bulk | 52 | MIT |
 | [`kubernetes-endpointslice-readiness-audit`](../skills/kubernetes-endpointslice-readiness-audit/SKILL.md) | Compare saved EndpointSlice ready, serving and terminating values for one Service and interpret publishNotReadyAddresses explicitly. | bulk | 52 | MIT |
 | [`kubernetes-node-drain-inventory-review`](../skills/kubernetes-node-drain-inventory-review/SKILL.md) | Review a saved Kubernetes node inventory for mirror pods, DaemonSets, ownerless workloads and emptyDir data before planned maintenance. | bulk | 52 | MIT |
+| [`mac-maintenance`](../skills/mac-maintenance/SKILL.md) | Find files and verified duplicates on macOS, diagnose disk growth, audit stale Git worktrees and temporary files, inspect startup and app leftovers, and restore approved Trash move | bulk | 52 | MIT |
 | [`seo-forensic-incident-response`](../skills/seo-forensic-incident-response/SKILL.md) | Investigate sudden drops in organic traffic or rankings and run a structured forensic SEO incident response with triage, root-cause analysis and recovery plan. | bulk | 52 | MIT |
 | [`solidping`](../skills/solidping/SKILL.md) | Run SolidPing uptime monitoring through its hosted MCP server: list and diagnose checks, read results and incidents, create checks across 40+ types, and manage status pages. | bulk | 52 | MIT |
 | [`uptime-monitoring`](../skills/uptime-monitoring/SKILL.md) | Publishing an app, adding /health or a cron job, 'set up monitoring', 'is it down': content checks, a second location, heartbeats, a tested alert route; Staygreen by default. | bulk | 52 | MIT |

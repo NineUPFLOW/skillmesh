@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/prometheus-alert-rule-testing/SKILL.md
-  source_commit: 5ae700262fb751d7861fd292bc115d1bad66e477
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/5ae700262fb751d7861fd292bc115d1bad66e477/skills/prometheus-alert-rule-testing"
+  source_commit: 2bca02e09c507dde1d94a2b1393deecd528d1218
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/2bca02e09c507dde1d94a2b1393deecd528d1218/skills/prometheus-alert-rule-testing"
   upstream_name: prometheus-alert-rule-testing
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-09T16:24:25Z"
+  synced_at: "2026-12-09T21:17:54Z"
   upstream_category: devops
   upstream_tags: prometheus, promtool, alerting, promql, unit-testing, reliability
 ---
@@ -54,7 +54,7 @@ Overlap evaluation against `prometheus-configuration` and related skills:
 
 ### 2. Run pinned `promtool test rules` with positive and negative assertions
 
-Run the local verification suite in [promtool test rules harness](https://github.com/sickn33/agentic-awesome-skills/blob/5ae700262fb751d7861fd292bc115d1bad66e477/skills/prometheus-alert-rule-testing/references/promtool-test-rules-harness.md):
+Run the local verification suite in [promtool test rules harness](https://github.com/sickn33/agentic-awesome-skills/blob/2bca02e09c507dde1d94a2b1393deecd528d1218/skills/prometheus-alert-rule-testing/references/promtool-test-rules-harness.md):
 
 1. **Evaluation boundaries (`exp_alerts: []` vs firing):** Assert `exp_alerts: []` at `eval_time: 1m` and `2m` (demonstrating absence of firing alerts before `for: 2m` elapses, which together with firing at `eval_time: 3m` evidences pending-to-firing progression rather than proving internal pending state directly) and exact firing alert at `eval_time: 3m`.
 2. **Clears before firing:** Feed `0 6 6 0 0` and assert zero firing alerts at `eval_time: 2m`, `3m`, and `4m`.
@@ -64,7 +64,7 @@ Run the local verification suite in [promtool test rules harness](https://github
 
 ## Examples
 
-Run the self-contained verification suite in [promtool test rules harness](https://github.com/sickn33/agentic-awesome-skills/blob/5ae700262fb751d7861fd292bc115d1bad66e477/skills/prometheus-alert-rule-testing/references/promtool-test-rules-harness.md):
+Run the self-contained verification suite in [promtool test rules harness](https://github.com/sickn33/agentic-awesome-skills/blob/2bca02e09c507dde1d94a2b1393deecd528d1218/skills/prometheus-alert-rule-testing/references/promtool-test-rules-harness.md):
 
 ```text
 User request: "Verify with promtool that HighErrorRate waits 2m before firing, clears on transient spikes, and handles missing targets."
