@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: thedotmack/claude-mem
   source_path: plugin/skills/babysit/SKILL.md
-  source_commit: f8e3fb995fdd542a69e7fb08fee809a3ae575a10
-  source_url: "https://github.com/thedotmack/claude-mem/tree/f8e3fb995fdd542a69e7fb08fee809a3ae575a10/plugin/skills/babysit"
+  source_commit: 15d1e092041cea8bbcff3fcef82d46b1fdb7eb7c
+  source_url: "https://github.com/thedotmack/claude-mem/tree/15d1e092041cea8bbcff3fcef82d46b1fdb7eb7c/plugin/skills/babysit"
   upstream_name: babysit
   upstream_license: Apache-2.0
   attribution: thedotmack
   tier: auto
-  synced_at: "2026-12-09T01:18:01Z"
+  synced_at: "2026-12-09T17:44:28Z"
 ---
 
 # Babysit PR

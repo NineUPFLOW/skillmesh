@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: thedotmack/claude-mem
   source_path: cowork/skills/mem-setup/SKILL.md
-  source_commit: f8e3fb995fdd542a69e7fb08fee809a3ae575a10
-  source_url: "https://github.com/thedotmack/claude-mem/tree/f8e3fb995fdd542a69e7fb08fee809a3ae575a10/cowork/skills/mem-setup"
+  source_commit: 15d1e092041cea8bbcff3fcef82d46b1fdb7eb7c
+  source_url: "https://github.com/thedotmack/claude-mem/tree/15d1e092041cea8bbcff3fcef82d46b1fdb7eb7c/cowork/skills/mem-setup"
   upstream_name: mem-setup
   upstream_license: Apache-2.0
   attribution: thedotmack
   tier: auto
-  synced_at: "2026-12-09T01:18:01Z"
+  synced_at: "2026-12-09T17:44:28Z"
 ---
 
 # Claude-Mem Setup (Claude app pairing)
