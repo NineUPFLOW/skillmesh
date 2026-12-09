@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/web-data/bright-data-mcp/SKILL.md",
-  "source_commit": "ac80012c31537c54408833f907c9aa034d9dab38",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/ac80012c31537c54408833f907c9aa034d9dab38/cli-tool/components/skills/web-data/bright-data-mcp",
+  "source_commit": "4784cedb187af4b81530262e4eef49761afa390e",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/4784cedb187af4b81530262e4eef49761afa390e/cli-tool/components/skills/web-data/bright-data-mcp",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "bright-data-mcp",
-  "digest": "ad8a4c5993ec89728cb0f1705be8502eaabd21e7508f4a8e51cc95508a1ff66c",
+  "digest": "eba0d2956d32c9b652215f5eac22860957e09aa26a98466be6398b9632a6d45f",
   "support_files": [],
-  "synced_at": "2026-12-08T04:20:56Z"
+  "synced_at": "2026-12-09T01:18:01Z"
 }

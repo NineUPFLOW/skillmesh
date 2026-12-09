@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/enterprise-communication/excel-analysis/SKILL.md",
-  "source_commit": "ac80012c31537c54408833f907c9aa034d9dab38",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/ac80012c31537c54408833f907c9aa034d9dab38/cli-tool/components/skills/enterprise-communication/excel-analysis",
+  "source_commit": "4784cedb187af4b81530262e4eef49761afa390e",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/4784cedb187af4b81530262e4eef49761afa390e/cli-tool/components/skills/enterprise-communication/excel-analysis",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "excel-analysis",
-  "digest": "de1ae3968c6bfe2fa1f270e24778b51e6c0b2d966c9f4d63512ebf37aac87c12",
+  "digest": "d7ceea9145dc603bcb18cc60b4aec56c5eab2b24b4aabbcd75272164af661a83",
   "support_files": [],
-  "synced_at": "2026-12-08T04:20:57Z"
+  "synced_at": "2026-12-09T01:18:01Z"
 }

@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/creative-design/meme-factory/SKILL.md",
-  "source_commit": "ac80012c31537c54408833f907c9aa034d9dab38",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/ac80012c31537c54408833f907c9aa034d9dab38/cli-tool/components/skills/creative-design/meme-factory",
+  "source_commit": "4784cedb187af4b81530262e4eef49761afa390e",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/4784cedb187af4b81530262e4eef49761afa390e/cli-tool/components/skills/creative-design/meme-factory",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "meme-factory",
-  "digest": "f0e25c777548e15170f26cfff5b55535dc9182e1816ffe54cf9f5a903344868e",
+  "digest": "baa6e484b423f507a77bd7413ffc2fe4990ae810b520645a9ff3cbe476ed5ce3",
   "support_files": [],
-  "synced_at": "2026-12-08T04:20:59Z"
+  "synced_at": "2026-12-09T01:18:01Z"
 }

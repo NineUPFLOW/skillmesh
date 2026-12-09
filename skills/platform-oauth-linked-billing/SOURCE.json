@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/development/platform-oauth-linked-billing/SKILL.md",
-  "source_commit": "ac80012c31537c54408833f907c9aa034d9dab38",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/ac80012c31537c54408833f907c9aa034d9dab38/cli-tool/components/skills/development/platform-oauth-linked-billing",
+  "source_commit": "4784cedb187af4b81530262e4eef49761afa390e",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/4784cedb187af4b81530262e4eef49761afa390e/cli-tool/components/skills/development/platform-oauth-linked-billing",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "platform-oauth-linked-billing",
-  "digest": "4b5a9bd9d9457f159337ea95b687210bf866a4570db4867426a33f9b44e9409c",
+  "digest": "215400d11c0bb3566ad7a640b43c786c6d7f6fad9c0667af9d64e61ed88ee6f5",
   "support_files": [],
-  "synced_at": "2026-12-08T04:21:00Z"
+  "synced_at": "2026-12-09T01:18:01Z"
 }

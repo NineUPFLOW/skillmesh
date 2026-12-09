@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/enterprise-communication/session-handoff/SKILL.md",
-  "source_commit": "ac80012c31537c54408833f907c9aa034d9dab38",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/ac80012c31537c54408833f907c9aa034d9dab38/cli-tool/components/skills/enterprise-communication/session-handoff",
+  "source_commit": "4784cedb187af4b81530262e4eef49761afa390e",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/4784cedb187af4b81530262e4eef49761afa390e/cli-tool/components/skills/enterprise-communication/session-handoff",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "session-handoff",
-  "digest": "3a1b78b1d5ca6efdf7bd16159b6fa815f5636bb46e577ccb274716e68760fa00",
+  "digest": "14af546dec540218aa780e325d57d1542027b217f2758809bd23e72047274758",
   "support_files": [],
-  "synced_at": "2026-12-08T04:21:00Z"
+  "synced_at": "2026-12-09T01:18:01Z"
 }

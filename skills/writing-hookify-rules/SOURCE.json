@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/productivity/writing-rules/SKILL.md",
-  "source_commit": "ac80012c31537c54408833f907c9aa034d9dab38",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/ac80012c31537c54408833f907c9aa034d9dab38/cli-tool/components/skills/productivity/writing-rules",
+  "source_commit": "4784cedb187af4b81530262e4eef49761afa390e",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/4784cedb187af4b81530262e4eef49761afa390e/cli-tool/components/skills/productivity/writing-rules",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "Writing Hookify Rules",
-  "digest": "763d4252e3ec3f393cb9ea4a71c070c79413466e2e9b65d3d398600f763b78b0",
+  "digest": "d20eb0b31e042d2a5b001bd58d467c7e694eea6b636ef954cfabcf34d58b417f",
   "support_files": [],
-  "synced_at": "2026-12-08T04:21:02Z"
+  "synced_at": "2026-12-09T01:18:01Z"
 }

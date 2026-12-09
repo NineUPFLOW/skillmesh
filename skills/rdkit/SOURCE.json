@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/scientific/rdkit/SKILL.md",
-  "source_commit": "ac80012c31537c54408833f907c9aa034d9dab38",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/ac80012c31537c54408833f907c9aa034d9dab38/cli-tool/components/skills/scientific/rdkit",
+  "source_commit": "4784cedb187af4b81530262e4eef49761afa390e",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/4784cedb187af4b81530262e4eef49761afa390e/cli-tool/components/skills/scientific/rdkit",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "rdkit",
-  "digest": "3dceae241998c81cde0169b66a8ba34b6302f01e10de27e3c664345974d3c77e",
+  "digest": "a209201a3612f76bcc714cbf25b920d9937318c7e76da253593ded117d90b2ea",
   "support_files": [],
-  "synced_at": "2026-12-08T04:21:00Z"
+  "synced_at": "2026-12-09T01:18:01Z"
 }

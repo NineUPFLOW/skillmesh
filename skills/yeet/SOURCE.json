@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/workflow-automation/yeet/SKILL.md",
-  "source_commit": "ac80012c31537c54408833f907c9aa034d9dab38",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/ac80012c31537c54408833f907c9aa034d9dab38/cli-tool/components/skills/workflow-automation/yeet",
+  "source_commit": "4784cedb187af4b81530262e4eef49761afa390e",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/4784cedb187af4b81530262e4eef49761afa390e/cli-tool/components/skills/workflow-automation/yeet",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "yeet",
-  "digest": "faa97fef0afd03f69869282b700bd4d3c21f0d28f40293e78c0e9f1c5eb20019",
+  "digest": "ae64d48190726f8ef27c768a97ffa29600972d75f8e309aaf8ca04e673c1ca66",
   "support_files": [],
-  "synced_at": "2026-12-08T04:21:02Z"
+  "synced_at": "2026-12-09T01:18:01Z"
 }

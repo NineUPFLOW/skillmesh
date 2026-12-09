@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/utilities/domain-name-brainstormer/SKILL.md",
-  "source_commit": "ac80012c31537c54408833f907c9aa034d9dab38",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/ac80012c31537c54408833f907c9aa034d9dab38/cli-tool/components/skills/utilities/domain-name-brainstormer",
+  "source_commit": "4784cedb187af4b81530262e4eef49761afa390e",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/4784cedb187af4b81530262e4eef49761afa390e/cli-tool/components/skills/utilities/domain-name-brainstormer",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "domain-name-brainstormer",
-  "digest": "9f871c322d97caac21be75e83a0d3c50609b8809970db82069e711056532e9ef",
+  "digest": "52446ae41cf9ca97a1027de2070bd9cbf163cd9451051cf81bf4dca7e1efa49e",
   "support_files": [],
-  "synced_at": "2026-12-08T04:20:57Z"
+  "synced_at": "2026-12-09T01:18:01Z"
 }

@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/scientific/simpy/SKILL.md",
-  "source_commit": "ac80012c31537c54408833f907c9aa034d9dab38",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/ac80012c31537c54408833f907c9aa034d9dab38/cli-tool/components/skills/scientific/simpy",
+  "source_commit": "4784cedb187af4b81530262e4eef49761afa390e",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/4784cedb187af4b81530262e4eef49761afa390e/cli-tool/components/skills/scientific/simpy",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "simpy",
-  "digest": "99b575f175f51c0814517ad14d9b93afe1edeac8638e754800254549bf9962a2",
+  "digest": "2d4486781f73eca5695f5da49b135d73971bf33deb9d9d10c2f6dd3cdcf41d65",
   "support_files": [],
-  "synced_at": "2026-12-08T04:21:01Z"
+  "synced_at": "2026-12-09T01:18:01Z"
 }

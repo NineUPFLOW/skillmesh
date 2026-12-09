@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/web-development/web-performance-optimization/SKILL.md",
-  "source_commit": "ac80012c31537c54408833f907c9aa034d9dab38",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/ac80012c31537c54408833f907c9aa034d9dab38/cli-tool/components/skills/web-development/web-performance-optimization",
+  "source_commit": "4784cedb187af4b81530262e4eef49761afa390e",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/4784cedb187af4b81530262e4eef49761afa390e/cli-tool/components/skills/web-development/web-performance-optimization",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "web-performance-optimization",
-  "digest": "4bcc076c13aa98c687ff90823aaf27184a7a9b1a1bcf02dbad1bb69d11858a40",
+  "digest": "8dbca579afd31a66fe9d862613a368987acfbfbeed03f077547699d0713a7673",
   "support_files": [],
-  "synced_at": "2026-12-08T04:21:02Z"
+  "synced_at": "2026-12-09T01:18:01Z"
 }

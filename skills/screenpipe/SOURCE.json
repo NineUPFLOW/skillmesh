@@ -4,13 +4,13 @@
   "source_id": "thedotmack-claude-mem",
   "source": "thedotmack/claude-mem",
   "source_path": "plugin/skills/screenpipe/SKILL.md",
-  "source_commit": "0714da95abbb43b5158215275f6e5583562152e8",
-  "source_url": "https://github.com/thedotmack/claude-mem/tree/0714da95abbb43b5158215275f6e5583562152e8/plugin/skills/screenpipe",
+  "source_commit": "f8e3fb995fdd542a69e7fb08fee809a3ae575a10",
+  "source_url": "https://github.com/thedotmack/claude-mem/tree/f8e3fb995fdd542a69e7fb08fee809a3ae575a10/plugin/skills/screenpipe",
   "license": "Apache-2.0",
   "attribution": "thedotmack",
   "tier": "auto",
   "upstream_name": "screenpipe",
-  "digest": "ae26196f6d7dd85e407ffa12aae83ccede177e28899874ebc584bde04af2bad9",
+  "digest": "1c09a3fe26e8ef83c314933d8e6c35d69a3863e8eb258d1e1be1785fef3736d9",
   "support_files": [],
-  "synced_at": "2026-12-08T21:18:22Z"
+  "synced_at": "2026-12-09T01:18:01Z"
 }

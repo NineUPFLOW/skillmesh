@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/productivity/skill-judge/SKILL.md",
-  "source_commit": "ac80012c31537c54408833f907c9aa034d9dab38",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/ac80012c31537c54408833f907c9aa034d9dab38/cli-tool/components/skills/productivity/skill-judge",
+  "source_commit": "4784cedb187af4b81530262e4eef49761afa390e",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/4784cedb187af4b81530262e4eef49761afa390e/cli-tool/components/skills/productivity/skill-judge",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "skill-judge",
-  "digest": "f3745bc98e713a1e974174e35fef443c4dc7fa67e77a195d2713ab7ef02ba9b5",
+  "digest": "5747bc19b990ebe85db77763fbe23c01201f3b81c72b18bf8791acdb1f56e96a",
   "support_files": [],
-  "synced_at": "2026-12-08T04:21:01Z"
+  "synced_at": "2026-12-09T01:18:01Z"
 }

@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: davila7/claude-code-templates
   source_path: cli-tool/components/skills/ai-research/multimodal-segment-anything/SKILL.md
-  source_commit: ac80012c31537c54408833f907c9aa034d9dab38
-  source_url: "https://github.com/davila7/claude-code-templates/tree/ac80012c31537c54408833f907c9aa034d9dab38/cli-tool/components/skills/ai-research/multimodal-segment-anything"
+  source_commit: 4784cedb187af4b81530262e4eef49761afa390e
+  source_url: "https://github.com/davila7/claude-code-templates/tree/4784cedb187af4b81530262e4eef49761afa390e/cli-tool/components/skills/ai-research/multimodal-segment-anything"
   upstream_name: multimodal-segment-anything
   upstream_license: MIT
   attribution: davila7
   tier: community
-  synced_at: "2026-12-08T04:20:50Z"
+  synced_at: "2026-12-09T01:17:55Z"
 ---
 
 # Segment Anything Model (SAM)
@@ -495,8 +495,8 @@ mask_generator = SamAutomaticMaskGenerator(
 
 ## References
 
-- **[Advanced Usage](https://github.com/davila7/claude-code-templates/blob/ac80012c31537c54408833f907c9aa034d9dab38/cli-tool/components/skills/ai-research/multimodal-segment-anything/references/advanced-usage.md)** - Batching, fine-tuning, integration
-- **[Troubleshooting](https://github.com/davila7/claude-code-templates/blob/ac80012c31537c54408833f907c9aa034d9dab38/cli-tool/components/skills/ai-research/multimodal-segment-anything/references/troubleshooting.md)** - Common issues and solutions
+- **[Advanced Usage](https://github.com/davila7/claude-code-templates/blob/4784cedb187af4b81530262e4eef49761afa390e/cli-tool/components/skills/ai-research/multimodal-segment-anything/references/advanced-usage.md)** - Batching, fine-tuning, integration
+- **[Troubleshooting](https://github.com/davila7/claude-code-templates/blob/4784cedb187af4b81530262e4eef49761afa390e/cli-tool/components/skills/ai-research/multimodal-segment-anything/references/troubleshooting.md)** - Common issues and solutions
 
 ## Resources
 

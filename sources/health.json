@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-08T21:18:26Z",
+  "checked_at": "2026-12-09T01:18:01Z",
   "sources": [
     {
       "id": "addyosmani-agent-skills",
@@ -9,19 +9,19 @@
       "skipped": 25,
       "fetched": 0,
       "error": null,
-      "checked_at": "2026-12-08T21:18:07Z",
+      "checked_at": "2026-12-09T01:17:59Z",
       "commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
       "candidates": 26
     },
     {
       "id": "agentic-awesome-skills",
       "repo": "sickn33/agentic-awesome-skills",
-      "status": "ok",
+      "status": "cached",
       "skills": 2749,
       "skipped": 503,
       "fetched": 0,
       "error": null,
-      "checked_at": "2026-12-08T21:17:49Z",
+      "checked_at": "2026-12-09T01:17:55Z",
       "commit": "595eabf38537b79382c29f56f585cfc69e9052c9",
       "candidates": 3252
     },
@@ -33,20 +33,20 @@
       "skipped": 4,
       "fetched": 0,
       "error": null,
-      "checked_at": "2026-12-08T21:17:45Z",
+      "checked_at": "2026-12-09T01:17:49Z",
       "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
       "candidates": 19
     },
     {
       "id": "claude-code-templates",
       "repo": "davila7/claude-code-templates",
-      "status": "cached",
+      "status": "ok",
       "skills": 836,
       "skipped": 94,
       "fetched": 0,
       "error": null,
-      "checked_at": "2026-12-08T21:17:48Z",
-      "commit": "ac80012c31537c54408833f907c9aa034d9dab38",
+      "checked_at": "2026-12-09T01:17:51Z",
+      "commit": "4784cedb187af4b81530262e4eef49761afa390e",
       "candidates": 930
     },
     {
@@ -57,7 +57,7 @@
       "skipped": 0,
       "fetched": 0,
       "error": null,
-      "checked_at": "2026-12-08T21:18:04Z",
+      "checked_at": "2026-12-09T01:17:57Z",
       "commit": "ebd8654c2c627f721eb8f9c0d1bd4090a29f9e10",
       "candidates": 0
     },
@@ -69,8 +69,8 @@
       "skipped": 4,
       "fetched": 0,
       "error": null,
-      "checked_at": "2026-12-08T21:18:06Z",
-      "commit": "2457eab6ce7e12ff68c0083543e0454d0859cb32",
+      "checked_at": "2026-12-09T01:17:58Z",
+      "commit": "3c6eabbbd13198030e675ff5d9d4d9d65197b823",
       "candidates": 74
     },
     {
@@ -81,8 +81,8 @@
       "skipped": 8,
       "fetched": 0,
       "error": null,
-      "checked_at": "2026-12-08T21:18:05Z",
-      "commit": "dcb7d30481a199b2c34d8b55316a2e5b44c6fcc7",
+      "checked_at": "2026-12-09T01:17:57Z",
+      "commit": "9ea32acb021f2a8cc1389cc941f9219c75d16e8e",
       "candidates": 13
     },
     {
@@ -93,7 +93,7 @@
       "skipped": 0,
       "fetched": 0,
       "error": null,
-      "checked_at": "2026-12-08T21:17:45Z",
+      "checked_at": "2026-12-09T01:17:49Z",
       "commit": "4e685ca3295a97219989815b2318f6a87ad7a2ac",
       "candidates": 92
     },
@@ -105,8 +105,8 @@
       "skipped": 26,
       "fetched": 0,
       "error": null,
-      "checked_at": "2026-12-08T21:18:08Z",
-      "commit": "49856f1bd23ef89abe15fb738167083a20e0e159",
+      "checked_at": "2026-12-09T01:17:59Z",
+      "commit": "3e7440a7fd3aa2f611e2b5b06a1bf294cba7e934",
       "candidates": 27
     },
     {
@@ -117,7 +117,7 @@
       "skipped": 0,
       "fetched": 0,
       "error": null,
-      "checked_at": "2026-12-08T21:17:46Z",
+      "checked_at": "2026-12-09T01:17:50Z",
       "commit": "22f0b463e7a5e579904dd6211a520321035526f7",
       "candidates": 0
     },
@@ -129,19 +129,19 @@
       "skipped": 14,
       "fetched": 0,
       "error": null,
-      "checked_at": "2026-12-08T21:18:09Z",
-      "commit": "0714da95abbb43b5158215275f6e5583562152e8",
+      "checked_at": "2026-12-09T01:18:00Z",
+      "commit": "f8e3fb995fdd542a69e7fb08fee809a3ae575a10",
       "candidates": 47
     },
     {
       "id": "wshobson",
       "repo": "wshobson/agents",
-      "status": "ok",
+      "status": "cached",
       "skills": 185,
       "skipped": 0,
       "fetched": 0,
       "error": null,
-      "checked_at": "2026-12-08T21:17:47Z",
+      "checked_at": "2026-12-09T01:17:51Z",
       "commit": "31c8c6b062bfdd68486c5af0792d050ea0157213",
       "candidates": 185
     }
