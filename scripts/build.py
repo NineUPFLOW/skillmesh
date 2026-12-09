@@ -71,7 +71,7 @@ def load_skills() -> list[dict]:
     cfg = read_json(CONFIG_DIR / "categories.json")
     cat_titles = {c["slug"]: c for c in cfg["categories"]}
     skills = []
-    for skill_dir in sorted(p for p in SKILLS_DIR.iterdir() if p.is_dir() and not p.name.startswith(".")):
+    for skill_dir in sorted((p for p in SKILLS_DIR.iterdir() if p.is_dir() and not p.name.startswith(".")), key=lambda p: p.name):
         md = skill_dir / "SKILL.md"
         if not md.exists():
             continue
@@ -95,10 +95,11 @@ def load_skills() -> list[dict]:
         upstream_category = None
         meta_block = meta.get("metadata") if isinstance(meta.get("metadata"), dict) else {}
         upstream_category = meta_block.get("upstream_category") or meta.get("category")
+        # Sort by parts (case-sensitive), as PosixPath does on CI; WindowsPath ignores case.
         files = ["SKILL.md"] + [
-            str(p.relative_to(skill_dir)).replace("\\", "/")
-            for p in sorted(skill_dir.rglob("*"))
-            if p.is_file() and p.name not in ("SKILL.md", "SOURCE.json")
+            "/".join(parts)
+            for parts in sorted(p.relative_to(skill_dir).parts for p in skill_dir.rglob("*") if p.is_file())
+            if parts[-1] not in ("SKILL.md", "SOURCE.json")
         ]
         tier = source.get("tier") or meta_block.get("tier") or "community"
         skill = {
