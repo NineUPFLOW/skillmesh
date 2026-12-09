@@ -39,8 +39,7 @@ def read_json(path: Path, default=None):
 def write_text(path: Path, text: str) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
     tmp = path.with_suffix(path.suffix + ".tmp")
-    tmp.write_text(text, encoding="utf-8", newline="
-")  # same bytes on every OS
+    tmp.write_text(text, encoding="utf-8", newline="\n")  # same bytes on every OS
     tmp.replace(path)
 
 
