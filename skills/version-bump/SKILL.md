@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: thedotmack/claude-mem
   source_path: plugin/skills/version-bump/SKILL.md
-  source_commit: 15d1e092041cea8bbcff3fcef82d46b1fdb7eb7c
-  source_url: "https://github.com/thedotmack/claude-mem/tree/15d1e092041cea8bbcff3fcef82d46b1fdb7eb7c/plugin/skills/version-bump"
+  source_commit: f8bc45f974b5cc84900a48aae6eaafc1ff3b2957
+  source_url: "https://github.com/thedotmack/claude-mem/tree/f8bc45f974b5cc84900a48aae6eaafc1ff3b2957/plugin/skills/version-bump"
   upstream_name: version-bump
   upstream_license: Apache-2.0
   attribution: thedotmack
   tier: auto
-  synced_at: "2026-12-09T17:44:28Z"
+  synced_at: "2026-12-09T17:50:58Z"
 ---
 
 # Version Bump & Release Workflow
