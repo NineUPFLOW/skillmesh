@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/development/google-cloud-networking-observability/SKILL.md",
-  "source_commit": "db3b367dd961e4e52f0febbd788ba32661a6c8f8",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/db3b367dd961e4e52f0febbd788ba32661a6c8f8/cli-tool/components/skills/development/google-cloud-networking-observability",
+  "source_commit": "42050be346df71af8d77a2fd830bda782d987d35",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/42050be346df71af8d77a2fd830bda782d987d35/cli-tool/components/skills/development/google-cloud-networking-observability",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "google-cloud-networking-observability",
-  "digest": "2ce034f397a8e75307539207db04b745f8402ed60534eb45f807b7d1bc4da7f3",
+  "digest": "a2bf8d2f597a8d76b616dc572f95af200cab01daf404d91a0f7764e0107cb668",
   "support_files": [],
-  "synced_at": "2026-12-09T21:17:59Z"
+  "synced_at": "2026-12-10T05:41:41Z"
 }

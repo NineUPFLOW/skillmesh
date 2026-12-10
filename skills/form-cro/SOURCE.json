@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/business-marketing/form-cro/SKILL.md",
-  "source_commit": "db3b367dd961e4e52f0febbd788ba32661a6c8f8",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/db3b367dd961e4e52f0febbd788ba32661a6c8f8/cli-tool/components/skills/business-marketing/form-cro",
+  "source_commit": "42050be346df71af8d77a2fd830bda782d987d35",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/42050be346df71af8d77a2fd830bda782d987d35/cli-tool/components/skills/business-marketing/form-cro",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "form-cro",
-  "digest": "00affa3abcad83b9a0d3b2fe235ad8a7e3e63418cab041515c2ee47e782bcbac",
+  "digest": "9398c109f0faa2b17f12cda3a11b2a471b121ef81c81030eda63cc689614b88e",
   "support_files": [],
-  "synced_at": "2026-12-09T21:17:59Z"
+  "synced_at": "2026-12-10T05:41:40Z"
 }

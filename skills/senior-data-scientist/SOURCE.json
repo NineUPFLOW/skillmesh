@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/development/senior-data-scientist/SKILL.md",
-  "source_commit": "db3b367dd961e4e52f0febbd788ba32661a6c8f8",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/db3b367dd961e4e52f0febbd788ba32661a6c8f8/cli-tool/components/skills/development/senior-data-scientist",
+  "source_commit": "42050be346df71af8d77a2fd830bda782d987d35",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/42050be346df71af8d77a2fd830bda782d987d35/cli-tool/components/skills/development/senior-data-scientist",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "senior-data-scientist",
-  "digest": "ad640c0834058f334627d12ae2707004696ab377b27b4aebb93525c32c26d603",
+  "digest": "b5b03160ef7750dde03edf633681bd9cf218d430c60757563d8da56ea5fd9d41",
   "support_files": [],
-  "synced_at": "2026-12-09T21:18:00Z"
+  "synced_at": "2026-12-10T05:41:44Z"
 }

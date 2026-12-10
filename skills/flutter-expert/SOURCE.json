@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/development/flutter-expert/SKILL.md",
-  "source_commit": "db3b367dd961e4e52f0febbd788ba32661a6c8f8",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/db3b367dd961e4e52f0febbd788ba32661a6c8f8/cli-tool/components/skills/development/flutter-expert",
+  "source_commit": "42050be346df71af8d77a2fd830bda782d987d35",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/42050be346df71af8d77a2fd830bda782d987d35/cli-tool/components/skills/development/flutter-expert",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "flutter-expert",
-  "digest": "86ec4d20ced5fee474798db5e78665a1b2d33bb1a8fa138b344ba15a533b8a7f",
+  "digest": "476d5d29890d329a1d8638f915cdefa0302f2d97f791d02da2d46118c1d4841c",
   "support_files": [],
-  "synced_at": "2026-12-09T21:17:59Z"
+  "synced_at": "2026-12-10T05:41:40Z"
 }

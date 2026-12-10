@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: davila7/claude-code-templates
   source_path: cli-tool/components/skills/ai-research/post-training-simpo/SKILL.md
-  source_commit: db3b367dd961e4e52f0febbd788ba32661a6c8f8
-  source_url: "https://github.com/davila7/claude-code-templates/tree/db3b367dd961e4e52f0febbd788ba32661a6c8f8/cli-tool/components/skills/ai-research/post-training-simpo"
+  source_commit: 42050be346df71af8d77a2fd830bda782d987d35
+  source_url: "https://github.com/davila7/claude-code-templates/tree/42050be346df71af8d77a2fd830bda782d987d35/cli-tool/components/skills/ai-research/post-training-simpo"
   upstream_name: post-training-simpo
   upstream_license: MIT
   attribution: davila7
   tier: community
-  synced_at: "2026-12-09T21:17:38Z"
+  synced_at: "2026-12-10T05:41:32Z"
 ---
 
 # SimPO - Simple Preference Optimization
@@ -194,11 +194,11 @@ gradient_checkpointing: true
 
 ## Advanced topics
 
-**Loss functions**: See [references/loss-functions.md](https://github.com/davila7/claude-code-templates/blob/db3b367dd961e4e52f0febbd788ba32661a6c8f8/cli-tool/components/skills/ai-research/post-training-simpo/references/loss-functions.md) for sigmoid vs hinge loss, mathematical formulations, and when to use each.
+**Loss functions**: See [references/loss-functions.md](https://github.com/davila7/claude-code-templates/blob/42050be346df71af8d77a2fd830bda782d987d35/cli-tool/components/skills/ai-research/post-training-simpo/references/loss-functions.md) for sigmoid vs hinge loss, mathematical formulations, and when to use each.
 
-**Hyperparameter tuning**: See [references/hyperparameters.md](https://github.com/davila7/claude-code-templates/blob/db3b367dd961e4e52f0febbd788ba32661a6c8f8/cli-tool/components/skills/ai-research/post-training-simpo/references/hyperparameters.md) for beta, gamma, learning rate selection guide, and model-size-specific recommendations.
+**Hyperparameter tuning**: See [references/hyperparameters.md](https://github.com/davila7/claude-code-templates/blob/42050be346df71af8d77a2fd830bda782d987d35/cli-tool/components/skills/ai-research/post-training-simpo/references/hyperparameters.md) for beta, gamma, learning rate selection guide, and model-size-specific recommendations.
 
-**Dataset preparation**: See [references/datasets.md](https://github.com/davila7/claude-code-templates/blob/db3b367dd961e4e52f0febbd788ba32661a6c8f8/cli-tool/components/skills/ai-research/post-training-simpo/references/datasets.md) for preference data formats, quality filtering, and custom dataset creation.
+**Dataset preparation**: See [references/datasets.md](https://github.com/davila7/claude-code-templates/blob/42050be346df71af8d77a2fd830bda782d987d35/cli-tool/components/skills/ai-research/post-training-simpo/references/datasets.md) for preference data formats, quality filtering, and custom dataset creation.
 
 ## Hardware requirements
 

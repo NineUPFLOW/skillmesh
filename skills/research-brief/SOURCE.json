@@ -4,17 +4,17 @@
   "source_id": "openhands",
   "source": "OpenHands/extensions",
   "source_path": "skills/research-brief/SKILL.md",
-  "source_commit": "f51ce01c12b7f398f1217b8c3ce6267881ba93af",
-  "source_url": "https://github.com/OpenHands/extensions/tree/f51ce01c12b7f398f1217b8c3ce6267881ba93af/skills/research-brief",
+  "source_commit": "c40a36f7ee8e11f5ad6b3011356b895a2b1d25f8",
+  "source_url": "https://github.com/OpenHands/extensions/tree/c40a36f7ee8e11f5ad6b3011356b895a2b1d25f8/skills/research-brief",
   "license": "MIT",
   "attribution": "OpenHands",
   "tier": "core",
   "upstream_name": "research-brief",
-  "digest": "58c5ec4383d83d7f434054fb4d8050d83b33fdadf21187a4026bf6454ebf6fcc",
+  "digest": "478c37ecf2ba4d9014f729d009e30b30daeed47c5660197c362e76594ab5769f",
   "support_files": [
     ".plugin/plugin.json",
     "README.md",
     "commands/research-brief-setup.md"
   ],
-  "synced_at": "2026-12-09T16:24:54Z"
+  "synced_at": "2026-12-10T05:41:44Z"
 }

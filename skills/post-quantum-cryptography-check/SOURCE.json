@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/security/post-quantum-cryptography-check/SKILL.md",
-  "source_commit": "db3b367dd961e4e52f0febbd788ba32661a6c8f8",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/db3b367dd961e4e52f0febbd788ba32661a6c8f8/cli-tool/components/skills/security/post-quantum-cryptography-check",
+  "source_commit": "42050be346df71af8d77a2fd830bda782d987d35",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/42050be346df71af8d77a2fd830bda782d987d35/cli-tool/components/skills/security/post-quantum-cryptography-check",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "post-quantum-cryptography-check",
-  "digest": "8ad4b332901cc4664fa125a8722547a48240661967091663b8cfff124504a15e",
+  "digest": "edf0331a4123419f71c53933449eec40076895049e11c76cdb6f5a3171632107",
   "support_files": [],
-  "synced_at": "2026-12-09T21:18:00Z"
+  "synced_at": "2026-12-10T05:41:43Z"
 }

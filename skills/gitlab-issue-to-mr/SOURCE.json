@@ -4,13 +4,13 @@
   "source_id": "openhands",
   "source": "OpenHands/extensions",
   "source_path": "skills/gitlab-issue-to-mr/SKILL.md",
-  "source_commit": "f51ce01c12b7f398f1217b8c3ce6267881ba93af",
-  "source_url": "https://github.com/OpenHands/extensions/tree/f51ce01c12b7f398f1217b8c3ce6267881ba93af/skills/gitlab-issue-to-mr",
+  "source_commit": "c40a36f7ee8e11f5ad6b3011356b895a2b1d25f8",
+  "source_url": "https://github.com/OpenHands/extensions/tree/c40a36f7ee8e11f5ad6b3011356b895a2b1d25f8/skills/gitlab-issue-to-mr",
   "license": "MIT",
   "attribution": "OpenHands",
   "tier": "core",
   "upstream_name": "gitlab-issue-to-mr",
-  "digest": "9abb1c212b9bc2afb27d91a9c8faac5419ca2cb654e22349867bfdfd2702ac47",
+  "digest": "39a15f69e409755feb020789ae57f0f5919e3446c6f778eb3d933cb576dac8b8",
   "support_files": [
     ".plugin/plugin.json",
     "README.md",
@@ -18,5 +18,5 @@
     "references/state-schema.md",
     "scripts/main.py"
   ],
-  "synced_at": "2026-12-09T16:24:46Z"
+  "synced_at": "2026-12-10T05:41:41Z"
 }

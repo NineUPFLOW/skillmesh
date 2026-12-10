@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/scientific/gene-database/SKILL.md",
-  "source_commit": "db3b367dd961e4e52f0febbd788ba32661a6c8f8",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/db3b367dd961e4e52f0febbd788ba32661a6c8f8/cli-tool/components/skills/scientific/gene-database",
+  "source_commit": "42050be346df71af8d77a2fd830bda782d987d35",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/42050be346df71af8d77a2fd830bda782d987d35/cli-tool/components/skills/scientific/gene-database",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "gene-database",
-  "digest": "d4665edad9fcd0e7f80fa07268aa33d9875db3c15716df32b77743c46b3d9117",
+  "digest": "5fd6e3a96cfa94c4749eb246565cdec52a7edfefdaeea1f83d489f9df061da31",
   "support_files": [],
-  "synced_at": "2026-12-09T21:17:59Z"
+  "synced_at": "2026-12-10T05:41:40Z"
 }

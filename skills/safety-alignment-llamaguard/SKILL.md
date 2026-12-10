@@ -8,13 +8,13 @@ metadata:
   origin: upstream
   source: davila7/claude-code-templates
   source_path: cli-tool/components/skills/ai-research/safety-alignment-llamaguard/SKILL.md
-  source_commit: db3b367dd961e4e52f0febbd788ba32661a6c8f8
-  source_url: "https://github.com/davila7/claude-code-templates/tree/db3b367dd961e4e52f0febbd788ba32661a6c8f8/cli-tool/components/skills/ai-research/safety-alignment-llamaguard"
+  source_commit: 42050be346df71af8d77a2fd830bda782d987d35
+  source_url: "https://github.com/davila7/claude-code-templates/tree/42050be346df71af8d77a2fd830bda782d987d35/cli-tool/components/skills/ai-research/safety-alignment-llamaguard"
   upstream_name: safety-alignment-llamaguard
   upstream_license: MIT
   attribution: davila7
   tier: community
-  synced_at: "2026-12-09T21:17:38Z"
+  synced_at: "2026-12-10T05:41:32Z"
   upstream_tags: Safety Alignment, LlamaGuard, Content Moderation, Meta, Guardrails, Safety Classification, Input Filtering, Output Filtering, AI Safety
 ---
 
@@ -312,11 +312,11 @@ model = AutoModelForCausalLM.from_pretrained(
 
 ## Advanced topics
 
-**Custom categories**: See [references/custom-categories.md](https://github.com/davila7/claude-code-templates/blob/db3b367dd961e4e52f0febbd788ba32661a6c8f8/cli-tool/components/skills/ai-research/safety-alignment-llamaguard/references/custom-categories.md) for fine-tuning LlamaGuard with domain-specific safety categories.
+**Custom categories**: See [references/custom-categories.md](https://github.com/davila7/claude-code-templates/blob/42050be346df71af8d77a2fd830bda782d987d35/cli-tool/components/skills/ai-research/safety-alignment-llamaguard/references/custom-categories.md) for fine-tuning LlamaGuard with domain-specific safety categories.
 
-**Performance benchmarks**: See [references/benchmarks.md](https://github.com/davila7/claude-code-templates/blob/db3b367dd961e4e52f0febbd788ba32661a6c8f8/cli-tool/components/skills/ai-research/safety-alignment-llamaguard/references/benchmarks.md) for accuracy comparison with other moderation APIs and latency optimization.
+**Performance benchmarks**: See [references/benchmarks.md](https://github.com/davila7/claude-code-templates/blob/42050be346df71af8d77a2fd830bda782d987d35/cli-tool/components/skills/ai-research/safety-alignment-llamaguard/references/benchmarks.md) for accuracy comparison with other moderation APIs and latency optimization.
 
-**Deployment guide**: See [references/deployment.md](https://github.com/davila7/claude-code-templates/blob/db3b367dd961e4e52f0febbd788ba32661a6c8f8/cli-tool/components/skills/ai-research/safety-alignment-llamaguard/references/deployment.md) for Sagemaker, Kubernetes, and scaling strategies.
+**Deployment guide**: See [references/deployment.md](https://github.com/davila7/claude-code-templates/blob/42050be346df71af8d77a2fd830bda782d987d35/cli-tool/components/skills/ai-research/safety-alignment-llamaguard/references/deployment.md) for Sagemaker, Kubernetes, and scaling strategies.
 
 ## Hardware requirements
 

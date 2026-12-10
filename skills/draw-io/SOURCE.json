@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/creative-design/draw-io/SKILL.md",
-  "source_commit": "db3b367dd961e4e52f0febbd788ba32661a6c8f8",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/db3b367dd961e4e52f0febbd788ba32661a6c8f8/cli-tool/components/skills/creative-design/draw-io",
+  "source_commit": "42050be346df71af8d77a2fd830bda782d987d35",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/42050be346df71af8d77a2fd830bda782d987d35/cli-tool/components/skills/creative-design/draw-io",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "draw-io",
-  "digest": "053593da284fc410f26143ad5d1739a2f0bfb7927977750604d3fd3bd60cd909",
+  "digest": "047de1a8be9c1fd45c29a7c5550dc6c9da5acf959e9798ee381c4e2b4e5d6074",
   "support_files": [],
-  "synced_at": "2026-12-09T21:17:59Z"
+  "synced_at": "2026-12-10T05:41:40Z"
 }

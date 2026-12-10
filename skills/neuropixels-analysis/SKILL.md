@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: davila7/claude-code-templates
   source_path: cli-tool/components/skills/scientific/neuropixels-analysis/SKILL.md
-  source_commit: db3b367dd961e4e52f0febbd788ba32661a6c8f8
-  source_url: "https://github.com/davila7/claude-code-templates/tree/db3b367dd961e4e52f0febbd788ba32661a6c8f8/cli-tool/components/skills/scientific/neuropixels-analysis"
+  source_commit: 42050be346df71af8d77a2fd830bda782d987d35
+  source_url: "https://github.com/davila7/claude-code-templates/tree/42050be346df71af8d77a2fd830bda782d987d35/cli-tool/components/skills/scientific/neuropixels-analysis"
   upstream_name: neuropixels-analysis
   upstream_license: MIT
   attribution: davila7
   tier: community
-  synced_at: "2026-12-09T21:17:38Z"
+  synced_at: "2026-12-10T05:41:32Z"
 ---
 
 # Neuropixels Data Analysis
@@ -292,9 +292,9 @@ Comprehensive visualization guide for publication-quality figures.
 
 | Topic | Reference |
 |-------|-----------|
-| Full workflow | [reference/standard_workflow.md](https://github.com/davila7/claude-code-templates/blob/db3b367dd961e4e52f0febbd788ba32661a6c8f8/cli-tool/components/skills/scientific/neuropixels-analysis/reference/standard_workflow.md) |
-| API reference | [reference/api_reference.md](https://github.com/davila7/claude-code-templates/blob/db3b367dd961e4e52f0febbd788ba32661a6c8f8/cli-tool/components/skills/scientific/neuropixels-analysis/reference/api_reference.md) |
-| Plotting guide | [reference/plotting_guide.md](https://github.com/davila7/claude-code-templates/blob/db3b367dd961e4e52f0febbd788ba32661a6c8f8/cli-tool/components/skills/scientific/neuropixels-analysis/reference/plotting_guide.md) |
+| Full workflow | [reference/standard_workflow.md](https://github.com/davila7/claude-code-templates/blob/42050be346df71af8d77a2fd830bda782d987d35/cli-tool/components/skills/scientific/neuropixels-analysis/reference/standard_workflow.md) |
+| API reference | [reference/api_reference.md](https://github.com/davila7/claude-code-templates/blob/42050be346df71af8d77a2fd830bda782d987d35/cli-tool/components/skills/scientific/neuropixels-analysis/reference/api_reference.md) |
+| Plotting guide | [reference/plotting_guide.md](https://github.com/davila7/claude-code-templates/blob/42050be346df71af8d77a2fd830bda782d987d35/cli-tool/components/skills/scientific/neuropixels-analysis/reference/plotting_guide.md) |
 | Preprocessing | [PREPROCESSING.md](PREPROCESSING.md) |
 | Spike sorting | [SPIKE_SORTING.md](SPIKE_SORTING.md) |
 | Motion correction | [MOTION_CORRECTION.md](MOTION_CORRECTION.md) |

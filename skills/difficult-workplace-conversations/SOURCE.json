@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/enterprise-communication/difficult-workplace-conversations/SKILL.md",
-  "source_commit": "db3b367dd961e4e52f0febbd788ba32661a6c8f8",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/db3b367dd961e4e52f0febbd788ba32661a6c8f8/cli-tool/components/skills/enterprise-communication/difficult-workplace-conversations",
+  "source_commit": "42050be346df71af8d77a2fd830bda782d987d35",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/42050be346df71af8d77a2fd830bda782d987d35/cli-tool/components/skills/enterprise-communication/difficult-workplace-conversations",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "difficult-workplace-conversations",
-  "digest": "160bded4936fd86a9586ca6941f892a3f698b843b4f994669009bdcd96de53aa",
+  "digest": "93df3ff4bfb9e6eb120705c2772bd78633d5ef8aea3a811b4057b75353dec1c9",
   "support_files": [],
-  "synced_at": "2026-12-09T21:17:59Z"
+  "synced_at": "2026-12-10T05:41:40Z"
 }

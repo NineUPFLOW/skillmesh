@@ -4,13 +4,13 @@
   "source_id": "openhands",
   "source": "OpenHands/extensions",
   "source_path": "skills/jira-issue-to-pr/SKILL.md",
-  "source_commit": "f51ce01c12b7f398f1217b8c3ce6267881ba93af",
-  "source_url": "https://github.com/OpenHands/extensions/tree/f51ce01c12b7f398f1217b8c3ce6267881ba93af/skills/jira-issue-to-pr",
+  "source_commit": "c40a36f7ee8e11f5ad6b3011356b895a2b1d25f8",
+  "source_url": "https://github.com/OpenHands/extensions/tree/c40a36f7ee8e11f5ad6b3011356b895a2b1d25f8/skills/jira-issue-to-pr",
   "license": "MIT",
   "attribution": "OpenHands",
   "tier": "core",
   "upstream_name": "jira-issue-to-pr",
-  "digest": "9978ce8f6b16620fcf4fd80302efb87164693d86bc6a14f6152c78e333728658",
+  "digest": "7371a43fefadee8cb80f4218da0d208064b8ebcf5ca3491f324556261239fb25",
   "support_files": [
     ".plugin/plugin.json",
     "README.md",
@@ -18,5 +18,5 @@
     "scripts/main.py",
     "scripts/setup_webhook.py"
   ],
-  "synced_at": "2026-12-09T16:24:48Z"
+  "synced_at": "2026-12-10T05:41:42Z"
 }

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T21:18:01Z",
+  "generated_at": "2026-12-10T05:41:48Z",
   "duplicates": [
     {
       "slug": "3d-web-experience",
@@ -2279,6 +2279,42 @@
       "slug": "playwright-skill",
       "kept": "claude-code-templates:playwright-skill",
       "dropped": "sickn33/agentic-awesome-skills:skills/playwright-skill/SKILL.md",
+      "same_content": false
+    },
+    {
+      "slug": "ponytail",
+      "kept": "DietrichGebert/ponytail:.openclaw/skills/ponytail/SKILL.md",
+      "dropped": "DietrichGebert/ponytail:skills/ponytail/SKILL.md",
+      "same_content": false
+    },
+    {
+      "slug": "ponytail-audit",
+      "kept": "DietrichGebert/ponytail:.openclaw/skills/ponytail-audit/SKILL.md",
+      "dropped": "DietrichGebert/ponytail:skills/ponytail-audit/SKILL.md",
+      "same_content": false
+    },
+    {
+      "slug": "ponytail-debt",
+      "kept": "DietrichGebert/ponytail:.openclaw/skills/ponytail-debt/SKILL.md",
+      "dropped": "DietrichGebert/ponytail:skills/ponytail-debt/SKILL.md",
+      "same_content": false
+    },
+    {
+      "slug": "ponytail-gain",
+      "kept": "DietrichGebert/ponytail:.openclaw/skills/ponytail-gain/SKILL.md",
+      "dropped": "DietrichGebert/ponytail:skills/ponytail-gain/SKILL.md",
+      "same_content": false
+    },
+    {
+      "slug": "ponytail-help",
+      "kept": "DietrichGebert/ponytail:.openclaw/skills/ponytail-help/SKILL.md",
+      "dropped": "DietrichGebert/ponytail:skills/ponytail-help/SKILL.md",
+      "same_content": false
+    },
+    {
+      "slug": "ponytail-review",
+      "kept": "DietrichGebert/ponytail:.openclaw/skills/ponytail-review/SKILL.md",
+      "dropped": "DietrichGebert/ponytail:skills/ponytail-review/SKILL.md",
       "same_content": false
     },
     {

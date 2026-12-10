@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: OpenHands/extensions
   source_path: skills/bitbucket-data-center/SKILL.md
-  source_commit: f51ce01c12b7f398f1217b8c3ce6267881ba93af
-  source_url: "https://github.com/OpenHands/extensions/tree/f51ce01c12b7f398f1217b8c3ce6267881ba93af/skills/bitbucket-data-center"
+  source_commit: c40a36f7ee8e11f5ad6b3011356b895a2b1d25f8
+  source_url: "https://github.com/OpenHands/extensions/tree/c40a36f7ee8e11f5ad6b3011356b895a2b1d25f8/skills/bitbucket-data-center"
   upstream_name: bitbucket-data-center
   upstream_license: MIT
   attribution: OpenHands
   tier: core
-  synced_at: "2026-12-09T16:23:43Z"
+  synced_at: "2026-12-10T05:41:27Z"
 ---
 
 Use authenticated Bitbucket Data Center MCP tools first when they are available in the agent's environment. Detect this by tool availability, without depending on a particular MCP server name. Use the token and direct REST API instructions below only when those tools are unavailable or when raw API or `curl` access is explicitly needed.

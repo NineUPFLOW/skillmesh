@@ -17,13 +17,13 @@ metadata:
   origin: upstream
   source: garrytan/gstack
   source_path: test-audit/SKILL.md
-  source_commit: f4b424ad0684fc72227cdfc1c30cd9fe119601ce
-  source_url: "https://github.com/garrytan/gstack/tree/f4b424ad0684fc72227cdfc1c30cd9fe119601ce/test-audit"
+  source_commit: 306ead524c07c2c6c34ab97fd5388ac428c9699c
+  source_url: "https://github.com/garrytan/gstack/tree/306ead524c07c2c6c34ab97fd5388ac428c9699c/test-audit"
   upstream_name: test-audit
   upstream_license: MIT
   attribution: garrytan
   tier: auto
-  synced_at: "2026-12-09T21:17:56Z"
+  synced_at: "2026-12-10T05:41:36Z"
   upstream_tags: audit the test suite, find low-value tests, prune useless tests
 ---
 
@@ -162,6 +162,20 @@ printf '%s\n' "$FILES" | while IFS= read -r f; do [ -n "$f" ] || continue; print
 Add seed candidates to the shortlist. A `SUPPRESSED` test is never a candidate: record
 its path and `reason="..."` for the appendix. A shortlist line is a lead, not a verdict;
 a source grep may be the declared contract the retention bar keeps.
+
+Optional zero-LLM mutation pre-filter: when a fast scoped test command is known for
+TS/JS/Python source files, run `gstack-test-knockout` to stub each top-level function
+body one at a time in a throwaway copy (never mutating the working tree) and flag
+functions whose tests still pass (`SURVIVED`):
+
+```bash
+~/.claude/skills/gstack/bin/gstack-test-knockout --file <source-file-under-test> --cmd "<tests>" --deadline 120000 --json
+```
+
+Use `--diff <ref>` instead of `--file` to check changed source files. Any `SURVIVED`
+function is a concrete weak-coverage or tautological-test lead for Step 3 before
+spending model reads (functions only called during module load or top-level CLI entry
+report `SURVIVED` by design because the guard arms after import).
 
 ## Step 3: Evidence
 

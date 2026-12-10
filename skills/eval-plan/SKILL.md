@@ -17,13 +17,13 @@ metadata:
   origin: upstream
   source: garrytan/gstack
   source_path: eval-plan/SKILL.md
-  source_commit: f4b424ad0684fc72227cdfc1c30cd9fe119601ce
-  source_url: "https://github.com/garrytan/gstack/tree/f4b424ad0684fc72227cdfc1c30cd9fe119601ce/eval-plan"
+  source_commit: 306ead524c07c2c6c34ab97fd5388ac428c9699c
+  source_url: "https://github.com/garrytan/gstack/tree/306ead524c07c2c6c34ab97fd5388ac428c9699c/eval-plan"
   upstream_name: eval-plan
   upstream_license: MIT
   attribution: garrytan
   tier: auto
-  synced_at: "2026-12-09T21:17:56Z"
+  synced_at: "2026-12-10T05:41:36Z"
   upstream_tags: plan an eval, preregister an eval, how much will this eval cost, pilot the eval
 ---
 

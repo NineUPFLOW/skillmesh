@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: DietrichGebert/ponytail
   source_path: ".openclaw/skills/ponytail-review/SKILL.md"
-  source_commit: ebd8654c2c627f721eb8f9c0d1bd4090a29f9e10
-  source_url: "https://github.com/DietrichGebert/ponytail/tree/ebd8654c2c627f721eb8f9c0d1bd4090a29f9e10/.openclaw/skills/ponytail-review"
+  source_commit: 7820327f17ef3995a06f93d0dcf218245f5b350f
+  source_url: "https://github.com/DietrichGebert/ponytail/tree/7820327f17ef3995a06f93d0dcf218245f5b350f/.openclaw/skills/ponytail-review"
   upstream_name: ponytail-review
   upstream_license: MIT
   attribution: DietrichGebert
   tier: auto
-  synced_at: "2026-12-01T09:35:43Z"
+  synced_at: "2026-12-10T05:41:35Z"
 ---
 
 Review a change like the senior developer who will be paged when it breaks.

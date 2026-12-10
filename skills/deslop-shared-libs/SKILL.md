@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: garrytan/gstack
   source_path: deslop-shared-libs/SKILL.md
-  source_commit: f4b424ad0684fc72227cdfc1c30cd9fe119601ce
-  source_url: "https://github.com/garrytan/gstack/tree/f4b424ad0684fc72227cdfc1c30cd9fe119601ce/deslop-shared-libs"
+  source_commit: 306ead524c07c2c6c34ab97fd5388ac428c9699c
+  source_url: "https://github.com/garrytan/gstack/tree/306ead524c07c2c6c34ab97fd5388ac428c9699c/deslop-shared-libs"
   upstream_name: deslop-shared-libs
   upstream_license: MIT
   attribution: garrytan
   tier: auto
-  synced_at: "2026-12-09T21:17:56Z"
+  synced_at: "2026-12-10T05:41:36Z"
   upstream_tags: find code worth sharing, shared-code extraction opportunities
 ---
 
@@ -27,7 +27,9 @@ metadata:
 Find up to five new opportunities to share code, then recommend the best three.
 Favor areas people are actively changing and changes that delete more code than
 they add. Fewer findings, including none, are valid; never invent callers to fill
-a quota.
+a quota. When the target repository or module is already lean and well-factored,
+bail out cleanly with zero recommendations rather than proposing high-churn
+extractions for negligible structural gain.
 
 ## Scope and read-only boundary
 

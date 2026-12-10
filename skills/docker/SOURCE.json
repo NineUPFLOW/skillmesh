@@ -4,16 +4,16 @@
   "source_id": "openhands",
   "source": "OpenHands/extensions",
   "source_path": "skills/docker/SKILL.md",
-  "source_commit": "f51ce01c12b7f398f1217b8c3ce6267881ba93af",
-  "source_url": "https://github.com/OpenHands/extensions/tree/f51ce01c12b7f398f1217b8c3ce6267881ba93af/skills/docker",
+  "source_commit": "c40a36f7ee8e11f5ad6b3011356b895a2b1d25f8",
+  "source_url": "https://github.com/OpenHands/extensions/tree/c40a36f7ee8e11f5ad6b3011356b895a2b1d25f8/skills/docker",
   "license": "MIT",
   "attribution": "OpenHands",
   "tier": "core",
   "upstream_name": "docker",
-  "digest": "e036365fc5821f22a51e22a74098f7e32d5945e781b70c5abbe5536822f6a8e4",
+  "digest": "cc56ff034d48ec2e8d65791df2d5d74696e0fa18b9f51d67fd329986968761fe",
   "support_files": [
     ".plugin/plugin.json",
     "README.md"
   ],
-  "synced_at": "2026-12-09T16:24:41Z"
+  "synced_at": "2026-12-10T05:41:40Z"
 }
