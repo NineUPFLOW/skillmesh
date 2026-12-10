@@ -17,13 +17,13 @@ metadata:
   origin: upstream
   source: garrytan/gstack
   source_path: design-motion/SKILL.md
-  source_commit: 5b55109a3e5ad94b1d3f481aa01cb8e3723d9524
-  source_url: "https://github.com/garrytan/gstack/tree/5b55109a3e5ad94b1d3f481aa01cb8e3723d9524/design-motion"
+  source_commit: 42cdafbb61bc48e67cfa115b7b6895e5d716874b
+  source_url: "https://github.com/garrytan/gstack/tree/42cdafbb61bc48e67cfa115b7b6895e5d716874b/design-motion"
   upstream_name: design-motion
   upstream_license: MIT
   attribution: garrytan
   tier: auto
-  synced_at: "2026-12-10T18:28:22Z"
+  synced_at: "2026-12-10T21:17:53Z"
   upstream_tags: animate this component, animate this design, make a showcase loop, turn the design into a video
 ---
 

@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-10T18:28:24Z",
+  "checked_at": "2026-12-10T21:17:57Z",
   "sources": [
     {
       "id": "addyosmani-agent-skills",
@@ -9,7 +9,7 @@
       "skipped": 25,
       "fetched": 0,
       "error": null,
-      "checked_at": "2026-12-10T18:28:22Z",
+      "checked_at": "2026-12-10T21:17:53Z",
       "commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
       "candidates": 26
     },
@@ -21,7 +21,7 @@
       "skipped": 503,
       "fetched": 0,
       "error": null,
-      "checked_at": "2026-12-10T18:28:18Z",
+      "checked_at": "2026-12-10T21:17:47Z",
       "commit": "0cf6ea516410b588370dc9c2b85d4378483d7248",
       "candidates": 3310
     },
@@ -33,7 +33,7 @@
       "skipped": 4,
       "fetched": 0,
       "error": null,
-      "checked_at": "2026-12-10T18:28:15Z",
+      "checked_at": "2026-12-10T21:17:42Z",
       "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
       "candidates": 19
     },
@@ -45,7 +45,7 @@
       "skipped": 94,
       "fetched": 0,
       "error": null,
-      "checked_at": "2026-12-10T18:28:17Z",
+      "checked_at": "2026-12-10T21:17:45Z",
       "commit": "a2e50376fbd1c881c33cbd5ac7e593732e778839",
       "candidates": 930
     },
@@ -57,7 +57,7 @@
       "skipped": 6,
       "fetched": 0,
       "error": null,
-      "checked_at": "2026-12-10T18:28:20Z",
+      "checked_at": "2026-12-10T21:17:49Z",
       "commit": "2f9ecb8af28c4a9382bf2004710a1b1078dc1ffb",
       "candidates": 12
     },
@@ -69,8 +69,8 @@
       "skipped": 4,
       "fetched": 0,
       "error": null,
-      "checked_at": "2026-12-10T18:28:21Z",
-      "commit": "5b55109a3e5ad94b1d3f481aa01cb8e3723d9524",
+      "checked_at": "2026-12-10T21:17:51Z",
+      "commit": "42cdafbb61bc48e67cfa115b7b6895e5d716874b",
       "candidates": 74
     },
     {
@@ -81,7 +81,7 @@
       "skipped": 8,
       "fetched": 0,
       "error": null,
-      "checked_at": "2026-12-10T18:28:20Z",
+      "checked_at": "2026-12-10T21:17:50Z",
       "commit": "95b29e8302d486bb41278b3e0d3602637d7e059a",
       "candidates": 13
     },
@@ -93,20 +93,20 @@
       "skipped": 0,
       "fetched": 0,
       "error": null,
-      "checked_at": "2026-12-10T18:28:14Z",
+      "checked_at": "2026-12-10T21:17:41Z",
       "commit": "c40a36f7ee8e11f5ad6b3011356b895a2b1d25f8",
       "candidates": 92
     },
     {
       "id": "pbakaus-impeccable",
       "repo": "pbakaus/impeccable",
-      "status": "cached",
+      "status": "ok",
       "skills": 1,
       "skipped": 26,
       "fetched": 0,
       "error": null,
-      "checked_at": "2026-12-10T18:28:22Z",
-      "commit": "06493d77ec5f6cef2d6feca5d7d5f96ed4566f38",
+      "checked_at": "2026-12-10T21:17:53Z",
+      "commit": "fa4e80ba3158561eeb2d4db35b64c89c6f0885f1",
       "candidates": 27
     },
     {
@@ -117,7 +117,7 @@
       "skipped": 0,
       "fetched": 0,
       "error": null,
-      "checked_at": "2026-12-10T18:28:16Z",
+      "checked_at": "2026-12-10T21:17:43Z",
       "commit": "22f0b463e7a5e579904dd6211a520321035526f7",
       "candidates": 0
     },
@@ -129,8 +129,8 @@
       "skipped": 14,
       "fetched": 0,
       "error": null,
-      "checked_at": "2026-12-10T18:28:23Z",
-      "commit": "733995024205a612e88b6458cc7fcb3efd45f28a",
+      "checked_at": "2026-12-10T21:17:55Z",
+      "commit": "6e6882bfcaa71f8b8bfe4d3397cc9404b39608a6",
       "candidates": 47
     },
     {
@@ -141,7 +141,7 @@
       "skipped": 0,
       "fetched": 0,
       "error": null,
-      "checked_at": "2026-12-10T18:28:16Z",
+      "checked_at": "2026-12-10T21:17:44Z",
       "commit": "31c8c6b062bfdd68486c5af0792d050ea0157213",
       "candidates": 185
     }
