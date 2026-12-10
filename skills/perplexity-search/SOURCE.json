@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/scientific/perplexity-search/SKILL.md",
-  "source_commit": "42050be346df71af8d77a2fd830bda782d987d35",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/42050be346df71af8d77a2fd830bda782d987d35/cli-tool/components/skills/scientific/perplexity-search",
+  "source_commit": "a2e50376fbd1c881c33cbd5ac7e593732e778839",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/a2e50376fbd1c881c33cbd5ac7e593732e778839/cli-tool/components/skills/scientific/perplexity-search",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "perplexity-search",
-  "digest": "4aba3a521a036949360c4a2baf652fee815fbc519bad645f1d7b71b2ab13417b",
+  "digest": "4bd8698807bd9a87450f6e6b6f51598d063d140d93d2f5eca2a81c69473ab8e9",
   "support_files": [],
-  "synced_at": "2026-12-10T05:41:43Z"
+  "synced_at": "2026-12-10T17:58:31Z"
 }

@@ -10,13 +10,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/break-ai-fix-loops/SKILL.md
-  source_commit: 2bca02e09c507dde1d94a2b1393deecd528d1218
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/2bca02e09c507dde1d94a2b1393deecd528d1218/skills/break-ai-fix-loops"
+  source_commit: 0cf6ea516410b588370dc9c2b85d4378483d7248
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/0cf6ea516410b588370dc9c2b85d4378483d7248/skills/break-ai-fix-loops"
   upstream_name: break-ai-fix-loops
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-09T21:17:53Z"
+  synced_at: "2026-12-10T17:58:24Z"
   upstream_category: code-quality
   upstream_tags: ai-agents, debugging, verification, negative-control, rollback
 ---
@@ -64,7 +64,7 @@ For every attempt, write these fields before the next edit:
 | Symptom fingerprint | Stable fingerprint described below |
 | Decision | `ADVANCE`, `SHIFT_CAUSE`, `PROVEN`, or `STOP` |
 
-Use [the evidence ledger](https://github.com/sickn33/agentic-awesome-skills/blob/2bca02e09c507dde1d94a2b1393deecd528d1218/skills/break-ai-fix-loops/references/evidence-ledger.md) as a copyable record.
+Use [the evidence ledger](https://github.com/sickn33/agentic-awesome-skills/blob/0cf6ea516410b588370dc9c2b85d4378483d7248/skills/break-ai-fix-loops/references/evidence-ledger.md) as a copyable record.
 
 ## Fingerprint the observable failure
 

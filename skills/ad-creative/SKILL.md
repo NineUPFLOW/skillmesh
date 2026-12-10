@@ -8,13 +8,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/ad-creative/SKILL.md
-  source_commit: 2bca02e09c507dde1d94a2b1393deecd528d1218
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/2bca02e09c507dde1d94a2b1393deecd528d1218/skills/ad-creative"
+  source_commit: 0cf6ea516410b588370dc9c2b85d4378483d7248
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/0cf6ea516410b588370dc9c2b85d4378483d7248/skills/ad-creative"
   upstream_name: ad-creative
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-09T21:17:53Z"
+  synced_at: "2026-12-10T17:58:24Z"
 ---
 
 # Ad Creative
@@ -130,13 +130,13 @@ Select the exact ad type and placement first. These are drafting targets and sel
 | Headline | 70 characters | Card headline |
 | Description | 200 characters | Card description |
 
-For detailed specs and format variations, see [references/platform-specs.md](https://github.com/sickn33/agentic-awesome-skills/blob/2bca02e09c507dde1d94a2b1393deecd528d1218/skills/ad-creative/references/platform-specs.md).
+For detailed specs and format variations, see [references/platform-specs.md](https://github.com/sickn33/agentic-awesome-skills/blob/0cf6ea516410b588370dc9c2b85d4378483d7248/skills/ad-creative/references/platform-specs.md).
 
 ---
 
 ## Generating Ad Visuals
 
-For image and video ad creative, use generative AI tools and code-based video rendering. See [references/generative-tools.md](https://github.com/sickn33/agentic-awesome-skills/blob/2bca02e09c507dde1d94a2b1393deecd528d1218/skills/ad-creative/references/generative-tools.md) for the complete guide covering:
+For image and video ad creative, use generative AI tools and code-based video rendering. See [references/generative-tools.md](https://github.com/sickn33/agentic-awesome-skills/blob/0cf6ea516410b588370dc9c2b85d4378483d7248/skills/ad-creative/references/generative-tools.md) for the complete guide covering:
 
 - **Image generation** — Nano Banana Pro (Gemini), Flux, Ideogram for static ad images
 - **Video generation** — Veo, Kling, Runway, Sora, Seedance, Higgsfield for video ads

@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/ai-research/evaluation-nemo-evaluator/SKILL.md",
-  "source_commit": "42050be346df71af8d77a2fd830bda782d987d35",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/42050be346df71af8d77a2fd830bda782d987d35/cli-tool/components/skills/ai-research/evaluation-nemo-evaluator",
+  "source_commit": "a2e50376fbd1c881c33cbd5ac7e593732e778839",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/a2e50376fbd1c881c33cbd5ac7e593732e778839/cli-tool/components/skills/ai-research/evaluation-nemo-evaluator",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "evaluation-nemo-evaluator",
-  "digest": "b8cde2032cf1cb65fc084e125e05cdaa429ead62f39a16cbfb140b72ff2e93ef",
+  "digest": "d7fdf4ed6f102c6e1bf2d58576f4c6a1b5b10872bab8f668df76e65dabc8aa90",
   "support_files": [],
-  "synced_at": "2026-12-10T05:41:40Z"
+  "synced_at": "2026-12-10T17:58:31Z"
 }

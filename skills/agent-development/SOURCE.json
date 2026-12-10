@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/development/agent-development/SKILL.md",
-  "source_commit": "42050be346df71af8d77a2fd830bda782d987d35",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/42050be346df71af8d77a2fd830bda782d987d35/cli-tool/components/skills/development/agent-development",
+  "source_commit": "a2e50376fbd1c881c33cbd5ac7e593732e778839",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/a2e50376fbd1c881c33cbd5ac7e593732e778839/cli-tool/components/skills/development/agent-development",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "agent-development",
-  "digest": "a0acf13f26240bc8ad516897a50d72125679ec5744ef596c68b14c6eff2eeb7c",
+  "digest": "2949846103bd2ccf208091ca5995a7a03eb022e779da2220e6b9d3fb6e413dbe",
   "support_files": [],
-  "synced_at": "2026-12-10T05:41:38Z"
+  "synced_at": "2026-12-10T17:58:31Z"
 }

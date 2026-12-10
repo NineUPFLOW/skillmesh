@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/development/senior-secops/SKILL.md",
-  "source_commit": "42050be346df71af8d77a2fd830bda782d987d35",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/42050be346df71af8d77a2fd830bda782d987d35/cli-tool/components/skills/development/senior-secops",
+  "source_commit": "a2e50376fbd1c881c33cbd5ac7e593732e778839",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/a2e50376fbd1c881c33cbd5ac7e593732e778839/cli-tool/components/skills/development/senior-secops",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "senior-secops",
-  "digest": "0b561ba40fa8cd16f18f81db5aa08069e81a72f3da01a96f9e37bf9636ac48ca",
+  "digest": "e542a9a6f6699dcec20abd84e8ec2a628f1b9fc778827040166e1e2357e8ea2c",
   "support_files": [],
-  "synced_at": "2026-12-10T05:41:44Z"
+  "synced_at": "2026-12-10T17:58:32Z"
 }

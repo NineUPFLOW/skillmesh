@@ -4,13 +4,13 @@
   "source_id": "agentic-awesome-skills",
   "source": "sickn33/agentic-awesome-skills",
   "source_path": "skills/verify-document/SKILL.md",
-  "source_commit": "2bca02e09c507dde1d94a2b1393deecd528d1218",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/2bca02e09c507dde1d94a2b1393deecd528d1218/skills/verify-document",
+  "source_commit": "0cf6ea516410b588370dc9c2b85d4378483d7248",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/0cf6ea516410b588370dc9c2b85d4378483d7248/skills/verify-document",
   "license": "Apache-2.0",
   "attribution": "sickn33 / AAS contributors",
   "tier": "bulk",
   "upstream_name": "verify-document",
-  "digest": "09c485715ad40fc49993bacfbff37a456bd7036fc6a74b4d87bd95ca0d7dd6e7",
+  "digest": "54beaf67efb9c185ecf4a2a766793bd529d6b8162aba352c66b7c448399806c1",
   "support_files": [],
-  "synced_at": "2026-12-09T21:18:01Z"
+  "synced_at": "2026-12-10T17:58:32Z"
 }

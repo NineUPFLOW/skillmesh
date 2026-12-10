@@ -4,13 +4,13 @@
   "source_id": "agentic-awesome-skills",
   "source": "sickn33/agentic-awesome-skills",
   "source_path": "skills/argocd-gitops/SKILL.md",
-  "source_commit": "2bca02e09c507dde1d94a2b1393deecd528d1218",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/2bca02e09c507dde1d94a2b1393deecd528d1218/skills/argocd-gitops",
+  "source_commit": "0cf6ea516410b588370dc9c2b85d4378483d7248",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/0cf6ea516410b588370dc9c2b85d4378483d7248/skills/argocd-gitops",
   "license": "MIT",
   "attribution": "sickn33 / AAS contributors",
   "tier": "bulk",
   "upstream_name": "argocd-gitops",
-  "digest": "0429ef8e2075e13e004e5d41475994b08e9f8a8220d7d66a3ef214b32135a266",
+  "digest": "09cccb56b4c4b609f02fff62411a27a24479fa204cae0283363653b1af9d29eb",
   "support_files": [],
-  "synced_at": "2026-12-09T21:17:58Z"
+  "synced_at": "2026-12-10T17:58:31Z"
 }

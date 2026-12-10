@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/ai-research/gepetto/SKILL.md",
-  "source_commit": "42050be346df71af8d77a2fd830bda782d987d35",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/42050be346df71af8d77a2fd830bda782d987d35/cli-tool/components/skills/ai-research/gepetto",
+  "source_commit": "a2e50376fbd1c881c33cbd5ac7e593732e778839",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/a2e50376fbd1c881c33cbd5ac7e593732e778839/cli-tool/components/skills/ai-research/gepetto",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "gepetto",
-  "digest": "8abb0008db10b9dce38de0ac2ad40fb14f75b6616573429cf6c3dec743a4d220",
+  "digest": "762e298940d8470e74097cc16746ab7d0b31f4bbc400c95885f2a49ba52b9a7f",
   "support_files": [],
-  "synced_at": "2026-12-10T05:41:40Z"
+  "synced_at": "2026-12-10T17:58:31Z"
 }

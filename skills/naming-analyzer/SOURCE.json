@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/productivity/naming-analyzer/SKILL.md",
-  "source_commit": "42050be346df71af8d77a2fd830bda782d987d35",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/42050be346df71af8d77a2fd830bda782d987d35/cli-tool/components/skills/productivity/naming-analyzer",
+  "source_commit": "a2e50376fbd1c881c33cbd5ac7e593732e778839",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/a2e50376fbd1c881c33cbd5ac7e593732e778839/cli-tool/components/skills/productivity/naming-analyzer",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "naming-analyzer",
-  "digest": "b947d030e519e1a6e2d51c096f1a2ca8c7aa0dba1269bb78e2222dcdaca011cf",
+  "digest": "52436ad64c38ce596e0db83ea4abe5653202cd7f45c4694b6a46d2b0cc4a21aa",
   "support_files": [],
-  "synced_at": "2026-12-10T05:41:42Z"
+  "synced_at": "2026-12-10T17:58:31Z"
 }

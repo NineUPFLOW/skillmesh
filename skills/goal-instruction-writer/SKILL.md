@@ -10,13 +10,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/goal-instruction-writer/SKILL.md
-  source_commit: 2bca02e09c507dde1d94a2b1393deecd528d1218
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/2bca02e09c507dde1d94a2b1393deecd528d1218/skills/goal-instruction-writer"
+  source_commit: 0cf6ea516410b588370dc9c2b85d4378483d7248
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/0cf6ea516410b588370dc9c2b85d4378483d7248/skills/goal-instruction-writer"
   upstream_name: goal-instruction-writer
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-09T21:17:54Z"
+  synced_at: "2026-12-10T17:58:25Z"
   upstream_category: agent-orchestration
   upstream_tags: goals, planning, drift-control, verification
 ---
@@ -33,12 +33,12 @@ permissions, and external approvals still come from the host agent and user.
 Describe the checks while writing a Goal; execute the underlying task only
 when the user has also requested execution.
 
-Read [references/goal-contract.md](https://github.com/sickn33/agentic-awesome-skills/blob/2bca02e09c507dde1d94a2b1393deecd528d1218/skills/goal-instruction-writer/references/goal-contract.md) when drafting
-or auditing a Goal. Read [references/examples.md](https://github.com/sickn33/agentic-awesome-skills/blob/2bca02e09c507dde1d94a2b1393deecd528d1218/skills/goal-instruction-writer/references/examples.md) only
+Read [references/goal-contract.md](https://github.com/sickn33/agentic-awesome-skills/blob/0cf6ea516410b588370dc9c2b85d4378483d7248/skills/goal-instruction-writer/references/goal-contract.md) when drafting
+or auditing a Goal. Read [references/examples.md](https://github.com/sickn33/agentic-awesome-skills/blob/0cf6ea516410b588370dc9c2b85d4378483d7248/skills/goal-instruction-writer/references/examples.md) only
 when a worked example would clarify the requested task. For work that spans
 multiple phases, artifacts, or more than a few iterations, also read
-[references/drift-control.md](https://github.com/sickn33/agentic-awesome-skills/blob/2bca02e09c507dde1d94a2b1393deecd528d1218/skills/goal-instruction-writer/references/drift-control.md). For preview-first
-workflows, read [references/loop-preview.md](https://github.com/sickn33/agentic-awesome-skills/blob/2bca02e09c507dde1d94a2b1393deecd528d1218/skills/goal-instruction-writer/references/loop-preview.md).
+[references/drift-control.md](https://github.com/sickn33/agentic-awesome-skills/blob/0cf6ea516410b588370dc9c2b85d4378483d7248/skills/goal-instruction-writer/references/drift-control.md). For preview-first
+workflows, read [references/loop-preview.md](https://github.com/sickn33/agentic-awesome-skills/blob/0cf6ea516410b588370dc9c2b85d4378483d7248/skills/goal-instruction-writer/references/loop-preview.md).
 
 ## When to Use
 
@@ -173,7 +173,7 @@ work or yield with the checkpoint preserved. Waiting and a due check that
 confirms the dependency is still pending do not count as failed actionable
 attempts toward the default two-equivalent-no-progress threshold. Actual tool
 calls and elapsed time still count against host limits. See
-[scheduled waits](https://github.com/sickn33/agentic-awesome-skills/blob/2bca02e09c507dde1d94a2b1393deecd528d1218/skills/goal-instruction-writer/references/drift-control.md#scheduled-external-waits)
+[scheduled waits](https://github.com/sickn33/agentic-awesome-skills/blob/0cf6ea516410b588370dc9c2b85d4378483d7248/skills/goal-instruction-writer/references/drift-control.md#scheduled-external-waits)
 for polling, resumption, and deadline rules.
 
 #### Verification strategy
@@ -274,7 +274,7 @@ Preserve a next-check trigger and budget limits, avoid premature polling,
 and keep independently actionable documentation work moving.
 ```
 
-For worked contracts, read [the examples](https://github.com/sickn33/agentic-awesome-skills/blob/2bca02e09c507dde1d94a2b1393deecd528d1218/skills/goal-instruction-writer/references/examples.md). Public,
+For worked contracts, read [the examples](https://github.com/sickn33/agentic-awesome-skills/blob/0cf6ea516410b588370dc9c2b85d4378483d7248/skills/goal-instruction-writer/references/examples.md). Public,
 English [workflow cases](https://github.com/wu736139669/goal-instruction-writer/blob/main/docs/cases/README.md)
 record the evidence and limits of the maintainer's use.
 

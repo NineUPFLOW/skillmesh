@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/ai-research/datadog-cli/SKILL.md",
-  "source_commit": "42050be346df71af8d77a2fd830bda782d987d35",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/42050be346df71af8d77a2fd830bda782d987d35/cli-tool/components/skills/ai-research/datadog-cli",
+  "source_commit": "a2e50376fbd1c881c33cbd5ac7e593732e778839",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/a2e50376fbd1c881c33cbd5ac7e593732e778839/cli-tool/components/skills/ai-research/datadog-cli",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "datadog-cli",
-  "digest": "0e44f0cdd7a2ebb74645f7ba740be2fec81e331d20ea317969efb636ec60b2e7",
+  "digest": "a900b131fd128e84b89a5b87d75fa5f104e1caec8fd82842f370eb378fa62a1f",
   "support_files": [],
-  "synced_at": "2026-12-10T05:41:40Z"
+  "synced_at": "2026-12-10T17:58:31Z"
 }

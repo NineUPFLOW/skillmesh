@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/ai-maestro/agent-messaging/SKILL.md",
-  "source_commit": "42050be346df71af8d77a2fd830bda782d987d35",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/42050be346df71af8d77a2fd830bda782d987d35/cli-tool/components/skills/ai-maestro/agent-messaging",
+  "source_commit": "a2e50376fbd1c881c33cbd5ac7e593732e778839",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/a2e50376fbd1c881c33cbd5ac7e593732e778839/cli-tool/components/skills/ai-maestro/agent-messaging",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "agent-messaging",
-  "digest": "31d380a42b933d838c4e29c4f25cf359c05c5e20bf42e8ca2af23c1b5f110bd0",
+  "digest": "de802cbea46fa37dd6907a3430b108ed984795a1240f319635ae59a2df0987f0",
   "support_files": [],
-  "synced_at": "2026-12-10T05:41:38Z"
+  "synced_at": "2026-12-10T17:58:31Z"
 }

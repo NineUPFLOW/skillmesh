@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/sybil-local-studio-test-t3-app/SKILL.md
-  source_commit: 2bca02e09c507dde1d94a2b1393deecd528d1218
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/2bca02e09c507dde1d94a2b1393deecd528d1218/skills/sybil-local-studio-test-t3-app"
+  source_commit: 0cf6ea516410b588370dc9c2b85d4378483d7248
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/0cf6ea516410b588370dc9c2b85d4378483d7248/skills/sybil-local-studio-test-t3-app"
   upstream_name: sybil-local-studio-test-t3-app
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-09T21:17:54Z"
+  synced_at: "2026-12-10T17:58:25Z"
   upstream_category: development
 ---
 
@@ -41,7 +41,7 @@ Requires the T3 Browser panel and a compatible checkout. Production user state a
 
 ## Bundled resources
 
-Use the [bundled SQLite fixture guide](https://github.com/sickn33/agentic-awesome-skills/blob/2bca02e09c507dde1d94a2b1393deecd528d1218/skills/sybil-local-studio-test-t3-app/references/sqlite-fixtures.md) when inspecting or seeding worktree-local state. The installed `agents/openai.yaml` contains the app-facing metadata. The T3 Code checkout, its Browser panel and its normal dev runner are the target environment.
+Use the [bundled SQLite fixture guide](https://github.com/sickn33/agentic-awesome-skills/blob/0cf6ea516410b588370dc9c2b85d4378483d7248/skills/sybil-local-studio-test-t3-app/references/sqlite-fixtures.md) when inspecting or seeding worktree-local state. The installed `agents/openai.yaml` contains the app-facing metadata. The T3 Code checkout, its Browser panel and its normal dev runner are the target environment.
 
 ## Source
 

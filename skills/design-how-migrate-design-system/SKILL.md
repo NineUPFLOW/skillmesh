@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/design-how-migrate-design-system/SKILL.md
-  source_commit: 2bca02e09c507dde1d94a2b1393deecd528d1218
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/2bca02e09c507dde1d94a2b1393deecd528d1218/skills/design-how-migrate-design-system"
+  source_commit: 0cf6ea516410b588370dc9c2b85d4378483d7248
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/0cf6ea516410b588370dc9c2b85d4378483d7248/skills/design-how-migrate-design-system"
   upstream_name: design-how-migrate-design-system
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-09T21:17:53Z"
+  synced_at: "2026-12-10T17:58:25Z"
   upstream_category: design
 ---
 
@@ -43,7 +43,7 @@ Requires an existing system. Count checks can miss dynamic consumers and screens
 
 ## Bundled resources
 
-- Read [parity](https://github.com/sickn33/agentic-awesome-skills/blob/2bca02e09c507dde1d94a2b1393deecd528d1218/skills/design-how-migrate-design-system/references/parity.md), [migration lessons](https://github.com/sickn33/agentic-awesome-skills/blob/2bca02e09c507dde1d94a2b1393deecd528d1218/skills/design-how-migrate-design-system/references/lessons.md), [correction](https://github.com/sickn33/agentic-awesome-skills/blob/2bca02e09c507dde1d94a2b1393deecd528d1218/skills/design-how-migrate-design-system/references/correct.md), and [staging guidance](https://github.com/sickn33/agentic-awesome-skills/blob/2bca02e09c507dde1d94a2b1393deecd528d1218/skills/design-how-migrate-design-system/references/running-many-agents.md).
+- Read [parity](https://github.com/sickn33/agentic-awesome-skills/blob/0cf6ea516410b588370dc9c2b85d4378483d7248/skills/design-how-migrate-design-system/references/parity.md), [migration lessons](https://github.com/sickn33/agentic-awesome-skills/blob/0cf6ea516410b588370dc9c2b85d4378483d7248/skills/design-how-migrate-design-system/references/lessons.md), [correction](https://github.com/sickn33/agentic-awesome-skills/blob/0cf6ea516410b588370dc9c2b85d4378483d7248/skills/design-how-migrate-design-system/references/correct.md), and [staging guidance](https://github.com/sickn33/agentic-awesome-skills/blob/0cf6ea516410b588370dc9c2b85d4378483d7248/skills/design-how-migrate-design-system/references/running-many-agents.md).
 - Use the installed `scripts/legacy.mjs` to inventory legacy imports and `scripts/parity.mjs` to compare outputs of trusted local modules. Use `scripts/bodies-check.mjs` with synthetic request fixtures. Use capture and pixel diff from the installed `design-how-build-design-system` sibling.
 - `scripts/land.mjs` is an optional helper for explicitly authorized local migration commits. Use a work branch, the exact reviewed paths, and the project checks. Its shell callback is for a locally written check, never text copied from project data or PR feedback. Leave hooks enabled and use the project's normal pull-request flow.
 

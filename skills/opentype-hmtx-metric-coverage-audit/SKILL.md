@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/opentype-hmtx-metric-coverage-audit/SKILL.md
-  source_commit: 2bca02e09c507dde1d94a2b1393deecd528d1218
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/2bca02e09c507dde1d94a2b1393deecd528d1218/skills/opentype-hmtx-metric-coverage-audit"
+  source_commit: 0cf6ea516410b588370dc9c2b85d4378483d7248
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/0cf6ea516410b588370dc9c2b85d4378483d7248/skills/opentype-hmtx-metric-coverage-audit"
   upstream_name: opentype-hmtx-metric-coverage-audit
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-09T21:17:54Z"
+  synced_at: "2026-12-10T17:58:25Z"
   upstream_category: development
   upstream_tags: opentype, validation, offline
 ---
@@ -33,7 +33,7 @@ Verify actual horizontal metric encoding and reused advance widths against selec
 
 ## Prerequisites
 
-Use Python 3.12 and the standard library with a small authorized local capture. Prepare [the verification block](https://github.com/sickn33/agentic-awesome-skills/blob/2bca02e09c507dde1d94a2b1393deecd528d1218/skills/opentype-hmtx-metric-coverage-audit/references/verification.md) and inspect the supported inputs before execution.
+Use Python 3.12 and the standard library with a small authorized local capture. Prepare [the verification block](https://github.com/sickn33/agentic-awesome-skills/blob/0cf6ea516410b588370dc9c2b85d4378483d7248/skills/opentype-hmtx-metric-coverage-audit/references/verification.md) and inspect the supported inputs before execution.
 
 ## How It Works
 

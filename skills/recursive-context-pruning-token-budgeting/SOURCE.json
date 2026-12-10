@@ -4,13 +4,13 @@
   "source_id": "agentic-awesome-skills",
   "source": "sickn33/agentic-awesome-skills",
   "source_path": "skills/recursive-context-pruning-token-budgeting/SKILL.md",
-  "source_commit": "2bca02e09c507dde1d94a2b1393deecd528d1218",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/2bca02e09c507dde1d94a2b1393deecd528d1218/skills/recursive-context-pruning-token-budgeting",
+  "source_commit": "0cf6ea516410b588370dc9c2b85d4378483d7248",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/0cf6ea516410b588370dc9c2b85d4378483d7248/skills/recursive-context-pruning-token-budgeting",
   "license": "MIT",
   "attribution": "sickn33 / AAS contributors",
   "tier": "bulk",
   "upstream_name": "recursive-context-pruning-token-budgeting",
-  "digest": "aa2a85da3d104bf3136375ce4519c48f5ffd11ec017182b2bb8cdcefd271e205",
+  "digest": "68a94cb525a393036392302cb1246f63ae1aed99ef964e9456414e658a4a506c",
   "support_files": [],
-  "synced_at": "2026-12-09T21:18:00Z"
+  "synced_at": "2026-12-10T17:58:32Z"
 }

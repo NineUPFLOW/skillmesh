@@ -8,13 +8,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/quality-nonconformance/SKILL.md
-  source_commit: 2bca02e09c507dde1d94a2b1393deecd528d1218
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/2bca02e09c507dde1d94a2b1393deecd528d1218/skills/quality-nonconformance"
+  source_commit: 0cf6ea516410b588370dc9c2b85d4378483d7248
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/0cf6ea516410b588370dc9c2b85d4378483d7248/skills/quality-nonconformance"
   upstream_name: quality-nonconformance
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-09T21:17:54Z"
+  synced_at: "2026-12-10T17:58:25Z"
 ---
 
 # Quality and Non-Conformance Management
@@ -49,9 +49,9 @@ Use approved versions of licensed standards and actual customer requirements. Do
 
 ## References
 
-- [Decision frameworks](https://github.com/sickn33/agentic-awesome-skills/blob/2bca02e09c507dde1d94a2b1393deecd528d1218/skills/quality-nonconformance/references/decision-frameworks.md)
-- [Edge cases](https://github.com/sickn33/agentic-awesome-skills/blob/2bca02e09c507dde1d94a2b1393deecd528d1218/skills/quality-nonconformance/references/edge-cases.md)
-- [Communication templates](https://github.com/sickn33/agentic-awesome-skills/blob/2bca02e09c507dde1d94a2b1393deecd528d1218/skills/quality-nonconformance/references/communication-templates.md)
+- [Decision frameworks](https://github.com/sickn33/agentic-awesome-skills/blob/0cf6ea516410b588370dc9c2b85d4378483d7248/skills/quality-nonconformance/references/decision-frameworks.md)
+- [Edge cases](https://github.com/sickn33/agentic-awesome-skills/blob/0cf6ea516410b588370dc9c2b85d4378483d7248/skills/quality-nonconformance/references/edge-cases.md)
+- [Communication templates](https://github.com/sickn33/agentic-awesome-skills/blob/0cf6ea516410b588370dc9c2b85d4378483d7248/skills/quality-nonconformance/references/communication-templates.md)
 
 ## Limitations
 

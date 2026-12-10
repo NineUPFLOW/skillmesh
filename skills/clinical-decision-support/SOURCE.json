@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/scientific/clinical-decision-support/SKILL.md",
-  "source_commit": "42050be346df71af8d77a2fd830bda782d987d35",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/42050be346df71af8d77a2fd830bda782d987d35/cli-tool/components/skills/scientific/clinical-decision-support",
+  "source_commit": "a2e50376fbd1c881c33cbd5ac7e593732e778839",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/a2e50376fbd1c881c33cbd5ac7e593732e778839/cli-tool/components/skills/scientific/clinical-decision-support",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "clinical-decision-support",
-  "digest": "4ee20e52a6785c9356cf3afc8fd541fd38df5fa3d582990dcac1bdd7f4319ca7",
+  "digest": "e3fd5a144b2ba9f9d0d9518ef018430846f646fb48873bb96c185fd2205aa4dd",
   "support_files": [],
-  "synced_at": "2026-12-10T05:41:39Z"
+  "synced_at": "2026-12-10T17:58:31Z"
 }

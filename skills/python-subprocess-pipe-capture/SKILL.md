@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/python-subprocess-pipe-capture/SKILL.md
-  source_commit: 2bca02e09c507dde1d94a2b1393deecd528d1218
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/2bca02e09c507dde1d94a2b1393deecd528d1218/skills/python-subprocess-pipe-capture"
+  source_commit: 0cf6ea516410b588370dc9c2b85d4378483d7248
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/0cf6ea516410b588370dc9c2b85d4378483d7248/skills/python-subprocess-pipe-capture"
   upstream_name: python-subprocess-pipe-capture
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-09T21:17:54Z"
+  synced_at: "2026-12-10T17:58:25Z"
   upstream_category: development
   upstream_tags: python, subprocess, processes, reliability
 ---
@@ -47,7 +47,7 @@ Separate the child process deadline from draining its stdout and stderr. Preserv
 
 ## Examples
 
-Run [the output pipe fixture](https://github.com/sickn33/agentic-awesome-skills/blob/2bca02e09c507dde1d94a2b1393deecd528d1218/skills/python-subprocess-pipe-capture/references/verify-child-pipe-capture.md) to reproduce a bounded early-wait timeout, capture a successful burst from both streams, and retain diagnostics from a stopped child.
+Run [the output pipe fixture](https://github.com/sickn33/agentic-awesome-skills/blob/0cf6ea516410b588370dc9c2b85d4378483d7248/skills/python-subprocess-pipe-capture/references/verify-child-pipe-capture.md) to reproduce a bounded early-wait timeout, capture a successful burst from both streams, and retain diagnostics from a stopped child.
 
 ## Limitations
 

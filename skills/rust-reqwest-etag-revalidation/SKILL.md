@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/rust-reqwest-etag-revalidation/SKILL.md
-  source_commit: 2bca02e09c507dde1d94a2b1393deecd528d1218
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/2bca02e09c507dde1d94a2b1393deecd528d1218/skills/rust-reqwest-etag-revalidation"
+  source_commit: 0cf6ea516410b588370dc9c2b85d4378483d7248
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/0cf6ea516410b588370dc9c2b85d4378483d7248/skills/rust-reqwest-etag-revalidation"
   upstream_name: rust-reqwest-etag-revalidation
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-09T21:17:54Z"
+  synced_at: "2026-12-10T17:58:25Z"
   upstream_category: development
   upstream_tags: rust, reqwest, http, etag, revalidation
 ---
@@ -58,7 +58,7 @@ metadata:
 
 ## Example
 
-[Reuse a validated JSON body](https://github.com/sickn33/agentic-awesome-skills/blob/2bca02e09c507dde1d94a2b1393deecd528d1218/skills/rust-reqwest-etag-revalidation/references/reuse-a-validated-json-body.md) runs a reqwest client against a scriptable local endpoint. It reproduces a 304 decode error, then verifies old-body reuse, failure preservation, and successful replacement.
+[Reuse a validated JSON body](https://github.com/sickn33/agentic-awesome-skills/blob/0cf6ea516410b588370dc9c2b85d4378483d7248/skills/rust-reqwest-etag-revalidation/references/reuse-a-validated-json-body.md) runs a reqwest client against a scriptable local endpoint. It reproduces a 304 decode error, then verifies old-body reuse, failure preservation, and successful replacement.
 
 ## Limitations
 

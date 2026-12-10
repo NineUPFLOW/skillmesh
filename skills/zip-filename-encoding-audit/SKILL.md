@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/zip-filename-encoding-audit/SKILL.md
-  source_commit: 2bca02e09c507dde1d94a2b1393deecd528d1218
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/2bca02e09c507dde1d94a2b1393deecd528d1218/skills/zip-filename-encoding-audit"
+  source_commit: 0cf6ea516410b588370dc9c2b85d4378483d7248
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/0cf6ea516410b588370dc9c2b85d4378483d7248/skills/zip-filename-encoding-audit"
   upstream_name: zip-filename-encoding-audit
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-09T21:17:54Z"
+  synced_at: "2026-12-10T17:58:25Z"
   upstream_category: development
   upstream_tags: zip, encoding, portability
 ---
@@ -33,7 +33,7 @@ Evaluate the stored names of an archive before it is extracted. Compare the sele
 
 ## Prerequisites
 
-Supply one approved local single-disk ZIP using the ordinary 32-bit central-directory format. The harness uses Python 3.12 and its standard library. Use [the verification reference](https://github.com/sickn33/agentic-awesome-skills/blob/2bca02e09c507dde1d94a2b1393deecd528d1218/skills/zip-filename-encoding-audit/references/verification.md) for the input contract and runnable block.
+Supply one approved local single-disk ZIP using the ordinary 32-bit central-directory format. The harness uses Python 3.12 and its standard library. Use [the verification reference](https://github.com/sickn33/agentic-awesome-skills/blob/0cf6ea516410b588370dc9c2b85d4378483d7248/skills/zip-filename-encoding-audit/references/verification.md) for the input contract and runnable block.
 
 ## How It Works
 

@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: davila7/claude-code-templates
   source_path: cli-tool/components/skills/ai-research/mechanistic-interpretability-saelens/SKILL.md
-  source_commit: 42050be346df71af8d77a2fd830bda782d987d35
-  source_url: "https://github.com/davila7/claude-code-templates/tree/42050be346df71af8d77a2fd830bda782d987d35/cli-tool/components/skills/ai-research/mechanistic-interpretability-saelens"
+  source_commit: a2e50376fbd1c881c33cbd5ac7e593732e778839
+  source_url: "https://github.com/davila7/claude-code-templates/tree/a2e50376fbd1c881c33cbd5ac7e593732e778839/cli-tool/components/skills/ai-research/mechanistic-interpretability-saelens"
   upstream_name: mechanistic-interpretability-saelens
   upstream_license: MIT
   attribution: davila7
   tier: community
-  synced_at: "2026-12-10T05:41:32Z"
+  synced_at: "2026-12-10T17:58:13Z"
 ---
 
 # SAELens: Sparse Autoencoders for Mechanistic Interpretability
@@ -355,9 +355,9 @@ For detailed API documentation, tutorials, and advanced usage, see the `referenc
 
 | File | Contents |
 |------|----------|
-| [references/README.md](https://github.com/davila7/claude-code-templates/blob/42050be346df71af8d77a2fd830bda782d987d35/cli-tool/components/skills/ai-research/mechanistic-interpretability-saelens/references/README.md) | Overview and quick start guide |
-| [references/api.md](https://github.com/davila7/claude-code-templates/blob/42050be346df71af8d77a2fd830bda782d987d35/cli-tool/components/skills/ai-research/mechanistic-interpretability-saelens/references/api.md) | Complete API reference for SAE, TrainingSAE, configurations |
-| [references/tutorials.md](https://github.com/davila7/claude-code-templates/blob/42050be346df71af8d77a2fd830bda782d987d35/cli-tool/components/skills/ai-research/mechanistic-interpretability-saelens/references/tutorials.md) | Step-by-step tutorials for training, analysis, steering |
+| [references/README.md](https://github.com/davila7/claude-code-templates/blob/a2e50376fbd1c881c33cbd5ac7e593732e778839/cli-tool/components/skills/ai-research/mechanistic-interpretability-saelens/references/README.md) | Overview and quick start guide |
+| [references/api.md](https://github.com/davila7/claude-code-templates/blob/a2e50376fbd1c881c33cbd5ac7e593732e778839/cli-tool/components/skills/ai-research/mechanistic-interpretability-saelens/references/api.md) | Complete API reference for SAE, TrainingSAE, configurations |
+| [references/tutorials.md](https://github.com/davila7/claude-code-templates/blob/a2e50376fbd1c881c33cbd5ac7e593732e778839/cli-tool/components/skills/ai-research/mechanistic-interpretability-saelens/references/tutorials.md) | Step-by-step tutorials for training, analysis, steering |
 
 ## External Resources
 

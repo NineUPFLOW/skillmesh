@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/axum-development/SKILL.md
-  source_commit: 2bca02e09c507dde1d94a2b1393deecd528d1218
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/2bca02e09c507dde1d94a2b1393deecd528d1218/skills/axum-development"
+  source_commit: 0cf6ea516410b588370dc9c2b85d4378483d7248
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/0cf6ea516410b588370dc9c2b85d4378483d7248/skills/axum-development"
   upstream_name: axum-development
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-09T21:17:53Z"
+  synced_at: "2026-12-10T17:58:24Z"
   upstream_category: development
   upstream_tags: rust, axum, tower, http, backend, testing
 ---
@@ -54,7 +54,7 @@ Check the Axum major/minor version in `Cargo.toml` (Axum 0.8 uses `/{id}` path p
 
 > Build an Axum 0.8 `POST /items/{id}` endpoint using `FromRef` sub-state, a typed `AppError` response, and a request-ID middleware layer, then test valid, invalid, and malformed requests in-process.
 
-Use the [worked Axum handler and middleware test](https://github.com/sickn33/agentic-awesome-skills/blob/2bca02e09c507dde1d94a2b1393deecd528d1218/skills/axum-development/references/handler-and-middleware.md) to verify extractor ordering, structured 422 errors, and middleware header injection across success and rejection paths.
+Use the [worked Axum handler and middleware test](https://github.com/sickn33/agentic-awesome-skills/blob/0cf6ea516410b588370dc9c2b85d4378483d7248/skills/axum-development/references/handler-and-middleware.md) to verify extractor ordering, structured 422 errors, and middleware header injection across success and rejection paths.
 
 ## Limitations
 

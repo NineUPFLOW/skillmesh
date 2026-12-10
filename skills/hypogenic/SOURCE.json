@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/scientific/hypogenic/SKILL.md",
-  "source_commit": "42050be346df71af8d77a2fd830bda782d987d35",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/42050be346df71af8d77a2fd830bda782d987d35/cli-tool/components/skills/scientific/hypogenic",
+  "source_commit": "a2e50376fbd1c881c33cbd5ac7e593732e778839",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/a2e50376fbd1c881c33cbd5ac7e593732e778839/cli-tool/components/skills/scientific/hypogenic",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "hypogenic",
-  "digest": "3ff5e1b4dd528462d08dc962f2e45d3054bc618b8fd1d558d7923ae47833c4fb",
+  "digest": "07bcc7ee506ee104cf9b5f1389e0ab3ce98c2e96ff02b9f7f7022c9cf2b995a1",
   "support_files": [],
-  "synced_at": "2026-12-10T05:41:42Z"
+  "synced_at": "2026-12-10T17:58:31Z"
 }

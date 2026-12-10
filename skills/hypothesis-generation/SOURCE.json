@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/scientific/hypothesis-generation/SKILL.md",
-  "source_commit": "42050be346df71af8d77a2fd830bda782d987d35",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/42050be346df71af8d77a2fd830bda782d987d35/cli-tool/components/skills/scientific/hypothesis-generation",
+  "source_commit": "a2e50376fbd1c881c33cbd5ac7e593732e778839",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/a2e50376fbd1c881c33cbd5ac7e593732e778839/cli-tool/components/skills/scientific/hypothesis-generation",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "hypothesis-generation",
-  "digest": "5b49ff353efc51e0a15a09eb381693dcd584300c28c00481abd1948edee40d0e",
+  "digest": "3095bbbc158ee5aa15185f93d585eb787ae67c4db955ed8fd423b8d0e5464f4f",
   "support_files": [],
-  "synced_at": "2026-12-10T05:41:42Z"
+  "synced_at": "2026-12-10T17:58:31Z"
 }

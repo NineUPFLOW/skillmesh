@@ -10,13 +10,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/diagnose-android-overheating/SKILL.md
-  source_commit: 2bca02e09c507dde1d94a2b1393deecd528d1218
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/2bca02e09c507dde1d94a2b1393deecd528d1218/skills/diagnose-android-overheating"
+  source_commit: 0cf6ea516410b588370dc9c2b85d4378483d7248
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/0cf6ea516410b588370dc9c2b85d4378483d7248/skills/diagnose-android-overheating"
   upstream_name: diagnose-android-overheating
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-09T21:17:53Z"
+  synced_at: "2026-12-10T17:58:25Z"
   upstream_category: debugging
   upstream_tags: android, adb, overheating, thermal, battery, diagnostics
 ---
@@ -74,7 +74,7 @@ If a service or option is unavailable, record that limitation. Do not turn missi
 
 ### 2. Choose the Evidence Branch
 
-Read [evidence-and-interpretation.md](https://github.com/sickn33/agentic-awesome-skills/blob/2bca02e09c507dde1d94a2b1393deecd528d1218/skills/diagnose-android-overheating/references/evidence-and-interpretation.md), then collect only the branches that match the symptom:
+Read [evidence-and-interpretation.md](https://github.com/sickn33/agentic-awesome-skills/blob/0cf6ea516410b588370dc9c2b85d4378483d7248/skills/diagnose-android-overheating/references/evidence-and-interpretation.md), then collect only the branches that match the symptom:
 
 - heat while idle: battery history, power state, alarms, jobs, sensors, location, and radios;
 - heat while charging: battery/USB state and a controlled unplugged comparison;

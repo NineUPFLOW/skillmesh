@@ -7,13 +7,13 @@ metadata:
   origin: upstream
   source: thedotmack/claude-mem
   source_path: plugin/skills/cloud-sync/SKILL.md
-  source_commit: 19472b6abfe79a308849ae102cc9cfa4d8c25eb5
-  source_url: "https://github.com/thedotmack/claude-mem/tree/19472b6abfe79a308849ae102cc9cfa4d8c25eb5/plugin/skills/cloud-sync"
+  source_commit: 344104c8a0aa71fb8035045a1ff821d864cd5ac4
+  source_url: "https://github.com/thedotmack/claude-mem/tree/344104c8a0aa71fb8035045a1ff821d864cd5ac4/plugin/skills/cloud-sync"
   upstream_name: cloud-sync
   upstream_license: Apache-2.0
   attribution: thedotmack
   tier: auto
-  synced_at: "2026-12-09T21:17:58Z"
+  synced_at: "2026-12-10T17:58:31Z"
 ---
 
 # Cloud Sync (cmem.ai Pro)

@@ -10,13 +10,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/brooks-lint/SKILL.md
-  source_commit: 2bca02e09c507dde1d94a2b1393deecd528d1218
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/2bca02e09c507dde1d94a2b1393deecd528d1218/skills/brooks-lint"
+  source_commit: 0cf6ea516410b588370dc9c2b85d4378483d7248
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/0cf6ea516410b588370dc9c2b85d4378483d7248/skills/brooks-lint"
   upstream_name: brooks-lint
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-09T21:17:53Z"
+  synced_at: "2026-12-10T17:58:24Z"
   upstream_category: development
   upstream_tags: code-review, architecture, software-design, refactoring, claude-code
 ---
@@ -73,8 +73,8 @@ Brooks Lint applies each book's core principles as a review lens:
 # Install via Claude Code plugin marketplace
 # Search: "brooks-lint" in Claude Code > Extensions
 
-# Or install via NPX (Antigravity)
-npx agentic-awesome-skills --claude
+# Or install this skill from the GitHub release
+gh skill install sickn33/agentic-awesome-skills skills/brooks-lint/SKILL.md --agent claude-code --scope user --pin v22.0.0
 # Then invoke: @brooks-lint
 ```
 

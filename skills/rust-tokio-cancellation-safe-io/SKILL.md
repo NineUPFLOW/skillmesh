@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/rust-tokio-cancellation-safe-io/SKILL.md
-  source_commit: 2bca02e09c507dde1d94a2b1393deecd528d1218
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/2bca02e09c507dde1d94a2b1393deecd528d1218/skills/rust-tokio-cancellation-safe-io"
+  source_commit: 0cf6ea516410b588370dc9c2b85d4378483d7248
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/0cf6ea516410b588370dc9c2b85d4378483d7248/skills/rust-tokio-cancellation-safe-io"
   upstream_name: rust-tokio-cancellation-safe-io
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-09T21:17:54Z"
+  synced_at: "2026-12-10T17:58:25Z"
   upstream_category: development
   upstream_tags: rust, tokio, async-io, cancellation, select, framing
 ---
@@ -55,7 +55,7 @@ metadata:
 
 ## Example
 
-Run the [partial-frame cancellation fixture](https://github.com/sickn33/agentic-awesome-skills/blob/2bca02e09c507dde1d94a2b1393deecd528d1218/skills/rust-tokio-cancellation-safe-io/references/resume-partial-frame.md). It uses two four-byte frames with the cancellation point in the middle of the first.
+Run the [partial-frame cancellation fixture](https://github.com/sickn33/agentic-awesome-skills/blob/0cf6ea516410b588370dc9c2b85d4378483d7248/skills/rust-tokio-cancellation-safe-io/references/resume-partial-frame.md). It uses two four-byte frames with the cancellation point in the middle of the first.
 
 ```text
 First write       AB

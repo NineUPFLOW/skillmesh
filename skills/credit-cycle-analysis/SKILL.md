@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/credit-cycle-analysis/SKILL.md
-  source_commit: 2bca02e09c507dde1d94a2b1393deecd528d1218
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/2bca02e09c507dde1d94a2b1393deecd528d1218/skills/credit-cycle-analysis"
+  source_commit: 0cf6ea516410b588370dc9c2b85d4378483d7248
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/0cf6ea516410b588370dc9c2b85d4378483d7248/skills/credit-cycle-analysis"
   upstream_name: credit-cycle-analysis
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-09T21:17:53Z"
+  synced_at: "2026-12-10T17:58:25Z"
   upstream_category: business
   upstream_tags: sme, accounting, audit, finance, database, csv, notion, sql, working-capital, receivables, payables, aging
 ---
@@ -148,7 +148,7 @@ empty or explicitly synthetic templates only. Do not request real customer/suppl
 
 ## How It Works
 
-The upstream shared execution contract is not bundled; use the explicit workflow and safety rules here and in the detailed domain workflow in [the bundled how-it-works reference](https://github.com/sickn33/agentic-awesome-skills/blob/2bca02e09c507dde1d94a2b1393deecd528d1218/skills/credit-cycle-analysis/references/how-it-works.md). Keep unknown values explicit and derive every output from confirmed fields.
+The upstream shared execution contract is not bundled; use the explicit workflow and safety rules here and in the detailed domain workflow in [the bundled how-it-works reference](https://github.com/sickn33/agentic-awesome-skills/blob/0cf6ea516410b588370dc9c2b85d4378483d7248/skills/credit-cycle-analysis/references/how-it-works.md). Keep unknown values explicit and derive every output from confirmed fields.
 
 ## Measurement limits
 
@@ -156,11 +156,11 @@ Do not aggregate currencies without an explicit conversion policy. Store currenc
 
 ## Field Reference
 
-The canonical fields and export mappings are maintained in [the bundled field-reference document](https://github.com/sickn33/agentic-awesome-skills/blob/2bca02e09c507dde1d94a2b1393deecd528d1218/skills/credit-cycle-analysis/references/field-reference.md).
+The canonical fields and export mappings are maintained in [the bundled field-reference document](https://github.com/sickn33/agentic-awesome-skills/blob/0cf6ea516410b588370dc9c2b85d4378483d7248/skills/credit-cycle-analysis/references/field-reference.md).
 
 ## Select Options
 
-See the [bundled select-options reference](https://github.com/sickn33/agentic-awesome-skills/blob/2bca02e09c507dde1d94a2b1393deecd528d1218/skills/credit-cycle-analysis/references/select-options.md).
+See the [bundled select-options reference](https://github.com/sickn33/agentic-awesome-skills/blob/0cf6ea516410b588370dc9c2b85d4378483d7248/skills/credit-cycle-analysis/references/select-options.md).
 
 ## Relations
 
@@ -171,11 +171,11 @@ party database actually exists.
 
 ## Examples
 
-Worked examples are maintained in [the bundled examples reference](https://github.com/sickn33/agentic-awesome-skills/blob/2bca02e09c507dde1d94a2b1393deecd528d1218/skills/credit-cycle-analysis/references/examples.md); keep identifiers fictional and preserve the evidence boundaries.
+Worked examples are maintained in [the bundled examples reference](https://github.com/sickn33/agentic-awesome-skills/blob/0cf6ea516410b588370dc9c2b85d4378483d7248/skills/credit-cycle-analysis/references/examples.md); keep identifiers fictional and preserve the evidence boundaries.
 
 ## Best Practices
 
-See the [bundled best-practices reference](https://github.com/sickn33/agentic-awesome-skills/blob/2bca02e09c507dde1d94a2b1393deecd528d1218/skills/credit-cycle-analysis/references/best-practices.md).
+See the [bundled best-practices reference](https://github.com/sickn33/agentic-awesome-skills/blob/0cf6ea516410b588370dc9c2b85d4378483d7248/skills/credit-cycle-analysis/references/best-practices.md).
 
 ## Limitations
 
@@ -203,11 +203,11 @@ See the [bundled best-practices reference](https://github.com/sickn33/agentic-aw
 
 ## Security & Safety Notes
 
-See the [bundled security-notes reference](https://github.com/sickn33/agentic-awesome-skills/blob/2bca02e09c507dde1d94a2b1393deecd528d1218/skills/credit-cycle-analysis/references/security-notes.md).
+See the [bundled security-notes reference](https://github.com/sickn33/agentic-awesome-skills/blob/0cf6ea516410b588370dc9c2b85d4378483d7248/skills/credit-cycle-analysis/references/security-notes.md).
 
 ## Common Pitfalls
 
-See the [bundled common-pitfalls reference](https://github.com/sickn33/agentic-awesome-skills/blob/2bca02e09c507dde1d94a2b1393deecd528d1218/skills/credit-cycle-analysis/references/common-pitfalls.md) for review guidance.
+See the [bundled common-pitfalls reference](https://github.com/sickn33/agentic-awesome-skills/blob/0cf6ea516410b588370dc9c2b85d4378483d7248/skills/credit-cycle-analysis/references/common-pitfalls.md) for review guidance.
 
 ## Related Skills
 

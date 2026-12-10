@@ -4,13 +4,13 @@
   "source_id": "dietrichgebert-ponytail",
   "source": "DietrichGebert/ponytail",
   "source_path": ".openclaw/skills/ponytail-audit/SKILL.md",
-  "source_commit": "7820327f17ef3995a06f93d0dcf218245f5b350f",
-  "source_url": "https://github.com/DietrichGebert/ponytail/tree/7820327f17ef3995a06f93d0dcf218245f5b350f/.openclaw/skills/ponytail-audit",
+  "source_commit": "2f9ecb8af28c4a9382bf2004710a1b1078dc1ffb",
+  "source_url": "https://github.com/DietrichGebert/ponytail/tree/2f9ecb8af28c4a9382bf2004710a1b1078dc1ffb/.openclaw/skills/ponytail-audit",
   "license": "MIT",
   "attribution": "DietrichGebert",
   "tier": "auto",
   "upstream_name": "ponytail-audit",
-  "digest": "ad42d4450dac0d5ac31c262f8a2e06cb443d5e6262282d6878883070a0704288",
+  "digest": "6f29d410912ce4758dd430d66e69b125aa5e07709c3cc8d273865c628a8519ce",
   "support_files": [],
-  "synced_at": "2026-12-10T05:41:43Z"
+  "synced_at": "2026-12-10T17:58:32Z"
 }

@@ -4,13 +4,13 @@
   "source_id": "agentic-awesome-skills",
   "source": "sickn33/agentic-awesome-skills",
   "source_path": "skills/kubernetes-endpointslice-readiness-audit/SKILL.md",
-  "source_commit": "2bca02e09c507dde1d94a2b1393deecd528d1218",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/2bca02e09c507dde1d94a2b1393deecd528d1218/skills/kubernetes-endpointslice-readiness-audit",
+  "source_commit": "0cf6ea516410b588370dc9c2b85d4378483d7248",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/0cf6ea516410b588370dc9c2b85d4378483d7248/skills/kubernetes-endpointslice-readiness-audit",
   "license": "MIT",
   "attribution": "sickn33 / AAS contributors",
   "tier": "bulk",
   "upstream_name": "kubernetes-endpointslice-readiness-audit",
-  "digest": "6f3f006d7d897cf6c8e270ed81f91f2f73795029479731d62d4adfad9ebd7974",
+  "digest": "f74074f8bc1e7a39edfd156d45cf1b2448efbfd8c2e9eee8b3f9f031abd336ac",
   "support_files": [],
-  "synced_at": "2026-12-09T21:18:00Z"
+  "synced_at": "2026-12-10T17:58:31Z"
 }

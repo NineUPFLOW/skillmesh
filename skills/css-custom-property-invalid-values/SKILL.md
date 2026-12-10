@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/css-custom-property-invalid-values/SKILL.md
-  source_commit: 2bca02e09c507dde1d94a2b1393deecd528d1218
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/2bca02e09c507dde1d94a2b1393deecd528d1218/skills/css-custom-property-invalid-values"
+  source_commit: 0cf6ea516410b588370dc9c2b85d4378483d7248
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/0cf6ea516410b588370dc9c2b85d4378483d7248/skills/css-custom-property-invalid-values"
   upstream_name: css-custom-property-invalid-values
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-09T21:17:53Z"
+  synced_at: "2026-12-10T17:58:25Z"
   upstream_category: development
   upstream_tags: css, frontend, design-tokens, testing
 ---
@@ -56,7 +56,7 @@ Compare the baseline and repair in a real browser. Include a neighboring element
 
 ## Examples
 
-A card uses `gap: var(--card-gap, 24px)`. One theme accidentally sets the token to `purple`. The expected result under a typed length contract is the registered initial 24 pixels outside the theme, or a valid inherited gap inside it. The [browser fixture](https://github.com/sickn33/agentic-awesome-skills/blob/2bca02e09c507dde1d94a2b1393deecd528d1218/skills/css-custom-property-invalid-values/references/verify-token-computed-values.md) compares this with the ordinary unregistered token.
+A card uses `gap: var(--card-gap, 24px)`. One theme accidentally sets the token to `purple`. The expected result under a typed length contract is the registered initial 24 pixels outside the theme, or a valid inherited gap inside it. The [browser fixture](https://github.com/sickn33/agentic-awesome-skills/blob/0cf6ea516410b588370dc9c2b85d4378483d7248/skills/css-custom-property-invalid-values/references/verify-token-computed-values.md) compares this with the ordinary unregistered token.
 
 ## Limitations
 

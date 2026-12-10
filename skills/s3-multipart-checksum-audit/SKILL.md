@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/s3-multipart-checksum-audit/SKILL.md
-  source_commit: 2bca02e09c507dde1d94a2b1393deecd528d1218
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/2bca02e09c507dde1d94a2b1393deecd528d1218/skills/s3-multipart-checksum-audit"
+  source_commit: 0cf6ea516410b588370dc9c2b85d4378483d7248
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/0cf6ea516410b588370dc9c2b85d4378483d7248/skills/s3-multipart-checksum-audit"
   upstream_name: s3-multipart-checksum-audit
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-09T21:17:54Z"
+  synced_at: "2026-12-10T17:58:25Z"
   upstream_category: development
   upstream_tags: s3, sha256, storage
 ---
@@ -33,7 +33,7 @@ Compare per-part and composite SHA-256 of a saved multipart artifact with captur
 
 ## Prerequisites
 
-Supply decoded metadata for the S3 SHA256 COMPOSITE profile and, when authorized, the exact already-local bytes for each part. The harness uses Python 3.12 and its standard library. Use [the verification reference](https://github.com/sickn33/agentic-awesome-skills/blob/2bca02e09c507dde1d94a2b1393deecd528d1218/skills/s3-multipart-checksum-audit/references/verification.md) for the input contract and runnable block.
+Supply decoded metadata for the S3 SHA256 COMPOSITE profile and, when authorized, the exact already-local bytes for each part. The harness uses Python 3.12 and its standard library. Use [the verification reference](https://github.com/sickn33/agentic-awesome-skills/blob/0cf6ea516410b588370dc9c2b85d4378483d7248/skills/s3-multipart-checksum-audit/references/verification.md) for the input contract and runnable block.
 
 ## How It Works
 

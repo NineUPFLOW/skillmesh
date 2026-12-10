@@ -10,13 +10,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/linkedin-content-generator/SKILL.md
-  source_commit: 2bca02e09c507dde1d94a2b1393deecd528d1218
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/2bca02e09c507dde1d94a2b1393deecd528d1218/skills/linkedin-content-generator"
+  source_commit: 0cf6ea516410b588370dc9c2b85d4378483d7248
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/0cf6ea516410b588370dc9c2b85d4378483d7248/skills/linkedin-content-generator"
   upstream_name: linkedin-content-generator
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-09T21:17:54Z"
+  synced_at: "2026-12-10T17:58:25Z"
   upstream_category: marketing
   upstream_tags: linkedin, content-creation, social-media, marketing, newsletter, carousel, content-calendar, feedback-based, seo, copywriting
 ---
@@ -64,8 +64,8 @@ formats across every session.
 The skill is self-contained. Install it from the Agentic Awesome Skills library:
 
 ```bash
-# Install via antigravity CLI (recommended)
-npx antigravity-awesome-skills --skill linkedin-content-generator
+# Install the skill from the GitHub release
+gh skill install sickn33/agentic-awesome-skills linkedin-content-generator --agent claude-code --scope user --pin v22.0.0
 
 # Or copy manually into your Claude Code skills directory
 cp -r skills/linkedin-content-generator ~/.claude/skills/

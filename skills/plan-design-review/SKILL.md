@@ -16,13 +16,13 @@ metadata:
   origin: upstream
   source: garrytan/gstack
   source_path: plan-design-review/SKILL.md
-  source_commit: 306ead524c07c2c6c34ab97fd5388ac428c9699c
-  source_url: "https://github.com/garrytan/gstack/tree/306ead524c07c2c6c34ab97fd5388ac428c9699c/plan-design-review"
+  source_commit: c5ac3d0d4d1ccd24a6eaded0444a679b89c989c5
+  source_url: "https://github.com/garrytan/gstack/tree/c5ac3d0d4d1ccd24a6eaded0444a679b89c989c5/plan-design-review"
   upstream_name: plan-design-review
   upstream_license: MIT
   attribution: garrytan
   tier: auto
-  synced_at: "2026-12-10T05:41:36Z"
+  synced_at: "2026-12-10T17:58:28Z"
   upstream_tags: design plan review, review ux plan, check design decisions
 ---
 

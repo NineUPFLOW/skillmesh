@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/sqlalchemy-alembic/SKILL.md
-  source_commit: 2bca02e09c507dde1d94a2b1393deecd528d1218
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/2bca02e09c507dde1d94a2b1393deecd528d1218/skills/sqlalchemy-alembic"
+  source_commit: 0cf6ea516410b588370dc9c2b85d4378483d7248
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/0cf6ea516410b588370dc9c2b85d4378483d7248/skills/sqlalchemy-alembic"
   upstream_name: sqlalchemy-alembic
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-09T21:17:54Z"
+  synced_at: "2026-12-10T17:58:25Z"
   upstream_category: database
   upstream_tags: sqlalchemy, alembic, python, orm, migrations, asyncio
 ---
@@ -49,7 +49,7 @@ Identify the SQLAlchemy major/minor version, Alembic version, target database di
 
 > Reproduce an async `MissingGreenlet` lazy-load failure, fix it with `selectinload`, and verify an Alembic `batch_alter_table` upgrade and downgrade with explicit constraint names.
 
-Run the [worked async session and Alembic batch migration test](https://github.com/sickn33/agentic-awesome-skills/blob/2bca02e09c507dde1d94a2b1393deecd528d1218/skills/sqlalchemy-alembic/references/async-and-alembic.md) to confirm both the async eager-loading contract and reversible named-constraint schema migrations.
+Run the [worked async session and Alembic batch migration test](https://github.com/sickn33/agentic-awesome-skills/blob/0cf6ea516410b588370dc9c2b85d4378483d7248/skills/sqlalchemy-alembic/references/async-and-alembic.md) to confirm both the async eager-loading contract and reversible named-constraint schema migrations.
 
 ## Limitations
 
