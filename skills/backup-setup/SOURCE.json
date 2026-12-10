@@ -4,13 +4,13 @@
   "source_id": "thedotmack-claude-mem",
   "source": "thedotmack/claude-mem",
   "source_path": "plugin/skills/backup-setup/SKILL.md",
-  "source_commit": "344104c8a0aa71fb8035045a1ff821d864cd5ac4",
-  "source_url": "https://github.com/thedotmack/claude-mem/tree/344104c8a0aa71fb8035045a1ff821d864cd5ac4/plugin/skills/backup-setup",
+  "source_commit": "733995024205a612e88b6458cc7fcb3efd45f28a",
+  "source_url": "https://github.com/thedotmack/claude-mem/tree/733995024205a612e88b6458cc7fcb3efd45f28a/plugin/skills/backup-setup",
   "license": "Apache-2.0",
   "attribution": "thedotmack",
   "tier": "auto",
   "upstream_name": "backup-setup",
-  "digest": "b3755161428749cb7e83c678e8a6ee687943d00131f1b856a3654ec7c9feb0bd",
+  "digest": "d2f783d8dba60c16b2b133017166ffc2c48fc28ae4ebab477f6365c06bd2c9f0",
   "support_files": [],
-  "synced_at": "2026-12-10T17:58:31Z"
+  "synced_at": "2026-12-10T18:28:24Z"
 }

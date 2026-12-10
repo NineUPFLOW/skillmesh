@@ -4,13 +4,13 @@
   "source_id": "thedotmack-claude-mem",
   "source": "thedotmack/claude-mem",
   "source_path": "plugin/skills/smart-explore/SKILL.md",
-  "source_commit": "344104c8a0aa71fb8035045a1ff821d864cd5ac4",
-  "source_url": "https://github.com/thedotmack/claude-mem/tree/344104c8a0aa71fb8035045a1ff821d864cd5ac4/plugin/skills/smart-explore",
+  "source_commit": "733995024205a612e88b6458cc7fcb3efd45f28a",
+  "source_url": "https://github.com/thedotmack/claude-mem/tree/733995024205a612e88b6458cc7fcb3efd45f28a/plugin/skills/smart-explore",
   "license": "Apache-2.0",
   "attribution": "thedotmack",
   "tier": "auto",
   "upstream_name": "smart-explore",
-  "digest": "6249251387f360683998ee793142b661cf4553832a8591b74d24dbdc66566bc8",
+  "digest": "4e95fcd66cfcb6c11d4fe2f97c2bf696d5b9d6bc60881f4f50660230c89e64de",
   "support_files": [],
-  "synced_at": "2026-12-10T17:58:32Z"
+  "synced_at": "2026-12-10T18:28:24Z"
 }
