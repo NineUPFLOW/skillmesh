@@ -4,13 +4,13 @@
   "source_id": "agentic-awesome-skills",
   "source": "sickn33/agentic-awesome-skills",
   "source_path": "skills/aws-ecs-fargate/SKILL.md",
-  "source_commit": "0cf6ea516410b588370dc9c2b85d4378483d7248",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/0cf6ea516410b588370dc9c2b85d4378483d7248/skills/aws-ecs-fargate",
+  "source_commit": "73a0b07d7b048b69e27705f4c619abbd3b17fcb0",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/73a0b07d7b048b69e27705f4c619abbd3b17fcb0/skills/aws-ecs-fargate",
   "license": "MIT",
   "attribution": "sickn33 / AAS contributors",
   "tier": "bulk",
   "upstream_name": "aws-ecs-fargate",
-  "digest": "d73caea82b908c7d28de7ab4be745cb651e7710f45a8ef1306d21286c589af74",
+  "digest": "ef779f2065258f1378b05f6b0d14acb7bf2106f0928e2d753d2b4dd9ae78911b",
   "support_files": [],
-  "synced_at": "2026-12-10T17:58:31Z"
+  "synced_at": "2026-12-11T07:37:26Z"
 }

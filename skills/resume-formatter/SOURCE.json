@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/career/resume-formatter/SKILL.md",
-  "source_commit": "a2e50376fbd1c881c33cbd5ac7e593732e778839",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/a2e50376fbd1c881c33cbd5ac7e593732e778839/cli-tool/components/skills/career/resume-formatter",
+  "source_commit": "8094477818a4537e2f002071eb273e49cecdec53",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/8094477818a4537e2f002071eb273e49cecdec53/cli-tool/components/skills/career/resume-formatter",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "resume-formatter",
-  "digest": "9496abe448dac58bddfd3c7c0f3bc3b1eb07bd1d7f3d8644bfdd294f6e153291",
+  "digest": "25b330135e24cc15ef26ceee41f37daba0b510ef112ccb7438e0980704d6ef32",
   "support_files": [],
-  "synced_at": "2026-12-10T17:58:32Z"
+  "synced_at": "2026-12-11T07:37:28Z"
 }

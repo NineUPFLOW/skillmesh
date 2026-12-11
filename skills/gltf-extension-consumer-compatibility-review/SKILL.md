@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/gltf-extension-consumer-compatibility-review/SKILL.md
-  source_commit: 0cf6ea516410b588370dc9c2b85d4378483d7248
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/0cf6ea516410b588370dc9c2b85d4378483d7248/skills/gltf-extension-consumer-compatibility-review"
+  source_commit: 73a0b07d7b048b69e27705f4c619abbd3b17fcb0
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/73a0b07d7b048b69e27705f4c619abbd3b17fcb0/skills/gltf-extension-consumer-compatibility-review"
   upstream_name: gltf-extension-consumer-compatibility-review
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-10T17:58:25Z"
+  synced_at: "2026-12-11T07:37:19Z"
   upstream_category: development
   upstream_tags: gltf, validation, offline
 ---
@@ -33,7 +33,7 @@ Compare glTF extension declarations and a target consumer's captured supported e
 
 ## Prerequisites
 
-Use Python 3.12 and the standard library with a small authorized local capture. Prepare [the verification block](https://github.com/sickn33/agentic-awesome-skills/blob/0cf6ea516410b588370dc9c2b85d4378483d7248/skills/gltf-extension-consumer-compatibility-review/references/verification.md) and inspect the supported inputs before execution.
+Use Python 3.12 and the standard library with a small authorized local capture. Prepare [the verification block](https://github.com/sickn33/agentic-awesome-skills/blob/73a0b07d7b048b69e27705f4c619abbd3b17fcb0/skills/gltf-extension-consumer-compatibility-review/references/verification.md) and inspect the supported inputs before execution.
 
 ## How It Works
 

@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/ai-research/mechanistic-interpretability-pyvene/SKILL.md",
-  "source_commit": "a2e50376fbd1c881c33cbd5ac7e593732e778839",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/a2e50376fbd1c881c33cbd5ac7e593732e778839/cli-tool/components/skills/ai-research/mechanistic-interpretability-pyvene",
+  "source_commit": "8094477818a4537e2f002071eb273e49cecdec53",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/8094477818a4537e2f002071eb273e49cecdec53/cli-tool/components/skills/ai-research/mechanistic-interpretability-pyvene",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "mechanistic-interpretability-pyvene",
-  "digest": "ecb518584bfb8c25bdd8bfa81b59174d613e63a55f1efb4c65013f2fabb92df7",
+  "digest": "b1875ef533af021969c574c754c6f9809175f8c53d69c8a70fdee9c7515327cd",
   "support_files": [],
-  "synced_at": "2026-12-10T17:58:31Z"
+  "synced_at": "2026-12-11T07:37:28Z"
 }

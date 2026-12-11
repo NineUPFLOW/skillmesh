@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/security/ethical-hacking-methodology/SKILL.md",
-  "source_commit": "a2e50376fbd1c881c33cbd5ac7e593732e778839",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/a2e50376fbd1c881c33cbd5ac7e593732e778839/cli-tool/components/skills/security/ethical-hacking-methodology",
+  "source_commit": "8094477818a4537e2f002071eb273e49cecdec53",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/8094477818a4537e2f002071eb273e49cecdec53/cli-tool/components/skills/security/ethical-hacking-methodology",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "Ethical Hacking Methodology",
-  "digest": "193c5bdb2a716b98e48a81262cdd78edb2d553e4d503e5d14d1095bb380064c6",
+  "digest": "eb2b34669529ddbc6fc48edf07ad980e2d79681ba2994f9e9e0b18e6f013dd85",
   "support_files": [],
-  "synced_at": "2026-12-10T17:58:31Z"
+  "synced_at": "2026-12-11T07:37:27Z"
 }

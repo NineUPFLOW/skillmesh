@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/improve-ui/SKILL.md
-  source_commit: 0cf6ea516410b588370dc9c2b85d4378483d7248
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/0cf6ea516410b588370dc9c2b85d4378483d7248/skills/improve-ui"
+  source_commit: 73a0b07d7b048b69e27705f4c619abbd3b17fcb0
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/73a0b07d7b048b69e27705f4c619abbd3b17fcb0/skills/improve-ui"
   upstream_name: improve-ui
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-10T17:58:25Z"
+  synced_at: "2026-12-11T07:37:19Z"
   upstream_category: development
 ---
 
@@ -127,7 +127,7 @@ If findings survive, stop and ask which to turn into plans. If the user already 
 
 ## 6. Specify selected changes
 
-Read [references/plan-template.md](https://github.com/sickn33/agentic-awesome-skills/blob/0cf6ea516410b588370dc9c2b85d4378483d7248/skills/improve-ui/references/plan-template.md). Write one plan per selected change, never one per symptom.
+Read [references/plan-template.md](https://github.com/sickn33/agentic-awesome-skills/blob/73a0b07d7b048b69e27705f4c619abbd3b17fcb0/skills/improve-ui/references/plan-template.md). Write one plan per selected change, never one per symptom.
 
 Before writing, re-open every cited source, record the current commit when available, identify exact reusable primitives and exemplars, and trace affected surfaces. Reconcile an existing plan instead of duplicating it.
 

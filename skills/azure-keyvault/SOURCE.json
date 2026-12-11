@@ -4,13 +4,13 @@
   "source_id": "agentic-awesome-skills",
   "source": "sickn33/agentic-awesome-skills",
   "source_path": "skills/azure-keyvault/SKILL.md",
-  "source_commit": "0cf6ea516410b588370dc9c2b85d4378483d7248",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/0cf6ea516410b588370dc9c2b85d4378483d7248/skills/azure-keyvault",
+  "source_commit": "73a0b07d7b048b69e27705f4c619abbd3b17fcb0",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/73a0b07d7b048b69e27705f4c619abbd3b17fcb0/skills/azure-keyvault",
   "license": "MIT",
   "attribution": "sickn33 / AAS contributors",
   "tier": "bulk",
   "upstream_name": "azure-keyvault",
-  "digest": "3efbb20284f9c01f573014804be2ec5b95d80749d45bcfb6cf886c9e2057a9a6",
+  "digest": "d5e9bb401c6335ea3cb188508ba9520197d4f47509a74bd0a3ef0fc7a0be4c5b",
   "support_files": [],
-  "synced_at": "2026-12-10T17:58:31Z"
+  "synced_at": "2026-12-11T07:37:26Z"
 }

@@ -13,13 +13,13 @@ metadata:
   origin: upstream
   source: garrytan/gstack
   source_path: open-gstack-browser/SKILL.md
-  source_commit: 42cdafbb61bc48e67cfa115b7b6895e5d716874b
-  source_url: "https://github.com/garrytan/gstack/tree/42cdafbb61bc48e67cfa115b7b6895e5d716874b/open-gstack-browser"
+  source_commit: 0206aabc48afc7cc40c5279d4f468e03959529a2
+  source_url: "https://github.com/garrytan/gstack/tree/0206aabc48afc7cc40c5279d4f468e03959529a2/open-gstack-browser"
   upstream_name: open-gstack-browser
   upstream_license: MIT
   attribution: garrytan
   tier: auto
-  synced_at: "2026-12-10T21:17:53Z"
+  synced_at: "2026-12-11T07:37:23Z"
   upstream_tags: open gstack browser, launch chromium, show me the browser
 ---
 

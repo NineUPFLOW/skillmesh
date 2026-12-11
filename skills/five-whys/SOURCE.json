@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/productivity/five-whys/SKILL.md",
-  "source_commit": "a2e50376fbd1c881c33cbd5ac7e593732e778839",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/a2e50376fbd1c881c33cbd5ac7e593732e778839/cli-tool/components/skills/productivity/five-whys",
+  "source_commit": "8094477818a4537e2f002071eb273e49cecdec53",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/8094477818a4537e2f002071eb273e49cecdec53/cli-tool/components/skills/productivity/five-whys",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "five-whys",
-  "digest": "8c0f1e0c935a365c76332fc64105dbf37c04f1081220fe859dc30694b3f2f752",
+  "digest": "00f7943582aaacabc3918ae75a0a37f109b2b5d35d152fe9be572c8dec698fd3",
   "support_files": [],
-  "synced_at": "2026-12-10T17:58:31Z"
+  "synced_at": "2026-12-11T07:37:27Z"
 }

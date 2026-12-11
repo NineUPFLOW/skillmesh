@@ -2,7 +2,7 @@
 
 > Contracts, privacy, GDPR, policy drafting and regulatory mapping.
 
-[Back to the catalog](../README.md) · 36 skills
+[Back to the catalog](../README.md) · 37 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -29,6 +29,7 @@
 | [`akf-trust-metadata`](../skills/akf-trust-metadata/SKILL.md) | The AI native file format. EXIF for AI — stamps every file with trust scores, source provenance, and compliance metadata. Embeds into 20+ formats (DOCX, PDF, images, code). EU AI A | bulk | 55 | MIT |
 | [`invariant-guard`](../skills/invariant-guard/SKILL.md) | Correctness-first: forces writing the function contract, loop invariant, termination argument, and edge cases BEFORE code. Catches Boyer-Moore, leftmost binary search, QuickSelect | bulk | 55 | Apache-2.0 |
 | [`eu-uk-gmp-inspection-readiness`](../skills/eu-uk-gmp-inspection-readiness/SKILL.md) | Prepare for EU EudraGMDP and UK MHRA GMP inspections, screen supplier sites against active EEA/UK Statements of Non-Compliance, and organize QP Annex 16 and Annex 1/11/15 CAPA read | bulk | 54 | MIT |
+| [`fda-crl-pai-cmc-readiness`](../skills/fda-crl-pai-cmc-readiness/SKILL.md) | Benchmark FDA Pre-Approval Inspection (PAI) and CMC rejection risks against 467 official openFDA NDA and BLA Complete Response Letters to prepare QA, CMC, and MSAT teams before fil | bulk | 54 | MIT |
 | [`fda-food-safety-auditor`](../skills/fda-food-safety-auditor/SKILL.md) | Expert AI auditor for FDA Food Safety (FSMA), HACCP, and PCQI compliance. Reviews food facility records and preventive controls. | bulk | 54 | MIT |
 | [`fda-medtech-compliance-auditor`](../skills/fda-medtech-compliance-auditor/SKILL.md) | Expert AI auditor for Medical Device (SaMD) compliance, IEC 62304, and 21 CFR Part 820. Reviews DHFs, technical files, and software validation. | bulk | 54 | MIT |
 | [`clinical-reports`](../skills/clinical-reports/SKILL.md) | Write comprehensive clinical reports including case reports (CARE guidelines), diagnostic reports (radiology/pathology/lab), clinical trial reports (ICH-E3, SAE, CSR), and patient | community | 52 | MIT |

@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/web-development/keenable-search/SKILL.md",
-  "source_commit": "a2e50376fbd1c881c33cbd5ac7e593732e778839",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/a2e50376fbd1c881c33cbd5ac7e593732e778839/cli-tool/components/skills/web-development/keenable-search",
+  "source_commit": "8094477818a4537e2f002071eb273e49cecdec53",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/8094477818a4537e2f002071eb273e49cecdec53/cli-tool/components/skills/web-development/keenable-search",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "keenable-search",
-  "digest": "40e11f2a2fc61d2fc46ab00786e40d87ded3a5397a75b3d07f9aa9e9b637e567",
+  "digest": "fade2262f38fdc7f68567696781a6babbe70e857b5db08ea9749012f786e5b54",
   "support_files": [],
-  "synced_at": "2026-12-10T17:58:31Z"
+  "synced_at": "2026-12-11T07:37:28Z"
 }

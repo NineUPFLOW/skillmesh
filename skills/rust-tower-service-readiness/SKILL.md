@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/rust-tower-service-readiness/SKILL.md
-  source_commit: 0cf6ea516410b588370dc9c2b85d4378483d7248
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/0cf6ea516410b588370dc9c2b85d4378483d7248/skills/rust-tower-service-readiness"
+  source_commit: 73a0b07d7b048b69e27705f4c619abbd3b17fcb0
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/73a0b07d7b048b69e27705f4c619abbd3b17fcb0/skills/rust-tower-service-readiness"
   upstream_name: rust-tower-service-readiness
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-10T17:58:25Z"
+  synced_at: "2026-12-11T07:37:20Z"
   upstream_category: development
   upstream_tags: rust, tower, middleware, async, backpressure
 ---
@@ -57,7 +57,7 @@ metadata:
 
 ## Example
 
-Run [Call the ready handle](https://github.com/sickn33/agentic-awesome-skills/blob/0cf6ea516410b588370dc9c2b85d4378483d7248/skills/rust-tower-service-readiness/references/call-the-ready-handle.md). A real Tower `ConcurrencyLimit` exposes the unprepared clone and verifies that transferring the ready handle preserves its reservation.
+Run [Call the ready handle](https://github.com/sickn33/agentic-awesome-skills/blob/73a0b07d7b048b69e27705f4c619abbd3b17fcb0/skills/rust-tower-service-readiness/references/call-the-ready-handle.md). A real Tower `ConcurrencyLimit` exposes the unprepared clone and verifies that transferring the ready handle preserves its reservation.
 
 ## Limitations
 

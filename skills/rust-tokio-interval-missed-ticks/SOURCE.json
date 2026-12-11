@@ -1,0 +1,16 @@
+{
+  "id": "rust-tokio-interval-missed-ticks",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/rust-tokio-interval-missed-ticks/SKILL.md",
+  "source_commit": "73a0b07d7b048b69e27705f4c619abbd3b17fcb0",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/73a0b07d7b048b69e27705f4c619abbd3b17fcb0/skills/rust-tokio-interval-missed-ticks",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "rust-tokio-interval-missed-ticks",
+  "digest": "ca93d74e56176d1fd83d5e8c19eae8e31feb12d3d76340dbf4413b70cbf5e51c",
+  "support_files": [],
+  "synced_at": "2026-12-11T07:37:28Z"
+}

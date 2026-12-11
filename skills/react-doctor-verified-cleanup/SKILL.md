@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/react-doctor-verified-cleanup/SKILL.md
-  source_commit: 0cf6ea516410b588370dc9c2b85d4378483d7248
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/0cf6ea516410b588370dc9c2b85d4378483d7248/skills/react-doctor-verified-cleanup"
+  source_commit: 73a0b07d7b048b69e27705f4c619abbd3b17fcb0
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/73a0b07d7b048b69e27705f4c619abbd3b17fcb0/skills/react-doctor-verified-cleanup"
   upstream_name: react-doctor-verified-cleanup
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-10T17:58:25Z"
+  synced_at: "2026-12-11T07:37:20Z"
   upstream_category: development
   upstream_tags: react, react-doctor, performance, effects, dead-code
 ---
@@ -67,7 +67,7 @@ npm exec --offline -- react-doctor . --scope full --json --no-score --no-supply-
 
 ## Example
 
-Run [Verify an effect fix and remove an orphan](https://github.com/sickn33/agentic-awesome-skills/blob/0cf6ea516410b588370dc9c2b85d4378483d7248/skills/react-doctor-verified-cleanup/references/verify-then-remove.md). It checks a stale commit, confirms an orphan with a second analyzer, and verifies a lazy entry still works after removal.
+Run [Verify an effect fix and remove an orphan](https://github.com/sickn33/agentic-awesome-skills/blob/73a0b07d7b048b69e27705f4c619abbd3b17fcb0/skills/react-doctor-verified-cleanup/references/verify-then-remove.md). It checks a stale commit, confirms an orphan with a second analyzer, and verifies a lazy entry still works after removal.
 
 ## Limitations
 

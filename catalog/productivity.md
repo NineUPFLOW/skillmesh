@@ -2,7 +2,7 @@
 
 > Note-taking, task management, personal knowledge and focus systems.
 
-[Back to the catalog](../README.md) · 392 skills
+[Back to the catalog](../README.md) · 393 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -313,6 +313,7 @@
 | [`email-crm-contact-scorer`](../skills/email-crm-contact-scorer/SKILL.md) | Deduplicate Gmail sender exports, strip automated bots and internal teammates, score Tier 1-4 relationships, and prepare CRM data for controlled import. | bulk | 52 | MIT |
 | [`error-detective`](../skills/error-detective/SKILL.md) | Search logs and codebases for error patterns, stack traces, and anomalies. Correlates errors across systems and identifies root causes. | bulk | 52 | MIT |
 | [`filming-software`](../skills/filming-software/SKILL.md) | Create cinematic software product films from real screens, using planned camera moves, hard cuts, and frame-by-frame MP4 rendering. | bulk | 52 | MIT |
+| [`hermes-blind`](../skills/hermes-blind/SKILL.md) | Recover the original user request from a selected local Claude Code or Codex session log using Hermes Blind. | bulk | 52 | Apache-2.0 |
 | [`hig-components-dialogs`](../skills/hig-components-dialogs/SKILL.md) | Apple HIG guidance for presentation components including alerts, action sheets, popovers, sheets, and digit entry views. | bulk | 52 | MIT |
 | [`hig-components-layout`](../skills/hig-components-layout/SKILL.md) | Apple Human Interface Guidelines for layout and navigation components. | bulk | 52 | MIT |
 | [`hig-components-menus`](../skills/hig-components-menus/SKILL.md) | Design Apple-platform menus, buttons, toolbars and disclosure controls using the appropriate platform conventions, command hierarchy and accessible interactions. | bulk | 52 | MIT |

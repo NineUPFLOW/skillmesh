@@ -2,7 +2,7 @@
 
 > Unit, integration and e2e tests, TDD, flaky tests, debugging and profiling.
 
-[Back to the catalog](../README.md) · 161 skills
+[Back to the catalog](../README.md) · 162 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -110,6 +110,7 @@
 | [`debugger`](../skills/debugger/SKILL.md) | Debugging specialist for errors, test failures, and unexpected behavior. Use proactively when encountering any issues. | community | 54 | MIT |
 | [`debugging-toolkit-smart-debug`](../skills/debugging-toolkit-smart-debug/SKILL.md) | Diagnose failures from reproduction steps, traces, logs and code; test hypotheses and verify a scoped fix without inventing production evidence. | bulk | 54 | MIT |
 | [`error-diagnostics-smart-debug`](../skills/error-diagnostics-smart-debug/SKILL.md) | Diagnose failures from reproduction steps, traces, logs and code; test hypotheses and verify a scoped fix without inventing production evidence. | bulk | 54 | MIT |
+| [`gxp-validation-csa`](../skills/gxp-validation-csa/SKILL.md) | Plan risk-based FDA Computer Software Assurance (CSA), GAMP 5 (2nd Ed.), 21 CFR Part 11, and EU GMP Annex 11 validation strategies with traceable testing requirements and audit-rea | bulk | 54 | MIT |
 | [`http-range-response-testing`](../skills/http-range-response-testing/SKILL.md) | Verify HTTP byte-range server behavior on deterministic loopback routes across 206 Partial Content, Content-Range, 416, If-Range validators, suffix/open ranges, and multi-range. | bulk | 54 | MIT |
 | [`qa`](../skills/qa/SKILL.md) | Use when you test the site, API or CLI and fix bugs. Use for: qa test this, find bugs on site, test the site. (gstack) | auto | 54 | MIT |
 | [`sse-reconnect-replay-testing`](../skills/sse-reconnect-replay-testing/SKILL.md) | Test Server-Sent Events (SSE) reconnect, Last-Event-ID replay, duplicate/gap/order defects, cursor expiry, HTTP 204 termination, and frame edge cases locally. | bulk | 54 | MIT |

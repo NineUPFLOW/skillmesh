@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/development/dotnet-backend/SKILL.md",
-  "source_commit": "a2e50376fbd1c881c33cbd5ac7e593732e778839",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/a2e50376fbd1c881c33cbd5ac7e593732e778839/cli-tool/components/skills/development/dotnet-backend",
+  "source_commit": "8094477818a4537e2f002071eb273e49cecdec53",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/8094477818a4537e2f002071eb273e49cecdec53/cli-tool/components/skills/development/dotnet-backend",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "dotnet-backend",
-  "digest": "5041e07c2605930f1777a7b7fe3e0ab8985f521e5ca0b04c0890f7c84157ac7a",
+  "digest": "a0fac920c279170512605839966aa432a9e5eb393a6e5227a52c0c4a95b5309b",
   "support_files": [],
-  "synced_at": "2026-12-10T17:58:31Z"
+  "synced_at": "2026-12-11T07:37:27Z"
 }

@@ -7,13 +7,13 @@ metadata:
   origin: upstream
   source: davila7/claude-code-templates
   source_path: cli-tool/components/skills/railway/database/SKILL.md
-  source_commit: a2e50376fbd1c881c33cbd5ac7e593732e778839
-  source_url: "https://github.com/davila7/claude-code-templates/tree/a2e50376fbd1c881c33cbd5ac7e593732e778839/cli-tool/components/skills/railway/database"
+  source_commit: 8094477818a4537e2f002071eb273e49cecdec53
+  source_url: "https://github.com/davila7/claude-code-templates/tree/8094477818a4537e2f002071eb273e49cecdec53/cli-tool/components/skills/railway/database"
   upstream_name: railway-database
   upstream_license: MIT
   attribution: davila7
   tier: community
-  synced_at: "2026-12-10T17:58:13Z"
+  synced_at: "2026-12-11T07:36:56Z"
 ---
 
 # Railway Database
@@ -65,7 +65,7 @@ skill
 
 Before creating a database, check if one already exists.
 
-For full environment config structure, see [environment-config.md](https://github.com/davila7/claude-code-templates/blob/a2e50376fbd1c881c33cbd5ac7e593732e778839/cli-tool/components/skills/railway/reference/environment-config.md).
+For full environment config structure, see [environment-config.md](https://github.com/davila7/claude-code-templates/blob/8094477818a4537e2f002071eb273e49cecdec53/cli-tool/components/skills/railway/reference/environment-config.md).
 
 ```bash
 railway status --json
@@ -168,7 +168,7 @@ SCRIPT
 
 After deployment, other services connect using reference variables.
 
-For complete variable reference syntax and wiring patterns, see [variables.md](https://github.com/davila7/claude-code-templates/blob/a2e50376fbd1c881c33cbd5ac7e593732e778839/cli-tool/components/skills/railway/reference/variables.md).
+For complete variable reference syntax and wiring patterns, see [variables.md](https://github.com/davila7/claude-code-templates/blob/8094477818a4537e2f002071eb273e49cecdec53/cli-tool/components/skills/railway/reference/variables.md).
 
 ### Backend Services (Server-side)
 

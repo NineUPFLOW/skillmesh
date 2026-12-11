@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/rust-dashmap-guard-scope/SKILL.md
-  source_commit: 0cf6ea516410b588370dc9c2b85d4378483d7248
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/0cf6ea516410b588370dc9c2b85d4378483d7248/skills/rust-dashmap-guard-scope"
+  source_commit: 73a0b07d7b048b69e27705f4c619abbd3b17fcb0
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/73a0b07d7b048b69e27705f4c619abbd3b17fcb0/skills/rust-dashmap-guard-scope"
   upstream_name: rust-dashmap-guard-scope
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-10T17:58:25Z"
+  synced_at: "2026-12-11T07:37:20Z"
   upstream_category: development
   upstream_tags: rust, dashmap, concurrency, locks, testing
 ---
@@ -44,7 +44,7 @@ metadata:
 
 ## Example
 
-Run [Release the shard guard](https://github.com/sickn33/agentic-awesome-skills/blob/0cf6ea516410b588370dc9c2b85d4378483d7248/skills/rust-dashmap-guard-scope/references/release-the-shard-guard.md). It deterministically chooses two different keys in one shard, observes a locked write while reading the other key, and verifies atomic increments from four workers.
+Run [Release the shard guard](https://github.com/sickn33/agentic-awesome-skills/blob/73a0b07d7b048b69e27705f4c619abbd3b17fcb0/skills/rust-dashmap-guard-scope/references/release-the-shard-guard.md). It deterministically chooses two different keys in one shard, observes a locked write while reading the other key, and verifies atomic increments from four workers.
 
 ## Limitations
 

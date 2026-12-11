@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: davila7/claude-code-templates
   source_path: cli-tool/components/skills/ai-research/tokenization-sentencepiece/SKILL.md
-  source_commit: a2e50376fbd1c881c33cbd5ac7e593732e778839
-  source_url: "https://github.com/davila7/claude-code-templates/tree/a2e50376fbd1c881c33cbd5ac7e593732e778839/cli-tool/components/skills/ai-research/tokenization-sentencepiece"
+  source_commit: 8094477818a4537e2f002071eb273e49cecdec53
+  source_url: "https://github.com/davila7/claude-code-templates/tree/8094477818a4537e2f002071eb273e49cecdec53/cli-tool/components/skills/ai-research/tokenization-sentencepiece"
   upstream_name: tokenization-sentencepiece
   upstream_license: MIT
   attribution: davila7
   tier: community
-  synced_at: "2026-12-10T17:58:13Z"
+  synced_at: "2026-12-11T07:36:56Z"
 ---
 
 # SentencePiece - Language-Independent Tokenization
@@ -230,8 +230,8 @@ inputs = tokenizer('translate English to French: Hello', return_tensors='pt')
 
 ## References
 
-- **[Training Guide](https://github.com/davila7/claude-code-templates/blob/a2e50376fbd1c881c33cbd5ac7e593732e778839/cli-tool/components/skills/ai-research/tokenization-sentencepiece/references/training.md)** - Detailed options, corpus preparation
-- **[Algorithms](https://github.com/davila7/claude-code-templates/blob/a2e50376fbd1c881c33cbd5ac7e593732e778839/cli-tool/components/skills/ai-research/tokenization-sentencepiece/references/algorithms.md)** - BPE vs Unigram, subword regularization
+- **[Training Guide](https://github.com/davila7/claude-code-templates/blob/8094477818a4537e2f002071eb273e49cecdec53/cli-tool/components/skills/ai-research/tokenization-sentencepiece/references/training.md)** - Detailed options, corpus preparation
+- **[Algorithms](https://github.com/davila7/claude-code-templates/blob/8094477818a4537e2f002071eb273e49cecdec53/cli-tool/components/skills/ai-research/tokenization-sentencepiece/references/algorithms.md)** - BPE vs Unigram, subword regularization
 
 ## Resources
 

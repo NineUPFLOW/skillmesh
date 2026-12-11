@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/json-schema-manual/SKILL.md
-  source_commit: 0cf6ea516410b588370dc9c2b85d4378483d7248
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/0cf6ea516410b588370dc9c2b85d4378483d7248/skills/json-schema-manual"
+  source_commit: 73a0b07d7b048b69e27705f4c619abbd3b17fcb0
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/73a0b07d7b048b69e27705f4c619abbd3b17fcb0/skills/json-schema-manual"
   upstream_name: json-schema-manual
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-10T17:58:25Z"
+  synced_at: "2026-12-11T07:37:19Z"
   upstream_category: business
   upstream_tags: json, json-schema, validation, schema, operations, data, helper
 ---
@@ -230,7 +230,7 @@ If the field list is not in front of you, read `skills/<slug>/SKILL.md` for the 
 play. If it is missing or ambiguous, ask which table the contract is for and stop.
 
 
-See the [Input Modules](https://github.com/sickn33/agentic-awesome-skills/blob/0cf6ea516410b588370dc9c2b85d4378483d7248/skills/json-schema-manual/references/input-modules.md) reference for the full guidance.
+See the [Input Modules](https://github.com/sickn33/agentic-awesome-skills/blob/73a0b07d7b048b69e27705f4c619abbd3b17fcb0/skills/json-schema-manual/references/input-modules.md) reference for the full guidance.
 
 ## Select Options
 
@@ -294,7 +294,7 @@ are a documentation example: emit the real field list, not this one.
 ```
 
 
-See the [Best Practices](https://github.com/sickn33/agentic-awesome-skills/blob/0cf6ea516410b588370dc9c2b85d4378483d7248/skills/json-schema-manual/references/best-practices.md) reference for the full guidance.
+See the [Best Practices](https://github.com/sickn33/agentic-awesome-skills/blob/73a0b07d7b048b69e27705f4c619abbd3b17fcb0/skills/json-schema-manual/references/best-practices.md) reference for the full guidance.
 
 ## Limitations
 
@@ -310,7 +310,7 @@ See the [Best Practices](https://github.com/sickn33/agentic-awesome-skills/blob/
 - Validate schema syntax/meta-schema and representative valid/invalid fixtures with the intended validator; report checks actually run.
 
 
-See the [Security & Safety Notes](https://github.com/sickn33/agentic-awesome-skills/blob/0cf6ea516410b588370dc9c2b85d4378483d7248/skills/json-schema-manual/references/security-safety-notes.md) reference for the full guidance.
+See the [Security & Safety Notes](https://github.com/sickn33/agentic-awesome-skills/blob/73a0b07d7b048b69e27705f4c619abbd3b17fcb0/skills/json-schema-manual/references/security-safety-notes.md) reference for the full guidance.
 
 
 ### Validation contract

@@ -4,186 +4,186 @@
     <title>skillmesh — new agent skills</title>
     <link>https://github.com/NineUPFLOW/skillmesh</link>
     <description>Freshly synced skills from the skillmesh catalog.</description>
-    <lastBuildDate>Thu, 10 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 00:00:00 +0000</lastBuildDate>
     <item>
-      <title>skill-creator</title>
-      <link>https://github.com/NineUPFLOW/skillmesh/tree/main/skills/skill-creator</link>
-      <guid>https://github.com/NineUPFLOW/skillmesh/tree/main/skills/skill-creator</guid>
-      <description>This skill should be used when the user wants to "add a skill", "create a skill", "make a new skill", "write a new skill", "improve skill description", "organize skill content", or needs guidance on skill structure, progressive disclosure, or skill development best practices. Use this (not add-skill) when authoring a new skill from scratch rather than importing one from a GitHub URL.</description>
+      <title>ab-test-setup</title>
+      <link>https://github.com/NineUPFLOW/skillmesh/tree/main/skills/ab-test-setup</link>
+      <guid>https://github.com/NineUPFLOW/skillmesh/tree/main/skills/ab-test-setup</guid>
+      <description>When the user wants to plan, design, or implement an A/B test or experiment. Also use when the user mentions "A/B test," "split test," "experiment," "test this change," "variant copy," "multivariate test," or "hypothesis." For tracking implementation, see analytics-tracking.</description>
     </item>
     <item>
-      <title>prd</title>
-      <link>https://github.com/NineUPFLOW/skillmesh/tree/main/skills/prd</link>
-      <guid>https://github.com/NineUPFLOW/skillmesh/tree/main/skills/prd</guid>
-      <description>Generate a Product Requirements Document (PRD) for a new feature. Use when planning a feature, starting a new project, or when asked to create a PRD.</description>
+      <title>adaptyv</title>
+      <link>https://github.com/NineUPFLOW/skillmesh/tree/main/skills/adaptyv</link>
+      <guid>https://github.com/NineUPFLOW/skillmesh/tree/main/skills/adaptyv</guid>
+      <description>Cloud laboratory platform for automated protein testing and validation. Use when designing proteins and needing experimental validation including binding assays, expression testing, thermostability measurements, enzyme activity assays, or protein sequence optimization. Also use for submitting experiments via API, tracking experiment status, downloading results, optimizing protein sequences for better expression using computational tools (NetSolP, SoluProt, SolubleMPNN, ESM), or managing protein design workflows with wet-lab validation.</description>
     </item>
     <item>
-      <title>cortex-training-rl</title>
-      <link>https://github.com/NineUPFLOW/skillmesh/tree/main/skills/cortex-training-rl</link>
-      <guid>https://github.com/NineUPFLOW/skillmesh/tree/main/skills/cortex-training-rl</guid>
-      <description>Run reinforcement-learning post-training of a model inside the OpenHands agent harness on Snowflake Cortex Training for any Harbor training and eval task directories or SWE-smith code localization, and generate the reward convergence graph. Use when asked to launch, monitor, debug, stop, or plot an OpenHands or Harbor RL run on Cortex Training.</description>
+      <title>agent-development</title>
+      <link>https://github.com/NineUPFLOW/skillmesh/tree/main/skills/agent-development</link>
+      <guid>https://github.com/NineUPFLOW/skillmesh/tree/main/skills/agent-development</guid>
+      <description>This skill should be used when the user asks to "create an agent", "add an agent", "write a subagent", "agent frontmatter", "when to use description", "agent examples", "agent tools", "agent colors", "autonomous agent", or needs guidance on agent structure, system prompts, triggering conditions, or agent development best practices for Claude Code plugins.</description>
     </item>
     <item>
-      <title>datadog</title>
-      <link>https://github.com/NineUPFLOW/skillmesh/tree/main/skills/datadog</link>
-      <guid>https://github.com/NineUPFLOW/skillmesh/tree/main/skills/datadog</guid>
-      <description>Query and analyze Datadog logs, metrics, APM traces, and monitors using the Datadog API. Use when debugging production issues, monitoring application performance, or investigating alerts.</description>
+      <title>agent-messaging</title>
+      <link>https://github.com/NineUPFLOW/skillmesh/tree/main/skills/agent-messaging</link>
+      <guid>https://github.com/NineUPFLOW/skillmesh/tree/main/skills/agent-messaging</guid>
+      <description>Send and receive cryptographically signed messages between AI agents using the Agent Messaging Protocol (AMP). Use when the user asks to "send a message to an agent", "check agent inbox", "message another agent", "reply to a message", "notify an agent", or any inter-agent communication task.</description>
     </item>
     <item>
-      <title>deno</title>
-      <link>https://github.com/NineUPFLOW/skillmesh/tree/main/skills/deno</link>
-      <guid>https://github.com/NineUPFLOW/skillmesh/tree/main/skills/deno</guid>
-      <description>If the project uses deno, use this skill. Use this skill to initialize and work with Deno projects, add/remove dependencies (JSR and npm), run tasks and scripts with appropriate permissions, and use built-in tooling (fmt/lint/test).</description>
+      <title>agents-autogpt</title>
+      <link>https://github.com/NineUPFLOW/skillmesh/tree/main/skills/agents-autogpt</link>
+      <guid>https://github.com/NineUPFLOW/skillmesh/tree/main/skills/agents-autogpt</guid>
+      <description>Autonomous AI agent platform for building and deploying continuous agents. Use when creating visual workflow agents, deploying persistent autonomous agents, or building complex multi-step AI automation systems.</description>
     </item>
     <item>
-      <title>github</title>
-      <link>https://github.com/NineUPFLOW/skillmesh/tree/main/skills/github</link>
-      <guid>https://github.com/NineUPFLOW/skillmesh/tree/main/skills/github</guid>
-      <description>Interact with GitHub repositories, pull requests, issues, and workflows using the GITHUB_TOKEN environment variable and GitHub CLI. Use when working with code hosted on GitHub or managing GitHub resources.</description>
+      <title>agents-crewai</title>
+      <link>https://github.com/NineUPFLOW/skillmesh/tree/main/skills/agents-crewai</link>
+      <guid>https://github.com/NineUPFLOW/skillmesh/tree/main/skills/agents-crewai</guid>
+      <description>Multi-agent orchestration framework for autonomous AI collaboration. Use when building teams of specialized agents working together on complex tasks, when you need role-based agent collaboration with memory, or for production workflows requiring sequential/hierarchical execution. Built without LangChain dependencies for lean, fast execution.</description>
     </item>
     <item>
-      <title>github-issue-to-pr</title>
-      <link>https://github.com/NineUPFLOW/skillmesh/tree/main/skills/github-issue-to-pr</link>
-      <guid>https://github.com/NineUPFLOW/skillmesh/tree/main/skills/github-issue-to-pr</guid>
-      <description>Create an automation that implements GitHub issues when a configurable trigger label is applied. Polls one or more repositories deterministically, clones the default branch, starts one OpenHands conversation per label event, then commits, pushes, and opens the pull request itself.</description>
+      <title>agents-langchain</title>
+      <link>https://github.com/NineUPFLOW/skillmesh/tree/main/skills/agents-langchain</link>
+      <guid>https://github.com/NineUPFLOW/skillmesh/tree/main/skills/agents-langchain</guid>
+      <description>Framework for building LLM-powered applications with agents, chains, and RAG. Supports multiple providers (OpenAI, Anthropic, Google), 500+ integrations, ReAct agents, tool calling, memory management, and vector store retrieval. Use for building chatbots, question-answering systems, autonomous agents, or RAG applications. Best for rapid prototyping and production deployments.</description>
     </item>
     <item>
-      <title>github-repo-monitor</title>
-      <link>https://github.com/NineUPFLOW/skillmesh/tree/main/skills/github-repo-monitor</link>
-      <guid>https://github.com/NineUPFLOW/skillmesh/tree/main/skills/github-repo-monitor</guid>
-      <description>This skill should be used when the user asks to "monitor a GitHub repository", "watch GitHub for issues or PRs", "respond to @OpenHands mentions on GitHub", "set up an OpenHands GitHub integration", "trigger OpenHands from a GitHub comment", or "poll a GitHub repo for a trigger phrase". Guides the user through creating a cron automation that polls a single repository and starts an OpenHands conversation whenever a configurable trigger phrase is detected in an issue or PR comment.</description>
+      <title>agents-llamaindex</title>
+      <link>https://github.com/NineUPFLOW/skillmesh/tree/main/skills/agents-llamaindex</link>
+      <guid>https://github.com/NineUPFLOW/skillmesh/tree/main/skills/agents-llamaindex</guid>
+      <description>Data framework for building LLM applications with RAG. Specializes in document ingestion (300+ connectors), indexing, and querying. Features vector indices, query engines, agents, and multi-modal support. Use for document Q&amp;A, chatbots, knowledge retrieval, or building RAG pipelines. Best for data-centric LLM applications.</description>
     </item>
     <item>
-      <title>gitlab-issue-to-mr</title>
-      <link>https://github.com/NineUPFLOW/skillmesh/tree/main/skills/gitlab-issue-to-mr</link>
-      <guid>https://github.com/NineUPFLOW/skillmesh/tree/main/skills/gitlab-issue-to-mr</guid>
-      <description>Create an automation that implements GitLab issues when a configurable trigger label is applied. Scans projects or handles a signed GitLab issue webhook, clones the default branch, starts one OpenHands conversation per label event, then commits, pushes, and opens the merge request itself.</description>
+      <title>ai-wrapper-product</title>
+      <link>https://github.com/NineUPFLOW/skillmesh/tree/main/skills/ai-wrapper-product</link>
+      <guid>https://github.com/NineUPFLOW/skillmesh/tree/main/skills/ai-wrapper-product</guid>
+      <description>Expert in building products that wrap AI APIs (OpenAI, Anthropic, etc.) into focused tools people will pay for. Not just 'ChatGPT but different' - products that solve specific problems with AI. Covers prompt engineering for products, cost management, rate limiting, and building defensible AI businesses. Use when: AI wrapper, GPT product, AI tool, wrap AI, AI SaaS.</description>
     </item>
     <item>
-      <title>linear</title>
-      <link>https://github.com/NineUPFLOW/skillmesh/tree/main/skills/linear</link>
-      <guid>https://github.com/NineUPFLOW/skillmesh/tree/main/skills/linear</guid>
-      <description>Interact with Linear project management - query issues, update status, create tickets, and manage workflows using the Linear GraphQL API. Use when working with Linear tickets, sprints, or project tracking.</description>
+      <title>anndata</title>
+      <link>https://github.com/NineUPFLOW/skillmesh/tree/main/skills/anndata</link>
+      <guid>https://github.com/NineUPFLOW/skillmesh/tree/main/skills/anndata</guid>
+      <description>This skill should be used when working with annotated data matrices in Python, particularly for single-cell genomics analysis, managing experimental measurements with metadata, or handling large-scale biological datasets. Use when tasks involve AnnData objects, h5ad files, single-cell RNA-seq data, or integration with scanpy/scverse tools.</description>
     </item>
     <item>
-      <title>notion</title>
-      <link>https://github.com/NineUPFLOW/skillmesh/tree/main/skills/notion</link>
-      <guid>https://github.com/NineUPFLOW/skillmesh/tree/main/skills/notion</guid>
-      <description>Create, search, and update Notion pages/databases using the Notion API. Use for documenting work, generating runbooks, and automating knowledge base updates.</description>
+      <title>arboreto</title>
+      <link>https://github.com/NineUPFLOW/skillmesh/tree/main/skills/arboreto</link>
+      <guid>https://github.com/NineUPFLOW/skillmesh/tree/main/skills/arboreto</guid>
+      <description>Infer gene regulatory networks (GRNs) from gene expression data using scalable algorithms (GRNBoost2, GENIE3). Use when analyzing transcriptomics data (bulk RNA-seq, single-cell RNA-seq) to identify transcription factor-target gene relationships and regulatory interactions. Supports distributed computation for large-scale datasets.</description>
     </item>
     <item>
-      <title>openhands-enterprise-troubleshooting</title>
-      <link>https://github.com/NineUPFLOW/skillmesh/tree/main/skills/openhands-enterprise-troubleshooting</link>
-      <guid>https://github.com/NineUPFLOW/skillmesh/tree/main/skills/openhands-enterprise-troubleshooting</guid>
-      <description>This skill should be used when a user reports an issue with OpenHands Enterprise (OHE) on a self-hosted (Replicated VM-based) installation. Use for diagnosing sandbox startup failures, auth issues, certificate errors, LLM connectivity problems, Keycloak login issues, Replicated Admin Console access, upgrade failures, or resource exhaustion. Helps triage symptoms, run diagnostic commands, guide through recovery steps, generate and analyze Replicated support bundles offline, and produce escalation handoffs.</description>
+      <title>astropy</title>
+      <link>https://github.com/NineUPFLOW/skillmesh/tree/main/skills/astropy</link>
+      <guid>https://github.com/NineUPFLOW/skillmesh/tree/main/skills/astropy</guid>
+      <description>Comprehensive Python library for astronomy and astrophysics. This skill should be used when working with astronomical data including celestial coordinates, physical units, FITS files, cosmological calculations, time systems, tables, world coordinate systems (WCS), and astronomical data analysis. Use when tasks involve coordinate transformations, unit conversions, FITS file manipulation, cosmological distance calculations, time scale conversions, or astronomical data processing.</description>
     </item>
     <item>
-      <title>slack-channel-monitor</title>
-      <link>https://github.com/NineUPFLOW/skillmesh/tree/main/skills/slack-channel-monitor</link>
-      <guid>https://github.com/NineUPFLOW/skillmesh/tree/main/skills/slack-channel-monitor</guid>
-      <description>This skill should be used when the user asks to "monitor a Slack channel", "watch Slack for messages", "create a Slack bot that responds to mentions", "set up an OpenHands Slack integration", "trigger OpenHands from Slack", "respond to @openhands in Slack", or "poll Slack channels for a trigger phrase". Guides the user through creating a cron automation that watches up to 10 Slack channels and starts an OpenHands conversation whenever a configurable trigger phrase is detected.</description>
+      <title>backend-dev-guidelines</title>
+      <link>https://github.com/NineUPFLOW/skillmesh/tree/main/skills/backend-dev-guidelines</link>
+      <guid>https://github.com/NineUPFLOW/skillmesh/tree/main/skills/backend-dev-guidelines</guid>
+      <description>Comprehensive backend development guide for Node.js/Express/TypeScript microservices. Use when creating routes, controllers, services, repositories, middleware, or working with Express APIs, Prisma database access, Sentry error tracking, Zod validation, unifiedConfig, dependency injection, or async patterns. Covers layered architecture (routes → controllers → services → repositories), BaseController pattern, error handling, performance monitoring, testing strategies, and migration from legacy patterns.</description>
     </item>
     <item>
-      <title>ssh</title>
-      <link>https://github.com/NineUPFLOW/skillmesh/tree/main/skills/ssh</link>
-      <guid>https://github.com/NineUPFLOW/skillmesh/tree/main/skills/ssh</guid>
-      <description>Establish and manage SSH connections to remote machines, including key generation, configuration, and file transfers. Use when connecting to remote servers, executing remote commands, or transferring files via SCP.</description>
+      <title>biomni</title>
+      <link>https://github.com/NineUPFLOW/skillmesh/tree/main/skills/biomni</link>
+      <guid>https://github.com/NineUPFLOW/skillmesh/tree/main/skills/biomni</guid>
+      <description>Autonomous biomedical AI agent framework for executing complex research tasks across genomics, drug discovery, molecular biology, and clinical analysis. Use this skill when conducting multi-step biomedical research including CRISPR screening design, single-cell RNA-seq analysis, ADMET prediction, GWAS interpretation, rare disease diagnosis, or lab protocol optimization. Leverages LLM reasoning with code execution and integrated biomedical databases.</description>
     </item>
     <item>
-      <title>jupyter</title>
-      <link>https://github.com/NineUPFLOW/skillmesh/tree/main/skills/jupyter</link>
-      <guid>https://github.com/NineUPFLOW/skillmesh/tree/main/skills/jupyter</guid>
-      <description>Read, modify, execute, and convert Jupyter notebooks programmatically. Use when working with .ipynb files for data science workflows, including editing cells, clearing outputs, or converting to other formats.</description>
+      <title>blockrun</title>
+      <link>https://github.com/NineUPFLOW/skillmesh/tree/main/skills/blockrun</link>
+      <guid>https://github.com/NineUPFLOW/skillmesh/tree/main/skills/blockrun</guid>
+      <description>Use when user needs capabilities Claude lacks (image generation, real-time X/Twitter data) or explicitly requests external models ("blockrun", "use grok", "use gpt", "dall-e", "deepseek")</description>
     </item>
     <item>
-      <title>openhands-sdk</title>
-      <link>https://github.com/NineUPFLOW/skillmesh/tree/main/skills/openhands-sdk</link>
-      <guid>https://github.com/NineUPFLOW/skillmesh/tree/main/skills/openhands-sdk</guid>
-      <description>Reference skill for the OpenHands Software Agent SDK - the Python framework for building AI agents that write software. Use when you need to build agents with the SDK, create custom tools, configure LLMs, manage conversations, delegate to sub-agents, or deploy agents locally or remotely.</description>
+      <title>c4-architecture</title>
+      <link>https://github.com/NineUPFLOW/skillmesh/tree/main/skills/c4-architecture</link>
+      <guid>https://github.com/NineUPFLOW/skillmesh/tree/main/skills/c4-architecture</guid>
+      <description>Generate architecture documentation using C4 model Mermaid diagrams. Use when asked to create architecture diagrams, document system architecture, visualize software structure, create C4 diagrams, or generate context/container/component/deployment diagrams. Triggers include "architecture diagram", "C4 diagram", "system context", "container diagram", "component diagram", "deployment diagram", "document architecture", "visualize architecture".</description>
     </item>
     <item>
-      <title>agent-readiness-report</title>
-      <link>https://github.com/NineUPFLOW/skillmesh/tree/main/skills/agent-readiness-report</link>
-      <guid>https://github.com/NineUPFLOW/skillmesh/tree/main/skills/agent-readiness-report</guid>
-      <description>Evaluate how well a codebase supports autonomous AI-assisted development. Analyzes repositories across five pillars (Agent Instructions, Feedback Loops, Workflows &amp; Automation, Policy &amp; Governance, Build &amp; Dev Environment) covering 74 features. Use when users want to assess how agent-ready a repository is.</description>
+      <title>ceo-advisor</title>
+      <link>https://github.com/NineUPFLOW/skillmesh/tree/main/skills/ceo-advisor</link>
+      <guid>https://github.com/NineUPFLOW/skillmesh/tree/main/skills/ceo-advisor</guid>
+      <description>Executive leadership guidance for strategic decision-making, organizational development, and stakeholder management. Includes strategy analyzer, financial scenario modeling, board governance frameworks, and investor relations playbooks. Use when planning strategy, preparing board presentations, managing investors, developing organizational culture, making executive decisions, or when user mentions CEO, strategic planning, board meetings, investor updates, organizational leadership, or executive strategy.</description>
     </item>
     <item>
-      <title>vercel</title>
-      <link>https://github.com/NineUPFLOW/skillmesh/tree/main/skills/vercel</link>
-      <guid>https://github.com/NineUPFLOW/skillmesh/tree/main/skills/vercel</guid>
-      <description>Deploy and manage applications on Vercel, including preview deployments and deployment protection. Use when working with Vercel-hosted projects or configuring Vercel deployments.</description>
+      <title>cirq</title>
+      <link>https://github.com/NineUPFLOW/skillmesh/tree/main/skills/cirq</link>
+      <guid>https://github.com/NineUPFLOW/skillmesh/tree/main/skills/cirq</guid>
+      <description>Quantum computing framework for building, simulating, optimizing, and executing quantum circuits. Use this skill when working with quantum algorithms, quantum circuit design, quantum simulation (noiseless or noisy), running on quantum hardware (Google, IonQ, AQT, Pasqal), circuit optimization and compilation, noise modeling and characterization, or quantum experiments and benchmarking (VQE, QAOA, QPE, randomized benchmarking).</description>
     </item>
     <item>
-      <title>azure-devops</title>
-      <link>https://github.com/NineUPFLOW/skillmesh/tree/main/skills/azure-devops</link>
-      <guid>https://github.com/NineUPFLOW/skillmesh/tree/main/skills/azure-devops</guid>
-      <description>Interact with Azure DevOps repositories, pull requests, and APIs using the AZURE_DEVOPS_TOKEN environment variable. Use when working with code hosted on Azure DevOps or managing Azure DevOps resources.</description>
+      <title>commit</title>
+      <link>https://github.com/NineUPFLOW/skillmesh/tree/main/skills/commit</link>
+      <guid>https://github.com/NineUPFLOW/skillmesh/tree/main/skills/commit</guid>
+      <description>Create commit messages following Sentry conventions. Use when committing code changes, writing commit messages, or formatting git history. Follows conventional commits with Sentry-specific issue references.</description>
     </item>
     <item>
-      <title>swift-linux</title>
-      <link>https://github.com/NineUPFLOW/skillmesh/tree/main/skills/swift-linux</link>
-      <guid>https://github.com/NineUPFLOW/skillmesh/tree/main/skills/swift-linux</guid>
-      <description>Install and configure Swift programming language on Debian Linux for server-side development. Use when building Swift applications on Linux or setting up a Swift development environment.</description>
+      <title>cto-advisor</title>
+      <link>https://github.com/NineUPFLOW/skillmesh/tree/main/skills/cto-advisor</link>
+      <guid>https://github.com/NineUPFLOW/skillmesh/tree/main/skills/cto-advisor</guid>
+      <description>Technical leadership guidance for engineering teams, architecture decisions, and technology strategy. Includes tech debt analyzer, team scaling calculator, engineering metrics frameworks, technology evaluation tools, and ADR templates. Use when assessing technical debt, scaling engineering teams, evaluating technologies, making architecture decisions, establishing engineering metrics, or when user mentions CTO, tech debt, technical debt, team scaling, architecture decisions, technology evaluation, engineering metrics, DORA metrics, or technology strategy.</description>
     </item>
     <item>
-      <title>discord</title>
-      <link>https://github.com/NineUPFLOW/skillmesh/tree/main/skills/discord</link>
-      <guid>https://github.com/NineUPFLOW/skillmesh/tree/main/skills/discord</guid>
-      <description>Build and automate Discord integrations (bots, webhooks, slash commands, and REST API workflows). Use when the user mentions Discord, a Discord server/guild, channels, webhooks, bot tokens, slash commands/application commands, discord.js, or discord.py.</description>
+      <title>daily-meeting-update</title>
+      <link>https://github.com/NineUPFLOW/skillmesh/tree/main/skills/daily-meeting-update</link>
+      <guid>https://github.com/NineUPFLOW/skillmesh/tree/main/skills/daily-meeting-update</guid>
+      <description>Interactive daily standup/meeting update generator. Use when user says 'daily', 'standup', 'scrum update', 'status update', 'what did I do yesterday', 'prepare for meeting', 'morning update', or 'team sync'. Pulls activity from GitHub, Jira, and Claude Code session history. Conducts 4-question interview (yesterday, today, blockers, discussion topics) and generates formatted Markdown update.</description>
     </item>
     <item>
-      <title>evidence-based-citations</title>
-      <link>https://github.com/NineUPFLOW/skillmesh/tree/main/skills/evidence-based-citations</link>
-      <guid>https://github.com/NineUPFLOW/skillmesh/tree/main/skills/evidence-based-citations</guid>
-      <description>Back factual claims and field values with official, verifiable sources. Use when the user asks to fill fields, answer questions, or make claims that must be supported by an exact quote and an official link.</description>
+      <title>data-processing-nemo-curator</title>
+      <link>https://github.com/NineUPFLOW/skillmesh/tree/main/skills/data-processing-nemo-curator</link>
+      <guid>https://github.com/NineUPFLOW/skillmesh/tree/main/skills/data-processing-nemo-curator</guid>
+      <description>GPU-accelerated data curation for LLM training. Supports text/image/video/audio. Features fuzzy deduplication (16× faster), quality filtering (30+ heuristics), semantic deduplication, PII redaction, NSFW detection. Scales across GPUs with RAPIDS. Use for preparing high-quality training datasets, cleaning web data, or deduplicating large corpora.</description>
     </item>
     <item>
-      <title>kubernetes</title>
-      <link>https://github.com/NineUPFLOW/skillmesh/tree/main/skills/kubernetes</link>
-      <guid>https://github.com/NineUPFLOW/skillmesh/tree/main/skills/kubernetes</guid>
-      <description>Set up and manage local Kubernetes clusters using KIND (Kubernetes IN Docker). Use when testing Kubernetes applications locally or developing cloud-native workloads.</description>
+      <title>data-processing-ray-data</title>
+      <link>https://github.com/NineUPFLOW/skillmesh/tree/main/skills/data-processing-ray-data</link>
+      <guid>https://github.com/NineUPFLOW/skillmesh/tree/main/skills/data-processing-ray-data</guid>
+      <description>Scalable data processing for ML workloads. Streaming execution across CPU/GPU, supports Parquet/CSV/JSON/images. Integrates with Ray Train, PyTorch, TensorFlow. Scales from single machine to 100s of nodes. Use for batch inference, data preprocessing, multi-modal data loading, or distributed ETL pipelines.</description>
     </item>
     <item>
-      <title>learn-from-code-review</title>
-      <link>https://github.com/NineUPFLOW/skillmesh/tree/main/skills/learn-from-code-review</link>
-      <guid>https://github.com/NineUPFLOW/skillmesh/tree/main/skills/learn-from-code-review</guid>
-      <description>Distill code review feedback from GitHub PRs into reusable skills and guidelines. This skill should be used when users ask to "learn from code reviews", "distill PR feedback", "improve coding standards", "extract learnings from reviews", or want to generate skills/guidelines from historical review comments.</description>
+      <title>distributed-training-megatron-core</title>
+      <link>https://github.com/NineUPFLOW/skillmesh/tree/main/skills/distributed-training-megatron-core</link>
+      <guid>https://github.com/NineUPFLOW/skillmesh/tree/main/skills/distributed-training-megatron-core</guid>
+      <description>Trains large language models (2B-462B parameters) using NVIDIA Megatron-Core with advanced parallelism strategies. Use when training models >1B parameters, need maximum GPU efficiency (47% MFU on H100), or require tensor/pipeline/sequence/context/expert parallelism. Production-ready framework used for Nemotron, LLaMA, DeepSeek.</description>
     </item>
     <item>
-      <title>openhands-api</title>
-      <link>https://github.com/NineUPFLOW/skillmesh/tree/main/skills/openhands-api</link>
-      <guid>https://github.com/NineUPFLOW/skillmesh/tree/main/skills/openhands-api</guid>
-      <description>Reference skill for the OpenHands Cloud REST API (V1) and agent-server APIs, including how to start additional cloud or local backend conversations for fresh-context or delegated work.</description>
+      <title>distributed-training-pytorch-lightning</title>
+      <link>https://github.com/NineUPFLOW/skillmesh/tree/main/skills/distributed-training-pytorch-lightning</link>
+      <guid>https://github.com/NineUPFLOW/skillmesh/tree/main/skills/distributed-training-pytorch-lightning</guid>
+      <description>High-level PyTorch framework with Trainer class, automatic distributed training (DDP/FSDP/DeepSpeed), callbacks system, and minimal boilerplate. Scales from laptop to supercomputer with same code. Use when you want clean training loops with built-in best practices.</description>
     </item>
     <item>
-      <title>uv</title>
-      <link>https://github.com/NineUPFLOW/skillmesh/tree/main/skills/uv</link>
-      <guid>https://github.com/NineUPFLOW/skillmesh/tree/main/skills/uv</guid>
-      <description>If the project uses uv, use this skill. Use this skill to create/manage Python projects and environments with `uv`, add/remove dependencies, sync a project from `uv.lock`, and run commands in the project environment.</description>
+      <title>distributed-training-ray-train</title>
+      <link>https://github.com/NineUPFLOW/skillmesh/tree/main/skills/distributed-training-ray-train</link>
+      <guid>https://github.com/NineUPFLOW/skillmesh/tree/main/skills/distributed-training-ray-train</guid>
+      <description>Distributed training orchestration across clusters. Scales PyTorch/TensorFlow/HuggingFace from laptop to 1000s of nodes. Built-in hyperparameter tuning with Ray Tune, fault tolerance, elastic scaling. Use when training massive models across multiple machines or running distributed hyperparameter sweeps.</description>
     </item>
     <item>
-      <title>pdflatex</title>
-      <link>https://github.com/NineUPFLOW/skillmesh/tree/main/skills/pdflatex</link>
-      <guid>https://github.com/NineUPFLOW/skillmesh/tree/main/skills/pdflatex</guid>
-      <description>Install and use pdflatex to compile LaTeX documents into PDFs on Linux. Use when generating academic papers, research publications, or any documents written in LaTeX.</description>
+      <title>email-composer</title>
+      <link>https://github.com/NineUPFLOW/skillmesh/tree/main/skills/email-composer</link>
+      <guid>https://github.com/NineUPFLOW/skillmesh/tree/main/skills/email-composer</guid>
+      <description>Draft professional emails for various contexts including business, technical, and customer communication. Use when the user needs help writing emails or composing professional messages.</description>
     </item>
     <item>
-      <title>setup-agents-md</title>
-      <link>https://github.com/NineUPFLOW/skillmesh/tree/main/skills/setup-agents-md</link>
-      <guid>https://github.com/NineUPFLOW/skillmesh/tree/main/skills/setup-agents-md</guid>
-      <description>Generate a high-quality, repo-specific AGENTS.md file that tells AI agents how to work effectively in a repository. Reads the actual repo to extract commands, structure, conventions, and guardrails — never generates generic boilerplate. Use when a user wants to create or improve their AGENTS.md, or after a readiness report identifies a missing agent instruction file.</description>
+      <title>emerging-techniques-long-context</title>
+      <link>https://github.com/NineUPFLOW/skillmesh/tree/main/skills/emerging-techniques-long-context</link>
+      <guid>https://github.com/NineUPFLOW/skillmesh/tree/main/skills/emerging-techniques-long-context</guid>
+      <description>Extend context windows of transformer models using RoPE, YaRN, ALiBi, and position interpolation techniques. Use when processing long documents (32k-128k+ tokens), extending pre-trained models beyond original context limits, or implementing efficient positional encodings. Covers rotary embeddings, attention biases, interpolation methods, and extrapolation strategies for LLMs.</description>
     </item>
     <item>
-      <title>github-pr-reviewer</title>
-      <link>https://github.com/NineUPFLOW/skillmesh/tree/main/skills/github-pr-reviewer</link>
-      <guid>https://github.com/NineUPFLOW/skillmesh/tree/main/skills/github-pr-reviewer</guid>
-      <description>Create an automation that reviews GitHub pull requests when a configured reviewer is requested or a trigger label is applied. Starts one OpenHands review conversation per request with the pull request's exact head checked out, and publishes the review to GitHub.</description>
+      <title>emerging-techniques-model-merging</title>
+      <link>https://github.com/NineUPFLOW/skillmesh/tree/main/skills/emerging-techniques-model-merging</link>
+      <guid>https://github.com/NineUPFLOW/skillmesh/tree/main/skills/emerging-techniques-model-merging</guid>
+      <description>Merge multiple fine-tuned models using mergekit to combine capabilities without retraining. Use when creating specialized models by blending domain-specific expertise (math + coding + chat), improving performance beyond single models, or experimenting rapidly with model variants. Covers SLERP, TIES-Merging, DARE, Task Arithmetic, linear merging, and production deployment strategies.</description>
     </item>
     <item>
-      <title>migration-mapping</title>
-      <link>https://github.com/NineUPFLOW/skillmesh/tree/main/skills/migration-mapping</link>
-      <guid>https://github.com/NineUPFLOW/skillmesh/tree/main/skills/migration-mapping</guid>
-      <description>Create a mapping from source language files to target language files for code migrations. Use when evaluating or documenting a migration project.</description>
+      <title>emerging-techniques-model-pruning</title>
+      <link>https://github.com/NineUPFLOW/skillmesh/tree/main/skills/emerging-techniques-model-pruning</link>
+      <guid>https://github.com/NineUPFLOW/skillmesh/tree/main/skills/emerging-techniques-model-pruning</guid>
+      <description>Reduce LLM size and accelerate inference using pruning techniques like Wanda and SparseGPT. Use when compressing models without retraining, achieving 50% sparsity with minimal accuracy loss, or enabling faster inference on hardware accelerators. Covers unstructured pruning, structured pruning, N:M sparsity, magnitude pruning, and one-shot methods.</description>
     </item>
   </channel>
 </rss>

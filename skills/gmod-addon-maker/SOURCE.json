@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/gmod-addon-maker/SKILL.md",
-  "source_commit": "a2e50376fbd1c881c33cbd5ac7e593732e778839",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/a2e50376fbd1c881c33cbd5ac7e593732e778839/cli-tool/components/skills/gmod-addon-maker",
+  "source_commit": "8094477818a4537e2f002071eb273e49cecdec53",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/8094477818a4537e2f002071eb273e49cecdec53/cli-tool/components/skills/gmod-addon-maker",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "gmod-addon-maker",
-  "digest": "7ef0348f6b5dbfd516e38d221e18a1a804e26b2dedc3a660355dc4b8868dbf19",
+  "digest": "ba0987aefb421ca2a1fcceee12217b2a10662bc0b4bdba93b2ea92e69a0f05ea",
   "support_files": [],
-  "synced_at": "2026-12-10T17:58:31Z"
+  "synced_at": "2026-12-11T07:37:27Z"
 }

@@ -1,0 +1,16 @@
+{
+  "id": "cocomem",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/cocomem/SKILL.md",
+  "source_commit": "73a0b07d7b048b69e27705f4c619abbd3b17fcb0",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/73a0b07d7b048b69e27705f4c619abbd3b17fcb0/skills/cocomem",
+  "license": "Apache-2.0",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "cocomem",
+  "digest": "61a6bd9fef921d54477cf6f2884aa7fb1f615178b8c0c00e431f02d70232fe9e",
+  "support_files": [],
+  "synced_at": "2026-12-11T07:37:26Z"
+}

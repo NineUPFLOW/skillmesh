@@ -2,7 +2,7 @@
 
 > SQL, schema design, migrations, analytics engineering and data pipelines.
 
-[Back to the catalog](../README.md) · 187 skills
+[Back to the catalog](../README.md) · 188 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -120,6 +120,7 @@
 | [`cloud-sql-basics`](../skills/cloud-sql-basics/SKILL.md) | Creates and manages Cloud SQL instances for MySQL, PostgreSQL, and SQL Server. Handles backups, high availability, and secure connectivity for relational database workloads on Goog | community | 59 | MIT |
 | [`alloydb-basics`](../skills/alloydb-basics/SKILL.md) | Manages clusters, instances, and backups for AlloyDB for PostgreSQL, and integrates with AlloyDB MCP tools for automated database operations including AI-powered search and vector | community | 58 | MIT |
 | [`autorekt`](../skills/autorekt/SKILL.md) | Read live market data with the autorekt CLI before answering questions about prices, market moves, liquidity, positioning, options or prediction-market odds | bulk | 58 | MIT |
+| [`clearstream-sec-edgar-xbrl`](../skills/clearstream-sec-edgar-xbrl/SKILL.md) | Fetch SEC EDGAR 10-K/10-Q/8-K filings, parsed Form 4 insider XML, XBRL ratios, red flags, and RAG chunks via ClearStream MCP or Apify REST API. | bulk | 58 | MIT |
 | [`nexrad-mosaic-access`](../skills/nexrad-mosaic-access/SKILL.md) | Access official NOAA/NCEP MRMS radar and multisensor composites for a region and time; validate product, grid, domain, quality, timestamp, and provenance. | bulk | 58 | MIT |
 | [`odoo-module-developer`](../skills/odoo-module-developer/SKILL.md) | Expert guide for creating custom Odoo modules. Covers __manifest__.py, model inheritance, ORM patterns, and module structure best practices. | bulk | 58 | MIT |
 | [`odoo-orm-expert`](../skills/odoo-orm-expert/SKILL.md) | Master Odoo ORM patterns: search, browse, create, write, domain filters, computed fields, and performance-safe query techniques. | bulk | 58 | MIT |

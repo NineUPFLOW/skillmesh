@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/rust-flate2-gzip-members/SKILL.md
-  source_commit: 0cf6ea516410b588370dc9c2b85d4378483d7248
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/0cf6ea516410b588370dc9c2b85d4378483d7248/skills/rust-flate2-gzip-members"
+  source_commit: 73a0b07d7b048b69e27705f4c619abbd3b17fcb0
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/73a0b07d7b048b69e27705f4c619abbd3b17fcb0/skills/rust-flate2-gzip-members"
   upstream_name: rust-flate2-gzip-members
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-10T17:58:25Z"
+  synced_at: "2026-12-11T07:37:20Z"
   upstream_category: development
   upstream_tags: rust, compression, gzip, flate2
 ---
@@ -59,7 +59,7 @@ metadata:
 
 ## Example
 
-Run [Decode all gzip members](https://github.com/sickn33/agentic-awesome-skills/blob/0cf6ea516410b588370dc9c2b85d4378483d7248/skills/rust-flate2-gzip-members/references/decode-all-gzip-members.md). It reproduces a successful partial read, rejects a damaged or partly missing later member, checks for a missing whole member, and verifies that a framed reader preserves a following field.
+Run [Decode all gzip members](https://github.com/sickn33/agentic-awesome-skills/blob/73a0b07d7b048b69e27705f4c619abbd3b17fcb0/skills/rust-flate2-gzip-members/references/decode-all-gzip-members.md). It reproduces a successful partial read, rejects a damaged or partly missing later member, checks for a missing whole member, and verifies that a framed reader preserves a following field.
 
 ## Limitations
 

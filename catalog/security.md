@@ -2,7 +2,7 @@
 
 > AppSec, threat modeling, pentesting, secrets, supply chain and compliance hardening.
 
-[Back to the catalog](../README.md) · 313 skills
+[Back to the catalog](../README.md) · 314 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -233,6 +233,7 @@
 | [`hunt-forgot-password`](../skills/hunt-forgot-password/SKILL.md) | Hunt Forgot Password / Account Recovery Authentication Flaws | bulk | 54 | MIT |
 | [`hunt-websocket`](../skills/hunt-websocket/SKILL.md) | Hunt WebSocket vulnerabilities | bulk | 54 | MIT |
 | [`laravel-security-audit`](../skills/laravel-security-audit/SKILL.md) | Security auditor for Laravel applications. Analyzes code for vulnerabilities, misconfigurations, and insecure practices using OWASP standards and Laravel security best practices. | bulk | 54 | MIT |
+| [`little-canary`](../skills/little-canary/SKILL.md) | Screen inbound untrusted text with Little Canary and interpret routing decisions separately from behavioral coverage. | bulk | 54 | Apache-2.0 |
 | [`npm-package-exports-audit`](../skills/npm-package-exports-audit/SKILL.md) | Audit packed npm tarballs and package.json exports across ESM, CommonJS, and TypeScript consumers to catch missing entrypoints, condition ordering bugs, and declaration mismatches. | bulk | 54 | MIT |
 | [`nullclear-firewall`](../skills/nullclear-firewall/SKILL.md) | Audit EVM and Solana tokens, inspect proxies and bytecode, decode calldata or EIP-712 permits, and simulate transactions pre-sign via NullClear. | bulk | 54 | MIT |
 | [`post-quantum-crypto-audit`](../skills/post-quantum-crypto-audit/SKILL.md) | Audit or migrate cryptography in a codebase. Trace quantum exposure and legacy crypto, then verify NIST-aligned replacements, compatibility, and performance. | bulk | 54 | MIT |

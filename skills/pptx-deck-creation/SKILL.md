@@ -10,13 +10,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/pptx-deck-creation/SKILL.md
-  source_commit: 0cf6ea516410b588370dc9c2b85d4378483d7248
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/0cf6ea516410b588370dc9c2b85d4378483d7248/skills/pptx-deck-creation"
+  source_commit: 73a0b07d7b048b69e27705f4c619abbd3b17fcb0
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/73a0b07d7b048b69e27705f4c619abbd3b17fcb0/skills/pptx-deck-creation"
   upstream_name: pptx-deck-creation
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-10T17:58:25Z"
+  synced_at: "2026-12-11T07:37:19Z"
   upstream_category: office-productivity
   upstream_tags: powerpoint, pptx, presentation, slide-design, document-generation
 ---
@@ -92,7 +92,7 @@ slides with their own explicit coordinates. Do not copy, mutate, or use the
 source PPTX as a template for generated content.
 
 Select a documented design profile from
-[design profiles](https://github.com/sickn33/agentic-awesome-skills/blob/0cf6ea516410b588370dc9c2b85d4378483d7248/skills/pptx-deck-creation/references/design-profiles.md). Use the user's named profile
+[design profiles](https://github.com/sickn33/agentic-awesome-skills/blob/73a0b07d7b048b69e27705f4c619abbd3b17fcb0/skills/pptx-deck-creation/references/design-profiles.md). Use the user's named profile
 first. Use a reference deck when one is available. Otherwise, use Fluent UI
 Design Token Guidance by default, use Primer Primitives for GitHub-focused
 technical decks, and use a broader style catalog only when the user requests
@@ -173,7 +173,7 @@ requires an existing-file or OOXML workflow.
 
 ### Step 6: Validate and repair
 
-Apply the [manual audit checklist](https://github.com/sickn33/agentic-awesome-skills/blob/0cf6ea516410b588370dc9c2b85d4378483d7248/skills/pptx-deck-creation/references/audit-checklist.md) before and
+Apply the [manual audit checklist](https://github.com/sickn33/agentic-awesome-skills/blob/73a0b07d7b048b69e27705f4c619abbd3b17fcb0/skills/pptx-deck-creation/references/audit-checklist.md) before and
 after building. Check collisions, text capacity, font sizes, safe margins,
 group containment, table fit, object bounds, design context, and native
 editability. Reopen the PPTX to verify slide count, package structure, hidden
@@ -201,15 +201,15 @@ only the context needed for the task:
 * Folder-level diagnostics with one result per deck and a manifest
 * Style-master analysis with colors, fonts, layout usage, and flow patterns
 
-Use [reference-deck analysis recipes](https://github.com/sickn33/agentic-awesome-skills/blob/0cf6ea516410b588370dc9c2b85d4378483d7248/skills/pptx-deck-creation/references/reference-deck-analysis.md)
-and [reference-deck analysis patterns](https://github.com/sickn33/agentic-awesome-skills/blob/0cf6ea516410b588370dc9c2b85d4378483d7248/skills/pptx-deck-creation/references/reference-deck-analysis-patterns.md) as static implementation
+Use [reference-deck analysis recipes](https://github.com/sickn33/agentic-awesome-skills/blob/73a0b07d7b048b69e27705f4c619abbd3b17fcb0/skills/pptx-deck-creation/references/reference-deck-analysis.md)
+and [reference-deck analysis patterns](https://github.com/sickn33/agentic-awesome-skills/blob/73a0b07d7b048b69e27705f4c619abbd3b17fcb0/skills/pptx-deck-creation/references/reference-deck-analysis-patterns.md) as static implementation
 references. Use the bundled `references/ooxml-parsing.md` guidance for the
 package-part map, relationship resolution, namespace, and secure parsing
 requirements. Keep all extraction read-only.
 
 ## Visual Assets
 
-Use [visual asset guidelines](https://github.com/sickn33/agentic-awesome-skills/blob/0cf6ea516410b588370dc9c2b85d4378483d7248/skills/pptx-deck-creation/references/visual-asset-adapters.md) when an icon,
+Use [visual asset guidelines](https://github.com/sickn33/agentic-awesome-skills/blob/73a0b07d7b048b69e27705f4c619abbd3b17fcb0/skills/pptx-deck-creation/references/visual-asset-adapters.md) when an icon,
 image, SVG, or user-managed infographic is needed. Confirm image licensing
 before placing it. Record asset provenance, local path, and alt text. Never ask
 users to provide secrets in chat, and never use a placeholder when acquisition

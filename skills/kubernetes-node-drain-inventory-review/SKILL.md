@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/kubernetes-node-drain-inventory-review/SKILL.md
-  source_commit: 0cf6ea516410b588370dc9c2b85d4378483d7248
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/0cf6ea516410b588370dc9c2b85d4378483d7248/skills/kubernetes-node-drain-inventory-review"
+  source_commit: 73a0b07d7b048b69e27705f4c619abbd3b17fcb0
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/73a0b07d7b048b69e27705f4c619abbd3b17fcb0/skills/kubernetes-node-drain-inventory-review"
   upstream_name: kubernetes-node-drain-inventory-review
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-10T17:58:25Z"
+  synced_at: "2026-12-11T07:37:19Z"
   upstream_category: development
   upstream_tags: kubernetes, maintenance, inventory
 ---
@@ -33,7 +33,7 @@ Surface workload details for a node maintenance review. Track mirror and termina
 
 ## Prerequisites
 
-Project the node-scoped Kubernetes 1.34 Pod list and verified controller evidence into the fields in the reference. Use one capture and preserve unknown ownership. The harness uses Python 3.12 and its standard library. Use [the verification reference](https://github.com/sickn33/agentic-awesome-skills/blob/0cf6ea516410b588370dc9c2b85d4378483d7248/skills/kubernetes-node-drain-inventory-review/references/verification.md) for the input contract and runnable block.
+Project the node-scoped Kubernetes 1.34 Pod list and verified controller evidence into the fields in the reference. Use one capture and preserve unknown ownership. The harness uses Python 3.12 and its standard library. Use [the verification reference](https://github.com/sickn33/agentic-awesome-skills/blob/73a0b07d7b048b69e27705f4c619abbd3b17fcb0/skills/kubernetes-node-drain-inventory-review/references/verification.md) for the input contract and runnable block.
 
 ## How It Works
 

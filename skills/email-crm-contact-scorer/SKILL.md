@@ -9,20 +9,20 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/email-crm-contact-scorer/SKILL.md
-  source_commit: 0cf6ea516410b588370dc9c2b85d4378483d7248
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/0cf6ea516410b588370dc9c2b85d4378483d7248/skills/email-crm-contact-scorer"
+  source_commit: 73a0b07d7b048b69e27705f4c619abbd3b17fcb0
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/73a0b07d7b048b69e27705f4c619abbd3b17fcb0/skills/email-crm-contact-scorer"
   upstream_name: email-crm-contact-scorer
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-10T17:58:25Z"
+  synced_at: "2026-12-11T07:37:19Z"
   upstream_category: productivity
   upstream_tags: email, crm, contacts, deduplication, lead-scoring
 ---
 
 # Email CRM Contact Scorer
 
-Adapted from [neutral-Stage/gmail-mcp-server](https://github.com/neutral-Stage/gmail-mcp-server/tree/2b695cd107fc61ea967035ca5f8542c7df1ff063/skills/email-crm-contact-scorer) at commit `2b695cd107fc61ea967035ca5f8542c7df1ff063` (MIT license retained in `LICENSE`). Because this markdown catalog intake excludes executable Python helpers, the deterministic filtering and tiering rules from `crm_scorer.py` are documented inline and in [CRM scoring rubric reference](https://github.com/sickn33/agentic-awesome-skills/blob/0cf6ea516410b588370dc9c2b85d4378483d7248/skills/email-crm-contact-scorer/references/crm-scoring-rubric.md).
+Adapted from [neutral-Stage/gmail-mcp-server](https://github.com/neutral-Stage/gmail-mcp-server/tree/2b695cd107fc61ea967035ca5f8542c7df1ff063/skills/email-crm-contact-scorer) at commit `2b695cd107fc61ea967035ca5f8542c7df1ff063` (MIT license retained in `LICENSE`). Because this markdown catalog intake excludes executable Python helpers, the deterministic filtering and tiering rules from `crm_scorer.py` are documented inline and in [CRM scoring rubric reference](https://github.com/sickn33/agentic-awesome-skills/blob/73a0b07d7b048b69e27705f4c619abbd3b17fcb0/skills/email-crm-contact-scorer/references/crm-scoring-rubric.md).
 
 ## Overview
 
@@ -41,7 +41,7 @@ Compared with existing skills in this catalog:
 ## Prerequisites
 
 - User-supplied JSON array or object (`contacts`, `addresses`, `items`, or `records`) containing `{ email, name?, count? }`, plus optional internal domain exclusion (`my_domain`). Requires no mailbox write access, network requests, or API keys.
-- Consult [CRM scoring rubric reference](https://github.com/sickn33/agentic-awesome-skills/blob/0cf6ea516410b588370dc9c2b85d4378483d7248/skills/email-crm-contact-scorer/references/crm-scoring-rubric.md) for exact automated sender lists, free webmail domains, tier weights, and formula-escaping rules.
+- Consult [CRM scoring rubric reference](https://github.com/sickn33/agentic-awesome-skills/blob/73a0b07d7b048b69e27705f4c619abbd3b17fcb0/skills/email-crm-contact-scorer/references/crm-scoring-rubric.md) for exact automated sender lists, free webmail domains, tier weights, and formula-escaping rules.
 
 ## How It Works
 
@@ -51,7 +51,7 @@ Collect user-supplied `{ email, name?, count? }` rows (defaulting `count` to `1`
 
 ### 2. Filter noise and deduplicate deterministically
 
-Apply the exclusion and scoring rules defined in [CRM scoring rubric reference](https://github.com/sickn33/agentic-awesome-skills/blob/0cf6ea516410b588370dc9c2b85d4378483d7248/skills/email-crm-contact-scorer/references/crm-scoring-rubric.md):
+Apply the exclusion and scoring rules defined in [CRM scoring rubric reference](https://github.com/sickn33/agentic-awesome-skills/blob/73a0b07d7b048b69e27705f4c619abbd3b17fcb0/skills/email-crm-contact-scorer/references/crm-scoring-rubric.md):
 
 1. Lowercase and validate email syntax; exclude invalid strings (`excluded_invalid`).
 2. Exclude exact matches against `my_domain` (`excluded_internal`).
@@ -61,7 +61,7 @@ Apply the exclusion and scoring rules defined in [CRM scoring rubric reference](
 
 ### 3. Present CRM table, enrichment batch, and CSV export
 
-Output exclusion counts, ranked contacts, and `recommended_company_enrichment_batch` (unique corporate domains only, up to `max_enrich`) for explicit human approval. For CSV output, use the export controls in the [scoring rubric](https://github.com/sickn33/agentic-awesome-skills/blob/0cf6ea516410b588370dc9c2b85d4378483d7248/skills/email-crm-contact-scorer/references/crm-scoring-rubric.md) and name the intended importer.
+Output exclusion counts, ranked contacts, and `recommended_company_enrichment_batch` (unique corporate domains only, up to `max_enrich`) for explicit human approval. For CSV output, use the export controls in the [scoring rubric](https://github.com/sickn33/agentic-awesome-skills/blob/73a0b07d7b048b69e27705f4c619abbd3b17fcb0/skills/email-crm-contact-scorer/references/crm-scoring-rubric.md) and name the intended importer.
 
 ## Examples
 

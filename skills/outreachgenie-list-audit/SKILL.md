@@ -10,13 +10,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/outreachgenie-list-audit/SKILL.md
-  source_commit: 0cf6ea516410b588370dc9c2b85d4378483d7248
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/0cf6ea516410b588370dc9c2b85d4378483d7248/skills/outreachgenie-list-audit"
+  source_commit: 73a0b07d7b048b69e27705f4c619abbd3b17fcb0
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/73a0b07d7b048b69e27705f4c619abbd3b17fcb0/skills/outreachgenie-list-audit"
   upstream_name: outreachgenie-list-audit
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-10T17:58:25Z"
+  synced_at: "2026-12-11T07:37:19Z"
   upstream_category: business
   upstream_tags: crm, prospecting, personalization, mcp, data-quality
 ---
@@ -34,7 +34,7 @@ Use when the user wants to inspect saved OutreachGenie lists against a specific 
 ## Start with the available mode
 
 - **Existing snapshot or demo:** run the local helper directly. The supplied fixture is entirely fictional and needs no account.
-- **Connected workspace:** read [setup.md](https://github.com/sickn33/agentic-awesome-skills/blob/0cf6ea516410b588370dc9c2b85d4378483d7248/skills/outreachgenie-list-audit/references/setup.md) for prerequisites and privacy, then [capture.md](https://github.com/sickn33/agentic-awesome-skills/blob/0cf6ea516410b588370dc9c2b85d4378483d7248/skills/outreachgenie-list-audit/references/capture.md) for exact payloads and pagination. An OutreachGenie account, accessible saved lists/flow, a connected MCP host and local Python 3.10+ are required. Browser-only chat hosts may lack the local execution needed for this helper.
+- **Connected workspace:** read [setup.md](https://github.com/sickn33/agentic-awesome-skills/blob/73a0b07d7b048b69e27705f4c619abbd3b17fcb0/skills/outreachgenie-list-audit/references/setup.md) for prerequisites and privacy, then [capture.md](https://github.com/sickn33/agentic-awesome-skills/blob/73a0b07d7b048b69e27705f4c619abbd3b17fcb0/skills/outreachgenie-list-audit/references/capture.md) for exact payloads and pagination. An OutreachGenie account, accessible saved lists/flow, a connected MCP host and local Python 3.10+ are required. Browser-only chat hosts may lack the local execution needed for this helper.
 
 If the user gives names rather than IDs, the optional read tools `list_prospect_lists` and `list_flows` can find candidates. `get_prospect_lists` is a different tool: it lists memberships for one prospect. Resolve ambiguity before auditing a different workspace or list. Do not invent IDs or silently select the first match.
 
@@ -51,7 +51,7 @@ If the user gives names rather than IDs, the optional read tools `list_prospect_
    The report directory must not exist. The helper performs no network calls. It creates JSON and Markdown reports with owner-only filesystem permissions on POSIX; operating-system ACL behavior elsewhere is unverified. A CLI exit code of 0 means the report was produced, not that the flow is ready.
 4. Read `audit-report.json`, then explain membership coverage, specific template findings and unknowns. Use IDs to locate records, not raw contact details or copied message bodies. Separate list metadata availability from per-prospect saved values. The helper checks all saved supported action nodes, including unreachable nodes; it does not simulate the graph.
 
-Use [checks.md](https://github.com/sickn33/agentic-awesome-skills/blob/0cf6ea516410b588370dc9c2b85d4378483d7248/skills/outreachgenie-list-audit/references/checks.md) to interpret codes and limitations. If pagination or data changed during capture, report the incompleteness. For more than 1,000 selected-list memberships, narrow the requested scope or audit a clearly labelled partial capture; never call it a full-workspace audit.
+Use [checks.md](https://github.com/sickn33/agentic-awesome-skills/blob/73a0b07d7b048b69e27705f4c619abbd3b17fcb0/skills/outreachgenie-list-audit/references/checks.md) to interpret codes and limitations. If pagination or data changed during capture, report the incompleteness. For more than 1,000 selected-list memberships, narrow the requested scope or audit a clearly labelled partial capture; never call it a full-workspace audit.
 
 ## Examples
 

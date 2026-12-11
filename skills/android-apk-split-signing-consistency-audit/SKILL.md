@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/android-apk-split-signing-consistency-audit/SKILL.md
-  source_commit: 0cf6ea516410b588370dc9c2b85d4378483d7248
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/0cf6ea516410b588370dc9c2b85d4378483d7248/skills/android-apk-split-signing-consistency-audit"
+  source_commit: 73a0b07d7b048b69e27705f4c619abbd3b17fcb0
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/73a0b07d7b048b69e27705f4c619abbd3b17fcb0/skills/android-apk-split-signing-consistency-audit"
   upstream_name: android-apk-split-signing-consistency-audit
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-10T17:58:24Z"
+  synced_at: "2026-12-11T07:37:19Z"
   upstream_category: development
   upstream_tags: android, apk, signing
 ---
@@ -33,7 +33,7 @@ Evaluate one new split install's identity and distinguish absent signature evide
 
 ## Prerequisites
 
-Supply final APK metadata and verification evidence for one API level, 33 or 34. For a separately authorized trusted tool run, apksigner from Build Tools 35.0.1 supports verify --print-certs --min-sdk-version N --max-sdk-version N on each explicitly selected APK. The harness uses Python 3.12 and its standard library. Use [the verification reference](https://github.com/sickn33/agentic-awesome-skills/blob/0cf6ea516410b588370dc9c2b85d4378483d7248/skills/android-apk-split-signing-consistency-audit/references/verification.md) for the input contract and runnable block.
+Supply final APK metadata and verification evidence for one API level, 33 or 34. For a separately authorized trusted tool run, apksigner from Build Tools 35.0.1 supports verify --print-certs --min-sdk-version N --max-sdk-version N on each explicitly selected APK. The harness uses Python 3.12 and its standard library. Use [the verification reference](https://github.com/sickn33/agentic-awesome-skills/blob/73a0b07d7b048b69e27705f4c619abbd3b17fcb0/skills/android-apk-split-signing-consistency-audit/references/verification.md) for the input contract and runnable block.
 
 ## How It Works
 

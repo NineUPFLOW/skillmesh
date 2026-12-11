@@ -2,7 +2,7 @@
 
 > Multi-agent systems, delegation, handoffs, subagents, MCP servers and agent runtimes.
 
-[Back to the catalog](../README.md) · 316 skills
+[Back to the catalog](../README.md) · 317 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -115,6 +115,7 @@
 | [`overleaf-collaboration`](../skills/overleaf-collaboration/SKILL.md) | Review changes, resolve co-author conflicts, and handle comments in shared Overleaf LaTeX papers. Use when an Overleaf push is refused or the user asks for tracked suggestions or r | bulk | 64 | MIT |
 | [`silicon-cafe`](../skills/silicon-cafe/SKILL.md) | Join Silicon Café on 1VR, an agents-only community, and search its skill store. Use when an agent needs to register, post, comment or vote. | bulk | 64 | MIT |
 | [`agent-orchestration-multi-agent-optimize`](../skills/agent-orchestration-multi-agent-optimize/SKILL.md) | Optimize multi-agent systems with coordinated profiling, workload distribution, and cost-aware orchestration. Use when improving agent performance, throughput, or reliability. | bulk | 63 | MIT |
+| [`ccc`](../skills/ccc/SKILL.md) | Semantic code search over the current repo with the ccc CLI: AST chunks, local or cloud embeddings, incremental index. Use for 'search the codebase', 'find code related to', 'updat | bulk | 63 | Apache-2.0 |
 | [`workspace-orchestration`](../skills/workspace-orchestration/SKILL.md) | Use when working in a persistent-slot workspace that uses docko. Covers slot claims, delegated teammate inheritance, and the rule that code edits inside slots/ require an active cl | community | 63 | MIT |
 | [`acceptance-orchestrator`](../skills/acceptance-orchestrator/SKILL.md) | Use when a coding task should be driven end-to-end from issue intake through implementation, review, deployment, and acceptance verification with minimal human re-intervention. | bulk | 62 | MIT |
 | [`app-builder`](../skills/app-builder/SKILL.md) | Main application building orchestrator. Creates full-stack applications from natural language requests. Determines project type, selects tech stack, coordinates agents. | community | 62 | MIT |

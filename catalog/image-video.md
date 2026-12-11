@@ -2,7 +2,7 @@
 
 > Image generation, editing, video production, animation and audio.
 
-[Back to the catalog](../README.md) · 104 skills
+[Back to the catalog](../README.md) · 108 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -38,6 +38,7 @@
 | [`motion-canvas`](../skills/motion-canvas/SKILL.md) | Complete production-ready guide for Motion Canvas with ESM/CommonJS workarounds, full setup templates, and troubleshooting for programmatic video creation using TypeScript | community | 65 | MIT |
 | [`recommerce-kits`](../skills/recommerce-kits/SKILL.md) | Assemble a complete setup from new or pre-owned items for an outcome such as recording a podcast, starting photography, or equipping a workshop. Use when several components must wo | community | 65 | MIT |
 | [`image-alt-tag-generator`](../skills/image-alt-tag-generator/SKILL.md) | Image Alt Tag Generator. Use when working with image or accurate image description and page context. | bulk | 64 | MIT |
+| [`reelcue`](../skills/reelcue/SKILL.md) | Score a video from a music reference: original score in that style, sound effects timed to on-screen actions, dialogue kept. Local Python and FFmpeg, no generation account. Use for | bulk | 64 | MIT |
 | [`remotion`](../skills/remotion/SKILL.md) | Best practices and comprehensive guide for Remotion - programmatic video creation in React with animations, compositions, and media handling | community | 64 | MIT |
 | [`reverse-image-search`](../skills/reverse-image-search/SKILL.md) | Reverse Image Search. Use when working with image or public image URL. | bulk | 64 | MIT |
 | [`fixing-motion-performance`](../skills/fixing-motion-performance/SKILL.md) | Audit and fix animation performance issues including layout thrashing, compositor properties, scroll-linked motion, and blur effects. Use when animations stutter, transitions jank, | bulk | 61 | MIT |
@@ -72,6 +73,7 @@
 | [`voice-cloning-studio`](../skills/voice-cloning-studio/SKILL.md) | Install and use the official AI Voice Cloning package, pinned by digest, for paid hosted work on the Beatra service. | bulk | 60 | MIT-0 |
 | [`voiceover-narration-studio`](../skills/voiceover-narration-studio/SKILL.md) | Install and use the official AI Voiceover Generator package, pinned by digest, for paid hosted work on the Beatra service. | bulk | 60 | MIT-0 |
 | [`wechat-cover-maker`](../skills/wechat-cover-maker/SKILL.md) | Install and use the official WeChat Article Cover package, pinned by digest, for paid hosted work on the Beatra service. | bulk | 60 | MIT-0 |
+| [`yir-media`](../skills/yir-media/SKILL.md) | Generate images, videos, audio and 3D models through the Yir API: one key for many models, quote first, submit once with an idempotency key, poll and download. | bulk | 60 | MIT |
 | [`zhongcao-cover-maker`](../skills/zhongcao-cover-maker/SKILL.md) | Install and use the official Xiaohongshu Cover Maker package, pinned by digest, for paid hosted work on the Beatra service. | bulk | 60 | MIT-0 |
 | [`chatcut-video-editor`](../skills/chatcut-video-editor/SKILL.md) | Connect to ChatCut's official MCP server and agent plugin (pinned by commit) to edit real footage by transcript, add styled captions and motion graphics, and export an editable mul | bulk | 58 | Apache-2.0 |
 | [`ffmpeg-lufs-voiceover-mastering`](../skills/ffmpeg-lufs-voiceover-mastering/SKILL.md) | Master voiceovers and optional BGM locally to -14 LUFS (-1.0 dBTP) with two-pass FFmpeg EBU R128 loudnorm, sidechain ducking, and final loudness verification. | bulk | 58 | MIT |
@@ -80,7 +82,9 @@
 | [`podcast-generation`](../skills/podcast-generation/SKILL.md) | Generate real audio narratives from text content using Azure OpenAI's Realtime API. | bulk | 58 | MIT |
 | [`seek-and-analyze-video`](../skills/seek-and-analyze-video/SKILL.md) | Seek and analyze video content using Memories.ai Large Visual Memory Model for persistent video intelligence | bulk | 58 | MIT |
 | [`sync-lipsync`](../skills/sync-lipsync/SKILL.md) | Lip-sync an existing video of a real person to new audio or a typed script with sync. labs through its hosted MCP server, quoting the cost and waiting for approval first. | bulk | 58 | MIT |
+| [`veida-image-studio`](../skills/veida-image-studio/SKILL.md) | Compose structured text-to-image and photo-edit prompts, and connect MCP-capable agents to the hosted Veida AI endpoint for image generation and photo editing. | bulk | 58 | MIT |
 | [`remotion-render`](../skills/remotion-render/SKILL.md) | Export a Remotion video | bulk | 57 | MIT |
+| [`faster-whisper-karaoke-silence-cutter`](../skills/faster-whisper-karaoke-silence-cutter/SKILL.md) | Trim dead air (>0.35s pauses) with breath padding and generate 9:16 safe-zone word-highlighted ASS karaoke captions locally using faster-whisper (MIT) and FFmpeg. | bulk | 56 | MIT |
 | [`generate-nanobanana`](../skills/generate-nanobanana/SKILL.md) | Generate and edit images/video with Google's Gemini media models (Nano Banana 2/Pro, Gemini Omni Flash), with cost-approval gates, reference-image support, and a prompt/output log | bulk | 56 | MIT |
 | [`imagera-media`](../skills/imagera-media/SKILL.md) | Generate or edit images, video clips, voiceovers and music through the hosted Imagera MCP server, quoting the credit cost and getting approval before each paid call. | bulk | 56 | MIT |
 | [`sfxmint`](../skills/sfxmint/SKILL.md) | Find and add free CC0 sound effects to an app, game or video by event, set or description over a keyless API or MCP; generate a missing sound with an API key. | bulk | 56 | CC0-1.0 |

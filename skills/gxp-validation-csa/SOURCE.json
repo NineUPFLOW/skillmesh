@@ -1,0 +1,16 @@
+{
+  "id": "gxp-validation-csa",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/gxp-validation-csa/SKILL.md",
+  "source_commit": "73a0b07d7b048b69e27705f4c619abbd3b17fcb0",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/73a0b07d7b048b69e27705f4c619abbd3b17fcb0/skills/gxp-validation-csa",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "gxp-validation-csa",
+  "digest": "a1e2d7ff92300b4fb2c991e397cf187eedcefcb2420c2feba4357cc0347b82fc",
+  "support_files": [],
+  "synced_at": "2026-12-11T07:37:27Z"
+}

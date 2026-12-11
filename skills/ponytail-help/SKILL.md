@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: DietrichGebert/ponytail
   source_path: ".openclaw/skills/ponytail-help/SKILL.md"
-  source_commit: 2f9ecb8af28c4a9382bf2004710a1b1078dc1ffb
-  source_url: "https://github.com/DietrichGebert/ponytail/tree/2f9ecb8af28c4a9382bf2004710a1b1078dc1ffb/.openclaw/skills/ponytail-help"
+  source_commit: 14f133a35df6c6e629faaec19135c0aa79d05665
+  source_url: "https://github.com/DietrichGebert/ponytail/tree/14f133a35df6c6e629faaec19135c0aa79d05665/.openclaw/skills/ponytail-help"
   upstream_name: ponytail-help
   upstream_license: MIT
   attribution: DietrichGebert
   tier: auto
-  synced_at: "2026-12-10T17:58:26Z"
+  synced_at: "2026-12-11T07:37:21Z"
 ---
 
 # Ponytail Help

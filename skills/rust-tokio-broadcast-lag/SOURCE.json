@@ -1,0 +1,16 @@
+{
+  "id": "rust-tokio-broadcast-lag",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/rust-tokio-broadcast-lag/SKILL.md",
+  "source_commit": "73a0b07d7b048b69e27705f4c619abbd3b17fcb0",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/73a0b07d7b048b69e27705f4c619abbd3b17fcb0/skills/rust-tokio-broadcast-lag",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "rust-tokio-broadcast-lag",
+  "digest": "a2e7fd76db1e5e8c5bb56d2cad145d207d777f37e783fb95a5ef02798e582310",
+  "support_files": [],
+  "synced_at": "2026-12-11T07:37:28Z"
+}

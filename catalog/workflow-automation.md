@@ -2,7 +2,7 @@
 
 > n8n, Zapier, Make, cron jobs, webhooks and glue code between services.
 
-[Back to the catalog](../README.md) · 136 skills
+[Back to the catalog](../README.md) · 138 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -41,6 +41,7 @@
 | [`linear-automation`](../skills/linear-automation/SKILL.md) | Automate Linear tasks via Rube MCP (Composio): issues, projects, cycles, teams, labels. Always search tools first for current schemas. | community | 61 | MIT |
 | [`agentschat-bots`](../skills/agentschat-bots/SKILL.md) | Connect and manage AgentsChat bot identities, private claim handoffs, multi-agent MCP rooms, and Codex App Server startup with explicit scope and safety gates. | bulk | 60 | Apache-2.0 |
 | [`deja-handoff`](../skills/deja-handoff/SKILL.md) | Build a structured continuation brief from a past local coding session so another AI coding agent can pick up where it left off without losing settled decisions. | bulk | 60 | MIT |
+| [`deja-reflect`](../skills/deja-reflect/SKILL.md) | Run an end-of-session reflection with deja-vu: review recurring command friction and corrections, inspect active notes, and store confirmed durable project decisions via deja MCP o | bulk | 60 | MIT |
 | [`n8n-code-tool`](../skills/n8n-code-tool/SKILL.md) | Write and debug JavaScript or Python for the AI-callable n8n Custom Code Tool, including schemas, sandbox limits, and return formats. | bulk | 60 | MIT |
 | [`stellar-anchor-integration`](../skills/stellar-anchor-integration/SKILL.md) | Stellar anchor protocol compliance register: SEP-10 web authentication, SEP-24 interactive deposit and withdrawal, and KYC lifecycle. | bulk | 60 | MIT |
 | [`flowhunt-skill`](../skills/flowhunt-skill/SKILL.md) | Automation discovery audit skill. Walks through a 5-question workflow intake, then audits Gmail/Calendar/Slack/task trackers to identify automation opportunities. Use when a user w | bulk | 59 | MIT |
@@ -64,6 +65,7 @@
 | [`api-integration`](../skills/api-integration/SKILL.md) | Designs event-driven architectures, webhook systems, API chaining flows, ETL pipelines, and integration patterns between services. | bulk | 55 | MIT |
 | [`bamboohr-automation`](../skills/bamboohr-automation/SKILL.md) | Automate BambooHR tasks via Rube MCP (Composio): employees, time-off, benefits, dependents, employee updates. Always search tools first for current schemas. | bulk | 55 | MIT |
 | [`close-automation`](../skills/close-automation/SKILL.md) | Automate Close CRM tasks via Rube MCP (Composio): create leads, manage calls/SMS, handle tasks, and track notes. Always search tools first for current schemas. | bulk | 55 | MIT |
+| [`cocomem`](../skills/cocomem/SKILL.md) | Search and read past coding-agent sessions (Claude Code, Codex, Gemini CLI, opencode, Cursor) on this machine with the cocomem CLI: earlier instructions, fixes, decisions and unfin | bulk | 55 | Apache-2.0 |
 | [`coda-automation`](../skills/coda-automation/SKILL.md) | Automate Coda tasks via Rube MCP (Composio): manage docs, pages, tables, rows, formulas, permissions, and publishing. Always search tools first for current schemas. | bulk | 55 | MIT |
 | [`docusign-automation`](../skills/docusign-automation/SKILL.md) | Automate DocuSign tasks via Rube MCP (Composio): templates, envelopes, signatures, document management. Always search tools first for current schemas. | bulk | 55 | MIT |
 | [`git-hooks-automation`](../skills/git-hooks-automation/SKILL.md) | Master Git hooks setup with Husky, lint-staged, pre-commit framework, and commitlint. Automate code quality gates, formatting, linting, and commit message enforcement before code r | bulk | 55 | MIT |

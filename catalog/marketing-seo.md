@@ -2,7 +2,7 @@
 
 > SEO audits, content strategy, campaigns, analytics and growth experiments.
 
-[Back to the catalog](../README.md) · 291 skills
+[Back to the catalog](../README.md) · 292 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -220,6 +220,7 @@
 | [`social-metadata-hardening`](../skills/social-metadata-hardening/SKILL.md) | Fix social sharing previews so URLs render as rich cards on Facebook, LinkedIn, X/Twitter, WhatsApp, Telegram, and more. Covers OG tags, Twitter cards, absolute image URLs, and deb | bulk | 55 | MIT |
 | [`unslop-seo`](../skills/unslop-seo/SKILL.md) | Edit existing SEO and answer-engine content for plain language, accurate entities, cited claims and readable heading structure. | bulk | 55 | MIT |
 | [`vs-and-alternatives`](../skills/vs-and-alternatives/SKILL.md) | Draft evidence-backed comparison and alternative pages using sourced switching reasons, pricing scenarios and migration details. | bulk | 55 | MIT |
+| [`a7s-analytics`](../skills/a7s-analytics/SKILL.md) | Install A7s (<2 KB web & AI analytics), migrate history from GA4/Plausible/Umami/Fathom/Matomo, or audit traffic, AI crawlers, GSC SEO radars, Cloudflare 4xx/5xx, and revenue via A | bulk | 54 | MIT |
 | [`boring-marketing-find-local-clients`](../skills/boring-marketing-find-local-clients/SKILL.md) | Build a ranked list of local businesses from public search and directory evidence. | bulk | 54 | MIT |
 | [`boring-marketing-landing-page`](../skills/boring-marketing-landing-page/SKILL.md) | Build or audit a mobile-first offer page with message match and conversion checks. | bulk | 54 | MIT |
 | [`boring-marketing-lead-magnet`](../skills/boring-marketing-lead-magnet/SKILL.md) | Research and prototype a useful opt-in resource, quiz or calculator. | bulk | 54 | MIT |

@@ -2,7 +2,7 @@
 
 > REST, GraphQL, gRPC, auth, queues, microservices and server-side architecture.
 
-[Back to the catalog](../README.md) · 261 skills
+[Back to the catalog](../README.md) · 266 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -244,7 +244,12 @@
 | [`rust-semver-prerelease-selection`](../skills/rust-semver-prerelease-selection/SKILL.md) | Select Rust semver prereleases for a named release line. Verify VersionReq admission for preview versions separately from version precedence. | bulk | 52 | MIT |
 | [`rust-serde-field-alias-conflicts`](../skills/rust-serde-field-alias-conflicts/SKILL.md) | Migrate renamed JSON fields in Rust Serde. Test alias collisions and accept agreeing old and new keys when the wire contract permits both. | bulk | 52 | MIT |
 | [`rust-slice-duplicate-key-ranges`](../skills/rust-slice-duplicate-key-ranges/SKILL.md) | Find every duplicate key or a bounded window in a Rust sorted slice. Use partition_point to preserve interval boundaries and verify equal-key order. | bulk | 52 | MIT |
+| [`rust-tokio-broadcast-lag`](../skills/rust-tokio-broadcast-lag/SKILL.md) | Recover a Tokio broadcast receiver after Lagged. Verify retained messages, resynchronize revisioned state, and avoid duplicate updates after a snapshot refresh. | bulk | 52 | MIT |
 | [`rust-tokio-child-timeout-cleanup`](../skills/rust-tokio-child-timeout-cleanup/SKILL.md) | Clean up a Tokio child process after an elapsed wait. Preserve ownership, request termination, and verify exit with a local Windows fixture. | bulk | 52 | MIT |
+| [`rust-tokio-interval-missed-ticks`](../skills/rust-tokio-interval-missed-ticks/SKILL.md) | Choose and test Tokio interval behavior after missed ticks. Prevent unintended catch-up bursts and preserve the schedule required by the caller. | bulk | 52 | MIT |
+| [`rust-tokio-mpsc-send-cancellation`](../skills/rust-tokio-mpsc-send-cancellation/SKILL.md) | Keep an owned message when a Tokio mpsc send loses a select race. Reserve capacity first and verify retry and receiver closure behavior. | bulk | 52 | MIT |
+| [`rust-tokio-notify-waiter-registration`](../skills/rust-tokio-notify-waiter-registration/SKILL.md) | Prevent stranded Tokio Notify waiters in a multi-consumer queue. Register before checking state and verify coalesced notifications deterministically. | bulk | 52 | MIT |
+| [`rust-tokio-watch-updates`](../skills/rust-tokio-watch-updates/SKILL.md) | Fix Tokio watch receivers that apply a state twice or expect every update. Handle initial snapshots, mark the value actually read, and drain a final unseen value. | bulk | 52 | MIT |
 | [`rust-tower-service-readiness`](../skills/rust-tower-service-readiness/SKILL.md) | Repair Tower middleware that polls one Rust service handle and calls a clone. Keep readiness, backpressure reservations, and calls on the same service instance. | bulk | 52 | MIT |
 | [`rust-utf8-incremental-decoding`](../skills/rust-utf8-incremental-decoding/SKILL.md) | Decode Rust UTF-8 across byte chunks without corrupting split characters. Verify decoder state, malformed input, and unfinished sequences at EOF. | bulk | 52 | MIT |
 | [`rust-vectored-short-writes`](../skills/rust-vectored-short-writes/SKILL.md) | Repair Rust vectored writes that silently emit only part of a frame. Advance IoSlice buffers across short writes and handle interruption and zero progress. | bulk | 52 | MIT |

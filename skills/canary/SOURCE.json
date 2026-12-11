@@ -4,13 +4,13 @@
   "source_id": "garrytan-gstack",
   "source": "garrytan/gstack",
   "source_path": "canary/SKILL.md",
-  "source_commit": "42cdafbb61bc48e67cfa115b7b6895e5d716874b",
-  "source_url": "https://github.com/garrytan/gstack/tree/42cdafbb61bc48e67cfa115b7b6895e5d716874b/canary",
+  "source_commit": "0206aabc48afc7cc40c5279d4f468e03959529a2",
+  "source_url": "https://github.com/garrytan/gstack/tree/0206aabc48afc7cc40c5279d4f468e03959529a2/canary",
   "license": "MIT",
   "attribution": "garrytan",
   "tier": "auto",
   "upstream_name": "canary",
-  "digest": "33753afe0b1dd67743bf60a022dcc265e9b8f7354176c705c863021b044a1fbb",
+  "digest": "8b90af743ce27b71e611faaf5325226175c1bae61a37ffd86c7861d643f243fa",
   "support_files": [],
-  "synced_at": "2026-12-10T21:17:57Z"
+  "synced_at": "2026-12-11T07:37:26Z"
 }
