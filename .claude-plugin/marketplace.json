@@ -6,13 +6,13 @@
   },
   "metadata": {
     "description": "Open, auto-synced catalog of AI agent skills",
-    "version": "1.34.4085",
+    "version": "1.34.4086",
     "repository": "https://github.com/NineUPFLOW/skillmesh"
   },
   "plugins": [
     {
       "name": "skillmesh",
-      "description": "4,085 skills across 34 categories: engineering, security, data, marketing, design, operations and more. Synced nightly from public repositories with per-skill provenance.",
+      "description": "4,086 skills across 34 categories: engineering, security, data, marketing, design, operations and more. Synced nightly from public repositories with per-skill provenance.",
       "source": "./",
       "strict": false
     }

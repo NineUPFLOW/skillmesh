@@ -4,16 +4,16 @@
   "source_id": "openhands",
   "source": "OpenHands/extensions",
   "source_path": "skills/vercel/SKILL.md",
-  "source_commit": "c40a36f7ee8e11f5ad6b3011356b895a2b1d25f8",
-  "source_url": "https://github.com/OpenHands/extensions/tree/c40a36f7ee8e11f5ad6b3011356b895a2b1d25f8/skills/vercel",
+  "source_commit": "d8edbfad40ce7426bcb0f85179c13e2ec94ae758",
+  "source_url": "https://github.com/OpenHands/extensions/tree/d8edbfad40ce7426bcb0f85179c13e2ec94ae758/skills/vercel",
   "license": "MIT",
   "attribution": "OpenHands",
   "tier": "core",
   "upstream_name": "vercel",
-  "digest": "449d6e8f23965e1d3f90f770115aa5938e6140467135ba44b832da1b57e21d23",
+  "digest": "5c37e3711dd06ec21eb81bd55976d989c97dfdc93c2ea748d29eb9e876368d8a",
   "support_files": [
     ".plugin/plugin.json",
     "README.md"
   ],
-  "synced_at": "2026-12-10T05:41:48Z"
+  "synced_at": "2026-12-11T19:20:04Z"
 }

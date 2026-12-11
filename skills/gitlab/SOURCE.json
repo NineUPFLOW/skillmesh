@@ -4,16 +4,16 @@
   "source_id": "openhands",
   "source": "OpenHands/extensions",
   "source_path": "skills/gitlab/SKILL.md",
-  "source_commit": "c40a36f7ee8e11f5ad6b3011356b895a2b1d25f8",
-  "source_url": "https://github.com/OpenHands/extensions/tree/c40a36f7ee8e11f5ad6b3011356b895a2b1d25f8/skills/gitlab",
+  "source_commit": "d8edbfad40ce7426bcb0f85179c13e2ec94ae758",
+  "source_url": "https://github.com/OpenHands/extensions/tree/d8edbfad40ce7426bcb0f85179c13e2ec94ae758/skills/gitlab",
   "license": "MIT",
   "attribution": "OpenHands",
   "tier": "core",
   "upstream_name": "gitlab",
-  "digest": "ad1672ce057478391f6d11efa5260e6d8c631276d641e7a1f8f3d781c18a132a",
+  "digest": "1ce89903f80da6f0312e8c14ea0fba9cee28e284cd180f813a3fc89d68e4b1fb",
   "support_files": [
     ".plugin/plugin.json",
     "README.md"
   ],
-  "synced_at": "2026-12-10T05:41:41Z"
+  "synced_at": "2026-12-11T19:19:56Z"
 }

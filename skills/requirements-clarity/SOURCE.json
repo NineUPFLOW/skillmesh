@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/productivity/requirements-clarity/SKILL.md",
-  "source_commit": "8094477818a4537e2f002071eb273e49cecdec53",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/8094477818a4537e2f002071eb273e49cecdec53/cli-tool/components/skills/productivity/requirements-clarity",
+  "source_commit": "e0013f8d5b2527f66e2ca2cc7c279328b65fbd64",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/e0013f8d5b2527f66e2ca2cc7c279328b65fbd64/cli-tool/components/skills/productivity/requirements-clarity",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "requirements-clarity",
-  "digest": "81afc2eda6b2d838439230ba7f900a52daccdeb586cb8b1426c61fd60b594a11",
+  "digest": "15bc3baa5c83dc7b57721baefaa8b0f444f2046275d35bb8c92a04e43ffc4b34",
   "support_files": [],
-  "synced_at": "2026-12-11T07:37:28Z"
+  "synced_at": "2026-12-11T19:20:00Z"
 }

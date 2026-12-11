@@ -18,13 +18,13 @@ metadata:
   origin: upstream
   source: OpenHands/extensions
   source_path: skills/openhands-enterprise-troubleshooting/SKILL.md
-  source_commit: c40a36f7ee8e11f5ad6b3011356b895a2b1d25f8
-  source_url: "https://github.com/OpenHands/extensions/tree/c40a36f7ee8e11f5ad6b3011356b895a2b1d25f8/skills/openhands-enterprise-troubleshooting"
+  source_commit: d8edbfad40ce7426bcb0f85179c13e2ec94ae758
+  source_url: "https://github.com/OpenHands/extensions/tree/d8edbfad40ce7426bcb0f85179c13e2ec94ae758/skills/openhands-enterprise-troubleshooting"
   upstream_name: openhands-enterprise-troubleshooting
   upstream_license: MIT
   attribution: OpenHands
   tier: core
-  synced_at: "2026-12-10T05:41:27Z"
+  synced_at: "2026-12-11T19:19:34Z"
   upstream_tags: openhands enterprise, OHE troubleshooting, openhands not working, sandbox failed, replicated admin console, keycloak login, certificate error, LLM connectivity, upgrade failed, support bundle, openhands install
 ---
 
@@ -53,7 +53,7 @@ worth recording as you go so the handoff can say exactly what was changed.
 Work from whatever the user has. A described symptom starts at step 1; a support bundle goes to
 [Analyzing the Support Bundle](#analyzing-the-support-bundle). If they paste raw log output, the
 triage method in
-[`references/support-bundle-analysis.md`](https://github.com/OpenHands/extensions/blob/c40a36f7ee8e11f5ad6b3011356b895a2b1d25f8/skills/openhands-enterprise-troubleshooting/references/support-bundle-analysis.md#triaging-a-log-file)
+[`references/support-bundle-analysis.md`](https://github.com/OpenHands/extensions/blob/d8edbfad40ce7426bcb0f85179c13e2ec94ae758/skills/openhands-enterprise-troubleshooting/references/support-bundle-analysis.md#triaging-a-log-file)
 applies to pasted text as well as to files, and notes what a hand-picked excerpt can hide.
 
 ## Common Failure Modes
@@ -226,7 +226,7 @@ the OpenHands team gives you, and avoid pasting raw excerpts into public issues 
 
 ### Analyzing the Support Bundle
 
-**Full guide: [`references/support-bundle-analysis.md`](https://github.com/OpenHands/extensions/blob/c40a36f7ee8e11f5ad6b3011356b895a2b1d25f8/skills/openhands-enterprise-troubleshooting/references/support-bundle-analysis.md).**
+**Full guide: [`references/support-bundle-analysis.md`](https://github.com/OpenHands/extensions/blob/d8edbfad40ce7426bcb0f85179c13e2ec94ae758/skills/openhands-enterprise-troubleshooting/references/support-bundle-analysis.md).**
 Read it before drawing conclusions — the bundle's layout is not what you would guess from `kubectl`,
 and several of its gaps produce convincing false negatives.
 
@@ -340,8 +340,8 @@ When an issue cannot be resolved, produce this summary:
 
 ## Additional Resources
 
-- **Diagnostic Reference:** [`references/diagnostics.md`](https://github.com/OpenHands/extensions/blob/c40a36f7ee8e11f5ad6b3011356b895a2b1d25f8/skills/openhands-enterprise-troubleshooting/references/diagnostics.md) — detailed commands and log interpretation for each failure mode
-- **Support Bundle Analysis:** [`references/support-bundle-analysis.md`](https://github.com/OpenHands/extensions/blob/c40a36f7ee8e11f5ad6b3011356b895a2b1d25f8/skills/openhands-enterprise-troubleshooting/references/support-bundle-analysis.md) — reading a bundle offline: file map, interpretation traps, known gaps
+- **Diagnostic Reference:** [`references/diagnostics.md`](https://github.com/OpenHands/extensions/blob/d8edbfad40ce7426bcb0f85179c13e2ec94ae758/skills/openhands-enterprise-troubleshooting/references/diagnostics.md) — detailed commands and log interpretation for each failure mode
+- **Support Bundle Analysis:** [`references/support-bundle-analysis.md`](https://github.com/OpenHands/extensions/blob/d8edbfad40ce7426bcb0f85179c13e2ec94ae758/skills/openhands-enterprise-troubleshooting/references/support-bundle-analysis.md) — reading a bundle offline: file map, interpretation traps, known gaps
 - **Triage Script:** `scripts/bundle_triage.py` — offline first-pass triage, standard library only
 - **Replicated Docs:** [Generating support bundles for Embedded Cluster](https://docs.replicated.com/vendor/support-bundle-embedded)
 

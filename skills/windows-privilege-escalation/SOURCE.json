@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/security/windows-privilege-escalation/SKILL.md",
-  "source_commit": "8094477818a4537e2f002071eb273e49cecdec53",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/8094477818a4537e2f002071eb273e49cecdec53/cli-tool/components/skills/security/windows-privilege-escalation",
+  "source_commit": "e0013f8d5b2527f66e2ca2cc7c279328b65fbd64",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/e0013f8d5b2527f66e2ca2cc7c279328b65fbd64/cli-tool/components/skills/security/windows-privilege-escalation",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "Windows Privilege Escalation",
-  "digest": "058d3aa15ccf266971b3a6f80fc0e024eed7bcd2c94c76974db9179ab4a75193",
+  "digest": "21aeb5aa5ebe997f162fccabb6e470455754801a2cc1d4b9a5edc1b30b5da601",
   "support_files": [],
-  "synced_at": "2026-12-11T07:37:29Z"
+  "synced_at": "2026-12-11T19:20:04Z"
 }

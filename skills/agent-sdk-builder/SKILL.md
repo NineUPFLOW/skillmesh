@@ -7,13 +7,13 @@ metadata:
   origin: upstream
   source: OpenHands/extensions
   source_path: skills/agent-sdk-builder/SKILL.md
-  source_commit: c40a36f7ee8e11f5ad6b3011356b895a2b1d25f8
-  source_url: "https://github.com/OpenHands/extensions/tree/c40a36f7ee8e11f5ad6b3011356b895a2b1d25f8/skills/agent-sdk-builder"
+  source_commit: d8edbfad40ce7426bcb0f85179c13e2ec94ae758
+  source_url: "https://github.com/OpenHands/extensions/tree/d8edbfad40ce7426bcb0f85179c13e2ec94ae758/skills/agent-sdk-builder"
   upstream_name: agent-sdk-builder
   upstream_license: MIT
   attribution: OpenHands
   tier: core
-  synced_at: "2026-12-10T05:41:27Z"
+  synced_at: "2026-12-11T19:19:34Z"
   upstream_tags: "/agent-builder"
 ---
 

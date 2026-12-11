@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/security/api-fuzzing-bug-bounty/SKILL.md",
-  "source_commit": "8094477818a4537e2f002071eb273e49cecdec53",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/8094477818a4537e2f002071eb273e49cecdec53/cli-tool/components/skills/security/api-fuzzing-bug-bounty",
+  "source_commit": "e0013f8d5b2527f66e2ca2cc7c279328b65fbd64",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/e0013f8d5b2527f66e2ca2cc7c279328b65fbd64/cli-tool/components/skills/security/api-fuzzing-bug-bounty",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "api-fuzzing-bug-bounty",
-  "digest": "d980cd7b91f445ab7f968f0541f6a33d63f96002d1a404e05b2e9dc82fd31f48",
+  "digest": "424d7a3580a5c5c75a1c51082c04d714b2083b35a102b16472c10abb86ad8b8e",
   "support_files": [],
-  "synced_at": "2026-12-11T07:37:26Z"
+  "synced_at": "2026-12-11T19:19:51Z"
 }

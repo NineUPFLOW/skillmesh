@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/development/server-management/SKILL.md",
-  "source_commit": "8094477818a4537e2f002071eb273e49cecdec53",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/8094477818a4537e2f002071eb273e49cecdec53/cli-tool/components/skills/development/server-management",
+  "source_commit": "e0013f8d5b2527f66e2ca2cc7c279328b65fbd64",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/e0013f8d5b2527f66e2ca2cc7c279328b65fbd64/cli-tool/components/skills/development/server-management",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "server-management",
-  "digest": "067969c9608998b1dad8a29c6a9688c404764d3f4012920b0baa2385ba53a556",
+  "digest": "15cc520159eaf26be0b0664ea7404cb88a967176e4e71041eef5d2f06ef8eeca",
   "support_files": [],
-  "synced_at": "2026-12-11T07:37:29Z"
+  "synced_at": "2026-12-11T19:20:01Z"
 }

@@ -16,13 +16,13 @@ metadata:
   origin: upstream
   source: garrytan/gstack
   source_path: build-check/SKILL.md
-  source_commit: 0206aabc48afc7cc40c5279d4f468e03959529a2
-  source_url: "https://github.com/garrytan/gstack/tree/0206aabc48afc7cc40c5279d4f468e03959529a2/build-check"
+  source_commit: 5feb5551353d3882f1b3c1296ccdacf167f076e0
+  source_url: "https://github.com/garrytan/gstack/tree/5feb5551353d3882f1b3c1296ccdacf167f076e0/build-check"
   upstream_name: build-check
   upstream_license: MIT
   attribution: garrytan
   tier: auto
-  synced_at: "2026-12-11T07:37:23Z"
+  synced_at: "2026-12-11T19:19:47Z"
   upstream_tags: run the checks, make the tests pass, make it green, is it green, check my work before ship
 ---
 

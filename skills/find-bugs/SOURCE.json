@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/sentry/find-bugs/SKILL.md",
-  "source_commit": "8094477818a4537e2f002071eb273e49cecdec53",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/8094477818a4537e2f002071eb273e49cecdec53/cli-tool/components/skills/sentry/find-bugs",
+  "source_commit": "e0013f8d5b2527f66e2ca2cc7c279328b65fbd64",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/e0013f8d5b2527f66e2ca2cc7c279328b65fbd64/cli-tool/components/skills/sentry/find-bugs",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "find-bugs",
-  "digest": "41217ca58d6c61613cda26b7cee0ebd700bcafe2fbba085d4f87edbd77c73ad8",
+  "digest": "2a9e044abc684114c36a392de4d3b5b38f09b9c46f06770d80609ec4ff940f2c",
   "support_files": [],
-  "synced_at": "2026-12-11T07:37:27Z"
+  "synced_at": "2026-12-11T19:19:54Z"
 }

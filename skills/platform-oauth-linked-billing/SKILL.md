@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: davila7/claude-code-templates
   source_path: cli-tool/components/skills/development/platform-oauth-linked-billing/SKILL.md
-  source_commit: 8094477818a4537e2f002071eb273e49cecdec53
-  source_url: "https://github.com/davila7/claude-code-templates/tree/8094477818a4537e2f002071eb273e49cecdec53/cli-tool/components/skills/development/platform-oauth-linked-billing"
+  source_commit: e0013f8d5b2527f66e2ca2cc7c279328b65fbd64
+  source_url: "https://github.com/davila7/claude-code-templates/tree/e0013f8d5b2527f66e2ca2cc7c279328b65fbd64/cli-tool/components/skills/development/platform-oauth-linked-billing"
   upstream_name: platform-oauth-linked-billing
   upstream_license: MIT
   attribution: davila7
   tier: community
-  synced_at: "2026-12-11T07:36:56Z"
+  synced_at: "2026-12-11T19:19:43Z"
 ---
 
 # Claude Platform OAuth (linked billing)
@@ -56,10 +56,10 @@ Rules while inspecting:
 Write `CLAUDE_PLATFORM_OAUTH_PLAN.md` at the project root (ask before committing it) with:
 
 1. **Summary** of what was found in Phase 1: stack, runtime, user model, database, secret store, public and local URLs.
-2. **Console checklist** (the user does these; see [references/console-setup.md](https://github.com/davila7/claude-code-templates/blob/8094477818a4537e2f002071eb273e49cecdec53/cli-tool/components/skills/development/platform-oauth-linked-billing/references/console-setup.md)). Fill in the real values you can already know: app name, redirect URIs, subjects (`<app>:backend:client`, `<app>:backend:operator`), audiences.
+2. **Console checklist** (the user does these; see [references/console-setup.md](https://github.com/davila7/claude-code-templates/blob/e0013f8d5b2527f66e2ca2cc7c279328b65fbd64/cli-tool/components/skills/development/platform-oauth-linked-billing/references/console-setup.md)). Fill in the real values you can already know: app name, redirect URIs, subjects (`<app>:backend:client`, `<app>:backend:operator`), audiences.
 3. **Secrets** the backend will need, with the exact names you will use and where each one is stored: signing private key (PEM), key id (`kid`), issuer URL, client subject, operator subject, client ID, organization ID, operator service account ID, operator federation rule ID, and a key to encrypt refresh tokens at rest.
 4. **Data model**: a per-user record with `user_profile_id`, `connection_id`, encrypted refresh token and its expiry, link status; a short-lived table or cache for pending link attempts (state, PKCE verifier, browser binding hash, user id, expiry 10 to 15 minutes).
-5. **Backend work**, as files to create or change for this stack (see [references/backend.md](https://github.com/davila7/claude-code-templates/blob/8094477818a4537e2f002071eb273e49cecdec53/cli-tool/components/skills/development/platform-oauth-linked-billing/references/backend.md)): signer, operator token cache, user profile creation, `link/start`, `link/callback`, unlink/status, and the billed call wrapper.
+5. **Backend work**, as files to create or change for this stack (see [references/backend.md](https://github.com/davila7/claude-code-templates/blob/e0013f8d5b2527f66e2ca2cc7c279328b65fbd64/cli-tool/components/skills/development/platform-oauth-linked-billing/references/backend.md)): signer, operator token cache, user profile creation, `link/start`, `link/callback`, unlink/status, and the billed call wrapper.
 6. **Verification steps** (see the end of this file).
 7. **Open questions** for the user, only the ones you cannot answer from the code.
 
@@ -71,7 +71,7 @@ Go in this order. Stop at each step that needs the user and say exactly what the
 
 ### 3.1 Signing key
 
-Run [scripts/genkey.mjs](https://github.com/davila7/claude-code-templates/blob/8094477818a4537e2f002071eb273e49cecdec53/cli-tool/components/skills/development/platform-oauth-linked-billing/scripts/genkey.mjs) with an `--out` path outside the repository (it refuses a path git would track):
+Run [scripts/genkey.mjs](https://github.com/davila7/claude-code-templates/blob/e0013f8d5b2527f66e2ca2cc7c279328b65fbd64/cli-tool/components/skills/development/platform-oauth-linked-billing/scripts/genkey.mjs) with an `--out` path outside the repository (it refuses a path git would track):
 
 ```bash
 node <skill-dir>/scripts/genkey.mjs --prefix <app>-backend --out <path-outside-repo>/priv.pem
@@ -83,13 +83,13 @@ For production use a fresh key, never one that was used in a test run.
 
 ### 3.2 Console setup (user)
 
-Walk the user through [references/console-setup.md](https://github.com/davila7/claude-code-templates/blob/8094477818a4537e2f002071eb273e49cecdec53/cli-tool/components/skills/development/platform-oauth-linked-billing/references/console-setup.md) one step at a time and wait for confirmation after each. Check the gotchas with them as you go: they are each a failed request otherwise. If you have browser tools and the user is signed in to Console, you may navigate and read the pages for them, but the user clicks Create/Save, accepts terms and handles sign-in. Never type secrets into forms.
+Walk the user through [references/console-setup.md](https://github.com/davila7/claude-code-templates/blob/e0013f8d5b2527f66e2ca2cc7c279328b65fbd64/cli-tool/components/skills/development/platform-oauth-linked-billing/references/console-setup.md) one step at a time and wait for confirmation after each. Check the gotchas with them as you go: they are each a failed request otherwise. If you have browser tools and the user is signed in to Console, you may navigate and read the pages for them, but the user clicks Create/Save, accepts terms and handles sign-in. Never type secrets into forms.
 
 Collect the public values they give you (client ID, organization ID, service account ID, operator rule ID, issuer URL) and put them in the secret store or config, not in code.
 
 ### 3.3 Backend
 
-Implement what the plan lists, following [references/backend.md](https://github.com/davila7/claude-code-templates/blob/8094477818a4537e2f002071eb273e49cecdec53/cli-tool/components/skills/development/platform-oauth-linked-billing/references/backend.md) and the project's own conventions (router, ORM, error handling, test framework). Requirements that do not change with the stack:
+Implement what the plan lists, following [references/backend.md](https://github.com/davila7/claude-code-templates/blob/e0013f8d5b2527f66e2ca2cc7c279328b65fbd64/cli-tool/components/skills/development/platform-oauth-linked-billing/references/backend.md) and the project's own conventions (router, ORM, error handling, test framework). Requirements that do not change with the stack:
 
 - Use the official Anthropic SDK for the API calls when the project already uses one or it is available for the language; `auth.claude.com` calls are plain HTTPS POSTs with JSON.
 - ES256 signature in raw `r||s` form (JWS). WebCrypto already does it; Node `crypto.sign` needs `dsaEncoding: 'ieee-p1363'`; Python `cryptography` returns DER and must be converted with `decode_dss_signature`.
@@ -101,7 +101,7 @@ Implement what the plan lists, following [references/backend.md](https://github.
 
 ### 3.4 Verify
 
-Run [scripts/verify.mjs](https://github.com/davila7/claude-code-templates/blob/8094477818a4537e2f002071eb273e49cecdec53/cli-tool/components/skills/development/platform-oauth-linked-billing/scripts/verify.mjs) with the same values the backend uses. The user exports them in their own shell (the variable names are at the top of the script); never write them to a file you create. It prints no key or token; between `link` and `exchange` it keeps the PKCE verifier in `~/.cache/platform-oauth-linked-billing/` (mode 600, deleted by `exchange`). If the default model id is rejected, set `CPO_MODEL`.
+Run [scripts/verify.mjs](https://github.com/davila7/claude-code-templates/blob/e0013f8d5b2527f66e2ca2cc7c279328b65fbd64/cli-tool/components/skills/development/platform-oauth-linked-billing/scripts/verify.mjs) with the same values the backend uses. The user exports them in their own shell (the variable names are at the top of the script); never write them to a file you create. It prints no key or token; between `link` and `exchange` it keeps the PKCE verifier in `~/.cache/platform-oauth-linked-billing/` (mode 600, deleted by `exchange`). If the default model id is rejected, set `CPO_MODEL`.
 
 ```bash
 node <skill-dir>/scripts/verify.mjs operator            # key, issuer, operator rule and service account match
@@ -121,7 +121,7 @@ Then the end-to-end check with the app running:
 3. `verify.mjs bill <uprof>` (or the app's own action) returns 200, and the usage appears in the customer's organization.
 4. Negative checks: opening the authorize URL in another browser fails the callback; a profile that never linked gets `403 user_profile_billing_not_authorized`.
 
-Report the results with the exact responses. If something fails, use [references/troubleshooting.md](https://github.com/davila7/claude-code-templates/blob/8094477818a4537e2f002071eb273e49cecdec53/cli-tool/components/skills/development/platform-oauth-linked-billing/references/troubleshooting.md) before changing code.
+Report the results with the exact responses. If something fails, use [references/troubleshooting.md](https://github.com/davila7/claude-code-templates/blob/e0013f8d5b2527f66e2ca2cc7c279328b65fbd64/cli-tool/components/skills/development/platform-oauth-linked-billing/references/troubleshooting.md) before changing code.
 
 ## Before going live
 

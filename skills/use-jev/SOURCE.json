@@ -4,16 +4,16 @@
   "source_id": "openhands",
   "source": "OpenHands/extensions",
   "source_path": "skills/use-jev/SKILL.md",
-  "source_commit": "c40a36f7ee8e11f5ad6b3011356b895a2b1d25f8",
-  "source_url": "https://github.com/OpenHands/extensions/tree/c40a36f7ee8e11f5ad6b3011356b895a2b1d25f8/skills/use-jev",
+  "source_commit": "d8edbfad40ce7426bcb0f85179c13e2ec94ae758",
+  "source_url": "https://github.com/OpenHands/extensions/tree/d8edbfad40ce7426bcb0f85179c13e2ec94ae758/skills/use-jev",
   "license": "MIT",
   "attribution": "OpenHands",
   "tier": "core",
   "upstream_name": "use-jev",
-  "digest": "fde9529f215dcb3e5d66032d02997ea953f5d1e7fc90a66f2bc19d3b50d7ed21",
+  "digest": "33cb6b84ac6d2967dd1ff82a21e63c5ddb3a7e2c01d6be4ed7b70e82b1468ec2",
   "support_files": [
     ".plugin/plugin.json",
     "README.md"
   ],
-  "synced_at": "2026-12-10T05:41:47Z"
+  "synced_at": "2026-12-11T19:20:04Z"
 }

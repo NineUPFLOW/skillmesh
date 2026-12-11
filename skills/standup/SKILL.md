@@ -8,13 +8,13 @@ metadata:
   origin: upstream
   source: thedotmack/claude-mem
   source_path: plugin/skills/standup/SKILL.md
-  source_commit: d29bfbbadd2b78a901b95b6b0ff1fe184c3b8a85
-  source_url: "https://github.com/thedotmack/claude-mem/tree/d29bfbbadd2b78a901b95b6b0ff1fe184c3b8a85/plugin/skills/standup"
+  source_commit: c54e4b64e93951f0a9188e7f4e26fdbd7f3eeb1b
+  source_url: "https://github.com/thedotmack/claude-mem/tree/c54e4b64e93951f0a9188e7f4e26fdbd7f3eeb1b/plugin/skills/standup"
   upstream_name: standup
   upstream_license: Apache-2.0
   attribution: thedotmack
   tier: auto
-  synced_at: "2026-12-11T07:37:26Z"
+  synced_at: "2026-12-11T19:19:50Z"
 ---
 
 # standup — facilitate a group chat between branch-agents

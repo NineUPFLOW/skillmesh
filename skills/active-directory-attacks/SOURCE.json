@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/security/active-directory-attacks/SKILL.md",
-  "source_commit": "8094477818a4537e2f002071eb273e49cecdec53",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/8094477818a4537e2f002071eb273e49cecdec53/cli-tool/components/skills/security/active-directory-attacks",
+  "source_commit": "e0013f8d5b2527f66e2ca2cc7c279328b65fbd64",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/e0013f8d5b2527f66e2ca2cc7c279328b65fbd64/cli-tool/components/skills/security/active-directory-attacks",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "Active Directory Attacks",
-  "digest": "3ed11573a77a4ce5217157eb9d73b5b8a9ebd65edaa3e56da8cab0d187620ea7",
+  "digest": "32d0d4f23afa2c2d7dc8db7d58a11a6dd358166e5493e73f3d3844695700fe2f",
   "support_files": [],
-  "synced_at": "2026-12-11T07:37:26Z"
+  "synced_at": "2026-12-11T19:19:50Z"
 }

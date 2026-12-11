@@ -4,13 +4,13 @@
   "source_id": "openhands",
   "source": "OpenHands/extensions",
   "source_path": "skills/canvas-extension-api/SKILL.md",
-  "source_commit": "c40a36f7ee8e11f5ad6b3011356b895a2b1d25f8",
-  "source_url": "https://github.com/OpenHands/extensions/tree/c40a36f7ee8e11f5ad6b3011356b895a2b1d25f8/skills/canvas-extension-api",
+  "source_commit": "d8edbfad40ce7426bcb0f85179c13e2ec94ae758",
+  "source_url": "https://github.com/OpenHands/extensions/tree/d8edbfad40ce7426bcb0f85179c13e2ec94ae758/skills/canvas-extension-api",
   "license": "MIT",
   "attribution": "OpenHands",
   "tier": "core",
   "upstream_name": "canvas-extension-api",
-  "digest": "754aaf20574519564cbfa8f400585446e0eefcdbfb2e526d35a745181bd508da",
+  "digest": "36807e2dc44c97bff1500a885ef567affff8ce28205972038de39181a6d66274",
   "support_files": [
     ".plugin/plugin.json",
     "README.md",
@@ -25,5 +25,5 @@
     "scripts/validate-extension.mjs",
     "scripts/validate-extension.test.mjs"
   ],
-  "synced_at": "2026-12-10T05:41:39Z"
+  "synced_at": "2026-12-11T19:19:52Z"
 }

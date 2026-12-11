@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/development/eval-genius/SKILL.md",
-  "source_commit": "8094477818a4537e2f002071eb273e49cecdec53",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/8094477818a4537e2f002071eb273e49cecdec53/cli-tool/components/skills/development/eval-genius",
+  "source_commit": "e0013f8d5b2527f66e2ca2cc7c279328b65fbd64",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/e0013f8d5b2527f66e2ca2cc7c279328b65fbd64/cli-tool/components/skills/development/eval-genius",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "eval-genius",
-  "digest": "e299094f4f567b8c8f029cc57380e2bff33aee22b838a97ae58dce3bb14b1bb8",
+  "digest": "c60f2b21a636ee1cbf48b8ddb96a18f25507db8b6ebcebc1639b136d85ad2f14",
   "support_files": [],
-  "synced_at": "2026-12-11T07:37:27Z"
+  "synced_at": "2026-12-11T19:19:53Z"
 }

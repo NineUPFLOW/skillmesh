@@ -8,13 +8,13 @@ metadata:
   origin: upstream
   source: OpenHands/extensions
   source_path: plugins/cobol-modernization/skills/build-setup/SKILL.md
-  source_commit: c40a36f7ee8e11f5ad6b3011356b895a2b1d25f8
-  source_url: "https://github.com/OpenHands/extensions/tree/c40a36f7ee8e11f5ad6b3011356b895a2b1d25f8/plugins/cobol-modernization/skills/build-setup"
+  source_commit: d8edbfad40ce7426bcb0f85179c13e2ec94ae758
+  source_url: "https://github.com/OpenHands/extensions/tree/d8edbfad40ce7426bcb0f85179c13e2ec94ae758/plugins/cobol-modernization/skills/build-setup"
   upstream_name: build-setup
   upstream_license: MIT
   attribution: OpenHands
   tier: core
-  synced_at: "2026-12-10T05:41:27Z"
+  synced_at: "2026-12-11T19:19:34Z"
   upstream_tags: cobol build, cobol test fixtures, migration build setup, gnucobol
 ---
 

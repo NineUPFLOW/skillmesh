@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-11T07:37:29Z",
+  "checked_at": "2026-12-11T19:20:04Z",
   "sources": [
     {
       "id": "addyosmani-agent-skills",
@@ -9,19 +9,19 @@
       "skipped": 25,
       "fetched": 0,
       "error": null,
-      "checked_at": "2026-12-11T07:37:23Z",
+      "checked_at": "2026-12-11T19:19:47Z",
       "commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
       "candidates": 26
     },
     {
       "id": "agentic-awesome-skills",
       "repo": "sickn33/agentic-awesome-skills",
-      "status": "ok",
+      "status": "cached",
       "skills": 2826,
       "skipped": 503,
       "fetched": 0,
       "error": null,
-      "checked_at": "2026-12-11T07:36:56Z",
+      "checked_at": "2026-12-11T19:19:43Z",
       "commit": "73a0b07d7b048b69e27705f4c619abbd3b17fcb0",
       "candidates": 3329
     },
@@ -33,7 +33,7 @@
       "skipped": 4,
       "fetched": 0,
       "error": null,
-      "checked_at": "2026-12-11T07:36:47Z",
+      "checked_at": "2026-12-11T19:19:34Z",
       "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
       "candidates": 19
     },
@@ -41,23 +41,23 @@
       "id": "claude-code-templates",
       "repo": "davila7/claude-code-templates",
       "status": "ok",
-      "skills": 836,
+      "skills": 837,
       "skipped": 94,
       "fetched": 0,
       "error": null,
-      "checked_at": "2026-12-11T07:36:50Z",
-      "commit": "8094477818a4537e2f002071eb273e49cecdec53",
-      "candidates": 930
+      "checked_at": "2026-12-11T19:19:37Z",
+      "commit": "e0013f8d5b2527f66e2ca2cc7c279328b65fbd64",
+      "candidates": 931
     },
     {
       "id": "dietrichgebert-ponytail",
       "repo": "DietrichGebert/ponytail",
-      "status": "ok",
+      "status": "cached",
       "skills": 6,
       "skipped": 6,
       "fetched": 0,
       "error": null,
-      "checked_at": "2026-12-11T07:37:20Z",
+      "checked_at": "2026-12-11T19:19:45Z",
       "commit": "14f133a35df6c6e629faaec19135c0aa79d05665",
       "candidates": 12
     },
@@ -69,8 +69,8 @@
       "skipped": 4,
       "fetched": 0,
       "error": null,
-      "checked_at": "2026-12-11T07:37:21Z",
-      "commit": "0206aabc48afc7cc40c5279d4f468e03959529a2",
+      "checked_at": "2026-12-11T19:19:46Z",
+      "commit": "5feb5551353d3882f1b3c1296ccdacf167f076e0",
       "candidates": 74
     },
     {
@@ -81,31 +81,31 @@
       "skipped": 8,
       "fetched": 0,
       "error": null,
-      "checked_at": "2026-12-11T07:37:21Z",
+      "checked_at": "2026-12-11T19:19:45Z",
       "commit": "95b29e8302d486bb41278b3e0d3602637d7e059a",
       "candidates": 13
     },
     {
       "id": "openhands",
       "repo": "OpenHands/extensions",
-      "status": "cached",
+      "status": "ok",
       "skills": 92,
       "skipped": 0,
       "fetched": 0,
       "error": null,
-      "checked_at": "2026-12-11T07:36:47Z",
-      "commit": "c40a36f7ee8e11f5ad6b3011356b895a2b1d25f8",
+      "checked_at": "2026-12-11T19:19:33Z",
+      "commit": "d8edbfad40ce7426bcb0f85179c13e2ec94ae758",
       "candidates": 92
     },
     {
       "id": "pbakaus-impeccable",
       "repo": "pbakaus/impeccable",
-      "status": "ok",
+      "status": "cached",
       "skills": 1,
       "skipped": 26,
       "fetched": 0,
       "error": null,
-      "checked_at": "2026-12-11T07:37:24Z",
+      "checked_at": "2026-12-11T19:19:48Z",
       "commit": "bc91dceb9443dfa14e8c2f4b1e50cfeb30a8d382",
       "candidates": 27
     },
@@ -117,7 +117,7 @@
       "skipped": 0,
       "fetched": 0,
       "error": null,
-      "checked_at": "2026-12-11T07:36:48Z",
+      "checked_at": "2026-12-11T19:19:35Z",
       "commit": "22f0b463e7a5e579904dd6211a520321035526f7",
       "candidates": 0
     },
@@ -129,8 +129,8 @@
       "skipped": 14,
       "fetched": 0,
       "error": null,
-      "checked_at": "2026-12-11T07:37:25Z",
-      "commit": "d29bfbbadd2b78a901b95b6b0ff1fe184c3b8a85",
+      "checked_at": "2026-12-11T19:19:49Z",
+      "commit": "c54e4b64e93951f0a9188e7f4e26fdbd7f3eeb1b",
       "candidates": 47
     },
     {
@@ -141,7 +141,7 @@
       "skipped": 0,
       "fetched": 0,
       "error": null,
-      "checked_at": "2026-12-11T07:36:49Z",
+      "checked_at": "2026-12-11T19:19:36Z",
       "commit": "31c8c6b062bfdd68486c5af0792d050ea0157213",
       "candidates": 185
     }

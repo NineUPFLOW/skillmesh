@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/productivity/think-tank/SKILL.md",
-  "source_commit": "8094477818a4537e2f002071eb273e49cecdec53",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/8094477818a4537e2f002071eb273e49cecdec53/cli-tool/components/skills/productivity/think-tank",
+  "source_commit": "e0013f8d5b2527f66e2ca2cc7c279328b65fbd64",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/e0013f8d5b2527f66e2ca2cc7c279328b65fbd64/cli-tool/components/skills/productivity/think-tank",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "think-tank",
-  "digest": "b13e3c492c00931a7f3de02ca3d0f6f854dacd5511f873132ef40e21aea17832",
+  "digest": "3bf757a8ec4c199ab777df73073a03c1017f135e91d7dba969ae7c05d677e7a8",
   "support_files": [],
-  "synced_at": "2026-12-11T07:37:29Z"
+  "synced_at": "2026-12-11T19:20:03Z"
 }

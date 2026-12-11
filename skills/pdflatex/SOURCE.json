@@ -4,16 +4,16 @@
   "source_id": "openhands",
   "source": "OpenHands/extensions",
   "source_path": "skills/pdflatex/SKILL.md",
-  "source_commit": "c40a36f7ee8e11f5ad6b3011356b895a2b1d25f8",
-  "source_url": "https://github.com/OpenHands/extensions/tree/c40a36f7ee8e11f5ad6b3011356b895a2b1d25f8/skills/pdflatex",
+  "source_commit": "d8edbfad40ce7426bcb0f85179c13e2ec94ae758",
+  "source_url": "https://github.com/OpenHands/extensions/tree/d8edbfad40ce7426bcb0f85179c13e2ec94ae758/skills/pdflatex",
   "license": "MIT",
   "attribution": "OpenHands",
   "tier": "core",
   "upstream_name": "pdflatex",
-  "digest": "e354dab279db33f1d7c98f431a56dae215bb84da4850bfe5d44f22e9a583ee2c",
+  "digest": "1ad9d99521b2e1c6f8165ae2906d6793b8ee0b14e20765cc40b49fd16dd768d5",
   "support_files": [
     ".plugin/plugin.json",
     "README.md"
   ],
-  "synced_at": "2026-12-10T05:41:43Z"
+  "synced_at": "2026-12-11T19:20:00Z"
 }

@@ -4,16 +4,16 @@
   "source_id": "openhands",
   "source": "OpenHands/extensions",
   "source_path": "skills/simplified-technical-english/SKILL.md",
-  "source_commit": "c40a36f7ee8e11f5ad6b3011356b895a2b1d25f8",
-  "source_url": "https://github.com/OpenHands/extensions/tree/c40a36f7ee8e11f5ad6b3011356b895a2b1d25f8/skills/simplified-technical-english",
+  "source_commit": "d8edbfad40ce7426bcb0f85179c13e2ec94ae758",
+  "source_url": "https://github.com/OpenHands/extensions/tree/d8edbfad40ce7426bcb0f85179c13e2ec94ae758/skills/simplified-technical-english",
   "license": "MIT",
   "attribution": "OpenHands",
   "tier": "core",
   "upstream_name": "simplified-technical-english",
-  "digest": "470723e7fed62db9abeaa3b59d3441857947f92c55e3b86cab137a227f03b144",
+  "digest": "5236de00eb72136f341f1dc07936741c9a898b25a676ab803020eb0685cf8163",
   "support_files": [
     ".plugin/plugin.json",
     "README.md"
   ],
-  "synced_at": "2026-12-10T05:41:44Z"
+  "synced_at": "2026-12-11T19:20:02Z"
 }

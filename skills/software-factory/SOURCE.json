@@ -4,18 +4,18 @@
   "source_id": "openhands",
   "source": "OpenHands/extensions",
   "source_path": "skills/software-factory/SKILL.md",
-  "source_commit": "c40a36f7ee8e11f5ad6b3011356b895a2b1d25f8",
-  "source_url": "https://github.com/OpenHands/extensions/tree/c40a36f7ee8e11f5ad6b3011356b895a2b1d25f8/skills/software-factory",
+  "source_commit": "d8edbfad40ce7426bcb0f85179c13e2ec94ae758",
+  "source_url": "https://github.com/OpenHands/extensions/tree/d8edbfad40ce7426bcb0f85179c13e2ec94ae758/skills/software-factory",
   "license": "MIT",
   "attribution": "OpenHands",
   "tier": "core",
   "upstream_name": "software-factory",
-  "digest": "d037033f1c8b7833b148b557062218976cbd96435d326c1bbe83bea5401bb4e0",
+  "digest": "62f490181147c0b01dc25f14d2379891848078a455bd443a4e0f04444914fab6",
   "support_files": [
     ".plugin/plugin.json",
     "README.md",
     "commands/software-factory.md",
     "scripts/factory.py"
   ],
-  "synced_at": "2026-12-10T05:41:45Z"
+  "synced_at": "2026-12-11T19:20:02Z"
 }

@@ -4,13 +4,13 @@
   "source_id": "openhands",
   "source": "OpenHands/extensions",
   "source_path": "skills/discord/SKILL.md",
-  "source_commit": "c40a36f7ee8e11f5ad6b3011356b895a2b1d25f8",
-  "source_url": "https://github.com/OpenHands/extensions/tree/c40a36f7ee8e11f5ad6b3011356b895a2b1d25f8/skills/discord",
+  "source_commit": "d8edbfad40ce7426bcb0f85179c13e2ec94ae758",
+  "source_url": "https://github.com/OpenHands/extensions/tree/d8edbfad40ce7426bcb0f85179c13e2ec94ae758/skills/discord",
   "license": "MIT",
   "attribution": "OpenHands",
   "tier": "core",
   "upstream_name": "discord",
-  "digest": "1b544c6971068be703c1b986d6223b28abcd98a296ce6a64d2e245279c016984",
+  "digest": "64fa33909bb40a2a9a2d7ed2f56aac322b96257db4a6950821854be902815450",
   "support_files": [
     ".plugin/plugin.json",
     "README.md",
@@ -19,5 +19,5 @@
     "scripts/post_webhook.py",
     "scripts/send_message.py"
   ],
-  "synced_at": "2026-12-10T05:41:40Z"
+  "synced_at": "2026-12-11T19:19:53Z"
 }

@@ -17,13 +17,13 @@ metadata:
   origin: upstream
   source: garrytan/gstack
   source_path: health/SKILL.md
-  source_commit: 0206aabc48afc7cc40c5279d4f468e03959529a2
-  source_url: "https://github.com/garrytan/gstack/tree/0206aabc48afc7cc40c5279d4f468e03959529a2/health"
+  source_commit: 5feb5551353d3882f1b3c1296ccdacf167f076e0
+  source_url: "https://github.com/garrytan/gstack/tree/5feb5551353d3882f1b3c1296ccdacf167f076e0/health"
   upstream_name: health
   upstream_license: MIT
   attribution: garrytan
   tier: auto
-  synced_at: "2026-12-11T07:37:23Z"
+  synced_at: "2026-12-11T19:19:47Z"
   upstream_tags: code health check, quality dashboard, how healthy is codebase
 ---
 
