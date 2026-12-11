@@ -4,13 +4,13 @@
   "source_id": "garrytan-gstack",
   "source": "garrytan/gstack",
   "source_path": "build-check/SKILL.md",
-  "source_commit": "5feb5551353d3882f1b3c1296ccdacf167f076e0",
-  "source_url": "https://github.com/garrytan/gstack/tree/5feb5551353d3882f1b3c1296ccdacf167f076e0/build-check",
+  "source_commit": "3025105903651cc1324a1faa8b76dafb0d9d91ff",
+  "source_url": "https://github.com/garrytan/gstack/tree/3025105903651cc1324a1faa8b76dafb0d9d91ff/build-check",
   "license": "MIT",
   "attribution": "garrytan",
   "tier": "auto",
   "upstream_name": "build-check",
-  "digest": "863fefdbbc38460ce9ec1ad06523dcbcd6fb201da1e33e316a719ebaa4ddb8a3",
+  "digest": "5b959c27234777731f6d23d1ec9b7480a0dfd0f7e9a4cb310804cf1d47a32a67",
   "support_files": [],
-  "synced_at": "2026-12-11T19:19:52Z"
+  "synced_at": "2026-12-11T19:46:04Z"
 }

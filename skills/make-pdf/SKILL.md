@@ -13,13 +13,13 @@ metadata:
   origin: upstream
   source: garrytan/gstack
   source_path: make-pdf/SKILL.md
-  source_commit: 5feb5551353d3882f1b3c1296ccdacf167f076e0
-  source_url: "https://github.com/garrytan/gstack/tree/5feb5551353d3882f1b3c1296ccdacf167f076e0/make-pdf"
+  source_commit: 3025105903651cc1324a1faa8b76dafb0d9d91ff
+  source_url: "https://github.com/garrytan/gstack/tree/3025105903651cc1324a1faa8b76dafb0d9d91ff/make-pdf"
   upstream_name: make-pdf
   upstream_license: MIT
   attribution: garrytan
   tier: auto
-  synced_at: "2026-12-11T19:19:47Z"
+  synced_at: "2026-12-11T19:46:02Z"
   upstream_tags: create pdf, write pdf, export pdf
 ---
 
