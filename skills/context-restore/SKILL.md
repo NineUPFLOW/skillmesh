@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: garrytan/gstack
   source_path: context-restore/SKILL.md
-  source_commit: 3025105903651cc1324a1faa8b76dafb0d9d91ff
-  source_url: "https://github.com/garrytan/gstack/tree/3025105903651cc1324a1faa8b76dafb0d9d91ff/context-restore"
+  source_commit: d81418500bd7bdee007322346ccd86424e69b954
+  source_url: "https://github.com/garrytan/gstack/tree/d81418500bd7bdee007322346ccd86424e69b954/context-restore"
   upstream_name: context-restore
   upstream_license: MIT
   attribution: garrytan
   tier: auto
-  synced_at: "2026-12-11T19:46:02Z"
+  synced_at: "2026-12-11T21:17:39Z"
   upstream_tags: resume where i left off, restore context, where was i, pick up where i left off, context restore
 ---
 

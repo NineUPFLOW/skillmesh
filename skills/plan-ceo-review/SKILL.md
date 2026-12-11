@@ -16,13 +16,13 @@ metadata:
   origin: upstream
   source: garrytan/gstack
   source_path: plan-ceo-review/SKILL.md
-  source_commit: 3025105903651cc1324a1faa8b76dafb0d9d91ff
-  source_url: "https://github.com/garrytan/gstack/tree/3025105903651cc1324a1faa8b76dafb0d9d91ff/plan-ceo-review"
+  source_commit: d81418500bd7bdee007322346ccd86424e69b954
+  source_url: "https://github.com/garrytan/gstack/tree/d81418500bd7bdee007322346ccd86424e69b954/plan-ceo-review"
   upstream_name: plan-ceo-review
   upstream_license: MIT
   attribution: garrytan
   tier: auto
-  synced_at: "2026-12-11T19:46:02Z"
+  synced_at: "2026-12-11T21:17:39Z"
   upstream_tags: think bigger, expand scope, strategy review, rethink this plan
 ---
 

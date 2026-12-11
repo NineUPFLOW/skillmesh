@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-11T19:46:04Z",
+  "checked_at": "2026-12-11T21:17:42Z",
   "sources": [
     {
       "id": "addyosmani-agent-skills",
@@ -9,7 +9,7 @@
       "skipped": 25,
       "fetched": 0,
       "error": null,
-      "checked_at": "2026-12-11T19:46:02Z",
+      "checked_at": "2026-12-11T21:17:39Z",
       "commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
       "candidates": 26
     },
@@ -21,7 +21,7 @@
       "skipped": 503,
       "fetched": 0,
       "error": null,
-      "checked_at": "2026-12-11T19:45:58Z",
+      "checked_at": "2026-12-11T21:17:34Z",
       "commit": "73a0b07d7b048b69e27705f4c619abbd3b17fcb0",
       "candidates": 3329
     },
@@ -33,7 +33,7 @@
       "skipped": 4,
       "fetched": 0,
       "error": null,
-      "checked_at": "2026-12-11T19:45:56Z",
+      "checked_at": "2026-12-11T21:17:30Z",
       "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
       "candidates": 19
     },
@@ -45,7 +45,7 @@
       "skipped": 94,
       "fetched": 0,
       "error": null,
-      "checked_at": "2026-12-11T19:45:58Z",
+      "checked_at": "2026-12-11T21:17:33Z",
       "commit": "e0013f8d5b2527f66e2ca2cc7c279328b65fbd64",
       "candidates": 931
     },
@@ -57,7 +57,7 @@
       "skipped": 6,
       "fetched": 0,
       "error": null,
-      "checked_at": "2026-12-11T19:46:00Z",
+      "checked_at": "2026-12-11T21:17:36Z",
       "commit": "14f133a35df6c6e629faaec19135c0aa79d05665",
       "candidates": 12
     },
@@ -69,8 +69,8 @@
       "skipped": 4,
       "fetched": 0,
       "error": null,
-      "checked_at": "2026-12-11T19:46:01Z",
-      "commit": "3025105903651cc1324a1faa8b76dafb0d9d91ff",
+      "checked_at": "2026-12-11T21:17:38Z",
+      "commit": "d81418500bd7bdee007322346ccd86424e69b954",
       "candidates": 74
     },
     {
@@ -81,7 +81,7 @@
       "skipped": 8,
       "fetched": 0,
       "error": null,
-      "checked_at": "2026-12-11T19:46:00Z",
+      "checked_at": "2026-12-11T21:17:37Z",
       "commit": "95b29e8302d486bb41278b3e0d3602637d7e059a",
       "candidates": 13
     },
@@ -93,7 +93,7 @@
       "skipped": 0,
       "fetched": 0,
       "error": null,
-      "checked_at": "2026-12-11T19:45:55Z",
+      "checked_at": "2026-12-11T21:17:30Z",
       "commit": "d8edbfad40ce7426bcb0f85179c13e2ec94ae758",
       "candidates": 92
     },
@@ -105,7 +105,7 @@
       "skipped": 26,
       "fetched": 0,
       "error": null,
-      "checked_at": "2026-12-11T19:46:02Z",
+      "checked_at": "2026-12-11T21:17:40Z",
       "commit": "bc91dceb9443dfa14e8c2f4b1e50cfeb30a8d382",
       "candidates": 27
     },
@@ -117,20 +117,20 @@
       "skipped": 0,
       "fetched": 0,
       "error": null,
-      "checked_at": "2026-12-11T19:45:57Z",
+      "checked_at": "2026-12-11T21:17:31Z",
       "commit": "22f0b463e7a5e579904dd6211a520321035526f7",
       "candidates": 0
     },
     {
       "id": "thedotmack-claude-mem",
       "repo": "thedotmack/claude-mem",
-      "status": "cached",
+      "status": "ok",
       "skills": 33,
       "skipped": 14,
       "fetched": 0,
       "error": null,
-      "checked_at": "2026-12-11T19:46:03Z",
-      "commit": "c54e4b64e93951f0a9188e7f4e26fdbd7f3eeb1b",
+      "checked_at": "2026-12-11T21:17:41Z",
+      "commit": "5a01535702a92a648390e236aad008cb76ea514a",
       "candidates": 47
     },
     {
@@ -141,7 +141,7 @@
       "skipped": 0,
       "fetched": 0,
       "error": null,
-      "checked_at": "2026-12-11T19:45:57Z",
+      "checked_at": "2026-12-11T21:17:32Z",
       "commit": "31c8c6b062bfdd68486c5af0792d050ea0157213",
       "candidates": 185
     }
