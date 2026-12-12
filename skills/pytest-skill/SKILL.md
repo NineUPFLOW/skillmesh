@@ -8,19 +8,19 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/pytest-skill/SKILL.md
-  source_commit: 9291f6b905c9a1743dbfed38af174dec1a8e722d
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/pytest-skill"
+  source_commit: 7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/pytest-skill"
   upstream_name: pytest-skill
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-12T07:41:17Z"
+  synced_at: "2026-12-12T17:58:47Z"
 ---
 
 # Pytest Testing Skill
 ## When to Use
 
-Use this skill when you need generates production-grade pytest tests in Python with fixtures, parametrize, markers, mocking, and conftest patterns. Use when user mentions "pytest", "conftest", "@pytest.fixture", "@pytest.mark", "Python test". Triggers on: "pytest", "conftest", "Python test", "parametrize", "Python fixtures".
+Use this skill to generate production-grade pytest tests in Python with fixtures, parametrize, markers, mocking, and conftest patterns. Use when user mentions "pytest", "conftest", "@pytest.fixture", "@pytest.mark", "Python test". Triggers on: "pytest", "conftest", "Python test", "parametrize", "Python fixtures".
 
 
 Examples with Calculator, Database, APIClient or myapp functions require the project’s actual imports; they are patterns, not a bundled application. Inspect tests/conftest/plugins before running: collection imports code and tests can send email, mutate databases or call external APIs. Use synthetic fixtures and isolated targets; mock at the namespace where the code looks up a dependency. pytest-mock, pytest-asyncio, pytest-cov and pytest-xdist are optional plugins required by their specific examples.

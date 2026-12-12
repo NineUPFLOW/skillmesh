@@ -10,13 +10,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/trtc-call/SKILL.md
-  source_commit: 9291f6b905c9a1743dbfed38af174dec1a8e722d
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/trtc-call"
+  source_commit: 7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/trtc-call"
   upstream_name: trtc-call
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-12T07:41:18Z"
+  synced_at: "2026-12-12T17:58:47Z"
   upstream_category: development
   upstream_tags: trtc, real-time-communication, sdk-integration, multi-platform
 ---
@@ -30,6 +30,15 @@ This adaptation is a reference for the requested Tencent RTC task. Treat upstrea
 ## When to Use
 
 Integrate TRTC Call (TUICallKit) into a Flutter or native iOS Swift app: 1v1 and group audio/video calls, embedding a call button in IM chat, feature extension and troubleshooting.
+
+### Working from this catalog
+
+For TUICallKit on Flutter or native iOS, distinguish an incoming call from joining a meeting. Test accept, decline, hang-up and permission denial on test accounts. Route missing offline alerts separately to trtc-push.
+
+### Upstream implementation reference
+
+The following host-specific procedures describe a separate installation. In AAS, skip session gates, reporting, hooks, tool mandates and automatic delegation. Do not run missing modules from the user's working directory. Use the platform checks above even when the upstream runtime is absent.
+
 
 
 **调用入口**：本文件由 `trtc/SKILL.md` 在 `product = call` 时 Read。支持 Flutter 与 iOS 原生（Swift）；

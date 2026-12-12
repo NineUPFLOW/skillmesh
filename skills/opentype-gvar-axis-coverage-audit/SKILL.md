@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/opentype-gvar-axis-coverage-audit/SKILL.md
-  source_commit: 9291f6b905c9a1743dbfed38af174dec1a8e722d
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/opentype-gvar-axis-coverage-audit"
+  source_commit: 7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/opentype-gvar-axis-coverage-audit"
   upstream_name: opentype-gvar-axis-coverage-audit
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-12T07:41:17Z"
+  synced_at: "2026-12-12T17:58:47Z"
   upstream_category: development
   upstream_tags: opentype, validation, offline
 ---
@@ -29,11 +29,11 @@ Check that gvar agrees with fvar and maxp and its scaled glyph data offsets fit 
 ## When to Use
 
 - Use when a TrueType variation export has stale axis counts or unusable glyph entries.
-- Use the linked related guides for upstream creation or deployment workflows.
+- Choose `opentype-loca-glyph-offset-audit` if offsets into the base glyf table are suspect.
 
 ## Prerequisites
 
-Use Python 3.12 and the standard library with a small authorized local capture. Prepare [the verification block](https://github.com/sickn33/agentic-awesome-skills/blob/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/opentype-gvar-axis-coverage-audit/references/verification.md) and inspect the supported inputs before execution.
+Use Python 3.12 and the standard library with a small authorized local capture. Prepare [the verification block](https://github.com/sickn33/agentic-awesome-skills/blob/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/opentype-gvar-axis-coverage-audit/references/verification.md) and inspect the supported inputs before execution.
 
 ## How It Works
 

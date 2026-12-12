@@ -2,7 +2,7 @@
 
 > Model serving, fine-tuning, inference cost, evals, observability and guardrails.
 
-[Back to the catalog](../README.md) · 142 skills
+[Back to the catalog](../README.md) · 143 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -108,6 +108,7 @@
 | [`soroban-token-minter`](../skills/soroban-token-minter/SKILL.md) | Soroban SEP-41 token contract architecture register: admin control, supply caps, metadata standard, and transfer event emissions on Stellar. | bulk | 60 | MIT |
 | [`unsloth-finetuning`](../skills/unsloth-finetuning/SKILL.md) | Fine-tune and post-train LLMs with Unsloth Core on a single consumer GPU: VRAM sizing, LoRA/QLoRA, GRPO/DPO, chat-template correctness, and GGUF export. | bulk | 60 | Apache-2.0 |
 | [`x-apikey`](../skills/x-apikey/SKILL.md) | Discover live models and pricing on x-apikey.com and call unified OpenAI-compatible LLMs, 4K image generation, embeddings, and XVoice Studio TTS via curl or Python SDK. | bulk | 60 | MIT |
+| [`huggingface-community-evals`](../skills/huggingface-community-evals/SKILL.md) | Evaluate Hugging Face Hub models with Inspect using local GPU inference or explicitly approved remote providers. | bulk | 59 | MIT |
 | [`llm-structured-output`](../skills/llm-structured-output/SKILL.md) | Get reliable JSON, enums, and typed objects from LLMs using response_format, tool_use, and schema-constrained decoding across OpenAI, Anthropic, and Google APIs. | bulk | 58 | MIT |
 | [`application-performance-performance-optimization`](../skills/application-performance-performance-optimization/SKILL.md) | Optimize end-to-end application performance with profiling, observability, and backend/frontend tuning. Use when coordinating performance optimization across the stack. | bulk | 57 | MIT |
 | [`claude-mem-install`](../skills/claude-mem-install/SKILL.md) | Use this when setting up claude-mem on Cursor: local or remote worker, local host-login observer or remote cmem.ai inference. | auto | 57 | Apache-2.0 |

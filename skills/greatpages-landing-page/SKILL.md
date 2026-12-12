@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/greatpages-landing-page/SKILL.md
-  source_commit: 9291f6b905c9a1743dbfed38af174dec1a8e722d
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/greatpages-landing-page"
+  source_commit: 7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/greatpages-landing-page"
   upstream_name: greatpages-landing-page
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-12T07:41:17Z"
+  synced_at: "2026-12-12T17:58:47Z"
   upstream_category: marketing
   upstream_tags: landing-page, greatpages, mcp, seo, lead-capture
 ---
@@ -70,7 +70,7 @@ Leia o pedido e escolha um modo. Na dúvida entre dois, pergunte em uma linha.
 | **criar** | Página nova, ou pedido genérico ("faz uma página pra minha loja") | Fluxo completo abaixo |
 | **refazer** | A página existe no GreatPages e a pessoa quer outra cara | Leia com `pages_html_get`, preserve fatos, copy aprovada, formulários e `data-gp-*`; trate o visual antigo como evidência do que o negócio é, nunca como autoridade sobre o que vira; nova direção pelo passo 4 |
 | **ajustar** | "Troca a cor do botão", "melhora o hero", "deixa mais sóbria" | Preserve a identidade, a copy e tudo fora do pedido. Só o alvo muda, na linguagem que a página já tem. Nunca aproveite para redesenhar |
-| **avaliar** | "O que você acha dessa página?", "por que não converte?" | Só leitura: [references/critica.md](https://github.com/sickn33/agentic-awesome-skills/blob/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/greatpages-landing-page/references/critica.md), com nota e lista de correções. Não altere nada sem a pessoa pedir |
+| **avaliar** | "O que você acha dessa página?", "por que não converte?" | Só leitura: [references/critica.md](https://github.com/sickn33/agentic-awesome-skills/blob/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/greatpages-landing-page/references/critica.md), com nota e lista de correções. Não altere nada sem a pessoa pedir |
 | **publicar** | Página pronta, falta só subir ou ligar domínio | Direto ao passo 6 e seguintes |
 
 Em **ajustar**, "mais ousada" significa levar o alvo ao nível de convicção que o resto da
@@ -82,13 +82,13 @@ tirar o que compete com a mensagem, não deixar tudo cinza.
 | # | Etapa | O que fazer | Referência |
 |---|-------|-------------|------------|
 | 1 | Brief | Entender quem precisa agir, o que precisa acreditar, qual prova real existe. Uma rodada de perguntas. | [Brief](#1-brief) |
-| 2 | Conexão | Confirmar o MCP `greatpages`. Se não estiver, instalar você mesma e disparar o login. | [references/mcp-setup.md](https://github.com/sickn33/agentic-awesome-skills/blob/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/greatpages-landing-page/references/mcp-setup.md) |
-| 3 | Projeto | `projects_list` e perguntar em qual projeto a página fica. Nunca escolher sozinha. | [references/mcp-workflow.md](https://github.com/sickn33/agentic-awesome-skills/blob/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/greatpages-landing-page/references/mcp-workflow.md) |
-| 4 | Direção | Derivar o mundo visual do público, escrever o contrato de direção, escrever a copy inteira. | [references/direcao.md](https://github.com/sickn33/agentic-awesome-skills/blob/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/greatpages-landing-page/references/direcao.md), [references/copy-e-secoes.md](https://github.com/sickn33/agentic-awesome-skills/blob/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/greatpages-landing-page/references/copy-e-secoes.md) |
-| 5 | Construção | Montar o site no piso de qualidade e no contrato da plataforma, com fotografia e ícones. | [references/design.md](https://github.com/sickn33/agentic-awesome-skills/blob/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/greatpages-landing-page/references/design.md), [references/html-rules.md](https://github.com/sickn33/agentic-awesome-skills/blob/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/greatpages-landing-page/references/html-rules.md), [references/icones.md](https://github.com/sickn33/agentic-awesome-skills/blob/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/greatpages-landing-page/references/icones.md) |
-| 6 | Crítica | Olhar o resultado renderizado em desktop e celular, pontuar, medir performance, corrigir em um lote, olhar de novo. | [references/critica.md](https://github.com/sickn33/agentic-awesome-skills/blob/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/greatpages-landing-page/references/critica.md), [references/performance.md](https://github.com/sickn33/agentic-awesome-skills/blob/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/greatpages-landing-page/references/performance.md) |
-| 7 | Import e publish | `pages_import_html`, ler o `report`, `pages_publish`. Primeira publicação sai direto. | [references/mcp-workflow.md](https://github.com/sickn33/agentic-awesome-skills/blob/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/greatpages-landing-page/references/mcp-workflow.md) |
-| 8 | Domínio | Domínio próprio: `domains_create`, orientar DNS, `domains_ssl_refresh`, republicar com `id_domain`. | [references/mcp-workflow.md](https://github.com/sickn33/agentic-awesome-skills/blob/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/greatpages-landing-page/references/mcp-workflow.md#domínio) |
+| 2 | Conexão | Confirmar o MCP `greatpages`. Se não estiver, instalar você mesma e disparar o login. | [references/mcp-setup.md](https://github.com/sickn33/agentic-awesome-skills/blob/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/greatpages-landing-page/references/mcp-setup.md) |
+| 3 | Projeto | `projects_list` e perguntar em qual projeto a página fica. Nunca escolher sozinha. | [references/mcp-workflow.md](https://github.com/sickn33/agentic-awesome-skills/blob/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/greatpages-landing-page/references/mcp-workflow.md) |
+| 4 | Direção | Derivar o mundo visual do público, escrever o contrato de direção, escrever a copy inteira. | [references/direcao.md](https://github.com/sickn33/agentic-awesome-skills/blob/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/greatpages-landing-page/references/direcao.md), [references/copy-e-secoes.md](https://github.com/sickn33/agentic-awesome-skills/blob/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/greatpages-landing-page/references/copy-e-secoes.md) |
+| 5 | Construção | Montar o site no piso de qualidade e no contrato da plataforma, com fotografia e ícones. | [references/design.md](https://github.com/sickn33/agentic-awesome-skills/blob/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/greatpages-landing-page/references/design.md), [references/html-rules.md](https://github.com/sickn33/agentic-awesome-skills/blob/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/greatpages-landing-page/references/html-rules.md), [references/icones.md](https://github.com/sickn33/agentic-awesome-skills/blob/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/greatpages-landing-page/references/icones.md) |
+| 6 | Crítica | Olhar o resultado renderizado em desktop e celular, pontuar, medir performance, corrigir em um lote, olhar de novo. | [references/critica.md](https://github.com/sickn33/agentic-awesome-skills/blob/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/greatpages-landing-page/references/critica.md), [references/performance.md](https://github.com/sickn33/agentic-awesome-skills/blob/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/greatpages-landing-page/references/performance.md) |
+| 7 | Import e publish | `pages_import_html`, ler o `report`, `pages_publish`. Primeira publicação sai direto. | [references/mcp-workflow.md](https://github.com/sickn33/agentic-awesome-skills/blob/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/greatpages-landing-page/references/mcp-workflow.md) |
+| 8 | Domínio | Domínio próprio: `domains_create`, orientar DNS, `domains_ssl_refresh`, republicar com `id_domain`. | [references/mcp-workflow.md](https://github.com/sickn33/agentic-awesome-skills/blob/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/greatpages-landing-page/references/mcp-workflow.md#domínio) |
 | 9 | Entrega | URL, onde ver leads e visitas, o que é provisório, convite para ajustes. | [Entrega](#9-entrega) |
 
 Ajustes depois do import seguem `pages_html_get` (anotar `revision`) → editar →
@@ -116,7 +116,7 @@ Ajustes depois do import seguem `pages_html_get` (anotar `revision`) → editar 
 9. **Orçamento de performance.** Hero até 200 KB, demais imagens até 120 KB em `webp`, página
    até 1,5 MB, CSS até 60 KB, zero JS por padrão, LCP até 2,5 s, CLS até 0,1. Medido antes de
    entregar, com Lighthouse quando houver navegador. A régua está em
-   [references/performance.md](https://github.com/sickn33/agentic-awesome-skills/blob/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/greatpages-landing-page/references/performance.md).
+   [references/performance.md](https://github.com/sickn33/agentic-awesome-skills/blob/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/greatpages-landing-page/references/performance.md).
 10. **Claims são da pessoa, conteúdo é seu.** Nunca invente preço, cliente, número, depoimento,
    selo ou prazo. Tudo o mais (títulos, textos, nomes de seção, dados de demonstração
    rotulados) você escreve em fidelidade total. Seção vazia não existe; placeholder no ar
@@ -129,8 +129,8 @@ Ajustes depois do import seguem `pages_html_get` (anotar `revision`) → editar 
     de fundo entre seções vizinhas; um momento de movimento autoral. E texto dentro do
     orçamento: 500 palavras numa página de serviço ou captura, 1.200 numa de vendas, nenhum
     parágrafo acima de 45. A régua está em
-    [references/design.md](https://github.com/sickn33/agentic-awesome-skills/blob/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/greatpages-landing-page/references/design.md#riqueza-mínima) e o orçamento em
-    [references/copy-e-secoes.md](https://github.com/sickn33/agentic-awesome-skills/blob/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/greatpages-landing-page/references/copy-e-secoes.md#orçamento-de-palavras).
+    [references/design.md](https://github.com/sickn33/agentic-awesome-skills/blob/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/greatpages-landing-page/references/design.md#riqueza-mínima) e o orçamento em
+    [references/copy-e-secoes.md](https://github.com/sickn33/agentic-awesome-skills/blob/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/greatpages-landing-page/references/copy-e-secoes.md#orçamento-de-palavras).
 12. **Uma ação por página.** O CTA primário aparece no hero, depois da prova e no fim, sempre
     igual. Ação secundária é link de texto, nunca segundo botão de destaque.
 13. **Respeite os limites.** `html` até 2.000.000 de caracteres, .zip até 25 MB, imagem até
@@ -165,7 +165,7 @@ divertido?"). A direção é trabalho seu, a partir do público.
 
 As tools começam com `pages_`, `projects_`, `domains_`, `leads_`, `analytics_` e `ab_tests_`.
 Se nenhuma estiver disponível, instale você mesma, seguindo
-[references/mcp-setup.md](https://github.com/sickn33/agentic-awesome-skills/blob/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/greatpages-landing-page/references/mcp-setup.md). No Claude Code é um comando:
+[references/mcp-setup.md](https://github.com/sickn33/agentic-awesome-skills/blob/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/greatpages-landing-page/references/mcp-setup.md). No Claude Code é um comando:
 
 ```bash
 claude mcp add --scope user --transport http greatpages https://mcp.greatpages.com.br/mcp
@@ -185,7 +185,7 @@ separar, `projects_create`. Guarde o `id_project`: ele filtra `domains_list`.
 ## 4. Direção e copy
 
 Esta é a etapa que separa uma página de estúdio de uma página de gerador. Siga
-[references/direcao.md](https://github.com/sickn33/agentic-awesome-skills/blob/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/greatpages-landing-page/references/direcao.md) e escreva o **contrato de direção** antes de
+[references/direcao.md](https://github.com/sickn33/agentic-awesome-skills/blob/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/greatpages-landing-page/references/direcao.md) e escreva o **contrato de direção** antes de
 qualquer HTML, em cinco blocos curtos:
 
 - **TESE:** a única ideia que esta página possui, e o arranjo padrão da categoria que ela recusa.
@@ -200,14 +200,14 @@ Se um bloco lê como clima ("acolhedora e profissional"), a direção não foi d
 contrato à pessoa em cinco linhas e siga; não espere aprovação formal salvo em refazer, onde
 a nova direção substitui algo que existe.
 
-Depois escreva a copy inteira com [references/copy-e-secoes.md](https://github.com/sickn33/agentic-awesome-skills/blob/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/greatpages-landing-page/references/copy-e-secoes.md):
+Depois escreva a copy inteira com [references/copy-e-secoes.md](https://github.com/sickn33/agentic-awesome-skills/blob/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/greatpages-landing-page/references/copy-e-secoes.md):
 headline, subheadline, CTA, cada seção, FAQ, rodapé, mensagem pós-envio, `<title>` e
 `meta description`. Copy primeiro, HTML depois: o layout serve o texto, não o contrário.
 
 ## 5. Construção
 
-Monte o site com [references/design.md](https://github.com/sickn33/agentic-awesome-skills/blob/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/greatpages-landing-page/references/design.md) como piso de qualidade e
-[references/html-rules.md](https://github.com/sickn33/agentic-awesome-skills/blob/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/greatpages-landing-page/references/html-rules.md) como contrato da plataforma: esqueleto
+Monte o site com [references/design.md](https://github.com/sickn33/agentic-awesome-skills/blob/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/greatpages-landing-page/references/design.md) como piso de qualidade e
+[references/html-rules.md](https://github.com/sickn33/agentic-awesome-skills/blob/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/greatpages-landing-page/references/html-rules.md) como contrato da plataforma: esqueleto
 do `<head>`, formulário que vira lead e botão que conta conversão estão lá prontos para copiar.
 
 Com terminal, uma pasta de site:
@@ -246,13 +246,13 @@ Checklist mecânico antes de sair da construção:
   absolutas sem terminal. Nenhuma `<img>` quebrada.
 - Riqueza mínima da regra 11: campo de tela inteira, fotografia em três seções, assinatura
   três vezes, display em dois momentos além do hero, fundos alternando, um movimento.
-- Ícones do sprite de [references/icones.md](https://github.com/sickn33/agentic-awesome-skills/blob/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/greatpages-landing-page/references/icones.md) em benefícios, passos,
+- Ícones do sprite de [references/icones.md](https://github.com/sickn33/agentic-awesome-skills/blob/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/greatpages-landing-page/references/icones.md) em benefícios, passos,
   contato e botões de WhatsApp e ligar. Nunca emoji.
 - Orçamento de performance da regra 9 conferido: pesos de imagem, fontes, CSS, requisições.
 - Grid e flex com `min-width: 0` nos filhos. Sem rolagem horizontal em 360px.
 - `:focus-visible` em tudo clicável. `prefers-reduced-motion` desligando entradas.
 - Nenhum `[PLACEHOLDER]`, `href="#"` em CTA, `<iframe>`, `<base>`, `on*=` ou `javascript:`.
-- Recusas contáveis zeradas ([references/critica.md](https://github.com/sickn33/agentic-awesome-skills/blob/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/greatpages-landing-page/references/critica.md#recusas-contáveis)):
+- Recusas contáveis zeradas ([references/critica.md](https://github.com/sickn33/agentic-awesome-skills/blob/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/greatpages-landing-page/references/critica.md#recusas-contáveis)):
   nenhuma face da lista de defaults no CSS, nenhum eyebrow acima de título, nenhuma grade de
   três cards iguais, `srcset` e `fetchpriority="high"` na imagem do hero, palavras dentro do
   orçamento.
@@ -261,7 +261,7 @@ Checklist mecânico antes de sair da construção:
 
 Nunca entregue o que não viu. Com navegador disponível, abra o arquivo em 1280px e em 390px
 e olhe a página inteira. Sem navegador, leia o HTML como se fosse o visitante, seção por
-seção, nos dois tamanhos. Aplique [references/critica.md](https://github.com/sickn33/agentic-awesome-skills/blob/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/greatpages-landing-page/references/critica.md): os testes
+seção, nos dois tamanhos. Aplique [references/critica.md](https://github.com/sickn33/agentic-awesome-skills/blob/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/greatpages-landing-page/references/critica.md): os testes
 de cinco segundos, do estreitar de olhos e da lembrança, a nota por critério, o piso
 mecânico e o contrato da plataforma. Corrija tudo em um lote e olhe uma segunda vez. Duas
 rodadas é o teto; o que sobrar vai para a pessoa como lista honesta, não como "pronto".

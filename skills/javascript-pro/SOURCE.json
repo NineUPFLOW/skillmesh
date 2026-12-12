@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/development/javascript-pro/SKILL.md",
-  "source_commit": "358f57a886173611e4b32bcfb15f27328f20ec76",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/358f57a886173611e4b32bcfb15f27328f20ec76/cli-tool/components/skills/development/javascript-pro",
+  "source_commit": "f9ad69008a2f5f81654d40968d884788fdef4608",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/f9ad69008a2f5f81654d40968d884788fdef4608/cli-tool/components/skills/development/javascript-pro",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "javascript-pro",
-  "digest": "b6bc71da3d5da0c5ade3a66c2b922ef046852b979a12014d50f55e99653d4b41",
+  "digest": "3ace95a38929447cff91ee6947aaac0750ec7a32344ff1f4b7ed826570809c6c",
   "support_files": [],
-  "synced_at": "2026-12-12T07:41:33Z"
+  "synced_at": "2026-12-12T17:59:05Z"
 }

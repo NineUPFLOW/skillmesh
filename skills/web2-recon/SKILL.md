@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/web2-recon/SKILL.md
-  source_commit: 9291f6b905c9a1743dbfed38af174dec1a8e722d
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/web2-recon"
+  source_commit: 7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/web2-recon"
   upstream_name: web2-recon
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-12T07:41:18Z"
+  synced_at: "2026-12-12T17:58:48Z"
   upstream_category: security
 ---
 
@@ -42,10 +42,7 @@ Full asset discovery from nothing to a prioritized URL list ready for hunting.
 ## SETUP (one-time)
 
 ```bash
-# 1. Set your Chaos API key (get free key at chaos.projectdiscovery.io)
-export CHAOS_API_KEY  # then set your ProjectDiscovery Chaos API key as the value
-# Add to ~/.zshrc or ~/.bashrc for persistence:
-echo 'export CHAOS_API_KEY  # then set your ProjectDiscovery Chaos API key as the value' >> ~/.zshrc
+# 1. Chaos requires a credential. Keep secrets out of shell startup files and logs.
 
 # 2. Update nuclei templates (run weekly)
 nuclei -update-templates
@@ -53,7 +50,7 @@ nuclei -update-templates
 # 3. Configure subfinder with API keys for more sources
 mkdir -p ~/.config/subfinder
 cat > ~/.config/subfinder/config.yaml << 'EOF'
-# Get free keys at: virustotal.com, securitytrails.com, censys.io, shodan.io
+# Check each provider’s access terms and fees before use.
 virustotal: [YOUR_VT_KEY]
 securitytrails: [YOUR_ST_KEY]
 censys_apiid: YOUR_CENSYS_ID
@@ -87,7 +84,7 @@ which subfinder httpx dnsx nuclei katana waybackurls gau dalfox ffuf anew gf int
 ```bash
 TARGET="target.com"
 
-# Step 0: Passive — crt.sh certificate transparency (no API key needed)
+# Step 0: Passive — crt.sh certificate transparency (this example omits credentials; other providers may require them)
 curl -s "https://crt.sh/?q=%.${TARGET}&output=json" \
   | jq -r '.[].name_value' \
   | sed 's/\*\.//g' \
@@ -418,11 +415,11 @@ python3 ~/tools/GitDorker/GitDorker.py -t GITHUB_TOKEN -d ~/tools/GitDorker/Dork
 
 ## Contents
 
-- [30-MINUTE RECON PROTOCOL](https://github.com/sickn33/agentic-awesome-skills/blob/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/web2-recon/references/details.md)
-- [Toolchain fallback (when `dnsx` / `httpx` crash)](https://github.com/sickn33/agentic-awesome-skills/blob/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/web2-recon/references/details.md)
-- [API Spec / Swagger / OpenAPI Discovery (2024-2026 surface)](https://github.com/sickn33/agentic-awesome-skills/blob/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/web2-recon/references/details.md)
-- [Related Skills & Chains](https://github.com/sickn33/agentic-awesome-skills/blob/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/web2-recon/references/details.md)
-- [Operator Notes (Claude-BugHunter)](https://github.com/sickn33/agentic-awesome-skills/blob/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/web2-recon/references/details.md)
+- [30-MINUTE RECON PROTOCOL](https://github.com/sickn33/agentic-awesome-skills/blob/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/web2-recon/references/details.md)
+- [Toolchain fallback (when `dnsx` / `httpx` crash)](https://github.com/sickn33/agentic-awesome-skills/blob/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/web2-recon/references/details.md)
+- [API Spec / Swagger / OpenAPI Discovery (2024-2026 surface)](https://github.com/sickn33/agentic-awesome-skills/blob/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/web2-recon/references/details.md)
+- [Related Skills & Chains](https://github.com/sickn33/agentic-awesome-skills/blob/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/web2-recon/references/details.md)
+- [Operator Notes (Claude-BugHunter)](https://github.com/sickn33/agentic-awesome-skills/blob/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/web2-recon/references/details.md)
 
 ## When to Use
 

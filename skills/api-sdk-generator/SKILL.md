@@ -8,19 +8,19 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/api-sdk-generator/SKILL.md
-  source_commit: 9291f6b905c9a1743dbfed38af174dec1a8e722d
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/api-sdk-generator"
+  source_commit: 7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/api-sdk-generator"
   upstream_name: api-sdk-generator
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-12T07:41:17Z"
+  synced_at: "2026-12-12T17:58:47Z"
 ---
 
 # API SDK & Codegen Skill
 ## When to Use
 
-Use this skill when you need generates client SDK code, API wrapper libraries, request/response models, and language-specific usage patterns for any REST API. Use whenever the user asks to "generate an SDK", "write a client library", "create API wrappers", "generate TypeScript types from my API", "write a Python...
+Use to generate a client SDK from an existing API contract. Identify the target language, runtime, authentication scheme and error conventions.
 
 
 Generate API-specific client drafts; production readiness requires the actual contract, tests and target-language review.

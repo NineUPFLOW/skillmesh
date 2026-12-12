@@ -8,13 +8,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/aws-sst-development/SKILL.md
-  source_commit: 9291f6b905c9a1743dbfed38af174dec1a8e722d
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/aws-sst-development"
+  source_commit: 7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/aws-sst-development"
   upstream_name: aws-sst-development
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-12T07:41:17Z"
+  synced_at: "2026-12-12T17:58:47Z"
 ---
 
 ## Bundled upstream support
@@ -24,7 +24,7 @@ Supporting files are included at skill-relative paths. See [UPSTREAM-NOTICE.md](
 # SST v4 for AWS
 ## When to Use
 
-Use this skill when you need sST v4 (Ion) expert for managing AWS resources as code with the Pulumi-backed framework. Use when writing or editing sst.config.ts, building infra/ modules (sst.aws.Function/Bucket/Dynamo/Cron/Service/Router, sst.Secret, sst.Linkable, raw aws.* Pulumi resources), wiring resource links,...
+Use for an SST v4 project when changing infrastructure definitions, resource links or stage configuration in `sst.config.ts`. Review the target stage before deployment.
 
 
 SST v4 (the "Ion" engine) is a Pulumi-backed IaC framework: you describe AWS

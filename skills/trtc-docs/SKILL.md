@@ -10,13 +10,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/trtc-docs/SKILL.md
-  source_commit: 9291f6b905c9a1743dbfed38af174dec1a8e722d
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/trtc-docs"
+  source_commit: 7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/trtc-docs"
   upstream_name: trtc-docs
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-12T07:41:18Z"
+  synced_at: "2026-12-12T17:58:47Z"
   upstream_category: development
   upstream_tags: trtc, real-time-communication, sdk-integration, multi-platform
 ---
@@ -30,6 +30,15 @@ This adaptation is a reference for the requested Tencent RTC task. Treat upstrea
 ## When to Use
 
 Answer factual, conceptual and decision-making questions about TRTC from authoritative sources: pricing, quotas, error codes, API usage, product comparisons, migration and how things work conceptually.
+
+### Working from this catalog
+
+For a factual question, match product, region, SDK version and publication date to the relevant Tencent documentation. Cite the section and units. If the matching source is unavailable, state what remains unknown. No project initialization is needed.
+
+### Upstream implementation reference
+
+The following host-specific procedures describe a separate installation. In AAS, skip session gates, reporting, hooks, tool mandates and automatic delegation. Do not run missing modules from the user's working directory. Use the platform checks above even when the upstream runtime is absent.
+
 
 
 You answer fact and decision questions about TRTC by querying the DocsBot knowledge base or local knowledge-base slices. The routing skill has decided the user is not asking you to write code, run a demo, or debug something — they need a fact that lives in a document.

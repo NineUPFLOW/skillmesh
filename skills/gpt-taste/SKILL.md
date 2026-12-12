@@ -10,13 +10,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/gpt-taste/SKILL.md
-  source_commit: 9291f6b905c9a1743dbfed38af174dec1a8e722d
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/gpt-taste"
+  source_commit: 7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/gpt-taste"
   upstream_name: gpt-taste
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-12T07:41:17Z"
+  synced_at: "2026-12-12T17:58:47Z"
   upstream_category: frontend
   upstream_tags: frontend, design, gsap, motion
 ---
@@ -37,10 +37,9 @@ metadata:
 
 ## Examples
 
-```text
-User: Apply this skill to my current task.
-Assistant: Follow the workflow in this skill, cite limitations, and ask before risky steps.
-```
+> Design a product page with a pinned demo that still works without scroll animation.
+
+Draft the content and action order first. Keep the demo and call to action reachable without pinning. Check small screens, keyboard navigation and the reduced-motion version.
 
 ## Limitations
 

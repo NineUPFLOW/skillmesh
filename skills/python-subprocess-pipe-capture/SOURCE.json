@@ -4,13 +4,13 @@
   "source_id": "agentic-awesome-skills",
   "source": "sickn33/agentic-awesome-skills",
   "source_path": "skills/python-subprocess-pipe-capture/SKILL.md",
-  "source_commit": "9291f6b905c9a1743dbfed38af174dec1a8e722d",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/python-subprocess-pipe-capture",
+  "source_commit": "7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/python-subprocess-pipe-capture",
   "license": "MIT",
   "attribution": "sickn33 / AAS contributors",
   "tier": "bulk",
   "upstream_name": "python-subprocess-pipe-capture",
-  "digest": "e4da58c302a8f28851fc28c45f7e47e8767a1db0680386a6eb8099af8837c3ef",
+  "digest": "160a9be416568edd049cb15478da859b24c39fb5cc69ac046b0295fd36ce957e",
   "support_files": [],
-  "synced_at": "2026-12-12T07:41:40Z"
+  "synced_at": "2026-12-12T17:59:13Z"
 }

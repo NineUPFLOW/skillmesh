@@ -8,13 +8,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/confluence-automation/SKILL.md
-  source_commit: 9291f6b905c9a1743dbfed38af174dec1a8e722d
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/confluence-automation"
+  source_commit: 7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/confluence-automation"
   upstream_name: confluence-automation
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-12T07:41:17Z"
+  synced_at: "2026-12-12T17:58:47Z"
 ---
 
 # Confluence Automation via Rube MCP
@@ -221,7 +221,7 @@ Confluence uses two pagination styles:
 | Space labels | `CONFLUENCE_GET_LABELS_FOR_SPACE` | space ID |
 
 ## When to Use
-This skill is applicable to execute the workflow or actions described in the overview.
+Use the Confluence connection in Rube MCP to locate a space, search page content or prepare a page revision. Confirm the account and scope before making changes.
 
 ## Example
 

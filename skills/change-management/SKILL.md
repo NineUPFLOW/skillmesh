@@ -1,6 +1,6 @@
 ---
 name: change-management
-description: Implement change management processes. Configure CAB reviews, change windows, and rollback procedures. Use when managing production changes.
+description: Review production change requests, classify risk and plan CAB approval, emergency changes and freeze exceptions. Use for change records and deployment traceability.
 license: MIT
 compatibility: "Checklist and framework guidance; no privileged tooling required. Apply controls through your own change process."
 risk: safe
@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/change-management/SKILL.md
-  source_commit: 9291f6b905c9a1743dbfed38af174dec1a8e722d
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/change-management"
+  source_commit: 7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/change-management"
   upstream_name: change-management
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-12T07:41:17Z"
+  synced_at: "2026-12-12T17:58:47Z"
   upstream_category: security
 ---
 
@@ -362,10 +362,10 @@ This job neither checks out nor executes fork code and does not need write token
 
 ## Contents
 
-- [Change Freeze Policy](https://github.com/sickn33/agentic-awesome-skills/blob/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/change-management/references/details.md)
-- [Change Management Metrics](https://github.com/sickn33/agentic-awesome-skills/blob/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/change-management/references/details.md)
-- [Change Management Checklist](https://github.com/sickn33/agentic-awesome-skills/blob/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/change-management/references/details.md)
-- [Best Practices](https://github.com/sickn33/agentic-awesome-skills/blob/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/change-management/references/details.md)
+- [Change Freeze Policy](https://github.com/sickn33/agentic-awesome-skills/blob/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/change-management/references/details.md)
+- [Change Management Metrics](https://github.com/sickn33/agentic-awesome-skills/blob/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/change-management/references/details.md)
+- [Change Management Checklist](https://github.com/sickn33/agentic-awesome-skills/blob/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/change-management/references/details.md)
+- [Best Practices](https://github.com/sickn33/agentic-awesome-skills/blob/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/change-management/references/details.md)
 
 ## When to Use
 

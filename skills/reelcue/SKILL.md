@@ -10,13 +10,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/reelcue/SKILL.md
-  source_commit: 9291f6b905c9a1743dbfed38af174dec1a8e722d
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/reelcue"
+  source_commit: 7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/reelcue"
   upstream_name: reelcue
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-12T07:41:17Z"
+  synced_at: "2026-12-12T17:58:47Z"
   upstream_category: media
   upstream_tags: video-scoring, music-composition, sound-effects, dialogue, ffmpeg, python, agent-skill, media
 ---
@@ -39,6 +39,8 @@ Unlike media-processing skills that transcode, cut or analyse existing audio, Re
 - When no new music has to be composed and existing audio is only trimmed, converted or loudness-normalised, a media-processing skill is more appropriate.
 
 ## Prerequisites
+
+Confirm rights to use both the footage and the reference. Describe tempo, instrumentation and cue points without copying a melody or impersonating a performer. Confirm the provider, data transfer and spending limit before uploading clips or generating a score.
 
 - A target video and, optionally, a reference video whose music should guide the style. If there is no reference, ReelCue scores from the footage.
 - An assistant host that can read files, inspect video frames, write and run Python and invoke FFmpeg (for example Claude Code, Codex, Antigravity or Gemini CLI). Individual clients have not all been tested upstream.

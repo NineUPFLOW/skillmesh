@@ -4,13 +4,13 @@
   "source_id": "thedotmack-claude-mem",
   "source": "thedotmack/claude-mem",
   "source_path": "plugin/skills/request-progress/SKILL.md",
-  "source_commit": "bf7a07ddbd38d2de7eb9844bb12d33e60540ee21",
-  "source_url": "https://github.com/thedotmack/claude-mem/tree/bf7a07ddbd38d2de7eb9844bb12d33e60540ee21/plugin/skills/request-progress",
+  "source_commit": "862e5fbc288886bffa91efa26ccb77d8271274f1",
+  "source_url": "https://github.com/thedotmack/claude-mem/tree/862e5fbc288886bffa91efa26ccb77d8271274f1/plugin/skills/request-progress",
   "license": "Apache-2.0",
   "attribution": "thedotmack",
   "tier": "auto",
   "upstream_name": "request-progress",
-  "digest": "e8f306caff459ae3e3da6d7653567d1810f719ae0a92f4a0809c2c266eb640ec",
+  "digest": "4d7586aa9c5e8aed67c8a0a64848c5c14e10dfc7beef2ccf13cd324c905d6f64",
   "support_files": [],
-  "synced_at": "2026-12-12T07:41:41Z"
+  "synced_at": "2026-12-12T17:59:14Z"
 }

@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/ai-research/rag-engineer/SKILL.md",
-  "source_commit": "358f57a886173611e4b32bcfb15f27328f20ec76",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/358f57a886173611e4b32bcfb15f27328f20ec76/cli-tool/components/skills/ai-research/rag-engineer",
+  "source_commit": "f9ad69008a2f5f81654d40968d884788fdef4608",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/f9ad69008a2f5f81654d40968d884788fdef4608/cli-tool/components/skills/ai-research/rag-engineer",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "rag-engineer",
-  "digest": "7aaa8ac3036fe9c2c895a1c3e6f479cfd637090278e085e45374db7093d6f86b",
+  "digest": "e41d430fc74a4ac1581781ee308a89642ec14a2e3caddef4db8896887e58a8b0",
   "support_files": [],
-  "synced_at": "2026-12-12T07:41:41Z"
+  "synced_at": "2026-12-12T17:59:13Z"
 }

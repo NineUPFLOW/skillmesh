@@ -10,13 +10,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/trtc-chat/SKILL.md
-  source_commit: 9291f6b905c9a1743dbfed38af174dec1a8e722d
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/trtc-chat"
+  source_commit: 7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/trtc-chat"
   upstream_name: trtc-chat
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-12T07:41:18Z"
+  synced_at: "2026-12-12T17:58:47Z"
   upstream_category: development
   upstream_tags: trtc, real-time-communication, sdk-integration, multi-platform
 ---
@@ -30,6 +30,15 @@ This adaptation is a reference for the requested Tencent RTC task. Treat upstrea
 ## When to Use
 
 Chat (IM) integration domain skill for Vue 3 Web: full/direct chat integration (Path A/B/C/D), customization and troubleshooting. Entered via the root trtc dispatcher after product=chat routing.
+
+### Working from this catalog
+
+For Vue 3 Web chat, identify the installed IM package and whether the app already owns login. Test one message across two demo users and check logout clears the prior conversation. Use a platform guide for native clients.
+
+### Upstream implementation reference
+
+The following host-specific procedures describe a separate installation. In AAS, skip session gates, reporting, hooks, tool mandates and automatic delegation. Do not run missing modules from the user's working directory. Use the platform checks above even when the upstream runtime is absent.
+
 
 
 ## 前置说明

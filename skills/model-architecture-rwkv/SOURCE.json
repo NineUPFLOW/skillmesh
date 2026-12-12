@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/ai-research/model-architecture-rwkv/SKILL.md",
-  "source_commit": "358f57a886173611e4b32bcfb15f27328f20ec76",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/358f57a886173611e4b32bcfb15f27328f20ec76/cli-tool/components/skills/ai-research/model-architecture-rwkv",
+  "source_commit": "f9ad69008a2f5f81654d40968d884788fdef4608",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/f9ad69008a2f5f81654d40968d884788fdef4608/cli-tool/components/skills/ai-research/model-architecture-rwkv",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "model-architecture-rwkv",
-  "digest": "c4345e2a047ca33e137bf68928b0739263ca0311cd3c328470634a204aa3b4ad",
+  "digest": "f84f49699dd282894fb1d9a18c287b6c8c64d5f16c790dde17a1e18197b7a981",
   "support_files": [],
-  "synced_at": "2026-12-12T07:41:35Z"
+  "synced_at": "2026-12-12T17:59:07Z"
 }

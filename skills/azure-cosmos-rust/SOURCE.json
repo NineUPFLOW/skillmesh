@@ -4,13 +4,13 @@
   "source_id": "agentic-awesome-skills",
   "source": "sickn33/agentic-awesome-skills",
   "source_path": "skills/azure-cosmos-rust/SKILL.md",
-  "source_commit": "9291f6b905c9a1743dbfed38af174dec1a8e722d",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/azure-cosmos-rust",
+  "source_commit": "7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/azure-cosmos-rust",
   "license": "MIT",
   "attribution": "sickn33 / AAS contributors",
   "tier": "bulk",
   "upstream_name": "azure-cosmos-rust",
-  "digest": "9b804499cc960e32acc07dc6753d78b3b1dba2e5abb968375ee1f62bfdb36ee1",
+  "digest": "6b99ee79eb59c4a41063261d8fd2626da298e1000c5e2677b738330784deee89",
   "support_files": [],
-  "synced_at": "2026-12-12T07:41:25Z"
+  "synced_at": "2026-12-12T17:58:57Z"
 }

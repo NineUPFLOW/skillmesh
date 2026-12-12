@@ -10,13 +10,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/trtc-conference/SKILL.md
-  source_commit: 9291f6b905c9a1743dbfed38af174dec1a8e722d
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/trtc-conference"
+  source_commit: 7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/trtc-conference"
   upstream_name: trtc-conference
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-12T07:41:18Z"
+  synced_at: "2026-12-12T17:58:47Z"
   upstream_category: development
   upstream_tags: trtc, real-time-communication, sdk-integration, multi-platform
 ---
@@ -30,6 +30,15 @@ This adaptation is a reference for the requested Tencent RTC task. Treat upstrea
 ## When to Use
 
 Build a TRTC Conference Web app step by step: capability overview, scenario matching, integration mode selection, screen sharing, in-meeting chat, feature extension and troubleshooting. Supports Vue and React.
+
+### Working from this catalog
+
+For a Web meeting, map host and participant controls. Test joining with microphone access denied, leaving and rejoining. Use trtc-call for a ringing call with accept and decline.
+
+### Upstream implementation reference
+
+The following host-specific procedures describe a separate installation. In AAS, skip session gates, reporting, hooks, tool mandates and automatic delegation. Do not run missing modules from the user's working directory. Use the platform checks above even when the upstream runtime is absent.
+
 
 
 ## 前置说明

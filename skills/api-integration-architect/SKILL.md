@@ -10,19 +10,18 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/api-integration-architect/SKILL.md
-  source_commit: 9291f6b905c9a1743dbfed38af174dec1a8e722d
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/api-integration-architect"
+  source_commit: 7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/api-integration-architect"
   upstream_name: api-integration-architect
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-12T07:41:17Z"
+  synced_at: "2026-12-12T17:58:47Z"
   upstream_tags: api, integration, rest, graphql, webhooks, authentication, debugging
 ---
 
 ## When to Use
-- Use when this upstream workflow matches the user's stated goal.
-- Use when the task requires the procedures documented in this skill.
+- Use when connecting two services requires decisions about authentication, data mapping, retries or handling a partial failure.
 
 # API Integration Architect
 
@@ -241,10 +240,9 @@ The semaphore caps concurrency, not request rate; add a tested token bucket/sche
 
 ## Examples
 
-```text
-User: Apply this skill to my current task.
-Assistant: Follow the workflow in this skill, cite limitations, and ask before risky steps.
-```
+> Our order API timed out after accepting a payment request. How do we avoid charging twice?
+
+Trace the request ID through the order and payment logs using redacted records. Check the provider's idempotency contract before retrying. In a mock, drop the first response and verify that replaying the same request creates one charge.
 
 ## Limitations
 

@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/ai-research/openai-docs/SKILL.md",
-  "source_commit": "358f57a886173611e4b32bcfb15f27328f20ec76",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/358f57a886173611e4b32bcfb15f27328f20ec76/cli-tool/components/skills/ai-research/openai-docs",
+  "source_commit": "f9ad69008a2f5f81654d40968d884788fdef4608",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/f9ad69008a2f5f81654d40968d884788fdef4608/cli-tool/components/skills/ai-research/openai-docs",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "openai-docs",
-  "digest": "35391ed791aa3a98c04d60e084a34b988c3dcbc1b9da573ce74b44112d9d3f0c",
+  "digest": "4bbaa599765c3c19a7efed6f2d2d5daaa3d425f0f2d53d887720fa1a86fbbdf3",
   "support_files": [],
-  "synced_at": "2026-12-12T07:41:37Z"
+  "synced_at": "2026-12-12T17:59:09Z"
 }

@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/utilities/browser-automation/SKILL.md",
-  "source_commit": "358f57a886173611e4b32bcfb15f27328f20ec76",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/358f57a886173611e4b32bcfb15f27328f20ec76/cli-tool/components/skills/utilities/browser-automation",
+  "source_commit": "f9ad69008a2f5f81654d40968d884788fdef4608",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/f9ad69008a2f5f81654d40968d884788fdef4608/cli-tool/components/skills/utilities/browser-automation",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "browser-automation",
-  "digest": "55a0aeee61cf7ab21af41fd45bf862552d780a182400a0985d5c2b41480ae001",
+  "digest": "a618c7f928028256d1bf34a6870e8a5319c5c3062368e127b4995f1375536c9a",
   "support_files": [],
-  "synced_at": "2026-12-12T07:41:26Z"
+  "synced_at": "2026-12-12T17:58:58Z"
 }

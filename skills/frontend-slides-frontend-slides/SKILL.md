@@ -8,13 +8,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/frontend-slides-frontend-slides/SKILL.md
-  source_commit: 9291f6b905c9a1743dbfed38af174dec1a8e722d
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/frontend-slides-frontend-slides"
+  source_commit: 7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/frontend-slides-frontend-slides"
   upstream_name: frontend-slides-frontend-slides
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-12T07:41:17Z"
+  synced_at: "2026-12-12T17:58:47Z"
 ---
 
 ## Bundled upstream support
@@ -40,7 +40,7 @@ Do not invoke a step that requires one of these files. Obtain the original mater
 # Frontend Slides
 ## When to Use
 
-Use this skill when you need create stunning, animation-rich HTML presentations from scratch or by converting PowerPoint files. Use when the user wants to build a presentation, convert a PPT/PPTX to web, or create slides for a talk/pitch. Helps non-designers discover their aesthetic through visual exploration...
+Choose this guide for an HTML slide deck or PowerPoint-to-HTML conversion. Confirm the output format before converting an editable deck.
 
 
 Create zero-dependency, animation-rich HTML presentations that run entirely in the browser.

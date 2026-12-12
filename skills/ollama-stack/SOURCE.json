@@ -4,13 +4,13 @@
   "source_id": "agentic-awesome-skills",
   "source": "sickn33/agentic-awesome-skills",
   "source_path": "skills/ollama-stack/SKILL.md",
-  "source_commit": "9291f6b905c9a1743dbfed38af174dec1a8e722d",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/ollama-stack",
+  "source_commit": "7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/ollama-stack",
   "license": "MIT",
   "attribution": "sickn33 / AAS contributors",
   "tier": "bulk",
   "upstream_name": "ollama-stack",
-  "digest": "5a38ab290cd5d9388b2308364abdbb962f9507cb643a043c039489f411c5d458",
+  "digest": "a6e193db70f449bac5dd24bda701fc504b3d6558ad3071f0c6c839c30c30a13c",
   "support_files": [],
-  "synced_at": "2026-12-12T07:41:37Z"
+  "synced_at": "2026-12-12T17:59:09Z"
 }

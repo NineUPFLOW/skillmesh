@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/development/cloud-run-basics/SKILL.md",
-  "source_commit": "358f57a886173611e4b32bcfb15f27328f20ec76",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/358f57a886173611e4b32bcfb15f27328f20ec76/cli-tool/components/skills/development/cloud-run-basics",
+  "source_commit": "f9ad69008a2f5f81654d40968d884788fdef4608",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/f9ad69008a2f5f81654d40968d884788fdef4608/cli-tool/components/skills/development/cloud-run-basics",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "cloud-run-basics",
-  "digest": "39863496c6c6e1423d1bbb9c4a876ff894c95d2435fb43c5dc1c46da7f78f77d",
+  "digest": "d092d73367658b46f8c85fa1becf4fe39526322b3ad6c746be7ccc4132bfb0b1",
   "support_files": [],
-  "synced_at": "2026-12-12T07:41:26Z"
+  "synced_at": "2026-12-12T17:58:59Z"
 }

@@ -4,13 +4,13 @@
   "source_id": "thedotmack-claude-mem",
   "source": "thedotmack/claude-mem",
   "source_path": "integrations/eve/template/.agents/skills/dashboard-chat-best-practices/SKILL.md",
-  "source_commit": "bf7a07ddbd38d2de7eb9844bb12d33e60540ee21",
-  "source_url": "https://github.com/thedotmack/claude-mem/tree/bf7a07ddbd38d2de7eb9844bb12d33e60540ee21/integrations/eve/template/.agents/skills/dashboard-chat-best-practices",
+  "source_commit": "862e5fbc288886bffa91efa26ccb77d8271274f1",
+  "source_url": "https://github.com/thedotmack/claude-mem/tree/862e5fbc288886bffa91efa26ccb77d8271274f1/integrations/eve/template/.agents/skills/dashboard-chat-best-practices",
   "license": "Apache-2.0",
   "attribution": "thedotmack",
   "tier": "auto",
   "upstream_name": "dashboard-chat-best-practices",
-  "digest": "1e6100324483a8c62edbf24f768c7b0e5d8b115af320115356233fe4b7aa16c5",
+  "digest": "0544eae40cbee2c1fabe3446dd2190a7adcedcaa5606f076b8cce38cf03a48e3",
   "support_files": [],
-  "synced_at": "2026-12-12T07:41:27Z"
+  "synced_at": "2026-12-12T17:59:00Z"
 }

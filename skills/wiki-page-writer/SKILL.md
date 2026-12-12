@@ -8,13 +8,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/wiki-page-writer/SKILL.md
-  source_commit: 9291f6b905c9a1743dbfed38af174dec1a8e722d
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/wiki-page-writer"
+  source_commit: 7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/wiki-page-writer"
   upstream_name: wiki-page-writer
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-12T07:41:18Z"
+  synced_at: "2026-12-12T17:58:48Z"
 ---
 
 # Wiki Page Writer
@@ -78,7 +78,7 @@ description: "One-line description"
 - All hex colors must be 3 or 6 digits
 
 ### When to Use
-This skill is applicable to execute the workflow or actions described in the overview.
+Use when a specific wiki topic needs a complete page grounded in source files.
 
 ## Limitations
 - Use this skill only when the task clearly matches the scope described above.

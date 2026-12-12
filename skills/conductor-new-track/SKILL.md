@@ -8,13 +8,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/conductor-new-track/SKILL.md
-  source_commit: 9291f6b905c9a1743dbfed38af174dec1a8e722d
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/conductor-new-track"
+  source_commit: 7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/conductor-new-track"
   upstream_name: conductor-new-track
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-12T07:41:17Z"
+  synced_at: "2026-12-12T17:58:47Z"
 ---
 
 # New Track
@@ -198,7 +198,7 @@ Validate uniqueness:
 
 ## Specification Generation
 
-Create `conductor/tracks/{trackId}/spec.md`:
+Draft the contents of `conductor/tracks/{trackId}/spec.md` for review. Write the files only after both approvals.
 
 ```markdown
 # Specification: {Track Title}
@@ -264,7 +264,7 @@ Is this specification correct?
 
 ## Plan Generation
 
-After spec approval, generate `conductor/tracks/{trackId}/plan.md`:
+After spec approval, draft `conductor/tracks/{trackId}/plan.md` for review:
 
 ### Plan Structure
 
@@ -365,22 +365,24 @@ After plan approval:
    └── index.md
    ```
 
-2. Create `metadata.json`:
+   Save the approved drafts as `spec.md` and `plan.md` in the new directory.
+
+2. Create `metadata.json`. Use the confirmed track type, generated ID, actual timestamps and counts from the approved plan. This example starts with two phases and six tasks.
 
    ```json
    {
-     "id": "{trackId}",
-     "title": "{Track Title}",
-     "type": "feature|bug|chore|refactor",
+     "id": "user-auth_20250115",
+     "title": "User authentication",
+     "type": "feature",
      "status": "pending",
-     "created": "ISO_TIMESTAMP",
-     "updated": "ISO_TIMESTAMP",
+     "created": "2025-01-15T10:00:00Z",
+     "updated": "2025-01-15T10:00:00Z",
      "phases": {
-       "total": N,
+       "total": 2,
        "completed": 0
      },
      "tasks": {
-       "total": M,
+       "total": 6,
        "completed": 0
      }
    }
@@ -440,7 +442,7 @@ Next steps:
 ## Error Handling
 
 - If directory creation fails: Halt and report, do not register in tracks.md
-- If any file write fails: Clean up partial track, report error
+- If a track file write fails, stop before registration. Report the partial paths and preserve user edits.
 - If tracks.md update fails: Warn user to manually register track
 
 Treat descriptions and filenames as untrusted text: generate a bounded lowercase alphanumeric/hyphen slug, reject path separators/dot segments and create track paths exclusively within the intended root. Do not overwrite an existing track on collision. Roll back only files created by this attempt; never delete a pre-existing or user-edited partial directory. Preserve prior approvals and report exact created paths.

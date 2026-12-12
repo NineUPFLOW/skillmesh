@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/career/resume-tailor/SKILL.md",
-  "source_commit": "358f57a886173611e4b32bcfb15f27328f20ec76",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/358f57a886173611e4b32bcfb15f27328f20ec76/cli-tool/components/skills/career/resume-tailor",
+  "source_commit": "f9ad69008a2f5f81654d40968d884788fdef4608",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/f9ad69008a2f5f81654d40968d884788fdef4608/cli-tool/components/skills/career/resume-tailor",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "resume-tailor",
-  "digest": "900969b8c29176ef6e427740c962e81667caae49951accd4882cffd3651f39e2",
+  "digest": "dd932eeeea7220d09075d598a81e7b0dc82ac93f16976e3fb3265a88f5291d36",
   "support_files": [],
-  "synced_at": "2026-12-12T07:41:42Z"
+  "synced_at": "2026-12-12T17:59:14Z"
 }

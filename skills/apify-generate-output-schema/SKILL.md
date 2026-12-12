@@ -8,18 +8,17 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/apify-generate-output-schema/SKILL.md
-  source_commit: 9291f6b905c9a1743dbfed38af174dec1a8e722d
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/apify-generate-output-schema"
+  source_commit: 7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/apify-generate-output-schema"
   upstream_name: apify-generate-output-schema
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-12T07:41:17Z"
+  synced_at: "2026-12-12T17:58:47Z"
 ---
 
 ## When to Use
-- Use when this upstream workflow matches the user's stated goal.
-- Use when the task requires the procedures documented in this skill.
+- Use when an existing Apify Actor needs dataset fields or output links described in its schema files. Start from a representative output record.
 
 # Generate Actor output schema
 
@@ -376,20 +375,26 @@ If `key_value_store_schema.json` was generated in Phase 3, add a second property
 1. Read the current `actor.json`
 2. Add or update the `storages.dataset` reference:
    ```json
-   "storages": {
-       "dataset": "./dataset_schema.json"
+   {
+     "storages": {
+         "dataset": "./dataset_schema.json"
+     }
    }
    ```
 3. If `key_value_store_schema.json` was generated, add the reference:
    ```json
-   "storages": {
-       "dataset": "./dataset_schema.json",
-       "keyValueStore": "./key_value_store_schema.json"
+   {
+     "storages": {
+         "dataset": "./dataset_schema.json",
+         "keyValueStore": "./key_value_store_schema.json"
+     }
    }
    ```
 4. Add or update the `output` reference:
    ```json
-   "output": "./output_schema.json"
+   {
+     "output": "./output_schema.json"
+   }
    ```
 5. If `actor.json` had inline `storages.dataset` or `storages.keyValueStore` objects (not string paths), migrate their content into the respective schema files and replace the inline objects with file path strings
 
@@ -435,10 +440,9 @@ Report:
 
 ## Examples
 
-```text
-User: Apply this skill to my current task.
-Assistant: Follow the workflow in this skill, cite limitations, and ask before risky steps.
-```
+> The Actor returns a list of products. I want a table with title and price, plus a link to the dataset.
+
+Use synthetic items with a missing price and a zero price. Map the display columns and dataset link to the appropriate schema files. Preview both records and check that zero remains visible.
 
 ## Limitations
 

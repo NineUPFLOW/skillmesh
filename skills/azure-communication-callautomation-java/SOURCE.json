@@ -4,13 +4,13 @@
   "source_id": "agentic-awesome-skills",
   "source": "sickn33/agentic-awesome-skills",
   "source_path": "skills/azure-communication-callautomation-java/SKILL.md",
-  "source_commit": "9291f6b905c9a1743dbfed38af174dec1a8e722d",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/azure-communication-callautomation-java",
+  "source_commit": "7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/azure-communication-callautomation-java",
   "license": "MIT",
   "attribution": "sickn33 / AAS contributors",
   "tier": "bulk",
   "upstream_name": "azure-communication-callautomation-java",
-  "digest": "30beb5f6c63136a0c00dae631ccd317edd58dae28620aaf0f0f46f0b5bbf1437",
+  "digest": "a99ba580abf58146eb099ef339025823fb2ef1013d8fa941fcf85d2bf7cda62e",
   "support_files": [],
-  "synced_at": "2026-12-12T07:41:25Z"
+  "synced_at": "2026-12-12T17:58:57Z"
 }

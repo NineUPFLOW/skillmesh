@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/development/firebase/SKILL.md",
-  "source_commit": "358f57a886173611e4b32bcfb15f27328f20ec76",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/358f57a886173611e4b32bcfb15f27328f20ec76/cli-tool/components/skills/development/firebase",
+  "source_commit": "f9ad69008a2f5f81654d40968d884788fdef4608",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/f9ad69008a2f5f81654d40968d884788fdef4608/cli-tool/components/skills/development/firebase",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "firebase",
-  "digest": "284138e929a6ca14e6229c5368f04466fd5e0ddd737e1eccb24ede4cf6b82dc7",
+  "digest": "87a88900a6717ad0ff0fa62ef571dc1300924719a004f9eeb0916f24dc315f29",
   "support_files": [],
-  "synced_at": "2026-12-12T07:41:31Z"
+  "synced_at": "2026-12-12T17:59:03Z"
 }

@@ -2,20 +2,20 @@
 name: surfaceloom-verify
 description: Run registered SurfaceLoom MCP verification Cases and triage failure-first ai-review.md reports while keeping untrusted evidence isolated.
 license: MIT
-risk: safe
+risk: critical
 author: LeonEvo1103
 date_added: 2026-12-11
 metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/surfaceloom-verify/SKILL.md
-  source_commit: 9291f6b905c9a1743dbfed38af174dec1a8e722d
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/surfaceloom-verify"
+  source_commit: 7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/surfaceloom-verify"
   upstream_name: surfaceloom-verify
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-12T07:41:18Z"
+  synced_at: "2026-12-12T17:58:47Z"
   upstream_category: development
   upstream_tags: testing, mcp, ai-agents, playwright, verification
 ---
@@ -33,6 +33,8 @@ SurfaceLoom verifies whether an AI agent's UI surface state, closed tool-call le
 - Prefer `agent-evaluation` for general prompt/model eval design, or `e2e-testing-patterns` for ordinary web UI tests that do not involve an `@surfaceloom/service` catalog.
 
 ## Prerequisites
+
+Inspect each registered Case before execution. Check its target, test account and expected writes. Run only against an authorized environment and avoid replaying a state-changing Case merely to reproduce a report.
 
 Node.js 20+ and either a project exposing `@surfaceloom/service` (`0.2.0-alpha.2`) or a local checkout of `LeonEvo1103/surfaceloom` are required. Fetching `@surfaceloom/service@0.2.0-alpha.2` from npm performs network access if not already cached; obtain user approval before downloading or installing external packages, review the source and dependencies, and never install packages into an active skills or agent configuration directory. The default MCP server runs locally with zero model API calls and zero remote telemetry; browser showcase Cases additionally require an installed local Chrome or Chromium binary.
 

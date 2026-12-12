@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/geopackage-related-tables-mapping-audit/SKILL.md
-  source_commit: 9291f6b905c9a1743dbfed38af174dec1a8e722d
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/geopackage-related-tables-mapping-audit"
+  source_commit: 7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/geopackage-related-tables-mapping-audit"
   upstream_name: geopackage-related-tables-mapping-audit
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-12T07:41:17Z"
+  synced_at: "2026-12-12T17:58:47Z"
   upstream_category: development
   upstream_tags: geopackage, validation, offline
 ---
@@ -29,11 +29,11 @@ Detect mapping rows whose base or related IDs no longer exist in a captured GeoP
 ## When to Use
 
 - Use when a packaged map imports successfully while its linked photos or attributes are missing.
-- Use the linked related guides for upstream creation or deployment workflows.
+- Choose `geopackage-extension-registration-audit` if the relationship extension itself may be unregistered.
 
 ## Prerequisites
 
-Use Python 3.12 and the standard library with a small authorized local capture. Prepare [the verification block](https://github.com/sickn33/agentic-awesome-skills/blob/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/geopackage-related-tables-mapping-audit/references/verification.md) and inspect the supported inputs before execution.
+Use Python 3.12 and the standard library with a small authorized local capture. Prepare [the verification block](https://github.com/sickn33/agentic-awesome-skills/blob/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/geopackage-related-tables-mapping-audit/references/verification.md) and inspect the supported inputs before execution.
 
 ## How It Works
 

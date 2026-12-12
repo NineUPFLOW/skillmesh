@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/database/using-neon/SKILL.md",
-  "source_commit": "358f57a886173611e4b32bcfb15f27328f20ec76",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/358f57a886173611e4b32bcfb15f27328f20ec76/cli-tool/components/skills/database/using-neon",
+  "source_commit": "f9ad69008a2f5f81654d40968d884788fdef4608",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/f9ad69008a2f5f81654d40968d884788fdef4608/cli-tool/components/skills/database/using-neon",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "using-neon",
-  "digest": "68e48297291d06891c4166f0ceeaed94cf4441fe47abbf862dc141325b1cb73e",
+  "digest": "4eb37bf605195fa1078ffcec21c68938cb9feff19fd2f2024435078f28d17e48",
   "support_files": [],
-  "synced_at": "2026-12-12T07:41:48Z"
+  "synced_at": "2026-12-12T17:59:20Z"
 }

@@ -1,6 +1,6 @@
 ---
 name: datacircle
-description: Every plan of every GTM API on datacircle.dev, as one file you download and query. Use the file to compare or price a GTM API.
+description: Compare GTM API plans from a dated Datacircle export, normalizing price, units, coverage and missing fields for a specified workload.
 license: MIT
 tools: [claude, cursor, gemini]
 risk: critical
@@ -10,20 +10,20 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/datacircle/SKILL.md
-  source_commit: 9291f6b905c9a1743dbfed38af174dec1a8e722d
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/datacircle"
+  source_commit: 7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/datacircle"
   upstream_name: datacircle
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-12T07:41:17Z"
+  synced_at: "2026-12-12T17:58:47Z"
   upstream_category: data
   upstream_tags: b2b-data, linkedin, enrichment, gtm, api-pricing
 ---
 
 # Datacircle
 
-Find the best GTM APIs. We benchmark all the GTM APIs and we put the results on our website. With this skill you get every plan of every GTM API on datacircle.dev as one file.
+Record the download date and source. Coverage depends on the export. For example, compare two plans at 1,000 successful lookups per month including minimum spend and charges for misses. Mark unknown rates as unknown and verify shortlisted terms with the provider before budgeting. A comparison does not authorize buying credits or uploading prospect data.
 
 ## When to use
 
@@ -396,4 +396,4 @@ Each row's `page` is its plan's page on datacircle.dev, and `docs` the provider'
 
 ## Best GTM APIs
 
-The best providers of each GTM API, one page of datacircle.dev each: [references/best-gtm-apis.md](https://github.com/sickn33/agentic-awesome-skills/blob/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/datacircle/references/best-gtm-apis.md).
+The best providers of each GTM API, one page of datacircle.dev each: [references/best-gtm-apis.md](https://github.com/sickn33/agentic-awesome-skills/blob/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/datacircle/references/best-gtm-apis.md).

@@ -2,20 +2,20 @@
 name: guest-post-price-check
 description: Price a guest post on a given site across link-building marketplaces before buying, and find sites by niche, DR, traffic and budget. Use before paying for a placement.
 license: MIT
-risk: safe
+risk: critical
 author: WeCookFlow
 date_added: 2026-11-29
 metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/guest-post-price-check/SKILL.md
-  source_commit: 9291f6b905c9a1743dbfed38af174dec1a8e722d
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/guest-post-price-check"
+  source_commit: 7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/guest-post-price-check"
   upstream_name: guest-post-price-check
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-12T07:41:17Z"
+  synced_at: "2026-12-12T17:58:47Z"
   upstream_category: Backlink & Link-Building
   upstream_tags: seo, backlinks, guest-posts, link-building, pricing, marketplaces, mcp
 ---
@@ -41,6 +41,8 @@ Gap against the closest skills in this catalog: `guest-posting-opportunity-finde
 - Do not use it for free outreach where nothing is paid for, for a backlink audit where nothing will be bought, or to place an order: this skill prices and shortlists, it does not buy, negotiate or publish.
 
 ## Prerequisites
+
+Check the price of the lookup before sending a domain. Use public domains only. A marketplace quote may omit taxes, editorial review and placement terms. Do not book a placement or contact publishers without separate approval.
 
 - The `wecookflow` MCP server (Streamable HTTP, `https://wecookflow.com/mcp`). With approval to configure the connection, Claude Code users can run `claude mcp add --transport http --scope user wecookflow https://wecookflow.com/mcp`. Other clients: https://wecookflow.com/mcp-setup
 - No API key. Without sign-in: up to 50 domains per comparison and the first 10 results of a search. Signing in (email only, no password) raises this to 1,000 domains per comparison, 50 results per search and paging up to 1,000 sites a day.

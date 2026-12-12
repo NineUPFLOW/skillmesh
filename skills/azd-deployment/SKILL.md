@@ -8,13 +8,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/azd-deployment/SKILL.md
-  source_commit: 9291f6b905c9a1743dbfed38af174dec1a8e722d
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/azd-deployment"
+  source_commit: 7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/azd-deployment"
   upstream_name: azd-deployment
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-12T07:41:17Z"
+  synced_at: "2026-12-12T17:58:47Z"
 ---
 
 # Azure Developer CLI (azd) Container Apps Deployment
@@ -142,8 +142,9 @@ hooks:
 
 ### Parameter Injection Pattern
 
+**infra/main.parameters.json**
+
 ```json
-// infra/main.parameters.json
 {
   "parameters": {
     "environmentName": { "value": "${AZURE_ENV_NAME}" },

@@ -8,13 +8,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/azure-keyvault-keys-ts/SKILL.md
-  source_commit: 9291f6b905c9a1743dbfed38af174dec1a8e722d
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/azure-keyvault-keys-ts"
+  source_commit: 7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/azure-keyvault-keys-ts"
   upstream_name: azure-keyvault-keys-ts
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-12T07:41:17Z"
+  synced_at: "2026-12-12T17:58:47Z"
 ---
 
 # Azure Key Vault Keys SDK for TypeScript
@@ -287,7 +287,7 @@ try {
 6. **Browser not supported** - These SDKs are Node.js only
 
 ## When to Use
-This skill is applicable to execute the workflow or actions described in the overview.
+Use the TypeScript guide to manage Key Vault keys and use remote cryptographic operations.
 
 ## Limitations
 - Use this skill only when the task clearly matches the scope described above.

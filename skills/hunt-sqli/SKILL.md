@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/hunt-sqli/SKILL.md
-  source_commit: 9291f6b905c9a1743dbfed38af174dec1a8e722d
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/hunt-sqli"
+  source_commit: 7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/hunt-sqli"
   upstream_name: hunt-sqli
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-12T07:41:17Z"
+  synced_at: "2026-12-12T17:58:47Z"
   upstream_category: security
 ---
 
@@ -331,10 +331,7 @@ curl -H "Referer: https://evil.com/' AND SLEEP(5)--" https://target.com/
 ```
 
 *JSON/NoSQL WAF bypass:*
-```json
-{"username": {"$\u0067t": ""}}
-{"user\u006eame": {"$gt": ""}}
-```
+Document any discrepancy between the validation layer and the application's interpretation of JSON fields. A difference in encoding alone does not establish a vulnerability.
 
 *Authentication bypass for "authenticated-only" injection (Airflow pattern):*
 - Obtain low-privilege account (an approved test account; never use leaked credentials)

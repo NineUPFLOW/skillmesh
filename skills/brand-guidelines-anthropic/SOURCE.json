@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/business-marketing/brand-guidelines-anthropic/SKILL.md",
-  "source_commit": "358f57a886173611e4b32bcfb15f27328f20ec76",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/358f57a886173611e4b32bcfb15f27328f20ec76/cli-tool/components/skills/business-marketing/brand-guidelines-anthropic",
+  "source_commit": "f9ad69008a2f5f81654d40968d884788fdef4608",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/f9ad69008a2f5f81654d40968d884788fdef4608/cli-tool/components/skills/business-marketing/brand-guidelines-anthropic",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "brand-guidelines-anthropic",
-  "digest": "eeef319b7542397f86abd6b8455df56e71a44186f9dec117499f34e5fec37dc3",
+  "digest": "c9926679019052445b3b1f72ec35a4533d842f6decbe51375b2223a903f34ca4",
   "support_files": [],
-  "synced_at": "2026-12-12T07:41:26Z"
+  "synced_at": "2026-12-12T17:58:58Z"
 }

@@ -4,16 +4,16 @@
   "source_id": "wshobson",
   "source": "wshobson/agents",
   "source_path": "plugins/python-development/skills/python-performance-optimization/SKILL.md",
-  "source_commit": "5f9deaac0f4162d47171d2ba67981ef7ddac9252",
-  "source_url": "https://github.com/wshobson/agents/tree/5f9deaac0f4162d47171d2ba67981ef7ddac9252/plugins/python-development/skills/python-performance-optimization",
+  "source_commit": "36715e2bc3094d584612ec4cf91d290bfb526ac8",
+  "source_url": "https://github.com/wshobson/agents/tree/36715e2bc3094d584612ec4cf91d290bfb526ac8/plugins/python-development/skills/python-performance-optimization",
   "license": "MIT",
   "attribution": "wshobson",
   "tier": "core",
   "upstream_name": "python-performance-optimization",
-  "digest": "c57866ebe53016bbf1e8db4b94a98511684dd11341b25d261ef21824296d63f5",
+  "digest": "5a69bdcc6f5231a10f9702c37f44fc8b7a5514c678a55595e1f1f0a582166b44",
   "support_files": [
     "references/advanced-patterns.md",
     "references/details.md"
   ],
-  "synced_at": "2026-12-12T07:41:40Z"
+  "synced_at": "2026-12-12T17:59:13Z"
 }

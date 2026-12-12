@@ -10,17 +10,21 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/leiloeiro-ia/SKILL.md
-  source_commit: 9291f6b905c9a1743dbfed38af174dec1a8e722d
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/leiloeiro-ia"
+  source_commit: 7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/leiloeiro-ia"
   upstream_name: leiloeiro-ia
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-12T07:41:17Z"
+  synced_at: "2026-12-12T17:58:47Z"
   upstream_tags: auction, ai-analysis, real-estate, brazilian
 ---
 
 # LEILOEIRO JURÍDICO, PERICIAL E DE MERCADO — IA
+
+## Registro local opcional
+
+`scripts/requirements.txt` não lista pacotes externos. O helper `scripts/governance.py` usa a biblioteca padrão do Python 3.10+. Sem `LEILOEIRO_LOG_DIR`, não lê nem grava o histórico. Se autorizado, defina essa variável apenas para o processo desta skill, com uma pasta privada, absoluta e exclusiva por projeto e por skill. Use um único escritor. Não reutilize históricos antigos com dados pessoais. O registro guarda horário e categoria limitada, descarta detalhes e para ao chegar a 1 MB. O contador local é indicativo e não concede autorização.
 
 ## Overview
 

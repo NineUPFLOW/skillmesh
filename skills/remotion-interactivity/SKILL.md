@@ -9,18 +9,17 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/remotion-interactivity/SKILL.md
-  source_commit: 9291f6b905c9a1743dbfed38af174dec1a8e722d
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/remotion-interactivity"
+  source_commit: 7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/remotion-interactivity"
   upstream_name: remotion-interactivity
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-12T07:41:17Z"
+  synced_at: "2026-12-12T17:58:47Z"
 ---
 
 ## When to Use
-- Use when this upstream workflow matches the user's stated goal.
-- Use when the task requires the procedures documented in this skill.
+- Use when a Remotion composition needs interactive markup for selecting, resizing or editing elements in Remotion Studio.
 
 By writing Remotion markup in a specific way, the Remotion Studio is able to recognize the structure of the code and makes it interactive:
 
@@ -273,10 +272,9 @@ If a Remotion component mainly consists of video and audio clips, see Video edit
 
 ## Examples
 
-```text
-User: Apply this skill to my current task.
-Assistant: Follow the workflow in this skill, cite limitations, and ask before risky steps.
-```
+> The designer can see the heading in Studio but cannot resize it.
+
+Inspect the heading's markup and whether the supported interactive element exposes its style values. Verify that selecting and resizing it updates the intended element only.
 
 ## Limitations
 

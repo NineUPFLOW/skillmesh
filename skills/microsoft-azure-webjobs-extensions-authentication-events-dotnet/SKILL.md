@@ -8,13 +8,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/microsoft-azure-webjobs-extensions-authentication-events-dotnet/SKILL.md
-  source_commit: 9291f6b905c9a1743dbfed38af174dec1a8e722d
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/microsoft-azure-webjobs-extensions-authentication-events-dotnet"
+  source_commit: 7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/microsoft-azure-webjobs-extensions-authentication-events-dotnet"
   upstream_name: microsoft-azure-webjobs-extensions-authentication-events-dotnet
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-12T07:41:17Z"
+  synced_at: "2026-12-12T17:58:47Z"
 ---
 
 # Microsoft.Azure.WebJobs.Extensions.AuthenticationEvents (.NET)
@@ -152,7 +152,7 @@ Use the guarded token-issuance function above: preserve SDK validation status, p
 | GitHub Source | https://github.com/Azure/azure-sdk-for-net/tree/main/sdk/entra/Microsoft.Azure.WebJobs.Extensions.AuthenticationEvents |
 
 ## When to Use
-This skill is applicable to execute the workflow or actions described in the overview.
+Use when implementing a Microsoft Entra custom authentication extension with Azure Functions triggers in .NET.
 
 ## Limitations
 - Use this skill only when the task clearly matches the scope described above.

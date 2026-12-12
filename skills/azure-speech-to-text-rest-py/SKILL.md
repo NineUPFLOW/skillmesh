@@ -8,13 +8,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/azure-speech-to-text-rest-py/SKILL.md
-  source_commit: 9291f6b905c9a1743dbfed38af174dec1a8e722d
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/azure-speech-to-text-rest-py"
+  source_commit: 7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/azure-speech-to-text-rest-py"
   upstream_name: azure-speech-to-text-rest-py
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-12T07:41:17Z"
+  synced_at: "2026-12-12T17:58:47Z"
 ---
 
 ## Bundled upstream support
@@ -396,7 +396,7 @@ Use the Speech SDK or Batch Transcription API instead when you need:
 | references/pronunciation-assessment.md | Pronunciation assessment parameters and scoring |
 
 ## When to Use
-This skill is applicable to execute the workflow or actions described in the overview.
+Use the Python guide to transcribe authorized audio through the Speech REST API.
 
 ## Limitations
 - Use this skill only when the task clearly matches the scope described above.

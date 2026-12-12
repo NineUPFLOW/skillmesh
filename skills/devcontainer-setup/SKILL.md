@@ -1,6 +1,6 @@
 ---
 name: devcontainer-setup
-description: Creates devcontainers with Claude Code, language-specific tooling (Python/Node/Rust/Go), and persistent volumes. Use when adding devcontainer support to a project, setting up isolated development environments, or configuring sandboxed Claude Code workspaces.
+description: Draft a new devcontainer configuration for Python, Node, Rust or Go projects. Covers editor settings, language features and persistent volumes. The upstream template and setup helpers are not bundled.
 license: MIT
 risk: critical
 date_added: 2026-03-06
@@ -8,13 +8,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/devcontainer-setup/SKILL.md
-  source_commit: 9291f6b905c9a1743dbfed38af174dec1a8e722d
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/devcontainer-setup"
+  source_commit: 7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/devcontainer-setup"
   upstream_name: devcontainer-setup
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-12T07:41:17Z"
+  synced_at: "2026-12-12T17:58:47Z"
 ---
 
 ## Bundled upstream support
@@ -23,7 +23,7 @@ Supporting files are included at skill-relative paths. See [UPSTREAM-NOTICE.md](
 
 # Devcontainer Setup Skill
 
-Creates a pre-configured devcontainer with Claude Code and language-specific tooling.
+Draft a development container from the project requirements. Verify the base image and tools before proposing lifecycle commands.
 
 ## When to Use
 - User asks to "set up a devcontainer" or "add devcontainer support"
@@ -92,12 +92,12 @@ If multiple languages are detected, configure all of them in the following prior
 3. **Rust** - Uses devcontainer feature
 4. **Go** - Uses devcontainer feature
 
-For multi-language `postCreateCommand`, chain all setup commands:
+For a trusted Python and npm project with uv, npm and both lockfiles available, an optional `postCreateCommand` could be:
 ```
-uv run /opt/post_install.py && uv sync && npm ci
+uv sync --locked && npm ci
 ```
 
-Extensions and settings from all detected languages should be merged into the configuration.
+Review package scripts and build hooks before enabling lifecycle commands. Leave the command unset if dependencies or authorization are missing. Merge the arrays and objects below into the named fields, preserving existing entries.
 
 ## Phase 2: Generate Configuration
 
@@ -110,7 +110,7 @@ Then apply language-specific modifications below.
 
 ## Base Template Features
 
-The base template includes:
+The historical upstream design describes these tools. Check the actual image before relying on them:
 
 - **Historical upstream design:** Claude Code and optional marketplace plugins; none are bundled or approved for automatic activation
 - **Python 3.13** via uv (fast binary download)
@@ -129,7 +129,7 @@ The base template includes:
 
 **Dockerfile additions:**
 
-The base Dockerfile already includes Python 3.13 via uv. If a different version is required (detected from `pyproject.toml`), modify the Python installation:
+If uv is available, choose a Python version compatible with `pyproject.toml`. Replace the placeholder before using this Dockerfile fragment:
 
 ```dockerfile
 # Install Python via uv (fast binary download, not source compilation)
@@ -140,26 +140,30 @@ RUN uv python install <version> --default
 
 Add to `customizations.vscode.extensions`:
 ```json
-"ms-python.python",
-"ms-python.vscode-pylance",
-"charliermarsh.ruff"
+[
+  "ms-python.python",
+  "ms-python.vscode-pylance",
+  "charliermarsh.ruff"
+]
 ```
 
 Add to `customizations.vscode.settings`:
 ```json
-"python.defaultInterpreterPath": ".venv/bin/python",
-"[python]": {
-  "editor.defaultFormatter": "charliermarsh.ruff",
-  "editor.codeActionsOnSave": {
-    "source.organizeImports": "explicit"
+{
+  "python.defaultInterpreterPath": ".venv/bin/python",
+  "[python]": {
+    "editor.defaultFormatter": "charliermarsh.ruff",
+    "editor.codeActionsOnSave": {
+      "source.organizeImports": "explicit"
+    }
   }
 }
 ```
 
 **postCreateCommand:**
-If `pyproject.toml` exists, chain commands:
+For a uv project with a reviewed `uv.lock`:
 ```
-uv sync  # preserve existing environment; helper is absent from this bundle
+uv sync --locked
 ```
 
 ---
@@ -168,30 +172,34 @@ uv sync  # preserve existing environment; helper is absent from this bundle
 
 **Detection:** `package.json` or `tsconfig.json`
 
-**No Dockerfile additions needed:** The base template includes Node 22 via fnm (Fast Node Manager).
+Check that the image provides the Node version and package manager required by the project.
 
 **devcontainer.json extensions:**
 
 Add to `customizations.vscode.extensions`:
 ```json
-"dbaeumer.vscode-eslint",
-"esbenp.prettier-vscode"
+[
+  "dbaeumer.vscode-eslint",
+  "esbenp.prettier-vscode"
+]
 ```
 
 Add to `customizations.vscode.settings`:
 ```json
-"editor.defaultFormatter": "esbenp.prettier-vscode",
-"editor.codeActionsOnSave": {
-  "source.fixAll.eslint": "explicit"
+{
+  "editor.defaultFormatter": "esbenp.prettier-vscode",
+  "editor.codeActionsOnSave": {
+    "source.fixAll.eslint": "explicit"
+  }
 }
 ```
 
 **postCreateCommand:**
-Detect package manager from lockfile and chain with base command:
-- `pnpm-lock.yaml` → `uv run /opt/post_install.py && pnpm install --frozen-lockfile`
-- `yarn.lock` → `uv run /opt/post_install.py && yarn install --frozen-lockfile`
-- `package-lock.json` → `uv run /opt/post_install.py && npm ci`
-- No lockfile → `uv run /opt/post_install.py && npm install`
+Use the project’s declared package manager and matching lockfile. Resolve conflicting lockfiles before choosing a command:
+- `pnpm-lock.yaml` → `pnpm install --frozen-lockfile`
+- `yarn.lock` → `yarn install --immutable` for modern Yarn or `yarn install --frozen-lockfile` for Yarn Classic
+- `package-lock.json` → `npm ci`
+- No lockfile → leave automatic installation unset until dependency resolution is approved
 
 ---
 
@@ -199,35 +207,41 @@ Detect package manager from lockfile and chain with base command:
 
 **Detection:** `Cargo.toml`
 
-**Features to add:**
+**Merge into `features` if approved:**
 
 ```json
-"ghcr.io/devcontainers/features/rust:1": {}
+{
+  "ghcr.io/devcontainers/features/rust:1": {}
+}
 ```
 
 **devcontainer.json extensions:**
 
 Add to `customizations.vscode.extensions`:
 ```json
-"rust-lang.rust-analyzer",
-"tamasfe.even-better-toml"
+[
+  "rust-lang.rust-analyzer",
+  "tamasfe.even-better-toml"
+]
 ```
 
 Add to `customizations.vscode.settings`:
 ```json
-"[rust]": {
-  "editor.defaultFormatter": "rust-lang.rust-analyzer"
+{
+  "[rust]": {
+    "editor.defaultFormatter": "rust-lang.rust-analyzer"
+  }
 }
 ```
 
 **postCreateCommand:**
 If `Cargo.lock` exists, use locked builds:
 ```
-uv run /opt/post_install.py && cargo build --locked
+cargo build --locked
 ```
 If no lockfile, use standard build:
 ```
-uv run /opt/post_install.py && cargo build
+cargo build
 ```
 
 ---
@@ -236,11 +250,13 @@ uv run /opt/post_install.py && cargo build
 
 **Detection:** `go.mod`
 
-**Features to add:**
+**Merge into `features` if approved:**
 
 ```json
-"ghcr.io/devcontainers/features/go:1": {
-  "version": "latest"
+{
+  "ghcr.io/devcontainers/features/go:1": {
+    "version": "latest"
+  }
 }
 ```
 
@@ -248,20 +264,24 @@ uv run /opt/post_install.py && cargo build
 
 Add to `customizations.vscode.extensions`:
 ```json
-"golang.go"
+[
+  "golang.go"
+]
 ```
 
 Add to `customizations.vscode.settings`:
 ```json
-"[go]": {
-  "editor.defaultFormatter": "golang.go"
-},
-"go.useLanguageServer": true
+{
+  "[go]": {
+    "editor.defaultFormatter": "golang.go"
+  },
+  "go.useLanguageServer": true
+}
 ```
 
 **postCreateCommand:**
 ```
-uv run /opt/post_install.py && go mod download
+go mod download
 ```
 
 ---
@@ -279,9 +299,11 @@ For additional guidance, see:
 Pattern for new mounts in `devcontainer.json`:
 
 ```json
-"mounts": [
-  "source={{PROJECT_SLUG}}-<purpose>-${devcontainerId},target=<container-path>,type=volume"
-]
+{
+  "mounts": [
+    "source={{PROJECT_SLUG}}-<purpose>-${devcontainerId},target=<container-path>,type=volume"
+  ]
+}
 ```
 
 Common additions:
@@ -292,13 +314,7 @@ Common additions:
 
 ## Output Files
 
-Generate these files in the project's `.devcontainer/` directory:
-
-1. `Dockerfile` - Container build instructions
-2. `devcontainer.json` - VS Code/devcontainer configuration
-3. `post_install.py` - Post-creation setup script
-4. `.zshrc` - Shell configuration
-5. `install.sh` - CLI helper for managing the devcontainer (`devc` command)
+Write `.devcontainer/devcontainer.json` only after review. Use an approved image or include a Dockerfile when the configuration references one. Preserve existing files. Leave out helper scripts, shell profiles and plugin installation unless their sources and use have been separately reviewed.
 
 ---
 
@@ -310,7 +326,7 @@ Before presenting files to the user, verify:
 2. All `{{PROJECT_SLUG}}` placeholders are replaced with the slugified name
 3. JSON syntax is valid in `devcontainer.json` (no trailing commas, proper nesting)
 4. Language-specific extensions are added for all detected languages
-5. `postCreateCommand` includes all required setup commands (chained with `&&`)
+5. Any lifecycle command uses available tools and approved files. Resolve template placeholders while preserving runtime variables such as `${devcontainerId}`.
 
 ---
 

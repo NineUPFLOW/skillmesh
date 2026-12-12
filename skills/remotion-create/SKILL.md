@@ -9,18 +9,17 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/remotion-create/SKILL.md
-  source_commit: 9291f6b905c9a1743dbfed38af174dec1a8e722d
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/remotion-create"
+  source_commit: 7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/remotion-create"
   upstream_name: remotion-create
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-12T07:41:17Z"
+  synced_at: "2026-12-12T17:58:47Z"
 ---
 
 ## When to Use
-- Use when this upstream workflow matches the user's stated goal.
-- Use when the task requires the procedures documented in this skill.
+- Use to scaffold a new Remotion project after confirming the destination and package version. For an existing composition, start with its source.
 
 These are instructions for making a new Remotion project and composition.  
 If this is not the next task, see Remotion Best Practices
@@ -107,10 +106,9 @@ For follow-up prompts, use Remotion Best Practices
 
 ## Examples
 
-```text
-User: Apply this skill to my current task.
-Assistant: Follow the workflow in this skill, cite limitations, and ask before risky steps.
-```
+> Set up a blank composition in a new project directory.
+
+Verify the destination is empty and inspect the chosen scaffold version before installation. After authorized setup, confirm the composition appears in Studio and renders a sample frame.
 
 ## Limitations
 

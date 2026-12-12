@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/wp-acf-to-blocks/SKILL.md
-  source_commit: 9291f6b905c9a1743dbfed38af174dec1a8e722d
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/wp-acf-to-blocks"
+  source_commit: 7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/wp-acf-to-blocks"
   upstream_name: wp-acf-to-blocks
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-12T07:41:18Z"
+  synced_at: "2026-12-12T17:58:48Z"
   upstream_category: development
   upstream_tags: wordpress, gutenberg, acf, migration, block-theme, php
 ---
@@ -48,7 +48,7 @@ Append `--json` for call sites and field counts. `scan-acf.mjs` is a **heuristic
 
 ## 2. Choose a strategy per component
 
-Use [the field mapping and complete block example](https://github.com/sickn33/agentic-awesome-skills/blob/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/wp-acf-to-blocks/references/acf-to-block-mapping.md).
+Use [the field mapping and complete block example](https://github.com/sickn33/agentic-awesome-skills/blob/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/wp-acf-to-blocks/references/acf-to-block-mapping.md).
 
 - Bind public scalar post meta to a supported core block attribute using `core/post-meta`. Match the stored type and formatting.
 - Render compound fields and repeaters with a dynamic block reading the existing record. For editable rows, give each row an InnerBlocks template with a locked internal structure.
@@ -65,7 +65,7 @@ For FSE, place shared markup in the appropriate template or part, preserve `core
 
 ## 4. Deliver the fallback and verify the cutover
 
-Generate a read-through fallback or an explicit dry-run/apply WP-CLI script using [the safe migration guide](https://github.com/sickn33/agentic-awesome-skills/blob/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/wp-acf-to-blocks/references/safe-data-migration.md). Preserve original values, indexed rows and underscore-prefixed references. Keep old templates available until the replacement is deployed and checked. Never write migration data on a front-end request.
+Generate a read-through fallback or an explicit dry-run/apply WP-CLI script using [the safe migration guide](https://github.com/sickn33/agentic-awesome-skills/blob/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/wp-acf-to-blocks/references/safe-data-migration.md). Preserve original values, indexed rows and underscore-prefixed references. Keep old templates available until the replacement is deployed and checked. Never write migration data on a front-end request.
 
 On staging, compare legacy and block output on a published page, an empty field, a zero value and nested data. Check the editor after save/reload, the Query Loop post context, permissions and protected pages. Test the declared ACF-off behavior. Compare the original meta rows before and after, repeat any batch migration, and rehearse rollback before switching the production template.
 

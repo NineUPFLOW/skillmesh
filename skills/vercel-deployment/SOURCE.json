@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/development/vercel-deployment/SKILL.md",
-  "source_commit": "358f57a886173611e4b32bcfb15f27328f20ec76",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/358f57a886173611e4b32bcfb15f27328f20ec76/cli-tool/components/skills/development/vercel-deployment",
+  "source_commit": "f9ad69008a2f5f81654d40968d884788fdef4608",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/f9ad69008a2f5f81654d40968d884788fdef4608/cli-tool/components/skills/development/vercel-deployment",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "vercel-deployment",
-  "digest": "00b35fc0f64d4cbeded352b1d7358dccd1daafff4356269465f94ba57c39f667",
+  "digest": "ee96bfff021a714022f6f460c5055a0e2879746770c22ed06bda39d21f598fde",
   "support_files": [],
-  "synced_at": "2026-12-12T07:41:48Z"
+  "synced_at": "2026-12-12T17:59:20Z"
 }

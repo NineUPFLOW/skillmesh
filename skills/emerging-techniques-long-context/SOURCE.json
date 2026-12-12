@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/ai-research/emerging-techniques-long-context/SKILL.md",
-  "source_commit": "358f57a886173611e4b32bcfb15f27328f20ec76",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/358f57a886173611e4b32bcfb15f27328f20ec76/cli-tool/components/skills/ai-research/emerging-techniques-long-context",
+  "source_commit": "f9ad69008a2f5f81654d40968d884788fdef4608",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/f9ad69008a2f5f81654d40968d884788fdef4608/cli-tool/components/skills/ai-research/emerging-techniques-long-context",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "emerging-techniques-long-context",
-  "digest": "0a163794186ff96c901b6b7e7d93834b10468135c870c9e132f63d4c2fc67c3b",
+  "digest": "189d494d350f7f34552485143c127601f1b03663753833482a19e69df1effcde",
   "support_files": [],
-  "synced_at": "2026-12-12T07:41:30Z"
+  "synced_at": "2026-12-12T17:59:02Z"
 }

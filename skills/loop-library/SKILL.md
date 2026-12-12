@@ -10,13 +10,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/loop-library/SKILL.md
-  source_commit: 9291f6b905c9a1743dbfed38af174dec1a8e722d
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/loop-library"
+  source_commit: 7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/loop-library"
   upstream_name: loop-library
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-12T07:41:17Z"
+  synced_at: "2026-12-12T17:58:47Z"
   upstream_category: ai-agents
   upstream_tags: ai-agents, workflows, loops, automation, evaluation
 ---
@@ -54,7 +54,7 @@ begin with: "What would you like the agent to get done?"
 
 ## Find a published loop
 
-1. Start from [references/catalog.md](https://github.com/sickn33/agentic-awesome-skills/blob/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/loop-library/references/catalog.md), the reviewed
+1. Start from [references/catalog.md](https://github.com/sickn33/agentic-awesome-skills/blob/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/loop-library/references/catalog.md), the reviewed
    offline catalog bundled with this skill.
 2. Read the live
    [catalog.md](https://signals.forwardfuture.ai/loop-library/catalog.md) or

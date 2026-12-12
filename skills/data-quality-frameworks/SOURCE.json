@@ -4,15 +4,15 @@
   "source_id": "wshobson",
   "source": "wshobson/agents",
   "source_path": "plugins/data-engineering/skills/data-quality-frameworks/SKILL.md",
-  "source_commit": "5f9deaac0f4162d47171d2ba67981ef7ddac9252",
-  "source_url": "https://github.com/wshobson/agents/tree/5f9deaac0f4162d47171d2ba67981ef7ddac9252/plugins/data-engineering/skills/data-quality-frameworks",
+  "source_commit": "36715e2bc3094d584612ec4cf91d290bfb526ac8",
+  "source_url": "https://github.com/wshobson/agents/tree/36715e2bc3094d584612ec4cf91d290bfb526ac8/plugins/data-engineering/skills/data-quality-frameworks",
   "license": "MIT",
   "attribution": "wshobson",
   "tier": "core",
   "upstream_name": "data-quality-frameworks",
-  "digest": "0f6f886887a361fc155e1617561a93eff782a2806d2ca298a405c8fd4c0579fc",
+  "digest": "109a9c899283cd37594a3556645ee8e679df3de5263453fa8cbcd2688a1c7b7f",
   "support_files": [
     "references/details.md"
   ],
-  "synced_at": "2026-12-12T07:41:27Z"
+  "synced_at": "2026-12-12T17:59:00Z"
 }

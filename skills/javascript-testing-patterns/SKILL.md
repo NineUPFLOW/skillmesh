@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: wshobson/agents
   source_path: plugins/javascript-typescript/skills/javascript-testing-patterns/SKILL.md
-  source_commit: 5f9deaac0f4162d47171d2ba67981ef7ddac9252
-  source_url: "https://github.com/wshobson/agents/tree/5f9deaac0f4162d47171d2ba67981ef7ddac9252/plugins/javascript-typescript/skills/javascript-testing-patterns"
+  source_commit: 36715e2bc3094d584612ec4cf91d290bfb526ac8
+  source_url: "https://github.com/wshobson/agents/tree/36715e2bc3094d584612ec4cf91d290bfb526ac8/plugins/javascript-typescript/skills/javascript-testing-patterns"
   upstream_name: javascript-testing-patterns
   upstream_license: MIT
   attribution: wshobson
   tier: core
-  synced_at: "2026-12-12T07:40:51Z"
+  synced_at: "2026-12-12T17:58:17Z"
 ---
 
 # JavaScript Testing Patterns
@@ -501,13 +501,13 @@ describe("OrderService", () => {
 
 Integration tests verify real database operations and HTTP endpoints using `supertest` and a test database instance. Always truncate tables in `beforeEach` and tear down in `afterAll`.
 
-For full API integration test examples (supertest + PostgreSQL) and database repository integration tests, see [references/advanced-testing-patterns.md](https://github.com/wshobson/agents/blob/5f9deaac0f4162d47171d2ba67981ef7ddac9252/plugins/javascript-typescript/skills/javascript-testing-patterns/references/advanced-testing-patterns.md).
+For full API integration test examples (supertest + PostgreSQL) and database repository integration tests, see [references/advanced-testing-patterns.md](https://github.com/wshobson/agents/blob/36715e2bc3094d584612ec4cf91d290bfb526ac8/plugins/javascript-typescript/skills/javascript-testing-patterns/references/advanced-testing-patterns.md).
 
 ## Frontend Testing with Testing Library
 
 Test React components by rendering them and querying by role, placeholder, or test ID. Test hooks with `renderHook` + `act`. Prefer semantic queries (`getByRole`, `getByPlaceholderText`) over `data-testid`.
 
-For complete React component test examples (UserForm, hooks with `renderHook`/`act`), see [references/advanced-testing-patterns.md](https://github.com/wshobson/agents/blob/5f9deaac0f4162d47171d2ba67981ef7ddac9252/plugins/javascript-typescript/skills/javascript-testing-patterns/references/advanced-testing-patterns.md).
+For complete React component test examples (UserForm, hooks with `renderHook`/`act`), see [references/advanced-testing-patterns.md](https://github.com/wshobson/agents/blob/36715e2bc3094d584612ec4cf91d290bfb526ac8/plugins/javascript-typescript/skills/javascript-testing-patterns/references/advanced-testing-patterns.md).
 
 ## Test Fixtures and Factories
 
@@ -528,7 +528,7 @@ export function createUserFixture(overrides?: Partial<User>): User {
 }
 ```
 
-For snapshot testing, coverage configuration, test organization patterns, promise testing, and timer mocking, see [references/advanced-testing-patterns.md](https://github.com/wshobson/agents/blob/5f9deaac0f4162d47171d2ba67981ef7ddac9252/plugins/javascript-typescript/skills/javascript-testing-patterns/references/advanced-testing-patterns.md).
+For snapshot testing, coverage configuration, test organization patterns, promise testing, and timer mocking, see [references/advanced-testing-patterns.md](https://github.com/wshobson/agents/blob/36715e2bc3094d584612ec4cf91d290bfb526ac8/plugins/javascript-typescript/skills/javascript-testing-patterns/references/advanced-testing-patterns.md).
 
 ## Best Practices
 

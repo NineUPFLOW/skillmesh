@@ -4,13 +4,13 @@
   "source_id": "agentic-awesome-skills",
   "source": "sickn33/agentic-awesome-skills",
   "source_path": "skills/loki-logging/SKILL.md",
-  "source_commit": "9291f6b905c9a1743dbfed38af174dec1a8e722d",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/loki-logging",
+  "source_commit": "7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/loki-logging",
   "license": "MIT",
   "attribution": "sickn33 / AAS contributors",
   "tier": "bulk",
   "upstream_name": "loki-logging",
-  "digest": "0c88e9833bd296556913f7bd990756490ef16b45e590c5947bd8474064df2703",
+  "digest": "20ce424964b8f830af83996dffbd28bbff41e038b1588db8ae253b97b66d4c07",
   "support_files": [],
-  "synced_at": "2026-12-12T07:41:34Z"
+  "synced_at": "2026-12-12T17:59:06Z"
 }

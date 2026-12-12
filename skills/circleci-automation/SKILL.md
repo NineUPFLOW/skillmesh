@@ -8,13 +8,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/circleci-automation/SKILL.md
-  source_commit: 9291f6b905c9a1743dbfed38af174dec1a8e722d
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/circleci-automation"
+  source_commit: 7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/circleci-automation"
   upstream_name: circleci-automation
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-12T07:41:17Z"
+  synced_at: "2026-12-12T17:58:47Z"
 ---
 
 # CircleCI Automation via Rube MCP
@@ -193,7 +193,7 @@ Format: {vcs_type}/{org_name}/{repo_name}
 | Get test metadata | CIRCLECI_GET_TEST_METADATA | project_slug, job_number |
 
 ## When to Use
-This skill is applicable to execute the workflow or actions described in the overview.
+Use the CircleCI connection in Rube MCP to trace a pipeline to a job or request an approved rerun. Confirm the account and scope before making changes.
 
 ## Limitations
 - Use this skill only when the task clearly matches the scope described above.

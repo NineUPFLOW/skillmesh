@@ -4,13 +4,13 @@
   "source_id": "agentic-awesome-skills",
   "source": "sickn33/agentic-awesome-skills",
   "source_path": "skills/hunt-ssrf/SKILL.md",
-  "source_commit": "9291f6b905c9a1743dbfed38af174dec1a8e722d",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/hunt-ssrf",
+  "source_commit": "7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/hunt-ssrf",
   "license": "MIT",
   "attribution": "sickn33 / AAS contributors",
   "tier": "bulk",
   "upstream_name": "hunt-ssrf",
-  "digest": "9d9d7024a6de024cec735578c6c5db968e1dd42e9a8c5ad5df6eca25f8e0224e",
+  "digest": "b835690f9aae962666472bc494c0bfd913944585b83b29d9f276be9928b441b1",
   "support_files": [],
-  "synced_at": "2026-12-12T07:41:32Z"
+  "synced_at": "2026-12-12T17:59:04Z"
 }

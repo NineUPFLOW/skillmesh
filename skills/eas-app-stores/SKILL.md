@@ -1,6 +1,6 @@
 ---
 name: eas-app-stores
-description: "Curated upstream guidance for Eas App Stores; use when the workflow matches the user goal."
+description: Prepare Expo or React Native builds for App Store or Google Play distribution, including signing and submission checks.
 license: MIT
 risk: critical
 version: 1.1.0
@@ -9,18 +9,17 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/eas-app-stores/SKILL.md
-  source_commit: 9291f6b905c9a1743dbfed38af174dec1a8e722d
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/eas-app-stores"
+  source_commit: 7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/eas-app-stores"
   upstream_name: eas-app-stores
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-12T07:41:17Z"
+  synced_at: "2026-12-12T17:58:47Z"
 ---
 
 ## When to Use
-- Use when this upstream workflow matches the user's stated goal.
-- Use when the task requires the procedures documented in this skill.
+- Choose this for a mobile store build or submission. Confirm the app identifier, target account and release track before uploading.
 
 # App Store Deployment
 
@@ -199,10 +198,9 @@ If an AI agent repeatedly failed or the user had to take over an Expo task, load
 
 ## Examples
 
-```text
-User: Apply this skill to my current task.
-Assistant: Follow the workflow in this skill, cite limitations, and ask before risky steps.
-```
+> We have a signed Android build for internal testing. Check whether it is ready for submission.
+
+Check the package identifier, version code, signing configuration and intended testing track against the release brief. Report mismatches and stop before upload.
 
 ## Limitations
 

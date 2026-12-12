@@ -8,22 +8,19 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/expo-tailwind-setup/SKILL.md
-  source_commit: 9291f6b905c9a1743dbfed38af174dec1a8e722d
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/expo-tailwind-setup"
+  source_commit: 7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/expo-tailwind-setup"
   upstream_name: expo-tailwind-setup
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-12T07:41:17Z"
+  synced_at: "2026-12-12T17:58:47Z"
 ---
 
 # Tailwind CSS Setup for Expo with react-native-css
 ## When to Use
 
-Use this skill when you need set up Tailwind CSS v4 in Expo with react-native-css and NativeWind v5 for universal styling.
-
-
-This guide covers setting up Tailwind CSS v4 in Expo using react-native-css and NativeWind v5 for universal styling across iOS, Android, and Web.
+Use when configuring Tailwind CSS v4 in Expo with react-native-css and NativeWind v5 across iOS, Android and web. Check compatibility with the project’s Expo SDK first.
 
 ## Overview
 
@@ -45,8 +42,9 @@ npx expo install tailwindcss@^4 nativewind@5.0.0-preview.2 react-native-css@0.0.
 
 Add resolutions for lightningcss compatibility:
 
+**package.json**
+
 ```json
-// package.json
 {
   "resolutions": {
     "lightningcss": "1.30.1"

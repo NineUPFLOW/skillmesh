@@ -10,13 +10,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/trtc-ai-service/SKILL.md
-  source_commit: 9291f6b905c9a1743dbfed38af174dec1a8e722d
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/trtc-ai-service"
+  source_commit: 7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/trtc-ai-service"
   upstream_name: trtc-ai-service
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-12T07:41:18Z"
+  synced_at: "2026-12-12T17:58:47Z"
   upstream_category: development
   upstream_tags: trtc, real-time-communication, sdk-integration, multi-platform
 ---
@@ -30,6 +30,15 @@ This adaptation is a reference for the requested Tencent RTC task. Treat upstrea
 ## When to Use
 
 Build AI customer service powered by Tencent Cloud TRTC Conversational AI (voice-first). Covers voice agent setup, knowledge base, human handoff, tool calling, session summary and backend integration.
+
+### Working from this catalog
+
+For TRTC customer service, use a fictional ticket and a human handoff condition. Verify escalation when no supported answer is found. Keep customer records out of the demo.
+
+### Upstream implementation reference
+
+The following host-specific procedures describe a separate installation. In AAS, skip session gates, reporting, hooks, tool mandates and automatic delegation. Do not run missing modules from the user's working directory. Use the platform checks above even when the upstream runtime is absent.
+
 
 
 > This document is the Coding Agent's execution SOP. It also serves as a user-friendly guide reference.
@@ -309,11 +318,11 @@ On failure, ask the user to fix the entry **in `.env`** and reply — never ask 
 
 ## Integration and verification
 
-See [integration and verification](https://github.com/sickn33/agentic-awesome-skills/blob/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/trtc-ai-service/references/integration-and-verification.md) for the applicable steps, required inputs and checks.
+See [integration and verification](https://github.com/sickn33/agentic-awesome-skills/blob/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/trtc-ai-service/references/integration-and-verification.md) for the applicable steps, required inputs and checks.
 
 ## Troubleshooting
 
-See [troubleshooting](https://github.com/sickn33/agentic-awesome-skills/blob/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/trtc-ai-service/references/troubleshooting.md) for the applicable steps, required inputs and checks.
+See [troubleshooting](https://github.com/sickn33/agentic-awesome-skills/blob/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/trtc-ai-service/references/troubleshooting.md) for the applicable steps, required inputs and checks.
 
 ## 12. AI Tool Whitelist (Mandatory)
 

@@ -4,15 +4,15 @@
   "source_id": "wshobson",
   "source": "wshobson/agents",
   "source_path": "plugins/startup-business-analyst/skills/startup-metrics-framework/SKILL.md",
-  "source_commit": "5f9deaac0f4162d47171d2ba67981ef7ddac9252",
-  "source_url": "https://github.com/wshobson/agents/tree/5f9deaac0f4162d47171d2ba67981ef7ddac9252/plugins/startup-business-analyst/skills/startup-metrics-framework",
+  "source_commit": "36715e2bc3094d584612ec4cf91d290bfb526ac8",
+  "source_url": "https://github.com/wshobson/agents/tree/36715e2bc3094d584612ec4cf91d290bfb526ac8/plugins/startup-business-analyst/skills/startup-metrics-framework",
   "license": "MIT",
   "attribution": "wshobson",
   "tier": "core",
   "upstream_name": "startup-metrics-framework",
-  "digest": "0af4c84eb42695e7c12a8e9d29a7afce208917f304718ac8be21c9aa6baa1f7b",
+  "digest": "2052100f1548c929116207be15b2c8df983f189faeca0f25142e209584b071ee",
   "support_files": [
     "references/universal-and-saas-metrics.md"
   ],
-  "synced_at": "2026-12-12T07:41:45Z"
+  "synced_at": "2026-12-12T17:59:18Z"
 }

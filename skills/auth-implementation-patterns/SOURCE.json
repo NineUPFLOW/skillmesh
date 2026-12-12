@@ -4,15 +4,15 @@
   "source_id": "wshobson",
   "source": "wshobson/agents",
   "source_path": "plugins/developer-essentials/skills/auth-implementation-patterns/SKILL.md",
-  "source_commit": "5f9deaac0f4162d47171d2ba67981ef7ddac9252",
-  "source_url": "https://github.com/wshobson/agents/tree/5f9deaac0f4162d47171d2ba67981ef7ddac9252/plugins/developer-essentials/skills/auth-implementation-patterns",
+  "source_commit": "36715e2bc3094d584612ec4cf91d290bfb526ac8",
+  "source_url": "https://github.com/wshobson/agents/tree/36715e2bc3094d584612ec4cf91d290bfb526ac8/plugins/developer-essentials/skills/auth-implementation-patterns",
   "license": "MIT",
   "attribution": "wshobson",
   "tier": "core",
   "upstream_name": "auth-implementation-patterns",
-  "digest": "dad70dc5579e8d4805d00c1de879f92489e846377fdc09c16a85916aa0962773",
+  "digest": "4602551983c574f033a77a0e8125d50da93b0620f8fc8e0d7b601381ae09ff83",
   "support_files": [
     "references/details.md"
   ],
-  "synced_at": "2026-12-12T07:41:25Z"
+  "synced_at": "2026-12-12T17:58:57Z"
 }

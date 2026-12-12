@@ -8,13 +8,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/wjttc-tester/SKILL.md
-  source_commit: 9291f6b905c9a1743dbfed38af174dec1a8e722d
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/wjttc-tester"
+  source_commit: 7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/wjttc-tester"
   upstream_name: wjttc-tester
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-12T07:41:18Z"
+  synced_at: "2026-12-12T17:58:48Z"
 ---
 
 # WJTTC Championship Tester
@@ -97,47 +97,47 @@ project: "project-name"
 feature: "feature-being-tested"
 date: "2026-06-26"
 tier: "Engine"            # Brake | Engine | Aero | Tyre | Pit
-result: "PASS"            # PASS | FAIL | BLOCKED
+result: "FAIL"            # PASS | FAIL | BLOCKED
 environment: "OS, runtime version, key deps"
 
 ## Summary
 objective: What was tested
-totals: { total: 25, passed: 23, failed: 2, blocked: 0, pass_rate: "92%" }
+totals: { total: 25, passed: 24, failed: 1, blocked: 0, pass_rate: "96%" }
 
-## Failures
-- name: "Long-string handling"
-  tier: "Engine ⚡"
-  status: "FAIL"
-  steps: ["...", "..."]
-  expected: "Handle gracefully"
-  actual: "Crash"
-  error: "RangeError: ..."
-  root_cause: "Unbounded buffer"
-  fix: "Cap input length / stream"
+failures:
+  - name: "Long-string handling"
+    tier: "Engine ⚡"
+    status: "FAIL"
+    steps: ["...", "..."]
+    expected: "Handle gracefully"
+    actual: "Crash"
+    error: "RangeError: ..."
+    root_cause: "Unbounded buffer"
+    fix: "Cap input length / stream"
 
-## Edge cases
-- { case: "Empty string", input: "''", expected: "error", actual: "error", status: "PASS" }
-- { case: "Unicode", input: "🏎️", expected: "stored", actual: "stored", status: "PASS" }
+edge_cases:
+  - { case: "Empty string", input: "''", expected: "error", actual: "error", status: "PASS" }
+  - { case: "Unicode", input: "🏎️", expected: "stored", actual: "stored", status: "PASS" }
 
-## Performance
-- { op: "file read",  target: "<50ms", actual: "18ms", status: "PASS" }
-- { op: "parse YAML", target: "<50ms", actual: "12ms", status: "PASS" }
+performance:
+  - { op: "file read",  target: "<50ms", actual: "18ms", status: "PASS" }
+  - { op: "parse YAML", target: "<50ms", actual: "12ms", status: "PASS" }
 
-## Bugs found
-- id: 1
-  title: "..."
-  severity: "Brake"      # tier doubles as severity
-  reproducibility: "Always"
-  impact: "Who is affected, how serious"
-  fix: "..."
+bugs_found:
+  - id: 1
+    title: "..."
+    severity: "Brake"      # tier doubles as severity
+    reproducibility: "Always"
+    impact: "Who is affected, how serious"
+    fix: "..."
 
 ## Coverage
 tested:     ["happy path", "edges", "error handling", "perf"]
 not_tested: ["concurrent access", "files >100MB"]
 
 ## Verdict
-tier: "◆ Silver"          # from the tier table below
-to_next: ["Fix 2 failing Engine tests", "Add Tyre concurrency tests"]
+rating: "◆ Silver"          # from the tier table below
+to_next: ["Fix the failing Engine test", "Add Tyre concurrency tests"]
 ```
 
 ## Tier verdict

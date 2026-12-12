@@ -10,13 +10,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/selector/SKILL.md
-  source_commit: 9291f6b905c9a1743dbfed38af174dec1a8e722d
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/selector"
+  source_commit: 7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/selector"
   upstream_name: selector
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-12T07:41:17Z"
+  synced_at: "2026-12-12T17:58:47Z"
   upstream_category: Skill Discovery
   upstream_tags: seo, discovery, workflow
 ---
@@ -70,7 +70,7 @@ Use when a user describes a desired outcome but does not know which 100seotools 
 
 ## Related Skills
 
-Use the [complete catalog](https://github.com/sickn33/agentic-awesome-skills/blob/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/selector/references/catalog.md) when the routing table does not cover the request. Load only the selected skill, not the full collection.
+Use the [complete catalog](https://github.com/sickn33/agentic-awesome-skills/blob/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/selector/references/catalog.md) when the routing table does not cover the request. Load only the selected skill, not the full collection.
 
 ## Limitations
 

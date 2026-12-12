@@ -1,6 +1,6 @@
 ---
 name: monte-carlo-analyze-root-cause
-description: "Curated upstream guidance for Monte Carlo Analyze Root Cause; use when the workflow matches the user goal."
+description: Trace a Monte Carlo data incident through upstream dependencies and recent changes to test possible causes.
 license: Apache-2.0
 risk: critical
 date_added: 2026-07-01
@@ -8,13 +8,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/monte-carlo-analyze-root-cause/SKILL.md
-  source_commit: 9291f6b905c9a1743dbfed38af174dec1a8e722d
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/monte-carlo-analyze-root-cause"
+  source_commit: 7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/monte-carlo-analyze-root-cause"
   upstream_name: monte-carlo-analyze-root-cause
   upstream_license: Apache-2.0
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-12T07:41:17Z"
+  synced_at: "2026-12-12T17:58:47Z"
 ---
 
 ## Bundled upstream support
@@ -23,7 +23,9 @@ Supporting files are included at skill-relative paths. See [UPSTREAM-NOTICE.md](
 
 ## When to Use
 
-- Use when the user goal matches this upstream workflow.
+<!-- AAS modified the selection guidance and example on 2026-12-12. -->
+
+- Choose this when a specific anomaly needs an explanation. For a general report on freshness and monitoring coverage, see monte-carlo-asset-health.
 
 # Monte Carlo Root Cause Analysis Skill
 
@@ -234,10 +236,9 @@ Read `references/common-root-causes.md` to match findings against known patterns
 
 ## Examples
 
-```text
-User: Apply this skill to my current task.
-Assistant: Follow the workflow in this skill, cite limitations, and ask before risky steps.
-```
+> A daily sales table went stale after a scheduled pipeline change. What broke first?
+
+Compare the alert timeline with upstream refreshes and job outcomes. Trace the earliest failed dependency and identify the evidence still needed to confirm causation.
 
 ## Limitations
 

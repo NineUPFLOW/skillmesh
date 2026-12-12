@@ -4,13 +4,13 @@
   "source_id": "agentic-awesome-skills",
   "source": "sickn33/agentic-awesome-skills",
   "source_path": "skills/weaviate/SKILL.md",
-  "source_commit": "9291f6b905c9a1743dbfed38af174dec1a8e722d",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/weaviate",
+  "source_commit": "7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/weaviate",
   "license": "BSD-3-Clause",
   "attribution": "sickn33 / AAS contributors",
   "tier": "bulk",
   "upstream_name": "weaviate",
-  "digest": "0529aaff81e6857bad92a207c7abb20830edc197f81a3067735dbc3d4a332ef2",
+  "digest": "dfa432bd50b499c2b34453c1fce9f2f31e780a6d9d2101f71375abaab6f55183",
   "support_files": [],
-  "synced_at": "2026-12-12T07:41:48Z"
+  "synced_at": "2026-12-12T17:59:21Z"
 }

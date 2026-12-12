@@ -4,15 +4,15 @@
   "source_id": "wshobson",
   "source": "wshobson/agents",
   "source_path": "plugins/payment-processing/skills/pci-compliance/SKILL.md",
-  "source_commit": "5f9deaac0f4162d47171d2ba67981ef7ddac9252",
-  "source_url": "https://github.com/wshobson/agents/tree/5f9deaac0f4162d47171d2ba67981ef7ddac9252/plugins/payment-processing/skills/pci-compliance",
+  "source_commit": "36715e2bc3094d584612ec4cf91d290bfb526ac8",
+  "source_url": "https://github.com/wshobson/agents/tree/36715e2bc3094d584612ec4cf91d290bfb526ac8/plugins/payment-processing/skills/pci-compliance",
   "license": "MIT",
   "attribution": "wshobson",
   "tier": "core",
   "upstream_name": "pci-compliance",
-  "digest": "63c37e9a3f4062a551b40f9f5fbe0331946bb64db29c73f5c93dc5badaee0e83",
+  "digest": "b3ce243ab833500682d2c8ca5e59f374374134879984d2317a4fbf4f146a8bda",
   "support_files": [
     "references/details.md"
   ],
-  "synced_at": "2026-12-12T07:41:38Z"
+  "synced_at": "2026-12-12T17:59:10Z"
 }

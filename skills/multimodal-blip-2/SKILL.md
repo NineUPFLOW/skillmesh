@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: davila7/claude-code-templates
   source_path: cli-tool/components/skills/ai-research/multimodal-blip-2/SKILL.md
-  source_commit: 358f57a886173611e4b32bcfb15f27328f20ec76
-  source_url: "https://github.com/davila7/claude-code-templates/tree/358f57a886173611e4b32bcfb15f27328f20ec76/cli-tool/components/skills/ai-research/multimodal-blip-2"
+  source_commit: f9ad69008a2f5f81654d40968d884788fdef4608
+  source_url: "https://github.com/davila7/claude-code-templates/tree/f9ad69008a2f5f81654d40968d884788fdef4608/cli-tool/components/skills/ai-research/multimodal-blip-2"
   upstream_name: multimodal-blip-2
   upstream_license: MIT
   attribution: davila7
   tier: community
-  synced_at: "2026-12-12T07:40:57Z"
+  synced_at: "2026-12-12T17:58:24Z"
 ---
 
 # BLIP-2: Vision-Language Pre-training
@@ -559,8 +559,8 @@ processor = Blip2Processor.from_pretrained("Salesforce/blip2-opt-2.7b")
 
 ## References
 
-- **[Advanced Usage](https://github.com/davila7/claude-code-templates/blob/358f57a886173611e4b32bcfb15f27328f20ec76/cli-tool/components/skills/ai-research/multimodal-blip-2/references/advanced-usage.md)** - Fine-tuning, integration, deployment
-- **[Troubleshooting](https://github.com/davila7/claude-code-templates/blob/358f57a886173611e4b32bcfb15f27328f20ec76/cli-tool/components/skills/ai-research/multimodal-blip-2/references/troubleshooting.md)** - Common issues and solutions
+- **[Advanced Usage](https://github.com/davila7/claude-code-templates/blob/f9ad69008a2f5f81654d40968d884788fdef4608/cli-tool/components/skills/ai-research/multimodal-blip-2/references/advanced-usage.md)** - Fine-tuning, integration, deployment
+- **[Troubleshooting](https://github.com/davila7/claude-code-templates/blob/f9ad69008a2f5f81654d40968d884788fdef4608/cli-tool/components/skills/ai-research/multimodal-blip-2/references/troubleshooting.md)** - Common issues and solutions
 
 ## Resources
 

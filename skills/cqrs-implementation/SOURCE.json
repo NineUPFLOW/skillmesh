@@ -4,15 +4,15 @@
   "source_id": "wshobson",
   "source": "wshobson/agents",
   "source_path": "plugins/backend-development/skills/cqrs-implementation/SKILL.md",
-  "source_commit": "5f9deaac0f4162d47171d2ba67981ef7ddac9252",
-  "source_url": "https://github.com/wshobson/agents/tree/5f9deaac0f4162d47171d2ba67981ef7ddac9252/plugins/backend-development/skills/cqrs-implementation",
+  "source_commit": "36715e2bc3094d584612ec4cf91d290bfb526ac8",
+  "source_url": "https://github.com/wshobson/agents/tree/36715e2bc3094d584612ec4cf91d290bfb526ac8/plugins/backend-development/skills/cqrs-implementation",
   "license": "MIT",
   "attribution": "wshobson",
   "tier": "core",
   "upstream_name": "cqrs-implementation",
-  "digest": "426681f6a36706210d452afa94dbf01f214c8526c93c65977a2b014095a25e3d",
+  "digest": "20adf05480cceee004bbf2540cf91df058c1d22d2ee499dfd862be5d0619d84d",
   "support_files": [
     "references/details.md"
   ],
-  "synced_at": "2026-12-12T07:41:27Z"
+  "synced_at": "2026-12-12T17:58:59Z"
 }

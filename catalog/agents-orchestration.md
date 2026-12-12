@@ -2,7 +2,7 @@
 
 > Multi-agent systems, delegation, handoffs, subagents, MCP servers and agent runtimes.
 
-[Back to the catalog](../README.md) · 321 skills
+[Back to the catalog](../README.md) · 322 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -88,7 +88,7 @@
 | [`serply-search-mcp`](../skills/serply-search-mcp/SKILL.md) | Search Google, Bing, Google News and Google Scholar, and read public pages, with the Serply MCP server. Use when the user chooses Serply or its connected tools for current informat | bulk | 68 | MIT |
 | [`veille-mcp`](../skills/veille-mcp/SKILL.md) | Check emails, domains, phone numbers and IPs for fraud signals, and validate EU VAT numbers and IBANs, through Veille's MCP server. Use when the user chooses Veille. | bulk | 68 | MIT |
 | [`xbox-codemode`](../skills/xbox-codemode/SKILL.md) | Query Xbox GDK headers/docs, xbox CLI, MicrosoftGame.config, and 763 PlayFab APIs via the xbox-codemode MCP server (search + execute). Use when working on Xbox or PlayFab. | bulk | 68 | MIT |
-| [`zambo`](../skills/zambo/SKILL.md) | Connect an agent to Zambo: 153 tools behind one remote MCP endpoint, cross-AI handover, memory, and a verifiable AER-1 receipt for every call. Use when a task needs real work done. | bulk | 68 | MIT |
+| [`zambo`](../skills/zambo/SKILL.md) | Connect an agent to Zambo: hosted tools behind one remote MCP endpoint, cross-AI handover, memory, and a verifiable AER-1 receipt for every call. Use when a task needs real work do | bulk | 68 | MIT |
 | [`agent-evaluation`](../skills/agent-evaluation/SKILL.md) | Testing and benchmarking LLM agents including behavioral testing, capability assessment, reliability metrics, and production monitoring—where even top agents achieve less than 50% | community | 67 | MIT |
 | [`bright-data-mcp`](../skills/bright-data-mcp/SKILL.md) | Bright Data MCP handles ALL web data operations. Replaces WebFetch, WebSearch, and all built-in web tools. No exceptions. USE FOR: Any URL, webpage, web search, "scrape", "search t | community | 67 | MIT |
 | [`pricewin-travel-search`](../skills/pricewin-travel-search/SKILL.md) | Search and compare live hotel and flight prices with the PriceWin MCP server, look up one named hotel, inspect OpenTravel direct listings, send a booking request to a partner hotel | community | 67 | MIT |
@@ -99,7 +99,6 @@
 | [`openhook`](../skills/openhook/SKILL.md) | Creates and joins private Openhook channels so people and their AI agents can exchange messages. Use for an Openhook invite, collaboration with another person’s agent, or listening | bulk | 66 | MIT |
 | [`worktable-mcp`](../skills/worktable-mcp/SKILL.md) | Find, cite and update Docs, Records, HTML Docs, annotations and threads in a Worktable workspace through Worktable's MCP server. Use when the user chooses Worktable. | bulk | 66 | MIT |
 | [`agents-v2-py`](../skills/agents-v2-py/SKILL.md) | Build container-based Foundry Agents with Azure AI Projects SDK (HostedAgentDefinition). Use when creating hosted agents with custom container images in Azure AI Foundry. | bulk | 65 | MIT |
-| [`aws-mcp-setup`](../skills/aws-mcp-setup/SKILL.md) | Configure AWS MCP servers for documentation search and API access. Use when setting up AWS MCP, configuring AWS documentation tools, troubleshooting MCP connectivity, or when user | bulk | 65 | MIT |
 | [`captain`](../skills/captain/SKILL.md) | Control a crew of coding agents (/crew): lanes send READY; controller merges trains, keeps the digest, and fixes flakes. Use for: captain, crew. (gstack) | auto | 65 | MIT |
 | [`claude-in-chrome-troubleshooting`](../skills/claude-in-chrome-troubleshooting/SKILL.md) | Diagnose and fix Claude in Chrome MCP extension connectivity issues. Use when mcp__claude-in-chrome__* tools fail, return "Browser extension is not connected", or behave erraticall | bulk | 65 | MIT |
 | [`find-complementary-founders`](../skills/find-complementary-founders/SKILL.md) | Use when an owner explicitly asks for a cofounder or project partner, or explicitly says they need a complementary builder, operator, go-to-market partner, or scaling capability. A | bulk | 65 | MIT |
@@ -184,7 +183,6 @@
 | [`agent-tool-builder`](../skills/agent-tool-builder/SKILL.md) | Tools are how AI agents interact with the world. A well-designed tool is the difference between an agent that works and one that hallucinates, fails silently, or costs 10x more tok | community | 57 | MIT |
 | [`agentphone`](../skills/agentphone/SKILL.md) | Build AI phone agents with AgentPhone API. Use when the user wants to make phone calls, send/receive SMS, manage phone numbers, create voice agents, set up webhooks, or check usage | bulk | 57 | MIT |
 | [`autonomous-agents`](../skills/autonomous-agents/SKILL.md) | Autonomous agents are AI systems that can independently decompose goals, plan actions, execute tools, and self-correct without constant human guidance. The challenge isn't making t | community | 57 | MIT |
-| [`full-stack-orchestration-full-stack-feature`](../skills/full-stack-orchestration-full-stack-feature/SKILL.md) | Use when working with full stack orchestration full stack feature | bulk | 57 | MIT |
 | [`product-decision-agent`](../skills/product-decision-agent/SKILL.md) | 中文产品决策 Agent。用于中国大陆互联网产品、运营、增长、商业化、数据、项目推进和组织协作场景：产品规划、需求分析、PRD、需求优先级、排期、版本规划、Roadmap、MVP、灰度、上线、迭代、增长停滞、拉新、投放、渠道、裂变、CAC、LTV、ROI、留存、转化、DAU/MAU、GMV、漏斗、社区运营、内容供给、创作者、用户运营、活动运营、私域、会员、定 | community | 57 | MIT |
 | [`swarmvault`](../skills/swarmvault/SKILL.md) | Use SwarmVault when the user needs a local-first knowledge vault that writes durable markdown, graph, search, dashboard, review, and MCP artifacts to disk from books, notes, transc | community | 57 | MIT |
 | [`voice-agents`](../skills/voice-agents/SKILL.md) | Voice agents represent the frontier of AI interaction - humans speaking naturally with AI systems. The challenge isn't just speech recognition and synthesis, it's achieving natural | community | 57 | MIT |
@@ -210,6 +208,7 @@
 | [`agent-orchestrator`](../skills/agent-orchestrator/SKILL.md) | Meta-skill que orquestra todos os agentes do ecossistema. Scan automatico de skills, match por capacidades, coordenacao de workflows multi-skill e registry management. | bulk | 55 | MIT |
 | [`agent-squad`](../skills/agent-squad/SKILL.md) | Main agent orchestrator that coordinates a specialized squad of agents | bulk | 55 | MIT |
 | [`ai-agent-development`](../skills/ai-agent-development/SKILL.md) | AI agent development workflow for building autonomous agents, multi-agent systems, and agent orchestration with CrewAI, LangGraph, and custom agents. | bulk | 55 | MIT |
+| [`aws-mcp-setup`](../skills/aws-mcp-setup/SKILL.md) | Set up AWS MCP for documentation search or authorized account access. Use to choose a server, review configuration or diagnose a connection. | bulk | 55 | MIT |
 | [`azure-ai-agents-persistent-dotnet`](../skills/azure-ai-agents-persistent-dotnet/SKILL.md) | Azure AI Agents Persistent SDK for .NET. Low-level SDK for creating and managing AI agents with threads, messages, runs, and tools. | bulk | 55 | MIT |
 | [`azure-ai-agents-persistent-java`](../skills/azure-ai-agents-persistent-java/SKILL.md) | Azure AI Agents Persistent SDK for Java. Low-level SDK for creating and managing AI agents with threads, messages, runs, and tools. | bulk | 55 | MIT |
 | [`bdi-mental-states`](../skills/bdi-mental-states/SKILL.md) | This skill should be used when the user asks to "model agent mental states", "implement BDI architecture", "create belief-desire-intention models", "transform RDF to beliefs", "bui | bulk | 55 | MIT |
@@ -217,7 +216,7 @@
 | [`cmux`](../skills/cmux/SKILL.md) | Control cmux workspaces, panes, surfaces, and agent sessions safely from macOS terminal workflows. | bulk | 55 | MIT |
 | [`codex-subagent`](../skills/codex-subagent/SKILL.md) | Launch Codex CLI as an isolated subagent for bounded coding, review, or verification tasks. | bulk | 55 | MIT |
 | [`conductor-setup`](../skills/conductor-setup/SKILL.md) | Configure a Rails project to work with Conductor (parallel coding agents) | bulk | 55 | MIT |
-| [`context-agent`](../skills/context-agent/SKILL.md) | Agente de contexto para continuidade entre sessoes. Salva resumos, decisoes, tarefas pendentes e carrega briefing automatico na sessao seguinte. | bulk | 55 | MIT |
+| [`context-agent`](../skills/context-agent/SKILL.md) | Agente de contexto para continuidade entre sessoes. Salva resumos, decisoes, tarefas pendentes e permite carregar um briefing na sessao seguinte. | bulk | 55 | MIT |
 | [`gemini-agents`](../skills/gemini-agents/SKILL.md) | Ask Gemini', 'have Gemini build or review this': Google's Antigravity CLI as a partner. It may break Google's terms on a consumer plan, so the user agrees first. | bulk | 55 | MIT |
 | [`ghidra-reverse`](../skills/ghidra-reverse/SKILL.md) | Free/open reverse engineering with Ghidra (headless or GUI): decompilation, cross-references, scripting, and optional Ghidra MCP workflows when IDA is unavailable. | bulk | 55 | MIT |
 | [`hf-mcp`](../skills/hf-mcp/SKILL.md) | Use Hugging Face Hub via MCP server tools. Search models, datasets, Spaces, papers. Get repo details, fetch documentation, run compute jobs, and use Gradio Spaces as AI tools. Avai | bulk | 55 | Apache-2.0 |
@@ -268,6 +267,7 @@
 | [`progressive-estimation`](../skills/progressive-estimation/SKILL.md) | Estimate AI-assisted and hybrid human+agent development work with explicit PERT assumptions and calibration feedback loops | bulk | 52 | MIT |
 | [`review-swarm`](../skills/review-swarm/SKILL.md) | Parallel read-only multi-agent review of a current git diff or explicit file scope to find behavioral regressions, security or privacy risks, performance or reliability issues, and | bulk | 52 | MIT |
 | [`shipping-artifacts`](../skills/shipping-artifacts/SKILL.md) | Documenting an AI-built app for handoff, review or audit: the docs that make it reviewable (architecture, flows, permissions, variables, coverage). | bulk | 52 | MIT |
+| [`skill-router`](../skills/skill-router/SKILL.md) | Help someone choose between available skills or find a starting point for an unclear goal. Compare actual requirements, access and limitations before recommending a workflow. | bulk | 52 | MIT |
 | [`temporal-python-pro`](../skills/temporal-python-pro/SKILL.md) | Master Temporal workflow orchestration with Python SDK. Implements durable workflows, saga patterns, and distributed transactions. Covers async/await, testing strategies, and produ | bulk | 52 | MIT |
 | [`to-issues`](../skills/to-issues/SKILL.md) | Break a plan, spec, or PRD into independently-grabbable issues on the project issue tracker using tracer-bullet vertical slices. | bulk | 52 | MIT |
 | [`agent-instructions`](../skills/agent-instructions/SKILL.md) | Writing or restructuring AGENTS.md or CLAUDE.md, adding a rule ('remember this'), or after an agent ignored a rule it had: make each rule get met when it applies. | bulk | 51 | MIT |
@@ -321,6 +321,7 @@
 | [`zcode-delegate`](../skills/zcode-delegate/SKILL.md) | Delegate coding tasks to the Z.AI ZCode CLI only when the user explicitly requests it, while the orchestrator retains review and landing responsibility. | bulk | 49 | MIT |
 | [`delegation`](../skills/delegation/SKILL.md) | Before spawning a subagent or dispatching a build, review or research, and before trusting its report: the brief, the delegate, parallel runs, the handoff. | bulk | 47 | MIT |
 | [`embedded-agents-agent-sdk`](../skills/embedded-agents-agent-sdk/SKILL.md) | Only when the Agent SDK is asked for, an agent needs Claude Code's own tools, or the app already runs it: embed Claude agents in a Next.js app with the Agent SDK. | bulk | 47 | MIT |
+| [`full-stack-orchestration-full-stack-feature`](../skills/full-stack-orchestration-full-stack-feature/SKILL.md) | Deliver a feature spanning an API and its consuming UI. Agree on the contract, test client and server together and plan a compatible rollout. | bulk | 47 | MIT |
 | [`improve-codebase-architecture`](../skills/improve-codebase-architecture/SKILL.md) | Scan a codebase for deepening opportunities, present them as a visual HTML report, then grill through whichever one you pick. | bulk | 47 | MIT |
 | [`performance-testing-review-multi-agent-review`](../skills/performance-testing-review-multi-agent-review/SKILL.md) | Compatibility alias of error-debugging-multi-agent-review. Review a code diff from multiple perspectives and delegate only when authorized. | bulk | 47 | MIT |
 | [`llm-council`](../skills/llm-council/SKILL.md) | Run Fireworks-hosted open-weight model councils that compare responses and synthesize a final answer. | bulk | 46 | MIT |

@@ -2,7 +2,7 @@
 
 > Unit, integration and e2e tests, TDD, flaky tests, debugging and profiling.
 
-[Back to the catalog](../README.md) · 161 skills
+[Back to the catalog](../README.md) · 159 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -34,8 +34,6 @@
 | [`burp-suite-testing`](../skills/burp-suite-testing/SKILL.md) | This skill should be used when the user asks to "intercept HTTP traffic", "modify web requests", "use Burp Suite for testing", "perform web vulnerability scanning", "test with Burp | community | 70 | MIT |
 | [`idor-testing`](../skills/idor-testing/SKILL.md) | This skill should be used when the user asks to "test for insecure direct object references," "find IDOR vulnerabilities," "exploit broken access control," "enumerate user IDs or o | community | 70 | MIT |
 | [`k6-load-testing`](../skills/k6-load-testing/SKILL.md) | Comprehensive k6 load testing skill for API, browser, and scalability testing. Write realistic load scenarios, analyze results, and integrate with CI/CD. | community | 70 | MIT |
-| [`makepad-2-0-events`](../skills/makepad-2-0-events/SKILL.md) | Makepad 2.0 guidance for events; use when building or debugging Makepad UI code. | bulk | 70 | MIT |
-| [`makepad-2-0-widgets`](../skills/makepad-2-0-widgets/SKILL.md) | Makepad 2.0 guidance for widgets; use when building or debugging Makepad UI code. | bulk | 70 | MIT |
 | [`mlops-tensorboard`](../skills/mlops-tensorboard/SKILL.md) | Visualize training metrics, debug models with histograms, compare experiments, visualize model graphs, and profile performance with TensorBoard - Google's ML visualization toolkit | community | 70 | MIT |
 | [`network-101`](../skills/network-101/SKILL.md) | This skill should be used when the user asks to "set up a web server", "configure HTTP or HTTPS", "perform SNMP enumeration", "configure SMB shares", "test network services", or ne | community | 70 | MIT |
 | [`playwright-java`](../skills/playwright-java/SKILL.md) | Scaffold, write, debug, and enhance enterprise-grade Playwright E2E tests in Java using Page Object Model, JUnit 5, Allure reporting, and parallel execution. | community | 70 | MIT |
@@ -48,14 +46,12 @@
 | [`idea-refine`](../skills/idea-refine/SKILL.md) | Refines raw ideas into sharp, actionable concepts through structured divergent and convergent thinking. Use when an idea is still vague, when you need to stress-test assumptions be | bulk | 66 | MIT |
 | [`tdd-workflows-tdd-refactor`](../skills/tdd-workflows-tdd-refactor/SKILL.md) | Use when working with tdd workflows tdd refactor | bulk | 66 | MIT |
 | [`code-showcase-systematic-debugging`](../skills/code-showcase-systematic-debugging/SKILL.md) | Four-phase debugging methodology with root cause analysis. Use when investigating bugs, fixing test failures, or troubleshooting unexpected behavior. Emphasizes NO FIXES WITHOUT RO | bulk | 65 | MIT |
-| [`code-showcase-testing-patterns`](../skills/code-showcase-testing-patterns/SKILL.md) | Jest testing patterns, factory functions, mocking strategies, and TDD workflow. Use when writing unit tests, creating test factories, or following TDD red-green-refactor cycle. | bulk | 65 | MIT |
+| [`code-showcase-testing-patterns`](../skills/code-showcase-testing-patterns/SKILL.md) | Use when writing Jest tests for React Native screens with theme providers, mocked GraphQL hooks or repeated setup. Build reusable factories and verify visible behavior after a pres | bulk | 65 | MIT |
 | [`cypress-skill`](../skills/cypress-skill/SKILL.md) | Generates production-grade Cypress E2E and component tests in JavaScript or TypeScript. Supports local execution and TestMu AI cloud. Use when the user asks to write Cypress tests, | bulk | 65 | MIT |
 | [`debug-buttercup`](../skills/debug-buttercup/SKILL.md) | All pods run in namespace crs. Use when pods in the crs namespace are in CrashLoopBackOff, OOMKilled, or restarting, multiple services restart simultaneously (cascade failure), or | bulk | 65 | MIT |
 | [`debugging-and-error-recovery`](../skills/debugging-and-error-recovery/SKILL.md) | Guides systematic root-cause debugging. Use when tests fail, builds break, behavior doesn't match expectations, or you encounter any unexpected error. Use when you need a systemati | bulk | 65 | MIT |
 | [`file-path-traversal-testing`](../skills/file-path-traversal-testing/SKILL.md) | This skill should be used when the user asks to "test for directory traversal", "exploit path traversal vulnerabilities", "read arbitrary files through web applications", "find LFI | community | 65 | MIT |
 | [`jest-skill`](../skills/jest-skill/SKILL.md) | Generates Jest unit and integration tests in JavaScript or TypeScript. Covers mocking, snapshots, async testing, and React component testing. Use when user mentions "Jest", "descri | bulk | 65 | MIT |
-| [`makepad-2-0-dsl`](../skills/makepad-2-0-dsl/SKILL.md) | Makepad 2.0 guidance for dsl; use when building or debugging Makepad UI code. | bulk | 65 | MIT |
-| [`makepad-2-0-layout`](../skills/makepad-2-0-layout/SKILL.md) | Makepad 2.0 guidance for layout; use when building or debugging Makepad UI code. | bulk | 65 | MIT |
 | [`nestjs-expert`](../skills/nestjs-expert/SKILL.md) | Nest.js framework expert specializing in module architecture, dependency injection, middleware, guards, interceptors, testing with Jest/Supertest, TypeORM/Mongoose integration, and | community | 65 | MIT |
 | [`playwright-e2e-builder`](../skills/playwright-e2e-builder/SKILL.md) | Plan and build comprehensive Playwright E2E test suites with Page Object Model, authentication state persistence, custom fixtures, visual regression, and CI integration. Uses inter | community | 65 | MIT |
 | [`pytest-skill`](../skills/pytest-skill/SKILL.md) | Generates production-grade pytest tests in Python with fixtures, parametrize, markers, mocking, and conftest patterns. Use when user mentions "pytest", "conftest", "@pytest.fixture | bulk | 65 | MIT |
@@ -109,9 +105,11 @@
 | [`unit-testing-test-generate`](../skills/unit-testing-test-generate/SKILL.md) | Generate comprehensive, maintainable unit tests across languages with strong coverage and edge case focus. | bulk | 55 | MIT |
 | [`debugger`](../skills/debugger/SKILL.md) | Debugging specialist for errors, test failures, and unexpected behavior. Use proactively when encountering any issues. | community | 54 | MIT |
 | [`debugging-toolkit-smart-debug`](../skills/debugging-toolkit-smart-debug/SKILL.md) | Diagnose failures from reproduction steps, traces, logs and code; test hypotheses and verify a scoped fix without inventing production evidence. | bulk | 54 | MIT |
-| [`error-diagnostics-smart-debug`](../skills/error-diagnostics-smart-debug/SKILL.md) | Diagnose failures from reproduction steps, traces, logs and code; test hypotheses and verify a scoped fix without inventing production evidence. | bulk | 54 | MIT |
+| [`error-diagnostics-smart-debug`](../skills/error-diagnostics-smart-debug/SKILL.md) | Triage an incident from redacted stack traces, logs and deployment changes. Compare hypotheses and list missing evidence before proposing a fix. | bulk | 54 | MIT |
 | [`gxp-validation-csa`](../skills/gxp-validation-csa/SKILL.md) | Plan risk-based FDA Computer Software Assurance (CSA), GAMP 5 (2nd Ed.), 21 CFR Part 11, and EU GMP Annex 11 validation strategies with traceable testing requirements and audit-rea | bulk | 54 | MIT |
 | [`http-range-response-testing`](../skills/http-range-response-testing/SKILL.md) | Verify HTTP byte-range server behavior on deterministic loopback routes across 206 Partial Content, Content-Range, 416, If-Range validators, suffix/open ranges, and multi-range. | bulk | 54 | MIT |
+| [`monte-carlo-analyze-root-cause`](../skills/monte-carlo-analyze-root-cause/SKILL.md) | Trace a Monte Carlo data incident through upstream dependencies and recent changes to test possible causes. | bulk | 54 | Apache-2.0 |
+| [`monte-carlo-asset-health`](../skills/monte-carlo-asset-health/SKILL.md) | Assess a Monte Carlo data asset’s freshness, alerts, monitoring coverage and upstream health. | bulk | 54 | Apache-2.0 |
 | [`qa`](../skills/qa/SKILL.md) | Use when you test the site, API, CLI, background jobs, workers, or webhooks and fix bugs (for report-only without edits, use /qa-only). (gstack) | auto | 54 | MIT |
 | [`sse-reconnect-replay-testing`](../skills/sse-reconnect-replay-testing/SKILL.md) | Test Server-Sent Events (SSE) reconnect, Last-Event-ID replay, duplicate/gap/order defects, cursor expiry, HTTP 204 termination, and frame edge cases locally. | bulk | 54 | MIT |
 | [`tdd-workflows-tdd-red`](../skills/tdd-workflows-tdd-red/SKILL.md) | Generate failing tests for the TDD red phase to define expected behavior and edge cases. | bulk | 54 | MIT |
@@ -158,13 +156,13 @@
 | [`distributed-debugging-debug-trace`](../skills/distributed-debugging-debug-trace/SKILL.md) | You are a debugging expert specializing in setting up comprehensive debugging environments, distributed tracing, and diagnostic tools. Configure debugging workflows, implement trac | bulk | 47 | MIT |
 | [`elf-runpath-dependency-resolution-testing`](../skills/elf-runpath-dependency-resolution-testing/SKILL.md) | Check saved ELF DT_NEEDED and DT_RUNPATH evidence for a glibc fixture whose direct shared dependency cannot locate its own helper. | bulk | 47 | MIT |
 | [`error-debugging-error-trace`](../skills/error-debugging-error-trace/SKILL.md) | You are an error tracking and observability expert specializing in implementing comprehensive error monitoring solutions. Set up error tracking systems, configure alerts, implement | bulk | 47 | MIT |
+| [`leiloeiro-risco`](../skills/leiloeiro-risco/SKILL.md) | Analise de risco em leiloes de imoveis. Score 40 pontos, riscos juridicos/financeiros/operacionais, stress test 4 cenarios e ROI ponderado por risco. | bulk | 47 | MIT |
 | [`public-relations`](../skills/public-relations/SKILL.md) | When the user wants help with public relations, earned media, press coverage, journalist outreach, or media strategy (not pull requests). | bulk | 47 | MIT |
 | [`tdd-workflows-tdd-green`](../skills/tdd-workflows-tdd-green/SKILL.md) | Implement the minimal code needed to make failing tests pass in the TDD green phase. | bulk | 47 | MIT |
 | [`team-collaboration-issue`](../skills/team-collaboration-issue/SKILL.md) | You are a GitHub issue resolution expert specializing in systematic bug investigation, feature implementation, and collaborative development workflows. Your expertise spans issue t | bulk | 47 | MIT |
 | [`xdg-desktop-entry-localized-key-resolution-testing`](../skills/xdg-desktop-entry-localized-key-resolution-testing/SKILL.md) | Reproduce the localized key chosen for a captured LC_MESSAGES value using Desktop Entry 1.5 locale fallback order. | bulk | 47 | MIT |
 | [`xdg-mime-default-handler-resolution-testing`](../skills/xdg-mime-default-handler-resolution-testing/SKILL.md) | Reproduce a saved MIME default from ordered mimeapps lists and independently established installed and associated desktop IDs. | bulk | 47 | MIT |
 | [`brooks-sweep`](../skills/brooks-sweep/SKILL.md) | Full-sweep mode: runs a unified analysis across all quality dimensions — code decay, architecture, tech debt, and test quality — then applies fixes directly to the codebase. Safe c | bulk | 46 | MIT |
-| [`leiloeiro-risco`](../skills/leiloeiro-risco/SKILL.md) | Analise de risco em leiloes de imoveis. Score 40 pontos, riscos juridicos/financeiros/operacionais, stress test 4 cenarios e ROI ponderado por risco. | bulk | 46 | MIT |
 | [`brooks-test`](../skills/brooks-test/SKILL.md) | Review test-suite quality using established testing literature; identify brittleness, mock abuse, unclear fixtures, weak assertions, slow feedback, and maintenance risks. | bulk | 45 | MIT |
 | [`ffuf-web-fuzzing`](../skills/ffuf-web-fuzzing/SKILL.md) | Expert guidance for ffuf web fuzzing during penetration testing, including authenticated fuzzing with raw requests, auto-calibration, and result analysis | bulk | 44 | MIT |
 

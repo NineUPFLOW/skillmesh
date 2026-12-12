@@ -8,13 +8,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/hubspot-automation/SKILL.md
-  source_commit: 9291f6b905c9a1743dbfed38af174dec1a8e722d
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/hubspot-automation"
+  source_commit: 7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/hubspot-automation"
   upstream_name: hubspot-automation
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-12T07:41:17Z"
+  synced_at: "2026-12-12T17:58:47Z"
 ---
 
 # HubSpot CRM Automation via Rube MCP
@@ -193,7 +193,7 @@ Resolve the exact account and discover current schemas before using these histor
 | Verify connection | `HUBSPOT_GET_ACCOUNT_INFO` | None |
 
 ## When to Use
-This skill is applicable to execute the workflow or actions described in the overview.
+Use the HubSpot CRM connection in Rube MCP to match a contact to a company or update CRM records. Confirm the account and scope before making changes.
 
 ## Example
 

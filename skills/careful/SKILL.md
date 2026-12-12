@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: garrytan/gstack
   source_path: careful/SKILL.md
-  source_commit: 91d52eb8a3be0c50c823f5b360239e6911cbfe06
-  source_url: "https://github.com/garrytan/gstack/tree/91d52eb8a3be0c50c823f5b360239e6911cbfe06/careful"
+  source_commit: ec8f2bab52d6a7708b767e4d2160c7acd2b71a8e
+  source_url: "https://github.com/garrytan/gstack/tree/ec8f2bab52d6a7708b767e4d2160c7acd2b71a8e/careful"
   upstream_name: careful
   upstream_license: MIT
   attribution: garrytan
   tier: auto
-  synced_at: "2026-12-12T07:41:21Z"
+  synced_at: "2026-12-12T17:58:51Z"
   upstream_tags: careful mode, warn before destructive, safety mode
 ---
 

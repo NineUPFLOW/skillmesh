@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/filming-software/SKILL.md
-  source_commit: 9291f6b905c9a1743dbfed38af174dec1a8e722d
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/filming-software"
+  source_commit: 7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/filming-software"
   upstream_name: filming-software
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-12T07:41:17Z"
+  synced_at: "2026-12-12T17:58:47Z"
   upstream_category: development
 ---
 
@@ -59,6 +59,8 @@ headless Chrome); ask before adding dependencies.
   and add no copy that claims a partnership.
 
 ## 2. Capture
+
+Use a clean demo account with fictional records and notifications disabled. Review the first and last frame of each take for account identifiers, tokens and unrelated windows. Replace sensitive takes before sharing or rendering externally.
 
 - Capture each page whole at the device's viewport and 2×, one screen at a time. Scroll the
   page once first so reveal animations have played.

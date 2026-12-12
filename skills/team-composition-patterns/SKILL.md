@@ -7,13 +7,13 @@ metadata:
   origin: upstream
   source: wshobson/agents
   source_path: plugins/agent-teams/skills/team-composition-patterns/SKILL.md
-  source_commit: 5f9deaac0f4162d47171d2ba67981ef7ddac9252
-  source_url: "https://github.com/wshobson/agents/tree/5f9deaac0f4162d47171d2ba67981ef7ddac9252/plugins/agent-teams/skills/team-composition-patterns"
+  source_commit: 36715e2bc3094d584612ec4cf91d290bfb526ac8
+  source_url: "https://github.com/wshobson/agents/tree/36715e2bc3094d584612ec4cf91d290bfb526ac8/plugins/agent-teams/skills/team-composition-patterns"
   upstream_name: team-composition-patterns
   upstream_license: MIT
   attribution: wshobson
   tier: core
-  synced_at: "2026-12-12T07:40:51Z"
+  synced_at: "2026-12-12T17:58:17Z"
 ---
 
 # Team Composition Patterns
@@ -149,5 +149,5 @@ Verify that the lead is using the `Agent` tool to spawn teammates and passing co
 
 ## Related Skills
 
-- [parallel-feature-development](https://github.com/wshobson/agents/blob/5f9deaac0f4162d47171d2ba67981ef7ddac9252/plugins/agent-teams/skills/parallel-feature-development/SKILL.md) — Decompose work streams and assign file ownership once the team is composed
-- [team-communication-protocols](https://github.com/wshobson/agents/blob/5f9deaac0f4162d47171d2ba67981ef7ddac9252/plugins/agent-teams/skills/team-communication-protocols/SKILL.md) — Establish messaging norms and shutdown procedures for the assembled team
+- [parallel-feature-development](https://github.com/wshobson/agents/blob/36715e2bc3094d584612ec4cf91d290bfb526ac8/plugins/agent-teams/skills/parallel-feature-development/SKILL.md) — Decompose work streams and assign file ownership once the team is composed
+- [team-communication-protocols](https://github.com/wshobson/agents/blob/36715e2bc3094d584612ec4cf91d290bfb526ac8/plugins/agent-teams/skills/team-communication-protocols/SKILL.md) — Establish messaging norms and shutdown procedures for the assembled team

@@ -4,16 +4,16 @@
   "source_id": "wshobson",
   "source": "wshobson/agents",
   "source_path": "plugins/observability-monitoring/skills/slo-implementation/SKILL.md",
-  "source_commit": "5f9deaac0f4162d47171d2ba67981ef7ddac9252",
-  "source_url": "https://github.com/wshobson/agents/tree/5f9deaac0f4162d47171d2ba67981ef7ddac9252/plugins/observability-monitoring/skills/slo-implementation",
+  "source_commit": "36715e2bc3094d584612ec4cf91d290bfb526ac8",
+  "source_url": "https://github.com/wshobson/agents/tree/36715e2bc3094d584612ec4cf91d290bfb526ac8/plugins/observability-monitoring/skills/slo-implementation",
   "license": "MIT",
   "attribution": "wshobson",
   "tier": "core",
   "upstream_name": "slo-implementation",
-  "digest": "3276a74f29112ebe75edafd901fcd1195038c3ac133babc4a7dc6207a73f5311",
+  "digest": "278e47d49dbc49093670e78d62e2cca4c82774cde4b8caf7f6ce1fd40b6f175d",
   "support_files": [
     "references/acceptance-examples.md",
     "references/details.md"
   ],
-  "synced_at": "2026-12-12T07:41:44Z"
+  "synced_at": "2026-12-12T17:59:16Z"
 }

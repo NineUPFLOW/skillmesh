@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/docker-compose/SKILL.md
-  source_commit: 9291f6b905c9a1743dbfed38af174dec1a8e722d
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/docker-compose"
+  source_commit: 7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/docker-compose"
   upstream_name: docker-compose
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-12T07:41:17Z"
+  synced_at: "2026-12-12T17:58:47Z"
   upstream_category: devops
 ---
 
@@ -222,7 +222,7 @@ services:
           memory: 256M
 ```
 
-The replicas fragment below cannot scale a service whose merged config binds every replica to one fixed host port. Use an explicitly configured reverse proxy/load balancer and remove conflicting published ports; verify the resolved config and effective resource limits for the installed Compose implementation. `depends_on` without a health condition controls start order, not application readiness or runtime recovery.
+Only the development override publishes the fixed host port. Use an explicitly configured reverse proxy/load balancer and remove conflicting published ports; verify the resolved config and effective resource limits for the installed Compose implementation. `depends_on` without a health condition controls start order, not application readiness or runtime recovery.
 
 ## Multiple Compose Files
 
@@ -233,18 +233,22 @@ The replicas fragment below cannot scale a service whose merged config binds eve
 services:
   web:
     image: myapp:latest
-    ports:
-      - "127.0.0.1:3000:3000"
+```
 
+```yaml
 # docker-compose.override.yml (development - auto-loaded)
 services:
   web:
     build: .
+    ports:
+      - "127.0.0.1:3000:3000"
     volumes:
       - ./src:/app/src
     environment:
       - DEBUG=true
+```
 
+```yaml
 # docker-compose.prod.yml (production)
 services:
   web:
@@ -260,10 +264,7 @@ services:
 # Development (uses override automatically)
 docker compose up
 
-# Production
-docker compose -f docker-compose.yml -f docker-compose.prod.yml up
-
-# Merge and view final config
+# Check the resolved production configuration before any authorized deployment
 docker compose -f docker-compose.yml -f docker-compose.prod.yml config
 ```
 

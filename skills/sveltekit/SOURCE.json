@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/web-development/sveltekit/SKILL.md",
-  "source_commit": "358f57a886173611e4b32bcfb15f27328f20ec76",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/358f57a886173611e4b32bcfb15f27328f20ec76/cli-tool/components/skills/web-development/sveltekit",
+  "source_commit": "f9ad69008a2f5f81654d40968d884788fdef4608",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/f9ad69008a2f5f81654d40968d884788fdef4608/cli-tool/components/skills/web-development/sveltekit",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "sveltekit",
-  "digest": "1953f04903f22811a27c12a8aa9be646f82bdc45418f767494862266cf49beab",
+  "digest": "faf977c89e0a50e23f9b76b2dea7b33cc5e1c3c4eecb6cc06a02bae6a56dbaad",
   "support_files": [],
-  "synced_at": "2026-12-12T07:41:46Z"
+  "synced_at": "2026-12-12T17:59:18Z"
 }

@@ -8,18 +8,17 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/huggingface-datasets/SKILL.md
-  source_commit: 9291f6b905c9a1743dbfed38af174dec1a8e722d
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/huggingface-datasets"
+  source_commit: 7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/huggingface-datasets"
   upstream_name: huggingface-datasets
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-12T07:41:17Z"
+  synced_at: "2026-12-12T17:58:47Z"
 ---
 
 ## When to Use
-- Use when this upstream workflow matches the user's stated goal.
-- Use when the task requires the procedures documented in this skill.
+- Use when you need to inspect dataset splits, filter rows or page through records with the Hugging Face Dataset Viewer API.
 
 # Hugging Face Dataset Viewer
 
@@ -127,10 +126,9 @@ hf upload <namespace>/<repo> /absolute/reviewed-redacted-export codex/<selected-
 
 ## Examples
 
-```text
-User: Apply this skill to my current task.
-Assistant: Follow the workflow in this skill, cite limitations, and ask before risky steps.
-```
+> I need the first ten rows of a validation split to inspect the label format.
+
+Check the available dataset configurations and splits first. Request only the required page and report field names, label types and missing values without copying personal data.
 
 ## Limitations
 

@@ -1,6 +1,6 @@
 ---
 name: error-diagnostics-smart-debug
-description: "Diagnose failures from reproduction steps, traces, logs and code; test hypotheses and verify a scoped fix without inventing production evidence."
+description: Triage an incident from redacted stack traces, logs and deployment changes. Compare hypotheses and list missing evidence before proposing a fix.
 license: MIT
 risk: critical
 date_added: 2026-02-27
@@ -8,16 +8,18 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/error-diagnostics-smart-debug/SKILL.md
-  source_commit: 9291f6b905c9a1743dbfed38af174dec1a8e722d
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/error-diagnostics-smart-debug"
+  source_commit: 7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/error-diagnostics-smart-debug"
   upstream_name: error-diagnostics-smart-debug
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-12T07:41:17Z"
+  synced_at: "2026-12-12T17:58:47Z"
 ---
 
 ## Use this skill when
+
+Start with the observed error, affected version and a sanitized timeline. If you already have a minimal reproduction, `debugging-toolkit-smart-debug` covers the same workflow. Choose one. Production changes, data capture and external telemetry access require separate authorization.
 
 - A reproducible failure or intermittent incident needs evidence-driven debugging.
 - Existing telemetry must be compared with source and deployment changes before patching.
@@ -116,7 +118,7 @@ Instrumentation, debug endpoints and traffic shifts are changes with privacy, co
 **Feature-Flagged Debug Logging**: Conditional logging for specific users
 **Sampling-Based Profiling**: Continuous profiling with minimal overhead (Pyroscope)
 **Read-Only Debug Endpoints**: Protected by auth, rate-limited state inspection
-**Gradual Traffic Shifting**: Canary deploy debug version to 10% traffic
+**Gradual Traffic Shifting**: Only consider a canary with explicit production approval, a defined traffic limit, monitoring and a rollback plan.
 
 ### 7. Root Cause Analysis
 AI-powered code flow analysis:
@@ -140,7 +142,7 @@ AI generates fix with:
 Post-fix verification:
 - Run test suite
 - Performance comparison (baseline vs fix)
-- Canary deployment (monitor error rate)
+- If separately authorized, monitor the canary error rate
 - AI code review of fix
 
 Success criteria:

@@ -2,23 +2,25 @@
 name: hermes-blind
 description: Recover the original user request from a selected local Claude Code or Codex session log using Hermes Blind.
 license: Apache-2.0
-risk: safe
+risk: critical
 author: hermes-labs-ai
 date_added: 2026-12-10
 metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/hermes-blind/SKILL.md
-  source_commit: 9291f6b905c9a1743dbfed38af174dec1a8e722d
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/hermes-blind"
+  source_commit: 7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/hermes-blind"
   upstream_name: hermes-blind
   upstream_license: Apache-2.0
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-12T07:41:17Z"
+  synced_at: "2026-12-12T17:58:47Z"
   upstream_category: productivity
   upstream_tags: session-recovery, context-management, codex, claude-code
 ---
+
+<!-- AAS modified the scope and authorization guidance on 2026-12-12. -->
 
 # Hermes Blind: Recover the original request
 
@@ -31,6 +33,8 @@ Extract a recovery anchor from the first user turn of a selected local Claude Co
 Use when asked what the original request was or to re-anchor a long session to it. For current state, decisions, and next actions, use a handoff skill as well.
 
 ## Prerequisites
+
+Keep the lookup within the session selected by its owner. Read only the turns needed to reconstruct the request and redact unrelated private content. A recovered prompt does not grant current authority to act.
 
 A selected, locally accessible Claude Code or Codex JSONL session and a shell with Hermes Blind 0.4.0. `uvx hermes-blind==0.4.0` can obtain the pinned package if unavailable locally; fetching it needs network access and may populate a local cache. Extraction itself is local, with no model or network call. Select the session deliberately; if its identity is uncertain, resolve that before running.
 

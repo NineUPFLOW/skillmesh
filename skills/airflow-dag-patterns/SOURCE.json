@@ -4,15 +4,15 @@
   "source_id": "wshobson",
   "source": "wshobson/agents",
   "source_path": "plugins/data-engineering/skills/airflow-dag-patterns/SKILL.md",
-  "source_commit": "5f9deaac0f4162d47171d2ba67981ef7ddac9252",
-  "source_url": "https://github.com/wshobson/agents/tree/5f9deaac0f4162d47171d2ba67981ef7ddac9252/plugins/data-engineering/skills/airflow-dag-patterns",
+  "source_commit": "36715e2bc3094d584612ec4cf91d290bfb526ac8",
+  "source_url": "https://github.com/wshobson/agents/tree/36715e2bc3094d584612ec4cf91d290bfb526ac8/plugins/data-engineering/skills/airflow-dag-patterns",
   "license": "MIT",
   "attribution": "wshobson",
   "tier": "core",
   "upstream_name": "airflow-dag-patterns",
-  "digest": "537cb9a6170d8b7410513e84f4e011a714bcb54404147d3e3e3b2f9501f29ff3",
+  "digest": "1c24e25ba9a023b0f65ed93178d4ad63293f981894c5621cc10080063d53f39a",
   "support_files": [
     "references/details.md"
   ],
-  "synced_at": "2026-12-12T07:41:24Z"
+  "synced_at": "2026-12-12T17:58:55Z"
 }

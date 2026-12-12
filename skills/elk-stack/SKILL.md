@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/elk-stack/SKILL.md
-  source_commit: 9291f6b905c9a1743dbfed38af174dec1a8e722d
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/elk-stack"
+  source_commit: 7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/elk-stack"
   upstream_name: elk-stack
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-12T07:41:17Z"
+  synced_at: "2026-12-12T17:58:47Z"
   upstream_category: devops
 ---
 
@@ -98,8 +98,9 @@ volumes:
 
 ### Index Templates
 
+`PUT _index_template/logs-template`
+
 ```json
-PUT _index_template/logs-template
 {
   "index_patterns": ["logs-*"],
   "template": {
@@ -124,8 +125,9 @@ PUT _index_template/logs-template
 
 ### Index Lifecycle Management
 
+`PUT _ilm/policy/logs-policy`
+
 ```json
-PUT _ilm/policy/logs-policy
 {
   "policy": {
     "phases": {
@@ -295,17 +297,23 @@ logging.files:
 
 ### Basic Queries
 
+**Search all logs**
+
+`GET logs-*/_search`
+
 ```json
-// Search all logs
-GET logs-*/_search
 {
   "query": {
     "match_all": {}
   }
 }
+```
 
-// Search by keyword
-GET logs-*/_search
+**Search by keyword**
+
+`GET logs-*/_search`
+
+```json
 {
   "query": {
     "match": {
@@ -313,9 +321,13 @@ GET logs-*/_search
     }
   }
 }
+```
 
-// Filter by field
-GET logs-*/_search
+**Filter by field**
+
+`GET logs-*/_search`
+
+```json
 {
   "query": {
     "bool": {
@@ -333,9 +345,11 @@ GET logs-*/_search
 
 ### Aggregations
 
+**Count by log level**
+
+`GET logs-*/_search`
+
 ```json
-// Count by log level
-GET logs-*/_search
 {
   "size": 0,
   "aggs": {
@@ -344,9 +358,13 @@ GET logs-*/_search
     }
   }
 }
+```
 
-// Error rate over time
-GET logs-*/_search
+**Error rate over time**
+
+`GET logs-*/_search`
+
+```json
 {
   "size": 0,
   "aggs": {
@@ -401,8 +419,9 @@ Create dashboard with:
 
 ### Watcher (X-Pack)
 
+`PUT _watcher/watch/error_alert`
+
 ```json
-PUT _watcher/watch/error_alert
 {
   "trigger": {
     "schedule": { "interval": "5m" }
@@ -442,34 +461,16 @@ PUT _watcher/watch/error_alert
 }
 ```
 
-## Common Issues
+## Troubleshooting
 
-### Issue: High Disk Usage
-**Problem**: Elasticsearch consuming too much disk
-**Solution**: Implement ILM policies, reduce retention
+| Symptom | First check |
+| --- | --- |
+| Disk pressure | Compare shard sizes and retention with the approved retention schedule. Check backups before changing deletion policies. |
+| Slow search | Profile a representative query and check mappings and filters before changing shard counts. |
+| Parsing failures | Reproduce the failure with a redacted event and compare the grok pattern with the current source format. |
+| Memory pressure | Review heap, field data and container limits together before resizing. |
 
-### Issue: Slow Searches
-**Problem**: Queries taking too long
-**Solution**: Optimize index settings, add more shards, use filters
-
-### Issue: Log Parsing Failures
-**Problem**: Logs not parsed correctly
-**Solution**: Test grok patterns, check for log format changes
-
-### Issue: Memory Pressure
-**Problem**: Elasticsearch OOM errors
-**Solution**: Increase heap size (max 50% of RAM), limit field data
-
-## Best Practices
-
-- Implement index lifecycle management
-- Use index templates for consistent mappings
-- Parse logs at ingestion time
-- Limit stored fields to reduce storage
-- Use data streams for time-series data
-- Monitor cluster health
-- Implement proper security (X-Pack)
-- Regular index maintenance
+Keep index templates and ingestion pipelines versioned. Test changes with synthetic logs. Limit stored fields, restrict access and confirm the destination before enabling a webhook.
 
 ## Related Skills
 
@@ -484,9 +485,6 @@ PUT _watcher/watch/error_alert
 
 ### Example
 
-```bash
-git status && git diff --stat
-kubectl diff -f manifest.yaml
-```
+Given one anonymized application event, map the timestamp, level and service fields. Show a query for errors in the last five minutes and explain how to verify the result locally.
 
 > Adapted from [BagelHole/DevOps-Security-Agent-Skills](https://github.com/BagelHole/DevOps-Security-Agent-Skills) (MIT); frontmatter, When to Use/Limitations, and safety boundaries added for upstream compliance. Docs-only import: helper scripts and templates not bundled.

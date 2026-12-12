@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/m365-entra-attack/SKILL.md
-  source_commit: 9291f6b905c9a1743dbfed38af174dec1a8e722d
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/m365-entra-attack"
+  source_commit: 7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/m365-entra-attack"
   upstream_name: m365-entra-attack
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-12T07:41:17Z"
+  synced_at: "2026-12-12T17:58:47Z"
   upstream_category: security
 ---
 
@@ -231,9 +231,7 @@ Every M365 attempt logs to JSONL:
 ```
 
 **Per-user tracker** (atomic):
-```json
-{"user1@<client>.example": 1, "user2@<client>.example": 1, ...}
-```
+Record counts under pseudonymous identifiers. Keep the identity mapping separate and omit credentials from the tracker.
 
 Log approved egress and operators for correlation, without IP rotation to
 evade protections. Apply a defined retention period; do not automatically carry

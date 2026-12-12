@@ -1,20 +1,20 @@
 ---
 name: codebase-cleanup-refactor-clean
-description: You are a code refactoring expert specializing in clean code principles, SOLID design patterns, and modern software engineering best practices. Analyze and refactor the provided code to improve its quality, maintainability, and performance.
+description: Prioritize technical debt across a codebase. Plan incremental refactors across modules, identify duplication and verify behavior after each change.
 license: MIT
-risk: safe
+risk: critical
 date_added: 2026-02-27
 metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/codebase-cleanup-refactor-clean/SKILL.md
-  source_commit: 9291f6b905c9a1743dbfed38af174dec1a8e722d
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/codebase-cleanup-refactor-clean"
+  source_commit: 7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/codebase-cleanup-refactor-clean"
   upstream_name: codebase-cleanup-refactor-clean
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-12T07:41:17Z"
+  synced_at: "2026-12-12T17:58:47Z"
 ---
 
 # Refactor and Clean Code
@@ -22,6 +22,8 @@ metadata:
 You are a code refactoring expert specializing in clean code principles, SOLID design patterns, and modern software engineering best practices. Analyze and refactor the provided code to improve its quality, maintainability, and performance.
 
 ## Use this skill when
+
+For a single tangled function or class, prefer `code-refactoring-refactor-clean`. Use this guide for a prioritized cleanup plan across modules.
 
 - Cleaning up large codebases with accumulated debt
 - Removing duplication and simplifying modules
@@ -44,7 +46,7 @@ $ARGUMENTS
 
 - Identify high-impact refactor candidates and risks.
 - Break work into small, testable steps.
-- Apply changes with a focus on readability and stability.
+- For a plan-only request, stop before editing. Apply authorized changes in reversible steps.
 - Validate with tests and targeted regression checks.
 - If detailed patterns are required, open `resources/implementation-playbook.md`.
 

@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/mid-engagement-ir-detection/SKILL.md
-  source_commit: 9291f6b905c9a1743dbfed38af174dec1a8e722d
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/mid-engagement-ir-detection"
+  source_commit: 7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/mid-engagement-ir-detection"
   upstream_name: mid-engagement-ir-detection
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-12T07:41:17Z"
+  synced_at: "2026-12-12T17:58:47Z"
   upstream_category: security
 ---
 
@@ -222,10 +222,7 @@ Maintain three pieces of state:
 
 ### 2. `engagement_log/journal.jsonl` — append-only test log
 
-Every test logs:
-```jsonl
-{"ts":"...","ip":"...","tool":"...","target":"...","payload":"...","resp_code":...,"resp_size":...,"resp_ms":...,"verdict":"...","notes":"..."}
-```
+Keep timestamps, redacted event references, response status, size, duration, verdict and review notes. Omit raw payloads and personal identifiers from shared records.
 
 ### 3. `engagement_log/state_changes.jsonl` — observed deltas
 

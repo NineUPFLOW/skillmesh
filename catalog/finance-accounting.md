@@ -35,7 +35,7 @@
 | [`traderspy-position-check`](../skills/traderspy-position-check/SKILL.md) | Health-check crypto futures positions the user describes, with TraderSpy data: liquidation and stop distance, multi-timeframe read, funding and top-trader side. Reports only; never | bulk | 54 | MIT |
 | [`axonx`](../skills/axonx/SKILL.md) | Develop AxonX research plugins and operate quantitative research tasks through CLI or MCP, inspecting execution status, logs, artifacts, and lineage. | bulk | 53 | Apache-2.0 |
 | [`longbridge-fundamentals`](../skills/longbridge-fundamentals/SKILL.md) | Financial statements, business segments, dividends, valuation multiples (PE/PB/PS), industry comparison, operating data, corporate actions, company and executive profiles, cross-st | bulk | 49 | MIT |
-| [`leiloeiro-avaliacao`](../skills/leiloeiro-avaliacao/SKILL.md) | Organize evidence and indicative valuation scenarios for auction properties, with explicit market, method and professional-review limits. | bulk | 45 | MIT |
+| [`leiloeiro-avaliacao`](../skills/leiloeiro-avaliacao/SKILL.md) | Organize evidence and indicative valuation scenarios for auction properties, with explicit market, method and professional-review limits. | bulk | 46 | MIT |
 
 ```bash
 curl -sL https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/<name>/SKILL.md

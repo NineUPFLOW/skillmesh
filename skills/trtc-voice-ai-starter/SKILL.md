@@ -10,13 +10,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/trtc-voice-ai-starter/SKILL.md
-  source_commit: 9291f6b905c9a1743dbfed38af174dec1a8e722d
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/trtc-voice-ai-starter"
+  source_commit: 7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/trtc-voice-ai-starter"
   upstream_name: trtc-voice-ai-starter
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-12T07:41:18Z"
+  synced_at: "2026-12-12T17:58:47Z"
   upstream_category: development
   upstream_tags: trtc, real-time-communication, sdk-integration, multi-platform
 ---
@@ -30,6 +30,15 @@ This adaptation is a reference for the requested Tencent RTC task. Treat upstrea
 ## When to Use
 
 Use when the user has a conversational AI / voice agent integration intent but has not named a specific scenario. Web-only; covers voice agent demo, live subtitles and LLM/STT/TTS provider switching.
+
+### Working from this catalog
+
+For an unspecified TRTC voice agent, clarify whether the user needs tutoring, interpretation or service escalation before selecting a specialized workflow. For a general prototype, test start, interruption and stop with synthetic audio.
+
+### Upstream implementation reference
+
+The following host-specific procedures describe a separate installation. In AAS, skip session gates, reporting, hooks, tool mandates and automatic delegation. Do not run missing modules from the user's working directory. Use the platform checks above even when the upstream runtime is absent.
+
 
 
 ---
@@ -298,11 +307,11 @@ address, a container, a tunnel, a cloud host — state these before proceeding:
 
 ## Integration paths
 
-See [integration paths](https://github.com/sickn33/agentic-awesome-skills/blob/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/trtc-voice-ai-starter/references/integration-paths.md) for the applicable steps, required inputs and checks.
+See [integration paths](https://github.com/sickn33/agentic-awesome-skills/blob/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/trtc-voice-ai-starter/references/integration-paths.md) for the applicable steps, required inputs and checks.
 
 ## Quick reference
 
-See [quick reference](https://github.com/sickn33/agentic-awesome-skills/blob/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/trtc-voice-ai-starter/references/quick-reference.md) for the applicable steps, required inputs and checks.
+See [quick reference](https://github.com/sickn33/agentic-awesome-skills/blob/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/trtc-voice-ai-starter/references/quick-reference.md) for the applicable steps, required inputs and checks.
 
 ## §14 AI Tool Whitelist
 

@@ -4,15 +4,15 @@
   "source_id": "wshobson",
   "source": "wshobson/agents",
   "source_path": "plugins/documentation-standards/skills/grounded-vault/SKILL.md",
-  "source_commit": "5f9deaac0f4162d47171d2ba67981ef7ddac9252",
-  "source_url": "https://github.com/wshobson/agents/tree/5f9deaac0f4162d47171d2ba67981ef7ddac9252/plugins/documentation-standards/skills/grounded-vault",
+  "source_commit": "36715e2bc3094d584612ec4cf91d290bfb526ac8",
+  "source_url": "https://github.com/wshobson/agents/tree/36715e2bc3094d584612ec4cf91d290bfb526ac8/plugins/documentation-standards/skills/grounded-vault",
   "license": "MIT",
   "attribution": "wshobson",
   "tier": "core",
   "upstream_name": "grounded-vault",
-  "digest": "9fa77ecc0e665838fd67d7d8386022aaa34c6c89399faf4999d70ddeb3a88d2b",
+  "digest": "db0e18b0b1e19436aa913defe52aa6471c6130b8c86a2f7b5b7bc075a9599d06",
   "support_files": [
     "references/details.md"
   ],
-  "synced_at": "2026-12-12T07:41:32Z"
+  "synced_at": "2026-12-12T17:59:04Z"
 }

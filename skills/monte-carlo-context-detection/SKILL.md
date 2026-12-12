@@ -9,18 +9,17 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/monte-carlo-context-detection/SKILL.md
-  source_commit: 9291f6b905c9a1743dbfed38af174dec1a8e722d
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/monte-carlo-context-detection"
+  source_commit: 7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/monte-carlo-context-detection"
   upstream_name: monte-carlo-context-detection
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-12T07:41:17Z"
+  synced_at: "2026-12-12T17:58:47Z"
 ---
 
 ## When to Use
-- Use when this upstream workflow matches the user's stated goal.
-- Use when the task requires the procedures documented in this skill.
+- Use when a data request is ambiguous and you need to identify the relevant Monte Carlo asset, incident or monitoring workflow.
 
 # Monte Carlo Context Detection
 
@@ -148,10 +147,9 @@ If the user is **actively editing** a dbt model file (making code changes, not j
 
 ## Examples
 
-```text
-User: Apply this skill to my current task.
-Assistant: Follow the workflow in this skill, cite limitations, and ask before risky steps.
-```
+> The dashboard looks wrong. Should we check the table or investigate an alert?
+
+Use the dashboard lineage and available incident details to identify the relevant asset. Route a named anomaly to root-cause analysis or a general status request to asset health.
 
 ## Limitations
 

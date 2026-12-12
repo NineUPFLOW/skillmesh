@@ -2,20 +2,20 @@
 name: trading-overfitting-dsr-validator
 description: Audit closed-trade CSV backtests for curve-fitting with Deflated Sharpe Ratio, t-stat, Ex-Top-5 stripping, and deterministic bootstrap.
 license: MIT
-risk: safe
+risk: critical
 author: AIPID72
 date_added: 2026-12-11
 metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/trading-overfitting-dsr-validator/SKILL.md
-  source_commit: 9291f6b905c9a1743dbfed38af174dec1a8e722d
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/trading-overfitting-dsr-validator"
+  source_commit: 7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/trading-overfitting-dsr-validator"
   upstream_name: trading-overfitting-dsr-validator
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-12T07:41:18Z"
+  synced_at: "2026-12-12T17:58:47Z"
   upstream_category: development
   upstream_tags: quant, backtesting, overfitting, python, csv
 ---
@@ -32,6 +32,8 @@ Statistical auditor for closed-trade CSV and TSV logs across MetaTrader 5, MetaT
 - Use `mt5-backtest-ecn-auditor` instead when auditing raw MetaTrader 5 Strategy Tester HTML reports for `$0.00` commission bias and ECN drag.
 
 ## Prerequisites
+
+Use a synthetic or de-identified sample for demonstrations. Remove account numbers and identifiers. Statistical checks cannot authorize trading or establish future profitability.
 
 - Use Python 3.8+ and a local closed-trade CSV or TSV. Work with a copy that omits personal identifiers.
 - Use the [published CLI](https://pypi.org/project/dsr-overfitting-check/1.0.0/) in a dedicated virtual environment. Check the installed version with `python -m pip show dsr-overfitting-check`. If missing, ask before downloading and installing `python -m pip install dsr-overfitting-check==1.0.0` in that environment. Installation contacts the package index and writes to the environment.

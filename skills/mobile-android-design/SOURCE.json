@@ -4,18 +4,18 @@
   "source_id": "wshobson",
   "source": "wshobson/agents",
   "source_path": "plugins/ui-design/skills/mobile-android-design/SKILL.md",
-  "source_commit": "5f9deaac0f4162d47171d2ba67981ef7ddac9252",
-  "source_url": "https://github.com/wshobson/agents/tree/5f9deaac0f4162d47171d2ba67981ef7ddac9252/plugins/ui-design/skills/mobile-android-design",
+  "source_commit": "36715e2bc3094d584612ec4cf91d290bfb526ac8",
+  "source_url": "https://github.com/wshobson/agents/tree/36715e2bc3094d584612ec4cf91d290bfb526ac8/plugins/ui-design/skills/mobile-android-design",
   "license": "MIT",
   "attribution": "wshobson",
   "tier": "core",
   "upstream_name": "mobile-android-design",
-  "digest": "bf060b6b63369aeb4722d38e1dfe0237447b2f546601effa29e87ac2bb620027",
+  "digest": "c00302cb932d042878fe88ab57eb227ff1e6ab16a9f7a5b315c9e7f1e4e14d99",
   "support_files": [
     "references/android-navigation.md",
     "references/compose-components.md",
     "references/details.md",
     "references/material3-theming.md"
   ],
-  "synced_at": "2026-12-12T07:41:35Z"
+  "synced_at": "2026-12-12T17:59:07Z"
 }

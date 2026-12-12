@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/travel-health-analyzer/SKILL.md
-  source_commit: 9291f6b905c9a1743dbfed38af174dec1a8e722d
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/travel-health-analyzer"
+  source_commit: 7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/travel-health-analyzer"
   upstream_name: travel-health-analyzer
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-12T07:41:18Z"
+  synced_at: "2026-12-12T17:58:47Z"
 ---
 
 # 旅行健康分析技能
@@ -369,6 +369,8 @@ Write: data/travel-health-logs/pre-trip-assessment-YYYY-MM-DD.json
 - 包含时间戳
 
 ### 日志格式
+仅用于说明数据结构。空对象和空数组表示未提供评估结果。
+
 ```json
 {
   "log_id": "log_20250728_pretrip",
@@ -376,10 +378,10 @@ Write: data/travel-health-logs/pre-trip-assessment-YYYY-MM-DD.json
   "trip_id": "trip_20250801_seasia",
   "generated_at": "2025-07-28T10:00:00.000Z",
   "assessment_results": {
-    "health_status": "suitable_for_travel",
-    "vaccination_status": "completed",
-    "risk_assessment": {...},
-    "recommendations": [...]
+    "health_status": "unknown",
+    "vaccination_status": "unknown",
+    "risk_assessment": {},
+    "recommendations": []
   }
 }
 ```

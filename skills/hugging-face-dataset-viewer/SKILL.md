@@ -8,19 +8,21 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/hugging-face-dataset-viewer/SKILL.md
-  source_commit: 9291f6b905c9a1743dbfed38af174dec1a8e722d
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/hugging-face-dataset-viewer"
+  source_commit: 7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/hugging-face-dataset-viewer"
   upstream_name: hugging-face-dataset-viewer
   upstream_license: Apache-2.0
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-12T07:41:17Z"
+  synced_at: "2026-12-12T17:58:47Z"
 ---
 
 # Hugging Face Dataset Viewer
 ## When to Use
 
-Use this skill when you need hugging Face Dataset Viewer.
+Use to inspect a Hugging Face dataset through the Dataset Viewer before loading it locally.
+
+<!-- AAS modified the usage guidance on 2026-12-12. -->
 
 
 Use this skill to execute read-only Dataset Viewer API calls for dataset exploration and extraction.

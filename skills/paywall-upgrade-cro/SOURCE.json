@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/business-marketing/paywall-upgrade-cro/SKILL.md",
-  "source_commit": "358f57a886173611e4b32bcfb15f27328f20ec76",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/358f57a886173611e4b32bcfb15f27328f20ec76/cli-tool/components/skills/business-marketing/paywall-upgrade-cro",
+  "source_commit": "f9ad69008a2f5f81654d40968d884788fdef4608",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/f9ad69008a2f5f81654d40968d884788fdef4608/cli-tool/components/skills/business-marketing/paywall-upgrade-cro",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "paywall-upgrade-cro",
-  "digest": "0648af0f28dcf956d4bd981748feb7e237ceec6e7fca2e3e92782b89ba34b59c",
+  "digest": "d2dc4fc21af21d4cbd88d1cd3b6a60143c4c1dc1a627d792add95dd3db163025",
   "support_files": [],
-  "synced_at": "2026-12-12T07:41:38Z"
+  "synced_at": "2026-12-12T17:59:09Z"
 }

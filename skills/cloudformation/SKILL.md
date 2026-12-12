@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/cloudformation/SKILL.md
-  source_commit: 9291f6b905c9a1743dbfed38af174dec1a8e722d
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/cloudformation"
+  source_commit: 7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/cloudformation"
   upstream_name: cloudformation
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-12T07:41:17Z"
+  synced_at: "2026-12-12T17:58:47Z"
   upstream_category: devops
 ---
 
@@ -344,38 +344,60 @@ aws cloudformation deploy \
 
 ## Intrinsic Functions Reference
 
+Independent CloudFormation property examples. Use one alternative for each field.
+
 ```yaml
 # Ref - reference a parameter or resource
 SecurityGroupId: !Ref SecurityGroup
+```
 
+```yaml
 # GetAtt - get an attribute of a resource
 SecurityGroupId: !GetAtt SecurityGroup.GroupId
+```
 
+```yaml
 # Sub - string substitution
 BucketName: !Sub '${Environment}-${AWS::AccountId}-data'
+```
 
+```yaml
 # Join - concatenate strings
 PolicyArn: !Join ['', ['arn:aws:iam::', !Ref 'AWS::AccountId', ':policy/MyPolicy']]
+```
 
+```yaml
 # Select - pick from a list
 FirstSubnet: !Select [0, !Ref SubnetIds]
+```
 
+```yaml
 # Split - split a string
 FirstPart: !Select [0, !Split ['-', !Ref 'AWS::StackName']]
+```
 
+```yaml
 # If - conditional value
 InstanceSize: !If [IsProd, t3.large, t3.micro]
+```
 
+```yaml
 # Equals - condition definition
 Conditions:
   IsProd: !Equals [!Ref Environment, prod]
+```
 
+```yaml
 # ImportValue - cross-stack reference
 VpcId: !ImportValue production-VpcId
+```
 
+```yaml
 # Cidr - generate CIDR blocks
 Subnets: !Cidr [!GetAtt VPC.CidrBlock, 6, 8]
+```
 
+```yaml
 # GetAZs - list availability zones
 AZ: !Select [0, !GetAZs '']
 ```

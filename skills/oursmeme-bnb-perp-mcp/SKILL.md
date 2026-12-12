@@ -3,20 +3,20 @@ name: oursmeme-bnb-perp-mcp
 description: Query BNB Chain perpetual markets, 0-fee or low-fee launch parameters, and build unsigned on-chain calldata through the public OursMeme Streamable HTTP MCP endpoint.
 license: MIT
 tools: [claude, codex, cursor, gemini]
-risk: safe
+risk: critical
 author: muranwirebaugh-cmyk
 date_added: 2026-11-29
 metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/oursmeme-bnb-perp-mcp/SKILL.md
-  source_commit: 9291f6b905c9a1743dbfed38af174dec1a8e722d
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/oursmeme-bnb-perp-mcp"
+  source_commit: 7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/oursmeme-bnb-perp-mcp"
   upstream_name: oursmeme-bnb-perp-mcp
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-12T07:41:17Z"
+  synced_at: "2026-12-12T17:58:47Z"
   upstream_category: finance
   upstream_tags: bnb-chain, defi, perpetuals, mcp, launchpad, pyth, non-custodial
 ---
@@ -37,6 +37,8 @@ Unlike cross-venue fee comparison skills such as `perp-dex-costs` or EVM spot sw
 - Use `perp-dex-costs` instead when comparing fees across multiple perp venues, and use a spot DEX skill when routing standard AMM token swaps.
 
 ## Prerequisites
+
+Use synthetic examples for review. Do not connect a wallet, sign a transaction or authorize spending based on a tool response. Exclude from youth-facing workflows.
 
 - Network access to `https://devapi.ours.meme/api/mcp` via an MCP client or `curl` (`POST` JSON-RPC 2.0 with `Accept: application/json, text/event-stream`).
 - Read-only tools require no API key, no account, and no wallet.

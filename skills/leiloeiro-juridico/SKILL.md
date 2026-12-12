@@ -3,24 +3,28 @@ name: leiloeiro-juridico
 description: "Analise juridica de leiloes: nulidades, bem de familia, alienacao fiduciaria, CPC arts 829-903, Lei 9514/97, onus reais, embargos e jurisprudencia."
 license: MIT
 tools: [claude-code, antigravity, cursor, gemini-cli, codex-cli]
-risk: safe
+risk: critical
 author: renat
 date_added: 2026-03-06
 metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/leiloeiro-juridico/SKILL.md
-  source_commit: 9291f6b905c9a1743dbfed38af174dec1a8e722d
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/leiloeiro-juridico"
+  source_commit: 7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/leiloeiro-juridico"
   upstream_name: leiloeiro-juridico
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-12T07:41:17Z"
+  synced_at: "2026-12-12T17:58:47Z"
   upstream_tags: legal, auction-law, brazilian, judicial
 ---
 
 # SKILL JURÍDICA — LEILÕES DE IMÓVEIS
+
+## Registro local opcional
+
+`scripts/requirements.txt` não lista pacotes externos. O helper `scripts/governance.py` usa a biblioteca padrão do Python 3.10+. Sem `LEILOEIRO_JURIDICO_STATE_DIR`, não lê nem grava o histórico. Se autorizado, defina essa variável apenas para o processo desta skill, com uma pasta privada, absoluta e exclusiva por projeto e por skill. Use um único escritor. Não reutilize históricos antigos com dados pessoais. O registro guarda horário e categoria limitada, descarta detalhes e para ao chegar a 1 MB. O contador local é indicativo e não concede autorização.
 
 ## Overview
 

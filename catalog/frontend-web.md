@@ -2,7 +2,7 @@
 
 > React, Vue, Svelte, Next.js, CSS, accessibility and browser performance.
 
-[Back to the catalog](../README.md) · 174 skills
+[Back to the catalog](../README.md) · 176 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -39,6 +39,7 @@
 | [`bright-data-best-practices`](../skills/bright-data-best-practices/SKILL.md) | Build production-ready Bright Data integrations with best practices baked in. Reference documentation for developers using coding assistants (Claude Code, Cursor, etc.) to implemen | community | 65 | MIT |
 | [`browse`](../skills/browse/SKILL.md) | Drive a real browser via Aside: open pages, click flows, take screenshots, check console. Use for: browse a page, open this url, take page screenshot. (gstack) | auto | 65 | MIT |
 | [`cc-skill-frontend-patterns`](../skills/cc-skill-frontend-patterns/SKILL.md) | Frontend development patterns for React, Next.js, state management, performance optimization, and UI best practices. | community | 65 | MIT |
+| [`code-showcase-react-ui-patterns`](../skills/code-showcase-react-ui-patterns/SKILL.md) | Use when a React list flashes a loading spinner on refresh, error handling hides a retry, or a form accepts duplicate submissions. Includes a standalone React web example. | bulk | 65 | MIT |
 | [`cross-site-scripting-and-html-injection-testing`](../skills/cross-site-scripting-and-html-injection-testing/SKILL.md) | This skill should be used when the user asks to "test for XSS vulnerabilities", "perform cross-site scripting attacks", "identify HTML injection flaws", "exploit client-side inject | community | 65 | MIT |
 | [`design-html`](../skills/design-html/SKILL.md) | Design finalization: generates production-quality Pretext-native HTML/CSS. Use for: build the design, code the mockup, make design real. (gstack) | auto | 65 | MIT |
 | [`design-to-code`](../skills/design-to-code/SKILL.md) | Pixel-perfect Figma to React conversion using coderio. Generates production-ready code (TypeScript, Vite, TailwindCSS V4) with high visual fidelity. Features robust error handling, | community | 65 | MIT |
@@ -49,10 +50,10 @@
 | [`wiki-vitepress`](../skills/wiki-vitepress/SKILL.md) | Transform generated wiki Markdown files into a polished VitePress static site with dark theme and interactive Mermaid diagrams. Use when user asks to "build a site" or "package as | bulk | 65 | MIT |
 | [`zod-validation-expert`](../skills/zod-validation-expert/SKILL.md) | Expert in Zod — TypeScript-first schema validation. Covers parsing, custom errors, refinements, type inference, and integration with React Hook Form, Next.js, and tRPC. | community | 65 | MIT |
 | [`full-output-enforcement`](../skills/full-output-enforcement/SKILL.md) | Use when a task requires exhaustive unabridged output, complete files, or strict prevention of placeholders and skipped code. | bulk | 64 | MIT |
-| [`gpt-taste`](../skills/gpt-taste/SKILL.md) | Use when generating elite GSAP-heavy frontend pages with strict AIDA structure, wide hero typography, and gapless bento grids. | bulk | 64 | MIT |
 | [`text-to-html-converter`](../skills/text-to-html-converter/SKILL.md) | Text to HTML Converter. Use when working with plain text and optional structure preferences. | bulk | 64 | MIT |
 | [`design-taste-frontend`](../skills/design-taste-frontend/SKILL.md) | Use when building high-agency frontend interfaces with strict design taste, calibrated color, responsive layout, and motion rules. | bulk | 62 | MIT |
 | [`frontend-slides-frontend-slides`](../skills/frontend-slides-frontend-slides/SKILL.md) | Create stunning, animation-rich HTML presentations from scratch or by converting PowerPoint files. Use when the user wants to build a presentation, convert a PPT/PPTX to web, or cr | bulk | 62 | MIT |
+| [`gpt-taste`](../skills/gpt-taste/SKILL.md) | Use when generating elite GSAP-heavy frontend pages with strict AIDA structure, wide hero typography, and gapless bento grids. | bulk | 62 | MIT |
 | [`high-end-visual-design`](../skills/high-end-visual-design/SKILL.md) | Use when designing expensive agency-grade interfaces with premium fonts, spatial rhythm, soft depth, and fluid microinteractions. | bulk | 62 | MIT |
 | [`industrial-brutalist-ui`](../skills/industrial-brutalist-ui/SKILL.md) | Use when creating raw industrial or tactical telemetry UIs with rigid grids, stark typography, CRT effects, and high-density data. | bulk | 62 | MIT |
 | [`minimalist-ui`](../skills/minimalist-ui/SKILL.md) | Use when creating clean editorial interfaces with warm monochrome palettes, crisp borders, restrained motion, and flat bento layouts. | bulk | 62 | MIT |
@@ -72,6 +73,7 @@
 | [`frontend-data-contracts`](../skills/frontend-data-contracts/SKILL.md) | A portable, framework-agnostic discipline for type safety at the network edge of any React or React Native app. | bulk | 60 | MIT |
 | [`jet-browser`](../skills/jet-browser/SKILL.md) | Verify or integrate Jet Browser when a project needs isolated WPE WebKit sessions, native input, screenshots, ordered JSONL automation, or reproducible runtime checks. | bulk | 60 | Apache-2.0 |
 | [`lovable-cleanup`](../skills/lovable-cleanup/SKILL.md) | Audits and strips Lovable scaffolding from Vite + React projects — removes lovable-tagger, swaps placeholder assets, prunes unused Radix deps, cleans generated docs, and neutralize | bulk | 60 | MIT |
+| [`makepad-2-0-events`](../skills/makepad-2-0-events/SKILL.md) | Trace Makepad 2.0 widget actions, event routing and handlers when input does not reach the expected component. | bulk | 60 | MIT |
 | [`markstream-install`](../skills/markstream-install/SKILL.md) | Install and configure Markstream streaming Markdown renderers for Vue, React, Svelte, Angular, Nuxt, Next.js, and Vue 2 applications. | bulk | 60 | MIT |
 | [`rayden-code`](../skills/rayden-code/SKILL.md) | Generate React code with Rayden UI components using correct props, tokens, and premium layout patterns | bulk | 60 | MIT |
 | [`specstream-browser-sessions`](../skills/specstream-browser-sessions/SKILL.md) | Open, drive and release a hosted SpecStream browser session over CDP (Playwright, Puppeteer) or one REST action at a time, with domain limits and per-second billing. | bulk | 60 | MIT |

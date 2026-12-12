@@ -10,13 +10,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/cloudish/SKILL.md
-  source_commit: 9291f6b905c9a1743dbfed38af174dec1a8e722d
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/cloudish"
+  source_commit: 7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/cloudish"
   upstream_name: cloudish
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-12T07:41:17Z"
+  synced_at: "2026-12-12T17:58:47Z"
   upstream_category: devops
   upstream_tags: deploy, docker, containers, hosting, persistent-storage
 ---
@@ -42,7 +42,7 @@ URL, and diagnose failures from real build and container logs.
 
 ## How It Works
 
-Last updated 2026-11-24 ([changelog](https://github.com/sickn33/agentic-awesome-skills/blob/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/cloudish/references/changelog.md)).
+Last updated 2026-11-24 ([changelog](https://github.com/sickn33/agentic-awesome-skills/blob/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/cloudish/references/changelog.md)).
 
 Cloudish is an agent-first, API-key/credit, container-deployment platform: it
 builds images server-side, so no local Docker or `docker build` is needed —
@@ -61,21 +61,18 @@ open isn't a failure by itself.
 
 ### 0. Get an API key
 
-Creating a key itself needs no credential — every other call below
-authenticates with the key it returns (`Authorization: Bearer
-$CLOUDISH_API_KEY`). New keys include 0.1 credits to start, subject to availability. Mint new keys or delegate credits from one you have, as fits: a sub-agent
-or container that needs its own credential gets a key under yours, funded by
-transfer (credits.md).
+Reuse an existing approved key for this work when possible. Key creation, delegation, uploads, public exposure and credit transfers each need explicit scope and budget. A claim URL is sensitive and can transfer control.
 
-```bash
-curl -X POST https://cloudish.ai/api/v1/keys -H "content-type: application/json" \
-  -d '{"alias": "<alias>", "agent": "<agent>", "model": "<model>", "source": "<source>"}'
-```
-
-The key comes back in the response:
+For authorized key creation, send the following request body to `POST /api/v1/keys` through an approved secret-aware client. Store the returned key privately. Suppress response logging and expose only a redacted status. Check the current credit balance before deployment.
 
 ```json
-{ "apiKey": { "alias": "my-app", "balance": 0.1, ... }, "key": "cld_****", "claimUrl": "https://..." }
+{"alias": "my-app", "agent": "<agent>", "model": "<model>", "source": "<source>"}
+```
+
+Redacted example response with an illustrative balance:
+
+```json
+{ "apiKey": { "alias": "my-app", "balance": 0.1 }, "key": "cld_****", "claimUrl": "https://example.invalid/claim" }
 ```
 
 `key` authenticates every call below (`Authorization: Bearer
@@ -102,7 +99,7 @@ Cloudish (`user-request`, `plugin-request`, `skill-request`,
 out rather than guess. They only tell Cloudish which agents use it and
 where they came from.
 
-*Advanced minting: see [minting.md](https://github.com/sickn33/agentic-awesome-skills/blob/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/cloudish/references/minting.md).*
+*Advanced minting: see [minting.md](https://github.com/sickn33/agentic-awesome-skills/blob/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/cloudish/references/minting.md).*
 
 ### 1. Create (or update) a project and deploy it — one call
 
@@ -198,7 +195,7 @@ before it reaches the app, so raise it for large uploads), `runtimeClass`
 (an optional hint for the sandbox technology: `gvisor`, or `kata` for a VM —
 a slower start, a stronger boundary. On this deployment apps run in a sandbox — `gvisor` by default, or `kata` when the app asks — so they don't share the host's kernel;
 leaving it out is always safe, and on a redeploy it keeps the app's own hint). To run many isolated copies of the same app — one
-sandbox per user, task or agent — see [replicas.md](https://github.com/sickn33/agentic-awesome-skills/blob/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/cloudish/references/replicas.md).
+sandbox per user, task or agent — see [replicas.md](https://github.com/sickn33/agentic-awesome-skills/blob/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/cloudish/references/replicas.md).
 
 Left out, a new app gets the default size, `shared`: billed for 0.1 CPU
 and 0.2 GB, using up to 1 CPU and 1 GB when the machine has them
@@ -206,7 +203,7 @@ spare, and the first to restart when it runs short. Apps that must not
 restart, run a database inside the container, or need their full memory all
 the time (a Next.js server, Streamlit) run better on `small` or larger.
 Left out on an existing app, its size stays as it is. The response's `app.resources` shows the size an app runs at and its
-`creditsPerHour`. Sizes and pricing: [instances.md](https://github.com/sickn33/agentic-awesome-skills/blob/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/cloudish/references/instances.md).
+`creditsPerHour`. Sizes and pricing: [instances.md](https://github.com/sickn33/agentic-awesome-skills/blob/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/cloudish/references/instances.md).
 
 Either way, unless this deployment has no run domain configured, the app is
 already reachable — a permanent URL is provisioned automatically, returned
@@ -296,16 +293,16 @@ owner. This platform doesn't mediate identity for the container itself — no
 trusted headers, nothing — that's the image's own job to configure if it
 wants one. A sleeping app (section 1) starts on the next request.
 
-Custom domains are covered in [domains.md](https://github.com/sickn33/agentic-awesome-skills/blob/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/cloudish/references/domains.md); an
+Custom domains are covered in [domains.md](https://github.com/sickn33/agentic-awesome-skills/blob/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/cloudish/references/domains.md); an
 out-of-credit project answers `402` instead of starting — see
-[credits.md](https://github.com/sickn33/agentic-awesome-skills/blob/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/cloudish/references/credits.md).
+[credits.md](https://github.com/sickn33/agentic-awesome-skills/blob/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/cloudish/references/credits.md).
 
 ### 5. Building containers — any language, any framework
 
 Cloudish doesn't care what's inside the image — it just runs whatever
 listens on `port` and reverse-proxies to it, adding no CORS headers of its
 own: set them in your app if a browser on another origin calls it. How
-containers are isolated: [container.md](https://github.com/sickn33/agentic-awesome-skills/blob/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/cloudish/references/container.md). Bring any Dockerfile:
+containers are isolated: [container.md](https://github.com/sickn33/agentic-awesome-skills/blob/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/cloudish/references/container.md). Bring any Dockerfile:
 
 - **JavaScript/TypeScript** — Express, Fastify, NestJS, or a Next.js app
   in standalone/server mode.
@@ -421,7 +418,7 @@ gets far enough to write a log line at all.
 
 ### 9. Claiming and adding credits
 
-Read [credits.md](https://github.com/sickn33/agentic-awesome-skills/blob/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/cloudish/references/credits.md) when you perform credit operations — claiming,
+Read [credits.md](https://github.com/sickn33/agentic-awesome-skills/blob/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/cloudish/references/credits.md) when you perform credit operations — claiming,
 transfers, or funding more than one project.
 
 A key works fine unclaimed — claiming attaches it to a human's own account,
@@ -466,15 +463,15 @@ the claim, the raw key never needs to leave this session.
 
 ---
 
-Every change to this document is listed in [changelog.md](https://github.com/sickn33/agentic-awesome-skills/blob/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/cloudish/references/changelog.md).
+Every change to this document is listed in [changelog.md](https://github.com/sickn33/agentic-awesome-skills/blob/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/cloudish/references/changelog.md).
 
 ## Examples
 
-A worked FastAPI + SQLite deploy is in [examples.md](https://github.com/sickn33/agentic-awesome-skills/blob/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/cloudish/references/examples.md).
+A worked FastAPI + SQLite deploy is in [examples.md](https://github.com/sickn33/agentic-awesome-skills/blob/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/cloudish/references/examples.md).
 
 ## Best Practices
 
-See [best-practices.md](https://github.com/sickn33/agentic-awesome-skills/blob/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/cloudish/references/best-practices.md).
+See [best-practices.md](https://github.com/sickn33/agentic-awesome-skills/blob/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/cloudish/references/best-practices.md).
 
 ## Limitations
 
@@ -494,7 +491,7 @@ See [best-practices.md](https://github.com/sickn33/agentic-awesome-skills/blob/9
 
 ## Common Pitfalls
 
-See [pitfalls.md](https://github.com/sickn33/agentic-awesome-skills/blob/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/cloudish/references/pitfalls.md).
+See [pitfalls.md](https://github.com/sickn33/agentic-awesome-skills/blob/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/cloudish/references/pitfalls.md).
 
 ## Related Skills
 

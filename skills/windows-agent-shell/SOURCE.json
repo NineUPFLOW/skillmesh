@@ -4,13 +4,13 @@
   "source_id": "agentic-awesome-skills",
   "source": "sickn33/agentic-awesome-skills",
   "source_path": "skills/windows-agent-shell/SKILL.md",
-  "source_commit": "9291f6b905c9a1743dbfed38af174dec1a8e722d",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/windows-agent-shell",
+  "source_commit": "7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/windows-agent-shell",
   "license": "MIT",
   "attribution": "sickn33 / AAS contributors",
   "tier": "bulk",
   "upstream_name": "windows-agent-shell",
-  "digest": "0ba9b95318ef44ab5433db3b4dcd51f3e882673ddfc5db30babf50e0f6c03268",
+  "digest": "2c2e80dadc8d8ffd50ba575710bb8fa1e6ae624f36ffdd08912a704f9914d433",
   "support_files": [],
-  "synced_at": "2026-12-12T07:41:49Z"
+  "synced_at": "2026-12-12T17:59:21Z"
 }

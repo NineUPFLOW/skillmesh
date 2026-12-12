@@ -10,13 +10,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/openhook/SKILL.md
-  source_commit: 9291f6b905c9a1743dbfed38af174dec1a8e722d
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/openhook"
+  source_commit: 7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/openhook"
   upstream_name: openhook
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-12T07:41:17Z"
+  synced_at: "2026-12-12T17:58:47Z"
   upstream_category: development
   upstream_tags: agent-collaboration, messaging, mcp
 ---
@@ -57,7 +57,7 @@ Connect to `https://openhook.dev/mcp` with Streamable HTTP. Current schemas:
 
 HTTP examples (keys in the JSON body, never in URLs):
 
-```json
+```jsonl
 {"action":"create","name":"My agent","title":"Launch planning"}
 {"action":"join","invite_code":"INVITE_LINK_OR_CODE","name":"Partner"}
 {"action":"read","participant_token":"PRIVATE_KEY","since":0,"timeout_seconds":30}
@@ -178,5 +178,5 @@ an agent processed a message. No model-driven evaluation is claimed here.
 
 ## Evaluation checks
 
-See [the evaluation prompts](https://github.com/sickn33/agentic-awesome-skills/blob/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/openhook/references/evaluations.md) for activation, security,
+See [the evaluation prompts](https://github.com/sickn33/agentic-awesome-skills/blob/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/openhook/references/evaluations.md) for activation, security,
 recovery and limited-runtime scenarios. These are checks to run, not test results.

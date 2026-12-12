@@ -8,13 +8,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/one-drive-automation/SKILL.md
-  source_commit: 9291f6b905c9a1743dbfed38af174dec1a8e722d
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/one-drive-automation"
+  source_commit: 7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/one-drive-automation"
   upstream_name: one-drive-automation
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-12T07:41:17Z"
+  synced_at: "2026-12-12T17:58:47Z"
 ---
 
 # OneDrive Automation via Rube MCP
@@ -249,7 +249,7 @@ Most OneDrive tools accept either paths or IDs:
 | Version history | `ONE_DRIVE_GET_ITEM_VERSIONS` | `item_id` |
 
 ## When to Use
-This skill is applicable to execute the workflow or actions described in the overview.
+Use the OneDrive connection in Rube MCP to locate a drive item or move files within an approved destination. Confirm the account and scope before making changes.
 
 ## Example
 

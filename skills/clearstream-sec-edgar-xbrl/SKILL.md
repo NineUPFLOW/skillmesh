@@ -3,20 +3,20 @@ name: clearstream-sec-edgar-xbrl
 description: Fetch SEC EDGAR 10-K/10-Q/8-K filings, parsed Form 4 insider XML, XBRL ratios, red flags, and RAG chunks via ClearStream MCP or Apify REST API.
 license: MIT
 tools: [claude, cursor, gemini, codex]
-risk: safe
+risk: critical
 author: clearstream-api
 date_added: 2026-12-10
 metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/clearstream-sec-edgar-xbrl/SKILL.md
-  source_commit: 9291f6b905c9a1743dbfed38af174dec1a8e722d
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/clearstream-sec-edgar-xbrl"
+  source_commit: 7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/clearstream-sec-edgar-xbrl"
   upstream_name: clearstream-sec-edgar-xbrl
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-12T07:41:17Z"
+  synced_at: "2026-12-12T17:58:47Z"
   upstream_category: data
   upstream_tags: sec-edgar, xbrl, form-4, financial-filings, rag, mcp, apify
 ---
@@ -43,6 +43,8 @@ Disclosure: This skill and the `clearstream/sec-edgar-filings-rag-api` Apify Act
 - Use `xvary-stock-research` instead when the user specifically wants a local offline Python four-pillar equity scorecard combining market price quotes with EDGAR metadata.
 
 ## Prerequisites
+
+Use a public filing identifier for the initial query. Check provider quotas and charges first. Keep access keys out of logs and verify extracted numbers against the filing date, units and period before comparison.
 
 - Network access to `mcp.apify.com` (for Streamable HTTP MCP) or `api.apify.com` (for REST).
 - An Apify account and credential in the `APIFY_TOKEN` environment variable (free tier at https://console.apify.com/settings/integrations includes `$5/month` usage credit with no credit card required). Ask before the user creates an account, and never ask them to paste a token into chat.

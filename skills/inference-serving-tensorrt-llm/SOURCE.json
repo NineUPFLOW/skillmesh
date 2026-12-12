@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/ai-research/inference-serving-tensorrt-llm/SKILL.md",
-  "source_commit": "358f57a886173611e4b32bcfb15f27328f20ec76",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/358f57a886173611e4b32bcfb15f27328f20ec76/cli-tool/components/skills/ai-research/inference-serving-tensorrt-llm",
+  "source_commit": "f9ad69008a2f5f81654d40968d884788fdef4608",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/f9ad69008a2f5f81654d40968d884788fdef4608/cli-tool/components/skills/ai-research/inference-serving-tensorrt-llm",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "inference-serving-tensorrt-llm",
-  "digest": "b111bc8c67c7c40db1c21748ebe1ced04c5efa0f238dea8fc491dcdfd2a7d5e2",
+  "digest": "6b23c703cdaf802aad488d8ac3fde94234691852a39074d08d6a5e54f22bfc67",
   "support_files": [],
-  "synced_at": "2026-12-12T07:41:33Z"
+  "synced_at": "2026-12-12T17:59:05Z"
 }

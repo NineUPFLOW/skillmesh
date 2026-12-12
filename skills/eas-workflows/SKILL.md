@@ -14,13 +14,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/eas-workflows/SKILL.md
-  source_commit: 9291f6b905c9a1743dbfed38af174dec1a8e722d
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/eas-workflows"
+  source_commit: 7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/eas-workflows"
   upstream_name: eas-workflows
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-12T07:41:17Z"
+  synced_at: "2026-12-12T17:58:47Z"
 ---
 
 ## When to Use
@@ -158,3 +158,5 @@ a build works, or authorize submission to a store.
 - Draft-2020-12 schema checks do not replace EAS server validation, profile references or expression-context checks.
 - No unbounded fetch, arbitrary URL, redirect or secret is required to read the public references. On platforms without a no-follow cache-open flag, cached reads are skipped rather than following links.
 - Does not replace environment-specific validation, testing, or maintainer review.
+
+The helper scripts use `scripts/package.json` for ES module semantics. No npm dependencies are declared there.

@@ -8,13 +8,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/stripe-automation/SKILL.md
-  source_commit: 9291f6b905c9a1743dbfed38af174dec1a8e722d
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/stripe-automation"
+  source_commit: 7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/stripe-automation"
   upstream_name: stripe-automation
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-12T07:41:18Z"
+  synced_at: "2026-12-12T17:58:47Z"
 ---
 
 # Stripe Automation via Rube MCP
@@ -209,7 +209,7 @@ Stripe uses smallest currency unit:
 | List payment intents | STRIPE_LIST_PAYMENT_INTENTS | customer |
 
 ## When to Use
-This skill is applicable to execute the workflow or actions described in the overview.
+Use the Stripe connection in Rube MCP to review customer, charge and payment records in the intended account and mode. Confirm the account and scope before making changes.
 
 ## Example
 

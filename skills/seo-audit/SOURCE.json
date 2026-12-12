@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/business-marketing/seo-audit/SKILL.md",
-  "source_commit": "358f57a886173611e4b32bcfb15f27328f20ec76",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/358f57a886173611e4b32bcfb15f27328f20ec76/cli-tool/components/skills/business-marketing/seo-audit",
+  "source_commit": "f9ad69008a2f5f81654d40968d884788fdef4608",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/f9ad69008a2f5f81654d40968d884788fdef4608/cli-tool/components/skills/business-marketing/seo-audit",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "seo-audit",
-  "digest": "f76f5bf30d82ee7a410475f7a909bc648f5106408647aaaf8e8cf1f9cac88117",
+  "digest": "ff76c7d409978049de5897343b6d2a930d1c531de0ae179612c3da433f3e5366",
   "support_files": [],
-  "synced_at": "2026-12-12T07:41:43Z"
+  "synced_at": "2026-12-12T17:59:15Z"
 }

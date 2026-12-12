@@ -10,13 +10,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/apify-reddit-scraper/SKILL.md
-  source_commit: 9291f6b905c9a1743dbfed38af174dec1a8e722d
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/apify-reddit-scraper"
+  source_commit: 7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/apify-reddit-scraper"
   upstream_name: apify-reddit-scraper
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-12T07:41:17Z"
+  synced_at: "2026-12-12T17:58:47Z"
   upstream_category: data
   upstream_tags: reddit, apify, scraping, social-listening, brand-monitoring, subreddit, comments
 ---
@@ -208,7 +208,7 @@ See <https://github.com/apify/mcpc>.
 - **`onlineUsersCount` is `null`** → expected on every row; Reddit no longer returns it. **`membersCount` or `subredditSubscribers` is `null`** → Reddit did not return the value for that row. A later run can return it; do not retry only for these fields.
 - **Private, banned or quarantined subreddit** → terminal skip, noted in the run summary; nothing to retry.
 - **Cost higher than expected** → `crawlCommentsPerPost` was on. Re-run with it off, or lower `maxCommentsPerPost`.
-- For cost tables and recovery flows, see [references/gotchas.md](https://github.com/sickn33/agentic-awesome-skills/blob/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/apify-reddit-scraper/references/gotchas.md); for the full field mapping, [references/input-mapping.md](https://github.com/sickn33/agentic-awesome-skills/blob/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/apify-reddit-scraper/references/input-mapping.md).
+- For cost tables and recovery flows, see [references/gotchas.md](https://github.com/sickn33/agentic-awesome-skills/blob/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/apify-reddit-scraper/references/gotchas.md); for the full field mapping, [references/input-mapping.md](https://github.com/sickn33/agentic-awesome-skills/blob/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/apify-reddit-scraper/references/input-mapping.md).
 
 ## Limitations
 

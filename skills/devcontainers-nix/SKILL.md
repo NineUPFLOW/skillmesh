@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/devcontainers-nix/SKILL.md
-  source_commit: 9291f6b905c9a1743dbfed38af174dec1a8e722d
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/devcontainers-nix"
+  source_commit: 7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/devcontainers-nix"
   upstream_name: devcontainers-nix
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-12T07:41:17Z"
+  synced_at: "2026-12-12T17:58:47Z"
   upstream_category: devops
 ---
 
@@ -40,8 +40,9 @@ Devcontainer features, lifecycle hooks, Nix shell hooks, direnv and dependency i
 
 ### Basic Configuration
 
+**.devcontainer/devcontainer.json**
+
 ```json
-// .devcontainer/devcontainer.json
 {
   "name": "My Project",
   "image": "mcr.microsoft.com/devcontainers/base:ubuntu-22.04",
@@ -70,8 +71,9 @@ Devcontainer features, lifecycle hooks, Nix shell hooks, direnv and dependency i
 
 ### Docker Compose Dev Container
 
+**.devcontainer/devcontainer.json**
+
 ```json
-// .devcontainer/devcontainer.json
 {
   "name": "Full Stack Dev",
   "dockerComposeFile": "docker-compose.yml",
@@ -353,8 +355,9 @@ jobs:
 
 ### GitHub Codespaces
 
+**.devcontainer/devcontainer.json — works in Codespaces**
+
 ```json
-// .devcontainer/devcontainer.json — works in Codespaces
 {
   "name": "Codespaces Dev",
   "image": "mcr.microsoft.com/devcontainers/universal:2",

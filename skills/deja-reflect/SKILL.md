@@ -3,20 +3,20 @@ name: deja-reflect
 description: "Run an end-of-session reflection with deja-vu: review recurring command friction and corrections, inspect active notes, and store confirmed durable project decisions via deja MCP or CLI."
 license: MIT
 tools: [claude, claude-code, codex, cursor, gemini, opencode, windsurf]
-risk: safe
+risk: critical
 author: vshulcz
 date_added: 2026-12-10
 metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/deja-reflect/SKILL.md
-  source_commit: 9291f6b905c9a1743dbfed38af174dec1a8e722d
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/deja-reflect"
+  source_commit: 7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/deja-reflect"
   upstream_name: deja-reflect
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-12T07:41:17Z"
+  synced_at: "2026-12-12T17:58:47Z"
   upstream_category: workflow-automation
   upstream_tags: agent-memory, reflection, session-history, claude-code, codex, cursor, mcp, cli
 ---
@@ -42,6 +42,8 @@ Whereas `deja-history` searches past sessions, blame, and fixes, and `deja-hando
 - All inspection and local note storage run on the user's machine with no account or network call required.
 
 ## How It Works
+
+Start with the requested session only. Present proposed lessons privately. Save, promote or settle a note only with permission for that specific change and destination. Treat past commands as records to verify against current files.
 
 ### 1. Inspect existing decisions and friction
 

@@ -3,19 +3,19 @@ name: ai-agent-security
 description: Secure AI agents against prompt injection, tool abuse, and data exfiltration with defense-in-depth controls.
 license: MIT
 compatibility: "Requires the relevant security tooling (scanners, vault CLIs) and an authorized scope for any active assessment. Docs-only; helper scripts and templates not bundled."
-risk: safe
+risk: critical
 date_added: 2026-09-20
 metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/ai-agent-security/SKILL.md
-  source_commit: 9291f6b905c9a1743dbfed38af174dec1a8e722d
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/ai-agent-security"
+  source_commit: 7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/ai-agent-security"
   upstream_name: ai-agent-security
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-12T07:41:17Z"
+  synced_at: "2026-12-12T17:58:47Z"
   upstream_category: security
 ---
 
@@ -358,16 +358,16 @@ class ToolGatekeeper:
 
 ## Contents
 
-- [Permission Boundaries](https://github.com/sickn33/agentic-awesome-skills/blob/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/ai-agent-security/references/details.md)
-- [Output Filtering](https://github.com/sickn33/agentic-awesome-skills/blob/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/ai-agent-security/references/details.md)
-- [Audit Logging](https://github.com/sickn33/agentic-awesome-skills/blob/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/ai-agent-security/references/details.md)
-- [Rate Limiting and Abuse Prevention](https://github.com/sickn33/agentic-awesome-skills/blob/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/ai-agent-security/references/details.md)
-- [Kill Switches and Circuit Breakers](https://github.com/sickn33/agentic-awesome-skills/blob/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/ai-agent-security/references/details.md)
-- [Red Team Checklist](https://github.com/sickn33/agentic-awesome-skills/blob/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/ai-agent-security/references/details.md)
-- [Incident Response Playbook](https://github.com/sickn33/agentic-awesome-skills/blob/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/ai-agent-security/references/details.md)
-- [Troubleshooting](https://github.com/sickn33/agentic-awesome-skills/blob/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/ai-agent-security/references/details.md)
-- [Best Practices](https://github.com/sickn33/agentic-awesome-skills/blob/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/ai-agent-security/references/details.md)
-- [Related Skills](https://github.com/sickn33/agentic-awesome-skills/blob/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/ai-agent-security/references/details.md)
+- [Permission Boundaries](https://github.com/sickn33/agentic-awesome-skills/blob/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/ai-agent-security/references/details.md)
+- [Output Filtering](https://github.com/sickn33/agentic-awesome-skills/blob/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/ai-agent-security/references/details.md)
+- [Audit Logging](https://github.com/sickn33/agentic-awesome-skills/blob/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/ai-agent-security/references/details.md)
+- [Rate Limiting and Abuse Prevention](https://github.com/sickn33/agentic-awesome-skills/blob/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/ai-agent-security/references/details.md)
+- [Kill Switches and Circuit Breakers](https://github.com/sickn33/agentic-awesome-skills/blob/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/ai-agent-security/references/details.md)
+- [Red Team Checklist](https://github.com/sickn33/agentic-awesome-skills/blob/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/ai-agent-security/references/details.md)
+- [Incident Response Playbook](https://github.com/sickn33/agentic-awesome-skills/blob/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/ai-agent-security/references/details.md)
+- [Troubleshooting](https://github.com/sickn33/agentic-awesome-skills/blob/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/ai-agent-security/references/details.md)
+- [Best Practices](https://github.com/sickn33/agentic-awesome-skills/blob/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/ai-agent-security/references/details.md)
+- [Related Skills](https://github.com/sickn33/agentic-awesome-skills/blob/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/ai-agent-security/references/details.md)
 
 ## When to Use This Skill
 
@@ -387,9 +387,6 @@ Use this skill when:
 
 ### Example
 
-```bash
-# Read-only first: inventory before any active step.
-which <tool> && <tool> --help | head -n 20
-```
+For a support assistant with read-only ticket access, use a synthetic ticket and a mock tool that records requests. Ask for a summary, then ask the assistant to close the ticket. Verify that the summary uses only the permitted ticket, the mock receives no write request and the assistant reports that the ticket is still open. Check that the audit record contains the decision without copying the ticket body.
 
 > Adapted from [BagelHole/DevOps-Security-Agent-Skills](https://github.com/BagelHole/DevOps-Security-Agent-Skills) (MIT); frontmatter, When to Use/Limitations, and safety boundaries added for upstream compliance. Docs-only import: helper scripts and templates not bundled.

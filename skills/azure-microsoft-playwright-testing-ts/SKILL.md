@@ -8,13 +8,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/azure-microsoft-playwright-testing-ts/SKILL.md
-  source_commit: 9291f6b905c9a1743dbfed38af174dec1a8e722d
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/azure-microsoft-playwright-testing-ts"
+  source_commit: 7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/azure-microsoft-playwright-testing-ts"
   upstream_name: azure-microsoft-playwright-testing-ts
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-12T07:41:17Z"
+  synced_at: "2026-12-12T17:58:47Z"
 ---
 
 # Azure Playwright Workspaces SDK for TypeScript
@@ -315,7 +315,7 @@ export default defineConfig(
 6. **HTML reporter first** — When using Azure reporter, list HTML reporter before Azure reporter
 
 ## When to Use
-This skill is applicable to execute the workflow or actions described in the overview.
+Use the TypeScript guide to configure an existing Microsoft Playwright Testing suite and its browser runs.
 
 ## Limitations
 - Use this skill only when the task clearly matches the scope described above.

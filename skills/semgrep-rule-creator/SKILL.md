@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/semgrep-rule-creator/SKILL.md
-  source_commit: 9291f6b905c9a1743dbfed38af174dec1a8e722d
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/semgrep-rule-creator"
+  source_commit: 7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/semgrep-rule-creator"
   upstream_name: semgrep-rule-creator
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-12T07:41:17Z"
+  synced_at: "2026-12-12T17:58:47Z"
 ---
 
 # Semgrep Rule Creator
@@ -52,7 +52,9 @@ When writing Semgrep rules, reject these common shortcuts:
 ```yaml
 # BAD: Matches any function call
 pattern: $FUNC(...)
+```
 
+```yaml
 # GOOD: Specific dangerous function
 pattern: eval(...) # security-allowlist: Semgrep sink pattern
 ```

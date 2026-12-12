@@ -8,13 +8,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/airtable-automation/SKILL.md
-  source_commit: 9291f6b905c9a1743dbfed38af174dec1a8e722d
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/airtable-automation"
+  source_commit: 7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/airtable-automation"
   upstream_name: airtable-automation
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-12T07:41:17Z"
+  synced_at: "2026-12-12T17:58:47Z"
 ---
 
 # Airtable Automation via Rube MCP
@@ -185,7 +185,7 @@ Reading data does not authorize record/schema writes and deletion. Resolve exact
 | List comments | AIRTABLE_LIST_COMMENTS | baseId, tableIdOrName, recordId |
 
 ## When to Use
-This skill is applicable to execute the workflow or actions described in the overview.
+Use the Airtable connection in Rube MCP to filter base records, inspect table fields or prepare a record update. Confirm the account and scope before making changes.
 
 ## Example
 

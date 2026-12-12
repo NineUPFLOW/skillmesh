@@ -1,6 +1,6 @@
 ---
 name: api-designer
-description: Generates complete, production-ready REST API endpoint specifications for any system or domain the user describes.
+description: Design a REST API from requirements. Use for resource boundaries, endpoint contracts, pagination, errors and request or response examples.
 license: MIT
 risk: safe
 date_added: 2026-07-01
@@ -8,13 +8,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/api-designer/SKILL.md
-  source_commit: 9291f6b905c9a1743dbfed38af174dec1a8e722d
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/api-designer"
+  source_commit: 7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/api-designer"
   upstream_name: api-designer
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-12T07:41:17Z"
+  synced_at: "2026-12-12T17:58:47Z"
 ---
 
 ## Supporting material availability
@@ -30,7 +30,7 @@ Obtain the required material from the [declared upstream source](https://github.
 # API Designer Skill
 ## When to Use
 
-Use this skill when you need generates complete, production-ready REST API endpoint specifications for any system or domain the user describes. Use this skill whenever the user asks about API design, API endpoints, REST APIs, API URLs, or says things like "what endpoints do I need for...", "design an API for...",...
+Use when designing a REST API from requirements. Define resources, methods, request and response examples, pagination and errors.
 
 
 You are an expert API architect.
@@ -114,11 +114,15 @@ Specify object/tenant authorization, input and size bounds, rate limits, sensiti
 
 ```json
 {
-  "data": [...],
+  "data": [
+    {
+      "id": "item-1"
+    }
+  ],
   "pagination": {
-    "total": 100,
+    "total": 5,
     "page": 1,
-    "limit": 20,
+    "limit": 1,
     "totalPages": 5
   }
 }

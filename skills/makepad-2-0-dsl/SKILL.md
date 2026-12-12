@@ -1,6 +1,6 @@
 ---
 name: makepad-2-0-dsl
-description: "Makepad 2.0 guidance for dsl; use when building or debugging Makepad UI code."
+description: "Read and repair Makepad 2.0 UI declarations, property assignments and bindings in the project’s DSL version."
 license: MIT
 risk: unknown
 date_added: 2026-09-21
@@ -8,13 +8,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/makepad-2-0-dsl/SKILL.md
-  source_commit: 9291f6b905c9a1743dbfed38af174dec1a8e722d
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/makepad-2-0-dsl"
+  source_commit: 7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/makepad-2-0-dsl"
   upstream_name: makepad-2-0-dsl
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-12T07:41:17Z"
+  synced_at: "2026-12-12T17:58:47Z"
 ---
 
 ## Limitations
@@ -23,8 +23,7 @@ metadata:
 - Do not run bundled scripts without explicit user approval.
 
 ## When to Use
-- Use when this upstream workflow matches the user's stated goal.
-- Use when the task requires the procedures documented in this skill.
+- Use when a UI declaration fails to parse or a property assignment uses the wrong syntax. Identify the installed Makepad revision first.
 
 # Makepad 2.0 DSL Syntax Skill
 
@@ -500,4 +499,4 @@ pub struct MyDrawShader {
 
 ### 10. No Comments Before First Code in script_mod!
 
-See [references/extended-guide.md](https://github.com/sickn33/agentic-awesome-skills/blob/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/makepad-2-0-dsl/references/extended-guide.md) for comment-order pitfalls and more examples.
+See [references/extended-guide.md](https://github.com/sickn33/agentic-awesome-skills/blob/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/makepad-2-0-dsl/references/extended-guide.md) for comment-order pitfalls and more examples.

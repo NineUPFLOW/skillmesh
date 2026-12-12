@@ -1,6 +1,6 @@
 ---
 name: 2slides-ppt-generator
-description: "AI-powered presentation generation via the 2slides API — create slides from text, match a reference image style, summarize documents into decks, add AI voice narration, and export pages/audio. Use for any \"make slides\", \"create a deck\", or \"slides from this document\" request."
+description: "AI-powered presentation generation via the 2slides API — create slides from text, match a reference image style, summarize documents into decks, add AI voice narration, and export pages/audio. Use when the user chooses 2slides and authorizes sending the source material to this service."
 license: MIT
 tools: [claude, cursor, gemini, codex, antigravity]
 risk: critical
@@ -10,13 +10,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/2slides-ppt-generator/SKILL.md
-  source_commit: 9291f6b905c9a1743dbfed38af174dec1a8e722d
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/2slides-ppt-generator"
+  source_commit: 7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/2slides-ppt-generator"
   upstream_name: 2slides-ppt-generator
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-12T07:41:17Z"
+  synced_at: "2026-12-12T17:58:47Z"
   upstream_category: api-integration
   upstream_tags: presentations, slides, powerpoint, ai, api-integration, pdf, narration, document-summarization
 ---
@@ -25,9 +25,11 @@ metadata:
 
 ## Detailed Guide
 
-Read [the detailed guide](https://github.com/sickn33/agentic-awesome-skills/blob/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/2slides-ppt-generator/references/detailed-guide.md) before executing this skill. It retains the complete procedure and reference material. Treat its safety, prerequisites, and validation requirements as mandatory. For focused work, load the relevant sections; for end-to-end work, read the guide completely.
+Read [the detailed guide](https://github.com/sickn33/agentic-awesome-skills/blob/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/2slides-ppt-generator/references/detailed-guide.md) before executing this skill. It retains the complete procedure and reference material. Treat its safety, prerequisites, and validation requirements as mandatory. For focused work, load the relevant sections; for end-to-end work, read the guide completely.
 
 ## When to Use This Skill
+
+First confirm that 2slides is the intended provider and that external processing and credit use are authorized. The tasks below describe supported formats.
 
 - Use when the user asks to "create a presentation", "make slides", or "generate a deck" from text or an outline.
 - Use when the user wants slides that match the style of a reference image ("create slides like this image").
@@ -54,3 +56,5 @@ Read [the detailed guide](https://github.com/sickn33/agentic-awesome-skills/blob
 - Results are AI-generated drafts intended as a starting point, not a final, fact-checked deliverable — review content before use.
 - This skill does not replace environment-specific validation or expert review. Stop and ask for clarification if the API key, required inputs, or intended cost/scope are missing.
 - Rate limits apply (Fast PPT 10/min, Nano Banana 6/min); poll async jobs every 20–30s rather than tight-looping.
+
+The bundled Python helper uses `requirements.txt`. Review its HTTP dependencies in an isolated environment before sending any material.

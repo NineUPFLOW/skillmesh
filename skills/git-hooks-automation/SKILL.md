@@ -2,24 +2,26 @@
 name: git-hooks-automation
 description: Master Git hooks setup with Husky, lint-staged, pre-commit framework, and commitlint. Automate code quality gates, formatting, linting, and commit message enforcement before code reaches CI.
 license: MIT
-risk: safe
+risk: critical
 date_added: 2026-03-07
 metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/git-hooks-automation/SKILL.md
-  source_commit: 9291f6b905c9a1743dbfed38af174dec1a8e722d
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/git-hooks-automation"
+  source_commit: 7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/git-hooks-automation"
   upstream_name: git-hooks-automation
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-12T07:41:17Z"
+  synced_at: "2026-12-12T17:58:47Z"
 ---
 
 # Git Hooks Automation
 
 Automate code quality enforcement at the Git level. Set up hooks that lint, format, test, and validate before commits and pushes ever reach your CI pipeline — catching issues in seconds instead of minutes.
+
+Installing a hook changes which code runs during Git operations. Review all commands and preserve existing hooks. Confirm the repository and scope before installing.
 
 ## When to Use This Skill
 
@@ -335,15 +337,19 @@ jobs:
 
 ### Performance Issues
 
+**Whole-tree hook (comparison only)**
+
 ```json
-// ❌ Slow: runs on ALL files every commit
 {
   "scripts": {
     "precommit": "eslint src/ && prettier --write src/"
   }
 }
+```
 
-// ✅ Fast: lint-staged runs ONLY on staged files
+**Staged-file alternative**
+
+```json
 {
   "lint-staged": {
     "*.{js,ts}": ["eslint --fix", "prettier --write"]

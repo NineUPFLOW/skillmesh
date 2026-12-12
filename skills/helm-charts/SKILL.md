@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/helm-charts/SKILL.md
-  source_commit: 9291f6b905c9a1743dbfed38af174dec1a8e722d
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/helm-charts"
+  source_commit: 7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/helm-charts"
   upstream_name: helm-charts
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-12T07:41:17Z"
+  synced_at: "2026-12-12T17:58:47Z"
   upstream_category: devops
 ---
 
@@ -126,7 +126,7 @@ postgresql:
 
 ### Deployment Template
 
-```yaml
+```gotemplate
 # templates/deployment.yaml
 apiVersion: apps/v1
 kind: Deployment
@@ -165,7 +165,7 @@ spec:
 
 ### Helper Functions
 
-```yaml
+```gotemplate
 # templates/_helpers.tpl
 {{/*
 Expand the name of the chart.
@@ -207,7 +207,7 @@ app.kubernetes.io/instance: {{ .Release.Name }}
 
 ### Conditional Resources
 
-```yaml
+```gotemplate
 # templates/ingress.yaml
 {{- if .Values.ingress.enabled -}}
 apiVersion: networking.k8s.io/v1
@@ -335,7 +335,7 @@ helm show values bitnami/postgresql
 
 ### Hooks
 
-```yaml
+```gotemplate
 # templates/pre-install-job.yaml
 apiVersion: batch/v1
 kind: Job
@@ -357,7 +357,7 @@ spec:
 
 ### Tests
 
-```yaml
+```gotemplate
 # templates/tests/test-connection.yaml
 apiVersion: v1
 kind: Pod
@@ -419,7 +419,7 @@ helm install myapp oci://registry.example.com/charts/mychart
 **Problem**: Template renders with wrong indentation
 **Solution**: Use `nindent` helper function
 
-```yaml
+```gotemplate
 {{- toYaml .Values.resources | nindent 12 }}
 ```
 
@@ -459,6 +459,10 @@ helm upgrade --install myapp ./mychart
 - kubernetes-ops (`kubernetes-ops`) - K8s fundamentals
 - argocd-gitops (`argocd-gitops`) - GitOps with Helm
 - kustomize (`kustomize`) - Alternative templating
+
+## Validate rendered output
+
+Blocks marked `gotemplate` use Helm’s Go template syntax. Place each fragment in the intended chart context, including its values and named helpers. Run local lint and template rendering on a reviewed chart with representative test values. Parse the rendered resources as YAML and verify their names, selectors and references. Avoid real secrets and cluster access for this check.
 
 ## Limitations
 

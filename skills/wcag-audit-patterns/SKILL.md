@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: wshobson/agents
   source_path: plugins/accessibility-compliance/skills/wcag-audit-patterns/SKILL.md
-  source_commit: 5f9deaac0f4162d47171d2ba67981ef7ddac9252
-  source_url: "https://github.com/wshobson/agents/tree/5f9deaac0f4162d47171d2ba67981ef7ddac9252/plugins/accessibility-compliance/skills/wcag-audit-patterns"
+  source_commit: 36715e2bc3094d584612ec4cf91d290bfb526ac8
+  source_url: "https://github.com/wshobson/agents/tree/36715e2bc3094d584612ec4cf91d290bfb526ac8/plugins/accessibility-compliance/skills/wcag-audit-patterns"
   upstream_name: wcag-audit-patterns
   upstream_license: MIT
   attribution: wshobson
   tier: core
-  synced_at: "2026-12-12T07:40:51Z"
+  synced_at: "2026-12-12T17:58:17Z"
 ---
 
 # WCAG Audit Patterns
@@ -68,6 +68,16 @@ Moderate:
 ├── Missing landmarks
 └── Improper heading hierarchy
 ```
+
+### 4. Commonly Missed Widget & Dynamic-Content Violations
+
+```
+├── ARIA widget state (aria-current, popup triggers, tabs, combobox, listbox groups)
+├── Live regions & dynamic content (toasts, appearing suggestions, badge counts)
+└── Structure & focus (heading markup, hidden-but-focusable, focus clipping, names)
+```
+
+Full checklist: `references/details.md` → "Widget, Live Region & Structure Checklist".
 
 ## Detailed patterns and worked examples
 

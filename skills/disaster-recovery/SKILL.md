@@ -1,6 +1,6 @@
 ---
 name: disaster-recovery
-description: Implement disaster recovery strategies and runbooks. Configure RPO/RTO targets and failover procedures. Use when planning for business continuity.
+description: Plan service recovery after an outage. Set RTO and RPO targets, compare recovery strategies and prepare AWS cross-region failover runbooks and recovery drills.
 license: MIT
 compatibility: "Checklist and framework guidance; no privileged tooling required. Apply controls through your own change process."
 risk: critical
@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/disaster-recovery/SKILL.md
-  source_commit: 9291f6b905c9a1743dbfed38af174dec1a8e722d
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/disaster-recovery"
+  source_commit: 7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/disaster-recovery"
   upstream_name: disaster-recovery
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-12T07:41:17Z"
+  synced_at: "2026-12-12T17:58:47Z"
   upstream_category: security
 ---
 
@@ -297,10 +297,10 @@ not a successful drill or proof of the example tier targets.
 
 ## Contents
 
-- [DR Testing Procedures](https://github.com/sickn33/agentic-awesome-skills/blob/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/disaster-recovery/references/details.md)
-- [Terraform DR Infrastructure](https://github.com/sickn33/agentic-awesome-skills/blob/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/disaster-recovery/references/details.md)
-- [DR Compliance Checklist](https://github.com/sickn33/agentic-awesome-skills/blob/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/disaster-recovery/references/details.md)
-- [Best Practices](https://github.com/sickn33/agentic-awesome-skills/blob/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/disaster-recovery/references/details.md)
+- [DR Testing Procedures](https://github.com/sickn33/agentic-awesome-skills/blob/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/disaster-recovery/references/details.md)
+- [Terraform DR Infrastructure](https://github.com/sickn33/agentic-awesome-skills/blob/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/disaster-recovery/references/details.md)
+- [DR Compliance Checklist](https://github.com/sickn33/agentic-awesome-skills/blob/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/disaster-recovery/references/details.md)
+- [Best Practices](https://github.com/sickn33/agentic-awesome-skills/blob/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/disaster-recovery/references/details.md)
 
 ## When to Use
 

@@ -4,13 +4,13 @@
   "source_id": "wshobson",
   "source": "wshobson/agents",
   "source_path": "plugins/pptx-deck-creation/skills/pptx-reference-deck-analysis/SKILL.md",
-  "source_commit": "5f9deaac0f4162d47171d2ba67981ef7ddac9252",
-  "source_url": "https://github.com/wshobson/agents/tree/5f9deaac0f4162d47171d2ba67981ef7ddac9252/plugins/pptx-deck-creation/skills/pptx-reference-deck-analysis",
+  "source_commit": "36715e2bc3094d584612ec4cf91d290bfb526ac8",
+  "source_url": "https://github.com/wshobson/agents/tree/36715e2bc3094d584612ec4cf91d290bfb526ac8/plugins/pptx-deck-creation/skills/pptx-reference-deck-analysis",
   "license": "MIT",
   "attribution": "wshobson",
   "tier": "core",
   "upstream_name": "pptx-reference-deck-analysis",
-  "digest": "779ae3215cd30c9e802ae0c319326c3953b51abfdbf7574472cee951a821afe1",
+  "digest": "0c6f561cd8237c1c35cc194c75ca647da69364a704bfff0df5af89ec4c937a12",
   "support_files": [
     "references/ooxml-parsing.md",
     "references/reference-deck-analysis-patterns.md",
@@ -20,5 +20,5 @@
     "scripts/unpack.py",
     "scripts/validate_package.py"
   ],
-  "synced_at": "2026-12-12T07:41:38Z"
+  "synced_at": "2026-12-12T17:59:10Z"
 }

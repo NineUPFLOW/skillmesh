@@ -10,13 +10,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/devops-deploy/SKILL.md
-  source_commit: 9291f6b905c9a1743dbfed38af174dec1a8e722d
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/devops-deploy"
+  source_commit: 7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/devops-deploy"
   upstream_name: devops-deploy
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-12T07:41:17Z"
+  synced_at: "2026-12-12T17:58:47Z"
   upstream_tags: devops, docker, ci-cd, aws, terraform, github-actions
 ---
 
@@ -28,7 +28,7 @@ DevOps e deploy de aplicacoes — Docker, CI/CD com GitHub Actions, AWS Lambda, 
 
 ## When to Use This Skill
 
-- When you need specialized assistance with this domain
+- Use ao preparar contêineres, infraestrutura como código ou um pipeline de entrega. Confirme o ambiente antes de publicar.
 
 ## Do Not Use This Skill When
 

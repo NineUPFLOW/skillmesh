@@ -1,6 +1,6 @@
 ---
 name: makepad-2-0-animation
-description: "Makepad 2.0 guidance for animation; use when building or debugging Makepad UI code."
+description: Implement Makepad 2.0 widget transitions and animator states using the syntax supported by the installed revision.
 license: MIT
 risk: safe
 date_added: 2026-09-21
@@ -8,18 +8,17 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/makepad-2-0-animation/SKILL.md
-  source_commit: 9291f6b905c9a1743dbfed38af174dec1a8e722d
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/makepad-2-0-animation"
+  source_commit: 7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/makepad-2-0-animation"
   upstream_name: makepad-2-0-animation
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-12T07:41:17Z"
+  synced_at: "2026-12-12T17:58:47Z"
 ---
 
 ## When to Use
-- Use when this upstream workflow matches the user's stated goal.
-- Use when the task requires the procedures documented in this skill.
+- Choose this when a widget has the right layout but its state transition, timing or easing is wrong.
 
 # Makepad 2.0 Animation Skill
 
@@ -317,10 +316,9 @@ See the `makepad-2.0-vector` skill for Tween details.
 
 ## Examples
 
-```text
-User: Apply this skill to my current task.
-Assistant: Follow the workflow in this skill, cite limitations, and ask before risky steps.
-```
+> The hover style changes immediately instead of fading in.
+
+Verify that the installed widget implements animator states. Inspect the initial state, transition duration and hover event. Check rapid pointer entry and exit for jumps.
 
 ## Limitations
 

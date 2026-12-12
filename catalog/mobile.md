@@ -2,7 +2,7 @@
 
 > iOS, Android, React Native, Flutter and mobile release workflows.
 
-[Back to the catalog](../README.md) · 69 skills
+[Back to the catalog](../README.md) · 73 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -14,7 +14,6 @@
 | [`senior-architect`](../skills/senior-architect/SKILL.md) | Comprehensive software architecture skill for designing scalable, maintainable systems using ReactJS, NextJS, NodeJS, Express, React Native, Swift, Kotlin, Flutter, Postgres, Graph | community | 80 | MIT |
 | [`mobile-design`](../skills/mobile-design/SKILL.md) | Mobile-first design thinking and decision-making for iOS and Android apps. Touch interaction, performance patterns, platform conventions. Teaches principles, not fixed values. Use | community | 75 | MIT |
 | [`android-cicd`](../skills/android-cicd/SKILL.md) | Automated Android CI/CD pipeline to Google Play — supports TWA, React Native, Flutter, and native Android. Run npx android-cicd to set up keystore generation, GitHub Secrets, and a | community | 70 | MIT |
-| [`expo-animation`](../skills/expo-animation/SKILL.md) | Curated upstream guidance for Expo Animation; use when the workflow matches the user goal. | bulk | 70 | MIT |
 | [`kotlin-coroutines-expert`](../skills/kotlin-coroutines-expert/SKILL.md) | Expert patterns for Kotlin Coroutines and Flow, covering structured concurrency, error handling, and testing. | community | 70 | MIT |
 | [`swift-concurrency-expert`](../skills/swift-concurrency-expert/SKILL.md) | Review and fix Swift concurrency issues such as actor isolation and Sendable violations. | community | 68 | MIT |
 | [`add-app-clip`](../skills/add-app-clip/SKILL.md) | Add an iOS App Clip target to an Expo app. Use when the user mentions App Clip, AASA, apple-app-site-association, appclips, smart app banner, or wants to ship a lightweight iOS Cli | bulk | 65 | MIT |
@@ -28,6 +27,10 @@
 | [`ios-design-review`](../skills/ios-design-review/SKILL.md) | Visual design audit for iOS apps on real hardware. Use for: review the ios design, audit the iphone app visuals. (gstack) | auto | 61 | MIT |
 | [`ios-sync`](../skills/ios-sync/SKILL.md) | Regenerate the iOS debug bridge against the latest upstream gstack templates. Use for: resync the ios debug bridge, regenerate ios accessors. (gstack) | auto | 61 | MIT |
 | [`android-jetpack-compose-expert`](../skills/android-jetpack-compose-expert/SKILL.md) | Expert guidance for building modern Android UIs with Jetpack Compose, covering state management, navigation, performance, and Material Design 3. | bulk | 60 | MIT |
+| [`eas-app-stores`](../skills/eas-app-stores/SKILL.md) | Prepare Expo or React Native builds for App Store or Google Play distribution, including signing and submission checks. | bulk | 60 | MIT |
+| [`eas-hosting`](../skills/eas-hosting/SKILL.md) | Deploy an Expo web export and API routes to EAS Hosting and distinguish preview deployments from production. | bulk | 60 | MIT |
+| [`eas-simulator`](../skills/eas-simulator/SKILL.md) | Run and interact with a remote iOS simulator or Android emulator on EAS infrastructure when local devices are unavailable. | bulk | 60 | MIT |
+| [`expo-animation`](../skills/expo-animation/SKILL.md) | Implement animation and gesture-driven transitions in Expo and React Native, then check motion on a physical device. | bulk | 60 | MIT |
 | [`expo-module`](../skills/expo-module/SKILL.md) | Guide for creating and writing Expo native modules and views using the Expo Modules API (Swift, Kotlin, TypeScript). Covers module definition DSL, native views, shared objects, con | bulk | 60 | MIT |
 | [`expo-brownfield`](../skills/expo-brownfield/SKILL.md) | Integrate Expo and React Native into an existing native iOS or Android app. Use when the user mentions brownfield, embedding React Native in a native app, AAR/XCFramework, or addin | bulk | 59 | MIT |
 | [`firebase-basics`](../skills/firebase-basics/SKILL.md) | Sets up and develops projects using Firebase products and services, especially for mobile or web apps. Covers Firebase CLI setup, project configuration, and integration with Fireba | community | 59 | MIT |
@@ -51,6 +54,7 @@
 | [`swiftui-view-refactor`](../skills/swiftui-view-refactor/SKILL.md) | Refactor SwiftUI views into smaller components with stable, explicit data flow. | bulk | 55 | MIT |
 | [`upgrading-expo`](../skills/upgrading-expo/SKILL.md) | Guidelines for upgrading Expo SDK versions and fixing dependency issues | bulk | 55 | MIT |
 | [`app-store-changelog`](../skills/app-store-changelog/SKILL.md) | Generate user-facing App Store release notes from git history since the last tag. | bulk | 54 | MIT |
+| [`eas-observe`](../skills/eas-observe/SKILL.md) | Investigate Expo app startup, navigation and custom event performance using EAS Observe. | bulk | 54 | MIT |
 | [`ios-appstore-preflight`](../skills/ios-appstore-preflight/SKILL.md) | Run a 12-rule pre-submission App Store Review audit on Swift/SwiftUI and Info.plist files to catch common Guideline 2.1, 3.1.1, and 5.1.1 rejections. | bulk | 54 | MIT |
 | [`sybil-local-studio-test-t3-mobile`](../skills/sybil-local-studio-test-t3-mobile/SKILL.md) | Verify the native T3 Code client through its Device panel, an isolated backend and the returned target-specific controls. | bulk | 54 | MIT |
 | [`android-cli`](../skills/android-cli/SKILL.md) | Orchestrates Android development tasks including project creation, deployment, SDK management, and environment diagnostics using the `android` command-line tool. | bulk | 53 | MIT |

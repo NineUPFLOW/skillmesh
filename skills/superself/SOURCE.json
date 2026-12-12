@@ -4,13 +4,13 @@
   "source_id": "wshobson",
   "source": "wshobson/agents",
   "source_path": "plugins/superself/skills/superself/SKILL.md",
-  "source_commit": "5f9deaac0f4162d47171d2ba67981ef7ddac9252",
-  "source_url": "https://github.com/wshobson/agents/tree/5f9deaac0f4162d47171d2ba67981ef7ddac9252/plugins/superself/skills/superself",
+  "source_commit": "36715e2bc3094d584612ec4cf91d290bfb526ac8",
+  "source_url": "https://github.com/wshobson/agents/tree/36715e2bc3094d584612ec4cf91d290bfb526ac8/plugins/superself/skills/superself",
   "license": "MIT",
   "attribution": "wshobson",
   "tier": "core",
   "upstream_name": "superself",
-  "digest": "c9600d5235bcee55addaf30a340000d592ae75e6c3944648ebc3c3b43e78d746",
+  "digest": "9da3d70420d15ce86233f42d7ea762011df3fe6c0f8f8eca54c3c9e8fdb5287a",
   "support_files": [],
-  "synced_at": "2026-12-12T07:41:46Z"
+  "synced_at": "2026-12-12T17:59:18Z"
 }

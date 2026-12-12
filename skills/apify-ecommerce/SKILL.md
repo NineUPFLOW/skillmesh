@@ -8,13 +8,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/apify-ecommerce/SKILL.md
-  source_commit: 9291f6b905c9a1743dbfed38af174dec1a8e722d
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/apify-ecommerce"
+  source_commit: 7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/apify-ecommerce"
   upstream_name: apify-ecommerce
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-12T07:41:17Z"
+  synced_at: "2026-12-12T17:58:47Z"
 ---
 
 # E-commerce Data Extraction
@@ -287,3 +287,5 @@ Report:
 - Stop and ask for clarification if required inputs, permissions, safety boundaries, or success criteria are missing.
 
 Running an Actor uploads inputs and incurs provider charges: confirm the exact reviewed Actor/build, allowed sites/data, result/charge budget and retention first. Inspect current input/output schema instead of assuming every listed marketplace is supported. This runner fetches at most 10,000 records in one response; it does not implement complete paginated export, and its five displayed records are only a preview. Exports preserve fetched field values and refuse overwrite; choose a new private path. Do not put sensitive Actor inputs in command arguments or public logs. A local wait timeout does not cancel or prove failure of the remote run; keep its run ID, inspect/reconcile status and do not start a duplicate. Unexpected HTTP failures after POST may also leave an existing billable run. See [Apify authentication](https://docs.apify.com/api/v2).
+
+The helper directory uses `reference/scripts/package.json` to select ES modules. It declares no npm dependencies. Check the helper’s imports separately before running it.

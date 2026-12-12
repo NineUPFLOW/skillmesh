@@ -4,17 +4,17 @@
   "source_id": "wshobson",
   "source": "wshobson/agents",
   "source_path": "plugins/startup-business-analyst/skills/market-sizing-analysis/SKILL.md",
-  "source_commit": "5f9deaac0f4162d47171d2ba67981ef7ddac9252",
-  "source_url": "https://github.com/wshobson/agents/tree/5f9deaac0f4162d47171d2ba67981ef7ddac9252/plugins/startup-business-analyst/skills/market-sizing-analysis",
+  "source_commit": "36715e2bc3094d584612ec4cf91d290bfb526ac8",
+  "source_url": "https://github.com/wshobson/agents/tree/36715e2bc3094d584612ec4cf91d290bfb526ac8/plugins/startup-business-analyst/skills/market-sizing-analysis",
   "license": "MIT",
   "attribution": "wshobson",
   "tier": "core",
   "upstream_name": "market-sizing-analysis",
-  "digest": "cce61ce414f5b48d56344f0f744af03361b76777b9e0ce6b2b8530f94779fe19",
+  "digest": "6772d3a1eaf6507278a6eaadff5fc693c653e4d9fae95955d6179c78ccb6db32",
   "support_files": [
     "examples/saas-market-sizing.md",
     "references/data-sources.md",
     "references/details.md"
   ],
-  "synced_at": "2026-12-12T07:41:35Z"
+  "synced_at": "2026-12-12T17:59:06Z"
 }

@@ -2,20 +2,20 @@
 name: veida-image-studio
 description: Compose structured text-to-image and photo-edit prompts, and connect MCP-capable agents to the hosted Veida AI endpoint for image generation and photo editing.
 license: MIT
-risk: safe
+risk: critical
 author: Kirandai
 date_added: 2026-12-10
 metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/veida-image-studio/SKILL.md
-  source_commit: 9291f6b905c9a1743dbfed38af174dec1a8e722d
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/veida-image-studio"
+  source_commit: 7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/veida-image-studio"
   upstream_name: veida-image-studio
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-12T07:41:18Z"
+  synced_at: "2026-12-12T17:58:48Z"
   upstream_category: development
   upstream_tags: ai-image-generation, photo-editing, mcp, prompt-engineering, image-to-image
 ---
@@ -38,6 +38,8 @@ This skill equips coding and creative agents with a repeatable workflow for stru
 - Do not use for animation/motion rendering, audio editing, or local pixel-level image processing (use local image libraries such as Sharp or Pillow for deterministic crops and format conversions).
 
 ## Prerequisites
+
+A prompt draft needs no account. Before sending a reference image or requesting generation, verify rights, consent, provider retention and the maximum approved charge. Omit private images from discovery calls.
 
 - **Prompt & edit drafting**: Works completely offline with no accounts, API keys, or network access.
 - **MCP discovery and remote generation**: Requires outbound HTTPS access to `https://veida.ai/api/mcp`. Running remote generations sends the user's prompt text to `veida.ai`.
@@ -122,4 +124,4 @@ Confirm the response is an HTTP 200 JSON-RPC result and check `serverInfo.name` 
 
 - **Data access & network**: Offline prompt drafting reads no local files and makes no network requests. Connecting to `https://veida.ai/api/mcp` sends only the explicit JSON-RPC payload provided by the agent/user to `veida.ai`.
 - **Writes & secrets**: This skill performs no local file writes, no shell mutations, and stores no credentials. Never place API keys, cookies, or personal tokens in prompts, logs, or tracked repository files.
-- **Risk level**: `safe` — prompt composition is read-only and MCP discovery is non-destructive; obtain user confirmation before sending user-owned images or private text to remote endpoints.
+- **Risk level**: `critical` — prompt composition is read-only and MCP discovery is non-destructive; obtain user confirmation before sending user-owned images or private text to remote endpoints.

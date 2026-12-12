@@ -1,6 +1,6 @@
 ---
 name: hf-cli
-description: "Curated upstream guidance for Hf Cli; use when the workflow matches the user goal."
+description: Use the Hugging Face hf CLI to inspect Hub repositories, manage local downloads or prepare an authorized upload.
 license: MIT
 risk: critical
 date_added: 2026-09-21
@@ -8,18 +8,17 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/hf-cli/SKILL.md
-  source_commit: 9291f6b905c9a1743dbfed38af174dec1a8e722d
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/hf-cli"
+  source_commit: 7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/hf-cli"
   upstream_name: hf-cli
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-12T07:41:17Z"
+  synced_at: "2026-12-12T17:58:47Z"
 ---
 
 ## When to Use
-- Use when this upstream workflow matches the user's stated goal.
-- Use when the task requires the procedures documented in this skill.
+- Choose this when the task needs terminal commands for Hub files, repositories or authentication. For row-level dataset queries, see huggingface-datasets.
 
 Install using the current official documented method for your environment. If choosing the hosted installer, download it to a private temporary file, inspect it and its network/dependency effects, then execute that same reviewed file only within the authorized installation scope; do not pipe an unread script to a shell.
 
@@ -264,10 +263,9 @@ Some command examples:
 
 ## Examples
 
-```text
-User: Apply this skill to my current task.
-Assistant: Follow the workflow in this skill, cite limitations, and ask before risky steps.
-```
+> I need one configuration file from a pinned Hub revision without downloading the model weights.
+
+Check the installed hf download options. Specify the repository, exact filename and revision, then verify the resolved local path and contents. Confirm access before downloading private files.
 
 ## Limitations
 

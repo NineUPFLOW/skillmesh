@@ -8,19 +8,19 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/postman-openapi-converter/SKILL.md
-  source_commit: 9291f6b905c9a1743dbfed38af174dec1a8e722d
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/postman-openapi-converter"
+  source_commit: 7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/postman-openapi-converter"
   upstream_name: postman-openapi-converter
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-12T07:41:17Z"
+  synced_at: "2026-12-12T17:58:47Z"
 ---
 
 # OpenAPI → Postman Collection Converter
 ## When to Use
 
-Use this skill when you need convert OpenAPI 3.x or Swagger 2.0 specs (YAML or JSON) into complete, import-ready Postman Collection v2.1 JSON files. Use this skill whenever the user provides or references an OpenAPI spec, Swagger file, openapi.yaml, swagger.json, or uses phrases like "convert my OpenAPI spec",...
+Use to convert an existing OpenAPI 3.x or Swagger 2.0 document to a Postman collection. For plain-language descriptions or cURL input, choose `postman-collection-generator`.
 
 
 Converts **OpenAPI 3.x** or **Swagger 2.0** specs into a valid **Postman Collection v2.1**.
@@ -102,16 +102,18 @@ Key differences for spec-converted collections:
 - Add saved example responses where `responses` are defined in the spec
 
 ```json
-"response": [
-  {
-    "name": "200 OK",
-    "status": "OK",
-    "code": 200,
-    "header": [{ "key": "Content-Type", "value": "application/json" }],
-    "body": "{ \"id\": 1, \"name\": \"example\" }",
-    "originalRequest": { "method": "GET", "url": "{{base_url}}/items/1" }
-  }
-]
+{
+  "response": [
+    {
+      "name": "200 OK",
+      "status": "OK",
+      "code": 200,
+      "header": [{ "key": "Content-Type", "value": "application/json" }],
+      "body": "{ \"id\": 1, \"name\": \"example\" }",
+      "originalRequest": { "method": "GET", "url": "{{base_url}}/items/1" }
+    }
+  ]
+}
 ```
 
 ---
@@ -154,25 +156,7 @@ Extract all variables into a companion environment:
 
 ---
 
-## After Completing the API Design
-
-Once the API design output is delivered, ask the user:
-
-"Would you like me to generate API documentation for this design? (yes/no)"
-
-If the user says **yes**:
-- Check if the API Documentation skill is available in the installed skills list
-- If the skill **is available**:
-  - Read and follow the instructions in the API Documentation skill
-  - Use the API design output above as the input
-- If the skill **is NOT available**:
-  - Inform the user: "It looks like the API Documentation skill isn't installed.
-    You can install it and re-run.
-
-If the user says **no**:
-- End the task here
-
----
+Return the collection and unresolved mappings. Generate separate documentation only when requested.
 
 ## Limitations
 

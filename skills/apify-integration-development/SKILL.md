@@ -1,6 +1,6 @@
 ---
 name: apify-integration-development
-description: "Curated upstream guidance for Apify Integration Development; use when the workflow matches the user goal."
+description: Design an Apify Actor integration for another application, from choosing the integration pattern to handling run results.
 license: MIT
 risk: critical
 date_added: 2026-09-21
@@ -8,18 +8,17 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/apify-integration-development/SKILL.md
-  source_commit: 9291f6b905c9a1743dbfed38af174dec1a8e722d
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/apify-integration-development"
+  source_commit: 7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/apify-integration-development"
   upstream_name: apify-integration-development
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-12T07:41:17Z"
+  synced_at: "2026-12-12T17:58:47Z"
 ---
 
 ## When to Use
-- Use when this upstream workflow matches the user's stated goal.
-- Use when the task requires the procedures documented in this skill.
+- Choose this when a host application needs to start an Actor and consume its results. For an existing Actor's output metadata, see apify-generate-output-schema.
 
 # Apify Integration Development
 
@@ -171,10 +170,9 @@ Support for integration questions: `integrations@apify.com`. Contact us both for
 
 ## Examples
 
-```text
-User: Apply this skill to my current task.
-Assistant: Follow the workflow in this skill, cite limitations, and ask before risky steps.
-```
+> A customer clicks Import in our app. The selected Actor may run for several minutes.
+
+Sketch the asynchronous run lifecycle. Save the run ID, show progress and fetch the dataset after success. Test a failed run and a repeated completion event with a stub so the same import cannot be applied twice.
 
 ## Limitations
 

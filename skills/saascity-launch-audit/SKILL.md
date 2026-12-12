@@ -2,20 +2,20 @@
 name: saascity-launch-audit
 description: Audit homepage launch readiness, filter 1,600+ startup directories by Ahrefs DR and dofollow status via SaaSCity's keyless MCP, and check live directory backlinks.
 license: MIT
-risk: safe
+risk: critical
 author: best-directories
 date_added: 2026-11-27
 metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/saascity-launch-audit/SKILL.md
-  source_commit: 9291f6b905c9a1743dbfed38af174dec1a8e722d
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/saascity-launch-audit"
+  source_commit: 7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/saascity-launch-audit"
   upstream_name: saascity-launch-audit
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-12T07:41:17Z"
+  synced_at: "2026-12-12T17:58:47Z"
   upstream_category: marketing
   upstream_tags: marketing, seo, launch, directories, backlinks, mcp
 ---
@@ -41,6 +41,8 @@ Distinct from existing catalog skills:
 
 ## Prerequisites
 
+For a readiness review use public launch material only. Do not submit a listing, share a contact address or start paid promotion on the strength of an audit request.
+
 - A production custom-domain `https://` URL for the product being launched (or a live directory listing URL for backlink checks).
 - Network access to `https://saascity.io/api/mcp` (keyless Streamable HTTP MCP server; no API key, OAuth, or account required; per-IP rate limits apply).
 - Optional MCP client configuration in Claude Code, Cursor, Windsurf, or Codex:
@@ -55,7 +57,7 @@ Distinct from existing catalog skills:
 }
 ```
 
-- See [references/mcp-tools.md](https://github.com/sickn33/agentic-awesome-skills/blob/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/saascity-launch-audit/references/mcp-tools.md) for full tool schemas and arguments.
+- See [references/mcp-tools.md](https://github.com/sickn33/agentic-awesome-skills/blob/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/saascity-launch-audit/references/mcp-tools.md) for full tool schemas and arguments.
 
 ## How It Works
 
@@ -108,7 +110,7 @@ Expected result:
 
 ## Safety and side effects
 
-- **Read-only by default (`risk: safe`):** `check_launch_readiness`, `recommend_launch_directories`, `find_launch_directories`, `get_launch_directory`, `check_badge`, `get_submission_status`, and `check_backlink` make read-only requests to `https://saascity.io/api/mcp`, which fetches only the public URLs supplied by the user.
+- **Read-only by default (`risk: critical`):** `check_launch_readiness`, `recommend_launch_directories`, `find_launch_directories`, `get_launch_directory`, `check_badge`, `get_submission_status`, and `check_backlink` make read-only requests to `https://saascity.io/api/mcp`, which fetches only the public URLs supplied by the user.
 - **Explicit confirmation for writes:** Never call `submit_project` without explicit user approval. Even when called, `submit_project` only creates an invisible expiring draft (`claimUrl`); no listing is published and no payment occurs without human sign-in and form submission in the browser.
 - **No CAPTCHA bypasses or credential handling:** Never bypass CAPTCHAs, OAuth walls, or email verifications, and never transmit secrets or `.env` values to any endpoint.
 - **Affiliation disclosure:** Authored by the SaaSCity / `best-directories` maintainers; the MCP endpoint is free and keyless, and a separate paid full kit is linked as optional reference material.

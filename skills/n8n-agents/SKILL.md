@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/n8n-agents/SKILL.md
-  source_commit: 9291f6b905c9a1743dbfed38af174dec1a8e722d
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/n8n-agents"
+  source_commit: 7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/n8n-agents"
   upstream_name: n8n-agents
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-12T07:41:17Z"
+  synced_at: "2026-12-12T17:58:47Z"
 ---
 
 # n8n Agents
@@ -67,15 +67,19 @@ The Agent has a **main input** (the prompt / user message) and up to four **sub-
 
 A sub-node connects FROM itself TO the agent. In workflow JSON the connection lives on the **sub-node**, keyed by the `ai_*` type:
 
+Merge these entries into the workflow’s `connections` object.
+
 ```json
-"Main LLM": {
-  "ai_languageModel": [[{ "node": "AI Agent", "type": "ai_languageModel", "index": 0 }]]
-},
-"Simple Memory": {
-  "ai_memory": [[{ "node": "AI Agent", "type": "ai_memory", "index": 0 }]]
-},
-"Search customer DB": {
-  "ai_tool": [[{ "node": "AI Agent", "type": "ai_tool", "index": 0 }]]
+{
+  "Main LLM": {
+    "ai_languageModel": [[{ "node": "AI Agent", "type": "ai_languageModel", "index": 0 }]]
+  },
+  "Simple Memory": {
+    "ai_memory": [[{ "node": "AI Agent", "type": "ai_memory", "index": 0 }]]
+  },
+  "Search customer DB": {
+    "ai_tool": [[{ "node": "AI Agent", "type": "ai_tool", "index": 0 }]]
+  }
 }
 ```
 

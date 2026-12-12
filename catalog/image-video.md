@@ -2,11 +2,12 @@
 
 > Image generation, editing, video production, animation and audio.
 
-[Back to the catalog](../README.md) · 113 skills
+[Back to the catalog](../README.md) · 114 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
 | [`slack-gif-creator`](../skills/slack-gif-creator/SKILL.md) | Knowledge and utilities for creating animated GIFs optimized for Slack. Provides constraints, validation tools, and animation concepts. Use when users request animated GIFs for Sla | core | 93 | Apache-2.0 |
+| [`shot-sheet-qc`](../skills/shot-sheet-qc/SKILL.md) | Use when producing a rendered video that has to match a plan — a narrated documentary, explainer, or demo built in Remotion or any MP4 pipeline. Lock the ingredients, write a timed | core | 85 | MIT |
 | [`data-processing-nemo-curator`](../skills/data-processing-nemo-curator/SKILL.md) | GPU-accelerated data curation for LLM training. Supports text/image/video/audio. Features fuzzy deduplication (16× faster), quality filtering (30+ heuristics), semantic deduplicati | community | 80 | MIT |
 | [`generate-image`](../skills/generate-image/SKILL.md) | Generate or edit images using AI models (FLUX, Gemini). Use for general-purpose image generation including photos, illustrations, artwork, visual assets, concept art, and any image | community | 80 | MIT |
 | [`histolab`](../skills/histolab/SKILL.md) | Digital pathology image processing toolkit for whole slide images (WSI). Use this skill when working with histopathology slides, processing H&E or IHC stained tissue images, extrac | community | 80 | MIT |
@@ -26,7 +27,6 @@
 | [`marp-slide`](../skills/marp-slide/SKILL.md) | Create professional Marp presentation slides with 7 beautiful themes (default, minimal, colorful, dark, gradient, tech, business). Use when users request slide creation, presentati | community | 74 | MIT |
 | [`gh-image`](../skills/gh-image/SKILL.md) | Upload local images to GitHub and get canonical user-attachments embed URLs; use when asked to attach a screenshot to a PR, issue, or comment, or to embed before/after images in a | bulk | 70 | MIT |
 | [`image-enhancer`](../skills/image-enhancer/SKILL.md) | Improves the quality of images, especially screenshots, by enhancing resolution, sharpness, and clarity. Perfect for preparing images for presentations, documentation, or social me | community | 70 | MIT |
-| [`makepad-2-0-animation`](../skills/makepad-2-0-animation/SKILL.md) | Makepad 2.0 guidance for animation; use when building or debugging Makepad UI code. | bulk | 70 | MIT |
 | [`video-downloader`](../skills/video-downloader/SKILL.md) | Downloads videos from YouTube and other platforms for offline viewing, editing, or archival. Handles various formats and quality options. | community | 70 | MIT |
 | [`image-ocr`](../skills/image-ocr/SKILL.md) | Read the text in images (screenshots, scans, document photos) with the AssetFeed OCR model. Use when given an image file or URL and asked for its text. Up to 8 images per request. | bulk | 68 | MIT |
 | [`riffkit`](../skills/riffkit/SKILL.md) | Create short videos with Riffkit: Adapt a source formula, Swap approved footage, or generate from an idea. Use for UGC ads and localized video; requires an account and render appro | bulk | 68 | MIT |
@@ -55,6 +55,7 @@
 | [`beatra-ai-video-studio`](../skills/beatra-ai-video-studio/SKILL.md) | Install and use the official Beatra AI Video Studio package, pinned by digest, for paid text-to-video, image-to-video, and video edit or extend jobs on the hosted Beatra service. | bulk | 60 | MIT-0 |
 | [`ecommerce-listing-image-set`](../skills/ecommerce-listing-image-set/SKILL.md) | Install and use the official Ecommerce Product Images package, pinned by digest, for paid hosted work on the Beatra service. | bulk | 60 | MIT-0 |
 | [`face-search`](../skills/face-search/SKILL.md) | Find every photo a person appears in from one selfie with the SightRadar face search API. Use to index an event or gallery into a collection, then search it by selfie. | bulk | 60 | MIT |
+| [`makepad-2-0-animation`](../skills/makepad-2-0-animation/SKILL.md) | Implement Makepad 2.0 widget transitions and animator states using the syntax supported by the installed revision. | bulk | 60 | MIT |
 | [`martllm-media`](../skills/martllm-media/SKILL.md) | Generate images and videos through MartLLM's media API with live model discovery, a free price quote, a hard cost cap and bounded job polling. | bulk | 60 | MIT |
 | [`md2video-audio`](../skills/md2video-audio/SKILL.md) | Convert Markdown documents into narrated MP4 videos with synchronized visuals and voice narration. | bulk | 60 | Apache-2.0 |
 | [`minicut-film-studio`](../skills/minicut-film-studio/SKILL.md) | Install and use the official MiniCut film studio skill, pinned by commit, to make multi-shot AI short films with the paid MiniCut CLI. | bulk | 60 | MIT |
@@ -84,7 +85,6 @@
 | [`seek-and-analyze-video`](../skills/seek-and-analyze-video/SKILL.md) | Seek and analyze video content using Memories.ai Large Visual Memory Model for persistent video intelligence | bulk | 58 | MIT |
 | [`sync-lipsync`](../skills/sync-lipsync/SKILL.md) | Lip-sync an existing video of a real person to new audio or a typed script with sync. labs through its hosted MCP server, quoting the cost and waiting for approval first. | bulk | 58 | MIT |
 | [`veida-image-studio`](../skills/veida-image-studio/SKILL.md) | Compose structured text-to-image and photo-edit prompts, and connect MCP-capable agents to the hosted Veida AI endpoint for image generation and photo editing. | bulk | 58 | MIT |
-| [`remotion-render`](../skills/remotion-render/SKILL.md) | Export a Remotion video | bulk | 57 | MIT |
 | [`faster-whisper-karaoke-silence-cutter`](../skills/faster-whisper-karaoke-silence-cutter/SKILL.md) | Trim dead air (>0.35s pauses) with breath padding and generate 9:16 safe-zone word-highlighted ASS karaoke captions locally using faster-whisper (MIT) and FFmpeg. | bulk | 56 | MIT |
 | [`generate-nanobanana`](../skills/generate-nanobanana/SKILL.md) | Generate and edit images/video with Google's Gemini media models (Nano Banana 2/Pro, Gemini Omni Flash), with cost-approval gates, reference-image support, and a prompt/output log | bulk | 56 | MIT |
 | [`imagera-media`](../skills/imagera-media/SKILL.md) | Generate or edit images, video clips, voiceovers and music through the hosted Imagera MCP server, quoting the credit cost and getting approval before each paid call. | bulk | 56 | MIT |
@@ -94,7 +94,8 @@
 | [`animated-github-profile`](../skills/animated-github-profile/SKILL.md) | Build high-impact, animated GitHub profile READMEs that play like mini-movies using pure SVG, CSS, and SMIL animations. Covers dark/light theme switching, swinging lanyard ID badge | bulk | 55 | MIT |
 | [`atlas-cloud-media`](../skills/atlas-cloud-media/SKILL.md) | Generate Atlas Cloud images and videos through its asynchronous media API with schema-first model selection and credential-safe polling. | bulk | 55 | MIT |
 | [`favicon`](../skills/favicon/SKILL.md) | Generate favicons from a source image | bulk | 55 | MIT |
-| [`image-studio`](../skills/image-studio/SKILL.md) | Studio de geracao de imagens inteligente — roteamento automatico entre ai-studio-image (fotos humanizadas/influencer) e stability-ai (arte/ ilustracao/edicao). Detecta o tipo de im | bulk | 55 | MIT |
+| [`image-studio`](../skills/image-studio/SKILL.md) | Escolha um gerador de imagens disponível conforme o estilo solicitado, as permissões e o orçamento. Confirme o destino antes de enviar arquivos privados. | bulk | 55 | MIT |
+| [`remotion-render`](../skills/remotion-render/SKILL.md) | Export a Remotion video | bulk | 55 | MIT |
 | [`youtube-notetaker`](../skills/youtube-notetaker/SKILL.md) | Turn YouTube talks into local study notes with slides, transcripts, editable annotations, and a markdown-backed viewer. | bulk | 55 | MIT |
 | [`ai-video-pricing`](../skills/ai-video-pricing/SKILL.md) | Query live AI video model pricing, direct API floors, and 1x-3x retry-adjusted cost-per-clip budgets using AIVideoWatch MCP or REST API. | bulk | 54 | CC-BY-4.0 |
 | [`cutline-drops`](../skills/cutline-drops/SKILL.md) | Check public short-video metrics, flag unusual engagement and estimate clipping payouts with Cutline MCP. Paid x402 verification requires explicit approval. | bulk | 54 | MIT |

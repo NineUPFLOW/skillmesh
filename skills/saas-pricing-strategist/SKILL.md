@@ -10,19 +10,18 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/saas-pricing-strategist/SKILL.md
-  source_commit: 9291f6b905c9a1743dbfed38af174dec1a8e722d
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/saas-pricing-strategist"
+  source_commit: 7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/saas-pricing-strategist"
   upstream_name: saas-pricing-strategist
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-12T07:41:17Z"
+  synced_at: "2026-12-12T17:58:47Z"
   upstream_tags: saas, pricing, strategy, monetization, business, analytics
 ---
 
 ## When to Use
-- Use when this upstream workflow matches the user's stated goal.
-- Use when the task requires the procedures documented in this skill.
+- Use when a SaaS team needs to choose a value metric and turn customer segments into concrete pricing tiers.
 
 # SaaS Pricing Strategist
 
@@ -160,10 +159,9 @@ When testing pricing changes:
 
 ## Examples
 
-```text
-User: Apply this skill to my current task.
-Assistant: Follow the workflow in this skill, cite limitations, and ask before risky steps.
-```
+> Small teams stop upgrading when we switch from flat pricing to per-seat pricing.
+
+Compare usage and invoices for representative team sizes. Identify where the price jumps, propose a testable alternative and define conversion and retention guardrails.
 
 ## Limitations
 

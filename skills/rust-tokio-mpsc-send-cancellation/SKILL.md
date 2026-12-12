@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/rust-tokio-mpsc-send-cancellation/SKILL.md
-  source_commit: 9291f6b905c9a1743dbfed38af174dec1a8e722d
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/rust-tokio-mpsc-send-cancellation"
+  source_commit: 7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/rust-tokio-mpsc-send-cancellation"
   upstream_name: rust-tokio-mpsc-send-cancellation
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-12T07:41:17Z"
+  synced_at: "2026-12-12T17:58:47Z"
   upstream_category: development
   upstream_tags: rust, tokio, mpsc, cancellation, testing
 ---
@@ -44,7 +44,7 @@ metadata:
 
 ## Example
 
-Run [Keep the message on cancellation](https://github.com/sickn33/agentic-awesome-skills/blob/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/rust-tokio-mpsc-send-cancellation/references/keep-the-message-on-cancel.md). A full channel cancels an owned send and a drop counter records the loss. The reservation path retains the payload, delivers it once on retry, and returns it when the receiver closes.
+Run [Keep the message on cancellation](https://github.com/sickn33/agentic-awesome-skills/blob/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/rust-tokio-mpsc-send-cancellation/references/keep-the-message-on-cancel.md). A full channel cancels an owned send and a drop counter records the loss. The reservation path retains the payload, delivers it once on retry, and returns it when the receiver closes.
 
 ## Limitations
 

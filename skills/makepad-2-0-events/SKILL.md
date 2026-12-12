@@ -1,6 +1,6 @@
 ---
 name: makepad-2-0-events
-description: "Makepad 2.0 guidance for events; use when building or debugging Makepad UI code."
+description: Trace Makepad 2.0 widget actions, event routing and handlers when input does not reach the expected component.
 license: MIT
 risk: unknown
 date_added: 2026-09-21
@@ -8,13 +8,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/makepad-2-0-events/SKILL.md
-  source_commit: 9291f6b905c9a1743dbfed38af174dec1a8e722d
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/makepad-2-0-events"
+  source_commit: 7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/makepad-2-0-events"
   upstream_name: makepad-2-0-events
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-12T07:41:17Z"
+  synced_at: "2026-12-12T17:58:47Z"
 ---
 
 ## Limitations
@@ -505,4 +505,4 @@ self.ui.radio_button(cx, ids!(option_a))          // -> RadioButtonRef
 
 ### Nested widget access with ids!
 
-See [references/extended-guide.md](https://github.com/sickn33/agentic-awesome-skills/blob/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/makepad-2-0-events/references/extended-guide.md) for nested access patterns.
+See [references/extended-guide.md](https://github.com/sickn33/agentic-awesome-skills/blob/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/makepad-2-0-events/references/extended-guide.md) for nested access patterns.

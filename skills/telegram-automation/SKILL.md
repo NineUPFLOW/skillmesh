@@ -8,13 +8,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/telegram-automation/SKILL.md
-  source_commit: 9291f6b905c9a1743dbfed38af174dec1a8e722d
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/telegram-automation"
+  source_commit: 7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/telegram-automation"
   upstream_name: telegram-automation
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-12T07:41:18Z"
+  synced_at: "2026-12-12T17:58:47Z"
 ---
 
 # Telegram Automation via Rube MCP
@@ -231,7 +231,7 @@ Automate Telegram operations through Composio's Telegram toolkit via Rube MCP.
 | Answer callback | TELEGRAM_ANSWER_CALLBACK_QUERY | callback_query_id |
 
 ## When to Use
-This skill is applicable to execute the workflow or actions described in the overview.
+Use the Telegram connection in Rube MCP to prepare messages, photos or documents for an approved chat. Confirm the account and scope before making changes.
 
 ## Limitations
 - Use this skill only when the task clearly matches the scope described above.

@@ -8,13 +8,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/fal-upscale/SKILL.md
-  source_commit: 9291f6b905c9a1743dbfed38af174dec1a8e722d
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/fal-upscale"
+  source_commit: 7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/fal-upscale"
   upstream_name: fal-upscale
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-12T07:41:17Z"
+  synced_at: "2026-12-12T17:58:47Z"
 ---
 
 # Fal Upscale
@@ -25,7 +25,7 @@ Upscale and enhance image and video resolution using AI
 
 ## When to Use This Skill
 
-Use this skill when you need to work with upscale and enhance image and video resolution using ai.
+Use when increasing the resolution of an image or video with a fal model. Check upload permissions and price first.
 
 ## Procedure
 

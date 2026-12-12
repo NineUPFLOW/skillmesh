@@ -2,7 +2,7 @@
 
 > REST, GraphQL, gRPC, auth, queues, microservices and server-side architecture.
 
-[Back to the catalog](../README.md) · 266 skills
+[Back to the catalog](../README.md) · 267 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -101,7 +101,6 @@
 | [`convex`](../skills/convex/SKILL.md) | Convex reactive backend expert: schema design, TypeScript functions, real-time subscriptions, auth, file storage, scheduling, and deployment. | community | 65 | MIT |
 | [`dbos-golang`](../skills/dbos-golang/SKILL.md) | Guide for building reliable, fault-tolerant Go applications with DBOS durable workflows. Use when adding DBOS to existing Go code, creating workflows and steps, or using queues for | bulk | 65 | MIT |
 | [`dbos-typescript`](../skills/dbos-typescript/SKILL.md) | Guide for building reliable, fault-tolerant TypeScript applications with DBOS durable workflows. Use when adding DBOS to existing TypeScript code, creating workflows and steps, or | bulk | 65 | MIT |
-| [`devcontainer-setup`](../skills/devcontainer-setup/SKILL.md) | Creates devcontainers with Claude Code, language-specific tooling (Python/Node/Rust/Go), and persistent volumes. Use when adding devcontainer support to a project, setting up isola | bulk | 65 | MIT |
 | [`django-perf-review`](../skills/django-perf-review/SKILL.md) | Django performance code review. Use when asked to "review Django performance", "find N+1 queries", "optimize Django", "check queryset performance", "database performance", "Django | bulk | 65 | Apache-2.0 |
 | [`dotnet-backend`](../skills/dotnet-backend/SKILL.md) | Build ASP.NET Core 8+ backend services with EF Core, auth, background jobs, and production API patterns. | community | 65 | MIT |
 | [`fastapi-endpoint`](../skills/fastapi-endpoint/SKILL.md) | Plan and build production-ready FastAPI endpoints with async SQLAlchemy, Pydantic v2 models, dependency injection for auth, and pytest tests. Uses interview-driven planning to clar | community | 65 | MIT |
@@ -129,10 +128,11 @@
 | [`rust-yrs-shared-map-identity`](../skills/rust-yrs-shared-map-identity/SKILL.md) | Use when Rust Yrs replicas converge but lose offline edits after creating nested shared maps independently, or when designing shared map initialization. | bulk | 64 | MIT |
 | [`tavily-web`](../skills/tavily-web/SKILL.md) | Web search, content extraction, crawling, and research capabilities using Tavily API | community | 64 | MIT |
 | [`us-property-data`](../skills/us-property-data/SKILL.md) | Use when a task needs real U.S. residential property data: valuation, listings, price or tax history, schools, or a zillow.com URL. | bulk | 64 | MIT-0 |
+| [`api-designer`](../skills/api-designer/SKILL.md) | Design a REST API from requirements. Use for resource boundaries, endpoint contracts, pagination, errors and request or response examples. | bulk | 63 | MIT |
 | [`dbos-python`](../skills/dbos-python/SKILL.md) | Guide for building reliable, fault-tolerant Python applications with DBOS durable workflows. Use when adding DBOS to existing Python code, creating workflows and steps, or using qu | bulk | 63 | MIT |
 | [`gemini-omni-flash-api`](../skills/gemini-omni-flash-api/SKILL.md) | Use this skill for generative video editing, text-to-video, image-referenced video generation, and first-frame-to-video transition animations using the official google-genai SDK. | bulk | 63 | Apache-2.0 |
 | [`backend-architect`](../skills/backend-architect/SKILL.md) | Expert backend architect specializing in scalable API design, microservices architecture, and distributed systems. | community | 62 | MIT |
-| [`backend-development-feature-development`](../skills/backend-development-feature-development/SKILL.md) | Orchestrate end-to-end backend feature development from requirements to deployment. Use when coordinating multi-phase feature delivery across teams and services. | bulk | 62 | MIT |
+| [`backend-development-feature-development`](../skills/backend-development-feature-development/SKILL.md) | Plan and implement a backend feature across services, storage and rollout stages. Use for service contracts, migrations and compatibility checks. | bulk | 62 | MIT |
 | [`django-pro`](../skills/django-pro/SKILL.md) | Master Django 5.x with async views, DRF, Celery, and Django Channels. Build scalable web applications with proper architecture, testing, and deployment. | community | 62 | MIT |
 | [`fastapi-pro`](../skills/fastapi-pro/SKILL.md) | Build high-performance async APIs with FastAPI, SQLAlchemy 2.0, and Pydantic V2. Master microservices, WebSockets, and modern Python async patterns. | community | 62 | MIT |
 | [`figmamcp`](../skills/figmamcp/SKILL.md) | Use when reading or editing a Figma file through the figmamcp server — inspecting nodes; creating or modifying shapes, frames, text, styles, variables, components, instances, annot | community | 62 | MIT |
@@ -150,6 +150,7 @@
 | [`gemini-interactions-api`](../skills/gemini-interactions-api/SKILL.md) | Build with the Gemini Interactions API for text, chat, multimodal generation, streaming, managed or background agents, function calling, structured output, and generateContent migr | bulk | 60 | Apache-2.0 |
 | [`go-in-depth`](../skills/go-in-depth/SKILL.md) | Go in depth harness — fan-out web searches, fetch sources, adversarially verify claims, synthesize a cited report. | bulk | 60 | MIT |
 | [`mailtrap-sending-emails`](../skills/mailtrap-sending-emails/SKILL.md) | Configure or troubleshoot Mailtrap live email sending with Email API, SMTP, transactional streams, bulk streams, or batches. | bulk | 60 | MIT |
+| [`makepad-2-0-widgets`](../skills/makepad-2-0-widgets/SKILL.md) | Choose and configure Makepad 2.0 widgets, including virtualized lists, using the installed widget API. | bulk | 60 | MIT |
 | [`native-data-fetching`](../skills/native-data-fetching/SKILL.md) | Use when implementing or debugging ANY network request, API call, or data fetching. Covers fetch API, React Query, SWR, error handling, caching, offline support, and Expo Router da | bulk | 60 | MIT |
 | [`placecall`](../skills/placecall/SKILL.md) | Place real outbound phone calls to US businesses through the PlaceCall API: book, ask, get quotes, then read the outcome and transcript. | bulk | 60 | MIT |
 | [`soroban-storage-ttl-lifecycle`](../skills/soroban-storage-ttl-lifecycle/SKILL.md) | Soroban ledger state rent and TTL extension register: live state tracking, bump thresholds, rent fee reserves, and archive boundaries. | bulk | 60 | MIT |
@@ -172,7 +173,6 @@
 | [`laravel-expert`](../skills/laravel-expert/SKILL.md) | Senior Laravel Engineer role for production-grade, maintainable, and idiomatic Laravel solutions. Focuses on clean architecture, security, performance, and modern standards (Larave | community | 57 | MIT |
 | [`ruby-pro`](../skills/ruby-pro/SKILL.md) | Write idiomatic Ruby code with metaprogramming, Rails patterns, and performance optimization. Specializes in Ruby on Rails, gem development, and testing frameworks. | community | 57 | MIT |
 | [`server-management`](../skills/server-management/SKILL.md) | Server management principles and decision-making. Process management, monitoring strategy, and scaling decisions. Teaches thinking, not commands. | community | 57 | MIT |
-| [`api-integration-architect`](../skills/api-integration-architect/SKILL.md) | Design, implement, debug, and optimize API integrations with expert-level patterns for REST, GraphQL, webhooks, and authentication flows. | bulk | 56 | MIT |
 | [`2slides-ppt-generator`](../skills/2slides-ppt-generator/SKILL.md) | AI-powered presentation generation via the 2slides API — create slides from text, match a reference image style, summarize documents into decks, add AI voice narration, and export | bulk | 55 | MIT |
 | [`agentflow`](../skills/agentflow/SKILL.md) | Orchestrate autonomous AI development pipelines through your Kanban board (Asana, GitHub Projects, Linear). Manages multi-worker Claude Code dispatch, deterministic quality gates, | bulk | 55 | MIT |
 | [`api-endpoint-builder`](../skills/api-endpoint-builder/SKILL.md) | Builds reviewable REST API endpoint scaffolds with validation, error handling, authentication, and documentation. Follows best practices for security and scalability. | bulk | 55 | MIT |
@@ -183,6 +183,7 @@
 | [`azure-servicebus-rust`](../skills/azure-servicebus-rust/SKILL.md) | Azure Service Bus library for Rust. Send and receive messages using queues, topics, and subscriptions. Triggers: "service bus rust", "ServiceBusClient rust", "send message serviceb | bulk | 55 | MIT |
 | [`azure-storage-queue-rust`](../skills/azure-storage-queue-rust/SKILL.md) | Azure Queue Storage library for Rust. Send, receive, and manage queue messages. Triggers: "queue storage rust", "QueueClient rust", "send message rust", "receive messages rust", "Q | bulk | 55 | MIT |
 | [`cowork-to-code-bridge`](../skills/cowork-to-code-bridge/SKILL.md) | Use an already-installed, independently verified cowork-to-code bridge to run narrowly approved actions on the user's own macOS, Linux, or WSL2 machine through a local file queue. | bulk | 55 | MIT |
+| [`devcontainer-setup`](../skills/devcontainer-setup/SKILL.md) | Draft a new devcontainer configuration for Python, Node, Rust or Go projects. Covers editor settings, language features and persistent volumes. The upstream template and setup help | bulk | 55 | MIT |
 | [`file-path-traversal`](../skills/file-path-traversal/SKILL.md) | Identify and exploit file path traversal (directory traversal) vulnerabilities that allow attackers to read arbitrary files on the server, potentially including sensitive configura | bulk | 55 | MIT |
 | [`fp-async`](../skills/fp-async/SKILL.md) | Practical async patterns using TaskEither - clean pipelines instead of try/catch hell, with real API examples | bulk | 55 | MIT |
 | [`hugging-face-papers`](../skills/hugging-face-papers/SKILL.md) | Look up and read Hugging Face paper pages in markdown, and use the papers API for structured metadata such as authors, linked models/datasets/spaces, Github repo and project page. | bulk | 55 | Apache-2.0 |
@@ -196,6 +197,7 @@
 | [`systems-programming-rust-project`](../skills/systems-programming-rust-project/SKILL.md) | You are a Rust project architecture expert specializing in scaffolding production-ready Rust applications. Generate complete project structures with cargo tooling, proper module or | bulk | 55 | MIT |
 | [`whatsapp-cloud-api`](../skills/whatsapp-cloud-api/SKILL.md) | Integracao com WhatsApp Business Cloud API (Meta). Mensagens, templates, webhooks HMAC-SHA256, automacao de atendimento. Boilerplates Node.js e Python. | bulk | 55 | MIT |
 | [`api-analyzer`](../skills/api-analyzer/SKILL.md) | Validates whether an API request is correct based on provided inputs (method, URL, headers, body, auth, query params). | bulk | 54 | MIT |
+| [`api-integration-architect`](../skills/api-integration-architect/SKILL.md) | Design, implement, debug, and optimize API integrations with expert-level patterns for REST, GraphQL, webhooks, and authentication flows. | bulk | 54 | MIT |
 | [`azure-storage-queue-ts`](../skills/azure-storage-queue-ts/SKILL.md) | Azure Queue Storage JavaScript/TypeScript SDK (@azure/storage-queue) for message queue operations. Use for sending, receiving, peeking, and deleting messages in queues. | bulk | 54 | MIT |
 | [`dotnet-architect`](../skills/dotnet-architect/SKILL.md) | Expert .NET backend architect specializing in C#, ASP.NET Core, Entity Framework, Dapper, and enterprise application patterns. | bulk | 54 | MIT |
 | [`modern-java-guidance`](../skills/modern-java-guidance/SKILL.md) | Guides agents to write Java 17/21+ and Spring Boot 3.x+ code with version detection and the mjg CLI scanner instead of Java 8 and Boot 2.x patterns. | bulk | 54 | MIT |
@@ -203,7 +205,6 @@
 | [`reference-builder`](../skills/reference-builder/SKILL.md) | Creates exhaustive technical references and API documentation. Generates comprehensive parameter listings, configuration guides, and searchable reference materials. | bulk | 54 | MIT |
 | [`takeout-coupon`](../skills/takeout-coupon/SKILL.md) | Call takeout coupon API to fetch hidden coupon lists, red packets and aggregated redemption pages for platforms (Meituan, Taobao Flash/Ele.me, JD.com). Returns coupon codes and red | bulk | 54 | MIT |
 | [`trip-coupon`](../skills/trip-coupon/SKILL.md) | Call trip/travel coupon API to fetch travel coupons including DiDi ride-hailing gift packages and hotel coupon bundles. Returns coupon links and QR code images for users to redeem | bulk | 54 | MIT |
-| [`api-designer`](../skills/api-designer/SKILL.md) | Generates complete, production-ready REST API endpoint specifications for any system or domain the user describes. | bulk | 53 | MIT |
 | [`go-rust-reverse`](../skills/go-rust-reverse/SKILL.md) | Reverse engineer stripped Go and Rust binaries: runtime recognition, pclntab/module metadata recovery, panic-string analysis, and idiomatic decompilation strategies. | bulk | 53 | MIT |
 | [`junta-leiloeiros`](../skills/junta-leiloeiros/SKILL.md) | Consulta e coleta assistida de registros públicos de leiloeiros nas 27 rotas estaduais; cobertura e atualidade exigem validação. Scraper multi-UF, banco SQLite, API FastAPI e expor | bulk | 53 | MIT |
 | [`neon-functions`](../skills/neon-functions/SKILL.md) | Long-running, serverless Node.js HTTP functions deployed onto your Neon branch, with DATABASE_URL injected automatically and compute that runs next to your data. | bulk | 53 | Apache-2.0 |

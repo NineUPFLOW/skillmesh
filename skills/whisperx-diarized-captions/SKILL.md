@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/whisperx-diarized-captions/SKILL.md
-  source_commit: 9291f6b905c9a1743dbfed38af174dec1a8e722d
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/whisperx-diarized-captions"
+  source_commit: 7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/whisperx-diarized-captions"
   upstream_name: whisperx-diarized-captions
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-12T07:41:18Z"
+  synced_at: "2026-12-12T17:58:48Z"
   upstream_category: media
   upstream_tags: whisperx, ffmpeg, diarization, subtitles, captions, podcast, youtube-shorts, video
 ---
@@ -116,6 +116,8 @@ Illustrative expected result:
 ```
 
 ## Limitations
+
+Speaker clusters are provisional labels. Do not infer identity or sensitive traits from a voice. Check overlapping speech and speaker changes manually with authorized audio, and keep intermediate tracks private.
 
 - Running `--model large-v2 --diarize` on CPU is significantly slower than NVIDIA CUDA; on CPU-only machines, prefer `--model small --compute_type int8` for shorter clips or run diarization only when multi-speaker attribution is required.
 - Speaker diarization via `pyannote` requires a user-owned Hugging Face token (`HF_TOKEN`) and manual acceptance of model terms on Hugging Face; without it, WhisperX still performs word-level forced alignment without speaker labels.

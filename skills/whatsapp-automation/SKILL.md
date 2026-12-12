@@ -8,13 +8,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/whatsapp-automation/SKILL.md
-  source_commit: 9291f6b905c9a1743dbfed38af174dec1a8e722d
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/whatsapp-automation"
+  source_commit: 7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/whatsapp-automation"
   upstream_name: whatsapp-automation
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-12T07:41:18Z"
+  synced_at: "2026-12-12T17:58:48Z"
 ---
 
 # WhatsApp Business Automation via Rube MCP
@@ -230,7 +230,7 @@ Require explicit user authorization for the intended recipients/content, verify 
 | Check template status | WHATSAPP_GET_TEMPLATE_STATUS | template_id |
 
 ## When to Use
-This skill is applicable to execute the workflow or actions described in the overview.
+Use the WhatsApp Business connection in Rube MCP to prepare a text or template message for an approved recipient. Confirm the account and scope before making changes.
 
 ## Limitations
 - Use this skill only when the task clearly matches the scope described above.

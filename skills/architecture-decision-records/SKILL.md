@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: wshobson/agents
   source_path: plugins/documentation-generation/skills/architecture-decision-records/SKILL.md
-  source_commit: 5f9deaac0f4162d47171d2ba67981ef7ddac9252
-  source_url: "https://github.com/wshobson/agents/tree/5f9deaac0f4162d47171d2ba67981ef7ddac9252/plugins/documentation-generation/skills/architecture-decision-records"
+  source_commit: 36715e2bc3094d584612ec4cf91d290bfb526ac8
+  source_url: "https://github.com/wshobson/agents/tree/36715e2bc3094d584612ec4cf91d290bfb526ac8/plugins/documentation-generation/skills/architecture-decision-records"
   upstream_name: architecture-decision-records
   upstream_license: MIT
   attribution: wshobson
   tier: core
-  synced_at: "2026-12-12T07:40:51Z"
+  synced_at: "2026-12-12T17:58:17Z"
 ---
 
 # Architecture Decision Records
@@ -56,9 +56,9 @@ Proposed → Accepted → Deprecated → Superseded
            Rejected
 ```
 
-Before drafting a standard, lightweight, or Y-statement ADR, read [decision templates](https://github.com/wshobson/agents/blob/5f9deaac0f4162d47171d2ba67981ef7ddac9252/plugins/documentation-generation/skills/architecture-decision-records/references/decision-templates.md).
+Before drafting a standard, lightweight, or Y-statement ADR, read [decision templates](https://github.com/wshobson/agents/blob/36715e2bc3094d584612ec4cf91d290bfb526ac8/plugins/documentation-generation/skills/architecture-decision-records/references/decision-templates.md).
 
-Before drafting a deprecation ADR or RFC, read [deprecation and RFC templates](https://github.com/wshobson/agents/blob/5f9deaac0f4162d47171d2ba67981ef7ddac9252/plugins/documentation-generation/skills/architecture-decision-records/references/deprecation-rfc-templates.md).
+Before drafting a deprecation ADR or RFC, read [deprecation and RFC templates](https://github.com/wshobson/agents/blob/36715e2bc3094d584612ec4cf91d290bfb526ac8/plugins/documentation-generation/skills/architecture-decision-records/references/deprecation-rfc-templates.md).
 
 ## ADR Management
 

@@ -9,18 +9,17 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/remotion-render/SKILL.md
-  source_commit: 9291f6b905c9a1743dbfed38af174dec1a8e722d
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/remotion-render"
+  source_commit: 7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/remotion-render"
   upstream_name: remotion-render
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-12T07:41:17Z"
+  synced_at: "2026-12-12T17:58:47Z"
 ---
 
 ## When to Use
-- Use when this upstream workflow matches the user's stated goal.
-- Use when the task requires the procedures documented in this skill.
+- Use to export an existing Remotion composition to a video file. Check the composition ID, output path and encoding options first.
 
 ## General rendering strategy
 
@@ -47,10 +46,9 @@ See [Transparent videos](transparent-videos.md) for alpha-compatible codec/pixel
 
 ## Examples
 
-```text
-User: Apply this skill to my current task.
-Assistant: Follow the workflow in this skill, cite limitations, and ask before risky steps.
-```
+> Export the final composition at its existing frame rate without overwriting yesterday's file.
+
+Identify the composition, inspect its duration and frame rate, and choose a new output path. After rendering, verify the encoded dimensions, duration and first and last frames.
 
 ## Limitations
 

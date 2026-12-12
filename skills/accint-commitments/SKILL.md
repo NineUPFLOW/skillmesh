@@ -8,19 +8,21 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/accint-commitments/SKILL.md
-  source_commit: 9291f6b905c9a1743dbfed38af174dec1a8e722d
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/accint-commitments"
+  source_commit: 7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/accint-commitments"
   upstream_name: accint-commitments
   upstream_license: Apache-2.0
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-12T07:41:17Z"
+  synced_at: "2026-12-12T17:58:47Z"
 ---
 
 # commitments
 ## When to Use
 
-Use this skill when you need triage acc's open promises and close them with honest real-world verdicts via acc_act(runtime="outcome").
+Use this skill to triage acc's open promises and close them with honest real-world verdicts via acc_act(runtime="outcome").
+
+<!-- AAS modified the usage guidance on 2026-12-12. -->
 
 
 Routing sugar over the two MCP verbs — no logic lives here.

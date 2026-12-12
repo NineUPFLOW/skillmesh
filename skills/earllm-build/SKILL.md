@@ -3,20 +3,20 @@ name: earllm-build
 description: "Build, maintain, and extend the EarLLM One Android project — a Kotlin/Compose app that connects Bluetooth earbuds to an LLM via voice pipeline."
 license: MIT
 tools: [claude-code, antigravity, cursor, gemini-cli, codex-cli]
-risk: safe
+risk: critical
 author: renat
 date_added: 2026-03-06
 metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/earllm-build/SKILL.md
-  source_commit: 9291f6b905c9a1743dbfed38af174dec1a8e722d
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/earllm-build"
+  source_commit: 7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/earllm-build"
   upstream_name: earllm-build
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-12T07:41:17Z"
+  synced_at: "2026-12-12T17:58:47Z"
   upstream_tags: android, kotlin, bluetooth, llm, voice
 ---
 
@@ -45,9 +45,11 @@ Build, maintain, and extend the EarLLM One Android project — a Kotlin/Compose 
 
 EarLLM One is a multi-module Android app (Kotlin + Jetpack Compose) that captures voice from Bluetooth earbuds, transcribes it, sends it to an LLM, and speaks the response back.
 
+Use a reviewed Gradle wrapper and test fixtures. Confirm the device, microphone access and any remote processing before testing with real audio.
+
 ## Project Location
 
-`C:\Users\renat\earbudllm`
+Locate the authorized EarLLM checkout. Verify the Gradle settings and module names at its root before running any build.
 
 ## Module Dependency Graph
 

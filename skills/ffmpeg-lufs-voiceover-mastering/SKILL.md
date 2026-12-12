@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/ffmpeg-lufs-voiceover-mastering/SKILL.md
-  source_commit: 9291f6b905c9a1743dbfed38af174dec1a8e722d
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/ffmpeg-lufs-voiceover-mastering"
+  source_commit: 7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/ffmpeg-lufs-voiceover-mastering"
   upstream_name: ffmpeg-lufs-voiceover-mastering
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-12T07:41:17Z"
+  synced_at: "2026-12-12T17:58:47Z"
   upstream_category: media
   upstream_tags: ffmpeg, audio, voiceover, lufs, youtube-shorts, podcast, mastering
 ---
@@ -29,6 +29,8 @@ This skill guides an agent through local, broadcast-consistent audio mastering f
 Unlike generic transcription or cloud TTS skills, it operates strictly on local audio files you already possess, avoids single-pass dynamic pumping artifacts, and verifies the exported file's measured loudness (`LUFS`) and true peak (`dBTP`) before finishing.
 
 ## When to Use
+
+Process only authorized voice and music tracks. Keep originals separate and compare the final encoded file against the delivery target. A platform-specific loudness requirement takes precedence over the example target.
 
 - Use when the user asks to normalize, master, or level a voiceover, podcast track, or Shorts narration to `-14 LUFS` (YouTube / TikTok / Reels) or `-16 LUFS` (stereo podcasts).
 - Use when the user wants to blend a spoken voice track with a background music file so the music ducks cleanly underneath speech.

@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/ocfl-inventory-content-manifest-audit/SKILL.md
-  source_commit: 9291f6b905c9a1743dbfed38af174dec1a8e722d
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/ocfl-inventory-content-manifest-audit"
+  source_commit: 7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/ocfl-inventory-content-manifest-audit"
   upstream_name: ocfl-inventory-content-manifest-audit
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-12T07:41:17Z"
+  synced_at: "2026-12-12T17:58:47Z"
   upstream_category: development
   upstream_tags: preservation, validation, offline
 ---
@@ -29,11 +29,11 @@ Resolve a selected OCFL version state by digest and detect contradictory logical
 ## When to Use
 
 - Use when a version snapshot points to a digest that is absent from the object manifest or is not reconstructible as files.
-- Use the linked related guides for upstream creation or deployment workflows.
+- Choose `ocfl-inventory-version-lineage-audit` if the discrepancy concerns version order or the head pointer.
 
 ## Prerequisites
 
-Use Python 3.12 and the standard library with a small authorized local capture. Prepare [the verification block](https://github.com/sickn33/agentic-awesome-skills/blob/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/ocfl-inventory-content-manifest-audit/references/verification.md) and inspect the supported inputs before execution.
+Use Python 3.12 and the standard library with a small authorized local capture. Prepare [the verification block](https://github.com/sickn33/agentic-awesome-skills/blob/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/ocfl-inventory-content-manifest-audit/references/verification.md) and inspect the supported inputs before execution.
 
 ## How It Works
 

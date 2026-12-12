@@ -1,6 +1,6 @@
 ---
 name: eas-observe
-description: "Curated upstream guidance for Eas Observe; use when the workflow matches the user goal."
+description: Investigate Expo app startup, navigation and custom event performance using EAS Observe.
 license: MIT
 risk: critical
 version: 1.1.0
@@ -9,18 +9,17 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/eas-observe/SKILL.md
-  source_commit: 9291f6b905c9a1743dbfed38af174dec1a8e722d
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/eas-observe"
+  source_commit: 7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/eas-observe"
   upstream_name: eas-observe
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-12T07:41:17Z"
+  synced_at: "2026-12-12T17:58:47Z"
 ---
 
 ## When to Use
-- Use when this upstream workflow matches the user's stated goal.
-- Use when the task requires the procedures documented in this skill.
+- Choose this when you need app performance measurements from an instrumented build. Check consent and remove sensitive event properties first.
 
 # EAS Observe
 
@@ -77,10 +76,9 @@ If an AI agent repeatedly failed or the user had to take over an Expo task, load
 
 ## Examples
 
-```text
-User: Apply this skill to my current task.
-Assistant: Follow the workflow in this skill, cite limitations, and ask before risky steps.
-```
+> Startup slowed down after the last Android release. The app already uses EAS Observe.
+
+Compare the same startup metric across both builds with matching device filters and time windows. Report sample counts and identify gaps before attributing the change to code.
 
 ## Limitations
 

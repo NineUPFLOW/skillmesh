@@ -1,6 +1,6 @@
 ---
 name: gdpr-compliance
-description: Implement GDPR data protection requirements. Configure consent management, data subject rights, and privacy by design. Use when processing EU personal data.
+description: Prepare a GDPR evidence review. Map personal data processing, document legal bases and consent, and plan access requests (DSARs) and processor agreement checks.
 license: MIT
 compatibility: "Checklist and framework guidance; no privileged tooling required. Apply controls through your own change process."
 risk: critical
@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/gdpr-compliance/SKILL.md
-  source_commit: 9291f6b905c9a1743dbfed38af174dec1a8e722d
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/gdpr-compliance"
+  source_commit: 7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/gdpr-compliance"
   upstream_name: gdpr-compliance
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-12T07:41:17Z"
+  synced_at: "2026-12-12T17:58:47Z"
   upstream_category: security
 ---
 
@@ -398,11 +398,11 @@ dpa_requirements:
       - Audit and inspection rights for the controller
 
   sub_processor_management:
-    - [ ] List of current sub-processors provided by processor
-    - [ ] Notification mechanism for new sub-processors (contractually agreed notice; no universal 30-day GDPR period)
-    - [ ] Right to object to new sub-processors
-    - [ ] Sub-processors bound by same data protection obligations
-    - [ ] Processor remains liable for sub-processor compliance
+    - "[ ] List of current sub-processors provided by processor"
+    - "[ ] Notification mechanism for new sub-processors (contractually agreed notice; no universal 30-day GDPR period)"
+    - "[ ] Right to object to new sub-processors"
+    - "[ ] Sub-processors bound by same data protection obligations"
+    - "[ ] Processor remains liable for sub-processor compliance"
 
   international_transfers:
     mechanisms:
@@ -411,10 +411,10 @@ dpa_requirements:
       - Adequacy decision (countries deemed adequate by EC)
       - Derogations for specific situations (explicit consent, contract necessity)
     transfer_impact_assessment:
-      - [ ] Assess laws of the destination country
-      - [ ] Evaluate effectiveness of safeguards
-      - [ ] Document supplementary measures if needed
-      - [ ] Review periodically for legal changes
+      - "[ ] Assess laws of the destination country"
+      - "[ ] Evaluate effectiveness of safeguards"
+      - "[ ] Document supplementary measures if needed"
+      - "[ ] Review periodically for legal changes"
 
   dpa_registry:
     track_per_processor:
@@ -430,9 +430,9 @@ dpa_requirements:
 
 ## Contents
 
-- [Data Protection Impact Assessment (DPIA) Template](https://github.com/sickn33/agentic-awesome-skills/blob/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/gdpr-compliance/references/details.md)
-- [GDPR Compliance Checklist](https://github.com/sickn33/agentic-awesome-skills/blob/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/gdpr-compliance/references/details.md)
-- [Best Practices](https://github.com/sickn33/agentic-awesome-skills/blob/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/gdpr-compliance/references/details.md)
+- [Data Protection Impact Assessment (DPIA) Template](https://github.com/sickn33/agentic-awesome-skills/blob/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/gdpr-compliance/references/details.md)
+- [GDPR Compliance Checklist](https://github.com/sickn33/agentic-awesome-skills/blob/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/gdpr-compliance/references/details.md)
+- [Best Practices](https://github.com/sickn33/agentic-awesome-skills/blob/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/gdpr-compliance/references/details.md)
 
 ## When to Use
 

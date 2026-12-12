@@ -10,13 +10,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/antigravity-agent-manager/SKILL.md
-  source_commit: 9291f6b905c9a1743dbfed38af174dec1a8e722d
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/antigravity-agent-manager"
+  source_commit: 7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/antigravity-agent-manager"
   upstream_name: antigravity-agent-manager
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-12T07:41:17Z"
+  synced_at: "2026-12-12T17:58:47Z"
   upstream_category: general
   upstream_tags: agent-manager, orchestration, multi-agent, setup
 ---
@@ -50,7 +50,7 @@ Version, app names/icons and installation layout are version-specific. Verify cu
 ### Step 2: Dual-Workspace Setup
 
 1. Open both the **Antigravity IDE** and **Antigravity 2.0** applications.
-2. Load the same project directory (e.g., `C:/Users/erwinpzocikk/Dev/GroupProjects/intIntercatedraAdmin`) in both apps.
+2. Open the agreed project root in both apps. Keep concurrent edits in separate paths or isolated checkouts.
 3. In the Agent Manager (white icon), configure your Agent pool. Assign specialized roles (e.g., `frontend-agent`, `backend-agent`, `qa-validator`).
 
 ### Step 3: Coordinating Agent Execution

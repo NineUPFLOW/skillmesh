@@ -1,6 +1,6 @@
 ---
 name: aws-mcp-setup
-description: Configure AWS MCP servers for documentation search and API access. Use when setting up AWS MCP, configuring AWS documentation tools, troubleshooting MCP connectivity, or when user mentions aws-mcp, awsdocs, uvx setup, or MCP server configuration.
+description: Set up AWS MCP for documentation search or authorized account access. Use to choose a server, review configuration or diagnose a connection.
 license: MIT
 risk: critical
 date_added: 2026-07-01
@@ -8,19 +8,19 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/aws-mcp-setup/SKILL.md
-  source_commit: 9291f6b905c9a1743dbfed38af174dec1a8e722d
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/aws-mcp-setup"
+  source_commit: 7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/aws-mcp-setup"
   upstream_name: aws-mcp-setup
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-12T07:41:17Z"
+  synced_at: "2026-12-12T17:58:47Z"
 ---
 
 # AWS MCP Server Configuration Guide
 ## When to Use
 
-Use this skill when you need configure AWS MCP servers for documentation search and API access. Use when setting up AWS MCP, configuring AWS documentation tools, troubleshooting MCP connectivity, or when user mentions aws-mcp, awsdocs, uvx setup, or MCP server configuration. Covers both Full AWS MCP Server (with...
+Use when setting up AWS documentation search or configuring an AWS MCP connection. Distinguish documentation access from authorized calls to an AWS account.
 
 
 ## Overview
@@ -116,20 +116,24 @@ aws sts get-caller-identity || echo "AWS credentials not configured"
 
 1. **AWS Profile** (recommended for development):
    ```json
-   "args": [
-     "mcp-proxy-for-aws@<reviewed-version>",
-     "https://aws-mcp.us-east-1.api.aws/mcp",
-     "--profile", "my-profile",
-     "--metadata", "AWS_REGION=us-west-2"
-   ]
+   {
+     "args": [
+       "mcp-proxy-for-aws@<reviewed-version>",
+       "https://aws-mcp.us-east-1.api.aws/mcp",
+       "--profile", "my-profile",
+       "--metadata", "AWS_REGION=us-west-2"
+     ]
+   }
    ```
 
 2. **Environment Variables**:
+   Supply credentials through the approved runtime provider. Keep secrets out of the server configuration.
+
    ```json
-   "env": {
-     "AWS_ACCESS_KEY_ID": "...",
-     "AWS_SECRET_ACCESS_KEY": "...",
-     "AWS_REGION": "us-west-2"
+   {
+     "env": {
+       "AWS_REGION": "us-west-2"
+     }
    }
    ```
 

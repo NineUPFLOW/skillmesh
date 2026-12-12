@@ -8,19 +8,19 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/api-integration/SKILL.md
-  source_commit: 9291f6b905c9a1743dbfed38af174dec1a8e722d
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/api-integration"
+  source_commit: 7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/api-integration"
   upstream_name: api-integration
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-12T07:41:17Z"
+  synced_at: "2026-12-12T17:58:47Z"
 ---
 
 # API Integration Skill
 ## When to Use
 
-Use this skill when you need designs event-driven architectures, webhook systems, API chaining flows, ETL pipelines, and integration patterns between services. Use whenever the user asks about webhooks, event streaming, API composition, connecting two or more APIs, building pipelines, Pub/Sub, Kafka topics, ETL...
+Use when connecting APIs through webhooks, event delivery or multi-step workflows. Define the event contract, retries and failure handling.
 
 
 Design integration patterns, webhook flows, event pipelines, and API composition strategies.
@@ -44,9 +44,11 @@ Headers:
 ```json
 {
   "event": "order.created",
-  "delivery_id": "uuid",
-  "created_at": "ISO8601",
-  "data": { ... }
+  "delivery_id": "d8aa4f52-e094-41f2-b41e-b18737724dae",
+  "created_at": "2026-01-02T03:04:05Z",
+  "data": {
+    "order_id": "sample-1"
+  }
 }
 ```
 

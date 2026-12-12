@@ -44,8 +44,8 @@
 | [`tabretake`](../skills/tabretake/SKILL.md) | Turn web app demos into repeatable README GIFs and 9:16 vertical videos from editable JSON steps or screen recordings. | bulk | 60 | MIT |
 | [`trtc-docs`](../skills/trtc-docs/SKILL.md) | Check Tencent RTC pricing, quotas, errors, API usage, product comparisons and migration decisions against official documentation. | bulk | 60 | MIT |
 | [`make-plan`](../skills/make-plan/SKILL.md) | Create a detailed, phased implementation plan with documentation discovery. Use when asked to plan a feature, task, or multi-step implementation — especially before executing with | auto | 59 | Apache-2.0 |
-| [`remotion-docs`](../skills/remotion-docs/SKILL.md) | Search Remotion documentation | bulk | 58 | MIT |
 | [`c4-architecture-c4-architecture`](../skills/c4-architecture-c4-architecture/SKILL.md) | Generate comprehensive C4 architecture documentation for an existing repository/codebase using a bottom-up analysis approach. | bulk | 56 | MIT |
+| [`remotion-docs`](../skills/remotion-docs/SKILL.md) | Search Remotion documentation | bulk | 56 | MIT |
 | [`api-documentation`](../skills/api-documentation/SKILL.md) | API documentation workflow for generating OpenAPI specs, creating developer guides, and maintaining comprehensive API documentation. | bulk | 55 | MIT |
 | [`documentation`](../skills/documentation/SKILL.md) | Documentation generation workflow covering API docs, architecture docs, README files, code comments, and technical writing. | bulk | 55 | MIT |
 | [`openapi-spec-generator`](../skills/openapi-spec-generator/SKILL.md) | Generate complete, production-ready OpenAPI 3.x and Swagger 2.0 specifications from natural language descriptions, code, or partial specs. | bulk | 55 | MIT |

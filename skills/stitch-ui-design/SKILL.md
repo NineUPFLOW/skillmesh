@@ -8,13 +8,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/stitch-ui-design/SKILL.md
-  source_commit: 9291f6b905c9a1743dbfed38af174dec1a8e722d
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/stitch-ui-design"
+  source_commit: 7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/stitch-ui-design"
   upstream_name: stitch-ui-design
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-12T07:41:18Z"
+  synced_at: "2026-12-12T17:58:47Z"
 ---
 
 # Stitch UI Design Prompting
@@ -394,7 +394,7 @@ Effective Stitch prompts are specific, context-rich, and visually descriptive. B
 **Remember:** Stitch is a starting point, not a final product. Use it to accelerate the design process, explore ideas quickly, and establish visual direction—then refine with human judgment and production standards.
 
 ## When to Use
-This skill is applicable to execute the workflow or actions described in the overview.
+Use when translating a screen brief into a design workflow in Google Stitch.
 
 ## Limitations
 - Use this skill only when the task clearly matches the scope described above.

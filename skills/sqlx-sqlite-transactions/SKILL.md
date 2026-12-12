@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/sqlx-sqlite-transactions/SKILL.md
-  source_commit: 9291f6b905c9a1743dbfed38af174dec1a8e722d
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/sqlx-sqlite-transactions"
+  source_commit: 7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/sqlx-sqlite-transactions"
   upstream_name: sqlx-sqlite-transactions
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-12T07:41:18Z"
+  synced_at: "2026-12-12T17:58:47Z"
   upstream_category: database
   upstream_tags: rust, sqlx, sqlite, connection-pool, transactions, rollback
 ---
@@ -64,7 +64,7 @@ tx.commit().await?;
 
 ## Example
 
-Run the [two-connection rollback fixture](https://github.com/sickn33/agentic-awesome-skills/blob/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/sqlx-sqlite-transactions/references/pool-write-survives-rollback.md). It checks row counts for a failed pooled insert sequence, a failed transactional sequence, and a successful transaction.
+Run the [two-connection rollback fixture](https://github.com/sickn33/agentic-awesome-skills/blob/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/sqlx-sqlite-transactions/references/pool-write-survives-rollback.md). It checks row counts for a failed pooled insert sequence, a failed transactional sequence, and a successful transaction.
 
 ## Limitations
 

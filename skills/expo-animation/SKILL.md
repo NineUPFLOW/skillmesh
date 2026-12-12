@@ -1,6 +1,6 @@
 ---
 name: expo-animation
-description: "Curated upstream guidance for Expo Animation; use when the workflow matches the user goal."
+description: Implement animation and gesture-driven transitions in Expo and React Native, then check motion on a physical device.
 license: MIT
 risk: unknown
 version: 1.0.0
@@ -9,18 +9,17 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/expo-animation/SKILL.md
-  source_commit: 9291f6b905c9a1743dbfed38af174dec1a8e722d
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/expo-animation"
+  source_commit: 7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/expo-animation"
   upstream_name: expo-animation
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-12T07:41:17Z"
+  synced_at: "2026-12-12T17:58:47Z"
 ---
 
 ## When to Use
-- Use when this upstream workflow matches the user's stated goal.
-- Use when the task requires the procedures documented in this skill.
+- Use for motion inside an interactive app, such as a view transition or a gesture response. For exporting a video composition, see remotion-render.
 
 # Building Animations in Expo
 
@@ -293,10 +292,9 @@ If an AI agent repeatedly failed or the user had to take over an Expo task, load
 
 ## Examples
 
-```text
-User: Apply this skill to my current task.
-Assistant: Follow the workflow in this skill, cite limitations, and ask before risky steps.
-```
+> The sheet jumps when I reverse the drag halfway through opening it.
+
+Trace the gesture and transition values at the handoff. Resume from the current position. Check interrupted and completed gestures on a device with normal and reduced motion settings.
 
 ## Limitations
 

@@ -1,6 +1,6 @@
 ---
 name: longbridge-derivatives
-description: "Curated upstream guidance for Longbridge Derivatives; use when the workflow matches the user goal."
+description: Read option chains, implied volatility and Greeks using Longbridge derivatives data.
 license: MIT
 risk: unknown
 date_added: 2026-09-21
@@ -8,18 +8,14 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/longbridge-derivatives/SKILL.md
-  source_commit: 9291f6b905c9a1743dbfed38af174dec1a8e722d
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/longbridge-derivatives"
+  source_commit: 7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/longbridge-derivatives"
   upstream_name: longbridge-derivatives
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-12T07:41:17Z"
+  synced_at: "2026-12-12T17:58:47Z"
 ---
-
-## When to Use
-- Use when this upstream workflow matches the user's stated goal.
-- Use when the task requires the procedures documented in this skill.
 
 # Longbridge Derivatives
 
@@ -107,10 +103,9 @@ longbridge-derivatives/
 
 ## Examples
 
-```text
-User: Apply this skill to my current task.
-Assistant: Follow the workflow in this skill, cite limitations, and ask before risky steps.
-```
+> Why do two option quotes with the same strike have different implied volatilities?
+
+Compare the underlying, expiry, option side, timestamp and quote source. Show which fields differ and flag stale data before interpreting the values.
 
 ## Limitations
 

@@ -8,13 +8,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/x-article-publisher-skill/SKILL.md
-  source_commit: 9291f6b905c9a1743dbfed38af174dec1a8e722d
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/x-article-publisher-skill"
+  source_commit: 7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/x-article-publisher-skill"
   upstream_name: x-article-publisher-skill
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-12T07:41:18Z"
+  synced_at: "2026-12-12T17:58:48Z"
 ---
 
 # X Article Publisher Skill
@@ -25,7 +25,7 @@ Publish articles to X/Twitter
 
 ## When to Use This Skill
 
-Use this skill when you need to work with publish articles to x/twitter.
+Use to prepare an article for X. Confirm the destination account and final content before publishing.
 
 ## Procedure
 

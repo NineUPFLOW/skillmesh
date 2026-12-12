@@ -4,15 +4,15 @@
   "source_id": "wshobson",
   "source": "wshobson/agents",
   "source_path": "plugins/incident-response/skills/on-call-handoff-patterns/SKILL.md",
-  "source_commit": "5f9deaac0f4162d47171d2ba67981ef7ddac9252",
-  "source_url": "https://github.com/wshobson/agents/tree/5f9deaac0f4162d47171d2ba67981ef7ddac9252/plugins/incident-response/skills/on-call-handoff-patterns",
+  "source_commit": "36715e2bc3094d584612ec4cf91d290bfb526ac8",
+  "source_url": "https://github.com/wshobson/agents/tree/36715e2bc3094d584612ec4cf91d290bfb526ac8/plugins/incident-response/skills/on-call-handoff-patterns",
   "license": "MIT",
   "attribution": "wshobson",
   "tier": "core",
   "upstream_name": "on-call-handoff-patterns",
-  "digest": "d673e2f2ef6b42e7d75e76085d5d7d4f36fb9bbe15adcb85e798b822f071a4b5",
+  "digest": "96def29f6e9921c082892b09ec2c3b6e27120349074567cdf709a1a0f483f374",
   "support_files": [
     "references/details.md"
   ],
-  "synced_at": "2026-12-12T07:41:37Z"
+  "synced_at": "2026-12-12T17:59:09Z"
 }

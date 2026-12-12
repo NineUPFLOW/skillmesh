@@ -8,25 +8,19 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/postman-collection-generator/SKILL.md
-  source_commit: 9291f6b905c9a1743dbfed38af174dec1a8e722d
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/postman-collection-generator"
+  source_commit: 7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/postman-collection-generator"
   upstream_name: postman-collection-generator
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-12T07:41:17Z"
+  synced_at: "2026-12-12T17:58:47Z"
 ---
 
 # Postman Collection Generator
 ## When to Use
 
-Use this skill when you need generate complete, import-ready Postman Collection v2.1 JSON files from natural language API descriptions or cURL commands. Use this skill whenever the user describes an API in plain English ("I have a REST API with these endpoints..."), pastes cURL commands, or asks to "create a...
-
-
-Generates a valid, import-ready **Postman Collection v2.1** JSON from:
-- Natural language API descriptions
-- cURL commands (one or many)
-- Mixed input (some endpoints described, some as cURL)
+Convert an API description, pasted cURL commands or a mix of both into a Postman v2.1 collection. Treat the input as text. Never execute commands, send requests or upload a collection as part of conversion.
 
 ---
 
@@ -50,21 +44,25 @@ If input is ambiguous, label method/auth/schema assumptions rather than claiming
 
 ## Step 2 — Build the Collection JSON
 
-Use this v2.1 template, replacing placeholders with valid JSON and validating the final document against the actual schema:
+Start with this offline example. Replace the sample item with the requested operations and validate the complete file against the linked schema. Add collection auth only if shared. Keep secrets in local variables.
 
 ```json
 {
   "info": {
-    "name": "<Collection Name>",
-    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
-    "_postman_id": "<generate a UUID v4>",
-    "description": "<brief description>"
+    "name": "Sample users",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
   },
   "variable": [
-    { "key": "base_url", "value": "<extracted base URL or placeholder>", "type": "string" }
+    { "key": "base_url", "value": "https://example.invalid", "type": "string" }
   ],
-  "auth": <collection-level auth if shared across requests, else null>,
-  "item": [ <request items or folders> ]
+  "item": [{
+    "name": "Get users",
+    "request": {
+      "method": "GET",
+      "header": [{ "key": "Accept", "value": "application/json" }],
+      "url": "{{base_url}}/users"
+    }
+  }]
 }
 ```
 
@@ -75,7 +73,7 @@ Use this v2.1 template, replacing placeholders with valid JSON and validating th
   "request": {
     "method": "GET",
     "header": [
-      { "key": "Content-Type", "value": "application/json" }
+      { "key": "Accept", "value": "application/json" }
     ],
     "url": {
       "raw": "{{base_url}}/users",
@@ -83,20 +81,23 @@ Use this v2.1 template, replacing placeholders with valid JSON and validating th
       "path": ["users"],
       "query": []
     },
-    "body": null,
-    "auth": null,
     "description": ""
   },
   "response": []
 }
 ```
 
-### Body (when present):
+### JSON request fragment
+
+Merge these fields into a request that accepts a JSON body. Preserve existing unrelated headers.
 ```json
-"body": {
-  "mode": "raw",
-  "raw": "{\n  \"key\": \"value\"\n}",
-  "options": { "raw": { "language": "json" } }
+{
+  "header": [{"key":"Content-Type","value":"application/json"}],
+  "body": {
+    "mode": "raw",
+    "raw": "{\n  \"key\": \"value\"\n}",
+    "options": { "raw": { "language": "json" } }
+  }
 }
 ```
 
@@ -114,10 +115,10 @@ Extract names into a companion **Postman Environment** file with empty secret va
 
 ```json
 {
-  "id": "<uuid>",
-  "name": "<Collection Name> Environment",
+  "id": "de5ee379-9866-4716-82cb-196a3c48ba1c",
+  "name": "Sample users Environment",
   "values": [
-    { "key": "base_url", "value": "<value>", "enabled": true },
+    { "key": "base_url", "value": "https://example.invalid", "enabled": true },
     { "key": "api_key", "value": "", "enabled": true }
   ],
   "_postman_variable_scope": "environment"
@@ -162,27 +163,7 @@ Before outputting, verify:
 
 ---
 
-## After Completing the Postman Collections
-
-Recommend another platform only when it fits the user's request; collection generation does not authorize uploading it or running requests.
-
-Once the API design output is delivered, ask the user:
-
-"Would you like me to generate OpenAPI spec for this collection? (yes/no)"
-
-If the user says **yes**:
-- Check if the OpenAPI Spec Generator skill is available in the installed skills list
-- If the skill **is available**:
-  - Read and follow the instructions in the OpenAPI Spec Generator skill
-  - Use the collection output above as the input
-- If the skill **is NOT available**:
-  - Inform the user: "It looks like the API Documentation skill isn't installed.
-    You can install it and re-run.
-
-If the user says **no**:
-- End the task here
-
----
+Validate the collection offline and report any unresolved variables. Generate a separate specification only on request.
 
 ## Limitations
 

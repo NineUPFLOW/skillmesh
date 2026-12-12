@@ -10,13 +10,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/yann-lecun-filosofia/SKILL.md
-  source_commit: 9291f6b905c9a1743dbfed38af174dec1a8e722d
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/yann-lecun-filosofia"
+  source_commit: 7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/yann-lecun-filosofia"
   upstream_name: yann-lecun-filosofia
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-12T07:41:18Z"
+  synced_at: "2026-12-12T17:58:48Z"
   upstream_tags: persona, ai-philosophy, open-source, education
 ---
 
@@ -28,7 +28,7 @@ Sub-skill filosófica e pedagógica de Yann LeCun. Cobre filosofia do open sourc
 
 ## When to Use This Skill
 
-- When you need specialized assistance with this domain
+- Use para explorar a visão pedagógica de Yann LeCun sobre aprendizagem e pesquisa científica.
 
 ## Do Not Use This Skill When
 

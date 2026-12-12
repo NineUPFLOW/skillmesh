@@ -1,6 +1,6 @@
 ---
 name: code-showcase-testing-patterns
-description: Jest testing patterns, factory functions, mocking strategies, and TDD workflow. Use when writing unit tests, creating test factories, or following TDD red-green-refactor cycle.
+description: Use when writing Jest tests for React Native screens with theme providers, mocked GraphQL hooks or repeated setup. Build reusable factories and verify visible behavior after a press.
 license: MIT
 risk: critical
 date_added: 2026-07-01
@@ -8,19 +8,19 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/code-showcase-testing-patterns/SKILL.md
-  source_commit: 9291f6b905c9a1743dbfed38af174dec1a8e722d
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/code-showcase-testing-patterns"
+  source_commit: 7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/code-showcase-testing-patterns"
   upstream_name: code-showcase-testing-patterns
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-12T07:41:17Z"
+  synced_at: "2026-12-12T17:58:47Z"
 ---
 
 # Testing Patterns and Utilities
 ## When to Use
 
-Use this skill when you need jest testing patterns, factory functions, mocking strategies, and TDD workflow. Use when writing unit tests, creating test factories, or following TDD red-green-refactor cycle.
+Choose this edition for the Showcase examples. It overlaps with `testing-patterns`. Adapt imports, providers and scripts to the project. TSX examples assume project components and a compatible React Native Testing Library.
 
 
 ## Testing Philosophy
@@ -167,6 +167,8 @@ mockUseGetItemsQuery.mockReturnValue({
 
 ## Test Structure
 
+These are pending scenarios. Replace each todo with a real assertion before counting it as coverage.
+
 ```typescript
 describe('ComponentName', () => {
   beforeEach(() => {
@@ -174,16 +176,16 @@ describe('ComponentName', () => {
   });
 
   describe('Rendering', () => {
-    it('should render component with default props', () => {});
-    it('should render loading state when loading', () => {});
+    it.todo('should render component with default props');
+    it.todo('should render loading state when loading');
   });
 
   describe('User interactions', () => {
-    it('should call onPress when button is clicked', async () => {});
+    it.todo('should call onPress when button is clicked');
   });
 
   describe('Edge cases', () => {
-    it('should handle empty data gracefully', () => {});
+    it.todo('should handle empty data gracefully');
   });
 });
 ```
@@ -204,7 +206,7 @@ expect(await screen.findByText('Loaded')).toBeTruthy();
 ## User Interaction Patterns
 
 ```typescript
-import { fireEvent, screen } from '@testing-library/react-native';
+import { fireEvent, screen, waitFor } from '@testing-library/react-native';
 
 it('should submit form on button click', async () => {
   const onSubmit = jest.fn();
@@ -257,6 +259,8 @@ const user = getMockUser({ name: 'Custom Name' });
 6. **Keep tests focused** - one behavior per test
 
 ## Running Tests
+
+Review the project scripts before running these examples in an authorized test environment.
 
 ```bash
 # Run all tests

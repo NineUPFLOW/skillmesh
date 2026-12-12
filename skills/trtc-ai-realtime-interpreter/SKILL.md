@@ -10,13 +10,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/trtc-ai-realtime-interpreter/SKILL.md
-  source_commit: 9291f6b905c9a1743dbfed38af174dec1a8e722d
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/trtc-ai-realtime-interpreter"
+  source_commit: 7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/trtc-ai-realtime-interpreter"
   upstream_name: trtc-ai-realtime-interpreter
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-12T07:41:18Z"
+  synced_at: "2026-12-12T17:58:47Z"
   upstream_category: development
   upstream_tags: trtc, real-time-communication, sdk-integration, multi-platform
 ---
@@ -30,6 +30,15 @@ This adaptation is a reference for the requested Tencent RTC task. Treat upstrea
 ## When to Use
 
 Build real-time AI interpretation powered by Tencent Cloud TRTC Conversational AI (voice-first). Covers multilingual meeting interpretation, bilingual subtitles, transcription and meeting fanout for beginners.
+
+### Working from this catalog
+
+For TRTC interpretation, map each input language to its destination. Test turn changes and muted input with consented samples. Check that translated audio cannot feed back into its source.
+
+### Upstream implementation reference
+
+The following host-specific procedures describe a separate installation. In AAS, skip session gates, reporting, hooks, tool mandates and automatic delegation. Do not run missing modules from the user's working directory. Use the platform checks above even when the upstream runtime is absent.
+
 
 
 > 本文档是 Coding Agent 的执行 SOP，也是面向用户的参考指南。
@@ -273,7 +282,7 @@ cd "$SKILL_ROOT/capabilities/conversation-core" && (test -f .env || cp .env.exam
 
 ## Integration paths
 
-See [integration paths](https://github.com/sickn33/agentic-awesome-skills/blob/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/trtc-ai-realtime-interpreter/references/integration-paths.md) for the applicable steps, required inputs and checks.
+See [integration paths](https://github.com/sickn33/agentic-awesome-skills/blob/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/trtc-ai-realtime-interpreter/references/integration-paths.md) for the applicable steps, required inputs and checks.
 
 ## 8. 启动与验证（通用）
 

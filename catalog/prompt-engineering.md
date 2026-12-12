@@ -2,7 +2,7 @@
 
 > Writing prompts, designing skills, evaluation of instructions, context engineering.
 
-[Back to the catalog](../README.md) · 144 skills
+[Back to the catalog](../README.md) · 142 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -80,7 +80,6 @@
 | [`ai-product`](../skills/ai-product/SKILL.md) | Every product will be AI-powered. The question is whether you'll build it right or ship a demo that falls apart in production. This skill covers LLM integration patterns, RAG archi | community | 67 | MIT |
 | [`prompt-caching`](../skills/prompt-caching/SKILL.md) | Caching strategies for LLM prompts including Anthropic prompt caching, response caching, and CAG (Cache Augmented Generation) Use when: prompt caching, cache prompt, response cache | community | 67 | MIT |
 | [`goal-instruction-writer`](../skills/goal-instruction-writer/SKILL.md) | Preview, draft, refine, or audit durable agent Goals with acceptance evidence, drift controls, proportional verification, and bounded waiting. Use for multi-stage work, not one-sho | bulk | 66 | MIT |
-| [`skill-router`](../skills/skill-router/SKILL.md) | Use when the user is unsure which skill to use or where to start. Interviews the user with targeted questions and recommends the best skill(s) from the installed library for their | bulk | 66 | MIT |
 | [`skill-skill`](../skills/skill-skill/SKILL.md) | Write, upgrade or audit a Claude skill so it changes what gets generated: forcing functions, triggerable descriptions, and a static audit script with a 0-100 health score. Use for | bulk | 66 | MIT |
 | [`cc-skill-clickhouse-io`](../skills/cc-skill-clickhouse-io/SKILL.md) | ClickHouse database patterns, query optimization, analytics, and data engineering best practices for high-performance analytical workloads. | community | 65 | MIT |
 | [`cc-skill-coding-standards`](../skills/cc-skill-coding-standards/SKILL.md) | Universal coding standards, best practices, and patterns for TypeScript, JavaScript, React, and Node.js development. | community | 65 | MIT |
@@ -90,7 +89,6 @@
 | [`discord-bot-architect`](../skills/discord-bot-architect/SKILL.md) | Specialized skill for building production-ready Discord bots. Covers Discord.js (JavaScript) and Pycord (Python), gateway intents, slash commands, interactive components, rate limi | community | 65 | MIT |
 | [`junit-5-skill`](../skills/junit-5-skill/SKILL.md) | Generates production-grade JUnit 5 unit and integration tests in Java. Covers assertions, parameterized tests, lifecycle hooks, mocking with Mockito, and nested tests. Use when use | bulk | 65 | MIT |
 | [`linux-production-shell-scripts`](../skills/linux-production-shell-scripts/SKILL.md) | This skill should be used when the user asks to "create bash scripts", "automate Linux tasks", "monitor system resources", "backup files", "manage users", or "write production shel | community | 65 | MIT |
-| [`rclone-cli`](../skills/rclone-cli/SKILL.md) | Rclone command-line cloud storage manager reference and usage guide. Use this skill whenever the user mentions rclone, or any task involving terminal-based cloud file operations su | bulk | 65 | Apache-2.0 |
 | [`robot-framework-skill`](../skills/robot-framework-skill/SKILL.md) | Generates Robot Framework tests in keyword-driven syntax with Python. Supports SeleniumLibrary, RequestsLibrary, and custom keywords. Use when user mentions "Robot Framework", "*** | bulk | 65 | MIT |
 | [`skill-installer`](../skills/skill-installer/SKILL.md) | Install Codex skills into $CODEX_HOME/skills from a curated list or a GitHub repo path. Use when a user asks to list installable skills, install a curated skill, or install a skill | community | 65 | MIT |
 | [`testng-skill`](../skills/testng-skill/SKILL.md) | Generates TestNG tests in Java with groups, data providers, parallel execution, XML suite configuration, and listeners. Use when user mentions "TestNG", "@DataProvider", "testng.xm | bulk | 65 | MIT |
@@ -99,9 +97,9 @@
 | [`flarglebargle`](../skills/flarglebargle/SKILL.md) | A test skill that responds to the magic word "flarglebargle" with a compliment. Use for testing skill activation and trigger functionality. | core | 64 | MIT |
 | [`internal-comms-anthropic`](../skills/internal-comms-anthropic/SKILL.md) | A set of resources to help me write all kinds of internal communications, using the formats that my company likes to use. Claude should use this skill whenever asked to write some | community | 64 | MIT |
 | [`internal-comms-community`](../skills/internal-comms-community/SKILL.md) | A set of resources to help me write all kinds of internal communications, using the formats that my company likes to use. Claude should use this skill whenever asked to write some | community | 64 | MIT |
-| [`monte-carlo-context-detection`](../skills/monte-carlo-context-detection/SKILL.md) | Route data-related requests to the right Monte Carlo skill or workflow. USE WHEN alerts, incidents, data broken, stale, coverage gaps, data quality, or any ambiguous data observabi | bulk | 64 | MIT |
 | [`skill-share`](../skills/skill-share/SKILL.md) | A skill that creates new Claude skills and automatically shares them on Slack using Rube for seamless team collaboration and skill discovery. | community | 64 | MIT |
 | [`using-lwc`](../skills/using-lwc/SKILL.md) | Use when project decisions, code structure, research, incidents, or verified context must survive future coding-agent sessions through LWC memory and graph indexes. | bulk | 64 | Apache-2.0 |
+| [`monte-carlo-context-detection`](../skills/monte-carlo-context-detection/SKILL.md) | Route data-related requests to the right Monte Carlo skill or workflow. USE WHEN alerts, incidents, data broken, stale, coverage gaps, data quality, or any ambiguous data observabi | bulk | 62 | MIT |
 | [`yao-meta-skill`](../skills/yao-meta-skill/SKILL.md) | Create, refactor, evaluate, and package agent skills from workflows, prompts, transcripts, docs, or notes. Use for skill creation, reusable workflow packaging, skill improvement, e | bulk | 62 | MIT |
 | [`cc-skill-continuous-learning`](../skills/cc-skill-continuous-learning/SKILL.md) | Turn a completed debugging session or repeated user correction into a small, evidence-backed procedure. Use for explicit requests to capture reusable lessons; does not automaticall | bulk | 61 | MIT |
 | [`developer-sandbox`](../skills/developer-sandbox/SKILL.md) | Design and build interactive playgrounds that let developers experience your product without commitment. This skill covers playground architecture, pre-populated examples, embeddin | bulk | 60 | MIT |
