@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/development/backend-dev-guidelines/SKILL.md",
-  "source_commit": "f9ad69008a2f5f81654d40968d884788fdef4608",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/f9ad69008a2f5f81654d40968d884788fdef4608/cli-tool/components/skills/development/backend-dev-guidelines",
+  "source_commit": "bf08a3410c4c0f1c66effe21bb6c7902cbd5da46",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/bf08a3410c4c0f1c66effe21bb6c7902cbd5da46/cli-tool/components/skills/development/backend-dev-guidelines",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "backend-dev-guidelines",
-  "digest": "349c0a888ca52f463dab757fb72fdb4be4b42517043f83dceac46d7a79d885d0",
+  "digest": "dca71e8d4e285cfbd06e8fcd4d5bfd9ab9034aa370f160d682962ea72bd1f6a6",
   "support_files": [],
-  "synced_at": "2026-12-12T17:58:57Z"
+  "synced_at": "2026-12-12T21:17:41Z"
 }

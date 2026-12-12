@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/development/incident-responder/SKILL.md",
-  "source_commit": "f9ad69008a2f5f81654d40968d884788fdef4608",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/f9ad69008a2f5f81654d40968d884788fdef4608/cli-tool/components/skills/development/incident-responder",
+  "source_commit": "bf08a3410c4c0f1c66effe21bb6c7902cbd5da46",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/bf08a3410c4c0f1c66effe21bb6c7902cbd5da46/cli-tool/components/skills/development/incident-responder",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "incident-responder",
-  "digest": "cc57ecb7d2f447a7da6893bb6401ce14beb54a4c68c6660baa919859deeccc52",
+  "digest": "e34b17873be25774f1088d2c558ef239e442c3c0d2f0e82dbd37b686aa34e5d5",
   "support_files": [],
-  "synced_at": "2026-12-12T17:59:04Z"
+  "synced_at": "2026-12-12T21:17:41Z"
 }

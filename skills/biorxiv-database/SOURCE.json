@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/scientific/biorxiv-database/SKILL.md",
-  "source_commit": "f9ad69008a2f5f81654d40968d884788fdef4608",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/f9ad69008a2f5f81654d40968d884788fdef4608/cli-tool/components/skills/scientific/biorxiv-database",
+  "source_commit": "bf08a3410c4c0f1c66effe21bb6c7902cbd5da46",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/bf08a3410c4c0f1c66effe21bb6c7902cbd5da46/cli-tool/components/skills/scientific/biorxiv-database",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "biorxiv-database",
-  "digest": "c9056305bd7b3aadeb3435ae37b24e408ba013c03fd62882b9e4f341a4bdc692",
+  "digest": "83116c3086d33d9f96b35a9ee5c4081b651404e5c0408ffa2f9c14dca5ade976",
   "support_files": [],
-  "synced_at": "2026-12-12T17:58:58Z"
+  "synced_at": "2026-12-12T21:17:41Z"
 }

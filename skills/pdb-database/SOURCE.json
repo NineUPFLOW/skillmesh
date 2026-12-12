@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/scientific/pdb-database/SKILL.md",
-  "source_commit": "f9ad69008a2f5f81654d40968d884788fdef4608",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/f9ad69008a2f5f81654d40968d884788fdef4608/cli-tool/components/skills/scientific/pdb-database",
+  "source_commit": "bf08a3410c4c0f1c66effe21bb6c7902cbd5da46",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/bf08a3410c4c0f1c66effe21bb6c7902cbd5da46/cli-tool/components/skills/scientific/pdb-database",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "pdb-database",
-  "digest": "2a2ff673d7b7b8f2b9e244b1a357b47ffbe2ed0adc7bc3a8e57216421396ce3c",
+  "digest": "d88633d4751d525da72f853f900e814e4fdf262276e0cf42d57e09b273371343",
   "support_files": [],
-  "synced_at": "2026-12-12T17:59:10Z"
+  "synced_at": "2026-12-12T21:17:41Z"
 }

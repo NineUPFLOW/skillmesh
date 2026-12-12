@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/development/tdd-orchestrator/SKILL.md",
-  "source_commit": "f9ad69008a2f5f81654d40968d884788fdef4608",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/f9ad69008a2f5f81654d40968d884788fdef4608/cli-tool/components/skills/development/tdd-orchestrator",
+  "source_commit": "bf08a3410c4c0f1c66effe21bb6c7902cbd5da46",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/bf08a3410c4c0f1c66effe21bb6c7902cbd5da46/cli-tool/components/skills/development/tdd-orchestrator",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "tdd-orchestrator",
-  "digest": "86ee4f813e3ae6852ab8cce72382391fc964984c2e908aac07856e2fb32523dd",
+  "digest": "1fd1e09b060093c61dee286d9d9d85f14d0ca0cc400a4fda3c4240277eb107cc",
   "support_files": [],
-  "synced_at": "2026-12-12T17:59:18Z"
+  "synced_at": "2026-12-12T21:17:41Z"
 }

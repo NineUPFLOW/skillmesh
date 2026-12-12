@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/scientific/pathml/SKILL.md",
-  "source_commit": "f9ad69008a2f5f81654d40968d884788fdef4608",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/f9ad69008a2f5f81654d40968d884788fdef4608/cli-tool/components/skills/scientific/pathml",
+  "source_commit": "bf08a3410c4c0f1c66effe21bb6c7902cbd5da46",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/bf08a3410c4c0f1c66effe21bb6c7902cbd5da46/cli-tool/components/skills/scientific/pathml",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "pathml",
-  "digest": "cfa544467717ede74b783fe4081d90b40e22ad68964d686e285cef1b3a812e9f",
+  "digest": "84bb9dcf7e17533896a4d1a5195af7958a950a614155024f0040d24062588af0",
   "support_files": [],
-  "synced_at": "2026-12-12T17:59:09Z"
+  "synced_at": "2026-12-12T21:17:41Z"
 }

@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/workflow-automation/zapier-make-patterns/SKILL.md",
-  "source_commit": "f9ad69008a2f5f81654d40968d884788fdef4608",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/f9ad69008a2f5f81654d40968d884788fdef4608/cli-tool/components/skills/workflow-automation/zapier-make-patterns",
+  "source_commit": "bf08a3410c4c0f1c66effe21bb6c7902cbd5da46",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/bf08a3410c4c0f1c66effe21bb6c7902cbd5da46/cli-tool/components/skills/workflow-automation/zapier-make-patterns",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "zapier-make-patterns",
-  "digest": "5d1f7c43e5e106ff1c6235d4fe4500aa703d68206d858120257b434f1812bb2a",
+  "digest": "00e75e6fd6899461cf0f633a38d6be0e89063bbf7a3d7ad3b9846386d864d863",
   "support_files": [],
-  "synced_at": "2026-12-12T17:59:21Z"
+  "synced_at": "2026-12-12T21:17:41Z"
 }

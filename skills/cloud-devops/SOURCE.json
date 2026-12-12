@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/development/cloud-devops/SKILL.md",
-  "source_commit": "f9ad69008a2f5f81654d40968d884788fdef4608",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/f9ad69008a2f5f81654d40968d884788fdef4608/cli-tool/components/skills/development/cloud-devops",
+  "source_commit": "bf08a3410c4c0f1c66effe21bb6c7902cbd5da46",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/bf08a3410c4c0f1c66effe21bb6c7902cbd5da46/cli-tool/components/skills/development/cloud-devops",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "cloud-devops",
-  "digest": "dcaa5994e7ab91e581c0369e25134ca7764dd5bff7145444fbace85094b3794f",
+  "digest": "f74d80ab8dfb6dc86b4058cc2617c54c40f74b49cca9ee9bc83d965f16187780",
   "support_files": [],
-  "synced_at": "2026-12-12T17:58:59Z"
+  "synced_at": "2026-12-12T21:17:41Z"
 }

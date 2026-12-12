@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: davila7/claude-code-templates
   source_path: cli-tool/components/skills/productivity/tradeoff-analysis/SKILL.md
-  source_commit: f9ad69008a2f5f81654d40968d884788fdef4608
-  source_url: "https://github.com/davila7/claude-code-templates/tree/f9ad69008a2f5f81654d40968d884788fdef4608/cli-tool/components/skills/productivity/tradeoff-analysis"
+  source_commit: bf08a3410c4c0f1c66effe21bb6c7902cbd5da46
+  source_url: "https://github.com/davila7/claude-code-templates/tree/bf08a3410c4c0f1c66effe21bb6c7902cbd5da46/cli-tool/components/skills/productivity/tradeoff-analysis"
   upstream_name: tradeoff-analysis
   upstream_license: MIT
   attribution: davila7
   tier: community
-  synced_at: "2026-12-12T17:58:24Z"
+  synced_at: "2026-12-12T21:17:36Z"
 ---
 
 # Tradeoff Analysis
@@ -69,7 +69,7 @@ The pick, the main reason, the main cost you accept, and **what would change the
 - Scores from impressions with no basis. Mark them `[ESTIMATED]`.
 - Ignoring the cost of changing course later.
 
-Worked example: [references/example.md](https://github.com/davila7/claude-code-templates/blob/f9ad69008a2f5f81654d40968d884788fdef4608/cli-tool/components/skills/productivity/tradeoff-analysis/references/example.md).
+Worked example: [references/example.md](https://github.com/davila7/claude-code-templates/blob/bf08a3410c4c0f1c66effe21bb6c7902cbd5da46/cli-tool/components/skills/productivity/tradeoff-analysis/references/example.md).
 
 ## Checklist
 

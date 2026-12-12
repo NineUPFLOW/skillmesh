@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/development/command-creator/SKILL.md",
-  "source_commit": "f9ad69008a2f5f81654d40968d884788fdef4608",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/f9ad69008a2f5f81654d40968d884788fdef4608/cli-tool/components/skills/development/command-creator",
+  "source_commit": "bf08a3410c4c0f1c66effe21bb6c7902cbd5da46",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/bf08a3410c4c0f1c66effe21bb6c7902cbd5da46/cli-tool/components/skills/development/command-creator",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "command-creator",
-  "digest": "882007daeec0bbfe7faa171330b26358803e091ba7e3d6fee10d5d756883c642",
+  "digest": "4deab7c1141fecb6f66a3448f0e07cf750dcee9d12610c3223b6030905b75776",
   "support_files": [],
-  "synced_at": "2026-12-12T17:58:59Z"
+  "synced_at": "2026-12-12T21:17:41Z"
 }

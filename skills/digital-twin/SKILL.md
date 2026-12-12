@@ -22,13 +22,13 @@ metadata:
   origin: upstream
   source: garrytan/gstack
   source_path: digital-twin/SKILL.md
-  source_commit: 1c17151f1136a4f917f1d524a81814058ca21ff6
-  source_url: "https://github.com/garrytan/gstack/tree/1c17151f1136a4f917f1d524a81814058ca21ff6/digital-twin"
+  source_commit: 2359c0272d64f5286d106a4e3549d64f79a9cb73
+  source_url: "https://github.com/garrytan/gstack/tree/2359c0272d64f5286d106a4e3549d64f79a9cb73/digital-twin"
   upstream_name: digital-twin
   upstream_license: MIT
   attribution: garrytan
   tier: auto
-  synced_at: "2026-12-12T18:27:36Z"
+  synced_at: "2026-12-12T21:17:39Z"
   upstream_tags: digital twin, e2e test for api, tests without a live key, e2e test a webhook twin, end-to-end test a webhook fake
 ---
 

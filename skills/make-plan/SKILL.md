@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: thedotmack/claude-mem
   source_path: plugin/skills/make-plan/SKILL.md
-  source_commit: f00fe2a6e3ab3af07d4aeed5ab1da8f8b93030ee
-  source_url: "https://github.com/thedotmack/claude-mem/tree/f00fe2a6e3ab3af07d4aeed5ab1da8f8b93030ee/plugin/skills/make-plan"
+  source_commit: 33116ee85ab406938b7928b345792d64200238ff
+  source_url: "https://github.com/thedotmack/claude-mem/tree/33116ee85ab406938b7928b345792d64200238ff/plugin/skills/make-plan"
   upstream_name: make-plan
   upstream_license: Apache-2.0
   attribution: thedotmack
   tier: auto
-  synced_at: "2026-12-12T18:27:39Z"
+  synced_at: "2026-12-12T21:17:41Z"
 ---
 
 # Make Plan

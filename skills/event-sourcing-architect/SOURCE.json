@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/development/event-sourcing-architect/SKILL.md",
-  "source_commit": "f9ad69008a2f5f81654d40968d884788fdef4608",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/f9ad69008a2f5f81654d40968d884788fdef4608/cli-tool/components/skills/development/event-sourcing-architect",
+  "source_commit": "bf08a3410c4c0f1c66effe21bb6c7902cbd5da46",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/bf08a3410c4c0f1c66effe21bb6c7902cbd5da46/cli-tool/components/skills/development/event-sourcing-architect",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "event-sourcing-architect",
-  "digest": "5ff67955cb587da4a1e17141931ebd424789f822b93837b84c0a7167b14a7f59",
+  "digest": "a8cae96107608cebc528325b9f375b36e0c2d9caa6a3a047e2b914a6841afd71",
   "support_files": [],
-  "synced_at": "2026-12-12T17:59:02Z"
+  "synced_at": "2026-12-12T21:17:41Z"
 }

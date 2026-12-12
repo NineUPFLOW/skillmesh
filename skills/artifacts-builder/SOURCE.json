@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/development/artifacts-builder/SKILL.md",
-  "source_commit": "f9ad69008a2f5f81654d40968d884788fdef4608",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/f9ad69008a2f5f81654d40968d884788fdef4608/cli-tool/components/skills/development/artifacts-builder",
+  "source_commit": "bf08a3410c4c0f1c66effe21bb6c7902cbd5da46",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/bf08a3410c4c0f1c66effe21bb6c7902cbd5da46/cli-tool/components/skills/development/artifacts-builder",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "artifacts-builder",
-  "digest": "e6d34cbe0bcc0a96acd02ae012f18de66416d99bc1d1c2f1b09ad37359bc92c0",
+  "digest": "faab8ffb17084b84bdab8c0029c41086de5de265b4d9eea2f02518a27767c70e",
   "support_files": [],
-  "synced_at": "2026-12-12T17:58:56Z"
+  "synced_at": "2026-12-12T21:17:41Z"
 }

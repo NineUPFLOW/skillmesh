@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: davila7/claude-code-templates
   source_path: cli-tool/components/skills/database/cloud-sql-basics/SKILL.md
-  source_commit: f9ad69008a2f5f81654d40968d884788fdef4608
-  source_url: "https://github.com/davila7/claude-code-templates/tree/f9ad69008a2f5f81654d40968d884788fdef4608/cli-tool/components/skills/database/cloud-sql-basics"
+  source_commit: bf08a3410c4c0f1c66effe21bb6c7902cbd5da46
+  source_url: "https://github.com/davila7/claude-code-templates/tree/bf08a3410c4c0f1c66effe21bb6c7902cbd5da46/cli-tool/components/skills/database/cloud-sql-basics"
   upstream_name: cloud-sql-basics
   upstream_license: MIT
   attribution: davila7
   tier: community
-  synced_at: "2026-12-12T17:58:24Z"
+  synced_at: "2026-12-12T21:17:35Z"
 ---
 
 # Cloud SQL Basics
@@ -88,22 +88,22 @@ access to Cloud SQL resources.
 
 ## Reference Directory
 
--   [Core Concepts](https://github.com/davila7/claude-code-templates/blob/f9ad69008a2f5f81654d40968d884788fdef4608/cli-tool/components/skills/database/cloud-sql-basics/references/core-concepts.md): Instance architecture, high
+-   [Core Concepts](https://github.com/davila7/claude-code-templates/blob/bf08a3410c4c0f1c66effe21bb6c7902cbd5da46/cli-tool/components/skills/database/cloud-sql-basics/references/core-concepts.md): Instance architecture, high
     availability (HA), and supported database engines.
 
--   [CLI Usage](https://github.com/davila7/claude-code-templates/blob/f9ad69008a2f5f81654d40968d884788fdef4608/cli-tool/components/skills/database/cloud-sql-basics/references/cli-usage.md): Essential `gcloud sql` commands for
+-   [CLI Usage](https://github.com/davila7/claude-code-templates/blob/bf08a3410c4c0f1c66effe21bb6c7902cbd5da46/cli-tool/components/skills/database/cloud-sql-basics/references/cli-usage.md): Essential `gcloud sql` commands for
     instance, database, and user management.
 
--   [Client Libraries & Connectors](https://github.com/davila7/claude-code-templates/blob/f9ad69008a2f5f81654d40968d884788fdef4608/cli-tool/components/skills/database/cloud-sql-basics/references/client-library-usage.md):
+-   [Client Libraries & Connectors](https://github.com/davila7/claude-code-templates/blob/bf08a3410c4c0f1c66effe21bb6c7902cbd5da46/cli-tool/components/skills/database/cloud-sql-basics/references/client-library-usage.md):
     Connecting to Cloud SQL using Python, Java, Node.js, and Go.
 
--   [MCP Usage](https://github.com/davila7/claude-code-templates/blob/f9ad69008a2f5f81654d40968d884788fdef4608/cli-tool/components/skills/database/cloud-sql-basics/references/mcp-usage.md): Using the Cloud SQL remote MCP
+-   [MCP Usage](https://github.com/davila7/claude-code-templates/blob/bf08a3410c4c0f1c66effe21bb6c7902cbd5da46/cli-tool/components/skills/database/cloud-sql-basics/references/mcp-usage.md): Using the Cloud SQL remote MCP
     server and Gemini CLI extension.
 
--   [Infrastructure as Code](https://github.com/davila7/claude-code-templates/blob/f9ad69008a2f5f81654d40968d884788fdef4608/cli-tool/components/skills/database/cloud-sql-basics/references/iac-usage.md): Terraform
+-   [Infrastructure as Code](https://github.com/davila7/claude-code-templates/blob/bf08a3410c4c0f1c66effe21bb6c7902cbd5da46/cli-tool/components/skills/database/cloud-sql-basics/references/iac-usage.md): Terraform
     configuration for instances, databases, and users.
 
--   [IAM & Security](https://github.com/davila7/claude-code-templates/blob/f9ad69008a2f5f81654d40968d884788fdef4608/cli-tool/components/skills/database/cloud-sql-basics/references/iam-security.md): Predefined roles, SSL/TLS
+-   [IAM & Security](https://github.com/davila7/claude-code-templates/blob/bf08a3410c4c0f1c66effe21bb6c7902cbd5da46/cli-tool/components/skills/database/cloud-sql-basics/references/iam-security.md): Predefined roles, SSL/TLS
     certificates, and Auth Proxy configuration.
 
 *If you need product information not found in these references, use the

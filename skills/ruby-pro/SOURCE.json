@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/development/ruby-pro/SKILL.md",
-  "source_commit": "f9ad69008a2f5f81654d40968d884788fdef4608",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/f9ad69008a2f5f81654d40968d884788fdef4608/cli-tool/components/skills/development/ruby-pro",
+  "source_commit": "bf08a3410c4c0f1c66effe21bb6c7902cbd5da46",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/bf08a3410c4c0f1c66effe21bb6c7902cbd5da46/cli-tool/components/skills/development/ruby-pro",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "ruby-pro",
-  "digest": "8a35eba0eaf6cd4b80cc063020ff0f87dfc144f84a1d8d125a426f8b09e2b3d4",
+  "digest": "5763c5a33769a78862103561e8a55e3796b54e544ba6b38d0dc0720f32c38e5d",
   "support_files": [],
-  "synced_at": "2026-12-12T17:59:14Z"
+  "synced_at": "2026-12-12T21:17:41Z"
 }

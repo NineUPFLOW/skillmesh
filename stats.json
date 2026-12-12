@@ -1,13 +1,13 @@
 {
   "generated_at": "2026-12-12T00:00:00Z",
-  "skills": 4129,
+  "skills": 4130,
   "categories": 34,
   "sources": 12,
   "by_tier": {
     "bulk": 2867,
     "community": 837,
     "core": 308,
-    "auto": 117
+    "auto": 118
   },
   "by_category": {
     "productivity": 388,
@@ -34,7 +34,7 @@
     "legal-compliance": 39,
     "product-management": 39,
     "social-media": 37,
-    "ecommerce": 30,
+    "ecommerce": 31,
     "finance-accounting": 30,
     "education": 28,
     "sales-leadgen": 22,
@@ -47,7 +47,7 @@
   },
   "by_license": {
     "MIT": 3911,
-    "Apache-2.0": 169,
+    "Apache-2.0": 170,
     "MIT-0": 29,
     "CC-BY-4.0": 11,
     "BSD-3-Clause": 4,
@@ -61,7 +61,7 @@
     "wshobson/agents": 186,
     "OpenHands/extensions": 92,
     "garrytan/gstack": 70,
-    "thedotmack/claude-mem": 33,
+    "thedotmack/claude-mem": 34,
     "anthropics/skills": 15,
     "obra/superpowers": 15,
     "DietrichGebert/ponytail": 7,
@@ -69,7 +69,7 @@
     "addyosmani/agent-skills": 1,
     "pbakaus/impeccable": 1
   },
-  "total_skill_bytes": 36338442,
+  "total_skill_bytes": 36346308,
   "github": {
     "repo": "NineUPFLOW/skillmesh",
     "stars": 0,
@@ -81,5 +81,5 @@
     "pushed_at": "2026-12-12T07:42:30Z",
     "checked_at": "2026-12-12T09:24:30Z"
   },
-  "version": "1.34.4129"
+  "version": "1.34.4130"
 }

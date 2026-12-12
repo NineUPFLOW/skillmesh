@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/development/typescript-expert/SKILL.md",
-  "source_commit": "f9ad69008a2f5f81654d40968d884788fdef4608",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/f9ad69008a2f5f81654d40968d884788fdef4608/cli-tool/components/skills/development/typescript-expert",
+  "source_commit": "bf08a3410c4c0f1c66effe21bb6c7902cbd5da46",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/bf08a3410c4c0f1c66effe21bb6c7902cbd5da46/cli-tool/components/skills/development/typescript-expert",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "typescript-expert",
-  "digest": "d6b53cd0e70e2986588d354ca29576aa0b90e31b8e3d727e3acf0a342e659371",
+  "digest": "dc1af96151afef85f556c74cad6e450c861d7dd3ba3946e3b046cc2a6e2a7717",
   "support_files": [],
-  "synced_at": "2026-12-12T17:59:20Z"
+  "synced_at": "2026-12-12T21:17:41Z"
 }

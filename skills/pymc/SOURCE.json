@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/scientific/pymc/SKILL.md",
-  "source_commit": "f9ad69008a2f5f81654d40968d884788fdef4608",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/f9ad69008a2f5f81654d40968d884788fdef4608/cli-tool/components/skills/scientific/pymc",
+  "source_commit": "bf08a3410c4c0f1c66effe21bb6c7902cbd5da46",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/bf08a3410c4c0f1c66effe21bb6c7902cbd5da46/cli-tool/components/skills/scientific/pymc",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "pymc",
-  "digest": "6bd789bb2a58fa0d9a8553de317dfadba51c73c952dfa36d4db3359db34d5e89",
+  "digest": "3cc534e480ba26d38d176f0ba2d694412071ab11a125b54837959398ece9f0d9",
   "support_files": [],
-  "synced_at": "2026-12-12T17:59:11Z"
+  "synced_at": "2026-12-12T21:17:41Z"
 }

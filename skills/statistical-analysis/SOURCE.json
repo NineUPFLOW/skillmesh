@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/scientific/statistical-analysis/SKILL.md",
-  "source_commit": "f9ad69008a2f5f81654d40968d884788fdef4608",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/f9ad69008a2f5f81654d40968d884788fdef4608/cli-tool/components/skills/scientific/statistical-analysis",
+  "source_commit": "bf08a3410c4c0f1c66effe21bb6c7902cbd5da46",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/bf08a3410c4c0f1c66effe21bb6c7902cbd5da46/cli-tool/components/skills/scientific/statistical-analysis",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "statistical-analysis",
-  "digest": "10b51156ba5f1ac2e18417a2cf341d9dcf202b94d670cefe16936990a38c9752",
+  "digest": "717c5a78f98ac2687dece4345423c4a90a0bfba481898fa449b9f5d7e21741b5",
   "support_files": [],
-  "synced_at": "2026-12-12T17:59:18Z"
+  "synced_at": "2026-12-12T21:17:41Z"
 }

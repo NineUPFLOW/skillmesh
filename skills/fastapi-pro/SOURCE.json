@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/development/fastapi-pro/SKILL.md",
-  "source_commit": "f9ad69008a2f5f81654d40968d884788fdef4608",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/f9ad69008a2f5f81654d40968d884788fdef4608/cli-tool/components/skills/development/fastapi-pro",
+  "source_commit": "bf08a3410c4c0f1c66effe21bb6c7902cbd5da46",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/bf08a3410c4c0f1c66effe21bb6c7902cbd5da46/cli-tool/components/skills/development/fastapi-pro",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "fastapi-pro",
-  "digest": "f46101a3b00cbaeb342f5bba66cd5c34df0a8ed3e02d84ef21f05f00a77f6dd3",
+  "digest": "f4b31872f1af09a2aed5a4916bdaf7d1cea278e438f5af1dfebc8738d55d5d97",
   "support_files": [],
-  "synced_at": "2026-12-12T17:59:02Z"
+  "synced_at": "2026-12-12T21:17:41Z"
 }

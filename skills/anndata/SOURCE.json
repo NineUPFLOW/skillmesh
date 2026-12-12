@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/scientific/anndata/SKILL.md",
-  "source_commit": "f9ad69008a2f5f81654d40968d884788fdef4608",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/f9ad69008a2f5f81654d40968d884788fdef4608/cli-tool/components/skills/scientific/anndata",
+  "source_commit": "bf08a3410c4c0f1c66effe21bb6c7902cbd5da46",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/bf08a3410c4c0f1c66effe21bb6c7902cbd5da46/cli-tool/components/skills/scientific/anndata",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "anndata",
-  "digest": "51deb754d88d49da6b73f3dd16a44c956a181392e694419a2362a960e5b73d35",
+  "digest": "5ad8ef6a51b80593f683894900a6a2f31d792bc4e74f9a5033305d8a06fef012",
   "support_files": [],
-  "synced_at": "2026-12-12T17:58:56Z"
+  "synced_at": "2026-12-12T21:17:41Z"
 }
