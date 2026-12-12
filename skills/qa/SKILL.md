@@ -1,6 +1,6 @@
 ---
 name: qa
-description: "Use when you test the site, API or CLI and fix bugs. Use for: qa test this, find bugs on site, test the site. (gstack)"
+description: Use when you test the site, API, CLI, background jobs, workers, or webhooks and fix bugs (for report-only without edits, use /qa-only). (gstack)
 license: MIT
 allowed-tools:
   - Bash
@@ -18,13 +18,13 @@ metadata:
   origin: upstream
   source: garrytan/gstack
   source_path: qa/SKILL.md
-  source_commit: d81418500bd7bdee007322346ccd86424e69b954
-  source_url: "https://github.com/garrytan/gstack/tree/d81418500bd7bdee007322346ccd86424e69b954/qa"
+  source_commit: 91d52eb8a3be0c50c823f5b360239e6911cbfe06
+  source_url: "https://github.com/garrytan/gstack/tree/91d52eb8a3be0c50c823f5b360239e6911cbfe06/qa"
   upstream_name: qa
   upstream_license: MIT
   attribution: garrytan
   tier: auto
-  synced_at: "2026-12-11T21:17:39Z"
+  synced_at: "2026-12-12T07:41:21Z"
   upstream_tags: qa test this, find bugs on site, test the site, worst-case data
 ---
 

@@ -4,16 +4,16 @@
   "source_id": "wshobson",
   "source": "wshobson/agents",
   "source_path": "plugins/backend-development/skills/architecture-patterns/SKILL.md",
-  "source_commit": "31c8c6b062bfdd68486c5af0792d050ea0157213",
-  "source_url": "https://github.com/wshobson/agents/tree/31c8c6b062bfdd68486c5af0792d050ea0157213/plugins/backend-development/skills/architecture-patterns",
+  "source_commit": "5f9deaac0f4162d47171d2ba67981ef7ddac9252",
+  "source_url": "https://github.com/wshobson/agents/tree/5f9deaac0f4162d47171d2ba67981ef7ddac9252/plugins/backend-development/skills/architecture-patterns",
   "license": "MIT",
   "attribution": "wshobson",
   "tier": "core",
   "upstream_name": "architecture-patterns",
-  "digest": "f571550df048b91c364404e2af1e3cb1616546a0776922f7178f2c1f1e9bcfa0",
+  "digest": "f0bbc4cad117af4674d3527a66cf1d7d466dcbb3d9daf526db4a1652294d5122",
   "support_files": [
     "references/advanced-patterns.md",
     "references/details.md"
   ],
-  "synced_at": "2026-12-08T21:18:11Z"
+  "synced_at": "2026-12-12T07:41:24Z"
 }

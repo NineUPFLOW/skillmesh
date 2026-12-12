@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/requirements-writing/SKILL.md
-  source_commit: 73a0b07d7b048b69e27705f4c619abbd3b17fcb0
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/73a0b07d7b048b69e27705f4c619abbd3b17fcb0/skills/requirements-writing"
+  source_commit: 9291f6b905c9a1743dbfed38af174dec1a8e722d
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/requirements-writing"
   upstream_name: requirements-writing
   upstream_license: CC-BY-4.0
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-11T07:37:20Z"
+  synced_at: "2026-12-12T07:41:17Z"
   upstream_tags: requirements, ears, specification, quality, verification
 ---
 
@@ -59,12 +59,12 @@ Supporting files: `glossary.md`, `patterns.md`, `cheatsheet.md` (the EARS patter
 
 | # | Section | Key content |
 |---|---------|-------------|
-| [ch01](https://github.com/sickn33/agentic-awesome-skills/blob/73a0b07d7b048b69e27705f4c619abbd3b17fcb0/skills/requirements-writing/chapters/ch01-quality-characteristics.md) | What makes a good requirement | the nine quality characteristics; the necessary+verifiable gate |
-| [ch02](https://github.com/sickn33/agentic-awesome-skills/blob/73a0b07d7b048b69e27705f4c619abbd3b17fcb0/skills/requirements-writing/chapters/ch02-ears-overview.md) | EARS overview | constrained natural language; why a small ruleset works |
-| [ch03](https://github.com/sickn33/agentic-awesome-skills/blob/73a0b07d7b048b69e27705f4c619abbd3b17fcb0/skills/requirements-writing/chapters/ch03-ears-patterns.md) | The EARS patterns | Ubiquitous / When / While / Where / If-Then / Complex + examples |
-| [ch04](https://github.com/sickn33/agentic-awesome-skills/blob/73a0b07d7b048b69e27705f4c619abbd3b17fcb0/skills/requirements-writing/chapters/ch04-applying-ears.md) | Applying EARS | pattern selection; convert-in-place; before/after examples |
-| [ch05](https://github.com/sickn33/agentic-awesome-skills/blob/73a0b07d7b048b69e27705f4c619abbd3b17fcb0/skills/requirements-writing/chapters/ch05-defects-and-anti-patterns.md) | Defects & anti-patterns | ambiguity, compounding, embedded design, weak words, unverifiability |
-| [ch06](https://github.com/sickn33/agentic-awesome-skills/blob/73a0b07d7b048b69e27705f4c619abbd3b17fcb0/skills/requirements-writing/chapters/ch06-verifiability-and-traceability.md) | Verifiability & traceability | T/A/I/D methods; measurable responses; bidirectional trace |
+| [ch01](https://github.com/sickn33/agentic-awesome-skills/blob/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/requirements-writing/chapters/ch01-quality-characteristics.md) | What makes a good requirement | the nine quality characteristics; the necessary+verifiable gate |
+| [ch02](https://github.com/sickn33/agentic-awesome-skills/blob/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/requirements-writing/chapters/ch02-ears-overview.md) | EARS overview | constrained natural language; why a small ruleset works |
+| [ch03](https://github.com/sickn33/agentic-awesome-skills/blob/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/requirements-writing/chapters/ch03-ears-patterns.md) | The EARS patterns | Ubiquitous / When / While / Where / If-Then / Complex + examples |
+| [ch04](https://github.com/sickn33/agentic-awesome-skills/blob/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/requirements-writing/chapters/ch04-applying-ears.md) | Applying EARS | pattern selection; convert-in-place; before/after examples |
+| [ch05](https://github.com/sickn33/agentic-awesome-skills/blob/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/requirements-writing/chapters/ch05-defects-and-anti-patterns.md) | Defects & anti-patterns | ambiguity, compounding, embedded design, weak words, unverifiability |
+| [ch06](https://github.com/sickn33/agentic-awesome-skills/blob/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/requirements-writing/chapters/ch06-verifiability-and-traceability.md) | Verifiability & traceability | T/A/I/D methods; measurable responses; bidirectional trace |
 
 ## Topic Index
 

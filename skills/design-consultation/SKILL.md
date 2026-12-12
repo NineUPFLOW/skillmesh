@@ -18,13 +18,13 @@ metadata:
   origin: upstream
   source: garrytan/gstack
   source_path: design-consultation/SKILL.md
-  source_commit: d81418500bd7bdee007322346ccd86424e69b954
-  source_url: "https://github.com/garrytan/gstack/tree/d81418500bd7bdee007322346ccd86424e69b954/design-consultation"
+  source_commit: 91d52eb8a3be0c50c823f5b360239e6911cbfe06
+  source_url: "https://github.com/garrytan/gstack/tree/91d52eb8a3be0c50c823f5b360239e6911cbfe06/design-consultation"
   upstream_name: design-consultation
   upstream_license: MIT
   attribution: garrytan
   tier: auto
-  synced_at: "2026-12-11T21:17:39Z"
+  synced_at: "2026-12-12T07:41:21Z"
   upstream_tags: design system, create a brand, design from scratch
 ---
 
@@ -252,8 +252,8 @@ Phase 5: `DESIGN_READY` uses AI mockups on realistic product screens; `DESIGN_NO
 Search for relevant learnings from previous sessions:
 
 ```bash
-_CROSS_PROJ=$(~/.claude/skills/gstack/bin/gstack-config get cross_project_learnings 2>/dev/null || echo "unset")
-echo "CROSS_PROJECT: $_CROSS_PROJ"
+_CROSS_PROJ=$(~/.claude/skills/gstack/bin/gstack-config get cross_project_learnings 2>/dev/null || :)
+echo "CROSS_PROJECT: ${_CROSS_PROJ:-unset}"
 if [ "$_CROSS_PROJ" = "true" ]; then
   { _LE=$(~/.claude/skills/gstack/bin/gstack-learnings-search --limit 10 --cross-project 2>&1 >&3 3>&-); _LR=$?; } 3>&1
 else

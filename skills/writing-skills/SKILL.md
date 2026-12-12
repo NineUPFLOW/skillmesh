@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: obra/superpowers
   source_path: skills/writing-skills/SKILL.md
-  source_commit: 22f0b463e7a5e579904dd6211a520321035526f7
-  source_url: "https://github.com/obra/superpowers/tree/22f0b463e7a5e579904dd6211a520321035526f7/skills/writing-skills"
+  source_commit: 522986dabe61efd8bee711a6ffe30df679cf6195
+  source_url: "https://github.com/obra/superpowers/tree/522986dabe61efd8bee711a6ffe30df679cf6195/skills/writing-skills"
   upstream_name: writing-skills
   upstream_license: MIT
   attribution: Jesse Vincent (obra)
   tier: core
-  synced_at: "2026-12-01T11:28:34Z"
+  synced_at: "2026-12-12T07:40:49Z"
 ---
 
 # Writing Skills
@@ -21,7 +21,7 @@ metadata:
 
 **Writing skills IS Test-Driven Development applied to process documentation.**
 
-**Personal skills live in your runtime's skills directory** (`~/.claude/skills/` on Claude Code) — see [codex-tools.md](https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/skills/using-superpowers/references/codex-tools.md) or [gemini-tools.md](https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/skills/using-superpowers/references/gemini-tools.md) for the path on those runtimes. Codex, Copilot CLI, and Gemini CLI all also recognize `~/.agents/skills/` as a cross-runtime alias.
+**Personal skills live in your runtime's skills directory** (`~/.claude/skills/` on Claude Code) — see [gemini-tools.md](https://github.com/obra/superpowers/blob/522986dabe61efd8bee711a6ffe30df679cf6195/skills/using-superpowers/references/gemini-tools.md) for the path on Gemini CLI. Codex, Copilot CLI, and Gemini CLI all also recognize `~/.agents/skills/` as a cross-runtime alias.
 
 You write test cases (pressure scenarios with subagents), watch them fail (baseline behavior), write the skill (documentation), watch tests pass (agents comply), and refactor (close loopholes).
 
@@ -110,14 +110,14 @@ workflow, because an agent that reads a workflow summary follows it instead
 of reading the skill.
 
 When you write or change a skill's frontmatter, name or description, or
-need to cut its size, read [references/discovery.md](https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/skills/writing-skills/references/discovery.md):
+need to cut its size, read [references/discovery.md](https://github.com/obra/superpowers/blob/522986dabe61efd8bee711a6ffe30df679cf6195/skills/writing-skills/references/discovery.md):
 the SKILL.md template, description and keyword guidance, naming, token
 budgets, and cross-referencing other skills.
 
 ## Flowcharts
 
 When you add or change a flowchart in a skill, read
-[references/flowcharts.md](https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/skills/writing-skills/references/flowcharts.md) first: when a flowchart
+[references/flowcharts.md](https://github.com/obra/superpowers/blob/522986dabe61efd8bee711a6ffe30df679cf6195/skills/writing-skills/references/flowcharts.md) first: when a flowchart
 earns its place, the graphviz conventions, and how to render one.
 
 ## Code Examples
@@ -277,7 +277,7 @@ Before writing guidance, classify the baseline failure. The form that bulletproo
 ## Bulletproofing Against Rationalization
 
 When the baseline failure is a discipline failure, read
-[references/bulletproofing.md](https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/skills/writing-skills/references/bulletproofing.md) before you write
+[references/bulletproofing.md](https://github.com/obra/superpowers/blob/522986dabe61efd8bee711a6ffe30df679cf6195/skills/writing-skills/references/bulletproofing.md) before you write
 the guidance: closing loopholes, the spirit-vs-letter line, the
 rationalization table, and the red-flags list.
 
@@ -316,7 +316,7 @@ Full pressure-scenario runs are the final gate, but they are slow and expensive 
 
 Micro-tests verify wording; they do not replace pressure scenarios for discipline skills.
 
-**Testing methodology:** See [references/testing-skills-with-subagents.md](https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/skills/writing-skills/references/testing-skills-with-subagents.md) for the complete testing methodology:
+**Testing methodology:** See [references/testing-skills-with-subagents.md](https://github.com/obra/superpowers/blob/522986dabe61efd8bee711a6ffe30df679cf6195/skills/writing-skills/references/testing-skills-with-subagents.md) for the complete testing methodology:
 - How to write pressure scenarios
 - Pressure types (time, sunk cost, authority, exhaustion)
 - Plugging holes systematically
@@ -366,8 +366,8 @@ Deploying untested skills = deploying untested code. It's a violation of quality
 - [ ] Identify patterns in rationalizations/failures
 
 **GREEN Phase - Write Minimal Skill:**
-- [ ] Name uses only letters, numbers, hyphens (no parentheses/special chars)
-- [ ] YAML frontmatter with required `name` and `description` fields (max 1024 chars; see [spec](https://agentskills.io/specification))
+- [ ] `name` uses only lowercase letters, digits, and hyphens (no leading, trailing, or doubled hyphens), matches the directory name, and is at most 64 chars
+- [ ] YAML frontmatter with required `name` and `description` fields (`description` max 1024 chars; see [spec](https://agentskills.io/specification))
 - [ ] Description starts with "Use when..." and includes specific triggers/symptoms
 - [ ] Description written in third person
 - [ ] Keywords throughout for search (errors, symptoms, tools)

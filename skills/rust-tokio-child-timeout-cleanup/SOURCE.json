@@ -4,13 +4,13 @@
   "source_id": "agentic-awesome-skills",
   "source": "sickn33/agentic-awesome-skills",
   "source_path": "skills/rust-tokio-child-timeout-cleanup/SKILL.md",
-  "source_commit": "73a0b07d7b048b69e27705f4c619abbd3b17fcb0",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/73a0b07d7b048b69e27705f4c619abbd3b17fcb0/skills/rust-tokio-child-timeout-cleanup",
+  "source_commit": "9291f6b905c9a1743dbfed38af174dec1a8e722d",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/rust-tokio-child-timeout-cleanup",
   "license": "MIT",
   "attribution": "sickn33 / AAS contributors",
   "tier": "bulk",
   "upstream_name": "rust-tokio-child-timeout-cleanup",
-  "digest": "a95d8b436ae0bf9e3f32663064ecd6302a539435c52b9ddfd21ed7b6a7fe8f4a",
+  "digest": "40bf25dd6b45ad877893974e01fdbde861c220a29f09a03f38d32c6ca288ef34",
   "support_files": [],
-  "synced_at": "2026-12-11T07:37:28Z"
+  "synced_at": "2026-12-12T07:41:42Z"
 }

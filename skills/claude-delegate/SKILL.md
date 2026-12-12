@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/claude-delegate/SKILL.md
-  source_commit: 73a0b07d7b048b69e27705f4c619abbd3b17fcb0
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/73a0b07d7b048b69e27705f4c619abbd3b17fcb0/skills/claude-delegate"
+  source_commit: 9291f6b905c9a1743dbfed38af174dec1a8e722d
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/claude-delegate"
   upstream_name: claude-delegate
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-11T07:37:19Z"
+  synced_at: "2026-12-12T07:41:17Z"
   upstream_category: agent-orchestration
 ---
 
@@ -64,7 +64,7 @@ configuration because the relay does not use `--bare`. It does **not** generical
 `AGENTS.md`. Read `AGENTS.md` yourself and copy every load-bearing constraint and the real gate
 commands into the brief. Tell the implementer not to commit. Keep one task per brief.
 
-Template and details: [references/writing-the-brief.md](https://github.com/sickn33/agentic-awesome-skills/blob/73a0b07d7b048b69e27705f4c619abbd3b17fcb0/skills/claude-delegate/references/writing-the-brief.md).
+Template and details: [references/writing-the-brief.md](https://github.com/sickn33/agentic-awesome-skills/blob/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/claude-delegate/references/writing-the-brief.md).
 
 ### 2. Dispatch
 
@@ -73,7 +73,7 @@ require a separately obtained, pinned and reviewed upstream runtime. Do not clai
 profiles are enforced by the installed documentation or run a missing local path.
 
 ```bash
-node "<skill-dir>/scripts/relay.mjs" --brief brief.txt --cd /path/to/repo
+node "<reviewed-runtime>/scripts/relay.mjs" --brief brief.txt --cd /path/to/repo
 # review/diagnosis only:                 add --read-only
 # continue the latest session:           add --resume-last
 # continue the recorded session:         add --session <id>
@@ -82,11 +82,11 @@ node "<skill-dir>/scripts/relay.mjs" --brief brief.txt --cd /path/to/repo
 # inspect every option:                  node .../relay.mjs --help
 ```
 
-`<skill-dir>` is this installed skill directory, the folder containing this `SKILL.md`.
+`<reviewed-runtime>` is the separately reviewed upstream runtime directory. The AAS documentation does not include this helper.
 
 The relay runs `claude -p --output-format stream-json --verbose`, sends the brief through stdin, and
 writes artifacts under the system temp directory by default. It never uses `--bg` or `--bare`, and it
-never commits. See [references/dispatch-and-poll.md](https://github.com/sickn33/agentic-awesome-skills/blob/73a0b07d7b048b69e27705f4c619abbd3b17fcb0/skills/claude-delegate/references/dispatch-and-poll.md).
+never commits. See [references/dispatch-and-poll.md](https://github.com/sickn33/agentic-awesome-skills/blob/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/claude-delegate/references/dispatch-and-poll.md).
 
 ### 3. Wait
 
@@ -110,7 +110,7 @@ Treat the implementer's report and gate outcomes as claims:
 - Inspect untracked and staged content as well as the ordinary diff.
 - Run relevant guard skills if installed.
 
-Full checklist: [references/review-and-land.md](https://github.com/sickn33/agentic-awesome-skills/blob/73a0b07d7b048b69e27705f4c619abbd3b17fcb0/skills/claude-delegate/references/review-and-land.md).
+Full checklist: [references/review-and-land.md](https://github.com/sickn33/agentic-awesome-skills/blob/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/claude-delegate/references/review-and-land.md).
 
 ### 5. Land
 
@@ -119,7 +119,7 @@ Claude session with a delta brief:
 
 ```bash
 echo "Keep the implementation, replace the mocked DB test with the migrated fixture, and remove the
-unused import." | node "<skill-dir>/scripts/relay.mjs" --session <id> --cd /path/to/repo
+unused import." | node "<reviewed-runtime>/scripts/relay.mjs" --session <id> --cd /path/to/repo
 ```
 
 Review a resumed run exactly like the first run.
@@ -167,13 +167,13 @@ provides a cross-orchestrator contract — self-contained brief → dispatch →
 
 ## References
 
-- [references/writing-the-brief.md](https://github.com/sickn33/agentic-awesome-skills/blob/73a0b07d7b048b69e27705f4c619abbd3b17fcb0/skills/claude-delegate/references/writing-the-brief.md) — context, `CLAUDE.md` versus
+- [references/writing-the-brief.md](https://github.com/sickn33/agentic-awesome-skills/blob/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/claude-delegate/references/writing-the-brief.md) — context, `CLAUDE.md` versus
   `AGENTS.md`, real gates, report contract, and delta briefs.
-- [references/dispatch-and-poll.md](https://github.com/sickn33/agentic-awesome-skills/blob/73a0b07d7b048b69e27705f4c619abbd3b17fcb0/skills/claude-delegate/references/dispatch-and-poll.md) — flags, profiles, artifacts,
+- [references/dispatch-and-poll.md](https://github.com/sickn33/agentic-awesome-skills/blob/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/claude-delegate/references/dispatch-and-poll.md) — flags, profiles, artifacts,
   `result.json`, polling, and failure recovery.
-- [references/review-and-land.md](https://github.com/sickn33/agentic-awesome-skills/blob/73a0b07d7b048b69e27705f4c619abbd3b17fcb0/skills/claude-delegate/references/review-and-land.md) — generated-code review, the commit
+- [references/review-and-land.md](https://github.com/sickn33/agentic-awesome-skills/blob/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/claude-delegate/references/review-and-land.md) — generated-code review, the commit
   boundary, and session rework.
-- [references/multi-task-queues.md](https://github.com/sickn33/agentic-awesome-skills/blob/73a0b07d7b048b69e27705f4c619abbd3b17fcb0/skills/claude-delegate/references/multi-task-queues.md) — sequential queues, progress
+- [references/multi-task-queues.md](https://github.com/sickn33/agentic-awesome-skills/blob/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/claude-delegate/references/multi-task-queues.md) — sequential queues, progress
   tracking, constraint carry-forward, and final coherence.
 
 

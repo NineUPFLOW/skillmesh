@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/creative-design/imagegen/SKILL.md",
-  "source_commit": "e0013f8d5b2527f66e2ca2cc7c279328b65fbd64",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/e0013f8d5b2527f66e2ca2cc7c279328b65fbd64/cli-tool/components/skills/creative-design/imagegen",
+  "source_commit": "358f57a886173611e4b32bcfb15f27328f20ec76",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/358f57a886173611e4b32bcfb15f27328f20ec76/cli-tool/components/skills/creative-design/imagegen",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "imagegen",
-  "digest": "77ff6f4362a4c3b15bbc1f2f65dcdf82d6968f4174e8c252b7ff5e1efe723a2c",
+  "digest": "f5016a987a87afd308e8fc945c1b60e60905d2cd6d67ec5f0c0a5b9ebb09b82e",
   "support_files": [],
-  "synced_at": "2026-12-11T19:19:57Z"
+  "synced_at": "2026-12-12T07:41:33Z"
 }

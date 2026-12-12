@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/development/rust-pro/SKILL.md",
-  "source_commit": "e0013f8d5b2527f66e2ca2cc7c279328b65fbd64",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/e0013f8d5b2527f66e2ca2cc7c279328b65fbd64/cli-tool/components/skills/development/rust-pro",
+  "source_commit": "358f57a886173611e4b32bcfb15f27328f20ec76",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/358f57a886173611e4b32bcfb15f27328f20ec76/cli-tool/components/skills/development/rust-pro",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "rust-pro",
-  "digest": "806d181c57a21ea10fbad8b161f8c2896142c5375c2ca9851948edde015536a9",
+  "digest": "dbe31cdcb4d28963b6e8942dc35097931f526900bb562bd2f2dfe16a26657a9c",
   "support_files": [],
-  "synced_at": "2026-12-11T19:20:00Z"
+  "synced_at": "2026-12-12T07:41:42Z"
 }

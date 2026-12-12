@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/business-marketing/competitive-ads-extractor/SKILL.md",
-  "source_commit": "e0013f8d5b2527f66e2ca2cc7c279328b65fbd64",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/e0013f8d5b2527f66e2ca2cc7c279328b65fbd64/cli-tool/components/skills/business-marketing/competitive-ads-extractor",
+  "source_commit": "358f57a886173611e4b32bcfb15f27328f20ec76",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/358f57a886173611e4b32bcfb15f27328f20ec76/cli-tool/components/skills/business-marketing/competitive-ads-extractor",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "competitive-ads-extractor",
-  "digest": "67fc4a331ba46851ea6815d6b00683e0dad2e8a14d1b7631f44bbeaee9a47780",
+  "digest": "c05007fdbbc1d1c2e2527eeed45ffcd91d6bc0f04e9e11c68ae4a6058bac98ef",
   "support_files": [],
-  "synced_at": "2026-12-11T19:19:53Z"
+  "synced_at": "2026-12-12T07:41:27Z"
 }

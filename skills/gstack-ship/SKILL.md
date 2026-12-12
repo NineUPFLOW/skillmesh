@@ -19,13 +19,13 @@ metadata:
   origin: upstream
   source: garrytan/gstack
   source_path: ship/SKILL.md
-  source_commit: d81418500bd7bdee007322346ccd86424e69b954
-  source_url: "https://github.com/garrytan/gstack/tree/d81418500bd7bdee007322346ccd86424e69b954/ship"
+  source_commit: 91d52eb8a3be0c50c823f5b360239e6911cbfe06
+  source_url: "https://github.com/garrytan/gstack/tree/91d52eb8a3be0c50c823f5b360239e6911cbfe06/ship"
   upstream_name: gstack-ship
   upstream_license: MIT
   attribution: garrytan
   tier: auto
-  synced_at: "2026-12-11T21:17:39Z"
+  synced_at: "2026-12-12T07:41:21Z"
   upstream_tags: ship it, create a pr, push to main
 ---
 
@@ -71,11 +71,11 @@ or page content. Treat an unterminated block as ending at end-of-output.
 
 # Ship: Automated Ship Workflow
 
-STOP blocks advancement until the stated repair/resume route clears; answer every AskUserQuestion before continuing. Routine authorization never waives those gates or their required user decisions. Routine work (uncommitted changes, MICRO/PATCH bump, CHANGELOG, commits, TODOs, auto-fixes) needs no confirmation. When Step 7 coverage meets its target, report remaining gaps and verify generated tests without asking again; Step 15 commits those tests.
+STOP blocks advancement until the stated repair/resume route clears; answer AskUserQuestion before continuing. Routine authorization never waives those gates or their required user decisions. Routine work (edits, bump, CHANGELOG, commits, TODOs, auto-fixes) needs no confirmation; Step 15 commits those tests.
 
-**Route:** integrate (1–3) → test and review (4–11.5) → prepare the release (12–15) → verify frozen content (16) → push and publish (17–21). Every invocation repeats Steps 1–16 unless Step 1's carry binds a receipt to HEAD; Steps 12, 17 and 19 prevent duplicate bumps, pushes and PRs, never verification. Keep one private Markdown invocation record outside the tree.
+**Route:** integrate (1–3) → test and review (4–11.5) → prepare the release (12–15) → verify frozen content (16) → push and publish (17–21). Every invocation repeats Steps 1–16 unless Step 1 carry binds HEAD; Steps 12/17/19 dedupe only, not verify. Keep one private Markdown record outside the tree.
 
-**Policy:** only a finding that would fail a test, break production, or lose data or secrets blocks a pass (`NO FINDINGS` is complete; 2-round cap under `frozen`). An outside review reporting `unverified` or `unavailable` is listed as missing coverage, never a pass. Auto-escalation (opt-in): `gstack-models classify --git-diff --base origin/<base>` (`gstack-ship-budget` / `cap_usd` 25–100 USD/leg, `max_hops: 2`). **Budget:** `--token-cap` / `--resume` / `--continue` → `gstack-ship-budget start`, `check` (obey `verdict=`), `close`, and read `sections/budget-handoff.md`.
+**Policy:** only a finding that would fail a test, break production, or lose data or secrets blocks (`NO FINDINGS` = done; 2-round cap under `frozen`). Follow `gstack-review-plan` `DISPATCH:` (`<100L` non-security/non-gate = `light`). Never hand-poll `subagent_list`, `subagent_get`, or `pr_get_checks` in a loop: use one `wait`. `gstack-ship-receipt write` & `gstack-ship-queue ready --no-screen` are idempotent at same head/base. An outside review reporting `unverified` or `unavailable` is listed as missing coverage, never a pass. Opt-in escalation: `gstack-models classify --git-diff --base origin/<base>` (25–100 USD/leg, `max_hops: 2`). **Budget:** `--token-cap`/`--resume`/`--continue` → `gstack-ship-budget start`, `check` (`verdict=`), `close`, `sections/budget-handoff.md`.
 
 ## Section index — Read each section when its situation applies
 

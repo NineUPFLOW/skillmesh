@@ -2,7 +2,7 @@
 
 > Multi-agent systems, delegation, handoffs, subagents, MCP servers and agent runtimes.
 
-[Back to the catalog](../README.md) · 318 skills
+[Back to the catalog](../README.md) · 321 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -203,6 +203,7 @@
 | [`restosignals`](../skills/restosignals/SKILL.md) | Find US restaurants and bars before they open, as scored leads fused from liquor-license, food-permit and business-filing records, via the RestoSignals MCP server or REST API. | bulk | 56 | MIT |
 | [`since-cutoff`](../skills/since-cutoff/SKILL.md) | Find which APIs of a project's pinned Python dependencies changed after the model's training cutoff, where the code uses them, and write short AGENTS.md or CLAUDE.md notes. | bulk | 56 | MIT |
 | [`super-code`](../skills/super-code/SKILL.md) | Standing house style to enforce dense, correct, and idiomatic code on all coding tasks. Minimizes code bloat and agent operation overhead. | bulk | 56 | MIT |
+| [`surfaceloom-verify`](../skills/surfaceloom-verify/SKILL.md) | Run registered SurfaceLoom MCP verification Cases and triage failure-first ai-review.md reports while keeping untrusted evidence isolated. | bulk | 56 | MIT |
 | [`untangle-codebase`](../skills/untangle-codebase/SKILL.md) | Untangle a whole codebase in one pass, so agents working in it read less per change, break less without noticing, and debug faster. | bulk | 56 | MIT |
 | [`agent-framework-azure-ai-py`](../skills/agent-framework-azure-ai-py/SKILL.md) | Build persistent agents on Azure AI Foundry using the Microsoft Agent Framework Python SDK. | bulk | 55 | MIT |
 | [`agent-orchestration-improve-agent`](../skills/agent-orchestration-improve-agent/SKILL.md) | Systematic improvement of existing agents through performance analysis, prompt engineering, and continuous iteration. | bulk | 55 | MIT |
@@ -234,6 +235,7 @@
 | [`task-intelligence`](../skills/task-intelligence/SKILL.md) | Protocolo de Inteligência Pré-Tarefa — planeja a tarefa e consulta apenas agentes disponíveis, relevantes e autorizados quando o benefício justificar o custo. | bulk | 55 | MIT |
 | [`tree-ring-memory`](../skills/tree-ring-memory/SKILL.md) | Use Tree Ring Memory for local-first AI-agent memory lifecycle work: recall, evidence, audit, forgetting, and consolidation without transcript dumping. | bulk | 55 | MIT |
 | [`unship`](../skills/unship/SKILL.md) | Compare AI agent-made UI variants locally in a real app, then keep one and clean up unused temporary code. | bulk | 55 | MIT |
+| [`dark-money`](../skills/dark-money/SKILL.md) | Route a Dark Money member's purchase through a tracked cashback link so they earn cashback at 200+ online stores. | bulk | 54 | MIT |
 | [`dialectic-citation-guard`](../skills/dialectic-citation-guard/SKILL.md) | Verify code citations within ±4 lines and route multi-agent debates across 4 risk tiers to stop hallucinated line numbers and sycophancy. | bulk | 54 | MIT |
 | [`falsify`](../skills/falsify/SKILL.md) | The scientific thinking protocol for AI agents. Use when facing complex, ambiguous, or high-stakes questions where guessing is costly: hypothesis → attempt to break it → evidence → | bulk | 54 | MIT |
 | [`recallmax`](../skills/recallmax/SKILL.md) | Prepare source-linked conversation handoffs and bounded document summaries, preserving decisions, uncertainty and task state within the host context limit. | bulk | 54 | MIT |
@@ -320,6 +322,7 @@
 | [`delegation`](../skills/delegation/SKILL.md) | Before spawning a subagent or dispatching a build, review or research, and before trusting its report: the brief, the delegate, parallel runs, the handoff. | bulk | 47 | MIT |
 | [`embedded-agents-agent-sdk`](../skills/embedded-agents-agent-sdk/SKILL.md) | Only when the Agent SDK is asked for, an agent needs Claude Code's own tools, or the app already runs it: embed Claude agents in a Next.js app with the Agent SDK. | bulk | 47 | MIT |
 | [`improve-codebase-architecture`](../skills/improve-codebase-architecture/SKILL.md) | Scan a codebase for deepening opportunities, present them as a visual HTML report, then grill through whichever one you pick. | bulk | 47 | MIT |
+| [`performance-testing-review-multi-agent-review`](../skills/performance-testing-review-multi-agent-review/SKILL.md) | Compatibility alias of error-debugging-multi-agent-review. Review a code diff from multiple perspectives and delegate only when authorized. | bulk | 47 | MIT |
 | [`llm-council`](../skills/llm-council/SKILL.md) | Run Fireworks-hosted open-weight model councils that compare responses and synthesize a final answer. | bulk | 46 | MIT |
 | [`polis-protocol-a-self-optimizing-city-of-agents`](../skills/polis-protocol-a-self-optimizing-city-of-agents/SKILL.md) | Polis Protocol: A Self-Optimizing City of Agents | bulk | 46 | MIT |
 | [`ecl-harness-engineer`](../skills/ecl-harness-engineer/SKILL.md) | Create or audit ECL Agent Harness infrastructure: AGENTS.md, change tracking, repository guidance, lint checks, CI gates, and agent handoff docs. | bulk | 45 | MIT |

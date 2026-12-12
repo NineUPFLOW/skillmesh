@@ -1,6 +1,6 @@
 ---
 name: codebase-cleanup-tech-debt
-description: Identify technical debt from actual code and change history, estimate its impact, and prioritize bounded improvements with explicit assumptions.
+description: Compatibility alias of code-refactoring-tech-debt. Estimate technical debt from code and change history and prioritize improvements.
 license: MIT
 risk: critical
 date_added: 2026-02-27
@@ -8,13 +8,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/codebase-cleanup-tech-debt/SKILL.md
-  source_commit: 73a0b07d7b048b69e27705f4c619abbd3b17fcb0
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/73a0b07d7b048b69e27705f4c619abbd3b17fcb0/skills/codebase-cleanup-tech-debt"
+  source_commit: 9291f6b905c9a1743dbfed38af174dec1a8e722d
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/codebase-cleanup-tech-debt"
   upstream_name: codebase-cleanup-tech-debt
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-11T07:37:19Z"
+  synced_at: "2026-12-12T07:41:17Z"
 ---
 
 ## Compatibility and maintenance

@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/enterprise-communication/feedback-mastery/SKILL.md",
-  "source_commit": "e0013f8d5b2527f66e2ca2cc7c279328b65fbd64",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/e0013f8d5b2527f66e2ca2cc7c279328b65fbd64/cli-tool/components/skills/enterprise-communication/feedback-mastery",
+  "source_commit": "358f57a886173611e4b32bcfb15f27328f20ec76",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/358f57a886173611e4b32bcfb15f27328f20ec76/cli-tool/components/skills/enterprise-communication/feedback-mastery",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "feedback-mastery",
-  "digest": "feec181d1c5e9fe46f79f5789b2da675839844f3e88175756a00b18dd806b032",
+  "digest": "c59fe32ce1bc8657d810a51a6e95242581582c465c6a5137119181db852b57c9",
   "support_files": [],
-  "synced_at": "2026-12-11T19:19:54Z"
+  "synced_at": "2026-12-12T07:41:31Z"
 }

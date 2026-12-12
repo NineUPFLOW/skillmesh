@@ -1,6 +1,6 @@
 ---
 name: performance-testing-review-multi-agent-review
-description: "Review a defined code diff from relevant correctness, authorization and performance perspectives; delegate only when authorized and reproduce findings centrally."
+description: Compatibility alias of error-debugging-multi-agent-review. Review a code diff from multiple perspectives and delegate only when authorized.
 license: MIT
 risk: critical
 date_added: 2026-02-27
@@ -8,13 +8,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/performance-testing-review-multi-agent-review/SKILL.md
-  source_commit: 73a0b07d7b048b69e27705f4c619abbd3b17fcb0
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/73a0b07d7b048b69e27705f4c619abbd3b17fcb0/skills/performance-testing-review-multi-agent-review"
+  source_commit: 9291f6b905c9a1743dbfed38af174dec1a8e722d
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/performance-testing-review-multi-agent-review"
   upstream_name: performance-testing-review-multi-agent-review
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-11T07:37:19Z"
+  synced_at: "2026-12-12T07:41:17Z"
 ---
 
 ## Compatibility and maintenance

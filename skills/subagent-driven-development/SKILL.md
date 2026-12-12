@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: obra/superpowers
   source_path: skills/subagent-driven-development/SKILL.md
-  source_commit: 22f0b463e7a5e579904dd6211a520321035526f7
-  source_url: "https://github.com/obra/superpowers/tree/22f0b463e7a5e579904dd6211a520321035526f7/skills/subagent-driven-development"
+  source_commit: 522986dabe61efd8bee711a6ffe30df679cf6195
+  source_url: "https://github.com/obra/superpowers/tree/522986dabe61efd8bee711a6ffe30df679cf6195/skills/subagent-driven-development"
   upstream_name: subagent-driven-development
   upstream_license: MIT
   attribution: Jesse Vincent (obra)
   tier: core
-  synced_at: "2026-12-01T11:28:34Z"
+  synced_at: "2026-12-12T07:40:49Z"
 ---
 
 # Subagent-Driven Development
@@ -117,6 +117,9 @@ superpowers:using-git-worktrees to create one or verify the existing one.
 Never start implementation on a main/master branch without your human
 partner's explicit consent.
 
+Before you dispatch Task 1, read
+[references/branch-guard.md](https://github.com/obra/superpowers/blob/522986dabe61efd8bee711a6ffe30df679cf6195/skills/subagent-driven-development/references/branch-guard.md) and follow it.
+
 Conversation memory does not survive compaction. In real sessions,
 controllers that lost their place have re-dispatched entire completed task
 sequences — the single most expensive failure observed. Track progress in
@@ -129,7 +132,7 @@ a ledger file, not only in todos.
   every artifact for THIS plan: ledger, briefs, reports, review packages.
   Another plan's directory is never yours to read or write.
 - Check for this plan's ledger at `<workspace>/progress.md`. If one exists,
-  read [references/resuming.md](https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/skills/subagent-driven-development/references/resuming.md) before anything
+  read [references/resuming.md](https://github.com/obra/superpowers/blob/522986dabe61efd8bee711a6ffe30df679cf6195/skills/subagent-driven-development/references/resuming.md) before anything
   else: it says whose ledger it is and where to resume.
 - Create the ledger with its identity as the first line:
   `# SDD ledger — plan: <plan file path>`.
@@ -137,7 +140,8 @@ a ledger file, not only in todos.
   when your context no longer remembers creating them. After compaction,
   trust the ledger and `git log` over your own recollection.
 - `git clean -fdx` will destroy the workspace (it's git-ignored scratch); if
-  that happens, recover from `git log`.
+  that happens, recover the completed tasks from `git log`. Rulings and
+  deferred minors are not in git: they are lost.
 
 Read the plan once, note its context and Global Constraints, and create a
 todo per task. If the plan names a Spec, read that too: the spec is the
@@ -145,7 +149,7 @@ authority the plan argues from, and conflicts inside the plan resolve
 against it. A plan with no reachable spec gets a ledger note saying so —
 rulings made without one are provisional.
 
-Before dispatching Task 1, read [references/preflight.md](https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/skills/subagent-driven-development/references/preflight.md)
+Before dispatching Task 1, read [references/preflight.md](https://github.com/obra/superpowers/blob/522986dabe61efd8bee711a6ffe30df679cf6195/skills/subagent-driven-development/references/preflight.md)
 and run the conflict scan it describes. Its table and rulings go in the
 ledger.
 
@@ -189,7 +193,7 @@ that implementer. Single-file mechanical fixes also take the cheapest tier.
 ## The Task Loop
 
 **Small same-shape work:** when the plan lists several small edits of the
-same kind across files, read [references/batching.md](https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/skills/subagent-driven-development/references/batching.md)
+same kind across files, read [references/batching.md](https://github.com/obra/superpowers/blob/522986dabe61efd8bee711a6ffe30df679cf6195/skills/subagent-driven-development/references/batching.md)
 before dispatching them.
 
 Everything you paste into a dispatch prompt — and everything a subagent
@@ -214,7 +218,8 @@ and fix-round diffs need it.
 
 - **Task brief:** before dispatching an implementer, run this skill's
   `bash scripts/task-brief PLAN_FILE N` by its absolute path, from the
-  working tree you're executing in — it extracts the task's full text to a
+  working tree you're executing in — it writes the plan header (whose
+  Global Constraints bind every task) and the task's full text to a
   uniquely named file and prints the path. Compose the dispatch so the
   brief stays the single source of
   requirements. Your dispatch should contain: (1) one line on where this
@@ -255,7 +260,7 @@ Implementer subagents report one of four statuses. Handle each appropriately:
 **DONE:** Generate the review package (`bash scripts/review-package PLAN_FILE BASE HEAD` by its absolute path, from the working tree you're executing in — it prints the unique file path it wrote; BASE is the commit you recorded before dispatching the implementer — never `HEAD~1`, which silently drops all but the last commit of a multi-commit task), then dispatch the task reviewer with the printed path.
 
 **Any other status** (DONE_WITH_CONCERNS, NEEDS_CONTEXT, BLOCKED): read
-[references/handling-reports.md](https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/skills/subagent-driven-development/references/handling-reports.md) and follow
+[references/handling-reports.md](https://github.com/obra/superpowers/blob/522986dabe61efd8bee711a6ffe30df679cf6195/skills/subagent-driven-development/references/handling-reports.md) and follow
 it, every time you get one.
 
 If the implementer asks questions — before starting or mid-task — answer
@@ -273,7 +278,7 @@ needed.
 - Hand the reviewer its diff as a file: run this skill's
   `bash scripts/review-package PLAN_FILE BASE HEAD` by its absolute path, from
   the working tree you're executing in, and pass the reviewer the file path
-  it prints (or, without bash: `git log --oneline`, `git diff --stat`,
+  it prints (or, without bash: `git log`, `git diff --stat`,
   and `git diff -U10` for the range, redirected to one uniquely named
   file). The output never enters your own context, and the reviewer sees
   the commit list, stat summary, and full diff with context in one Read
@@ -301,7 +306,7 @@ needed.
   as a defect," "at most Minor," or "the plan chose" — stop: you are
   pre-judging, usually to spare yourself a review loop.
 If the reviewer reports "⚠️ Cannot verify from diff" items, read
-[references/cannot-verify.md](https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/skills/subagent-driven-development/references/cannot-verify.md) before you mark
+[references/cannot-verify.md](https://github.com/obra/superpowers/blob/522986dabe61efd8bee711a6ffe30df679cf6195/skills/subagent-driven-development/references/cannot-verify.md) before you mark
 the task complete.
 
 Template: [task-reviewer-prompt.md](task-reviewer-prompt.md)
@@ -311,7 +316,7 @@ Template: [task-reviewer-prompt.md](task-reviewer-prompt.md)
 The loop triggers when the review reports spec ❌, any Critical or Important
 finding, or a ⚠️ item you confirmed as a real gap.
 
-When it triggers, read [references/fix-loop.md](https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/skills/subagent-driven-development/references/fix-loop.md) and
+When it triggers, read [references/fix-loop.md](https://github.com/obra/superpowers/blob/522986dabe61efd8bee711a6ffe30df679cf6195/skills/subagent-driven-development/references/fix-loop.md) and
 follow it. Read it again before every round, even if you read it earlier in
 this session: it holds the round cap, the breaker, and the ledger line each
 round writes, and your memory of it does not survive compaction.
@@ -333,7 +338,7 @@ parked-with-ruling at the cap.
 ## Final Review
 
 When every task is complete, read
-[references/final-review.md](https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/skills/subagent-driven-development/references/final-review.md) and follow it. It
+[references/final-review.md](https://github.com/obra/superpowers/blob/522986dabe61efd8bee711a6ffe30df679cf6195/skills/subagent-driven-development/references/final-review.md) and follow it. It
 covers the whole-branch review, its single fix wave, and how you finish.
 
 ## Common Rationalizations

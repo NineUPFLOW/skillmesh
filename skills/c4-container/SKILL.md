@@ -8,13 +8,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/c4-container/SKILL.md
-  source_commit: 73a0b07d7b048b69e27705f4c619abbd3b17fcb0
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/73a0b07d7b048b69e27705f4c619abbd3b17fcb0/skills/c4-container"
+  source_commit: 9291f6b905c9a1743dbfed38af174dec1a8e722d
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/c4-container"
   upstream_name: c4-container
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-11T07:37:19Z"
+  synced_at: "2026-12-12T07:41:17Z"
 ---
 
 # C4 Container Level: Applications and Data Stores
@@ -127,8 +127,8 @@ For each container API, create an OpenAPI/Swagger specification:
 ```yaml
 openapi: 3.1.0
 info:
-  title: [Container Name] API
-  description: [API description]
+  title: "[Container Name] API"
+  description: "[API description]"
   version: 1.0.0
 servers:
   - url: https://api.example.com
@@ -136,8 +136,8 @@ servers:
 paths:
   /api/resource:
     get:
-      summary: [Operation summary]
-      description: [Operation description]
+      summary: "[Operation summary]"
+      description: "[Operation description]"
       parameters:
         - name: param1
           in: query
@@ -145,7 +145,7 @@ paths:
             type: string
       responses:
         '200':
-          description: [Response description]
+          description: "[Response description]"
           content:
             application/json:
               schema:

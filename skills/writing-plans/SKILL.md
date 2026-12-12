@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: obra/superpowers
   source_path: skills/writing-plans/SKILL.md
-  source_commit: 22f0b463e7a5e579904dd6211a520321035526f7
-  source_url: "https://github.com/obra/superpowers/tree/22f0b463e7a5e579904dd6211a520321035526f7/skills/writing-plans"
+  source_commit: 522986dabe61efd8bee711a6ffe30df679cf6195
+  source_url: "https://github.com/obra/superpowers/tree/522986dabe61efd8bee711a6ffe30df679cf6195/skills/writing-plans"
   upstream_name: writing-plans
   upstream_license: MIT
   attribution: Jesse Vincent (obra)
   tier: core
-  synced_at: "2026-12-01T11:28:34Z"
+  synced_at: "2026-12-12T07:40:49Z"
 ---
 
 # Writing Plans
@@ -68,7 +68,7 @@ independently testable deliverable.
 ```markdown
 # [Feature Name] Implementation Plan
 
-> **For agentic workers:** REQUIRED SUB-SKILL: Use superpowers:subagent-driven-development (recommended) or superpowers:executing-plans to implement this plan task-by-task. Steps use checkbox (`- [ ]`) syntax for tracking.
+> **For agentic workers:** REQUIRED SUB-SKILL: Use superpowers:subagent-driven-development or superpowers:executing-plans to implement this plan task-by-task. Steps use checkbox (`- [ ]`) syntax for tracking.
 
 **Goal:** [One sentence describing what this builds]
 
@@ -108,7 +108,7 @@ owns the code, in that task's own step style.]
 
 **Files:**
 - Create: `exact/path/to/file.py`
-- Modify: `exact/path/to/existing.py:123-145`
+- Modify: `exact/path/to/existing.py`
 - Test: `tests/exact/path/to/test.py`
 
 **Interfaces:**
@@ -145,7 +145,7 @@ Expected: PASS
 
 ```bash
 git add tests/path/test.py src/path/file.py
-git commit -m "feat: add specific feature"
+git commit -m "add specific feature"
 ```
 ````
 

@@ -2,7 +2,7 @@
 
 > n8n, Zapier, Make, cron jobs, webhooks and glue code between services.
 
-[Back to the catalog](../README.md) · 138 skills
+[Back to the catalog](../README.md) · 147 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -26,6 +26,8 @@
 | [`latchbio-integration`](../skills/latchbio-integration/SKILL.md) | Latch platform for bioinformatics workflows. Build pipelines with Latch SDK, @workflow/@task decorators, deploy serverless workflows, LatchFile/LatchDir, Nextflow/Snakemake integra | community | 70 | MIT |
 | [`n8n-workflow-patterns`](../skills/n8n-workflow-patterns/SKILL.md) | Proven architectural patterns for building n8n workflows. | community | 70 | MIT |
 | [`omero-integration`](../skills/omero-integration/SKILL.md) | Microscopy data management platform. Access images via Python, retrieve datasets, analyze pixels, manage ROIs/annotations, batch processing, for high-content screening and microsco | community | 70 | MIT |
+| [`trtc`](../skills/trtc/SKILL.md) | Use for Tencent RTC (TRTC) requests: integrate, build, troubleshoot, price, migrate or query SDK/docs. | bulk | 70 | MIT |
+| [`trtc-voice-ai-starter`](../skills/trtc-voice-ai-starter/SKILL.md) | Use when the user has a conversational AI / voice agent integration intent but has not named a specific scenario. | bulk | 70 | MIT |
 | [`taskade-automation`](../skills/taskade-automation/SKILL.md) | Automate Taskade projects, tasks, AI agents, automations and Taskade Genesis apps through the official Taskade MCP server. Use when the user wants to manage tasks, agents or workfl | bulk | 68 | MIT |
 | [`zapier-make-patterns`](../skills/zapier-make-patterns/SKILL.md) | No-code automation democratizes workflow building. Zapier and Make (formerly Integromat) let non-developers automate business processes without writing code. But no-code doesn't me | community | 67 | MIT |
 | [`apify-integration-development`](../skills/apify-integration-development/SKILL.md) | Curated upstream guidance for Apify Integration Development; use when the workflow matches the user goal. | bulk | 66 | MIT |
@@ -44,6 +46,11 @@
 | [`deja-reflect`](../skills/deja-reflect/SKILL.md) | Run an end-of-session reflection with deja-vu: review recurring command friction and corrections, inspect active notes, and store confirmed durable project decisions via deja MCP o | bulk | 60 | MIT |
 | [`n8n-code-tool`](../skills/n8n-code-tool/SKILL.md) | Write and debug JavaScript or Python for the AI-callable n8n Custom Code Tool, including schemas, sandbox limits, and return formats. | bulk | 60 | MIT |
 | [`stellar-anchor-integration`](../skills/stellar-anchor-integration/SKILL.md) | Stellar anchor protocol compliance register: SEP-10 web authentication, SEP-24 interactive deposit and withdrawal, and KYC lifecycle. | bulk | 60 | MIT |
+| [`task-archive`](../skills/task-archive/SKILL.md) | Persist task plans, decisions, and verification evidence to .agent-archive/ at milestones so multi-session debugging, design, and review workflows resume cleanly. | bulk | 60 | MIT |
+| [`trtc-ai-realtime-interpreter`](../skills/trtc-ai-realtime-interpreter/SKILL.md) | Build real-time AI interpretation powered by Tencent Cloud TRTC Conversational AI (voice-first). | bulk | 60 | MIT |
+| [`trtc-ai-service`](../skills/trtc-ai-service/SKILL.md) | Build AI customer service powered by Tencent Cloud TRTC Conversational AI (voice-first). | bulk | 60 | MIT |
+| [`trtc-chat`](../skills/trtc-chat/SKILL.md) | Chat (IM) integration domain skill for Vue 3 Web: full/direct chat integration (Path A/B/C/D), customization and troubleshooting. Entered via the root trtc dispatcher after product | bulk | 60 | MIT |
+| [`trtc-conference`](../skills/trtc-conference/SKILL.md) | Build a TRTC Conference Web app step by step: capability overview, scenario matching, integration mode selection, screen sharing, in-meeting chat, feature extension and troubleshoo | bulk | 60 | MIT |
 | [`flowhunt-skill`](../skills/flowhunt-skill/SKILL.md) | Automation discovery audit skill. Walks through a 5-question workflow intake, then audits Gmail/Calendar/Slack/task trackers to identify automation opportunities. Use when a user w | bulk | 59 | MIT |
 | [`spline-3d-integration`](../skills/spline-3d-integration/SKILL.md) | Use when adding interactive 3D scenes from Spline.design to web projects, including React embedding and runtime control API. | bulk | 59 | MIT |
 | [`deja-history`](../skills/deja-history/SKILL.md) | Search this machine's past AI coding sessions across Claude Code, Codex, Cursor, Gemini CLI and thirty-nine other agents before editing, debugging, or denying something exists. | bulk | 58 | MIT |
@@ -61,6 +68,7 @@
 | [`lusor-phone`](../skills/lusor-phone/SKILL.md) | Pick the right Lusor MCP tool to read app data from, run agent tasks on, or tap and type on the user's iPhone or Android. | bulk | 56 | MIT |
 | [`pr-merge-champion`](../skills/pr-merge-champion/SKILL.md) | Optimize pull requests for quick approval and merging by ensuring clean diffs, comprehensive self-reviews, and structured documentation. | bulk | 56 | MIT |
 | [`structmint-automation`](../skills/structmint-automation/SKILL.md) | Run deterministic PDF OCR, PDF table diffs, Whisper transcription, WebP/R2/S3 bulk media, CSV/Sheets sync, and Lighthouse CWV audits via StructMint MCP. | bulk | 56 | MIT |
+| [`trtc-chat-ohos`](../skills/trtc-chat-ohos/SKILL.md) | HarmonyOS NEXT / OpenHarmony ArkTS Chat UI for TUIKit AtomicX: existing app or demo integration, customization, troubleshooting, demo data and capability boundaries. | bulk | 56 | MIT |
 | [`amplitude-automation`](../skills/amplitude-automation/SKILL.md) | Automate Amplitude tasks via Rube MCP (Composio): events, user activity, cohorts, user identification. Always search tools first for current schemas. | bulk | 55 | MIT |
 | [`api-integration`](../skills/api-integration/SKILL.md) | Designs event-driven architectures, webhook systems, API chaining flows, ETL pipelines, and integration patterns between services. | bulk | 55 | MIT |
 | [`bamboohr-automation`](../skills/bamboohr-automation/SKILL.md) | Automate BambooHR tasks via Rube MCP (Composio): employees, time-off, benefits, dependents, employee updates. Always search tools first for current schemas. | bulk | 55 | MIT |
@@ -93,6 +101,7 @@
 | [`pagerduty-automation`](../skills/pagerduty-automation/SKILL.md) | Automate PagerDuty tasks via Rube MCP (Composio): manage incidents, services, schedules, escalation policies, and on-call rotations. Always search tools first for current schemas. | bulk | 53 | MIT |
 | [`posthog-automation`](../skills/posthog-automation/SKILL.md) | Automate PostHog tasks via Rube MCP (Composio): events, feature flags, projects, user profiles, annotations. Always search tools first for current schemas. | bulk | 53 | MIT |
 | [`render-automation`](../skills/render-automation/SKILL.md) | Automate Render tasks via Rube MCP (Composio): services, deployments, projects. Always search tools first for current schemas. | bulk | 53 | MIT |
+| [`trtc-ai-oral-coach`](../skills/trtc-ai-oral-coach/SKILL.md) | Build an AI English speaking coach powered by Tencent Cloud TRTC Conversational AI (voice-first). | bulk | 53 | MIT |
 | [`wrike-automation`](../skills/wrike-automation/SKILL.md) | Automate Wrike project management via Rube MCP (Composio): create tasks/folders, manage projects, assign work, and track progress. Always search tools first for current schemas. | bulk | 53 | MIT |
 | [`ai-loop`](../skills/ai-loop/SKILL.md) | Runs a bounded spec-build-review development loop with explicit scope, stop conditions, and human approval gates for risky or ambiguous work. | bulk | 52 | MIT |
 | [`airtable-automation`](../skills/airtable-automation/SKILL.md) | Automate Airtable tasks via Rube MCP (Composio): records, bases, tables, fields, views. Always search tools first for current schemas. | bulk | 52 | MIT |

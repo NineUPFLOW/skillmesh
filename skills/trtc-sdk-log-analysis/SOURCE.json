@@ -1,0 +1,16 @@
+{
+  "id": "trtc-sdk-log-analysis",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/trtc-sdk-log-analysis/SKILL.md",
+  "source_commit": "9291f6b905c9a1743dbfed38af174dec1a8e722d",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/trtc-sdk-log-analysis",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "trtc-sdk-log-analysis",
+  "digest": "0662b5f1b2bf2d636a0bbe3072462d6d2afdaf84489b079051c8d51c4f98e1d6",
+  "support_files": [],
+  "synced_at": "2026-12-12T07:41:47Z"
+}

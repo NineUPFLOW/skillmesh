@@ -4,13 +4,13 @@
   "source_id": "agentic-awesome-skills",
   "source": "sickn33/agentic-awesome-skills",
   "source_path": "skills/azure-eventgrid-dotnet/SKILL.md",
-  "source_commit": "73a0b07d7b048b69e27705f4c619abbd3b17fcb0",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/73a0b07d7b048b69e27705f4c619abbd3b17fcb0/skills/azure-eventgrid-dotnet",
+  "source_commit": "9291f6b905c9a1743dbfed38af174dec1a8e722d",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/azure-eventgrid-dotnet",
   "license": "MIT",
   "attribution": "sickn33 / AAS contributors",
   "tier": "bulk",
   "upstream_name": "azure-eventgrid-dotnet",
-  "digest": "9455260cb852040a2cbdec257e0049691aa9342b84245c8d0e7c91617ce9782f",
+  "digest": "f0bfd8c9524934f21a64542c6d39046d9f3ec0204b2daff6dedf0bbdb73082e4",
   "support_files": [],
-  "synced_at": "2026-12-11T07:37:26Z"
+  "synced_at": "2026-12-12T07:41:25Z"
 }

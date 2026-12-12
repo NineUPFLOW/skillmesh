@@ -4,15 +4,15 @@
   "source_id": "wshobson",
   "source": "wshobson/agents",
   "source_path": "plugins/framework-migration/skills/database-migration/SKILL.md",
-  "source_commit": "31c8c6b062bfdd68486c5af0792d050ea0157213",
-  "source_url": "https://github.com/wshobson/agents/tree/31c8c6b062bfdd68486c5af0792d050ea0157213/plugins/framework-migration/skills/database-migration",
+  "source_commit": "5f9deaac0f4162d47171d2ba67981ef7ddac9252",
+  "source_url": "https://github.com/wshobson/agents/tree/5f9deaac0f4162d47171d2ba67981ef7ddac9252/plugins/framework-migration/skills/database-migration",
   "license": "MIT",
   "attribution": "wshobson",
   "tier": "core",
   "upstream_name": "database-migration",
-  "digest": "e319a2da012a8909ee7ac71300d685ac94dd1abeb443bca39644be36554700ae",
+  "digest": "620250564ec4620528a399171396f20239b60cb850dc3050ab0b0baabb0a9973",
   "support_files": [
     "references/details.md"
   ],
-  "synced_at": "2026-12-08T21:18:13Z"
+  "synced_at": "2026-12-12T07:41:28Z"
 }

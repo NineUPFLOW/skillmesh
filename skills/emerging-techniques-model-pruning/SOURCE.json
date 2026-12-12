@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/ai-research/emerging-techniques-model-pruning/SKILL.md",
-  "source_commit": "e0013f8d5b2527f66e2ca2cc7c279328b65fbd64",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/e0013f8d5b2527f66e2ca2cc7c279328b65fbd64/cli-tool/components/skills/ai-research/emerging-techniques-model-pruning",
+  "source_commit": "358f57a886173611e4b32bcfb15f27328f20ec76",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/358f57a886173611e4b32bcfb15f27328f20ec76/cli-tool/components/skills/ai-research/emerging-techniques-model-pruning",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "emerging-techniques-model-pruning",
-  "digest": "ffc0a2edd548bddbfc44e4370936c6259057006086713b705cb40adf28546320",
+  "digest": "e003098083ead9f8d2cec35a9eb84abbfb9f28aa6c1d1fc9fe2ec4478140bd5d",
   "support_files": [],
-  "synced_at": "2026-12-11T19:19:53Z"
+  "synced_at": "2026-12-12T07:41:30Z"
 }

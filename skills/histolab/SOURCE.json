@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/scientific/histolab/SKILL.md",
-  "source_commit": "e0013f8d5b2527f66e2ca2cc7c279328b65fbd64",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/e0013f8d5b2527f66e2ca2cc7c279328b65fbd64/cli-tool/components/skills/scientific/histolab",
+  "source_commit": "358f57a886173611e4b32bcfb15f27328f20ec76",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/358f57a886173611e4b32bcfb15f27328f20ec76/cli-tool/components/skills/scientific/histolab",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "histolab",
-  "digest": "a68064f8ef38c763ad03f1676d59d5d08ae5d20a743cae280fdc788ac29a6f2f",
+  "digest": "15db99092746f5cf6b9ec91a66bf80f221a9724ac6fe8c88098cccb7939527f3",
   "support_files": [],
-  "synced_at": "2026-12-11T19:19:57Z"
+  "synced_at": "2026-12-12T07:41:32Z"
 }

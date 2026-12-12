@@ -2,7 +2,7 @@
 
 > Market analysis, backtesting, portfolio construction and risk management.
 
-[Back to the catalog](../README.md) · 17 skills
+[Back to the catalog](../README.md) · 18 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -17,6 +17,7 @@
 | [`safety-stock-review`](../skills/safety-stock-review/SKILL.md) | Size or audit safety stock with assumption checks - the z*sigma*sqrt(LT) formula plus an empirical stress test of what it actually delivers (cycle service vs fill rate) per variabi | community | 65 | MIT |
 | [`alpha-vantage`](../skills/alpha-vantage/SKILL.md) | Access 20+ years of global financial data: equities, options, forex, crypto, commodities, economic indicators, and 50+ technical indicators. | bulk | 60 | MIT |
 | [`design-shotgun`](../skills/design-shotgun/SKILL.md) | Design shotgun: generate AI design variants, open a comparison board, get feedback, iterate. Use for: explore design variants, build working versions. (gstack) | auto | 58 | MIT |
+| [`trading-overfitting-dsr-validator`](../skills/trading-overfitting-dsr-validator/SKILL.md) | Audit closed-trade CSV backtests for curve-fitting with Deflated Sharpe Ratio, t-stat, Ex-Top-5 stripping, and deterministic bootstrap. | bulk | 56 | MIT |
 | [`quant-backtest-guard`](../skills/quant-backtest-guard/SKILL.md) | Audit Python quantitative trading backtests statically for look-ahead bias, full-sample leakage, zero friction, and crypto perp funding omissions. | bulk | 54 | MIT |
 | [`python-argparse-forwarded-options`](../skills/python-argparse-forwarded-options/SKILL.md) | Fix Python argparse wrappers that consume options meant for a child command. Verify option ownership and preserve the forwarded argument vector. | bulk | 52 | MIT |
 | [`quant-analyst`](../skills/quant-analyst/SKILL.md) | Build financial models, backtest trading strategies, and analyze market data. Implements risk metrics, portfolio optimization, and statistical arbitrage. | bulk | 52 | MIT |

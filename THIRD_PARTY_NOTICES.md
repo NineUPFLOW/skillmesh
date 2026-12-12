@@ -6,7 +6,7 @@ catalog tooling, the site and the skills marked `origin: skillmesh` are MIT lice
 
 | Upstream repository | Skills | License | Attribution |
 | --- | ---: | --- | --- |
-| [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) | 2826 | Apache-2.0, Apache-2.0 OR MIT, BSD-3-Clause, CC-BY-4.0, CC0-1.0, MIT, MIT OR Apache-2.0, MIT-0 | sickn33 / AAS contributors |
+| [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) | 2867 | Apache-2.0, Apache-2.0 OR MIT, BSD-3-Clause, CC-BY-4.0, CC0-1.0, MIT, MIT OR Apache-2.0, MIT-0 | sickn33 / AAS contributors |
 | [davila7/claude-code-templates](https://github.com/davila7/claude-code-templates) | 837 | Apache-2.0, CC-BY-4.0, MIT | davila7 |
 | [wshobson/agents](https://github.com/wshobson/agents) | 185 | MIT | wshobson |
 | [OpenHands/extensions](https://github.com/OpenHands/extensions) | 92 | Apache-2.0, MIT | OpenHands |
@@ -14,7 +14,7 @@ catalog tooling, the site and the skills marked `origin: skillmesh` are MIT lice
 | [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem) | 33 | Apache-2.0 | thedotmack |
 | [anthropics/skills](https://github.com/anthropics/skills) | 15 | Apache-2.0 | Anthropic |
 | [obra/superpowers](https://github.com/obra/superpowers) | 15 | MIT | Jesse Vincent (obra) |
-| [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | 6 | MIT | DietrichGebert |
+| [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | 7 | MIT | DietrichGebert |
 | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | 5 | MIT | nextlevelbuilder |
 | [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) | 1 | MIT | addyosmani |
 | [pbakaus/impeccable](https://github.com/pbakaus/impeccable) | 1 | Apache-2.0 | pbakaus |

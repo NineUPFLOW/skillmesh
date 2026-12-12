@@ -4,13 +4,13 @@
   "source_id": "agentic-awesome-skills",
   "source": "sickn33/agentic-awesome-skills",
   "source_path": "skills/azure-mgmt-applicationinsights-dotnet/SKILL.md",
-  "source_commit": "73a0b07d7b048b69e27705f4c619abbd3b17fcb0",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/73a0b07d7b048b69e27705f4c619abbd3b17fcb0/skills/azure-mgmt-applicationinsights-dotnet",
+  "source_commit": "9291f6b905c9a1743dbfed38af174dec1a8e722d",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/azure-mgmt-applicationinsights-dotnet",
   "license": "MIT",
   "attribution": "sickn33 / AAS contributors",
   "tier": "bulk",
   "upstream_name": "azure-mgmt-applicationinsights-dotnet",
-  "digest": "106243970166d4cad78477d1a1ca2ddddebbdcfa9f69cddf9061c4851de83eab",
+  "digest": "45f3075c4222d654bad83a871c90ca5cf612e1f6b9d41ac40e9a9b258c0ecad8",
   "support_files": [],
-  "synced_at": "2026-12-11T07:37:26Z"
+  "synced_at": "2026-12-12T07:41:25Z"
 }

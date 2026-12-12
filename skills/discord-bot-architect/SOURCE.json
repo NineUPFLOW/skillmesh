@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/enterprise-communication/discord-bot-architect/SKILL.md",
-  "source_commit": "e0013f8d5b2527f66e2ca2cc7c279328b65fbd64",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/e0013f8d5b2527f66e2ca2cc7c279328b65fbd64/cli-tool/components/skills/enterprise-communication/discord-bot-architect",
+  "source_commit": "358f57a886173611e4b32bcfb15f27328f20ec76",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/358f57a886173611e4b32bcfb15f27328f20ec76/cli-tool/components/skills/enterprise-communication/discord-bot-architect",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "discord-bot-architect",
-  "digest": "4e57be7a0b8ef2093b63afde363b9635d45dbe8722bc2b5855eb92fb827c9554",
+  "digest": "1f3901c875d6dda4e5ec6bba996aa090c47325857422d1f64443ad2b0a600395",
   "support_files": [],
-  "synced_at": "2026-12-11T19:19:53Z"
+  "synced_at": "2026-12-12T07:41:29Z"
 }

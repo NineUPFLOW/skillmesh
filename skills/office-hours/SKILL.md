@@ -1,6 +1,6 @@
 ---
 name: office-hours
-description: "YC Office Hours — two modes. Use for: brainstorm this, is this worth building. (gstack)"
+description: "YC Office Hours: Startup mode (product/demand validation) and Builder mode (side-project/OSS ideation to design doc); not for narrow code/schema Q&A. (gstack)"
 license: MIT
 allowed-tools:
   - Bash
@@ -12,20 +12,20 @@ allowed-tools:
   - AskUserQuestion
   - WebSearch
   - Bash(~/.claude/skills/gstack/bin/gstack-skill-load: "*)"
-triggers: [brainstorm this, is this worth building, help me think through, office hours]
+triggers: [is this worth building, help me think through, office hours]
 version: 2.0.0
 metadata:
   origin: upstream
   source: garrytan/gstack
   source_path: office-hours/SKILL.md
-  source_commit: d81418500bd7bdee007322346ccd86424e69b954
-  source_url: "https://github.com/garrytan/gstack/tree/d81418500bd7bdee007322346ccd86424e69b954/office-hours"
+  source_commit: 91d52eb8a3be0c50c823f5b360239e6911cbfe06
+  source_url: "https://github.com/garrytan/gstack/tree/91d52eb8a3be0c50c823f5b360239e6911cbfe06/office-hours"
   upstream_name: office-hours
   upstream_license: MIT
   attribution: garrytan
   tier: auto
-  synced_at: "2026-12-11T21:17:39Z"
-  upstream_tags: brainstorm this, is this worth building, help me think through, office hours
+  synced_at: "2026-12-12T07:41:21Z"
+  upstream_tags: is this worth building, help me think through, office hours
 ---
 
 <!-- AUTO-GENERATED from SKILL.md.tmpl — do not edit directly -->

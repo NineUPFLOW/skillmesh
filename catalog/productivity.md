@@ -132,9 +132,9 @@
 | [`fp-option-ref`](../skills/fp-option-ref/SKILL.md) | Quick reference for Option type. Use when user needs to handle nullable values, optional data, or wants to avoid null checks. | bulk | 65 | MIT |
 | [`fp-pipe-ref`](../skills/fp-pipe-ref/SKILL.md) | Quick reference for pipe and flow. Use when user needs to chain functions, compose operations, or build data pipelines in fp-ts. | bulk | 65 | MIT |
 | [`git-workflow-and-versioning`](../skills/git-workflow-and-versioning/SKILL.md) | Structures git workflow practices. Use when making any code change. Use when committing, branching, resolving conflicts, or when you need to organize work across multiple parallel | bulk | 65 | MIT |
-| [`gstack-upgrade`](../skills/gstack-upgrade/SKILL.md) | Upgrade gstack to the latest version. Use for: upgrade gstack, update gstack version. | auto | 65 | MIT |
+| [`gstack-upgrade`](../skills/gstack-upgrade/SKILL.md) | Upgrade gstack to the latest version. Use for: upgrade gstack, update gstack version. (gstack) | auto | 65 | MIT |
 | [`incremental-implementation`](../skills/incremental-implementation/SKILL.md) | Delivers changes incrementally. Use when implementing any feature or change that touches more than one file. Use when you're about to write a large amount of code at once, or when | bulk | 65 | MIT |
-| [`make-pdf`](../skills/make-pdf/SKILL.md) | Read first before any PDF — skip ReportLab, WeasyPrint or fpdf: one command turns markdown into a PDF. Use for: create pdf, write pdf, export pdf. (gstack) | auto | 65 | MIT |
+| [`make-pdf`](../skills/make-pdf/SKILL.md) | Read first before any PDF (skip ReportLab, WeasyPrint or fpdf): one command turns markdown into a PDF. Use for: create pdf, write pdf, export pdf. (gstack) | auto | 65 | MIT |
 | [`makepad-event-action`](../skills/makepad-event-action/SKILL.md) | CRITICAL: Use for Makepad event and action handling. Triggers on: makepad event, makepad action, Event enum, ActionTrait, handle_event, MouseDown, KeyDown, TouchUpdate, Hit, Finger | bulk | 65 | MIT |
 | [`makepad-layout`](../skills/makepad-layout/SKILL.md) | CRITICAL: Use for Makepad layout system. Triggers on: makepad layout, makepad width, makepad height, makepad flex, makepad padding, makepad margin, makepad flow, makepad align, Fit | bulk | 65 | MIT |
 | [`mermaid-diagram-specialist`](../skills/mermaid-diagram-specialist/SKILL.md) | Mermaid diagram specialist for creating flowcharts, sequence diagrams, ERDs, and architecture visualizations | community | 65 | MIT |
@@ -169,7 +169,6 @@
 | [`context-restore`](../skills/context-restore/SKILL.md) | Restore working context from /context-save. Use for: resume where i left off, restore context, where was i. (gstack) | auto | 61 | MIT |
 | [`deadline-prep`](../skills/deadline-prep/SKILL.md) | Generate a structured demo outline from your session's change log and git history. Reads .claude/critical_log_changes.csv and git log to produce presentation-ready talking points f | community | 61 | MIT |
 | [`git-commit-message`](../skills/git-commit-message/SKILL.md) | Generates conventional-commit messages from staged changes: type prefix + English imperative subject (≤50 chars) + optional body explaining why. Use when the user asks to write, ge | bulk | 61 | MIT |
-| [`meeting-notes`](../skills/meeting-notes/SKILL.md) | Turns raw meeting notes into structured minutes: conclusion first, then decisions / action items / open questions; every action item must have an owner and a deadline. Use when the | bulk | 61 | MIT |
 | [`powershell-windows`](../skills/powershell-windows/SKILL.md) | PowerShell Windows patterns. Critical pitfalls, operator syntax, error handling. | community | 61 | MIT |
 | [`agentsvc`](../skills/agentsvc/SKILL.md) | Call pay-per-call agentsvc.io web tools (URL to Markdown, screenshots, PDF/OCR, email, VAT, sanctions, token risk) paid per call in USDC via x402 or a prepaid credit token. | bulk | 60 | MIT |
 | [`anywrite`](../skills/anywrite/SKILL.md) | Compiled CLI covering all 52 endpoints of the Anytype local API — objects, properties, tags, search, chat, files — one binary, no MCP server needed. | bulk | 60 | MIT |
@@ -199,10 +198,9 @@
 | [`wellally-tech`](../skills/wellally-tech/SKILL.md) | Integrate multiple digital health data sources, connect to [WellAlly.tech](https://www.wellally.tech/) knowledge base, providing data import and knowledge reference for personal he | bulk | 60 | MIT |
 | [`workflow-yylo`](../skills/workflow-yylo/SKILL.md) | Create and maintain validated YYLO Ledger workflow Records while keeping storage, execution, and run evidence as separate explicit boundaries. | bulk | 60 | MIT |
 | [`avalonia-viewmodels-zafiro`](../skills/avalonia-viewmodels-zafiro/SKILL.md) | Optimal ViewModel and Wizard creation patterns for Avalonia using Zafiro and ReactiveUI. | community | 59 | MIT |
-| [`careful`](../skills/careful/SKILL.md) | Safety guardrails for destructive commands. Use for: be careful, warn before destructive, safety mode. (gstack) | auto | 59 | MIT |
+| [`careful`](../skills/careful/SKILL.md) | Safety guardrails for destructive commands (not for general coding cautions). Use for: careful mode, warn before destructive, safety mode. (gstack) | auto | 59 | MIT |
 | [`composition-patterns`](../skills/composition-patterns/SKILL.md) | Use when working with composition-patterns tasks or workflows | bulk | 59 | MIT |
 | [`grilling`](../skills/grilling/SKILL.md) | Interview the user relentlessly about a plan or design. Use when the user wants to stress-test a plan before building, or uses any 'grill' trigger phrases. | bulk | 59 | MIT |
-| [`office-hours`](../skills/office-hours/SKILL.md) | YC Office Hours — two modes. Use for: brainstorm this, is this worth building. (gstack) | auto | 59 | MIT |
 | [`red-team-tactics`](../skills/red-team-tactics/SKILL.md) | Red team tactics principles based on MITRE ATT&CK. Attack phases, detection evasion, reporting. | community | 59 | MIT |
 | [`resolving-merge-conflicts`](../skills/resolving-merge-conflicts/SKILL.md) | Use when you need to resolve an in-progress git merge/rebase conflict. | bulk | 59 | MIT |
 | [`supabase`](../skills/supabase/SKILL.md) | Use when doing ANY task involving Supabase. | bulk | 59 | MIT |
@@ -224,7 +222,6 @@
 | [`screenpipe`](../skills/screenpipe/SKILL.md) | Search screen and audio history recorded by Screenpipe and optionally save selected context into claude-mem. Use when the user asks to recall desktop activity, a meeting, or someth | auto | 58 | Apache-2.0 |
 | [`c-pro`](../skills/c-pro/SKILL.md) | Write efficient C code with proper memory management, pointer | community | 57 | MIT |
 | [`cpp-pro`](../skills/cpp-pro/SKILL.md) | Write idiomatic C++ code with modern features, RAII, smart pointers, and STL algorithms. Handles templates, move semantics, and performance optimization. | community | 57 | MIT |
-| [`deslop-shared-libs`](../skills/deslop-shared-libs/SKILL.md) | Find worthwhile shared-code extractions in recent work. Use for: find code worth sharing. (gstack) | auto | 57 | MIT |
 | [`fine-tuning-unsloth`](../skills/fine-tuning-unsloth/SKILL.md) | Expert guidance for fast fine-tuning with Unsloth - 2-5x faster training, 50-80% less memory, LoRA/QLoRA optimization | community | 57 | MIT |
 | [`geo-fundamentals`](../skills/geo-fundamentals/SKILL.md) | Generative Engine Optimization for AI search engines (ChatGPT, Claude, Perplexity). | community | 57 | MIT |
 | [`gstack-openclaw-office-hours`](../skills/gstack-openclaw-office-hours/SKILL.md) | Use when asked to brainstorm, evaluate whether an idea is worth building, run office hours, or think through a new product idea or design direction before any code is written. | auto | 57 | MIT |
@@ -275,7 +272,7 @@
 | [`ddd-strategic-design`](../skills/ddd-strategic-design/SKILL.md) | Design DDD strategic artifacts including subdomains, bounded contexts, and ubiquitous language for complex business domains. | bulk | 54 | MIT |
 | [`decision-navigator`](../skills/decision-navigator/SKILL.md) | Guide stuck or overwhelmed users through targeted branching questions until they reach concrete next steps. | bulk | 54 | MIT |
 | [`keepmacawake`](../skills/keepmacawake/SKILL.md) | Keep a MacBook with Apple silicon awake with the lid closed during a long agent task, with the keepmacawake command of the Keep Mac Awake app. | bulk | 54 | MIT |
-| [`meeting-distiller-pro`](../skills/meeting-distiller-pro/SKILL.md) | Transform messy meeting notes and transcripts into structured action items, decisions, and follow-ups. Never lose a meeting insight again. | bulk | 54 | MIT |
+| [`meeting-distiller-pro`](../skills/meeting-distiller-pro/SKILL.md) | Transform messy meeting notes and transcripts into structured action items, decisions, and follow-ups, with gaps flagged for confirmation. | bulk | 54 | MIT |
 | [`movie-coupon`](../skills/movie-coupon/SKILL.md) | Fetch movie ticket coupons from platforms like Taopiaopiao and Maoyan. Returns coupon links and QR code images for users to redeem via WeChat. | bulk | 54 | MIT |
 | [`obtain-coupons-all-in-one`](../skills/obtain-coupons-all-in-one/SKILL.md) | All-in-one coupon fetcher supporting takeout (Meituan, Ele.me, JD), parcel/courier (SF, ZTO, YTO, etc.), travel (DiDi, Ctrip), and movie tickets (Taopiaopiao, Maoyan) coupons with | bulk | 54 | MIT |
 | [`oss-hunter`](../skills/oss-hunter/SKILL.md) | Automatically hunt for high-impact OSS contribution opportunities in trending repositories. | bulk | 54 | MIT |
@@ -300,6 +297,7 @@
 | [`family-health-analyzer`](../skills/family-health-analyzer/SKILL.md) | 整理家族病史和已知健康记录，识别需要医生或遗传咨询师评估的线索，不计算未经验证的个体发病概率 | bulk | 53 | MIT |
 | [`infinity`](../skills/infinity/SKILL.md) | Enforces a strict input boundary protocol (detect, classify, filter, verify) to ensure untrusted data never reaches business logic raw. | bulk | 53 | MIT |
 | [`00-andruia-consultant`](../skills/00-andruia-consultant/SKILL.md) | Usar al iniciar o mejorar un proyecto de IA: diagnostica código y restricciones, propone skills existentes y redacta tareas y un plan de implementación en español. | bulk | 52 | MIT |
+| [`accept-session`](../skills/accept-session/SKILL.md) | Independently verify one increment against its agreed scope and Definition of Done. | bulk | 52 | MIT |
 | [`ask-matt`](../skills/ask-matt/SKILL.md) | Ask which skill or flow fits your situation. A router over the user-invoked skills in this repo. | bulk | 52 | MIT |
 | [`bagit-payload-fixity-verification`](../skills/bagit-payload-fixity-verification/SKILL.md) | Recompute SHA-256 or SHA-512 against the exact authorized bytes of one BagIt payload member. | bulk | 52 | MIT |
 | [`create-canvas`](../skills/create-canvas/SKILL.md) | Build a freeform, pannable and zoomable canvas for comparing live previews, designs, or other ideas. | bulk | 52 | MIT |
@@ -356,6 +354,7 @@
 | [`host-observer`](../skills/host-observer/SKILL.md) | Use this when fulfilling claude-mem observer jobs on Grok Bot: reply only skip_summary or one full observation XML, never prose. | auto | 51 | Apache-2.0 |
 | [`makepad-reference`](../skills/makepad-reference/SKILL.md) | Guide to diagnosing Makepad build, widget, redraw and layout issues against the exact runtime revision. | bulk | 51 | MIT |
 | [`markdown-rendering`](../skills/markdown-rendering/SKILL.md) | Open Markdown reliably in cmux panes and recover from blank rendered surfaces. | bulk | 51 | MIT |
+| [`meeting-notes`](../skills/meeting-notes/SKILL.md) | Turn rough notes into minutes with conclusions, decisions, action items and open questions. Flag unknown owners and deadlines without inventing commitments. | bulk | 51 | MIT |
 | [`mem-search`](../skills/mem-search/SKILL.md) | Use this when the user asks to search memory, "did we already solve this?", "how did we do X last time?", or wants work from previous sessions. | auto | 51 | Apache-2.0 |
 | [`plan-ledger-tasks-yylo`](../skills/plan-ledger-tasks-yylo/SKILL.md) | Create a concise Product Development Requirement and one or more implementation-sized YYLO Ledger tasks when the user explicitly asks to plan or register work. | bulk | 51 | MIT |
 | [`ponytail-help`](../skills/ponytail-help/SKILL.md) | Quick reference for ponytail's modes, skills, and commands. One-shot display. | auto | 51 | MIT |
@@ -366,6 +365,7 @@
 | [`oral-health-analyzer`](../skills/oral-health-analyzer/SKILL.md) | 分析口腔健康数据、识别口腔问题模式、评估口腔健康状况、提供个性化口腔健康建议。支持与营养、慢性病、用药等其他健康数据的关联分析。 | bulk | 50 | MIT |
 | [`sexual-health-analyzer`](../skills/sexual-health-analyzer/SKILL.md) | Sexual Health Analyzer | bulk | 50 | MIT |
 | [`superpowers-lab`](../skills/superpowers-lab/SKILL.md) | Evaluate experimental Claude workflow skills in an isolated lab with reproducible tasks, observed results, and explicit adoption criteria. | bulk | 50 | MIT |
+| [`three-session-setup`](../skills/three-session-setup/SKILL.md) | Set up templates for separate planning, implementation and acceptance sessions in an existing repository. | bulk | 50 | MIT |
 | [`unpaid-intern`](../skills/unpaid-intern/SKILL.md) | Turn user-supplied work notes into a local Markdown brief, decision log and action list. | bulk | 50 | MIT |
 | [`accint-commitments`](../skills/accint-commitments/SKILL.md) | Triage acc's open promises and close them with honest real-world verdicts via acc_act(runtime="outcome"). | bulk | 49 | Apache-2.0 |
 | [`doc2math`](../skills/doc2math/SKILL.md) | Convert narrative technical documents into grounded Mathematical Problem Specifications with variables, constraints, objectives, and uncertainty. | bulk | 49 | MIT |

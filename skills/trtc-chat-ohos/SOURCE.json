@@ -1,0 +1,16 @@
+{
+  "id": "trtc-chat-ohos",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/trtc-chat-ohos/SKILL.md",
+  "source_commit": "9291f6b905c9a1743dbfed38af174dec1a8e722d",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/trtc-chat-ohos",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "trtc-chat-ohos",
+  "digest": "65935881973222461573abc78d1d0efe6de506a42af77ff2015fb97340cc9494",
+  "support_files": [],
+  "synced_at": "2026-12-12T07:41:47Z"
+}

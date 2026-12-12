@@ -1,0 +1,16 @@
+{
+  "id": "vidnavigator-watch",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/vidnavigator-watch/SKILL.md",
+  "source_commit": "9291f6b905c9a1743dbfed38af174dec1a8e722d",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/vidnavigator-watch",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "vidnavigator-watch",
+  "digest": "f16717aaccf0c4231246c21d89a8d1395e3f9baa078a049425e7fafd3ac48912",
+  "support_files": [],
+  "synced_at": "2026-12-12T07:41:48Z"
+}

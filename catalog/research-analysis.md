@@ -2,7 +2,7 @@
 
 > Literature review, competitive analysis, data analysis and evidence gathering.
 
-[Back to the catalog](../README.md) · 170 skills
+[Back to the catalog](../README.md) · 175 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -99,10 +99,11 @@
 | [`jev-social`](../skills/jev-social/SKILL.md) | Run read-only, browser-grounded Instagram, TikTok, or LinkedIn research through Jev routing and socai CLI, returning source-linked evidence and reports. | bulk | 60 | MIT |
 | [`linkdigest-social-link-reader`](../skills/linkdigest-social-link-reader/SKILL.md) | Read one public Xiaohongshu, Douyin, TikTok, YouTube, X or WeChat article link into text an agent can use (transcript, image text, key points) via the LinkDigest API or MCP server. | bulk | 60 | MIT |
 | [`papers-skill`](../skills/papers-skill/SKILL.md) | Skill for academic research workflows: search Semantic Scholar (200M+ papers), inspect citations, download arXiv PDFs, and extract PDF text. Bundles a self-contained Python CLI. | bulk | 60 | MIT |
+| [`trtc-sdk-log-analysis`](../skills/trtc-sdk-log-analysis/SKILL.md) | Manual SDK runtime troubleshooting workflow for TRTC, IM, TUI, application and crash logs. | bulk | 60 | MIT |
 | [`webrouter-browser`](../skills/webrouter-browser/SKILL.md) | Read pages that need JavaScript, clicks or the user's own sign-in through a local WebRouter browser session, using hosted extraction only for authorized public URLs. | bulk | 60 | MIT |
 | [`deep-research-framework`](../skills/deep-research-framework/SKILL.md) | Framework for deep research reports: define the question and tier sources first, cross-verify, then write conclusion-first reports with explicit uncertainty statements. Use when th | bulk | 59 | MIT |
 | [`performance-profiling`](../skills/performance-profiling/SKILL.md) | Performance profiling principles. Measurement, analysis, and optimization techniques. | community | 59 | MIT |
-| [`qa-only`](../skills/qa-only/SKILL.md) | Report browser/API/CLI/job/worker/webhook bugs. Use for: qa report only, just report bugs, test but dont fix. (gstack) | auto | 59 | MIT |
+| [`qa-only`](../skills/qa-only/SKILL.md) | Report browser/API/CLI/job/worker/webhook bugs without editing code (to fix bugs, use /qa). Use for: qa report only, just report bugs. (gstack) | auto | 59 | MIT |
 | [`scientific-critical-thinking`](../skills/scientific-critical-thinking/SKILL.md) | Evaluate research rigor. Assess methodology, experimental design, statistical validity, biases, confounding, evidence quality (GRADE, Cochrane ROB), for critical analysis of scient | community | 59 | MIT |
 | [`variant-analysis`](../skills/variant-analysis/SKILL.md) | Find similar vulnerabilities and bugs across codebases using pattern-based analysis. Use when hunting bug variants, building CodeQL/Semgrep queries, analyzing security vulnerabilit | bulk | 59 | MIT |
 | [`ask-human-expert`](../skills/ask-human-expert/SKILL.md) | Ask real executives and domain experts a question through Instant Expert for a written answer or short call: practitioner knowledge, customer discovery. Free test mode; live sends | bulk | 58 | MIT-0 |
@@ -113,9 +114,11 @@
 | [`news-sentiment-engine`](../skills/news-sentiment-engine/SKILL.md) | Multi-source RSS news aggregation with Claude-powered sentiment analysis and structured briefing output | bulk | 58 | MIT |
 | [`ontoly-software-graph`](../skills/ontoly-software-graph/SKILL.md) | Use Ontoly's deterministic Software Graph, MCP server, and agent skills for architecture review, request tracing, impact analysis, and dependency analysis. | bulk | 58 | MIT |
 | [`reverse-engineer`](../skills/reverse-engineer/SKILL.md) | Expert reverse engineer specializing in binary analysis, disassembly, decompilation, and software analysis. Masters IDA Pro, Ghidra, radare2, x64dbg, and modern RE toolchains. | bulk | 58 | MIT |
+| [`suprsonic-web-data`](../skills/suprsonic-web-data/SKILL.md) | Get Google results, Maps places and reviews, pages as Markdown, screenshots, company data and verified work emails through the Suprsonic API with one key. | bulk | 58 | MIT |
 | [`verify-citations`](../skills/verify-citations/SKILL.md) | Verify citations and references in a document, report, or article against real sources. Use when the user asks to fact-check, verify references, check citations, or validate eviden | bulk | 58 | Apache-2.0 |
 | [`webrouter-research`](../skills/webrouter-research/SKILL.md) | Search for public sources and read selected pages with WebRouter, using keyless backends or explicitly configured providers through one Python interface. | bulk | 58 | MIT |
 | [`deep-research-notebooklm`](../skills/deep-research-notebooklm/SKILL.md) | Deep research skill powered by NotebookLM MCP. Conducts structured multi-source research (market analysis, competitive intel, trend analysis, prospect research) using Google Notebo | community | 57 | MIT |
+| [`deslop-shared-libs`](../skills/deslop-shared-libs/SKILL.md) | Find duplicated utilities and deduplicate shared code in recent work (report-only). Use for: find code worth sharing. (gstack) | auto | 57 | MIT |
 | [`scientific-brainstorming`](../skills/scientific-brainstorming/SKILL.md) | Research ideation partner. Generate hypotheses, explore interdisciplinary connections, challenge assumptions, develop methodologies, identify research gaps, for creative scientific | community | 57 | MIT |
 | [`market-validator`](../skills/market-validator/SKILL.md) | Validate a product idea against real user complaints from Reddit, X, G2, Quora, Hacker News, Product Hunt and YouTube, then score demand, competition gap and reachability. | bulk | 56 | MIT |
 | [`odoo-qweb-templates`](../skills/odoo-qweb-templates/SKILL.md) | Expert in Odoo QWeb templating for PDF reports, email templates, and website pages. Covers t-if, t-foreach, t-field, and report actions. | bulk | 56 | MIT |
@@ -139,6 +142,7 @@
 | [`wiki-builder`](../skills/wiki-builder/SKILL.md) | Create and maintain reusable research wikis with source provenance, configurable structure, and local markdown outputs. | bulk | 53 | MIT |
 | [`windows-ad`](../skills/windows-ad/SKILL.md) | Authorized Active Directory and Windows identity attacks: Kerberos abuse, AD CS escalation, BloodHound path analysis, NTLM relay, and domain privilege-escalation research. | bulk | 53 | MIT |
 | [`alternatives-pages`](../skills/alternatives-pages/SKILL.md) | Create "[Competitor] alternative" and comparison pages for developer tools. Build honest, high-converting comparison content that ranks for competitive search terms. | bulk | 52 | MIT |
+| [`dev-session`](../skills/dev-session/SKILL.md) | Implement a single approved increment on its own branch and report the agreed acceptance checks. | bulk | 52 | MIT |
 | [`effect-smol-performance-analysis`](../skills/effect-smol-performance-analysis/SKILL.md) | Compare Effect runtime performance or TypeScript checker cost with matched fixtures and repeatable measurements. | bulk | 52 | MIT |
 | [`moatmri`](../skills/moatmri/SKILL.md) | Analyze AI disruption pressure across a business, map competitive exposure, and produce a 90-day defensive action plan. | bulk | 52 | MIT |
 | [`nexrad-mosaic-construction`](../skills/nexrad-mosaic-construction/SKILL.md) | Construct a quality-aware NEXRAD multi-radar mosaic from aligned single-site products with explicit coverage, beam geometry, quality weighting, overlap resolution, and provenance. | bulk | 52 | MIT |
@@ -168,6 +172,7 @@
 | [`radio-sdr`](../skills/radio-sdr/SKILL.md) | Authorized RF/SDR security research: signal identification, replay-feasibility study in shielded labs, and wireless protocol analysis within applicable spectrum and authorization c | bulk | 49 | MIT |
 | [`reverse-engineer-anything`](../skills/reverse-engineer-anything/SKILL.md) | Use REA to investigate shipped apps, binaries, packages, and runtimes; trace features with evidence, compare versions, or guide reconstruction. Skip ordinary source-code analysis. | bulk | 49 | MIT |
 | [`wifi-wireless`](../skills/wifi-wireless/SKILL.md) | Authorized wireless security assessment: Wi-Fi capture, WPA handshake analysis, rogue AP detection research, and lab-only deauthentication testing. | bulk | 49 | MIT |
+| [`error-debugging-error-analysis`](../skills/error-debugging-error-analysis/SKILL.md) | Compatibility alias of error-diagnostics-error-analysis. Investigate distributed failures and trace incident causes from available telemetry. | bulk | 47 | MIT |
 | [`error-diagnostics-error-analysis`](../skills/error-diagnostics-error-analysis/SKILL.md) | You are an expert error analysis specialist with deep expertise in debugging distributed systems, analyzing production incidents, and implementing comprehensive observability solut | bulk | 47 | MIT |
 | [`xvary-stock-research`](../skills/xvary-stock-research/SKILL.md) | Thesis-driven equity analysis from public SEC EDGAR and market data; /analyze, /score, /compare workflows with bundled Python tools (Claude Code, Cursor, Codex). | bulk | 47 | MIT |
 | [`leiloeiro-edital`](../skills/leiloeiro-edital/SKILL.md) | Analise e auditoria de editais de leilao judicial e extrajudicial. Riscos ocultos, clausulas perigosas, debitos, ocupante e classificacao da oportunidade. | bulk | 46 | MIT |

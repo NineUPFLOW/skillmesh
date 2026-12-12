@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: wshobson/agents
   source_path: plugins/javascript-typescript/skills/modern-javascript-patterns/SKILL.md
-  source_commit: 31c8c6b062bfdd68486c5af0792d050ea0157213
-  source_url: "https://github.com/wshobson/agents/tree/31c8c6b062bfdd68486c5af0792d050ea0157213/plugins/javascript-typescript/skills/modern-javascript-patterns"
+  source_commit: 5f9deaac0f4162d47171d2ba67981ef7ddac9252
+  source_url: "https://github.com/wshobson/agents/tree/5f9deaac0f4162d47171d2ba67981ef7ddac9252/plugins/javascript-typescript/skills/modern-javascript-patterns"
   upstream_name: modern-javascript-patterns
   upstream_license: MIT
   attribution: wshobson
   tier: core
-  synced_at: "2026-12-08T21:17:48Z"
+  synced_at: "2026-12-12T07:40:51Z"
 ---
 
 # Modern JavaScript Patterns
@@ -52,4 +52,4 @@ Detailed pattern documentation lives in `references/details.md`. Read that file 
 14. **Handle errors properly**: Use try/catch with async/await
 15. **Use strict mode**: `'use strict'` for better error catching
 
-For common pitfalls (this binding, promise anti-patterns, memory leaks), see [references/advanced-patterns.md](https://github.com/wshobson/agents/blob/31c8c6b062bfdd68486c5af0792d050ea0157213/plugins/javascript-typescript/skills/modern-javascript-patterns/references/advanced-patterns.md).
+For common pitfalls (this binding, promise anti-patterns, memory leaks), see [references/advanced-patterns.md](https://github.com/wshobson/agents/blob/5f9deaac0f4162d47171d2ba67981ef7ddac9252/plugins/javascript-typescript/skills/modern-javascript-patterns/references/advanced-patterns.md).

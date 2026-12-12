@@ -1,6 +1,6 @@
 ---
 name: design-token-contrast
-description: Checks WCAG 2.2 contrast between the color tokens of a project (light and dark theme) and suggests the closest passing color that keeps the hue.
+description: Checks WCAG 2.2 contrast between color tokens across light and dark themes and evaluates candidate replacements for explicit pairs.
 license: MIT
 tools: [claude, cursor, gemini]
 risk: safe
@@ -10,13 +10,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/design-token-contrast/SKILL.md
-  source_commit: 73a0b07d7b048b69e27705f4c619abbd3b17fcb0
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/73a0b07d7b048b69e27705f4c619abbd3b17fcb0/skills/design-token-contrast"
+  source_commit: 9291f6b905c9a1743dbfed38af174dec1a8e722d
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/design-token-contrast"
   upstream_name: design-token-contrast
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-11T07:37:19Z"
+  synced_at: "2026-12-12T07:41:17Z"
   upstream_category: frontend
   upstream_tags: accessibility, wcag, contrast, design-tokens, css, dark-mode
 ---
@@ -25,13 +25,11 @@ metadata:
 
 ## Overview
 
-Measures contrast on the **tokens**, not on screens: a problem fixed in a token is fixed
-everywhere it is used. A Node checker, shipped as source in
-[references/contraste-checker.md](https://github.com/sickn33/agentic-awesome-skills/blob/73a0b07d7b048b69e27705f4c619abbd3b17fcb0/skills/design-token-contrast/references/contraste-checker.md), reads the CSS custom properties
-of the project, pairs text tokens with background tokens, measures each pair in the light theme
-and in dark mode, and, for every pair that fails, proposes the color with the same hue and the
-nearest lightness that passes. It also proposes **one value per token** that passes against every
-background it is measured on, so the fix is a single change.
+Measure each foreground and background token pair in each theme. The Node checker in
+[references/contraste-checker.md](https://github.com/sickn33/agentic-awesome-skills/blob/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/design-token-contrast/references/contraste-checker.md) suggests candidates.
+Recheck the final rounded colors against every relevant background. If the passing
+ranges do not intersect, use separate theme or context tokens and verify each pair.
+Do not promise a shared replacement or a globally nearest color.
 
 WCAG 2.2 AA minimums it applies: normal text **4.5:1** (1.4.3), large text **3:1**, and UI
 components and graphics such as input borders, icons and focus rings **3:1** (1.4.11).
@@ -47,7 +45,7 @@ components and graphics such as input borders, icons and focus rings **3:1** (1.
 ### Step 1: Run the measurement
 
 The checker ships as source, not as a committed script: save the JavaScript block in
-[references/contraste-checker.md](https://github.com/sickn33/agentic-awesome-skills/blob/73a0b07d7b048b69e27705f4c619abbd3b17fcb0/skills/design-token-contrast/references/contraste-checker.md) as `contraste.mjs` in a
+[references/contraste-checker.md](https://github.com/sickn33/agentic-awesome-skills/blob/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/design-token-contrast/references/contraste-checker.md) as `contraste.mjs` in a
 scratch directory (no dependencies, Node 18+), then run it:
 
 ```bash
@@ -95,18 +93,14 @@ Search for the classes and `var(--color-...)` references to fill "where it is us
 
 ### Example 1: A gray that fails on white
 
-```text
-== tema claro (por defecto): 4 colores leídos ==
-  NO  3.54:1 (mín. 4.5) --color-text #888888 sobre --color-background #ffffff
-       sugerencia para --color-text: oklch(56.2% 0.000 89.9) (#757575) → 4.62:1
-```
-
-Propose `#767676` for `--color-text` (the single value that passes on all its backgrounds), apply
-it only after the user agrees, and run the script again to show it passes.
+For opaque sRGB text at a 4.5:1 target, #888888 on white yields 3.54:1.
+The candidate #767676 yields 4.54:1 on white but 4.16:1 on #111111.
+Keep #888888 on #111111 (5.33:1) and propose #767676 for white only.
+After approval, verify both resolved theme values and check other uses.
 
 ## Best Practices
 
-- ✅ Fix the token once instead of patching each screen.
+- ✅ Prefer a shared fix only when it passes all relevant pairs.
 - ✅ Offer options: darken the token, keep the color only for large text, or add a new token
   (`--color-accent-text`) for small text and keep the original for fills and borders.
 - ❌ Don't change brand colors without asking.

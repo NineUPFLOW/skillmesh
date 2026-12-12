@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/rust-migration/SKILL.md
-  source_commit: 73a0b07d7b048b69e27705f4c619abbd3b17fcb0
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/73a0b07d7b048b69e27705f4c619abbd3b17fcb0/skills/rust-migration"
+  source_commit: 9291f6b905c9a1743dbfed38af174dec1a8e722d
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/rust-migration"
   upstream_name: rust-migration
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-11T07:37:20Z"
+  synced_at: "2026-12-12T07:41:17Z"
   upstream_category: development
   upstream_tags: rust, migration, compatibility, testing
 ---
@@ -65,7 +65,7 @@ Identify the exact original and Rust revisions and artifacts checked. For each f
 
 > Port the timestamp bucketing helper to Rust and preserve the signed timestamp behavior.
 
-Use the original implementation to generate a fixture for zero, negative timestamps, bucket boundaries, and integer limits. The example catches a direct translation that compiles but moves pre-epoch timestamps into the wrong bucket. [Run the differential test](https://github.com/sickn33/agentic-awesome-skills/blob/73a0b07d7b048b69e27705f4c619abbd3b17fcb0/skills/rust-migration/references/signed-minute-buckets.md).
+Use the original implementation to generate a fixture for zero, negative timestamps, bucket boundaries, and integer limits. The example catches a direct translation that compiles but moves pre-epoch timestamps into the wrong bucket. [Run the differential test](https://github.com/sickn33/agentic-awesome-skills/blob/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/rust-migration/references/signed-minute-buckets.md).
 
 ## Limitations
 

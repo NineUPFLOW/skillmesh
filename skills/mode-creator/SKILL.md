@@ -7,13 +7,13 @@ metadata:
   origin: upstream
   source: thedotmack/claude-mem
   source_path: plugin/skills/mode-creator/SKILL.md
-  source_commit: 5a01535702a92a648390e236aad008cb76ea514a
-  source_url: "https://github.com/thedotmack/claude-mem/tree/5a01535702a92a648390e236aad008cb76ea514a/plugin/skills/mode-creator"
+  source_commit: bf7a07ddbd38d2de7eb9844bb12d33e60540ee21
+  source_url: "https://github.com/thedotmack/claude-mem/tree/bf7a07ddbd38d2de7eb9844bb12d33e60540ee21/plugin/skills/mode-creator"
   upstream_name: mode-creator
   upstream_license: Apache-2.0
   attribution: thedotmack
   tier: auto
-  synced_at: "2026-12-11T21:17:42Z"
+  synced_at: "2026-12-12T07:41:23Z"
 ---
 
 # Mode Creator
@@ -59,7 +59,7 @@ Infer answers already present in the conversation instead of asking twice. When 
 
 ## 3. Propose the mode
 
-Read [references/mode-authoring.md](https://github.com/thedotmack/claude-mem/blob/5a01535702a92a648390e236aad008cb76ea514a/plugin/skills/mode-creator/references/mode-authoring.md) before drafting.
+Read [references/mode-authoring.md](https://github.com/thedotmack/claude-mem/blob/bf7a07ddbd38d2de7eb9844bb12d33e60540ee21/plugin/skills/mode-creator/references/mode-authoring.md) before drafting.
 
 Propose:
 
@@ -84,7 +84,7 @@ If yes:
 - Let the user select exact observation types and/or concept tags from the approved mode.
 - Explain that matching is OR: after alerts are explicitly enabled, any selected type or any selected concept sends an alert. Selecting triggers alone does not enable delivery: per-observation alerts default to off. With the user's consent, set `CLAUDE_MEM_TELEGRAM_OBSERVATION_ALERTS_ENABLED` to `"true"` in the resolved data directory's `settings.json` after running the installer or credential helper.
 - Ask whether they already have a Telegram bot connected to claude-mem.
-- Read [references/telegram.md](https://github.com/thedotmack/claude-mem/blob/5a01535702a92a648390e236aad008cb76ea514a/plugin/skills/mode-creator/references/telegram.md), then guide new users through BotFather and the secure setup helper.
+- Read [references/telegram.md](https://github.com/thedotmack/claude-mem/blob/bf7a07ddbd38d2de7eb9844bb12d33e60540ee21/plugin/skills/mode-creator/references/telegram.md), then guide new users through BotFather and the secure setup helper.
 
 If no, leave every Telegram setting unchanged.
 

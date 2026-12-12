@@ -8,13 +8,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/hig-components-system/SKILL.md
-  source_commit: 73a0b07d7b048b69e27705f4c619abbd3b17fcb0
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/73a0b07d7b048b69e27705f4c619abbd3b17fcb0/skills/hig-components-system"
+  source_commit: 9291f6b905c9a1743dbfed38af174dec1a8e722d
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/hig-components-system"
   upstream_name: hig-components-system
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-11T07:37:19Z"
+  synced_at: "2026-12-12T07:41:17Z"
 ---
 
 # Apple HIG: System Experiences
@@ -73,15 +73,15 @@ If the project contains `.claude/apple-design-context.md`, read it as project co
 
 | Reference | Topic | Key content |
 |---|---|---|
-| [widgets.md](https://github.com/sickn33/agentic-awesome-skills/blob/73a0b07d7b048b69e27705f4c619abbd3b17fcb0/skills/hig-components-system/references/widgets.md) | Widgets | Glanceable info, sizes, deep linking, timeline |
-| [live-activities.md](https://github.com/sickn33/agentic-awesome-skills/blob/73a0b07d7b048b69e27705f4c619abbd3b17fcb0/skills/hig-components-system/references/live-activities.md) | Live Activities | Real-time tracking, Dynamic Island, Lock Screen |
-| [notifications.md](https://github.com/sickn33/agentic-awesome-skills/blob/73a0b07d7b048b69e27705f4c619abbd3b17fcb0/skills/hig-components-system/references/notifications.md) | Notifications | Attention, actions, grouping, content |
-| [complications.md](https://github.com/sickn33/agentic-awesome-skills/blob/73a0b07d7b048b69e27705f4c619abbd3b17fcb0/skills/hig-components-system/references/complications.md) | Complications | Watch face data, families, budgeted updates |
-| [home-screen-quick-actions.md](https://github.com/sickn33/agentic-awesome-skills/blob/73a0b07d7b048b69e27705f4c619abbd3b17fcb0/skills/hig-components-system/references/home-screen-quick-actions.md) | Quick actions | Haptic Touch, common tasks, SF Symbols |
-| [top-shelf.md](https://github.com/sickn33/agentic-awesome-skills/blob/73a0b07d7b048b69e27705f4c619abbd3b17fcb0/skills/hig-components-system/references/top-shelf.md) | Top shelf | Featured content, showcase |
-| [app-clips.md](https://github.com/sickn33/agentic-awesome-skills/blob/73a0b07d7b048b69e27705f4c619abbd3b17fcb0/skills/hig-components-system/references/app-clips.md) | App Clips | Instant use, lightweight, focused task, NFC/QR |
-| [watch-faces.md](https://github.com/sickn33/agentic-awesome-skills/blob/73a0b07d7b048b69e27705f4c619abbd3b17fcb0/skills/hig-components-system/references/watch-faces.md) | Watch faces | Custom complications, face sharing |
-| [app-shortcuts.md](https://github.com/sickn33/agentic-awesome-skills/blob/73a0b07d7b048b69e27705f4c619abbd3b17fcb0/skills/hig-components-system/references/app-shortcuts.md) | App Shortcuts | Siri, Spotlight, voice triggers |
+| [widgets.md](https://github.com/sickn33/agentic-awesome-skills/blob/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/hig-components-system/references/widgets.md) | Widgets | Glanceable info, sizes, deep linking, timeline |
+| [live-activities.md](https://github.com/sickn33/agentic-awesome-skills/blob/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/hig-components-system/references/live-activities.md) | Live Activities | Real-time tracking, Dynamic Island, Lock Screen |
+| [notifications.md](https://github.com/sickn33/agentic-awesome-skills/blob/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/hig-components-system/references/notifications.md) | Notifications | Attention, actions, grouping, content |
+| [complications.md](https://github.com/sickn33/agentic-awesome-skills/blob/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/hig-components-system/references/complications.md) | Complications | Watch face data, families, budgeted updates |
+| [home-screen-quick-actions.md](https://github.com/sickn33/agentic-awesome-skills/blob/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/hig-components-system/references/home-screen-quick-actions.md) | Quick actions | Haptic Touch, common tasks, SF Symbols |
+| [top-shelf.md](https://github.com/sickn33/agentic-awesome-skills/blob/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/hig-components-system/references/top-shelf.md) | Top shelf | Featured content, showcase |
+| [app-clips.md](https://github.com/sickn33/agentic-awesome-skills/blob/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/hig-components-system/references/app-clips.md) | App Clips | Instant use, lightweight, focused task, NFC/QR |
+| [watch-faces.md](https://github.com/sickn33/agentic-awesome-skills/blob/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/hig-components-system/references/watch-faces.md) | Watch faces | Custom complications, face sharing |
+| [app-shortcuts.md](https://github.com/sickn33/agentic-awesome-skills/blob/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/hig-components-system/references/app-shortcuts.md) | App Shortcuts | Siri, Spotlight, voice triggers |
 
 ## Output Format
 

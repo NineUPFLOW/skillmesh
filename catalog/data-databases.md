@@ -2,7 +2,7 @@
 
 > SQL, schema design, migrations, analytics engineering and data pipelines.
 
-[Back to the catalog](../README.md) · 188 skills
+[Back to the catalog](../README.md) · 195 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -160,18 +160,24 @@
 | [`research-dataset-discovery`](../skills/research-dataset-discovery/SKILL.md) | Discover and evaluate primary datasets for scientific research, weather, climate, Earth observation, and public data using metadata APIs, coverage contracts, and license checks. | bulk | 54 | MIT |
 | [`stac-catalog-validation`](../skills/stac-catalog-validation/SKILL.md) | Validate STAC Items, Catalogs, and Collections offline across 1.0.0 and 1.1.0 schemas, temporal rules, geometry/bbox bounds, collection links, local assets, and extensions. | bulk | 54 | MIT |
 | [`warehouse`](../skills/warehouse/SKILL.md) | Plan and review read-only data warehouse analysis with explicit scope, privacy, provenance, and validation checks. | bulk | 54 | MIT |
+| [`wp-acf-to-blocks`](../skills/wp-acf-to-blocks/SKILL.md) | Inventory WordPress ACF fields, repeaters and Flexible Content before migrating to Gutenberg blocks and Block Bindings while preserving existing post metadata. | bulk | 54 | MIT |
 | [`xarray-coordinate-alignment`](../skills/xarray-coordinate-alignment/SKILL.md) | Diagnose xarray coordinate mismatches and choose explicit alignment before comparing or merging labeled scientific datasets, including weather and climate grids. | bulk | 54 | MIT |
 | [`weather-model-run-discovery`](../skills/weather-model-run-discovery/SKILL.md) | Resolve the newest complete numerical weather prediction cycle and forecast objects across provider mirrors without downloading full payloads. | bulk | 53 | MIT |
 | [`database-admin`](../skills/database-admin/SKILL.md) | Expert database administrator specializing in modern cloud databases, automation, and reliability engineering. | bulk | 52 | MIT |
 | [`duckdb-analytics`](../skills/duckdb-analytics/SKILL.md) | Query, aggregate, and transform Parquet, Arrow, and Polars datasets with DuckDB. Verify Hive partition pruning, tune memory spill limits, and isolate worker cursors. | bulk | 52 | MIT |
+| [`duckdb-timestamptz-day-bounds`](../skills/duckdb-timestamptz-day-bounds/SKILL.md) | Fix DuckDB TIMESTAMPTZ filters whose results change with the session time zone. Define calendar-day bounds explicitly and verify DST and boundary rows. | bulk | 52 | MIT |
 | [`effect-smol-changesets`](../skills/effect-smol-changesets/SKILL.md) | Audit Effect package changes for consumer-visible impacts and record the appropriate changeset and migration notes. | bulk | 52 | MIT |
 | [`effect-smol-migration-guidance`](../skills/effect-smol-migration-guidance/SKILL.md) | Keep Effect v3-to-v4 migration annotations and generated guidance aligned with verified public API replacements. | bulk | 52 | MIT |
 | [`framework-migration-legacy-modernize`](../skills/framework-migration-legacy-modernize/SKILL.md) | Orchestrate a comprehensive legacy system modernization using the strangler fig pattern, enabling gradual replacement of outdated components while maintaining continuous business o | bulk | 52 | MIT |
 | [`pyiceberg-schema-field-identity`](../skills/pyiceberg-schema-field-identity/SKILL.md) | Evolve Apache Iceberg columns with PyIceberg while preserving field IDs and historical values. Verify renames against real reads across schema versions. | bulk | 52 | MIT |
+| [`python-sqlite-batch-returning`](../skills/python-sqlite-batch-returning/SKILL.md) | Fix Python sqlite3 batches that write rows but discard RETURNING records. Collect generated values and verify the transaction result. | bulk | 52 | MIT |
+| [`python-sqlite-transaction-control`](../skills/python-sqlite-transaction-control/SKILL.md) | Fix partial SQLite writes in Python after an error. Trace sqlite3 autocommit and executescript boundaries, then verify rollback from a separate connection. | bulk | 52 | MIT |
 | [`rust-sqlx-migration-checksums`](../skills/rust-sqlx-migration-checksums/SKILL.md) | Repair SQLx migration checksum mismatches. Recover the applied SQL text, add a new migration, and verify both upgrade and fresh SQLite databases. | bulk | 52 | MIT |
 | [`rust-sqlx-nullable-scalar-lookups`](../skills/rust-sqlx-nullable-scalar-lookups/SKILL.md) | Preserve missing rows, SQL NULL, and concrete values in Rust SQLx scalar lookups. Trace nested Option through SQLite queries and test the caller's decisions. | bulk | 52 | MIT |
+| [`sql-running-totals-tied-order`](../skills/sql-running-totals-tied-order/SKILL.md) | Fix SQL running totals that jump or vary when events share a timestamp. Specify the window frame, stable row order, partition, and report cutoff. | bulk | 52 | MIT |
 | [`sqlalchemy-alembic`](../skills/sqlalchemy-alembic/SKILL.md) | Build typed SQLAlchemy 2.x models, async sessions, and safe Alembic migrations. Prevent async MissingGreenlet lazy loads, enforce constraint naming conventions, and audit autogener | bulk | 52 | MIT |
 | [`sqlite-development`](../skills/sqlite-development/SKILL.md) | Design, debug, and migrate production SQLite databases. Configure WAL concurrency, enforce foreign keys and STRICT tables, sync FTS5 indexes, and rebuild schemas safely. | bulk | 52 | MIT |
+| [`sqlite-versioned-write-conflicts`](../skills/sqlite-versioned-write-conflicts/SKILL.md) | Prevent stale reads from overwriting newer SQLite changes. Use versioned conditional writes and verify the conflict path with separate connections. | bulk | 52 | MIT |
 | [`drizzle-migration-conflict`](../skills/drizzle-migration-conflict/SKILL.md) | Diagnose, repair, and prevent Drizzle Kit migration conflicts involving generated SQL, snapshots, journals, merge queues, and team workflows. | bulk | 51 | Apache-2.0 |
 | [`monte-carlo-monitor-creation`](../skills/monte-carlo-monitor-creation/SKILL.md) | Guides creation of Monte Carlo monitors via MCP tools, producing monitors-as-code YAML for CI/CD deployment. | bulk | 51 | MIT |
 | [`noaa-radar-satellite-fetching`](../skills/noaa-radar-satellite-fetching/SKILL.md) | Retrieve NOAA NEXRAD and GOES products from public cloud archives using verified site, product, channel, sector, and scan-time selection. | bulk | 51 | MIT |
@@ -181,6 +187,7 @@
 | [`database-migrations-migration-observability`](../skills/database-migrations-migration-observability/SKILL.md) | Migration monitoring, CDC, and observability infrastructure | bulk | 50 | MIT |
 | [`us-watchlist-alerts`](../skills/us-watchlist-alerts/SKILL.md) | Evaluate a US equity watchlist against user-defined price thresholds and report timestamped observations. | bulk | 50 | MIT |
 | [`database-security`](../skills/database-security/SKILL.md) | Authorized database security assessment across PostgreSQL, MySQL, MSSQL, MongoDB, and Redis: exposure, authorization gaps, UDF/command execution paths, and misconfiguration review. | bulk | 49 | MIT |
+| [`office-hours`](../skills/office-hours/SKILL.md) | YC Office Hours: Startup mode (product/demand validation) and Builder mode (side-project/OSS ideation to design doc); not for narrow code/schema Q&A. (gstack) | auto | 49 | MIT |
 | [`weather-data-lifecycle-management`](../skills/weather-data-lifecycle-management/SKILL.md) | Manage ownership, retention, and cleanup of downloaded weather data across one-shot jobs, interactive viewers, caches, failures, and cancellation. | bulk | 49 | MIT |
 | [`weather-observation-fetching`](../skills/weather-observation-fetching/SKILL.md) | Retrieve surface and upper-air weather observations from authoritative APIs and archives with station identity, time, units, and quality flags preserved. | bulk | 49 | MIT |
 | [`weather-pipeline-performance-diagnosis`](../skills/weather-pipeline-performance-diagnosis/SKILL.md) | Diagnose slow weather-data workflows by measuring discovery, transfer, parsing, scientific processing, and rendering separately before changing code. | bulk | 49 | MIT |

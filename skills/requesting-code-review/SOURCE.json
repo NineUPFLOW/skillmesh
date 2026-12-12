@@ -4,15 +4,15 @@
   "source_id": "superpowers",
   "source": "obra/superpowers",
   "source_path": "skills/requesting-code-review/SKILL.md",
-  "source_commit": "22f0b463e7a5e579904dd6211a520321035526f7",
-  "source_url": "https://github.com/obra/superpowers/tree/22f0b463e7a5e579904dd6211a520321035526f7/skills/requesting-code-review",
+  "source_commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
+  "source_url": "https://github.com/obra/superpowers/tree/522986dabe61efd8bee711a6ffe30df679cf6195/skills/requesting-code-review",
   "license": "MIT",
   "attribution": "Jesse Vincent (obra)",
   "tier": "core",
   "upstream_name": "requesting-code-review",
-  "digest": "35688236d503e23e42650dc6d1fe6bed198e0000b86e2433517b2f4cd63bbb6d",
+  "digest": "acb678ef80447c9bc4ad5cb90d51ed2b5b68387958529797f7d38aa02c84925d",
   "support_files": [
     "code-reviewer.md"
   ],
-  "synced_at": "2026-12-01T11:28:34Z"
+  "synced_at": "2026-12-12T07:41:42Z"
 }

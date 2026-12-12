@@ -1,0 +1,16 @@
+{
+  "id": "trtc-voice-ai-starter",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/trtc-voice-ai-starter/SKILL.md",
+  "source_commit": "9291f6b905c9a1743dbfed38af174dec1a8e722d",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/trtc-voice-ai-starter",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "trtc-voice-ai-starter",
+  "digest": "d731d9cfcb54a4998e51bdbe9cfc24c6ad3a47fad8cf5bb2e543f88114be26a1",
+  "support_files": [],
+  "synced_at": "2026-12-12T07:41:47Z"
+}

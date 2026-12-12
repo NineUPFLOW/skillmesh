@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/enterprise-communication/fda-consultant-specialist/SKILL.md",
-  "source_commit": "e0013f8d5b2527f66e2ca2cc7c279328b65fbd64",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/e0013f8d5b2527f66e2ca2cc7c279328b65fbd64/cli-tool/components/skills/enterprise-communication/fda-consultant-specialist",
+  "source_commit": "358f57a886173611e4b32bcfb15f27328f20ec76",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/358f57a886173611e4b32bcfb15f27328f20ec76/cli-tool/components/skills/enterprise-communication/fda-consultant-specialist",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "fda-consultant-specialist",
-  "digest": "45079c9d5e047e67b68dd7cf6819c6f7ca2f4f790c1675f07d921ab3872d22d8",
+  "digest": "b392765fe45e5bc14604307007d36b27af1be01226d43f0a8ae573c93c2c7d3a",
   "support_files": [],
-  "synced_at": "2026-12-11T19:19:54Z"
+  "synced_at": "2026-12-12T07:41:31Z"
 }

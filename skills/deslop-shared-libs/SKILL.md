@@ -1,6 +1,6 @@
 ---
 name: deslop-shared-libs
-description: "Find worthwhile shared-code extractions in recent work. Use for: find code worth sharing. (gstack)"
+description: "Find duplicated utilities and deduplicate shared code in recent work (report-only). Use for: find code worth sharing. (gstack)"
 license: MIT
 allowed-tools: [Bash, Read, Glob, Grep]
 triggers: [find code worth sharing, shared-code extraction opportunities]
@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: garrytan/gstack
   source_path: deslop-shared-libs/SKILL.md
-  source_commit: d81418500bd7bdee007322346ccd86424e69b954
-  source_url: "https://github.com/garrytan/gstack/tree/d81418500bd7bdee007322346ccd86424e69b954/deslop-shared-libs"
+  source_commit: 91d52eb8a3be0c50c823f5b360239e6911cbfe06
+  source_url: "https://github.com/garrytan/gstack/tree/91d52eb8a3be0c50c823f5b360239e6911cbfe06/deslop-shared-libs"
   upstream_name: deslop-shared-libs
   upstream_license: MIT
   attribution: garrytan
   tier: auto
-  synced_at: "2026-12-11T21:17:39Z"
+  synced_at: "2026-12-12T07:41:21Z"
   upstream_tags: find code worth sharing, shared-code extraction opportunities
 ---
 

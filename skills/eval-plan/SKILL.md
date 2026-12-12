@@ -17,13 +17,13 @@ metadata:
   origin: upstream
   source: garrytan/gstack
   source_path: eval-plan/SKILL.md
-  source_commit: d81418500bd7bdee007322346ccd86424e69b954
-  source_url: "https://github.com/garrytan/gstack/tree/d81418500bd7bdee007322346ccd86424e69b954/eval-plan"
+  source_commit: 91d52eb8a3be0c50c823f5b360239e6911cbfe06
+  source_url: "https://github.com/garrytan/gstack/tree/91d52eb8a3be0c50c823f5b360239e6911cbfe06/eval-plan"
   upstream_name: eval-plan
   upstream_license: MIT
   attribution: garrytan
   tier: auto
-  synced_at: "2026-12-11T21:17:39Z"
+  synced_at: "2026-12-12T07:41:21Z"
   upstream_tags: plan an eval, preregister an eval, how much will this eval cost, pilot the eval
 ---
 
@@ -240,7 +240,7 @@ gets its own pilot attempts; naming one identity twice is `EVAL_ARM_DUPLICATE`.
 
 Models under test are frontier models (`claude-opus-5-5`, `gemini-4-neon`, at most one named
 low-cost primary; historical frozen plans on `gpt-6.2-sol` or prior Sol pins keep their models); a Haiku or Sonnet arm only with a stated tier question
-(docs/TESTING_INTERNALS.md#frontier-models-under-test). Judges: `gpt-6.2-astra`
+(docs/TESTING_INTERNALS.md#frontier-models-under-test). Judges: `gpt-6.3-astra`
 for Claude and Gemini arms, `claude-opus-5-5` for Gemini-only or GPT arms (when `gemini-4-neon` is an arm, use another third family such as `xai/grok-4.7` or a blind 3+-family panel for `labels-by:`). No arm, judge, reader or
 simulator may be gpt-4o, a model `lib/pricing.ts` marks `superseded_by`, or an unpriced
 older generation of a priced family such as `claude-opus-4-5` (R116): `prereg

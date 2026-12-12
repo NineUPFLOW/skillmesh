@@ -8,13 +8,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/seo-aeo-internal-linking/SKILL.md
-  source_commit: 73a0b07d7b048b69e27705f4c619abbd3b17fcb0
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/73a0b07d7b048b69e27705f4c619abbd3b17fcb0/skills/seo-aeo-internal-linking"
+  source_commit: 9291f6b905c9a1743dbfed38af174dec1a8e722d
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/seo-aeo-internal-linking"
   upstream_name: seo-aeo-internal-linking
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-11T07:37:20Z"
+  synced_at: "2026-12-12T07:41:17Z"
 ---
 
 # Internal Linking Skill
@@ -37,15 +37,12 @@ link opportunities", "link these pages together", "internal link map",
       "title": "string — page or post title",
       "url": "string — URL if published, leave blank if not yet live",
       "primary_keyword": "string — the keyword this page targets",
-      "page_type": "pillar | cluster-article | landing-page |
-                    blog-post | product-page",
+      "page_type": "pillar | cluster-article | landing-page | blog-post | product-page",
       "content_summary": "string — 1-2 sentences describing the page"
     }
   ],
-  "focus_page": "string — title of the page you most want to
-                  boost with incoming links",
-  "cluster_context": "string — optional, paste content cluster
-                       output to inform link map",
+  "focus_page": "string — title of the page you most want to boost with incoming links",
+  "cluster_context": "string — optional, paste content cluster output to inform link map",
   "product_pages": ["string — product, signup, pricing, or demo pages that should receive relevant CTAs"],
   "audit_findings": "string — optional orphan, cannibalization, or priority findings"
 }

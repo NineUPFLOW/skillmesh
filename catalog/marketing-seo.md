@@ -2,7 +2,7 @@
 
 > SEO audits, content strategy, campaigns, analytics and growth experiments.
 
-[Back to the catalog](../README.md) · 292 skills
+[Back to the catalog](../README.md) · 293 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -28,6 +28,7 @@
 | [`pymatgen`](../skills/pymatgen/SKILL.md) | Materials science toolkit. Crystal structures (CIF, POSCAR), phase diagrams, band structure, DOS, Materials Project integration, format conversion, for computational materials scie | community | 70 | MIT |
 | [`roier-seo`](../skills/roier-seo/SKILL.md) | Technical SEO auditor and fixer. Runs Lighthouse/PageSpeed audits on websites or local dev servers, analyzes SEO/performance/accessibility scores, and automatically implements fixe | community | 70 | MIT |
 | [`boring-marketing-meta-ads`](../skills/boring-marketing-meta-ads/SKILL.md) | Run account preflight, create paused Meta campaigns, and verify pixel and Conversions API events. Use for Facebook Ads API launches, permission errors, and tracking audits. | bulk | 68 | MIT |
+| [`greatpages-landing-page`](../skills/greatpages-landing-page/SKILL.md) | Creates, redesigns and publishes high-converting landing pages on GreatPages through its MCP server. Use for lead capture, sales, local business, event and launch pages. | bulk | 68 | MIT |
 | [`marketing-demand-acquisition`](../skills/marketing-demand-acquisition/SKILL.md) | Multi-channel demand generation, paid media optimization, SEO strategy, and partnership programs for Series A+ startups. Includes CAC calculator, channel playbooks, HubSpot integra | community | 68 | MIT |
 | [`marketing-strategy-pmm`](../skills/marketing-strategy-pmm/SKILL.md) | Product marketing, positioning, GTM strategy, and competitive intelligence. Includes ICP definition, April Dunford positioning methodology, launch playbooks, competitive battlecard | community | 68 | MIT |
 | [`email-systems`](../skills/email-systems/SKILL.md) | Email has the highest ROI of any marketing channel. $36 for every $1 spent. Yet most startups treat it as an afterthought - bulk blasts, no personalization, landing in spam folders | community | 67 | MIT |

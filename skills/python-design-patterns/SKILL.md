@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: wshobson/agents
   source_path: plugins/python-development/skills/python-design-patterns/SKILL.md
-  source_commit: 31c8c6b062bfdd68486c5af0792d050ea0157213
-  source_url: "https://github.com/wshobson/agents/tree/31c8c6b062bfdd68486c5af0792d050ea0157213/plugins/python-development/skills/python-design-patterns"
+  source_commit: 5f9deaac0f4162d47171d2ba67981ef7ddac9252
+  source_url: "https://github.com/wshobson/agents/tree/5f9deaac0f4162d47171d2ba67981ef7ddac9252/plugins/python-development/skills/python-design-patterns"
   upstream_name: python-design-patterns
   upstream_license: MIT
   attribution: wshobson
   tier: core
-  synced_at: "2026-12-08T21:17:48Z"
+  synced_at: "2026-12-12T07:40:51Z"
 ---
 
 # Python Design Patterns
@@ -93,5 +93,5 @@ This is a layering violation. The service layer must not import from handlers. I
 
 ## Related Skills
 
-- [python-testing-patterns](https://github.com/wshobson/agents/blob/31c8c6b062bfdd68486c5af0792d050ea0157213/plugins/python-development/skills/python-testing-patterns/SKILL.md) — Test each layer in isolation using the dependency injection structure established here
-- [python-project-structure](https://github.com/wshobson/agents/blob/31c8c6b062bfdd68486c5af0792d050ea0157213/plugins/python-development/skills/python-project-structure/SKILL.md) — Organize modules and directory layout so layer boundaries are explicit from the start
+- [python-testing-patterns](https://github.com/wshobson/agents/blob/5f9deaac0f4162d47171d2ba67981ef7ddac9252/plugins/python-development/skills/python-testing-patterns/SKILL.md) — Test each layer in isolation using the dependency injection structure established here
+- [python-project-structure](https://github.com/wshobson/agents/blob/5f9deaac0f4162d47171d2ba67981ef7ddac9252/plugins/python-development/skills/python-project-structure/SKILL.md) — Organize modules and directory layout so layer boundaries are explicit from the start

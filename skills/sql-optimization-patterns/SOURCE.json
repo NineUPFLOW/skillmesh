@@ -4,15 +4,15 @@
   "source_id": "wshobson",
   "source": "wshobson/agents",
   "source_path": "plugins/developer-essentials/skills/sql-optimization-patterns/SKILL.md",
-  "source_commit": "31c8c6b062bfdd68486c5af0792d050ea0157213",
-  "source_url": "https://github.com/wshobson/agents/tree/31c8c6b062bfdd68486c5af0792d050ea0157213/plugins/developer-essentials/skills/sql-optimization-patterns",
+  "source_commit": "5f9deaac0f4162d47171d2ba67981ef7ddac9252",
+  "source_url": "https://github.com/wshobson/agents/tree/5f9deaac0f4162d47171d2ba67981ef7ddac9252/plugins/developer-essentials/skills/sql-optimization-patterns",
   "license": "MIT",
   "attribution": "wshobson",
   "tier": "core",
   "upstream_name": "sql-optimization-patterns",
-  "digest": "b0d6c40727b46ad3faf0dfeb18173986e31f8e316620da38bc8c6675e175beec",
+  "digest": "95d5739fadb3b4431395cfed12f5a50cb62aa07437db6d56088ad32cf56317e1",
   "support_files": [
     "references/details.md"
   ],
-  "synced_at": "2026-12-08T21:18:23Z"
+  "synced_at": "2026-12-12T07:41:45Z"
 }

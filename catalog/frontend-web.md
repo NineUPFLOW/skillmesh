@@ -2,7 +2,7 @@
 
 > React, Vue, Svelte, Next.js, CSS, accessibility and browser performance.
 
-[Back to the catalog](../README.md) · 173 skills
+[Back to the catalog](../README.md) · 174 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -44,7 +44,7 @@
 | [`design-to-code`](../skills/design-to-code/SKILL.md) | Pixel-perfect Figma to React conversion using coderio. Generates production-ready code (TypeScript, Vite, TailwindCSS V4) with high visual fidelity. Features robust error handling, | community | 65 | MIT |
 | [`frontend-ui-engineering`](../skills/frontend-ui-engineering/SKILL.md) | Builds production-quality UIs. Use when building or modifying user-facing interfaces. Use when creating components, implementing layouts, managing state, or when the output needs t | bulk | 65 | MIT |
 | [`html-injection-testing`](../skills/html-injection-testing/SKILL.md) | This skill should be used when the user asks to "test for HTML injection", "inject HTML into web pages", "perform HTML injection attacks", "deface web applications", or "test conte | community | 65 | MIT |
-| [`open-gstack-browser`](../skills/open-gstack-browser/SKILL.md) | Launch GStack Browser — AI-controlled Chromium with the sidebar extension baked in. Use for: open gstack browser, launch chromium. | auto | 65 | MIT |
+| [`open-gstack-browser`](../skills/open-gstack-browser/SKILL.md) | Launch GStack Browser: AI-controlled Chromium with the sidebar extension baked in. Use for: open gstack browser, launch chromium. (gstack) | auto | 65 | MIT |
 | [`setup-browser-cookies`](../skills/setup-browser-cookies/SKILL.md) | Import cookies from your real Chromium browser into the headless browse session. Use for: import browser cookies, login to test site. (gstack) | auto | 65 | MIT |
 | [`wiki-vitepress`](../skills/wiki-vitepress/SKILL.md) | Transform generated wiki Markdown files into a polished VitePress static site with dark theme and interactive Mermaid diagrams. Use when user asks to "build a site" or "package as | bulk | 65 | MIT |
 | [`zod-validation-expert`](../skills/zod-validation-expert/SKILL.md) | Expert in Zod — TypeScript-first schema validation. Covers parsing, custom errors, refinements, type inference, and integration with React Hook Form, Next.js, and tRPC. | community | 65 | MIT |
@@ -81,7 +81,6 @@
 | [`react-dev`](../skills/react-dev/SKILL.md) | This skill should be used when building React components with TypeScript, typing hooks, handling events, or when React TypeScript, React 19, Server Components are mentioned. Covers | community | 59 | MIT |
 | [`stitch-design-taste`](../skills/stitch-design-taste/SKILL.md) | Use when generating Google Stitch DESIGN.md systems for premium typography, color, layout, motion intent, and anti-generic UI rules. | bulk | 59 | MIT |
 | [`tailwind-patterns`](../skills/tailwind-patterns/SKILL.md) | Tailwind CSS v4 principles. CSS-first configuration, container queries, modern patterns, design token architecture. | community | 59 | MIT |
-| [`design-token-contrast`](../skills/design-token-contrast/SKILL.md) | Checks WCAG 2.2 contrast between the color tokens of a project (light and dark theme) and suggests the closest passing color that keeps the hue. | bulk | 58 | MIT |
 | [`lightweight-charts-react-components`](../skills/lightweight-charts-react-components/SKILL.md) | Build and debug React financial charts with realtime candles, viewport-preserving history, indicator panes, markers, and chart API refs using lightweight-charts-react-components. | bulk | 58 | MIT |
 | [`mobbin`](../skills/mobbin/SKILL.md) | Find real app screens, user flows and website sections on Mobbin through the Mobbin MCP server, to ground UI design and code in shipped products. | bulk | 58 | MIT |
 | [`odoo-automated-tests`](../skills/odoo-automated-tests/SKILL.md) | Write and run Odoo automated tests using TransactionCase, HttpCase, and browser tour tests. Covers test data setup, mocking, and CI integration. | bulk | 58 | MIT |
@@ -92,6 +91,7 @@
 | [`atelier-ui`](../skills/atelier-ui/SKILL.md) | Route frontend builds across brand sites, app dashboards, and 3D scenes using 1-turn intake, WCAG AA palettes, anti-slop rules, and visual QA. | bulk | 56 | MIT |
 | [`c4-component`](../skills/c4-component/SKILL.md) | Expert C4 Component-level documentation specialist. Synthesizes C4 Code-level documentation into Component-level architecture, defining component boundaries, interfaces, and relati | bulk | 56 | MIT |
 | [`codebase-to-wordpress-converter`](../skills/codebase-to-wordpress-converter/SKILL.md) | Expert skill for converting any codebase (React/HTML/Next.js) into a pixel-perfect, SEO-optimized, and dynamic WordPress theme. | bulk | 56 | MIT |
+| [`design-token-contrast`](../skills/design-token-contrast/SKILL.md) | Checks WCAG 2.2 contrast between color tokens across light and dark themes and evaluates candidate replacements for explicit pairs. | bulk | 56 | MIT |
 | [`premium-3d-website`](../skills/premium-3d-website/SKILL.md) | Guidelines for building premium 3D websites, focusing on custom WebGL shaders, post-processing, physics-based interactions, smooth animations, preloaders, and device optimization. | bulk | 56 | MIT |
 | [`react-flow-node-ts`](../skills/react-flow-node-ts/SKILL.md) | Create React Flow node components following established patterns with proper TypeScript types and store integration. | bulk | 56 | MIT |
 | [`write-design-md`](../skills/write-design-md/SKILL.md) | Write or update a project's DESIGN.md from the colors, type, spacing and components it really uses, with rules agents follow so new screens match. | bulk | 56 | MIT |
@@ -132,6 +132,7 @@
 | [`optimize-react`](../skills/optimize-react/SKILL.md) | Measure one slow React or Next.js route, trace its delay, fix the cause and compare before and after medians. | bulk | 54 | MIT |
 | [`react-doctor-verified-cleanup`](../skills/react-doctor-verified-cleanup/SKILL.md) | Fix verified React Doctor findings. Reproduce effect bugs, profile expensive updates, and confirm entry points before removing dead modules. | bulk | 54 | MIT |
 | [`scroll-3d-world`](../skills/scroll-3d-world/SKILL.md) | Build a scroll-scrubbed Three.js fly-through landing page: one continuous camera path through diorama scenes, with no AI video, no seams and no render credits. | bulk | 54 | MIT |
+| [`suzhe-ui`](../skills/suzhe-ui/SKILL.md) | Build restrained commerce and editorial web UIs with CJK/Latin tokens, one signature visual per page, device-tiered motion, and 16 rejected anti-patterns. | bulk | 54 | Apache-2.0 |
 | [`tastegate`](../skills/tastegate/SKILL.md) | Build or fix a frontend so it looks designed, not AI-generated, then prove it in a real browser: renders at phone and desktop width and fails on overlap, low contrast and AI-slop d | bulk | 54 | MIT |
 | [`ui-from-screenshot`](../skills/ui-from-screenshot/SKILL.md) | Turn a screenshot or mockup into matching UI with the project's own components, then compare the result side by side with the image and fix the differences. | bulk | 54 | MIT |
 | [`ui-states`](../skills/ui-states/SKILL.md) | Design and build the UI states agents forget: first use, empty, loading, error, offline, no results, long content, permission denied and success. | bulk | 54 | MIT |

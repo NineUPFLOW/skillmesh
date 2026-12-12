@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/safari-extension-expert/SKILL.md
-  source_commit: 73a0b07d7b048b69e27705f4c619abbd3b17fcb0
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/73a0b07d7b048b69e27705f4c619abbd3b17fcb0/skills/safari-extension-expert"
+  source_commit: 9291f6b905c9a1743dbfed38af174dec1a8e722d
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/safari-extension-expert"
   upstream_name: safari-extension-expert
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-11T07:37:20Z"
+  synced_at: "2026-12-12T07:41:17Z"
   upstream_category: development
   upstream_tags: safari, webextension, manifest-v3, swift, macos, ios, browser-extension
 ---
@@ -54,7 +54,7 @@ Identify target platforms (macOS, iOS, iPadOS, visionOS), minimum Safari and OS 
 
 > Validate a Safari MV3 `manifest.json` against portability mistakes (`persistent: true`, unsupported `chrome_url_overrides` keys or iOS `newtab`, `<all_urls>`) while allowing valid manifests without a `background` key or with macOS `newtab`, and test a `sendNativeMessage` bridge wrapper across success and unavailable-host paths.
 
-Run the [worked Safari WebExtension contract test](https://github.com/sickn33/agentic-awesome-skills/blob/73a0b07d7b048b69e27705f4c619abbd3b17fcb0/skills/safari-extension-expert/references/webextension-contract.md) with Node.js's built-in test runner (`node --test`).
+Run the [worked Safari WebExtension contract test](https://github.com/sickn33/agentic-awesome-skills/blob/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/safari-extension-expert/references/webextension-contract.md) with Node.js's built-in test runner (`node --test`).
 
 ## Limitations
 

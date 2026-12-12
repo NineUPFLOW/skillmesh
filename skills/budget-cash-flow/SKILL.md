@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/budget-cash-flow/SKILL.md
-  source_commit: 73a0b07d7b048b69e27705f4c619abbd3b17fcb0
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/73a0b07d7b048b69e27705f4c619abbd3b17fcb0/skills/budget-cash-flow"
+  source_commit: 9291f6b905c9a1743dbfed38af174dec1a8e722d
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/budget-cash-flow"
   upstream_name: budget-cash-flow
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-11T07:37:19Z"
+  synced_at: "2026-12-12T07:41:17Z"
   upstream_category: business
   upstream_tags: sme, business, operations, database, csv, notion, sql, operate
 ---
@@ -237,7 +237,6 @@ and anything pointing at another table stays `relation`.
 | 13 | Status | `select` | `VARCHAR(100)` | `string` | Select (add options after import) | `Active` |
 | 14 | Notes | `long_text` | `TEXT` | `string` | Text | `Forecast refreshed after the February numbers; the delivery line is still optimistic.` |
 | 15 | Budget ID | `id` | `SERIAL PRIMARY KEY` | `integer` | Text (preserve source ID) | `(blank)` |
-
 | 16 | Currency | `text` | `CHAR(3)` | `string` | Text | `USD` |
 
 ## Select Options

@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: obra/superpowers
   source_path: skills/dispatching-parallel-agents/SKILL.md
-  source_commit: 22f0b463e7a5e579904dd6211a520321035526f7
-  source_url: "https://github.com/obra/superpowers/tree/22f0b463e7a5e579904dd6211a520321035526f7/skills/dispatching-parallel-agents"
+  source_commit: 522986dabe61efd8bee711a6ffe30df679cf6195
+  source_url: "https://github.com/obra/superpowers/tree/522986dabe61efd8bee711a6ffe30df679cf6195/skills/dispatching-parallel-agents"
   upstream_name: dispatching-parallel-agents
   upstream_license: MIT
   attribution: Jesse Vincent (obra)
   tier: core
-  synced_at: "2026-12-01T11:28:34Z"
+  synced_at: "2026-12-12T07:40:49Z"
 ---
 
 # Dispatching Parallel Agents

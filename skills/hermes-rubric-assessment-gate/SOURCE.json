@@ -1,0 +1,16 @@
+{
+  "id": "hermes-rubric-assessment-gate",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/hermes-rubric-assessment-gate/SKILL.md",
+  "source_commit": "9291f6b905c9a1743dbfed38af174dec1a8e722d",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/hermes-rubric-assessment-gate",
+  "license": "Apache-2.0",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "hermes-rubric-assessment-gate",
+  "digest": "b6ba68008abb2f3075aad3340aab4768eace421d208ae6e534ca77a31c63cb39",
+  "support_files": [],
+  "synced_at": "2026-12-12T07:41:32Z"
+}

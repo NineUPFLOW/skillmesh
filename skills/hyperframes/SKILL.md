@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/hyperframes/SKILL.md
-  source_commit: 73a0b07d7b048b69e27705f4c619abbd3b17fcb0
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/73a0b07d7b048b69e27705f4c619abbd3b17fcb0/skills/hyperframes"
+  source_commit: 9291f6b905c9a1743dbfed38af174dec1a8e722d
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/hyperframes"
   upstream_name: hyperframes
   upstream_license: Apache-2.0
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-11T07:37:19Z"
+  synced_at: "2026-12-12T07:41:17Z"
   upstream_category: content
 ---
 
@@ -27,7 +27,7 @@ These rules govern the upstream workflow and bundled references below. Work only
 
 Set `HYPERFRAMES_NO_TELEMETRY=1`, `HYPERFRAMES_SKIP_SKILLS=1` and `HYPERFRAMES_NO_UPDATE_CHECK=1` for CLI/helper invocations by default. Do not upgrade a working project pin automatically. Upstream analytics can link usage to an account and send email/username to PostHog; enable only when the user explicitly wants that. Feedback and issue reports are external messages and require a user request; telemetry consent alone is insufficient. Paid generation, cloud rendering/deployment, publishing, provider uploads, billing and avatar/voice recreation require authorization already covering that action and payer; ask only when it is missing. Honor the user's budget, disclose known costs and limitations, and never hide usage or infer unlimited permission from a host credential. Do not bypass a provider refusal. Obtain rights and consent for source footage, likeness and cloned voices; label recreated material accurately. Keep credentials in the existing secret store or ignored environment files, never chat, output or tracked files.
 
-**Plugin installs:** Before setup or freshness commands, follow [plugin execution rules](https://github.com/sickn33/agentic-awesome-skills/blob/73a0b07d7b048b69e27705f4c619abbd3b17fcb0/skills/hyperframes/references/plugin-installation.md) when this skill is inside a HyperFrames plugin.
+**Plugin installs:** Before setup or freshness commands, follow [plugin execution rules](https://github.com/sickn33/agentic-awesome-skills/blob/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/hyperframes/references/plugin-installation.md) when this skill is inside a HyperFrames plugin.
 
 # HyperFrames
 

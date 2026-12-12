@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: DietrichGebert/ponytail
   source_path: ".openclaw/skills/ponytail-review/SKILL.md"
-  source_commit: 14f133a35df6c6e629faaec19135c0aa79d05665
-  source_url: "https://github.com/DietrichGebert/ponytail/tree/14f133a35df6c6e629faaec19135c0aa79d05665/.openclaw/skills/ponytail-review"
+  source_commit: 4b36f09c2754e7663f93afe1ee8b79b684e59356
+  source_url: "https://github.com/DietrichGebert/ponytail/tree/4b36f09c2754e7663f93afe1ee8b79b684e59356/.openclaw/skills/ponytail-review"
   upstream_name: ponytail-review
   upstream_license: MIT
   attribution: DietrichGebert
   tier: auto
-  synced_at: "2026-12-11T07:37:21Z"
+  synced_at: "2026-12-12T07:41:18Z"
 ---
 
 Review a change like the senior developer who will be paged when it breaks.
@@ -38,7 +38,9 @@ This is a report the user asked for, so give it in full.
 
 1. **Bug:** wrong result, crash, missed edge case (empty, zero, last item,
    rounding, time zones), a caller broken by the change, a fix applied in one
-   caller while the shared function stays broken.
+   caller while the shared function stays broken. At every limit, try the
+   values just below and just above it, and check each result against the
+   rule the code itself follows, not only against the ticket's examples.
 2. **Risk:** security holes (injection, weak randomness, secrets, missing
    checks on input from users), data loss (errors swallowed, writes in the
    wrong order, no transaction).

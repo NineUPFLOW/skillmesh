@@ -2,7 +2,7 @@
 
 > Brand identity, visual systems, typography, illustration and design ops.
 
-[Back to the catalog](../README.md) · 60 skills
+[Back to the catalog](../README.md) · 61 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -11,6 +11,7 @@
 | [`brand-guidelines`](../skills/brand-guidelines/SKILL.md) | Applies Anthropic's official brand colors and typography to any sort of artifact that may benefit from having Anthropic's look-and-feel. Use it when brand colors or style guideline | core | 85 | Apache-2.0 |
 | [`design-system-starter`](../skills/design-system-starter/SKILL.md) | Create and evolve design systems with design tokens, component architecture, accessibility guidelines, and documentation templates. Ensures consistent, scalable, and accessible UI | community | 70 | MIT |
 | [`free-design-resources`](../skills/free-design-resources/SKILL.md) | Design resource register: resource and provider, licence type, commercial-use and attribution rules, export format, lock-in risk, free tier limit and accessibility notes. Use for t | bulk | 70 | MIT |
+| [`drawio-diagrams`](../skills/drawio-diagrams/SKILL.md) | Use when creating, validating, or re-exporting editable .drawio architecture, DFD, sequence, and slide diagrams with non-crossing orthogonal routing and native CLI export. | bulk | 68 | MIT |
 | [`brand-guidelines-anthropic`](../skills/brand-guidelines-anthropic/SKILL.md) | Applies Anthropic's official brand colors and typography to any sort of artifact that may benefit from having Anthropic's look-and-feel. Use it when brand colors or style guideline | community | 67 | MIT |
 | [`brand-guidelines-community`](../skills/brand-guidelines-community/SKILL.md) | Applies Anthropic's official brand colors and typography to any sort of artifact that may benefit from having Anthropic's look-and-feel. Use it when brand colors or style guideline | community | 67 | MIT |
 | [`logo-to-stickers`](../skills/logo-to-stickers/SKILL.md) | Turn a brand mark or existing IP into consistent, playful paper stickers with small visual stories and separate transparent images. Use for brand characters and website sticker set | bulk | 66 | MIT |

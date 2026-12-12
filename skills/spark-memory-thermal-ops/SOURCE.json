@@ -4,16 +4,16 @@
   "source_id": "wshobson",
   "source": "wshobson/agents",
   "source_path": "plugins/dgx-spark-ops/skills/spark-memory-thermal-ops/SKILL.md",
-  "source_commit": "31c8c6b062bfdd68486c5af0792d050ea0157213",
-  "source_url": "https://github.com/wshobson/agents/tree/31c8c6b062bfdd68486c5af0792d050ea0157213/plugins/dgx-spark-ops/skills/spark-memory-thermal-ops",
+  "source_commit": "5f9deaac0f4162d47171d2ba67981ef7ddac9252",
+  "source_url": "https://github.com/wshobson/agents/tree/5f9deaac0f4162d47171d2ba67981ef7ddac9252/plugins/dgx-spark-ops/skills/spark-memory-thermal-ops",
   "license": "MIT",
   "attribution": "wshobson",
   "tier": "core",
   "upstream_name": "spark-memory-thermal-ops",
-  "digest": "541ceb4076cc33de68b9c60781a59f887c266f89491e633523ea4708dc6c5c84",
+  "digest": "461cb9e61dbe0d56538f69e369897b721256d4103db352026d909cc9f201c815",
   "support_files": [
     "assets/thermal-sample.sh",
     "references/uma-accounting.md"
   ],
-  "synced_at": "2026-12-08T21:18:23Z"
+  "synced_at": "2026-12-12T07:41:45Z"
 }

@@ -2,7 +2,7 @@
 
 > PRDs, roadmaps, user stories, prioritisation and product discovery.
 
-[Back to the catalog](../README.md) · 38 skills
+[Back to the catalog](../README.md) · 39 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -32,6 +32,7 @@
 | [`growth-loops`](../skills/growth-loops/SKILL.md) | Designing how a product grows: loops that compound (viral, usage, collaboration, user-generated, referral). | bulk | 52 | MIT |
 | [`idea-os`](../skills/idea-os/SKILL.md) | Five-phase pipeline (triage → clarify → research → PRD → plan) that turns a raw idea into four linked files: clarifying questions, deep research, a PRD with non-goals and metrics, | bulk | 52 | MIT |
 | [`market-segments`](../skills/market-segments/SKILL.md) | Exploring customer segments, audiences or new markets: 3-5 segments with their jobs, pains and product fit. | bulk | 52 | MIT |
+| [`plan-session`](../skills/plan-session/SKILL.md) | Agree on a product backlog, a Definition of Done and a sequence of testable increments with the project owner. | bulk | 52 | MIT |
 | [`product-engineering-competitor-analysis`](../skills/product-engineering-competitor-analysis/SKILL.md) | Competitive research or a competitive brief: competitors and substitutes, their strengths and weaknesses, where to differentiate. | bulk | 52 | MIT |
 | [`to-prd`](../skills/to-prd/SKILL.md) | Turn the current conversation into a PRD and publish it to the project issue tracker — no interview, just synthesis of what you've already discussed. | bulk | 52 | MIT |
 | [`value-curve`](../skills/value-curve/SKILL.md) | Comparing a product with competitors or choosing what to be best at: a value curve on one segment's top needs, plus price. | bulk | 52 | MIT |

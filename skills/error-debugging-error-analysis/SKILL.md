@@ -1,6 +1,6 @@
 ---
 name: error-debugging-error-analysis
-description: You are an expert error analysis specialist with deep expertise in debugging distributed systems, analyzing production incidents, and implementing comprehensive observability solutions.
+description: Compatibility alias of error-diagnostics-error-analysis. Investigate distributed failures and trace incident causes from available telemetry.
 license: MIT
 risk: safe
 date_added: 2026-02-27
@@ -8,13 +8,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/error-debugging-error-analysis/SKILL.md
-  source_commit: 73a0b07d7b048b69e27705f4c619abbd3b17fcb0
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/73a0b07d7b048b69e27705f4c619abbd3b17fcb0/skills/error-debugging-error-analysis"
+  source_commit: 9291f6b905c9a1743dbfed38af174dec1a8e722d
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/error-debugging-error-analysis"
   upstream_name: error-debugging-error-analysis
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-11T07:37:19Z"
+  synced_at: "2026-12-12T07:41:17Z"
 ---
 
 ## Compatibility and maintenance

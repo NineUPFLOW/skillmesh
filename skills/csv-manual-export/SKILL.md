@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/csv-manual-export/SKILL.md
-  source_commit: 73a0b07d7b048b69e27705f4c619abbd3b17fcb0
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/73a0b07d7b048b69e27705f4c619abbd3b17fcb0/skills/csv-manual-export"
+  source_commit: 9291f6b905c9a1743dbfed38af174dec1a8e722d
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/csv-manual-export"
   upstream_name: csv-manual-export
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-11T07:37:19Z"
+  synced_at: "2026-12-12T07:41:17Z"
   upstream_category: business
   upstream_tags: csv, export, import, template, operations, data, helper
 ---
@@ -269,11 +269,11 @@ is generated from those catalogs and the module files, but this static inventory
 **Layer 6: Engage** - 7 modules
 
 - `skills/announcement-board/SKILL.md` - Announcement Board (13 fields)
-- `skills/culture-retention/SKILL.md` - Culture & Retention (18 fields)
+- `skills/culture-retention/SKILL.md` - Culture & Retention (17 fields)
 - `skills/dei-dashboard/SKILL.md` - DEI Dashboard (11 fields)
 - `skills/employee-suggestion-hub/SKILL.md` - Employee Suggestion Hub (13 fields)
 - `skills/events-activities/SKILL.md` - Events & Activities (20 fields)
-- `skills/health-wellness/SKILL.md` - Health & Wellness (13 fields)
+- `skills/health-wellness/SKILL.md` - Health & Wellness (12 fields)
 - `skills/internal-communication/SKILL.md` - Internal Communication (12 fields)
 
 **Layer 7: Protect** - 13 modules
@@ -294,7 +294,7 @@ is generated from those catalogs and the module files, but this static inventory
 
 **Layer 8: Operate** - 16 modules
 
-- `skills/budget-cash-flow/SKILL.md` - Budget & Cash Flow (15 fields)
+- `skills/budget-cash-flow/SKILL.md` - Budget & Cash Flow (16 fields)
 - `skills/clients-accounts/SKILL.md` - Clients & Accounts (21 fields)
 - `skills/invoices-billing/SKILL.md` - Invoices & Billing (26 fields)
 - `skills/payments-received/SKILL.md` - Payments Received (13 fields)
@@ -427,8 +427,8 @@ Export our expense claims as a CSV the finance team can load.
 
 ```
 Read skills/expense-management/SKILL.md for the field list, then emit the header-only
-UTF-8 CSV with a byte order mark, and one line naming the columns that need a date or
-currency format on import.
+UTF-8 CSV. Use a byte order mark only if the target requires it. List date and
+currency columns separately from the CSV data.
 ```
 
 **Prompt**
@@ -443,11 +443,11 @@ The import failed - the notes column had line breaks in it.
 > Quote every value in `Reason` and `Notes`, and double any embedded quote, then export
 > again.
 
-**Documented shape** - a header row, no data. The row below is a documentation example:
+**Documented shape** - expense claims, header only. The row below is a documentation example:
 emit empty templates unless the user explicitly requests examples.
 
 ```csv
-Employee ID,Employee Name,Expense Type,Expense Date,Amount,Currency,Payment Method,Status,Claim ID
+Expense Claim,Amount,Tax Amount,Approver,Approval Level,Category,Currency,Date of Expense,Department,Employee Name,Expense ID,Notes,Project/Cost Centre,Budget Line,Receipt Attached,Reimbursement Date,Status,Submission Date
 ```
 
 ## Best Practices
@@ -487,7 +487,7 @@ writes text, and the user does the import.
 
 ## Common Pitfalls
 
-See the [bundled common-pitfalls reference](https://github.com/sickn33/agentic-awesome-skills/blob/73a0b07d7b048b69e27705f4c619abbd3b17fcb0/skills/csv-manual-export/references/common-pitfalls.md) for review guidance.
+See the [bundled common-pitfalls reference](https://github.com/sickn33/agentic-awesome-skills/blob/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/csv-manual-export/references/common-pitfalls.md) for review guidance.
 
 ## Related Skills
 
@@ -505,4 +505,4 @@ rows unless I ask for examples, and correct quoting. Tell me which columns need 
 number or currency format on the far side. Do not add SQL, JSON or a Notion mapping.
 ```
 
-See [spreadsheet interpretation and round-trip checks](https://github.com/sickn33/agentic-awesome-skills/blob/73a0b07d7b048b69e27705f4c619abbd3b17fcb0/skills/csv-manual-export/references/spreadsheet-round-trip.md) before exporting untrusted data.
+See [spreadsheet interpretation and round-trip checks](https://github.com/sickn33/agentic-awesome-skills/blob/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/csv-manual-export/references/spreadsheet-round-trip.md) before exporting untrusted data.

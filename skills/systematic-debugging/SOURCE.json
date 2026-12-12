@@ -4,13 +4,13 @@
   "source_id": "superpowers",
   "source": "obra/superpowers",
   "source_path": "skills/systematic-debugging/SKILL.md",
-  "source_commit": "22f0b463e7a5e579904dd6211a520321035526f7",
-  "source_url": "https://github.com/obra/superpowers/tree/22f0b463e7a5e579904dd6211a520321035526f7/skills/systematic-debugging",
+  "source_commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
+  "source_url": "https://github.com/obra/superpowers/tree/522986dabe61efd8bee711a6ffe30df679cf6195/skills/systematic-debugging",
   "license": "MIT",
   "attribution": "Jesse Vincent (obra)",
   "tier": "core",
   "upstream_name": "systematic-debugging",
-  "digest": "7c700d4a71bc1fa23387aed179bed7b255ac187c0e4b17ac9a4b1bc86566d113",
+  "digest": "9e7ab19bdef52cf77fd5790ec7f8e8d323bc4fc0e89a05813837f411017f17c0",
   "support_files": [
     "condition-based-waiting-example.ts",
     "condition-based-waiting.md",
@@ -18,5 +18,5 @@
     "find-polluter.sh",
     "root-cause-tracing.md"
   ],
-  "synced_at": "2026-12-01T11:28:34Z"
+  "synced_at": "2026-12-12T07:41:46Z"
 }

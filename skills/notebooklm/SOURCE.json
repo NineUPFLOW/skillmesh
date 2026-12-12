@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/productivity/notebooklm/SKILL.md",
-  "source_commit": "e0013f8d5b2527f66e2ca2cc7c279328b65fbd64",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/e0013f8d5b2527f66e2ca2cc7c279328b65fbd64/cli-tool/components/skills/productivity/notebooklm",
+  "source_commit": "358f57a886173611e4b32bcfb15f27328f20ec76",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/358f57a886173611e4b32bcfb15f27328f20ec76/cli-tool/components/skills/productivity/notebooklm",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "notebooklm",
-  "digest": "092c971600e5de287900034434857f6f081151f61db4161561582810de222afe",
+  "digest": "c2e43f5abaf8c79cde993b0b30d34173197a910197bb2478edb7626fad03ffca",
   "support_files": [],
-  "synced_at": "2026-12-11T19:19:59Z"
+  "synced_at": "2026-12-12T07:41:36Z"
 }

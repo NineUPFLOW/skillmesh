@@ -6,20 +6,20 @@ metadata:
   origin: upstream
   source: wshobson/agents
   source_path: plugins/signed-audit-trails/skills/signed-audit-trails-recipe/SKILL.md
-  source_commit: 31c8c6b062bfdd68486c5af0792d050ea0157213
-  source_url: "https://github.com/wshobson/agents/tree/31c8c6b062bfdd68486c5af0792d050ea0157213/plugins/signed-audit-trails/skills/signed-audit-trails-recipe"
+  source_commit: 5f9deaac0f4162d47171d2ba67981ef7ddac9252
+  source_url: "https://github.com/wshobson/agents/tree/5f9deaac0f4162d47171d2ba67981ef7ddac9252/plugins/signed-audit-trails/skills/signed-audit-trails-recipe"
   upstream_name: signed-audit-trails-recipe
   upstream_license: MIT
   attribution: wshobson
   tier: core
-  synced_at: "2026-12-08T21:17:48Z"
+  synced_at: "2026-12-12T07:40:51Z"
 ---
 
 # Signed Audit Trails for Claude Code Tool Calls
 
 Cookbook-style walkthrough for cryptographically signed receipts on every
 Claude Code tool call. This is the teaching skill. For the runtime
-implementation, install the [`protect-mcp`](https://github.com/wshobson/agents/blob/31c8c6b062bfdd68486c5af0792d050ea0157213/plugins/protect-mcp) plugin.
+implementation, install the [`protect-mcp`](https://github.com/wshobson/agents/blob/5f9deaac0f4162d47171d2ba67981ef7ddac9252/plugins/protect-mcp) plugin.
 
 ## What this gives you
 
@@ -50,7 +50,7 @@ Install the `protect-mcp` plugin with `/plugin install protect-mcp`. Its hooks
 run `evaluate.sh` before each tool call and `sign.sh` after it. Both scripts
 read the hook event from stdin, because Claude Code sets no `TOOL_NAME` or
 `TOOL_INPUT` variables. See
-[`references/hook-wiring.md`](https://github.com/wshobson/agents/blob/31c8c6b062bfdd68486c5af0792d050ea0157213/plugins/signed-audit-trails/skills/signed-audit-trails-recipe/references/hook-wiring.md) for the hook
+[`references/hook-wiring.md`](https://github.com/wshobson/agents/blob/5f9deaac0f4162d47171d2ba67981ef7ddac9252/plugins/signed-audit-trails/skills/signed-audit-trails-recipe/references/hook-wiring.md) for the hook
 configuration and what each script passes to protect-mcp.
 
 `protect-mcp@0.32.4 sign` does not create the signing key, and without a key the
@@ -77,7 +77,7 @@ echo "/receipts/" >> .gitignore
 ## Step 2: Write a Cedar policy
 
 Create `./protect.cedar` from the example in
-[`references/cedar-policy.md`](https://github.com/wshobson/agents/blob/31c8c6b062bfdd68486c5af0792d050ea0157213/plugins/signed-audit-trails/skills/signed-audit-trails-recipe/references/cedar-policy.md). It allows read-only
+[`references/cedar-policy.md`](https://github.com/wshobson/agents/blob/5f9deaac0f4162d47171d2ba67981ef7ddac9252/plugins/signed-audit-trails/skills/signed-audit-trails-recipe/references/cedar-policy.md). It allows read-only
 tools and a short list of Bash commands, denies shell chaining and destructive
 commands, and limits writes to the project with `..` segments denied.
 
@@ -108,7 +108,7 @@ tail -n 1 ./receipts/receipts.jsonl | python3 -m json.tool
 ```
 
 The receipt has a signed `payload` and an object `signature`. It names the
-tool and carries a signed public key; verify against an independently trusted key. See [`references/receipt-format.md`](https://github.com/wshobson/agents/blob/31c8c6b062bfdd68486c5af0792d050ea0157213/plugins/signed-audit-trails/skills/signed-audit-trails-recipe/references/receipt-format.md)
+tool and carries a signed public key; verify against an independently trusted key. See [`references/receipt-format.md`](https://github.com/wshobson/agents/blob/5f9deaac0f4162d47171d2ba67981ef7ddac9252/plugins/signed-audit-trails/skills/signed-audit-trails-recipe/references/receipt-format.md)
 for a sample and the signed fields.
 
 ## Step 5: Verify the receipts
@@ -192,7 +192,7 @@ is the contract.
 ## CI/CD integration
 
 Verify receipts in CI so a tampered receipt fails the build.
-[`references/ci-cd.md`](https://github.com/wshobson/agents/blob/31c8c6b062bfdd68486c5af0792d050ea0157213/plugins/signed-audit-trails/skills/signed-audit-trails-recipe/references/ci-cd.md) has a GitHub Actions workflow
+[`references/ci-cd.md`](https://github.com/wshobson/agents/blob/5f9deaac0f4162d47171d2ba67981ef7ddac9252/plugins/signed-audit-trails/skills/signed-audit-trails-recipe/references/ci-cd.md) has a GitHub Actions workflow
 that runs on pushes to the default branch. It installs the signing key from a
 branch-limited environment, runs the agent, verifies the receipts, and uploads
 them. It does not run on pull requests, because that would hand the key to
@@ -249,9 +249,9 @@ create the policy in Step 2.
 
 ## Related in this marketplace
 
-- [`protect-mcp`](https://github.com/wshobson/agents/blob/31c8c6b062bfdd68486c5af0792d050ea0157213/plugins/protect-mcp) — the runtime hook implementation
+- [`protect-mcp`](https://github.com/wshobson/agents/blob/5f9deaac0f4162d47171d2ba67981ef7ddac9252/plugins/protect-mcp) — the runtime hook implementation
   (use this plugin in production)
-- [`review-agent-governance`](https://github.com/wshobson/agents/blob/31c8c6b062bfdd68486c5af0792d050ea0157213/plugins/review-agent-governance) — require
+- [`review-agent-governance`](https://github.com/wshobson/agents/blob/5f9deaac0f4162d47171d2ba67981ef7ddac9252/plugins/review-agent-governance) — require
   human approval before review-surface actions; composes with protect-mcp
 
 ## References

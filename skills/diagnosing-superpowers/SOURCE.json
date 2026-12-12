@@ -4,13 +4,13 @@
   "source_id": "superpowers",
   "source": "obra/superpowers",
   "source_path": "skills/diagnosing-superpowers/SKILL.md",
-  "source_commit": "22f0b463e7a5e579904dd6211a520321035526f7",
-  "source_url": "https://github.com/obra/superpowers/tree/22f0b463e7a5e579904dd6211a520321035526f7/skills/diagnosing-superpowers",
+  "source_commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
+  "source_url": "https://github.com/obra/superpowers/tree/522986dabe61efd8bee711a6ffe30df679cf6195/skills/diagnosing-superpowers",
   "license": "MIT",
   "attribution": "Jesse Vincent (obra)",
   "tier": "core",
   "upstream_name": "diagnosing-superpowers",
-  "digest": "4de7c46c09fb4576fc63e14f1f6607e4ba80c4505bbd218017c235470b97e3fc",
+  "digest": "0e04cdcab761a6b69990e2778c3f0742db75771b722367d145d699ae329eb1af",
   "support_files": [
     "prompts/analyst-common.md",
     "prompts/cost-and-time.md",
@@ -32,5 +32,5 @@
     "templates/issue.md",
     "templates/report.md"
   ],
-  "synced_at": "2026-12-01T11:28:34Z"
+  "synced_at": "2026-12-12T07:41:29Z"
 }

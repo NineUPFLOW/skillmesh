@@ -2,7 +2,7 @@
 
 > READMEs, API references, architecture decision records and docs sites.
 
-[Back to the catalog](../README.md) · 66 skills
+[Back to the catalog](../README.md) · 67 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -42,6 +42,7 @@
 | [`changelog-entry`](../skills/changelog-entry/SKILL.md) | Generate a properly formatted CHANGELOG.md entry in Keep a Changelog format from a commit range or PR. Groups changes into Added/Changed/Deprecated/Removed/Fixed/Security categorie | bulk | 60 | MIT |
 | [`docs-as-marketing`](../skills/docs-as-marketing/SKILL.md) | Transform documentation into a powerful marketing channel that attracts, converts, and retains developers. | bulk | 60 | MIT |
 | [`tabretake`](../skills/tabretake/SKILL.md) | Turn web app demos into repeatable README GIFs and 9:16 vertical videos from editable JSON steps or screen recordings. | bulk | 60 | MIT |
+| [`trtc-docs`](../skills/trtc-docs/SKILL.md) | Check Tencent RTC pricing, quotas, errors, API usage, product comparisons and migration decisions against official documentation. | bulk | 60 | MIT |
 | [`make-plan`](../skills/make-plan/SKILL.md) | Create a detailed, phased implementation plan with documentation discovery. Use when asked to plan a feature, task, or multi-step implementation — especially before executing with | auto | 59 | Apache-2.0 |
 | [`remotion-docs`](../skills/remotion-docs/SKILL.md) | Search Remotion documentation | bulk | 58 | MIT |
 | [`c4-architecture-c4-architecture`](../skills/c4-architecture-c4-architecture/SKILL.md) | Generate comprehensive C4 architecture documentation for an existing repository/codebase using a bottom-up analysis approach. | bulk | 56 | MIT |

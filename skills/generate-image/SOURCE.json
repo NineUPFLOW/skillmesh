@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/scientific/generate-image/SKILL.md",
-  "source_commit": "e0013f8d5b2527f66e2ca2cc7c279328b65fbd64",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/e0013f8d5b2527f66e2ca2cc7c279328b65fbd64/cli-tool/components/skills/scientific/generate-image",
+  "source_commit": "358f57a886173611e4b32bcfb15f27328f20ec76",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/358f57a886173611e4b32bcfb15f27328f20ec76/cli-tool/components/skills/scientific/generate-image",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "generate-image",
-  "digest": "d0a7802125bf1bf66a71f83f951d5fcca574aa9eef025aca26ba98dd3b472150",
+  "digest": "fc0219ce92a917c6d3254390b9300c291e34385b3beb8c6ca1d86ed2360d04d1",
   "support_files": [],
-  "synced_at": "2026-12-11T19:19:54Z"
+  "synced_at": "2026-12-12T07:41:31Z"
 }

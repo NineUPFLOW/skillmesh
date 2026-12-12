@@ -8,13 +8,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/wiki-changelog/SKILL.md
-  source_commit: 73a0b07d7b048b69e27705f4c619abbd3b17fcb0
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/73a0b07d7b048b69e27705f4c619abbd3b17fcb0/skills/wiki-changelog"
+  source_commit: 9291f6b905c9a1743dbfed38af174dec1a8e722d
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/wiki-changelog"
   upstream_name: wiki-changelog
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-11T07:37:20Z"
+  synced_at: "2026-12-12T07:41:18Z"
 ---
 
 # Wiki Changelog
@@ -30,13 +30,17 @@ Generate structured changelogs from git history.
 1. Examine git log (commits, dates, authors, messages)
 2. Group by time period: daily (last 7 days), weekly (older)
 3. Classify each commit: Features (🆕), Fixes (🐛), Refactoring (🔄), Docs (📝), Config (🔧), Dependencies (📦), Breaking (⚠️)
-4. Generate concise user-facing descriptions using project terminology
+4. For release notes, compare the base and final diff before summarizing. Collapse reverted pairs with no remaining user impact. Flag missing endpoint evidence and keep provisional history separate.
+5. Generate concise user-facing descriptions using project terminology.
 
 ## Example
 
 **User request:**
 
-> Generate a changelog from the recent git history, grouping user-visible changes and linking each claim to its commit.
+> Summarize a new filter (a111111), its full revert (b222222) and the rename of option size to limit (c333333). The final diff contains only the rename, without an alias.
+
+**Unreleased — Breaking change**
+Replace `size` with `limit` in your configuration before upgrading (c333333).
 
 ## Constraints
 
@@ -46,4 +50,4 @@ Generate structured changelogs from git history.
 - Highlight breaking changes prominently with migration notes
 
 ### When to Use
-This skill is applicable to execute the workflow or actions described in the overview.
+Use for dated repository histories or release notes when the change range is known.

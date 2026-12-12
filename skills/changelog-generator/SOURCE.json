@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/development/changelog-generator/SKILL.md",
-  "source_commit": "e0013f8d5b2527f66e2ca2cc7c279328b65fbd64",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/e0013f8d5b2527f66e2ca2cc7c279328b65fbd64/cli-tool/components/skills/development/changelog-generator",
+  "source_commit": "358f57a886173611e4b32bcfb15f27328f20ec76",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/358f57a886173611e4b32bcfb15f27328f20ec76/cli-tool/components/skills/development/changelog-generator",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "changelog-generator",
-  "digest": "68c6db85c3af932c8b7e3ea191ee7967c3e3bb8bc3920a6b3586dde6fda23384",
+  "digest": "e1447fd2a4501078ad94b9362b3bb14719e41d28dbcde95aab00b1b45c7aa4b1",
   "support_files": [],
-  "synced_at": "2026-12-11T19:19:52Z"
+  "synced_at": "2026-12-12T07:41:26Z"
 }

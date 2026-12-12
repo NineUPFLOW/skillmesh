@@ -4,17 +4,18 @@
   "source_id": "superpowers",
   "source": "obra/superpowers",
   "source_path": "skills/subagent-driven-development/SKILL.md",
-  "source_commit": "22f0b463e7a5e579904dd6211a520321035526f7",
-  "source_url": "https://github.com/obra/superpowers/tree/22f0b463e7a5e579904dd6211a520321035526f7/skills/subagent-driven-development",
+  "source_commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
+  "source_url": "https://github.com/obra/superpowers/tree/522986dabe61efd8bee711a6ffe30df679cf6195/skills/subagent-driven-development",
   "license": "MIT",
   "attribution": "Jesse Vincent (obra)",
   "tier": "core",
   "upstream_name": "subagent-driven-development",
-  "digest": "7e2279741b377acb925c38541b51bf629ce5f85f319a5a682f5b04272488221d",
+  "digest": "5217d77cb62b0396890cff08dbdb722216bc6c5de83581f3682e1e29af9f8950",
   "support_files": [
     "implementer-prompt.md",
     "re-review-prompt.md",
     "references/batching.md",
+    "references/branch-guard.md",
     "references/cannot-verify.md",
     "references/final-review.md",
     "references/fix-loop.md",
@@ -23,5 +24,5 @@
     "references/resuming.md",
     "task-reviewer-prompt.md"
   ],
-  "synced_at": "2026-12-01T11:28:34Z"
+  "synced_at": "2026-12-12T07:41:46Z"
 }

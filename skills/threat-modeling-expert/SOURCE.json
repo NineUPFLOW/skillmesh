@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/security/threat-modeling-expert/SKILL.md",
-  "source_commit": "e0013f8d5b2527f66e2ca2cc7c279328b65fbd64",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/e0013f8d5b2527f66e2ca2cc7c279328b65fbd64/cli-tool/components/skills/security/threat-modeling-expert",
+  "source_commit": "358f57a886173611e4b32bcfb15f27328f20ec76",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/358f57a886173611e4b32bcfb15f27328f20ec76/cli-tool/components/skills/security/threat-modeling-expert",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "threat-modeling-expert",
-  "digest": "baf9610de8a2e2ff444f4bdf53c9197f79d55bd1800457c5fbacf97c15cd3537",
+  "digest": "c5e8c83a26d858751a4ddb74d76d27724e4d6debd2e4dd32fc50c13092091976",
   "support_files": [],
-  "synced_at": "2026-12-11T19:20:03Z"
+  "synced_at": "2026-12-12T07:41:47Z"
 }

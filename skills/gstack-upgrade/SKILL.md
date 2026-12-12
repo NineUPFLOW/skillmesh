@@ -1,6 +1,6 @@
 ---
 name: gstack-upgrade
-description: "Upgrade gstack to the latest version. Use for: upgrade gstack, update gstack version."
+description: "Upgrade gstack to the latest version. Use for: upgrade gstack, update gstack version. (gstack)"
 license: MIT
 allowed-tools: [Bash, Read, Write, AskUserQuestion]
 triggers: [upgrade gstack, update gstack version, get latest gstack]
@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: garrytan/gstack
   source_path: gstack-upgrade/SKILL.md
-  source_commit: d81418500bd7bdee007322346ccd86424e69b954
-  source_url: "https://github.com/garrytan/gstack/tree/d81418500bd7bdee007322346ccd86424e69b954/gstack-upgrade"
+  source_commit: 91d52eb8a3be0c50c823f5b360239e6911cbfe06
+  source_url: "https://github.com/garrytan/gstack/tree/91d52eb8a3be0c50c823f5b360239e6911cbfe06/gstack-upgrade"
   upstream_name: gstack-upgrade
   upstream_license: MIT
   attribution: garrytan
   tier: auto
-  synced_at: "2026-12-11T21:17:39Z"
+  synced_at: "2026-12-12T07:41:21Z"
   upstream_tags: upgrade gstack, update gstack version, get latest gstack
 ---
 
@@ -26,7 +26,7 @@ metadata:
 
 ## Inline upgrade flow
 
-This section is referenced by all skill preambles when they detect `UPGRADE_AVAILABLE`.
+Referenced by skill preambles when they detect `UPGRADE_AVAILABLE`.
 
 ### Step 1: Ask the user (or auto-upgrade)
 

@@ -1,0 +1,16 @@
+{
+  "id": "eu-einvoicing-en16931-compliance",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/eu-einvoicing-en16931-compliance/SKILL.md",
+  "source_commit": "9291f6b905c9a1743dbfed38af174dec1a8e722d",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/eu-einvoicing-en16931-compliance",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "eu-einvoicing-en16931-compliance",
+  "digest": "970312869ea11536409e19ded8e227fb9b6dbe672a89617571f7d09ff85db8cc",
+  "support_files": [],
+  "synced_at": "2026-12-12T07:41:30Z"
+}

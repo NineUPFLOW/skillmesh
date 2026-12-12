@@ -4,13 +4,13 @@
   "source_id": "superpowers",
   "source": "obra/superpowers",
   "source_path": "skills/using-superpowers/SKILL.md",
-  "source_commit": "22f0b463e7a5e579904dd6211a520321035526f7",
-  "source_url": "https://github.com/obra/superpowers/tree/22f0b463e7a5e579904dd6211a520321035526f7/skills/using-superpowers",
+  "source_commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
+  "source_url": "https://github.com/obra/superpowers/tree/522986dabe61efd8bee711a6ffe30df679cf6195/skills/using-superpowers",
   "license": "MIT",
   "attribution": "Jesse Vincent (obra)",
   "tier": "core",
   "upstream_name": "using-superpowers",
-  "digest": "63342ff12b8411969653782170dc77b93bd5e1ae91a217800acf11a69611ced6",
+  "digest": "fcc420fa024e48eb5708dd551249ba02d5637621c3c14db4e4c654c2e06e763a",
   "support_files": [
     "references/antigravity-tools.md",
     "references/claude-code-tools.md",
@@ -20,5 +20,5 @@
     "references/muse-tools.md",
     "references/pi-tools.md"
   ],
-  "synced_at": "2026-12-01T11:28:34Z"
+  "synced_at": "2026-12-12T07:41:48Z"
 }

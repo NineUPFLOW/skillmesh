@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/boring-marketing-performance-review/SKILL.md
-  source_commit: 73a0b07d7b048b69e27705f4c619abbd3b17fcb0
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/73a0b07d7b048b69e27705f4c619abbd3b17fcb0/skills/boring-marketing-performance-review"
+  source_commit: 9291f6b905c9a1743dbfed38af174dec1a8e722d
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/boring-marketing-performance-review"
   upstream_name: boring-marketing-performance-review
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-11T07:37:19Z"
+  synced_at: "2026-12-12T07:41:17Z"
   upstream_category: marketing
 ---
 
@@ -204,6 +204,8 @@ Correct the numbers before reasoning from them. The quirks table in the referenc
 
 Walk the funnel with the period's actual counts: **sessions → leads → sales** (or the brand's equivalent stages). Compute each stage's conversion, compare against the attainable rates in the reference, and name the stage that leaks worst *relative to attainable*: not the smallest number, the worst ratio.
 
+Use ordered stages with the same eligible unit and observation window. Report both counts lost and loss rates. If comparable benchmarks or sufficient data are missing, mark the bottleneck unresolved and prioritize measurement. Treat the labels below as hypotheses to test, since the counts alone cannot identify a cause.
+
 - Top leak at sessions → **traffic problem** → keyword/SEO/ads/distribution skills.
 - Top leak at session→lead → **conversion problem** → landing page, lead magnet, offer-page copy.
 - Leads fine but lead→sale broken → **offer problem** → positioning, pricing, sequence/sales path.
@@ -233,7 +235,7 @@ a measurement one: `/boring-marketing-ads-incrementality-check` before any budge
 "works" entry in learnings only when its count is plausible against the denominator and
 either it captures new intent with clean tracking or a pause or lift test showed it.
 
-One bottleneck per funnel, stated as the headline of the diagnosis. Five problems ranked equally is a review that changes nothing; the discipline is picking the stage where a fix multiplies through everything downstream. Other observations survive as secondary findings, explicitly subordinated.
+When supported, name one bottleneck per funnel in the headline and keep other findings secondary. Otherwise state the evidence gap and the next measurement as the headline.
 
 ---
 

@@ -1,0 +1,16 @@
+{
+  "id": "trtc-chat",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/trtc-chat/SKILL.md",
+  "source_commit": "9291f6b905c9a1743dbfed38af174dec1a8e722d",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/trtc-chat",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "trtc-chat",
+  "digest": "174876e1d0ea7efe66a002b8bf5a6de41fe0d23a43d3c4f2d8f429ad95e5eedd",
+  "support_files": [],
+  "synced_at": "2026-12-12T07:41:47Z"
+}

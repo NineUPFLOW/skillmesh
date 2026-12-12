@@ -1,0 +1,16 @@
+{
+  "id": "whisperx-diarized-captions",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/whisperx-diarized-captions/SKILL.md",
+  "source_commit": "9291f6b905c9a1743dbfed38af174dec1a8e722d",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/whisperx-diarized-captions",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "whisperx-diarized-captions",
+  "digest": "354d6c893ac320a85452f1f5535ae20b73ffc288a7b651ac47bfa56a3245f2f1",
+  "support_files": [],
+  "synced_at": "2026-12-12T07:41:49Z"
+}

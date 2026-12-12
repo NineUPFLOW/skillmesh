@@ -2,7 +2,7 @@
 
 > iOS, Android, React Native, Flutter and mobile release workflows.
 
-[Back to the catalog](../README.md) · 65 skills
+[Back to the catalog](../README.md) · 69 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -35,6 +35,10 @@
 | [`ios-fix`](../skills/ios-fix/SKILL.md) | Autonomous iOS bug fixer. Use for: fix this ios bug, patch the iphone app. (gstack) | auto | 59 | MIT |
 | [`movekit`](../skills/movekit/SKILL.md) | Import MoveKit looping 3D exercise animations, posters, and metadata into web or mobile apps and build exercise pickers and muted video players. | bulk | 58 | MIT |
 | [`expo-deployment`](../skills/expo-deployment/SKILL.md) | Deploy Expo apps to production | community | 57 | MIT |
+| [`trtc-call`](../skills/trtc-call/SKILL.md) | Integrate TRTC Call (TUICallKit) into a Flutter or native iOS Swift app: 1v1 and group audio/video calls, embedding a call button in IM chat, feature extension and troubleshooting. | bulk | 56 | MIT |
+| [`trtc-chat-android`](../skills/trtc-chat-android/SKILL.md) | Android Chat (IM) integration for TUIKit: View/Compose UI integration, customization, troubleshooting, demo data and capability boundaries. | bulk | 56 | MIT |
+| [`trtc-chat-ios`](../skills/trtc-chat-ios/SKILL.md) | Integrate or troubleshoot Tencent TUIChatKit for iOS, tracing UIKit and SwiftUI components, configuration and source changes. | bulk | 56 | MIT |
+| [`trtc-push`](../skills/trtc-push/SKILL.md) | Integrate and troubleshoot TIMPush (Tencent Cloud IM Push) on Android, iOS, Flutter, uni-app, HarmonyOS and server APIs: vendor channels, APNs, badges, console limits and 800006 er | bulk | 56 | MIT |
 | [`android-ui-verification`](../skills/android-ui-verification/SKILL.md) | Automated end-to-end UI testing and verification on an Android Emulator using ADB. | bulk | 55 | MIT |
 | [`apk-reverse`](../skills/apk-reverse/SKILL.md) | Android APK reverse engineering: unpacking, Java decompilation, smali modification, repacking and signing, Frida dynamic hooking, and native .so analysis with jadx, apktool, adb, a | bulk | 55 | MIT |
 | [`development`](../skills/development/SKILL.md) | Comprehensive web, mobile, and backend development workflow bundling frontend, backend, full-stack, and mobile development skills for end-to-end application delivery. | bulk | 55 | MIT |

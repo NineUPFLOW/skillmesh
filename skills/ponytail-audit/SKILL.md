@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: DietrichGebert/ponytail
   source_path: ".openclaw/skills/ponytail-audit/SKILL.md"
-  source_commit: 14f133a35df6c6e629faaec19135c0aa79d05665
-  source_url: "https://github.com/DietrichGebert/ponytail/tree/14f133a35df6c6e629faaec19135c0aa79d05665/.openclaw/skills/ponytail-audit"
+  source_commit: 4b36f09c2754e7663f93afe1ee8b79b684e59356
+  source_url: "https://github.com/DietrichGebert/ponytail/tree/4b36f09c2754e7663f93afe1ee8b79b684e59356/.openclaw/skills/ponytail-audit"
   upstream_name: ponytail-audit
   upstream_license: MIT
   attribution: DietrichGebert
   tier: auto
-  synced_at: "2026-12-11T07:37:21Z"
+  synced_at: "2026-12-12T07:41:18Z"
 ---
 
 Audit the whole repo like the senior developer who just inherited it and

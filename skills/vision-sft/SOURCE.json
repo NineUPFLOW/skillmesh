@@ -4,15 +4,15 @@
   "source_id": "wshobson",
   "source": "wshobson/agents",
   "source_path": "plugins/llm-finetuning/skills/vision-sft/SKILL.md",
-  "source_commit": "31c8c6b062bfdd68486c5af0792d050ea0157213",
-  "source_url": "https://github.com/wshobson/agents/tree/31c8c6b062bfdd68486c5af0792d050ea0157213/plugins/llm-finetuning/skills/vision-sft",
+  "source_commit": "5f9deaac0f4162d47171d2ba67981ef7ddac9252",
+  "source_url": "https://github.com/wshobson/agents/tree/5f9deaac0f4162d47171d2ba67981ef7ddac9252/plugins/llm-finetuning/skills/vision-sft",
   "license": "MIT",
   "attribution": "wshobson",
   "tier": "core",
   "upstream_name": "vision-sft",
-  "digest": "028b06313a96f592e46dd6bb0176935c19a33070334c21fb49a57e2416b05f4d",
+  "digest": "5607d55027beedb08399e1053b367e9399029ccebefd94bd85b46c6aa8cf179c",
   "support_files": [
     "references/collators-and-pitfalls.md"
   ],
-  "synced_at": "2026-12-08T21:18:25Z"
+  "synced_at": "2026-12-12T07:41:48Z"
 }

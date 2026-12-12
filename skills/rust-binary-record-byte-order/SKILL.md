@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/rust-binary-record-byte-order/SKILL.md
-  source_commit: 73a0b07d7b048b69e27705f4c619abbd3b17fcb0
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/73a0b07d7b048b69e27705f4c619abbd3b17fcb0/skills/rust-binary-record-byte-order"
+  source_commit: 9291f6b905c9a1743dbfed38af174dec1a8e722d
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/rust-binary-record-byte-order"
   upstream_name: rust-binary-record-byte-order
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-11T07:37:20Z"
+  synced_at: "2026-12-12T07:41:17Z"
   upstream_category: development
   upstream_tags: rust, bytemuck, byte-order, alignment, binary-format
 ---
@@ -57,7 +57,7 @@ metadata:
 
 ## Example
 
-[Decode an offset word payload](https://github.com/sickn33/agentic-awesome-skills/blob/73a0b07d7b048b69e27705f4c619abbd3b17fcb0/skills/rust-binary-record-byte-order/references/decode-an-offset-word-payload.md) uses big-endian words on little-endian Windows. A cast fails on an offset slice and returns byte-swapped values on an aligned copy. Explicit decoding returns the expected words and rejects a partial payload.
+[Decode an offset word payload](https://github.com/sickn33/agentic-awesome-skills/blob/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/rust-binary-record-byte-order/references/decode-an-offset-word-payload.md) uses big-endian words on little-endian Windows. A cast fails on an offset slice and returns byte-swapped values on an aligned copy. Explicit decoding returns the expected words and rejects a partial payload.
 
 ## Limitations
 

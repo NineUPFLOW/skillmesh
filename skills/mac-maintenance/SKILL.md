@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/mac-maintenance/SKILL.md
-  source_commit: 73a0b07d7b048b69e27705f4c619abbd3b17fcb0
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/73a0b07d7b048b69e27705f4c619abbd3b17fcb0/skills/mac-maintenance"
+  source_commit: 9291f6b905c9a1743dbfed38af174dec1a8e722d
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/mac-maintenance"
   upstream_name: mac-maintenance
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-11T07:37:19Z"
+  synced_at: "2026-12-12T07:41:17Z"
   upstream_category: devops
   upstream_tags: macos, storage, diagnostics, maintenance
 ---
@@ -55,11 +55,11 @@ Use Spotlight for indexed text searches within the requested scope. The name sca
 
 For System Data, check local Time Machine snapshots, iOS backups, and Docker or VM disk images. For projects, distinguish caches, dependencies, simulators, toolchains, and local models by current use and rebuild cost. Inspect Docker only after confirming the context is local. Review containers, mounts, and volumes before proposing an action. Inspect AI transcripts only if requested and omit secret values from results.
 
-For a second estimate with Mole, choose a relevant supported dry run such as `mo clean --dry-run` or `mo installer --dry-run`. Read the active exclusions. Count overlapping paths once and use measured children as a lower bound when a parent has no size. Check the actual selection again before authorizing any cleanup in a separate tool. See [the maintenance guide](https://github.com/sickn33/agentic-awesome-skills/blob/73a0b07d7b048b69e27705f4c619abbd3b17fcb0/skills/mac-maintenance/references/maintenance.md) for app removal, startup, performance, and external volumes.
+For a second estimate with Mole, choose a relevant supported dry run such as `mo clean --dry-run` or `mo installer --dry-run`. Read the active exclusions. Count overlapping paths once and use measured children as a lower bound when a parent has no size. Check the actual selection again before authorizing any cleanup in a separate tool. See [the maintenance guide](https://github.com/sickn33/agentic-awesome-skills/blob/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/mac-maintenance/references/maintenance.md) for app removal, startup, performance, and external volumes.
 
 ## Worktrees and temporary files
 
-Use these audits when storage keeps filling, especially if agent sessions create many checkouts or temporary Git directories. Start with one repository or one explicitly selected temporary root. Follow [the worktree and temporary file guide](https://github.com/sickn33/agentic-awesome-skills/blob/73a0b07d7b048b69e27705f4c619abbd3b17fcb0/skills/mac-maintenance/references/worktrees-and-temporaries.md) before proposing a removal. Candidates still need an ownership and activity check, and a fresh audit of the approved path.
+Use these audits when storage keeps filling, especially if agent sessions create many checkouts or temporary Git directories. Start with one repository or one explicitly selected temporary root. Follow [the worktree and temporary file guide](https://github.com/sickn33/agentic-awesome-skills/blob/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/mac-maintenance/references/worktrees-and-temporaries.md) before proposing a removal. Candidates still need an ownership and activity check, and a fresh audit of the approved path.
 
 ## Compare storage over time
 
@@ -90,4 +90,4 @@ For custom exclusions, use `~/Library/Application Support/mac-disk-search/keep-p
 
 ## Sources
 
-Original skill by Niccolò Lucioli (@sickn33). The storage target catalog adapts path rules from [Juba Kitiashvili's mac-storage-cleaner](https://github.com/JubaKitiashvili/mac-storage-cleaner/tree/e680613523f2557e3f5aebd422eb5efff6ab42d9) and [Yiqi Feng's CleanMyMac](https://github.com/fengyiqicoder/CleanMyMac/tree/d2485b07546aa3e927342076cd9966aac60e2910). The bundled catalog measures paths with local classifications. See the [mac-storage-cleaner license](https://github.com/sickn33/agentic-awesome-skills/blob/73a0b07d7b048b69e27705f4c619abbd3b17fcb0/skills/mac-maintenance/references/storage-targets-LICENSE) and [CleanMyMac license](https://github.com/sickn33/agentic-awesome-skills/blob/73a0b07d7b048b69e27705f4c619abbd3b17fcb0/skills/mac-maintenance/references/storage-targets-feng-LICENSE).
+Original skill by Niccolò Lucioli (@sickn33). The storage target catalog adapts path rules from [Juba Kitiashvili's mac-storage-cleaner](https://github.com/JubaKitiashvili/mac-storage-cleaner/tree/e680613523f2557e3f5aebd422eb5efff6ab42d9) and [Yiqi Feng's CleanMyMac](https://github.com/fengyiqicoder/CleanMyMac/tree/d2485b07546aa3e927342076cd9966aac60e2910). The bundled catalog measures paths with local classifications. See the [mac-storage-cleaner license](https://github.com/sickn33/agentic-awesome-skills/blob/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/mac-maintenance/references/storage-targets-LICENSE) and [CleanMyMac license](https://github.com/sickn33/agentic-awesome-skills/blob/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/mac-maintenance/references/storage-targets-feng-LICENSE).

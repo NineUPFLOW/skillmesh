@@ -8,13 +8,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/seo-aeo-meta-description-generator/SKILL.md
-  source_commit: 73a0b07d7b048b69e27705f4c619abbd3b17fcb0
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/73a0b07d7b048b69e27705f4c619abbd3b17fcb0/skills/seo-aeo-meta-description-generator"
+  source_commit: 9291f6b905c9a1743dbfed38af174dec1a8e722d
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/seo-aeo-meta-description-generator"
   upstream_name: seo-aeo-meta-description-generator
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-11T07:37:20Z"
+  synced_at: "2026-12-12T07:41:17Z"
 ---
 
 # Meta Description Generator Skill
@@ -33,18 +33,14 @@ tags for any page. Trigger phrases include: "write meta tags",
 ````json
 {
   "page_title": "string — working title of the page",
-  "page_type": "landing-page | blog-post | pillar-page | 
-                product-page | homepage | category-page",
+  "page_type": "landing-page | blog-post | pillar-page | product-page | homepage | category-page",
   "primary_keyword": "string — the main keyword this page targets",
   "secondary_keywords": ["string"],
-  "content_summary": "string — 2–4 sentences describing 
-                       what the page covers and who it is for",
+  "content_summary": "string — 2–4 sentences describing what the page covers and who it is for",
   "target_audience": "string — who is searching for this page",
   "cta_intent": "learn | buy | try | compare | download | sign-up",
-  "usp": "string — the single strongest differentiator 
-          or benefit to lead with",
-  "brand_name": "string — optional, include if brand 
-                 should appear in title tag"
+  "usp": "string — the single strongest differentiator or benefit to lead with",
+  "brand_name": "string — optional, include if brand should appear in title tag"
 }
 ````
 

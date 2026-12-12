@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/shacl-core-validation-regression-testing/SKILL.md
-  source_commit: 73a0b07d7b048b69e27705f4c619abbd3b17fcb0
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/73a0b07d7b048b69e27705f4c619abbd3b17fcb0/skills/shacl-core-validation-regression-testing"
+  source_commit: 9291f6b905c9a1743dbfed38af174dec1a8e722d
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/shacl-core-validation-regression-testing"
   upstream_name: shacl-core-validation-regression-testing
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-11T07:37:20Z"
+  synced_at: "2026-12-12T07:41:17Z"
   upstream_category: development
   upstream_tags: shacl, rdf, validation
 ---
@@ -33,7 +33,7 @@ Use the validator's structured report to test whether mapped RDF satisfies selec
 
 ## Prerequisites
 
-Supply a normalized local graph and small selected shape profile. The harness uses Python 3.12, pyshacl 0.30.1 and rdflib 7.4.0 installed beforehand from approved locked inputs. A Python 3.12 virtual environment with exactly pyshacl==0.30.1 and rdflib==7.4.0 is required. Dependency provisioning may be performed offline from a reviewed wheelhouse. Use [the verification reference](https://github.com/sickn33/agentic-awesome-skills/blob/73a0b07d7b048b69e27705f4c619abbd3b17fcb0/skills/shacl-core-validation-regression-testing/references/verification.md) for the input contract and runnable block.
+Supply a normalized local graph and small selected shape profile. The harness uses Python 3.12, pyshacl 0.30.1 and rdflib 7.4.0 installed beforehand from approved locked inputs. A Python 3.12 virtual environment with exactly pyshacl==0.30.1 and rdflib==7.4.0 is required. Dependency provisioning may be performed offline from a reviewed wheelhouse. Use [the verification reference](https://github.com/sickn33/agentic-awesome-skills/blob/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/shacl-core-validation-regression-testing/references/verification.md) for the input contract and runnable block.
 
 ## How It Works
 

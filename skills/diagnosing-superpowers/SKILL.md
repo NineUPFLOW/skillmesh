@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: obra/superpowers
   source_path: skills/diagnosing-superpowers/SKILL.md
-  source_commit: 22f0b463e7a5e579904dd6211a520321035526f7
-  source_url: "https://github.com/obra/superpowers/tree/22f0b463e7a5e579904dd6211a520321035526f7/skills/diagnosing-superpowers"
+  source_commit: 522986dabe61efd8bee711a6ffe30df679cf6195
+  source_url: "https://github.com/obra/superpowers/tree/522986dabe61efd8bee711a6ffe30df679cf6195/skills/diagnosing-superpowers"
   upstream_name: diagnosing-superpowers
   upstream_license: MIT
   attribution: Jesse Vincent (obra)
   tier: core
-  synced_at: "2026-12-01T11:28:34Z"
+  synced_at: "2026-12-12T07:40:49Z"
 ---
 
 # Diagnosing Superpowers
@@ -58,12 +58,13 @@ Create a todo per step. Steps 5–7 run only on their stated condition.
    actually proves and preserve the supporting case; a symlink alias is not a
    redundant copy.
 5. **GitHub issues** — when report §7 says possible or likely, or your
-   partner asks. Search open and closed issues for the symptoms per
-   `references/github-issues.md`. Show matches and suggest adding the
-   report to the closest. If none match, fill `templates/issue.md`, write
-   it to the workspace, show the exact text, and create the issue only
-   after approval. `gh` cannot attach files; if a bundle exists, give
-   your partner its path to attach in the browser.
+   partner asks. Search open and closed issues per
+   `references/github-issues.md`; show matches and suggest commenting on
+   the closest, or fill `templates/issue.md`. Scrub any draft per
+   `references/redaction-policy.md` before writing it to the workspace,
+   show the exact text, and post only after approval. `gh` cannot attach
+   files; if a bundle exists, give your partner its path to attach in the
+   browser.
 6. **Export** — only when your partner asks for a bundle; never build one
    unprompted. If the intake goal was a bug report, say once that a
    scrubbed bundle is available on request, then wait. Ask the redaction

@@ -10,13 +10,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/ccc/SKILL.md
-  source_commit: 73a0b07d7b048b69e27705f4c619abbd3b17fcb0
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/73a0b07d7b048b69e27705f4c619abbd3b17fcb0/skills/ccc"
+  source_commit: 9291f6b905c9a1743dbfed38af174dec1a8e722d
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/ccc"
   upstream_name: ccc
   upstream_license: Apache-2.0
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-11T07:37:19Z"
+  synced_at: "2026-12-12T07:41:17Z"
   upstream_category: development
   upstream_tags: code-search, semantic-search, ast, tree-sitter, embeddings, indexing, context-engineering, mcp, cli, claude-code, codex, cursor
 ---
@@ -40,7 +40,7 @@ The agent owns the `ccc` lifecycle for the current project — initialization, i
   - Exception: if `ccc index` refuses because the directory holds ccc's user settings directory (usually your home directory), do not run `ccc init` there. Run ccc from inside the project instead, or ask the user which project to use.
   - Exception: if a ccc note says the project in use is that directory (a repo below it has no project of its own), tell the user. Do not run `ccc reset` there yourself: whether it should stay a project is the user's call.
 - **Index freshness**: Keep the index up to date by running `ccc index` (or `ccc search --refresh`) when the index may be stale — e.g., at the start of a session, or after making significant code changes (new files, refactors, renamed modules). There is no need to re-index between consecutive searches if no code was changed in between.
-- **Installation**: If `ccc` itself is not found (command not found), refer to [management.md](https://github.com/sickn33/agentic-awesome-skills/blob/73a0b07d7b048b69e27705f4c619abbd3b17fcb0/skills/ccc/references/management.md) for installation instructions and inform the user.
+- **Installation**: If `ccc` itself is not found (command not found), refer to [management.md](https://github.com/sickn33/agentic-awesome-skills/blob/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/ccc/references/management.md) for installation instructions and inform the user.
 
 ## Searching the Codebase
 
@@ -91,16 +91,16 @@ Search results include file paths and line ranges. To explore a result in more d
 
 ## Settings
 
-To view or edit embedding model configuration, include/exclude patterns, or language overrides, see [settings.md](https://github.com/sickn33/agentic-awesome-skills/blob/73a0b07d7b048b69e27705f4c619abbd3b17fcb0/skills/ccc/references/settings.md).
+To view or edit embedding model configuration, include/exclude patterns, or language overrides, see [settings.md](https://github.com/sickn33/agentic-awesome-skills/blob/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/ccc/references/settings.md).
 
 ## Management & Troubleshooting
 
-For installation, initialization, daemon management, troubleshooting, and cleanup commands, see [management.md](https://github.com/sickn33/agentic-awesome-skills/blob/73a0b07d7b048b69e27705f4c619abbd3b17fcb0/skills/ccc/references/management.md).
+For installation, initialization, daemon management, troubleshooting, and cleanup commands, see [management.md](https://github.com/sickn33/agentic-awesome-skills/blob/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/ccc/references/management.md).
 
 ## Limitations
 
-- Needs the `ccc` CLI (`pipx install 'cocoindex-code[full]'` or `uv tool install 'cocoindex-code[full]'`, Python 3.11 or newer). When it is missing, the agent can only point the user to the installation steps in [management.md](https://github.com/sickn33/agentic-awesome-skills/blob/73a0b07d7b048b69e27705f4c619abbd3b17fcb0/skills/ccc/references/management.md).
+- Needs the `ccc` CLI (`pipx install 'cocoindex-code[full]'` or `uv tool install 'cocoindex-code[full]'`, Python 3.11 or newer). When it is missing, the agent can only point the user to the installation steps in [management.md](https://github.com/sickn33/agentic-awesome-skills/blob/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/ccc/references/management.md).
 - The first `ccc init` on a machine prompts for the embedding provider and model unless `--litellm-model` is given. The `[full]` extra downloads a local model (about 1 GB of torch and transformers dependencies); the slim install needs a cloud embedding provider and an API key, and code chunks are then sent to that provider.
 - `ccc init` and `ccc index` write `.cocoindex_code/` (settings and index) inside the project and add it to `.gitignore`. Switching the embedding model changes the vector dimensions, so `ccc reset && ccc index` is required afterwards.
-- `ccc search` covers only the current working directory below the project root unless `--path` widens it, and only the file types in the project's `include_patterns` (see [settings.md](https://github.com/sickn33/agentic-awesome-skills/blob/73a0b07d7b048b69e27705f4c619abbd3b17fcb0/skills/ccc/references/settings.md)).
+- `ccc search` covers only the current working directory below the project root unless `--path` widens it, and only the file types in the project's `include_patterns` (see [settings.md](https://github.com/sickn33/agentic-awesome-skills/blob/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/ccc/references/settings.md)).
 - cocoindex-code sends anonymous usage telemetry through CocoIndex (no code, paths, queries or results); `COCOINDEX_DISABLE_USAGE_TRACKING=1` turns it off.

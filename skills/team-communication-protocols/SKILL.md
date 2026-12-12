@@ -7,13 +7,13 @@ metadata:
   origin: upstream
   source: wshobson/agents
   source_path: plugins/agent-teams/skills/team-communication-protocols/SKILL.md
-  source_commit: 31c8c6b062bfdd68486c5af0792d050ea0157213
-  source_url: "https://github.com/wshobson/agents/tree/31c8c6b062bfdd68486c5af0792d050ea0157213/plugins/agent-teams/skills/team-communication-protocols"
+  source_commit: 5f9deaac0f4162d47171d2ba67981ef7ddac9252
+  source_url: "https://github.com/wshobson/agents/tree/5f9deaac0f4162d47171d2ba67981ef7ddac9252/plugins/agent-teams/skills/team-communication-protocols"
   upstream_name: team-communication-protocols
   upstream_license: MIT
   attribution: wshobson
   tier: core
-  synced_at: "2026-12-08T21:17:48Z"
+  synced_at: "2026-12-12T07:40:51Z"
 ---
 
 # Team Communication Protocols
@@ -188,5 +188,5 @@ This is a deadlock: both are blocked waiting for the other to finish first. The 
 
 ## Related Skills
 
-- [team-composition-patterns](https://github.com/wshobson/agents/blob/31c8c6b062bfdd68486c5af0792d050ea0157213/plugins/agent-teams/skills/team-composition-patterns/SKILL.md) — Select agent types and team size before establishing communication norms
-- [parallel-feature-development](https://github.com/wshobson/agents/blob/31c8c6b062bfdd68486c5af0792d050ea0157213/plugins/agent-teams/skills/parallel-feature-development/SKILL.md) — Use communication protocols to coordinate integration handoffs between parallel implementers
+- [team-composition-patterns](https://github.com/wshobson/agents/blob/5f9deaac0f4162d47171d2ba67981ef7ddac9252/plugins/agent-teams/skills/team-composition-patterns/SKILL.md) — Select agent types and team size before establishing communication norms
+- [parallel-feature-development](https://github.com/wshobson/agents/blob/5f9deaac0f4162d47171d2ba67981ef7ddac9252/plugins/agent-teams/skills/parallel-feature-development/SKILL.md) — Use communication protocols to coordinate integration handoffs between parallel implementers

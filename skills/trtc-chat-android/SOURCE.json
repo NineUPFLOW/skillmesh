@@ -1,0 +1,16 @@
+{
+  "id": "trtc-chat-android",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/trtc-chat-android/SKILL.md",
+  "source_commit": "9291f6b905c9a1743dbfed38af174dec1a8e722d",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/trtc-chat-android",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "trtc-chat-android",
+  "digest": "9227cdfce5aa10488b020763c4626ad5712d30ba625cde69f4af9ae53225a26f",
+  "support_files": [],
+  "synced_at": "2026-12-12T07:41:47Z"
+}

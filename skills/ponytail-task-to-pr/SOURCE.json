@@ -1,0 +1,16 @@
+{
+  "id": "ponytail-task-to-pr",
+  "origin": "upstream",
+  "source_id": "dietrichgebert-ponytail",
+  "source": "DietrichGebert/ponytail",
+  "source_path": ".openclaw/skills/ponytail-task-to-pr/SKILL.md",
+  "source_commit": "4b36f09c2754e7663f93afe1ee8b79b684e59356",
+  "source_url": "https://github.com/DietrichGebert/ponytail/tree/4b36f09c2754e7663f93afe1ee8b79b684e59356/.openclaw/skills/ponytail-task-to-pr",
+  "license": "MIT",
+  "attribution": "DietrichGebert",
+  "tier": "auto",
+  "upstream_name": "ponytail-task-to-pr",
+  "digest": "cc5ecd502286e5cd725b30e4f3e422c3107caa7960ebc0016e4b1723e9e646ce",
+  "support_files": [],
+  "synced_at": "2026-12-12T07:41:38Z"
+}

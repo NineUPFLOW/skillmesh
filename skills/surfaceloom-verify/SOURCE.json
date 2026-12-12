@@ -1,0 +1,16 @@
+{
+  "id": "surfaceloom-verify",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/surfaceloom-verify/SKILL.md",
+  "source_commit": "9291f6b905c9a1743dbfed38af174dec1a8e722d",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/surfaceloom-verify",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "surfaceloom-verify",
+  "digest": "3e0b6ff725b62cec4dbb2ba8d3efbbec10c9ef9c6db5c4411b6fc0113f53584d",
+  "support_files": [],
+  "synced_at": "2026-12-12T07:41:46Z"
+}

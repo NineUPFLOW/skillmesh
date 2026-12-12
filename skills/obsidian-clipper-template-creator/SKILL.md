@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: davila7/claude-code-templates
   source_path: cli-tool/components/skills/productivity/obsidian-clipper-template-creator/SKILL.md
-  source_commit: e0013f8d5b2527f66e2ca2cc7c279328b65fbd64
-  source_url: "https://github.com/davila7/claude-code-templates/tree/e0013f8d5b2527f66e2ca2cc7c279328b65fbd64/cli-tool/components/skills/productivity/obsidian-clipper-template-creator"
+  source_commit: 358f57a886173611e4b32bcfb15f27328f20ec76
+  source_url: "https://github.com/davila7/claude-code-templates/tree/358f57a886173611e4b32bcfb15f27328f20ec76/cli-tool/components/skills/productivity/obsidian-clipper-template-creator"
   upstream_name: obsidian-clipper-template-creator
   upstream_license: MIT
   attribution: davila7
   tier: community
-  synced_at: "2026-12-11T19:19:43Z"
+  synced_at: "2026-12-12T07:40:57Z"
 ---
 
 # Obsidian Web Clipper Template Creator
@@ -25,16 +25,16 @@ This skill helps you create importable JSON templates for the Obsidian Web Clipp
 2.  **Check Existing Bases:** The user likely has a "Base" schema defined in `Templates/Bases/`.
     *   **Action:** Read `Templates/Bases/*.base` to find a matching category (e.g., `Recipes.base`).
     *   **Action:** Use the properties defined in the Base to structure the Clipper template properties.
-    *   See [references/bases-workflow.md](https://github.com/davila7/claude-code-templates/blob/e0013f8d5b2527f66e2ca2cc7c279328b65fbd64/cli-tool/components/skills/productivity/obsidian-clipper-template-creator/references/bases-workflow.md) for details.
+    *   See [references/bases-workflow.md](https://github.com/davila7/claude-code-templates/blob/358f57a886173611e4b32bcfb15f27328f20ec76/cli-tool/components/skills/productivity/obsidian-clipper-template-creator/references/bases-workflow.md) for details.
 3.  **Fetch & Analyze Reference URL:** Validate variables against a real page.
     *   **Action:** Ask the user for a sample URL of the content they want to clip (if not provided).
     *   **Action:** Use `WebFetch` to retrieve the page HTML.
     *   **Action:** Analyze the HTML for Schema.org JSON, Meta tags, and CSS selectors.
-    *   See [references/analysis-workflow.md](https://github.com/davila7/claude-code-templates/blob/e0013f8d5b2527f66e2ca2cc7c279328b65fbd64/cli-tool/components/skills/productivity/obsidian-clipper-template-creator/references/analysis-workflow.md) for analysis techniques.
+    *   See [references/analysis-workflow.md](https://github.com/davila7/claude-code-templates/blob/358f57a886173611e4b32bcfb15f27328f20ec76/cli-tool/components/skills/productivity/obsidian-clipper-template-creator/references/analysis-workflow.md) for analysis techniques.
 4.  **Draft the JSON:** Create a valid JSON object following the schema.
-    *   See [references/json-schema.md](https://github.com/davila7/claude-code-templates/blob/e0013f8d5b2527f66e2ca2cc7c279328b65fbd64/cli-tool/components/skills/productivity/obsidian-clipper-template-creator/references/json-schema.md).
+    *   See [references/json-schema.md](https://github.com/davila7/claude-code-templates/blob/358f57a886173611e4b32bcfb15f27328f20ec76/cli-tool/components/skills/productivity/obsidian-clipper-template-creator/references/json-schema.md).
 5.  **Verify Variables:** Ensure the chosen variables (Preset, Schema, Selector) exist in your analysis.
-    *   See [references/variables.md](https://github.com/davila7/claude-code-templates/blob/e0013f8d5b2527f66e2ca2cc7c279328b65fbd64/cli-tool/components/skills/productivity/obsidian-clipper-template-creator/references/variables.md).
+    *   See [references/variables.md](https://github.com/davila7/claude-code-templates/blob/358f57a886173611e4b32bcfb15f27328f20ec76/cli-tool/components/skills/productivity/obsidian-clipper-template-creator/references/variables.md).
 
 ## Output Format
 
@@ -50,11 +50,11 @@ This skill helps you create importable JSON templates for the Obsidian Web Clipp
 
 ## Resources
 
-*   [references/variables.md](https://github.com/davila7/claude-code-templates/blob/e0013f8d5b2527f66e2ca2cc7c279328b65fbd64/cli-tool/components/skills/productivity/obsidian-clipper-template-creator/references/variables.md) - Available data variables.
-*   [references/filters.md](https://github.com/davila7/claude-code-templates/blob/e0013f8d5b2527f66e2ca2cc7c279328b65fbd64/cli-tool/components/skills/productivity/obsidian-clipper-template-creator/references/filters.md) - Formatting filters.
-*   [references/json-schema.md](https://github.com/davila7/claude-code-templates/blob/e0013f8d5b2527f66e2ca2cc7c279328b65fbd64/cli-tool/components/skills/productivity/obsidian-clipper-template-creator/references/json-schema.md) - JSON structure documentation.
-*   [references/bases-workflow.md](https://github.com/davila7/claude-code-templates/blob/e0013f8d5b2527f66e2ca2cc7c279328b65fbd64/cli-tool/components/skills/productivity/obsidian-clipper-template-creator/references/bases-workflow.md) - How to map Bases to Templates.
-*   [references/analysis-workflow.md](https://github.com/davila7/claude-code-templates/blob/e0013f8d5b2527f66e2ca2cc7c279328b65fbd64/cli-tool/components/skills/productivity/obsidian-clipper-template-creator/references/analysis-workflow.md) - How to validate page data.
+*   [references/variables.md](https://github.com/davila7/claude-code-templates/blob/358f57a886173611e4b32bcfb15f27328f20ec76/cli-tool/components/skills/productivity/obsidian-clipper-template-creator/references/variables.md) - Available data variables.
+*   [references/filters.md](https://github.com/davila7/claude-code-templates/blob/358f57a886173611e4b32bcfb15f27328f20ec76/cli-tool/components/skills/productivity/obsidian-clipper-template-creator/references/filters.md) - Formatting filters.
+*   [references/json-schema.md](https://github.com/davila7/claude-code-templates/blob/358f57a886173611e4b32bcfb15f27328f20ec76/cli-tool/components/skills/productivity/obsidian-clipper-template-creator/references/json-schema.md) - JSON structure documentation.
+*   [references/bases-workflow.md](https://github.com/davila7/claude-code-templates/blob/358f57a886173611e4b32bcfb15f27328f20ec76/cli-tool/components/skills/productivity/obsidian-clipper-template-creator/references/bases-workflow.md) - How to map Bases to Templates.
+*   [references/analysis-workflow.md](https://github.com/davila7/claude-code-templates/blob/358f57a886173611e4b32bcfb15f27328f20ec76/cli-tool/components/skills/productivity/obsidian-clipper-template-creator/references/analysis-workflow.md) - How to validate page data.
 
 ### Official Documentation
 *   [Variables](https://help.obsidian.md/web-clipper/variables)

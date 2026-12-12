@@ -1,0 +1,16 @@
+{
+  "id": "trtc-conference",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/trtc-conference/SKILL.md",
+  "source_commit": "9291f6b905c9a1743dbfed38af174dec1a8e722d",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/trtc-conference",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "trtc-conference",
+  "digest": "4a7ee1dc18945230ed6577e611a027ff776788984e9b340600a4908aca07c552",
+  "support_files": [],
+  "synced_at": "2026-12-12T07:41:47Z"
+}

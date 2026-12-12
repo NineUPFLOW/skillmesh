@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/http-range-response-testing/SKILL.md
-  source_commit: 73a0b07d7b048b69e27705f4c619abbd3b17fcb0
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/73a0b07d7b048b69e27705f4c619abbd3b17fcb0/skills/http-range-response-testing"
+  source_commit: 9291f6b905c9a1743dbfed38af174dec1a8e722d
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/http-range-response-testing"
   upstream_name: http-range-response-testing
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-11T07:37:19Z"
+  synced_at: "2026-12-12T07:41:17Z"
   upstream_category: development
   upstream_tags: http, rfc9110, range-requests, partial-content, testing, api
 ---
@@ -53,7 +53,7 @@ Distinction from existing skills:
 
 ### 2. Exercise bounded loopback fixtures
 
-Run the local suite in [HTTP range loopback harness](https://github.com/sickn33/agentic-awesome-skills/blob/73a0b07d7b048b69e27705f4c619abbd3b17fcb0/skills/http-range-response-testing/references/http-range-loopback-harness.md):
+Run the local suite in [HTTP range loopback harness](https://github.com/sickn33/agentic-awesome-skills/blob/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/http-range-response-testing/references/http-range-loopback-harness.md):
 
 1. **Exact slices & inclusive boundaries:** `bytes=0-4` returns `206`, `Content-Range: bytes 0-4/32`, `Content-Length: 5`, and exact 5 bytes (`payload[0:5]`); single-byte `bytes=7-7` returns 1 byte (`bytes 7-7/32`).
 2. **Open-ended & suffix ranges:** `bytes=20-` returns `bytes 20-31/32` (12 bytes); `bytes=-6` returns the trailing 6 bytes (`bytes 26-31/32`); oversized suffix `bytes=-999` clamps to `bytes 0-31/32`.
@@ -64,7 +64,7 @@ Run the local suite in [HTTP range loopback harness](https://github.com/sickn33/
 
 ## Examples
 
-Run the self-contained verification suite in [HTTP range loopback harness](https://github.com/sickn33/agentic-awesome-skills/blob/73a0b07d7b048b69e27705f4c619abbd3b17fcb0/skills/http-range-response-testing/references/http-range-loopback-harness.md):
+Run the self-contained verification suite in [HTTP range loopback harness](https://github.com/sickn33/agentic-awesome-skills/blob/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/http-range-response-testing/references/http-range-loopback-harness.md):
 
 ```text
 User request: "Test our artifact download endpoint for RFC 9110 Range, If-Range, and 416 correctness."

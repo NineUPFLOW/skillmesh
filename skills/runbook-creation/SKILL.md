@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/runbook-creation/SKILL.md
-  source_commit: 73a0b07d7b048b69e27705f4c619abbd3b17fcb0
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/73a0b07d7b048b69e27705f4c619abbd3b17fcb0/skills/runbook-creation"
+  source_commit: 9291f6b905c9a1743dbfed38af174dec1a8e722d
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/runbook-creation"
   upstream_name: runbook-creation
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-11T07:37:20Z"
+  synced_at: "2026-12-12T07:41:17Z"
   upstream_category: security
 ---
 
@@ -224,7 +224,6 @@ aws rds restore-db-instance-from-db-snapshot \
 If unresolved after 15 minutes:
 - **Primary:** @dba-lead — +1-555-0101
 - **Secondary:** @platform-oncall — +1-555-0102
-````
 
 The shell fragments assume Linux/GNU date, curl, jq/openssl and authorized cluster/cloud access. Use bounded timeouts for network probes and protect collected logs/queries; a fresh temporary directory does not make raw incident data safe to publish.
 
@@ -360,7 +359,7 @@ df -h /
 
 Use this checklist every time a runbook is created or updated.
 
-```yaml
+```markdown
 content_review:
   - [ ] Title clearly identifies the service and operation
   - [ ] Overview explains WHEN and WHY to use this runbook

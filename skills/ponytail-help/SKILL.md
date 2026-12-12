@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: DietrichGebert/ponytail
   source_path: ".openclaw/skills/ponytail-help/SKILL.md"
-  source_commit: 14f133a35df6c6e629faaec19135c0aa79d05665
-  source_url: "https://github.com/DietrichGebert/ponytail/tree/14f133a35df6c6e629faaec19135c0aa79d05665/.openclaw/skills/ponytail-help"
+  source_commit: 4b36f09c2754e7663f93afe1ee8b79b684e59356
+  source_url: "https://github.com/DietrichGebert/ponytail/tree/4b36f09c2754e7663f93afe1ee8b79b684e59356/.openclaw/skills/ponytail-help"
   upstream_name: ponytail-help
   upstream_license: MIT
   attribution: DietrichGebert
   tier: auto
-  synced_at: "2026-12-11T07:37:21Z"
+  synced_at: "2026-12-12T07:41:18Z"
 ---
 
 # Ponytail Help
@@ -39,11 +39,12 @@ Level sticks until changed or session end.
 | **ponytail-audit** | `/ponytail-audit` | The same quality review for the whole repo, ranked. |
 | **ponytail-debt** | `/ponytail-debt` | Harvest `shortcut:` comments into a tracked ledger. |
 | **ponytail-gain** | `/ponytail-gain` | Measured-impact scoreboard: less code, less cost, more speed. |
+| **ponytail-task-to-pr** | `/ponytail-task-to-pr` | A task in, a reviewed GitHub PR out: code, PR, then review rounds until nothing is left. Runs only when you call it. |
 | **ponytail-help** | `/ponytail-help` | This card. |
 
 In Codex CLI and the IDE extension, invoke skills with `$ponytail:ponytail`,
 `$ponytail:ponytail-review`, or `$ponytail:ponytail-help`. Claude Code and OpenCode use the
-slash-command forms above (OpenCode ships all six as slash commands).
+slash-command forms above (OpenCode ships them all as slash commands).
 
 ## Deactivate
 

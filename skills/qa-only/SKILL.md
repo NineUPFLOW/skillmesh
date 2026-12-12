@@ -1,6 +1,6 @@
 ---
 name: qa-only
-description: "Report browser/API/CLI/job/worker/webhook bugs. Use for: qa report only, just report bugs, test but dont fix. (gstack)"
+description: "Report browser/API/CLI/job/worker/webhook bugs without editing code (to fix bugs, use /qa). Use for: qa report only, just report bugs. (gstack)"
 license: MIT
 allowed-tools:
   - Bash
@@ -15,13 +15,13 @@ metadata:
   origin: upstream
   source: garrytan/gstack
   source_path: qa-only/SKILL.md
-  source_commit: d81418500bd7bdee007322346ccd86424e69b954
-  source_url: "https://github.com/garrytan/gstack/tree/d81418500bd7bdee007322346ccd86424e69b954/qa-only"
+  source_commit: 91d52eb8a3be0c50c823f5b360239e6911cbfe06
+  source_url: "https://github.com/garrytan/gstack/tree/91d52eb8a3be0c50c823f5b360239e6911cbfe06/qa-only"
   upstream_name: qa-only
   upstream_license: MIT
   attribution: garrytan
   tier: auto
-  synced_at: "2026-12-11T21:17:39Z"
+  synced_at: "2026-12-12T07:41:21Z"
   upstream_tags: qa report only, just report bugs, test but dont fix
 ---
 
@@ -108,10 +108,13 @@ and adjacent behavior. Do not discover a browser merely because no URL was suppl
 ## Test Plan Context
 
 Look for a test plan in this conversation. If this session already knows the
-project's state directory, also Read its newest `*-test-plan-*.md` when permitted.
-Do not create state or run bookkeeping helpers just to find optional context.
-Prefer the plan covering more requested contracts; break ties by recency.
-If neither exists, use git diff analysis.
+project's slug and branch and is permitted to read project state, look up the
+matching plan with read-only `~/.claude/skills/gstack/bin/gstack-test-plan-find -- "$SLUG" "$BRANCH"`
+(exact `Branch:` match first; if stderr labels an off-branch or legacy fallback,
+verify it fits the requested scope before using it). Do not create state or run
+bookkeeping helpers just to find optional context. Prefer the plan covering more
+requested contracts on the current branch; break ties by recency. If neither
+exists or fits, use git diff analysis.
 
 ## Prior Learnings
 

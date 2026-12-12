@@ -4,15 +4,15 @@
   "source_id": "wshobson",
   "source": "wshobson/agents",
   "source_path": "plugins/cloud-infrastructure/skills/hybrid-cloud-networking/SKILL.md",
-  "source_commit": "31c8c6b062bfdd68486c5af0792d050ea0157213",
-  "source_url": "https://github.com/wshobson/agents/tree/31c8c6b062bfdd68486c5af0792d050ea0157213/plugins/cloud-infrastructure/skills/hybrid-cloud-networking",
+  "source_commit": "5f9deaac0f4162d47171d2ba67981ef7ddac9252",
+  "source_url": "https://github.com/wshobson/agents/tree/5f9deaac0f4162d47171d2ba67981ef7ddac9252/plugins/cloud-infrastructure/skills/hybrid-cloud-networking",
   "license": "MIT",
   "attribution": "wshobson",
   "tier": "core",
   "upstream_name": "hybrid-cloud-networking",
-  "digest": "e3179890db945864be5a7d3d5b076ed926f7686bb111e3e57707f2f65b366fdd",
+  "digest": "25a4a33843ee30cba2245a31fc08e1535d61e204fb8376f5f457c23e93a9012f",
   "support_files": [
     "references/direct-connect.md"
   ],
-  "synced_at": "2026-12-08T21:18:15Z"
+  "synced_at": "2026-12-12T07:41:32Z"
 }

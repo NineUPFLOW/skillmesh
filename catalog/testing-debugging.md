@@ -2,7 +2,7 @@
 
 > Unit, integration and e2e tests, TDD, flaky tests, debugging and profiling.
 
-[Back to the catalog](../README.md) · 162 skills
+[Back to the catalog](../README.md) · 161 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -63,7 +63,7 @@
 | [`semgrep-rule-variant-creator`](../skills/semgrep-rule-variant-creator/SKILL.md) | Creates language variants of existing Semgrep rules. Use when porting a Semgrep rule to specified target languages. Takes an existing rule and target languages as input, produces i | bulk | 65 | MIT |
 | [`smartui-skill`](../skills/smartui-skill/SKILL.md) | Generates SmartUI visual regression test configurations for screenshot comparison on TestMu AI cloud. Framework-agnostic — works with Playwright, Selenium, Cypress, Puppeteer. Use | bulk | 65 | MIT |
 | [`tdd`](../skills/tdd/SKILL.md) | Test-driven development. Use when the user wants to build features or fix bugs test-first, mentions "red-green-refactor", or wants integration tests. | bulk | 65 | MIT |
-| [`test-audit`](../skills/test-audit/SKILL.md) | Find low-value or duplicate tests and the test-only code they keep alive. Use for: audit the test suite, find low-value tests. (gstack) | auto | 65 | MIT |
+| [`test-audit`](../skills/test-audit/SKILL.md) | Find low-value or duplicate tests and the test-only code they keep alive. Report-only unless you approve a batch. Use for: audit the test suite. (gstack) | auto | 65 | MIT |
 | [`typescript-expert`](../skills/typescript-expert/SKILL.md) | TypeScript and JavaScript expert with deep knowledge of type-level programming, performance optimization, monorepo management, migration strategies, and modern tooling. Use PROACTI | community | 65 | MIT |
 | [`ubicloud`](../skills/ubicloud/SKILL.md) | Run a suite, build or eval on an ephemeral 4-vCPU Ubicloud VM with reaper and watchdog. Use for: run on ubicloud, ubicloud vm, remote test run. (gstack) | auto | 65 | MIT |
 | [`vitest-skill`](../skills/vitest-skill/SKILL.md) | Generates Vitest tests in JavaScript/TypeScript with Vite-native speed. Jest-compatible API with ESM support and HMR. Use when user mentions "Vitest", "vi.mock", "vitest.config". T | bulk | 65 | MIT |
@@ -112,7 +112,7 @@
 | [`error-diagnostics-smart-debug`](../skills/error-diagnostics-smart-debug/SKILL.md) | Diagnose failures from reproduction steps, traces, logs and code; test hypotheses and verify a scoped fix without inventing production evidence. | bulk | 54 | MIT |
 | [`gxp-validation-csa`](../skills/gxp-validation-csa/SKILL.md) | Plan risk-based FDA Computer Software Assurance (CSA), GAMP 5 (2nd Ed.), 21 CFR Part 11, and EU GMP Annex 11 validation strategies with traceable testing requirements and audit-rea | bulk | 54 | MIT |
 | [`http-range-response-testing`](../skills/http-range-response-testing/SKILL.md) | Verify HTTP byte-range server behavior on deterministic loopback routes across 206 Partial Content, Content-Range, 416, If-Range validators, suffix/open ranges, and multi-range. | bulk | 54 | MIT |
-| [`qa`](../skills/qa/SKILL.md) | Use when you test the site, API or CLI and fix bugs. Use for: qa test this, find bugs on site, test the site. (gstack) | auto | 54 | MIT |
+| [`qa`](../skills/qa/SKILL.md) | Use when you test the site, API, CLI, background jobs, workers, or webhooks and fix bugs (for report-only without edits, use /qa-only). (gstack) | auto | 54 | MIT |
 | [`sse-reconnect-replay-testing`](../skills/sse-reconnect-replay-testing/SKILL.md) | Test Server-Sent Events (SSE) reconnect, Last-Event-ID replay, duplicate/gap/order defects, cursor expiry, HTTP 204 termination, and frame edge cases locally. | bulk | 54 | MIT |
 | [`tdd-workflows-tdd-red`](../skills/tdd-workflows-tdd-red/SKILL.md) | Generate failing tests for the TDD red phase to define expected behavior and edge cases. | bulk | 54 | MIT |
 | [`derive-tests`](../skills/derive-tests/SKILL.md) | What should we test' or a coverage map: derive the coverage map and missing tests from docs and code; check mode reports staleness. | bulk | 53 | MIT |
@@ -157,7 +157,6 @@
 | [`yes-md`](../skills/yes-md/SKILL.md) | 6-layer AI governance: safety gates, evidence-based debugging, anti-slack detection, and machine-enforced hooks. Makes AI safe, thorough, and honest. | bulk | 49 | MIT |
 | [`distributed-debugging-debug-trace`](../skills/distributed-debugging-debug-trace/SKILL.md) | You are a debugging expert specializing in setting up comprehensive debugging environments, distributed tracing, and diagnostic tools. Configure debugging workflows, implement trac | bulk | 47 | MIT |
 | [`elf-runpath-dependency-resolution-testing`](../skills/elf-runpath-dependency-resolution-testing/SKILL.md) | Check saved ELF DT_NEEDED and DT_RUNPATH evidence for a glibc fixture whose direct shared dependency cannot locate its own helper. | bulk | 47 | MIT |
-| [`error-debugging-error-analysis`](../skills/error-debugging-error-analysis/SKILL.md) | You are an expert error analysis specialist with deep expertise in debugging distributed systems, analyzing production incidents, and implementing comprehensive observability solut | bulk | 47 | MIT |
 | [`error-debugging-error-trace`](../skills/error-debugging-error-trace/SKILL.md) | You are an error tracking and observability expert specializing in implementing comprehensive error monitoring solutions. Set up error tracking systems, configure alerts, implement | bulk | 47 | MIT |
 | [`public-relations`](../skills/public-relations/SKILL.md) | When the user wants help with public relations, earned media, press coverage, journalist outreach, or media strategy (not pull requests). | bulk | 47 | MIT |
 | [`tdd-workflows-tdd-green`](../skills/tdd-workflows-tdd-green/SKILL.md) | Implement the minimal code needed to make failing tests pass in the TDD green phase. | bulk | 47 | MIT |

@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/boring-marketing-audience-research/SKILL.md
-  source_commit: 73a0b07d7b048b69e27705f4c619abbd3b17fcb0
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/73a0b07d7b048b69e27705f4c619abbd3b17fcb0/skills/boring-marketing-audience-research"
+  source_commit: 9291f6b905c9a1743dbfed38af174dec1a8e722d
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/boring-marketing-audience-research"
   upstream_name: boring-marketing-audience-research
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-11T07:37:19Z"
+  synced_at: "2026-12-12T07:41:17Z"
   upstream_category: marketing
 ---
 
@@ -151,7 +151,7 @@ Fan out **one subagent per source**, all in parallel, using the Task/Agent tool
   source_url: <full URL>
   source_type: review | reddit | youtube | forum | social
   date: <as precise as the page allows; "undated" if truly absent>
-  context: <one line: who's speaking, star rating, what they were replying to>
+  context: "<one line: who's speaking, star rating, what they were replying to>"
   intensity: <1-5 per the rubric in voc-mining-judgment.md>
   theme: pain | desire | objection | vocabulary | switching-trigger
   segment_signal: <role/identity cues in the text, or "none">

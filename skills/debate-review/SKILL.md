@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/debate-review/SKILL.md
-  source_commit: 73a0b07d7b048b69e27705f4c619abbd3b17fcb0
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/73a0b07d7b048b69e27705f4c619abbd3b17fcb0/skills/debate-review"
+  source_commit: 9291f6b905c9a1743dbfed38af174dec1a8e722d
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/debate-review"
   upstream_name: debate-review
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-11T07:37:19Z"
+  synced_at: "2026-12-12T07:41:17Z"
   upstream_category: code-quality
 ---
 
@@ -36,8 +36,10 @@ yourself, and you do not touch the PR.
 
 ## Run it
 
+AAS bundles the reviewer briefs and schemas. The executable is a separate dependency. Confirm the location of the reviewed runtime and its supported flags before proceeding. If unavailable, report the missing runtime and stop. Publishing a review requires separate user authorization.
+
 ```bash
-node "<skill-dir>/scripts/review-pr.mjs" --local [--base <ref>]
+node "<reviewed-runtime>/scripts/review-pr.mjs" --local [--base <ref>]
 node "<reviewed-runtime>/scripts/review-pr.mjs" <pr-url | number> --dry-run
 ```
 
@@ -59,10 +61,10 @@ node "<reviewed-runtime>/scripts/review-pr.mjs" <pr-url | number> --dry-run
   work, such as a plan-debate lane.
 - Exit code `3` means this head sha already has a debate-review. Do not use `--force` without exact authorization for another review; reconcile existing comments first.
 - A run takes minutes, since it is two or three implementer sessions back to back. Run it in the
-  background and report the printed URL when it finishes. Don't poll tightly.
+  background where supported. Report the local findings or dry-run output. Only report a posted URL after an authorized publication is confirmed. Don't poll tightly.
 
-All flags: `--help`. Contracts: [references/schema.md](https://github.com/sickn33/agentic-awesome-skills/blob/73a0b07d7b048b69e27705f4c619abbd3b17fcb0/skills/debate-review/references/schema.md). What gets posted:
-[references/comment-format.md](https://github.com/sickn33/agentic-awesome-skills/blob/73a0b07d7b048b69e27705f4c619abbd3b17fcb0/skills/debate-review/references/comment-format.md). The reviewer briefs live in `assets/prompts/`
+All flags: `--help`. Contracts: [references/schema.md](https://github.com/sickn33/agentic-awesome-skills/blob/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/debate-review/references/schema.md). What gets posted:
+[references/comment-format.md](https://github.com/sickn33/agentic-awesome-skills/blob/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/debate-review/references/comment-format.md). The reviewer briefs live in `assets/prompts/`
 and the script fills them in; you don't need to read them.
 
 ## After it posts

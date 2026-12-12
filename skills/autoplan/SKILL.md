@@ -1,6 +1,6 @@
 ---
 name: autoplan
-description: "Auto-review pipeline: runs CEO, design, eng and DX reviews in order, auto-deciding. Use for: run all reviews, automatic review pipeline. (gstack)"
+description: "Auto-review pipeline for feature plans/RFCs before coding: CEO, design, eng, DX (for PR code diffs, use /review). Use for: autoplan, review plan. (gstack)"
 license: MIT
 allowed-tools:
   - Bash
@@ -12,20 +12,20 @@ allowed-tools:
   - WebSearch
   - AskUserQuestion
   - Bash(~/.claude/skills/gstack/bin/gstack-skill-load: "*)"
-triggers: [run all reviews, automatic review pipeline, auto plan review]
+triggers: [autoplan, review plan, automatic review pipeline]
 version: 1.0.0
 metadata:
   origin: upstream
   source: garrytan/gstack
   source_path: autoplan/SKILL.md
-  source_commit: d81418500bd7bdee007322346ccd86424e69b954
-  source_url: "https://github.com/garrytan/gstack/tree/d81418500bd7bdee007322346ccd86424e69b954/autoplan"
+  source_commit: 91d52eb8a3be0c50c823f5b360239e6911cbfe06
+  source_url: "https://github.com/garrytan/gstack/tree/91d52eb8a3be0c50c823f5b360239e6911cbfe06/autoplan"
   upstream_name: autoplan
   upstream_license: MIT
   attribution: garrytan
   tier: auto
-  synced_at: "2026-12-11T21:17:39Z"
-  upstream_tags: run all reviews, automatic review pipeline, auto plan review
+  synced_at: "2026-12-12T07:41:21Z"
+  upstream_tags: autoplan, review plan, automatic review pipeline
 ---
 
 <!-- AUTO-GENERATED from SKILL.md.tmpl — do not edit directly -->

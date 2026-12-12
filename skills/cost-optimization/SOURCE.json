@@ -4,15 +4,15 @@
   "source_id": "wshobson",
   "source": "wshobson/agents",
   "source_path": "plugins/cloud-infrastructure/skills/cost-optimization/SKILL.md",
-  "source_commit": "31c8c6b062bfdd68486c5af0792d050ea0157213",
-  "source_url": "https://github.com/wshobson/agents/tree/31c8c6b062bfdd68486c5af0792d050ea0157213/plugins/cloud-infrastructure/skills/cost-optimization",
+  "source_commit": "5f9deaac0f4162d47171d2ba67981ef7ddac9252",
+  "source_url": "https://github.com/wshobson/agents/tree/5f9deaac0f4162d47171d2ba67981ef7ddac9252/plugins/cloud-infrastructure/skills/cost-optimization",
   "license": "MIT",
   "attribution": "wshobson",
   "tier": "core",
   "upstream_name": "cost-optimization",
-  "digest": "726307fb9b56dd76a6a2b4d036c5b7c0f42986483834fac93c9111c074417b9f",
+  "digest": "19d6610dd0444b54f81c054485dad7603ef1f4291af18d697102497a2d84b2bd",
   "support_files": [
     "references/tagging-standards.md"
   ],
-  "synced_at": "2026-12-08T21:18:12Z"
+  "synced_at": "2026-12-12T07:41:27Z"
 }

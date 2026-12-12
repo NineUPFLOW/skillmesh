@@ -8,13 +8,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/tune-monitor/SKILL.md
-  source_commit: 73a0b07d7b048b69e27705f4c619abbd3b17fcb0
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/73a0b07d7b048b69e27705f4c619abbd3b17fcb0/skills/tune-monitor"
+  source_commit: 9291f6b905c9a1743dbfed38af174dec1a8e722d
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/tune-monitor"
   upstream_name: tune-monitor
   upstream_license: Apache-2.0
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-11T07:37:20Z"
+  synced_at: "2026-12-12T07:41:18Z"
 ---
 
 ## Bundled upstream support
@@ -193,7 +193,7 @@ sensitivity tuning), follow the guidance in the per-type reference loaded in Pha
 
 Output a structured analysis. **This is the primary output — include it in full.**
 
-```markdown
+````markdown
 ## Monitor Tune Report: {monitor_uuid}
 
 **Monitor:** {display_name or mac_name}
@@ -234,7 +234,7 @@ miscalibration, genuine issues, etc.}
 
 ### If these changes are made
 {Report the expected direction and detection-delay/blind-spot risk. Quantify reduction only from an explicit historical replay or measured trial, including its coverage and limitations.}
-```
+````
 
 **Next step:** "Want me to apply any of these changes to the monitor config, or explore the alert
 history further?"

@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/spreadsheet-manual-build/SKILL.md
-  source_commit: 73a0b07d7b048b69e27705f4c619abbd3b17fcb0
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/73a0b07d7b048b69e27705f4c619abbd3b17fcb0/skills/spreadsheet-manual-build"
+  source_commit: 9291f6b905c9a1743dbfed38af174dec1a8e722d
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/spreadsheet-manual-build"
   upstream_name: spreadsheet-manual-build
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-11T07:37:20Z"
+  synced_at: "2026-12-12T07:41:18Z"
   upstream_category: business
   upstream_tags: spreadsheet, excel, xlsx, workbook, manual, operations, template, helper
 ---
@@ -300,11 +300,11 @@ every module that owns a field list, grouped by the layer its catalog gives it, 
 **Layer 6: Engage** - 7 modules
 
 - `skills/announcement-board/SKILL.md` - Announcement Board (13 fields)
-- `skills/culture-retention/SKILL.md` - Culture & Retention (18 fields)
+- `skills/culture-retention/SKILL.md` - Culture & Retention (17 fields)
 - `skills/dei-dashboard/SKILL.md` - DEI Dashboard (11 fields)
 - `skills/employee-suggestion-hub/SKILL.md` - Employee Suggestion Hub (13 fields)
 - `skills/events-activities/SKILL.md` - Events & Activities (20 fields)
-- `skills/health-wellness/SKILL.md` - Health & Wellness (13 fields)
+- `skills/health-wellness/SKILL.md` - Health & Wellness (12 fields)
 - `skills/internal-communication/SKILL.md` - Internal Communication (12 fields)
 
 **Layer 7: Protect** - 13 modules
@@ -325,7 +325,7 @@ every module that owns a field list, grouped by the layer its catalog gives it, 
 
 **Layer 8: Operate** - 16 modules
 
-- `skills/budget-cash-flow/SKILL.md` - Budget & Cash Flow (15 fields)
+- `skills/budget-cash-flow/SKILL.md` - Budget & Cash Flow (16 fields)
 - `skills/clients-accounts/SKILL.md` - Clients & Accounts (21 fields)
 - `skills/invoices-billing/SKILL.md` - Invoices & Billing (26 fields)
 - `skills/payments-received/SKILL.md` - Payments Received (13 fields)
@@ -475,11 +475,11 @@ The dates in my register are sorting alphabetically.
 documentation example: emit empty templates unless the user explicitly requests examples.
 
 ```csv
-Employee ID,Employee Name,Leave Type,Start Date,End Date,Days,Reason,Status,Approver
+Leave Request,Annual Leave Balance,Approver,Days Requested,Department,Emergency Contact,Employee Name,End Date,Handover Notes,Leave ID,Leave Type,Manager,Notes,Reason,Sick Leave Balance,Start Date,Status
 ```
 
 
-See the [Best Practices](https://github.com/sickn33/agentic-awesome-skills/blob/73a0b07d7b048b69e27705f4c619abbd3b17fcb0/skills/spreadsheet-manual-build/references/best-practices.md) reference for the full guidance.
+See the [Best Practices](https://github.com/sickn33/agentic-awesome-skills/blob/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/spreadsheet-manual-build/references/best-practices.md) reference for the full guidance.
 
 ## Limitations
 
@@ -493,7 +493,7 @@ See the [Best Practices](https://github.com/sickn33/agentic-awesome-skills/blob/
 - Legal, tax and payroll review is still required before a register drives real decisions.
 
 
-See the [Security & Safety Notes](https://github.com/sickn33/agentic-awesome-skills/blob/73a0b07d7b048b69e27705f4c619abbd3b17fcb0/skills/spreadsheet-manual-build/references/security-safety-notes.md) reference for the full guidance.
+See the [Security & Safety Notes](https://github.com/sickn33/agentic-awesome-skills/blob/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/spreadsheet-manual-build/references/security-safety-notes.md) reference for the full guidance.
 
 ## File fidelity and verification
 

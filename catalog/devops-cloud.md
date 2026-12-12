@@ -151,7 +151,7 @@
 | [`redis`](../skills/redis/SKILL.md) | Configure Redis for caching and data storage. Set up clustering, persistence, and Sentinel. Use when implementing Redis caching or queues. | bulk | 65 | MIT |
 | [`reverse-proxy`](../skills/reverse-proxy/SKILL.md) | Configure nginx and Traefik as reverse proxies. Implement SSL termination and routing. Use when setting up application gateways. | bulk | 65 | MIT |
 | [`service-mesh`](../skills/service-mesh/SKILL.md) | Implement Istio and Linkerd service meshes. Configure mTLS, traffic management, and observability. Use when managing microservices communication. | bulk | 65 | MIT |
-| [`setup-deploy`](../skills/setup-deploy/SKILL.md) | Configure deployment settings for /land-and-deploy. Use for: configure deploy, setup deployment. | auto | 65 | MIT |
+| [`setup-deploy`](../skills/setup-deploy/SKILL.md) | Configure deployment settings for /land-and-deploy. Use for: configure deploy, setup deployment. (gstack) | auto | 65 | MIT |
 | [`ssh-configuration`](../skills/ssh-configuration/SKILL.md) | Configure SSH servers and clients securely. Manage keys, tunnels, and config files. Use when setting up secure remote access. | bulk | 65 | MIT |
 | [`systemd-services`](../skills/systemd-services/SKILL.md) | Create and manage systemd services and timers. Configure service dependencies and resource limits. Use when managing system services. | bulk | 65 | MIT |
 | [`terraform-azure`](../skills/terraform-azure/SKILL.md) | Provision Azure infrastructure with Terraform. Configure providers, manage state, and deploy resources. Use when implementing IaC for Azure. | bulk | 65 | MIT |

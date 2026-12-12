@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/delegate-setup/SKILL.md
-  source_commit: 73a0b07d7b048b69e27705f4c619abbd3b17fcb0
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/73a0b07d7b048b69e27705f4c619abbd3b17fcb0/skills/delegate-setup"
+  source_commit: 9291f6b905c9a1743dbfed38af174dec1a8e722d
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/delegate-setup"
   upstream_name: delegate-setup
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-11T07:37:19Z"
+  synced_at: "2026-12-12T07:41:17Z"
   upstream_category: agent-orchestration
 ---
 
@@ -44,7 +44,7 @@ Example lane: **feature** → implementer `opencode`, model `opencode/grok`, var
 ## Hard rules
 
 1. Every lane **must** include `implementer`.
-2. Put dials on the same object (`model`, `effort` or `variant`, …) only if that implementer supports them — see [references/schema.md](https://github.com/sickn33/agentic-awesome-skills/blob/73a0b07d7b048b69e27705f4c619abbd3b17fcb0/skills/delegate-setup/references/schema.md).
+2. Put dials on the same object (`model`, `effort` or `variant`, …) only if that implementer supports them — see [references/schema.md](https://github.com/sickn33/agentic-awesome-skills/blob/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/delegate-setup/references/schema.md).
 3. Show a human-readable lane table **and** the full JSON before every write; re-show after every tweak.
 4. Write **only** after an explicit approval (“yes”, “approve”, “write it”).
 5. Ask scope unless already clear: **global** (all projects) vs **this repo only**. Never create a project file just because cwd is a git repo. If there is no git repo, default to global and say so.
@@ -54,7 +54,7 @@ Example lane: **feature** → implementer `opencode`, model `opencode/grok`, var
 9. Never edit `AGENTS.md`, `CLAUDE.md`, or other user agent-instruction files.
 10. Never run a `*-delegate` relay from this skill.
 
-(`<skill-dir>` is this skill’s install directory — the folder that contains this `SKILL.md`.)
+(`<reviewed-runtime>` is the separately reviewed upstream runtime directory. The AAS documentation does not include this helper.)
 
 ## Flow
 
@@ -66,7 +66,7 @@ This is a docs-only tree: scripts/discover.mjs, config.mjs and lane.mjs are abse
 
 
 ```bash
-node "<skill-dir>/scripts/discover.mjs"
+node "<reviewed-runtime>/scripts/discover.mjs"
 ```
 
 Summarize installed vs missing, auth (`true` / `false` / `null` = unknown), and whether models were
@@ -76,7 +76,7 @@ work), `unsupported`, or `failed`.
 ### 2. Load existing (effective map)
 
 ```bash
-node "<skill-dir>/scripts/config.mjs" load --cwd "$PWD"
+node "<reviewed-runtime>/scripts/config.mjs" load --cwd "$PWD"
 ```
 
 - Neither present → “No lanes configured yet.”
@@ -98,9 +98,9 @@ anything — one question, three options, not a wizard:
 
 - **Quick defaults** → propose immediately.
 - **Interview** → the four questions (allocation policy, never model rankings) and how to ask them
-  (one medium per round) live in [references/setup-dialogue.md](https://github.com/sickn33/agentic-awesome-skills/blob/73a0b07d7b048b69e27705f4c619abbd3b17fcb0/skills/delegate-setup/references/setup-dialogue.md) — read
+  (one medium per round) live in [references/setup-dialogue.md](https://github.com/sickn33/agentic-awesome-skills/blob/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/delegate-setup/references/setup-dialogue.md) — read
   it before you ask.
-- **Usage scan** → `node "<skill-dir>/scripts/discover.mjs" --usage`. Tell the user it is metadata
+- **Usage scan** → `node "<reviewed-runtime>/scripts/discover.mjs" --usage`. Tell the user it is metadata
   only before running it. Each discovered CLI gains `usage: { sessions, lastUsed }`; `null` means no
   probe is wired — unknown, not unused.
 - **Both** → run the scan first, then ask only what the numbers cannot answer.
@@ -118,7 +118,7 @@ decide:
   is their standing choice, better evidence than your priors. Choosing which installed implementer
   gets a lane is still yours — Basis `my opinion` — but a dial that raises spend is not: offer your
   dial picks only as an addendum after the proposal, see
-  [references/setup-dialogue.md](https://github.com/sickn33/agentic-awesome-skills/blob/73a0b07d7b048b69e27705f4c619abbd3b17fcb0/skills/delegate-setup/references/setup-dialogue.md).
+  [references/setup-dialogue.md](https://github.com/sickn33/agentic-awesome-skills/blob/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/delegate-setup/references/setup-dialogue.md).
 - **An unanswered question shrinks the map; it never licenses a substitution.** Propose fewer, more
   conservative lanes, name the axis you are blind on (no quota answer → say the map is quota-blind),
   and invite the answer anytime. Re-ask once at most; never backfill silence with priors.
@@ -147,7 +147,7 @@ quality gate, so optimize total cost, not implementer prestige:
   conflicts with.
 
 Question phrasings for the burn/spare and trust interview live in
-[references/setup-dialogue.md](https://github.com/sickn33/agentic-awesome-skills/blob/73a0b07d7b048b69e27705f4c619abbd3b17fcb0/skills/delegate-setup/references/setup-dialogue.md).
+[references/setup-dialogue.md](https://github.com/sickn33/agentic-awesome-skills/blob/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/delegate-setup/references/setup-dialogue.md).
 
 Then propose the lanes. Name them after the work the user described; fall back to `feature`, `tests`,
 `ui`, `fast`, `complex`. Installed implementers only.
@@ -165,12 +165,12 @@ Show:
 picked from model-quality priors is `my opinion` — never present it as something the tooling
 determined, and “installed and authenticated” is capability, not evidence of fit. When a lane’s
 implementer and its dials come from different places, split the label — see
-[references/setup-dialogue.md](https://github.com/sickn33/agentic-awesome-skills/blob/73a0b07d7b048b69e27705f4c619abbd3b17fcb0/skills/delegate-setup/references/setup-dialogue.md).
+[references/setup-dialogue.md](https://github.com/sickn33/agentic-awesome-skills/blob/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/delegate-setup/references/setup-dialogue.md).
 
 Then the **complete** JSON (`version`: `delegate-fleet.v1`). One line of why per lane; flag auth or
 model uncertainty.
 
-Schema and dial table: [references/schema.md](https://github.com/sickn33/agentic-awesome-skills/blob/73a0b07d7b048b69e27705f4c619abbd3b17fcb0/skills/delegate-setup/references/schema.md).
+Schema and dial table: [references/schema.md](https://github.com/sickn33/agentic-awesome-skills/blob/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/delegate-setup/references/schema.md).
 
 ### 4. Scope
 
@@ -191,8 +191,8 @@ JSON** into it with the orchestrator's file-writing tool, and use that populated
 validation/write attempt, whether it succeeds or fails.
 
 ```bash
-node "<skill-dir>/scripts/config.mjs" validate "<lanes-json>"
-node "<skill-dir>/scripts/config.mjs" write --scope global "<lanes-json>"
+node "<reviewed-runtime>/scripts/config.mjs" validate "<lanes-json>"
+node "<reviewed-runtime>/scripts/config.mjs" write --scope global "<lanes-json>"
 # or:  write --scope project --cwd /path/to/repo "<lanes-json>"
 ```
 

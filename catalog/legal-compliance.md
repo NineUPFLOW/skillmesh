@@ -2,7 +2,7 @@
 
 > Contracts, privacy, GDPR, policy drafting and regulatory mapping.
 
-[Back to the catalog](../README.md) · 37 skills
+[Back to the catalog](../README.md) · 39 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -24,11 +24,13 @@
 | [`cross-platform-contract-propagation-audit`](../skills/cross-platform-contract-propagation-audit/SKILL.md) | Use when auditing whether a field, enum, flag, or API contract propagates consistently across storage, services, clients, analytics, and tests. | bulk | 61 | MIT |
 | [`stellar-asset-clawback-compliance`](../skills/stellar-asset-clawback-compliance/SKILL.md) | Regulated Stellar asset clawback architecture register: issuer authorization flags, claimable balance revocations, and regulatory audit trail. | bulk | 60 | MIT |
 | [`stellar-escrow-timelock`](../skills/stellar-escrow-timelock/SKILL.md) | Decentralized conditional escrow and timelock contract register: multi-signature release conditions, clawback expiry, and settlement triggers. | bulk | 60 | MIT |
+| [`eu-einvoicing-en16931-compliance`](../skills/eu-einvoicing-en16931-compliance/SKILL.md) | Audit and convert European EN 16931 B2B e-invoices (Factur-X PDF/A-3, XRechnung 3.0, Peppol BIS 3.0 UBL), EU VAT/VIES Art. 138, and ISO 20022 SEPA pain.001 XML. | bulk | 58 | MIT |
 | [`privacy-mask`](../skills/privacy-mask/SKILL.md) | Mask, redact, anonymize and censor sensitive information (PII) in screenshots and images — phone numbers, emails, IDs, API keys, crypto wallets, credit cards, passwords, and more. | bulk | 56 | MIT |
 | [`repo-foundation`](../skills/repo-foundation/SKILL.md) | Implement features, fixes, modules, contract migrations, and resumed work while preserving user edits and authorized public contracts. | bulk | 56 | MIT |
 | [`akf-trust-metadata`](../skills/akf-trust-metadata/SKILL.md) | The AI native file format. EXIF for AI — stamps every file with trust scores, source provenance, and compliance metadata. Embeds into 20+ formats (DOCX, PDF, images, code). EU AI A | bulk | 55 | MIT |
 | [`invariant-guard`](../skills/invariant-guard/SKILL.md) | Correctness-first: forces writing the function contract, loop invariant, termination argument, and edge cases BEFORE code. Catches Boyer-Moore, leftmost binary search, QuickSelect | bulk | 55 | Apache-2.0 |
 | [`eu-uk-gmp-inspection-readiness`](../skills/eu-uk-gmp-inspection-readiness/SKILL.md) | Prepare for EU EudraGMDP and UK MHRA GMP inspections, screen supplier sites against active EEA/UK Statements of Non-Compliance, and organize QP Annex 16 and Annex 1/11/15 CAPA read | bulk | 54 | MIT |
+| [`eu-web-compliance`](../skills/eu-web-compliance/SKILL.md) | Heuristic static scanner and implementation patterns for Next.js, React, and HTML frontends targeting GDPR/CNIL consent gating, EAA/WCAG 2.1 AA, and EU legal footers. | bulk | 54 | MIT |
 | [`fda-crl-pai-cmc-readiness`](../skills/fda-crl-pai-cmc-readiness/SKILL.md) | Benchmark FDA Pre-Approval Inspection (PAI) and CMC rejection risks against 467 official openFDA NDA and BLA Complete Response Letters to prepare QA, CMC, and MSAT teams before fil | bulk | 54 | MIT |
 | [`fda-food-safety-auditor`](../skills/fda-food-safety-auditor/SKILL.md) | Expert AI auditor for FDA Food Safety (FSMA), HACCP, and PCQI compliance. Reviews food facility records and preventive controls. | bulk | 54 | MIT |
 | [`fda-medtech-compliance-auditor`](../skills/fda-medtech-compliance-auditor/SKILL.md) | Expert AI auditor for Medical Device (SaMD) compliance, IEC 62304, and 21 CFR Part 820. Reviews DHFs, technical files, and software validation. | bulk | 54 | MIT |

@@ -2,7 +2,7 @@
 
 > Image generation, editing, video production, animation and audio.
 
-[Back to the catalog](../README.md) · 108 skills
+[Back to the catalog](../README.md) · 113 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -67,6 +67,7 @@
 | [`remotion-create`](../skills/remotion-create/SKILL.md) | Create a new Remotion video | bulk | 60 | MIT |
 | [`suno-lyrics-to-song`](../skills/suno-lyrics-to-song/SKILL.md) | Install and use the official Lyrics to Song package, pinned by digest, for paid hosted work on the Beatra service. | bulk | 60 | MIT-0 |
 | [`talking-avatar-video`](../skills/talking-avatar-video/SKILL.md) | Install and use the official Talking Avatar Video package, pinned by digest, for paid hosted work on the Beatra service. | bulk | 60 | MIT-0 |
+| [`video-annotator`](../skills/video-annotator/SKILL.md) | Local frame-accurate video review workbench over stdio MCP (pinned by commit): draw boxes, target moves, arrows, or ranges, verify v1 vs v2 pixel diffs, run FFmpeg QC, and export E | bulk | 60 | MIT |
 | [`videodb`](../skills/videodb/SKILL.md) | Video and audio perception, indexing, and editing. Ingest files/URLs/live streams, build visual/spoken indexes, search with timestamps, edit timelines, add overlays/subtitles, gene | bulk | 60 | MIT |
 | [`videodb-skills`](../skills/videodb-skills/SKILL.md) | Upload, stream, search, edit, transcribe, and generate AI video and audio using the VideoDB SDK. | bulk | 60 | MIT |
 | [`viral-video-teardown-remake`](../skills/viral-video-teardown-remake/SKILL.md) | Install and use the official Viral Video Remake package, pinned by digest, for paid hosted work on the Beatra service. | bulk | 60 | MIT-0 |
@@ -88,6 +89,7 @@
 | [`generate-nanobanana`](../skills/generate-nanobanana/SKILL.md) | Generate and edit images/video with Google's Gemini media models (Nano Banana 2/Pro, Gemini Omni Flash), with cost-approval gates, reference-image support, and a prompt/output log | bulk | 56 | MIT |
 | [`imagera-media`](../skills/imagera-media/SKILL.md) | Generate or edit images, video clips, voiceovers and music through the hosted Imagera MCP server, quoting the credit cost and getting approval before each paid call. | bulk | 56 | MIT |
 | [`sfxmint`](../skills/sfxmint/SKILL.md) | Find and add free CC0 sound effects to an app, game or video by event, set or description over a keyless API or MCP; generate a missing sound with an API key. | bulk | 56 | CC0-1.0 |
+| [`vidnavigator-watch`](../skills/vidnavigator-watch/SKILL.md) | Watch an online video by link: read what it says and shows, scene by scene with on-screen text, and answer with timestamps. YouTube, TikTok, Instagram, X and more. | bulk | 56 | MIT |
 | [`ai-studio-image`](../skills/ai-studio-image/SKILL.md) | Geracao de imagens humanizadas via Google AI Studio (Gemini). Fotos realistas estilo influencer ou educacional com iluminacao natural e imperfeicoes sutis. | bulk | 55 | MIT |
 | [`animated-github-profile`](../skills/animated-github-profile/SKILL.md) | Build high-impact, animated GitHub profile READMEs that play like mini-movies using pure SVG, CSS, and SMIL animations. Covers dark/light theme switching, swinging lanyard ID badge | bulk | 55 | MIT |
 | [`atlas-cloud-media`](../skills/atlas-cloud-media/SKILL.md) | Generate Atlas Cloud images and videos through its asynchronous media API with schema-first model selection and credential-safe polling. | bulk | 55 | MIT |
@@ -95,9 +97,12 @@
 | [`image-studio`](../skills/image-studio/SKILL.md) | Studio de geracao de imagens inteligente — roteamento automatico entre ai-studio-image (fotos humanizadas/influencer) e stability-ai (arte/ ilustracao/edicao). Detecta o tipo de im | bulk | 55 | MIT |
 | [`youtube-notetaker`](../skills/youtube-notetaker/SKILL.md) | Turn YouTube talks into local study notes with slides, transcripts, editable annotations, and a markdown-backed viewer. | bulk | 55 | MIT |
 | [`ai-video-pricing`](../skills/ai-video-pricing/SKILL.md) | Query live AI video model pricing, direct API floors, and 1x-3x retry-adjusted cost-per-clip budgets using AIVideoWatch MCP or REST API. | bulk | 54 | CC-BY-4.0 |
+| [`cutline-drops`](../skills/cutline-drops/SKILL.md) | Check public short-video metrics, flag unusual engagement and estimate clipping payouts with Cutline MCP. Paid x402 verification requires explicit approval. | bulk | 54 | MIT |
 | [`threejs-animation`](../skills/threejs-animation/SKILL.md) | Three.js animation - keyframe animation, skeletal animation, morph targets, animation mixing. Use when animating objects, playing GLTF animations, creating procedural motion, or bl | bulk | 54 | MIT |
+| [`vidmoat-editing`](../skills/vidmoat-editing/SKILL.md) | Edit existing footage on a hosted Vidmoat timeline over MCP, adjust pacing, captions, motion and sound, then verify the saved edit against the brief. | bulk | 54 | CC-BY-4.0 |
 | [`watch-igaming`](../skills/watch-igaming/SKILL.md) | Reviews a video link or local screen recording from transcript and scene-change frames matched by timecode, then returns a review, QA table, UX audit, comparison or minutes. | bulk | 54 | MIT |
 | [`web-media-getter`](../skills/web-media-getter/SKILL.md) | One query across free image / video / GIF APIs (stock + historical/archival + GIF engines), returning normalized, license-tagged results with optional top-K download + attribution | bulk | 54 | MIT |
+| [`whisperx-diarized-captions`](../skills/whisperx-diarized-captions/SKILL.md) | Run WhisperX (BSD-2-Clause) locally for forced phoneme word-level alignment and pyannote speaker diarization, generating speaker-labeled 9:16 safe-zone ASS/SRT captions with FFmpeg | bulk | 54 | MIT |
 | [`hugging-face-vision-trainer`](../skills/hugging-face-vision-trainer/SKILL.md) | Train object detection, image classification, and SAM or SAM2 segmentation models locally or on Hugging Face Jobs, with bounded dataset pilots and explicit artifact persistence. | bulk | 53 | Apache-2.0 |
 | [`animejs-animation`](../skills/animejs-animation/SKILL.md) | Advanced JavaScript animation library skill for creating complex, high-performance web animations. | bulk | 52 | MIT |
 | [`lanshu-create-ai-presenter-video`](../skills/lanshu-create-ai-presenter-video/SKILL.md) | Turn a topic or script into a publish-ready explainer video, led by an AI presenter or performed in one of twelve styled explainer looks. | bulk | 52 | MIT |

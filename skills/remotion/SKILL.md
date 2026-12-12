@@ -8,13 +8,13 @@ metadata:
   origin: upstream
   source: davila7/claude-code-templates
   source_path: cli-tool/components/skills/video/remotion/SKILL.md
-  source_commit: e0013f8d5b2527f66e2ca2cc7c279328b65fbd64
-  source_url: "https://github.com/davila7/claude-code-templates/tree/e0013f8d5b2527f66e2ca2cc7c279328b65fbd64/cli-tool/components/skills/video/remotion"
+  source_commit: 358f57a886173611e4b32bcfb15f27328f20ec76
+  source_url: "https://github.com/davila7/claude-code-templates/tree/358f57a886173611e4b32bcfb15f27328f20ec76/cli-tool/components/skills/video/remotion"
   upstream_name: remotion
   upstream_license: MIT
   attribution: davila7
   tier: community
-  synced_at: "2026-12-11T19:19:43Z"
+  synced_at: "2026-12-12T07:40:57Z"
   upstream_tags: Video, React, Animation, Remotion, Composition, Media, 3D, Audio, Captions, Charts, Lottie, Tailwind
 ---
 
@@ -60,50 +60,50 @@ Remotion allows you to create videos using:
 Read individual rule files for detailed explanations and code examples:
 
 ### Core Animation & Timing
-- **[references/animations.md](https://github.com/davila7/claude-code-templates/blob/e0013f8d5b2527f66e2ca2cc7c279328b65fbd64/cli-tool/components/skills/video/remotion/references/animations.md)** - Fundamental animation techniques for Remotion
-- **[references/timing.md](https://github.com/davila7/claude-code-templates/blob/e0013f8d5b2527f66e2ca2cc7c279328b65fbd64/cli-tool/components/skills/video/remotion/references/timing.md)** - Interpolation curves: linear, easing, spring animations
-- **[references/sequencing.md](https://github.com/davila7/claude-code-templates/blob/e0013f8d5b2527f66e2ca2cc7c279328b65fbd64/cli-tool/components/skills/video/remotion/references/sequencing.md)** - Delay, trim, and limit duration of items
-- **[references/trimming.md](https://github.com/davila7/claude-code-templates/blob/e0013f8d5b2527f66e2ca2cc7c279328b65fbd64/cli-tool/components/skills/video/remotion/references/trimming.md)** - Cut the beginning or end of animations
+- **[references/animations.md](https://github.com/davila7/claude-code-templates/blob/358f57a886173611e4b32bcfb15f27328f20ec76/cli-tool/components/skills/video/remotion/references/animations.md)** - Fundamental animation techniques for Remotion
+- **[references/timing.md](https://github.com/davila7/claude-code-templates/blob/358f57a886173611e4b32bcfb15f27328f20ec76/cli-tool/components/skills/video/remotion/references/timing.md)** - Interpolation curves: linear, easing, spring animations
+- **[references/sequencing.md](https://github.com/davila7/claude-code-templates/blob/358f57a886173611e4b32bcfb15f27328f20ec76/cli-tool/components/skills/video/remotion/references/sequencing.md)** - Delay, trim, and limit duration of items
+- **[references/trimming.md](https://github.com/davila7/claude-code-templates/blob/358f57a886173611e4b32bcfb15f27328f20ec76/cli-tool/components/skills/video/remotion/references/trimming.md)** - Cut the beginning or end of animations
 
 ### Compositions & Metadata
-- **[references/compositions.md](https://github.com/davila7/claude-code-templates/blob/e0013f8d5b2527f66e2ca2cc7c279328b65fbd64/cli-tool/components/skills/video/remotion/references/compositions.md)** - Defining compositions, stills, folders, default props
-- **[references/calculate-metadata.md](https://github.com/davila7/claude-code-templates/blob/e0013f8d5b2527f66e2ca2cc7c279328b65fbd64/cli-tool/components/skills/video/remotion/references/calculate-metadata.md)** - Dynamically set composition duration, dimensions, and props
+- **[references/compositions.md](https://github.com/davila7/claude-code-templates/blob/358f57a886173611e4b32bcfb15f27328f20ec76/cli-tool/components/skills/video/remotion/references/compositions.md)** - Defining compositions, stills, folders, default props
+- **[references/calculate-metadata.md](https://github.com/davila7/claude-code-templates/blob/358f57a886173611e4b32bcfb15f27328f20ec76/cli-tool/components/skills/video/remotion/references/calculate-metadata.md)** - Dynamically set composition duration, dimensions, and props
 
 ### Assets & Media
-- **[references/assets.md](https://github.com/davila7/claude-code-templates/blob/e0013f8d5b2527f66e2ca2cc7c279328b65fbd64/cli-tool/components/skills/video/remotion/references/assets.md)** - Importing images, videos, audio, and fonts
-- **[references/images.md](https://github.com/davila7/claude-code-templates/blob/e0013f8d5b2527f66e2ca2cc7c279328b65fbd64/cli-tool/components/skills/video/remotion/references/images.md)** - Embedding images using the Img component
-- **[references/videos.md](https://github.com/davila7/claude-code-templates/blob/e0013f8d5b2527f66e2ca2cc7c279328b65fbd64/cli-tool/components/skills/video/remotion/references/videos.md)** - Embedding videos with trimming, volume, speed, looping, pitch
-- **[references/audio.md](https://github.com/davila7/claude-code-templates/blob/e0013f8d5b2527f66e2ca2cc7c279328b65fbd64/cli-tool/components/skills/video/remotion/references/audio.md)** - Using audio and sound with trimming, volume, speed, pitch
-- **[references/gifs.md](https://github.com/davila7/claude-code-templates/blob/e0013f8d5b2527f66e2ca2cc7c279328b65fbd64/cli-tool/components/skills/video/remotion/references/gifs.md)** - Displaying GIFs synchronized with timeline
+- **[references/assets.md](https://github.com/davila7/claude-code-templates/blob/358f57a886173611e4b32bcfb15f27328f20ec76/cli-tool/components/skills/video/remotion/references/assets.md)** - Importing images, videos, audio, and fonts
+- **[references/images.md](https://github.com/davila7/claude-code-templates/blob/358f57a886173611e4b32bcfb15f27328f20ec76/cli-tool/components/skills/video/remotion/references/images.md)** - Embedding images using the Img component
+- **[references/videos.md](https://github.com/davila7/claude-code-templates/blob/358f57a886173611e4b32bcfb15f27328f20ec76/cli-tool/components/skills/video/remotion/references/videos.md)** - Embedding videos with trimming, volume, speed, looping, pitch
+- **[references/audio.md](https://github.com/davila7/claude-code-templates/blob/358f57a886173611e4b32bcfb15f27328f20ec76/cli-tool/components/skills/video/remotion/references/audio.md)** - Using audio and sound with trimming, volume, speed, pitch
+- **[references/gifs.md](https://github.com/davila7/claude-code-templates/blob/358f57a886173611e4b32bcfb15f27328f20ec76/cli-tool/components/skills/video/remotion/references/gifs.md)** - Displaying GIFs synchronized with timeline
 
 ### Text & Typography
-- **[references/text-animations.md](https://github.com/davila7/claude-code-templates/blob/e0013f8d5b2527f66e2ca2cc7c279328b65fbd64/cli-tool/components/skills/video/remotion/references/text-animations.md)** - Typography and text animation patterns
-- **[references/measuring-text.md](https://github.com/davila7/claude-code-templates/blob/e0013f8d5b2527f66e2ca2cc7c279328b65fbd64/cli-tool/components/skills/video/remotion/references/measuring-text.md)** - Measuring text dimensions, fitting text, checking overflow
-- **[references/fonts.md](https://github.com/davila7/claude-code-templates/blob/e0013f8d5b2527f66e2ca2cc7c279328b65fbd64/cli-tool/components/skills/video/remotion/references/fonts.md)** - Loading Google Fonts and local fonts
+- **[references/text-animations.md](https://github.com/davila7/claude-code-templates/blob/358f57a886173611e4b32bcfb15f27328f20ec76/cli-tool/components/skills/video/remotion/references/text-animations.md)** - Typography and text animation patterns
+- **[references/measuring-text.md](https://github.com/davila7/claude-code-templates/blob/358f57a886173611e4b32bcfb15f27328f20ec76/cli-tool/components/skills/video/remotion/references/measuring-text.md)** - Measuring text dimensions, fitting text, checking overflow
+- **[references/fonts.md](https://github.com/davila7/claude-code-templates/blob/358f57a886173611e4b32bcfb15f27328f20ec76/cli-tool/components/skills/video/remotion/references/fonts.md)** - Loading Google Fonts and local fonts
 
 ### Captions & Transcription
-- **[references/display-captions.md](https://github.com/davila7/claude-code-templates/blob/e0013f8d5b2527f66e2ca2cc7c279328b65fbd64/cli-tool/components/skills/video/remotion/references/display-captions.md)** - Displaying captions with TikTok-style pages and word highlighting
-- **[references/import-srt-captions.md](https://github.com/davila7/claude-code-templates/blob/e0013f8d5b2527f66e2ca2cc7c279328b65fbd64/cli-tool/components/skills/video/remotion/references/import-srt-captions.md)** - Importing .srt subtitle files using @remotion/captions
-- **[references/transcribe-captions.md](https://github.com/davila7/claude-code-templates/blob/e0013f8d5b2527f66e2ca2cc7c279328b65fbd64/cli-tool/components/skills/video/remotion/references/transcribe-captions.md)** - Transcribing audio to generate captions
+- **[references/display-captions.md](https://github.com/davila7/claude-code-templates/blob/358f57a886173611e4b32bcfb15f27328f20ec76/cli-tool/components/skills/video/remotion/references/display-captions.md)** - Displaying captions with TikTok-style pages and word highlighting
+- **[references/import-srt-captions.md](https://github.com/davila7/claude-code-templates/blob/358f57a886173611e4b32bcfb15f27328f20ec76/cli-tool/components/skills/video/remotion/references/import-srt-captions.md)** - Importing .srt subtitle files using @remotion/captions
+- **[references/transcribe-captions.md](https://github.com/davila7/claude-code-templates/blob/358f57a886173611e4b32bcfb15f27328f20ec76/cli-tool/components/skills/video/remotion/references/transcribe-captions.md)** - Transcribing audio to generate captions
 
 ### Data Visualization
-- **[references/charts.md](https://github.com/davila7/claude-code-templates/blob/e0013f8d5b2527f66e2ca2cc7c279328b65fbd64/cli-tool/components/skills/video/remotion/references/charts.md)** - Chart and data visualization patterns
+- **[references/charts.md](https://github.com/davila7/claude-code-templates/blob/358f57a886173611e4b32bcfb15f27328f20ec76/cli-tool/components/skills/video/remotion/references/charts.md)** - Chart and data visualization patterns
 
 ### Advanced Features
-- **[references/3d.md](https://github.com/davila7/claude-code-templates/blob/e0013f8d5b2527f66e2ca2cc7c279328b65fbd64/cli-tool/components/skills/video/remotion/references/3d.md)** - 3D content using Three.js and React Three Fiber
-- **[references/lottie.md](https://github.com/davila7/claude-code-templates/blob/e0013f8d5b2527f66e2ca2cc7c279328b65fbd64/cli-tool/components/skills/video/remotion/references/lottie.md)** - Embedding Lottie animations
-- **[references/transitions.md](https://github.com/davila7/claude-code-templates/blob/e0013f8d5b2527f66e2ca2cc7c279328b65fbd64/cli-tool/components/skills/video/remotion/references/transitions.md)** - Scene transition patterns
+- **[references/3d.md](https://github.com/davila7/claude-code-templates/blob/358f57a886173611e4b32bcfb15f27328f20ec76/cli-tool/components/skills/video/remotion/references/3d.md)** - 3D content using Three.js and React Three Fiber
+- **[references/lottie.md](https://github.com/davila7/claude-code-templates/blob/358f57a886173611e4b32bcfb15f27328f20ec76/cli-tool/components/skills/video/remotion/references/lottie.md)** - Embedding Lottie animations
+- **[references/transitions.md](https://github.com/davila7/claude-code-templates/blob/358f57a886173611e4b32bcfb15f27328f20ec76/cli-tool/components/skills/video/remotion/references/transitions.md)** - Scene transition patterns
 
 ### Styling & Layout
-- **[references/tailwind.md](https://github.com/davila7/claude-code-templates/blob/e0013f8d5b2527f66e2ca2cc7c279328b65fbd64/cli-tool/components/skills/video/remotion/references/tailwind.md)** - Using TailwindCSS in Remotion
-- **[references/measuring-dom-nodes.md](https://github.com/davila7/claude-code-templates/blob/e0013f8d5b2527f66e2ca2cc7c279328b65fbd64/cli-tool/components/skills/video/remotion/references/measuring-dom-nodes.md)** - Measuring DOM element dimensions
+- **[references/tailwind.md](https://github.com/davila7/claude-code-templates/blob/358f57a886173611e4b32bcfb15f27328f20ec76/cli-tool/components/skills/video/remotion/references/tailwind.md)** - Using TailwindCSS in Remotion
+- **[references/measuring-dom-nodes.md](https://github.com/davila7/claude-code-templates/blob/358f57a886173611e4b32bcfb15f27328f20ec76/cli-tool/components/skills/video/remotion/references/measuring-dom-nodes.md)** - Measuring DOM element dimensions
 
 ### Media Processing (Mediabunny)
-- **[references/can-decode.md](https://github.com/davila7/claude-code-templates/blob/e0013f8d5b2527f66e2ca2cc7c279328b65fbd64/cli-tool/components/skills/video/remotion/references/can-decode.md)** - Check if a video can be decoded by the browser
-- **[references/extract-frames.md](https://github.com/davila7/claude-code-templates/blob/e0013f8d5b2527f66e2ca2cc7c279328b65fbd64/cli-tool/components/skills/video/remotion/references/extract-frames.md)** - Extract frames from videos at specific timestamps
-- **[references/get-audio-duration.md](https://github.com/davila7/claude-code-templates/blob/e0013f8d5b2527f66e2ca2cc7c279328b65fbd64/cli-tool/components/skills/video/remotion/references/get-audio-duration.md)** - Getting the duration of an audio file
-- **[references/get-video-dimensions.md](https://github.com/davila7/claude-code-templates/blob/e0013f8d5b2527f66e2ca2cc7c279328b65fbd64/cli-tool/components/skills/video/remotion/references/get-video-dimensions.md)** - Getting the width and height of a video file
-- **[references/get-video-duration.md](https://github.com/davila7/claude-code-templates/blob/e0013f8d5b2527f66e2ca2cc7c279328b65fbd64/cli-tool/components/skills/video/remotion/references/get-video-duration.md)** - Getting the duration of a video file
+- **[references/can-decode.md](https://github.com/davila7/claude-code-templates/blob/358f57a886173611e4b32bcfb15f27328f20ec76/cli-tool/components/skills/video/remotion/references/can-decode.md)** - Check if a video can be decoded by the browser
+- **[references/extract-frames.md](https://github.com/davila7/claude-code-templates/blob/358f57a886173611e4b32bcfb15f27328f20ec76/cli-tool/components/skills/video/remotion/references/extract-frames.md)** - Extract frames from videos at specific timestamps
+- **[references/get-audio-duration.md](https://github.com/davila7/claude-code-templates/blob/358f57a886173611e4b32bcfb15f27328f20ec76/cli-tool/components/skills/video/remotion/references/get-audio-duration.md)** - Getting the duration of an audio file
+- **[references/get-video-dimensions.md](https://github.com/davila7/claude-code-templates/blob/358f57a886173611e4b32bcfb15f27328f20ec76/cli-tool/components/skills/video/remotion/references/get-video-dimensions.md)** - Getting the width and height of a video file
+- **[references/get-video-duration.md](https://github.com/davila7/claude-code-templates/blob/358f57a886173611e4b32bcfb15f27328f20ec76/cli-tool/components/skills/video/remotion/references/get-video-duration.md)** - Getting the duration of a video file
 
 ## Quick Start Example
 

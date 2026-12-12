@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/development/observability-engineer/SKILL.md",
-  "source_commit": "e0013f8d5b2527f66e2ca2cc7c279328b65fbd64",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/e0013f8d5b2527f66e2ca2cc7c279328b65fbd64/cli-tool/components/skills/development/observability-engineer",
+  "source_commit": "358f57a886173611e4b32bcfb15f27328f20ec76",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/358f57a886173611e4b32bcfb15f27328f20ec76/cli-tool/components/skills/development/observability-engineer",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "observability-engineer",
-  "digest": "4689a9e71f5e58c4fa439291add65f98398de8eae3c58147c40e20385f04900f",
+  "digest": "f16487de70cb78e898a3c23ff0630a11bf4e5bdff1458ba133d0592329c22d6c",
   "support_files": [],
-  "synced_at": "2026-12-11T19:19:59Z"
+  "synced_at": "2026-12-12T07:41:36Z"
 }

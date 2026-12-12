@@ -10,13 +10,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/analytics-product/SKILL.md
-  source_commit: 73a0b07d7b048b69e27705f4c619abbd3b17fcb0
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/73a0b07d7b048b69e27705f4c619abbd3b17fcb0/skills/analytics-product"
+  source_commit: 9291f6b905c9a1743dbfed38af174dec1a8e722d
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/analytics-product"
   upstream_name: analytics-product
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-11T07:37:19Z"
+  synced_at: "2026-12-12T07:41:17Z"
   upstream_tags: analytics, product, metrics, posthog, mixpanel
 ---
 
@@ -174,6 +174,8 @@ def calculate_cohort_retention(events_df):
 
     return retention
 ```
+
+Depois da tabela, enumere todas as semanas desde a semana 0 ate o horizonte pedido, inclusive colunas ausentes. Para cada cohort com base positiva, use o total inicial da semana 0. Preencha uma celula ausente com zero somente se a semana estiver encerrada e a coleta completa. Mantenha semanas abertas ou sem cobertura como indisponiveis. Exemplo: se nenhum dos 10 usuarios voltou na semana 1 completa, reporte 0/10. Para uma cohort que ainda esta na semana 0, deixe a semana 1 pendente.
 
 ## Faixas ilustrativas de retencao (nao sao benchmarks de mercado)
 

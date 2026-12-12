@@ -4,13 +4,13 @@
   "source_id": "superpowers",
   "source": "obra/superpowers",
   "source_path": "skills/dispatching-parallel-agents/SKILL.md",
-  "source_commit": "22f0b463e7a5e579904dd6211a520321035526f7",
-  "source_url": "https://github.com/obra/superpowers/tree/22f0b463e7a5e579904dd6211a520321035526f7/skills/dispatching-parallel-agents",
+  "source_commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
+  "source_url": "https://github.com/obra/superpowers/tree/522986dabe61efd8bee711a6ffe30df679cf6195/skills/dispatching-parallel-agents",
   "license": "MIT",
   "attribution": "Jesse Vincent (obra)",
   "tier": "core",
   "upstream_name": "dispatching-parallel-agents",
-  "digest": "21a021bbcde2c62da00a43ed9c9e111fc656c066fb31a532286b6de9c4db414f",
+  "digest": "900990ba9f191da75826d8c56c3a76dd47aba1d1eb5d1c746dfd20e7a3a5714e",
   "support_files": [],
-  "synced_at": "2026-12-01T11:28:34Z"
+  "synced_at": "2026-12-12T07:41:29Z"
 }

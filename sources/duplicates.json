@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T21:17:42Z",
+  "generated_at": "2026-12-12T07:41:49Z",
   "duplicates": [
     {
       "slug": "3d-web-experience",
@@ -2315,6 +2315,12 @@
       "slug": "ponytail-review",
       "kept": "DietrichGebert/ponytail:.openclaw/skills/ponytail-review/SKILL.md",
       "dropped": "DietrichGebert/ponytail:skills/ponytail-review/SKILL.md",
+      "same_content": false
+    },
+    {
+      "slug": "ponytail-task-to-pr",
+      "kept": "DietrichGebert/ponytail:.openclaw/skills/ponytail-task-to-pr/SKILL.md",
+      "dropped": "DietrichGebert/ponytail:skills/ponytail-task-to-pr/SKILL.md",
       "same_content": false
     },
     {

@@ -1,0 +1,16 @@
+{
+  "id": "video-annotator",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/video-annotator/SKILL.md",
+  "source_commit": "9291f6b905c9a1743dbfed38af174dec1a8e722d",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/9291f6b905c9a1743dbfed38af174dec1a8e722d/skills/video-annotator",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "video-annotator",
+  "digest": "37c5638bf5e83ae52ff979746448c8df51c65b58b309a03261f27acd7f651571",
+  "support_files": [],
+  "synced_at": "2026-12-12T07:41:48Z"
+}
