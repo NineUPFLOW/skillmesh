@@ -15,13 +15,13 @@ metadata:
   origin: upstream
   source: garrytan/gstack
   source_path: benchmark/SKILL.md
-  source_commit: ec8f2bab52d6a7708b767e4d2160c7acd2b71a8e
-  source_url: "https://github.com/garrytan/gstack/tree/ec8f2bab52d6a7708b767e4d2160c7acd2b71a8e/benchmark"
+  source_commit: 1c17151f1136a4f917f1d524a81814058ca21ff6
+  source_url: "https://github.com/garrytan/gstack/tree/1c17151f1136a4f917f1d524a81814058ca21ff6/benchmark"
   upstream_name: benchmark
   upstream_license: MIT
   attribution: garrytan
   tier: auto
-  synced_at: "2026-12-12T17:58:51Z"
+  synced_at: "2026-12-12T18:27:36Z"
   upstream_tags: web performance benchmark, check page speed, detect page performance regression
 ---
 

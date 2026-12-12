@@ -4,13 +4,13 @@
   "source_id": "thedotmack-claude-mem",
   "source": "thedotmack/claude-mem",
   "source_path": "plugin/skills/learn-codebase/SKILL.md",
-  "source_commit": "862e5fbc288886bffa91efa26ccb77d8271274f1",
-  "source_url": "https://github.com/thedotmack/claude-mem/tree/862e5fbc288886bffa91efa26ccb77d8271274f1/plugin/skills/learn-codebase",
+  "source_commit": "f00fe2a6e3ab3af07d4aeed5ab1da8f8b93030ee",
+  "source_url": "https://github.com/thedotmack/claude-mem/tree/f00fe2a6e3ab3af07d4aeed5ab1da8f8b93030ee/plugin/skills/learn-codebase",
   "license": "Apache-2.0",
   "attribution": "thedotmack",
   "tier": "auto",
   "upstream_name": "learn-codebase",
-  "digest": "2a11f9f2201429322bfce060590cbca21c14fcaa243e59f37326591739c813f1",
+  "digest": "7ae421a3987d772dd86c5a74fb8223356612bf19c3b891e8393bdb5777b84f98",
   "support_files": [],
-  "synced_at": "2026-12-12T17:59:06Z"
+  "synced_at": "2026-12-12T18:27:39Z"
 }
