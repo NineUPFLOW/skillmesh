@@ -4,13 +4,13 @@
   "source_id": "agentic-awesome-skills",
   "source": "sickn33/agentic-awesome-skills",
   "source_path": "skills/azure-mgmt-botservice-dotnet/SKILL.md",
-  "source_commit": "7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/azure-mgmt-botservice-dotnet",
+  "source_commit": "8305ffe578134ffe9630bf7c366bb100742c77cc",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/8305ffe578134ffe9630bf7c366bb100742c77cc/skills/azure-mgmt-botservice-dotnet",
   "license": "MIT",
   "attribution": "sickn33 / AAS contributors",
   "tier": "bulk",
   "upstream_name": "azure-mgmt-botservice-dotnet",
-  "digest": "985d6c5d394ca00e3f22b5da32b82a03f07d8205fa3f43fbe4bfa324b2a79b82",
+  "digest": "dfe4dee7ae9ec67daf160e1a64b5c083e8fc208dfa9b686d112f52025d872f5a",
   "support_files": [],
-  "synced_at": "2026-12-12T17:58:57Z"
+  "synced_at": "2026-12-13T05:57:16Z"
 }

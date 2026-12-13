@@ -4,13 +4,13 @@
   "source_id": "agentic-awesome-skills",
   "source": "sickn33/agentic-awesome-skills",
   "source_path": "skills/azure-monitor-opentelemetry-py/SKILL.md",
-  "source_commit": "7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/azure-monitor-opentelemetry-py",
+  "source_commit": "8305ffe578134ffe9630bf7c366bb100742c77cc",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/8305ffe578134ffe9630bf7c366bb100742c77cc/skills/azure-monitor-opentelemetry-py",
   "license": "MIT",
   "attribution": "sickn33 / AAS contributors",
   "tier": "bulk",
   "upstream_name": "azure-monitor-opentelemetry-py",
-  "digest": "8564c02cab5e63219117a4dbbee0eb653833c6be0f16c25cd0a76ce9bf80994f",
+  "digest": "8fb9845b200e6fc6786e4aa4f435860c1fb1f803940c455c309adcb66dc62435",
   "support_files": [],
-  "synced_at": "2026-12-12T17:58:57Z"
+  "synced_at": "2026-12-13T05:57:16Z"
 }

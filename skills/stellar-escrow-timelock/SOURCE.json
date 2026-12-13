@@ -4,13 +4,13 @@
   "source_id": "agentic-awesome-skills",
   "source": "sickn33/agentic-awesome-skills",
   "source_path": "skills/stellar-escrow-timelock/SKILL.md",
-  "source_commit": "7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/stellar-escrow-timelock",
+  "source_commit": "8305ffe578134ffe9630bf7c366bb100742c77cc",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/8305ffe578134ffe9630bf7c366bb100742c77cc/skills/stellar-escrow-timelock",
   "license": "MIT",
   "attribution": "sickn33 / AAS contributors",
   "tier": "bulk",
   "upstream_name": "stellar-escrow-timelock",
-  "digest": "a4d7f152727784d0b4be8684af7a597305f81db56af400865a6abfa776983e1c",
+  "digest": "42de59ca377b18d7bd3ea30128ddea8fee095423714fcb4156d1ecca2d56b4ab",
   "support_files": [],
-  "synced_at": "2026-12-12T17:59:18Z"
+  "synced_at": "2026-12-13T05:57:18Z"
 }

@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/workflow-automation/slack-automation/SKILL.md",
-  "source_commit": "bf08a3410c4c0f1c66effe21bb6c7902cbd5da46",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/bf08a3410c4c0f1c66effe21bb6c7902cbd5da46/cli-tool/components/skills/workflow-automation/slack-automation",
+  "source_commit": "4cf8d5081e80e273b2fc844120bd90a441eea0ea",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/4cf8d5081e80e273b2fc844120bd90a441eea0ea/cli-tool/components/skills/workflow-automation/slack-automation",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "slack-automation",
-  "digest": "34c177547a0d5ab0871ac4e2f1d54d19e7f96d0d876a13518da32ed7f6d48fe3",
+  "digest": "63299bbd8b28963c4b72f662f4ca7ad5f18356453148d8ea01ab98ce2d54e02d",
   "support_files": [],
-  "synced_at": "2026-12-12T21:17:41Z"
+  "synced_at": "2026-12-13T05:57:18Z"
 }

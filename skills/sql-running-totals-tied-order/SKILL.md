@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/sql-running-totals-tied-order/SKILL.md
-  source_commit: 7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/sql-running-totals-tied-order"
+  source_commit: 8305ffe578134ffe9630bf7c366bb100742c77cc
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/8305ffe578134ffe9630bf7c366bb100742c77cc/skills/sql-running-totals-tied-order"
   upstream_name: sql-running-totals-tied-order
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-12T17:58:47Z"
+  synced_at: "2026-12-13T05:57:09Z"
   upstream_category: development
   upstream_tags: sql, analytics, window-functions, testing
 ---
@@ -54,7 +54,7 @@ Compare exact expected values for the first and second events in a tie, includin
 
 ## Examples
 
-An account starts at 100 and has a debit of 15 followed by a credit of 25 at the same timestamp. The expected per-event balances are 85 and 110. A window ordered only by timestamp can produce 110 for both. Run the [worked SQLite example](https://github.com/sickn33/agentic-awesome-skills/blob/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/sql-running-totals-tied-order/references/verify-running-totals.md) to distinguish the two contracts.
+An account starts at 100 and has a debit of 15 followed by a credit of 25 at the same timestamp. The expected per-event balances are 85 and 110. A window ordered only by timestamp can produce 110 for both. Run the [worked SQLite example](https://github.com/sickn33/agentic-awesome-skills/blob/8305ffe578134ffe9630bf7c366bb100742c77cc/skills/sql-running-totals-tied-order/references/verify-running-totals.md) to distinguish the two contracts.
 
 ## Limitations
 

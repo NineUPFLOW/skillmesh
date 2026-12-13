@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/rust-tokio-notify-waiter-registration/SKILL.md
-  source_commit: 7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/rust-tokio-notify-waiter-registration"
+  source_commit: 8305ffe578134ffe9630bf7c366bb100742c77cc
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/8305ffe578134ffe9630bf7c366bb100742c77cc/skills/rust-tokio-notify-waiter-registration"
   upstream_name: rust-tokio-notify-waiter-registration
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-12T17:58:47Z"
+  synced_at: "2026-12-13T05:57:09Z"
   upstream_category: development
   upstream_tags: rust, tokio, notify, concurrency, testing
 ---
@@ -44,7 +44,7 @@ metadata:
 
 ## Example
 
-Run [Register before checking the queue](https://github.com/sickn33/agentic-awesome-skills/blob/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/rust-tokio-notify-waiter-registration/references/register-before-checking-the-queue.md). The explicit poll sequence reproduces a waiter stranded with queued work. The corrected sequence and receive loop deliver both values.
+Run [Register before checking the queue](https://github.com/sickn33/agentic-awesome-skills/blob/8305ffe578134ffe9630bf7c366bb100742c77cc/skills/rust-tokio-notify-waiter-registration/references/register-before-checking-the-queue.md). The explicit poll sequence reproduces a waiter stranded with queued work. The corrected sequence and receive loop deliver both values.
 
 ## Limitations
 

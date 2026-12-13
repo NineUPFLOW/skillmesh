@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/kubernetes-pdb-eviction-feasibility-review/SKILL.md
-  source_commit: 7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/kubernetes-pdb-eviction-feasibility-review"
+  source_commit: 8305ffe578134ffe9630bf7c366bb100742c77cc
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/8305ffe578134ffe9630bf7c366bb100742c77cc/skills/kubernetes-pdb-eviction-feasibility-review"
   upstream_name: kubernetes-pdb-eviction-feasibility-review
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-12T17:58:47Z"
+  synced_at: "2026-12-13T05:57:09Z"
   upstream_category: development
   upstream_tags: kubernetes, pdb, maintenance
 ---
@@ -33,7 +33,7 @@ Compare reported voluntary-disruption allowance with a bounded, coherent control
 
 ## Prerequisites
 
-Capture a policy/v1 PodDisruptionBudget from Kubernetes 1.34 with metadata generation, desired settings and status fields from the same object. The harness uses Python 3.12 and its standard library. Use [the verification reference](https://github.com/sickn33/agentic-awesome-skills/blob/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/kubernetes-pdb-eviction-feasibility-review/references/verification.md) for the input contract and runnable block.
+Capture a policy/v1 PodDisruptionBudget from Kubernetes 1.34 with metadata generation, desired settings and status fields from the same object. The harness uses Python 3.12 and its standard library. Use [the verification reference](https://github.com/sickn33/agentic-awesome-skills/blob/8305ffe578134ffe9630bf7c366bb100742c77cc/skills/kubernetes-pdb-eviction-feasibility-review/references/verification.md) for the input contract and runnable block.
 
 ## How It Works
 

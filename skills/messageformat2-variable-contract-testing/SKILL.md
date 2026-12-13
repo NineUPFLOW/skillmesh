@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/messageformat2-variable-contract-testing/SKILL.md
-  source_commit: 7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/messageformat2-variable-contract-testing"
+  source_commit: 8305ffe578134ffe9630bf7c366bb100742c77cc
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/8305ffe578134ffe9630bf7c366bb100742c77cc/skills/messageformat2-variable-contract-testing"
   upstream_name: messageformat2-variable-contract-testing
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-12T17:58:47Z"
+  synced_at: "2026-12-13T05:57:09Z"
   upstream_category: development
   upstream_tags: messageformat, i18n, testing
 ---
@@ -33,7 +33,7 @@ Check a message's call boundary with a real MessageFormat 2 formatter. Compare t
 
 ## Prerequisites
 
-Supply one approved synthetic pattern, locale, caller variable map and explicit expected text and diagnostics. Use Node 24.22.3 and locally provisioned messageformat 4.0.0. Run in a disposable project with the reviewed dependency installed. Use [the verification reference](https://github.com/sickn33/agentic-awesome-skills/blob/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/messageformat2-variable-contract-testing/references/verification.md) for the input contract and runnable block.
+Supply one approved synthetic pattern, locale, caller variable map and explicit expected text and diagnostics. Use Node 24.22.3 and locally provisioned messageformat 4.0.0. Run in a disposable project with the reviewed dependency installed. Use [the verification reference](https://github.com/sickn33/agentic-awesome-skills/blob/8305ffe578134ffe9630bf7c366bb100742c77cc/skills/messageformat2-variable-contract-testing/references/verification.md) for the input contract and runnable block.
 
 ## How It Works
 

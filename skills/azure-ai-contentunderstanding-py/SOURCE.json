@@ -4,13 +4,13 @@
   "source_id": "agentic-awesome-skills",
   "source": "sickn33/agentic-awesome-skills",
   "source_path": "skills/azure-ai-contentunderstanding-py/SKILL.md",
-  "source_commit": "7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/azure-ai-contentunderstanding-py",
+  "source_commit": "8305ffe578134ffe9630bf7c366bb100742c77cc",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/8305ffe578134ffe9630bf7c366bb100742c77cc/skills/azure-ai-contentunderstanding-py",
   "license": "MIT",
   "attribution": "sickn33 / AAS contributors",
   "tier": "bulk",
   "upstream_name": "azure-ai-contentunderstanding-py",
-  "digest": "482880b796b92b32e53f1d39242e75fa56972d85b40c71393910160bb578fd09",
+  "digest": "642e265843dde1b82f2c041f266c8d253e346a654b5e1fa3b6c988e603ba4961",
   "support_files": [],
-  "synced_at": "2026-12-12T17:58:57Z"
+  "synced_at": "2026-12-13T05:57:15Z"
 }

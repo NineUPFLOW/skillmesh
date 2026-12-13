@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/productivity/concise-planning/SKILL.md",
-  "source_commit": "bf08a3410c4c0f1c66effe21bb6c7902cbd5da46",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/bf08a3410c4c0f1c66effe21bb6c7902cbd5da46/cli-tool/components/skills/productivity/concise-planning",
+  "source_commit": "4cf8d5081e80e273b2fc844120bd90a441eea0ea",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/4cf8d5081e80e273b2fc844120bd90a441eea0ea/cli-tool/components/skills/productivity/concise-planning",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "concise-planning",
-  "digest": "3c82c0f531479757246ac820e1f2e8a676636795a1d1607d323bd9b2e2e72a42",
+  "digest": "e2b4ac4212301c71280151c184a5edc7d6554419c1eb0bab5e758b3fb5bf7adb",
   "support_files": [],
-  "synced_at": "2026-12-12T21:17:41Z"
+  "synced_at": "2026-12-13T05:57:16Z"
 }

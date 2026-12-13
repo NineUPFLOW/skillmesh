@@ -4,13 +4,13 @@
   "source_id": "agentic-awesome-skills",
   "source": "sickn33/agentic-awesome-skills",
   "source_path": "skills/vllm-server/SKILL.md",
-  "source_commit": "7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/vllm-server",
+  "source_commit": "8305ffe578134ffe9630bf7c366bb100742c77cc",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/8305ffe578134ffe9630bf7c366bb100742c77cc/skills/vllm-server",
   "license": "MIT",
   "attribution": "sickn33 / AAS contributors",
   "tier": "bulk",
   "upstream_name": "vllm-server",
-  "digest": "375ef66a4fad412a17851dd19499a4de506fd8db2f9bfc1494fe3c72e82f62ab",
+  "digest": "257b7fe73eca0c8d3c27c978da099d110857037a7e3cee3b94714ffe46629527",
   "support_files": [],
-  "synced_at": "2026-12-12T17:59:20Z"
+  "synced_at": "2026-12-13T05:57:18Z"
 }

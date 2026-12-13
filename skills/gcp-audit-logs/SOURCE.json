@@ -4,13 +4,13 @@
   "source_id": "agentic-awesome-skills",
   "source": "sickn33/agentic-awesome-skills",
   "source_path": "skills/gcp-audit-logs/SKILL.md",
-  "source_commit": "7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/gcp-audit-logs",
+  "source_commit": "8305ffe578134ffe9630bf7c366bb100742c77cc",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/8305ffe578134ffe9630bf7c366bb100742c77cc/skills/gcp-audit-logs",
   "license": "MIT",
   "attribution": "sickn33 / AAS contributors",
   "tier": "bulk",
   "upstream_name": "gcp-audit-logs",
-  "digest": "76656f349b85dbcb30ff706c5a849d05f90388a2e029bcabd4c5f6feb50105fa",
+  "digest": "e33ccfd174047728f411e44ade267dcd6c7bf36e6e4ddcd4fd4872115ecd595b",
   "support_files": [],
-  "synced_at": "2026-12-12T17:59:03Z"
+  "synced_at": "2026-12-13T05:57:16Z"
 }

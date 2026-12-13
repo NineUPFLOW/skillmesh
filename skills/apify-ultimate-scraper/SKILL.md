@@ -8,13 +8,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/apify-ultimate-scraper/SKILL.md
-  source_commit: 7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/apify-ultimate-scraper"
+  source_commit: 8305ffe578134ffe9630bf7c366bb100742c77cc
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/8305ffe578134ffe9630bf7c366bb100742c77cc/skills/apify-ultimate-scraper"
   upstream_name: apify-ultimate-scraper
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-12T17:58:47Z"
+  synced_at: "2026-12-13T05:57:08Z"
 ---
 
 # Apify web scraping
@@ -25,13 +25,13 @@ Choose this guide for an Apify extraction when the user has not selected an Acto
 
 ## Prerequisites
 
-For planning, use the public Actor listing or an approved Apify connector. For execution, set `SKILL_PATH` to this installed skill directory and verify the [bundled runner](https://github.com/sickn33/agentic-awesome-skills/blob/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/apify-ultimate-scraper/reference/scripts/run_actor.js) is present. Use a supported Node.js version with native fetch and ES module syntax detection. Supply `APIFY_TOKEN` through an approved secret mechanism. Never paste credentials into chat, command arguments or tracked files. Do not install tools globally as part of a lookup.
+For planning, use the public Actor listing or an approved Apify connector. For execution, set `SKILL_PATH` to this installed skill directory and verify the [bundled runner](https://github.com/sickn33/agentic-awesome-skills/blob/8305ffe578134ffe9630bf7c366bb100742c77cc/skills/apify-ultimate-scraper/reference/scripts/run_actor.js) is present. Use a supported Node.js version with native fetch and ES module syntax detection. Supply `APIFY_TOKEN` through an approved secret mechanism. Never paste credentials into chat, command arguments or tracked files. Do not install tools globally as part of a lookup.
 
 ## Workflow
 
 ### 1. Select the narrowest Actor
 
-Identify the platform, permitted targets and fields needed to answer the question. Prefer one Actor that returns these directly. Consult [historical Actor examples](https://github.com/sickn33/agentic-awesome-skills/blob/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/apify-ultimate-scraper/reference/actors.md) for candidates across Instagram, TikTok, YouTube, Facebook, Google Maps and other services. If none fit, use the Store or an authorized connector's `search-actors` tool. Exclude unrelated contact details, profile enrichment and outreach.
+Identify the platform, permitted targets and fields needed to answer the question. Prefer one Actor that returns these directly. Consult [historical Actor examples](https://github.com/sickn33/agentic-awesome-skills/blob/8305ffe578134ffe9630bf7c366bb100742c77cc/skills/apify-ultimate-scraper/reference/actors.md) for candidates across Instagram, TikTok, YouTube, Facebook, Google Maps and other services. If none fit, use the Store or an authorized connector's `search-actors` tool. Exclude unrelated contact details, profile enrichment and outreach.
 
 ### 2. Verify the current schema
 

@@ -4,13 +4,13 @@
   "source_id": "garrytan-gstack",
   "source": "garrytan/gstack",
   "source_path": "ios-fix/SKILL.md",
-  "source_commit": "2359c0272d64f5286d106a4e3549d64f79a9cb73",
-  "source_url": "https://github.com/garrytan/gstack/tree/2359c0272d64f5286d106a4e3549d64f79a9cb73/ios-fix",
+  "source_commit": "f1f2864c8d2a7c80a115edd58c04e8fde48f1249",
+  "source_url": "https://github.com/garrytan/gstack/tree/f1f2864c8d2a7c80a115edd58c04e8fde48f1249/ios-fix",
   "license": "MIT",
   "attribution": "garrytan",
   "tier": "auto",
   "upstream_name": "ios-fix",
-  "digest": "60b9e5d29778afed56480179b39da5617b5d7abca5284d11f727d68f12673c78",
+  "digest": "37b394572f3f94a009706f01b43d05572fd31997cf06161ab56fb3938577794d",
   "support_files": [],
-  "synced_at": "2026-12-12T21:17:41Z"
+  "synced_at": "2026-12-13T05:57:17Z"
 }

@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/mqtt5-session-recovery-testing/SKILL.md
-  source_commit: 7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/mqtt5-session-recovery-testing"
+  source_commit: 8305ffe578134ffe9630bf7c366bb100742c77cc
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/8305ffe578134ffe9630bf7c366bb100742c77cc/skills/mqtt5-session-recovery-testing"
   upstream_name: mqtt5-session-recovery-testing
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-12T17:58:47Z"
+  synced_at: "2026-12-13T05:57:09Z"
   upstream_category: development
   upstream_tags: mqtt, events, recovery
 ---
@@ -33,7 +33,7 @@ Review reconnect evidence to distinguish protocol session-state disagreement fro
 
 ## Prerequisites
 
-Supply one saved MQTT 5.0 CONNACK with zero properties, the associated Clean Start value and independent prior broker session evidence where available. The harness uses Python 3.12 and its standard library. Use [the verification reference](https://github.com/sickn33/agentic-awesome-skills/blob/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/mqtt5-session-recovery-testing/references/verification.md) for the input contract and runnable block.
+Supply one saved MQTT 5.0 CONNACK with zero properties, the associated Clean Start value and independent prior broker session evidence where available. The harness uses Python 3.12 and its standard library. Use [the verification reference](https://github.com/sickn33/agentic-awesome-skills/blob/8305ffe578134ffe9630bf7c366bb100742c77cc/skills/mqtt5-session-recovery-testing/references/verification.md) for the input contract and runnable block.
 
 ## How It Works
 

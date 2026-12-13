@@ -8,13 +8,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/makepad-2-0-dsl/SKILL.md
-  source_commit: 7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/makepad-2-0-dsl"
+  source_commit: 8305ffe578134ffe9630bf7c366bb100742c77cc
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/8305ffe578134ffe9630bf7c366bb100742c77cc/skills/makepad-2-0-dsl"
   upstream_name: makepad-2-0-dsl
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-12T17:58:47Z"
+  synced_at: "2026-12-13T05:57:09Z"
 ---
 
 ## Limitations
@@ -499,4 +499,4 @@ pub struct MyDrawShader {
 
 ### 10. No Comments Before First Code in script_mod!
 
-See [references/extended-guide.md](https://github.com/sickn33/agentic-awesome-skills/blob/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/makepad-2-0-dsl/references/extended-guide.md) for comment-order pitfalls and more examples.
+See [references/extended-guide.md](https://github.com/sickn33/agentic-awesome-skills/blob/8305ffe578134ffe9630bf7c366bb100742c77cc/skills/makepad-2-0-dsl/references/extended-guide.md) for comment-order pitfalls and more examples.

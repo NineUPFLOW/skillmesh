@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/drawio-diagrams/SKILL.md
-  source_commit: 7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/drawio-diagrams"
+  source_commit: 8305ffe578134ffe9630bf7c366bb100742c77cc
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/8305ffe578134ffe9630bf7c366bb100742c77cc/skills/drawio-diagrams"
   upstream_name: drawio-diagrams
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-12T17:58:47Z"
+  synced_at: "2026-12-13T05:57:09Z"
   upstream_category: design
   upstream_tags: drawio, diagrams, architecture, dfd, sequence-diagram, orthogonal-routing, export
 ---
@@ -57,7 +57,7 @@ only.
    `edgeStyle=orthogonalEdgeStyle;rounded=1`, pinned port anchors via `exitX`,
    `exitY`, `entryX`, `entryY`, `exitPerimeter=0`, and `entryPerimeter=0`, and
    explicit `<Array as="points">` waypoints. Order parallel turns so edges never
-   cross. Read [references/xml-and-routing.md](https://github.com/sickn33/agentic-awesome-skills/blob/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/drawio-diagrams/references/xml-and-routing.md) for
+   cross. Read [references/xml-and-routing.md](https://github.com/sickn33/agentic-awesome-skills/blob/8305ffe578134ffe9630bf7c366bb100742c77cc/skills/drawio-diagrams/references/xml-and-routing.md) for
    turn ordering, bus bars, and direction rules.
 4. **Four-layer z-order.** Emit cells in exact order: background and zones, then
    edges, then nodes, then labels and zone titles. Place edge labels near
@@ -82,7 +82,7 @@ only.
 Use `pastel-technical` when the user specifies no preset. It sets Arial, five
 pastel roles, an 800 px vertical page or a 1320 px wide map, and `shadow=0`.
 
-Read [references/presets.md](https://github.com/sickn33/agentic-awesome-skills/blob/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/drawio-diagrams/references/presets.md) for `architecture-classic`,
+Read [references/presets.md](https://github.com/sickn33/agentic-awesome-skills/blob/8305ffe578134ffe9630bf7c366bb100742c77cc/skills/drawio-diagrams/references/presets.md) for `architecture-classic`,
 `slide-clean`, and local overrides via `~/.config/drawio-diagrams/presets.json`
 or `--presets-file`.
 
@@ -187,7 +187,7 @@ To open a diagram in Draw.io Desktop on macOS, run `open -a draw.io <file>`.
 
 1. **Inspect every exported PNG and PDF visually before finishing.** Passing XML
    validation does not guarantee readable line wraps or even whitespace. Follow
-   [references/checklist.md](https://github.com/sickn33/agentic-awesome-skills/blob/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/drawio-diagrams/references/checklist.md).
+   [references/checklist.md](https://github.com/sickn33/agentic-awesome-skills/blob/8305ffe578134ffe9630bf7c366bb100742c77cc/skills/drawio-diagrams/references/checklist.md).
 2. **Independent design review.** For client architecture documents, conference
    decks, or printouts, run an independent visual review on the rendered PNGs.
 3. **Keep artifacts in sync.** When facts, topology, or copy change in

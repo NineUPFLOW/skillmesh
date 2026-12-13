@@ -4,13 +4,13 @@
   "source_id": "agentic-awesome-skills",
   "source": "sickn33/agentic-awesome-skills",
   "source_path": "skills/llm-api-purity-check/SKILL.md",
-  "source_commit": "7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/llm-api-purity-check",
+  "source_commit": "8305ffe578134ffe9630bf7c366bb100742c77cc",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/8305ffe578134ffe9630bf7c366bb100742c77cc/skills/llm-api-purity-check",
   "license": "MIT",
   "attribution": "sickn33 / AAS contributors",
   "tier": "bulk",
   "upstream_name": "llm-api-purity-check",
-  "digest": "c40763b824e5adaf92b0719fdfa63a7773e6e2442d822d7fa14c3bdb5c8166c0",
+  "digest": "7ec3c16e57acfdcd97982754f5664f9fd2b68507ea958dd4afeb20e87f803b3c",
   "support_files": [],
-  "synced_at": "2026-12-12T17:59:06Z"
+  "synced_at": "2026-12-13T05:57:17Z"
 }

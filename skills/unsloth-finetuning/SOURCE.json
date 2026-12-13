@@ -4,13 +4,13 @@
   "source_id": "agentic-awesome-skills",
   "source": "sickn33/agentic-awesome-skills",
   "source_path": "skills/unsloth-finetuning/SKILL.md",
-  "source_commit": "7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/unsloth-finetuning",
+  "source_commit": "8305ffe578134ffe9630bf7c366bb100742c77cc",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/8305ffe578134ffe9630bf7c366bb100742c77cc/skills/unsloth-finetuning",
   "license": "Apache-2.0",
   "attribution": "sickn33 / AAS contributors",
   "tier": "bulk",
   "upstream_name": "unsloth-finetuning",
-  "digest": "47e8c190b5ad8a3a64f906e0faec922f2ee83425a5cb9c78c3359ccac7cd1c0f",
+  "digest": "b2b36fedef4820d79ea21906466339916da8332911c465fe64b04ef14b985416",
   "support_files": [],
-  "synced_at": "2026-12-12T17:59:20Z"
+  "synced_at": "2026-12-13T05:57:18Z"
 }

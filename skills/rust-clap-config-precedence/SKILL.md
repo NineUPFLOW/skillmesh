@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/rust-clap-config-precedence/SKILL.md
-  source_commit: 7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/rust-clap-config-precedence"
+  source_commit: 8305ffe578134ffe9630bf7c366bb100742c77cc
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/8305ffe578134ffe9630bf7c366bb100742c77cc/skills/rust-clap-config-precedence"
   upstream_name: rust-clap-config-precedence
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-12T17:58:47Z"
+  synced_at: "2026-12-13T05:57:09Z"
   upstream_category: development
   upstream_tags: rust, clap, cli, configuration
 ---
@@ -58,7 +58,7 @@ metadata:
 
 ## Example
 
-Run [Keep file values unless overridden](https://github.com/sickn33/agentic-awesome-skills/blob/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/rust-clap-config-precedence/references/keep-file-values-unless-overridden.md). It compares a getter-only merge with a source-aware merge and checks two settings, including an explicit false.
+Run [Keep file values unless overridden](https://github.com/sickn33/agentic-awesome-skills/blob/8305ffe578134ffe9630bf7c366bb100742c77cc/skills/rust-clap-config-precedence/references/keep-file-values-unless-overridden.md). It compares a getter-only merge with a source-aware merge and checks two settings, including an explicit false.
 
 ## Limitations
 

@@ -4,13 +4,13 @@
   "source_id": "agentic-awesome-skills",
   "source": "sickn33/agentic-awesome-skills",
   "source_path": "skills/multi-tenant-llm-hosting/SKILL.md",
-  "source_commit": "7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/multi-tenant-llm-hosting",
+  "source_commit": "8305ffe578134ffe9630bf7c366bb100742c77cc",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/8305ffe578134ffe9630bf7c366bb100742c77cc/skills/multi-tenant-llm-hosting",
   "license": "MIT",
   "attribution": "sickn33 / AAS contributors",
   "tier": "bulk",
   "upstream_name": "multi-tenant-llm-hosting",
-  "digest": "56282e2d5d39c4cede223e1dd22677482ea47294893ec16774412a7c83eb7020",
+  "digest": "9e3f0089e970891c4efa6eda6ebb30374546b279c504a975c515ce0d51cd98c7",
   "support_files": [],
-  "synced_at": "2026-12-12T17:59:08Z"
+  "synced_at": "2026-12-13T05:57:17Z"
 }

@@ -4,13 +4,13 @@
   "source_id": "agentic-awesome-skills",
   "source": "sickn33/agentic-awesome-skills",
   "source_path": "skills/kubernetes-node-drain-inventory-review/SKILL.md",
-  "source_commit": "7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/kubernetes-node-drain-inventory-review",
+  "source_commit": "8305ffe578134ffe9630bf7c366bb100742c77cc",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/8305ffe578134ffe9630bf7c366bb100742c77cc/skills/kubernetes-node-drain-inventory-review",
   "license": "MIT",
   "attribution": "sickn33 / AAS contributors",
   "tier": "bulk",
   "upstream_name": "kubernetes-node-drain-inventory-review",
-  "digest": "23cac6827583795cb336d4ec2486fa89517909524777778d723045338de6815d",
+  "digest": "53a8392ae555fcdc51fffe348354f54cf29a14a2fe8c6b6be2dc1d86d4ebec0a",
   "support_files": [],
-  "synced_at": "2026-12-12T17:59:05Z"
+  "synced_at": "2026-12-13T05:57:17Z"
 }

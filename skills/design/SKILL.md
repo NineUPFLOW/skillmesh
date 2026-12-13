@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: nextlevelbuilder/ui-ux-pro-max-skill
   source_path: ".claude/skills/design/SKILL.md"
-  source_commit: d638695a5f42a9ccf347025b6703872183d86f1d
-  source_url: "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/tree/d638695a5f42a9ccf347025b6703872183d86f1d/.claude/skills/design"
+  source_commit: a1f412b4217817b7a6425351b3e8611aa1c4489e
+  source_url: "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/tree/a1f412b4217817b7a6425351b3e8611aa1c4489e/.claude/skills/design"
   upstream_name: design
   upstream_license: MIT
   attribution: nextlevelbuilder
   tier: auto
-  synced_at: "2026-12-12T17:58:49Z"
+  synced_at: "2026-12-13T05:57:11Z"
 ---
 
 # Design

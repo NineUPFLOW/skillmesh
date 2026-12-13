@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/hls-webvtt-timestamp-mapping-testing/SKILL.md
-  source_commit: 7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/hls-webvtt-timestamp-mapping-testing"
+  source_commit: 8305ffe578134ffe9630bf7c366bb100742c77cc
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/8305ffe578134ffe9630bf7c366bb100742c77cc/skills/hls-webvtt-timestamp-mapping-testing"
   upstream_name: hls-webvtt-timestamp-mapping-testing
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-12T17:58:47Z"
+  synced_at: "2026-12-13T05:57:09Z"
   upstream_category: development
   upstream_tags: hls, webvtt, timing
 ---
@@ -33,7 +33,7 @@ Verify cue timing against an independent media-clock capture, including modulo w
 
 ## Prerequisites
 
-Supply one segment header and parsed cue times with an independently captured expected raw media tick for each endpoint. The harness uses Python 3.12 and its standard library. Use [the verification reference](https://github.com/sickn33/agentic-awesome-skills/blob/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/hls-webvtt-timestamp-mapping-testing/references/verification.md) for the input contract and runnable block.
+Supply one segment header and parsed cue times with an independently captured expected raw media tick for each endpoint. The harness uses Python 3.12 and its standard library. Use [the verification reference](https://github.com/sickn33/agentic-awesome-skills/blob/8305ffe578134ffe9630bf7c366bb100742c77cc/skills/hls-webvtt-timestamp-mapping-testing/references/verification.md) for the input contract and runnable block.
 
 ## How It Works
 

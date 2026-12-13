@@ -4,13 +4,13 @@
   "source_id": "agentic-awesome-skills",
   "source": "sickn33/agentic-awesome-skills",
   "source_path": "skills/sqlx-sqlite-transactions/SKILL.md",
-  "source_commit": "7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/sqlx-sqlite-transactions",
+  "source_commit": "8305ffe578134ffe9630bf7c366bb100742c77cc",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/8305ffe578134ffe9630bf7c366bb100742c77cc/skills/sqlx-sqlite-transactions",
   "license": "MIT",
   "attribution": "sickn33 / AAS contributors",
   "tier": "bulk",
   "upstream_name": "sqlx-sqlite-transactions",
-  "digest": "1cfebc1c2b5518dae6e79fea6e785d9f02abc18921223cfc3c07cd6fff74ee47",
+  "digest": "97164135a847f587e9db3bc6e0f88b96b179d0ecaa80768b80c28303eb14fd77",
   "support_files": [],
-  "synced_at": "2026-12-12T17:59:17Z"
+  "synced_at": "2026-12-13T05:57:18Z"
 }

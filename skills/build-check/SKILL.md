@@ -16,13 +16,13 @@ metadata:
   origin: upstream
   source: garrytan/gstack
   source_path: build-check/SKILL.md
-  source_commit: 2359c0272d64f5286d106a4e3549d64f79a9cb73
-  source_url: "https://github.com/garrytan/gstack/tree/2359c0272d64f5286d106a4e3549d64f79a9cb73/build-check"
+  source_commit: f1f2864c8d2a7c80a115edd58c04e8fde48f1249
+  source_url: "https://github.com/garrytan/gstack/tree/f1f2864c8d2a7c80a115edd58c04e8fde48f1249/build-check"
   upstream_name: build-check
   upstream_license: MIT
   attribution: garrytan
   tier: auto
-  synced_at: "2026-12-12T21:17:39Z"
+  synced_at: "2026-12-13T05:57:12Z"
   upstream_tags: run the checks, make the tests pass, make it green, is it green, check my work before ship
 ---
 
@@ -151,5 +151,5 @@ C="$HOME/.claude/skills/gstack/bin/gstack-checks"; "$C" status
 
 `status` reruns nothing. Only `READY_FOR_SHIP tree=<tree> ... not_covered=<lanes>`
 (exit 0) means green at this exact tree. Print that line, name any
-`not_covered` lanes (platform tests /gstack-ship's pregate owns), and stop with
+`not_covered` items (platform/deferred tests /gstack-ship's pregate owns, or files the declared runner cannot run), and stop with
 "ready for /gstack-ship". `NOT_READY` means run again; never claim green from it.

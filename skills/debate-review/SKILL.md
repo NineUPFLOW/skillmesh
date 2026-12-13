@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/debate-review/SKILL.md
-  source_commit: 7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/debate-review"
+  source_commit: 8305ffe578134ffe9630bf7c366bb100742c77cc
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/8305ffe578134ffe9630bf7c366bb100742c77cc/skills/debate-review"
   upstream_name: debate-review
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-12T17:58:47Z"
+  synced_at: "2026-12-13T05:57:08Z"
   upstream_category: code-quality
 ---
 
@@ -63,8 +63,8 @@ node "<reviewed-runtime>/scripts/review-pr.mjs" <pr-url | number> --dry-run
 - A run takes minutes, since it is two or three implementer sessions back to back. Run it in the
   background where supported. Report the local findings or dry-run output. Only report a posted URL after an authorized publication is confirmed. Don't poll tightly.
 
-All flags: `--help`. Contracts: [references/schema.md](https://github.com/sickn33/agentic-awesome-skills/blob/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/debate-review/references/schema.md). What gets posted:
-[references/comment-format.md](https://github.com/sickn33/agentic-awesome-skills/blob/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/debate-review/references/comment-format.md). The reviewer briefs live in `assets/prompts/`
+All flags: `--help`. Contracts: [references/schema.md](https://github.com/sickn33/agentic-awesome-skills/blob/8305ffe578134ffe9630bf7c366bb100742c77cc/skills/debate-review/references/schema.md). What gets posted:
+[references/comment-format.md](https://github.com/sickn33/agentic-awesome-skills/blob/8305ffe578134ffe9630bf7c366bb100742c77cc/skills/debate-review/references/comment-format.md). The reviewer briefs live in `assets/prompts/`
 and the script fills them in; you don't need to read them.
 
 ## After it posts

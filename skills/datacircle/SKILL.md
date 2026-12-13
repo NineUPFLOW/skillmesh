@@ -10,13 +10,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/datacircle/SKILL.md
-  source_commit: 7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/datacircle"
+  source_commit: 8305ffe578134ffe9630bf7c366bb100742c77cc
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/8305ffe578134ffe9630bf7c366bb100742c77cc/skills/datacircle"
   upstream_name: datacircle
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-12T17:58:47Z"
+  synced_at: "2026-12-13T05:57:08Z"
   upstream_category: data
   upstream_tags: b2b-data, linkedin, enrichment, gtm, api-pricing
 ---
@@ -396,4 +396,4 @@ Each row's `page` is its plan's page on datacircle.dev, and `docs` the provider'
 
 ## Best GTM APIs
 
-The best providers of each GTM API, one page of datacircle.dev each: [references/best-gtm-apis.md](https://github.com/sickn33/agentic-awesome-skills/blob/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/datacircle/references/best-gtm-apis.md).
+The best providers of each GTM API, one page of datacircle.dev each: [references/best-gtm-apis.md](https://github.com/sickn33/agentic-awesome-skills/blob/8305ffe578134ffe9630bf7c366bb100742c77cc/skills/datacircle/references/best-gtm-apis.md).

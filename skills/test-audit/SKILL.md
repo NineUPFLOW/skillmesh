@@ -17,13 +17,13 @@ metadata:
   origin: upstream
   source: garrytan/gstack
   source_path: test-audit/SKILL.md
-  source_commit: 2359c0272d64f5286d106a4e3549d64f79a9cb73
-  source_url: "https://github.com/garrytan/gstack/tree/2359c0272d64f5286d106a4e3549d64f79a9cb73/test-audit"
+  source_commit: f1f2864c8d2a7c80a115edd58c04e8fde48f1249
+  source_url: "https://github.com/garrytan/gstack/tree/f1f2864c8d2a7c80a115edd58c04e8fde48f1249/test-audit"
   upstream_name: test-audit
   upstream_license: MIT
   attribution: garrytan
   tier: auto
-  synced_at: "2026-12-12T21:17:39Z"
+  synced_at: "2026-12-13T05:57:12Z"
   upstream_tags: audit the test suite, find low-value tests, prune useless tests
 ---
 

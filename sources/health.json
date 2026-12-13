@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-12T21:17:41Z",
+  "checked_at": "2026-12-13T05:57:18Z",
   "sources": [
     {
       "id": "addyosmani-agent-skills",
@@ -9,20 +9,20 @@
       "skipped": 25,
       "fetched": 0,
       "error": null,
-      "checked_at": "2026-12-12T21:17:39Z",
+      "checked_at": "2026-12-13T05:57:12Z",
       "commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
       "candidates": 26
     },
     {
       "id": "agentic-awesome-skills",
       "repo": "sickn33/agentic-awesome-skills",
-      "status": "cached",
+      "status": "ok",
       "skills": 2867,
       "skipped": 503,
       "fetched": 0,
       "error": null,
-      "checked_at": "2026-12-12T21:17:36Z",
-      "commit": "7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc",
+      "checked_at": "2026-12-13T05:56:50Z",
+      "commit": "8305ffe578134ffe9630bf7c366bb100742c77cc",
       "candidates": 3370
     },
     {
@@ -33,7 +33,7 @@
       "skipped": 4,
       "fetched": 0,
       "error": null,
-      "checked_at": "2026-12-12T21:17:30Z",
+      "checked_at": "2026-12-13T05:56:41Z",
       "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
       "candidates": 19
     },
@@ -45,20 +45,20 @@
       "skipped": 94,
       "fetched": 0,
       "error": null,
-      "checked_at": "2026-12-12T21:17:32Z",
-      "commit": "bf08a3410c4c0f1c66effe21bb6c7902cbd5da46",
+      "checked_at": "2026-12-13T05:56:44Z",
+      "commit": "4cf8d5081e80e273b2fc844120bd90a441eea0ea",
       "candidates": 931
     },
     {
       "id": "dietrichgebert-ponytail",
       "repo": "DietrichGebert/ponytail",
-      "status": "cached",
+      "status": "ok",
       "skills": 7,
       "skipped": 7,
       "fetched": 0,
       "error": null,
-      "checked_at": "2026-12-12T21:17:37Z",
-      "commit": "4b36f09c2754e7663f93afe1ee8b79b684e59356",
+      "checked_at": "2026-12-13T05:57:09Z",
+      "commit": "5cc61361772831d090f2f4c37129580d3be692ff",
       "candidates": 14
     },
     {
@@ -69,20 +69,20 @@
       "skipped": 4,
       "fetched": 0,
       "error": null,
-      "checked_at": "2026-12-12T21:17:38Z",
-      "commit": "2359c0272d64f5286d106a4e3549d64f79a9cb73",
+      "checked_at": "2026-12-13T05:57:11Z",
+      "commit": "f1f2864c8d2a7c80a115edd58c04e8fde48f1249",
       "candidates": 74
     },
     {
       "id": "nextlevelbuilder-ui-ux-pro-max-skill",
       "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
-      "status": "cached",
+      "status": "ok",
       "skills": 5,
       "skipped": 8,
       "fetched": 0,
       "error": null,
-      "checked_at": "2026-12-12T21:17:37Z",
-      "commit": "d638695a5f42a9ccf347025b6703872183d86f1d",
+      "checked_at": "2026-12-13T05:57:10Z",
+      "commit": "a1f412b4217817b7a6425351b3e8611aa1c4489e",
       "candidates": 13
     },
     {
@@ -93,20 +93,20 @@
       "skipped": 0,
       "fetched": 0,
       "error": null,
-      "checked_at": "2026-12-12T21:17:29Z",
+      "checked_at": "2026-12-13T05:56:41Z",
       "commit": "d8edbfad40ce7426bcb0f85179c13e2ec94ae758",
       "candidates": 92
     },
     {
       "id": "pbakaus-impeccable",
       "repo": "pbakaus/impeccable",
-      "status": "cached",
+      "status": "ok",
       "skills": 1,
       "skipped": 26,
       "fetched": 0,
       "error": null,
-      "checked_at": "2026-12-12T21:17:39Z",
-      "commit": "d5d8b7526ed8818e8715ae446ed60dc3d949c900",
+      "checked_at": "2026-12-13T05:57:13Z",
+      "commit": "6a5c946804d4429fbc04662917b5f1d1cd276be9",
       "candidates": 27
     },
     {
@@ -117,7 +117,7 @@
       "skipped": 0,
       "fetched": 0,
       "error": null,
-      "checked_at": "2026-12-12T21:17:31Z",
+      "checked_at": "2026-12-13T05:56:42Z",
       "commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
       "candidates": 15
     },
@@ -129,8 +129,8 @@
       "skipped": 14,
       "fetched": 0,
       "error": null,
-      "checked_at": "2026-12-12T21:17:40Z",
-      "commit": "33116ee85ab406938b7928b345792d64200238ff",
+      "checked_at": "2026-12-13T05:57:14Z",
+      "commit": "0f8e8e3d101710e1e22c074cfb6e3a735a22b50d",
       "candidates": 48
     },
     {
@@ -141,7 +141,7 @@
       "skipped": 0,
       "fetched": 0,
       "error": null,
-      "checked_at": "2026-12-12T21:17:31Z",
+      "checked_at": "2026-12-13T05:56:43Z",
       "commit": "36715e2bc3094d584612ec4cf91d290bfb526ac8",
       "candidates": 186
     }

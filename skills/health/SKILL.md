@@ -17,13 +17,13 @@ metadata:
   origin: upstream
   source: garrytan/gstack
   source_path: health/SKILL.md
-  source_commit: 2359c0272d64f5286d106a4e3549d64f79a9cb73
-  source_url: "https://github.com/garrytan/gstack/tree/2359c0272d64f5286d106a4e3549d64f79a9cb73/health"
+  source_commit: f1f2864c8d2a7c80a115edd58c04e8fde48f1249
+  source_url: "https://github.com/garrytan/gstack/tree/f1f2864c8d2a7c80a115edd58c04e8fde48f1249/health"
   upstream_name: health
   upstream_license: MIT
   attribution: garrytan
   tier: auto
-  synced_at: "2026-12-12T21:17:39Z"
+  synced_at: "2026-12-13T05:57:12Z"
   upstream_tags: code health check, quality dashboard, how healthy is codebase
 ---
 
@@ -90,15 +90,16 @@ C="$HOME/.claude/skills/gstack/bin/gstack-checks"; "$C" detect --for health
 ```
 
 It reads files and PATH only and runs nothing. A `## Health Stack` section in
-CLAUDE.md wins: its rows come back as they are, and auto-detection is skipped.
-Each `DIMENSION <name> <command>  (<source>)` line is a tool to run in Step 2.
-`DIMENSION <name> none  (<reason>)` means that category is unavailable: record it
-as `SKIPPED` with the reason. A `gbrain` command keeps its `timeout 5s`.
+the repo's instruction file (such as CLAUDE.md; checked in order across Claude,
+Agents, and Gemini files) wins: its rows come back as they are, and auto-detection
+is skipped. Each `DIMENSION <name> <command>  (<source>)` line is a tool to run in
+Step 2. `DIMENSION <name> none  (<reason>)` means that category is unavailable:
+record it as `SKIPPED` with the reason. A `gbrain` command keeps its `timeout 5s`.
 
 Use Glob to search for shell scripts:
 - `**/*.sh` (shell scripts in the repo)
 
-After auto-detection (no line's source is `CLAUDE.md Health Stack`), present the detected tools via AskUserQuestion:
+After auto-detection (no line's source ends with `Health Stack`), present the detected tools via AskUserQuestion:
 
 "I detected these health check tools for this project:
 

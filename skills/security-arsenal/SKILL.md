@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/security-arsenal/SKILL.md
-  source_commit: 7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/security-arsenal"
+  source_commit: 8305ffe578134ffe9630bf7c366bb100742c77cc
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/8305ffe578134ffe9630bf7c366bb100742c77cc/skills/security-arsenal"
   upstream_name: security-arsenal
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-12T17:58:47Z"
+  synced_at: "2026-12-13T05:57:09Z"
   upstream_category: security
 ---
 
@@ -414,17 +414,17 @@ test`id`.jpg
 
 ## Contents
 
-- [SSTI DETECTION PAYLOADS (All Engines)](https://github.com/sickn33/agentic-awesome-skills/blob/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/security-arsenal/references/details.md)
-- [HTTP SMUGGLING PAYLOADS](https://github.com/sickn33/agentic-awesome-skills/blob/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/security-arsenal/references/details.md)
-- [WEBSOCKET PAYLOADS](https://github.com/sickn33/agentic-awesome-skills/blob/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/security-arsenal/references/details.md)
-- [MFA / 2FA BYPASS PAYLOADS](https://github.com/sickn33/agentic-awesome-skills/blob/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/security-arsenal/references/details.md)
-- [SAML ATTACKS](https://github.com/sickn33/agentic-awesome-skills/blob/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/security-arsenal/references/details.md)
-- [GF PATTERN NAMES (tomnomnom/gf)](https://github.com/sickn33/agentic-awesome-skills/blob/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/security-arsenal/references/details.md)
-- [ALWAYS REJECTED — NEVER SUBMIT](https://github.com/sickn33/agentic-awesome-skills/blob/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/security-arsenal/references/details.md)
-- [CONDITIONALLY VALID — REQUIRES CHAIN](https://github.com/sickn33/agentic-awesome-skills/blob/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/security-arsenal/references/details.md)
-- [WORDLISTS (Installed in ~/wordlists/)](https://github.com/sickn33/agentic-awesome-skills/blob/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/security-arsenal/references/details.md)
-- [Related Skills & Chains](https://github.com/sickn33/agentic-awesome-skills/blob/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/security-arsenal/references/details.md)
-- [Operator Notes (Claude-BugHunter)](https://github.com/sickn33/agentic-awesome-skills/blob/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/security-arsenal/references/details.md)
+- [SSTI DETECTION PAYLOADS (All Engines)](https://github.com/sickn33/agentic-awesome-skills/blob/8305ffe578134ffe9630bf7c366bb100742c77cc/skills/security-arsenal/references/details.md)
+- [HTTP SMUGGLING PAYLOADS](https://github.com/sickn33/agentic-awesome-skills/blob/8305ffe578134ffe9630bf7c366bb100742c77cc/skills/security-arsenal/references/details.md)
+- [WEBSOCKET PAYLOADS](https://github.com/sickn33/agentic-awesome-skills/blob/8305ffe578134ffe9630bf7c366bb100742c77cc/skills/security-arsenal/references/details.md)
+- [MFA / 2FA BYPASS PAYLOADS](https://github.com/sickn33/agentic-awesome-skills/blob/8305ffe578134ffe9630bf7c366bb100742c77cc/skills/security-arsenal/references/details.md)
+- [SAML ATTACKS](https://github.com/sickn33/agentic-awesome-skills/blob/8305ffe578134ffe9630bf7c366bb100742c77cc/skills/security-arsenal/references/details.md)
+- [GF PATTERN NAMES (tomnomnom/gf)](https://github.com/sickn33/agentic-awesome-skills/blob/8305ffe578134ffe9630bf7c366bb100742c77cc/skills/security-arsenal/references/details.md)
+- [ALWAYS REJECTED — NEVER SUBMIT](https://github.com/sickn33/agentic-awesome-skills/blob/8305ffe578134ffe9630bf7c366bb100742c77cc/skills/security-arsenal/references/details.md)
+- [CONDITIONALLY VALID — REQUIRES CHAIN](https://github.com/sickn33/agentic-awesome-skills/blob/8305ffe578134ffe9630bf7c366bb100742c77cc/skills/security-arsenal/references/details.md)
+- [WORDLISTS (Installed in ~/wordlists/)](https://github.com/sickn33/agentic-awesome-skills/blob/8305ffe578134ffe9630bf7c366bb100742c77cc/skills/security-arsenal/references/details.md)
+- [Related Skills & Chains](https://github.com/sickn33/agentic-awesome-skills/blob/8305ffe578134ffe9630bf7c366bb100742c77cc/skills/security-arsenal/references/details.md)
+- [Operator Notes (Claude-BugHunter)](https://github.com/sickn33/agentic-awesome-skills/blob/8305ffe578134ffe9630bf7c366bb100742c77cc/skills/security-arsenal/references/details.md)
 
 ## When to Use
 

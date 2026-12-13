@@ -8,13 +8,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/hugging-face-vision-trainer/SKILL.md
-  source_commit: 7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/hugging-face-vision-trainer"
+  source_commit: 8305ffe578134ffe9630bf7c366bb100742c77cc
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/8305ffe578134ffe9630bf7c366bb100742c77cc/skills/hugging-face-vision-trainer"
   upstream_name: hugging-face-vision-trainer
   upstream_license: Apache-2.0
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-12T17:58:47Z"
+  synced_at: "2026-12-13T05:57:09Z"
 ---
 
 # Vision model training
@@ -35,7 +35,7 @@ Use for an authorized image classification, object detection or binary SAM/SAM2 
 
 ## Examples
 
-Read [the pilot guide](https://github.com/sickn33/agentic-awesome-skills/blob/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/hugging-face-vision-trainer/references/detailed-guide.md) and the task reference before running. Help works with standard Python without installing the training stack:
+Read [the pilot guide](https://github.com/sickn33/agentic-awesome-skills/blob/8305ffe578134ffe9630bf7c366bb100742c77cc/skills/hugging-face-vision-trainer/references/detailed-guide.md) and the task reference before running. Help works with standard Python without installing the training stack:
 
 ```bash
 python3 scripts/image_classification_training.py --help
@@ -45,13 +45,13 @@ python3 scripts/estimate_cost.py --help
 
 ## References
 
-- [Pilot execution](https://github.com/sickn33/agentic-awesome-skills/blob/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/hugging-face-vision-trainer/references/detailed-guide.md)
-- [Classification](https://github.com/sickn33/agentic-awesome-skills/blob/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/hugging-face-vision-trainer/references/image_classification_training_notebook.md)
-- [Detection](https://github.com/sickn33/agentic-awesome-skills/blob/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/hugging-face-vision-trainer/references/object_detection_training_notebook.md)
-- [Binary SAM/SAM2 segmentation](https://github.com/sickn33/agentic-awesome-skills/blob/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/hugging-face-vision-trainer/references/finetune_sam2_trainer.md)
-- [timm compatibility](https://github.com/sickn33/agentic-awesome-skills/blob/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/hugging-face-vision-trainer/references/timm_trainer.md)
-- [Artifact persistence](https://github.com/sickn33/agentic-awesome-skills/blob/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/hugging-face-vision-trainer/references/hub_saving.md)
-- [Reliability and evidence](https://github.com/sickn33/agentic-awesome-skills/blob/7de30a6ffb7852ad7c4fc51a8c75cb918cef42cc/skills/hugging-face-vision-trainer/references/reliability_principles.md)
+- [Pilot execution](https://github.com/sickn33/agentic-awesome-skills/blob/8305ffe578134ffe9630bf7c366bb100742c77cc/skills/hugging-face-vision-trainer/references/detailed-guide.md)
+- [Classification](https://github.com/sickn33/agentic-awesome-skills/blob/8305ffe578134ffe9630bf7c366bb100742c77cc/skills/hugging-face-vision-trainer/references/image_classification_training_notebook.md)
+- [Detection](https://github.com/sickn33/agentic-awesome-skills/blob/8305ffe578134ffe9630bf7c366bb100742c77cc/skills/hugging-face-vision-trainer/references/object_detection_training_notebook.md)
+- [Binary SAM/SAM2 segmentation](https://github.com/sickn33/agentic-awesome-skills/blob/8305ffe578134ffe9630bf7c366bb100742c77cc/skills/hugging-face-vision-trainer/references/finetune_sam2_trainer.md)
+- [timm compatibility](https://github.com/sickn33/agentic-awesome-skills/blob/8305ffe578134ffe9630bf7c366bb100742c77cc/skills/hugging-face-vision-trainer/references/timm_trainer.md)
+- [Artifact persistence](https://github.com/sickn33/agentic-awesome-skills/blob/8305ffe578134ffe9630bf7c366bb100742c77cc/skills/hugging-face-vision-trainer/references/hub_saving.md)
+- [Reliability and evidence](https://github.com/sickn33/agentic-awesome-skills/blob/8305ffe578134ffe9630bf7c366bb100742c77cc/skills/hugging-face-vision-trainer/references/reliability_principles.md)
 
 ## Limitations
 
