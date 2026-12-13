@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/business-marketing/email-systems/SKILL.md",
-  "source_commit": "4cf8d5081e80e273b2fc844120bd90a441eea0ea",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/4cf8d5081e80e273b2fc844120bd90a441eea0ea/cli-tool/components/skills/business-marketing/email-systems",
+  "source_commit": "16df419f12888021370e0a8cf2b128be407ef1fc",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/16df419f12888021370e0a8cf2b128be407ef1fc/cli-tool/components/skills/business-marketing/email-systems",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "email-systems",
-  "digest": "fff0275a6780f6eea0ac7f6d724f9feff23cf3781a9e46347aeee9dbdda32dd8",
+  "digest": "fafe83f97407cff4154d46f3c7873293478905ddfa2abde7560801d327ef1eda",
   "support_files": [],
-  "synced_at": "2026-12-13T05:57:16Z"
+  "synced_at": "2026-12-13T18:24:42Z"
 }

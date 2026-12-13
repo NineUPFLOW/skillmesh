@@ -7,13 +7,13 @@ metadata:
   origin: upstream
   source: OpenHands/extensions
   source_path: skills/discord/SKILL.md
-  source_commit: d8edbfad40ce7426bcb0f85179c13e2ec94ae758
-  source_url: "https://github.com/OpenHands/extensions/tree/d8edbfad40ce7426bcb0f85179c13e2ec94ae758/skills/discord"
+  source_commit: dbc9ea7d5809949c93b4d8eae2fb07fe1bcb981a
+  source_url: "https://github.com/OpenHands/extensions/tree/dbc9ea7d5809949c93b4d8eae2fb07fe1bcb981a/skills/discord"
   upstream_name: discord
   upstream_license: MIT
   attribution: OpenHands
   tier: core
-  synced_at: "2026-12-11T19:19:34Z"
+  synced_at: "2026-12-13T17:24:38Z"
   upstream_tags: discord, discord api, discord bot, discord webhook, discord.js, discord.py
 ---
 
@@ -115,4 +115,4 @@ Docs: https://discord.com/developers/docs/interactions/application-commands
 ## Reference
 
 For more details (OAuth2 flows, command registration endpoints, troubleshooting), see:
-- [references/REFERENCE.md](https://github.com/OpenHands/extensions/blob/d8edbfad40ce7426bcb0f85179c13e2ec94ae758/skills/discord/references/REFERENCE.md)
+- [references/REFERENCE.md](https://github.com/OpenHands/extensions/blob/dbc9ea7d5809949c93b4d8eae2fb07fe1bcb981a/skills/discord/references/REFERENCE.md)

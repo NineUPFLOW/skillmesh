@@ -4,18 +4,18 @@
   "source_id": "openhands",
   "source": "OpenHands/extensions",
   "source_path": "skills/github-comment-cleanup/SKILL.md",
-  "source_commit": "d8edbfad40ce7426bcb0f85179c13e2ec94ae758",
-  "source_url": "https://github.com/OpenHands/extensions/tree/d8edbfad40ce7426bcb0f85179c13e2ec94ae758/skills/github-comment-cleanup",
+  "source_commit": "dbc9ea7d5809949c93b4d8eae2fb07fe1bcb981a",
+  "source_url": "https://github.com/OpenHands/extensions/tree/dbc9ea7d5809949c93b4d8eae2fb07fe1bcb981a/skills/github-comment-cleanup",
   "license": "MIT",
   "attribution": "OpenHands",
   "tier": "core",
   "upstream_name": "github-comment-cleanup",
-  "digest": "3399ea215ce0839d570f0040c48ff1578e32a61ef38d9b5f871daabdb77a9577",
+  "digest": "248ea5e42ac8b01c2ed4b3c19694eed3a12d09b8b405e2e36ad874cd1f6fa320",
   "support_files": [
     ".plugin/plugin.json",
     "README.md",
     "commands/comment-cleanup-setup.md",
     "references/state-schema.md"
   ],
-  "synced_at": "2026-12-11T19:19:54Z"
+  "synced_at": "2026-12-13T18:24:43Z"
 }

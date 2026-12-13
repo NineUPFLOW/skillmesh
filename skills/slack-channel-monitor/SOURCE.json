@@ -4,13 +4,13 @@
   "source_id": "openhands",
   "source": "OpenHands/extensions",
   "source_path": "skills/slack-channel-monitor/SKILL.md",
-  "source_commit": "d8edbfad40ce7426bcb0f85179c13e2ec94ae758",
-  "source_url": "https://github.com/OpenHands/extensions/tree/d8edbfad40ce7426bcb0f85179c13e2ec94ae758/skills/slack-channel-monitor",
+  "source_commit": "dbc9ea7d5809949c93b4d8eae2fb07fe1bcb981a",
+  "source_url": "https://github.com/OpenHands/extensions/tree/dbc9ea7d5809949c93b4d8eae2fb07fe1bcb981a/skills/slack-channel-monitor",
   "license": "MIT",
   "attribution": "OpenHands",
   "tier": "core",
   "upstream_name": "slack-channel-monitor",
-  "digest": "becb4642db3ff5e9a50ba071039c4eeae122801919d5b6660790e7e09782faa7",
+  "digest": "36daa209a9b463ccb9e98f800100366c2f6fcce3986e54577173c66f601b6191",
   "support_files": [
     ".plugin/plugin.json",
     "README.md",
@@ -20,5 +20,5 @@
     "references/windows.md",
     "scripts/main.py"
   ],
-  "synced_at": "2026-12-11T19:20:02Z"
+  "synced_at": "2026-12-13T18:24:48Z"
 }

@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/workflow-automation/jira-automation/SKILL.md",
-  "source_commit": "4cf8d5081e80e273b2fc844120bd90a441eea0ea",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/4cf8d5081e80e273b2fc844120bd90a441eea0ea/cli-tool/components/skills/workflow-automation/jira-automation",
+  "source_commit": "16df419f12888021370e0a8cf2b128be407ef1fc",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/16df419f12888021370e0a8cf2b128be407ef1fc/cli-tool/components/skills/workflow-automation/jira-automation",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "jira-automation",
-  "digest": "262c8cc8aee69d065d51b4604fdb9224201bbbe1086466a9ce08e93bff926a3d",
+  "digest": "caeee406d1956221da55ca1a0b63c4b24dc00891c5aea2ef4038d6f275b1ad18",
   "support_files": [],
-  "synced_at": "2026-12-13T05:57:17Z"
+  "synced_at": "2026-12-13T18:24:45Z"
 }

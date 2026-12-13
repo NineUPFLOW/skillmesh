@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/business-marketing/lead-research-assistant/SKILL.md",
-  "source_commit": "4cf8d5081e80e273b2fc844120bd90a441eea0ea",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/4cf8d5081e80e273b2fc844120bd90a441eea0ea/cli-tool/components/skills/business-marketing/lead-research-assistant",
+  "source_commit": "16df419f12888021370e0a8cf2b128be407ef1fc",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/16df419f12888021370e0a8cf2b128be407ef1fc/cli-tool/components/skills/business-marketing/lead-research-assistant",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "lead-research-assistant",
-  "digest": "6c83c3dc37fb60a0194a1d10b8aded6561cdffa696bab4ffdacb71c5a5d8e118",
+  "digest": "902d9b8fe70c1a93707b52aac7c1207520866104be873103508088f16aa61768",
   "support_files": [],
-  "synced_at": "2026-12-13T05:57:17Z"
+  "synced_at": "2026-12-13T18:24:45Z"
 }

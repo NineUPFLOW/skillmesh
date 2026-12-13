@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/productivity/thinking-method-selector/SKILL.md",
-  "source_commit": "4cf8d5081e80e273b2fc844120bd90a441eea0ea",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/4cf8d5081e80e273b2fc844120bd90a441eea0ea/cli-tool/components/skills/productivity/thinking-method-selector",
+  "source_commit": "16df419f12888021370e0a8cf2b128be407ef1fc",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/16df419f12888021370e0a8cf2b128be407ef1fc/cli-tool/components/skills/productivity/thinking-method-selector",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "thinking-method-selector",
-  "digest": "4338d0df5e7d22ed75d9b95fbb08d095d5bd48b9b31e275dfb5bd2e8e819d359",
+  "digest": "cdf7f6b554e328e9560d4ddeee4bd3f0f026377a472a52cd5b4eacb304b3cc82",
   "support_files": [],
-  "synced_at": "2026-12-13T05:57:18Z"
+  "synced_at": "2026-12-13T18:24:48Z"
 }

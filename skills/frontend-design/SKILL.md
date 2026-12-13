@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: OpenHands/extensions
   source_path: skills/frontend-design/SKILL.md
-  source_commit: d8edbfad40ce7426bcb0f85179c13e2ec94ae758
-  source_url: "https://github.com/OpenHands/extensions/tree/d8edbfad40ce7426bcb0f85179c13e2ec94ae758/skills/frontend-design"
+  source_commit: dbc9ea7d5809949c93b4d8eae2fb07fe1bcb981a
+  source_url: "https://github.com/OpenHands/extensions/tree/dbc9ea7d5809949c93b4d8eae2fb07fe1bcb981a/skills/frontend-design"
   upstream_name: frontend-design
   upstream_license: MIT
   attribution: OpenHands
   tier: core
-  synced_at: "2026-12-11T19:19:34Z"
+  synced_at: "2026-12-13T17:24:38Z"
 ---
 
 This skill guides creation of distinctive, production-grade frontend interfaces that avoid generic "AI slop" aesthetics. Implement real working code with exceptional attention to aesthetic details and creative choices.

@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/business-marketing/schema-markup/SKILL.md",
-  "source_commit": "4cf8d5081e80e273b2fc844120bd90a441eea0ea",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/4cf8d5081e80e273b2fc844120bd90a441eea0ea/cli-tool/components/skills/business-marketing/schema-markup",
+  "source_commit": "16df419f12888021370e0a8cf2b128be407ef1fc",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/16df419f12888021370e0a8cf2b128be407ef1fc/cli-tool/components/skills/business-marketing/schema-markup",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "schema-markup",
-  "digest": "105e9cb4ef6a2b54c0654a90f0f79166ed4e6138b4cb132be57486a02946836b",
+  "digest": "803ae1622b13080109d7ada326fcc22fbd384bc4616fe082ca3c79c45965d11a",
   "support_files": [],
-  "synced_at": "2026-12-13T05:57:18Z"
+  "synced_at": "2026-12-13T18:24:47Z"
 }

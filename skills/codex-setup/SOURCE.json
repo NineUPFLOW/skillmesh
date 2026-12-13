@@ -4,13 +4,13 @@
   "source_id": "thedotmack-claude-mem",
   "source": "thedotmack/claude-mem",
   "source_path": "plugin/skills/codex-setup/SKILL.md",
-  "source_commit": "0f8e8e3d101710e1e22c074cfb6e3a735a22b50d",
-  "source_url": "https://github.com/thedotmack/claude-mem/tree/0f8e8e3d101710e1e22c074cfb6e3a735a22b50d/plugin/skills/codex-setup",
+  "source_commit": "843642f23144582aee8ad65d99cda323f52296d1",
+  "source_url": "https://github.com/thedotmack/claude-mem/tree/843642f23144582aee8ad65d99cda323f52296d1/plugin/skills/codex-setup",
   "license": "Apache-2.0",
   "attribution": "thedotmack",
   "tier": "auto",
   "upstream_name": "codex-setup",
-  "digest": "f9f0d26a96ee53ece2d02fd1729ce1fa3ee599962c8687b89364a9ba71164c1f",
+  "digest": "b4e00208e56b9452ca445e4b431dfbd211a17d60d9bbb792bfef5b26573cc40a",
   "support_files": [],
-  "synced_at": "2026-12-13T05:57:16Z"
+  "synced_at": "2026-12-13T18:24:41Z"
 }

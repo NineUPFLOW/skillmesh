@@ -4,13 +4,13 @@
   "source_id": "openhands",
   "source": "OpenHands/extensions",
   "source_path": "plugins/onboarding/skills/agent-readiness-report/SKILL.md",
-  "source_commit": "d8edbfad40ce7426bcb0f85179c13e2ec94ae758",
-  "source_url": "https://github.com/OpenHands/extensions/tree/d8edbfad40ce7426bcb0f85179c13e2ec94ae758/plugins/onboarding/skills/agent-readiness-report",
+  "source_commit": "dbc9ea7d5809949c93b4d8eae2fb07fe1bcb981a",
+  "source_url": "https://github.com/OpenHands/extensions/tree/dbc9ea7d5809949c93b4d8eae2fb07fe1bcb981a/plugins/onboarding/skills/agent-readiness-report",
   "license": "MIT",
   "attribution": "OpenHands",
   "tier": "core",
   "upstream_name": "agent-readiness-report",
-  "digest": "c61200ea2cc59ac6e7ffa0ba7aab291fa6eba4208e30eb43eecb4e6caf601093",
+  "digest": "51ad750e20c6fe8d1311962d7b17c62989eae2d8091c60b65c0db226fee357b3",
   "support_files": [
     "README.md",
     "references/criteria.md",
@@ -20,5 +20,5 @@
     "scripts/scan_policy.sh",
     "scripts/scan_workflows.sh"
   ],
-  "synced_at": "2026-12-11T19:19:51Z"
+  "synced_at": "2026-12-13T18:24:40Z"
 }

@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: OpenHands/extensions
   source_path: skills/show-me/SKILL.md
-  source_commit: d8edbfad40ce7426bcb0f85179c13e2ec94ae758
-  source_url: "https://github.com/OpenHands/extensions/tree/d8edbfad40ce7426bcb0f85179c13e2ec94ae758/skills/show-me"
+  source_commit: dbc9ea7d5809949c93b4d8eae2fb07fe1bcb981a
+  source_url: "https://github.com/OpenHands/extensions/tree/dbc9ea7d5809949c93b4d8eae2fb07fe1bcb981a/skills/show-me"
   upstream_name: show-me
   upstream_license: Apache-2.0
   attribution: OpenHands
   tier: core
-  synced_at: "2026-12-11T19:19:34Z"
+  synced_at: "2026-12-13T17:24:38Z"
 ---
 
 Help the user understand the current topic of conversation visually. Skip the preamble and keep prose brief. Pick the smallest view that makes the key point clear.

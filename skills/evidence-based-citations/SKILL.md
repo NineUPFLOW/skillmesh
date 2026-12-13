@@ -16,13 +16,13 @@ metadata:
   origin: upstream
   source: OpenHands/extensions
   source_path: skills/evidence-based-citations/SKILL.md
-  source_commit: d8edbfad40ce7426bcb0f85179c13e2ec94ae758
-  source_url: "https://github.com/OpenHands/extensions/tree/d8edbfad40ce7426bcb0f85179c13e2ec94ae758/skills/evidence-based-citations"
+  source_commit: dbc9ea7d5809949c93b4d8eae2fb07fe1bcb981a
+  source_url: "https://github.com/OpenHands/extensions/tree/dbc9ea7d5809949c93b4d8eae2fb07fe1bcb981a/skills/evidence-based-citations"
   upstream_name: evidence-based-citations
   upstream_license: MIT
   attribution: OpenHands
   tier: core
-  synced_at: "2026-12-11T19:19:34Z"
+  synced_at: "2026-12-13T17:24:38Z"
   upstream_tags: evidence-based, cite source, cite sources, official source, official link, official links, official docs, official documentation, verifiable source
 ---
 

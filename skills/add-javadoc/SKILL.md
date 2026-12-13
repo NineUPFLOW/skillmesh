@@ -8,13 +8,13 @@ metadata:
   origin: upstream
   source: OpenHands/extensions
   source_path: skills/add-javadoc/SKILL.md
-  source_commit: d8edbfad40ce7426bcb0f85179c13e2ec94ae758
-  source_url: "https://github.com/OpenHands/extensions/tree/d8edbfad40ce7426bcb0f85179c13e2ec94ae758/skills/add-javadoc"
+  source_commit: dbc9ea7d5809949c93b4d8eae2fb07fe1bcb981a
+  source_url: "https://github.com/OpenHands/extensions/tree/dbc9ea7d5809949c93b4d8eae2fb07fe1bcb981a/skills/add-javadoc"
   upstream_name: add-javadoc
   upstream_license: MIT
   attribution: OpenHands
   tier: core
-  synced_at: "2026-12-11T19:19:34Z"
+  synced_at: "2026-12-13T17:24:38Z"
   upstream_tags: javadoc, java documentation, document java
 ---
 
@@ -41,4 +41,4 @@ For each public method:
 - Document preconditions and postconditions when relevant
 - Include code examples with `{@code ...}` for complex methods
 
-See [references/example.md](https://github.com/OpenHands/extensions/blob/d8edbfad40ce7426bcb0f85179c13e2ec94ae758/skills/add-javadoc/references/example.md) for before/after examples.
+See [references/example.md](https://github.com/OpenHands/extensions/blob/dbc9ea7d5809949c93b4d8eae2fb07fe1bcb981a/skills/add-javadoc/references/example.md) for before/after examples.

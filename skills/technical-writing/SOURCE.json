@@ -4,16 +4,16 @@
   "source_id": "openhands",
   "source": "OpenHands/extensions",
   "source_path": "skills/technical-writing/SKILL.md",
-  "source_commit": "d8edbfad40ce7426bcb0f85179c13e2ec94ae758",
-  "source_url": "https://github.com/OpenHands/extensions/tree/d8edbfad40ce7426bcb0f85179c13e2ec94ae758/skills/technical-writing",
+  "source_commit": "dbc9ea7d5809949c93b4d8eae2fb07fe1bcb981a",
+  "source_url": "https://github.com/OpenHands/extensions/tree/dbc9ea7d5809949c93b4d8eae2fb07fe1bcb981a/skills/technical-writing",
   "license": "MIT",
   "attribution": "OpenHands",
   "tier": "core",
   "upstream_name": "technical-writing",
-  "digest": "09693594e176ec8486dc91d1af25a6ed6f617b56b3f98141bddcb50e447e164b",
+  "digest": "54b2896f4a2bad0080de601fc5ba95a1c4046a4094acad6684901ceaaf598db6",
   "support_files": [
     ".plugin/plugin.json",
     "README.md"
   ],
-  "synced_at": "2026-12-11T19:20:03Z"
+  "synced_at": "2026-12-13T18:24:48Z"
 }

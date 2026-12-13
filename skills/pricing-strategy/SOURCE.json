@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/business-marketing/pricing-strategy/SKILL.md",
-  "source_commit": "4cf8d5081e80e273b2fc844120bd90a441eea0ea",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/4cf8d5081e80e273b2fc844120bd90a441eea0ea/cli-tool/components/skills/business-marketing/pricing-strategy",
+  "source_commit": "16df419f12888021370e0a8cf2b128be407ef1fc",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/16df419f12888021370e0a8cf2b128be407ef1fc/cli-tool/components/skills/business-marketing/pricing-strategy",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "pricing-strategy",
-  "digest": "44e640e3b9c3b713b08a07e6befc8a9607389a552044d4b9ce9b84b2b4ae8568",
+  "digest": "7a4f2e36ca87a7fa82f806241ac5321f7a04fd4281cdad123fd2cc245d980bbe",
   "support_files": [],
-  "synced_at": "2026-12-13T05:57:17Z"
+  "synced_at": "2026-12-13T18:24:46Z"
 }

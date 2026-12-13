@@ -4,17 +4,17 @@
   "source_id": "openhands",
   "source": "OpenHands/extensions",
   "source_path": "skills/agent-sdk-builder/SKILL.md",
-  "source_commit": "d8edbfad40ce7426bcb0f85179c13e2ec94ae758",
-  "source_url": "https://github.com/OpenHands/extensions/tree/d8edbfad40ce7426bcb0f85179c13e2ec94ae758/skills/agent-sdk-builder",
+  "source_commit": "dbc9ea7d5809949c93b4d8eae2fb07fe1bcb981a",
+  "source_url": "https://github.com/OpenHands/extensions/tree/dbc9ea7d5809949c93b4d8eae2fb07fe1bcb981a/skills/agent-sdk-builder",
   "license": "MIT",
   "attribution": "OpenHands",
   "tier": "core",
   "upstream_name": "agent-sdk-builder",
-  "digest": "8ab8990724953fcff14677ec7e74a8396cd1b3a54d89a070434686b48fa7f419",
+  "digest": "d2b2c7b965357d3a0eadb44ce91b6e0d0fdeb7d36f26739cfdfb9f53aa79f7dc",
   "support_files": [
     ".plugin/plugin.json",
     "README.md",
     "commands/agent-builder.md"
   ],
-  "synced_at": "2026-12-11T19:19:51Z"
+  "synced_at": "2026-12-13T18:24:40Z"
 }

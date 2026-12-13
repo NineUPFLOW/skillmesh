@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/creative-design/executing-marketing-campaigns/SKILL.md",
-  "source_commit": "4cf8d5081e80e273b2fc844120bd90a441eea0ea",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/4cf8d5081e80e273b2fc844120bd90a441eea0ea/cli-tool/components/skills/creative-design/executing-marketing-campaigns",
+  "source_commit": "16df419f12888021370e0a8cf2b128be407ef1fc",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/16df419f12888021370e0a8cf2b128be407ef1fc/cli-tool/components/skills/creative-design/executing-marketing-campaigns",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "executing-marketing-campaigns",
-  "digest": "edb78973d0ef222c9223c09a38f821772b4c8793b8dfaed8d2e407c7f421ad54",
+  "digest": "2e381056a64cd4240c27b73c30cb34267ff06c89ecc6c11fe2771235869a660a",
   "support_files": [],
-  "synced_at": "2026-12-13T05:57:16Z"
+  "synced_at": "2026-12-13T18:24:42Z"
 }

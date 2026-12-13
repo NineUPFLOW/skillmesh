@@ -4,13 +4,13 @@
   "source_id": "openhands",
   "source": "OpenHands/extensions",
   "source_path": "skills/code-review/SKILL.md",
-  "source_commit": "d8edbfad40ce7426bcb0f85179c13e2ec94ae758",
-  "source_url": "https://github.com/OpenHands/extensions/tree/d8edbfad40ce7426bcb0f85179c13e2ec94ae758/skills/code-review",
+  "source_commit": "dbc9ea7d5809949c93b4d8eae2fb07fe1bcb981a",
+  "source_url": "https://github.com/OpenHands/extensions/tree/dbc9ea7d5809949c93b4d8eae2fb07fe1bcb981a/skills/code-review",
   "license": "MIT",
   "attribution": "OpenHands",
   "tier": "core",
   "upstream_name": "code-review",
-  "digest": "47e8f4d7a4605160feca98e90a1a4c3c27210ba7005e04befcdd1e2e814512e2",
+  "digest": "b499f4c210877e3b1176bae0ee18ff73f9107e0fea85e74d344a295d4fcaa680",
   "support_files": [
     ".plugin/plugin.json",
     "README.md",
@@ -19,5 +19,5 @@
     "references/risk-evaluation.md",
     "references/supply-chain-security.md"
   ],
-  "synced_at": "2026-12-11T19:19:52Z"
+  "synced_at": "2026-12-13T18:24:41Z"
 }

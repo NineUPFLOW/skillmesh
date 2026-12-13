@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/business-marketing/micro-saas-launcher/SKILL.md",
-  "source_commit": "4cf8d5081e80e273b2fc844120bd90a441eea0ea",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/4cf8d5081e80e273b2fc844120bd90a441eea0ea/cli-tool/components/skills/business-marketing/micro-saas-launcher",
+  "source_commit": "16df419f12888021370e0a8cf2b128be407ef1fc",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/16df419f12888021370e0a8cf2b128be407ef1fc/cli-tool/components/skills/business-marketing/micro-saas-launcher",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "micro-saas-launcher",
-  "digest": "ac7cd93b0ef9f16ce6c673193354d085b81df78730cc4c2e860c383292312e1e",
+  "digest": "30ac4cce5aebffd919fd550fa5cbeb2b4a9efe060da42bd2c5fbd42400693e36",
   "support_files": [],
-  "synced_at": "2026-12-13T05:57:17Z"
+  "synced_at": "2026-12-13T18:24:45Z"
 }

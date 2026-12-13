@@ -4,16 +4,16 @@
   "source_id": "openhands",
   "source": "OpenHands/extensions",
   "source_path": "skills/npm/SKILL.md",
-  "source_commit": "d8edbfad40ce7426bcb0f85179c13e2ec94ae758",
-  "source_url": "https://github.com/OpenHands/extensions/tree/d8edbfad40ce7426bcb0f85179c13e2ec94ae758/skills/npm",
+  "source_commit": "dbc9ea7d5809949c93b4d8eae2fb07fe1bcb981a",
+  "source_url": "https://github.com/OpenHands/extensions/tree/dbc9ea7d5809949c93b4d8eae2fb07fe1bcb981a/skills/npm",
   "license": "MIT",
   "attribution": "OpenHands",
   "tier": "core",
   "upstream_name": "npm",
-  "digest": "6394de1f374ec12bf4efe988c4685f9b096ca62a222d0b1dacfdb7d164e416d1",
+  "digest": "d0520c47a19400da7ff59360c30679ef50bb6bbff1e274f8c62a0fe189a4e5f4",
   "support_files": [
     ".plugin/plugin.json",
     "README.md"
   ],
-  "synced_at": "2026-12-11T19:19:59Z"
+  "synced_at": "2026-12-13T18:24:46Z"
 }

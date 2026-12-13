@@ -4,15 +4,15 @@
   "source_id": "openhands",
   "source": "OpenHands/extensions",
   "source_path": "plugins/onboarding/skills/setup-agents-md/SKILL.md",
-  "source_commit": "d8edbfad40ce7426bcb0f85179c13e2ec94ae758",
-  "source_url": "https://github.com/OpenHands/extensions/tree/d8edbfad40ce7426bcb0f85179c13e2ec94ae758/plugins/onboarding/skills/setup-agents-md",
+  "source_commit": "dbc9ea7d5809949c93b4d8eae2fb07fe1bcb981a",
+  "source_url": "https://github.com/OpenHands/extensions/tree/dbc9ea7d5809949c93b4d8eae2fb07fe1bcb981a/plugins/onboarding/skills/setup-agents-md",
   "license": "MIT",
   "attribution": "OpenHands",
   "tier": "core",
   "upstream_name": "setup-agents-md",
-  "digest": "1f422ce8444c4707333ef768fa9f879d6cf0d2ae17bd8c2db57de321dcb1a0ad",
+  "digest": "c15585c22d8f2895d31a3bf344a0f1c61c15f6abd13f50908ef129cd0d066bae",
   "support_files": [
     "README.md"
   ],
-  "synced_at": "2026-12-11T19:20:01Z"
+  "synced_at": "2026-12-13T18:24:47Z"
 }
