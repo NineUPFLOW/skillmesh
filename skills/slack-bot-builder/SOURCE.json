@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/enterprise-communication/slack-bot-builder/SKILL.md",
-  "source_commit": "16df419f12888021370e0a8cf2b128be407ef1fc",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/16df419f12888021370e0a8cf2b128be407ef1fc/cli-tool/components/skills/enterprise-communication/slack-bot-builder",
+  "source_commit": "933e6773f2ce01dd819c339fc3803e1479cf37ce",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/933e6773f2ce01dd819c339fc3803e1479cf37ce/cli-tool/components/skills/enterprise-communication/slack-bot-builder",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "slack-bot-builder",
-  "digest": "71b78a2cd6f21a1c14c23e87c1a02a823cea103642f0ca956bbe31a49851ac81",
+  "digest": "8ed928801b5149e37dfcf3331733b3795615ce9794ae5eeedaa8ba15f001b33d",
   "support_files": [],
-  "synced_at": "2026-12-13T18:24:48Z"
+  "synced_at": "2026-12-13T22:17:34Z"
 }

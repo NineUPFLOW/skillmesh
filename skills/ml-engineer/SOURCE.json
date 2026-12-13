@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/ai-research/ml-engineer/SKILL.md",
-  "source_commit": "16df419f12888021370e0a8cf2b128be407ef1fc",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/16df419f12888021370e0a8cf2b128be407ef1fc/cli-tool/components/skills/ai-research/ml-engineer",
+  "source_commit": "933e6773f2ce01dd819c339fc3803e1479cf37ce",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/933e6773f2ce01dd819c339fc3803e1479cf37ce/cli-tool/components/skills/ai-research/ml-engineer",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "ml-engineer",
-  "digest": "7c4a7322626ecff49f3023bee89add6b44ab6bc9675c6d1029f6c95544d927a6",
+  "digest": "fac5f525558a5f9de85976df9331a54e66a20f92b4c345cb74c029ad3854efc1",
   "support_files": [],
-  "synced_at": "2026-12-13T18:24:45Z"
+  "synced_at": "2026-12-13T22:17:34Z"
 }

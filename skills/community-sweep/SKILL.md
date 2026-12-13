@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: thedotmack/claude-mem
   source_path: ".claude/skills/community-sweep/SKILL.md"
-  source_commit: 843642f23144582aee8ad65d99cda323f52296d1
-  source_url: "https://github.com/thedotmack/claude-mem/tree/843642f23144582aee8ad65d99cda323f52296d1/.claude/skills/community-sweep"
+  source_commit: bc87f3c6750ef050f69689c690f46cc00a5186e5
+  source_url: "https://github.com/thedotmack/claude-mem/tree/bc87f3c6750ef050f69689c690f46cc00a5186e5/.claude/skills/community-sweep"
   upstream_name: community-sweep
   upstream_license: Apache-2.0
   attribution: thedotmack
   tier: auto
-  synced_at: "2026-12-13T18:24:40Z"
+  synced_at: "2026-12-13T22:17:34Z"
 ---
 
 # Community Sweep
@@ -200,7 +200,7 @@ git merge --no-edit origin/main                                   # a merge comm
 ```
 
 **Generated bundles never land from a PR**; they're rebuilt at release. The generated set is what `scripts/build-hooks.js` and `scripts/build-viewer.js` write. If the list below looks stale, re-read those two scripts:
-- `plugin/scripts/{worker-service,hook-service,server-service,mcp-server,context-generator,context-read-worker,work-view-read-worker,transcript-watcher,claude-mem-launcher,ensure-launcher}.cjs` and their `.map` files;
+- `plugin/scripts/{worker-service,worker-dependencies,hook-service,server-service,mcp-server,context-generator,context-read-worker,work-view-read-worker,transcript-watcher,claude-mem-launcher,ensure-launcher}.cjs` and their `.map` files, plus `plugin/scripts/codex-capture.cjs`;
 - `plugin/sqlite/**`;
 - `plugin/ui/viewer-bundle.js`, `plugin/ui/viewer.html`, `plugin/ui/work-view/**` (the Vite build of `src/ui/my-work`), and the fonts and icons copied into `plugin/ui/`;
 - `plugin/package.json`, `plugin/hooks/hooks-module.js`;

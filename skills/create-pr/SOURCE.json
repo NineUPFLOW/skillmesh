@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/sentry/create-pr/SKILL.md",
-  "source_commit": "16df419f12888021370e0a8cf2b128be407ef1fc",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/16df419f12888021370e0a8cf2b128be407ef1fc/cli-tool/components/skills/sentry/create-pr",
+  "source_commit": "933e6773f2ce01dd819c339fc3803e1479cf37ce",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/933e6773f2ce01dd819c339fc3803e1479cf37ce/cli-tool/components/skills/sentry/create-pr",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "create-pr",
-  "digest": "4596a9f815d10be9f9fa3d1ced67cf526474cb01f8ecd5c2109c8faf938893ae",
+  "digest": "4b1e469e87a91fafcb800fcfd63c77c9d6eebf3e6d783558297a0f9193d418ac",
   "support_files": [],
-  "synced_at": "2026-12-13T18:24:41Z"
+  "synced_at": "2026-12-13T22:17:34Z"
 }

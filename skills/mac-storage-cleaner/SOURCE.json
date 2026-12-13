@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/productivity/mac-storage-cleaner/SKILL.md",
-  "source_commit": "16df419f12888021370e0a8cf2b128be407ef1fc",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/16df419f12888021370e0a8cf2b128be407ef1fc/cli-tool/components/skills/productivity/mac-storage-cleaner",
+  "source_commit": "933e6773f2ce01dd819c339fc3803e1479cf37ce",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/933e6773f2ce01dd819c339fc3803e1479cf37ce/cli-tool/components/skills/productivity/mac-storage-cleaner",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "mac-storage-cleaner",
-  "digest": "2f6e41c17b21148753bd4285fbae5297b47b1b1556db41dff9b47a57ed93992a",
+  "digest": "b61e67d93b2c5c2fc1a552edc72a73ebbf07cf4f7ebcd607408935f9dcdc9775",
   "support_files": [],
-  "synced_at": "2026-12-13T18:24:45Z"
+  "synced_at": "2026-12-13T22:17:34Z"
 }

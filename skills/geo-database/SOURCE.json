@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/scientific/geo-database/SKILL.md",
-  "source_commit": "16df419f12888021370e0a8cf2b128be407ef1fc",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/16df419f12888021370e0a8cf2b128be407ef1fc/cli-tool/components/skills/scientific/geo-database",
+  "source_commit": "933e6773f2ce01dd819c339fc3803e1479cf37ce",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/933e6773f2ce01dd819c339fc3803e1479cf37ce/cli-tool/components/skills/scientific/geo-database",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "geo-database",
-  "digest": "bf6d2f7104572b8070a53405e159028763de093ecef16e138b72866b2901e711",
+  "digest": "b1322278670e6ee9ace88a29246794088917e39dfa0e6a3a46f6bdca212cb13b",
   "support_files": [],
-  "synced_at": "2026-12-13T18:24:42Z"
+  "synced_at": "2026-12-13T22:17:34Z"
 }

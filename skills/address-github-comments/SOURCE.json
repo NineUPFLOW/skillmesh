@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/productivity/address-github-comments/SKILL.md",
-  "source_commit": "16df419f12888021370e0a8cf2b128be407ef1fc",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/16df419f12888021370e0a8cf2b128be407ef1fc/cli-tool/components/skills/productivity/address-github-comments",
+  "source_commit": "933e6773f2ce01dd819c339fc3803e1479cf37ce",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/933e6773f2ce01dd819c339fc3803e1479cf37ce/cli-tool/components/skills/productivity/address-github-comments",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "address-github-comments",
-  "digest": "e6d168ccb5fd9cb9b2b82645d4ddada4d8186b1b59bb981f73289f2fb7d6ee6f",
+  "digest": "857c146dadaf4707e4219f13347bb0e8f357b85743526ae524712afe9753968f",
   "support_files": [],
-  "synced_at": "2026-12-13T18:24:40Z"
+  "synced_at": "2026-12-13T22:17:34Z"
 }

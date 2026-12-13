@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: thedotmack/claude-mem
   source_path: plugin/skills/design-is/SKILL.md
-  source_commit: 843642f23144582aee8ad65d99cda323f52296d1
-  source_url: "https://github.com/thedotmack/claude-mem/tree/843642f23144582aee8ad65d99cda323f52296d1/plugin/skills/design-is"
+  source_commit: bc87f3c6750ef050f69689c690f46cc00a5186e5
+  source_url: "https://github.com/thedotmack/claude-mem/tree/bc87f3c6750ef050f69689c690f46cc00a5186e5/plugin/skills/design-is"
   upstream_name: design-is
   upstream_license: Apache-2.0
   attribution: thedotmack
   tier: auto
-  synced_at: "2026-12-13T18:24:40Z"
+  synced_at: "2026-12-13T22:17:34Z"
 ---
 
 # Design Is

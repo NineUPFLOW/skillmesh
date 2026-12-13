@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: davila7/claude-code-templates
   source_path: cli-tool/components/skills/security/aws-penetration-testing/SKILL.md
-  source_commit: 16df419f12888021370e0a8cf2b128be407ef1fc
-  source_url: "https://github.com/davila7/claude-code-templates/tree/16df419f12888021370e0a8cf2b128be407ef1fc/cli-tool/components/skills/security/aws-penetration-testing"
+  source_commit: 933e6773f2ce01dd819c339fc3803e1479cf37ce
+  source_url: "https://github.com/davila7/claude-code-templates/tree/933e6773f2ce01dd819c339fc3803e1479cf37ce/cli-tool/components/skills/security/aws-penetration-testing"
   upstream_name: AWS Penetration Testing
   upstream_license: MIT
   attribution: davila7
   tier: community
-  synced_at: "2026-12-13T17:24:43Z"
+  synced_at: "2026-12-13T21:17:41Z"
 ---
 
 # AWS Penetration Testing
@@ -411,4 +411,4 @@ aws sts get-caller-identity
 
 ## Additional Resources
 
-For advanced techniques including Lambda/API Gateway exploitation, Secrets Manager & KMS, Container security (ECS/EKS/ECR), RDS/DynamoDB exploitation, VPC lateral movement, and security checklists, see [references/advanced-aws-pentesting.md](https://github.com/davila7/claude-code-templates/blob/16df419f12888021370e0a8cf2b128be407ef1fc/cli-tool/components/skills/security/aws-penetration-testing/references/advanced-aws-pentesting.md).
+For advanced techniques including Lambda/API Gateway exploitation, Secrets Manager & KMS, Container security (ECS/EKS/ECR), RDS/DynamoDB exploitation, VPC lateral movement, and security checklists, see [references/advanced-aws-pentesting.md](https://github.com/davila7/claude-code-templates/blob/933e6773f2ce01dd819c339fc3803e1479cf37ce/cli-tool/components/skills/security/aws-penetration-testing/references/advanced-aws-pentesting.md).

@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/development/hubspot-integration/SKILL.md",
-  "source_commit": "16df419f12888021370e0a8cf2b128be407ef1fc",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/16df419f12888021370e0a8cf2b128be407ef1fc/cli-tool/components/skills/development/hubspot-integration",
+  "source_commit": "933e6773f2ce01dd819c339fc3803e1479cf37ce",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/933e6773f2ce01dd819c339fc3803e1479cf37ce/cli-tool/components/skills/development/hubspot-integration",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "hubspot-integration",
-  "digest": "bbb6ca594c6f9af7bf3d398ef043f7723c96cf7d248759f2607c0112df21b6d2",
+  "digest": "a3dd85baf098305dedac144c36e3af66ac0ec26524d327bf2d9a51025c95ad8b",
   "support_files": [],
-  "synced_at": "2026-12-13T18:24:44Z"
+  "synced_at": "2026-12-13T22:17:34Z"
 }

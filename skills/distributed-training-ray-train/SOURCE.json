@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/ai-research/distributed-training-ray-train/SKILL.md",
-  "source_commit": "16df419f12888021370e0a8cf2b128be407ef1fc",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/16df419f12888021370e0a8cf2b128be407ef1fc/cli-tool/components/skills/ai-research/distributed-training-ray-train",
+  "source_commit": "933e6773f2ce01dd819c339fc3803e1479cf37ce",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/933e6773f2ce01dd819c339fc3803e1479cf37ce/cli-tool/components/skills/ai-research/distributed-training-ray-train",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "distributed-training-ray-train",
-  "digest": "b7e9db5f762a0e70a2e3ba242d6cf381af92e55bd050349b6ea8fdf1442d33ae",
+  "digest": "42fa353c9fa1319a957188f86f484d9cf45f2e39c99297f53fa1339c7d7b555c",
   "support_files": [],
-  "synced_at": "2026-12-13T18:24:42Z"
+  "synced_at": "2026-12-13T22:17:34Z"
 }

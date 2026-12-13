@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/creative-design/tailwind-patterns/SKILL.md",
-  "source_commit": "16df419f12888021370e0a8cf2b128be407ef1fc",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/16df419f12888021370e0a8cf2b128be407ef1fc/cli-tool/components/skills/creative-design/tailwind-patterns",
+  "source_commit": "933e6773f2ce01dd819c339fc3803e1479cf37ce",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/933e6773f2ce01dd819c339fc3803e1479cf37ce/cli-tool/components/skills/creative-design/tailwind-patterns",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "tailwind-patterns",
-  "digest": "56ed7d2a116ca009bfac2a60411a5a52a44b470e809dabe43d7b3c29ccd260ab",
+  "digest": "e61f593f7c03d37140f7f85066e91548bd60d9da5f6ae0fcda38d67568d2976d",
   "support_files": [],
-  "synced_at": "2026-12-13T18:24:48Z"
+  "synced_at": "2026-12-13T22:17:35Z"
 }

@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/productivity/doc-coauthoring/SKILL.md",
-  "source_commit": "16df419f12888021370e0a8cf2b128be407ef1fc",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/16df419f12888021370e0a8cf2b128be407ef1fc/cli-tool/components/skills/productivity/doc-coauthoring",
+  "source_commit": "933e6773f2ce01dd819c339fc3803e1479cf37ce",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/933e6773f2ce01dd819c339fc3803e1479cf37ce/cli-tool/components/skills/productivity/doc-coauthoring",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "doc-coauthoring",
-  "digest": "320d165809901cc26d3adcc085a4e7173c2428d04ac7144236e7d45a01b2481b",
+  "digest": "b20cb04bdc2b828d0fe82769dd10ff0e045786a4248c044b583e3a5518c71d5f",
   "support_files": [],
-  "synced_at": "2026-12-13T18:24:42Z"
+  "synced_at": "2026-12-13T22:17:34Z"
 }

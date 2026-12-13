@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/scientific/paper-2-web/SKILL.md",
-  "source_commit": "16df419f12888021370e0a8cf2b128be407ef1fc",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/16df419f12888021370e0a8cf2b128be407ef1fc/cli-tool/components/skills/scientific/paper-2-web",
+  "source_commit": "933e6773f2ce01dd819c339fc3803e1479cf37ce",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/933e6773f2ce01dd819c339fc3803e1479cf37ce/cli-tool/components/skills/scientific/paper-2-web",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "paper-2-web",
-  "digest": "acedf4694c1289d4ec9dc66e2772ddd41908371dcaaf5c252f6e93297c320ec2",
+  "digest": "f20719c12644b3c5a1aa910cb8dd177317eb8d426fec2713fce2c0805869601b",
   "support_files": [],
-  "synced_at": "2026-12-13T18:24:46Z"
+  "synced_at": "2026-12-13T22:17:34Z"
 }

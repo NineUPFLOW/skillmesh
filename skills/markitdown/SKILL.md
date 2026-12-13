@@ -7,13 +7,13 @@ metadata:
   origin: upstream
   source: davila7/claude-code-templates
   source_path: cli-tool/components/skills/scientific/markitdown/SKILL.md
-  source_commit: 16df419f12888021370e0a8cf2b128be407ef1fc
-  source_url: "https://github.com/davila7/claude-code-templates/tree/16df419f12888021370e0a8cf2b128be407ef1fc/cli-tool/components/skills/scientific/markitdown"
+  source_commit: 933e6773f2ce01dd819c339fc3803e1479cf37ce
+  source_url: "https://github.com/davila7/claude-code-templates/tree/933e6773f2ce01dd819c339fc3803e1479cf37ce/cli-tool/components/skills/scientific/markitdown"
   upstream_name: markitdown
   upstream_license: MIT
   attribution: davila7
   tier: community
-  synced_at: "2026-12-13T17:24:43Z"
+  synced_at: "2026-12-13T21:17:41Z"
 ---
 
 # MarkItDown - File to Markdown Conversion

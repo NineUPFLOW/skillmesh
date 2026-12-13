@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/enterprise-communication/email-composer/SKILL.md",
-  "source_commit": "16df419f12888021370e0a8cf2b128be407ef1fc",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/16df419f12888021370e0a8cf2b128be407ef1fc/cli-tool/components/skills/enterprise-communication/email-composer",
+  "source_commit": "933e6773f2ce01dd819c339fc3803e1479cf37ce",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/933e6773f2ce01dd819c339fc3803e1479cf37ce/cli-tool/components/skills/enterprise-communication/email-composer",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "email-composer",
-  "digest": "ec6f8f3a18722d9a150bae03c71688fc81529f1df4740c92ebb4821e34b4322f",
+  "digest": "0b4cff9eb384115b03cd4ca17d6d669a195e3a0f3a476708ced1b08659d7e826",
   "support_files": [],
-  "synced_at": "2026-12-13T18:24:42Z"
+  "synced_at": "2026-12-13T22:17:34Z"
 }
