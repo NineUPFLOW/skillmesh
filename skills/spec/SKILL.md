@@ -21,13 +21,13 @@ metadata:
   origin: upstream
   source: garrytan/gstack
   source_path: spec/SKILL.md
-  source_commit: f1f2864c8d2a7c80a115edd58c04e8fde48f1249
-  source_url: "https://github.com/garrytan/gstack/tree/f1f2864c8d2a7c80a115edd58c04e8fde48f1249/spec"
+  source_commit: 5a9bf04b5c33b8c5ab0e5762471d52bac4a0067f
+  source_url: "https://github.com/garrytan/gstack/tree/5a9bf04b5c33b8c5ab0e5762471d52bac4a0067f/spec"
   upstream_name: spec
   upstream_license: MIT
   attribution: garrytan
   tier: auto
-  synced_at: "2026-12-13T05:57:12Z"
+  synced_at: "2026-12-14T21:57:49Z"
   upstream_tags: spec this out, file an issue, write up a ticket, turn this into an issue, make this a github issue, turn this into a backlog item
 ---
 

@@ -19,13 +19,13 @@ metadata:
   origin: upstream
   source: garrytan/gstack
   source_path: ship/SKILL.md
-  source_commit: f1f2864c8d2a7c80a115edd58c04e8fde48f1249
-  source_url: "https://github.com/garrytan/gstack/tree/f1f2864c8d2a7c80a115edd58c04e8fde48f1249/ship"
+  source_commit: 5a9bf04b5c33b8c5ab0e5762471d52bac4a0067f
+  source_url: "https://github.com/garrytan/gstack/tree/5a9bf04b5c33b8c5ab0e5762471d52bac4a0067f/ship"
   upstream_name: gstack-ship
   upstream_license: MIT
   attribution: garrytan
   tier: auto
-  synced_at: "2026-12-13T05:57:12Z"
+  synced_at: "2026-12-14T21:57:49Z"
   upstream_tags: ship it, create a pr, push to main
 ---
 

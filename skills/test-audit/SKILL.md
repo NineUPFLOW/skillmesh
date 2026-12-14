@@ -17,13 +17,13 @@ metadata:
   origin: upstream
   source: garrytan/gstack
   source_path: test-audit/SKILL.md
-  source_commit: f1f2864c8d2a7c80a115edd58c04e8fde48f1249
-  source_url: "https://github.com/garrytan/gstack/tree/f1f2864c8d2a7c80a115edd58c04e8fde48f1249/test-audit"
+  source_commit: 5a9bf04b5c33b8c5ab0e5762471d52bac4a0067f
+  source_url: "https://github.com/garrytan/gstack/tree/5a9bf04b5c33b8c5ab0e5762471d52bac4a0067f/test-audit"
   upstream_name: test-audit
   upstream_license: MIT
   attribution: garrytan
   tier: auto
-  synced_at: "2026-12-13T05:57:12Z"
+  synced_at: "2026-12-14T21:57:49Z"
   upstream_tags: audit the test suite, find low-value tests, prune useless tests
 ---
 
@@ -117,6 +117,17 @@ Low-value catalog (a match fails the gate unless the retention bar names the con
 Retention bar: keep a test that independently enforces a public API, protocol, config, migration, storage, security, platform, default, prompt-byte, generated-output (SKILL.md golden), package, release or architecture contract; call order when order is observable; source inspection when it is the cheapest independent guard. Never retire anything reachable from the package entrypoint (`package.json` exports/main, index re-exports). Static or slow is not a reason to delete. Skip a test carrying `gstack:test-value keep reason="<why>"` and list it as suppressed.
 
 Retirement card, complete before any edit: `test`, `detects`, `non_test_callers`, `search_command`, `stronger_proof`, `history`, `unlocks`, `validation`. Caller check for a symbol matching `^[A-Za-z_][A-Za-z0-9_]*$` (otherwise "caller check unavailable: unsupported symbol"): `git grep -n -F -w -e '<symbol>' -- . ':!test/' ':!tests/' ':!spec/' ':!**/__tests__/**' ':!**/*.test.*' ':!**/*.spec.*' ':!**/*_test.*' ':!**/test_*.py'`; record the command, exclusions and hit count. The evidence is grep-only (no re-exports, dynamic dispatch or generated code), so production code is retired only when the repo's typecheck/build or dead-code tool passes with it removed in a scratch worktree.
+
+## Stateful test guidance (advisory — no new gate)
+
+For stateful code (locks, leases, queues, retries, caches, persistence), define
+externally observable invariants and a small independent code-level reference
+model before patching or rewriting tests. Run deterministic virtual-time
+interleavings for (a) conflict + expiry, (b) cancellation + retries, (c)
+starvation under continuous traffic, and (d) restart recovery as applicable.
+Minimize failing traces into permanent regression tests (red on broken, green on
+fix). On the first repeat failure class (same invariant failing after a fix),
+stop spot fixes and switch to reference-model comparison.
 
 ## Step 1: Scope and seeds
 

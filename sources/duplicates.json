@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T19:58:02Z",
+  "generated_at": "2026-12-14T21:57:52Z",
   "duplicates": [
     {
       "slug": "academy-guide",
@@ -68,9 +68,21 @@
       "same_content": false
     },
     {
+      "slug": "banner-design",
+      "kept": "nextlevelbuilder/ui-ux-pro-max-skill:.claude/skills/banner-design/SKILL.md",
+      "dropped": "nextlevelbuilder/ui-ux-pro-max-skill:cli/assets/skills/banner-design/SKILL.md",
+      "same_content": false
+    },
+    {
       "slug": "brainstorming",
       "kept": "superpowers:brainstorming",
       "dropped": "davila7/claude-code-templates:cli-tool/components/skills/development/brainstorming/SKILL.md",
+      "same_content": false
+    },
+    {
+      "slug": "brand",
+      "kept": "nextlevelbuilder/ui-ux-pro-max-skill:.claude/skills/brand/SKILL.md",
+      "dropped": "nextlevelbuilder/ui-ux-pro-max-skill:cli/assets/skills/brand/SKILL.md",
       "same_content": false
     },
     {
@@ -122,6 +134,12 @@
       "same_content": false
     },
     {
+      "slug": "codex",
+      "kept": "claude-code-templates:codex",
+      "dropped": "garrytan/gstack:codex/SKILL.md",
+      "same_content": false
+    },
+    {
       "slug": "database-migration",
       "kept": "wshobson:database-migration",
       "dropped": "davila7/claude-code-templates:cli-tool/components/skills/database/database-migration/SKILL.md",
@@ -131,6 +149,24 @@
       "slug": "debugging-strategies",
       "kept": "wshobson:debugging-strategies",
       "dropped": "davila7/claude-code-templates:cli-tool/components/skills/productivity/debugging-strategies/SKILL.md",
+      "same_content": false
+    },
+    {
+      "slug": "design",
+      "kept": "nextlevelbuilder/ui-ux-pro-max-skill:.claude/skills/design/SKILL.md",
+      "dropped": "nextlevelbuilder/ui-ux-pro-max-skill:cli/assets/skills/design/SKILL.md",
+      "same_content": false
+    },
+    {
+      "slug": "design-system",
+      "kept": "agentic-awesome-skills:design-system",
+      "dropped": "nextlevelbuilder/ui-ux-pro-max-skill:.claude/skills/design-system/SKILL.md",
+      "same_content": false
+    },
+    {
+      "slug": "design-system",
+      "kept": "agentic-awesome-skills:design-system",
+      "dropped": "nextlevelbuilder/ui-ux-pro-max-skill:cli/assets/skills/design-system/SKILL.md",
       "same_content": false
     },
     {
@@ -245,6 +281,12 @@
       "slug": "javascript-testing-patterns",
       "kept": "wshobson:javascript-testing-patterns",
       "dropped": "davila7/claude-code-templates:cli-tool/components/skills/development/javascript-testing-patterns/SKILL.md",
+      "same_content": false
+    },
+    {
+      "slug": "learn",
+      "kept": "agentic-awesome-skills:learn",
+      "dropped": "garrytan/gstack:learn/SKILL.md",
       "same_content": false
     },
     {
@@ -374,6 +416,12 @@
       "same_content": false
     },
     {
+      "slug": "scrape",
+      "kept": "claude-code-templates:scrape",
+      "dropped": "garrytan/gstack:scrape/SKILL.md",
+      "same_content": false
+    },
+    {
       "slug": "secrets-management",
       "kept": "wshobson:secrets-management",
       "dropped": "davila7/claude-code-templates:cli-tool/components/skills/security/secrets-management/SKILL.md",
@@ -407,6 +455,12 @@
       "slug": "slack-gif-creator",
       "kept": "anthropic:slack-gif-creator",
       "dropped": "davila7/claude-code-templates:cli-tool/components/skills/enterprise-communication/slack-gif-creator/SKILL.md",
+      "same_content": false
+    },
+    {
+      "slug": "slides",
+      "kept": "nextlevelbuilder/ui-ux-pro-max-skill:.claude/skills/slides/SKILL.md",
+      "dropped": "nextlevelbuilder/ui-ux-pro-max-skill:cli/assets/skills/slides/SKILL.md",
       "same_content": false
     },
     {
@@ -461,6 +515,18 @@
       "slug": "theme-factory",
       "kept": "openhands:theme-factory",
       "dropped": "davila7/claude-code-templates:cli-tool/components/skills/creative-design/theme-factory/SKILL.md",
+      "same_content": false
+    },
+    {
+      "slug": "ui-styling",
+      "kept": "nextlevelbuilder/ui-ux-pro-max-skill:.claude/skills/ui-styling/SKILL.md",
+      "dropped": "nextlevelbuilder/ui-ux-pro-max-skill:cli/assets/skills/ui-styling/SKILL.md",
+      "same_content": false
+    },
+    {
+      "slug": "ui-ux-pro-max",
+      "kept": "claude-code-templates:ui-ux-pro-max",
+      "dropped": "nextlevelbuilder/ui-ux-pro-max-skill:.claude/skills/ui-ux-pro-max/SKILL.md",
       "same_content": false
     },
     {
