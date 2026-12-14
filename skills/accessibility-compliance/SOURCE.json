@@ -4,18 +4,18 @@
   "source_id": "wshobson",
   "source": "wshobson/agents",
   "source_path": "plugins/ui-design/skills/accessibility-compliance/SKILL.md",
-  "source_commit": "36715e2bc3094d584612ec4cf91d290bfb526ac8",
-  "source_url": "https://github.com/wshobson/agents/tree/36715e2bc3094d584612ec4cf91d290bfb526ac8/plugins/ui-design/skills/accessibility-compliance",
+  "source_commit": "ec7a90c03fcb6a453bf79e14de611b23d04c1c53",
+  "source_url": "https://github.com/wshobson/agents/tree/ec7a90c03fcb6a453bf79e14de611b23d04c1c53/plugins/ui-design/skills/accessibility-compliance",
   "license": "MIT",
   "attribution": "wshobson",
   "tier": "core",
   "upstream_name": "accessibility-compliance",
-  "digest": "5860ebae6949b7445b5fa2c83778e49363602f63f8d753b7a776799a4861cb6b",
+  "digest": "d2ed1130252e32b9618e9c57011ec0a26f0b22a3b4a78db46e54e7015d420fda",
   "support_files": [
     "references/aria-patterns.md",
     "references/details.md",
     "references/mobile-accessibility.md",
     "references/wcag-guidelines.md"
   ],
-  "synced_at": "2026-12-12T17:58:55Z"
+  "synced_at": "2026-12-14T19:57:47Z"
 }

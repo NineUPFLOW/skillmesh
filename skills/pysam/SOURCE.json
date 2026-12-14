@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/scientific/pysam/SKILL.md",
-  "source_commit": "8e02b47a7fa395e067f325b6355e45a93f7d04bf",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/8e02b47a7fa395e067f325b6355e45a93f7d04bf/cli-tool/components/skills/scientific/pysam",
+  "source_commit": "b1939d2282a46329a44961e5f23b553d7c8ac923",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/b1939d2282a46329a44961e5f23b553d7c8ac923/cli-tool/components/skills/scientific/pysam",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "pysam",
-  "digest": "f718b6e613e51648625a5d06f819890664d25a4d5e124d252650c043f3a34608",
+  "digest": "8150c5e85cc1436fdbb58f7a3ff45cc507de8c3eb850ad61837c01bc873efaf4",
   "support_files": [],
-  "synced_at": "2026-12-14T06:40:19Z"
+  "synced_at": "2026-12-14T19:57:56Z"
 }

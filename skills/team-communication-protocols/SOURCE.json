@@ -4,15 +4,15 @@
   "source_id": "wshobson",
   "source": "wshobson/agents",
   "source_path": "plugins/agent-teams/skills/team-communication-protocols/SKILL.md",
-  "source_commit": "36715e2bc3094d584612ec4cf91d290bfb526ac8",
-  "source_url": "https://github.com/wshobson/agents/tree/36715e2bc3094d584612ec4cf91d290bfb526ac8/plugins/agent-teams/skills/team-communication-protocols",
+  "source_commit": "ec7a90c03fcb6a453bf79e14de611b23d04c1c53",
+  "source_url": "https://github.com/wshobson/agents/tree/ec7a90c03fcb6a453bf79e14de611b23d04c1c53/plugins/agent-teams/skills/team-communication-protocols",
   "license": "MIT",
   "attribution": "wshobson",
   "tier": "core",
   "upstream_name": "team-communication-protocols",
-  "digest": "e5afeacb885d9508ef8f7ca225de6b65a6b806ab7a6cd260ecccbe368da87c32",
+  "digest": "7fdde88a0d09d14ede24099d0a830662eb7c714e66f2ab24b50b9b5178ff3c53",
   "support_files": [
     "references/messaging-patterns.md"
   ],
-  "synced_at": "2026-12-12T17:59:18Z"
+  "synced_at": "2026-12-14T19:58:00Z"
 }

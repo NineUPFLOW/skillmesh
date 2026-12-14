@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/development/angular/SKILL.md",
-  "source_commit": "8e02b47a7fa395e067f325b6355e45a93f7d04bf",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/8e02b47a7fa395e067f325b6355e45a93f7d04bf/cli-tool/components/skills/development/angular",
+  "source_commit": "b1939d2282a46329a44961e5f23b553d7c8ac923",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/b1939d2282a46329a44961e5f23b553d7c8ac923/cli-tool/components/skills/development/angular",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "angular",
-  "digest": "37e566a1754e482303d5b8e49fd2e4b751bac0dfe148ea4f5a36f443c228ad85",
+  "digest": "591173427a4fecd590da3318d7574871dd0ead47d19db9d227603f56cda8db68",
   "support_files": [],
-  "synced_at": "2026-12-14T06:40:19Z"
+  "synced_at": "2026-12-14T19:57:47Z"
 }

@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/scientific/torchdrug/SKILL.md",
-  "source_commit": "8e02b47a7fa395e067f325b6355e45a93f7d04bf",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/8e02b47a7fa395e067f325b6355e45a93f7d04bf/cli-tool/components/skills/scientific/torchdrug",
+  "source_commit": "b1939d2282a46329a44961e5f23b553d7c8ac923",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/b1939d2282a46329a44961e5f23b553d7c8ac923/cli-tool/components/skills/scientific/torchdrug",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "torchdrug",
-  "digest": "907a7a5859abe17aa621071e0bf48f941c58b0b792f364b514d63bc7ce7e97e4",
+  "digest": "77c4627d1887301f35242a761cf4980bf06d69638fcb4748018cbc8a478dc098",
   "support_files": [],
-  "synced_at": "2026-12-14T06:40:19Z"
+  "synced_at": "2026-12-14T19:58:01Z"
 }

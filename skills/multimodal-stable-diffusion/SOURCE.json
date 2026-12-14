@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/ai-research/multimodal-stable-diffusion/SKILL.md",
-  "source_commit": "8e02b47a7fa395e067f325b6355e45a93f7d04bf",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/8e02b47a7fa395e067f325b6355e45a93f7d04bf/cli-tool/components/skills/ai-research/multimodal-stable-diffusion",
+  "source_commit": "b1939d2282a46329a44961e5f23b553d7c8ac923",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/b1939d2282a46329a44961e5f23b553d7c8ac923/cli-tool/components/skills/ai-research/multimodal-stable-diffusion",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "multimodal-stable-diffusion",
-  "digest": "59d9702ea3e1ffd53c6b45ff7ae02a14e890f1f891139d6f6e8752804f006af9",
+  "digest": "5246fdd858bd9be9597858395f61d585e609231dd7524fec1cfb7bed031dd78d",
   "support_files": [],
-  "synced_at": "2026-12-14T06:40:19Z"
+  "synced_at": "2026-12-14T19:57:54Z"
 }

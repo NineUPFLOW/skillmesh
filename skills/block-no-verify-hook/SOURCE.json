@@ -4,13 +4,13 @@
   "source_id": "wshobson",
   "source": "wshobson/agents",
   "source_path": "plugins/block-no-verify/skills/block-no-verify-hook/SKILL.md",
-  "source_commit": "36715e2bc3094d584612ec4cf91d290bfb526ac8",
-  "source_url": "https://github.com/wshobson/agents/tree/36715e2bc3094d584612ec4cf91d290bfb526ac8/plugins/block-no-verify/skills/block-no-verify-hook",
+  "source_commit": "ec7a90c03fcb6a453bf79e14de611b23d04c1c53",
+  "source_url": "https://github.com/wshobson/agents/tree/ec7a90c03fcb6a453bf79e14de611b23d04c1c53/plugins/block-no-verify/skills/block-no-verify-hook",
   "license": "MIT",
   "attribution": "wshobson",
   "tier": "core",
   "upstream_name": "block-no-verify-hook",
-  "digest": "fe704d78c33a375293871932be7b1367ea671f1c30e859ae43e500066bc68942",
+  "digest": "bd5d2201ae7a7f21314958dfbf56280d77bfa729546c4463e6f1c4bb43813a39",
   "support_files": [],
-  "synced_at": "2026-12-12T17:58:58Z"
+  "synced_at": "2026-12-14T19:57:48Z"
 }

@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/web-development/electron-development/SKILL.md",
-  "source_commit": "8e02b47a7fa395e067f325b6355e45a93f7d04bf",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/8e02b47a7fa395e067f325b6355e45a93f7d04bf/cli-tool/components/skills/web-development/electron-development",
+  "source_commit": "b1939d2282a46329a44961e5f23b553d7c8ac923",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/b1939d2282a46329a44961e5f23b553d7c8ac923/cli-tool/components/skills/web-development/electron-development",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "electron-development",
-  "digest": "0861f6513ca2b68c617191958035a2e5e68b792251d5c3544f5582269abfca4e",
+  "digest": "27ec36a783737d5b9206685bff63bd9617318fcd8365cfdef67375acf4c4db9c",
   "support_files": [],
-  "synced_at": "2026-12-14T06:40:19Z"
+  "synced_at": "2026-12-14T19:57:50Z"
 }

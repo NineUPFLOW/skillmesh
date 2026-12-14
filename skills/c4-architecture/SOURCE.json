@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/creative-design/c4-architecture/SKILL.md",
-  "source_commit": "8e02b47a7fa395e067f325b6355e45a93f7d04bf",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/8e02b47a7fa395e067f325b6355e45a93f7d04bf/cli-tool/components/skills/creative-design/c4-architecture",
+  "source_commit": "b1939d2282a46329a44961e5f23b553d7c8ac923",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/b1939d2282a46329a44961e5f23b553d7c8ac923/cli-tool/components/skills/creative-design/c4-architecture",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "c4-architecture",
-  "digest": "b7ef5baeb747485ee6e046293841d601922bc0d8bb1ebd15c5dfa14d5d50489e",
+  "digest": "a6e006d084e095f2d0144f2b888ac06c1a41315a11a8718dc1d3b59a8415e426",
   "support_files": [],
-  "synced_at": "2026-12-14T06:40:19Z"
+  "synced_at": "2026-12-14T19:57:49Z"
 }

@@ -4,15 +4,15 @@
   "source_id": "wshobson",
   "source": "wshobson/agents",
   "source_path": "plugins/framework-migration/skills/angular-migration/SKILL.md",
-  "source_commit": "36715e2bc3094d584612ec4cf91d290bfb526ac8",
-  "source_url": "https://github.com/wshobson/agents/tree/36715e2bc3094d584612ec4cf91d290bfb526ac8/plugins/framework-migration/skills/angular-migration",
+  "source_commit": "ec7a90c03fcb6a453bf79e14de611b23d04c1c53",
+  "source_url": "https://github.com/wshobson/agents/tree/ec7a90c03fcb6a453bf79e14de611b23d04c1c53/plugins/framework-migration/skills/angular-migration",
   "license": "MIT",
   "attribution": "wshobson",
   "tier": "core",
   "upstream_name": "angular-migration",
-  "digest": "a308804a64e0e25f9bfd340a372085904c5a86caa9c5a1482877d116df5d11d1",
+  "digest": "7e793d4f2ab0d44789d207f5fe5594e4bc2e5da95ca0083320c5fe97d1160b00",
   "support_files": [
     "references/details.md"
   ],
-  "synced_at": "2026-12-12T17:58:56Z"
+  "synced_at": "2026-12-14T19:57:47Z"
 }

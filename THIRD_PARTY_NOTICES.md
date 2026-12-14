@@ -11,7 +11,7 @@ catalog tooling, the site and the skills marked `origin: skillmesh` are MIT lice
 | [wshobson/agents](https://github.com/wshobson/agents) | 186 | MIT | wshobson |
 | [OpenHands/extensions](https://github.com/OpenHands/extensions) | 92 | Apache-2.0, MIT | OpenHands |
 | [garrytan/gstack](https://github.com/garrytan/gstack) | 70 | MIT | garrytan |
-| [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem) | 34 | Apache-2.0 | thedotmack |
+| [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem) | 35 | Apache-2.0 | thedotmack |
 | [anthropics/skills](https://github.com/anthropics/skills) | 15 | Apache-2.0 | Anthropic |
 | [obra/superpowers](https://github.com/obra/superpowers) | 15 | MIT | Jesse Vincent (obra) |
 | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | 7 | MIT | DietrichGebert |

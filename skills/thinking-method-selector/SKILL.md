@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: davila7/claude-code-templates
   source_path: cli-tool/components/skills/productivity/thinking-method-selector/SKILL.md
-  source_commit: 8e02b47a7fa395e067f325b6355e45a93f7d04bf
-  source_url: "https://github.com/davila7/claude-code-templates/tree/8e02b47a7fa395e067f325b6355e45a93f7d04bf/cli-tool/components/skills/productivity/thinking-method-selector"
+  source_commit: b1939d2282a46329a44961e5f23b553d7c8ac923
+  source_url: "https://github.com/davila7/claude-code-templates/tree/b1939d2282a46329a44961e5f23b553d7c8ac923/cli-tool/components/skills/productivity/thinking-method-selector"
   upstream_name: thinking-method-selector
   upstream_license: MIT
   attribution: davila7
   tier: community
-  synced_at: "2026-12-14T05:40:24Z"
+  synced_at: "2026-12-14T18:58:09Z"
 ---
 
 # Thinking Method Selector
@@ -86,7 +86,7 @@ Use these only when the matching skill is not installed. Keep each to the steps 
 - Interrogating the user. One question at most, then proceed.
 - Claiming a skill is loaded when it is not. Say which outline you are following.
 
-Worked example: [references/example.md](https://github.com/davila7/claude-code-templates/blob/8e02b47a7fa395e067f325b6355e45a93f7d04bf/cli-tool/components/skills/productivity/thinking-method-selector/references/example.md).
+Worked example: [references/example.md](https://github.com/davila7/claude-code-templates/blob/b1939d2282a46329a44961e5f23b553d7c8ac923/cli-tool/components/skills/productivity/thinking-method-selector/references/example.md).
 
 ## Checklist
 

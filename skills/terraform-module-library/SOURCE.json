@@ -4,16 +4,16 @@
   "source_id": "wshobson",
   "source": "wshobson/agents",
   "source_path": "plugins/cloud-infrastructure/skills/terraform-module-library/SKILL.md",
-  "source_commit": "36715e2bc3094d584612ec4cf91d290bfb526ac8",
-  "source_url": "https://github.com/wshobson/agents/tree/36715e2bc3094d584612ec4cf91d290bfb526ac8/plugins/cloud-infrastructure/skills/terraform-module-library",
+  "source_commit": "ec7a90c03fcb6a453bf79e14de611b23d04c1c53",
+  "source_url": "https://github.com/wshobson/agents/tree/ec7a90c03fcb6a453bf79e14de611b23d04c1c53/plugins/cloud-infrastructure/skills/terraform-module-library",
   "license": "MIT",
   "attribution": "wshobson",
   "tier": "core",
   "upstream_name": "terraform-module-library",
-  "digest": "79d81fd55d291b9afa053f60fb748df4da46c0ed61b89a2ccb6af663669f7461",
+  "digest": "570ad4ff08a011874cbc02921f2d8765ea3e5b380f4b7d28683d7ed176a18a01",
   "support_files": [
     "references/aws-modules.md",
     "references/oci-modules.md"
   ],
-  "synced_at": "2026-12-12T17:59:19Z"
+  "synced_at": "2026-12-14T19:58:01Z"
 }

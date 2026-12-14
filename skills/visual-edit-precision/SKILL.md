@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: wshobson/agents
   source_path: plugins/skill-forge-essentials/skills/visual-edit-precision/SKILL.md
-  source_commit: 36715e2bc3094d584612ec4cf91d290bfb526ac8
-  source_url: "https://github.com/wshobson/agents/tree/36715e2bc3094d584612ec4cf91d290bfb526ac8/plugins/skill-forge-essentials/skills/visual-edit-precision"
+  source_commit: ec7a90c03fcb6a453bf79e14de611b23d04c1c53
+  source_url: "https://github.com/wshobson/agents/tree/ec7a90c03fcb6a453bf79e14de611b23d04c1c53/plugins/skill-forge-essentials/skills/visual-edit-precision"
   upstream_name: visual-edit-precision
   upstream_license: MIT
   attribution: wshobson
   tier: core
-  synced_at: "2026-12-12T17:58:17Z"
+  synced_at: "2026-12-14T18:58:05Z"
 ---
 
 # Visual Edit Precision

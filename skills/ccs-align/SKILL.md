@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: thedotmack/claude-mem
   source_path: plugin/skills/ccs-align/SKILL.md
-  source_commit: 7248ecb52ddbb6db0a63e95894241ad112e1e557
-  source_url: "https://github.com/thedotmack/claude-mem/tree/7248ecb52ddbb6db0a63e95894241ad112e1e557/plugin/skills/ccs-align"
+  source_commit: ae916865977c8125e6c7b1855656e745bfd3dd31
+  source_url: "https://github.com/thedotmack/claude-mem/tree/ae916865977c8125e6c7b1855656e745bfd3dd31/plugin/skills/ccs-align"
   upstream_name: ccs-align
   upstream_license: Apache-2.0
   attribution: thedotmack
   tier: auto
-  synced_at: "2026-12-14T06:40:19Z"
+  synced_at: "2026-12-14T19:57:47Z"
 ---
 
 # CCS Align — Worker Watch seat (Phases 0–2 shipped; Phase 3 = verify / sign-off)

@@ -4,16 +4,16 @@
   "source_id": "wshobson",
   "source": "wshobson/agents",
   "source_path": "plugins/incident-response/skills/incident-runbook-templates/SKILL.md",
-  "source_commit": "36715e2bc3094d584612ec4cf91d290bfb526ac8",
-  "source_url": "https://github.com/wshobson/agents/tree/36715e2bc3094d584612ec4cf91d290bfb526ac8/plugins/incident-response/skills/incident-runbook-templates",
+  "source_commit": "ec7a90c03fcb6a453bf79e14de611b23d04c1c53",
+  "source_url": "https://github.com/wshobson/agents/tree/ec7a90c03fcb6a453bf79e14de611b23d04c1c53/plugins/incident-response/skills/incident-runbook-templates",
   "license": "MIT",
   "attribution": "wshobson",
   "tier": "core",
   "upstream_name": "incident-runbook-templates",
-  "digest": "eb18aed725e5954494b44cdbf7645c82c3118e8087f2cfc44729a6b3d57c6701",
+  "digest": "9f27bad0ded2c7f2374477df95a2eb8bac6c648f35b1e71b5944090c3880570a",
   "support_files": [
     "references/acceptance-examples.md",
     "references/details.md"
   ],
-  "synced_at": "2026-12-12T17:59:05Z"
+  "synced_at": "2026-12-14T19:57:52Z"
 }

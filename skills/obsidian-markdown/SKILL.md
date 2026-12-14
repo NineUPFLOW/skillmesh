@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: davila7/claude-code-templates
   source_path: cli-tool/components/skills/document-processing/obsidian-markdown/SKILL.md
-  source_commit: 8e02b47a7fa395e067f325b6355e45a93f7d04bf
-  source_url: "https://github.com/davila7/claude-code-templates/tree/8e02b47a7fa395e067f325b6355e45a93f7d04bf/cli-tool/components/skills/document-processing/obsidian-markdown"
+  source_commit: b1939d2282a46329a44961e5f23b553d7c8ac923
+  source_url: "https://github.com/davila7/claude-code-templates/tree/b1939d2282a46329a44961e5f23b553d7c8ac923/cli-tool/components/skills/document-processing/obsidian-markdown"
   upstream_name: obsidian-markdown
   upstream_license: MIT
   attribution: davila7
   tier: community
-  synced_at: "2026-12-14T05:40:24Z"
+  synced_at: "2026-12-14T18:58:09Z"
 ---
 
 # Obsidian Flavored Markdown Skill
@@ -125,7 +125,7 @@ For lists and quotes, add the block ID on a separate line:
 [Display Text](Note%20Name.md)
 [Display Text](Note%20Name.md#Heading)
 [Display Text](https://example.com)
-[Note](https://github.com/davila7/claude-code-templates/blob/8e02b47a7fa395e067f325b6355e45a93f7d04bf/cli-tool/components/skills/document-processing/obsidian-markdown/obsidian:/open?vault=VaultName&file=Note.md)
+[Note](https://github.com/davila7/claude-code-templates/blob/b1939d2282a46329a44961e5f23b553d7c8ac923/cli-tool/components/skills/document-processing/obsidian-markdown/obsidian:/open?vault=VaultName&file=Note.md)
 ```
 
 Note: Spaces must be URL-encoded as `%20` in Markdown links.

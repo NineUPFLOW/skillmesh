@@ -4,15 +4,15 @@
   "source_id": "wshobson",
   "source": "wshobson/agents",
   "source_path": "plugins/data-engineering/skills/spark-optimization/SKILL.md",
-  "source_commit": "36715e2bc3094d584612ec4cf91d290bfb526ac8",
-  "source_url": "https://github.com/wshobson/agents/tree/36715e2bc3094d584612ec4cf91d290bfb526ac8/plugins/data-engineering/skills/spark-optimization",
+  "source_commit": "ec7a90c03fcb6a453bf79e14de611b23d04c1c53",
+  "source_url": "https://github.com/wshobson/agents/tree/ec7a90c03fcb6a453bf79e14de611b23d04c1c53/plugins/data-engineering/skills/spark-optimization",
   "license": "MIT",
   "attribution": "wshobson",
   "tier": "core",
   "upstream_name": "spark-optimization",
-  "digest": "23922a58cc221679d00ad43dd8fced7a458e273b416fd79416876562ac26b68e",
+  "digest": "b23d2f6fc6b3aa1ddb95334147f6e80e72ce7419eaa5c2baffaf4c8022f05cc3",
   "support_files": [
     "references/details.md"
   ],
-  "synced_at": "2026-12-12T17:59:17Z"
+  "synced_at": "2026-12-14T19:57:59Z"
 }

@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: wshobson/agents
   source_path: plugins/plugin-eval/skills/evaluation-methodology/SKILL.md
-  source_commit: 36715e2bc3094d584612ec4cf91d290bfb526ac8
-  source_url: "https://github.com/wshobson/agents/tree/36715e2bc3094d584612ec4cf91d290bfb526ac8/plugins/plugin-eval/skills/evaluation-methodology"
+  source_commit: ec7a90c03fcb6a453bf79e14de611b23d04c1c53
+  source_url: "https://github.com/wshobson/agents/tree/ec7a90c03fcb6a453bf79e14de611b23d04c1c53/plugins/plugin-eval/skills/evaluation-methodology"
   upstream_name: evaluation-methodology
   upstream_license: MIT
   attribution: wshobson
   tier: core
-  synced_at: "2026-12-12T17:58:17Z"
+  synced_at: "2026-12-14T18:58:05Z"
 ---
 
 # Evaluation methodology
@@ -23,9 +23,9 @@ judge and Monte Carlo layers are experimental, not validated against human label
 numbers as rough signals. For the trace-based eval program, see `evals/README.md` at the
 repository root.
 
-The judge rubric anchors are in [references/rubrics.md](https://github.com/wshobson/agents/blob/36715e2bc3094d584612ec4cf91d290bfb526ac8/plugins/plugin-eval/skills/evaluation-methodology/references/rubrics.md). Fixes for each
+The judge rubric anchors are in [references/rubrics.md](https://github.com/wshobson/agents/blob/ec7a90c03fcb6a453bf79e14de611b23d04c1c53/plugins/plugin-eval/skills/evaluation-methodology/references/rubrics.md). Fixes for each
 anti-pattern and tips for each dimension are in
-[references/improving-scores.md](https://github.com/wshobson/agents/blob/36715e2bc3094d584612ec4cf91d290bfb526ac8/plugins/plugin-eval/skills/evaluation-methodology/references/improving-scores.md).
+[references/improving-scores.md](https://github.com/wshobson/agents/blob/ec7a90c03fcb6a453bf79e14de611b23d04c1c53/plugins/plugin-eval/skills/evaluation-methodology/references/improving-scores.md).
 
 ## Evaluation depths
 

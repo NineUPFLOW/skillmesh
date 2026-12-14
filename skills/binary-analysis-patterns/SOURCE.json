@@ -4,15 +4,15 @@
   "source_id": "wshobson",
   "source": "wshobson/agents",
   "source_path": "plugins/reverse-engineering/skills/binary-analysis-patterns/SKILL.md",
-  "source_commit": "36715e2bc3094d584612ec4cf91d290bfb526ac8",
-  "source_url": "https://github.com/wshobson/agents/tree/36715e2bc3094d584612ec4cf91d290bfb526ac8/plugins/reverse-engineering/skills/binary-analysis-patterns",
+  "source_commit": "ec7a90c03fcb6a453bf79e14de611b23d04c1c53",
+  "source_url": "https://github.com/wshobson/agents/tree/ec7a90c03fcb6a453bf79e14de611b23d04c1c53/plugins/reverse-engineering/skills/binary-analysis-patterns",
   "license": "MIT",
   "attribution": "wshobson",
   "tier": "core",
   "upstream_name": "binary-analysis-patterns",
-  "digest": "3bc8d8e5debe7ac70edb52b7b49654dd9ba53aa56f7f86f62aa683d1d5574c1f",
+  "digest": "591ca07c24bc76909d90727da8fa0825375eb5950904d0d85ecc8cafa215fb5c",
   "support_files": [
     "references/details.md"
   ],
-  "synced_at": "2026-12-12T17:58:58Z"
+  "synced_at": "2026-12-14T19:57:48Z"
 }

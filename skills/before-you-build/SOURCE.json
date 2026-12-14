@@ -4,15 +4,15 @@
   "source_id": "wshobson",
   "source": "wshobson/agents",
   "source_path": "plugins/before-you-build/skills/before-you-build/SKILL.md",
-  "source_commit": "36715e2bc3094d584612ec4cf91d290bfb526ac8",
-  "source_url": "https://github.com/wshobson/agents/tree/36715e2bc3094d584612ec4cf91d290bfb526ac8/plugins/before-you-build/skills/before-you-build",
+  "source_commit": "ec7a90c03fcb6a453bf79e14de611b23d04c1c53",
+  "source_url": "https://github.com/wshobson/agents/tree/ec7a90c03fcb6a453bf79e14de611b23d04c1c53/plugins/before-you-build/skills/before-you-build",
   "license": "MIT",
   "attribution": "wshobson",
   "tier": "core",
   "upstream_name": "before-you-build",
-  "digest": "23e5f973d666f851436efc7b13ed4d2f1d86fbf75957332adef587d0004bf5b5",
+  "digest": "762df49d318c03960200ce506535724fce528cf642a7946c2ed899ad3f6f0eaf",
   "support_files": [
     "references/risk-checklist.md"
   ],
-  "synced_at": "2026-12-12T17:58:58Z"
+  "synced_at": "2026-12-14T19:57:48Z"
 }

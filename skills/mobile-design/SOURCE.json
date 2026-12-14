@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/creative-design/mobile-design/SKILL.md",
-  "source_commit": "8e02b47a7fa395e067f325b6355e45a93f7d04bf",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/8e02b47a7fa395e067f325b6355e45a93f7d04bf/cli-tool/components/skills/creative-design/mobile-design",
+  "source_commit": "b1939d2282a46329a44961e5f23b553d7c8ac923",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/b1939d2282a46329a44961e5f23b553d7c8ac923/cli-tool/components/skills/creative-design/mobile-design",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "mobile-design",
-  "digest": "3fbf1831ce536dda91f444bff00341aba89d298770e8a4dca755ff57c10de912",
+  "digest": "1728655d94a796ce2f7ad58347642979595d67c9ca184b80138f7d420df0f643",
   "support_files": [],
-  "synced_at": "2026-12-14T06:40:19Z"
+  "synced_at": "2026-12-14T19:57:54Z"
 }

@@ -4,15 +4,15 @@
   "source_id": "wshobson",
   "source": "wshobson/agents",
   "source_path": "plugins/shell-scripting/skills/bats-testing-patterns/SKILL.md",
-  "source_commit": "36715e2bc3094d584612ec4cf91d290bfb526ac8",
-  "source_url": "https://github.com/wshobson/agents/tree/36715e2bc3094d584612ec4cf91d290bfb526ac8/plugins/shell-scripting/skills/bats-testing-patterns",
+  "source_commit": "ec7a90c03fcb6a453bf79e14de611b23d04c1c53",
+  "source_url": "https://github.com/wshobson/agents/tree/ec7a90c03fcb6a453bf79e14de611b23d04c1c53/plugins/shell-scripting/skills/bats-testing-patterns",
   "license": "MIT",
   "attribution": "wshobson",
   "tier": "core",
   "upstream_name": "bats-testing-patterns",
-  "digest": "2e8d94abbc88e75470dcaa8c637299de8bb4f704e4bd15cb45f307ac5224f8dc",
+  "digest": "a4d74f4f7b072725c155144469bbb27b26972eecc2d13fcf3e327e6b1b00655a",
   "support_files": [
     "references/details.md"
   ],
-  "synced_at": "2026-12-12T17:58:57Z"
+  "synced_at": "2026-12-14T19:57:48Z"
 }

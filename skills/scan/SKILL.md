@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: wshobson/agents
   source_path: plugins/ship-mate/skills/scan/SKILL.md
-  source_commit: 36715e2bc3094d584612ec4cf91d290bfb526ac8
-  source_url: "https://github.com/wshobson/agents/tree/36715e2bc3094d584612ec4cf91d290bfb526ac8/plugins/ship-mate/skills/scan"
+  source_commit: ec7a90c03fcb6a453bf79e14de611b23d04c1c53
+  source_url: "https://github.com/wshobson/agents/tree/ec7a90c03fcb6a453bf79e14de611b23d04c1c53/plugins/ship-mate/skills/scan"
   upstream_name: scan
   upstream_license: MIT
   attribution: wshobson
   tier: core
-  synced_at: "2026-12-12T17:58:17Z"
+  synced_at: "2026-12-14T18:58:05Z"
 ---
 
 # Codebase Scanner
@@ -123,7 +123,7 @@ After writing `project-doc.md`, proceed to **Step 4** to generate `AGENTS.md`.
 
 Write `AGENTS.md` to the repo root. This is NOT a copy of `project-doc.md` — it is rewritten as agent instructions, tailored to this specific project. Every agent reads this file first.
 
-Before writing AGENTS.md, read and follow the complete [project-specific instruction template](https://github.com/wshobson/agents/blob/36715e2bc3094d584612ec4cf91d290bfb526ac8/plugins/ship-mate/skills/scan/references/agents-template.md), including its security rules and human-confirmed update requirements.
+Before writing AGENTS.md, read and follow the complete [project-specific instruction template](https://github.com/wshobson/agents/blob/ec7a90c03fcb6a453bf79e14de611b23d04c1c53/plugins/ship-mate/skills/scan/references/agents-template.md), including its security rules and human-confirmed update requirements.
 
 If the project is MERN stack (MongoDB + Express + React + Node.js — detected from package.json / requirements), append a `### MERN Stack Notes` section to AGENTS.md covering: use Mongoose middleware over raw queries, handle async errors in Express with a central error handler, avoid storing JWT tokens in localStorage (use httpOnly cookies), and never expose Mongoose error objects directly in API responses.
 

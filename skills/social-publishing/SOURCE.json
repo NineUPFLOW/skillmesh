@@ -4,13 +4,13 @@
   "source_id": "wshobson",
   "source": "wshobson/agents",
   "source_path": "plugins/social-publishing/skills/social-publishing/SKILL.md",
-  "source_commit": "36715e2bc3094d584612ec4cf91d290bfb526ac8",
-  "source_url": "https://github.com/wshobson/agents/tree/36715e2bc3094d584612ec4cf91d290bfb526ac8/plugins/social-publishing/skills/social-publishing",
+  "source_commit": "ec7a90c03fcb6a453bf79e14de611b23d04c1c53",
+  "source_url": "https://github.com/wshobson/agents/tree/ec7a90c03fcb6a453bf79e14de611b23d04c1c53/plugins/social-publishing/skills/social-publishing",
   "license": "MIT",
   "attribution": "wshobson",
   "tier": "core",
   "upstream_name": "social-publishing",
-  "digest": "87606fa1c868a7c8a095fcce06168b29386e973ebd0a35070d448ba2f2200a96",
+  "digest": "664aa639f01d94e05cbd43231740633a78f93aa0a9d1ffbdbc19425b12d37559",
   "support_files": [],
-  "synced_at": "2026-12-12T17:59:17Z"
+  "synced_at": "2026-12-14T19:57:59Z"
 }

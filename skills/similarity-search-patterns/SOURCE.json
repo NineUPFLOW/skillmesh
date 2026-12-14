@@ -4,15 +4,15 @@
   "source_id": "wshobson",
   "source": "wshobson/agents",
   "source_path": "plugins/llm-application-dev/skills/similarity-search-patterns/SKILL.md",
-  "source_commit": "36715e2bc3094d584612ec4cf91d290bfb526ac8",
-  "source_url": "https://github.com/wshobson/agents/tree/36715e2bc3094d584612ec4cf91d290bfb526ac8/plugins/llm-application-dev/skills/similarity-search-patterns",
+  "source_commit": "ec7a90c03fcb6a453bf79e14de611b23d04c1c53",
+  "source_url": "https://github.com/wshobson/agents/tree/ec7a90c03fcb6a453bf79e14de611b23d04c1c53/plugins/llm-application-dev/skills/similarity-search-patterns",
   "license": "MIT",
   "attribution": "wshobson",
   "tier": "core",
   "upstream_name": "similarity-search-patterns",
-  "digest": "2c7997abe1fefc1d7a997c337b14da32fdfe71ea6f955d02f21fd932fc3bf5c9",
+  "digest": "a5a8ea10f78d4fb55a88d9627ebcf435ae566acd409912755853fc53688c84a3",
   "support_files": [
     "references/details.md"
   ],
-  "synced_at": "2026-12-12T17:59:16Z"
+  "synced_at": "2026-12-14T19:57:59Z"
 }

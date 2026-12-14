@@ -4,16 +4,16 @@
   "source_id": "wshobson",
   "source": "wshobson/agents",
   "source_path": "plugins/reverse-engineering/skills/anti-reversing-techniques/SKILL.md",
-  "source_commit": "36715e2bc3094d584612ec4cf91d290bfb526ac8",
-  "source_url": "https://github.com/wshobson/agents/tree/36715e2bc3094d584612ec4cf91d290bfb526ac8/plugins/reverse-engineering/skills/anti-reversing-techniques",
+  "source_commit": "ec7a90c03fcb6a453bf79e14de611b23d04c1c53",
+  "source_url": "https://github.com/wshobson/agents/tree/ec7a90c03fcb6a453bf79e14de611b23d04c1c53/plugins/reverse-engineering/skills/anti-reversing-techniques",
   "license": "MIT",
   "attribution": "wshobson",
   "tier": "core",
   "upstream_name": "anti-reversing-techniques",
-  "digest": "739791dff0db0cb5e42f71ea2c68f0b1fe514c2ef2f0a2d58b402057fb24d1f4",
+  "digest": "19f48ae103332c18325bf3f6a1b8d250af8c52bdca985132ece0a255a7812644",
   "support_files": [
     "references/advanced-techniques.md",
     "references/details.md"
   ],
-  "synced_at": "2026-12-12T17:58:56Z"
+  "synced_at": "2026-12-14T19:57:47Z"
 }

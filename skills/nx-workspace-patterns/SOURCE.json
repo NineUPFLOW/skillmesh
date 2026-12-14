@@ -4,15 +4,15 @@
   "source_id": "wshobson",
   "source": "wshobson/agents",
   "source_path": "plugins/developer-essentials/skills/nx-workspace-patterns/SKILL.md",
-  "source_commit": "36715e2bc3094d584612ec4cf91d290bfb526ac8",
-  "source_url": "https://github.com/wshobson/agents/tree/36715e2bc3094d584612ec4cf91d290bfb526ac8/plugins/developer-essentials/skills/nx-workspace-patterns",
+  "source_commit": "ec7a90c03fcb6a453bf79e14de611b23d04c1c53",
+  "source_url": "https://github.com/wshobson/agents/tree/ec7a90c03fcb6a453bf79e14de611b23d04c1c53/plugins/developer-essentials/skills/nx-workspace-patterns",
   "license": "MIT",
   "attribution": "wshobson",
   "tier": "core",
   "upstream_name": "nx-workspace-patterns",
-  "digest": "7ce0f588e28e989f40931ee79d693bac749124186ea0e0babd0fc1771ab0fdd2",
+  "digest": "11eb1a963175d6cfa7a59b2403cdc0ac66cc4756b68e085c363cad5a173d51a1",
   "support_files": [
     "references/details.md"
   ],
-  "synced_at": "2026-12-12T17:59:08Z"
+  "synced_at": "2026-12-14T19:57:54Z"
 }

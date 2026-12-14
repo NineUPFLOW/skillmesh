@@ -4,15 +4,15 @@
   "source_id": "wshobson",
   "source": "wshobson/agents",
   "source_path": "plugins/conductor/skills/workflow-patterns/SKILL.md",
-  "source_commit": "36715e2bc3094d584612ec4cf91d290bfb526ac8",
-  "source_url": "https://github.com/wshobson/agents/tree/36715e2bc3094d584612ec4cf91d290bfb526ac8/plugins/conductor/skills/workflow-patterns",
+  "source_commit": "ec7a90c03fcb6a453bf79e14de611b23d04c1c53",
+  "source_url": "https://github.com/wshobson/agents/tree/ec7a90c03fcb6a453bf79e14de611b23d04c1c53/plugins/conductor/skills/workflow-patterns",
   "license": "MIT",
   "attribution": "wshobson",
   "tier": "core",
   "upstream_name": "workflow-patterns",
-  "digest": "ddfa2748e779cfe214e6bd5349f81618c749f9c33021725ece0f19b5c89750a0",
+  "digest": "7a3c83b8c1e989159aebd5401f3dabaa3a2ef32c1e64524694484b0025f4d75a",
   "support_files": [
     "references/details.md"
   ],
-  "synced_at": "2026-12-12T17:59:21Z"
+  "synced_at": "2026-12-14T19:58:02Z"
 }

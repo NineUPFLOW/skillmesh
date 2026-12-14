@@ -4,16 +4,16 @@
   "source_id": "wshobson",
   "source": "wshobson/agents",
   "source_path": "plugins/javascript-typescript/skills/nodejs-backend-patterns/SKILL.md",
-  "source_commit": "36715e2bc3094d584612ec4cf91d290bfb526ac8",
-  "source_url": "https://github.com/wshobson/agents/tree/36715e2bc3094d584612ec4cf91d290bfb526ac8/plugins/javascript-typescript/skills/nodejs-backend-patterns",
+  "source_commit": "ec7a90c03fcb6a453bf79e14de611b23d04c1c53",
+  "source_url": "https://github.com/wshobson/agents/tree/ec7a90c03fcb6a453bf79e14de611b23d04c1c53/plugins/javascript-typescript/skills/nodejs-backend-patterns",
   "license": "MIT",
   "attribution": "wshobson",
   "tier": "core",
   "upstream_name": "nodejs-backend-patterns",
-  "digest": "15e5408344ae584483875f7a62093ce65854fa8bd19caa6a86f15daa62cc7aaa",
+  "digest": "486920372b1c0d6b47b219dd2b7ee36f74978e6a44493f25cb067d9203e3e020",
   "support_files": [
     "references/advanced-patterns.md",
     "references/details.md"
   ],
-  "synced_at": "2026-12-12T17:59:08Z"
+  "synced_at": "2026-12-14T19:57:54Z"
 }

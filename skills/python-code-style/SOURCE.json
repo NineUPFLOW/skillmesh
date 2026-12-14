@@ -4,13 +4,13 @@
   "source_id": "wshobson",
   "source": "wshobson/agents",
   "source_path": "plugins/python-development/skills/python-code-style/SKILL.md",
-  "source_commit": "36715e2bc3094d584612ec4cf91d290bfb526ac8",
-  "source_url": "https://github.com/wshobson/agents/tree/36715e2bc3094d584612ec4cf91d290bfb526ac8/plugins/python-development/skills/python-code-style",
+  "source_commit": "ec7a90c03fcb6a453bf79e14de611b23d04c1c53",
+  "source_url": "https://github.com/wshobson/agents/tree/ec7a90c03fcb6a453bf79e14de611b23d04c1c53/plugins/python-development/skills/python-code-style",
   "license": "MIT",
   "attribution": "wshobson",
   "tier": "core",
   "upstream_name": "python-code-style",
-  "digest": "03cc9273d3937d8bba82a43ac1f29b3b0ca98fc07454d87f8383db25c84a92dd",
+  "digest": "a5aceb29b68efd16c105026da0cb92bc392d883ccb7b0ab4f17e185e193d3a89",
   "support_files": [],
-  "synced_at": "2026-12-12T17:59:12Z"
+  "synced_at": "2026-12-14T19:57:56Z"
 }

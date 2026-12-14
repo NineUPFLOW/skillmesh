@@ -4,17 +4,17 @@
   "source_id": "wshobson",
   "source": "wshobson/agents",
   "source_path": "plugins/brand-landingpage/skills/brand-landingpage/SKILL.md",
-  "source_commit": "36715e2bc3094d584612ec4cf91d290bfb526ac8",
-  "source_url": "https://github.com/wshobson/agents/tree/36715e2bc3094d584612ec4cf91d290bfb526ac8/plugins/brand-landingpage/skills/brand-landingpage",
+  "source_commit": "ec7a90c03fcb6a453bf79e14de611b23d04c1c53",
+  "source_url": "https://github.com/wshobson/agents/tree/ec7a90c03fcb6a453bf79e14de611b23d04c1c53/plugins/brand-landingpage/skills/brand-landingpage",
   "license": "MIT",
   "attribution": "wshobson",
   "tier": "core",
   "upstream_name": "brand-landingpage",
-  "digest": "1e0bc5a6fa5d68a0a82a2390054d4b0160394dbf8501f87d3fc7e39fff68afc8",
+  "digest": "f317b25ece07536c3d32986f6cfea320287d77957ddb88fdf4875eca01cf171c",
   "support_files": [
     "references/interview-framework.md",
     "references/state-and-pitfalls.md",
     "references/stitch-architecture.md"
   ],
-  "synced_at": "2026-12-12T17:58:58Z"
+  "synced_at": "2026-12-14T19:57:49Z"
 }

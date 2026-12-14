@@ -2,7 +2,7 @@
 
 > Code review, refactoring, linting, static analysis and maintainability.
 
-[Back to the catalog](../README.md) · 141 skills
+[Back to the catalog](../README.md) · 142 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -147,6 +147,7 @@
 | [`ponytail-review`](../skills/ponytail-review/SKILL.md) | Quality review of a diff: bugs, security, real load, missing tests, speed, and what to delete. Each finding says what goes wrong and how to fix it. | auto | 45 | MIT |
 | [`fp-refactor`](../skills/fp-refactor/SKILL.md) | Comprehensive guide for refactoring imperative TypeScript code to fp-ts functional patterns | bulk | 44 | MIT |
 | [`independent-review`](../skills/independent-review/SKILL.md) | Before 'ship it', a deploy or release, for 'an independent review', and after each fix until a round is clean: a fresh reviewer that never saw the build. | bulk | 44 | MIT |
+| [`2026`](../skills/2026/SKILL.md) | Generate and open a personal Claude-Mem 2026 Year in Review from locally saved memories when the user requests their 2026 recap or invokes /2026. For personal reviews only. | auto | 43 | Apache-2.0 |
 
 ```bash
 curl -sL https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/<name>/SKILL.md

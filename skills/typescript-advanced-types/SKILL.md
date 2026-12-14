@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: wshobson/agents
   source_path: plugins/javascript-typescript/skills/typescript-advanced-types/SKILL.md
-  source_commit: 36715e2bc3094d584612ec4cf91d290bfb526ac8
-  source_url: "https://github.com/wshobson/agents/tree/36715e2bc3094d584612ec4cf91d290bfb526ac8/plugins/javascript-typescript/skills/typescript-advanced-types"
+  source_commit: ec7a90c03fcb6a453bf79e14de611b23d04c1c53
+  source_url: "https://github.com/wshobson/agents/tree/ec7a90c03fcb6a453bf79e14de611b23d04c1c53/plugins/javascript-typescript/skills/typescript-advanced-types"
   upstream_name: typescript-advanced-types
   upstream_license: MIT
   attribution: wshobson
   tier: core
-  synced_at: "2026-12-12T17:58:17Z"
+  synced_at: "2026-12-14T18:58:05Z"
 ---
 
 # TypeScript Advanced Types
@@ -93,13 +93,13 @@ type B = IsString<number>; // false
 **Extracting Return Types:**
 
 ```typescript
-type ReturnType<T> = T extends (...args: any[]) => infer R ? R : never;
+type InferReturnType<T> = T extends (...args: never[]) => infer R ? R : never;
 
 function getUser() {
   return { id: 1, name: "John" };
 }
 
-type User = ReturnType<typeof getUser>;
+type User = InferReturnType<typeof getUser>;
 // Type: { id: number; name: string; }
 ```
 
@@ -138,7 +138,7 @@ type T2 = TypeName<() => void>; // "function"
 **Basic Mapped Type:**
 
 ```typescript
-type Readonly<T> = {
+type MakeReadonly<T> = {
   readonly [P in keyof T]: T[P];
 };
 
@@ -147,18 +147,20 @@ interface User {
   name: string;
 }
 
-type ReadonlyUser = Readonly<User>;
+type ReadonlyUser = MakeReadonly<User>;
 // Type: { readonly id: number; readonly name: string; }
 ```
 
 **Optional Properties:**
 
 ```typescript
-type Partial<T> = {
+type MakePartial<T> = {
   [P in keyof T]?: T[P];
 };
 
-type PartialUser = Partial<User>;
+type User = { id: number; name: string };
+
+type PartialUser = MakePartial<User>;
 // Type: { id?: number; name?: string; }
 ```
 
@@ -245,6 +247,13 @@ type ConfigPath = Path<Config>;
 **Built-in Utility Types:**
 
 ```typescript
+interface User {
+  id: number;
+  name: string;
+  email: string;
+  password: string;
+}
+
 // Partial<T> - Make all properties optional
 type PartialUser = Partial<User>;
 

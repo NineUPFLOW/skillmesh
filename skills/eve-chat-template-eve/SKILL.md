@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: thedotmack/claude-mem
   source_path: integrations/eve/template/.agents/skills/eve-chat-template-eve/SKILL.md
-  source_commit: 7248ecb52ddbb6db0a63e95894241ad112e1e557
-  source_url: "https://github.com/thedotmack/claude-mem/tree/7248ecb52ddbb6db0a63e95894241ad112e1e557/integrations/eve/template/.agents/skills/eve-chat-template-eve"
+  source_commit: ae916865977c8125e6c7b1855656e745bfd3dd31
+  source_url: "https://github.com/thedotmack/claude-mem/tree/ae916865977c8125e6c7b1855656e745bfd3dd31/integrations/eve/template/.agents/skills/eve-chat-template-eve"
   upstream_name: eve-chat-template-eve
   upstream_license: Apache-2.0
   attribution: thedotmack
   tier: auto
-  synced_at: "2026-12-14T06:40:19Z"
+  synced_at: "2026-12-14T19:57:47Z"
 ---
 
 # Eve Template Runtime
