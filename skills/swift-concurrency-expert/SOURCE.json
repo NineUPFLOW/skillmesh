@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/development/swift-concurrency-expert/SKILL.md",
-  "source_commit": "933e6773f2ce01dd819c339fc3803e1479cf37ce",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/933e6773f2ce01dd819c339fc3803e1479cf37ce/cli-tool/components/skills/development/swift-concurrency-expert",
+  "source_commit": "8e02b47a7fa395e067f325b6355e45a93f7d04bf",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/8e02b47a7fa395e067f325b6355e45a93f7d04bf/cli-tool/components/skills/development/swift-concurrency-expert",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "swift-concurrency-expert",
-  "digest": "8d9ad16961c690dadc34fe4cc7fe78eeb8fe755a4147571bcc44473d8b0ebfca",
+  "digest": "669266831cb43a8d87cb9afe13043290d7164282f37f952c998eb7c48eb77821",
   "support_files": [],
-  "synced_at": "2026-12-13T22:17:35Z"
+  "synced_at": "2026-12-14T06:40:19Z"
 }

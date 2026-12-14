@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/development/production-code-audit/SKILL.md",
-  "source_commit": "933e6773f2ce01dd819c339fc3803e1479cf37ce",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/933e6773f2ce01dd819c339fc3803e1479cf37ce/cli-tool/components/skills/development/production-code-audit",
+  "source_commit": "8e02b47a7fa395e067f325b6355e45a93f7d04bf",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/8e02b47a7fa395e067f325b6355e45a93f7d04bf/cli-tool/components/skills/development/production-code-audit",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "production-code-audit",
-  "digest": "55343997e64310b1bc9b8bb955eabc312b0ab0db058b265b85b2be582fed452b",
+  "digest": "3776bafd03dee0454d4b34203128ef9c31c2d7efcaaa7cc775b1fcb008f32924",
   "support_files": [],
-  "synced_at": "2026-12-13T22:17:34Z"
+  "synced_at": "2026-12-14T06:40:19Z"
 }

@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/creative-design/ux-researcher-designer/SKILL.md",
-  "source_commit": "933e6773f2ce01dd819c339fc3803e1479cf37ce",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/933e6773f2ce01dd819c339fc3803e1479cf37ce/cli-tool/components/skills/creative-design/ux-researcher-designer",
+  "source_commit": "8e02b47a7fa395e067f325b6355e45a93f7d04bf",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/8e02b47a7fa395e067f325b6355e45a93f7d04bf/cli-tool/components/skills/creative-design/ux-researcher-designer",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "ux-researcher-designer",
-  "digest": "7757dd2e59f7febd129b6c888507cf757171aba6fb9ee05aa2fc8329a8612262",
+  "digest": "c079a16cee9c21396a5153712112feaa4af95f9f1a14dcdd7b505e3055a2930e",
   "support_files": [],
-  "synced_at": "2026-12-13T22:17:35Z"
+  "synced_at": "2026-12-14T06:40:19Z"
 }

@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/business-marketing/marketing-psychology/SKILL.md",
-  "source_commit": "933e6773f2ce01dd819c339fc3803e1479cf37ce",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/933e6773f2ce01dd819c339fc3803e1479cf37ce/cli-tool/components/skills/business-marketing/marketing-psychology",
+  "source_commit": "8e02b47a7fa395e067f325b6355e45a93f7d04bf",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/8e02b47a7fa395e067f325b6355e45a93f7d04bf/cli-tool/components/skills/business-marketing/marketing-psychology",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "marketing-psychology",
-  "digest": "64c26356e894473ad8e6462a5b6f2f21dd088c24d943357beb945518310e4b0e",
+  "digest": "cc84a2c9d8f56f65bbdc9c12d9aa8edb78ec4d8bfb3a9fb98ad42d64f9e8f440",
   "support_files": [],
-  "synced_at": "2026-12-13T22:17:34Z"
+  "synced_at": "2026-12-14T06:40:19Z"
 }

@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/database/database-optimizer/SKILL.md",
-  "source_commit": "933e6773f2ce01dd819c339fc3803e1479cf37ce",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/933e6773f2ce01dd819c339fc3803e1479cf37ce/cli-tool/components/skills/database/database-optimizer",
+  "source_commit": "8e02b47a7fa395e067f325b6355e45a93f7d04bf",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/8e02b47a7fa395e067f325b6355e45a93f7d04bf/cli-tool/components/skills/database/database-optimizer",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "database-optimizer",
-  "digest": "2423c8f36ce71980656db2ff475afe669a96833f3bef76825f07559d992535dc",
+  "digest": "f431c01d2da45ccebde031f92837e09c45c0bd411f333e49325732ff05c803e4",
   "support_files": [],
-  "synced_at": "2026-12-13T22:17:34Z"
+  "synced_at": "2026-12-14T06:40:19Z"
 }

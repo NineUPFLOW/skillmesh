@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/creative-design/scroll-experience/SKILL.md",
-  "source_commit": "933e6773f2ce01dd819c339fc3803e1479cf37ce",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/933e6773f2ce01dd819c339fc3803e1479cf37ce/cli-tool/components/skills/creative-design/scroll-experience",
+  "source_commit": "8e02b47a7fa395e067f325b6355e45a93f7d04bf",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/8e02b47a7fa395e067f325b6355e45a93f7d04bf/cli-tool/components/skills/creative-design/scroll-experience",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "scroll-experience",
-  "digest": "5d5200ea0d69bb485f67ee41e1a899dea3c95af91e71b5703c2c98aab2521924",
+  "digest": "91434390419058c3a1b78ca43f762adf8f5009ee9e84a2dd98bc1ec5719f4e95",
   "support_files": [],
-  "synced_at": "2026-12-13T22:17:34Z"
+  "synced_at": "2026-12-14T06:40:19Z"
 }

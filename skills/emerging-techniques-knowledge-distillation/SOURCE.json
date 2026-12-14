@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/ai-research/emerging-techniques-knowledge-distillation/SKILL.md",
-  "source_commit": "933e6773f2ce01dd819c339fc3803e1479cf37ce",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/933e6773f2ce01dd819c339fc3803e1479cf37ce/cli-tool/components/skills/ai-research/emerging-techniques-knowledge-distillation",
+  "source_commit": "8e02b47a7fa395e067f325b6355e45a93f7d04bf",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/8e02b47a7fa395e067f325b6355e45a93f7d04bf/cli-tool/components/skills/ai-research/emerging-techniques-knowledge-distillation",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "emerging-techniques-knowledge-distillation",
-  "digest": "f720562306098129fb518b8f6f02495b1d016a3172166b0fdaa3939e5fe86dba",
+  "digest": "3e61728f8aee953f18c0b4c02db2ab07a843cd4eec1a298bc7bfa3dcad6a47dc",
   "support_files": [],
-  "synced_at": "2026-12-13T22:17:34Z"
+  "synced_at": "2026-12-14T06:40:19Z"
 }

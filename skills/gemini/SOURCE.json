@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/ai-research/gemini/SKILL.md",
-  "source_commit": "933e6773f2ce01dd819c339fc3803e1479cf37ce",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/933e6773f2ce01dd819c339fc3803e1479cf37ce/cli-tool/components/skills/ai-research/gemini",
+  "source_commit": "8e02b47a7fa395e067f325b6355e45a93f7d04bf",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/8e02b47a7fa395e067f325b6355e45a93f7d04bf/cli-tool/components/skills/ai-research/gemini",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "gemini",
-  "digest": "93ae1c5cc682368550c545f2c0b239567698cff09b519097be40c0c30062cd43",
+  "digest": "3797104ae8a763df91b69a84da4172eb3d4c0164a8947aa188a6fd0d0c9af7b0",
   "support_files": [],
-  "synced_at": "2026-12-13T22:17:34Z"
+  "synced_at": "2026-12-14T06:40:19Z"
 }

@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/creative-design/interactive-portfolio/SKILL.md",
-  "source_commit": "933e6773f2ce01dd819c339fc3803e1479cf37ce",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/933e6773f2ce01dd819c339fc3803e1479cf37ce/cli-tool/components/skills/creative-design/interactive-portfolio",
+  "source_commit": "8e02b47a7fa395e067f325b6355e45a93f7d04bf",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/8e02b47a7fa395e067f325b6355e45a93f7d04bf/cli-tool/components/skills/creative-design/interactive-portfolio",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "interactive-portfolio",
-  "digest": "4c52dd3073b5c324ed129324fc6432df6c3ca7d3bcea1877cf4acf078f6e5ee2",
+  "digest": "39250fa4463200fda672d8520536d99b24c10e54ff55bb3db810324888cdae76",
   "support_files": [],
-  "synced_at": "2026-12-13T22:17:34Z"
+  "synced_at": "2026-12-14T06:40:19Z"
 }

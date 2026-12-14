@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/development/context-architecture/SKILL.md",
-  "source_commit": "933e6773f2ce01dd819c339fc3803e1479cf37ce",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/933e6773f2ce01dd819c339fc3803e1479cf37ce/cli-tool/components/skills/development/context-architecture",
+  "source_commit": "8e02b47a7fa395e067f325b6355e45a93f7d04bf",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/8e02b47a7fa395e067f325b6355e45a93f7d04bf/cli-tool/components/skills/development/context-architecture",
   "license": "CC-BY-4.0",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "context-architecture",
-  "digest": "8e6dba004066c58d21b7bd4a970a8f48799f9dbf34aa26a09ce5c1894bdb886d",
+  "digest": "61b4262f9a4bc650c802aab355f603f196363950bec6574706bc1b2d57c796f6",
   "support_files": [],
-  "synced_at": "2026-12-13T22:17:34Z"
+  "synced_at": "2026-12-14T06:40:19Z"
 }

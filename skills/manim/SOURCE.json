@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/video/manim/SKILL.md",
-  "source_commit": "933e6773f2ce01dd819c339fc3803e1479cf37ce",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/933e6773f2ce01dd819c339fc3803e1479cf37ce/cli-tool/components/skills/video/manim",
+  "source_commit": "8e02b47a7fa395e067f325b6355e45a93f7d04bf",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/8e02b47a7fa395e067f325b6355e45a93f7d04bf/cli-tool/components/skills/video/manim",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "manim",
-  "digest": "09c199042d952515057cbb74ef7730f537408bc6fb17a83bc48ff926813ec427",
+  "digest": "6f6b5bfe44e03e99ab7c147e899b03cfe647f0d17fc8beeb376011319b26efa7",
   "support_files": [],
-  "synced_at": "2026-12-13T22:17:34Z"
+  "synced_at": "2026-12-14T06:40:19Z"
 }

@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/business-marketing/marketing-demand-acquisition/SKILL.md",
-  "source_commit": "933e6773f2ce01dd819c339fc3803e1479cf37ce",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/933e6773f2ce01dd819c339fc3803e1479cf37ce/cli-tool/components/skills/business-marketing/marketing-demand-acquisition",
+  "source_commit": "8e02b47a7fa395e067f325b6355e45a93f7d04bf",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/8e02b47a7fa395e067f325b6355e45a93f7d04bf/cli-tool/components/skills/business-marketing/marketing-demand-acquisition",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "marketing-demand-acquisition",
-  "digest": "7b83a759de3e5d1d256b60677ba3e3030845040ea3460ef5aa5d6a11d4d67c64",
+  "digest": "46224371e7a3efc4dace8ceac1f37509590f018e462506a2498b8547462d2a3d",
   "support_files": [],
-  "synced_at": "2026-12-13T22:17:34Z"
+  "synced_at": "2026-12-14T06:40:19Z"
 }

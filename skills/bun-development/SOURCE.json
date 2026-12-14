@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/development/bun-development/SKILL.md",
-  "source_commit": "933e6773f2ce01dd819c339fc3803e1479cf37ce",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/933e6773f2ce01dd819c339fc3803e1479cf37ce/cli-tool/components/skills/development/bun-development",
+  "source_commit": "8e02b47a7fa395e067f325b6355e45a93f7d04bf",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/8e02b47a7fa395e067f325b6355e45a93f7d04bf/cli-tool/components/skills/development/bun-development",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "bun-development",
-  "digest": "330176091a9f82c8e1433e14cd9b75edaeca7f5578d60d3e0f0d20eda3f489b5",
+  "digest": "c18630c206d4935e448bc8828d268bd395a70a88f571f4286c047e1e1d7ce4fa",
   "support_files": [],
-  "synced_at": "2026-12-13T22:17:34Z"
+  "synced_at": "2026-12-14T06:40:19Z"
 }

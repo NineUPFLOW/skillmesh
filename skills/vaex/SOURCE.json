@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/scientific/vaex/SKILL.md",
-  "source_commit": "933e6773f2ce01dd819c339fc3803e1479cf37ce",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/933e6773f2ce01dd819c339fc3803e1479cf37ce/cli-tool/components/skills/scientific/vaex",
+  "source_commit": "8e02b47a7fa395e067f325b6355e45a93f7d04bf",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/8e02b47a7fa395e067f325b6355e45a93f7d04bf/cli-tool/components/skills/scientific/vaex",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "vaex",
-  "digest": "6a6c53ba83e7444c85cbbb3dbd214517e3d36148ea38b84707cd63d35fe914cb",
+  "digest": "8254d069fc89cacbce9bdf7274147f296d6f1880eaa32cb0f3e2e6c103c8d4ef",
   "support_files": [],
-  "synced_at": "2026-12-13T22:17:35Z"
+  "synced_at": "2026-12-14T06:40:19Z"
 }

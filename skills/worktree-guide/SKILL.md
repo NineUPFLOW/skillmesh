@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: davila7/claude-code-templates
   source_path: cli-tool/components/skills/development/worktree-guide/SKILL.md
-  source_commit: 933e6773f2ce01dd819c339fc3803e1479cf37ce
-  source_url: "https://github.com/davila7/claude-code-templates/tree/933e6773f2ce01dd819c339fc3803e1479cf37ce/cli-tool/components/skills/development/worktree-guide"
+  source_commit: 8e02b47a7fa395e067f325b6355e45a93f7d04bf
+  source_url: "https://github.com/davila7/claude-code-templates/tree/8e02b47a7fa395e067f325b6355e45a93f7d04bf/cli-tool/components/skills/development/worktree-guide"
   upstream_name: worktree-guide
   upstream_license: MIT
   attribution: davila7
   tier: community
-  synced_at: "2026-12-13T21:17:41Z"
+  synced_at: "2026-12-14T05:40:24Z"
 ---
 
 Guide the user through parallel development workflows using Ghostty terminal panels, git worktrees, and Lazygit. This is both a teaching experience and a practical reference.

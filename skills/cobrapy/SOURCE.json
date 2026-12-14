@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/scientific/cobrapy/SKILL.md",
-  "source_commit": "933e6773f2ce01dd819c339fc3803e1479cf37ce",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/933e6773f2ce01dd819c339fc3803e1479cf37ce/cli-tool/components/skills/scientific/cobrapy",
+  "source_commit": "8e02b47a7fa395e067f325b6355e45a93f7d04bf",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/8e02b47a7fa395e067f325b6355e45a93f7d04bf/cli-tool/components/skills/scientific/cobrapy",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "cobrapy",
-  "digest": "2b822150bb77ad512a70549e3aed4b14b5979ceba90af0798dd9bcc1db99d9b7",
+  "digest": "1216ab8174a7af991a9d0e12bb6fb78fcf3f1d2c1e83dff7b0231a9d40e0c183",
   "support_files": [],
-  "synced_at": "2026-12-13T22:17:34Z"
+  "synced_at": "2026-12-14T06:40:19Z"
 }

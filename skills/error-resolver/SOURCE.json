@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/development/error-resolver/SKILL.md",
-  "source_commit": "933e6773f2ce01dd819c339fc3803e1479cf37ce",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/933e6773f2ce01dd819c339fc3803e1479cf37ce/cli-tool/components/skills/development/error-resolver",
+  "source_commit": "8e02b47a7fa395e067f325b6355e45a93f7d04bf",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/8e02b47a7fa395e067f325b6355e45a93f7d04bf/cli-tool/components/skills/development/error-resolver",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "Error Resolver",
-  "digest": "f004f6bf42817c03e4c9a366e065fa5029be387c225ba93e5bfd1f56c0e16f1b",
+  "digest": "018589d510d356fd10473b1542d30a36bb2fb9a1d9a3c0ce60f5c0dadd2775f2",
   "support_files": [],
-  "synced_at": "2026-12-13T22:17:34Z"
+  "synced_at": "2026-12-14T06:40:19Z"
 }

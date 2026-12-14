@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/git/git-context-controller/SKILL.md",
-  "source_commit": "933e6773f2ce01dd819c339fc3803e1479cf37ce",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/933e6773f2ce01dd819c339fc3803e1479cf37ce/cli-tool/components/skills/git/git-context-controller",
+  "source_commit": "8e02b47a7fa395e067f325b6355e45a93f7d04bf",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/8e02b47a7fa395e067f325b6355e45a93f7d04bf/cli-tool/components/skills/git/git-context-controller",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "git-context-controller",
-  "digest": "6e398afe360985df3ddacf636c40e4a240b75926023bb38871a1c692569f04b9",
+  "digest": "5fca860f698d5926618a915ef77a92b36eddefacb4968ae3571d759388ed0932",
   "support_files": [],
-  "synced_at": "2026-12-13T22:17:34Z"
+  "synced_at": "2026-12-14T06:40:19Z"
 }

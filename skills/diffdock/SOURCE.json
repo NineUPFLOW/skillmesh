@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/scientific/diffdock/SKILL.md",
-  "source_commit": "933e6773f2ce01dd819c339fc3803e1479cf37ce",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/933e6773f2ce01dd819c339fc3803e1479cf37ce/cli-tool/components/skills/scientific/diffdock",
+  "source_commit": "8e02b47a7fa395e067f325b6355e45a93f7d04bf",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/8e02b47a7fa395e067f325b6355e45a93f7d04bf/cli-tool/components/skills/scientific/diffdock",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "diffdock",
-  "digest": "061d2ddaca0401fc71aa848aa86325d5f153f7ef6827b57243c4ce9c636d5be7",
+  "digest": "2389d3270ca0b3ec65980b8a1a4db95df4befb79d869548a14bd2732d4b86d32",
   "support_files": [],
-  "synced_at": "2026-12-13T22:17:34Z"
+  "synced_at": "2026-12-14T06:40:19Z"
 }

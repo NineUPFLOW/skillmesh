@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-13T22:17:35Z",
+  "checked_at": "2026-12-14T06:40:19Z",
   "sources": [
     {
       "id": "addyosmani-agent-skills",
@@ -9,7 +9,7 @@
       "skipped": 0,
       "fetched": 0,
       "error": "GET failed: https://api.github.com/repos/addyosmani/agent-skills/git/trees/57d90c8b288b6d87787e6451f24af6e095ef4488?recursive=1: HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-13T22:08:08Z"
+      "checked_at": "2026-12-14T06:33:45Z"
     },
     {
       "id": "agentic-awesome-skills",
@@ -18,8 +18,8 @@
       "skills": 0,
       "skipped": 0,
       "fetched": 0,
-      "error": "GET failed: https://api.github.com/repos/sickn33/agentic-awesome-skills/git/trees/b58a196cbbb0f75398cd4cba2341e04aae6f813a?recursive=1: HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-13T21:17:41Z"
+      "error": "GET failed: https://api.github.com/repos/sickn33/agentic-awesome-skills/git/trees/a2dc357dfef65fe9fab0b4a9d6b182a6b83fe738?recursive=1: HTTP Error 403: Forbidden",
+      "checked_at": "2026-12-14T05:40:24Z"
     },
     {
       "id": "anthropic",
@@ -29,7 +29,7 @@
       "skipped": 4,
       "fetched": 0,
       "error": null,
-      "checked_at": "2026-12-13T21:17:33Z",
+      "checked_at": "2026-12-14T05:40:15Z",
       "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
       "candidates": 19
     },
@@ -41,8 +41,8 @@
       "skipped": 94,
       "fetched": 0,
       "error": null,
-      "checked_at": "2026-12-13T21:17:35Z",
-      "commit": "933e6773f2ce01dd819c339fc3803e1479cf37ce",
+      "checked_at": "2026-12-14T05:40:17Z",
+      "commit": "8e02b47a7fa395e067f325b6355e45a93f7d04bf",
       "candidates": 931
     },
     {
@@ -53,7 +53,7 @@
       "skipped": 0,
       "fetched": 0,
       "error": "GET failed: https://api.github.com/repos/DietrichGebert/ponytail/git/trees/5cc61361772831d090f2f4c37129580d3be692ff?recursive=1: HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-13T21:44:06Z"
+      "checked_at": "2026-12-14T06:09:42Z"
     },
     {
       "id": "garrytan-gstack",
@@ -62,8 +62,8 @@
       "skills": 0,
       "skipped": 0,
       "fetched": 0,
-      "error": "GET failed: https://api.github.com/repos/garrytan/gstack/git/trees/fb0b162daddb7220b86d250d9eaba522b6cfce46?recursive=1: HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-13T22:00:07Z"
+      "error": "GET failed: https://api.github.com/repos/garrytan/gstack/git/trees/48c50b7acc02a3e524ba11b6b1266d9809290f34?recursive=1: HTTP Error 403: Forbidden",
+      "checked_at": "2026-12-14T06:25:44Z"
     },
     {
       "id": "nextlevelbuilder-ui-ux-pro-max-skill",
@@ -73,7 +73,7 @@
       "skipped": 0,
       "fetched": 0,
       "error": "GET failed: https://api.github.com/repos/nextlevelbuilder/ui-ux-pro-max-skill/git/trees/dc798091282c826f85948d65968ac75492e62b9d?recursive=1: HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-13T21:52:07Z"
+      "checked_at": "2026-12-14T06:17:43Z"
     },
     {
       "id": "openhands",
@@ -83,7 +83,7 @@
       "skipped": 0,
       "fetched": 0,
       "error": null,
-      "checked_at": "2026-12-13T21:17:33Z",
+      "checked_at": "2026-12-14T05:40:15Z",
       "commit": "dbc9ea7d5809949c93b4d8eae2fb07fe1bcb981a",
       "candidates": 92
     },
@@ -95,8 +95,8 @@
       "skipped": 26,
       "fetched": 0,
       "error": null,
-      "checked_at": "2026-12-13T22:16:09Z",
-      "commit": "ddd7655cbc39e6d71925c083991369ffdd417c95",
+      "checked_at": "2026-12-14T06:40:16Z",
+      "commit": "c2f092ce0c125744656555945f60ac7d4472e542",
       "candidates": 27
     },
     {
@@ -107,7 +107,7 @@
       "skipped": 0,
       "fetched": 0,
       "error": null,
-      "checked_at": "2026-12-13T21:17:34Z",
+      "checked_at": "2026-12-14T05:40:16Z",
       "commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
       "candidates": 15
     },
@@ -119,8 +119,8 @@
       "skipped": 14,
       "fetched": 0,
       "error": null,
-      "checked_at": "2026-12-13T22:17:33Z",
-      "commit": "bc87f3c6750ef050f69689c690f46cc00a5186e5",
+      "checked_at": "2026-12-14T06:40:18Z",
+      "commit": "7248ecb52ddbb6db0a63e95894241ad112e1e557",
       "candidates": 48
     },
     {
@@ -131,7 +131,7 @@
       "skipped": 0,
       "fetched": 0,
       "error": null,
-      "checked_at": "2026-12-13T21:17:35Z",
+      "checked_at": "2026-12-14T05:40:17Z",
       "commit": "36715e2bc3094d584612ec4cf91d290bfb526ac8",
       "candidates": 186
     }
