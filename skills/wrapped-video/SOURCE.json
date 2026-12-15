@@ -1,0 +1,16 @@
+{
+  "id": "wrapped-video",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/wrapped-video/SKILL.md",
+  "source_commit": "65ee05ebada115b56f09981271188e5a31868344",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/65ee05ebada115b56f09981271188e5a31868344/skills/wrapped-video",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "wrapped-video",
+  "digest": "123beeb0a0a4ef799615dbe46ac9adeda1981810ae413cae7b1c6835845da010",
+  "support_files": [],
+  "synced_at": "2026-12-15T23:27:42Z"
+}

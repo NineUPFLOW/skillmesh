@@ -1,0 +1,16 @@
+{
+  "id": "blender-lighting",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/blender-lighting/SKILL.md",
+  "source_commit": "65ee05ebada115b56f09981271188e5a31868344",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/65ee05ebada115b56f09981271188e5a31868344/skills/blender-lighting",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "blender-lighting",
+  "digest": "efa00616040d64c24e318c3419920e6c8d308b3d16bf5bb6888c5e3b3d3db623",
+  "support_files": [],
+  "synced_at": "2026-12-15T23:27:39Z"
+}

@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/property-based-testing/SKILL.md
-  source_commit: 8305ffe578134ffe9630bf7c366bb100742c77cc
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/8305ffe578134ffe9630bf7c366bb100742c77cc/skills/property-based-testing"
+  source_commit: 65ee05ebada115b56f09981271188e5a31868344
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/65ee05ebada115b56f09981271188e5a31868344/skills/property-based-testing"
   upstream_name: property-based-testing
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-13T05:57:09Z"
+  synced_at: "2026-12-15T23:27:31Z"
   upstream_category: testing
   upstream_tags: testing, property-based-testing, hypothesis, proptest, fast-check, invariants
 ---
@@ -56,7 +56,7 @@ Identify the language, test runner, and property-testing library (`hypothesis` i
 
 > An interval-merging utility passes simple overlapping unit tests but silently drops data on nested intervals such as `[(0, 2), (1, 1)]`.
 
-Run the [worked Hypothesis invariants and shrinking test](https://github.com/sickn33/agentic-awesome-skills/blob/8305ffe578134ffe9630bf7c366bb100742c77cc/skills/property-based-testing/references/invariants-and-shrinking.md) to verify that a coverage-oracle property catches the nested-interval bug and that the fixed implementation satisfies oracle, canonical-form, idempotence, and reversal invariants with a pinned `@example`.
+Run the [worked Hypothesis invariants and shrinking test](https://github.com/sickn33/agentic-awesome-skills/blob/65ee05ebada115b56f09981271188e5a31868344/skills/property-based-testing/references/invariants-and-shrinking.md) to verify that a coverage-oracle property catches the nested-interval bug and that the fixed implementation satisfies oracle, canonical-form, idempotence, and reversal invariants with a pinned `@example`.
 
 ## Limitations
 

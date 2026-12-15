@@ -1,0 +1,16 @@
+{
+  "id": "powershell-process-argument-list",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/powershell-process-argument-list/SKILL.md",
+  "source_commit": "65ee05ebada115b56f09981271188e5a31868344",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/65ee05ebada115b56f09981271188e5a31868344/skills/powershell-process-argument-list",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "powershell-process-argument-list",
+  "digest": "cd36ea2e1f4dcf7fcd6ba849fafe7da5d49f2818111b11e6fd690ff9bc8a6a29",
+  "support_files": [],
+  "synced_at": "2026-12-15T23:27:41Z"
+}

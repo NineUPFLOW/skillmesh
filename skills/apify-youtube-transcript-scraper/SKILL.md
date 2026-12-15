@@ -10,13 +10,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/apify-youtube-transcript-scraper/SKILL.md
-  source_commit: 8305ffe578134ffe9630bf7c366bb100742c77cc
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/8305ffe578134ffe9630bf7c366bb100742c77cc/skills/apify-youtube-transcript-scraper"
+  source_commit: 65ee05ebada115b56f09981271188e5a31868344
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/65ee05ebada115b56f09981271188e5a31868344/skills/apify-youtube-transcript-scraper"
   upstream_name: apify-youtube-transcript-scraper
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-13T05:57:08Z"
+  synced_at: "2026-12-15T23:27:28Z"
   upstream_category: data
   upstream_tags: youtube, captions, transcripts, apify, research
 ---
@@ -180,7 +180,7 @@ See <https://github.com/apify/mcpc>.
 - **A transcript is temporarily unavailable** → check the video link and report the missing transcript to the user.
 - **`wasTranslated: false` after you set `language`** → the translation was not available at that moment, so the row holds the original language. Check `language` on each row.
 - **Fewer channel videos than expected with `dateFrom`** → the date window filters the newest `maxVideos` uploads. Raise `maxVideos` to reach older videos.
-- More detail: [references/gotchas.md](https://github.com/sickn33/agentic-awesome-skills/blob/8305ffe578134ffe9630bf7c366bb100742c77cc/skills/apify-youtube-transcript-scraper/references/gotchas.md).
+- More detail: [references/gotchas.md](https://github.com/sickn33/agentic-awesome-skills/blob/65ee05ebada115b56f09981271188e5a31868344/skills/apify-youtube-transcript-scraper/references/gotchas.md).
 
 ## Limitations
 

@@ -2,7 +2,7 @@
 
 > Model serving, fine-tuning, inference cost, evals, observability and guardrails.
 
-[Back to the catalog](../README.md) · 143 skills
+[Back to the catalog](../README.md) · 144 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -134,8 +134,9 @@
 | [`sybil-inference-optimisation`](../skills/sybil-inference-optimisation/SKILL.md) | Benchmark and tune local LLM serving against a measured ceiling with controlled comparisons, resource limits and quality gates. | bulk | 52 | MIT |
 | [`vector-database-engineer`](../skills/vector-database-engineer/SKILL.md) | Expert in vector databases, embedding strategies, and semantic search implementation. Masters Pinecone, Weaviate, Qdrant, Milvus, and pgvector for RAG applications, recommendation | bulk | 52 | MIT |
 | [`hugging-face-model-trainer`](../skills/hugging-face-model-trainer/SKILL.md) | Train or fine-tune language and vision models using TRL (Transformer Reinforcement Learning) or Unsloth with Hugging Face Jobs infrastructure. Covers SFT, DPO, GRPO and reward mode | bulk | 51 | Apache-2.0 |
+| [`reel-kurzgesagt`](../skills/reel-kurzgesagt/SKILL.md) | Makes a Kurzgesagt style flat-vector space explainer shot for a reel. | bulk | 51 | MIT |
+| [`blender-vector-style`](../skills/blender-vector-style/SKILL.md) | Vector-clean art direction for Blender with flat fills, sharp silhouettes, and UI-like graphic clarity. | bulk | 50 | MIT |
 | [`guardrail-hooks`](../skills/guardrail-hooks/SKILL.md) | An agent keeps breaking a rule ('it did it again', 'make this impossible', 'add a hook', 'my hook didn't fire'): make it a hook, permission rule or script. | bulk | 49 | MIT |
-| [`tokenwise`](../skills/tokenwise/SKILL.md) | Measurement-driven model router for Claude Code. Routes Haiku/Sonnet/Opus per task class, logs every routed task with real $ numbers, and A/B tests cheaper tiers before you trust t | bulk | 49 | MIT |
 | [`train-sentence-transformers`](../skills/train-sentence-transformers/SKILL.md) | Train or fine-tune SentenceTransformer, CrossEncoder, and SparseEncoder models for retrieval, similarity, clustering, classification, reranking, and related embedding tasks. | bulk | 49 | Apache-2.0 |
 | [`yann-lecun-debate`](../skills/yann-lecun-debate/SKILL.md) | Sub-skill de debates e posições de Yann LeCun. Cobre críticas técnicas detalhadas aos LLMs, rivalidades intelectuais (LeCun vs Hinton, Sutskever, Russell, Yudkowsky, Bostrom), list | bulk | 49 | MIT |
 | [`environments`](../skills/environments/SKILL.md) | Adding a variable or secret, 'set up production', a domain or a provider token, 'which database is this', a leaked key: dev and production for an AI-built app, backups, incidents. | bulk | 47 | MIT |

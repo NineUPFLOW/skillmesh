@@ -1,0 +1,16 @@
+{
+  "id": "blender-vegetation-artist",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/blender-vegetation-artist/SKILL.md",
+  "source_commit": "65ee05ebada115b56f09981271188e5a31868344",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/65ee05ebada115b56f09981271188e5a31868344/skills/blender-vegetation-artist",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "blender-vegetation-artist",
+  "digest": "4b832c11a045b9fabb81d5fe6c9080ae5f3c825a9e176fb37e9ba995d3882112",
+  "support_files": [],
+  "synced_at": "2026-12-15T23:27:39Z"
+}

@@ -4,13 +4,13 @@
   "source_id": "agentic-awesome-skills",
   "source": "sickn33/agentic-awesome-skills",
   "source_path": "skills/rust-arc-swap-snapshot-reads/SKILL.md",
-  "source_commit": "8305ffe578134ffe9630bf7c366bb100742c77cc",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/8305ffe578134ffe9630bf7c366bb100742c77cc/skills/rust-arc-swap-snapshot-reads",
+  "source_commit": "65ee05ebada115b56f09981271188e5a31868344",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/65ee05ebada115b56f09981271188e5a31868344/skills/rust-arc-swap-snapshot-reads",
   "license": "MIT",
   "attribution": "sickn33 / AAS contributors",
   "tier": "bulk",
   "upstream_name": "rust-arc-swap-snapshot-reads",
-  "digest": "dee3896308205a113f5d28388bfc210d37e895ce75f9cbc4dd156ab161d36d9a",
+  "digest": "def8f55fd86725501758fa3a2609616d589ead27f6c37bcf51ebadbbcb043810",
   "support_files": [],
-  "synced_at": "2026-12-13T05:57:18Z"
+  "synced_at": "2026-12-15T23:27:41Z"
 }

@@ -10,13 +10,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/trtc-voice-ai-starter/SKILL.md
-  source_commit: 8305ffe578134ffe9630bf7c366bb100742c77cc
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/8305ffe578134ffe9630bf7c366bb100742c77cc/skills/trtc-voice-ai-starter"
+  source_commit: 65ee05ebada115b56f09981271188e5a31868344
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/65ee05ebada115b56f09981271188e5a31868344/skills/trtc-voice-ai-starter"
   upstream_name: trtc-voice-ai-starter
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-13T05:57:09Z"
+  synced_at: "2026-12-15T23:27:31Z"
   upstream_category: development
   upstream_tags: trtc, real-time-communication, sdk-integration, multi-platform
 ---
@@ -307,11 +307,11 @@ address, a container, a tunnel, a cloud host — state these before proceeding:
 
 ## Integration paths
 
-See [integration paths](https://github.com/sickn33/agentic-awesome-skills/blob/8305ffe578134ffe9630bf7c366bb100742c77cc/skills/trtc-voice-ai-starter/references/integration-paths.md) for the applicable steps, required inputs and checks.
+See [integration paths](https://github.com/sickn33/agentic-awesome-skills/blob/65ee05ebada115b56f09981271188e5a31868344/skills/trtc-voice-ai-starter/references/integration-paths.md) for the applicable steps, required inputs and checks.
 
 ## Quick reference
 
-See [quick reference](https://github.com/sickn33/agentic-awesome-skills/blob/8305ffe578134ffe9630bf7c366bb100742c77cc/skills/trtc-voice-ai-starter/references/quick-reference.md) for the applicable steps, required inputs and checks.
+See [quick reference](https://github.com/sickn33/agentic-awesome-skills/blob/65ee05ebada115b56f09981271188e5a31868344/skills/trtc-voice-ai-starter/references/quick-reference.md) for the applicable steps, required inputs and checks.
 
 ## §14 AI Tool Whitelist
 

@@ -2,7 +2,7 @@
 
 > Image generation, editing, video production, animation and audio.
 
-[Back to the catalog](../README.md) · 114 skills
+[Back to the catalog](../README.md) · 189 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -33,6 +33,8 @@
 | [`pro-motion`](../skills/pro-motion/SKILL.md) | Make a motion-graphics launch, brand or promo film audio first: plan the music, then render the film in code (canvas to MP4) cut to the track. Use for 发布视频, 宣传片, TVC, BGM, Suno pro | bulk | 66 | MIT |
 | [`design-motion`](../skills/design-motion/SKILL.md) | Design motion: animate UI in code, or loop an approved design as MP4/GIF. Use for: animate this component, animate this design. (gstack) | auto | 65 | MIT |
 | [`image-generator`](../skills/image-generator/SKILL.md) | Generate and edit images using Gemini's Nano Banana Pro model (gemini-3-pro-image-preview). Use this skill when the user asks you to generate images, create visuals, edit photos, c | bulk | 65 | MIT |
+| [`isometric-animation`](../skills/isometric-animation/SKILL.md) | Use for isometric animation requests such as “make an isometric animation”, “build a 2.5D isometric scene”. | bulk | 65 | MIT |
+| [`lottie-animation`](../skills/lottie-animation/SKILL.md) | Use for lottie animation requests such as “add a Lottie animation”, “play a .lottie or .json animation”. | bulk | 65 | MIT |
 | [`makepad-animation`](../skills/makepad-animation/SKILL.md) | CRITICAL: Use for Makepad animation system. Triggers on: makepad animation, makepad animator, makepad hover, makepad state, makepad transition, "from: { all: Forward", makepad pres | bulk | 65 | MIT |
 | [`mmx-cli`](../skills/mmx-cli/SKILL.md) | Use mmx to generate text, images, video, speech, and music via the MiniMax AI platform. Use when the user wants to create media content, chat with MiniMax models, perform web searc | bulk | 65 | MIT |
 | [`motion-canvas`](../skills/motion-canvas/SKILL.md) | Complete production-ready guide for Motion Canvas with ESM/CommonJS workarounds, full setup templates, and troubleshooting for programmatic video creation using TypeScript | community | 65 | MIT |
@@ -41,6 +43,14 @@
 | [`reelcue`](../skills/reelcue/SKILL.md) | Score a video from a music reference: original score in that style, sound effects timed to on-screen actions, dialogue kept. Local Python and FFmpeg, no generation account. Use for | bulk | 64 | MIT |
 | [`remotion`](../skills/remotion/SKILL.md) | Best practices and comprehensive guide for Remotion - programmatic video creation in React with animations, compositions, and media handling | community | 64 | MIT |
 | [`reverse-image-search`](../skills/reverse-image-search/SKILL.md) | Reverse Image Search. Use when working with image or public image URL. | bulk | 64 | MIT |
+| [`blender-rendering`](../skills/blender-rendering/SKILL.md) | Blender rendering with Cycles and Eevee including sampling, denoising, camera setup, render passes, color management, and render optimization. Use for final output and look validat | bulk | 63 | MIT |
+| [`gsap-web`](../skills/gsap-web/SKILL.md) | Use for gsap web requests such as “build a scroll animation”, “add ScrollTrigger”. | bulk | 63 | MIT |
+| [`svg-animation`](../skills/svg-animation/SKILL.md) | Use for svg animation requests such as “animate an SVG”, “make a line draw itself on”. | bulk | 63 | MIT |
+| [`accessible-animation`](../skills/accessible-animation/SKILL.md) | Use for accessible animation requests such as “respect prefers-reduced-motion”, “honor reduced motion”. | bulk | 62 | MIT |
+| [`webgl-animation-threejs-animation`](../skills/webgl-animation-threejs-animation/SKILL.md) | Use for webgl animation threejs animation requests such as “build a 3D hero section or WebGL background”, “animate a Three.js scene”. | bulk | 62 | MIT |
+| [`60fps-animation`](../skills/60fps-animation/SKILL.md) | Use for 60fps animation requests such as “fix janky CSS animation”, “make animation 60fps”. | bulk | 61 | MIT |
+| [`ascii-animation`](../skills/ascii-animation/SKILL.md) | Use for ascii animation requests such as “make an ASCII animation”, “build a terminal/CLI intro or loader”. | bulk | 61 | MIT |
+| [`audiogram`](../skills/audiogram/SKILL.md) | Use for audiogram requests such as “make an audiogram”, “turn a podcast into a video”. | bulk | 61 | MIT |
 | [`fixing-motion-performance`](../skills/fixing-motion-performance/SKILL.md) | Audit and fix animation performance issues including layout thrashing, compositor properties, scroll-linked motion, and blur effects. Use when animations stutter, transitions jank, | bulk | 61 | MIT |
 | [`ai-audiobook-narration`](../skills/ai-audiobook-narration/SKILL.md) | Install and use the official AI Audiobook Generator package, pinned by digest, for paid hosted work on the Beatra service. | bulk | 60 | MIT-0 |
 | [`ai-headshot-studio`](../skills/ai-headshot-studio/SKILL.md) | Install and use the official AI Headshot Generator package, pinned by digest, for paid hosted work on the Beatra service. | bulk | 60 | MIT-0 |
@@ -62,6 +72,7 @@
 | [`modellix`](../skills/modellix/SKILL.md) | Integrate the Modellix API/CLI for async AI image, video, and speech generation or transcription (model run --wait, task download). | bulk | 60 | MIT |
 | [`muapi-media`](../skills/muapi-media/SKILL.md) | Generate images and videos with MuAPI's schema-driven asynchronous media API while protecting keys, polling, and output downloads. | bulk | 60 | MIT |
 | [`music-generation-studio`](../skills/music-generation-studio/SKILL.md) | Install and use the official AI Music Generator package, pinned by digest, for paid hosted work on the Beatra service. | bulk | 60 | MIT-0 |
+| [`photo-slideshow`](../skills/photo-slideshow/SKILL.md) | Use for photo slideshow requests such as “make a photo slideshow”, “turn photos into a video”. | bulk | 60 | MIT |
 | [`poster-design-studio`](../skills/poster-design-studio/SKILL.md) | Install and use the official AI Poster Maker package, pinned by digest, for paid hosted work on the Beatra service. | bulk | 60 | MIT-0 |
 | [`product-photo-studio`](../skills/product-photo-studio/SKILL.md) | Install and use the official AI Product Photography package, pinned by digest, for paid hosted work on the Beatra service. | bulk | 60 | MIT-0 |
 | [`pronounce-word`](../skills/pronounce-word/SKILL.md) | Speak an English word or developer term aloud via the say-it CLI, using a community pronunciation dictionary so names like kubectl, GIF or Pydantic come out the way engineers actua | bulk | 60 | MIT |
@@ -75,51 +86,115 @@
 | [`voice-cloning-studio`](../skills/voice-cloning-studio/SKILL.md) | Install and use the official AI Voice Cloning package, pinned by digest, for paid hosted work on the Beatra service. | bulk | 60 | MIT-0 |
 | [`voiceover-narration-studio`](../skills/voiceover-narration-studio/SKILL.md) | Install and use the official AI Voiceover Generator package, pinned by digest, for paid hosted work on the Beatra service. | bulk | 60 | MIT-0 |
 | [`wechat-cover-maker`](../skills/wechat-cover-maker/SKILL.md) | Install and use the official WeChat Article Cover package, pinned by digest, for paid hosted work on the Beatra service. | bulk | 60 | MIT-0 |
+| [`whiteboard-animation`](../skills/whiteboard-animation/SKILL.md) | Use for whiteboard animation requests such as “make a whiteboard animation”, “draw-on explainer”. | bulk | 60 | MIT |
 | [`yir-media`](../skills/yir-media/SKILL.md) | Generate images, videos, audio and 3D models through the Yir API: one key for many models, quote first, submit once with an idempotency key, poll and download. | bulk | 60 | MIT |
 | [`zhongcao-cover-maker`](../skills/zhongcao-cover-maker/SKILL.md) | Install and use the official Xiaohongshu Cover Maker package, pinned by digest, for paid hosted work on the Beatra service. | bulk | 60 | MIT-0 |
+| [`brand-motion-guidelines`](../skills/brand-motion-guidelines/SKILL.md) | Use for brand motion guidelines requests such as “write motion guidelines”, “create a brand motion system”. | bulk | 59 | MIT |
+| [`caption-animation`](../skills/caption-animation/SKILL.md) | Use for caption animation requests such as “add animated captions”, “make TikTok captions”. | bulk | 59 | MIT |
+| [`diagram-animation`](../skills/diagram-animation/SKILL.md) | Use for diagram animation requests such as “animate this diagram”, “build a flowchart that reveals step by step”. | bulk | 59 | MIT |
+| [`motion-background`](../skills/motion-background/SKILL.md) | Use for motion background requests such as “add an animated background”, “build a mesh/gradient background”. | bulk | 59 | MIT |
+| [`soundtrack`](../skills/soundtrack/SKILL.md) | Use for soundtrack requests such as “add music to the animation”, “make the music in code”. | bulk | 59 | MIT |
+| [`testimonial-video`](../skills/testimonial-video/SKILL.md) | Use for testimonial video requests such as “make an animated testimonial”, “create a quote video”. | bulk | 59 | MIT |
 | [`chatcut-video-editor`](../skills/chatcut-video-editor/SKILL.md) | Connect to ChatCut's official MCP server and agent plugin (pinned by commit) to edit real footage by transcript, add styled captions and motion graphics, and export an editable mul | bulk | 58 | Apache-2.0 |
+| [`creative-brief`](../skills/creative-brief/SKILL.md) | Use for creative brief requests such as “write a creative brief”, “build a motion brief”. | bulk | 58 | MIT |
 | [`ffmpeg-lufs-voiceover-mastering`](../skills/ffmpeg-lufs-voiceover-mastering/SKILL.md) | Master voiceovers and optional BGM locally to -14 LUFS (-1.0 dBTP) with two-pass FFmpeg EBU R128 loudnorm, sidechain ducking, and final loudness verification. | bulk | 58 | MIT |
+| [`map-animation`](../skills/map-animation/SKILL.md) | Use for map animation requests such as “make a Vox-style map animation”, “animate a map zoom”. | bulk | 58 | MIT |
+| [`motion-pricing`](../skills/motion-pricing/SKILL.md) | Use for motion pricing requests such as “quote a motion project”, “estimate this animation job”. | bulk | 58 | MIT |
 | [`music-for-robots`](../skills/music-for-robots/SKILL.md) | Optional music-inspired creative exercise for multimodal agents. Ingests an unquantized acoustic MP3 composition by Michael Luchtan (Music For Robots) into a private temporary dire | bulk | 58 | MIT |
 | [`nsfw-ai-spicyapi`](../skills/nsfw-ai-spicyapi/SKILL.md) | Generate adult (18+) images, image-to-video clips and image edits through the SpicyAPI API, with a cost quote before every paid run and adults-only / consent rules. | bulk | 58 | MIT |
 | [`podcast-generation`](../skills/podcast-generation/SKILL.md) | Generate real audio narratives from text content using Azure OpenAI's Realtime API. | bulk | 58 | MIT |
 | [`seek-and-analyze-video`](../skills/seek-and-analyze-video/SKILL.md) | Seek and analyze video content using Memories.ai Large Visual Memory Model for persistent video intelligence | bulk | 58 | MIT |
 | [`sync-lipsync`](../skills/sync-lipsync/SKILL.md) | Lip-sync an existing video of a real person to new audio or a typed script with sync. labs through its hosted MCP server, quoting the cost and waiting for approval first. | bulk | 58 | MIT |
+| [`text-message-animation`](../skills/text-message-animation/SKILL.md) | Use for text message animation requests such as “make a fake text message video”, “animate an iMessage conversation”. | bulk | 58 | MIT |
 | [`veida-image-studio`](../skills/veida-image-studio/SKILL.md) | Compose structured text-to-image and photo-edit prompts, and connect MCP-capable agents to the hosted Veida AI endpoint for image generation and photo editing. | bulk | 58 | MIT |
+| [`video-delivery-specs`](../skills/video-delivery-specs/SKILL.md) | Use for video delivery specs requests such as “what are the specs for Instagram Reels / TikTok / YouTube / broadcast”, “export settings for social”. | bulk | 58 | MIT |
+| [`ad-creative-video`](../skills/ad-creative-video/SKILL.md) | Use for ad creative video requests such as “make a video ad”, “create an animated ad”. | bulk | 57 | MIT |
+| [`animation-principles`](../skills/animation-principles/SKILL.md) | Use for animation principles requests such as “make this animation feel natural”, “fix motion that feels stiff/floaty/cheap”. | bulk | 57 | MIT |
+| [`explainer-video`](../skills/explainer-video/SKILL.md) | Use for explainer video requests such as “make an explainer video”, “a 30-second explainer”. | bulk | 57 | MIT |
+| [`motion-art-direction`](../skills/motion-art-direction/SKILL.md) | Use for motion art direction requests such as “direct a motion graphics video”, “do creative/art direction for a video”. | bulk | 57 | MIT |
+| [`presentation-video`](../skills/presentation-video/SKILL.md) | Use for presentation video requests such as “make an animated presentation”, “turn a pitch deck into a video”. | bulk | 57 | MIT |
+| [`animated-infographic`](../skills/animated-infographic/SKILL.md) | Use for animated infographic requests such as “make an animated infographic”, “create an infographic video”. | bulk | 56 | MIT |
+| [`blender-meshy-3d`](../skills/blender-meshy-3d/SKILL.md) | Use when generating a Blender asset from a prompt or images with Meshy, or retexturing an existing model. Invoke for Meshy, text-to-3D, image-to-3D, multi-image-to-3D, and Meshy re | bulk | 56 | MIT |
 | [`faster-whisper-karaoke-silence-cutter`](../skills/faster-whisper-karaoke-silence-cutter/SKILL.md) | Trim dead air (>0.35s pauses) with breath padding and generate 9:16 safe-zone word-highlighted ASS karaoke captions locally using faster-whisper (MIT) and FFmpeg. | bulk | 56 | MIT |
 | [`generate-nanobanana`](../skills/generate-nanobanana/SKILL.md) | Generate and edit images/video with Google's Gemini media models (Nano Banana 2/Pro, Gemini Omni Flash), with cost-approval gates, reference-image support, and a prompt/output log | bulk | 56 | MIT |
 | [`imagera-media`](../skills/imagera-media/SKILL.md) | Generate or edit images, video clips, voiceovers and music through the hosted Imagera MCP server, quoting the credit cost and getting approval before each paid call. | bulk | 56 | MIT |
+| [`product-demo-video`](../skills/product-demo-video/SKILL.md) | Use for product demo video requests such as “make a product demo video”, “create an app demo video”. | bulk | 56 | MIT |
+| [`promo-video`](../skills/promo-video/SKILL.md) | Use for promo video requests such as “make a sale video”, “create a promo video”. | bulk | 56 | MIT |
 | [`sfxmint`](../skills/sfxmint/SKILL.md) | Find and add free CC0 sound effects to an app, game or video by event, set or description over a keyless API or MCP; generate a missing sound with an API key. | bulk | 56 | CC0-1.0 |
+| [`short-form-video`](../skills/short-form-video/SKILL.md) | Use for short form video requests such as “make a Reels/TikTok/YouTube Shorts video”, “build a short-form video template”. | bulk | 56 | MIT |
 | [`vidnavigator-watch`](../skills/vidnavigator-watch/SKILL.md) | Watch an online video by link: read what it says and shows, scene by scene with on-screen text, and answer with timestamps. YouTube, TikTok, Instagram, X and more. | bulk | 56 | MIT |
+| [`voxcpm-local-voice-design-clone`](../skills/voxcpm-local-voice-design-clone/SKILL.md) | Run OpenBMB/VoxCPM (Apache-2.0) and VoxCPM2 locally for 48 kHz multilingual Voice Design, controllable voice cloning, optional word timestamps, and FFmpeg loudness-ready narration | bulk | 56 | MIT |
+| [`wrapped-video`](../skills/wrapped-video/SKILL.md) | Use for wrapped video requests such as “make a Spotify Wrapped style video”, “build a year in review / year-in-review video”. | bulk | 56 | MIT |
 | [`ai-studio-image`](../skills/ai-studio-image/SKILL.md) | Geracao de imagens humanizadas via Google AI Studio (Gemini). Fotos realistas estilo influencer ou educacional com iluminacao natural e imperfeicoes sutis. | bulk | 55 | MIT |
 | [`animated-github-profile`](../skills/animated-github-profile/SKILL.md) | Build high-impact, animated GitHub profile READMEs that play like mini-movies using pure SVG, CSS, and SMIL animations. Covers dark/light theme switching, swinging lanyard ID badge | bulk | 55 | MIT |
 | [`atlas-cloud-media`](../skills/atlas-cloud-media/SKILL.md) | Generate Atlas Cloud images and videos through its asynchronous media API with schema-first model selection and credential-safe polling. | bulk | 55 | MIT |
+| [`chart-animation`](../skills/chart-animation/SKILL.md) | Use for chart animation requests such as “make a bar chart race”, “turn a CSV into a video”. | bulk | 55 | MIT |
 | [`favicon`](../skills/favicon/SKILL.md) | Generate favicons from a source image | bulk | 55 | MIT |
 | [`image-studio`](../skills/image-studio/SKILL.md) | Escolha um gerador de imagens disponível conforme o estilo solicitado, as permissões e o orçamento. Confirme o destino antes de enviar arquivos privados. | bulk | 55 | MIT |
+| [`javascript-animation`](../skills/javascript-animation/SKILL.md) | Use for javascript animation requests such as “draw every frame in JavaScript”, “make an animation with no image assets”. | bulk | 55 | MIT |
+| [`page-transition-animation`](../skills/page-transition-animation/SKILL.md) | Use for page transition animation requests such as “animate page or route transitions”, “add a page transition or crossfade between views”. | bulk | 55 | MIT |
 | [`remotion-render`](../skills/remotion-render/SKILL.md) | Export a Remotion video | bulk | 55 | MIT |
+| [`remotion-video`](../skills/remotion-video/SKILL.md) | Use for remotion video requests such as “make a video with Remotion”, “create a programmatic/data-driven video in React”. | bulk | 55 | MIT |
 | [`youtube-notetaker`](../skills/youtube-notetaker/SKILL.md) | Turn YouTube talks into local study notes with slides, transcripts, editable annotations, and a markdown-backed viewer. | bulk | 55 | MIT |
 | [`ai-video-pricing`](../skills/ai-video-pricing/SKILL.md) | Query live AI video model pricing, direct API floors, and 1x-3x retry-adjusted cost-per-clip budgets using AIVideoWatch MCP or REST API. | bulk | 54 | CC-BY-4.0 |
 | [`cutline-drops`](../skills/cutline-drops/SKILL.md) | Check public short-video metrics, flag unusual engagement and estimate clipping payouts with Cutline MCP. Paid x402 verification requires explicit approval. | bulk | 54 | MIT |
+| [`openshorts-local-clip-pipeline`](../skills/openshorts-local-clip-pipeline/SKILL.md) | Deploy and operate mutonby/openshorts (MIT) locally via Docker Compose for watermark-free long-to-short 9:16 video clipping, active face-tracking or split-screen podcast framing, a | bulk | 54 | MIT |
 | [`threejs-animation`](../skills/threejs-animation/SKILL.md) | Three.js animation - keyframe animation, skeletal animation, morph targets, animation mixing. Use when animating objects, playing GLTF animations, creating procedural motion, or bl | bulk | 54 | MIT |
 | [`vidmoat-editing`](../skills/vidmoat-editing/SKILL.md) | Edit existing footage on a hosted Vidmoat timeline over MCP, adjust pacing, captions, motion and sound, then verify the saved edit against the brief. | bulk | 54 | CC-BY-4.0 |
 | [`watch-igaming`](../skills/watch-igaming/SKILL.md) | Reviews a video link or local screen recording from transcript and scene-change frames matched by timecode, then returns a review, QA table, UX audit, comparison or minutes. | bulk | 54 | MIT |
 | [`web-media-getter`](../skills/web-media-getter/SKILL.md) | One query across free image / video / GIF APIs (stock + historical/archival + GIF engines), returning normalized, license-tagged results with optional top-K download + attribution | bulk | 54 | MIT |
 | [`whisperx-diarized-captions`](../skills/whisperx-diarized-captions/SKILL.md) | Run WhisperX (BSD-2-Clause) locally for forced phoneme word-level alignment and pyannote speaker diarization, generating speaker-labeled 9:16 safe-zone ASS/SRT captions with FFmpeg | bulk | 54 | MIT |
+| [`blender-animation`](../skills/blender-animation/SKILL.md) | Game-ready animation in Blender including walk/run/idle cycles, combat, mechanical animation, camera animation, constraints, Graph Editor, and NLA workflows via MCP. | bulk | 53 | MIT |
 | [`hugging-face-vision-trainer`](../skills/hugging-face-vision-trainer/SKILL.md) | Train object detection, image classification, and SAM or SAM2 segmentation models locally or on Hugging Face Jobs, with bounded dataset pilots and explicit artifact persistence. | bulk | 53 | Apache-2.0 |
 | [`animejs-animation`](../skills/animejs-animation/SKILL.md) | Advanced JavaScript animation library skill for creating complex, high-performance web animations. | bulk | 52 | MIT |
+| [`blender-cartoon-style`](../skills/blender-cartoon-style/SKILL.md) | Cartoon art direction for Blender with squash-stretch readable shapes, bold colors, and graphic silhouettes for games and animation. | bulk | 52 | MIT |
+| [`blender-stop-motion-craft-style`](../skills/blender-stop-motion-craft-style/SKILL.md) | Stop-motion and craft aesthetics for Blender including claymation, paper craft, and handmade physical-material cues. | bulk | 52 | MIT |
 | [`lanshu-create-ai-presenter-video`](../skills/lanshu-create-ai-presenter-video/SKILL.md) | Turn a topic or script into a publish-ready explainer video, led by an AI presenter or performed in one of twelve styled explainer looks. | bulk | 52 | MIT |
 | [`lookdev-auto`](../skills/lookdev-auto/SKILL.md) | Automated visual tuning: a vision or video model rates rendered variants in a loop. Render several labeled variants into one artifact, ask the model to rate them and suggest better | bulk | 52 | MIT |
 | [`magic-animator`](../skills/magic-animator/SKILL.md) | AI-powered animation tool for creating motion in logos, UI, icons, and social media assets. | bulk | 52 | MIT |
+| [`motion-animation`](../skills/motion-animation/SKILL.md) | Design interruptible React enter and exit transitions with Motion and diagnose missing exits. | bulk | 52 | MIT |
+| [`ola-animation`](../skills/ola-animation/SKILL.md) | Smooth rapidly changing numeric targets with Ola while preserving the authoritative input state. | bulk | 52 | MIT |
+| [`remotion-elements`](../skills/remotion-elements/SKILL.md) | Plan the integration of a reusable Remotion Element without replacing local components or breaking timing. | bulk | 52 | MIT |
+| [`remotion-maps`](../skills/remotion-maps/SKILL.md) | Plan a reproducible map animation in Remotion and keep route overlays aligned with the camera. | bulk | 52 | MIT |
+| [`remotion-markup`](../skills/remotion-markup/SKILL.md) | Review frame-driven React composition markup for deterministic timing, layering and clipping in Remotion. | bulk | 52 | MIT |
+| [`remotion-multimedia`](../skills/remotion-multimedia/SKILL.md) | Plan a Mediabunny metadata probe for Remotion and diagnose missing tracks or incorrect frame estimates. | bulk | 52 | MIT |
+| [`remotion-saas`](../skills/remotion-saas/SKILL.md) | Design tenant-isolated render jobs for a Remotion application with retries and bounded costs. | bulk | 52 | MIT |
+| [`remotion-studio`](../skills/remotion-studio/SKILL.md) | Diagnose a missing or incorrect composition preview in Remotion Studio using local project evidence. | bulk | 52 | MIT |
+| [`remotion-upgrade`](../skills/remotion-upgrade/SKILL.md) | Plan a version-aligned Remotion upgrade across workspaces and identify rollback and render checks. | bulk | 52 | MIT |
 | [`soundza`](../skills/soundza/SKILL.md) | Find, audition and add free sound effects, ambience or music to a game, video or app with Soundza, or generate a new sound effect from a prompt, over MCP or a REST API. | bulk | 52 | MIT |
 | [`ui-motion`](../skills/ui-motion/SKILL.md) | Apply a named StyleSeed motion to a component — either one of the 5 personality seeds (Spring/Silk/Snap/Float/Pulse × entrance/exit/hover/press/layout) or a distinctive keyword mov | bulk | 52 | MIT |
 | [`video-router`](../skills/video-router/SKILL.md) | Route a video-production brief to generation, deterministic composition, supplied-footage editing, or an automatic cross-modal plan before production begins. | bulk | 52 | MIT |
+| [`code-to-video-cpp`](../skills/code-to-video-cpp/SKILL.md) | Find a C++ 3D Styles recipe or working example. Direct, animate, render and review original C++ films, including performance, camera, lighting, sound and shot revisions. | bulk | 51 | MIT |
 | [`fal-audio`](../skills/fal-audio/SKILL.md) | Text-to-speech and speech-to-text using fal.ai audio models | bulk | 51 | MIT |
 | [`fal-image-edit`](../skills/fal-image-edit/SKILL.md) | AI-powered image editing with style transfer and object removal | bulk | 51 | MIT |
 | [`fal-upscale`](../skills/fal-upscale/SKILL.md) | Upscale and enhance image and video resolution using AI | bulk | 51 | MIT |
+| [`reel-breakdown`](../skills/reel-breakdown/SKILL.md) | Makes a 3D exploded-view animation for a reel. | bulk | 51 | MIT |
+| [`reel-graph`](../skills/reel-graph/SKILL.md) | Makes a minimal line-graph animation for a reel. | bulk | 51 | MIT |
+| [`reel-low-poly`](../skills/reel-low-poly/SKILL.md) | Makes a PS1/N64-era low-poly 3D animation for a reel, in the style of "low poly shorts". | bulk | 51 | MIT |
+| [`reel-map-route`](../skills/reel-map-route/SKILL.md) | Makes a 3D map animation for a reel. | bulk | 51 | MIT |
+| [`reel-minecraft`](../skills/reel-minecraft/SKILL.md) | Makes a Minecraft-style blocky voxel animation for a reel. | bulk | 51 | MIT |
+| [`reel-minimalistic-graphics`](../skills/reel-minimalistic-graphics/SKILL.md) | Makes a minimal black-and-white line-art animation for a reel. | bulk | 51 | MIT |
 | [`video-content-extractor`](../skills/video-content-extractor/SKILL.md) | Extract key frames from MP4 videos at configurable intervals, run Tesseract OCR, and generate structured Markdown reports with video metadata and timestamped text transcripts. | bulk | 50 | MIT |
 | [`film-crew`](../skills/film-crew/SKILL.md) | Turn a one-line AI video idea into a shot list and per-shot, model-ready prompts via a film crew (director, DP, gaffer, editor, script supervisor). Also fixes failing video prompts | bulk | 49 | MIT |
+| [`godot-audio`](../skills/godot-audio/SKILL.md) | Godot 4.7 audio APIs: AudioStreamPlayer 2D and 3D, the bus layout, AudioServer volume and mute, polyphony, looping imports and playback position for beat sync. | bulk | 49 | Apache-2.0 |
+| [`reel-zach-3d-films`](../skills/reel-zach-3d-films/SKILL.md) | Build a vertical Three.js cartoon explainer with original props, slow-motion effects and word-timed captions. | bulk | 49 | MIT |
 | [`stability-ai`](../skills/stability-ai/SKILL.md) | Geracao de imagens via Stability AI (SD3.5, Ultra, Core). Text-to-image, img2img, inpainting, upscale, remove-bg, search-replace. 15 estilos artisticos. | bulk | 49 | MIT |
+| [`unity-animation`](../skills/unity-animation/SKILL.md) | Unity 6.3 LTS character animation with the Animator (Mecanim): states and transitions, blend trees, Avatar Mask layers, root motion and humanoid IK. | bulk | 49 | Apache-2.0 |
+| [`countdown-video`](../skills/countdown-video/SKILL.md) | Render an accurate countdown video with a frame-based clock, readable digits and a clear final beat. | bulk | 48 | MIT |
+| [`reel-zach-d-films`](../skills/reel-zach-d-films/SKILL.md) | Build a vertical Three.js cartoon explainer with original props, slow-motion effects and word-timed captions. | bulk | 48 | MIT |
 | [`screenstudio-alt`](../skills/screenstudio-alt/SKILL.md) | Open-source headless Screen Studio alternative: auto speed-up of idle, auto-zoom on click clusters, keystroke overlay chips, smoothed synthetic cursor, and 9:16 vertical export tha | bulk | 48 | MIT |
+| [`talking-head-b-roll`](../skills/talking-head-b-roll/SKILL.md) | Add b-roll motion graphics to a talking-head video. | bulk | 47 | MIT |
+| [`audio-design`](../skills/audio-design/SKILL.md) | Engine-neutral game audio technique: bus layout, volume sliders in decibels, loudness, ducking music under dialogue, adaptive music and SFX variation, with Godot, Unity and FMOD/Ww | bulk | 46 | Apache-2.0 |
+| [`frame-capture`](../skills/frame-capture/SKILL.md) | Records any web page (three.js, WebGL, canvas, GSAP, CSS animation, scroll-driven video) to a perfectly smooth 60 fps MP4 by running the page on a virtual clock, one exact frame at | bulk | 46 | MIT |
 | [`macos-screen-recorder`](../skills/macos-screen-recorder/SKILL.md) | macOS screen recorder that captures the main display PLUS system audio via ScreenCaptureKit — no BlackHole/loopback driver, no sudo, just the standard Screen Recording permission. | bulk | 46 | MIT |
+| [`motion-assets`](../skills/motion-assets/SKILL.md) | Plans and generates the images and video clips an animated website needs with AI image and video models, without wasting money. | bulk | 46 | MIT |
+| [`render-reel`](../skills/render-reel/SKILL.md) | Render a product turntable or short showcase reel with controlled lighting, floor reflections and timed callouts. | bulk | 46 | MIT |
+| [`talking-head`](../skills/talking-head/SKILL.md) | Create an AI talking head from the user's own photos plus a voice sample, or from a self-recorded video by extracting face frames and speech. | bulk | 46 | MIT |
+| [`alpha-cutout`](../skills/alpha-cutout/SKILL.md) | Turns an AI-generated (or filmed) clip of a character or product into a transparent, web-ready animation by shooting it on a flat chroma plate and keying it with per-frame plate me | bulk | 45 | MIT |
+| [`godogen-asset-gen`](../skills/godogen-asset-gen/SKILL.md) | Generate assets for a game, a video or any other project: images, transparent sprites and animated GIF sprites (GPT-Image-2.6, batched at half price), textured GLB models, rigged h | bulk | 45 | MIT |
+| [`godot-animation`](../skills/godot-animation/SKILL.md) | Godot 4.7 animation APIs: AnimationPlayer, AnimationTree state machines, AnimatedSprite2D and create_tween() Tweens, with a headless state test. | bulk | 45 | Apache-2.0 |
+| [`lower-thirds`](../skills/lower-thirds/SKILL.md) | Make animated lower thirds and other broadcast overlays (name straps, corner bugs, subscribe reminders, scripture or song titles) as transparent video files, drawn frame by frame i | bulk | 45 | MIT |
+| [`rea-video`](../skills/rea-video/SKILL.md) | Analyze an authorized reference video shot by shot, separating likely footage, effects, overlays, audio cues and uncertain production methods. | bulk | 44 | Apache-2.0 |
 
 ```bash
 curl -sL https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/<name>/SKILL.md

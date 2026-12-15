@@ -2,7 +2,7 @@
 
 > Bookkeeping, invoicing, budgeting, forecasting and financial modelling.
 
-[Back to the catalog](../README.md) · 30 skills
+[Back to the catalog](../README.md) · 31 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -34,6 +34,7 @@
 | [`odoo-project-timesheet`](../skills/odoo-project-timesheet/SKILL.md) | Expert guide for Odoo Project and Timesheets: task stages, billable time tracking, timesheet approval, budget alerts, and invoicing from timesheets. | bulk | 54 | MIT |
 | [`traderspy-position-check`](../skills/traderspy-position-check/SKILL.md) | Health-check crypto futures positions the user describes, with TraderSpy data: liquidation and stop distance, multi-timeframe read, funding and top-trader side. Reports only; never | bulk | 54 | MIT |
 | [`axonx`](../skills/axonx/SKILL.md) | Develop AxonX research plugins and operate quantitative research tasks through CLI or MCP, inspecting execution status, logs, artifacts, and lineage. | bulk | 53 | Apache-2.0 |
+| [`otc-fund-holding-period-check`](../skills/otc-fund-holding-period-check/SKILL.md) | Read-only holding-period and prospectus-based redemption-fee audit for China OTC mutual fund exports (no order execution or wallet access). | bulk | 52 | MIT |
 | [`longbridge-fundamentals`](../skills/longbridge-fundamentals/SKILL.md) | Financial statements, business segments, dividends, valuation multiples (PE/PB/PS), industry comparison, operating data, corporate actions, company and executive profiles, cross-st | bulk | 49 | MIT |
 | [`leiloeiro-avaliacao`](../skills/leiloeiro-avaliacao/SKILL.md) | Organize evidence and indicative valuation scenarios for auction properties, with explicit market, method and professional-review limits. | bulk | 46 | MIT |
 

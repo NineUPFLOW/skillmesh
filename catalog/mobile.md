@@ -2,7 +2,7 @@
 
 > iOS, Android, React Native, Flutter and mobile release workflows.
 
-[Back to the catalog](../README.md) · 73 skills
+[Back to the catalog](../README.md) · 74 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -70,6 +70,7 @@
 | [`safari-extension-expert`](../skills/safari-extension-expert/SKILL.md) | Build, port, and debug Safari Web Extensions (Manifest V3) and native Swift app bridges for macOS and iOS. Scope host permissions, handle non-persistent backgrounds, and test nativ | bulk | 52 | MIT |
 | [`swiftui-performance-audit`](../skills/swiftui-performance-audit/SKILL.md) | Audit SwiftUI performance issues from code review and profiling evidence. | bulk | 52 | MIT |
 | [`swiftui-ui-patterns`](../skills/swiftui-ui-patterns/SKILL.md) | Apply proven SwiftUI UI patterns for navigation, sheets, async state, and reusable screens. | bulk | 52 | MIT |
+| [`blender-character-archetypes`](../skills/blender-character-archetypes/SKILL.md) | Character archetype art direction for Blender covering fantasy races, horror creatures, roles (knight, assassin, detective), and body types (mecha, android, chibi, etc.). | bulk | 51 | MIT |
 | [`update-swiftui-apis`](../skills/update-swiftui-apis/SKILL.md) | Scan Apple's SwiftUI documentation for deprecated APIs and update the SwiftUI Expert Skill with modern replacements. | bulk | 51 | MIT |
 | [`expo-ui`](../skills/expo-ui/SKILL.md) | Build native UI with the @expo/ui package: real SwiftUI on iOS and Jetpack Compose on Android rendered from React in an Expo or React Native app. | bulk | 50 | MIT |
 | [`expo-ui-jetpack-compose`](../skills/expo-ui-jetpack-compose/SKILL.md) | Build Android-native Expo SDK 55 UI with Jetpack Compose views/modifiers, Host sizing and platform-specific integration. | bulk | 50 | MIT |

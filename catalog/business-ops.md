@@ -2,7 +2,7 @@
 
 > Process design, SOPs, vendor management, support and internal tooling.
 
-[Back to the catalog](../README.md) · 126 skills
+[Back to the catalog](../README.md) · 127 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -127,6 +127,7 @@
 | [`master-pitcher`](../skills/master-pitcher/SKILL.md) | Audit, draft or roast a pitch deck against a VC's 3-minute scan: 18 checks across 6 dimensions, a score out of 18, ranked fixes and placement violations. | bulk | 54 | MIT |
 | [`second-deposit-igaming`](../skills/second-deposit-igaming/SKILL.md) | Explore local casino deposit exports with heuristic signals and descriptive comparisons. Sensitive player data; contact lists and country-rule use require separate operator verific | bulk | 54 | MIT |
 | [`outreachgenie-list-audit`](../skills/outreachgenie-list-audit/SKILL.md) | Audit saved OutreachGenie prospect lists against an outreach flow for missing template values, text limits and incomplete collection, using read-only MCP snapshots and local report | bulk | 53 | MIT |
+| [`cross-border-landed-cost-2026`](../skills/cross-border-landed-cost-2026/SKILL.md) | Estimate parcel landed cost and DDP price from dated duty, handling and tax inputs. Compare thresholds and flag infeasible margins. | bulk | 52 | MIT |
 | [`customer-support`](../skills/customer-support/SKILL.md) | Elite AI-powered customer support specialist mastering conversational AI, automated ticketing, sentiment analysis, and omnichannel support experiences. | bulk | 52 | MIT |
 | [`pi-custom-model`](../skills/pi-custom-model/SKILL.md) | Register custom Pi Agent model slugs so saved OpenRouter variants resolve correctly. | bulk | 52 | MIT |
 | [`pre-release-review`](../skills/pre-release-review/SKILL.md) | Run a read-only pre-release review for deploy readiness, migrations, config, secrets, rollout order, rollback risk, and launch blockers. | bulk | 49 | Apache-2.0 |

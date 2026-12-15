@@ -18,13 +18,13 @@ metadata:
   origin: upstream
   source: garrytan/gstack
   source_path: design-consultation/SKILL.md
-  source_commit: 5a9bf04b5c33b8c5ab0e5762471d52bac4a0067f
-  source_url: "https://github.com/garrytan/gstack/tree/5a9bf04b5c33b8c5ab0e5762471d52bac4a0067f/design-consultation"
+  source_commit: 694b1771f249b2a0777e42cd5afa33276bb21118
+  source_url: "https://github.com/garrytan/gstack/tree/694b1771f249b2a0777e42cd5afa33276bb21118/design-consultation"
   upstream_name: design-consultation
   upstream_license: MIT
   attribution: garrytan
   tier: auto
-  synced_at: "2026-12-14T21:57:49Z"
+  synced_at: "2026-12-15T23:27:35Z"
   upstream_tags: design system, create a brand, design from scratch
 ---
 
@@ -421,7 +421,7 @@ For quantitative type, color, hover, and spacing measurements on any confirmed U
 bun --no-env-file --config=/dev/null run ~/.claude/skills/gstack/bin/gstack-design-measure.ts site "https://example-site.com" "$(mktemp -d "${TMPDIR:-/tmp}/design-measure-XXXXXX")" --engine aside
 ```
 
-When running headless (`$B`), replace `--engine aside` with `--engine browse --browse-bin "$B"`.
+When running headless (`$B`), replace `--engine aside` with `--engine browse --browse-bin "$B"`. Phone slices resize the CSS viewport without `mobile: true` emulation; use `$B device` on the fallback browser for true mobile/touch emulation.
 
 **Reference URL or screenshot taste extraction:** When the user gives a reference URL or screenshot to match or extract taste from (or invokes `/design-taste`), measure it with `gstack-design-measure.ts site|image`, build an interactive specimen canvas with `~/.claude/skills/gstack/design/assets/taste-canvas.js`, and verify fidelity with `gstack-design-measure.ts check <artifact> --digest <digest.json|palette.json>`.
 

@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/duckdb-timestamptz-day-bounds/SKILL.md
-  source_commit: 8305ffe578134ffe9630bf7c366bb100742c77cc
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/8305ffe578134ffe9630bf7c366bb100742c77cc/skills/duckdb-timestamptz-day-bounds"
+  source_commit: 65ee05ebada115b56f09981271188e5a31868344
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/65ee05ebada115b56f09981271188e5a31868344/skills/duckdb-timestamptz-day-bounds"
   upstream_name: duckdb-timestamptz-day-bounds
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-13T05:57:09Z"
+  synced_at: "2026-12-15T23:27:29Z"
   upstream_category: data
   upstream_tags: duckdb, sql, timestamp, timezone, dst, analytics
 ---
@@ -55,7 +55,7 @@ Record the DuckDB version and `TimeZone` setting. Inspect the storage type and t
 
 ## Example
 
-Run the [two-session reporting fixture](https://github.com/sickn33/agentic-awesome-skills/blob/8305ffe578134ffe9630bf7c366bb100742c77cc/skills/duckdb-timestamptz-day-bounds/references/select-a-calendar-day-by-instant.md). It checks an explicit 23-hour calendar day and compares the two predicates on a repeated midnight and a split reporting date.
+Run the [two-session reporting fixture](https://github.com/sickn33/agentic-awesome-skills/blob/65ee05ebada115b56f09981271188e5a31868344/skills/duckdb-timestamptz-day-bounds/references/select-a-calendar-day-by-instant.md). It checks an explicit 23-hour calendar day and compares the two predicates on a repeated midnight and a split reporting date.
 
 ## Limitations
 

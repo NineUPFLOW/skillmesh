@@ -1,0 +1,16 @@
+{
+  "id": "frame-capture",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/frame-capture/SKILL.md",
+  "source_commit": "65ee05ebada115b56f09981271188e5a31868344",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/65ee05ebada115b56f09981271188e5a31868344/skills/frame-capture",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "frame-capture",
+  "digest": "c0e8ed266d7d01f7e9a9116e5a1f10495131d2607effeac674166cfb9b873cee",
+  "support_files": [],
+  "synced_at": "2026-12-15T23:27:40Z"
+}

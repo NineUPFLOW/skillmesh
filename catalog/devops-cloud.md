@@ -2,7 +2,7 @@
 
 > CI/CD, containers, Kubernetes, Terraform, observability and incident response.
 
-[Back to the catalog](../README.md) · 338 skills
+[Back to the catalog](../README.md) · 340 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -165,6 +165,7 @@
 | [`cloud-architect`](../skills/cloud-architect/SKILL.md) | Expert cloud architect specializing in AWS/Azure/GCP multi-cloud infrastructure design, advanced IaC (Terraform/OpenTofu/CDK), FinOps cost optimization, and modern architectural pa | community | 62 | MIT |
 | [`effect-smol-ci-maintenance`](../skills/effect-smol-ci-maintenance/SKILL.md) | Review or update Effect GitHub Actions with a job-by-job trigger, revision, permission and artifact trust inventory. | bulk | 62 | MIT |
 | [`file-uploads`](../skills/file-uploads/SKILL.md) | Expert at handling file uploads and cloud storage. Covers S3, Cloudflare R2, presigned URLs, multipart uploads, and image optimization. Knows how to handle large files without bloc | community | 62 | MIT |
+| [`git-name-status-path-parsing`](../skills/git-name-status-path-parsing/SKILL.md) | Read Git changed paths without losing quoted names or rename endpoints. Use for CI routing, change reports, and tools that consume git diff output. | bulk | 62 | MIT |
 | [`incident-response-incident-response`](../skills/incident-response-incident-response/SKILL.md) | Use when working with incident response incident response | bulk | 62 | MIT |
 | [`kubernetes-architect`](../skills/kubernetes-architect/SKILL.md) | Expert Kubernetes architect specializing in cloud-native infrastructure, advanced GitOps workflows (ArgoCD/Flux), and enterprise container orchestration. | community | 62 | MIT |
 | [`terraform-specialist`](../skills/terraform-specialist/SKILL.md) | Expert Terraform/OpenTofu specialist mastering advanced IaC automation, state management, and enterprise infrastructure patterns. | community | 62 | MIT |
@@ -222,7 +223,6 @@
 | [`rag-observability-evals`](../skills/rag-observability-evals/SKILL.md) | Monitor and evaluate RAG systems with retrieval quality metrics, groundedness checks, hallucination detection, and continuous regression testing. | bulk | 60 | MIT |
 | [`semantic-versioning`](../skills/semantic-versioning/SKILL.md) | Automate versioning and changelog generation using semantic versioning principles. | bulk | 60 | MIT |
 | [`sre-dashboards`](../skills/sre-dashboards/SKILL.md) | Design and operationalize SRE dashboards that surface reliability, latency, error, saturation, and capacity signals across services. | bulk | 60 | MIT |
-| [`sshepherd`](../skills/sshepherd/SKILL.md) | Zero-knowledge SSH ops CLI — server health checks, docker/systemd control, log tailing, Postgres introspection, and declarative deploys, without ever exposing credentials to the ag | bulk | 60 | MIT |
 | [`vercel-deployments`](../skills/vercel-deployments/SKILL.md) | Deploy frontend and full-stack apps on Vercel with previews, edge functions, environment promotion, and production guardrails. | bulk | 60 | MIT |
 | [`vllm-server`](../skills/vllm-server/SKILL.md) | Deploy and manage vLLM for high-throughput LLM inference. Configure continuous batching, tensor parallelism, quantization, and OpenAI-compatible API endpoints for production LLM se | bulk | 60 | MIT |
 | [`aws-cost-operations`](../skills/aws-cost-operations/SKILL.md) | AWS cost optimization, monitoring, and operational excellence expert. Use when analyzing AWS bills, estimating costs, setting up CloudWatch alarms, querying logs, auditing CloudTra | bulk | 59 | MIT |
@@ -321,6 +321,7 @@
 | [`kubernetes-endpointslice-readiness-audit`](../skills/kubernetes-endpointslice-readiness-audit/SKILL.md) | Compare saved EndpointSlice ready, serving and terminating values for one Service and interpret publishNotReadyAddresses explicitly. | bulk | 52 | MIT |
 | [`kubernetes-node-drain-inventory-review`](../skills/kubernetes-node-drain-inventory-review/SKILL.md) | Review a saved Kubernetes node inventory for mirror pods, DaemonSets, ownerless workloads and emptyDir data before planned maintenance. | bulk | 52 | MIT |
 | [`mac-maintenance`](../skills/mac-maintenance/SKILL.md) | Find files and verified duplicates on macOS, diagnose disk growth, audit stale Git worktrees and temporary files, inspect startup and app leftovers, and restore approved Trash move | bulk | 52 | MIT |
+| [`powershell-native-exit-propagation`](../skills/powershell-native-exit-propagation/SKILL.md) | Fix PowerShell CI wrappers that hide a failed native command after logging or post-processing. Preserve its exit code and verify the caller result. | bulk | 52 | MIT |
 | [`seo-forensic-incident-response`](../skills/seo-forensic-incident-response/SKILL.md) | Investigate sudden drops in organic traffic or rankings and run a structured forensic SEO incident response with triage, root-cause analysis and recovery plan. | bulk | 52 | MIT |
 | [`solidping`](../skills/solidping/SKILL.md) | Run SolidPing uptime monitoring through its hosted MCP server: list and diagnose checks, read results and incidents, create checks across 40+ types, and manage status pages. | bulk | 52 | MIT |
 | [`uptime-monitoring`](../skills/uptime-monitoring/SKILL.md) | Publishing an app, adding /health or a cron job, 'set up monitoring', 'is it down': content checks, a second location, heartbeats, a tested alert route; Staygreen by default. | bulk | 52 | MIT |
@@ -343,6 +344,7 @@
 | [`remote-gpu-trainer`](../skills/remote-gpu-trainer/SKILL.md) | Deploy, monitor, and debug long GPU jobs on RENTED/remote instances (AutoDL, RunPod, vast.ai, Lambda, Slurm, K8s): teardown/billing safety, spot resilience, resumable checkpointing | bulk | 47 | MIT |
 | [`childhood`](../skills/childhood/SKILL.md) | Babysit a shipped release after merge, publication, or deployment. Verify published packages, production behavior, installed plugins, and late CI or user reports until the observat | auto | 45 | Apache-2.0 |
 | [`deployment-validation-config-validate`](../skills/deployment-validation-config-validate/SKILL.md) | Validate application configurations with schemas, configuration tests, and checks for security and environment consistency. | bulk | 45 | MIT |
+| [`itch-publish`](../skills/itch-publish/SKILL.md) | Publishes and updates games on itch.io with the butler CLI: butler push to user/game:channel, channel platform tags, HTML5 builds, --userversion and CI uploads. | bulk | 45 | Apache-2.0 |
 | [`azure-storage-file-share-ts`](../skills/azure-storage-file-share-ts/SKILL.md) | Azure File Share JavaScript/TypeScript SDK (@azure/storage-file-share) for SMB file share operations. | bulk | 44 | MIT |
 
 ```bash

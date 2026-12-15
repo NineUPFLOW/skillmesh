@@ -1,0 +1,16 @@
+{
+  "id": "dialogue-systems",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/dialogue-systems/SKILL.md",
+  "source_commit": "65ee05ebada115b56f09981271188e5a31868344",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/65ee05ebada115b56f09981271188e5a31868344/skills/dialogue-systems",
+  "license": "Apache-2.0",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "dialogue-systems",
+  "digest": "c0e4f3c0478deb163fdf552d587e2d00eee2ee03f5fef388852b0e9f7a2b87c8",
+  "support_files": [],
+  "synced_at": "2026-12-15T23:27:39Z"
+}

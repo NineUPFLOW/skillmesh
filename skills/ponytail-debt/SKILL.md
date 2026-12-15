@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: DietrichGebert/ponytail
   source_path: ".openclaw/skills/ponytail-debt/SKILL.md"
-  source_commit: 5cc61361772831d090f2f4c37129580d3be692ff
-  source_url: "https://github.com/DietrichGebert/ponytail/tree/5cc61361772831d090f2f4c37129580d3be692ff/.openclaw/skills/ponytail-debt"
+  source_commit: c01848810e995f356b91dfcf5d1d24fa8c5dda67
+  source_url: "https://github.com/DietrichGebert/ponytail/tree/c01848810e995f356b91dfcf5d1d24fa8c5dda67/.openclaw/skills/ponytail-debt"
   upstream_name: ponytail-debt
   upstream_license: MIT
   attribution: DietrichGebert
   tier: auto
-  synced_at: "2026-12-13T05:57:10Z"
+  synced_at: "2026-12-15T23:27:33Z"
 ---
 
 Every deliberate ponytail shortcut is marked with a `shortcut:` comment naming

@@ -1,0 +1,16 @@
+{
+  "id": "unity-navmesh",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/unity-navmesh/SKILL.md",
+  "source_commit": "65ee05ebada115b56f09981271188e5a31868344",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/65ee05ebada115b56f09981271188e5a31868344/skills/unity-navmesh",
+  "license": "Apache-2.0",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "unity-navmesh",
+  "digest": "eea4c245d9987137a0d2e42590d87c5945fb2066e60ba6a1f8dbbb7b6afb5474",
+  "support_files": [],
+  "synced_at": "2026-12-15T23:27:41Z"
+}

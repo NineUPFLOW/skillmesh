@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/cross-chain-relayer-audit/SKILL.md
-  source_commit: 8305ffe578134ffe9630bf7c366bb100742c77cc
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/8305ffe578134ffe9630bf7c366bb100742c77cc/skills/cross-chain-relayer-audit"
+  source_commit: 65ee05ebada115b56f09981271188e5a31868344
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/65ee05ebada115b56f09981271188e5a31868344/skills/cross-chain-relayer-audit"
   upstream_name: cross-chain-relayer-audit
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-13T05:57:08Z"
+  synced_at: "2026-12-15T23:27:29Z"
   upstream_category: engineering
   upstream_tags: cross-chain, bridge, relayer, security, cryptography, web3, stellar
 ---

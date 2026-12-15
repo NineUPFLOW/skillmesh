@@ -1,0 +1,16 @@
+{
+  "id": "motion-background",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/motion-background/SKILL.md",
+  "source_commit": "65ee05ebada115b56f09981271188e5a31868344",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/65ee05ebada115b56f09981271188e5a31868344/skills/motion-background",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "motion-background",
+  "digest": "d2b51faa9b73ec1db9aae093c6d2dd6aa53cf9cef9bda7841c700f12a1abadeb",
+  "support_files": [],
+  "synced_at": "2026-12-15T23:27:40Z"
+}

@@ -1,0 +1,16 @@
+{
+  "id": "unity-physics",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/unity-physics/SKILL.md",
+  "source_commit": "65ee05ebada115b56f09981271188e5a31868344",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/65ee05ebada115b56f09981271188e5a31868344/skills/unity-physics",
+  "license": "Apache-2.0",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "unity-physics",
+  "digest": "ddf562776db52d2f5afdb9773f1fbf332083a5db31d513d5f774a51ea84dcab8",
+  "support_files": [],
+  "synced_at": "2026-12-15T23:27:41Z"
+}

@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/commandcode-delegate/SKILL.md
-  source_commit: 8305ffe578134ffe9630bf7c366bb100742c77cc
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/8305ffe578134ffe9630bf7c366bb100742c77cc/skills/commandcode-delegate"
+  source_commit: 65ee05ebada115b56f09981271188e5a31868344
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/65ee05ebada115b56f09981271188e5a31868344/skills/commandcode-delegate"
   upstream_name: commandcode-delegate
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-13T05:57:08Z"
+  synced_at: "2026-12-15T23:27:29Z"
   upstream_category: agent-orchestration
 ---
 
@@ -92,7 +92,7 @@ Command Code sees **only** the text you send — no repo memory, no chat history
 the brief: the goal, the current state, what to change, what to leave untouched, the project's
 **actual** gate commands (discover them from the repo's AGENTS.md/CLAUDE.md/Makefile — do not assume),
 and a report contract. Tell it that it will **not** commit (you will). Keep one task per brief. Full
-guidance and a template: [references/writing-the-brief.md](https://github.com/sickn33/agentic-awesome-skills/blob/8305ffe578134ffe9630bf7c366bb100742c77cc/skills/commandcode-delegate/references/writing-the-brief.md).
+guidance and a template: [references/writing-the-brief.md](https://github.com/sickn33/agentic-awesome-skills/blob/65ee05ebada115b56f09981271188e5a31868344/skills/commandcode-delegate/references/writing-the-brief.md).
 
 ### 2. Dispatch
 
@@ -112,7 +112,7 @@ node "<reviewed-runtime>/scripts/relay.mjs" --brief brief.txt --cd /path/to/repo
 The helper defaults to a write-capable (`--yolo`) run, which intentionally edits the target repository.
 Its temp directory keeps only relay artifacts out of that repository. The relay **never commits** —
 see step 5. Mechanics, flags, and the
-`result.json` shape: [references/dispatch-and-poll.md](https://github.com/sickn33/agentic-awesome-skills/blob/8305ffe578134ffe9630bf7c366bb100742c77cc/skills/commandcode-delegate/references/dispatch-and-poll.md).
+`result.json` shape: [references/dispatch-and-poll.md](https://github.com/sickn33/agentic-awesome-skills/blob/65ee05ebada115b56f09981271188e5a31868344/skills/commandcode-delegate/references/dispatch-and-poll.md).
 
 ### 3. Wait for completion
 
@@ -143,7 +143,7 @@ process has exited. Read the working tree, not a status line. The implementer's 
   test-guard, etc. from `guard-skills`) — this skill produces the work; those skills judge it.
 - For schema/migration changes, round-trip them; for removals, grep for dangling references.
 
-Full checklist: [references/review-and-land.md](https://github.com/sickn33/agentic-awesome-skills/blob/8305ffe578134ffe9630bf7c366bb100742c77cc/skills/commandcode-delegate/references/review-and-land.md).
+Full checklist: [references/review-and-land.md](https://github.com/sickn33/agentic-awesome-skills/blob/65ee05ebada115b56f09981271188e5a31868344/skills/commandcode-delegate/references/review-and-land.md).
 
 ### 5. Land it
 
@@ -171,17 +171,17 @@ verified, gate-passing work is the agreed contract — that is the whole point. 
 mandate: **surface, don't absorb** (report Command Code's design decisions, defensible-but-unasked
 turns, and non-blocking nitpicks rather than silently keeping them) and **stop for scope changes** (if
 correct completion needs going beyond the brief, ask — don't expand the mandate yourself). The full
-treatment is in [references/review-and-land.md](https://github.com/sickn33/agentic-awesome-skills/blob/8305ffe578134ffe9630bf7c366bb100742c77cc/skills/commandcode-delegate/references/review-and-land.md).
+treatment is in [references/review-and-land.md](https://github.com/sickn33/agentic-awesome-skills/blob/65ee05ebada115b56f09981271188e5a31868344/skills/commandcode-delegate/references/review-and-land.md).
 
 ## References
 
-- [references/writing-the-brief.md](https://github.com/sickn33/agentic-awesome-skills/blob/8305ffe578134ffe9630bf7c366bb100742c77cc/skills/commandcode-delegate/references/writing-the-brief.md) — how to write a brief Command
+- [references/writing-the-brief.md](https://github.com/sickn33/agentic-awesome-skills/blob/65ee05ebada115b56f09981271188e5a31868344/skills/commandcode-delegate/references/writing-the-brief.md) — how to write a brief Command
   Code can execute blind: structure, XML blocks, the report contract, embedding the real gate commands.
-- [references/dispatch-and-poll.md](https://github.com/sickn33/agentic-awesome-skills/blob/8305ffe578134ffe9630bf7c366bb100742c77cc/skills/commandcode-delegate/references/dispatch-and-poll.md) — `relay.mjs` flags, the
+- [references/dispatch-and-poll.md](https://github.com/sickn33/agentic-awesome-skills/blob/65ee05ebada115b56f09981271188e5a31868344/skills/commandcode-delegate/references/dispatch-and-poll.md) — `relay.mjs` flags, the
   `result.json` contract, backgrounding per orchestrator, and recovery when a run misbehaves.
-- [references/review-and-land.md](https://github.com/sickn33/agentic-awesome-skills/blob/8305ffe578134ffe9630bf7c366bb100742c77cc/skills/commandcode-delegate/references/review-and-land.md) — the review checklist, the commit
+- [references/review-and-land.md](https://github.com/sickn33/agentic-awesome-skills/blob/65ee05ebada115b56f09981271188e5a31868344/skills/commandcode-delegate/references/review-and-land.md) — the review checklist, the commit
   boundary, and the exact-session rework cycle.
-- [references/multi-task-queues.md](https://github.com/sickn33/agentic-awesome-skills/blob/8305ffe578134ffe9630bf7c366bb100742c77cc/skills/commandcode-delegate/references/multi-task-queues.md) — running a sequential queue:
+- [references/multi-task-queues.md](https://github.com/sickn33/agentic-awesome-skills/blob/65ee05ebada115b56f09981271188e5a31868344/skills/commandcode-delegate/references/multi-task-queues.md) — running a sequential queue:
   carrying constraints forward, progress tracking, and the end-of-run coherence check.
 
 

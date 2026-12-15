@@ -1,0 +1,16 @@
+{
+  "id": "blender-genre-soulslike",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/blender-genre-soulslike/SKILL.md",
+  "source_commit": "65ee05ebada115b56f09981271188e5a31868344",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/65ee05ebada115b56f09981271188e5a31868344/skills/blender-genre-soulslike",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "blender-genre-soulslike",
+  "digest": "8c9b737aa70fca4de496014f909d5b1f0b4ec555d1b91132ab3966ce7189b075",
+  "support_files": [],
+  "synced_at": "2026-12-15T23:27:39Z"
+}

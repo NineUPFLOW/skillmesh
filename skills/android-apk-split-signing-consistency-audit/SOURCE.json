@@ -4,13 +4,13 @@
   "source_id": "agentic-awesome-skills",
   "source": "sickn33/agentic-awesome-skills",
   "source_path": "skills/android-apk-split-signing-consistency-audit/SKILL.md",
-  "source_commit": "8305ffe578134ffe9630bf7c366bb100742c77cc",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/8305ffe578134ffe9630bf7c366bb100742c77cc/skills/android-apk-split-signing-consistency-audit",
+  "source_commit": "65ee05ebada115b56f09981271188e5a31868344",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/65ee05ebada115b56f09981271188e5a31868344/skills/android-apk-split-signing-consistency-audit",
   "license": "MIT",
   "attribution": "sickn33 / AAS contributors",
   "tier": "bulk",
   "upstream_name": "android-apk-split-signing-consistency-audit",
-  "digest": "846cd50830618122a526becc62528ba5736369f3245c99b0f8ad7db280f03263",
+  "digest": "cda7fcacfb93ec5cc610af8c71e7eb4c4cb997025c00b8e0f973552a8ae36ab3",
   "support_files": [],
-  "synced_at": "2026-12-13T05:57:15Z"
+  "synced_at": "2026-12-15T23:27:38Z"
 }

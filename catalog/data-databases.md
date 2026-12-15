@@ -2,7 +2,7 @@
 
 > SQL, schema design, migrations, analytics engineering and data pipelines.
 
-[Back to the catalog](../README.md) · 195 skills
+[Back to the catalog](../README.md) · 200 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -57,6 +57,7 @@
 | [`claude-opus-4-5-migration`](../skills/claude-opus-4-5-migration/SKILL.md) | Migrate prompts and code from Claude Sonnet 4.0, Sonnet 4.5, or Opus 4.1 to Opus 4.5. Use when the user wants to update their codebase, prompts, or API calls to use Opus 4.5. Handl | community | 69 | MIT |
 | [`gene-database`](../skills/gene-database/SKILL.md) | Query NCBI Gene via E-utilities/Datasets API. Search by symbol/ID, retrieve gene info (RefSeqs, GO, locations, phenotypes), batch lookups, for gene annotation and functional analys | community | 68 | MIT |
 | [`gridpin-offline-geocoding`](../skills/gridpin-offline-geocoding/SKILL.md) | Geocode or reverse-geocode addresses locally with the gridpin CLI: no API key, addresses stay on the machine. Use for one address or a CSV in a covered country. | bulk | 68 | Apache-2.0 |
+| [`marches-du-maroc`](../skills/marches-du-maroc/SKILL.md) | Search Moroccan public procurement over MCP: open tenders, purchase orders, buyers, winning companies and price benchmarks. Use when asked about tenders, public buyers or public bi | bulk | 68 | MIT |
 | [`pinnfeed-pinnacle-odds`](../skills/pinnfeed-pinnacle-odds/SKILL.md) | Read Pinnacle prematch and live odds, no-vig fair prices, price drops and closing lines through the PinnFeed REST API or hosted MCP server. Use when the user chooses PinnFeed. | bulk | 68 | MIT |
 | [`postgres-schema-design`](../skills/postgres-schema-design/SKILL.md) | Comprehensive PostgreSQL-specific table design reference covering data types, indexing, constraints, performance patterns, and advanced features | community | 68 | MIT |
 | [`postgresql`](../skills/postgresql/SKILL.md) | Design a PostgreSQL-specific schema. Covers best-practices, data types, indexing, constraints, performance patterns, and advanced features | community | 68 | MIT |
@@ -96,6 +97,7 @@
 | [`featured-tool-schema-generator`](../skills/featured-tool-schema-generator/SKILL.md) | Featured Tool Schema Generator. Use when working with tool page URL and visible tool capabilities. | bulk | 64 | MIT |
 | [`local-schema-builder`](../skills/local-schema-builder/SKILL.md) | Local Schema Builder. Use when working with business facts, page URL and actual address or service area. | bulk | 64 | MIT |
 | [`pyarrow-parquet-datasets`](../skills/pyarrow-parquet-datasets/SKILL.md) | Use when Python Parquet datasets lose columns after schema changes, alter zero-padded Hive partition IDs, or scan unexpected files in PyArrow. | bulk | 64 | MIT |
+| [`readanydoc-document-parsing`](../skills/readanydoc-document-parsing/SKILL.md) | Use when the user needs a PDF, scan, photo or Office file read into Markdown, or exact fields extracted as JSON with the page each value came from, via the open-source ReadAnyDoc M | bulk | 64 | MIT |
 | [`sqlx-sqlite-transactions`](../skills/sqlx-sqlite-transactions/SKILL.md) | Use when Rust SQLx writes survive a SQLite rollback, an operation hangs on a small pool, or multiple statements must commit together. | bulk | 64 | MIT |
 | [`seo-schema`](../skills/seo-schema/SKILL.md) | Detect, validate, and generate Schema.org structured data. JSON-LD format preferred. Use when user says "schema", "structured data", "rich results", "JSON-LD", or "markup". | bulk | 63 | MIT |
 | [`data-engineer`](../skills/data-engineer/SKILL.md) | Build scalable data pipelines, modern data warehouses, and real-time streaming architectures. Implements Apache Spark, dbt, Airflow, and cloud-native data platforms. | community | 62 | MIT |
@@ -150,6 +152,7 @@
 | [`geoparquet-metadata-validation`](../skills/geoparquet-metadata-validation/SKILL.md) | Audit local GeoParquet 1.1.0 files offline with PyArrow for valid geo JSON metadata, primary_column, physical Arrow column types, geometry types, CRS semantics, and bbox. | bulk | 54 | MIT |
 | [`icalendar-recurrence-audit`](../skills/icalendar-recurrence-audit/SKILL.md) | Audit RFC 5545 .ics recurrence expansion read-only across RRULE, RDATE, EXDATE, RECURRENCE-ID overrides, cancellations, TZID DST transitions, floating times, and all-day events. | bulk | 54 | MIT |
 | [`iceberg-snapshot-maintenance-review`](../skills/iceberg-snapshot-maintenance-review/SKILL.md) | Run read-only Apache Iceberg snapshot-retention and rollback-window reviews from table metadata across branches, tags, parent lineage, and ref expiry rules. | bulk | 54 | MIT |
+| [`infracircle`](../skills/infracircle/SKILL.md) | Find the best bare metal server for a need: dedicated servers of thousands of providers, with price, specs, location and provider rating, from infracircle's open API or MCP server. | bulk | 54 | MIT |
 | [`invokely-statistics`](../skills/invokely-statistics/SKILL.md) | Use Invokely MCP to find official statistics, retrieve values and series, compare or rank places, and report each figure with its period, unit, and source citation. | bulk | 54 | MIT |
 | [`monte-carlo-push-ingestion`](../skills/monte-carlo-push-ingestion/SKILL.md) | Review and adapt warehouse metadata, lineage and query-log collection templates for an explicitly authorized Monte Carlo destination. | bulk | 54 | MIT |
 | [`netcdf-cf-time-audit`](../skills/netcdf-cf-time-audit/SKILL.md) | Audit NetCDF CF-Conventions time coordinates offline with xarray and cftime across reference units, Gregorian vs. 360_day/noleap calendars, Feb 30, time_bnds, and round-trips. | bulk | 54 | MIT |
@@ -162,6 +165,7 @@
 | [`warehouse`](../skills/warehouse/SKILL.md) | Plan and review read-only data warehouse analysis with explicit scope, privacy, provenance, and validation checks. | bulk | 54 | MIT |
 | [`wp-acf-to-blocks`](../skills/wp-acf-to-blocks/SKILL.md) | Inventory WordPress ACF fields, repeaters and Flexible Content before migrating to Gutenberg blocks and Block Bindings while preserving existing post metadata. | bulk | 54 | MIT |
 | [`xarray-coordinate-alignment`](../skills/xarray-coordinate-alignment/SKILL.md) | Diagnose xarray coordinate mismatches and choose explicit alignment before comparing or merging labeled scientific datasets, including weather and climate grids. | bulk | 54 | MIT |
+| [`datacircle`](../skills/datacircle/SKILL.md) | Compare GTM API plans from a dated Datacircle export, normalizing price, units, coverage and missing fields for a specified workload. | bulk | 53 | MIT |
 | [`weather-model-run-discovery`](../skills/weather-model-run-discovery/SKILL.md) | Resolve the newest complete numerical weather prediction cycle and forecast objects across provider mirrors without downloading full payloads. | bulk | 53 | MIT |
 | [`database-admin`](../skills/database-admin/SKILL.md) | Expert database administrator specializing in modern cloud databases, automation, and reliability engineering. | bulk | 52 | MIT |
 | [`duckdb-analytics`](../skills/duckdb-analytics/SKILL.md) | Query, aggregate, and transform Parquet, Arrow, and Polars datasets with DuckDB. Verify Hive partition pruning, tune memory spill limits, and isolate worker cursors. | bulk | 52 | MIT |
@@ -188,10 +192,11 @@
 | [`us-watchlist-alerts`](../skills/us-watchlist-alerts/SKILL.md) | Evaluate a US equity watchlist against user-defined price thresholds and report timestamped observations. | bulk | 50 | MIT |
 | [`database-security`](../skills/database-security/SKILL.md) | Authorized database security assessment across PostgreSQL, MySQL, MSSQL, MongoDB, and Redis: exposure, authorization gaps, UDF/command execution paths, and misconfiguration review. | bulk | 49 | MIT |
 | [`office-hours`](../skills/office-hours/SKILL.md) | YC Office Hours: Startup mode (product/demand validation) and Builder mode (side-project/OSS ideation to design doc); not for narrow code/schema Q&A. (gstack) | auto | 49 | MIT |
+| [`phaser-core`](../skills/phaser-core/SKILL.md) | Sets up and debugs Phaser 4 games (and pinned Phaser 3.90): Game config, Scene lifecycle, the loader, scene transitions and Phaser 3 to 4 migration. | bulk | 49 | Apache-2.0 |
+| [`save-systems`](../skills/save-systems/SKILL.md) | Engine-neutral save and load with Godot and Python code: what to serialize, slots and autosave, atomic writes and versioned migration. | bulk | 49 | Apache-2.0 |
 | [`weather-data-lifecycle-management`](../skills/weather-data-lifecycle-management/SKILL.md) | Manage ownership, retention, and cleanup of downloaded weather data across one-shot jobs, interactive viewers, caches, failures, and cancellation. | bulk | 49 | MIT |
 | [`weather-observation-fetching`](../skills/weather-observation-fetching/SKILL.md) | Retrieve surface and upper-air weather observations from authoritative APIs and archives with station identity, time, units, and quality flags preserved. | bulk | 49 | MIT |
 | [`weather-pipeline-performance-diagnosis`](../skills/weather-pipeline-performance-diagnosis/SKILL.md) | Diagnose slow weather-data workflows by measuring discovery, transfer, parsing, scientific processing, and rendering separately before changing code. | bulk | 49 | MIT |
-| [`datacircle`](../skills/datacircle/SKILL.md) | Compare GTM API plans from a dated Datacircle export, normalizing price, units, coverage and missing fields for a specified workload. | bulk | 48 | MIT |
 | [`monte-carlo-validation-notebook`](../skills/monte-carlo-validation-notebook/SKILL.md) | Generates SQL validation notebooks for dbt PR changes with before/after comparison queries. | bulk | 48 | MIT |
 | [`database-cloud-optimization-cost-optimize`](../skills/database-cloud-optimization-cost-optimize/SKILL.md) | You are a cloud cost optimization expert specializing in reducing infrastructure expenses while maintaining performance and reliability. Analyze cloud spending, identify savings op | bulk | 47 | MIT |
 | [`database-migrations-sql-migrations`](../skills/database-migrations-sql-migrations/SKILL.md) | SQL database migrations with zero-downtime strategies for PostgreSQL, MySQL, and SQL Server. Focus on data integrity and rollback plans. | bulk | 47 | MIT |

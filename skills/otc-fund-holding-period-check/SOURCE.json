@@ -1,0 +1,16 @@
+{
+  "id": "otc-fund-holding-period-check",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/otc-fund-holding-period-check/SKILL.md",
+  "source_commit": "65ee05ebada115b56f09981271188e5a31868344",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/65ee05ebada115b56f09981271188e5a31868344/skills/otc-fund-holding-period-check",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "otc-fund-holding-period-check",
+  "digest": "8c6bfd1668042481ba4098b8acddcb844095412f78a4679dffa9522b6b5f338c",
+  "support_files": [],
+  "synced_at": "2026-12-15T23:27:41Z"
+}

@@ -4,13 +4,13 @@
   "source_id": "agentic-awesome-skills",
   "source": "sickn33/agentic-awesome-skills",
   "source_path": "skills/rust-dashmap-guard-scope/SKILL.md",
-  "source_commit": "8305ffe578134ffe9630bf7c366bb100742c77cc",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/8305ffe578134ffe9630bf7c366bb100742c77cc/skills/rust-dashmap-guard-scope",
+  "source_commit": "65ee05ebada115b56f09981271188e5a31868344",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/65ee05ebada115b56f09981271188e5a31868344/skills/rust-dashmap-guard-scope",
   "license": "MIT",
   "attribution": "sickn33 / AAS contributors",
   "tier": "bulk",
   "upstream_name": "rust-dashmap-guard-scope",
-  "digest": "5a0a5e5fa9e181df9fcd010682c1b5a53d15c00f7319cfc5bb58e13b6ad9d731",
+  "digest": "219e50cc0ea03becc00b2431edbed9d422f4024887ba91d9615beebade3324d3",
   "support_files": [],
-  "synced_at": "2026-12-13T05:57:18Z"
+  "synced_at": "2026-12-15T23:27:41Z"
 }

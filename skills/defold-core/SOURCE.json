@@ -1,0 +1,16 @@
+{
+  "id": "defold-core",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/defold-core/SKILL.md",
+  "source_commit": "65ee05ebada115b56f09981271188e5a31868344",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/65ee05ebada115b56f09981271188e5a31868344/skills/defold-core",
+  "license": "Apache-2.0",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "defold-core",
+  "digest": "fac020893acf9853ca255c285ca188b5df3c3a366547afe1d9e5fd6f7aaacef7",
+  "support_files": [],
+  "synced_at": "2026-12-15T23:27:39Z"
+}

@@ -1,0 +1,16 @@
+{
+  "id": "godot-physics",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/godot-physics/SKILL.md",
+  "source_commit": "65ee05ebada115b56f09981271188e5a31868344",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/65ee05ebada115b56f09981271188e5a31868344/skills/godot-physics",
+  "license": "Apache-2.0",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "godot-physics",
+  "digest": "f1deb3228d4aa7fb05f575576b816066ae8dd0341397a5c72bc8ed617079e278",
+  "support_files": [],
+  "synced_at": "2026-12-15T23:27:40Z"
+}

@@ -1,0 +1,16 @@
+{
+  "id": "blender-vfx-fx",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/blender-vfx-fx/SKILL.md",
+  "source_commit": "65ee05ebada115b56f09981271188e5a31868344",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/65ee05ebada115b56f09981271188e5a31868344/skills/blender-vfx-fx",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "blender-vfx-fx",
+  "digest": "422bda50bf045737f75573936bd25087d6d0d7fdcf1a5a7c682f3ca6f141069e",
+  "support_files": [],
+  "synced_at": "2026-12-15T23:27:39Z"
+}

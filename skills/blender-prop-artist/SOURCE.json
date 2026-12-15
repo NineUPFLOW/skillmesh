@@ -1,0 +1,16 @@
+{
+  "id": "blender-prop-artist",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/blender-prop-artist/SKILL.md",
+  "source_commit": "65ee05ebada115b56f09981271188e5a31868344",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/65ee05ebada115b56f09981271188e5a31868344/skills/blender-prop-artist",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "blender-prop-artist",
+  "digest": "58a7fe2e2b3323eb23d7b12f0a063f8f9f0225e8897e3fb2ffd82184d563a771",
+  "support_files": [],
+  "synced_at": "2026-12-15T23:27:39Z"
+}

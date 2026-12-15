@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/accessible-list-reordering/SKILL.md
-  source_commit: 8305ffe578134ffe9630bf7c366bb100742c77cc
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/8305ffe578134ffe9630bf7c366bb100742c77cc/skills/accessible-list-reordering"
+  source_commit: 65ee05ebada115b56f09981271188e5a31868344
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/65ee05ebada115b56f09981271188e5a31868344/skills/accessible-list-reordering"
   upstream_name: accessible-list-reordering
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-13T05:57:08Z"
+  synced_at: "2026-12-15T23:27:28Z"
   upstream_category: development
   upstream_tags: ux-design, accessibility, drag-and-drop, keyboards, playwright
 ---
@@ -57,7 +57,7 @@ Give users a way to change list order without dragging. Keep the resulting order
 
 ## Example
 
-[Move the same item three ways](https://github.com/sickn33/agentic-awesome-skills/blob/8305ffe578134ffe9630bf7c366bb100742c77cc/skills/accessible-list-reordering/references/verify-reorder-input-parity.md) compares a drag-only list with a list that also accepts a click or keyboard activation. It checks the resulting order, focus and position feedback.
+[Move the same item three ways](https://github.com/sickn33/agentic-awesome-skills/blob/65ee05ebada115b56f09981271188e5a31868344/skills/accessible-list-reordering/references/verify-reorder-input-parity.md) compares a drag-only list with a list that also accepts a click or keyboard activation. It checks the resulting order, focus and position feedback.
 
 ## Limitations
 

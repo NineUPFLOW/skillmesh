@@ -1,0 +1,16 @@
+{
+  "id": "blender-texture-workflow",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/blender-texture-workflow/SKILL.md",
+  "source_commit": "65ee05ebada115b56f09981271188e5a31868344",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/65ee05ebada115b56f09981271188e5a31868344/skills/blender-texture-workflow",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "blender-texture-workflow",
+  "digest": "f14753291b26adf1bbc7026f3ccded8f56922e85f2f4383a560a702a9314fa76",
+  "support_files": [],
+  "synced_at": "2026-12-15T23:27:39Z"
+}

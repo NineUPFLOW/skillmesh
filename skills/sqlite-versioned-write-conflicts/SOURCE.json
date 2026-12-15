@@ -4,13 +4,13 @@
   "source_id": "agentic-awesome-skills",
   "source": "sickn33/agentic-awesome-skills",
   "source_path": "skills/sqlite-versioned-write-conflicts/SKILL.md",
-  "source_commit": "8305ffe578134ffe9630bf7c366bb100742c77cc",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/8305ffe578134ffe9630bf7c366bb100742c77cc/skills/sqlite-versioned-write-conflicts",
+  "source_commit": "65ee05ebada115b56f09981271188e5a31868344",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/65ee05ebada115b56f09981271188e5a31868344/skills/sqlite-versioned-write-conflicts",
   "license": "MIT",
   "attribution": "sickn33 / AAS contributors",
   "tier": "bulk",
   "upstream_name": "sqlite-versioned-write-conflicts",
-  "digest": "cc3f0b9cf0dd9b3dd507da8641e464f28cde4115a8b26f3e38f1858f7da76e5f",
+  "digest": "ca3ec847f2a0a87c7d8ba5902161ab3b5a13ad78f25068faf68318f5c49dff3f",
   "support_files": [],
-  "synced_at": "2026-12-13T05:57:18Z"
+  "synced_at": "2026-12-15T23:27:41Z"
 }

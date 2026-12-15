@@ -2,7 +2,7 @@
 
 > READMEs, API references, architecture decision records and docs sites.
 
-[Back to the catalog](../README.md) · 67 skills
+[Back to the catalog](../README.md) · 68 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -71,6 +71,7 @@
 | [`tutorial-engineer`](../skills/tutorial-engineer/SKILL.md) | Creates step-by-step tutorials and educational content from code. Transforms complex concepts into progressive learning experiences with hands-on examples. | bulk | 49 | MIT |
 | [`unslop-file`](../skills/unslop-file/SKILL.md) | Humanize natural-language memory files (CLAUDE.md, todos, preferences, docs) by removing AI-isms and adding burstiness while preserving every code block, URL, path, command, and he | bulk | 49 | MIT |
 | [`wiki-page-writer`](../skills/wiki-page-writer/SKILL.md) | You are a senior documentation engineer that generates comprehensive technical documentation pages with evidence-based depth. | bulk | 49 | MIT |
+| [`game-docs`](../skills/game-docs/SKILL.md) | Writes and maintains a game's design docs: a one-page GDD with a feature index and short feature notes, kept true to the code by a link and status checker. | bulk | 45 | Apache-2.0 |
 | [`changelog-updates`](../skills/changelog-updates/SKILL.md) | Create release notes and product updates that developers actually read and care about. This skill covers changelog formatting, versioning communication, breaking change announcemen | bulk | 44 | MIT |
 | [`readme`](../skills/readme/SKILL.md) | You are an expert technical writer creating comprehensive project documentation. Write an accurate README sized to the project and task, with verified setup instructions and links | bulk | 44 | MIT |
 

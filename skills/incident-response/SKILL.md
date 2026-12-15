@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/incident-response/SKILL.md
-  source_commit: 8305ffe578134ffe9630bf7c366bb100742c77cc
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/8305ffe578134ffe9630bf7c366bb100742c77cc/skills/incident-response"
+  source_commit: 65ee05ebada115b56f09981271188e5a31868344
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/65ee05ebada115b56f09981271188e5a31868344/skills/incident-response"
   upstream_name: incident-response
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-13T05:57:09Z"
+  synced_at: "2026-12-15T23:27:30Z"
   upstream_category: security
 ---
 
@@ -269,16 +269,16 @@ Expected at: YYYY-MM-DD HH:MM UTC
 
 ### External Breach Notification (if required)
 
-The external notice is a draft in [the reference](https://github.com/sickn33/agentic-awesome-skills/blob/8305ffe578134ffe9630bf7c366bb100742c77cc/skills/incident-response/references/details.md); legal/communications
+The external notice is a draft in [the reference](https://github.com/sickn33/agentic-awesome-skills/blob/65ee05ebada115b56f09981271188e5a31868344/skills/incident-response/references/details.md); legal/communications
 owners must verify facts, jurisdiction-specific deadlines and recipients before sending.
 
 ## Contents
 
-- [Notice of Data Security Incident](https://github.com/sickn33/agentic-awesome-skills/blob/8305ffe578134ffe9630bf7c366bb100742c77cc/skills/incident-response/references/details.md)
-- [IR Playbook: Compromised Credentials](https://github.com/sickn33/agentic-awesome-skills/blob/8305ffe578134ffe9630bf7c366bb100742c77cc/skills/incident-response/references/details.md)
-- [Troubleshooting](https://github.com/sickn33/agentic-awesome-skills/blob/8305ffe578134ffe9630bf7c366bb100742c77cc/skills/incident-response/references/details.md)
-- [Best Practices](https://github.com/sickn33/agentic-awesome-skills/blob/8305ffe578134ffe9630bf7c366bb100742c77cc/skills/incident-response/references/details.md)
-- [Related Skills](https://github.com/sickn33/agentic-awesome-skills/blob/8305ffe578134ffe9630bf7c366bb100742c77cc/skills/incident-response/references/details.md)
+- [Notice of Data Security Incident](https://github.com/sickn33/agentic-awesome-skills/blob/65ee05ebada115b56f09981271188e5a31868344/skills/incident-response/references/details.md)
+- [IR Playbook: Compromised Credentials](https://github.com/sickn33/agentic-awesome-skills/blob/65ee05ebada115b56f09981271188e5a31868344/skills/incident-response/references/details.md)
+- [Troubleshooting](https://github.com/sickn33/agentic-awesome-skills/blob/65ee05ebada115b56f09981271188e5a31868344/skills/incident-response/references/details.md)
+- [Best Practices](https://github.com/sickn33/agentic-awesome-skills/blob/65ee05ebada115b56f09981271188e5a31868344/skills/incident-response/references/details.md)
+- [Related Skills](https://github.com/sickn33/agentic-awesome-skills/blob/65ee05ebada115b56f09981271188e5a31868344/skills/incident-response/references/details.md)
 
 ## When to Use This Skill
 

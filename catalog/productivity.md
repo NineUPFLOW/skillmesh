@@ -2,7 +2,7 @@
 
 > Note-taking, task management, personal knowledge and focus systems.
 
-[Back to the catalog](../README.md) · 389 skills
+[Back to the catalog](../README.md) · 456 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -131,6 +131,7 @@
 | [`makepad-layout`](../skills/makepad-layout/SKILL.md) | CRITICAL: Use for Makepad layout system. Triggers on: makepad layout, makepad width, makepad height, makepad flex, makepad padding, makepad margin, makepad flow, makepad align, Fit | bulk | 65 | MIT |
 | [`mermaid-diagram-specialist`](../skills/mermaid-diagram-specialist/SKILL.md) | Mermaid diagram specialist for creating flowcharts, sequence diagrams, ERDs, and architecture visualizations | community | 65 | MIT |
 | [`modernize`](../skills/modernize/SKILL.md) | Bring an aging PR onto its current base and decide: MODERNIZE, REWORK or CLOSE. Use for: modernize this pr, rebase this old pr. (gstack) | auto | 65 | MIT |
+| [`particle-system`](../skills/particle-system/SKILL.md) | Use for particle system requests such as “build a particle system”, “make confetti/snow/smoke/sparks”. | bulk | 65 | MIT |
 | [`performance-optimizer`](../skills/performance-optimizer/SKILL.md) | Identifies and fixes performance bottlenecks in code, databases, and APIs. Measures before and after to prove improvements. | community | 65 | MIT |
 | [`pptx-posters`](../skills/pptx-posters/SKILL.md) | Create professional research posters in LaTeX using beamerposter, tikzposter, or baposter. Support for conference presentations, academic posters, and scientific communication. Inc | community | 65 | MIT |
 | [`python-patterns`](../skills/python-patterns/SKILL.md) | Python development principles and decision-making. Framework selection, async patterns, type hints, project structure. Teaches thinking, not copying. | community | 65 | MIT |
@@ -143,6 +144,7 @@
 | [`robius-state-management`](../skills/robius-state-management/SKILL.md) | CRITICAL: Use for Robius state management patterns. Triggers on: AppState, persistence, theme switch, 状态管理, Scope::with_data, save state, load state, serde, 状态持久化, 主题切换 | bulk | 65 | MIT |
 | [`robius-widget-patterns`](../skills/robius-widget-patterns/SKILL.md) | CRITICAL: Use for Robius widget patterns. Triggers on: apply_over, TextOrImage, modal, 可复用, 模态, collapsible, drag drop, reusable widget, widget design, pageflip, 组件设计, 组件模式 | bulk | 65 | MIT |
 | [`torchdrug`](../skills/torchdrug/SKILL.md) | Graph-based drug discovery toolkit. Molecular property prediction (ADMET), protein modeling, knowledge graph reasoning, molecular generation, retrosynthesis, GNNs (GIN, GAT, SchNet | community | 65 | MIT |
+| [`council`](../skills/council/SKILL.md) | Use for Council of High Intelligence deliberations, structured decision triads, opposing viewpoints and confidence-weighted votes on complex tradeoffs. | bulk | 64 | MIT |
 | [`domain-driven-design`](../skills/domain-driven-design/SKILL.md) | Plan and route Domain-Driven Design work from strategic modeling to tactical implementation and evented architecture patterns. | community | 64 | MIT |
 | [`owner-goals`](../skills/owner-goals/SKILL.md) | Map what the owner wants from the prompts they typed themselves (prompts an agent wrote are left out), then sort it into focus areas, asks and rules, each with dated quotes, and sa | auto | 64 | Apache-2.0 |
 | [`plc-program-design`](../skills/plc-program-design/SKILL.md) | Use when designing a PLC program or verifying AI-written PLC code: five gated stages — action matrix, IO list, module split, SCL state machines, four-gate acceptance. | bulk | 64 | MIT |
@@ -154,6 +156,7 @@
 | [`mathguard`](../skills/mathguard/SKILL.md) | Math-heavy escalation for n >= 10^6 — Bloom, HyperLogLog, Count-Min, MinHash/LSH, FFT, JL projection, sweep line. Use when classical O(n log n) is the floor and approximate or math | bulk | 63 | Apache-2.0 |
 | [`pdf-conversion-router`](../skills/pdf-conversion-router/SKILL.md) | Use when converting a PDF into another format such as Markdown, HTML, text, JSON, DOCX, or structured notes and the agent must choose the best extraction route, settings, and clean | bulk | 63 | MIT |
 | [`apple-notes-search`](../skills/apple-notes-search/SKILL.md) | Semantic + keyword search and connection-discovery across the user's own Apple Notes via the apple-notes MCP server. Use when the user wants to find, recall, or synthesize somethin | bulk | 62 | MIT |
+| [`blender-lowpoly-style`](../skills/blender-lowpoly-style/SKILL.md) | Low-poly art direction for Blender inspired by PS1/PS2, Lethal Company, Mouthwashing, and Fear to Fathom. Use for readable silhouettes, minimal polygons, simple materials, and stro | bulk | 62 | MIT |
 | [`dx-optimizer`](../skills/dx-optimizer/SKILL.md) | Developer Experience specialist. Improves tooling, setup, and workflows. Use for requested project setup or measured development friction; respect existing team conventions. | bulk | 62 | MIT |
 | [`kernel-prompt`](../skills/kernel-prompt/SKILL.md) | Use when composing or improving an LLM prompt or agent instruction. Asks one round of questions, then returns only the prompt; never performs the task. | bulk | 62 | MIT |
 | [`mcd-secret-menu-lab`](../skills/mcd-secret-menu-lab/SKILL.md) | Plan McDonald's China recipe combinations using an authorized MCP connection for current store menus, prices and nutrition. Use for recreating food hacks or exploring combinations | bulk | 62 | MIT |
@@ -162,7 +165,10 @@
 | [`context-restore`](../skills/context-restore/SKILL.md) | Restore working context from /context-save. Use for: resume where i left off, restore context, where was i. (gstack) | auto | 61 | MIT |
 | [`deadline-prep`](../skills/deadline-prep/SKILL.md) | Generate a structured demo outline from your session's change log and git history. Reads .claude/critical_log_changes.csv and git log to produce presentation-ready talking points f | community | 61 | MIT |
 | [`git-commit-message`](../skills/git-commit-message/SKILL.md) | Generates conventional-commit messages from staged changes: type prefix + English imperative subject (≤50 chars) + optional body explaining why. Use when the user asks to write, ge | bulk | 61 | MIT |
+| [`micro-interaction`](../skills/micro-interaction/SKILL.md) | Use for micro interaction requests such as “add a hover/press effect”, “animate a toggle or switch”. | bulk | 61 | MIT |
 | [`powershell-windows`](../skills/powershell-windows/SKILL.md) | PowerShell Windows patterns. Critical pitfalls, operator syntax, error handling. | community | 61 | MIT |
+| [`shot-composition`](../skills/shot-composition/SKILL.md) | Use for shot composition requests such as “compose a frame”, “set up a grid”. | bulk | 61 | MIT |
+| [`slidemuse`](../skills/slidemuse/SKILL.md) | Turn PDFs, papers, or reports into visually unified image-based PPT decks, with optional editable PPTX restoration. Use for presentation generation from source documents. | bulk | 61 | MIT |
 | [`agentsvc`](../skills/agentsvc/SKILL.md) | Call pay-per-call agentsvc.io web tools (URL to Markdown, screenshots, PDF/OCR, email, VAT, sanctions, token risk) paid per call in USDC via x402 or a prepaid credit token. | bulk | 60 | MIT |
 | [`anywrite`](../skills/anywrite/SKILL.md) | Compiled CLI covering all 52 endpoints of the Anytype local API — objects, properties, tags, search, chat, files — one binary, no MCP server needed. | bulk | 60 | MIT |
 | [`code-polish`](../skills/code-polish/SKILL.md) | Rewrites unprofessional code comments into clear ones and performs non-semantic cleanup. Use to professionalize code without altering logic or behavior. | bulk | 60 | MIT |
@@ -191,6 +197,7 @@
 | [`wellally-tech`](../skills/wellally-tech/SKILL.md) | Integrate multiple digital health data sources, connect to [WellAlly.tech](https://www.wellally.tech/) knowledge base, providing data import and knowledge reference for personal he | bulk | 60 | MIT |
 | [`workflow-yylo`](../skills/workflow-yylo/SKILL.md) | Create and maintain validated YYLO Ledger workflow Records while keeping storage, execution, and run evidence as separate explicit boundaries. | bulk | 60 | MIT |
 | [`avalonia-viewmodels-zafiro`](../skills/avalonia-viewmodels-zafiro/SKILL.md) | Optimal ViewModel and Wizard creation patterns for Avalonia using Zafiro and ReactiveUI. | community | 59 | MIT |
+| [`blender-horror-style`](../skills/blender-horror-style/SKILL.md) | Psychological horror art direction for Blender assets inspired by Silent Hill, Resident Evil, Chilla's Art, Fear to Fathom, and Iron Lung. Use for sparse industrial environments, a | bulk | 59 | MIT |
 | [`careful`](../skills/careful/SKILL.md) | Safety guardrails for destructive commands (not for general coding cautions). Use for: careful mode, warn before destructive, safety mode. (gstack) | auto | 59 | MIT |
 | [`composition-patterns`](../skills/composition-patterns/SKILL.md) | Use when working with composition-patterns tasks or workflows | bulk | 59 | MIT |
 | [`grilling`](../skills/grilling/SKILL.md) | Interview the user relentlessly about a plan or design. Use when the user wants to stress-test a plan before building, or uses any 'grill' trigger phrases. | bulk | 59 | MIT |
@@ -200,6 +207,7 @@
 | [`verify-document`](../skills/verify-document/SKILL.md) | Check whether a document (PDF or image) shows signs of tampering or forgery before you rely on it. Use when the user asks to verify a payslip, invoice, bank statement, ID document, | bulk | 59 | Apache-2.0 |
 | [`artifact-yylo`](../skills/artifact-yylo/SKILL.md) | Capture and retrieve durable YYLO Ledger artifact Records with intentional profiles, payload modes, provenance, retention, and secret-safe immutable evidence. | bulk | 58 | MIT |
 | [`career-ops`](../skills/career-ops/SKILL.md) | Open-source AI job search agent for AI coding CLIs: evaluate offers, scan portals, tailor CVs, track applications, prep interviews. Invoke per mode. | bulk | 58 | MIT |
+| [`client-revisions`](../skills/client-revisions/SKILL.md) | Use for client revisions requests such as “stop scope creep”, “limit revision rounds”. | bulk | 58 | MIT |
 | [`compile-knowledge`](../skills/compile-knowledge/SKILL.md) | Compile durable, non-obvious findings into an interlinked markdown knowledge store — atomic files, [[wiki-links]], a maintained index — so an agent gets smarter across sessions ins | bulk | 58 | MIT |
 | [`context-optimization`](../skills/context-optimization/SKILL.md) | Context optimization extends the effective capacity of limited context windows through strategic compression, masking, caching, and partitioning. The goal is not to magically incre | bulk | 58 | MIT |
 | [`extract-document-data`](../skills/extract-document-data/SKILL.md) | Extract structured, grounded fields from documents — values cite their page, missing values abstain instead of hallucinating. Use for parsing invoices, payslips, statements, contra | bulk | 58 | Apache-2.0 |
@@ -223,6 +231,7 @@
 | [`monorepo-architect`](../skills/monorepo-architect/SKILL.md) | Expert in monorepo architecture, build systems, and dependency management at scale. Masters Nx, Turborepo, Bazel, and Lerna for efficient multi-project development. Use PROACTIVELY | community | 57 | MIT |
 | [`php-pro`](../skills/php-pro/SKILL.md) | Write idiomatic PHP code with generators, iterators, SPL data structures, and modern OOP features. Use PROACTIVELY for high-performance PHP applications. | community | 57 | MIT |
 | [`typescript-pro`](../skills/typescript-pro/SKILL.md) | Master TypeScript with advanced types, generics, and strict type safety. Handles complex type systems, decorators, and enterprise-grade patterns. | community | 57 | MIT |
+| [`3d-science-shorts`](../skills/3d-science-shorts/SKILL.md) | Create vertical science explainers with living stills or local procedural 3D, timed English narration and captions. | bulk | 56 | MIT |
 | [`byagent`](../skills/byagent/SKILL.md) | Publish agent-written Markdown or HTML as a shareable link with the byagent CLI, then read readers' line comments back, edit, republish to the same link and resolve them. | bulk | 56 | MIT |
 | [`context-degradation`](../skills/context-degradation/SKILL.md) | Language models exhibit predictable degradation patterns as context length increases. Understanding these patterns is essential for diagnosing failures and designing resilient syst | bulk | 56 | MIT |
 | [`context-kit`](../skills/context-kit/SKILL.md) | Evaluate, adapt, and safely install Context Kit personal context artifacts for Claude Code or adjacent agent workflows. | bulk | 56 | MIT |
@@ -236,6 +245,7 @@
 | [`trading-ledger`](../skills/trading-ledger/SKILL.md) | A trading journal that captures the decision, not just the fill: thesis, plan, and emotion at the moment of entry, written to the user's own Notion database; reviews grade decision | bulk | 56 | MIT |
 | [`unfreeze`](../skills/unfreeze/SKILL.md) | Clear the freeze boundary set by /freeze, allowing edits to all directories again. Use for: unfreeze edits, unlock all directories. (gstack) | auto | 56 | MIT |
 | [`wgm`](../skills/wgm/SKILL.md) | Turns a rough request into working software via a governed build loop: align first, plan, then iterate one task at a time with deterministic backpressure and holdout-scenario judgi | bulk | 56 | MIT |
+| [`after-effects`](../skills/after-effects/SKILL.md) | Use for after effects requests such as “write an After Effects expression”, “make a wiggle / loopOut / inertial bounce”. | bulk | 55 | MIT |
 | [`conductor-new-track`](../skills/conductor-new-track/SKILL.md) | Create a new track with specification and phased implementation plan | bulk | 55 | MIT |
 | [`conductor-revert`](../skills/conductor-revert/SKILL.md) | Git-aware undo by logical work unit (track, phase, or task) | bulk | 55 | MIT |
 | [`conductor-status`](../skills/conductor-status/SKILL.md) | Display project status, active tracks, and next actions | bulk | 55 | MIT |
@@ -263,6 +273,7 @@
 | [`threat-intelligence`](../skills/threat-intelligence/SKILL.md) | Authorized OSINT and cyber threat intelligence: enriching IOCs, campaigns, impersonation, scams, and threat-actor profiles from public sources with defined boundaries. | bulk | 55 | MIT |
 | [`travel-health-analyzer`](../skills/travel-health-analyzer/SKILL.md) | 分析旅行健康数据、评估目的地健康风险、提供疫苗接种建议、生成多语言紧急医疗信息卡片。支持WHO/CDC数据集成的专业级旅行健康风险评估。 | bulk | 55 | MIT |
 | [`axiom`](../skills/axiom/SKILL.md) | First-principles assumption auditor. Classifies each hidden assumption (fact / convention / belief / interest-driven), ranks by fragility × impact, and rebuilds conclusions from ve | bulk | 54 | MIT |
+| [`be-delusional`](../skills/be-delusional/SKILL.md) | Rewrite a prompt around a measurable stretch goal, a hard constraint and a verification plan when the user asks to push a target 10x or 100x. | bulk | 54 | MIT |
 | [`conductor-validator`](../skills/conductor-validator/SKILL.md) | Validates Conductor project artifacts for completeness, consistency, and correctness. Use after setup, when diagnosing issues, or before implementation to verify project context. | bulk | 54 | MIT |
 | [`ddd-strategic-design`](../skills/ddd-strategic-design/SKILL.md) | Design DDD strategic artifacts including subdomains, bounded contexts, and ubiquitous language for complex business domains. | bulk | 54 | MIT |
 | [`decision-navigator`](../skills/decision-navigator/SKILL.md) | Guide stuck or overwhelmed users through targeted branching questions until they reach concrete next steps. | bulk | 54 | MIT |
@@ -296,6 +307,11 @@
 | [`accept-session`](../skills/accept-session/SKILL.md) | Independently verify one increment against its agreed scope and Definition of Done. | bulk | 52 | MIT |
 | [`ask-matt`](../skills/ask-matt/SKILL.md) | Ask which skill or flow fits your situation. A router over the user-invoked skills in this repo. | bulk | 52 | MIT |
 | [`bagit-payload-fixity-verification`](../skills/bagit-payload-fixity-verification/SKILL.md) | Recompute SHA-256 or SHA-512 against the exact authorized bytes of one BagIt payload member. | bulk | 52 | MIT |
+| [`blender-fantasy-worlds`](../skills/blender-fantasy-worlds/SKILL.md) | Fantasy world-building art direction for Blender covering medieval, high fantasy, dark fantasy, and urban fantasy asset language. | bulk | 52 | MIT |
+| [`blender-liminal-space-style`](../skills/blender-liminal-space-style/SKILL.md) | Liminal space and Backrooms art direction for Blender with empty transitional architecture, wrong familiarity, and endless repetition. | bulk | 52 | MIT |
+| [`blender-manga-style`](../skills/blender-manga-style/SKILL.md) | Manga-inspired art direction for Blender emphasizing monochrome value design, speed lines, screentone feel, and manga panel staging. | bulk | 52 | MIT |
+| [`blender-painterly-style`](../skills/blender-painterly-style/SKILL.md) | Painterly art direction spanning watercolor and oil-painting looks for Blender using soft edges, pigment texture, and illustrative lighting. | bulk | 52 | MIT |
+| [`clearprose-editorial`](../skills/clearprose-editorial/SKILL.md) | Review English prose with ClearProse MCP, compare paragraph edits and verify names, numbers, dates and quotes against the original. | bulk | 52 | MIT |
 | [`create-canvas`](../skills/create-canvas/SKILL.md) | Build a freeform, pannable and zoomable canvas for comparing live previews, designs, or other ideas. | bulk | 52 | MIT |
 | [`daily-gift`](../skills/daily-gift/SKILL.md) | Relationship-aware daily gift engine with five-stage creative pipeline — editorial judgment, synthesis, concept generation, visual strategy, and rendering in H5, image, or video | bulk | 52 | MIT-0 |
 | [`date-input-calendar-values`](../skills/date-input-calendar-values/SKILL.md) | Fix date pickers that save or reopen the previous day in some time zones. Preserve date-only form values through submission and display. | bulk | 52 | MIT |
@@ -326,6 +342,8 @@
 | [`party-planning`](../skills/party-planning/SKILL.md) | Estimate party food and drink quantities, select games, and draft hosting timelines using HostPartyPlay's published planning heuristics. | bulk | 52 | MIT |
 | [`pitch-psychologist`](../skills/pitch-psychologist/SKILL.md) | Structure pitches, decks, and talk tracks around audience beliefs, proof, and a clear decision when presentations need stronger progression. | bulk | 52 | MIT |
 | [`posix-shell-pro`](../skills/posix-shell-pro/SKILL.md) | Expert in strict POSIX sh scripting for maximum portability across Unix-like systems. Specializes in shell scripts that run on any POSIX-compliant shell (dash, ash, sh, bash --posi | bulk | 52 | MIT |
+| [`powershell-json-timestamp-roundtrip`](../skills/powershell-json-timestamp-roundtrip/SKILL.md) | Preserve timestamp strings in PowerShell JSON round trips. Choose ConvertFrom-Json DateKind explicitly and verify offsets, precision, and string types. | bulk | 52 | MIT |
+| [`powershell-whatif-child-process`](../skills/powershell-whatif-child-process/SKILL.md) | Fix PowerShell commands whose -WhatIf preview still writes through a child process. Gate child execution and verify preview and apply effects. | bulk | 52 | MIT |
 | [`ppl-personal-crm`](../skills/ppl-personal-crm/SKILL.md) | Uses the ppl personal CRM over MCP to prepare for conversations, recall facts about people, log interactions and manage relationship follow-ups. | bulk | 52 | MIT |
 | [`price-psychology-strategist`](../skills/price-psychology-strategist/SKILL.md) | Design pricing presentation, anchors, and tiers when an offer needs clearer value and fairness without misleading comparisons. | bulk | 52 | MIT |
 | [`python-csv-newline-preservation`](../skills/python-csv-newline-preservation/SKILL.md) | Fix extra blank rows and altered multiline fields in Python CSV files. Verify Windows newline handling with raw bytes and parsed records. | bulk | 52 | MIT |
@@ -339,9 +357,25 @@
 | [`trust-calibrator`](../skills/trust-calibrator/SKILL.md) | Diagnose audience trust barriers and calibrate proof, certainty, and credibility signals when messaging overclaims or fails to reassure. | bulk | 52 | MIT |
 | [`typescript-isolated-declaration-exports`](../skills/typescript-isolated-declaration-exports/SKILL.md) | Fix TypeScript exports that block isolated declaration emission. Verify emitted declarations and a downstream type check. | bulk | 52 | MIT |
 | [`vizcom`](../skills/vizcom/SKILL.md) | AI-powered product design tool for transforming sketches into full-fidelity 3D renders. | bulk | 52 | MIT |
+| [`blender-analog-found-footage-horror`](../skills/blender-analog-found-footage-horror/SKILL.md) | Analog, VHS, CRT, and found-footage horror aesthetics for Blender shots including camera imperfections and documentary framing. | bulk | 51 | MIT |
+| [`blender-apocalypse-worlds`](../skills/blender-apocalypse-worlds/SKILL.md) | Apocalyptic and dystopian world art direction for Blender including post-apocalyptic, zombie, alien invasion, post-human, dystopian, and utopian contrast sets. | bulk | 51 | MIT |
+| [`blender-chibi-style`](../skills/blender-chibi-style/SKILL.md) | Chibi and SD proportion art direction for Blender characters with oversized heads, simplified anatomy, and cute silhouette rules. | bulk | 51 | MIT |
+| [`blender-comic-book-style`](../skills/blender-comic-book-style/SKILL.md) | Comic book and graphic-novel art direction for Blender with ink-line emphasis, halftone cues, and high-contrast framing. | bulk | 51 | MIT |
+| [`blender-cosmic-eldritch-horror`](../skills/blender-cosmic-eldritch-horror/SKILL.md) | Cosmic, eldritch, and Lovecraftian horror art direction for Blender with non-Euclidean cues, impossible scale, and incomprehensible forms. | bulk | 51 | MIT |
+| [`blender-cozy-wholesome-mood`](../skills/blender-cozy-wholesome-mood/SKILL.md) | Cozy, cute, wholesome, relaxing, and peaceful mood direction for Blender assets and scenes. | bulk | 51 | MIT |
+| [`blender-dream-weirdcore-style`](../skills/blender-dream-weirdcore-style/SKILL.md) | Dreamcore, weirdcore, and traumacore-inspired art direction for Blender with nostalgic wrongness, liminal nostalgia, and surreal childhood spaces. | bulk | 51 | MIT |
+| [`blender-hand-painted-style`](../skills/blender-hand-painted-style/SKILL.md) | Hand-painted texture art direction for Blender with brushwork albedo, soft value transitions, and stylized PBR restraint. | bulk | 51 | MIT |
+| [`blender-hd-2d-style`](../skills/blender-hd-2d-style/SKILL.md) | HD-2D art direction combining pixel characters/sprites with 3D environments, depth of field, and theatrical lighting. | bulk | 51 | MIT |
+| [`blender-historical-worlds`](../skills/blender-historical-worlds/SKILL.md) | Historical and period world art direction for Blender including Western, pirate, samurai/ninja, Viking, ancient Egypt/Greece/Rome, Victorian, modern, and military eras. | bulk | 51 | MIT |
+| [`blender-indie-horror-aesthetics`](../skills/blender-indie-horror-aesthetics/SKILL.md) | Indie horror aesthetic pack for Blender covering Silent Hill, Fear to Fathom, Puppet Combo, corporate horror, cabin/forest/hospital horror, and related looks. | bulk | 51 | MIT |
+| [`blender-minimalist-style`](../skills/blender-minimalist-style/SKILL.md) | Minimalist and abstract-leaning art direction for Blender with reduced forms, limited palettes, and negative space. | bulk | 51 | MIT |
+| [`blender-pixel-art-style`](../skills/blender-pixel-art-style/SKILL.md) | Pixel-art and texel-constrained art direction for Blender assets destined for pixel rendering, low-res textures, or HD-2D-adjacent pixel reads. | bulk | 51 | MIT |
+| [`blender-retro-8bit-style`](../skills/blender-retro-8bit-style/SKILL.md) | Retro 8-bit art direction for Blender-assisted pixel/low-res aesthetics inspired by NES-era constraints. | bulk | 51 | MIT |
+| [`blender-sci-fi-punk-worlds`](../skills/blender-sci-fi-punk-worlds/SKILL.md) | Sci-fi and punk world art direction for Blender including hard sci-fi, space, cyberpunk, steampunk, dieselpunk, atompunk, solarpunk, biopunk, and clockpunk. | bulk | 51 | MIT |
 | [`brain-to-docs`](../skills/brain-to-docs/SKILL.md) | Interview the user to turn project vision and decisions into README and ADR documentation. | bulk | 51 | MIT |
 | [`busybox-on-windows`](../skills/busybox-on-windows/SKILL.md) | How to use a Win32 build of BusyBox to run many of the standard UNIX command line tools on Windows. | community | 51 | MIT |
 | [`claude-speed-reader`](../skills/claude-speed-reader/SKILL.md) | -Speed read Claude's responses at 600+ WPM using RSVP with Spritz-style ORP highlighting | bulk | 51 | MIT |
+| [`exploded-view`](../skills/exploded-view/SKILL.md) | Builds interactive 3D explainers of how a machine or product works, in three.js, with a staged exploded view driven by a slider or scroll, x-ray shells, a section cut through the c | bulk | 51 | MIT |
 | [`fal-generate`](../skills/fal-generate/SKILL.md) | Generate images and videos using fal.ai AI models | bulk | 51 | MIT |
 | [`fal-platform`](../skills/fal-platform/SKILL.md) | Platform APIs for model management, pricing, and usage tracking | bulk | 51 | MIT |
 | [`hackernews-frontpage`](../skills/hackernews-frontpage/SKILL.md) | Scrape the Hacker News front page (titles, points, comment counts). | auto | 51 | MIT |
@@ -353,9 +387,26 @@
 | [`mem-search`](../skills/mem-search/SKILL.md) | Use this when the user asks to search memory, "did we already solve this?", "how did we do X last time?", or wants work from previous sessions. | auto | 51 | Apache-2.0 |
 | [`plan-ledger-tasks-yylo`](../skills/plan-ledger-tasks-yylo/SKILL.md) | Create a concise Product Development Requirement and one or more implementation-sized YYLO Ledger tasks when the user explicitly asks to plan or register work. | bulk | 51 | MIT |
 | [`ponytail-help`](../skills/ponytail-help/SKILL.md) | Quick reference for ponytail's modes, skills, and commands. One-shot display. | auto | 51 | MIT |
+| [`reel-dan-koe`](../skills/reel-dan-koe/SKILL.md) | Makes Dan Koe style minimal black-and-white line art for a reel. | bulk | 51 | MIT |
 | [`setup-help`](../skills/setup-help/SKILL.md) | Walk a user through setup or installation one step at a time with the remaining steps visible. | bulk | 51 | MIT |
+| [`threejs-gltf-loading`](../skills/threejs-gltf-loading/SKILL.md) | Loads glTF/GLB models into three.js r187 and plays their animations: GLTFLoader, DRACO, Meshopt and KTX2 decoders, AnimationMixer cross-fades and SkeletonUtils clones. | bulk | 51 | Apache-2.0 |
+| [`threejs-materials-lighting`](../skills/threejs-materials-lighting/SKILL.md) | Lights and shades three.js r187 scenes: standard, physical and unlit materials, lights, shadows, HDR environment lighting and tone mapping. | bulk | 51 | Apache-2.0 |
 | [`time-machine-recovery`](../skills/time-machine-recovery/SKILL.md) | Diagnose failed or stalled macOS Time Machine backups and recover space on local APFS destinations that remain full after backup deletion. | bulk | 51 | MIT |
 | [`accint-solve`](../skills/accint-solve/SKILL.md) | Route a goal through acc's scored-memory loop via acc_act(runtime="solve"); deliberate any returned brain_frame and submit via continue. | bulk | 50 | Apache-2.0 |
+| [`blender-biome-worlds`](../skills/blender-biome-worlds/SKILL.md) | Biome and setting art direction for Blender covering underwater, desert, arctic, jungle, underground, and floating-island environments. | bulk | 50 | MIT |
+| [`blender-brutalist-mood`](../skills/blender-brutalist-mood/SKILL.md) | Brutalist and concrete-monument mood direction for Blender architecture and scenes with raw concrete, monumental scale, and austere composition. | bulk | 50 | MIT |
+| [`blender-dark-gritty-mood`](../skills/blender-dark-gritty-mood/SKILL.md) | Dark, grim, gritty, rusty, abandoned, decayed, industrial, lonely, and melancholic mood direction for Blender. | bulk | 50 | MIT |
+| [`blender-dream-surreal-mood`](../skills/blender-dream-surreal-mood/SKILL.md) | Dreamlike, surreal, mysterious, mystical, hopeful, and chaotic mood direction for Blender scenes. | bulk | 50 | MIT |
+| [`blender-genre-metroidvania-roguelike`](../skills/blender-genre-metroidvania-roguelike/SKILL.md) | Art direction for metroidvania, roguelike, and roguelite games in Blender with biome gates, room modules, and run-readable props. | bulk | 50 | MIT |
+| [`blender-genre-narrative-vn`](../skills/blender-genre-narrative-vn/SKILL.md) | Art direction for visual novel, interactive movie, walking simulator, and story-driven presentation spaces in Blender. | bulk | 50 | MIT |
+| [`blender-genre-open-world-sandbox`](../skills/blender-genre-open-world-sandbox/SKILL.md) | Art direction for open world and sandbox games in Blender with biome landmarks, traversable scale, and discovery props. | bulk | 50 | MIT |
+| [`blender-genre-puzzle-platformer`](../skills/blender-genre-puzzle-platformer/SKILL.md) | Art direction for puzzle and platformer games in Blender with readable interactables, jump volumes, and clear hazard language. | bulk | 50 | MIT |
+| [`blender-genre-racing-sports`](../skills/blender-genre-racing-sports/SKILL.md) | Art direction for racing and sports games in Blender with track landmarks, stadium kits, and high-speed readability. | bulk | 50 | MIT |
+| [`blender-genre-shooter`](../skills/blender-genre-shooter/SKILL.md) | Art direction for FPS, TPS, shooter, battle royale, and extraction-shooter maps and props in Blender with sightline and cover language. | bulk | 50 | MIT |
+| [`blender-genre-soulslike`](../skills/blender-genre-soulslike/SKILL.md) | Art direction for soulslike games in Blender with monumental melancholy spaces, fog gates, bonfire landmarks, and lethal readability. | bulk | 50 | MIT |
+| [`blender-genre-strategy-sim`](../skills/blender-genre-strategy-sim/SKILL.md) | Art direction for strategy, RTS, turn-based strategy, tower defense, MOBA, city builder, colony sim, and simulation games in Blender. | bulk | 50 | MIT |
+| [`blender-neon-retrofuturism`](../skills/blender-neon-retrofuturism/SKILL.md) | Neon, vaporwave, synthwave, and retrofuturistic mood/art direction for Blender with grid horizons, chrome, and dusk palettes. | bulk | 50 | MIT |
+| [`blender-visual-console-eras`](../skills/blender-visual-console-eras/SKILL.md) | Visual era art direction for Blender covering PS1–PS5 stylistic cues, retro arcade, DOS, CRT, VHS, and film-grain presentation. | bulk | 50 | MIT |
 | [`lightning-channel-factories`](../skills/lightning-channel-factories/SKILL.md) | Technical reference on Lightning Network channel factories, multi-party channels, LSP architectures, and Bitcoin Layer 2 scaling without soft forks. Covers Decker-Wattenhofer, time | bulk | 50 | MIT |
 | [`oral-health-analyzer`](../skills/oral-health-analyzer/SKILL.md) | 分析口腔健康数据、识别口腔问题模式、评估口腔健康状况、提供个性化口腔健康建议。支持与营养、慢性病、用药等其他健康数据的关联分析。 | bulk | 50 | MIT |
 | [`sexual-health-analyzer`](../skills/sexual-health-analyzer/SKILL.md) | Sexual Health Analyzer | bulk | 50 | MIT |
@@ -363,6 +414,7 @@
 | [`three-session-setup`](../skills/three-session-setup/SKILL.md) | Set up templates for separate planning, implementation and acceptance sessions in an existing repository. | bulk | 50 | MIT |
 | [`unpaid-intern`](../skills/unpaid-intern/SKILL.md) | Turn user-supplied work notes into a local Markdown brief, decision log and action list. | bulk | 50 | MIT |
 | [`accint-commitments`](../skills/accint-commitments/SKILL.md) | Triage acc's open promises and close them with honest real-world verdicts via acc_act(runtime="outcome"). | bulk | 49 | Apache-2.0 |
+| [`blender-voxel-style`](../skills/blender-voxel-style/SKILL.md) | Voxel and Minecraft-adjacent art direction for Blender with block grid modeling, limited palettes, and chunk-friendly assets. | bulk | 49 | MIT |
 | [`doc2math`](../skills/doc2math/SKILL.md) | Convert narrative technical documents into grounded Mathematical Problem Specifications with variables, constraints, objectives, and uncertainty. | bulk | 49 | MIT |
 | [`faf-context`](../skills/faf-context/SKILL.md) | Get your project to 100% ✪ AI-readiness, fast — the AI auto-detects your stack and only asks for what it can't know (your goal and the human "why"). Least typing, maximum context. | bulk | 49 | MIT |
 | [`grill-me`](../skills/grill-me/SKILL.md) | A relentless interview to sharpen a plan or design. | bulk | 49 | MIT |
@@ -372,22 +424,37 @@
 | [`interview-style-doc-building`](../skills/interview-style-doc-building/SKILL.md) | Build structured strategy documents by asking one question at a time and patching the file. | bulk | 49 | MIT |
 | [`mermaid-expert`](../skills/mermaid-expert/SKILL.md) | Create Mermaid diagrams for flowcharts, sequences, ERDs, and architectures. Masters syntax for all diagram types and styling. | bulk | 49 | MIT |
 | [`read-all-adrs`](../skills/read-all-adrs/SKILL.md) | Read every ADR in a project before summarizing architectural context or decisions. | bulk | 49 | MIT |
+| [`reel-stick-figure`](../skills/reel-stick-figure/SKILL.md) | Makes a code-animated stick-figure explainer reel (9:16, 30 to 45 s) from a question or topic. | bulk | 49 | MIT |
 | [`weightloss-analyzer`](../skills/weightloss-analyzer/SKILL.md) | 分析减肥数据、计算代谢率、追踪能量缺口、管理减肥阶段 | bulk | 49 | MIT |
 | [`windows-shell-reliability`](../skills/windows-shell-reliability/SKILL.md) | Reliable command execution on Windows: paths, encoding, and common binary pitfalls. | bulk | 49 | MIT |
 | [`x402-bazaar-check`](../skills/x402-bazaar-check/SKILL.md) | Check x402 Bazaar discovery metadata before expecting a resource listing. | bulk | 49 | MIT |
+| [`love2d-core`](../skills/love2d-core/SKILL.md) | Builds and debugs LÖVE (Love2D) 11.x games in Lua: main.lua callbacks, conf.lua, fixed steps, crisp pixel-art scaling, love.filesystem saves and a scripted run. | bulk | 48 | Apache-2.0 |
+| [`threejs-scene`](../skills/threejs-scene/SKILL.md) | Builds real-time 3D websites in three.js from code alone, with no model files. | bulk | 48 | MIT |
 | [`app-lifecycle`](../skills/app-lifecycle/SKILL.md) | Planning a SaaS stage, 'what's next', 'where are we', calling a stage done: the detailed path from an idea to production, each stage with its done-when. | bulk | 47 | MIT |
 | [`carrier-relationship-management`](../skills/carrier-relationship-management/SKILL.md) | Codified expertise for managing carrier portfolios, negotiating freight rates, tracking carrier performance, allocating freight, and maintaining strategic carrier relationships. | bulk | 47 | MIT |
 | [`conductor-manage`](../skills/conductor-manage/SKILL.md) | Manage track lifecycle: archive, restore, delete, rename, and cleanup | bulk | 47 | MIT |
+| [`cursor-rig`](../skills/cursor-rig/SKILL.md) | Makes a painted or illustrated character turn its head to follow the visitor's cursor, looking like one continuous painting that moves, without a 3D model or face tracking. | bulk | 47 | MIT |
 | [`git-pr-workflows-pr-enhance`](../skills/git-pr-workflows-pr-enhance/SKILL.md) | Improve pull request descriptions, reviewability, change scope, and supporting validation evidence. | bulk | 47 | MIT |
 | [`pricing`](../skills/pricing/SKILL.md) | When the user wants help with pricing decisions, packaging, or monetization strategy. | bulk | 47 | MIT |
+| [`site-check`](../skills/site-check/SKILL.md) | Verifies a 3D or animated web page in real headless browsers before anyone else sees it. | bulk | 47 | MIT |
 | [`team-collaboration-standup-notes`](../skills/team-collaboration-standup-notes/SKILL.md) | You are an expert team communication specialist focused on async-first standup practices, AI-assisted note generation from commit history, and effective remote team coordination pa | bulk | 47 | MIT |
 | [`transactional-email`](../skills/transactional-email/SKILL.md) | Adding transactional or alert email, choosing a provider, 'sent twice', 'never arrived': app email sent once, never lost, with one-click unsubscribe. | bulk | 47 | MIT |
 | [`huggingface-lora-space-builder`](../skills/huggingface-lora-space-builder/SKILL.md) | Build and publish a Gradio demo on Hugging Face Spaces for a user-provided LoRA. | bulk | 46 | Apache-2.0 |
+| [`puzzle`](../skills/puzzle/SKILL.md) | Designs grid and logic puzzle games in any engine: match-3 cascades, Sokoban pushing, unique-solution grids (nonogram, Sudoku), exact undo and solver-checked levels. | bulk | 46 | Apache-2.0 |
+| [`scroll-film`](../skills/scroll-film/SKILL.md) | Builds scroll-scrubbed film sections, where scrolling plays a pre-rendered camera move, a product turning, a liquid pour or a fly-through one exact frame at a time, from AI-generat | bulk | 46 | MIT |
+| [`ai-behavior-trees-utility-ai`](../skills/ai-behavior-trees-utility-ai/SKILL.md) | Engine-neutral behavior tree and utility AI code for NPCs in any language: Blackboard, reactive composites, decorators and response-curve scoring. | bulk | 45 | Apache-2.0 |
 | [`claude-code-expert`](../skills/claude-code-expert/SKILL.md) | Especialista profundo em Claude Code - CLI da Anthropic. Maximiza produtividade com atalhos, hooks, MCPs, configuracoes avancadas, workflows, CLAUDE.md, memoria, sub-agentes, permi | bulk | 45 | MIT |
+| [`defold-core`](../skills/defold-core/SKILL.md) | Builds and debugs Defold 1.14 games in Lua: collections, game objects, input focus, msg.post messaging, factories, collection proxies and Bob builds. | bulk | 45 | Apache-2.0 |
 | [`fp-errors`](../skills/fp-errors/SKILL.md) | Stop throwing everywhere - handle errors as values using Either and TaskEither for cleaner, more predictable code | bulk | 45 | MIT |
 | [`hf-cli`](../skills/hf-cli/SKILL.md) | Use the Hugging Face hf CLI to inspect Hub repositories, manage local downloads or prepare an authorized upload. | bulk | 45 | MIT |
 | [`nutrition-analyzer`](../skills/nutrition-analyzer/SKILL.md) | 分析营养数据、识别营养模式、评估营养状况，并提供个性化营养建议。支持与运动、睡眠、慢性病数据的关联分析。 | bulk | 45 | MIT |
+| [`platformer`](../skills/platformer/SKILL.md) | Designs 2D platformers in any engine: jump feel (coyote time, jump buffering, variable height, fall gravity, corner correction), wall jumps, hazards, checkpoints and one-way platfo | bulk | 45 | Apache-2.0 |
+| [`pygame-core`](../skills/pygame-core/SKILL.md) | Builds and debugs 2D games in Python with pygame-ce (imported as pygame): the event-update-draw loop, delta time, Surfaces and Rects, Sprite groups and headless tests. | bulk | 45 | Apache-2.0 |
+| [`roguelike`](../skills/roguelike/SKILL.md) | Designs run-based roguelikes and roguelites in any engine: run structure, permadeath, meta-progression, seeded and daily runs, turn order and symmetric field of view. | bulk | 45 | Apache-2.0 |
+| [`rpg`](../skills/rpg/SKILL.md) | Designs RPG progression and combat numbers in any engine: stats with a modifier stack, XP curves, damage formulas, items and equipment (slots, rarity, affixes) and quests. | bulk | 45 | Apache-2.0 |
 | [`sleep-analyzer`](../skills/sleep-analyzer/SKILL.md) | 分析睡眠数据、识别睡眠模式、评估睡眠质量，并提供个性化睡眠改善建议。支持与其他健康数据的关联分析。 | bulk | 45 | MIT |
+| [`survival-crafting`](../skills/survival-crafting/SKILL.md) | Designs survival-crafting loops in any engine: gathering, recipes and tech trees, carry weight, spoilage, hunger and temperature, and base building. | bulk | 45 | Apache-2.0 |
+| [`tower-defense`](../skills/tower-defense/SKILL.md) | Designs tower defense games in any engine: lane and maze pathing, wave pacing, targeting priorities, armoured and flying counters, and the gold economy, with a wave-curve checker. | bulk | 45 | Apache-2.0 |
 | [`ai-md`](../skills/ai-md/SKILL.md) | Convert human-written CLAUDE.md into AI-native structured-label format. Propose and evaluate structured-label rewrites while preserving rule meaning; benefits require measured evid | bulk | 44 | MIT |
 | [`goal-analyzer`](../skills/goal-analyzer/SKILL.md) | 分析健康目标数据、识别目标模式、评估目标进度,并提供个性化目标管理建议。支持与营养、运动、睡眠等健康数据的关联分析。 | bulk | 44 | MIT |
 | [`mental-health-analyzer`](../skills/mental-health-analyzer/SKILL.md) | 分析心理健康数据、识别心理模式、评估心理健康状况、提供个性化心理健康建议。支持与睡眠、运动、营养等其他健康数据的关联分析。 | bulk | 44 | MIT |

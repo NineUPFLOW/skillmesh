@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/vercel-vgpu/SKILL.md
-  source_commit: 8305ffe578134ffe9630bf7c366bb100742c77cc
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/8305ffe578134ffe9630bf7c366bb100742c77cc/skills/vercel-vgpu"
+  source_commit: 65ee05ebada115b56f09981271188e5a31868344
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/65ee05ebada115b56f09981271188e5a31868344/skills/vercel-vgpu"
   upstream_name: vercel-vgpu
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-13T05:57:09Z"
+  synced_at: "2026-12-15T23:27:31Z"
   upstream_category: development
 ---
 
@@ -42,7 +42,7 @@ Use installed package docs or the official documentation. API paths vary by rele
 
 ## Bundled resources
 
-The complete vgpu 0.3.1 [reference index](reference-index.md) and docs are included. For that API version, start with [getting started](https://github.com/sickn33/agentic-awesome-skills/blob/8305ffe578134ffe9630bf7c366bb100742c77cc/skills/vercel-vgpu/references/guides/getting-started.docs.md), then pick the [performance model](https://github.com/sickn33/agentic-awesome-skills/blob/8305ffe578134ffe9630bf7c366bb100742c77cc/skills/vercel-vgpu/references/guides/performance-model.docs.md), [browser testing](https://github.com/sickn33/agentic-awesome-skills/blob/8305ffe578134ffe9630bf7c366bb100742c77cc/skills/vercel-vgpu/references/guides/browser-testing.docs.md), or [shader workflow](https://github.com/sickn33/agentic-awesome-skills/blob/8305ffe578134ffe9630bf7c366bb100742c77cc/skills/vercel-vgpu/references/guides/shader-workflow.docs.md) as needed. For a different vgpu version, use its installed package types as the authority for version-specific calls. Examples in the references show optional CLI and MCP setup. Use version-matched tools already available to the project and get explicit approval for any connector or global configuration changes.
+The complete vgpu 0.3.1 [reference index](reference-index.md) and docs are included. For that API version, start with [getting started](https://github.com/sickn33/agentic-awesome-skills/blob/65ee05ebada115b56f09981271188e5a31868344/skills/vercel-vgpu/references/guides/getting-started.docs.md), then pick the [performance model](https://github.com/sickn33/agentic-awesome-skills/blob/65ee05ebada115b56f09981271188e5a31868344/skills/vercel-vgpu/references/guides/performance-model.docs.md), [browser testing](https://github.com/sickn33/agentic-awesome-skills/blob/65ee05ebada115b56f09981271188e5a31868344/skills/vercel-vgpu/references/guides/browser-testing.docs.md), or [shader workflow](https://github.com/sickn33/agentic-awesome-skills/blob/65ee05ebada115b56f09981271188e5a31868344/skills/vercel-vgpu/references/guides/shader-workflow.docs.md) as needed. For a different vgpu version, use its installed package types as the authority for version-specific calls. Examples in the references show optional CLI and MCP setup. Use version-matched tools already available to the project and get explicit approval for any connector or global configuration changes.
 
 ## Source
 

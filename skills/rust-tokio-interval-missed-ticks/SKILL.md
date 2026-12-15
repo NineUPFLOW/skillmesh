@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/rust-tokio-interval-missed-ticks/SKILL.md
-  source_commit: 8305ffe578134ffe9630bf7c366bb100742c77cc
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/8305ffe578134ffe9630bf7c366bb100742c77cc/skills/rust-tokio-interval-missed-ticks"
+  source_commit: 65ee05ebada115b56f09981271188e5a31868344
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/65ee05ebada115b56f09981271188e5a31868344/skills/rust-tokio-interval-missed-ticks"
   upstream_name: rust-tokio-interval-missed-ticks
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-13T05:57:09Z"
+  synced_at: "2026-12-15T23:27:31Z"
   upstream_category: development
   upstream_tags: rust, tokio, timers, scheduling, async
 ---
@@ -58,7 +58,7 @@ metadata:
 
 ## Example
 
-Run [Observe deadlines after an overrun](https://github.com/sickn33/agentic-awesome-skills/blob/8305ffe578134ffe9630bf7c366bb100742c77cc/skills/rust-tokio-interval-missed-ticks/references/observe-deadlines-after-an-overrun.md). It uses a 100 ms interval and a 350 ms clock jump to compare default Burst, Skip, and Delay.
+Run [Observe deadlines after an overrun](https://github.com/sickn33/agentic-awesome-skills/blob/65ee05ebada115b56f09981271188e5a31868344/skills/rust-tokio-interval-missed-ticks/references/observe-deadlines-after-an-overrun.md). It uses a 100 ms interval and a 350 ms clock jump to compare default Burst, Skip, and Delay.
 
 ## Limitations
 

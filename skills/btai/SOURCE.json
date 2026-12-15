@@ -1,0 +1,16 @@
+{
+  "id": "btai",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/btai/SKILL.md",
+  "source_commit": "65ee05ebada115b56f09981271188e5a31868344",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/65ee05ebada115b56f09981271188e5a31868344/skills/btai",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "btai",
+  "digest": "d47c93b0f532779b5a24fd0997862bbedecf94390198bf58a648939219cc8262",
+  "support_files": [],
+  "synced_at": "2026-12-15T23:27:39Z"
+}

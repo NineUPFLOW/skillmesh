@@ -1,0 +1,16 @@
+{
+  "id": "presentation-video",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/presentation-video/SKILL.md",
+  "source_commit": "65ee05ebada115b56f09981271188e5a31868344",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/65ee05ebada115b56f09981271188e5a31868344/skills/presentation-video",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "presentation-video",
+  "digest": "588ac082e7f93be30004a66bd20be8fc183b280a70d1c57b56db47c335028192",
+  "support_files": [],
+  "synced_at": "2026-12-15T23:27:41Z"
+}

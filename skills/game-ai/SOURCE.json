@@ -1,0 +1,16 @@
+{
+  "id": "game-ai",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/game-ai/SKILL.md",
+  "source_commit": "65ee05ebada115b56f09981271188e5a31868344",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/65ee05ebada115b56f09981271188e5a31868344/skills/game-ai",
+  "license": "Apache-2.0",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "game-ai",
+  "digest": "adee36637e63fcc4797b409dad78733865bd6e41a6520c150045b640443a3b0d",
+  "support_files": [],
+  "synced_at": "2026-12-15T23:27:40Z"
+}

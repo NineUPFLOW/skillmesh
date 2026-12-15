@@ -15,13 +15,13 @@ metadata:
   origin: upstream
   source: garrytan/gstack
   source_path: benchmark/SKILL.md
-  source_commit: 5a9bf04b5c33b8c5ab0e5762471d52bac4a0067f
-  source_url: "https://github.com/garrytan/gstack/tree/5a9bf04b5c33b8c5ab0e5762471d52bac4a0067f/benchmark"
+  source_commit: 694b1771f249b2a0777e42cd5afa33276bb21118
+  source_url: "https://github.com/garrytan/gstack/tree/694b1771f249b2a0777e42cd5afa33276bb21118/benchmark"
   upstream_name: benchmark
   upstream_license: MIT
   attribution: garrytan
   tier: auto
-  synced_at: "2026-12-14T21:57:49Z"
+  synced_at: "2026-12-15T23:27:35Z"
   upstream_tags: web performance benchmark, check page speed, detect page performance regression
 ---
 
@@ -142,7 +142,7 @@ Every `aside repl` script in this skill maps onto `$B` commands. State persists 
 | `CONSOLE_ERRORS=` (the console hook) | `$B console --errors` (active tab + uncaught pageerrors since pass-start `$B console --clear`) |
 | `pg.screenshot()` + `saveArtifact` | `$B screenshot <path>` (already on disk) |
 | `annotatedScreenshot(pg)` | `$B snapshot -i -a -o <path>` |
-| the responsive loop (`Emulation.setDeviceMetricsOverride`) | `$B responsive <prefix>` |
+| the responsive loop (`pg.setViewportSize`) | `$B responsive <prefix>` |
 | the links script (`LINK <status> <url>`) | `$B links` (`text → href`, no status); for statuses run the HEAD-fetch loop via `$B js` |
 | `document.body.innerText` (`TEXT_START`/`TEXT_END`) | `$B text` |
 | `NAV=` / `RESOURCES=` | `$B perf` (+ `$B js "<expr>"` for resources) |

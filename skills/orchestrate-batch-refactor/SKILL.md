@@ -8,13 +8,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/orchestrate-batch-refactor/SKILL.md
-  source_commit: 8305ffe578134ffe9630bf7c366bb100742c77cc
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/8305ffe578134ffe9630bf7c366bb100742c77cc/skills/orchestrate-batch-refactor"
+  source_commit: 65ee05ebada115b56f09981271188e5a31868344
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/65ee05ebada115b56f09981271188e5a31868344/skills/orchestrate-batch-refactor"
   upstream_name: orchestrate-batch-refactor
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-13T05:57:09Z"
+  synced_at: "2026-12-15T23:27:30Z"
 ---
 
 # Orchestrate Batch Refactor
@@ -81,11 +81,11 @@ Every packet must include:
 5. Required checks.
 6. Integration notes for main thread.
 
-Use [`references/work-packet-template.md`](https://github.com/sickn33/agentic-awesome-skills/blob/8305ffe578134ffe9630bf7c366bb100742c77cc/skills/orchestrate-batch-refactor/references/work-packet-template.md) for the exact shape.
+Use [`references/work-packet-template.md`](https://github.com/sickn33/agentic-awesome-skills/blob/65ee05ebada115b56f09981271188e5a31868344/skills/orchestrate-batch-refactor/references/work-packet-template.md) for the exact shape.
 
 ## Agent Prompting Contract
 
-- Use the prompt templates in [`references/agent-prompt-templates.md`](https://github.com/sickn33/agentic-awesome-skills/blob/8305ffe578134ffe9630bf7c366bb100742c77cc/skills/orchestrate-batch-refactor/references/agent-prompt-templates.md).
+- Use the prompt templates in [`references/agent-prompt-templates.md`](https://github.com/sickn33/agentic-awesome-skills/blob/65ee05ebada115b56f09981271188e5a31868344/skills/orchestrate-batch-refactor/references/agent-prompt-templates.md).
 - Explorer prompts focus on analysis and decomposition.
 - Worker prompts focus on implementation and validation with strict ownership boundaries.
 

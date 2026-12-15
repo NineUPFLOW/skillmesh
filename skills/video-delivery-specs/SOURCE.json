@@ -1,0 +1,16 @@
+{
+  "id": "video-delivery-specs",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/video-delivery-specs/SKILL.md",
+  "source_commit": "65ee05ebada115b56f09981271188e5a31868344",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/65ee05ebada115b56f09981271188e5a31868344/skills/video-delivery-specs",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "video-delivery-specs",
+  "digest": "079652e4df8701e1a41367ad5c1c93911cdbf47996394af342d54742049a2a1e",
+  "support_files": [],
+  "synced_at": "2026-12-15T23:27:42Z"
+}

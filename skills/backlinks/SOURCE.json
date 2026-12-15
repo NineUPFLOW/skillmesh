@@ -1,0 +1,16 @@
+{
+  "id": "backlinks",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/backlinks/SKILL.md",
+  "source_commit": "65ee05ebada115b56f09981271188e5a31868344",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/65ee05ebada115b56f09981271188e5a31868344/skills/backlinks",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "backlinks",
+  "digest": "e58f3d860bdc612fbb268f57a3c19e6790448a08f815e143b1d662caf976ac47",
+  "support_files": [],
+  "synced_at": "2026-12-15T23:27:39Z"
+}

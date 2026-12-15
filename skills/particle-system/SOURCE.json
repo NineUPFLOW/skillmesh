@@ -1,0 +1,16 @@
+{
+  "id": "particle-system",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/particle-system/SKILL.md",
+  "source_commit": "65ee05ebada115b56f09981271188e5a31868344",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/65ee05ebada115b56f09981271188e5a31868344/skills/particle-system",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "particle-system",
+  "digest": "e4df8d53866957f2adfe1141ad45ad66bf2ce31b99227dc257bf09f435b1470f",
+  "support_files": [],
+  "synced_at": "2026-12-15T23:27:41Z"
+}

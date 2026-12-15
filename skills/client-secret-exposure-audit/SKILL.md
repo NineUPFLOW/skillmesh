@@ -10,13 +10,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/client-secret-exposure-audit/SKILL.md
-  source_commit: 8305ffe578134ffe9630bf7c366bb100742c77cc
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/8305ffe578134ffe9630bf7c366bb100742c77cc/skills/client-secret-exposure-audit"
+  source_commit: 65ee05ebada115b56f09981271188e5a31868344
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/65ee05ebada115b56f09981271188e5a31868344/skills/client-secret-exposure-audit"
   upstream_name: client-secret-exposure-audit
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-13T05:57:08Z"
+  synced_at: "2026-12-15T23:27:29Z"
   upstream_category: security
   upstream_tags: security, secrets, owasp, reconnaissance, web, headers
 ---
@@ -133,7 +133,7 @@ key the same way — report the pattern.
 ### Step 6: Report
 
 Write findings as Markdown using the format in
-[references/example-report.md](https://github.com/sickn33/agentic-awesome-skills/blob/8305ffe578134ffe9630bf7c366bb100742c77cc/skills/client-secret-exposure-audit/references/example-report.md): one row/section per finding with
+[references/example-report.md](https://github.com/sickn33/agentic-awesome-skills/blob/65ee05ebada115b56f09981271188e5a31868344/skills/client-secret-exposure-audit/references/example-report.md): one row/section per finding with
 `Severity · Category (OWASP/CWE) · Location · Evidence (redacted) · Impact ·
 Remediation`. Redact real secret material to a prefix + length. End with
 prioritized remediation and a note on which secrets must be **rotated**, not just
@@ -179,7 +179,7 @@ done
 #    Stripe/Khalti secret keys + webhook secret. Distinct sizes are candidates only; verify content locally.
 ```
 
-A full worked report for this target is in [references/example-report.md](https://github.com/sickn33/agentic-awesome-skills/blob/8305ffe578134ffe9630bf7c366bb100742c77cc/skills/client-secret-exposure-audit/references/example-report.md).
+A full worked report for this target is in [references/example-report.md](https://github.com/sickn33/agentic-awesome-skills/blob/65ee05ebada115b56f09981271188e5a31868344/skills/client-secret-exposure-audit/references/example-report.md).
 
 ## Best Practices
 

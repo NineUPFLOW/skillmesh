@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: garrytan/gstack
   source_path: guard/SKILL.md
-  source_commit: 5a9bf04b5c33b8c5ab0e5762471d52bac4a0067f
-  source_url: "https://github.com/garrytan/gstack/tree/5a9bf04b5c33b8c5ab0e5762471d52bac4a0067f/guard"
+  source_commit: 694b1771f249b2a0777e42cd5afa33276bb21118
+  source_url: "https://github.com/garrytan/gstack/tree/694b1771f249b2a0777e42cd5afa33276bb21118/guard"
   upstream_name: guard
   upstream_license: MIT
   attribution: garrytan
   tier: auto
-  synced_at: "2026-12-14T21:57:49Z"
+  synced_at: "2026-12-15T23:27:35Z"
   upstream_tags: full safety mode, guard against mistakes, maximum safety
 ---
 

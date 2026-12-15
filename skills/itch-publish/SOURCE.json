@@ -1,0 +1,16 @@
+{
+  "id": "itch-publish",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/itch-publish/SKILL.md",
+  "source_commit": "65ee05ebada115b56f09981271188e5a31868344",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/65ee05ebada115b56f09981271188e5a31868344/skills/itch-publish",
+  "license": "Apache-2.0",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "itch-publish",
+  "digest": "bf42e74ee76ba798d432db1c7cb3f43bf7591a9608290c3ad615a224961673bc",
+  "support_files": [],
+  "synced_at": "2026-12-15T23:27:40Z"
+}

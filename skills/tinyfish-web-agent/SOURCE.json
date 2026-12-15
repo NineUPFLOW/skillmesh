@@ -1,0 +1,16 @@
+{
+  "id": "tinyfish-web-agent",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/tinyfish-web-agent/SKILL.md",
+  "source_commit": "65ee05ebada115b56f09981271188e5a31868344",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/65ee05ebada115b56f09981271188e5a31868344/skills/tinyfish-web-agent",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "tinyfish-web-agent",
+  "digest": "128181efbbf5c4137dc8c1098e8f5cfafcbbdab11cb4a962b3cb1685e27cbf25",
+  "support_files": [],
+  "synced_at": "2026-12-15T23:27:41Z"
+}

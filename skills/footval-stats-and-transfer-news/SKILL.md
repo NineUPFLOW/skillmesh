@@ -10,13 +10,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/footval-stats-and-transfer-news/SKILL.md
-  source_commit: 8305ffe578134ffe9630bf7c366bb100742c77cc
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/8305ffe578134ffe9630bf7c366bb100742c77cc/skills/footval-stats-and-transfer-news"
+  source_commit: 65ee05ebada115b56f09981271188e5a31868344
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/65ee05ebada115b56f09981271188e5a31868344/skills/footval-stats-and-transfer-news"
   upstream_name: footval-stats-and-transfer-news
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-13T05:57:09Z"
+  synced_at: "2026-12-15T23:27:29Z"
   upstream_category: data
   upstream_tags: footval, football, soccer, statistics, transfer-news, mcp
 ---
@@ -24,7 +24,7 @@ metadata:
 # Leaderboards and the transfer wire
 
 Full argument list:
-[`references/tools.md`](https://github.com/sickn33/agentic-awesome-skills/blob/8305ffe578134ffe9630bf7c366bb100742c77cc/skills/footval-stats-and-transfer-news/references/tools.md).
+[`references/tools.md`](https://github.com/sickn33/agentic-awesome-skills/blob/65ee05ebada115b56f09981271188e5a31868344/skills/footval-stats-and-transfer-news/references/tools.md).
 
 ## When to Use
 

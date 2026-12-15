@@ -1,0 +1,16 @@
+{
+  "id": "motion-assets",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/motion-assets/SKILL.md",
+  "source_commit": "65ee05ebada115b56f09981271188e5a31868344",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/65ee05ebada115b56f09981271188e5a31868344/skills/motion-assets",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "motion-assets",
+  "digest": "b6fc3689f45551aa97879790a2cf9ab2423bc7dc2830109934ff9f1e79f7cc14",
+  "support_files": [],
+  "synced_at": "2026-12-15T23:27:40Z"
+}

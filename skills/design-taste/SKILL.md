@@ -21,13 +21,13 @@ metadata:
   origin: upstream
   source: garrytan/gstack
   source_path: design-taste/SKILL.md
-  source_commit: 5a9bf04b5c33b8c5ab0e5762471d52bac4a0067f
-  source_url: "https://github.com/garrytan/gstack/tree/5a9bf04b5c33b8c5ab0e5762471d52bac4a0067f/design-taste"
+  source_commit: 694b1771f249b2a0777e42cd5afa33276bb21118
+  source_url: "https://github.com/garrytan/gstack/tree/694b1771f249b2a0777e42cd5afa33276bb21118/design-taste"
   upstream_name: design-taste
   upstream_license: MIT
   attribution: garrytan
   tier: auto
-  synced_at: "2026-12-14T21:57:49Z"
+  synced_at: "2026-12-15T23:27:35Z"
   upstream_tags: extract design taste, match reference site style, taste specimen canvas, extract palette and fonts from url
 ---
 
@@ -90,7 +90,7 @@ _TASTE_DIR=$(mktemp -d "$GSTACK_STATE_ROOT/projects/$SLUG/design-taste-XXXXXX")
 echo "TASTE_DIR=$_TASTE_DIR"
 ```
 
-**Live URL** (`--engine aside` when ready and confirmed, else `--engine browse --browse-bin "$B"`):
+**Live URL** (`--engine aside` when ready and confirmed, else `--engine browse --browse-bin "$B"`; phone slices resize the CSS viewport without `mobile: true` emulation — use `$B device` for phone/touch emulation):
 
 ```bash
 bun --no-env-file --config=/dev/null run ~/.claude/skills/gstack/bin/gstack-design-measure.ts site "<url>" "<outdir>" --engine aside

@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/story-bible-continuity/SKILL.md
-  source_commit: 8305ffe578134ffe9630bf7c366bb100742c77cc
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/8305ffe578134ffe9630bf7c366bb100742c77cc/skills/story-bible-continuity"
+  source_commit: 65ee05ebada115b56f09981271188e5a31868344
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/65ee05ebada115b56f09981271188e5a31868344/skills/story-bible-continuity"
   upstream_name: story-bible-continuity
   upstream_license: Apache-2.0
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-13T05:57:09Z"
+  synced_at: "2026-12-15T23:27:31Z"
   upstream_category: content
   upstream_tags: writing, novel, continuity, fiction, consistency, manuscript, story-bible
 ---
@@ -58,7 +58,7 @@ Limitations.
 One JSON file beside the manuscript. Per-character birth years, era bounds and
 forbidden terms, allowed POV characters, and a foreshadowing ledger with
 planted/payoff chapters. Full schema, field-by-field, with a worked example:
-[references/story-bible-schema.md](https://github.com/sickn33/agentic-awesome-skills/blob/8305ffe578134ffe9630bf7c366bb100742c77cc/skills/story-bible-continuity/references/story-bible-schema.md).
+[references/story-bible-schema.md](https://github.com/sickn33/agentic-awesome-skills/blob/65ee05ebada115b56f09981271188e5a31868344/skills/story-bible-continuity/references/story-bible-schema.md).
 
 ```json
 {

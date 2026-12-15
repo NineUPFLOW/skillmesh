@@ -8,13 +8,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/backend-development-feature-development/SKILL.md
-  source_commit: 8305ffe578134ffe9630bf7c366bb100742c77cc
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/8305ffe578134ffe9630bf7c366bb100742c77cc/skills/backend-development-feature-development"
+  source_commit: 65ee05ebada115b56f09981271188e5a31868344
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/65ee05ebada115b56f09981271188e5a31868344/skills/backend-development-feature-development"
   upstream_name: backend-development-feature-development
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-13T05:57:08Z"
+  synced_at: "2026-12-15T23:27:28Z"
 ---
 
 For a change to both a UI and its API, use `full-stack-orchestration-full-stack-feature`. For a service migration, start with an old reader and a new writer. Demonstrate that both can still read the same test record during rollout. Delegate only when explicitly requested and keep credentials out of handoffs.

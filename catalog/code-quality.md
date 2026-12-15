@@ -2,7 +2,7 @@
 
 > Code review, refactoring, linting, static analysis and maintainability.
 
-[Back to the catalog](../README.md) · 142 skills
+[Back to the catalog](../README.md) · 144 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -65,6 +65,7 @@
 | [`brooks-lint`](../skills/brooks-lint/SKILL.md) | AI code reviewer grounded in classic software engineering books for catching design smells, coupling issues, and architectural risks. | bulk | 60 | MIT |
 | [`constraint-driven-development`](../skills/constraint-driven-development/SKILL.md) | Write the project quality bar as enforced CONSTRAINTS.md so agents stop quietly lowering it: coverage, performance, accessibility thresholds watched on every diff. | bulk | 60 | MIT |
 | [`differential-review`](../skills/differential-review/SKILL.md) | Security-focused code review for PRs, commits, and diffs. | bulk | 60 | MIT |
+| [`lintlang-audit`](../skills/lintlang-audit/SKILL.md) | Lint SKILL.md, AGENTS.md, CLAUDE.md, Cursor rules and Python prompts. Audit agent instructions for direct conflicts and check tool descriptions and schemas in named local files. | bulk | 60 | Apache-2.0 |
 | [`logic-lens`](../skills/logic-lens/SKILL.md) | AI-powered Claude Code skill that performs deep code review using formal logic and reasoning frameworks to detect bugs, anti-patterns, and security risks beyond what linters catch. | bulk | 60 | MIT |
 | [`ponder`](../skills/ponder/SKILL.md) | Run coverage-gated multi-pass code, architecture, security, UI, or product reviews where every file must be graded and 4 perspectives deliberate to convergence. | bulk | 60 | MIT |
 | [`qurl-private-review`](../skills/qurl-private-review/SKILL.md) | Share one local web app with an approved browser reviewer through qURL, check the app loads, and delete the share when the review ends. | bulk | 60 | MIT |
@@ -121,6 +122,7 @@
 | [`simplify-code`](../skills/simplify-code/SKILL.md) | Review a diff for clarity and safe simplifications, then optionally apply low-risk fixes. | bulk | 52 | MIT |
 | [`unslop-review`](../skills/unslop-review/SKILL.md) | Rewrites code review comments so they read like a human teammate wrote them. Cuts corporate-AI throat-clearing ("I noticed...", "I was wondering if perhaps...", "It might be worth | bulk | 52 | MIT |
 | [`what-could-break`](../skills/what-could-break/SKILL.md) | Find what a change breaks outside its own diff, then prove the one fact that makes it safe by running real code. Use before any multi-file edit or an edit to a shared path. | bulk | 52 | MIT |
+| [`blender-qa-review`](../skills/blender-qa-review/SKILL.md) | Production QA gate for Blender assets using viewport screenshots, validation checklists, naming audits, and ship/no-ship verdicts via MCP. | bulk | 51 | MIT |
 | [`brooks-review`](../skills/brooks-review/SKILL.md) | PR code review that surfaces decay risks, design smells, and maintainability issues with concrete Symptom → Source → Consequence → Remedy findings, drawing on twelve classic engine | bulk | 51 | MIT |
 | [`gstack-review`](../skills/gstack-review/SKILL.md) | ALWAYS read first for any branch, diff, or PR review — read-only, git diff, or custom output format included: find real bugs, skip false alarms. (gstack) | auto | 51 | MIT |
 | [`logistics-exception-management`](../skills/logistics-exception-management/SKILL.md) | Triage freight delays, damage, shortages, loss and carrier disputes; prepare evidence, recovery options and communications with jurisdiction-specific review. | bulk | 51 | MIT |

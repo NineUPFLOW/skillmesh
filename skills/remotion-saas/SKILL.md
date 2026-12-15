@@ -1,0 +1,55 @@
+---
+name: remotion-saas
+description: Design tenant-isolated render jobs for a Remotion application with retries and bounded costs.
+license: MIT
+risk: safe
+date_added: 2026-12-14
+metadata:
+  origin: upstream
+  source: sickn33/agentic-awesome-skills
+  source_path: skills/remotion-saas/SKILL.md
+  source_commit: 65ee05ebada115b56f09981271188e5a31868344
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/65ee05ebada115b56f09981271188e5a31868344/skills/remotion-saas"
+  upstream_name: remotion-saas
+  upstream_license: MIT
+  attribution: sickn33 / AAS contributors
+  tier: bulk
+  synced_at: "2026-12-15T23:27:31Z"
+  upstream_category: development
+  upstream_tags: remotion-saas, video
+---
+
+# Remotion render jobs
+
+## When to Use
+
+Design tenant-isolated render jobs for a Remotion application with retries and bounded costs.
+
+## Prerequisites
+
+Define a versioned composition ID, validated props schema, asset ownership and limits on duration, dimensions and concurrency. Keep credentials server-side.
+
+## How It Works
+
+1. Derive a job key from tenant, request ID and payload digest. Reserve it atomically before enqueueing. Reject reuse with changed props and reconcile ambiguous provider responses before retrying.
+2. Model queued, rendering, completed, failed and cancelled states. Accept only valid transitions and check tenant ownership again before issuing expiring output access.
+
+## Examples
+
+> A user double-clicks Export and the first request times out.
+
+### Verification
+
+Expect one reserved job and one provider submission. A different tenant requesting that job receives no output location. Late progress cannot reopen a completed job.
+
+## Limitations
+
+Queue delivery can repeat. A local idempotency record alone cannot prove provider acceptance. Do not submit a billable render during design.
+
+## Safety and side effects
+
+Use supplied examples or an authorized local project in read-only mode. Return a proposed change and its checks. Keep private inputs local and label any checks you could not perform.
+
+## Sources and related skills
+
+[Project reference at a fixed revision](https://github.com/remotion-dev/skills/tree/5aa7ec5dea3e3f8dcb97345393b05a4f43648e1a/skills/remotion-saas)

@@ -1,0 +1,16 @@
+{
+  "id": "card-game",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/card-game/SKILL.md",
+  "source_commit": "65ee05ebada115b56f09981271188e5a31868344",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/65ee05ebada115b56f09981271188e5a31868344/skills/card-game",
+  "license": "Apache-2.0",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "card-game",
+  "digest": "7276d5049f1311758bedde3c4ac202411c7fa61a0bd0e11e56ad9b0f559e3954",
+  "support_files": [],
+  "synced_at": "2026-12-15T23:27:39Z"
+}

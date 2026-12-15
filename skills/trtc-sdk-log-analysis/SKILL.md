@@ -10,13 +10,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/trtc-sdk-log-analysis/SKILL.md
-  source_commit: 8305ffe578134ffe9630bf7c366bb100742c77cc
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/8305ffe578134ffe9630bf7c366bb100742c77cc/skills/trtc-sdk-log-analysis"
+  source_commit: 65ee05ebada115b56f09981271188e5a31868344
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/65ee05ebada115b56f09981271188e5a31868344/skills/trtc-sdk-log-analysis"
   upstream_name: trtc-sdk-log-analysis
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-13T05:57:09Z"
+  synced_at: "2026-12-15T23:27:31Z"
   upstream_category: development
   upstream_tags: trtc, real-time-communication, sdk-integration, multi-platform
 ---
@@ -64,7 +64,7 @@ For a runtime failure, start with a short redacted excerpt and a time zone. Matc
 
 ## 2. 给出收集指引，不主动越界读取
 
-需要路径时，先读 [references/log-path-guide.md](https://github.com/sickn33/agentic-awesome-skills/blob/8305ffe578134ffe9630bf7c366bb100742c77cc/skills/trtc-sdk-log-analysis/references/log-path-guide.md)。只把其中的路径作为**版本化候选**，并同时说明产品、平台和版本可能改变实际目录。
+需要路径时，先读 [references/log-path-guide.md](https://github.com/sickn33/agentic-awesome-skills/blob/65ee05ebada115b56f09981271188e5a31868344/skills/trtc-sdk-log-analysis/references/log-path-guide.md)。只把其中的路径作为**版本化候选**，并同时说明产品、平台和版本可能改变实际目录。
 
 默认只接受：
 
@@ -74,7 +74,7 @@ For a runtime failure, start with a short redacted excerpt and a time zone. Matc
 
 1.0 不自动执行或要求执行以下越界操作：访问项目外 AppData/sandbox、`adb`、`simctl`、Xcode 设备容器、浏览器 DevTools、系统 Crash 目录或远端生产设备。需要这些日志时，给用户最短的导出指引，让用户把结果上传或放到工作区。
 
-向用户索取日志时，使用 [references/collection-checklist.md](https://github.com/sickn33/agentic-awesome-skills/blob/8305ffe578134ffe9630bf7c366bb100742c77cc/skills/trtc-sdk-log-analysis/references/collection-checklist.md) 的模板，并明确：
+向用户索取日志时，使用 [references/collection-checklist.md](https://github.com/sickn33/agentic-awesome-skills/blob/65ee05ebada115b56f09981271188e5a31868344/skills/trtc-sdk-log-analysis/references/collection-checklist.md) 的模板，并明确：
 
 - 只需要故障时间窗口附近的文件；
 - TUI/Call/Room/Live 可能需要同时提供 TRTC 和 IM 日志；
@@ -104,7 +104,7 @@ node scripts/analyze-local.js \
 
 - 分别标记 `source=trtc`、`source=im`、`source=tui`、`source=app`、`source=crash` 或 `source=unknown`；
 - 按故障时间窗口合并时间线，但保留原始文件和行号；
-- 按问题类型先读 [references/index.md](https://github.com/sickn33/agentic-awesome-skills/blob/8305ffe578134ffe9630bf7c366bb100742c77cc/skills/trtc-sdk-log-analysis/references/index.md) 中对应的参考文档，再对命中内容读取原文上下文；
+- 按问题类型先读 [references/index.md](https://github.com/sickn33/agentic-awesome-skills/blob/65ee05ebada115b56f09981271188e5a31868344/skills/trtc-sdk-log-analysis/references/index.md) 中对应的参考文档，再对命中内容读取原文上下文；
 - 规则命中是证据，不是自动确认的根因；
 - 参考文档是静态经验快照。涉及 SDK 版本、平台能力或已知问题状态时，优先核对当前官方资料；无法核实时明确标记“待确认”；
 - 隐藏、私有或实验接口只能用于理解既有日志和历史案例。除非当前官方文档或腾讯云技术支持已确认适用于用户的具体平台与版本，否则不得直接建议用户调用或下发其参数；

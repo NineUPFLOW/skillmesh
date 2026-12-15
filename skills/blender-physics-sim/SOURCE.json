@@ -1,0 +1,16 @@
+{
+  "id": "blender-physics-sim",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/blender-physics-sim/SKILL.md",
+  "source_commit": "65ee05ebada115b56f09981271188e5a31868344",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/65ee05ebada115b56f09981271188e5a31868344/skills/blender-physics-sim",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "blender-physics-sim",
+  "digest": "0e26b4649c91ad11e65b37c8b52e19ec6051f084975d5d3e278b0f0cb967d3bc",
+  "support_files": [],
+  "synced_at": "2026-12-15T23:27:39Z"
+}

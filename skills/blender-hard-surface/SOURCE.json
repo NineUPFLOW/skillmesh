@@ -1,0 +1,16 @@
+{
+  "id": "blender-hard-surface",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/blender-hard-surface/SKILL.md",
+  "source_commit": "65ee05ebada115b56f09981271188e5a31868344",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/65ee05ebada115b56f09981271188e5a31868344/skills/blender-hard-surface",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "blender-hard-surface",
+  "digest": "de08624fa037afa9e7cfcd47456e25ddd5382a6ab2fe2ae79fa238bbd384ff0b",
+  "support_files": [],
+  "synced_at": "2026-12-15T23:27:39Z"
+}

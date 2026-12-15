@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/http-cache-age-calculation-audit/SKILL.md
-  source_commit: 8305ffe578134ffe9630bf7c366bb100742c77cc
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/8305ffe578134ffe9630bf7c366bb100742c77cc/skills/http-cache-age-calculation-audit"
+  source_commit: 65ee05ebada115b56f09981271188e5a31868344
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/65ee05ebada115b56f09981271188e5a31868344/skills/http-cache-age-calculation-audit"
   upstream_name: http-cache-age-calculation-audit
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-13T05:57:09Z"
+  synced_at: "2026-12-15T23:27:30Z"
   upstream_category: development
   upstream_tags: http, cache, timing
 ---
@@ -33,7 +33,7 @@ Validate an explicit conservative age calculation against a fixed timing capture
 
 ## Prerequisites
 
-Use a fixed-clock capture with request time, response time, received Date and Age, and the observation time. The harness uses Python 3.12 and its standard library. Use [the verification reference](https://github.com/sickn33/agentic-awesome-skills/blob/8305ffe578134ffe9630bf7c366bb100742c77cc/skills/http-cache-age-calculation-audit/references/verification.md) for the input contract and runnable block.
+Use a fixed-clock capture with request time, response time, received Date and Age, and the observation time. The harness uses Python 3.12 and its standard library. Use [the verification reference](https://github.com/sickn33/agentic-awesome-skills/blob/65ee05ebada115b56f09981271188e5a31868344/skills/http-cache-age-calculation-audit/references/verification.md) for the input contract and runnable block.
 
 ## How It Works
 

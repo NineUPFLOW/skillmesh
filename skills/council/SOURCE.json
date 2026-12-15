@@ -1,0 +1,16 @@
+{
+  "id": "council",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/council/SKILL.md",
+  "source_commit": "65ee05ebada115b56f09981271188e5a31868344",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/65ee05ebada115b56f09981271188e5a31868344/skills/council",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "council",
+  "digest": "2b410c0920ea7ab7fd07690b2ea8b334ade6ee8803edcc7dcd5d2d271919f783",
+  "support_files": [],
+  "synced_at": "2026-12-15T23:27:39Z"
+}

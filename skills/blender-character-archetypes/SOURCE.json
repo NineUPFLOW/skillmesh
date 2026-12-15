@@ -1,0 +1,16 @@
+{
+  "id": "blender-character-archetypes",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/blender-character-archetypes/SKILL.md",
+  "source_commit": "65ee05ebada115b56f09981271188e5a31868344",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/65ee05ebada115b56f09981271188e5a31868344/skills/blender-character-archetypes",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "blender-character-archetypes",
+  "digest": "14c78209d4655850fc7cf088829902de11f894afcb8c3cecd5ab146c63286337",
+  "support_files": [],
+  "synced_at": "2026-12-15T23:27:39Z"
+}

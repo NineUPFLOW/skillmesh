@@ -1,0 +1,16 @@
+{
+  "id": "blender-collision-proxy",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/blender-collision-proxy/SKILL.md",
+  "source_commit": "65ee05ebada115b56f09981271188e5a31868344",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/65ee05ebada115b56f09981271188e5a31868344/skills/blender-collision-proxy",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "blender-collision-proxy",
+  "digest": "97aab03d19057e183f2740c4b0c0e42a4185a8a3fc71483652179ccd01c54cbd",
+  "support_files": [],
+  "synced_at": "2026-12-15T23:27:39Z"
+}

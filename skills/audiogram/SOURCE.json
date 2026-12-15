@@ -1,0 +1,16 @@
+{
+  "id": "audiogram",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/audiogram/SKILL.md",
+  "source_commit": "65ee05ebada115b56f09981271188e5a31868344",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/65ee05ebada115b56f09981271188e5a31868344/skills/audiogram",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "audiogram",
+  "digest": "af0d9ce445ba90800adc57e6341d48a9dcdec0d781cb3ca5f36917e0bef34ef5",
+  "support_files": [],
+  "synced_at": "2026-12-15T23:27:39Z"
+}

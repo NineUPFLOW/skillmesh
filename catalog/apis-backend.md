@@ -2,7 +2,7 @@
 
 > REST, GraphQL, gRPC, auth, queues, microservices and server-side architecture.
 
-[Back to the catalog](../README.md) · 267 skills
+[Back to the catalog](../README.md) · 269 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -260,7 +260,9 @@
 | [`makepad-skills`](../skills/makepad-skills/SKILL.md) | Makepad UI development skills for Rust apps: setup, patterns, shaders, packaging, and troubleshooting. | bulk | 51 | MIT |
 | [`x402-express-wrapper`](../skills/x402-express-wrapper/SKILL.md) | Wrapper oficial de M2MCent (Node.js) para inyectar muros de pago x402 en APIs o servidores Model Context Protocol (MCP). Usar al construir nuevos servicios que requieran monetizaci | bulk | 51 | MIT |
 | [`accint-frames`](../skills/accint-frames/SKILL.md) | Drain acc's deliberation queue — open/waiting brain_frames checkpointed by headless runs — via acc_act(runtime="continue"). | bulk | 50 | Apache-2.0 |
+| [`bevy-ecs`](../skills/bevy-ecs/SKILL.md) | Builds and debugs Bevy 0.20 games in Rust: components, Query and Commands systems, schedules, States, observers and headless tests. | bulk | 49 | Apache-2.0 |
 | [`laravel-development-workflow`](../skills/laravel-development-workflow/SKILL.md) | Build and fix existing Laravel applications through root-cause diagnosis, repository-native implementation, regression coverage, and risk-based verification. | bulk | 49 | MIT |
+| [`merge-queue`](../skills/merge-queue/SKILL.md) | Rank pull requests by what can land and who can unblock the rest. (gstack) | auto | 49 | MIT |
 | [`new-rails-project`](../skills/new-rails-project/SKILL.md) | Create a new Rails project | bulk | 49 | MIT |
 | [`wp-guard`](../skills/wp-guard/SKILL.md) | Review generated or changed WordPress plugins, themes, and blocks for security, internationalization, performance, and API correctness. | bulk | 49 | MIT |
 | [`api-testing-observability-api-mock`](../skills/api-testing-observability-api-mock/SKILL.md) | You are an API mocking expert specializing in realistic mock services for development, testing, and demos. Design mocks that simulate real API behavior and enable parallel developm | bulk | 47 | MIT |

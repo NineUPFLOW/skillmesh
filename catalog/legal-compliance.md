@@ -2,7 +2,7 @@
 
 > Contracts, privacy, GDPR, policy drafting and regulatory mapping.
 
-[Back to the catalog](../README.md) · 39 skills
+[Back to the catalog](../README.md) · 40 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -41,6 +41,7 @@
 | [`legal-pages`](../skills/legal-pages/SKILL.md) | Privacy policy, terms, a cookie banner, consent at sign-up, a public front door: legal pages drafted from what the code does, held to it by a test, with the owner's facts and sign- | bulk | 52 | MIT |
 | [`leiloeiro-juridico`](../skills/leiloeiro-juridico/SKILL.md) | Analise juridica de leiloes: nulidades, bem de familia, alienacao fiduciaria, CPC arts 829-903, Lei 9514/97, onus reais, embargos e jurisprudencia. | bulk | 52 | MIT |
 | [`mailtrap-setting-up-sending-domain`](../skills/mailtrap-setting-up-sending-domain/SKILL.md) | Add or verify a Mailtrap sending domain, troubleshoot DNS propagation, publish SPF/DKIM/DMARC records, and complete compliance. | bulk | 52 | MIT |
+| [`remotion-license`](../skills/remotion-license/SKILL.md) | Prepare a Remotion licensing question with project facts, official references and unresolved terms. | bulk | 52 | MIT |
 | [`sybil-local-studio-contribution-triage`](../skills/sybil-local-studio-contribution-triage/SKILL.md) | Evaluate PR eligibility from pinned T3 Code policy and immutable submission evidence before any authorised moderation. | bulk | 51 | MIT |
 | [`security-compliance-compliance-check`](../skills/security-compliance-compliance-check/SKILL.md) | You are a compliance expert specializing in regulatory requirements for software systems including GDPR, HIPAA, SOC2, PCI-DSS, and other industry standards. Perform comprehensive c | bulk | 47 | MIT |
 | [`advogado-especialista`](../skills/advogado-especialista/SKILL.md) | Apoio a pesquisa juridica brasileira, organizacao de fatos e minutas, com verificacao em fontes oficiais e revisao profissional para casos concretos. | bulk | 46 | MIT |

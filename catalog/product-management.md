@@ -2,7 +2,7 @@
 
 > PRDs, roadmaps, user stories, prioritisation and product discovery.
 
-[Back to the catalog](../README.md) · 39 skills
+[Back to the catalog](../README.md) · 40 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -45,6 +45,7 @@
 | [`it-manager-pro`](../skills/it-manager-pro/SKILL.md) | Elite IT Management Advisor specializing in data-driven strategy, executive communication, and human-centric leadership for the 2026 digital era. | bulk | 47 | MIT |
 | [`product-engineering-propose`](../skills/product-engineering-propose/SKILL.md) | I have an idea', 'is this worth building', 'what next': research it and propose what to build, with sources and key screens to review. Not for agreed changes or bugs. | bulk | 47 | MIT |
 | [`requirements-writing`](../skills/requirements-writing/SKILL.md) | Write and review verifiable requirements using EARS patterns, quality checks, defect review, and traceability. | bulk | 47 | CC-BY-4.0 |
+| [`visual-novel`](../skills/visual-novel/SKILL.md) | Builds visual novels and choice-driven stories in Ren'Py or any engine: routes and endings, save-anywhere, backlog, skip-read-only and typewriter text. | bulk | 45 | Apache-2.0 |
 
 ```bash
 curl -sL https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/<name>/SKILL.md

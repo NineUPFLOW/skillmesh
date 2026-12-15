@@ -2,7 +2,7 @@
 
 > Literature review, competitive analysis, data analysis and evidence gathering.
 
-[Back to the catalog](../README.md) · 175 skills
+[Back to the catalog](../README.md) · 176 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -57,6 +57,7 @@
 | [`statistical-analysis`](../skills/statistical-analysis/SKILL.md) | Statistical analysis toolkit. Hypothesis tests (t-test, ANOVA, chi-square), regression, correlation, Bayesian stats, power analysis, assumption checks, APA reporting, for academic | community | 70 | MIT |
 | [`timeline-report`](../skills/timeline-report/SKILL.md) | Generate a "Journey Into [Project]" narrative report analyzing a project's entire development history from claude-mem's timeline. Use when asked for a timeline report, project hist | auto | 70 | Apache-2.0 |
 | [`venue-templates`](../skills/venue-templates/SKILL.md) | Access comprehensive LaTeX templates, formatting requirements, and submission guidelines for major scientific publication venues (Nature, Science, PLOS, IEEE, ACM), academic confer | community | 70 | MIT |
+| [`wikivectors`](../skills/wikivectors/SKILL.md) | Search current English Wikipedia, get cited answers, pages, infobox facts, tables, and edits via WikiVectors REST API or MCP. Use when you need fresh, cited Wikipedia facts. | bulk | 70 | MIT |
 | [`wireshark-analysis`](../skills/wireshark-analysis/SKILL.md) | This skill should be used when the user asks to "analyze network traffic with Wireshark", "capture packets for troubleshooting", "filter PCAP files", "follow TCP/UDP streams", "det | community | 70 | MIT |
 | [`zarr-python`](../skills/zarr-python/SKILL.md) | Chunked N-D arrays for cloud storage. Compressed arrays, parallel I/O, S3/GCS integration, NumPy/Dask/Xarray compatible, for large-scale scientific computing pipelines. | community | 70 | MIT |
 | [`capa-officer`](../skills/capa-officer/SKILL.md) | Senior CAPA Officer specialist for managing Corrective and Preventive Actions within Quality Management Systems. Provides CAPA process management, root cause analysis, effectivenes | community | 69 | MIT |

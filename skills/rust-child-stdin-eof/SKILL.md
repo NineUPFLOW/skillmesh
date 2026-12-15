@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/rust-child-stdin-eof/SKILL.md
-  source_commit: 8305ffe578134ffe9630bf7c366bb100742c77cc
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/8305ffe578134ffe9630bf7c366bb100742c77cc/skills/rust-child-stdin-eof"
+  source_commit: 65ee05ebada115b56f09981271188e5a31868344
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/65ee05ebada115b56f09981271188e5a31868344/skills/rust-child-stdin-eof"
   upstream_name: rust-child-stdin-eof
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-13T05:57:09Z"
+  synced_at: "2026-12-15T23:27:31Z"
   upstream_category: development
   upstream_tags: rust, subprocess, stdin, pipes, testing
 ---
@@ -44,7 +44,7 @@ metadata:
 
 ## Example
 
-Run [Close a taken child pipe](https://github.com/sickn33/agentic-awesome-skills/blob/8305ffe578134ffe9630bf7c366bb100742c77cc/skills/rust-child-stdin-eof/references/close-a-taken-child-pipe.md). A synthetic worker sends an acknowledgement, reads to EOF, and reports the number of bytes received. It verifies both explicit closure of a taken writer and automatic closure while the writer remains in `Child`.
+Run [Close a taken child pipe](https://github.com/sickn33/agentic-awesome-skills/blob/65ee05ebada115b56f09981271188e5a31868344/skills/rust-child-stdin-eof/references/close-a-taken-child-pipe.md). A synthetic worker sends an acknowledgement, reads to EOF, and reports the number of bytes received. It verifies both explicit closure of a taken writer and automatic closure while the writer remains in `Child`.
 
 ## Limitations
 

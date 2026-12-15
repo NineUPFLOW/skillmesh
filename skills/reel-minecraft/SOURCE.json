@@ -1,0 +1,16 @@
+{
+  "id": "reel-minecraft",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/reel-minecraft/SKILL.md",
+  "source_commit": "65ee05ebada115b56f09981271188e5a31868344",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/65ee05ebada115b56f09981271188e5a31868344/skills/reel-minecraft",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "reel-minecraft",
+  "digest": "eed99e2c062c6bcc425c7234b550bea633e5392405801e7698a6b821f331ae2f",
+  "support_files": [],
+  "synced_at": "2026-12-15T23:27:41Z"
+}

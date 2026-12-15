@@ -2,7 +2,7 @@
 
 > Posts, threads, scheduling, community management and platform playbooks.
 
-[Back to the catalog](../README.md) · 37 skills
+[Back to the catalog](../README.md) · 39 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -25,7 +25,9 @@
 | [`adhx`](../skills/adhx/SKILL.md) | Fetch any X/Twitter post as clean LLM-friendly JSON. Converts x.com, twitter.com, or adhx.com links into structured data with full article content, author info, and engagement metr | bulk | 60 | MIT |
 | [`getyoutubetranscript`](../skills/getyoutubetranscript/SKILL.md) | Fetch YouTube transcripts in any caption language a video has, search YouTube, and list channel videos, Shorts, live streams, posts and playlists via the GetYouTubeTranscript API. | bulk | 60 | MIT |
 | [`youtube-full`](../skills/youtube-full/SKILL.md) | Fetch YouTube transcripts, search videos, browse channels, and extract playlists via TranscriptAPI — no yt-dlp, no Google API key, works from any cloud server. | bulk | 60 | MIT |
+| [`tiktok-video-lower-thirds`](../skills/tiktok-video-lower-thirds/SKILL.md) | Use for tiktok video lower thirds requests such as “make an animated lower third”, “add lower thirds”. | bulk | 59 | MIT |
 | [`curviate`](../skills/curviate/SKILL.md) | Entry point for driving LinkedIn work through the Curviate CLI: which skill answers which task, how to resolve the `curviate` binary, the retrieval-mode concept and the flags only | community | 58 | MIT |
+| [`youtube-intro-outro`](../skills/youtube-intro-outro/SKILL.md) | Use for youtube intro outro requests such as “make a YouTube intro”, “create a channel intro”. | bulk | 58 | MIT |
 | [`linkedin-cli`](../skills/linkedin-cli/SKILL.md) | Use when automating LinkedIn via CLI: fetch profiles, search people/companies, send messages, manage connections, create posts, and Sales Navigator. | bulk | 57 | MIT |
 | [`apify-audience-analysis`](../skills/apify-audience-analysis/SKILL.md) | Understand audience demographics, preferences, behavior patterns, and engagement quality across Facebook, Instagram, YouTube, and TikTok. | bulk | 55 | MIT |
 | [`apify-competitor-intelligence`](../skills/apify-competitor-intelligence/SKILL.md) | Analyze competitor strategies, content, pricing, ads, and market positioning across Google Maps, Booking.com, Facebook, Instagram, YouTube, and TikTok. | bulk | 55 | MIT |

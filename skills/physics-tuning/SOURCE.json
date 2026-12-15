@@ -1,0 +1,16 @@
+{
+  "id": "physics-tuning",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/physics-tuning/SKILL.md",
+  "source_commit": "65ee05ebada115b56f09981271188e5a31868344",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/65ee05ebada115b56f09981271188e5a31868344/skills/physics-tuning",
+  "license": "Apache-2.0",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "physics-tuning",
+  "digest": "94b2367c16be4b3c091b2635dd85df81b7f2adcc23a9ee28d7373d6f3506314f",
+  "support_files": [],
+  "synced_at": "2026-12-15T23:27:41Z"
+}

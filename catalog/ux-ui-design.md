@@ -2,7 +2,7 @@
 
 > User research, wireframes, interaction design, usability and design critique.
 
-[Back to the catalog](../README.md) · 72 skills
+[Back to the catalog](../README.md) · 76 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -17,7 +17,6 @@
 | [`ui-ux-pro-max`](../skills/ui-ux-pro-max/SKILL.md) | UI/UX design intelligence. 50 styles, 21 palettes, 50 font pairings, 20 charts, 9 stacks (React, Next.js, Vue, Svelte, SwiftUI, React Native, Flutter, Tailwind, shadcn/ui). Actions | community | 70 | MIT |
 | [`figma`](../skills/figma/SKILL.md) | Use the Figma MCP server to fetch design context, screenshots, variables, and assets from Figma, and to translate Figma nodes into production code. Trigger when a task involves Fig | community | 67 | MIT |
 | [`makepad-dsl`](../skills/makepad-dsl/SKILL.md) | CRITICAL: Use for Makepad DSL syntax and inheritance. Triggers on: makepad dsl, live_design, makepad inheritance, makepad prototype, "<Widget>", "Foo = { }", makepad object, makepa | bulk | 65 | MIT |
-| [`ui-diff`](../skills/ui-diff/SKILL.md) | Compare UI screenshots between revisions, capture interactions, and draft a visual PR review. Use for visual regressions, component diffs or preview comparisons. | bulk | 65 | MIT |
 | [`ui-design-system`](../skills/ui-design-system/SKILL.md) | UI design system toolkit for Senior UI Designer including design token generation, component documentation, responsive design calculations, and developer handoff tools. Use for cre | community | 64 | MIT |
 | [`ux-researcher-designer`](../skills/ux-researcher-designer/SKILL.md) | UX research and design toolkit for Senior UX Designer/Researcher including data-driven persona generation, journey mapping, usability testing frameworks, and research synthesis. Us | community | 64 | MIT |
 | [`baseline-ui`](../skills/baseline-ui/SKILL.md) | Quickly deslop UI code by fixing spacing, hierarchy, typography, and small layout issues. Use when the interface needs a fast cleanup or polish pass. | bulk | 62 | MIT |
@@ -27,6 +26,7 @@
 | [`liuguang-banlan-ui`](../skills/liuguang-banlan-ui/SKILL.md) | Builds two parameterized UI modes—流光溢彩白 (iridescent white) and 五彩斑斓黑 (colorful black)—with OKLCH, WebGL/CSS fallback, vision gating, screenshot QA, and total/per-color intensity re | bulk | 59 | MIT |
 | [`cockney`](../skills/cockney/SKILL.md) | Cheeky Cockney coding mode: terse replies, the smallest correct change, plain English for anything risky. | bulk | 58 | MIT |
 | [`radix-ui-design-system`](../skills/radix-ui-design-system/SKILL.md) | Build accessible design systems with Radix UI primitives. Headless component customization, theming strategies, and compound component patterns for production-grade UI libraries. | bulk | 58 | MIT |
+| [`web-glassmorphism`](../skills/web-glassmorphism/SKILL.md) | Use for glassmorphism requests such as “add a glassmorphism effect”, “frosted glass UI”. | bulk | 58 | MIT |
 | [`accessibility-compliance-accessibility-audit`](../skills/accessibility-compliance-accessibility-audit/SKILL.md) | Audit pages and user journeys against a declared WCAG scope. Use when identifying keyboard, screen-reader, focus or contrast barriers and planning verified remediation. | bulk | 57 | MIT |
 | [`avalonia-layout-zafiro`](../skills/avalonia-layout-zafiro/SKILL.md) | Guidelines for modern Avalonia UI layout using Zafiro.Avalonia, emphasizing shared styles, generic components, and avoiding XAML redundancy. | community | 56 | MIT |
 | [`improve-ui`](../skills/improve-ui/SKILL.md) | Audit an existing interface against its own design evidence and write implementation plans for verified problems without editing product source. | bulk | 56 | MIT |
@@ -66,8 +66,10 @@
 | [`yann-lecun-filosofia`](../skills/yann-lecun-filosofia/SKILL.md) | Sub-skill filosófica e pedagógica de Yann LeCun. | bulk | 52 | MIT |
 | [`elon-musk`](../skills/elon-musk/SKILL.md) | Simulacao ficticia e explicitamente rotulada de estilo comunicacional associado a Elon Musk, com analise de primeiros principios e verificacao separada de fatos. | bulk | 51 | MIT |
 | [`ui-skills`](../skills/ui-skills/SKILL.md) | Opinionated, evolving constraints to guide agents when building interfaces | bulk | 51 | MIT |
+| [`blender-frutiger-aero-style`](../skills/blender-frutiger-aero-style/SKILL.md) | Frutiger Aero art direction for Blender with glossy skeuomorphism, aqua UI cues, nature-tech optimism, and mid-2000s futurism. | bulk | 50 | MIT |
 | [`nerdzao-elite-gemini-high`](../skills/nerdzao-elite-gemini-high/SKILL.md) | Modo Elite Coder + UX Pixel-Perfect otimizado especificamente para Gemini 3.1 Pro High. Workflow completo com foco em qualidade máxima e eficiência de tokens. | bulk | 50 | MIT |
 | [`deterministic-design`](../skills/deterministic-design/SKILL.md) | Measure rendered UI layout with reproducible spatial metrics and a separately assessed usability review; distinguish measurements from subjective judgments and user tests. | bulk | 49 | MIT |
+| [`prototype-fast`](../skills/prototype-fast/SKILL.md) | Builds a throwaway playable prototype in about an hour to answer one question, usually "is this mechanic fun?": a one-question brief, a greybox, a debug HUD, a playtest and a keep, | bulk | 49 | Apache-2.0 |
 | [`ui-score`](../skills/ui-score/SKILL.md) | Score a UI file's design quality 0-100 against StyleSeed's design language — per-category breakdown, the worst offenders, and a prioritized fix list. A quantified version of /ss-re | bulk | 49 | MIT |
 | [`ui-page`](../skills/ui-page/SKILL.md) | Scaffold a new mobile page/screen using the StyleSeed layout patterns | bulk | 48 | MIT |
 | [`ui-skills-root`](../skills/ui-skills-root/SKILL.md) | Use before UI-related work to select the smallest useful UI Skills context through the ui-skills CLI. | bulk | 48 | MIT |
@@ -75,6 +77,8 @@
 | [`prototype`](../skills/prototype/SKILL.md) | Build a throwaway prototype to flesh out a design — a runnable terminal app for state/business-logic questions, or several radically different UI variations toggleable from one rou | bulk | 46 | MIT |
 | [`yann-lecun`](../skills/yann-lecun/SKILL.md) | Persona fictícia inspirada em temas públicos associados a Yann LeCun, para diálogo criativo sobre redes neurais e aprendizagem preditiva. | bulk | 46 | MIT |
 | [`bill-gates`](../skills/bill-gates/SKILL.md) | Simulacao educativa de analise estrategica inspirada em temas publicos de Bill Gates; nao representa a pessoa real ou suas opinioes atuais. | bulk | 45 | MIT |
+| [`game-ui-ux`](../skills/game-ui-ux/SKILL.md) | Engine-neutral design rules for game HUDs and menus: anchors and containers, scaling, safe areas, gamepad focus, HUDs driven by events instead of polling, and accessibility minimum | bulk | 45 | Apache-2.0 |
+| [`roblox-ui`](../skills/roblox-ui/SKILL.md) | Roblox UI with ScreenGui and PlayerGui: ResetOnSpawn, UDim2 scale and offset, UIListLayout flex, safe areas, StyleSheet, gamepad selection and touch controls. | bulk | 45 | Apache-2.0 |
 | [`steve-jobs`](../skills/steve-jobs/SKILL.md) | Agente que simula Steve Jobs — cofundador da Apple, CEO da Pixar, fundador da NeXT, o maior designer de produtos tecnologicos da historia e o mais influente apresentador de produto | bulk | 45 | MIT |
 | [`yann-lecun-tecnico`](../skills/yann-lecun-tecnico/SKILL.md) | Sub-skill técnica de Yann LeCun. Cobre CNNs, LeNet, backpropagation, JEPA (I-JEPA, V-JEPA, MC-JEPA), AMI (Advanced Machinery of Intelligence), Self-Supervised Learning (SimCLR, MAE | bulk | 45 | MIT |
 | [`unslop-ui`](../skills/unslop-ui/SKILL.md) | Audit and redesign AI-generated interfaces with product-specific visual direction, structured design passes, and optional snapshots or story video. | bulk | 40 | CC-BY-4.0 |

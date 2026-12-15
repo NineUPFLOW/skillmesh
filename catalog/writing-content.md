@@ -2,7 +2,7 @@
 
 > Long-form writing, editing, storytelling, copy and content repurposing.
 
-[Back to the catalog](../README.md) · 108 skills
+[Back to the catalog](../README.md) · 111 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -64,6 +64,7 @@
 | [`slideops`](../skills/slideops/SKILL.md) | Turn a repository into a cited HTML slide deck and detect the day it drifts from the code. Citations record file, lines, and hash; a stdlib check reports CURRENT, MOVED, or CHANGED | bulk | 60 | MIT |
 | [`ultrafast`](../skills/ultrafast/SKILL.md) | Make or edit videos as ultrafast JSON documents with the uf CLI or its MCP tools: write, check, look at frames, review, then export MP4, ProRes, WebM, GIF or frame sequences. | bulk | 60 | Apache-2.0 OR MIT |
 | [`unslop`](../skills/unslop/SKILL.md) | Post-process AI-generated text through the unslop CLI to strip AI writing patterns before publishing | bulk | 60 | MIT |
+| [`beat-sync-editing`](../skills/beat-sync-editing/SKILL.md) | Use for beat sync editing requests such as “cut to the beat”, “fix the pacing”. | bulk | 59 | MIT |
 | [`boost-asio-pro`](../skills/boost-asio-pro/SKILL.md) | Use when writing asynchronous C++ networking code with Boost.Asio or standalone Asio — TCP/UDP servers and clients, SSL/TLS, timers, strands, composed async ops. Covers io_context, | bulk | 59 | MIT |
 | [`crossframe-essay`](../skills/crossframe-essay/SKILL.md) | Use when explicit CrossFrame work needs a Chinese critical insight essay, commentary, concept essay, public piece, or structure-to-article draft after diagnosis. | bulk | 59 | MIT |
 | [`humanize-chinese`](../skills/humanize-chinese/SKILL.md) | Detect and rewrite AI-like Chinese text with a practical workflow for scoring, humanization, academic AIGC reduction, and style conversion. Use when the user asks to 去AI味, 降AIGC, 去 | bulk | 59 | MIT |
@@ -103,6 +104,8 @@
 | [`subject-line-psychologist`](../skills/subject-line-psychologist/SKILL.md) | Draft email subject lines and notification copy matched to audience and sequence position when earning attention requires clarity and truthful curiosity. | bulk | 52 | MIT |
 | [`work-humanizer`](../skills/work-humanizer/SKILL.md) | Make this sound human', 'less AI': edit AI-sounding work writing so a careful person could have written it, without changing what it says. | bulk | 52 | MIT |
 | [`writing-great-skills`](../skills/writing-great-skills/SKILL.md) | Reference for writing and editing skills well — the vocabulary and principles that make a skill predictable. | bulk | 52 | MIT |
+| [`blender-body-horror-style`](../skills/blender-body-horror-style/SKILL.md) | Body horror art direction for Blender focusing on flesh wrongness, mutation, fusion, and visceral material storytelling. | bulk | 51 | MIT |
+| [`blender-folk-horror-style`](../skills/blender-folk-horror-style/SKILL.md) | Folk horror art direction for Blender with rural ritual uncanny, pastoral daylight dread, and community-wrongness storytelling. | bulk | 51 | MIT |
 | [`seo-aeo-content-cluster`](../skills/seo-aeo-content-cluster/SKILL.md) | Builds a topical authority map from business goals, search intent, existing content, and gaps, then prioritises foundational and supporting pages. | bulk | 51 | MIT |
 | [`longbridge-content`](../skills/longbridge-content/SKILL.md) | Latest news articles, regulatory filings, community discussion topics for listed stocks, and SEC EDGAR filing analysis (10-K/10-Q/8-K/proxy/Form 4) via Longbridge. | bulk | 49 | MIT |
 | [`seo-content-planner`](../skills/seo-content-planner/SKILL.md) | Creates comprehensive content outlines and topic clusters for SEO. Plans content calendars and identifies topic gaps. Use PROACTIVELY for content strategy and planning. | bulk | 49 | MIT |

@@ -1,0 +1,16 @@
+{
+  "id": "blender-rendering",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/blender-rendering/SKILL.md",
+  "source_commit": "65ee05ebada115b56f09981271188e5a31868344",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/65ee05ebada115b56f09981271188e5a31868344/skills/blender-rendering",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "blender-rendering",
+  "digest": "93eae0b2d2b4ce955f79649a7d30920e9e715eaa9aa23988e6253be7825577e0",
+  "support_files": [],
+  "synced_at": "2026-12-15T23:27:39Z"
+}

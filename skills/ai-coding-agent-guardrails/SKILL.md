@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/ai-coding-agent-guardrails/SKILL.md
-  source_commit: 8305ffe578134ffe9630bf7c366bb100742c77cc
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/8305ffe578134ffe9630bf7c366bb100742c77cc/skills/ai-coding-agent-guardrails"
+  source_commit: 65ee05ebada115b56f09981271188e5a31868344
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/65ee05ebada115b56f09981271188e5a31868344/skills/ai-coding-agent-guardrails"
   upstream_name: ai-coding-agent-guardrails
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-13T05:57:08Z"
+  synced_at: "2026-12-15T23:27:28Z"
   upstream_category: security
 ---
 
@@ -379,18 +379,18 @@ Untested illustrative syscall policy: architecture/runtime requirements differ a
 
 ## Contents
 
-- [Code Review Gates](https://github.com/sickn33/agentic-awesome-skills/blob/8305ffe578134ffe9630bf7c366bb100742c77cc/skills/ai-coding-agent-guardrails/references/details.md)
-- [Repository Configuration](https://github.com/sickn33/agentic-awesome-skills/blob/8305ffe578134ffe9630bf7c366bb100742c77cc/skills/ai-coding-agent-guardrails/references/details.md)
-- [Security Rules](https://github.com/sickn33/agentic-awesome-skills/blob/8305ffe578134ffe9630bf7c366bb100742c77cc/skills/ai-coding-agent-guardrails/references/details.md)
-- [File Restrictions](https://github.com/sickn33/agentic-awesome-skills/blob/8305ffe578134ffe9630bf7c366bb100742c77cc/skills/ai-coding-agent-guardrails/references/details.md)
-- [Code Quality](https://github.com/sickn33/agentic-awesome-skills/blob/8305ffe578134ffe9630bf7c366bb100742c77cc/skills/ai-coding-agent-guardrails/references/details.md)
-- [Git Behavior](https://github.com/sickn33/agentic-awesome-skills/blob/8305ffe578134ffe9630bf7c366bb100742c77cc/skills/ai-coding-agent-guardrails/references/details.md)
-- [Rules](https://github.com/sickn33/agentic-awesome-skills/blob/8305ffe578134ffe9630bf7c366bb100742c77cc/skills/ai-coding-agent-guardrails/references/details.md)
-- [Network Controls](https://github.com/sickn33/agentic-awesome-skills/blob/8305ffe578134ffe9630bf7c366bb100742c77cc/skills/ai-coding-agent-guardrails/references/details.md)
-- [Audit Trail](https://github.com/sickn33/agentic-awesome-skills/blob/8305ffe578134ffe9630bf7c366bb100742c77cc/skills/ai-coding-agent-guardrails/references/details.md)
-- [Team Policies](https://github.com/sickn33/agentic-awesome-skills/blob/8305ffe578134ffe9630bf7c366bb100742c77cc/skills/ai-coding-agent-guardrails/references/details.md)
-- [Testing Agent Output](https://github.com/sickn33/agentic-awesome-skills/blob/8305ffe578134ffe9630bf7c366bb100742c77cc/skills/ai-coding-agent-guardrails/references/details.md)
-- [Quick Reference](https://github.com/sickn33/agentic-awesome-skills/blob/8305ffe578134ffe9630bf7c366bb100742c77cc/skills/ai-coding-agent-guardrails/references/details.md)
+- [Code Review Gates](https://github.com/sickn33/agentic-awesome-skills/blob/65ee05ebada115b56f09981271188e5a31868344/skills/ai-coding-agent-guardrails/references/details.md)
+- [Repository Configuration](https://github.com/sickn33/agentic-awesome-skills/blob/65ee05ebada115b56f09981271188e5a31868344/skills/ai-coding-agent-guardrails/references/details.md)
+- [Security Rules](https://github.com/sickn33/agentic-awesome-skills/blob/65ee05ebada115b56f09981271188e5a31868344/skills/ai-coding-agent-guardrails/references/details.md)
+- [File Restrictions](https://github.com/sickn33/agentic-awesome-skills/blob/65ee05ebada115b56f09981271188e5a31868344/skills/ai-coding-agent-guardrails/references/details.md)
+- [Code Quality](https://github.com/sickn33/agentic-awesome-skills/blob/65ee05ebada115b56f09981271188e5a31868344/skills/ai-coding-agent-guardrails/references/details.md)
+- [Git Behavior](https://github.com/sickn33/agentic-awesome-skills/blob/65ee05ebada115b56f09981271188e5a31868344/skills/ai-coding-agent-guardrails/references/details.md)
+- [Rules](https://github.com/sickn33/agentic-awesome-skills/blob/65ee05ebada115b56f09981271188e5a31868344/skills/ai-coding-agent-guardrails/references/details.md)
+- [Network Controls](https://github.com/sickn33/agentic-awesome-skills/blob/65ee05ebada115b56f09981271188e5a31868344/skills/ai-coding-agent-guardrails/references/details.md)
+- [Audit Trail](https://github.com/sickn33/agentic-awesome-skills/blob/65ee05ebada115b56f09981271188e5a31868344/skills/ai-coding-agent-guardrails/references/details.md)
+- [Team Policies](https://github.com/sickn33/agentic-awesome-skills/blob/65ee05ebada115b56f09981271188e5a31868344/skills/ai-coding-agent-guardrails/references/details.md)
+- [Testing Agent Output](https://github.com/sickn33/agentic-awesome-skills/blob/65ee05ebada115b56f09981271188e5a31868344/skills/ai-coding-agent-guardrails/references/details.md)
+- [Quick Reference](https://github.com/sickn33/agentic-awesome-skills/blob/65ee05ebada115b56f09981271188e5a31868344/skills/ai-coding-agent-guardrails/references/details.md)
 
 ## When to Use
 

@@ -1,0 +1,16 @@
+{
+  "id": "readanydoc-document-parsing",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/readanydoc-document-parsing/SKILL.md",
+  "source_commit": "65ee05ebada115b56f09981271188e5a31868344",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/65ee05ebada115b56f09981271188e5a31868344/skills/readanydoc-document-parsing",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "readanydoc-document-parsing",
+  "digest": "c0716df9df98e006cf2067705b80bfe1bb3e1d2d8ded93efbb00c2e23c626eb9",
+  "support_files": [],
+  "synced_at": "2026-12-15T23:27:41Z"
+}

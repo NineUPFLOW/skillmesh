@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/hunt-auth-bypass/SKILL.md
-  source_commit: 8305ffe578134ffe9630bf7c366bb100742c77cc
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/8305ffe578134ffe9630bf7c366bb100742c77cc/skills/hunt-auth-bypass"
+  source_commit: 65ee05ebada115b56f09981271188e5a31868344
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/65ee05ebada115b56f09981271188e5a31868344/skills/hunt-auth-bypass"
   upstream_name: hunt-auth-bypass
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-13T05:57:09Z"
+  synced_at: "2026-12-15T23:27:30Z"
   upstream_category: security
 ---
 
@@ -409,9 +409,9 @@ The following imported disclosure references have not been independently verifie
 
 ## Contents
 
-- [Duende BFF — Token-Confusion & Session-Fixation (2024-2026 surface)](https://github.com/sickn33/agentic-awesome-skills/blob/8305ffe578134ffe9630bf7c366bb100742c77cc/skills/hunt-auth-bypass/references/details.md)
-- [Function-Level Access Control (Broken Authorization)](https://github.com/sickn33/agentic-awesome-skills/blob/8305ffe578134ffe9630bf7c366bb100742c77cc/skills/hunt-auth-bypass/references/details.md)
-- [Related Skills & Chains](https://github.com/sickn33/agentic-awesome-skills/blob/8305ffe578134ffe9630bf7c366bb100742c77cc/skills/hunt-auth-bypass/references/details.md)
+- [Duende BFF — Token-Confusion & Session-Fixation (2024-2026 surface)](https://github.com/sickn33/agentic-awesome-skills/blob/65ee05ebada115b56f09981271188e5a31868344/skills/hunt-auth-bypass/references/details.md)
+- [Function-Level Access Control (Broken Authorization)](https://github.com/sickn33/agentic-awesome-skills/blob/65ee05ebada115b56f09981271188e5a31868344/skills/hunt-auth-bypass/references/details.md)
+- [Related Skills & Chains](https://github.com/sickn33/agentic-awesome-skills/blob/65ee05ebada115b56f09981271188e5a31868344/skills/hunt-auth-bypass/references/details.md)
 
 ## When to Use
 

@@ -1,0 +1,16 @@
+{
+  "id": "talking-head",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/talking-head/SKILL.md",
+  "source_commit": "65ee05ebada115b56f09981271188e5a31868344",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/65ee05ebada115b56f09981271188e5a31868344/skills/talking-head",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "talking-head",
+  "digest": "d868929e40d3a3cab58631a2db7ec6182202271df145ef4eed61638e5cb5c2c2",
+  "support_files": [],
+  "synced_at": "2026-12-15T23:27:41Z"
+}

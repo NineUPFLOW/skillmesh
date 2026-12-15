@@ -1,0 +1,16 @@
+{
+  "id": "blender-genre-strategy-sim",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/blender-genre-strategy-sim/SKILL.md",
+  "source_commit": "65ee05ebada115b56f09981271188e5a31868344",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/65ee05ebada115b56f09981271188e5a31868344/skills/blender-genre-strategy-sim",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "blender-genre-strategy-sim",
+  "digest": "685b4bfb62d536811000aacb68307c03eb56133de7d22cc5f6067c66ecea3e7a",
+  "support_files": [],
+  "synced_at": "2026-12-15T23:27:39Z"
+}

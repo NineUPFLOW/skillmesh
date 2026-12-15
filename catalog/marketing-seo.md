@@ -2,7 +2,7 @@
 
 > SEO audits, content strategy, campaigns, analytics and growth experiments.
 
-[Back to the catalog](../README.md) · 293 skills
+[Back to the catalog](../README.md) · 296 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -40,6 +40,7 @@
 | [`seo-audit`](../skills/seo-audit/SKILL.md) | When the user wants to audit, review, or diagnose SEO issues on their site. Also use when the user mentions "SEO audit," "technical SEO," "why am I not ranking," "SEO issues," "on- | community | 67 | MIT |
 | [`signup-flow-cro`](../skills/signup-flow-cro/SKILL.md) | When the user wants to optimize signup, registration, account creation, or trial activation flows. Also use when the user mentions "signup conversions," "registration friction," "s | community | 67 | MIT |
 | [`bounce-rate-estimator`](../skills/bounce-rate-estimator/SKILL.md) | Bounce Rate Estimator. Use when working with sessions and bounced sessions, or sessions and engaged sessions with metric definition. | bulk | 66 | MIT |
+| [`btai`](../skills/btai/SKILL.md) | Install and run tested one-shot CLI tools for document and data chores through the btai command. Use when the agent must create or convert files and you want a tool that was tested | bulk | 66 | MIT |
 | [`competitor-keyword-overlap-checker`](../skills/competitor-keyword-overlap-checker/SKILL.md) | Competitor Keyword Overlap Checker. Use when working with two labeled keyword sets. | bulk | 66 | MIT |
 | [`impression-to-click-ratio-calculator`](../skills/impression-to-click-ratio-calculator/SKILL.md) | Impression-to-Click Ratio Calculator. Use when working with clicks and impressions for the same scope. | bulk | 66 | MIT |
 | [`keyword-density-checker`](../skills/keyword-density-checker/SKILL.md) | Keyword Density Checker. Use when working with text and target word or phrase. | bulk | 66 | MIT |
@@ -164,6 +165,7 @@
 | [`socialclaw`](../skills/socialclaw/SKILL.md) | Agent-first social media publishing skill — schedule and publish posts across the listed platforms (X, LinkedIn, Instagram, Facebook Pages, TikTok, Discord, Telegram, YouTube, Redd | bulk | 60 | MIT |
 | [`youtube-seo`](../skills/youtube-seo/SKILL.md) | Use an authorized recording or transcript to draft YouTube titles, timestamped chapters, launch posts and verified video structured data. | bulk | 60 | MIT |
 | [`youtube-seo-optimizer`](../skills/youtube-seo-optimizer/SKILL.md) | Generate complete YouTube & podcast SEO packages with live-researched keywords — titles, descriptions, tags, hashtags, chapters, and audit fixes. Use for new or underperforming con | bulk | 60 | MIT |
+| [`youtube-sponsor-discovery`](../skills/youtube-sponsor-discovery/SKILL.md) | Find brands that likely sponsored a YouTube video, channel's recent uploads, or niche, using the paid-promotion flag and description text via the Fetchproof API. | bulk | 60 | MIT |
 | [`zhongcao-note-copywriter`](../skills/zhongcao-note-copywriter/SKILL.md) | Install and use the official Xiaohongshu Copywriter package, pinned by digest, for paid hosted work on the Beatra service. | bulk | 60 | MIT-0 |
 | [`ai-seo`](../skills/ai-seo/SKILL.md) | Optimize content for AI search and LLM citations across AI Overviews, ChatGPT, Perplexity, Claude, Gemini, and similar systems. Use when improving AI visibility, answer engine opti | bulk | 59 | MIT |
 | [`ai-seo-report`](../skills/ai-seo-report/SKILL.md) | Write the AI SEO Tracker report brief from live MCP data. Use when the user wants a TL;DR of AI search visibility, a weekly recap, or the same brief as the in-app Report page. Trig | bulk | 59 | MIT |
@@ -222,6 +224,7 @@
 | [`unslop-seo`](../skills/unslop-seo/SKILL.md) | Edit existing SEO and answer-engine content for plain language, accurate entities, cited claims and readable heading structure. | bulk | 55 | MIT |
 | [`vs-and-alternatives`](../skills/vs-and-alternatives/SKILL.md) | Draft evidence-backed comparison and alternative pages using sourced switching reasons, pricing scenarios and migration details. | bulk | 55 | MIT |
 | [`a7s-analytics`](../skills/a7s-analytics/SKILL.md) | Install A7s (<2 KB web & AI analytics), migrate history from GA4/Plausible/Umami/Fathom/Matomo, or audit traffic, AI crawlers, GSC SEO radars, Cloudflare 4xx/5xx, and revenue via A | bulk | 54 | MIT |
+| [`backlinks`](../skills/backlinks/SKILL.md) | Get a website its first backlinks: pick sites that fit, write each listing, keep a tracker in the repository and check that the links are live and dofollow. | bulk | 54 | MIT |
 | [`boring-marketing-find-local-clients`](../skills/boring-marketing-find-local-clients/SKILL.md) | Build a ranked list of local businesses from public search and directory evidence. | bulk | 54 | MIT |
 | [`boring-marketing-landing-page`](../skills/boring-marketing-landing-page/SKILL.md) | Build or audit a mobile-first offer page with message match and conversion checks. | bulk | 54 | MIT |
 | [`boring-marketing-lead-magnet`](../skills/boring-marketing-lead-magnet/SKILL.md) | Research and prototype a useful opt-in resource, quiz or calculator. | bulk | 54 | MIT |
@@ -298,7 +301,7 @@
 | [`seo-technical`](../skills/seo-technical/SKILL.md) | Audit technical SEO across crawlability, indexability, security, URLs, mobile, Core Web Vitals, structured data, JavaScript rendering, and related platform signals like robots.txt | bulk | 49 | MIT |
 | [`boring-marketing-start-here`](../skills/boring-marketing-start-here/SKILL.md) | Build project marketing context from business evidence and route work to a matching skill. | bulk | 47 | MIT |
 | [`cro`](../skills/cro/SKILL.md) | When the user wants to optimize, improve, or increase conversions on any marketing page or form — including homepage, landing pages, pricing pages, feature pages, lead capture form | bulk | 47 | MIT |
-| [`tools-page-seo-optimizer`](../skills/tools-page-seo-optimizer/SKILL.md) | Framework-agnostic SEO workflow for any site with multiple tool, product, or feature pages. Covers duplicate content, unique meta tags, heading hierarchy, internal linking, URL slu | bulk | 45 | MIT |
+| [`fps-shooter`](../skills/fps-shooter/SKILL.md) | Designs first-person shooter combat in any engine: hitscan vs projectiles, time-to-kill, damage falloff, recoil patterns, ADS sensitivity and lag-compensated hits. | bulk | 45 | Apache-2.0 |
 
 ```bash
 curl -sL https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/<name>/SKILL.md

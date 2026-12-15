@@ -1,0 +1,16 @@
+{
+  "id": "blender-historical-worlds",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/blender-historical-worlds/SKILL.md",
+  "source_commit": "65ee05ebada115b56f09981271188e5a31868344",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/65ee05ebada115b56f09981271188e5a31868344/skills/blender-historical-worlds",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "blender-historical-worlds",
+  "digest": "527db7b487130f7c300f67fa79d3705f2dd9012016a7f55034008b88729f573b",
+  "support_files": [],
+  "synced_at": "2026-12-15T23:27:39Z"
+}

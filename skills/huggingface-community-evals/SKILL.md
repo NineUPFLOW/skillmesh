@@ -8,13 +8,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/huggingface-community-evals/SKILL.md
-  source_commit: 8305ffe578134ffe9630bf7c366bb100742c77cc
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/8305ffe578134ffe9630bf7c366bb100742c77cc/skills/huggingface-community-evals"
+  source_commit: 65ee05ebada115b56f09981271188e5a31868344
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/65ee05ebada115b56f09981271188e5a31868344/skills/huggingface-community-evals"
   upstream_name: huggingface-community-evals
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-13T05:57:09Z"
+  synced_at: "2026-12-15T23:27:30Z"
 ---
 
 ## When to Use
@@ -149,7 +149,7 @@ For smoke tests, prefer cheaper local runs with `--limit`.
 
 Use `scripts/inspect_vllm_uv.py` with `--limit 10` and an installed task. Confirm that the selected backend is local before starting. Report the task, model revision, completed samples and failures. If no compatible backend is available, stop and explain the constraint.
 
-See [usage examples](https://github.com/sickn33/agentic-awesome-skills/blob/8305ffe578134ffe9630bf7c366bb100742c77cc/skills/huggingface-community-evals/examples/USAGE_EXAMPLES.md) for separate local and remote commands.
+See [usage examples](https://github.com/sickn33/agentic-awesome-skills/blob/65ee05ebada115b56f09981271188e5a31868344/skills/huggingface-community-evals/examples/USAGE_EXAMPLES.md) for separate local and remote commands.
 
 ## Limitations
 

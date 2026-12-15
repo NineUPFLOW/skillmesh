@@ -2,7 +2,7 @@
 
 > Brand identity, visual systems, typography, illustration and design ops.
 
-[Back to the catalog](../README.md) · 61 skills
+[Back to the catalog](../README.md) · 72 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -14,18 +14,22 @@
 | [`drawio-diagrams`](../skills/drawio-diagrams/SKILL.md) | Use when creating, validating, or re-exporting editable .drawio architecture, DFD, sequence, and slide diagrams with non-crossing orthogonal routing and native CLI export. | bulk | 68 | MIT |
 | [`brand-guidelines-anthropic`](../skills/brand-guidelines-anthropic/SKILL.md) | Applies Anthropic's official brand colors and typography to any sort of artifact that may benefit from having Anthropic's look-and-feel. Use it when brand colors or style guideline | community | 67 | MIT |
 | [`brand-guidelines-community`](../skills/brand-guidelines-community/SKILL.md) | Applies Anthropic's official brand colors and typography to any sort of artifact that may benefit from having Anthropic's look-and-feel. Use it when brand colors or style guideline | community | 67 | MIT |
+| [`logo-animation`](../skills/logo-animation/SKILL.md) | Use for logo animation requests such as “animate our logo”, “make a logo intro/stinger”. | bulk | 66 | MIT |
 | [`logo-to-stickers`](../skills/logo-to-stickers/SKILL.md) | Turn a brand mark or existing IP into consistent, playful paper stickers with small visual stories and separate transparent images. Use for brand characters and website sticker set | bulk | 66 | MIT |
 | [`qrx`](../skills/qrx/SKILL.md) | Make branded, print-ready art QR codes to validate before use with QRX (qrx.codes). Use when a link needs a QR code that looks like artwork or matches a brand for print, packaging, | bulk | 66 | MIT |
 | [`azure-identity-py`](../skills/azure-identity-py/SKILL.md) | Azure Identity SDK for Python authentication. Use for DefaultAzureCredential, managed identity, service principals, and token caching. | bulk | 65 | MIT |
 | [`makepad-font`](../skills/makepad-font/SKILL.md) | CRITICAL: Use for Makepad font and text rendering. Triggers on: makepad font, makepad text, makepad glyph, makepad typography, font atlas, text layout, font family, font size, text | bulk | 65 | MIT |
+| [`color-motion`](../skills/color-motion/SKILL.md) | Use for color motion requests such as “build a color palette for a motion piece”, “make a gradient background”. | bulk | 61 | MIT |
 | [`brand`](../skills/brand/SKILL.md) | Brand voice, visual identity, messaging frameworks, asset management, brand consistency. Activate for branded content, tone of voice, marketing assets, brand compliance, style guid | auto | 60 | MIT |
 | [`brand-templates`](../skills/brand-templates/SKILL.md) | Make an email, page or social image from a team's brand template with Hyper Elements, or write a template from a brand brief. A local check enforces the template's fields and rules | bulk | 60 | MIT |
 | [`rayden-use`](../skills/rayden-use/SKILL.md) | Build and maintain Rayden UI components and screens in Figma via Figma MCP with full design token enforcement | bulk | 60 | MIT |
+| [`blender-stylized-style`](../skills/blender-stylized-style/SKILL.md) | Stylized art direction for Blender with shape language, exaggeration, color harmony, NPR rendering, and hand-painted asset workflows. Use for non-photorealistic game and animation | bulk | 59 | MIT |
 | [`check-identity-pack`](../skills/check-identity-pack/SKILL.md) | Run an AFP 100-point or AUSTRAC safe-harbour identity check over a set of documents, and report exactly what's missing. Use when the user asks to check identity documents, verify s | bulk | 58 | Apache-2.0 |
 | [`codebase-aware-ui-prompts`](../skills/codebase-aware-ui-prompts/SKILL.md) | Transform product requirements into precise, architecture-preserving UI implementation prompts for Cursor, Claude Code, v0, Lovable, and Stitch without duplicating packages or brea | bulk | 58 | MIT |
 | [`design-consultation`](../skills/design-consultation/SKILL.md) | Design consultation: researches your space, proposes a complete design system, and previews fonts and colors. Use for: design system, create a brand. (gstack) | auto | 58 | MIT |
 | [`devlog-poster`](../skills/devlog-poster/SKILL.md) | Summarize single or multi-repo git commits into multi-platform Build-in-Public devlogs, 4-slide visual cards, and daily/weekly work reports. | bulk | 58 | MIT |
 | [`extract-taste`](../skills/extract-taste/SKILL.md) | Measure typography, color, spacing, and motion from permitted visual references and turn those patterns into an original editable canvas. | bulk | 58 | MIT |
+| [`kinetic-typography`](../skills/kinetic-typography/SKILL.md) | Use for kinetic typography requests such as “animate a headline”, “make a kinetic typography video”. | bulk | 57 | MIT |
 | [`brand-vibes`](../skills/brand-vibes/SKILL.md) | Apply a company's design language to a site from 66 brand profiles, or extract a brand's DNA into semantic tokens for Tailwind, CSS variables or shadcn. | bulk | 56 | MIT |
 | [`web-project-brainstorming`](../skills/web-project-brainstorming/SKILL.md) | Masterclass framework for brainstorming web development projects and page designs. Outlines structural phases for concept, UX flow, styling aesthetics, technical architecture, and | bulk | 56 | MIT |
 | [`apify-brand-reputation-monitoring`](../skills/apify-brand-reputation-monitoring/SKILL.md) | Scrape reviews, ratings, and brand mentions from multiple platforms using Apify Actors. | bulk | 55 | MIT |
@@ -45,6 +49,8 @@
 | [`better-layout`](../skills/better-layout/SKILL.md) | Sets grouping, alignment, reading order, responsive structure and room for translated text, so a layout holds up when it is resized, translated or mirrored. | bulk | 52 | MIT |
 | [`better-typography`](../skills/better-typography/SKILL.md) | Sets and reviews how text renders, from the type scale and spacing to font features, wrapping, truncation and punctuation. | bulk | 52 | MIT |
 | [`better-ui`](../skills/better-ui/SKILL.md) | Polishes surfaces, icons and motion with exact values for border radius, optical alignment, shadows, icon states and animation. | bulk | 52 | MIT |
+| [`blender-anime-style`](../skills/blender-anime-style/SKILL.md) | Anime and cel-shaded art direction for Blender with hard color breaks, toon shaders, clean silhouettes, and anime proportion language. | bulk | 52 | MIT |
+| [`blender-psx-horror-style`](../skills/blender-psx-horror-style/SKILL.md) | PS1/PSX-era horror art direction combining low-poly affine textures, limited color depth, fog, and psychological horror staging for Blender assets. | bulk | 52 | MIT |
 | [`brand-perception-psychologist`](../skills/brand-perception-psychologist/SKILL.md) | Audit visual, verbal, and behavioral brand signals and propose alignment changes when market perception differs from the intended position. | bulk | 52 | MIT |
 | [`break`](../skills/break/SKILL.md) | Renders a component you choose under every scenario that can reach it on a temporary page and stress tests it. | bulk | 52 | MIT |
 | [`build-design`](../skills/build-design/SKILL.md) | Builds UI from a Figma file or a design image so it matches the design, using the project's existing tokens and components. | bulk | 52 | MIT |
@@ -65,8 +71,13 @@
 | [`teardown`](../skills/teardown/SKILL.md) | Creates technical illustrations of physical objects and of how things work, such as display pixels or interface layers, with coherent views, fine linework and part fills. | bulk | 52 | MIT |
 | [`variant`](../skills/variant/SKILL.md) | Builds multiple variants of a component you're working on and helps you iterate and pick one. | bulk | 52 | MIT |
 | [`visual-emotion-engineer`](../skills/visual-emotion-engineer/SKILL.md) | Create a visual direction brief for color, typography, imagery, and hierarchy when design must support a defined emotion, culture, and accessibility needs. | bulk | 52 | MIT |
+| [`blender-mascot-puppet-horror`](../skills/blender-mascot-puppet-horror/SKILL.md) | Mascot and puppet horror art direction for Blender with cheerful brand characters made wrong, felt/foam materials, and uncanny performance. | bulk | 51 | MIT |
+| [`blender-noir-style`](../skills/blender-noir-style/SKILL.md) | Noir art direction for Blender with high-contrast lighting, wet streets, silhouettes, and monochrome or limited-color grading. | bulk | 51 | MIT |
+| [`blender-genre-rpg`](../skills/blender-genre-rpg/SKILL.md) | Art direction for RPG, JRPG, CRPG, ARPG, and MMORPG worlds in Blender including loot rarity reads and region identity. | bulk | 50 | MIT |
+| [`blender-retro-16bit-style`](../skills/blender-retro-16bit-style/SKILL.md) | Retro 16-bit art direction for Blender-assisted SNES/Genesis-era color richness, dither cues, and sprite-like clarity. | bulk | 50 | MIT |
 | [`uxui-principles`](../skills/uxui-principles/SKILL.md) | Audit a concrete user flow for usability and accessibility with reproducible findings and targeted remediation. | bulk | 50 | MIT |
 | [`identity-federation`](../skills/identity-federation/SKILL.md) | Authorized assessment of federated identity systems: SAML, OIDC, OAuth2 flows, SSO misconfiguration, and token-confusion issues. | bulk | 49 | MIT |
+| [`generative-illustration`](../skills/generative-illustration/SKILL.md) | Animate an original illustration with procedural shapes and layered motion while keeping its composition legible. | bulk | 47 | MIT |
 
 ```bash
 curl -sL https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/<name>/SKILL.md

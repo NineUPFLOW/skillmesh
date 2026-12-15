@@ -1,0 +1,16 @@
+{
+  "id": "unity-build-pipeline",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/unity-build-pipeline/SKILL.md",
+  "source_commit": "65ee05ebada115b56f09981271188e5a31868344",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/65ee05ebada115b56f09981271188e5a31868344/skills/unity-build-pipeline",
+  "license": "Apache-2.0",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "unity-build-pipeline",
+  "digest": "5fde98b4000408973f953b12e0a0c9c787f147c149043081f7e7d07687d171c1",
+  "support_files": [],
+  "synced_at": "2026-12-15T23:27:41Z"
+}

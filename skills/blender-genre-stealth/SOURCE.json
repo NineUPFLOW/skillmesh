@@ -1,0 +1,16 @@
+{
+  "id": "blender-genre-stealth",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/blender-genre-stealth/SKILL.md",
+  "source_commit": "65ee05ebada115b56f09981271188e5a31868344",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/65ee05ebada115b56f09981271188e5a31868344/skills/blender-genre-stealth",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "blender-genre-stealth",
+  "digest": "579eecb71ec2abf302728108cb26f23fe08e42ecc972d5db171233711a88fe68",
+  "support_files": [],
+  "synced_at": "2026-12-15T23:27:39Z"
+}

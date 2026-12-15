@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/android-split-install-coverage-audit/SKILL.md
-  source_commit: 8305ffe578134ffe9630bf7c366bb100742c77cc
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/8305ffe578134ffe9630bf7c366bb100742c77cc/skills/android-split-install-coverage-audit"
+  source_commit: 65ee05ebada115b56f09981271188e5a31868344
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/65ee05ebada115b56f09981271188e5a31868344/skills/android-split-install-coverage-audit"
   upstream_name: android-split-install-coverage-audit
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-13T05:57:08Z"
+  synced_at: "2026-12-15T23:27:28Z"
   upstream_category: development
   upstream_tags: android, bundletool, release
 ---
@@ -33,7 +33,7 @@ Compare the selected APK IDs from a device-targeted split set with an independen
 
 ## Prerequisites
 
-Supply a bundletool 1.18.2 release snapshot, the test device SDK and single selected ABI, the known split inventory and an independently declared list of required modules. The harness uses Python 3.12 and its standard library. Use [the verification reference](https://github.com/sickn33/agentic-awesome-skills/blob/8305ffe578134ffe9630bf7c366bb100742c77cc/skills/android-split-install-coverage-audit/references/verification.md) for the input contract and runnable block.
+Supply a bundletool 1.18.2 release snapshot, the test device SDK and single selected ABI, the known split inventory and an independently declared list of required modules. The harness uses Python 3.12 and its standard library. Use [the verification reference](https://github.com/sickn33/agentic-awesome-skills/blob/65ee05ebada115b56f09981271188e5a31868344/skills/android-split-install-coverage-audit/references/verification.md) for the input contract and runnable block.
 
 ## How It Works
 

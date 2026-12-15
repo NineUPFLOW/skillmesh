@@ -2,7 +2,7 @@
 
 > React, Vue, Svelte, Next.js, CSS, accessibility and browser performance.
 
-[Back to the catalog](../README.md) · 176 skills
+[Back to the catalog](../README.md) · 184 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -37,7 +37,6 @@
 | [`algolia-search`](../skills/algolia-search/SKILL.md) | Expert patterns for Algolia search implementation, indexing strategies, React InstantSearch, and relevance tuning Use when: adding search to, algolia, instantsearch, search api, se | community | 66 | MIT |
 | [`angular`](../skills/angular/SKILL.md) | Modern Angular (v20+) expert with deep knowledge of Signals, Standalone Components, Zoneless applications, SSR/Hydration, and reactive patterns. | community | 65 | MIT |
 | [`bright-data-best-practices`](../skills/bright-data-best-practices/SKILL.md) | Build production-ready Bright Data integrations with best practices baked in. Reference documentation for developers using coding assistants (Claude Code, Cursor, etc.) to implemen | community | 65 | MIT |
-| [`browse`](../skills/browse/SKILL.md) | Drive a real browser via Aside: open pages, click flows, take screenshots, check console. Use for: browse a page, open this url, take page screenshot. (gstack) | auto | 65 | MIT |
 | [`cc-skill-frontend-patterns`](../skills/cc-skill-frontend-patterns/SKILL.md) | Frontend development patterns for React, Next.js, state management, performance optimization, and UI best practices. | community | 65 | MIT |
 | [`code-showcase-react-ui-patterns`](../skills/code-showcase-react-ui-patterns/SKILL.md) | Use when a React list flashes a loading spinner on refresh, error handling hides a retry, or a form accepts duplicate submissions. Includes a standalone React web example. | bulk | 65 | MIT |
 | [`cross-site-scripting-and-html-injection-testing`](../skills/cross-site-scripting-and-html-injection-testing/SKILL.md) | This skill should be used when the user asks to "test for XSS vulnerabilities", "perform cross-site scripting attacks", "identify HTML injection flaws", "exploit client-side inject | community | 65 | MIT |
@@ -58,7 +57,6 @@
 | [`industrial-brutalist-ui`](../skills/industrial-brutalist-ui/SKILL.md) | Use when creating raw industrial or tactical telemetry UIs with rigid grids, stark typography, CRT effects, and high-density data. | bulk | 62 | MIT |
 | [`minimalist-ui`](../skills/minimalist-ui/SKILL.md) | Use when creating clean editorial interfaces with warm monochrome palettes, crisp borders, restrained motion, and flat bento layouts. | bulk | 62 | MIT |
 | [`redesign-existing-projects`](../skills/redesign-existing-projects/SKILL.md) | Use when upgrading existing websites or apps by auditing generic UI patterns and applying premium design fixes without rewrites. | bulk | 62 | MIT |
-| [`stageshow`](../skills/stageshow/SKILL.md) | Use when a user asks for a React product illustration, animated walkthrough, product demo, or cursor-led UI animation. Build from the reusable UI kit and verify the result in the b | bulk | 62 | MIT |
 | [`wiki-qa`](../skills/wiki-qa/SKILL.md) | Answer repository questions grounded entirely in source code evidence. Use when user asks a question about the codebase, user wants to understand a specific file, function, or comp | bulk | 62 | MIT |
 | [`angular-state-management`](../skills/angular-state-management/SKILL.md) | Master modern Angular state management with Signals, NgRx, and RxJS. Use when setting up global state, managing component stores, choosing between state solutions, or migrating fro | bulk | 61 | MIT |
 | [`nextjs-best-practices`](../skills/nextjs-best-practices/SKILL.md) | Next.js App Router principles. Server Components, data fetching, routing patterns. | community | 61 | MIT |
@@ -83,6 +81,7 @@
 | [`react-dev`](../skills/react-dev/SKILL.md) | This skill should be used when building React components with TypeScript, typing hooks, handling events, or when React TypeScript, React 19, Server Components are mentioned. Covers | community | 59 | MIT |
 | [`stitch-design-taste`](../skills/stitch-design-taste/SKILL.md) | Use when generating Google Stitch DESIGN.md systems for premium typography, color, layout, motion intent, and anti-generic UI rules. | bulk | 59 | MIT |
 | [`tailwind-patterns`](../skills/tailwind-patterns/SKILL.md) | Tailwind CSS v4 principles. CSS-first configuration, container queries, modern patterns, design token architecture. | community | 59 | MIT |
+| [`browse`](../skills/browse/SKILL.md) | Drive a real browser via Aside: open pages, click flows, take screenshots, check console. Use for: browse a page, open this url, take page screenshot. (gstack) | auto | 58 | MIT |
 | [`lightweight-charts-react-components`](../skills/lightweight-charts-react-components/SKILL.md) | Build and debug React financial charts with realtime candles, viewport-preserving history, indicator panes, markers, and chart API refs using lightweight-charts-react-components. | bulk | 58 | MIT |
 | [`mobbin`](../skills/mobbin/SKILL.md) | Find real app screens, user flows and website sections on Mobbin through the Mobbin MCP server, to ground UI design and code in shipped products. | bulk | 58 | MIT |
 | [`odoo-automated-tests`](../skills/odoo-automated-tests/SKILL.md) | Write and run Odoo automated tests using TransactionCase, HttpCase, and browser tour tests. Covers test data setup, mocking, and CI integration. | bulk | 58 | MIT |
@@ -147,6 +146,7 @@
 | [`browser-extension-reverse`](../skills/browser-extension-reverse/SKILL.md) | Authorized reverse engineering of Chrome/Firefox extensions: manifest analysis, background workers, content scripts, and extension-based credential or data-exposure research. | bulk | 53 | MIT |
 | [`ghost-record`](../skills/ghost-record/SKILL.md) | Record a React component interaction as a replayable Ghost Cursor demo. Use only when the user explicitly invokes ghost-record. | bulk | 53 | MIT |
 | [`remotion-best-practices`](../skills/remotion-best-practices/SKILL.md) | Best practices for Remotion - Video creation in React | community | 53 | MIT |
+| [`affectui`](../skills/affectui/SKILL.md) | Choose AffectUI registry components for a React agent interface and map runtime events to accessible view states. | bulk | 52 | MIT |
 | [`break-ui`](../skills/break-ui/SKILL.md) | Stress-test a component with realistic worst-case data through a development-only fixture toggle and report verified failures. | bulk | 52 | MIT |
 | [`ckw-design`](../skills/ckw-design/SKILL.md) | Frontend design entry point: direction, design system, visual philosophy. Use whenever building or touching the look of any web UI (components, pages, dashboards, React/Vue/HTML-CS | bulk | 52 | MIT |
 | [`clerk-production`](../skills/clerk-production/SKILL.md) | Setting up or changing Clerk sign-in, organizations, roles or billing on Next.js, or sign-in that does nothing or lands wrong: Clerk in production. | bulk | 52 | MIT |
@@ -156,10 +156,16 @@
 | [`find-animation-opportunities`](../skills/find-animation-opportunities/SKILL.md) | Propose purposeful motion opportunities from a read-only codebase review, with evidence and explicit exclusions. | bulk | 52 | MIT |
 | [`fixing-metadata`](../skills/fixing-metadata/SKILL.md) | Audit and fix HTML metadata including page titles, meta descriptions, canonical URLs, Open Graph tags, Twitter cards, favicons, JSON-LD structured data, and robots directives. | bulk | 52 | MIT |
 | [`frontend-developer`](../skills/frontend-developer/SKILL.md) | Build React components, implement responsive layouts, and handle client-side state management. Masters React 19, Next.js 15, and modern frontend architecture. | bulk | 52 | MIT |
+| [`gifenc`](../skills/gifenc/SKILL.md) | Plan RGBA to GIF encoding with gifenc and diagnose palette flicker, timing drift or transparency artifacts. | bulk | 52 | MIT |
 | [`html-dialog-confirmation-result`](../skills/html-dialog-confirmation-result/SKILL.md) | Fix reusable HTML dialogs that apply stale confirmation after a value-less close. Verify the current result, pending action, and focus across repeated opens. | bulk | 52 | MIT |
 | [`inline-svg-fragment-ids`](../skills/inline-svg-fragment-ids/SKILL.md) | Fix repeated inline SVG instances that share clip paths, masks, or gradients. Verify per-instance IDs and rendered output when icons interfere. | bulk | 52 | MIT |
+| [`konva`](../skills/konva/SKILL.md) | Diagnose Konva canvas editor drift during zoom, dragging and nested group transforms. | bulk | 52 | MIT |
+| [`lume`](../skills/lume/SKILL.md) | Diagnose invisible LUME custom elements, camera placement and sizing in a web component scene. | bulk | 52 | MIT |
 | [`pick-ui-library`](../skills/pick-ui-library/SKILL.md) | Choose a frontend library from Emil Kowalski’s curated list after checking the project’s existing stack and requirements. | bulk | 52 | MIT |
 | [`responsive-table-scroll-boundaries`](../skills/responsive-table-scroll-boundaries/SKILL.md) | Fix wide data tables that make the whole page scroll sideways. Preserve key controls and verify local table scrolling at narrow viewport widths. | bulk | 52 | MIT |
+| [`shifty`](../skills/shifty/SKILL.md) | Design Shifty object tweens that remain continuous when an interaction changes target midway. | bulk | 52 | MIT |
+| [`tweenjs`](../skills/tweenjs/SKILL.md) | Trace CreateJS TweenJS timelines and resolve conflicting target updates or duplicate ticks. | bulk | 52 | MIT |
+| [`two-js`](../skills/two-js/SKILL.md) | Design a Two.js vector scene with predictable group pivots and frame-rate-independent playback. | bulk | 52 | MIT |
 | [`ui-component`](../skills/ui-component/SKILL.md) | Generate a new UI component following the StyleSeed design conventions | bulk | 52 | MIT |
 | [`ask-sonner`](../skills/ask-sonner/SKILL.md) | Set up and troubleshoot Sonner React toasts, including promises, loading states, updates, styling, theming, and placement. | bulk | 51 | MIT |
 | [`emil-design-eng`](../skills/emil-design-eng/SKILL.md) | Design and review polished UI with Emil Kowalski’s guidance on animation, interaction feedback, component craft, and accessibility. | bulk | 51 | MIT |
@@ -169,6 +175,7 @@
 | [`sankhya-dashboard-html-jsp-custom-best-pratices`](../skills/sankhya-dashboard-html-jsp-custom-best-pratices/SKILL.md) | This skill should be used when the user asks for patterns, best practices, creation, or fixing of Sankhya dashboards using HTML, JSP, Java, and SQL. | bulk | 50 | MIT |
 | [`url-to-markdown`](../skills/url-to-markdown/SKILL.md) | Fetch a public webpage as clean Markdown for an agent: read, summarize, quote, or cite the page while preserving its source URL. | bulk | 50 | MIT |
 | [`anti-ui-slop`](../skills/anti-ui-slop/SKILL.md) | Stop coding agents from shipping generic UI. Extend the product's design system, use UIZZE evidence only when useful, cover required states, and inspect the rendered result. | bulk | 49 | MIT |
+| [`pixijs-rendering`](../skills/pixijs-rendering/SKILL.md) | Builds and debugs 2D browser game rendering with PixiJS v8: async init, Assets loading, the Container and Sprite scene graph, pointer dragging and v7-to-v8 migration. | bulk | 49 | Apache-2.0 |
 | [`remove-animations`](../skills/remove-animations/SKILL.md) | Remove unnecessary interface motion while preserving final states, focus, layout, and animation-dependent behavior. | bulk | 49 | MIT |
 | [`cinematic-ui-ux`](../skills/cinematic-ui-ux/SKILL.md) | Build high-performance cinematic web experiences with GSAP 3.12+, Lenis smooth scroll, canvas frame scrubbing, kinetic typography, and WCAG 2.2 motion accessibility. | bulk | 47 | MIT |
 | [`emil-ui-prototype`](../skills/emil-ui-prototype/SKILL.md) | Build distinct UI variants behind a development-only picker and integrate the variant the user selects. | bulk | 47 | MIT |
@@ -182,6 +189,7 @@
 | [`frontend-seo`](../skills/frontend-seo/SKILL.md) | A portable, framework-agnostic SEO system for any React or React Native-for-web frontend. | bulk | 45 | MIT |
 | [`frontend-ui-dark-ts`](../skills/frontend-ui-dark-ts/SKILL.md) | A modern dark-themed React UI system using Tailwind CSS and Framer Motion. Designed for dashboards, admin panels, and data-rich applications with glassmorphism effects and tasteful | bulk | 45 | MIT |
 | [`fp-react`](../skills/fp-react/SKILL.md) | Practical patterns for using fp-ts with React - hooks, state, forms, data fetching. Includes version-specific React examples; verify framework/client boundaries. | bulk | 44 | MIT |
+| [`godogen-engine-guide`](../skills/godogen-engine-guide/SKILL.md) | Building on Godot 4 (C# or GDScript), Bevy, Babylon.js, three.js or HTML: which to choose, installing its toolchain, the project sketch, build commands, headless capture to screens | bulk | 44 | MIT |
 
 ```bash
 curl -sL https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/<name>/SKILL.md

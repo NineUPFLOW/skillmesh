@@ -1,0 +1,16 @@
+{
+  "id": "blender-lod-pipeline",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/blender-lod-pipeline/SKILL.md",
+  "source_commit": "65ee05ebada115b56f09981271188e5a31868344",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/65ee05ebada115b56f09981271188e5a31868344/skills/blender-lod-pipeline",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "blender-lod-pipeline",
+  "digest": "bc0884a21119876b2a2293d71b3932619114ef17dbba63cf10b9febc6a1a44eb",
+  "support_files": [],
+  "synced_at": "2026-12-15T23:27:39Z"
+}

@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/webrouter-research/SKILL.md
-  source_commit: 8305ffe578134ffe9630bf7c366bb100742c77cc
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/8305ffe578134ffe9630bf7c366bb100742c77cc/skills/webrouter-research"
+  source_commit: 65ee05ebada115b56f09981271188e5a31868344
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/65ee05ebada115b56f09981271188e5a31868344/skills/webrouter-research"
   upstream_name: webrouter-research
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-13T05:57:09Z"
+  synced_at: "2026-12-15T23:27:31Z"
   upstream_category: research
   upstream_tags: web-search, research, extraction, python
 ---
@@ -99,6 +99,10 @@ Replace the illustrative query or URL with the task's actual public inputs. Keep
 result count and pages bounded by the agreed scope. If a service fails, report the
 failure or use another explicitly authorized backend. Do not silently switch to
 credentialed providers, retry indefinitely, or treat an error as an empty search.
+
+If an authorized public page needs JavaScript or interaction, use the
+`webrouter-browser` skill. For private, signed, or sign-in URLs, skip hosted
+extraction and ask the user before opening a local browser session.
 
 ### 3. Verify and report
 

@@ -1,0 +1,16 @@
+{
+  "id": "layer-guard",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/layer-guard/SKILL.md",
+  "source_commit": "65ee05ebada115b56f09981271188e5a31868344",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/65ee05ebada115b56f09981271188e5a31868344/skills/layer-guard",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "layer-guard",
+  "digest": "54d399591575ea457e58bd1a74d005d702d2081040b282d180982efc04b37996",
+  "support_files": [],
+  "synced_at": "2026-12-15T23:27:40Z"
+}

@@ -2,7 +2,7 @@
 
 > AppSec, threat modeling, pentesting, secrets, supply chain and compliance hardening.
 
-[Back to the catalog](../README.md) · 314 skills
+[Back to the catalog](../README.md) · 313 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -205,7 +205,6 @@
 | [`openclaw-deployment-hardening`](../skills/openclaw-deployment-hardening/SKILL.md) | Secure OpenClaw deployments with preflight hardening checks, CI/CD guardrails, container runtime restrictions, and post-deploy verification. | bulk | 58 | MIT |
 | [`supabase-edge-function-caller-auth`](../skills/supabase-edge-function-caller-auth/SKILL.md) | Audit and fix who can call each Supabase Edge Function: verify_jwt settings, withSupabase auth modes, role checks, webhook signatures and CORS, especially in Lovable/Bolt SPAs. | bulk | 58 | MIT |
 | [`container-security-hardening`](../skills/container-security-hardening/SKILL.md) | Harden Docker/container images and runtime deployments with secure base images, non-root users, CVE scanning, SBOM/signing, seccomp/AppArmor, and Kubernetes pod security controls. | bulk | 57 | MIT |
-| [`lintlang-audit`](../skills/lintlang-audit/SKILL.md) | Audit named agent instructions, tool definitions, and supported Python prompts with local LintLang checks; return finding codes and locations without changing files. | bulk | 57 | Apache-2.0 |
 | [`threat-modeling-expert`](../skills/threat-modeling-expert/SKILL.md) | Expert in threat modeling methodologies, security architecture review, and risk assessment. Masters STRIDE, PASTA, attack trees, and security requirement extraction. Use PROACTIVEL | community | 57 | MIT |
 | [`audit-skills`](../skills/audit-skills/SKILL.md) | Expert security auditor for AI Skills and Bundles. Performs non-intrusive static analysis to identify malicious patterns, data leaks, system stability risks, and obfuscated payload | bulk | 56 | MIT |
 | [`google-cloud-waf-security`](../skills/google-cloud-waf-security/SKILL.md) | Generates security-focused guidance for Google Cloud workloads based on the Google Cloud Well-Architected Framework (WAF). Use to evaluate a workload, identify security requirement | community | 56 | MIT |
