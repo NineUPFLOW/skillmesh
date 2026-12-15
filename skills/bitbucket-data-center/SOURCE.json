@@ -4,16 +4,16 @@
   "source_id": "openhands",
   "source": "OpenHands/extensions",
   "source_path": "skills/bitbucket-data-center/SKILL.md",
-  "source_commit": "dbc9ea7d5809949c93b4d8eae2fb07fe1bcb981a",
-  "source_url": "https://github.com/OpenHands/extensions/tree/dbc9ea7d5809949c93b4d8eae2fb07fe1bcb981a/skills/bitbucket-data-center",
+  "source_commit": "a98e22f5b2a75c10cd11ca4191575b3b940974b7",
+  "source_url": "https://github.com/OpenHands/extensions/tree/a98e22f5b2a75c10cd11ca4191575b3b940974b7/skills/bitbucket-data-center",
   "license": "MIT",
   "attribution": "OpenHands",
   "tier": "core",
   "upstream_name": "bitbucket-data-center",
-  "digest": "a4e31d955ad0da793643f7b69e1cc0cae040ba5f55fe9931274ec214ffddbc0f",
+  "digest": "b4247b600112ea5ca05497b816d1eec8c1a60c8a71696e1d4f6586b6cc4385bd",
   "support_files": [
     ".plugin/plugin.json",
     "README.md"
   ],
-  "synced_at": "2026-12-13T18:24:41Z"
+  "synced_at": "2026-12-15T12:59:51Z"
 }

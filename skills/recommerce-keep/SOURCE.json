@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/productivity/recommerce-keep/SKILL.md",
-  "source_commit": "b1939d2282a46329a44961e5f23b553d7c8ac923",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/b1939d2282a46329a44961e5f23b553d7c8ac923/cli-tool/components/skills/productivity/recommerce-keep",
+  "source_commit": "2216e28dca9a528864182c138c47919a780d161e",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/2216e28dca9a528864182c138c47919a780d161e/cli-tool/components/skills/productivity/recommerce-keep",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "recommerce-keep",
-  "digest": "55fc0ccf294c73202f9db3adf5de2d46c167f2d65a732f5ef12557d5b03b9e88",
+  "digest": "d8b1be7de46395bf5cb76f8d80d87c7c288d6d4fc0009ba7b379eb6fc6e271ce",
   "support_files": [],
-  "synced_at": "2026-12-14T19:57:58Z"
+  "synced_at": "2026-12-15T12:59:56Z"
 }

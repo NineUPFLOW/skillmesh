@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/web-development/hono/SKILL.md",
-  "source_commit": "b1939d2282a46329a44961e5f23b553d7c8ac923",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/b1939d2282a46329a44961e5f23b553d7c8ac923/cli-tool/components/skills/web-development/hono",
+  "source_commit": "2216e28dca9a528864182c138c47919a780d161e",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/2216e28dca9a528864182c138c47919a780d161e/cli-tool/components/skills/web-development/hono",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "hono",
-  "digest": "d3eb17469dff133900766a6f402cccde400ca549398fbe3dfd46d2a21752d543",
+  "digest": "e2df9ba73dd2913cbbfb5a02d811a495000a11f26cce34d4b91326888a52dcf3",
   "support_files": [],
-  "synced_at": "2026-12-14T19:57:52Z"
+  "synced_at": "2026-12-15T12:59:54Z"
 }

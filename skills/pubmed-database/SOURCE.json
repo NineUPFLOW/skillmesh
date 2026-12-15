@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/scientific/pubmed-database/SKILL.md",
-  "source_commit": "b1939d2282a46329a44961e5f23b553d7c8ac923",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/b1939d2282a46329a44961e5f23b553d7c8ac923/cli-tool/components/skills/scientific/pubmed-database",
+  "source_commit": "2216e28dca9a528864182c138c47919a780d161e",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/2216e28dca9a528864182c138c47919a780d161e/cli-tool/components/skills/scientific/pubmed-database",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "pubmed-database",
-  "digest": "e4c2ee007c008a07bcea39723f21341cbc72b5aed7b1039ee183f64e76187166",
+  "digest": "aa1b172c77fcbd1b06fea27e61678ffdd44d09a5bb2280905f7b76c9f4a17617",
   "support_files": [],
-  "synced_at": "2026-12-14T19:57:56Z"
+  "synced_at": "2026-12-15T12:59:56Z"
 }

@@ -7,13 +7,13 @@ metadata:
   origin: upstream
   source: thedotmack/claude-mem
   source_path: plugin/skills/mode-creator/SKILL.md
-  source_commit: 263169eefcb30d5a04d6968dbf75d8d9dd0c630f
-  source_url: "https://github.com/thedotmack/claude-mem/tree/263169eefcb30d5a04d6968dbf75d8d9dd0c630f/plugin/skills/mode-creator"
+  source_commit: 35fbcb5b549e0c0585e4ec538f38f67eeef093e1
+  source_url: "https://github.com/thedotmack/claude-mem/tree/35fbcb5b549e0c0585e4ec538f38f67eeef093e1/plugin/skills/mode-creator"
   upstream_name: mode-creator
   upstream_license: Apache-2.0
   attribution: thedotmack
   tier: auto
-  synced_at: "2026-12-14T21:57:52Z"
+  synced_at: "2026-12-15T12:59:49Z"
 ---
 
 # Mode Creator
@@ -59,7 +59,7 @@ Infer answers already present in the conversation instead of asking twice. When 
 
 ## 3. Propose the mode
 
-Read [references/mode-authoring.md](https://github.com/thedotmack/claude-mem/blob/263169eefcb30d5a04d6968dbf75d8d9dd0c630f/plugin/skills/mode-creator/references/mode-authoring.md) before drafting.
+Read [references/mode-authoring.md](https://github.com/thedotmack/claude-mem/blob/35fbcb5b549e0c0585e4ec538f38f67eeef093e1/plugin/skills/mode-creator/references/mode-authoring.md) before drafting.
 
 Propose:
 
@@ -84,7 +84,7 @@ If yes:
 - Let the user select exact observation types and/or concept tags from the approved mode.
 - Explain that matching is OR: after alerts are explicitly enabled, any selected type or any selected concept sends an alert. Selecting triggers alone does not enable delivery: per-observation alerts default to off. With the user's consent, set `CLAUDE_MEM_TELEGRAM_OBSERVATION_ALERTS_ENABLED` to `"true"` in the resolved data directory's `settings.json` after running the installer or credential helper.
 - Ask whether they already have a Telegram bot connected to claude-mem.
-- Read [references/telegram.md](https://github.com/thedotmack/claude-mem/blob/263169eefcb30d5a04d6968dbf75d8d9dd0c630f/plugin/skills/mode-creator/references/telegram.md), then guide new users through BotFather and the secure setup helper.
+- Read [references/telegram.md](https://github.com/thedotmack/claude-mem/blob/35fbcb5b549e0c0585e4ec538f38f67eeef093e1/plugin/skills/mode-creator/references/telegram.md), then guide new users through BotFather and the secure setup helper.
 
 If no, leave every Telegram setting unchanged.
 
@@ -111,11 +111,15 @@ node <skill-directory>/scripts/install-mode.mjs \
   --telegram-concepts <comma-separated-approved-concepts>
 ```
 
-Omit both Telegram flags when alerts were declined. The installer:
+Omit both Telegram flags when alerts were declined.
+
+Before installing, ask whether the mode is for **every project** or **this project only**. For this project only, add `--project <project-root>` (the folder holding `.git`). The installer then writes `{ "mode": "<id>" }` into that folder's `.claude-mem.json`, keeping its other fields, and leaves the global `CLAUDE_MEM_MODE` unchanged, so other projects keep their mode. Use `/set-mode` later to switch a project between existing modes.
+
+The installer:
 
 - Merges the override with its parent and validates the complete mode.
 - Installs the source override under `<data-dir>/modes/`.
-- Sets `CLAUDE_MEM_MODE` in `settings.json`.
+- Sets `CLAUDE_MEM_MODE` in `settings.json`, or with `--project` writes the project's `.claude-mem.json` instead.
 - Merges approved alert triggers without deleting existing triggers.
 - Writes atomically and reports any backup paths.
 
@@ -152,9 +156,9 @@ Verify all of the following:
 
 1. Restart reports a new healthy worker and exits successfully.
 2. The installed file exists under the resolved data directory.
-3. `settings.json` names the intended `CLAUDE_MEM_MODE` without displaying secrets.
+3. `settings.json` names the intended `CLAUDE_MEM_MODE` without displaying secrets, or, for a project-only mode, the project's `.claude-mem.json` names it.
 4. Request full startup context with the `session_start_context` MCP tool when available. Otherwise call `/api/context/inject?project=mode-creator-verification&full=true` on the configured local worker.
-5. Startup context contains `Mode: <mode name> (<mode id>)`.
+5. Startup context contains `Mode: <mode name> (<mode id>)`. For a project-only mode this line still names the global mode, so instead check that `GET /api/modes` on the worker lists the new mode id; the project records in it from its next prompt.
 6. If Telegram was configured, the test message arrived.
 
 If the worker falls back to `code`, inspect the worker log for a mode validation or lookup error, repair the mode, and repeat the restart. Do not describe a fallback as successful activation.

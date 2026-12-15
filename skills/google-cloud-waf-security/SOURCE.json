@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/security/google-cloud-waf-security/SKILL.md",
-  "source_commit": "b1939d2282a46329a44961e5f23b553d7c8ac923",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/b1939d2282a46329a44961e5f23b553d7c8ac923/cli-tool/components/skills/security/google-cloud-waf-security",
+  "source_commit": "2216e28dca9a528864182c138c47919a780d161e",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/2216e28dca9a528864182c138c47919a780d161e/cli-tool/components/skills/security/google-cloud-waf-security",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "google-cloud-waf-security",
-  "digest": "b8e9446c8f14a4c261dc339fd35f0938118ba7d887a978a909939e51d2d91a98",
+  "digest": "0258423c2ff2ec5604b72dd26d8e1d368e741010e0e8be4473a8a27c20f0ef57",
   "support_files": [],
-  "synced_at": "2026-12-14T19:57:52Z"
+  "synced_at": "2026-12-15T12:59:54Z"
 }

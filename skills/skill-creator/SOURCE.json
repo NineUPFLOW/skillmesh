@@ -4,13 +4,13 @@
   "source_id": "openhands",
   "source": "OpenHands/extensions",
   "source_path": "skills/skill-creator/SKILL.md",
-  "source_commit": "dbc9ea7d5809949c93b4d8eae2fb07fe1bcb981a",
-  "source_url": "https://github.com/OpenHands/extensions/tree/dbc9ea7d5809949c93b4d8eae2fb07fe1bcb981a/skills/skill-creator",
+  "source_commit": "a98e22f5b2a75c10cd11ca4191575b3b940974b7",
+  "source_url": "https://github.com/OpenHands/extensions/tree/a98e22f5b2a75c10cd11ca4191575b3b940974b7/skills/skill-creator",
   "license": "MIT",
   "attribution": "OpenHands",
   "tier": "core",
   "upstream_name": "skill-creator",
-  "digest": "6ee70fb2a4bc7c569b1415c6c6fd7b9c8e7388fedd041ed8cf13d7ec1064c1ce",
+  "digest": "10d2efb24921e2aab1ca510d455f0605785e8a58c30aa14b6899435b71afb5c9",
   "support_files": [
     ".plugin/plugin.json",
     "LICENSE.txt",
@@ -21,5 +21,5 @@
     "scripts/init_skill.py",
     "scripts/quick_validate.py"
   ],
-  "synced_at": "2026-12-13T18:24:48Z"
+  "synced_at": "2026-12-15T12:59:57Z"
 }

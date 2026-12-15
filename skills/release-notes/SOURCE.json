@@ -4,16 +4,16 @@
   "source_id": "openhands",
   "source": "OpenHands/extensions",
   "source_path": "skills/release-notes/SKILL.md",
-  "source_commit": "dbc9ea7d5809949c93b4d8eae2fb07fe1bcb981a",
-  "source_url": "https://github.com/OpenHands/extensions/tree/dbc9ea7d5809949c93b4d8eae2fb07fe1bcb981a/skills/release-notes",
+  "source_commit": "a98e22f5b2a75c10cd11ca4191575b3b940974b7",
+  "source_url": "https://github.com/OpenHands/extensions/tree/a98e22f5b2a75c10cd11ca4191575b3b940974b7/skills/release-notes",
   "license": "MIT",
   "attribution": "OpenHands",
   "tier": "core",
   "upstream_name": "release-notes",
-  "digest": "1c9e7d8dae75bdc8c73ce3e7367d38ae32a1c28ee1ae3205521e841eef3f14d4",
+  "digest": "94603b3367c4326ce88f5aa8cd7791445b4b095a8adb8c862698541498197a81",
   "support_files": [
     "README.md",
     "commands/release-notes.md"
   ],
-  "synced_at": "2026-12-13T18:24:47Z"
+  "synced_at": "2026-12-15T12:59:56Z"
 }

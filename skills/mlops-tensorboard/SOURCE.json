@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/ai-research/mlops-tensorboard/SKILL.md",
-  "source_commit": "b1939d2282a46329a44961e5f23b553d7c8ac923",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/b1939d2282a46329a44961e5f23b553d7c8ac923/cli-tool/components/skills/ai-research/mlops-tensorboard",
+  "source_commit": "2216e28dca9a528864182c138c47919a780d161e",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/2216e28dca9a528864182c138c47919a780d161e/cli-tool/components/skills/ai-research/mlops-tensorboard",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "mlops-tensorboard",
-  "digest": "a8a80c442946b3a53227a0aee651d612078d3e39fabcf77a37c98696a81191da",
+  "digest": "3090e908be677b7f5ae2b993d5af79908f4a08e5eb52810d07f04d7d0a5e2725",
   "support_files": [],
-  "synced_at": "2026-12-14T19:57:53Z"
+  "synced_at": "2026-12-15T12:59:55Z"
 }

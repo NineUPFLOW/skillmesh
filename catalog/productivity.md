@@ -2,7 +2,7 @@
 
 > Note-taking, task management, personal knowledge and focus systems.
 
-[Back to the catalog](../README.md) · 388 skills
+[Back to the catalog](../README.md) · 389 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -204,6 +204,7 @@
 | [`context-optimization`](../skills/context-optimization/SKILL.md) | Context optimization extends the effective capacity of limited context windows through strategic compression, masking, caching, and partitioning. The goal is not to magically incre | bulk | 58 | MIT |
 | [`extract-document-data`](../skills/extract-document-data/SKILL.md) | Extract structured, grounded fields from documents — values cite their page, missing values abstain instead of hallucinating. Use for parsing invoices, payslips, statements, contra | bulk | 58 | Apache-2.0 |
 | [`finite-batch-job`](../skills/finite-batch-job/SKILL.md) | Turn a long list of identical items into a scheduled job that processes a quota per run, logs each run and switches itself off when the queue is empty. | bulk | 58 | MIT |
+| [`gbrain`](../skills/gbrain/SKILL.md) | Bring the user's GBrain pages into Claude-Mem as observations, then search them with mem-search. Use when the user wants to import, feed or sync their GBrain (garrytan/gbrain) into | auto | 58 | Apache-2.0 |
 | [`luci`](../skills/luci/SKILL.md) | Search and summarize local desktop screen history, app activity, and bot-free meeting transcripts via the Luci CLI and ~/.Life notes. | bulk | 58 | MIT |
 | [`odoo-manufacturing-advisor`](../skills/odoo-manufacturing-advisor/SKILL.md) | Expert guide for Odoo Manufacturing: Bills of Materials (BoM), Work Centers, routings, MRP planning, and production order workflows. | bulk | 58 | MIT |
 | [`odoo-purchase-workflow`](../skills/odoo-purchase-workflow/SKILL.md) | Expert guide for Odoo Purchase: RFQ → PO → Receipt → Vendor Bill workflow, purchase agreements, vendor price lists, and 3-way matching. | bulk | 58 | MIT |

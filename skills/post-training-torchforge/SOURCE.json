@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/ai-research/post-training-torchforge/SKILL.md",
-  "source_commit": "b1939d2282a46329a44961e5f23b553d7c8ac923",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/b1939d2282a46329a44961e5f23b553d7c8ac923/cli-tool/components/skills/ai-research/post-training-torchforge",
+  "source_commit": "2216e28dca9a528864182c138c47919a780d161e",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/2216e28dca9a528864182c138c47919a780d161e/cli-tool/components/skills/ai-research/post-training-torchforge",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "post-training-torchforge",
-  "digest": "f692c2a35f2bfd87fc7ad884b70252d60958e9fcd4913ece54b11839b8ca169f",
+  "digest": "c31df1fe588e5b0febe7325f1ff767a9455620236acd834fa4307fc55f1caeba",
   "support_files": [],
-  "synced_at": "2026-12-14T19:57:55Z"
+  "synced_at": "2026-12-15T12:59:56Z"
 }

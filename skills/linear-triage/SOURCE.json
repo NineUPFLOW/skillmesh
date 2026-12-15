@@ -4,17 +4,17 @@
   "source_id": "openhands",
   "source": "OpenHands/extensions",
   "source_path": "skills/linear-triage/SKILL.md",
-  "source_commit": "dbc9ea7d5809949c93b4d8eae2fb07fe1bcb981a",
-  "source_url": "https://github.com/OpenHands/extensions/tree/dbc9ea7d5809949c93b4d8eae2fb07fe1bcb981a/skills/linear-triage",
+  "source_commit": "a98e22f5b2a75c10cd11ca4191575b3b940974b7",
+  "source_url": "https://github.com/OpenHands/extensions/tree/a98e22f5b2a75c10cd11ca4191575b3b940974b7/skills/linear-triage",
   "license": "MIT",
   "attribution": "OpenHands",
   "tier": "core",
   "upstream_name": "linear-triage",
-  "digest": "2af0eae62f8650b4fd85f12079d823d278c37cc859bb5ef9ab7dc8e67aa274cb",
+  "digest": "5c21bb5a81bacbabce3a2baad972310a5cfb891cc4373b8369c4e2543c5863d5",
   "support_files": [
     ".plugin/plugin.json",
     "README.md",
     "commands/linear-triage-setup.md"
   ],
-  "synced_at": "2026-12-13T18:24:45Z"
+  "synced_at": "2026-12-15T12:59:55Z"
 }

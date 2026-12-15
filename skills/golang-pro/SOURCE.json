@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/development/golang-pro/SKILL.md",
-  "source_commit": "b1939d2282a46329a44961e5f23b553d7c8ac923",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/b1939d2282a46329a44961e5f23b553d7c8ac923/cli-tool/components/skills/development/golang-pro",
+  "source_commit": "2216e28dca9a528864182c138c47919a780d161e",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/2216e28dca9a528864182c138c47919a780d161e/cli-tool/components/skills/development/golang-pro",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "golang-pro",
-  "digest": "66a88b52db5ebbfb095372b1f58e743749a2bf401532633da8674f744efd4a0e",
+  "digest": "514e105017e8d457fee7bfc8014685a47ac7c1f062b7858814de2c81e8aa14d9",
   "support_files": [],
-  "synced_at": "2026-12-14T19:57:52Z"
+  "synced_at": "2026-12-15T12:59:54Z"
 }

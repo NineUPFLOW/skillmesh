@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/enterprise-communication/telegram-mini-app/SKILL.md",
-  "source_commit": "b1939d2282a46329a44961e5f23b553d7c8ac923",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/b1939d2282a46329a44961e5f23b553d7c8ac923/cli-tool/components/skills/enterprise-communication/telegram-mini-app",
+  "source_commit": "2216e28dca9a528864182c138c47919a780d161e",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/2216e28dca9a528864182c138c47919a780d161e/cli-tool/components/skills/enterprise-communication/telegram-mini-app",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "telegram-mini-app",
-  "digest": "b65655c6fdb3f48d58a8b4bfb3e5184a5f7f52dcf9084d55561f224009f3910a",
+  "digest": "5322acaef5f01f5458eca7e44244206c5725ea14cc3e0a9957eac9fda2a510e0",
   "support_files": [],
-  "synced_at": "2026-12-14T19:58:00Z"
+  "synced_at": "2026-12-15T12:59:57Z"
 }

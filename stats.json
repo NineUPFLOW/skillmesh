@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-14T00:00:00Z",
-  "skills": 4131,
+  "generated_at": "2026-12-15T00:00:00Z",
+  "skills": 4134,
   "categories": 34,
   "sources": 12,
   "by_tier": {
     "bulk": 2867,
     "community": 837,
-    "core": 308,
-    "auto": 119
+    "core": 309,
+    "auto": 121
   },
   "by_category": {
-    "productivity": 388,
+    "productivity": 389,
     "devops-cloud": 338,
     "agents-orchestration": 322,
     "security": 314,
@@ -26,7 +26,7 @@
     "code-quality": 142,
     "business-ops": 126,
     "image-video": 114,
-    "writing-content": 107,
+    "writing-content": 108,
     "mobile": 73,
     "ux-ui-design": 72,
     "technical-docs": 67,
@@ -41,13 +41,13 @@
     "trading-investing": 18,
     "web3": 18,
     "hr-recruiting": 17,
+    "game-development": 13,
     "digital-products": 12,
-    "game-development": 12,
     "translation": 7
   },
   "by_license": {
-    "MIT": 3911,
-    "Apache-2.0": 171,
+    "MIT": 3912,
+    "Apache-2.0": 173,
     "MIT-0": 29,
     "CC-BY-4.0": 11,
     "BSD-3-Clause": 4,
@@ -59,9 +59,9 @@
     "sickn33/agentic-awesome-skills": 2867,
     "davila7/claude-code-templates": 837,
     "wshobson/agents": 186,
-    "OpenHands/extensions": 92,
+    "OpenHands/extensions": 93,
     "garrytan/gstack": 70,
-    "thedotmack/claude-mem": 35,
+    "thedotmack/claude-mem": 37,
     "anthropics/skills": 15,
     "obra/superpowers": 15,
     "DietrichGebert/ponytail": 7,
@@ -69,7 +69,7 @@
     "addyosmani/agent-skills": 1,
     "pbakaus/impeccable": 1
   },
-  "total_skill_bytes": 36353883,
+  "total_skill_bytes": 36367474,
   "github": {
     "repo": "NineUPFLOW/skillmesh",
     "stars": 0,
@@ -81,5 +81,5 @@
     "pushed_at": "2026-12-14T21:58:28Z",
     "checked_at": "2026-12-15T01:24:41Z"
   },
-  "version": "1.34.4131"
+  "version": "1.34.4134"
 }

@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: davila7/claude-code-templates
   source_path: cli-tool/components/skills/development/netlify-deploy/SKILL.md
-  source_commit: b1939d2282a46329a44961e5f23b553d7c8ac923
-  source_url: "https://github.com/davila7/claude-code-templates/tree/b1939d2282a46329a44961e5f23b553d7c8ac923/cli-tool/components/skills/development/netlify-deploy"
+  source_commit: 2216e28dca9a528864182c138c47919a780d161e
+  source_url: "https://github.com/davila7/claude-code-templates/tree/2216e28dca9a528864182c138c47919a780d161e/cli-tool/components/skills/development/netlify-deploy"
   upstream_name: netlify-deploy
   upstream_license: MIT
   attribution: davila7
   tier: community
-  synced_at: "2026-12-14T18:58:09Z"
+  synced_at: "2026-12-15T11:59:54Z"
 ---
 
 # Netlify Deployment Skill
@@ -254,6 +254,6 @@ For secrets and configuration:
 
 ## Bundled References (Load As Needed)
 
-- [CLI commands](https://github.com/davila7/claude-code-templates/blob/b1939d2282a46329a44961e5f23b553d7c8ac923/cli-tool/components/skills/development/netlify-deploy/references/cli-commands.md)
-- [Deployment patterns](https://github.com/davila7/claude-code-templates/blob/b1939d2282a46329a44961e5f23b553d7c8ac923/cli-tool/components/skills/development/netlify-deploy/references/deployment-patterns.md)
-- [netlify.toml guide](https://github.com/davila7/claude-code-templates/blob/b1939d2282a46329a44961e5f23b553d7c8ac923/cli-tool/components/skills/development/netlify-deploy/references/netlify-toml.md)
+- [CLI commands](https://github.com/davila7/claude-code-templates/blob/2216e28dca9a528864182c138c47919a780d161e/cli-tool/components/skills/development/netlify-deploy/references/cli-commands.md)
+- [Deployment patterns](https://github.com/davila7/claude-code-templates/blob/2216e28dca9a528864182c138c47919a780d161e/cli-tool/components/skills/development/netlify-deploy/references/deployment-patterns.md)
+- [netlify.toml guide](https://github.com/davila7/claude-code-templates/blob/2216e28dca9a528864182c138c47919a780d161e/cli-tool/components/skills/development/netlify-deploy/references/netlify-toml.md)

@@ -1,0 +1,22 @@
+{
+  "id": "game-dev",
+  "origin": "upstream",
+  "source_id": "openhands",
+  "source": "OpenHands/extensions",
+  "source_path": "skills/game-dev/SKILL.md",
+  "source_commit": "a98e22f5b2a75c10cd11ca4191575b3b940974b7",
+  "source_url": "https://github.com/OpenHands/extensions/tree/a98e22f5b2a75c10cd11ca4191575b3b940974b7/skills/game-dev",
+  "license": "MIT",
+  "attribution": "OpenHands",
+  "tier": "core",
+  "upstream_name": "game-dev",
+  "digest": "c38efd3875a500cd40ef1fd569fc6b99858dec41c29c316d3e8f6a5bfd22d277",
+  "support_files": [
+    ".plugin/plugin.json",
+    "README.md",
+    "assets/godot-starter/export_presets.cfg",
+    "assets/serve.py",
+    "scripts/godot_setup.py"
+  ],
+  "synced_at": "2026-12-15T12:59:52Z"
+}

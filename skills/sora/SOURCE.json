@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/video/sora/SKILL.md",
-  "source_commit": "b1939d2282a46329a44961e5f23b553d7c8ac923",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/b1939d2282a46329a44961e5f23b553d7c8ac923/cli-tool/components/skills/video/sora",
+  "source_commit": "2216e28dca9a528864182c138c47919a780d161e",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/2216e28dca9a528864182c138c47919a780d161e/cli-tool/components/skills/video/sora",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "sora",
-  "digest": "39c330b770e2e59b69f52358e88a0f8ff3752b65d66bf7c9f55fc29bdbb81d7b",
+  "digest": "9b94e10b87f7dd40424cd5e3fff8169c9f46d5045467c6de7fe6480f3d362b7f",
   "support_files": [],
-  "synced_at": "2026-12-14T19:57:59Z"
+  "synced_at": "2026-12-15T12:59:57Z"
 }

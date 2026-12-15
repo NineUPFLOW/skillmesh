@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/media/speech/SKILL.md",
-  "source_commit": "b1939d2282a46329a44961e5f23b553d7c8ac923",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/b1939d2282a46329a44961e5f23b553d7c8ac923/cli-tool/components/skills/media/speech",
+  "source_commit": "2216e28dca9a528864182c138c47919a780d161e",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/2216e28dca9a528864182c138c47919a780d161e/cli-tool/components/skills/media/speech",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "speech",
-  "digest": "7ab95a20dde9c78036e13d8d690922861e744b25756bc6f34c267525ea044c55",
+  "digest": "965b0b921a6905cda107f61f55a6be6dc8fdf03737ce100bc7c5fad655b9613f",
   "support_files": [],
-  "synced_at": "2026-12-14T19:58:00Z"
+  "synced_at": "2026-12-15T12:59:57Z"
 }

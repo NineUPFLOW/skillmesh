@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/development/mcp-integration/SKILL.md",
-  "source_commit": "b1939d2282a46329a44961e5f23b553d7c8ac923",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/b1939d2282a46329a44961e5f23b553d7c8ac923/cli-tool/components/skills/development/mcp-integration",
+  "source_commit": "2216e28dca9a528864182c138c47919a780d161e",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/2216e28dca9a528864182c138c47919a780d161e/cli-tool/components/skills/development/mcp-integration",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "MCP Integration",
-  "digest": "576aa5493de3246ce74acdb1379080255f538242fc80060796313c23c1f8caa3",
+  "digest": "f3ce4b1d07fc8086653f13ee436ed968e50b0cc60b1b0cf335c94cfaed96197e",
   "support_files": [],
-  "synced_at": "2026-12-14T19:57:53Z"
+  "synced_at": "2026-12-15T12:59:55Z"
 }

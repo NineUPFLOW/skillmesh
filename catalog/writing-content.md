@@ -2,7 +2,7 @@
 
 > Long-form writing, editing, storytelling, copy and content repurposing.
 
-[Back to the catalog](../README.md) · 107 skills
+[Back to the catalog](../README.md) · 108 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -54,6 +54,7 @@
 | [`bluebook-writing`](../skills/bluebook-writing/SKILL.md) | Write design-reading books and articles in plain language with a two-layer skeleton: a zero-terminology everyday story first, then the professional layer with formal names, mechani | bulk | 62 | MIT |
 | [`renhua`](../skills/renhua/SKILL.md) | Write Chinese social posts and product copy in a real person's voice, removing AI tells. Use for 小红书, X 帖子, 日记, 朋友圈, 产品介绍, 去 AI 味, 说人话. | bulk | 62 | MIT |
 | [`seo-content`](../skills/seo-content/SKILL.md) | Content quality and E-E-A-T analysis with AI citation readiness assessment. Use when user says "content quality", "E-E-A-T", "content analysis", "readability check", "thin content" | bulk | 62 | MIT |
+| [`set-mode`](../skills/set-mode/SKILL.md) | Set the claude-mem observation mode for one project only, by writing its .claude-mem.json. Use when asked to "set mode", "change mode for this project", "use gstack mode", "Gary mo | auto | 62 | Apache-2.0 |
 | [`content-strategy`](../skills/content-strategy/SKILL.md) | Plan a content strategy, topic clusters, editorial roadmap, and content mix for traffic, authority, and lead generation. Use when deciding what to publish, what topics to prioritiz | bulk | 61 | MIT |
 | [`story-bible-continuity`](../skills/story-bible-continuity/SKILL.md) | Deterministic continuity check for long manuscripts against a story bible: name drift, age arithmetic, era anachronisms, unpaid foreshadowing, POV leaks. Use for continuity checks | bulk | 61 | Apache-2.0 |
 | [`tech-writing-proofread`](../skills/tech-writing-proofread/SKILL.md) | Proofreads English technical writing for typos, grammar, punctuation, terminology consistency, jargon, and structure; returns an itemized Original → Suggestion → Reason list withou | bulk | 61 | MIT |

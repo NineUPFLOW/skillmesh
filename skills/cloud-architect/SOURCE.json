@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/development/cloud-architect/SKILL.md",
-  "source_commit": "b1939d2282a46329a44961e5f23b553d7c8ac923",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/b1939d2282a46329a44961e5f23b553d7c8ac923/cli-tool/components/skills/development/cloud-architect",
+  "source_commit": "2216e28dca9a528864182c138c47919a780d161e",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/2216e28dca9a528864182c138c47919a780d161e/cli-tool/components/skills/development/cloud-architect",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "cloud-architect",
-  "digest": "8098d01f07e76b75b01c0dc60b70656096601749c0f1418247b3ec4f4ab3076e",
+  "digest": "ea24b5d93d81e3a8bb8681babd6d46422322f9091b097265580399740071caeb",
   "support_files": [],
-  "synced_at": "2026-12-14T19:57:49Z"
+  "synced_at": "2026-12-15T12:59:51Z"
 }

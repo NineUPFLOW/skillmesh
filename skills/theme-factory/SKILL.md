@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: OpenHands/extensions
   source_path: skills/theme-factory/SKILL.md
-  source_commit: dbc9ea7d5809949c93b4d8eae2fb07fe1bcb981a
-  source_url: "https://github.com/OpenHands/extensions/tree/dbc9ea7d5809949c93b4d8eae2fb07fe1bcb981a/skills/theme-factory"
+  source_commit: a98e22f5b2a75c10cd11ca4191575b3b940974b7
+  source_url: "https://github.com/OpenHands/extensions/tree/a98e22f5b2a75c10cd11ca4191575b3b940974b7/skills/theme-factory"
   upstream_name: theme-factory
   upstream_license: MIT
   attribution: OpenHands
   tier: core
-  synced_at: "2026-12-13T17:24:38Z"
+  synced_at: "2026-12-15T11:59:48Z"
 ---
 
 # Theme Factory Skill

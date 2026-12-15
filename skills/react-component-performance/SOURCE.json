@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/web-development/react-component-performance/SKILL.md",
-  "source_commit": "b1939d2282a46329a44961e5f23b553d7c8ac923",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/b1939d2282a46329a44961e5f23b553d7c8ac923/cli-tool/components/skills/web-development/react-component-performance",
+  "source_commit": "2216e28dca9a528864182c138c47919a780d161e",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/2216e28dca9a528864182c138c47919a780d161e/cli-tool/components/skills/web-development/react-component-performance",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "react-component-performance",
-  "digest": "cd1d74bfbba71b36347aca2f4f61ebd5a5596b21dd513065bea8baf7f060c00c",
+  "digest": "fadc76d7c8e3a57b3e3553b83228227e10c659f7b5ef0308e87d59c2daa45feb",
   "support_files": [],
-  "synced_at": "2026-12-14T19:57:57Z"
+  "synced_at": "2026-12-15T12:59:56Z"
 }

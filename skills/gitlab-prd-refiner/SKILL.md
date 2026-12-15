@@ -8,13 +8,13 @@ metadata:
   origin: upstream
   source: OpenHands/extensions
   source_path: skills/gitlab-prd-refiner/SKILL.md
-  source_commit: dbc9ea7d5809949c93b4d8eae2fb07fe1bcb981a
-  source_url: "https://github.com/OpenHands/extensions/tree/dbc9ea7d5809949c93b4d8eae2fb07fe1bcb981a/skills/gitlab-prd-refiner"
+  source_commit: a98e22f5b2a75c10cd11ca4191575b3b940974b7
+  source_url: "https://github.com/OpenHands/extensions/tree/a98e22f5b2a75c10cd11ca4191575b3b940974b7/skills/gitlab-prd-refiner"
   upstream_name: gitlab-prd-refiner
   upstream_license: MIT
   attribution: OpenHands
   tier: core
-  synced_at: "2026-12-13T17:24:38Z"
+  synced_at: "2026-12-15T11:59:48Z"
   upstream_tags: "{'/gitlab-prd-refiner': 'setup'}"
 ---
 
@@ -22,7 +22,7 @@ metadata:
 
 Choose **GitLab work item refiner** in Automations > Templates. Select GitLab projects, a refinement label, the GitLab API root, and a schedule or event trigger. Connect a GitLab account under Settings > Integrations or add `GITLAB_TOKEN` with `api` scope and permission to read issues and post notes. MCP-only access is not supported by this REST-backed template.
 
-Before selecting Event, ask the user to register a signed GitLab 19.0+ custom webhook source with `event_key_expr: object_kind`, `signature_header: webhook-signature`, `signature_scheme: standard_webhooks`, and `event_id_header: webhook-id`; provide the request in [the MR reviewer README](https://github.com/OpenHands/extensions/blob/dbc9ea7d5809949c93b4d8eae2fb07fe1bcb981a/skills/gitlab-mr-reviewer/README.md#event-trigger-prerequisite-gitlab-190). Ask them to configure **Issue events** on a project or parent group using the returned URL and the same token. Do not register it or ask the user to share the signing token in chat. Check that its source appears in `eventSources`; if GitLab lacks signing tokens or the webhook endpoint is unreachable, offer the schedule instead.
+Before selecting Event, ask the user to register a signed GitLab 19.0+ custom webhook source with `event_key_expr: object_kind`, `signature_header: webhook-signature`, `signature_scheme: standard_webhooks`, and `event_id_header: webhook-id`; provide the request in [the MR reviewer README](https://github.com/OpenHands/extensions/blob/a98e22f5b2a75c10cd11ca4191575b3b940974b7/skills/gitlab-mr-reviewer/README.md#event-trigger-prerequisite-gitlab-190). Ask them to configure **Issue events** on a project or parent group using the returned URL and the same token. Do not register it or ask the user to share the signing token in chat. Check that its source appears in `eventSources`; if GitLab lacks signing tokens or the webhook endpoint is unreachable, offer the schedule instead.
 
 Scheduled runs poll GitLab issue-type work items; event runs target the signed webhook's issue and wait until feedback is posted. The worker reads the issue description and human discussion once per label application, delegates refinement to a conversation, and publishes one note with open questions, recommendations, and gaps. Remove and reapply the label to ask for a new refinement. It does not inspect linked repositories, modify issue fields, or create merge requests. Limit the delegated agent's permissions because issue text is untrusted.
 

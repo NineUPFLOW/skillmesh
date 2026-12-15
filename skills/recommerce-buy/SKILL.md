@@ -6,20 +6,20 @@ metadata:
   origin: upstream
   source: davila7/claude-code-templates
   source_path: cli-tool/components/skills/productivity/recommerce-buy/SKILL.md
-  source_commit: b1939d2282a46329a44961e5f23b553d7c8ac923
-  source_url: "https://github.com/davila7/claude-code-templates/tree/b1939d2282a46329a44961e5f23b553d7c8ac923/cli-tool/components/skills/productivity/recommerce-buy"
+  source_commit: 2216e28dca9a528864182c138c47919a780d161e
+  source_url: "https://github.com/davila7/claude-code-templates/tree/2216e28dca9a528864182c138c47919a780d161e/cli-tool/components/skills/productivity/recommerce-buy"
   upstream_name: recommerce-buy
   upstream_license: MIT
   attribution: davila7
   tier: community
-  synced_at: "2026-12-14T18:58:09Z"
+  synced_at: "2026-12-15T11:59:54Z"
 ---
 
 # Recommerce Buy
 
 Find a usable solution, not merely a cheap listing. Recommend the strongest options supported by the available evidence, including keeping an existing item or buying nothing when that better meets the need. This is a review draft of a general decision workflow; the initial category exercises concern cordless drills, not validated expertise across every product category.
 
-With live search tools, read [the discovery guide](https://github.com/davila7/claude-code-templates/blob/b1939d2282a46329a44961e5f23b553d7c8ac923/cli-tool/components/skills/productivity/recommerce-buy/references/discovery.md). With supplied listings, assess those directly without implying a wider search. This skill is self-contained: neither Budna nor a sibling skill is required. If no listing access is available, give useful search criteria and ask for candidate evidence; never invent available stock or pretend to have fetched a link or inspected an image.
+With live search tools, read [the discovery guide](https://github.com/davila7/claude-code-templates/blob/2216e28dca9a528864182c138c47919a780d161e/cli-tool/components/skills/productivity/recommerce-buy/references/discovery.md). With supplied listings, assess those directly without implying a wider search. This skill is self-contained: neither Budna nor a sibling skill is required. If no listing access is available, give useful search criteria and ask for candidate evidence; never invent available stock or pretend to have fetched a link or inspected an image.
 
 ## Establish what must work
 

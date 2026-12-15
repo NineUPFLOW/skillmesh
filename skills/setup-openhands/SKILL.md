@@ -7,13 +7,13 @@ metadata:
   origin: upstream
   source: OpenHands/extensions
   source_path: plugins/onboarding/skills/setup-openhands/SKILL.md
-  source_commit: dbc9ea7d5809949c93b4d8eae2fb07fe1bcb981a
-  source_url: "https://github.com/OpenHands/extensions/tree/dbc9ea7d5809949c93b4d8eae2fb07fe1bcb981a/plugins/onboarding/skills/setup-openhands"
+  source_commit: a98e22f5b2a75c10cd11ca4191575b3b940974b7
+  source_url: "https://github.com/OpenHands/extensions/tree/a98e22f5b2a75c10cd11ca4191575b3b940974b7/plugins/onboarding/skills/setup-openhands"
   upstream_name: setup-openhands
   upstream_license: MIT
   attribution: OpenHands
   tier: core
-  synced_at: "2026-12-13T17:24:38Z"
+  synced_at: "2026-12-15T11:59:48Z"
   upstream_tags: setup-openhands, set up openhands, configure openhands for this repo
 ---
 

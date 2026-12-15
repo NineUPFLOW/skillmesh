@@ -8,13 +8,13 @@ metadata:
   origin: upstream
   source: davila7/claude-code-templates
   source_path: cli-tool/components/skills/ai-research/evaluation-nemo-evaluator/SKILL.md
-  source_commit: b1939d2282a46329a44961e5f23b553d7c8ac923
-  source_url: "https://github.com/davila7/claude-code-templates/tree/b1939d2282a46329a44961e5f23b553d7c8ac923/cli-tool/components/skills/ai-research/evaluation-nemo-evaluator"
+  source_commit: 2216e28dca9a528864182c138c47919a780d161e
+  source_url: "https://github.com/davila7/claude-code-templates/tree/2216e28dca9a528864182c138c47919a780d161e/cli-tool/components/skills/ai-research/evaluation-nemo-evaluator"
   upstream_name: evaluation-nemo-evaluator
   upstream_license: MIT
   attribution: davila7
   tier: community
-  synced_at: "2026-12-14T18:58:09Z"
+  synced_at: "2026-12-15T11:59:54Z"
   upstream_tags: Evaluation, NeMo, NVIDIA, Benchmarking, MMLU, HumanEval, Multi-Backend, Slurm, Docker, Reproducible, Enterprise
 ---
 
@@ -484,10 +484,10 @@ result = evaluate(eval_cfg=eval_config, target_cfg=target_config)
 
 ## Advanced Topics
 
-**Multi-backend execution**: See [references/execution-backends.md](https://github.com/davila7/claude-code-templates/blob/b1939d2282a46329a44961e5f23b553d7c8ac923/cli-tool/components/skills/ai-research/evaluation-nemo-evaluator/references/execution-backends.md)
-**Configuration deep-dive**: See [references/configuration.md](https://github.com/davila7/claude-code-templates/blob/b1939d2282a46329a44961e5f23b553d7c8ac923/cli-tool/components/skills/ai-research/evaluation-nemo-evaluator/references/configuration.md)
-**Adapter and interceptor system**: See [references/adapter-system.md](https://github.com/davila7/claude-code-templates/blob/b1939d2282a46329a44961e5f23b553d7c8ac923/cli-tool/components/skills/ai-research/evaluation-nemo-evaluator/references/adapter-system.md)
-**Custom benchmark integration**: See [references/custom-benchmarks.md](https://github.com/davila7/claude-code-templates/blob/b1939d2282a46329a44961e5f23b553d7c8ac923/cli-tool/components/skills/ai-research/evaluation-nemo-evaluator/references/custom-benchmarks.md)
+**Multi-backend execution**: See [references/execution-backends.md](https://github.com/davila7/claude-code-templates/blob/2216e28dca9a528864182c138c47919a780d161e/cli-tool/components/skills/ai-research/evaluation-nemo-evaluator/references/execution-backends.md)
+**Configuration deep-dive**: See [references/configuration.md](https://github.com/davila7/claude-code-templates/blob/2216e28dca9a528864182c138c47919a780d161e/cli-tool/components/skills/ai-research/evaluation-nemo-evaluator/references/configuration.md)
+**Adapter and interceptor system**: See [references/adapter-system.md](https://github.com/davila7/claude-code-templates/blob/2216e28dca9a528864182c138c47919a780d161e/cli-tool/components/skills/ai-research/evaluation-nemo-evaluator/references/adapter-system.md)
+**Custom benchmark integration**: See [references/custom-benchmarks.md](https://github.com/davila7/claude-code-templates/blob/2216e28dca9a528864182c138c47919a780d161e/cli-tool/components/skills/ai-research/evaluation-nemo-evaluator/references/custom-benchmarks.md)
 
 ## Requirements
 

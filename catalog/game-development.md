@@ -2,12 +2,13 @@
 
 > Gameplay systems, engines, level design, shaders and game art pipelines.
 
-[Back to the catalog](../README.md) · 12 skills
+[Back to the catalog](../README.md) · 13 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
 | [`godot-gdscript-patterns`](../skills/godot-gdscript-patterns/SKILL.md) | Master Godot 4 GDScript patterns including signals, scenes, state machines, and optimization. Use when building Godot games, implementing game systems, or learning GDScript best pr | core | 88 | MIT |
 | [`unity-ecs-patterns`](../skills/unity-ecs-patterns/SKILL.md) | Master Unity ECS (Entity Component System) with DOTS, Jobs, and Burst for high-performance game development. Use when building data-oriented games, optimizing performance, or worki | core | 87 | MIT |
+| [`game-dev`](../skills/game-dev/SKILL.md) | Build or change a browser game that the user plays in the Agent Canvas Game tab or the Game Studio page - a Godot 4 game in godot/, exported for the web into game/ and served on po | core | 81 | MIT |
 | [`develop-web-game`](../skills/develop-web-game/SKILL.md) | Use when Codex is building or iterating on a web game (HTML/JS) and needs a reliable development + testing loop: implement small changes, run a Playwright-based test script with sh | community | 75 | MIT |
 | [`game-changing-features`](../skills/game-changing-features/SKILL.md) | Find 10x product opportunities and high-leverage improvements. Use when user wants strategic product thinking, mentions '10x', wants to find high-impact features, or says 'what wou | community | 71 | MIT |
 | [`game-development`](../skills/game-development/SKILL.md) | Use when building, fixing or tuning any video game. Invoke it before writing or changing game code (game loop, movement, physics, input, enemies, levels), in any engine (Godot, Uni | community | 71 | MIT |
