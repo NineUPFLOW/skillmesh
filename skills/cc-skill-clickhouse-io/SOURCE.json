@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/development/cc-skill-clickhouse-io/SKILL.md",
-  "source_commit": "2216e28dca9a528864182c138c47919a780d161e",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/2216e28dca9a528864182c138c47919a780d161e/cli-tool/components/skills/development/cc-skill-clickhouse-io",
+  "source_commit": "ad71aa3de688c16d1bb6a411bb64c7b02f40173f",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/ad71aa3de688c16d1bb6a411bb64c7b02f40173f/cli-tool/components/skills/development/cc-skill-clickhouse-io",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "cc-skill-clickhouse-io",
-  "digest": "2147c92b6b964984aa0a962737d965687f4885778beee0aa2b564b75675eb2a0",
+  "digest": "9081d98639fecf113250e9d510a2f612c7a42ae9c8297976b1e21fa81c78fd94",
   "support_files": [],
-  "synced_at": "2026-12-15T12:59:51Z"
+  "synced_at": "2026-12-15T22:17:26Z"
 }

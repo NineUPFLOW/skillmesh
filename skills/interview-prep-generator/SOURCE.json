@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/career/interview-prep-generator/SKILL.md",
-  "source_commit": "2216e28dca9a528864182c138c47919a780d161e",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/2216e28dca9a528864182c138c47919a780d161e/cli-tool/components/skills/career/interview-prep-generator",
+  "source_commit": "ad71aa3de688c16d1bb6a411bb64c7b02f40173f",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/ad71aa3de688c16d1bb6a411bb64c7b02f40173f/cli-tool/components/skills/career/interview-prep-generator",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "interview-prep-generator",
-  "digest": "6afea7a11663395a5a8a89068abbdc6396ab27fd4752ca609a45595dcbd5f035",
+  "digest": "8c16162003e513207ed6f54369c36965be22450cf63102ae3e2d4e76df40c151",
   "support_files": [],
-  "synced_at": "2026-12-15T12:59:54Z"
+  "synced_at": "2026-12-15T22:17:26Z"
 }

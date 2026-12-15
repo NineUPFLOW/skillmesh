@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/ai-research/llm-app-patterns/SKILL.md",
-  "source_commit": "2216e28dca9a528864182c138c47919a780d161e",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/2216e28dca9a528864182c138c47919a780d161e/cli-tool/components/skills/ai-research/llm-app-patterns",
+  "source_commit": "ad71aa3de688c16d1bb6a411bb64c7b02f40173f",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/ad71aa3de688c16d1bb6a411bb64c7b02f40173f/cli-tool/components/skills/ai-research/llm-app-patterns",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "llm-app-patterns",
-  "digest": "5167444c8494c98bd96b0a67191780ccf524deb5a926de3b17c0e9896442c0b2",
+  "digest": "c57119387f0f521103dd5df06d3bbb7b3fe2198f0dabc507f4416b7a4fe28b2e",
   "support_files": [],
-  "synced_at": "2026-12-15T12:59:55Z"
+  "synced_at": "2026-12-15T22:17:26Z"
 }

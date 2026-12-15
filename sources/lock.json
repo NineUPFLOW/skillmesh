@@ -3,7 +3,7 @@
     "repo": "addyosmani/agent-skills",
     "commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
     "skills": 1,
-    "synced_at": "2026-12-14T21:57:49Z"
+    "synced_at": "2026-12-15T22:16:06Z"
   },
   "agentic-awesome-skills": {
     "repo": "sickn33/agentic-awesome-skills",
@@ -15,13 +15,13 @@
     "repo": "anthropics/skills",
     "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
     "skills": 15,
-    "synced_at": "2026-12-15T11:59:48Z"
+    "synced_at": "2026-12-15T21:17:32Z"
   },
   "claude-code-templates": {
     "repo": "davila7/claude-code-templates",
-    "commit": "2216e28dca9a528864182c138c47919a780d161e",
+    "commit": "ad71aa3de688c16d1bb6a411bb64c7b02f40173f",
     "skills": 837,
-    "synced_at": "2026-12-15T11:59:50Z"
+    "synced_at": "2026-12-15T21:17:35Z"
   },
   "dietrichgebert-ponytail": {
     "repo": "DietrichGebert/ponytail",
@@ -45,30 +45,30 @@
     "repo": "OpenHands/extensions",
     "commit": "a98e22f5b2a75c10cd11ca4191575b3b940974b7",
     "skills": 93,
-    "synced_at": "2026-12-15T11:59:47Z"
+    "synced_at": "2026-12-15T21:17:31Z"
   },
   "pbakaus-impeccable": {
     "repo": "pbakaus/impeccable",
-    "commit": "0e59f0d53ab23f4ae26b6ff80d42c0ca6ec5efca",
+    "commit": "04ece43ee66a3f8af5c7d4ddb409767d827ccbfe",
     "skills": 1,
-    "synced_at": "2026-12-15T12:58:51Z"
+    "synced_at": "2026-12-15T22:17:22Z"
   },
   "superpowers": {
     "repo": "obra/superpowers",
     "commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
     "skills": 15,
-    "synced_at": "2026-12-15T11:59:49Z"
+    "synced_at": "2026-12-15T21:17:33Z"
   },
   "thedotmack-claude-mem": {
     "repo": "thedotmack/claude-mem",
-    "commit": "35fbcb5b549e0c0585e4ec538f38f67eeef093e1",
+    "commit": "6b29389f5c6bf09f21c5936f7d3294327913c278",
     "skills": 37,
-    "synced_at": "2026-12-15T12:59:48Z"
+    "synced_at": "2026-12-15T22:17:23Z"
   },
   "wshobson": {
     "repo": "wshobson/agents",
     "commit": "ec7a90c03fcb6a453bf79e14de611b23d04c1c53",
     "skills": 186,
-    "synced_at": "2026-12-15T11:59:49Z"
+    "synced_at": "2026-12-15T21:17:34Z"
   }
 }

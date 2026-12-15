@@ -1,32 +1,26 @@
 ---
 name: "2026"
-description: Generate and open a personal Claude-Mem 2026 Year in Review from locally saved memories when the user requests their 2026 recap or invokes /2026. For personal reviews only.
+description: Open my private Claude-Mem 2026 Year in Review. Only for an explicit personal recap request or /2026.
 license: Apache-2.0
 metadata:
   origin: upstream
   source: thedotmack/claude-mem
-  source_path: plugin/skills/2026/SKILL.md
-  source_commit: 35fbcb5b549e0c0585e4ec538f38f67eeef093e1
-  source_url: "https://github.com/thedotmack/claude-mem/tree/35fbcb5b549e0c0585e4ec538f38f67eeef093e1/plugin/skills/2026"
+  source_path: claude-mem-cursor/skills/2026/SKILL.md
+  source_commit: 6b29389f5c6bf09f21c5936f7d3294327913c278
+  source_url: "https://github.com/thedotmack/claude-mem/tree/6b29389f5c6bf09f21c5936f7d3294327913c278/claude-mem-cursor/skills/2026"
   upstream_name: "2026"
   upstream_license: Apache-2.0
   attribution: thedotmack
   tier: auto
-  synced_at: "2026-12-15T12:59:49Z"
+  synced_at: "2026-12-15T22:17:26Z"
 ---
 
-# Claude-Mem 2026: Year in Review
+# Claude-Mem 2026
 
-If another Claude Code skill uses the same name, `/claude-mem:2026` opens this one.
-
-Generate the review only when the person asks for their own 2026 recap. Run this local renderer once. By default it uses aggregate data only.
+Only run on the requesting person's own computer, in a private, local session. In a shared chat, remote agent, container, or if the location is unclear, just give the person this command to run in Terminal where their Claude-Mem history lives.
 
 ```sh
-node "${CLAUDE_SKILL_DIR}/scripts/open.cjs"
+npx claude-mem@latest 2026
 ```
 
-Use the absolute directory containing this SKILL.md if the host does not substitute the skill directory. If the person explicitly requests a private review with saved titles, append the literal flag `--with-titles` and tell them that titles are embedded in the local HTML. Never interpolate free-form arguments into shell commands. The renderer handles the private report, local launch, and empty history.
-
-Relay the short status and clickable local file link from the renderer. If the terminal can't open a browser, keep the link. On failure, report the specific recovery message and stop. Never open the file yourself, query memories in chat, invent unavailable stats, or upload anything. The recap plays automatically and stops on three shareable cards. Reduced motion opens directly to the cards. The person can preview each card and share or save a separate PNG inside the review.
-
-The closing screen offers optional Cloud Sync steps after the full local recap. The website checks account access. Opening it never proves a trial started or a memory synced. After a person connects, they can rerun `/2026` to check for a past sync receipt on this computer. The recap and cards always work without an account. Leave sign-in, trial confirmation and setup to the person. Never initiate a trial, run the installer, check billing or connect a device on the strength of a recap request. Never ask for credentials.
+Use that exact command once with no extra arguments. npm may ask to download the CLI. The review is generated locally, plays in the browser and ends with shareable cards. Pass along only the status and local link or recovery message. Never read the report, post it, upload it, query memories in chat, or start a trial. Only the person can choose to share a PNG or connect Cloud Sync.

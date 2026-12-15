@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/development/laravel-expert/SKILL.md",
-  "source_commit": "2216e28dca9a528864182c138c47919a780d161e",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/2216e28dca9a528864182c138c47919a780d161e/cli-tool/components/skills/development/laravel-expert",
+  "source_commit": "ad71aa3de688c16d1bb6a411bb64c7b02f40173f",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/ad71aa3de688c16d1bb6a411bb64c7b02f40173f/cli-tool/components/skills/development/laravel-expert",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "laravel-expert",
-  "digest": "03c1c3d9f8c6f9b2d0aef3dab829356980a4e6db9a506f09fcb3e2d8da0618ec",
+  "digest": "4d755a8729d7ddfa6f07c85ea23b83b89d3ca7b81ee40a92dbf2cb4d0a25893b",
   "support_files": [],
-  "synced_at": "2026-12-15T12:59:54Z"
+  "synced_at": "2026-12-15T22:17:26Z"
 }

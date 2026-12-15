@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/development/powershell-windows/SKILL.md",
-  "source_commit": "2216e28dca9a528864182c138c47919a780d161e",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/2216e28dca9a528864182c138c47919a780d161e/cli-tool/components/skills/development/powershell-windows",
+  "source_commit": "ad71aa3de688c16d1bb6a411bb64c7b02f40173f",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/ad71aa3de688c16d1bb6a411bb64c7b02f40173f/cli-tool/components/skills/development/powershell-windows",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "powershell-windows",
-  "digest": "ce217a66a5e69685c3d2d3e6c3b0f3fb0ef28434b40e4a74f8ba6f3fc7c778ae",
+  "digest": "d6fede2a695c69294c83955b0c7f2a93177f7d8ee87d8c0393a616738ca127d1",
   "support_files": [],
-  "synced_at": "2026-12-15T12:59:56Z"
+  "synced_at": "2026-12-15T22:17:26Z"
 }

@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/creative-design/diagrammer/SKILL.md",
-  "source_commit": "2216e28dca9a528864182c138c47919a780d161e",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/2216e28dca9a528864182c138c47919a780d161e/cli-tool/components/skills/creative-design/diagrammer",
+  "source_commit": "ad71aa3de688c16d1bb6a411bb64c7b02f40173f",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/ad71aa3de688c16d1bb6a411bb64c7b02f40173f/cli-tool/components/skills/creative-design/diagrammer",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "diagrammer",
-  "digest": "15ffea7df9601a339041fd531a5aad0d6f6f00284a748d96bca073f89451572f",
+  "digest": "2e19d95ea99d55d591f916c36ee340ad0d41fc21b8d9ef26d5a79f1a3168edd2",
   "support_files": [],
-  "synced_at": "2026-12-15T12:59:52Z"
+  "synced_at": "2026-12-15T22:17:26Z"
 }

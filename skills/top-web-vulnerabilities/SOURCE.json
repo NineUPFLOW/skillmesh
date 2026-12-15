@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/security/top-web-vulnerabilities/SKILL.md",
-  "source_commit": "2216e28dca9a528864182c138c47919a780d161e",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/2216e28dca9a528864182c138c47919a780d161e/cli-tool/components/skills/security/top-web-vulnerabilities",
+  "source_commit": "ad71aa3de688c16d1bb6a411bb64c7b02f40173f",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/ad71aa3de688c16d1bb6a411bb64c7b02f40173f/cli-tool/components/skills/security/top-web-vulnerabilities",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "top-web-vulnerabilities",
-  "digest": "97cfb4a1d95f3dcf2da4a791e7ad6397f646cf09a1a46adb5ac96e0f987c149e",
+  "digest": "e05d68aaf2770cc8a955238ce82eae651c70513dbcc0fd6c124fedd56cb4f779",
   "support_files": [],
-  "synced_at": "2026-12-15T12:59:58Z"
+  "synced_at": "2026-12-15T22:17:26Z"
 }

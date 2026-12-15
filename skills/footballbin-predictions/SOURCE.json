@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/sports/footballbin-predictions/SKILL.md",
-  "source_commit": "2216e28dca9a528864182c138c47919a780d161e",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/2216e28dca9a528864182c138c47919a780d161e/cli-tool/components/skills/sports/footballbin-predictions",
+  "source_commit": "ad71aa3de688c16d1bb6a411bb64c7b02f40173f",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/ad71aa3de688c16d1bb6a411bb64c7b02f40173f/cli-tool/components/skills/sports/footballbin-predictions",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "footballbin-predictions",
-  "digest": "d824967a6e54174ce7162d2342fdaa6e3ce4504b13effc0770957484aa73f526",
+  "digest": "e396f574f0c7278a1c53801a5fd3f9bb90d8938d7561148f284130109a64acff",
   "support_files": [],
-  "synced_at": "2026-12-15T12:59:52Z"
+  "synced_at": "2026-12-15T22:17:26Z"
 }

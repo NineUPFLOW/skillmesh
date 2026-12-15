@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/scientific/deepchem/SKILL.md",
-  "source_commit": "2216e28dca9a528864182c138c47919a780d161e",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/2216e28dca9a528864182c138c47919a780d161e/cli-tool/components/skills/scientific/deepchem",
+  "source_commit": "ad71aa3de688c16d1bb6a411bb64c7b02f40173f",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/ad71aa3de688c16d1bb6a411bb64c7b02f40173f/cli-tool/components/skills/scientific/deepchem",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "deepchem",
-  "digest": "30421c62ca5ee9f37117c567ecd356d185977914da832083eb8a567d76a40bac",
+  "digest": "ec3e5b8d9e421636f0bfce1010b0fa075e03f72837e8e52e58d9454cb5b20669",
   "support_files": [],
-  "synced_at": "2026-12-15T12:59:51Z"
+  "synced_at": "2026-12-15T22:17:26Z"
 }

@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/career/academic-cv-builder/SKILL.md",
-  "source_commit": "2216e28dca9a528864182c138c47919a780d161e",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/2216e28dca9a528864182c138c47919a780d161e/cli-tool/components/skills/career/academic-cv-builder",
+  "source_commit": "ad71aa3de688c16d1bb6a411bb64c7b02f40173f",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/ad71aa3de688c16d1bb6a411bb64c7b02f40173f/cli-tool/components/skills/career/academic-cv-builder",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "academic-cv-builder",
-  "digest": "ab719987a1f26467d3bcb196b6bb333349c48ec835599991fc4f2c9951e8fa47",
+  "digest": "d0ce01577c17c000e4e4276c77cceda5f69d8cdfae62f36737bd5e6af23ebd28",
   "support_files": [],
-  "synced_at": "2026-12-15T12:59:49Z"
+  "synced_at": "2026-12-15T22:17:26Z"
 }

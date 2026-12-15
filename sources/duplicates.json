@@ -1,6 +1,30 @@
 {
-  "generated_at": "2026-12-15T12:59:58Z",
+  "generated_at": "2026-12-15T22:17:26Z",
   "duplicates": [
+    {
+      "slug": "2026",
+      "kept": "thedotmack/claude-mem:claude-mem-cursor/skills/2026/SKILL.md",
+      "dropped": "thedotmack/claude-mem:claude-mem-grok-bot/skills/2026/SKILL.md",
+      "same_content": false
+    },
+    {
+      "slug": "2026",
+      "kept": "thedotmack/claude-mem:claude-mem-cursor/skills/2026/SKILL.md",
+      "dropped": "thedotmack/claude-mem:cowork/skills/2026/SKILL.md",
+      "same_content": false
+    },
+    {
+      "slug": "2026",
+      "kept": "thedotmack/claude-mem:claude-mem-cursor/skills/2026/SKILL.md",
+      "dropped": "thedotmack/claude-mem:openclaw/skills/2026/SKILL.md",
+      "same_content": false
+    },
+    {
+      "slug": "2026",
+      "kept": "thedotmack/claude-mem:claude-mem-cursor/skills/2026/SKILL.md",
+      "dropped": "thedotmack/claude-mem:plugin/skills/2026/SKILL.md",
+      "same_content": false
+    },
     {
       "slug": "academy-guide",
       "kept": "anthropic:academy-guide",
