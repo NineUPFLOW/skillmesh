@@ -4,13 +4,13 @@
   "source_id": "paperclipai-paperclip",
   "source": "paperclipai/paperclip",
   "source_path": ".agents/skills/setup-code-maintenance-bot/SKILL.md",
-  "source_commit": "e2942d186ff68f9e830c3652d5be8275fa69b2fd",
-  "source_url": "https://github.com/paperclipai/paperclip/tree/e2942d186ff68f9e830c3652d5be8275fa69b2fd/.agents/skills/setup-code-maintenance-bot",
+  "source_commit": "2a8a9ff6e6b1a93274ad7be0cab5fd91ca837021",
+  "source_url": "https://github.com/paperclipai/paperclip/tree/2a8a9ff6e6b1a93274ad7be0cab5fd91ca837021/.agents/skills/setup-code-maintenance-bot",
   "license": "MIT",
   "attribution": "paperclipai",
   "tier": "auto",
   "upstream_name": "setup-code-maintenance-bot",
-  "digest": "22e21266c002360e83cfe71a60484da9352e9f8ad319203d66a3bebeaa8a4491",
+  "digest": "8c8e19ef3f70b6c6fc88a225e8a1f4e23d256bac490c3cc7be65bcebeb6c4645",
   "support_files": [],
-  "synced_at": "2026-12-16T22:17:27Z"
+  "synced_at": "2026-12-16T23:17:30Z"
 }

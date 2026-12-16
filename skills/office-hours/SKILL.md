@@ -18,13 +18,13 @@ metadata:
   origin: upstream
   source: garrytan/gstack
   source_path: office-hours/SKILL.md
-  source_commit: 694b1771f249b2a0777e42cd5afa33276bb21118
-  source_url: "https://github.com/garrytan/gstack/tree/694b1771f249b2a0777e42cd5afa33276bb21118/office-hours"
+  source_commit: 20ec57dae0b91ae475d76960987983892fa0689d
+  source_url: "https://github.com/garrytan/gstack/tree/20ec57dae0b91ae475d76960987983892fa0689d/office-hours"
   upstream_name: office-hours
   upstream_license: MIT
   attribution: garrytan
   tier: auto
-  synced_at: "2026-12-15T23:27:35Z"
+  synced_at: "2026-12-16T23:17:23Z"
   upstream_tags: is this worth building, help me think through, office hours
 ---
 

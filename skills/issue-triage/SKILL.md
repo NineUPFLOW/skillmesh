@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: paperclipai/paperclip
   source_path: packages/skills-catalog/catalog/bundled/paperclip-operations/issue-triage/SKILL.md
-  source_commit: e2942d186ff68f9e830c3652d5be8275fa69b2fd
-  source_url: "https://github.com/paperclipai/paperclip/tree/e2942d186ff68f9e830c3652d5be8275fa69b2fd/packages/skills-catalog/catalog/bundled/paperclip-operations/issue-triage"
+  source_commit: 2a8a9ff6e6b1a93274ad7be0cab5fd91ca837021
+  source_url: "https://github.com/paperclipai/paperclip/tree/2a8a9ff6e6b1a93274ad7be0cab5fd91ca837021/packages/skills-catalog/catalog/bundled/paperclip-operations/issue-triage"
   upstream_name: issue-triage
   upstream_license: MIT
   attribution: paperclipai
   tier: auto
-  synced_at: "2026-12-16T22:17:25Z"
+  synced_at: "2026-12-16T23:17:29Z"
   upstream_tags: paperclip, triage, inbox, workflow
 ---
 

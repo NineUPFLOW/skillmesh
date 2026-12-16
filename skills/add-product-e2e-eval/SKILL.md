@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: paperclipai/paperclip
   source_path: ".agents/skills/add-product-e2e-eval/SKILL.md"
-  source_commit: e2942d186ff68f9e830c3652d5be8275fa69b2fd
-  source_url: "https://github.com/paperclipai/paperclip/tree/e2942d186ff68f9e830c3652d5be8275fa69b2fd/.agents/skills/add-product-e2e-eval"
+  source_commit: 2a8a9ff6e6b1a93274ad7be0cab5fd91ca837021
+  source_url: "https://github.com/paperclipai/paperclip/tree/2a8a9ff6e6b1a93274ad7be0cab5fd91ca837021/.agents/skills/add-product-e2e-eval"
   upstream_name: add-product-e2e-eval
   upstream_license: MIT
   attribution: paperclipai
   tier: auto
-  synced_at: "2026-12-16T22:17:25Z"
+  synced_at: "2026-12-16T23:17:29Z"
 ---
 
 # Add a Product E2E Eval
@@ -21,7 +21,7 @@ Use this skill for **Product E2E Evals**: real Chromium, Paperclip server,
 database, runner, provider, and optionally Daytona. Everyday Workflows are in
 this family even when their packaged results are imported into Evalbook. Runner
 protocol cases against the mock control plane belong in
-[add-runner-eval](https://github.com/paperclipai/paperclip/blob/e2942d186ff68f9e830c3652d5be8275fa69b2fd/.agents/skills/add-runner-eval/SKILL.md).
+[add-runner-eval](https://github.com/paperclipai/paperclip/blob/2a8a9ff6e6b1a93274ad7be0cab5fd91ca837021/.agents/skills/add-runner-eval/SKILL.md).
 
 Locate the repository using `PAPERCLIP_ROOT` when supplied, or
 `git rev-parse --show-toplevel` from a checkout. From outside Git, inspect

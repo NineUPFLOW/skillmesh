@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: paperclipai/paperclip
   source_path: ".agents/skills/create-issue-interaction-ui/SKILL.md"
-  source_commit: e2942d186ff68f9e830c3652d5be8275fa69b2fd
-  source_url: "https://github.com/paperclipai/paperclip/tree/e2942d186ff68f9e830c3652d5be8275fa69b2fd/.agents/skills/create-issue-interaction-ui"
+  source_commit: 2a8a9ff6e6b1a93274ad7be0cab5fd91ca837021
+  source_url: "https://github.com/paperclipai/paperclip/tree/2a8a9ff6e6b1a93274ad7be0cab5fd91ca837021/.agents/skills/create-issue-interaction-ui"
   upstream_name: create-issue-interaction-ui
   upstream_license: MIT
   attribution: paperclipai
   tier: auto
-  synced_at: "2026-12-16T22:17:25Z"
+  synced_at: "2026-12-16T23:17:29Z"
 ---
 
 # Create a new issue-thread interaction UI (Developer/maintainer skill)
@@ -83,7 +83,7 @@ git show --stat 4d5322c82
 ```
 
 The plan it implemented is preserved as an issue document on
-[PAP-10415](https://github.com/paperclipai/paperclip/blob/e2942d186ff68f9e830c3652d5be8275fa69b2fd//PAP/issues/PAP-10415#document-plan). Use it as the template for
+[PAP-10415](https://github.com/paperclipai/paperclip/blob/2a8a9ff6e6b1a93274ad7be0cab5fd91ca837021//PAP/issues/PAP-10415#document-plan). Use it as the template for
 your own plan document if you are running this work through Paperclip itself.
 
 ## Order of operations
@@ -198,7 +198,7 @@ UI invariants:
 
 ### 3a. Channel questions and review cards
 
-Read the [chat channel connector contract](https://github.com/paperclipai/paperclip/blob/e2942d186ff68f9e830c3652d5be8275fa69b2fd/doc/connections/CONNECTOR-PLAYBOOK.md#chat-channel-connectors).
+Read the [chat channel connector contract](https://github.com/paperclipai/paperclip/blob/2a8a9ff6e6b1a93274ad7be0cab5fd91ca837021/doc/connections/CONNECTOR-PLAYBOOK.md#chat-channel-connectors).
 Every new kind or changed form needs a usable path through each supported
 conversation channel: complete safe question/context plus native response controls
 or an explicit link to the authorized Paperclip surface. Include runtime/composer

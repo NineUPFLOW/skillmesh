@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: garrytan/gstack
   source_path: capy/skill/gstack/SKILL.md
-  source_commit: 694b1771f249b2a0777e42cd5afa33276bb21118
-  source_url: "https://github.com/garrytan/gstack/tree/694b1771f249b2a0777e42cd5afa33276bb21118/capy/skill/gstack"
+  source_commit: 20ec57dae0b91ae475d76960987983892fa0689d
+  source_url: "https://github.com/garrytan/gstack/tree/20ec57dae0b91ae475d76960987983892fa0689d/capy/skill/gstack"
   upstream_name: gstack
   upstream_license: MIT
   attribution: garrytan
   tier: auto
-  synced_at: "2026-12-15T23:27:35Z"
+  synced_at: "2026-12-16T23:17:23Z"
 ---
 
 # gstack for Capy and Claude Code
