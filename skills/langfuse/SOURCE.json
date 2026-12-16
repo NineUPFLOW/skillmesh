@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/ai-research/langfuse/SKILL.md",
-  "source_commit": "ad71aa3de688c16d1bb6a411bb64c7b02f40173f",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/ad71aa3de688c16d1bb6a411bb64c7b02f40173f/cli-tool/components/skills/ai-research/langfuse",
+  "source_commit": "445968c7cba5ac5517dee4991b05f5a477c26e8a",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/445968c7cba5ac5517dee4991b05f5a477c26e8a/cli-tool/components/skills/ai-research/langfuse",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "langfuse",
-  "digest": "ae7bbc8dca6bb1500138e76e7da678474de9577fd4bc9377543a9e8325a63360",
+  "digest": "037fae8e4683b264bd241647324803388e06963c618f9be17e0e4312acd10241",
   "support_files": [],
-  "synced_at": "2026-12-15T22:17:26Z"
+  "synced_at": "2026-12-16T01:17:32Z"
 }

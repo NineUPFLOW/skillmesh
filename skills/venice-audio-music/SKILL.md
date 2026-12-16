@@ -1,0 +1,46 @@
+---
+name: venice-audio-music
+description: Music generation queueing, retrieval, and completion endpoints via Venice.ai. Suited for jingles, background loops, and prototype scoring.
+license: Apache-2.0
+triggers: [venice music, music gen, jingle, background loop, score]
+metadata:
+  origin: upstream
+  source: nexu-io/open-design
+  source_path: skills/venice-audio-music/SKILL.md
+  source_commit: a23b2a34d55db8ffc1159d877993c630c1f55f5f
+  source_url: "https://github.com/nexu-io/open-design/tree/a23b2a34d55db8ffc1159d877993c630c1f55f5f/skills/venice-audio-music"
+  upstream_name: venice-audio-music
+  upstream_license: Apache-2.0
+  attribution: nexu-io
+  tier: auto
+  synced_at: "2026-12-16T01:17:31Z"
+  upstream_tags: venice music, music gen, jingle, background loop, score
+---
+
+# venice-audio-music
+
+> Curated from the Venice.ai team.
+
+## What it does
+
+Music generation queueing, retrieval, and completion endpoints via Venice.ai. Suited for jingles, background loops, and prototype scoring.
+
+## Source
+
+- Upstream: https://github.com/veniceai/skills
+- Category: `audio-music`
+
+## How to use
+
+This catalogue entry advertises the skill in OpenDesign so the agent
+discovers it during planning. To run the full upstream workflow with
+its original assets, scripts, and references, install the upstream
+bundle into your active agent's skills directory:
+
+```bash
+# Inspect the upstream README for exact paths
+open https://github.com/veniceai/skills
+```
+
+Then ask the agent to invoke this skill by name (`venice-audio-music`) or with
+one of the trigger phrases listed in this skill's frontmatter.

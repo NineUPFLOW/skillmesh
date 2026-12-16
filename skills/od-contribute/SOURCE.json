@@ -1,0 +1,16 @@
+{
+  "id": "od-contribute",
+  "origin": "upstream",
+  "source_id": "nexu-io-open-design",
+  "source": "nexu-io/open-design",
+  "source_path": ".claude/skills/od-contribute/SKILL.md",
+  "source_commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
+  "source_url": "https://github.com/nexu-io/open-design/tree/a23b2a34d55db8ffc1159d877993c630c1f55f5f/.claude/skills/od-contribute",
+  "license": "Apache-2.0",
+  "attribution": "nexu-io",
+  "tier": "auto",
+  "upstream_name": "od-contribute",
+  "digest": "57c4c65930f97dc2789f82e7883699b116d2a4b6067fa04bff163beaf3c34e71",
+  "support_files": [],
+  "synced_at": "2026-12-16T01:17:32Z"
+}

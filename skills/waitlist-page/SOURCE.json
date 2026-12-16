@@ -1,0 +1,16 @@
+{
+  "id": "waitlist-page",
+  "origin": "upstream",
+  "source_id": "nexu-io-open-design",
+  "source": "nexu-io/open-design",
+  "source_path": "design-templates/waitlist-page/SKILL.md",
+  "source_commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
+  "source_url": "https://github.com/nexu-io/open-design/tree/a23b2a34d55db8ffc1159d877993c630c1f55f5f/design-templates/waitlist-page",
+  "license": "Apache-2.0",
+  "attribution": "nexu-io",
+  "tier": "auto",
+  "upstream_name": "waitlist-page",
+  "digest": "48eda8ea2ea44f1d08092bba96288f221454983467185114df30b92d1065d116",
+  "support_files": [],
+  "synced_at": "2026-12-16T01:17:32Z"
+}

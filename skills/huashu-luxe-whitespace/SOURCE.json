@@ -1,0 +1,16 @@
+{
+  "id": "huashu-luxe-whitespace",
+  "origin": "upstream",
+  "source_id": "nexu-io-open-design",
+  "source": "nexu-io/open-design",
+  "source_path": "plugins/_official/examples/huashu-luxe-whitespace/SKILL.md",
+  "source_commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
+  "source_url": "https://github.com/nexu-io/open-design/tree/a23b2a34d55db8ffc1159d877993c630c1f55f5f/plugins/_official/examples/huashu-luxe-whitespace",
+  "license": "Apache-2.0",
+  "attribution": "nexu-io",
+  "tier": "auto",
+  "upstream_name": "huashu-luxe-whitespace",
+  "digest": "eab3fd69b381beae905f0a55d704f84509399669e9f915781170c839cea5c8be",
+  "support_files": [],
+  "synced_at": "2026-12-16T01:17:32Z"
+}

@@ -1,0 +1,16 @@
+{
+  "id": "clone-audit-mrlv3nl4",
+  "origin": "upstream",
+  "source_id": "nexu-io-open-design",
+  "source": "nexu-io/open-design",
+  "source_path": "plugins/community/clone-audit-mrlv3nl4/SKILL.md",
+  "source_commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
+  "source_url": "https://github.com/nexu-io/open-design/tree/a23b2a34d55db8ffc1159d877993c630c1f55f5f/plugins/community/clone-audit-mrlv3nl4",
+  "license": "Apache-2.0",
+  "attribution": "nexu-io",
+  "tier": "auto",
+  "upstream_name": "clone-audit-mrlv3nl4",
+  "digest": "a699da15420b14dc338a402562753fd7d56c48b720a06238cf4a6c01180326d9",
+  "support_files": [],
+  "synced_at": "2026-12-16T01:17:31Z"
+}

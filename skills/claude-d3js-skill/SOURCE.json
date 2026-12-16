@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/creative-design/claude-d3js-skill/SKILL.md",
-  "source_commit": "ad71aa3de688c16d1bb6a411bb64c7b02f40173f",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/ad71aa3de688c16d1bb6a411bb64c7b02f40173f/cli-tool/components/skills/creative-design/claude-d3js-skill",
+  "source_commit": "445968c7cba5ac5517dee4991b05f5a477c26e8a",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/445968c7cba5ac5517dee4991b05f5a477c26e8a/cli-tool/components/skills/creative-design/claude-d3js-skill",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "claude-d3js-skill",
-  "digest": "8d99dde75eb4f74e4fe2251ed3fc2f6f24c7e9c361b45a9b05b610a12ba6aecd",
+  "digest": "e7dd3cee985a7cd76f491c27ddee2528b21a5f19b7b4aac1423c24a628bf93d7",
   "support_files": [],
-  "synced_at": "2026-12-15T22:17:26Z"
+  "synced_at": "2026-12-16T01:17:31Z"
 }

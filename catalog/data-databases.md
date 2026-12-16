@@ -2,7 +2,7 @@
 
 > SQL, schema design, migrations, analytics engineering and data pipelines.
 
-[Back to the catalog](../README.md) · 200 skills
+[Back to the catalog](../README.md) · 206 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -127,10 +127,12 @@
 | [`nexrad-mosaic-access`](../skills/nexrad-mosaic-access/SKILL.md) | Access official NOAA/NCEP MRMS radar and multisensor composites for a region and time; validate product, grid, domain, quality, timestamp, and provenance. | bulk | 58 | MIT |
 | [`odoo-module-developer`](../skills/odoo-module-developer/SKILL.md) | Expert guide for creating custom Odoo modules. Covers __manifest__.py, model inheritance, ORM patterns, and module structure best practices. | bulk | 58 | MIT |
 | [`odoo-orm-expert`](../skills/odoo-orm-expert/SKILL.md) | Master Odoo ORM patterns: search, browse, create, write, domain filters, computed fields, and performance-safe query techniques. | bulk | 58 | MIT |
+| [`fix-slow-queries`](../skills/fix-slow-queries/SKILL.md) | Diagnose and fix slow Paperclip PostgreSQL queries using Cloud and Neon evidence, local reproduction, performance and result comparisons, regression tests, and a PR with passing ch | auto | 57 | MIT |
 | [`hmdb-database`](../skills/hmdb-database/SKILL.md) | Access Human Metabolome Database (220K+ metabolites). Search by name/ID/structure, retrieve chemical properties, biomarker data, NMR/MS spectra, pathways, for metabolomics and iden | community | 57 | MIT |
 | [`nosql-expert`](../skills/nosql-expert/SKILL.md) | Expert guidance for distributed NoSQL databases (Cassandra, DynamoDB). Focuses on mental models, query-first modeling, single-table design, and avoiding hot partitions in high-scal | community | 57 | MIT |
 | [`scala-pro`](../skills/scala-pro/SKILL.md) | Master enterprise-grade Scala development with functional programming, distributed systems, and big data processing. Expert in Apache Pekko, Akka, Spark, ZIO/Cats Effect, and react | community | 57 | MIT |
 | [`datawebot`](../skills/datawebot/SKILL.md) | Find products for sale across online shops, list returned sellers' prices with direct links, and run Amazon and Shopify extraction Jobs through the hosted datawebot MCP server. | bulk | 56 | MIT |
+| [`wiki-query`](../skills/wiki-query/SKILL.md) | Use when an LLM Wiki operation issue asks a question. Answer from wiki pages and raw sources with citations, name gaps plainly, and offer to file durable synthesis when the answer | auto | 56 | MIT |
 | [`azure-postgres-ts`](../skills/azure-postgres-ts/SKILL.md) | Connect to Azure Database for PostgreSQL Flexible Server from Node.js/TypeScript using the pg (node-postgres) package. | bulk | 55 | MIT |
 | [`azure-resource-manager-mysql-dotnet`](../skills/azure-resource-manager-mysql-dotnet/SKILL.md) | Azure MySQL Flexible Server SDK for .NET. Database management for MySQL Flexible Server deployments. | bulk | 55 | MIT |
 | [`azure-resource-manager-postgresql-dotnet`](../skills/azure-resource-manager-postgresql-dotnet/SKILL.md) | Azure PostgreSQL Flexible Server SDK for .NET. Database management for PostgreSQL Flexible Server deployments. | bulk | 55 | MIT |
@@ -143,6 +145,7 @@
 | [`postgresql-cli`](../skills/postgresql-cli/SKILL.md) | PostgreSQL interactive terminal (psql) reference and usage guide. | bulk | 55 | Apache-2.0 |
 | [`seo-aeo-schema-generator`](../skills/seo-aeo-schema-generator/SKILL.md) | Generates and validates implementation-ready JSON-LD structured data for relevant page types and rich-result eligibility. | bulk | 55 | MIT |
 | [`snowflake-development`](../skills/snowflake-development/SKILL.md) | Comprehensive Snowflake development assistant covering SQL best practices, data pipeline design (Dynamic Tables, Streams, Tasks, Snowpipe), Cortex AI functions, Cortex Agents, Snow | bulk | 55 | MIT |
+| [`status-card-query`](../skills/status-card-query/SKILL.md) | Create and maintain agent-authored Paperclip status cards, or compile a prose interest prompt into bounded CompanySearchQuery objects and write the first summary from the assigned | auto | 55 | MIT |
 | [`avro-schema-evolution-audit`](../skills/avro-schema-evolution-audit/SKILL.md) | Audit Apache Avro writer-reader schema compatibility offline with binary encoding/decoding across defaults, numeric promotions, unions, aliases, enums, and direction rules. | bulk | 54 | MIT |
 | [`data-engineering-data-pipeline`](../skills/data-engineering-data-pipeline/SKILL.md) | You are a data pipeline architecture expert specializing in scalable, reliable, and cost-effective data pipelines for batch and streaming data processing. | bulk | 54 | MIT |
 | [`footval-follow-matches-and-tables`](../skills/footval-follow-matches-and-tables/SKILL.md) | Football scores, fixtures, match centres and league tables through FootVal: live and past results, a team's next or last matches, events, statistics, line-ups and standings. | bulk | 54 | MIT |
@@ -192,6 +195,7 @@
 | [`us-watchlist-alerts`](../skills/us-watchlist-alerts/SKILL.md) | Evaluate a US equity watchlist against user-defined price thresholds and report timestamped observations. | bulk | 50 | MIT |
 | [`database-security`](../skills/database-security/SKILL.md) | Authorized database security assessment across PostgreSQL, MySQL, MSSQL, MongoDB, and Redis: exposure, authorization gaps, UDF/command execution paths, and misconfiguration review. | bulk | 49 | MIT |
 | [`office-hours`](../skills/office-hours/SKILL.md) | YC Office Hours: Startup mode (product/demand validation) and Builder mode (side-project/OSS ideation to design doc); not for narrow code/schema Q&A. (gstack) | auto | 49 | MIT |
+| [`paperclip-records`](../skills/paperclip-records/SKILL.md) | Read, query, idempotently upsert, link, attach media to, and evolve Paperclip Record Databases using built-in Native Runner record tools (list_record_databases, upsert_record, quer | auto | 49 | MIT |
 | [`phaser-core`](../skills/phaser-core/SKILL.md) | Sets up and debugs Phaser 4 games (and pinned Phaser 3.90): Game config, Scene lifecycle, the loader, scene transitions and Phaser 3 to 4 migration. | bulk | 49 | Apache-2.0 |
 | [`save-systems`](../skills/save-systems/SKILL.md) | Engine-neutral save and load with Godot and Python code: what to serialize, slots and autosave, atomic writes and versioned migration. | bulk | 49 | Apache-2.0 |
 | [`weather-data-lifecycle-management`](../skills/weather-data-lifecycle-management/SKILL.md) | Manage ownership, retention, and cleanup of downloaded weather data across one-shot jobs, interactive viewers, caches, failures, and cancellation. | bulk | 49 | MIT |
@@ -205,7 +209,9 @@
 | [`monte-carlo-prevent`](../skills/monte-carlo-prevent/SKILL.md) | Surfaces Monte Carlo data observability context (table health, alerts, lineage, blast radius) before SQL/dbt edits. | bulk | 47 | MIT |
 | [`supabase-production`](../skills/supabase-production/SKILL.md) | A Supabase query, RPC or migration, 'db push', 'supabase link', RLS or grants, a Supabase error: server-only keys, deny-all RLS, migrations via the CLI. | bulk | 47 | MIT |
 | [`weaviate`](../skills/weaviate/SKILL.md) | Search, query, inspect, create, and import data into Weaviate vector database collections using bundled adapted scripts and references. | bulk | 47 | BSD-3-Clause |
+| [`od-code-migration`](../skills/od-code-migration/SKILL.md) | Default reference pipeline for the code-migration taskKind — code-import → design-extract → token-map → rewrite-plan → patch-edit ↔ build-test devloop → diff-review → handoff. | auto | 45 | Apache-2.0 |
 | [`food-database-query`](../skills/food-database-query/SKILL.md) | **技能名称**: Food Database Query **技能类型**: 数据查询与分析 **创建日期**: 2026-01-06 **版本**: v1.0 | bulk | 44 | MIT |
+| [`data-report`](../skills/data-report/SKILL.md) | Turns CSV, Excel, or JSON data into a polished visual report page. | auto | 41 | Apache-2.0 |
 
 ```bash
 curl -sL https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/<name>/SKILL.md

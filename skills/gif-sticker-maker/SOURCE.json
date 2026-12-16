@@ -1,0 +1,16 @@
+{
+  "id": "gif-sticker-maker",
+  "origin": "upstream",
+  "source_id": "nexu-io-open-design",
+  "source": "nexu-io/open-design",
+  "source_path": "skills/gif-sticker-maker/SKILL.md",
+  "source_commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
+  "source_url": "https://github.com/nexu-io/open-design/tree/a23b2a34d55db8ffc1159d877993c630c1f55f5f/skills/gif-sticker-maker",
+  "license": "Apache-2.0",
+  "attribution": "nexu-io",
+  "tier": "auto",
+  "upstream_name": "gif-sticker-maker",
+  "digest": "b993be3a8353e6ccab962c0db5d8fac29e9fa252a91a4c084e56690bb7f456be",
+  "support_files": [],
+  "synced_at": "2026-12-16T01:17:32Z"
+}

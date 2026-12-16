@@ -1,0 +1,16 @@
+{
+  "id": "frontend-dev",
+  "origin": "upstream",
+  "source_id": "nexu-io-open-design",
+  "source": "nexu-io/open-design",
+  "source_path": "skills/frontend-dev/SKILL.md",
+  "source_commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
+  "source_url": "https://github.com/nexu-io/open-design/tree/a23b2a34d55db8ffc1159d877993c630c1f55f5f/skills/frontend-dev",
+  "license": "Apache-2.0",
+  "attribution": "nexu-io",
+  "tier": "auto",
+  "upstream_name": "frontend-dev",
+  "digest": "e6485598564f5f84e42580feadaa1e64cd6ad990fda475801325bb3573afbd49",
+  "support_files": [],
+  "synced_at": "2026-12-16T01:17:32Z"
+}

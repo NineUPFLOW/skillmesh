@@ -1,0 +1,16 @@
+{
+  "id": "video-template-frame-liquid-bg-hero",
+  "origin": "upstream",
+  "source_id": "nexu-io-open-design",
+  "source": "nexu-io/open-design",
+  "source_path": "plugins/_official/video-templates/frame-liquid-bg-hero/SKILL.md",
+  "source_commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
+  "source_url": "https://github.com/nexu-io/open-design/tree/a23b2a34d55db8ffc1159d877993c630c1f55f5f/plugins/_official/video-templates/frame-liquid-bg-hero",
+  "license": "Apache-2.0",
+  "attribution": "nexu-io",
+  "tier": "auto",
+  "upstream_name": "video-template-frame-liquid-bg-hero",
+  "digest": "47a9fa96660a7d0010f93381ba3e134112bddeaebb13c6efc83532e15ab78d82",
+  "support_files": [],
+  "synced_at": "2026-12-16T01:17:32Z"
+}

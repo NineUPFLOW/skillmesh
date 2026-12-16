@@ -1,0 +1,16 @@
+{
+  "id": "fal-realtime",
+  "origin": "upstream",
+  "source_id": "nexu-io-open-design",
+  "source": "nexu-io/open-design",
+  "source_path": "skills/fal-realtime/SKILL.md",
+  "source_commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
+  "source_url": "https://github.com/nexu-io/open-design/tree/a23b2a34d55db8ffc1159d877993c630c1f55f5f/skills/fal-realtime",
+  "license": "Apache-2.0",
+  "attribution": "nexu-io",
+  "tier": "auto",
+  "upstream_name": "fal-realtime",
+  "digest": "207a0d594058ca1756dddbcbb2ee96aa8d40db1db3cf9f73966f540b586c5dfb",
+  "support_files": [],
+  "synced_at": "2026-12-16T01:17:32Z"
+}

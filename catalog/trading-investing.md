@@ -2,7 +2,7 @@
 
 > Market analysis, backtesting, portfolio construction and risk management.
 
-[Back to the catalog](../README.md) · 19 skills
+[Back to the catalog](../README.md) · 20 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -19,6 +19,7 @@
 | [`longbridge-quant`](../skills/longbridge-quant/SKILL.md) | Analyze historical price series with Longbridge indicator scripts, quantitative methods and pairs analysis. | bulk | 56 | MIT |
 | [`mt5-backtest-ecn-auditor`](../skills/mt5-backtest-ecn-auditor/SKILL.md) | Audit local MetaTrader 5 Strategy Tester HTML reports for zero-commission bias, ECN fee drag, martingale lot ratios, and Ex-Top-5 dependency. | bulk | 56 | MIT |
 | [`trading-overfitting-dsr-validator`](../skills/trading-overfitting-dsr-validator/SKILL.md) | Audit closed-trade CSV backtests for curve-fitting with Deflated Sharpe Ratio, t-stat, Ex-Top-5 stripping, and deterministic bootstrap. | bulk | 56 | MIT |
+| [`aster-atelier`](../skills/aster-atelier/SKILL.md) | Use this template when the user wants an artistic creative-studio website with classical imagery, cobalt skies, elegant serif typography and cinematic scrolling. | auto | 54 | Apache-2.0 |
 | [`quant-backtest-guard`](../skills/quant-backtest-guard/SKILL.md) | Audit Python quantitative trading backtests statically for look-ahead bias, full-sample leakage, zero friction, and crypto perp funding omissions. | bulk | 54 | MIT |
 | [`python-argparse-forwarded-options`](../skills/python-argparse-forwarded-options/SKILL.md) | Fix Python argparse wrappers that consume options meant for a child command. Verify option ownership and preserve the forwarded argument vector. | bulk | 52 | MIT |
 | [`quant-analyst`](../skills/quant-analyst/SKILL.md) | Build financial models, backtest trading strategies, and analyze market data. Implements risk metrics, portfolio optimization, and statistical arbitrage. | bulk | 52 | MIT |

@@ -1,0 +1,16 @@
+{
+  "id": "video-template-frame-warm-grain",
+  "origin": "upstream",
+  "source_id": "nexu-io-open-design",
+  "source": "nexu-io/open-design",
+  "source_path": "plugins/_official/video-templates/frame-warm-grain/SKILL.md",
+  "source_commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
+  "source_url": "https://github.com/nexu-io/open-design/tree/a23b2a34d55db8ffc1159d877993c630c1f55f5f/plugins/_official/video-templates/frame-warm-grain",
+  "license": "Apache-2.0",
+  "attribution": "nexu-io",
+  "tier": "auto",
+  "upstream_name": "video-template-frame-warm-grain",
+  "digest": "195c9bc0562f676734df2d68c663915eba302fa1a33b903da20603bb3a7e2b02",
+  "support_files": [],
+  "synced_at": "2026-12-16T01:17:32Z"
+}

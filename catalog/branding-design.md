@@ -2,7 +2,7 @@
 
 > Brand identity, visual systems, typography, illustration and design ops.
 
-[Back to the catalog](../README.md) · 72 skills
+[Back to the catalog](../README.md) · 87 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -18,7 +18,9 @@
 | [`logo-to-stickers`](../skills/logo-to-stickers/SKILL.md) | Turn a brand mark or existing IP into consistent, playful paper stickers with small visual stories and separate transparent images. Use for brand characters and website sticker set | bulk | 66 | MIT |
 | [`qrx`](../skills/qrx/SKILL.md) | Make branded, print-ready art QR codes to validate before use with QRX (qrx.codes). Use when a link needs a QR code that looks like artwork or matches a brand for print, packaging, | bulk | 66 | MIT |
 | [`azure-identity-py`](../skills/azure-identity-py/SKILL.md) | Azure Identity SDK for Python authentication. Use for DefaultAzureCredential, managed identity, service principals, and token caching. | bulk | 65 | MIT |
+| [`brand-extract`](../skills/brand-extract/SKILL.md) | Extract a complete Brand Kit from a live website by driving the in-app browser. Use when a brand-extraction project opens with a site in the Browser tab, or when the user asks to " | auto | 65 | Apache-2.0 |
 | [`makepad-font`](../skills/makepad-font/SKILL.md) | CRITICAL: Use for Makepad font and text rendering. Triggers on: makepad font, makepad text, makepad glyph, makepad typography, font atlas, text layout, font family, font size, text | bulk | 65 | MIT |
+| [`design-brief`](../skills/design-brief/SKILL.md) | Parse a structured design brief written in I-Lang protocol format into a concrete design spec. Eliminates ambiguity from vague requests like "make it professional" by requiring exp | auto | 63 | Apache-2.0 |
 | [`color-motion`](../skills/color-motion/SKILL.md) | Use for color motion requests such as “build a color palette for a motion piece”, “make a gradient background”. | bulk | 61 | MIT |
 | [`brand`](../skills/brand/SKILL.md) | Brand voice, visual identity, messaging frameworks, asset management, brand consistency. Activate for branded content, tone of voice, marketing assets, brand compliance, style guid | auto | 60 | MIT |
 | [`brand-templates`](../skills/brand-templates/SKILL.md) | Make an email, page or social image from a team's brand template with Hyper Elements, or write a template from a brand brief. A local check enforces the template's fields and rules | bulk | 60 | MIT |
@@ -33,8 +35,10 @@
 | [`brand-vibes`](../skills/brand-vibes/SKILL.md) | Apply a company's design language to a site from 66 brand profiles, or extract a brand's DNA into semantic tokens for Tailwind, CSS variables or shadcn. | bulk | 56 | MIT |
 | [`web-project-brainstorming`](../skills/web-project-brainstorming/SKILL.md) | Masterclass framework for brainstorming web development projects and page designs. Outlines structural phases for concept, UX flow, styling aesthetics, technical architecture, and | bulk | 56 | MIT |
 | [`apify-brand-reputation-monitoring`](../skills/apify-brand-reputation-monitoring/SKILL.md) | Scrape reviews, ratings, and brand mentions from multiple platforms using Apify Actors. | bulk | 55 | MIT |
-| [`design`](../skills/design/SKILL.md) | Comprehensive design skill: brand identity, design tokens, UI styling, logo generation (55 styles, Gemini, Atlas Cloud, MuAPI, or UberLLM AI), corporate identity program (50 delive | auto | 55 | MIT |
+| [`dating-web`](../skills/dating-web/SKILL.md) | A consumer-feeling dating / matchmaking dashboard — left rail navigation, ticker bar of community signals, headline KPIs, a 30-day mutual-matches bar chart, and a match-rate trend | auto | 55 | Apache-2.0 |
+| [`design`](../skills/design/SKILL.md) | Comprehensive design skill: brand identity, design tokens, UI styling, logo generation (55 styles, Gemini, Atlas Cloud, MuAPI, or MartLLM AI), corporate identity program (50 delive | auto | 55 | MIT |
 | [`design-taste`](../skills/design-taste/SKILL.md) | Measure a URL or image into a taste specimen canvas with verified tokens and DESIGN.md. (gstack) | auto | 55 | MIT |
+| [`magazine-poster`](../skills/magazine-poster/SKILL.md) | An editorial-style poster — newsprint paper, dateline, oversized serif headline with a struck-through word and italic accent, a 2-column body block, and 6 numbered sections with an | auto | 55 | Apache-2.0 |
 | [`agent-reels`](../skills/agent-reels/SKILL.md) | Find animation and video references on 1human, consult a human-agent shared library, and contribute public creations only with prior owner permission. | bulk | 54 | MIT |
 | [`better-writing`](../skills/better-writing/SKILL.md) | Writes and reviews interface copy, from labels and errors to empty states and confirmations, so it matches the product's voice and tells people what to do next. | bulk | 54 | MIT |
 | [`design-md`](../skills/design-md/SKILL.md) | Analyze Stitch projects and synthesize a semantic design system into DESIGN.md files | bulk | 54 | MIT |
@@ -43,6 +47,7 @@
 | [`dotlottie-bundle-validation`](../skills/dotlottie-bundle-validation/SKILL.md) | Audit local dotLottie 2.0 (.lottie) ZIP archives offline for manifest schema, declared animations, image assets, themes, state machines, duplicate entries, and path safety. | bulk | 54 | MIT |
 | [`interface-review`](../skills/interface-review/SKILL.md) | Reviews a branch, pull request or uncommitted change for the interface problems it introduced or regressed, across accessibility, layout, writing, typography, color and UI. | bulk | 54 | MIT |
 | [`threejs-postprocessing`](../skills/threejs-postprocessing/SKILL.md) | Three.js post-processing - EffectComposer, bloom, DOF, screen effects. Use when adding visual effects, color grading, blur, glow, or creating custom screen-space shaders. | bulk | 54 | MIT |
+| [`video-template-frame-logo-outro`](../skills/video-template-frame-logo-outro/SKILL.md) | Use this plugin when the user wants a "Logo Outro Frame" HyperFrames motion video — Segmented logo assembly, glow bloom, and tagline reveal for video outros or brand closing frames | auto | 54 | Apache-2.0 |
 | [`better-accessibility`](../skills/better-accessibility/SKILL.md) | Reviews and fixes keyboard and focus behavior, ARIA, accessible names, forms, screen-reader announcements, motion and zoom against WCAG 2.2. | bulk | 52 | MIT |
 | [`better-colors`](../skills/better-colors/SKILL.md) | Builds and checks color systems by generating palettes, naming semantic tokens, converting between formats and measuring contrast. | bulk | 52 | MIT |
 | [`better-interface`](../skills/better-interface/SKILL.md) | Reviews a screen, flow or whole interface across accessibility, layout, writing, typography, color and UI polish, and returns one ranked report. | bulk | 52 | MIT |
@@ -76,8 +81,18 @@
 | [`blender-genre-rpg`](../skills/blender-genre-rpg/SKILL.md) | Art direction for RPG, JRPG, CRPG, ARPG, and MMORPG worlds in Blender including loot rarity reads and region identity. | bulk | 50 | MIT |
 | [`blender-retro-16bit-style`](../skills/blender-retro-16bit-style/SKILL.md) | Retro 16-bit art direction for Blender-assisted SNES/Genesis-era color richness, dither cues, and sprite-like clarity. | bulk | 50 | MIT |
 | [`uxui-principles`](../skills/uxui-principles/SKILL.md) | Audit a concrete user flow for usability and accessibility with reproducible findings and targeted remediation. | bulk | 50 | MIT |
+| [`fs-editorial-forest`](../skills/fs-editorial-forest/SKILL.md) | Art-directing a fashion house's annual report — the editorial system, the photography rhythm, and the data spreads. Built as a decision-grade design craft deck for brand stakeholde | auto | 49 | Apache-2.0 |
+| [`html-ppt-zhangzara-creative-mode`](../skills/html-ppt-zhangzara-creative-mode/SKILL.md) | A brand visual-identity system reveal for an outdoor label — logo, color, type, and the rules that keep it consistent. Built as a decision-grade design craft deck for brand team, c | auto | 49 | Apache-2.0 |
 | [`identity-federation`](../skills/identity-federation/SKILL.md) | Authorized assessment of federated identity systems: SAML, OIDC, OAuth2 flows, SSO misconfiguration, and token-confusion issues. | bulk | 49 | MIT |
+| [`brandkit`](../skills/brandkit/SKILL.md) | Premium brand-kit image generation skill for creating high-end brand-guidelines boards, logo systems, identity decks, and visual-world presentations. Trained for minimalist, cinema | auto | 47 | Apache-2.0 |
 | [`generative-illustration`](../skills/generative-illustration/SKILL.md) | Animate an original illustration with procedural shapes and layered motion while keeping its composition legible. | bulk | 47 | MIT |
+| [`color-expert`](../skills/color-expert/SKILL.md) | Color science expert skill with 286K words of reference material covering OKLCH/OKLAB, palette generation, accessibility/contrast, color naming, pigment mixing, and historical colo | auto | 46 | Apache-2.0 |
+| [`fal-train`](../skills/fal-train/SKILL.md) | Train custom AI models (LoRA) on fal.ai for personalized image generation tailored to a brand, character, or style. | auto | 46 | Apache-2.0 |
+| [`webgl-holographic-foil`](../skills/webgl-holographic-foil/SKILL.md) | A self-contained WebGL2 hero: thin-film interference over a crushed-foil surface whose palette shifts with the viewing angle; move the cursor to tilt the film. | auto | 46 | Apache-2.0 |
+| [`webgl-voronoi-cells`](../skills/webgl-voronoi-cells/SKILL.md) | A self-contained WebGL2 hero: a living Voronoi network with drifting feature points, palette-keyed cells and glowing boundaries; move the cursor to push the cells. | auto | 46 | Apache-2.0 |
+| [`wpds`](../skills/wpds/SKILL.md) | WordPress Design System. Apply WordPress's official design tokens, typography, and component patterns to themes and sites. | auto | 46 | Apache-2.0 |
+| [`direction-picker`](../skills/direction-picker/SKILL.md) | Resolves the visual direction at the plan stage from the brief and design system, without asking the user. | auto | 43 | Apache-2.0 |
+| [`poster-hero`](../skills/poster-hero/SKILL.md) | Vertical poster or Moments-style share image with strong visual impact. | auto | 34 | Apache-2.0 |
 
 ```bash
 curl -sL https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/<name>/SKILL.md

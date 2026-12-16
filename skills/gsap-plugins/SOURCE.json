@@ -1,0 +1,16 @@
+{
+  "id": "gsap-plugins",
+  "origin": "upstream",
+  "source_id": "nexu-io-open-design",
+  "source": "nexu-io/open-design",
+  "source_path": "skills/gsap-plugins/SKILL.md",
+  "source_commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
+  "source_url": "https://github.com/nexu-io/open-design/tree/a23b2a34d55db8ffc1159d877993c630c1f55f5f/skills/gsap-plugins",
+  "license": "MIT",
+  "attribution": "nexu-io",
+  "tier": "auto",
+  "upstream_name": "gsap-plugins",
+  "digest": "3162178bfd1b599f6e420c4f4d6e0a16889003cf64281f536dcf05b1ac6c15b7",
+  "support_files": [],
+  "synced_at": "2026-12-16T01:17:32Z"
+}

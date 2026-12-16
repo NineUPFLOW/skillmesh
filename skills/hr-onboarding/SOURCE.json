@@ -1,0 +1,16 @@
+{
+  "id": "hr-onboarding",
+  "origin": "upstream",
+  "source_id": "nexu-io-open-design",
+  "source": "nexu-io/open-design",
+  "source_path": "design-templates/hr-onboarding/SKILL.md",
+  "source_commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
+  "source_url": "https://github.com/nexu-io/open-design/tree/a23b2a34d55db8ffc1159d877993c630c1f55f5f/design-templates/hr-onboarding",
+  "license": "Apache-2.0",
+  "attribution": "nexu-io",
+  "tier": "auto",
+  "upstream_name": "hr-onboarding",
+  "digest": "123e11168be893c7fc0f1e0942f787a09eaaf7377ef985a7f324ca6deb0cf18f",
+  "support_files": [],
+  "synced_at": "2026-12-16T01:17:32Z"
+}

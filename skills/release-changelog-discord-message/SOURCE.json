@@ -1,0 +1,16 @@
+{
+  "id": "release-changelog-discord-message",
+  "origin": "upstream",
+  "source_id": "paperclipai-paperclip",
+  "source": "paperclipai/paperclip",
+  "source_path": ".agents/skills/release-changelog-discord-message/SKILL.md",
+  "source_commit": "6293d89bf449f4bda6e4b8634253a6898b9b6b9a",
+  "source_url": "https://github.com/paperclipai/paperclip/tree/6293d89bf449f4bda6e4b8634253a6898b9b6b9a/.agents/skills/release-changelog-discord-message",
+  "license": "MIT",
+  "attribution": "paperclipai",
+  "tier": "auto",
+  "upstream_name": "release-changelog-discord-message",
+  "digest": "316d9cc7c7e4c1f61ce6e49a94df33e7ed55137a2ec9d8c0cae1eb2241e54b55",
+  "support_files": [],
+  "synced_at": "2026-12-16T01:17:32Z"
+}

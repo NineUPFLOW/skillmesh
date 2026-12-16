@@ -1,0 +1,16 @@
+{
+  "id": "gsap-scrolltrigger",
+  "origin": "upstream",
+  "source_id": "nexu-io-open-design",
+  "source": "nexu-io/open-design",
+  "source_path": "skills/gsap-scrolltrigger/SKILL.md",
+  "source_commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
+  "source_url": "https://github.com/nexu-io/open-design/tree/a23b2a34d55db8ffc1159d877993c630c1f55f5f/skills/gsap-scrolltrigger",
+  "license": "MIT",
+  "attribution": "nexu-io",
+  "tier": "auto",
+  "upstream_name": "gsap-scrolltrigger",
+  "digest": "3cdeb7d0bd3f88baa5096a49cc41d56166db662917774188b8e12c07f09cda81",
+  "support_files": [],
+  "synced_at": "2026-12-16T01:17:32Z"
+}

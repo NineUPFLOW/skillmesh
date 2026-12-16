@@ -4,13 +4,13 @@
   "source_id": "thedotmack-claude-mem",
   "source": "thedotmack/claude-mem",
   "source_path": "plugin/skills/set-mode/SKILL.md",
-  "source_commit": "6b29389f5c6bf09f21c5936f7d3294327913c278",
-  "source_url": "https://github.com/thedotmack/claude-mem/tree/6b29389f5c6bf09f21c5936f7d3294327913c278/plugin/skills/set-mode",
+  "source_commit": "780b7497788f33795acdf4b7cb9d6c985760dbc0",
+  "source_url": "https://github.com/thedotmack/claude-mem/tree/780b7497788f33795acdf4b7cb9d6c985760dbc0/plugin/skills/set-mode",
   "license": "Apache-2.0",
   "attribution": "thedotmack",
   "tier": "auto",
   "upstream_name": "set-mode",
-  "digest": "d3409e692d00ce133100cac21337dfd077d66e7b5344f764b435f932bd4838fd",
+  "digest": "06772def6fbdf3731ab3c2a446a3b3f41ecef02d0ae58740f5257264a9e4e58e",
   "support_files": [],
-  "synced_at": "2026-12-15T22:17:26Z"
+  "synced_at": "2026-12-16T01:17:32Z"
 }

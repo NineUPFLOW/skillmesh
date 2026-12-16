@@ -1,0 +1,16 @@
+{
+  "id": "pptx-generator",
+  "origin": "upstream",
+  "source_id": "nexu-io-open-design",
+  "source": "nexu-io/open-design",
+  "source_path": "skills/pptx-generator/SKILL.md",
+  "source_commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
+  "source_url": "https://github.com/nexu-io/open-design/tree/a23b2a34d55db8ffc1159d877993c630c1f55f5f/skills/pptx-generator",
+  "license": "Apache-2.0",
+  "attribution": "nexu-io",
+  "tier": "auto",
+  "upstream_name": "pptx-generator",
+  "digest": "24d49959677d4b2c939eb8692565f5945a356edb548f3f24275d2ae736115e39",
+  "support_files": [],
+  "synced_at": "2026-12-16T01:17:32Z"
+}

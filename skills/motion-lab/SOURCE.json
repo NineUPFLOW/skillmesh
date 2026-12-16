@@ -1,0 +1,16 @@
+{
+  "id": "motion-lab",
+  "origin": "upstream",
+  "source_id": "nexu-io-open-design",
+  "source": "nexu-io/open-design",
+  "source_path": "skills/motion-lab/SKILL.md",
+  "source_commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
+  "source_url": "https://github.com/nexu-io/open-design/tree/a23b2a34d55db8ffc1159d877993c630c1f55f5f/skills/motion-lab",
+  "license": "MIT",
+  "attribution": "nexu-io",
+  "tier": "auto",
+  "upstream_name": "motion-lab",
+  "digest": "89607011b20168f45da037e0361b9c619fcb8c5c559763aae68ad8c13f7cd2f5",
+  "support_files": [],
+  "synced_at": "2026-12-16T01:17:32Z"
+}

@@ -1,0 +1,16 @@
+{
+  "id": "gsap-timeline",
+  "origin": "upstream",
+  "source_id": "nexu-io-open-design",
+  "source": "nexu-io/open-design",
+  "source_path": "skills/gsap-timeline/SKILL.md",
+  "source_commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
+  "source_url": "https://github.com/nexu-io/open-design/tree/a23b2a34d55db8ffc1159d877993c630c1f55f5f/skills/gsap-timeline",
+  "license": "MIT",
+  "attribution": "nexu-io",
+  "tier": "auto",
+  "upstream_name": "gsap-timeline",
+  "digest": "946f681d68b0c566732e7a1f7bce5d854e5adaff71cee6068d952e341397bd33",
+  "support_files": [],
+  "synced_at": "2026-12-16T01:17:32Z"
+}

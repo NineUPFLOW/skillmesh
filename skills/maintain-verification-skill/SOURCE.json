@@ -1,0 +1,16 @@
+{
+  "id": "maintain-verification-skill",
+  "origin": "upstream",
+  "source_id": "paperclipai-paperclip",
+  "source": "paperclipai/paperclip",
+  "source_path": ".agents/skills/maintain-verification-skill/SKILL.md",
+  "source_commit": "6293d89bf449f4bda6e4b8634253a6898b9b6b9a",
+  "source_url": "https://github.com/paperclipai/paperclip/tree/6293d89bf449f4bda6e4b8634253a6898b9b6b9a/.agents/skills/maintain-verification-skill",
+  "license": "MIT",
+  "attribution": "paperclipai",
+  "tier": "auto",
+  "upstream_name": "maintain-verification-skill",
+  "digest": "e0d3c7bb54bb9c71453741d35e3b613cc234bbe21d103bf4b43aea130e43778f",
+  "support_files": [],
+  "synced_at": "2026-12-16T01:17:32Z"
+}

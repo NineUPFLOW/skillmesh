@@ -2,7 +2,7 @@
 
 > iOS, Android, React Native, Flutter and mobile release workflows.
 
-[Back to the catalog](../README.md) · 74 skills
+[Back to the catalog](../README.md) · 84 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -26,6 +26,7 @@
 | [`expo-cicd-workflows`](../skills/expo-cicd-workflows/SKILL.md) | Helps understand and write EAS workflow YAML files for Expo projects. Use this skill when the user asks about CI/CD or workflows in an Expo or EAS context, mentions .eas/workflows/ | bulk | 61 | MIT |
 | [`ios-design-review`](../skills/ios-design-review/SKILL.md) | Visual design audit for iOS apps on real hardware. Use for: review the ios design, audit the iphone app visuals. (gstack) | auto | 61 | MIT |
 | [`ios-sync`](../skills/ios-sync/SKILL.md) | Regenerate the iOS debug bridge against the latest upstream gstack templates. Use for: resync the ios debug bridge, regenerate ios accessors. (gstack) | auto | 61 | MIT |
+| [`mobile-app`](../skills/mobile-app/SKILL.md) | A mobile-app screen rendered inside a pixel-accurate iPhone 15 Pro frame on the page. Built by copying the seed `assets/template.html` and pasting one screen archetype from `refere | auto | 61 | Apache-2.0 |
 | [`android-jetpack-compose-expert`](../skills/android-jetpack-compose-expert/SKILL.md) | Expert guidance for building modern Android UIs with Jetpack Compose, covering state management, navigation, performance, and Material Design 3. | bulk | 60 | MIT |
 | [`eas-app-stores`](../skills/eas-app-stores/SKILL.md) | Prepare Expo or React Native builds for App Store or Google Play distribution, including signing and submission checks. | bulk | 60 | MIT |
 | [`eas-hosting`](../skills/eas-hosting/SKILL.md) | Deploy an Expo web export and API routes to EAS Hosting and distinguish preview deployments from production. | bulk | 60 | MIT |
@@ -49,10 +50,13 @@
 | [`expo-api-routes`](../skills/expo-api-routes/SKILL.md) | Guidelines for creating API routes in Expo Router with EAS Hosting | bulk | 55 | MIT |
 | [`expo-dev-client`](../skills/expo-dev-client/SKILL.md) | Build Expo app for development | bulk | 55 | MIT |
 | [`expo-examples`](../skills/expo-examples/SKILL.md) | Expo's official example projects — the expo/examples repo of ~70 `with-*` integrations (Stripe, Clerk, Supabase, OpenAI, maps, Reanimated, SQLite, Skia, NativeWind, and more). | bulk | 55 | MIT |
+| [`gamified-app`](../skills/gamified-app/SKILL.md) | A multi-frame gamified mobile-app prototype — three phone frames on a dark showcase stage. Frame 1: cover / poster, Frame 2: today's quests with XP ribbons and a level bar, Frame 3 | auto | 55 | Apache-2.0 |
 | [`macos-spm-app-packaging`](../skills/macos-spm-app-packaging/SKILL.md) | Scaffold, build, sign, and package SwiftPM macOS apps without Xcode projects. | bulk | 55 | MIT |
+| [`mobile-onboarding`](../skills/mobile-onboarding/SKILL.md) | A multi-screen mobile onboarding flow rendered as three phone frames side by side — splash, value-prop, sign-in. Status bar, swipe dots, primary CTA. Use when the brief mentions "m | auto | 55 | Apache-2.0 |
 | [`mobile-reverse`](../skills/mobile-reverse/SKILL.md) | Authorized Android/iOS application reverse engineering and security testing: APK/IPA analysis, runtime instrumentation (Frida/Objection), SSL-pinning and jailbreak/root-detection b | bulk | 55 | MIT |
 | [`swiftui-view-refactor`](../skills/swiftui-view-refactor/SKILL.md) | Refactor SwiftUI views into smaller components with stable, explicit data flow. | bulk | 55 | MIT |
 | [`upgrading-expo`](../skills/upgrading-expo/SKILL.md) | Guidelines for upgrading Expo SDK versions and fixing dependency issues | bulk | 55 | MIT |
+| [`wireframe-mobile-flow`](../skills/wireframe-mobile-flow/SKILL.md) | A lo-fi multi-screen MOBILE flow wireframe — three or four phone frames laid out in a row on a board, showing a connected user flow (Onboarding → Home feed → Item detail → Confirm) | auto | 55 | Apache-2.0 |
 | [`app-store-changelog`](../skills/app-store-changelog/SKILL.md) | Generate user-facing App Store release notes from git history since the last tag. | bulk | 54 | MIT |
 | [`eas-observe`](../skills/eas-observe/SKILL.md) | Investigate Expo app startup, navigation and custom event performance using EAS Observe. | bulk | 54 | MIT |
 | [`ios-appstore-preflight`](../skills/ios-appstore-preflight/SKILL.md) | Run a 12-rule pre-submission App Store Review audit on Swift/SwiftUI and Info.plist files to catch common Guideline 2.1, 3.1.1, and 5.1.1 rejections. | bulk | 54 | MIT |
@@ -78,7 +82,13 @@
 | [`react-native-skills`](../skills/react-native-skills/SKILL.md) | Review React Native and Expo rendering, lists, animations, navigation and native UI against project versions and measured behavior. | bulk | 49 | MIT |
 | [`android-apk-split-signing-consistency-audit`](../skills/android-apk-split-signing-consistency-audit/SKILL.md) | Check captured APK package names, version codes and verified signer SHA-256 sets for one split install session and selected API level. | bulk | 47 | MIT |
 | [`swiftui-expert-skill`](../skills/swiftui-expert-skill/SKILL.md) | Write, review, and refactor SwiftUI for iOS or macOS, covering data flow, view composition, performance, identity, environment, localization, animation, API migration, and Instrume | bulk | 47 | MIT |
+| [`apple-hig`](../skills/apple-hig/SKILL.md) | Apple Human Interface Guidelines as 14 agent skills covering platforms, foundations, components, patterns, inputs, and technologies for iOS, macOS, visionOS, watchOS, and tvOS. | auto | 46 | Apache-2.0 |
+| [`flutter-animating-apps`](../skills/flutter-animating-apps/SKILL.md) | Implement animated effects, transitions, and motion in Flutter apps. Useful for native iOS/Android motion design. | auto | 46 | Apache-2.0 |
+| [`platform-design`](../skills/platform-design/SKILL.md) | 300+ design rules from Apple HIG, Material Design 3, and WCAG 2.2 for cross-platform apps. Useful when shipping a single design across iOS, Android, and the web. | auto | 46 | Apache-2.0 |
+| [`swiftui-design`](../skills/swiftui-design/SKILL.md) | SwiftUI 前端设计 skill — anti AI-slop rules, design direction advisor, brand asset protocol, and five-dimension review. Works with Claude Code, Cursor, Codex, and OpenCode. | auto | 46 | Apache-2.0 |
 | [`expo-observe`](../skills/expo-observe/SKILL.md) | Set up and query EAS Observe for Expo apps, including root integration, interactive markers, route metrics, CLI summaries, traces, logs, and performance diagnosis. | bulk | 45 | MIT |
+| [`imagegen-frontend-mobile`](../skills/imagegen-frontend-mobile/SKILL.md) | Elite mobile app image-generation skill for creating premium, app-native screen concepts and flows. Designed for iOS, Android, and cross-platform mobile products. Prioritizes clean | auto | 45 | Apache-2.0 |
+| [`login-flow`](../skills/login-flow/SKILL.md) | Mobile login and authentication flow screens | auto | 45 | Apache-2.0 |
 | [`android-dev`](../skills/android-dev/SKILL.md) | Production-grade Android app development guide covering native (Kotlin/Java), cross-platform (Flutter, RN, KMM), and hybrid architectures. | bulk | 44 | MIT |
 
 ```bash

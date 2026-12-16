@@ -1,0 +1,16 @@
+{
+  "id": "huashu-sparkline-arc",
+  "origin": "upstream",
+  "source_id": "nexu-io-open-design",
+  "source": "nexu-io/open-design",
+  "source_path": "plugins/_official/examples/huashu-sparkline-arc/SKILL.md",
+  "source_commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
+  "source_url": "https://github.com/nexu-io/open-design/tree/a23b2a34d55db8ffc1159d877993c630c1f55f5f/plugins/_official/examples/huashu-sparkline-arc",
+  "license": "Apache-2.0",
+  "attribution": "nexu-io",
+  "tier": "auto",
+  "upstream_name": "huashu-sparkline-arc",
+  "digest": "f72e505dc44cc7453e58ebb70f60614e63768bf07714df5d2d514b64796aa5e3",
+  "support_files": [],
+  "synced_at": "2026-12-16T01:17:32Z"
+}

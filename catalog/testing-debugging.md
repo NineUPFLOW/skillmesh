@@ -2,7 +2,7 @@
 
 > Unit, integration and e2e tests, TDD, flaky tests, debugging and profiling.
 
-[Back to the catalog](../README.md) · 159 skills
+[Back to the catalog](../README.md) · 167 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -148,6 +148,8 @@
 | [`unicode-grapheme-limit-testing`](../skills/unicode-grapheme-limit-testing/SKILL.md) | Compare form and API character-limit decisions using extended grapheme clusters and a pinned Intl.Segmenter baseline. | bulk | 52 | MIT |
 | [`xdg-desktop-id-precedence-testing`](../skills/xdg-desktop-id-precedence-testing/SKILL.md) | Resolve one desktop file ID across saved application-directory inventories and report same-layer aliases. | bulk | 52 | MIT |
 | [`xdg-icon-theme-fallback-testing`](../skills/xdg-icon-theme-fallback-testing/SKILL.md) | Check icon choice across captured theme inheritance, size candidates and hicolor fallback for one requested icon. | bulk | 52 | MIT |
+| [`build-test`](../skills/build-test/SKILL.md) | Run the project's build / typecheck / lint / test commands and emit the build.passing + tests.passing signals devloop convergence reads. | auto | 51 | Apache-2.0 |
+| [`qa-acceptance`](../skills/qa-acceptance/SKILL.md) | Produce QA acceptance criteria and a manual validation plan for a feature change — golden path, edge cases, error states, performance limits, and explicit pass/fail evidence. | auto | 51 | MIT |
 | [`awt-e2e-testing`](../skills/awt-e2e-testing/SKILL.md) | Specify and verify a browser scenario for a configured AI Watch Tester or Playwright runner. | bulk | 50 | MIT |
 | [`javascript-typescript-typescript-scaffold`](../skills/javascript-typescript-typescript-scaffold/SKILL.md) | Scaffold TypeScript projects with build tooling, type checking, testing, and configuration. | bulk | 50 | MIT |
 | [`test-guard`](../skills/test-guard/SKILL.md) | Review generated or changed test code against universal testing rules before it ships or is presented for approval. | bulk | 49 | MIT |
@@ -156,6 +158,7 @@
 | [`distributed-debugging-debug-trace`](../skills/distributed-debugging-debug-trace/SKILL.md) | You are a debugging expert specializing in setting up comprehensive debugging environments, distributed tracing, and diagnostic tools. Configure debugging workflows, implement trac | bulk | 47 | MIT |
 | [`elf-runpath-dependency-resolution-testing`](../skills/elf-runpath-dependency-resolution-testing/SKILL.md) | Check saved ELF DT_NEEDED and DT_RUNPATH evidence for a glibc fixture whose direct shared dependency cannot locate its own helper. | bulk | 47 | MIT |
 | [`error-debugging-error-trace`](../skills/error-debugging-error-trace/SKILL.md) | You are an error tracking and observability expert specializing in implementing comprehensive error monitoring solutions. Set up error tracking systems, configure alerts, implement | bulk | 47 | MIT |
+| [`fix-failed-paperclip-run`](../skills/fix-failed-paperclip-run/SKILL.md) | Diagnose and fix failed, stuck, slow, or incorrectly blocked Paperclip tasks and runs. Use with a task/run URL or failure report to trace the root cause, prove a regression red the | auto | 47 | MIT |
 | [`leiloeiro-risco`](../skills/leiloeiro-risco/SKILL.md) | Analise de risco em leiloes de imoveis. Score 40 pontos, riscos juridicos/financeiros/operacionais, stress test 4 cenarios e ROI ponderado por risco. | bulk | 47 | MIT |
 | [`public-relations`](../skills/public-relations/SKILL.md) | When the user wants help with public relations, earned media, press coverage, journalist outreach, or media strategy (not pull requests). | bulk | 47 | MIT |
 | [`tdd-workflows-tdd-green`](../skills/tdd-workflows-tdd-green/SKILL.md) | Implement the minimal code needed to make failing tests pass in the TDD green phase. | bulk | 47 | MIT |
@@ -163,8 +166,13 @@
 | [`xdg-desktop-entry-localized-key-resolution-testing`](../skills/xdg-desktop-entry-localized-key-resolution-testing/SKILL.md) | Reproduce the localized key chosen for a captured LC_MESSAGES value using Desktop Entry 1.5 locale fallback order. | bulk | 47 | MIT |
 | [`xdg-mime-default-handler-resolution-testing`](../skills/xdg-mime-default-handler-resolution-testing/SKILL.md) | Reproduce a saved MIME default from ordered mimeapps lists and independently established installed and associated desktop IDs. | bulk | 47 | MIT |
 | [`brooks-sweep`](../skills/brooks-sweep/SKILL.md) | Full-sweep mode: runs a unified analysis across all quality dimensions — code decay, architecture, tech debt, and test quality — then applies fixes directly to the codebase. Safe c | bulk | 46 | MIT |
+| [`add-product-e2e-eval`](../skills/add-product-e2e-eval/SKILL.md) | Add or extend a Paperclip full-stack runner E2E workflow, fixture, matcher, or report evidence path for local or Daytona execution. | auto | 45 | MIT |
 | [`brooks-test`](../skills/brooks-test/SKILL.md) | Review test-suite quality using established testing literature; identify brittleness, mock abuse, unclear fixtures, weak assertions, slow feedback, and maintenance risks. | bulk | 45 | MIT |
 | [`ffuf-web-fuzzing`](../skills/ffuf-web-fuzzing/SKILL.md) | Expert guidance for ffuf web fuzzing during penetration testing, including authenticated fuzzing with raw requests, auto-calibration, and result analysis | bulk | 44 | MIT |
+| [`paperclip-evals`](../skills/paperclip-evals/SKILL.md) | Choose, inspect, validate, and report Paperclip Runner or Product E2E evaluations while preserving evidence, provenance, cost, and failure classification. | auto | 44 | MIT |
+| [`maintain-storybook`](../skills/maintain-storybook/SKILL.md) | Keep Paperclip stories and their downstream catalog aligned with the feature map and production UI. Use to reconcile story drift, classify prototypes, update fixtures, or maintain | auto | 43 | MIT |
+| [`community-import-smoke-test`](../skills/community-import-smoke-test/SKILL.md) | A portable community plugin for validating OpenDesign plugin import flows. | auto | 41 | Apache-2.0 |
+| [`diagnose-why-work-stopped`](../skills/diagnose-why-work-stopped/SKILL.md) | Compatibility entry point for failed, stalled, looping, or over-recovered Paperclip work. Use fix-failed-paperclip-run for the full diagnosis, regression, repair, real verification | auto | 41 | MIT |
 
 ```bash
 curl -sL https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/<name>/SKILL.md

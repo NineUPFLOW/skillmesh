@@ -1,0 +1,16 @@
+{
+  "id": "company-creator",
+  "origin": "upstream",
+  "source_id": "paperclipai-paperclip",
+  "source": "paperclipai/paperclip",
+  "source_path": ".agents/skills/company-creator/SKILL.md",
+  "source_commit": "6293d89bf449f4bda6e4b8634253a6898b9b6b9a",
+  "source_url": "https://github.com/paperclipai/paperclip/tree/6293d89bf449f4bda6e4b8634253a6898b9b6b9a/.agents/skills/company-creator",
+  "license": "MIT",
+  "attribution": "paperclipai",
+  "tier": "auto",
+  "upstream_name": "company-creator",
+  "digest": "c760b3e317a5e0e2e9eb8922dc62df5599739e41381334279d3b84d7951d2240",
+  "support_files": [],
+  "synced_at": "2026-12-16T01:17:31Z"
+}

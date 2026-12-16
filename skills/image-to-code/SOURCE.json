@@ -1,0 +1,16 @@
+{
+  "id": "image-to-code",
+  "origin": "upstream",
+  "source_id": "nexu-io-open-design",
+  "source": "nexu-io/open-design",
+  "source_path": "skills/image-to-code-skill/SKILL.md",
+  "source_commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
+  "source_url": "https://github.com/nexu-io/open-design/tree/a23b2a34d55db8ffc1159d877993c630c1f55f5f/skills/image-to-code-skill",
+  "license": "Apache-2.0",
+  "attribution": "nexu-io",
+  "tier": "auto",
+  "upstream_name": "image-to-code",
+  "digest": "8905544e324e098bdde31da029a5590ebb1d5aff1dd4eff663bbee2aec293adb",
+  "support_files": [],
+  "synced_at": "2026-12-16T01:17:32Z"
+}

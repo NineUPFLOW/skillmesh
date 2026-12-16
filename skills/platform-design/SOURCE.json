@@ -1,0 +1,16 @@
+{
+  "id": "platform-design",
+  "origin": "upstream",
+  "source_id": "nexu-io-open-design",
+  "source": "nexu-io/open-design",
+  "source_path": "skills/platform-design/SKILL.md",
+  "source_commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
+  "source_url": "https://github.com/nexu-io/open-design/tree/a23b2a34d55db8ffc1159d877993c630c1f55f5f/skills/platform-design",
+  "license": "Apache-2.0",
+  "attribution": "nexu-io",
+  "tier": "auto",
+  "upstream_name": "platform-design",
+  "digest": "38ccacd784565dacbbfe1ec95123052cbc10e3693c5ff43b52758d73333e37d7",
+  "support_files": [],
+  "synced_at": "2026-12-16T01:17:32Z"
+}

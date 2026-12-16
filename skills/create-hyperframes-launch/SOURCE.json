@@ -1,0 +1,16 @@
+{
+  "id": "create-hyperframes-launch",
+  "origin": "upstream",
+  "source_id": "nexu-io-open-design",
+  "source": "nexu-io/open-design",
+  "source_path": "plugins/spec/examples/create-hyperframes-launch/SKILL.md",
+  "source_commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
+  "source_url": "https://github.com/nexu-io/open-design/tree/a23b2a34d55db8ffc1159d877993c630c1f55f5f/plugins/spec/examples/create-hyperframes-launch",
+  "license": "MIT",
+  "attribution": "nexu-io",
+  "tier": "auto",
+  "upstream_name": "create-hyperframes-launch",
+  "digest": "04e413c496fc37d256211b4340c9120690a3fc98e37522f57c756a3ff316f934",
+  "support_files": [],
+  "synced_at": "2026-12-16T01:17:31Z"
+}

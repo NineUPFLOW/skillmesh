@@ -2,7 +2,7 @@
 
 > Bookkeeping, invoicing, budgeting, forecasting and financial modelling.
 
-[Back to the catalog](../README.md) · 31 skills
+[Back to the catalog](../README.md) · 37 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -14,6 +14,7 @@
 | [`traderspy-smart-money`](../skills/traderspy-smart-money/SKILL.md) | Track what top crypto futures traders hold on Binance, Hyperliquid, Bybit and OKX with TraderSpy: elite leaderboard, positions, trader profiles and history. Use for "what are whale | bulk | 64 | MIT |
 | [`traderspy-technical-analysis`](../skills/traderspy-technical-analysis/SKILL.md) | Read one crypto futures pair with TraderSpy: 19 indicators on up to 3 timeframes in one call, key levels, funding, open interest and positioning. Use for "analyse BTC" or "is SOL o | bulk | 64 | MIT |
 | [`traderspy-trading-signals`](../skills/traderspy-trading-signals/SKILL.md) | Fetch and explain TraderSpy's AI crypto futures signals: entry, take-profit ladder, stop, triggers, status against the live price, and how recent signals resolved. Use for "latest | bulk | 64 | MIT |
+| [`dcf-valuation`](../skills/dcf-valuation/SKILL.md) | Discounted cash flow valuation and intrinsic value analysis for public companies. Use when the brief asks for DCF, fair value, intrinsic value, price target, undervalued or overval | auto | 61 | Apache-2.0 |
 | [`chord-market-calendar`](../skills/chord-market-calendar/SKILL.md) | List market-moving events ahead from the Chord API: US earnings with EPS forecasts, Fed decisions, high-impact data releases and US market closures, by New York day. | bulk | 60 | MIT |
 | [`edgrapi`](../skills/edgrapi/SKILL.md) | Query US government and SEC data through the Edgrapi MCP server or REST API: SAM.gov contracts, USAspending, Grants.gov, Congress trades, lobbying and EDGAR filings. | bulk | 60 | MIT |
 | [`equibles`](../skills/equibles/SKILL.md) | Query Equibles for US stock market data: SEC filing search, XBRL financial statements, earnings call transcripts, insider and 13F holdings, and daily prices. | bulk | 60 | MIT |
@@ -27,6 +28,7 @@
 | [`odoo-hr-payroll-setup`](../skills/odoo-hr-payroll-setup/SKILL.md) | Expert guide for Odoo HR and Payroll: salary structures, payslip rules, leave policies, employee contracts, and payroll journal entries. | bulk | 56 | MIT |
 | [`options-flow-analyzer`](../skills/options-flow-analyzer/SKILL.md) | Compare raw and explicitly filtered options put/call ratios with documented premium, delta and expiry assumptions | bulk | 56 | MIT |
 | [`oursmeme-bnb-perp-mcp`](../skills/oursmeme-bnb-perp-mcp/SKILL.md) | Query BNB Chain perpetual markets, 0-fee or low-fee launch parameters, and build unsigned on-chain calldata through the public OursMeme Streamable HTTP MCP endpoint. | bulk | 56 | MIT |
+| [`invoice`](../skills/invoice/SKILL.md) | A printable invoice page — sender + recipient block, line items table, tax breakdown, totals, and payment instructions. Use when the brief mentions "invoice", "bill", "billing stat | auto | 55 | Apache-2.0 |
 | [`longbridge`](../skills/longbridge/SKILL.md) | Guide to using a separately installed Longbridge integration — real-time quotes, charts, fundamentals, portfolio analysis, options, and more for HK/US/A-share/SG markets. Trilingua | bulk | 55 | MIT |
 | [`startup-business-analyst-financial-projections`](../skills/startup-business-analyst-financial-projections/SKILL.md) | Create detailed 3-5 year financial model with revenue, costs, cash flow, and scenarios | bulk | 55 | MIT |
 | [`alphasift`](../skills/alphasift/SKILL.md) | Screen equities across 7 markets (CN/US/HK/JP/KR/TW/IN), run walk-forward pattern audits, and generate T+N research digests via AlphaSift CLI or STDIO MCP. Research only. | bulk | 54 | Apache-2.0 |
@@ -35,8 +37,12 @@
 | [`traderspy-position-check`](../skills/traderspy-position-check/SKILL.md) | Health-check crypto futures positions the user describes, with TraderSpy data: liquidation and stop distance, multi-timeframe read, funding and top-trader side. Reports only; never | bulk | 54 | MIT |
 | [`axonx`](../skills/axonx/SKILL.md) | Develop AxonX research plugins and operate quantitative research tasks through CLI or MCP, inspecting execution status, logs, artifacts, and lineage. | bulk | 53 | Apache-2.0 |
 | [`otc-fund-holding-period-check`](../skills/otc-fund-holding-period-check/SKILL.md) | Read-only holding-period and prospectus-based redemption-fee audit for China OTC mutual fund exports (no order execution or wallet access). | bulk | 52 | MIT |
+| [`ve-midnight-editorial`](../skills/ve-midnight-editorial/SKILL.md) | OpenDesign's financial review: runway, burn, and the sustainability plan that keeps the project independent. Built as a decision-grade data & finance deck for board, leadership. | auto | 51 | Apache-2.0 |
+| [`hps-y2k-chrome`](../skills/hps-y2k-chrome/SKILL.md) | OpenDesign's KPI decision brief: activation and retention drivers, what's working, and the one metric to move next. Built as a decision-grade data & finance deck for CRO, RevOps, l | auto | 49 | Apache-2.0 |
 | [`longbridge-fundamentals`](../skills/longbridge-fundamentals/SKILL.md) | Financial statements, business segments, dividends, valuation multiples (PE/PB/PS), industry comparison, operating data, corporate actions, company and executive profiles, cross-st | bulk | 49 | MIT |
+| [`huashu-sparkline-arc`](../skills/huashu-sparkline-arc/SKILL.md) | OpenDesign's revenue-driver narrative: what actually moves ARR, the leverage points, and the forecast. Built as a decision-grade data & finance deck for board, finance leadership. | auto | 47 | Apache-2.0 |
 | [`leiloeiro-avaliacao`](../skills/leiloeiro-avaliacao/SKILL.md) | Organize evidence and indicative valuation scenarios for auction properties, with explicit market, method and professional-review limits. | bulk | 46 | MIT |
+| [`weekly-update`](../skills/weekly-update/SKILL.md) | OpenDesign's weekly metrics standup: this week's numbers, the one anomaly, and the single decision it forces. Built as a decision-grade data & finance deck for ops & growth team. | auto | 45 | Apache-2.0 |
 
 ```bash
 curl -sL https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/<name>/SKILL.md

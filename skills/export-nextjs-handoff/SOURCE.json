@@ -1,0 +1,16 @@
+{
+  "id": "export-nextjs-handoff",
+  "origin": "upstream",
+  "source_id": "nexu-io-open-design",
+  "source": "nexu-io/open-design",
+  "source_path": "plugins/spec/examples/export-nextjs-handoff/SKILL.md",
+  "source_commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
+  "source_url": "https://github.com/nexu-io/open-design/tree/a23b2a34d55db8ffc1159d877993c630c1f55f5f/plugins/spec/examples/export-nextjs-handoff",
+  "license": "MIT",
+  "attribution": "nexu-io",
+  "tier": "auto",
+  "upstream_name": "export-nextjs-handoff",
+  "digest": "d098069cc874615cb4af5ff02dec1fff24b140f2e53b2c91ffe9b485ff0e7c9c",
+  "support_files": [],
+  "synced_at": "2026-12-16T01:17:32Z"
+}

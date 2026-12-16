@@ -1,0 +1,16 @@
+{
+  "id": "huashu-art-motion",
+  "origin": "upstream",
+  "source_id": "nexu-io-open-design",
+  "source": "nexu-io/open-design",
+  "source_path": "skills/huashu-art-motion/SKILL.md",
+  "source_commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
+  "source_url": "https://github.com/nexu-io/open-design/tree/a23b2a34d55db8ffc1159d877993c630c1f55f5f/skills/huashu-art-motion",
+  "license": "MIT",
+  "attribution": "nexu-io",
+  "tier": "auto",
+  "upstream_name": "huashu-art-motion",
+  "digest": "854ce9c4e2679e0876223c8518423053701fa13e476cf899f295528e1c117855",
+  "support_files": [],
+  "synced_at": "2026-12-16T01:17:32Z"
+}

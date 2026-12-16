@@ -1,0 +1,16 @@
+{
+  "id": "venice-audio-music",
+  "origin": "upstream",
+  "source_id": "nexu-io-open-design",
+  "source": "nexu-io/open-design",
+  "source_path": "skills/venice-audio-music/SKILL.md",
+  "source_commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
+  "source_url": "https://github.com/nexu-io/open-design/tree/a23b2a34d55db8ffc1159d877993c630c1f55f5f/skills/venice-audio-music",
+  "license": "Apache-2.0",
+  "attribution": "nexu-io",
+  "tier": "auto",
+  "upstream_name": "venice-audio-music",
+  "digest": "a241600ec345d6deac4b15d682f3b3be853c13b9597a09e6fec7f60a4318f7ee",
+  "support_files": [],
+  "synced_at": "2026-12-16T01:17:32Z"
+}

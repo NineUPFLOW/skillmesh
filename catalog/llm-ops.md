@@ -2,7 +2,7 @@
 
 > Model serving, fine-tuning, inference cost, evals, observability and guardrails.
 
-[Back to the catalog](../README.md) · 144 skills
+[Back to the catalog](../README.md) · 151 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -113,15 +113,18 @@
 | [`application-performance-performance-optimization`](../skills/application-performance-performance-optimization/SKILL.md) | Optimize end-to-end application performance with profiling, observability, and backend/frontend tuning. Use when coordinating performance optimization across the stack. | bulk | 57 | MIT |
 | [`claude-mem-install`](../skills/claude-mem-install/SKILL.md) | Use this when setting up claude-mem on Cursor: local or remote worker, local host-login observer or remote cmem.ai inference. | auto | 57 | Apache-2.0 |
 | [`eval-genius`](../skills/eval-genius/SKILL.md) | Decide whether an AI/LLM/agent/retrieval system needs an eval, where it fits in the dev process, which one to run, and how to read the result; then design, gate, judge, and defend | community | 57 | MIT |
+| [`index-refresh`](../skills/index-refresh/SKILL.md) | Use when an LLM Wiki operation issue requests an index refresh. Rebuild `wiki/index.md` from the actual wiki tree, reconcile missing/deleted entries, and log counts without editing | auto | 57 | MIT |
 | [`llm-ops`](../skills/llm-ops/SKILL.md) | LLM Operations -- RAG, embeddings, vector databases, fine-tuning, prompt engineering avancado, custos de LLM, evals de qualidade e arquiteturas de IA para producao. | community | 57 | MIT |
 | [`ai-engineering-toolkit`](../skills/ai-engineering-toolkit/SKILL.md) | Overview of six AI engineering workflows: prompt evaluation (8-dimension scoring), context budget planning, RAG pipeline design, agent security audit (65-point checklist), eval har | bulk | 56 | MIT |
 | [`context-fundamentals`](../skills/context-fundamentals/SKILL.md) | Context is the complete state available to a language model at inference time. It includes everything the model can attend to when generating responses: system instructions, tool d | bulk | 56 | MIT |
+| [`wiki-ingest`](../skills/wiki-ingest/SKILL.md) | Use when an operation issue asks to ingest a captured `raw/` source into the LLM Wiki, or the user says "ingest <slug>". Create durable source, entity, concept, synthesis, index, a | auto | 56 | MIT |
 | [`ai-ml`](../skills/ai-ml/SKILL.md) | AI and machine learning workflow covering LLM application development, RAG implementation, agent architecture, ML pipelines, and AI-powered features. | bulk | 55 | MIT |
 | [`code-showcase-core-components`](../skills/code-showcase-core-components/SKILL.md) | Apply the ChrisWiles code-showcase component and token conventions when the target project actually uses that API; examples require local adaptation. | bulk | 55 | MIT |
 | [`eval-plan`](../skills/eval-plan/SKILL.md) | Preregister a paid eval (bars, arms, decoys, stop rules), dry-run it at zero cost, then run a three-item priced pilot whose spend table gates approval. (gstack) | auto | 55 | MIT |
 | [`llm-security`](../skills/llm-security/SKILL.md) | Authorized security assessment of LLM applications and AI agents: prompt injection, tool abuse, RAG exposure, memory poisoning, system-prompt extraction, and agent-compliance engin | bulk | 55 | MIT |
 | [`ot-ics`](../skills/ot-ics/SKILL.md) | Authorized OT/ICS security assessment: Purdue-model zoning review, PLC/SCADA exposure, industrial protocol discovery, and passive-first evaluation discipline. | bulk | 55 | MIT |
 | [`smart-explore`](../skills/smart-explore/SKILL.md) | Token-optimized structural code search using tree-sitter AST parsing. Use instead of reading full files when you need to understand code structure, find functions, or explore a cod | auto | 55 | Apache-2.0 |
+| [`token-map`](../skills/token-map/SKILL.md) | Map an extracted Figma / source-code token bag onto the active OD design system, producing a deterministic mapping the generate stage can consume. | auto | 55 | Apache-2.0 |
 | [`trl-training`](../skills/trl-training/SKILL.md) | Train and fine-tune transformer language models using TRL (Transformers Reinforcement Learning). Supports SFT, DPO, GRPO, KTO, RLOO and Reward Model training via CLI commands. | bulk | 55 | Apache-2.0 |
 | [`finetune-llm`](../skills/finetune-llm/SKILL.md) | Fine-tune or post-train an LLM against measured VRAM budgets: probe the GPU, pick the engine, hash the data, smoke test, train instrumented, verify with a neutral evaluator. | bulk | 54 | MIT |
 | [`geminiignore-finops`](../skills/geminiignore-finops/SKILL.md) | Configure and optimize .geminiignore files for AI context window efficiency and token cost reduction (FinOps). | bulk | 54 | MIT |
@@ -136,10 +139,12 @@
 | [`hugging-face-model-trainer`](../skills/hugging-face-model-trainer/SKILL.md) | Train or fine-tune language and vision models using TRL (Transformer Reinforcement Learning) or Unsloth with Hugging Face Jobs infrastructure. Covers SFT, DPO, GRPO and reward mode | bulk | 51 | Apache-2.0 |
 | [`reel-kurzgesagt`](../skills/reel-kurzgesagt/SKILL.md) | Makes a Kurzgesagt style flat-vector space explainer shot for a reel. | bulk | 51 | MIT |
 | [`blender-vector-style`](../skills/blender-vector-style/SKILL.md) | Vector-clean art direction for Blender with flat fills, sharp silhouettes, and UI-like graphic clarity. | bulk | 50 | MIT |
+| [`design-extract`](../skills/design-extract/SKILL.md) | Extract design tokens (color / typography / spacing) from imported source code, screenshots, or Figma exports into the canonical token bag token-map consumes. | auto | 50 | Apache-2.0 |
 | [`guardrail-hooks`](../skills/guardrail-hooks/SKILL.md) | An agent keeps breaking a rule ('it did it again', 'make this impossible', 'add a hook', 'my hook didn't fire'): make it a hook, permission rule or script. | bulk | 49 | MIT |
 | [`train-sentence-transformers`](../skills/train-sentence-transformers/SKILL.md) | Train or fine-tune SentenceTransformer, CrossEncoder, and SparseEncoder models for retrieval, similarity, clustering, classification, reranking, and related embedding tasks. | bulk | 49 | Apache-2.0 |
 | [`yann-lecun-debate`](../skills/yann-lecun-debate/SKILL.md) | Sub-skill de debates e posições de Yann LeCun. Cobre críticas técnicas detalhadas aos LLMs, rivalidades intelectuais (LeCun vs Hinton, Sutskever, Russell, Yudkowsky, Bostrom), list | bulk | 49 | MIT |
 | [`environments`](../skills/environments/SKILL.md) | Adding a variable or secret, 'set up production', a domain or a provider token, 'which database is this', a leaked key: dev and production for an AI-built app, backups, incidents. | bulk | 47 | MIT |
+| [`honeycomb-tracing`](../skills/honeycomb-tracing/SKILL.md) | Trace Paperclip runs, requests, and full CI suites in Honeycomb. Use to find traces, diagnose latency, design readable and foldable waterfalls, configure opt-in OpenTelemetry, or a | auto | 47 | MIT |
 | [`llm-application-dev-ai-assistant`](../skills/llm-application-dev-ai-assistant/SKILL.md) | Design and implement conversational AI assistants with context management, integration boundaries, and validation. | bulk | 47 | MIT |
 | [`llm-application-dev-prompt-optimize`](../skills/llm-application-dev-prompt-optimize/SKILL.md) | Improve LLM prompts using task-specific evaluation, structured instructions, and regression checks. | bulk | 47 | MIT |
 | [`observability-monitoring-monitor-setup`](../skills/observability-monitoring-monitor-setup/SKILL.md) | Set up metrics, distributed tracing, log aggregation, and dashboards for application and infrastructure monitoring. | bulk | 47 | MIT |
@@ -149,7 +154,9 @@
 | [`logic-diff`](../skills/logic-diff/SKILL.md) | Compare two code versions for semantic equivalence via semi-formal tracing of both versions side-by-side. | bulk | 46 | MIT |
 | [`hugging-face-evaluation`](../skills/hugging-face-evaluation/SKILL.md) | Add and manage evaluation results in Hugging Face model cards. Supports extracting eval tables from README content, importing scores from Artificial Analysis API, and running custo | bulk | 45 | MIT |
 | [`logic-locate`](../skills/logic-locate/SKILL.md) | Locate the root cause of a CONFIRMED failure via backward-then-forward semi-formal tracing. | bulk | 45 | MIT |
+| [`add-runner-eval`](../skills/add-runner-eval/SKILL.md) | Add or extend a Paperclip Runner protocol evaluation definition, roster, assertion, or report fixture with provenance and narrow validation. | auto | 43 | MIT |
 | [`lookdev`](../skills/lookdev/SKILL.md) | Human-in-the-loop web studio to tune AI-generated output by eye. Stand up a local interactive studio (sliders, pickers, drag handles) or an inline edit/highlight/comment annotation | bulk | 42 | MIT |
+| [`llm-wiki-maintainer`](../skills/llm-wiki-maintainer/SKILL.md) | Use the LLM Wiki plugin tools to maintain a cited local company wiki. | auto | 41 | MIT |
 
 ```bash
 curl -sL https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/<name>/SKILL.md

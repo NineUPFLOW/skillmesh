@@ -2,7 +2,7 @@
 
 > Note-taking, task management, personal knowledge and focus systems.
 
-[Back to the catalog](../README.md) · 456 skills
+[Back to the catalog](../README.md) · 495 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -123,6 +123,7 @@
 | [`fp-either-ref`](../skills/fp-either-ref/SKILL.md) | Quick reference for Either type. Use when user needs error handling, validation, or operations that can fail with typed errors. | bulk | 65 | MIT |
 | [`fp-option-ref`](../skills/fp-option-ref/SKILL.md) | Quick reference for Option type. Use when user needs to handle nullable values, optional data, or wants to avoid null checks. | bulk | 65 | MIT |
 | [`fp-pipe-ref`](../skills/fp-pipe-ref/SKILL.md) | Quick reference for pipe and flow. Use when user needs to chain functions, compose operations, or build data pipelines in fp-ts. | bulk | 65 | MIT |
+| [`garden-inbox`](../skills/garden-inbox/SKILL.md) | Scan a Paperclip user's Mine inbox, classify reversible archive candidates, request checkbox confirmation, and archive only accepted selections. Use when asked to garden, clean up, | auto | 65 | MIT |
 | [`git-workflow-and-versioning`](../skills/git-workflow-and-versioning/SKILL.md) | Structures git workflow practices. Use when making any code change. Use when committing, branching, resolving conflicts, or when you need to organize work across multiple parallel | bulk | 65 | MIT |
 | [`gstack-upgrade`](../skills/gstack-upgrade/SKILL.md) | Upgrade gstack to the latest version. Use for: upgrade gstack, update gstack version. (gstack) | auto | 65 | MIT |
 | [`incremental-implementation`](../skills/incremental-implementation/SKILL.md) | Delivers changes incrementally. Use when implementing any feature or change that touches more than one file. Use when you're about to write a large amount of code at once, or when | bulk | 65 | MIT |
@@ -131,8 +132,10 @@
 | [`makepad-layout`](../skills/makepad-layout/SKILL.md) | CRITICAL: Use for Makepad layout system. Triggers on: makepad layout, makepad width, makepad height, makepad flex, makepad padding, makepad margin, makepad flow, makepad align, Fit | bulk | 65 | MIT |
 | [`mermaid-diagram-specialist`](../skills/mermaid-diagram-specialist/SKILL.md) | Mermaid diagram specialist for creating flowcharts, sequence diagrams, ERDs, and architecture visualizations | community | 65 | MIT |
 | [`modernize`](../skills/modernize/SKILL.md) | Bring an aging PR onto its current base and decide: MODERNIZE, REWORK or CLOSE. Use for: modernize this pr, rebase this old pr. (gstack) | auto | 65 | MIT |
+| [`paperclip-dev-workspace-run-verify-fix`](../skills/paperclip-dev-workspace-run-verify-fix/SKILL.md) | Run, verify, reseed, and repair Paperclip isolated dev workspace services. Use when asked to start or fix a managed project/worktree service and prove health, login readiness, clon | auto | 65 | MIT |
 | [`particle-system`](../skills/particle-system/SKILL.md) | Use for particle system requests such as “build a particle system”, “make confetti/snow/smoke/sparks”. | bulk | 65 | MIT |
 | [`performance-optimizer`](../skills/performance-optimizer/SKILL.md) | Identifies and fixes performance bottlenecks in code, databases, and APIs. Measures before and after to prove improvements. | community | 65 | MIT |
+| [`pptx-html-fidelity-audit`](../skills/pptx-html-fidelity-audit/SKILL.md) | Audit a python-pptx export against its source HTML deck, identify layout/content drift (footer overflow, cropped content, missing italic/em, lost styling, off-rhythm spacing), and | auto | 65 | Apache-2.0 |
 | [`pptx-posters`](../skills/pptx-posters/SKILL.md) | Create professional research posters in LaTeX using beamerposter, tikzposter, or baposter. Support for conference presentations, academic posters, and scientific communication. Inc | community | 65 | MIT |
 | [`python-patterns`](../skills/python-patterns/SKILL.md) | Python development principles and decision-making. Framework selection, async patterns, type hints, project structure. Teaches thinking, not copying. | community | 65 | MIT |
 | [`rclone-cli`](../skills/rclone-cli/SKILL.md) | Use when working with rclone to compare storage backends, interpret flags or plan a transfer. Verify endpoints, direction and deletion risks before running a command. | bulk | 65 | Apache-2.0 |
@@ -164,8 +167,10 @@
 | [`xlsx-formula-cache-verification`](../skills/xlsx-formula-cache-verification/SKILL.md) | Verify the cached results of XLSX formulas for readers that do not recalculate. Use when exported spreadsheets show stale values, zeros, or blanks. | bulk | 62 | MIT |
 | [`context-restore`](../skills/context-restore/SKILL.md) | Restore working context from /context-save. Use for: resume where i left off, restore context, where was i. (gstack) | auto | 61 | MIT |
 | [`deadline-prep`](../skills/deadline-prep/SKILL.md) | Generate a structured demo outline from your session's change log and git history. Reads .claude/critical_log_changes.csv and git log to produce presentation-ready talking points f | community | 61 | MIT |
+| [`faq-page`](../skills/faq-page/SKILL.md) | A Frequently Asked Questions (FAQ) page with collapsible accordion sections, search functionality, and category filtering. Use when the brief asks for "FAQ", "help center", "questi | auto | 61 | Apache-2.0 |
 | [`git-commit-message`](../skills/git-commit-message/SKILL.md) | Generates conventional-commit messages from staged changes: type prefix + English imperative subject (≤50 chars) + optional body explaining why. Use when the user asks to write, ge | bulk | 61 | MIT |
 | [`micro-interaction`](../skills/micro-interaction/SKILL.md) | Use for micro interaction requests such as “add a hover/press effect”, “animate a toggle or switch”. | bulk | 61 | MIT |
+| [`para-memory-files`](../skills/para-memory-files/SKILL.md) | Use a file-based PARA memory system to store, retrieve, and organize durable knowledge across sessions. Trigger on saving facts, daily notes, entity records, weekly synthesis, reca | auto | 61 | MIT |
 | [`powershell-windows`](../skills/powershell-windows/SKILL.md) | PowerShell Windows patterns. Critical pitfalls, operator syntax, error handling. | community | 61 | MIT |
 | [`shot-composition`](../skills/shot-composition/SKILL.md) | Use for shot composition requests such as “compose a frame”, “set up a grid”. | bulk | 61 | MIT |
 | [`slidemuse`](../skills/slidemuse/SKILL.md) | Turn PDFs, papers, or reports into visually unified image-based PPT decks, with optional editable PPTX restoration. Use for presentation generation from source documents. | bulk | 61 | MIT |
@@ -204,6 +209,7 @@
 | [`red-team-tactics`](../skills/red-team-tactics/SKILL.md) | Red team tactics principles based on MITRE ATT&CK. Attack phases, detection evasion, reporting. | community | 59 | MIT |
 | [`resolving-merge-conflicts`](../skills/resolving-merge-conflicts/SKILL.md) | Use when you need to resolve an in-progress git merge/rebase conflict. | bulk | 59 | MIT |
 | [`supabase`](../skills/supabase/SKILL.md) | Use when doing ANY task involving Supabase. | bulk | 59 | MIT |
+| [`terminal-bench-loop`](../skills/terminal-bench-loop/SKILL.md) | Run one Terminal-Bench task through a bounded Paperclip smoke/diagnosis/fix loop. Use when asked to drive Terminal-Bench until it passes, rerun a Terminal-Bench loop, or iterate wi | auto | 59 | MIT |
 | [`verify-document`](../skills/verify-document/SKILL.md) | Check whether a document (PDF or image) shows signs of tampering or forgery before you rely on it. Use when the user asks to verify a payslip, invoice, bank statement, ID document, | bulk | 59 | Apache-2.0 |
 | [`artifact-yylo`](../skills/artifact-yylo/SKILL.md) | Capture and retrieve durable YYLO Ledger artifact Records with intentional profiles, payload modes, provenance, retention, and secret-safe immutable evidence. | bulk | 58 | MIT |
 | [`career-ops`](../skills/career-ops/SKILL.md) | Open-source AI job search agent for AI coding CLIs: evaluate offers, scan portals, tailor CVs, track applications, prep interviews. Invoke per mode. | bulk | 58 | MIT |
@@ -229,6 +235,7 @@
 | [`guard`](../skills/guard/SKILL.md) | Full safety mode: destructive command warnings + directory-scoped edits. Use for: full safety mode, guard against mistakes. (gstack) | auto | 57 | MIT |
 | [`haskell-pro`](../skills/haskell-pro/SKILL.md) | Expert Haskell engineer specializing in advanced type systems, pure | community | 57 | MIT |
 | [`monorepo-architect`](../skills/monorepo-architect/SKILL.md) | Expert in monorepo architecture, build systems, and dependency management at scale. Masters Nx, Turborepo, Bazel, and Lerna for efficient multi-project development. Use PROACTIVELY | community | 57 | MIT |
+| [`paperclip-distill`](../skills/paperclip-distill/SKILL.md) | Use when an operation issue is a Paperclip cursor-window, distill, or backfill. Turn source-bundled Paperclip activity into wiki-insightful project standups, durable project pages, | auto | 57 | MIT |
 | [`php-pro`](../skills/php-pro/SKILL.md) | Write idiomatic PHP code with generators, iterators, SPL data structures, and modern OOP features. Use PROACTIVELY for high-performance PHP applications. | community | 57 | MIT |
 | [`typescript-pro`](../skills/typescript-pro/SKILL.md) | Master TypeScript with advanced types, generics, and strict type safety. Handles complex type systems, decorators, and enterprise-grade patterns. | community | 57 | MIT |
 | [`3d-science-shorts`](../skills/3d-science-shorts/SKILL.md) | Create vertical science explainers with living stills or local procedural 3D, timed English narration and captions. | bulk | 56 | MIT |
@@ -268,6 +275,7 @@
 | [`office-productivity`](../skills/office-productivity/SKILL.md) | Office productivity workflow covering document creation, spreadsheet automation, presentation generation, and integration with LibreOffice and Microsoft Office formats. | bulk | 55 | MIT |
 | [`outlook-calendar-automation`](../skills/outlook-calendar-automation/SKILL.md) | Automate Outlook Calendar tasks via Rube MCP (Composio): create events, manage attendees, find meeting times, and handle invitations. Always search tools first for current schemas. | bulk | 55 | MIT |
 | [`pr-writer`](../skills/pr-writer/SKILL.md) | Create pull requests following Sentry's engineering practices. | bulk | 55 | MIT |
+| [`pricing-page`](../skills/pricing-page/SKILL.md) | A standalone pricing page — header, plan tiers, feature comparison table, and an FAQ. Use when the brief asks for "pricing", "plans", "subscription tiers", or a "compare plans" pag | auto | 55 | Apache-2.0 |
 | [`syncbook-discovery`](../skills/syncbook-discovery/SKILL.md) | Find reciprocal collaborators on Syncbook or prepare a private profile draft for human review using only explicitly supplied task facts. | bulk | 55 | MIT |
 | [`telegram-bot-messaging`](../skills/telegram-bot-messaging/SKILL.md) | Send Telegram messages, files, and alerts via bot API; ask questions with inline buttons and wait for the answer. Supports multiple bots, named chat targets, and CI/cron/hook notif | bulk | 55 | Apache-2.0 |
 | [`threat-intelligence`](../skills/threat-intelligence/SKILL.md) | Authorized OSINT and cyber threat intelligence: enriching IOCs, campaigns, impersonation, scams, and threat-actor profiles from public sources with defined boundaries. | bulk | 55 | MIT |
@@ -300,9 +308,11 @@
 | [`ddd-tactical-patterns`](../skills/ddd-tactical-patterns/SKILL.md) | Apply DDD tactical patterns in code using entities, value objects, aggregates, repositories, and domain events with explicit invariants. | bulk | 53 | MIT |
 | [`design-spatial`](../skills/design-spatial/SKILL.md) | Design — spatial composition | bulk | 53 | MIT |
 | [`diagram-generator`](../skills/diagram-generator/SKILL.md) | Generate, refine, validate, and render diagrams from natural language, notes, code, schemas, or existing diagram sources: flowcharts, swimlanes, attack-path graphs, data-flow diagr | bulk | 53 | MIT |
+| [`extend-plugin-author`](../skills/extend-plugin-author/SKILL.md) | Use this plugin when the user wants to create, improve, validate, publish, or submit an OpenDesign plugin using the plugin spec, examples, and PR workflow. | auto | 53 | MIT |
 | [`fal-workflow`](../skills/fal-workflow/SKILL.md) | Generate workflow JSON files for chaining AI models | bulk | 53 | MIT |
 | [`family-health-analyzer`](../skills/family-health-analyzer/SKILL.md) | 整理家族病史和已知健康记录，识别需要医生或遗传咨询师评估的线索，不计算未经验证的个体发病概率 | bulk | 53 | MIT |
 | [`infinity`](../skills/infinity/SKILL.md) | Enforces a strict input boundary protocol (detect, classify, filter, verify) to ensure untrusted data never reaches business logic raw. | bulk | 53 | MIT |
+| [`share-github-pr`](../skills/share-github-pr/SKILL.md) | Use this plugin when the user wants to package an accepted plugin or artifact as a GitHub pull request for OpenDesign or another target repository. | auto | 53 | MIT |
 | [`00-andruia-consultant`](../skills/00-andruia-consultant/SKILL.md) | Usar al iniciar o mejorar un proyecto de IA: diagnostica código y restricciones, propone skills existentes y redacta tareas y un plan de implementación en español. | bulk | 52 | MIT |
 | [`accept-session`](../skills/accept-session/SKILL.md) | Independently verify one increment against its agreed scope and Definition of Done. | bulk | 52 | MIT |
 | [`ask-matt`](../skills/ask-matt/SKILL.md) | Ask which skill or flow fits your situation. A router over the user-invoked skills in this repo. | bulk | 52 | MIT |
@@ -315,6 +325,7 @@
 | [`create-canvas`](../skills/create-canvas/SKILL.md) | Build a freeform, pannable and zoomable canvas for comparing live previews, designs, or other ideas. | bulk | 52 | MIT |
 | [`daily-gift`](../skills/daily-gift/SKILL.md) | Relationship-aware daily gift engine with five-stage creative pipeline — editorial judgment, synthesis, concept generation, visual strategy, and rendering in H5, image, or video | bulk | 52 | MIT-0 |
 | [`date-input-calendar-values`](../skills/date-input-calendar-values/SKILL.md) | Fix date pickers that save or reopen the previous day in some time zones. Preserve date-only form values through submission and display. | bulk | 52 | MIT |
+| [`deep-think-maximum-cognitive-effort-protocol-mq8kvw92`](../skills/deep-think-maximum-cognitive-effort-protocol-mq8kvw92/SKILL.md) | Use this plugin when the user wants a maximum-effort reasoning workflow for a complex, high-stakes, or ambiguous task. | auto | 52 | Apache-2.0 |
 | [`design-spells`](../skills/design-spells/SKILL.md) | Curated micro-interactions and design details that add "magic" and personality to websites and apps. | bulk | 52 | MIT |
 | [`do`](../skills/do/SKILL.md) | Execute a phased implementation plan using subagents. Use when asked to execute, run, or carry out a plan — especially one created by make-plan. | auto | 52 | Apache-2.0 |
 | [`effect-smol-dependency-maintenance`](../skills/effect-smol-dependency-maintenance/SKILL.md) | Synchronize Effect workspace dependency changes across manifests, lockfile and the affected validation matrix. | bulk | 52 | MIT |
@@ -409,6 +420,7 @@
 | [`blender-visual-console-eras`](../skills/blender-visual-console-eras/SKILL.md) | Visual era art direction for Blender covering PS1–PS5 stylistic cues, retro arcade, DOS, CRT, VHS, and film-grain presentation. | bulk | 50 | MIT |
 | [`lightning-channel-factories`](../skills/lightning-channel-factories/SKILL.md) | Technical reference on Lightning Network channel factories, multi-party channels, LSP architectures, and Bitcoin Layer 2 scaling without soft forks. Covers Decker-Wattenhofer, time | bulk | 50 | MIT |
 | [`oral-health-analyzer`](../skills/oral-health-analyzer/SKILL.md) | 分析口腔健康数据、识别口腔问题模式、评估口腔健康状况、提供个性化口腔健康建议。支持与营养、慢性病、用药等其他健康数据的关联分析。 | bulk | 50 | MIT |
+| [`patch-edit`](../skills/patch-edit/SKILL.md) | Apply one rewrite-plan step at a time as small reviewable file edits, never rewriting whole files when a localised change suffices. | auto | 50 | Apache-2.0 |
 | [`sexual-health-analyzer`](../skills/sexual-health-analyzer/SKILL.md) | Sexual Health Analyzer | bulk | 50 | MIT |
 | [`superpowers-lab`](../skills/superpowers-lab/SKILL.md) | Evaluate experimental Claude workflow skills in an isolated lab with reproducible tasks, observed results, and explicit adoption criteria. | bulk | 50 | MIT |
 | [`three-session-setup`](../skills/three-session-setup/SKILL.md) | Set up templates for separate planning, implementation and acceptance sessions in an existing repository. | bulk | 50 | MIT |
@@ -423,35 +435,53 @@
 | [`hig-project-context`](../skills/hig-project-context/SKILL.md) | Create or update a shared Apple design context document that other HIG skills use to tailor guidance. | bulk | 49 | MIT |
 | [`interview-style-doc-building`](../skills/interview-style-doc-building/SKILL.md) | Build structured strategy documents by asking one question at a time and patching the file. | bulk | 49 | MIT |
 | [`mermaid-expert`](../skills/mermaid-expert/SKILL.md) | Create Mermaid diagrams for flowcharts, sequences, ERDs, and architectures. Masters syntax for all diagram types and styling. | bulk | 49 | MIT |
+| [`od-share-to-community`](../skills/od-share-to-community/SKILL.md) | Package the user's just-finished work as an OpenDesign plugin without asking for fields the project files already answer, then surface the existing Add-to-My-plugins / Open-Design- | auto | 49 | Apache-2.0 |
+| [`orbit-gmail`](../skills/orbit-gmail/SKILL.md) | Open Orbit briefing skill — selected by the Orbit pipeline when Gmail is the user's only connected connector, or when the user explicitly scopes their daily digest to Gmail. Pulls | auto | 49 | Apache-2.0 |
+| [`orbit-notion`](../skills/orbit-notion/SKILL.md) | Open Orbit briefing skill — selected by the Orbit pipeline when Notion is the user's only connected connector, or when the user explicitly scopes their daily digest to Notion. Pull | auto | 49 | Apache-2.0 |
 | [`read-all-adrs`](../skills/read-all-adrs/SKILL.md) | Read every ADR in a project before summarizing architectural context or decisions. | bulk | 49 | MIT |
 | [`reel-stick-figure`](../skills/reel-stick-figure/SKILL.md) | Makes a code-animated stick-figure explainer reel (9:16, 30 to 45 s) from a question or topic. | bulk | 49 | MIT |
 | [`weightloss-analyzer`](../skills/weightloss-analyzer/SKILL.md) | 分析减肥数据、计算代谢率、追踪能量缺口、管理减肥阶段 | bulk | 49 | MIT |
 | [`windows-shell-reliability`](../skills/windows-shell-reliability/SKILL.md) | Reliable command execution on Windows: paths, encoding, and common binary pitfalls. | bulk | 49 | MIT |
 | [`x402-bazaar-check`](../skills/x402-bazaar-check/SKILL.md) | Check x402 Bazaar discovery metadata before expecting a resource listing. | bulk | 49 | MIT |
 | [`love2d-core`](../skills/love2d-core/SKILL.md) | Builds and debugs LÖVE (Love2D) 11.x games in Lua: main.lua callbacks, conf.lua, fixed steps, crisp pixel-art scaling, love.filesystem saves and a scripted run. | bulk | 48 | Apache-2.0 |
+| [`summarize-status`](../skills/summarize-status/SKILL.md) | Write a short, colloquial summary for a Paperclip summary slot: open with the 1–3 specific, concrete actions the reader needs to take right now to unblock the work, then a brief pl | auto | 48 | MIT |
 | [`threejs-scene`](../skills/threejs-scene/SKILL.md) | Builds real-time 3D websites in three.js from code alone, with no model files. | bulk | 48 | MIT |
 | [`app-lifecycle`](../skills/app-lifecycle/SKILL.md) | Planning a SaaS stage, 'what's next', 'where are we', calling a stage done: the detailed path from an idea to production, each stage with its done-when. | bulk | 47 | MIT |
 | [`carrier-relationship-management`](../skills/carrier-relationship-management/SKILL.md) | Codified expertise for managing carrier portfolios, negotiating freight rates, tracking carrier performance, allocating freight, and maintaining strategic carrier relationships. | bulk | 47 | MIT |
 | [`conductor-manage`](../skills/conductor-manage/SKILL.md) | Manage track lifecycle: archive, restore, delete, rename, and cleanup | bulk | 47 | MIT |
 | [`cursor-rig`](../skills/cursor-rig/SKILL.md) | Makes a painted or illustrated character turn its head to follow the visitor's cursor, looking like one continuous painting that moves, without a 3D model or face tracking. | bulk | 47 | MIT |
 | [`git-pr-workflows-pr-enhance`](../skills/git-pr-workflows-pr-enhance/SKILL.md) | Improve pull request descriptions, reviewability, change scope, and supporting validation evidence. | bulk | 47 | MIT |
+| [`issue-triage`](../skills/issue-triage/SKILL.md) | Triage Paperclip inbox issues that are stale, blocked, in-review, or assigned-but-not-progressing, and decide a single next action per issue (resume, reassign, unblock, escalate, o | auto | 47 | MIT |
+| [`live-dashboard`](../skills/live-dashboard/SKILL.md) | Notion-style team dashboard rendered as a Live Artifact. A single-page, self-contained HTML dashboard with KPIs, a 7-day sparkline, a real-time activity feed and a linked-database | auto | 47 | Apache-2.0 |
 | [`pricing`](../skills/pricing/SKILL.md) | When the user wants help with pricing decisions, packaging, or monetization strategy. | bulk | 47 | MIT |
 | [`site-check`](../skills/site-check/SKILL.md) | Verifies a 3D or animated web page in real headless browsers before anyone else sees it. | bulk | 47 | MIT |
 | [`team-collaboration-standup-notes`](../skills/team-collaboration-standup-notes/SKILL.md) | You are an expert team communication specialist focused on async-first standup practices, AI-assisted note generation from commit history, and effective remote team coordination pa | bulk | 47 | MIT |
 | [`transactional-email`](../skills/transactional-email/SKILL.md) | Adding transactional or alert email, choosing a provider, 'sent twice', 'never arrived': app email sent once, never lost, with one-click unsubscribe. | bulk | 47 | MIT |
+| [`distilbook-explainer`](../skills/distilbook-explainer/SKILL.md) | DistilBook 手绘讲解产品演示模板。 | auto | 46 | Apache-2.0 |
 | [`huggingface-lora-space-builder`](../skills/huggingface-lora-space-builder/SKILL.md) | Build and publish a Gradio demo on Hugging Face Spaces for a user-provided LoRA. | bulk | 46 | Apache-2.0 |
+| [`minimax-docx`](../skills/minimax-docx/SKILL.md) | Professional DOCX document creation and editing using OpenXML SDK. Useful for branded reports, polished proposals, and template-based authoring. | auto | 46 | Apache-2.0 |
+| [`minimax-pdf`](../skills/minimax-pdf/SKILL.md) | Generate, fill, and reformat PDFs with a token-based design system and 15 cover styles. Useful for branded PDFs, e-guides, and reports. | auto | 46 | Apache-2.0 |
+| [`od-plugin-authoring`](../skills/od-plugin-authoring/SKILL.md) | Guided scenario for creating an OpenDesign plugin folder that can be installed into My plugins. | auto | 46 | Apache-2.0 |
+| [`pptx-generator`](../skills/pptx-generator/SKILL.md) | Create and edit PowerPoint presentations from scratch with PptxGenJS — MiniMax's production-tested deck pipeline. | auto | 46 | Apache-2.0 |
 | [`puzzle`](../skills/puzzle/SKILL.md) | Designs grid and logic puzzle games in any engine: match-3 cascades, Sokoban pushing, unique-solution grids (nonogram, Sudoku), exact undo and solver-checked levels. | bulk | 46 | Apache-2.0 |
 | [`scroll-film`](../skills/scroll-film/SKILL.md) | Builds scroll-scrubbed film sections, where scrolling plays a pre-rendered camera move, a product turning, a liquid pour or a fly-through one exact frame at a time, from AI-generat | bulk | 46 | MIT |
+| [`webgl-aurora-veil`](../skills/webgl-aurora-veil/SKILL.md) | A self-contained WebGL2 hero: layered aurora light curtains warped over a night sky scattered with stars; move the cursor to sway the veil. | auto | 46 | Apache-2.0 |
+| [`webgl-caustic-pool`](../skills/webgl-caustic-pool/SKILL.md) | A self-contained WebGL2 hero: animated water caustics woven from domain-warped ripples; click the water to drop a ripple. No meshes, no textures. | auto | 46 | Apache-2.0 |
+| [`webgl-distortion-grain`](../skills/webgl-distortion-grain/SKILL.md) | A vertical gallery (Three.js) where planes bend with scroll velocity, ripple under the cursor via simplex noise, and carry a film grain. | auto | 46 | Apache-2.0 |
+| [`webgl-halftone-drift`](../skills/webgl-halftone-drift/SKILL.md) | A self-contained WebGL2 hero: a flowing field screened through a rotated halftone dot grid into a duotone print aesthetic; move the cursor to bend the drift. | auto | 46 | Apache-2.0 |
+| [`webgl-liquid-iridescence`](../skills/webgl-liquid-iridescence/SKILL.md) | A self-contained WebGL2 hero: a living oil-on-water field brightened into iridescent caustic filaments; move the cursor to bend the flow. | auto | 46 | Apache-2.0 |
 | [`ai-behavior-trees-utility-ai`](../skills/ai-behavior-trees-utility-ai/SKILL.md) | Engine-neutral behavior tree and utility AI code for NPCs in any language: Blackboard, reactive composites, decorators and response-curve scoring. | bulk | 45 | Apache-2.0 |
 | [`claude-code-expert`](../skills/claude-code-expert/SKILL.md) | Especialista profundo em Claude Code - CLI da Anthropic. Maximiza produtividade com atalhos, hooks, MCPs, configuracoes avancadas, workflows, CLAUDE.md, memoria, sub-agentes, permi | bulk | 45 | MIT |
 | [`defold-core`](../skills/defold-core/SKILL.md) | Builds and debugs Defold 1.14 games in Lua: collections, game objects, input focus, msg.post messaging, factories, collection proxies and Bob builds. | bulk | 45 | Apache-2.0 |
 | [`fp-errors`](../skills/fp-errors/SKILL.md) | Stop throwing everywhere - handle errors as values using Either and TaskEither for cleaner, more predictable code | bulk | 45 | MIT |
 | [`hf-cli`](../skills/hf-cli/SKILL.md) | Use the Hugging Face hf CLI to inspect Hub repositories, manage local downloads or prepare an authorized upload. | bulk | 45 | MIT |
 | [`nutrition-analyzer`](../skills/nutrition-analyzer/SKILL.md) | 分析营养数据、识别营养模式、评估营养状况，并提供个性化营养建议。支持与运动、睡眠、慢性病数据的关联分析。 | bulk | 45 | MIT |
+| [`od-default`](../skills/od-default/SKILL.md) | Hidden fallback scenario for free-form Home prompts. Infer the task type and ask only when routing is materially ambiguous. | auto | 45 | Apache-2.0 |
 | [`platformer`](../skills/platformer/SKILL.md) | Designs 2D platformers in any engine: jump feel (coyote time, jump buffering, variable height, fall gravity, corner correction), wall jumps, hazards, checkpoints and one-way platfo | bulk | 45 | Apache-2.0 |
 | [`pygame-core`](../skills/pygame-core/SKILL.md) | Builds and debugs 2D games in Python with pygame-ce (imported as pygame): the event-update-draw loop, delta time, Surfaces and Rects, Sprite groups and headless tests. | bulk | 45 | Apache-2.0 |
 | [`roguelike`](../skills/roguelike/SKILL.md) | Designs run-based roguelikes and roguelites in any engine: run structure, permadeath, meta-progression, seeded and daily runs, turn order and symmetric field of view. | bulk | 45 | Apache-2.0 |
 | [`rpg`](../skills/rpg/SKILL.md) | Designs RPG progression and combat numbers in any engine: stats with a modifier stack, XP curves, damage formulas, items and equipment (slots, rarity, affixes) and quests. | bulk | 45 | Apache-2.0 |
+| [`sky-water-tessellation`](../skills/sky-water-tessellation/SKILL.md) | **Arc:** 版画鸟群拍翼 → 鸟鱼正负形交错 → 鱼群游动；三个空间层同时存在，没有剪切。 | auto | 45 | Apache-2.0 |
 | [`sleep-analyzer`](../skills/sleep-analyzer/SKILL.md) | 分析睡眠数据、识别睡眠模式、评估睡眠质量，并提供个性化睡眠改善建议。支持与其他健康数据的关联分析。 | bulk | 45 | MIT |
 | [`survival-crafting`](../skills/survival-crafting/SKILL.md) | Designs survival-crafting loops in any engine: gathering, recipes and tech trees, carry weight, spoilage, hunger and temperature, and base building. | bulk | 45 | Apache-2.0 |
 | [`tower-defense`](../skills/tower-defense/SKILL.md) | Designs tower defense games in any engine: lane and maze pathing, wave pacing, targeting priorities, armoured and flying counters, and the gold economy, with a wave-curve checker. | bulk | 45 | Apache-2.0 |
@@ -461,7 +491,16 @@
 | [`ponytail`](../skills/ponytail/SKILL.md) | Lazy senior dev mode for any coding task: the smallest change that fully solves it, and a reply a busy human understands in one read. | auto | 44 | MIT |
 | [`power-user-cultivation`](../skills/power-user-cultivation/SKILL.md) | When the user wants to identify and nurture developer advocates, build champion programs, or turn active users into contributors and evangelists. | bulk | 44 | MIT |
 | [`rehabilitation-analyzer`](../skills/rehabilitation-analyzer/SKILL.md) | 分析康复训练数据、识别康复模式、评估康复进展，并提供个性化康复建议 | bulk | 44 | MIT |
+| [`slack`](../skills/slack/SKILL.md) | Use the assigned Slack bot from Slack conversations, Paperclip tasks, and routines to read shared discussions and collaborate. | auto | 44 | MIT |
 | [`tcm-constitution-analyzer`](../skills/tcm-constitution-analyzer/SKILL.md) | 分析中医体质数据、识别体质类型、评估体质特征,并提供个性化养生建议。支持与营养、运动、睡眠等健康数据的关联分析。 | bulk | 44 | MIT |
+| [`od-plugin-contribute-open-design`](../skills/od-plugin-contribute-open-design/SKILL.md) | Open a pull request adding a local OpenDesign plugin to the OpenDesign community catalog using gh CLI. | auto | 42 | Apache-2.0 |
+| [`od-plugin-publish-github`](../skills/od-plugin-publish-github/SKILL.md) | Publish a local OpenDesign plugin to a new public GitHub repository using gh CLI. | auto | 42 | Apache-2.0 |
+| [`follow-up-results`](../skills/follow-up-results/SKILL.md) | Find progress or deliverables from earlier Paperclip work and add user-requested feedback with human attribution. | auto | 41 | MIT |
+| [`od-next-strategy`](../skills/od-next-strategy/SKILL.md) | Bundled OD Next V2 strategy entrypoint for request-led planning and Build execution. | auto | 41 | Apache-2.0 |
+| [`todo-write`](../skills/todo-write/SKILL.md) | TodoWrite-driven plan that the agent commits to before generation. | auto | 41 | Apache-2.0 |
+| [`card-xiaohongshu`](../skills/card-xiaohongshu/SKILL.md) | Xiaohongshu-style knowledge cards, arranged as a swipeable multi-card carousel. | auto | 34 | Apache-2.0 |
+| [`resume-modern`](../skills/resume-modern/SKILL.md) | Modern minimal resume, single A4 page, ready for print or PDF export. | auto | 34 | Apache-2.0 |
+| [`community-registry-starter`](../skills/community-registry-starter/SKILL.md) | A small community registry starter plugin used to verify OpenDesign marketplace install flows. | auto | 26 | Apache-2.0 |
 
 ```bash
 curl -sL https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/<name>/SKILL.md

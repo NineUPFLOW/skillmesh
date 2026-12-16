@@ -1,0 +1,16 @@
+{
+  "id": "doc-kami-parchment",
+  "origin": "upstream",
+  "source_id": "nexu-io-open-design",
+  "source": "nexu-io/open-design",
+  "source_path": "plugins/_official/examples/doc-kami-parchment/SKILL.md",
+  "source_commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
+  "source_url": "https://github.com/nexu-io/open-design/tree/a23b2a34d55db8ffc1159d877993c630c1f55f5f/plugins/_official/examples/doc-kami-parchment",
+  "license": "Apache-2.0",
+  "attribution": "nexu-io",
+  "tier": "auto",
+  "upstream_name": "doc-kami-parchment",
+  "digest": "c9b7e74a60cbc26dea1f1c0444193fd76b57ff3011d59c0af1af67bee82da5c4",
+  "support_files": [],
+  "synced_at": "2026-12-16T01:17:32Z"
+}

@@ -1,0 +1,16 @@
+{
+  "id": "mind-clarity-journey",
+  "origin": "upstream",
+  "source_id": "nexu-io-open-design",
+  "source": "nexu-io/open-design",
+  "source_path": "plugins/_official/examples/motion-mind-clarity-journey/SKILL.md",
+  "source_commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
+  "source_url": "https://github.com/nexu-io/open-design/tree/a23b2a34d55db8ffc1159d877993c630c1f55f5f/plugins/_official/examples/motion-mind-clarity-journey",
+  "license": "Apache-2.0",
+  "attribution": "nexu-io",
+  "tier": "auto",
+  "upstream_name": "mind-clarity-journey",
+  "digest": "9b6360f6800f1cc790e97509b8072c4b413328387017e5a5724a346d9b205d7a",
+  "support_files": [],
+  "synced_at": "2026-12-16T01:17:32Z"
+}

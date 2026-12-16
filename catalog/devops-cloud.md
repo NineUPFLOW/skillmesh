@@ -2,7 +2,7 @@
 
 > CI/CD, containers, Kubernetes, Terraform, observability and incident response.
 
-[Back to the catalog](../README.md) · 340 skills
+[Back to the catalog](../README.md) · 342 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -299,6 +299,7 @@
 | [`terraform-infrastructure`](../skills/terraform-infrastructure/SKILL.md) | Terraform infrastructure as code workflow for provisioning cloud resources, creating reusable modules, and managing infrastructure at scale. | bulk | 55 | MIT |
 | [`threat-hunting`](../skills/threat-hunting/SKILL.md) | Blue-team threat hunting: detection engineering with Sigma/YARA, SIEM query design, and validation of incident detections against known technique patterns. | bulk | 55 | MIT |
 | [`vector-database-ops`](../skills/vector-database-ops/SKILL.md) | Deploy, manage, and optimize vector databases for AI applications. | bulk | 55 | MIT |
+| [`verify-paperclip`](../skills/verify-paperclip/SKILL.md) | Verify Paperclip from a source checkout, published npm install, or existing staging or production stack. Select the environment, data state, version, and platform; drive real UI or | auto | 55 | MIT |
 | [`azure-maps-search-dotnet`](../skills/azure-maps-search-dotnet/SKILL.md) | Azure Maps SDK for .NET. Location-based services including geocoding, routing, rendering, geolocation, and weather. Use for address search, directions, map tiles, IP geolocation, a | bulk | 54 | MIT |
 | [`azure-search-documents-py`](../skills/azure-search-documents-py/SKILL.md) | Azure AI Search SDK for Python. Use for vector search, hybrid search, semantic ranking, indexing, and skillsets. | bulk | 54 | MIT |
 | [`fedora-hyprland-installer`](../skills/fedora-hyprland-installer/SKILL.md) | Install, configure, verify, repair, update, and uninstall Hyprland on Fedora Linux with GPU-aware detection (NVIDIA/AMD/Intel). | bulk | 54 | MIT |
@@ -310,6 +311,7 @@
 | [`webly`](../skills/webly/SKILL.md) | Publish a website or share files at a live URL in seconds with no account, then let the person claim it, edit it over Webly's MCP server, and publish drafts they approve. | bulk | 54 | Apache-2.0 |
 | [`aegisops-ai`](../skills/aegisops-ai/SKILL.md) | Autonomous DevSecOps & FinOps Guardrails. Guide to reviewing Linux kernel patches, Terraform cost changes and Kubernetes policy with a separately reviewed upstream tool and configu | bulk | 53 | MIT |
 | [`azure-communication-callingserver-java`](../skills/azure-communication-callingserver-java/SKILL.md) | ⚠️ DEPRECATED: This SDK has been renamed to Call Automation. For new projects, use azure-communication-callautomation instead. This skill is for maintaining legacy code only. | bulk | 53 | MIT |
+| [`deploy-vercel-static`](../skills/deploy-vercel-static/SKILL.md) | Use this plugin when the user wants to deploy an accepted static web artifact to Vercel or prepare an equivalent deployment handoff with preview and production URLs. | auto | 53 | MIT |
 | [`multi-tenant-llm-hosting`](../skills/multi-tenant-llm-hosting/SKILL.md) | Design secure, multi-tenant LLM hosting platforms with tenant isolation, quotas, billing attribution, noisy-neighbor protection, and per-tenant policy controls. | bulk | 53 | MIT |
 | [`terraform-skill`](../skills/terraform-skill/SKILL.md) | Terraform infrastructure as code best practices | bulk | 53 | MIT |
 | [`vibecode-production-qa-validator`](../skills/vibecode-production-qa-validator/SKILL.md) | 13-phase production QA for fullstack Next.js apps: build verification, SEO tags, OG images, favicon, route regression, API auth, page speed, lazy load, vulnerability scan, UI/UX ca | bulk | 53 | MIT |

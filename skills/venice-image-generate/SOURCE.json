@@ -1,0 +1,16 @@
+{
+  "id": "venice-image-generate",
+  "origin": "upstream",
+  "source_id": "nexu-io-open-design",
+  "source": "nexu-io/open-design",
+  "source_path": "skills/venice-image-generate/SKILL.md",
+  "source_commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
+  "source_url": "https://github.com/nexu-io/open-design/tree/a23b2a34d55db8ffc1159d877993c630c1f55f5f/skills/venice-image-generate",
+  "license": "Apache-2.0",
+  "attribution": "nexu-io",
+  "tier": "auto",
+  "upstream_name": "venice-image-generate",
+  "digest": "5938c59d6a6d0dc5fed2da8cb2695bbde9b4c1a0a6d8af27e0795bf7ddc56513",
+  "support_files": [],
+  "synced_at": "2026-12-16T01:17:32Z"
+}

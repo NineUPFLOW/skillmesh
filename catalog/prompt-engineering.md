@@ -2,7 +2,7 @@
 
 > Writing prompts, designing skills, evaluation of instructions, context engineering.
 
-[Back to the catalog](../README.md) · 142 skills
+[Back to the catalog](../README.md) · 155 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -86,9 +86,12 @@
 | [`cc-skill-project-guidelines-example`](../skills/cc-skill-project-guidelines-example/SKILL.md) | Project Guidelines Skill (Example) | community | 65 | MIT |
 | [`command-development`](../skills/command-development/SKILL.md) | This skill should be used when the user asks to "create a slash command", "add a command", "write a custom command", "define command arguments", "use command frontmatter", "organiz | community | 65 | MIT |
 | [`context-engineering`](../skills/context-engineering/SKILL.md) | Optimizes agent context setup. Use when starting a new session, when agent output quality degrades, when switching between tasks, or when you need to configure rules files and cont | bulk | 65 | MIT |
+| [`create-paperclip-bundled-skill`](../skills/create-paperclip-bundled-skill/SKILL.md) | Turn an idea, tweet, or task into a skill in the Paperclip skills catalog (packages/skills-catalog). Use when asked to FIND or MAKE a skill and publish it as a bundled/optional cat | auto | 65 | MIT |
 | [`discord-bot-architect`](../skills/discord-bot-architect/SKILL.md) | Specialized skill for building production-ready Discord bots. Covers Discord.js (JavaScript) and Pycord (Python), gateway intents, slash commands, interactive components, rate limi | community | 65 | MIT |
+| [`hatch-pet`](../skills/hatch-pet/SKILL.md) | Create, repair, validate, preview, and package Codex-compatible animated pet spritesheets from character art, screenshots, generated images, or visual references. Use when a user w | auto | 65 | Apache-2.0 |
 | [`junit-5-skill`](../skills/junit-5-skill/SKILL.md) | Generates production-grade JUnit 5 unit and integration tests in Java. Covers assertions, parameterized tests, lifecycle hooks, mocking with Mockito, and nested tests. Use when use | bulk | 65 | MIT |
 | [`linux-production-shell-scripts`](../skills/linux-production-shell-scripts/SKILL.md) | This skill should be used when the user asks to "create bash scripts", "automate Linux tasks", "monitor system resources", "backup files", "manage users", or "write production shel | community | 65 | MIT |
+| [`od-contribute`](../skills/od-contribute/SKILL.md) | One-click contribution flow for OpenDesign (nexu-io/open-design) — even for non-coders. Pick one of four cards (ship a Skill or Design System you made with OD; translate docs; fix | auto | 65 | Apache-2.0 |
 | [`robot-framework-skill`](../skills/robot-framework-skill/SKILL.md) | Generates Robot Framework tests in keyword-driven syntax with Python. Supports SeleniumLibrary, RequestsLibrary, and custom keywords. Use when user mentions "Robot Framework", "*** | bulk | 65 | MIT |
 | [`skill-installer`](../skills/skill-installer/SKILL.md) | Install Codex skills into $CODEX_HOME/skills from a curated list or a GitHub repo path. Use when a user asks to list installable skills, install a curated skill, or install a skill | community | 65 | MIT |
 | [`testng-skill`](../skills/testng-skill/SKILL.md) | Generates TestNG tests in Java with groups, data providers, parallel execution, XML suite configuration, and listeners. Use when user mentions "TestNG", "@DataProvider", "testng.xm | bulk | 65 | MIT |
@@ -109,12 +112,14 @@
 | [`skill-creator-ms`](../skills/skill-creator-ms/SKILL.md) | Guide for creating effective skills for AI coding agents working with Azure SDKs and Microsoft Foundry services. Use when creating new skills or updating existing skills. | bulk | 60 | MIT |
 | [`developer-audience-context`](../skills/developer-audience-context/SKILL.md) | When the user wants to establish or update their developer audience context. Also use when starting any other developer marketing skill to ensure foundational context is loaded. | bulk | 59 | MIT |
 | [`write-skill`](../skills/write-skill/SKILL.md) | Write or slim an agent skill without bloat: edit ladder, levels, drift and size checks, full diets. Use for: write a skill, improve this skill. (gstack) | auto | 59 | MIT |
+| [`hallmark`](../skills/hallmark/SKILL.md) | Anti-AI-slop design skill for greenfield pages, audits, redesigns, and design extraction from URLs or screenshots. Use when the user asks to build a new app or landing page, wants | auto | 58 | Apache-2.0 |
 | [`skill-issue`](../skills/skill-issue/SKILL.md) | Find out why a coding-agent skill won't fire — grade each SKILL.md A–F on activation, simulate which skill a prompt triggers, and flag collisions where one silently shadows another | bulk | 58 | MIT |
 | [`doc-chaser-lite`](../skills/doc-chaser-lite/SKILL.md) | Free lite skill — drafts one friendly (level-1) client document-request email for a single tax client from a short brief plus the practice profile. A strict subset of client-doc-ch | community | 57 | MIT |
 | [`reducing-entropy`](../skills/reducing-entropy/SKILL.md) | Manual-only skill for minimizing total codebase size. Only activate when explicitly requested by user. Measures success by final code amount, not effort. Bias toward deletion. | community | 57 | MIT |
 | [`skill-writer`](../skills/skill-writer/SKILL.md) | Create and improve agent skills following the Agent Skills specification. Use when asked to create, write, or update skills. | bulk | 57 | MIT |
 | [`software-architecture`](../skills/software-architecture/SKILL.md) | Guide for quality focused software architecture. This skill should be used when users want to write code, design architecture, analyze code, in any case that relates to software de | community | 57 | MIT |
 | [`web-to-markdown`](../skills/web-to-markdown/SKILL.md) | Use ONLY when the user explicitly says: 'use the skill web-to-markdown ...' (or 'use a skill web-to-markdown ...'). Converts webpage URLs to clean Markdown by calling the local web | community | 57 | MIT |
+| [`create-verification-skill`](../skills/create-verification-skill/SKILL.md) | Generate a project-local verification skill that drives your app the way a user does — any language, framework, or platform. Use for /create-verification-skill, "make a control ski | auto | 56 | MIT |
 | [`skill-check`](../skills/skill-check/SKILL.md) | Validate Claude Code skills against the agentskills specification. Catches structural, semantic, and naming issues before users do. | bulk | 56 | MIT |
 | [`skill-optimizer`](../skills/skill-optimizer/SKILL.md) | Diagnose and optimize Agent Skills (SKILL.md) with real session data and research-backed static analysis. Works with Claude Code, Codex, and any Agent Skills-compatible agent. | bulk | 56 | MIT |
 | [`skill-porter`](../skills/skill-porter/SKILL.md) | Preview conservative tool-name translations and copy complete local skill bundles for manual adaptation to Google Antigravity. | bulk | 56 | MIT |
@@ -126,6 +131,8 @@
 | [`skill-scanner`](../skills/skill-scanner/SKILL.md) | Scan agent skills for security issues before adoption. Detects prompt injection, malicious code, excessive permissions, secret exposure, and supply chain risks. | bulk | 55 | MIT |
 | [`skill-sentinel`](../skills/skill-sentinel/SKILL.md) | Auditoria e evolucao do ecossistema de skills. Qualidade de codigo, seguranca, custos, gaps, duplicacoes, dependencias e relatorios de saude. | bulk | 55 | MIT |
 | [`gh-address-comments`](../skills/gh-address-comments/SKILL.md) | Help address review/issue comments on the open GitHub PR for the current branch using gh CLI; verify gh auth first and prompt the user to authenticate if not logged in. | community | 54 | MIT |
+| [`maintain-verification-skill`](../skills/maintain-verification-skill/SKILL.md) | Keep a project's verification skill and product/agent access maps aligned with current source and real evidence. Use for /maintain-verification-skill, auditing the verify skill, or | auto | 54 | MIT |
+| [`create-runner-adapter`](../skills/create-runner-adapter/SKILL.md) | Add a new harness/provider integration to native Paperclip Runner, from requirements and protocol research through implementation, packaging, and real end-to-end acceptance. Use fo | auto | 53 | MIT |
 | [`pypict-skill`](../skills/pypict-skill/SKILL.md) | Pairwise test generation | bulk | 53 | MIT |
 | [`10-andruia-skill-smith`](../skills/10-andruia-skill-smith/SKILL.md) | Usar para crear o mejorar una skill de Andru.ia: define entradas y resultados, redacta SKILL.md con ejemplos y límites, valida la estructura y prepara una PR. | bulk | 52 | MIT |
 | [`context-manager`](../skills/context-manager/SKILL.md) | Elite AI context engineering specialist mastering dynamic context management, vector databases, knowledge graphs, and intelligent memory systems. | bulk | 52 | MIT |
@@ -138,16 +145,22 @@
 | [`fable-safe-prompt`](../skills/fable-safe-prompt/SKILL.md) | Rewrite allowed prompts to reduce false-positive safety triggers without bypassing policy or changing intent. | bulk | 51 | MIT |
 | [`famulor-skill`](../skills/famulor-skill/SKILL.md) | Operate Famulor assistants, communication history, campaigns, knowledge, automations, telephony, and workspace administration through its hosted MCP server. | bulk | 51 | MIT |
 | [`logic-fix-all`](../skills/logic-fix-all/SKILL.md) | Autonomous repository-wide audit-and-fix pipeline: health → review → locate/explain → fix → diff-verify → iterate until clean. Starts with a mandatory consent prompt (token-intensi | bulk | 51 | MIT |
+| [`orbit-linear`](../skills/orbit-linear/SKILL.md) | Open Orbit briefing skill — selected by the Orbit pipeline when Linear is the user's only connected connector, or when the user explicitly scopes their daily digest to Linear. Pull | auto | 51 | Apache-2.0 |
 | [`sharp-coder`](../skills/sharp-coder/SKILL.md) | Two-layer performance skill combining disciplined THINK layer (surgical edits, simplicity) and terse SPEAK layer (caveman compression). Triggers on requests for brevity, token effi | bulk | 51 | MIT |
 | [`varlock-claude-skill`](../skills/varlock-claude-skill/SKILL.md) | Secure environment variable management with explicit checks to reduce secret exposure in Claude sessions, terminals, logs, or git commits | bulk | 51 | MIT |
 | [`x-article-publisher-skill`](../skills/x-article-publisher-skill/SKILL.md) | Publish articles to X/Twitter | bulk | 51 | MIT |
 | [`push-skill-to-github`](../skills/push-skill-to-github/SKILL.md) | Commit and push skill changes to the configured skills repository after review and validation. | bulk | 50 | MIT |
 | [`skill-seekers`](../skills/skill-seekers/SKILL.md) | Convert approved documentation, repositories, or PDFs into an agent skill using the Skill Seekers workflow, then review the generated content. | bulk | 50 | MIT |
+| [`orbit-general`](../skills/orbit-general/SKILL.md) | Open Orbit briefing skill — selected by the Orbit pipeline when the user has two or more connectors connected. Pulls the past 24 hours of activity from every authenticated connecto | auto | 49 | Apache-2.0 |
+| [`orbit-github`](../skills/orbit-github/SKILL.md) | Open Orbit briefing skill — selected by the Orbit pipeline when GitHub is the user's only connected connector, or when the user explicitly scopes their daily digest to GitHub. Pull | auto | 49 | Apache-2.0 |
 | [`skill-suggester`](../skills/skill-suggester/SKILL.md) | Scan prompt history for recurring patterns and unmet needs, then propose new skills or command templates | bulk | 49 | MIT |
+| [`hand-drawn-diagrams`](../skills/hand-drawn-diagrams/SKILL.md) | Generate hand-drawn Excalidraw diagrams from a prompt — animated SVG, hosted edit link, and PNG export. Works with Claude Code, Codex, Gemini CLI, and any agent supporting standard | auto | 46 | Apache-2.0 |
 | [`anti-sycophancy`](../skills/anti-sycophancy/SKILL.md) | Eliminate sycophantic agreement patterns in AI responses. Load via /skill anti-sycophancy. | bulk | 45 | MIT |
 | [`mem-setup`](../skills/mem-setup/SKILL.md) | This skill should be used when the user asks to "set up claude-mem", "pair claude-mem", "connect cmem", "add my cmem key", "set up cloud sync in Cowork" or in the Claude app, or pr | auto | 45 | Apache-2.0 |
+| [`prompt-motion-gallery`](../skills/prompt-motion-gallery/SKILL.md) | Prompt Motion 网页作品浏览与形态变换演示。 | auto | 45 | Apache-2.0 |
 | [`linear-claude-skill`](../skills/linear-claude-skill/SKILL.md) | Manage Linear issues, projects, and teams | bulk | 44 | MIT |
 | [`sdk-dx`](../skills/sdk-dx/SKILL.md) | Design SDKs that developers love to use—APIs that feel native, error messages that guide, and experiences that reduce friction. This skill covers creating SDKs that drive adoption | bulk | 44 | MIT |
+| [`sample-plugin`](../skills/sample-plugin/SKILL.md) | Phase 1 sample plugin synthesizing a SKILL.md frontmatter for backwards-compat tests. | auto | 42 | Apache-2.0 |
 
 ```bash
 curl -sL https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/<name>/SKILL.md

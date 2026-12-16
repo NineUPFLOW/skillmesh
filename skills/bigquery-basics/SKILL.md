@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: davila7/claude-code-templates
   source_path: cli-tool/components/skills/database/bigquery-basics/SKILL.md
-  source_commit: ad71aa3de688c16d1bb6a411bb64c7b02f40173f
-  source_url: "https://github.com/davila7/claude-code-templates/tree/ad71aa3de688c16d1bb6a411bb64c7b02f40173f/cli-tool/components/skills/database/bigquery-basics"
+  source_commit: 445968c7cba5ac5517dee4991b05f5a477c26e8a
+  source_url: "https://github.com/davila7/claude-code-templates/tree/445968c7cba5ac5517dee4991b05f5a477c26e8a/cli-tool/components/skills/database/bigquery-basics"
   upstream_name: bigquery-basics
   upstream_license: MIT
   attribution: davila7
   tier: community
-  synced_at: "2026-12-15T21:17:43Z"
+  synced_at: "2026-12-16T00:44:45Z"
 ---
 
 # BigQuery Basics
@@ -69,22 +69,22 @@ intelligence capabilities.
 
 ## Reference Directory
 
-- [Core Concepts](https://github.com/davila7/claude-code-templates/blob/ad71aa3de688c16d1bb6a411bb64c7b02f40173f/cli-tool/components/skills/database/bigquery-basics/references/core-concepts.md): Storage types, analytics
+- [Core Concepts](https://github.com/davila7/claude-code-templates/blob/445968c7cba5ac5517dee4991b05f5a477c26e8a/cli-tool/components/skills/database/bigquery-basics/references/core-concepts.md): Storage types, analytics
   workflows, and BigQuery Studio features.
 
-- [CLI Usage](https://github.com/davila7/claude-code-templates/blob/ad71aa3de688c16d1bb6a411bb64c7b02f40173f/cli-tool/components/skills/database/bigquery-basics/references/cli-usage.md): Essential `bq` command-line tool
+- [CLI Usage](https://github.com/davila7/claude-code-templates/blob/445968c7cba5ac5517dee4991b05f5a477c26e8a/cli-tool/components/skills/database/bigquery-basics/references/cli-usage.md): Essential `bq` command-line tool
   operations for managing data and jobs.
 
-- [Client Libraries](https://github.com/davila7/claude-code-templates/blob/ad71aa3de688c16d1bb6a411bb64c7b02f40173f/cli-tool/components/skills/database/bigquery-basics/references/client-library-usage.md): Using Google Cloud
+- [Client Libraries](https://github.com/davila7/claude-code-templates/blob/445968c7cba5ac5517dee4991b05f5a477c26e8a/cli-tool/components/skills/database/bigquery-basics/references/client-library-usage.md): Using Google Cloud
   client libraries for Python, Java, Node.js, and Go.
 
-- [MCP Usage](https://github.com/davila7/claude-code-templates/blob/ad71aa3de688c16d1bb6a411bb64c7b02f40173f/cli-tool/components/skills/database/bigquery-basics/references/mcp-usage.md): Using the BigQuery remote MCP server and
+- [MCP Usage](https://github.com/davila7/claude-code-templates/blob/445968c7cba5ac5517dee4991b05f5a477c26e8a/cli-tool/components/skills/database/bigquery-basics/references/mcp-usage.md): Using the BigQuery remote MCP server and
   Gemini CLI extension.
 
-- [Infrastructure as Code](https://github.com/davila7/claude-code-templates/blob/ad71aa3de688c16d1bb6a411bb64c7b02f40173f/cli-tool/components/skills/database/bigquery-basics/references/iac-usage.md): Terraform examples for
+- [Infrastructure as Code](https://github.com/davila7/claude-code-templates/blob/445968c7cba5ac5517dee4991b05f5a477c26e8a/cli-tool/components/skills/database/bigquery-basics/references/iac-usage.md): Terraform examples for
   datasets, tables, and reservations.
 
-- [IAM & Security](https://github.com/davila7/claude-code-templates/blob/ad71aa3de688c16d1bb6a411bb64c7b02f40173f/cli-tool/components/skills/database/bigquery-basics/references/iam-security.md): Roles, permissions, and data
+- [IAM & Security](https://github.com/davila7/claude-code-templates/blob/445968c7cba5ac5517dee4991b05f5a477c26e8a/cli-tool/components/skills/database/bigquery-basics/references/iam-security.md): Roles, permissions, and data
   governance best practices.
 
 *If you need product information not found in these references, use the

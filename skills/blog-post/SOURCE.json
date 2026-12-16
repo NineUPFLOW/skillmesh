@@ -1,0 +1,16 @@
+{
+  "id": "blog-post",
+  "origin": "upstream",
+  "source_id": "nexu-io-open-design",
+  "source": "nexu-io/open-design",
+  "source_path": "design-templates/blog-post/SKILL.md",
+  "source_commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
+  "source_url": "https://github.com/nexu-io/open-design/tree/a23b2a34d55db8ffc1159d877993c630c1f55f5f/design-templates/blog-post",
+  "license": "Apache-2.0",
+  "attribution": "nexu-io",
+  "tier": "auto",
+  "upstream_name": "blog-post",
+  "digest": "4f3b893f01f13fe4d613a76f102e7eb54a85acff2b698b6879b17fd5549b39fb",
+  "support_files": [],
+  "synced_at": "2026-12-16T01:17:31Z"
+}

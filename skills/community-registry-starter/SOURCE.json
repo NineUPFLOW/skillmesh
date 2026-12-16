@@ -1,0 +1,16 @@
+{
+  "id": "community-registry-starter",
+  "origin": "upstream",
+  "source_id": "nexu-io-open-design",
+  "source": "nexu-io/open-design",
+  "source_path": "plugins/community/registry-starter/SKILL.md",
+  "source_commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
+  "source_url": "https://github.com/nexu-io/open-design/tree/a23b2a34d55db8ffc1159d877993c630c1f55f5f/plugins/community/registry-starter",
+  "license": "Apache-2.0",
+  "attribution": "nexu-io",
+  "tier": "auto",
+  "upstream_name": "community-registry-starter",
+  "digest": "6e139aef40c755bacc5557e0c0a429be046ed6237576bfb472367f21804eb7ff",
+  "support_files": [],
+  "synced_at": "2026-12-16T01:17:31Z"
+}

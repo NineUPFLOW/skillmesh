@@ -152,6 +152,28 @@
       "homepage": "https://github.com/thedotmack/claude-mem",
       "include": "^(?:.*/)?[^/]+/SKILL\\.md$",
       "discovered_at": "2026-12-08"
+    },
+    {
+      "id": "paperclipai-paperclip",
+      "repo": "paperclipai/paperclip",
+      "ref": "master",
+      "tier": "auto",
+      "license": "MIT",
+      "attribution": "paperclipai",
+      "homepage": "https://github.com/paperclipai/paperclip",
+      "include": "^(?:.*/)?[^/]+/SKILL\\.md$",
+      "discovered_at": "2026-12-16"
+    },
+    {
+      "id": "nexu-io-open-design",
+      "repo": "nexu-io/open-design",
+      "ref": "main",
+      "tier": "auto",
+      "license": "Apache-2.0",
+      "attribution": "nexu-io",
+      "homepage": "https://github.com/nexu-io/open-design",
+      "include": "^(?:.*/)?[^/]+/SKILL\\.md$",
+      "discovered_at": "2026-12-16"
     }
   ]
 }

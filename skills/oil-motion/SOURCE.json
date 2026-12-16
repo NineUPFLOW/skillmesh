@@ -1,0 +1,16 @@
+{
+  "id": "oil-motion",
+  "origin": "upstream",
+  "source_id": "nexu-io-open-design",
+  "source": "nexu-io/open-design",
+  "source_path": "skills/oil-motion/SKILL.md",
+  "source_commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
+  "source_url": "https://github.com/nexu-io/open-design/tree/a23b2a34d55db8ffc1159d877993c630c1f55f5f/skills/oil-motion",
+  "license": "MIT",
+  "attribution": "nexu-io",
+  "tier": "auto",
+  "upstream_name": "oil-motion",
+  "digest": "bf95096462a5927ddd0f9aa52058a51fe1ad4e43dfd052f4c635e0a989f303dd",
+  "support_files": [],
+  "synced_at": "2026-12-16T01:17:32Z"
+}

@@ -1,0 +1,16 @@
+{
+  "id": "login-flow",
+  "origin": "upstream",
+  "source_id": "nexu-io-open-design",
+  "source": "nexu-io/open-design",
+  "source_path": "skills/login-flow/SKILL.md",
+  "source_commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
+  "source_url": "https://github.com/nexu-io/open-design/tree/a23b2a34d55db8ffc1159d877993c630c1f55f5f/skills/login-flow",
+  "license": "Apache-2.0",
+  "attribution": "nexu-io",
+  "tier": "auto",
+  "upstream_name": "login-flow",
+  "digest": "91c92cfe71c78e492010c6a73f9965c4689e258b896b7ed1ab4b0441dd7fd5ea",
+  "support_files": [],
+  "synced_at": "2026-12-16T01:17:32Z"
+}

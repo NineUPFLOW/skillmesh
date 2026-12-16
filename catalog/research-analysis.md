@@ -2,7 +2,7 @@
 
 > Literature review, competitive analysis, data analysis and evidence gathering.
 
-[Back to the catalog](../README.md) · 176 skills
+[Back to the catalog](../README.md) · 190 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -92,6 +92,7 @@
 | [`matematico-tao`](../skills/matematico-tao/SKILL.md) | Analyze code complexity, dependency graphs, concurrency and invariants using explicit mathematical assumptions. Use for algorithm or architecture reviews; bundled Kotlin scanners p | bulk | 62 | MIT |
 | [`wiki-researcher`](../skills/wiki-researcher/SKILL.md) | You are an expert software engineer and systems analyst. Use when user asks "how does X work" with expectation of depth, user wants to understand a complex system spanning many fil | bulk | 62 | MIT |
 | [`hypothesis-generation`](../skills/hypothesis-generation/SKILL.md) | Generate testable hypotheses. Formulate from observations, design experiments, explore competing explanations, develop predictions, propose mechanisms, for scientific inquiry acros | community | 61 | MIT |
+| [`research-decision-room`](../skills/research-decision-room/SKILL.md) | Turn messy user research notes, interviews, support tickets, surveys, and product context into an evidence-backed decision room: a single HTML artifact with an evidence ledger, the | auto | 61 | Apache-2.0 |
 | [`build`](../skills/build/SKILL.md) | Use when developing a major feature: research the project, create a phased implementation plan, track progress and verify phase outcomes before declaring completion. | bulk | 60 | MIT |
 | [`constant-time-analysis`](../skills/constant-time-analysis/SKILL.md) | Analyze cryptographic code to detect operations that leak secret data through execution timing variations. | bulk | 60 | MIT |
 | [`gemini-deep-research`](../skills/gemini-deep-research/SKILL.md) | Run autonomous multi-step research with Google's Gemini Deep Research Agent: kick off a query, poll progress, and collect a cited report for market analysis or literature reviews. | bulk | 60 | Apache-2.0 |
@@ -100,6 +101,7 @@
 | [`papers-skill`](../skills/papers-skill/SKILL.md) | Skill for academic research workflows: search Semantic Scholar (200M+ papers), inspect citations, download arXiv PDFs, and extract PDF text. Bundles a self-contained Python CLI. | bulk | 60 | MIT |
 | [`trtc-sdk-log-analysis`](../skills/trtc-sdk-log-analysis/SKILL.md) | Manual SDK runtime troubleshooting workflow for TRTC, IM, TUI, application and crash logs. | bulk | 60 | MIT |
 | [`webrouter-browser`](../skills/webrouter-browser/SKILL.md) | Read pages that need JavaScript, clicks or the user's own sign-in through a local WebRouter browser session, using hosted extraction only for authorized public URLs. | bulk | 60 | MIT |
+| [`clinical-case-report`](../skills/clinical-case-report/SKILL.md) | Structured medical case presentation for clinical rounds, conferences, and documentation. Generates SOAP-format or narrative case reports with physiologically accurate vitals, labs | auto | 59 | Apache-2.0 |
 | [`deep-research-framework`](../skills/deep-research-framework/SKILL.md) | Framework for deep research reports: define the question and tier sources first, cross-verify, then write conclusion-first reports with explicit uncertainty statements. Use when th | bulk | 59 | MIT |
 | [`performance-profiling`](../skills/performance-profiling/SKILL.md) | Performance profiling principles. Measurement, analysis, and optimization techniques. | community | 59 | MIT |
 | [`qa-only`](../skills/qa-only/SKILL.md) | Report browser/API/CLI/job/worker/webhook bugs without editing code (to fix bugs, use /qa). Use for: qa report only, just report bugs. (gstack) | auto | 59 | MIT |
@@ -107,17 +109,21 @@
 | [`variant-analysis`](../skills/variant-analysis/SKILL.md) | Find similar vulnerabilities and bugs across codebases using pattern-based analysis. Use when hunting bug variants, building CodeQL/Semgrep queries, analyzing security vulnerabilit | bulk | 59 | MIT |
 | [`ask-human-expert`](../skills/ask-human-expert/SKILL.md) | Ask real executives and domain experts a question through Instant Expert for a written answer or short call: practitioner knowledge, customer discovery. Free test mode; live sends | bulk | 58 | MIT-0 |
 | [`detect-ai-text`](../skills/detect-ai-text/SKILL.md) | Estimate whether a document's prose was written by AI, with the linguistic tells and honest abstention on non-prose. Use when the user asks whether an essay, report, CV, submission | bulk | 58 | Apache-2.0 |
+| [`field-notes-editorial-template`](../skills/field-notes-editorial-template/SKILL.md) | Editorial "Field Notes" report template with soft paper background, serif hero typography, rounded pastel insight cards, and a retention chart panel. Use when users ask for a premi | auto | 58 | Apache-2.0 |
 | [`find-matching-tenders`](../skills/find-matching-tenders/SKILL.md) | Find open AU/NZ government tenders matching what a company does, ranked by fit with why and gap analysis. Use when the user asks to find tenders, bid opportunities, government cont | bulk | 58 | Apache-2.0 |
 | [`git-brief`](../skills/git-brief/SKILL.md) | Generate minimalist executive engineering daily/weekly/standup/exec/release/perf work briefs, local interactive studio views, CSV/Email/PDF exports, opt-in local AI session rollups | bulk | 58 | MIT |
+| [`live-artifact`](../skills/live-artifact/SKILL.md) | Create refreshable, auditable OpenDesign artifacts backed by connector or local data. Trigger when the user asks for live dashboards, refreshable reports, synced views, or reusable | auto | 58 | Apache-2.0 |
 | [`multi-source-search`](../skills/multi-source-search/SKILL.md) | Cross-validate web research and produce an offline-checkable evidence ledger with explicit source diversity, confidence, conflicts, and gaps. | bulk | 58 | Apache-2.0 |
 | [`news-sentiment-engine`](../skills/news-sentiment-engine/SKILL.md) | Multi-source RSS news aggregation with Claude-powered sentiment analysis and structured briefing output | bulk | 58 | MIT |
 | [`ontoly-software-graph`](../skills/ontoly-software-graph/SKILL.md) | Use Ontoly's deterministic Software Graph, MCP server, and agent skills for architecture review, request tracing, impact analysis, and dependency analysis. | bulk | 58 | MIT |
 | [`reverse-engineer`](../skills/reverse-engineer/SKILL.md) | Expert reverse engineer specializing in binary analysis, disassembly, decompilation, and software analysis. Masters IDA Pro, Ghidra, radare2, x64dbg, and modern RE toolchains. | bulk | 58 | MIT |
 | [`suprsonic-web-data`](../skills/suprsonic-web-data/SKILL.md) | Get Google results, Maps places and reviews, pages as Markdown, screenshots, company data and verified work emails through the Suprsonic API with one key. | bulk | 58 | MIT |
+| [`swiss-user-research-video-template`](../skills/swiss-user-research-video-template/SKILL.md) | Swiss-style user-research narrative template in warm-paper editorial aesthetics. Use when users ask for a premium research deck or story-first live artifact with minimalist typogra | auto | 58 | Apache-2.0 |
 | [`verify-citations`](../skills/verify-citations/SKILL.md) | Verify citations and references in a document, report, or article against real sources. Use when the user asks to fact-check, verify references, check citations, or validate eviden | bulk | 58 | Apache-2.0 |
 | [`webrouter-research`](../skills/webrouter-research/SKILL.md) | Search for public sources and read selected pages with WebRouter, using keyless backends or explicitly configured providers through one Python interface. | bulk | 58 | MIT |
 | [`deep-research-notebooklm`](../skills/deep-research-notebooklm/SKILL.md) | Deep research skill powered by NotebookLM MCP. Conducts structured multi-source research (market analysis, competitive intel, trend analysis, prospect research) using Google Notebo | community | 57 | MIT |
 | [`deslop-shared-libs`](../skills/deslop-shared-libs/SKILL.md) | Find duplicated utilities and deduplicate shared code in recent work (report-only). Use for: find code worth sharing. (gstack) | auto | 57 | MIT |
+| [`pr-report`](../skills/pr-report/SKILL.md) | Produce a maintainer-grade PR or contribution report as HTML or Markdown. Use when asked to deeply review a PR, explain a design, compare systems, or prepare a merge recommendation | auto | 57 | MIT |
 | [`scientific-brainstorming`](../skills/scientific-brainstorming/SKILL.md) | Research ideation partner. Generate hypotheses, explore interdisciplinary connections, challenge assumptions, develop methodologies, identify research gaps, for creative scientific | community | 57 | MIT |
 | [`market-validator`](../skills/market-validator/SKILL.md) | Validate a product idea against real user complaints from Reddit, X, G2, Quora, Hacker News, Product Hunt and YouTube, then score demand, competition gap and reachability. | bulk | 56 | MIT |
 | [`odoo-qweb-templates`](../skills/odoo-qweb-templates/SKILL.md) | Expert in Odoo QWeb templating for PDF reports, email templates, and website pages. Covers t-if, t-foreach, t-field, and report actions. | bulk | 56 | MIT |
@@ -128,9 +134,11 @@
 | [`competitor-profiling`](../skills/competitor-profiling/SKILL.md) | When the user wants to research, profile, or analyze competitors from their URLs. | bulk | 55 | MIT |
 | [`daily-news-report`](../skills/daily-news-report/SKILL.md) | Scrapes content based on a preset URL list, filters high-quality technical information, and generates daily Markdown reports. | bulk | 55 | MIT |
 | [`dotnet-reverse`](../skills/dotnet-reverse/SKILL.md) | .NET/C# binary reverse engineering: managed PE analysis, dnSpyEx debugging, de4dot deobfuscation (ConfuserEx/SmartAssembly/Babel), IL patching, NativeAOT targets, and analysis of r | bulk | 55 | MIT |
+| [`finance-report`](../skills/finance-report/SKILL.md) | Quarterly / monthly financial report — masthead with KPIs, revenue and burn charts, P&L summary table, top-line highlights, and an outlook paragraph. Use when the brief mentions "f | auto | 55 | Apache-2.0 |
 | [`ii-commons`](../skills/ii-commons/SKILL.md) | Deterministic search across arXiv, PubMed/PMC, and US policy corpora with daily freshness cutoffs. | bulk | 55 | Apache-2.0 |
 | [`malware-analysis`](../skills/malware-analysis/SKILL.md) | Analyze suspected malware through static, dynamic, and behavioral techniques: IOC extraction, YARA/Sigma rule authoring, sandbox orchestration, and anti-analysis detection. | bulk | 55 | MIT |
 | [`malware-analyst`](../skills/malware-analyst/SKILL.md) | Expert malware analyst specializing in defensive malware research, threat intelligence, and incident response. Masters sandbox analysis, behavioral analysis, and malware family ide | bulk | 55 | MIT |
+| [`pr-gardening`](../skills/pr-gardening/SKILL.md) | Discover the pull requests this Paperclip instance opened (never community contributions), report what each is for and how confident we are that it is merge-ready, and automaticall | auto | 55 | MIT |
 | [`radare2`](../skills/radare2/SKILL.md) | Drive the radare2 CLI for binary reconnaissance, disassembly, analysis, function locating, export, and lightweight patching (r2/rabin2/rasm2/radiff2) without a GUI. | bulk | 55 | MIT |
 | [`reverse-engineering`](../skills/reverse-engineering/SKILL.md) | General reverse-engineering methodology for compiled, obfuscated, packed, or virtualized targets: GDB, Frida, angr, Unicorn, and Qiling workflows across languages and platforms, wi | bulk | 55 | MIT |
 | [`run-deep-swe`](../skills/run-deep-swe/SKILL.md) | Run reproducible DeepSWE coding-agent benchmark evaluations through OpenRouter and mini-swe-agent. | bulk | 55 | MIT |
@@ -157,6 +165,7 @@
 | [`claude-scientific-skills`](../skills/claude-scientific-skills/SKILL.md) | Scientific research and analysis skills | bulk | 51 | MIT |
 | [`customer-research`](../skills/customer-research/SKILL.md) | When the user wants to conduct, analyze, or synthesize customer research. | bulk | 51 | MIT |
 | [`effect-smol-bundle-analysis`](../skills/effect-smol-bundle-analysis/SKILL.md) | Compare Effect bundle fixtures across revisions and identify verified changes in bytes and composition. | bulk | 51 | MIT |
+| [`kami-landing`](../skills/kami-landing/SKILL.md) | Produce a print-grade single-page kami (紙 / 纸) document — warm parchment canvas, ink-blue accent, serif at one weight, no italic, no cool grays. The output reads like a professiona | auto | 51 | Apache-2.0 |
 | [`leiloeiro-ia`](../skills/leiloeiro-ia/SKILL.md) | Especialista em leiloes judiciais e extrajudiciais de imoveis. Analise juridica, pericial e de mercado integrada. Orquestra os 5 modulos especializados. | bulk | 51 | MIT |
 | [`nanobanana-ppt-skills`](../skills/nanobanana-ppt-skills/SKILL.md) | AI-powered PPT generation with document analysis and styled images | bulk | 51 | MIT |
 | [`pi-web-search`](../skills/pi-web-search/SKILL.md) | Give Pi Agents a safe web-search and fetch workflow using the installed pi-web-access package. | bulk | 51 | MIT |
@@ -168,6 +177,9 @@
 | [`competitor-tracking`](../skills/competitor-tracking/SKILL.md) | Systematic competitor analysis for developer tools. Track features, pricing, positioning, content strategy, and community sentiment for direct and indirect competitors. | bulk | 49 | MIT |
 | [`entropy-box`](../skills/entropy-box/SKILL.md) | Entropy Box knowledge-compiler for embodied-AI: turns bounded requirements into grounded workflows via Solution Consult, Search, Lookup, and Evidence. Do not use it to control phys | bulk | 49 | CC-BY-4.0 |
 | [`fact-check-x-complete`](../skills/fact-check-x-complete/SKILL.md) | Compare claims from one or more AI answers, verify their citations against public primary sources, and produce an evidence-linked fact-check report without installing a bundled bro | bulk | 49 | Apache-2.0 |
+| [`hps-academic-paper`](../skills/hps-academic-paper/SKILL.md) | A review deck on compositional generalization in large language models — the field map, the gap, the evidence, and open questions. Built as a decision-grade academic research deck | auto | 49 | Apache-2.0 |
+| [`html-ppt-zhangzara-pin-and-paper`](../skills/html-ppt-zhangzara-pin-and-paper/SKILL.md) | A field-biology capstone on urban pollinator decline — the survey design, the data, the contribution, and the caveats. Built as a decision-grade coursework defense deck for faculty | auto | 49 | Apache-2.0 |
+| [`kami-deck`](../skills/kami-deck/SKILL.md) | A lab-meeting deck on gut-microbiome links to sleep quality — the design, the results, the caveats, and the next experiment. Built as a decision-grade academic research deck for la | auto | 49 | Apache-2.0 |
 | [`monte-carlo-storage-cost-analysis`](../skills/monte-carlo-storage-cost-analysis/SKILL.md) | Analyze a warehouse for stale, unused, or redundant tables via the analyze_storage_costs MCP tool. Classifies waste patterns and table categories, computes safety tiers, and handle | bulk | 49 | Apache-2.0 |
 | [`radio-sdr`](../skills/radio-sdr/SKILL.md) | Authorized RF/SDR security research: signal identification, replay-feasibility study in shielded labs, and wireless protocol analysis within applicable spectrum and authorization c | bulk | 49 | MIT |
 | [`reverse-engineer-anything`](../skills/reverse-engineer-anything/SKILL.md) | Use REA to investigate shipped apps, binaries, packages, and runtimes; trace features with evidence, compare versions, or guide reconstruction. Skip ordinary source-code analysis. | bulk | 49 | MIT |
@@ -178,10 +190,12 @@
 | [`leiloeiro-edital`](../skills/leiloeiro-edital/SKILL.md) | Analise e auditoria de editais de leilao judicial e extrajudicial. Riscos ocultos, clausulas perigosas, debitos, ocupante e classificacao da oportunidade. | bulk | 47 | MIT |
 | [`xvary-stock-research`](../skills/xvary-stock-research/SKILL.md) | Thesis-driven equity analysis from public SEC EDGAR and market data; /analyze, /score, /compare workflows with bundled Python tools (Claude Code, Cursor, Codex). | bulk | 47 | MIT |
 | [`leiloeiro-mercado`](../skills/leiloeiro-mercado/SKILL.md) | Analise de mercado imobiliario para leiloes. Liquidez, desagio tipico, ROI, estrategias de saida (flip/reforma/renda), Selic 2025 e benchmark CDI/FII. | bulk | 46 | MIT |
+| [`nanobanana-ppt`](../skills/nanobanana-ppt/SKILL.md) | AI-powered PPT generation with document analysis and styled images via the NanoBanana stack. Combines image generation with structured deck output. | auto | 46 | Apache-2.0 |
 | [`ponytail-gain`](../skills/ponytail-gain/SKILL.md) | Show ponytail measured impact as a scoreboard: less code, less cost, more speed, from the agentic benchmark averages. One-shot display. | auto | 46 | MIT |
 | [`deepapi`](../skills/deepapi/SKILL.md) | Use DeepAPI for supported scraping, research, and email workflows with explicit credentials and approval. | bulk | 44 | MIT |
 | [`hugging-face-paper-publisher`](../skills/hugging-face-paper-publisher/SKILL.md) | Publish and manage research papers on Hugging Face Hub. Supports creating paper pages, linking papers to models/datasets, claiming authorship, and generating professional markdown- | bulk | 44 | Apache-2.0 |
 | [`ponytail-debt`](../skills/ponytail-debt/SKILL.md) | Harvest every shortcut: comment into one debt ledger, so deferrals get tracked instead of forgotten. One-shot report. | auto | 44 | MIT |
+| [`doc-kami-parchment`](../skills/doc-kami-parchment/SKILL.md) | Warm parchment canvas (#f5f4ed), monochrome ink-blue accent (#1B365D), one serif family, and editorial-grade typography. | auto | 41 | Apache-2.0 |
 
 ```bash
 curl -sL https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/<name>/SKILL.md

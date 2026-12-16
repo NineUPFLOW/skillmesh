@@ -1,0 +1,16 @@
+{
+  "id": "apple-hig",
+  "origin": "upstream",
+  "source_id": "nexu-io-open-design",
+  "source": "nexu-io/open-design",
+  "source_path": "skills/apple-hig/SKILL.md",
+  "source_commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
+  "source_url": "https://github.com/nexu-io/open-design/tree/a23b2a34d55db8ffc1159d877993c630c1f55f5f/skills/apple-hig",
+  "license": "Apache-2.0",
+  "attribution": "nexu-io",
+  "tier": "auto",
+  "upstream_name": "apple-hig",
+  "digest": "499e9ba3e197bba7ba0c2d3aabe486e2fd5f8b328f3f0af404985bbb13ccb598",
+  "support_files": [],
+  "synced_at": "2026-12-16T01:17:31Z"
+}

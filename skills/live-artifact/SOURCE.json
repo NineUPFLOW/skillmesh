@@ -1,0 +1,16 @@
+{
+  "id": "live-artifact",
+  "origin": "upstream",
+  "source_id": "nexu-io-open-design",
+  "source": "nexu-io/open-design",
+  "source_path": "design-templates/live-artifact/SKILL.md",
+  "source_commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
+  "source_url": "https://github.com/nexu-io/open-design/tree/a23b2a34d55db8ffc1159d877993c630c1f55f5f/design-templates/live-artifact",
+  "license": "Apache-2.0",
+  "attribution": "nexu-io",
+  "tier": "auto",
+  "upstream_name": "live-artifact",
+  "digest": "6bdf21d2b088bbe574afcf28383035e2ac34363c08927f532e173f86f7980f78",
+  "support_files": [],
+  "synced_at": "2026-12-16T01:17:32Z"
+}

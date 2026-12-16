@@ -1,0 +1,16 @@
+{
+  "id": "color-expert",
+  "origin": "upstream",
+  "source_id": "nexu-io-open-design",
+  "source": "nexu-io/open-design",
+  "source_path": "skills/color-expert/SKILL.md",
+  "source_commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
+  "source_url": "https://github.com/nexu-io/open-design/tree/a23b2a34d55db8ffc1159d877993c630c1f55f5f/skills/color-expert",
+  "license": "Apache-2.0",
+  "attribution": "nexu-io",
+  "tier": "auto",
+  "upstream_name": "color-expert",
+  "digest": "1c48d636e7e470d1f13d13a82a848abd5c5873dc59f95f29d2cbe1fb1ed29139",
+  "support_files": [],
+  "synced_at": "2026-12-16T01:17:31Z"
+}

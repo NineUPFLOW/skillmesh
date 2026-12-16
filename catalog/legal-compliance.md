@@ -2,7 +2,7 @@
 
 > Contracts, privacy, GDPR, policy drafting and regulatory mapping.
 
-[Back to the catalog](../README.md) · 40 skills
+[Back to the catalog](../README.md) · 45 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -43,9 +43,14 @@
 | [`mailtrap-setting-up-sending-domain`](../skills/mailtrap-setting-up-sending-domain/SKILL.md) | Add or verify a Mailtrap sending domain, troubleshoot DNS propagation, publish SPF/DKIM/DMARC records, and complete compliance. | bulk | 52 | MIT |
 | [`remotion-license`](../skills/remotion-license/SKILL.md) | Prepare a Remotion licensing question with project facts, official references and unresolved terms. | bulk | 52 | MIT |
 | [`sybil-local-studio-contribution-triage`](../skills/sybil-local-studio-contribution-triage/SKILL.md) | Evaluate PR eligibility from pinned T3 Code policy and immutable submission evidence before any authorised moderation. | bulk | 51 | MIT |
+| [`html-ppt-zhangzara-grove`](../skills/html-ppt-zhangzara-grove/SKILL.md) | A municipal urban-tree-canopy policy proposal — the public need, the evidence, the options, and the funding decision. Built as a decision-grade policy briefing deck for city counci | auto | 49 | Apache-2.0 |
+| [`html-ppt-zhangzara-peoples-platform`](../skills/html-ppt-zhangzara-peoples-platform/SKILL.md) | A public-transit funding proposal for a city council — ridership need, the plan, the risk controls, and the ask. Built as a decision-grade policy briefing deck for city council, pu | auto | 49 | Apache-2.0 |
+| [`html-ppt-zhangzara-stencil-tablet`](../skills/html-ppt-zhangzara-stencil-tablet/SKILL.md) | A workplace-safety compliance review for a manufacturing regulator — findings, the evidence chain, and the corrective mandate. Built as a decision-grade policy briefing deck for re | auto | 49 | Apache-2.0 |
 | [`security-compliance-compliance-check`](../skills/security-compliance-compliance-check/SKILL.md) | You are a compliance expert specializing in regulatory requirements for software systems including GDPR, HIPAA, SOC2, PCI-DSS, and other industry standards. Perform comprehensive c | bulk | 47 | MIT |
 | [`advogado-especialista`](../skills/advogado-especialista/SKILL.md) | Apoio a pesquisa juridica brasileira, organizacao de fatos e minutas, com verificacao em fontes oficiais e revisao profissional para casos concretos. | bulk | 46 | MIT |
 | [`advogado-criminal`](../skills/advogado-criminal/SKILL.md) | Assistente de pesquisa informativa, sem credenciais profissionais, sobre em Maria da Penha, violencia domestica, feminicidio, direito penal brasileiro, medidas protetivas, inquerit | bulk | 45 | MIT |
+| [`html-ppt-testing-safety-alert`](../skills/html-ppt-testing-safety-alert/SKILL.md) | A hospital data-governance briefing: patient-data risk, the control framework, accountability, and the approval the board must give. Built as a decision-grade policy briefing deck | auto | 44 | Apache-2.0 |
+| [`reference-design-contract`](../skills/reference-design-contract/SKILL.md) | Turn vague taste, screenshots, URLs, product notes, or "make it feel like this" references into a grounded DESIGN.md plus an implementation handoff. Use it before prototypes, decks | auto | 44 | Apache-2.0 |
 
 ```bash
 curl -sL https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/<name>/SKILL.md

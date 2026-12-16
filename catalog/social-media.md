@@ -2,7 +2,7 @@
 
 > Posts, threads, scheduling, community management and platform playbooks.
 
-[Back to the catalog](../README.md) · 39 skills
+[Back to the catalog](../README.md) · 48 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -22,9 +22,11 @@
 | [`data-feeds`](../skills/data-feeds/SKILL.md) | Extract structured data from 40+ websites including Amazon, LinkedIn, Instagram, TikTok, Facebook, YouTube, and more. Uses Bright Data's Web Data APIs with automatic polling. Retur | community | 70 | MIT |
 | [`ad-creative`](../skills/ad-creative/SKILL.md) | Create, iterate, and scale paid ad creative for Google Ads, Meta, LinkedIn, TikTok, and similar platforms. Use when generating headlines, descriptions, primary text, or large sets | bulk | 65 | MIT |
 | [`last30days`](../skills/last30days/SKILL.md) | Use for recent news, trending discussions, recommendations or tool-specific prompts from the last 30 days. Compare Reddit, X and web sources, verify dates and cite findings. | bulk | 64 | MIT |
+| [`x-research`](../skills/x-research/SKILL.md) | X/Twitter public sentiment research for recent market, company, product, or community discourse. Use when the brief asks what people are saying on X, Twitter sentiment, CT sentimen | auto | 61 | Apache-2.0 |
 | [`adhx`](../skills/adhx/SKILL.md) | Fetch any X/Twitter post as clean LLM-friendly JSON. Converts x.com, twitter.com, or adhx.com links into structured data with full article content, author info, and engagement metr | bulk | 60 | MIT |
 | [`getyoutubetranscript`](../skills/getyoutubetranscript/SKILL.md) | Fetch YouTube transcripts in any caption language a video has, search YouTube, and list channel videos, Shorts, live streams, posts and playlists via the GetYouTubeTranscript API. | bulk | 60 | MIT |
 | [`youtube-full`](../skills/youtube-full/SKILL.md) | Fetch YouTube transcripts, search videos, browse channels, and extract playlists via TranscriptAPI — no yt-dlp, no Google API key, works from any cloud server. | bulk | 60 | MIT |
+| [`social-media-matrix-tracker-template`](../skills/social-media-matrix-tracker-template/SKILL.md) | 社媒矩阵数据追踪面板模板（Social Media Matrix Tracker）。 Use when users ask for a cinematic, data-dense social media analytics dashboard with multi-platform metrics, interactive charts, hover in | auto | 59 | Apache-2.0 |
 | [`tiktok-video-lower-thirds`](../skills/tiktok-video-lower-thirds/SKILL.md) | Use for tiktok video lower thirds requests such as “make an animated lower third”, “add lower thirds”. | bulk | 59 | MIT |
 | [`curviate`](../skills/curviate/SKILL.md) | Entry point for driving LinkedIn work through the Curviate CLI: which skill answers which task, how to resolve the `curviate` binary, the retrieval-mode concept and the flags only | community | 58 | MIT |
 | [`youtube-intro-outro`](../skills/youtube-intro-outro/SKILL.md) | Use for youtube intro outro requests such as “make a YouTube intro”, “create a channel intro”. | bulk | 58 | MIT |
@@ -32,6 +34,8 @@
 | [`apify-audience-analysis`](../skills/apify-audience-analysis/SKILL.md) | Understand audience demographics, preferences, behavior patterns, and engagement quality across Facebook, Instagram, YouTube, and TikTok. | bulk | 55 | MIT |
 | [`apify-competitor-intelligence`](../skills/apify-competitor-intelligence/SKILL.md) | Analyze competitor strategies, content, pricing, ads, and market positioning across Google Maps, Booking.com, Facebook, Instagram, YouTube, and TikTok. | bulk | 55 | MIT |
 | [`apify-influencer-discovery`](../skills/apify-influencer-discovery/SKILL.md) | Find and evaluate influencers for brand partnerships, assess public authenticity signals, and track collaboration performance across Instagram, Facebook, YouTube, and TikTok. | bulk | 55 | MIT |
+| [`social-carousel`](../skills/social-carousel/SKILL.md) | A three-card social-media carousel laid out as 1080×1080 squares — three cinematic, on-brand panels with display headlines that connect across the series ("onwards." → "to the next | auto | 55 | Apache-2.0 |
+| [`social-media-dashboard`](../skills/social-media-dashboard/SKILL.md) | Creator-facing social media analytics dashboard in a single HTML file. A platform switcher (X / LinkedIn / YouTube / Instagram), a row of KPI cards (followers, engagement rate, lik | auto | 55 | Apache-2.0 |
 | [`social-orchestrator`](../skills/social-orchestrator/SKILL.md) | Orquestrador unificado de canais sociais — coordena Instagram, Telegram e WhatsApp em um unico fluxo de trabalho. Publicacao cross-channel, metricas unificadas, reutilizacao de con | bulk | 55 | MIT |
 | [`instagram`](../skills/instagram/SKILL.md) | Integracao completa com Instagram via Graph API. Publicacao, analytics, comentarios, DMs, hashtags, agendamento, templates e gestao de contas Business/Creator. | bulk | 54 | MIT |
 | [`youtube-transcript-skills`](../skills/youtube-transcript-skills/SKILL.md) | Fetch YouTube video transcripts, search videos/channels, browse channels, and extract playlists via the getyoutubetranscript.com API; verify current account terms. | bulk | 54 | MIT |
@@ -45,6 +49,11 @@
 | [`banner-design`](../skills/banner-design/SKILL.md) | Design banners for social media, ads, website heroes, creative assets, and print. Multiple art direction options with optional generated or supplied visuals. Actions: design, creat | auto | 49 | MIT |
 | [`tiktok-automation`](../skills/tiktok-automation/SKILL.md) | Automate TikTok tasks via Rube MCP (Composio): upload/publish videos, post photos, manage content, and view user profiles/stats. Always search tools first for current schemas. | bulk | 49 | MIT |
 | [`twitter-automation`](../skills/twitter-automation/SKILL.md) | Automate Twitter/X tasks via Rube MCP (Composio): posts, search, users, bookmarks, lists, media. Always search tools first for current schemas. | bulk | 49 | MIT |
+| [`codex-interactive-capability-map`](../skills/codex-interactive-capability-map/SKILL.md) | Turn a long-form article, thread, memo, or product narrative into a compact clickable capability map with a workflow loop, use-case matrix, and responsive detail panel. | auto | 48 | Apache-2.0 |
+| [`youtube-clipper`](../skills/youtube-clipper/SKILL.md) | YouTube clip generation and editing with automated workflows — pull source video, slice highlights, add captions, and export. | auto | 46 | Apache-2.0 |
+| [`social-reddit-card`](../skills/social-reddit-card/SKILL.md) | Realistic Reddit post card with vote rail and comment count, suited to video overlays or story sharing. | auto | 41 | Apache-2.0 |
+| [`social-x-post-card`](../skills/social-x-post-card/SKILL.md) | Realistic X post card with engagement metrics (likes, reposts, views), suited to video overlays or shareable image cards. | auto | 41 | Apache-2.0 |
+| [`card-twitter`](../skills/card-twitter/SKILL.md) | Twitter quote or data card designed to pair with a post. | auto | 34 | Apache-2.0 |
 
 ```bash
 curl -sL https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/<name>/SKILL.md

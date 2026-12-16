@@ -1,0 +1,16 @@
+{
+  "id": "html-ppt-presenter-mode",
+  "origin": "upstream",
+  "source_id": "nexu-io-open-design",
+  "source": "nexu-io/open-design",
+  "source_path": "design-templates/html-ppt-presenter-mode-reveal/SKILL.md",
+  "source_commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
+  "source_url": "https://github.com/nexu-io/open-design/tree/a23b2a34d55db8ffc1159d877993c630c1f55f5f/design-templates/html-ppt-presenter-mode-reveal",
+  "license": "Apache-2.0",
+  "attribution": "nexu-io",
+  "tier": "auto",
+  "upstream_name": "html-ppt-presenter-mode",
+  "digest": "cce7aee7d3e313e57cc5b8ba3d47aa90af05e6e5d8d7182f6eaa25b062dec6ee",
+  "support_files": [],
+  "synced_at": "2026-12-16T01:17:32Z"
+}

@@ -1,0 +1,16 @@
+{
+  "id": "paperclip-build-responsibility-interview",
+  "origin": "upstream",
+  "source_id": "paperclipai-paperclip",
+  "source": "paperclipai/paperclip",
+  "source_path": ".agents/skills/paperclip-build-responsibility-interview/SKILL.md",
+  "source_commit": "6293d89bf449f4bda6e4b8634253a6898b9b6b9a",
+  "source_url": "https://github.com/paperclipai/paperclip/tree/6293d89bf449f4bda6e4b8634253a6898b9b6b9a/.agents/skills/paperclip-build-responsibility-interview",
+  "license": "MIT",
+  "attribution": "paperclipai",
+  "tier": "auto",
+  "upstream_name": "paperclip-build-responsibility-interview",
+  "digest": "763d784e8550d88e7e54d638df9667695a2de0ecec3e135102357d3f4d66c5c9",
+  "support_files": [],
+  "synced_at": "2026-12-16T01:17:32Z"
+}

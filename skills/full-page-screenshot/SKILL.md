@@ -1,0 +1,46 @@
+---
+name: full-page-screenshot
+description: Capture full-page screenshots of web pages via Chrome DevTools Protocol with zero dependencies. Useful for portfolios, case studies, and audit reports.
+license: Apache-2.0
+triggers: [full page screenshot, long screenshot, devtools screenshot, web capture]
+metadata:
+  origin: upstream
+  source: nexu-io/open-design
+  source_path: skills/full-page-screenshot/SKILL.md
+  source_commit: a23b2a34d55db8ffc1159d877993c630c1f55f5f
+  source_url: "https://github.com/nexu-io/open-design/tree/a23b2a34d55db8ffc1159d877993c630c1f55f5f/skills/full-page-screenshot"
+  upstream_name: full-page-screenshot
+  upstream_license: Apache-2.0
+  attribution: nexu-io
+  tier: auto
+  synced_at: "2026-12-16T01:17:31Z"
+  upstream_tags: full page screenshot, long screenshot, devtools screenshot, web capture
+---
+
+# full-page-screenshot
+
+> Curated from @LewisLiu007.
+
+## What it does
+
+Capture full-page screenshots of web pages via Chrome DevTools Protocol with zero dependencies. Useful for portfolios, case studies, and audit reports.
+
+## Source
+
+- Upstream: https://github.com/LewisLiu007/full-page-screenshot
+- Category: `screenshots`
+
+## How to use
+
+This catalogue entry advertises the skill in OpenDesign so the agent
+discovers it during planning. To run the full upstream workflow with
+its original assets, scripts, and references, install the upstream
+bundle into your active agent's skills directory:
+
+```bash
+# Inspect the upstream README for exact paths
+open https://github.com/LewisLiu007/full-page-screenshot
+```
+
+Then ask the agent to invoke this skill by name (`full-page-screenshot`) or with
+one of the trigger phrases listed in this skill's frontmatter.

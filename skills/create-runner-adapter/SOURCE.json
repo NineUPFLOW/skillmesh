@@ -1,0 +1,16 @@
+{
+  "id": "create-runner-adapter",
+  "origin": "upstream",
+  "source_id": "paperclipai-paperclip",
+  "source": "paperclipai/paperclip",
+  "source_path": ".agents/skills/create-runner-adapter/SKILL.md",
+  "source_commit": "6293d89bf449f4bda6e4b8634253a6898b9b6b9a",
+  "source_url": "https://github.com/paperclipai/paperclip/tree/6293d89bf449f4bda6e4b8634253a6898b9b6b9a/.agents/skills/create-runner-adapter",
+  "license": "MIT",
+  "attribution": "paperclipai",
+  "tier": "auto",
+  "upstream_name": "create-runner-adapter",
+  "digest": "6378c17ce568a33412103780f6e5c3f77a092dbecfa01cd068857b5f6b1a617d",
+  "support_files": [],
+  "synced_at": "2026-12-16T01:17:32Z"
+}

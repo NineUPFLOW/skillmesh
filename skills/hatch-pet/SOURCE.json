@@ -1,0 +1,16 @@
+{
+  "id": "hatch-pet",
+  "origin": "upstream",
+  "source_id": "nexu-io-open-design",
+  "source": "nexu-io/open-design",
+  "source_path": "plugins/_official/examples/hatch-pet/SKILL.md",
+  "source_commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
+  "source_url": "https://github.com/nexu-io/open-design/tree/a23b2a34d55db8ffc1159d877993c630c1f55f5f/plugins/_official/examples/hatch-pet",
+  "license": "Apache-2.0",
+  "attribution": "nexu-io",
+  "tier": "auto",
+  "upstream_name": "hatch-pet",
+  "digest": "61cd3e92668321c05a81276c51c23cfa6ac6f8a0f2809f25d09f59181439a934",
+  "support_files": [],
+  "synced_at": "2026-12-16T01:17:32Z"
+}

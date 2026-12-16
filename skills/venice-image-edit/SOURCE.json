@@ -1,0 +1,16 @@
+{
+  "id": "venice-image-edit",
+  "origin": "upstream",
+  "source_id": "nexu-io-open-design",
+  "source": "nexu-io/open-design",
+  "source_path": "skills/venice-image-edit/SKILL.md",
+  "source_commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
+  "source_url": "https://github.com/nexu-io/open-design/tree/a23b2a34d55db8ffc1159d877993c630c1f55f5f/skills/venice-image-edit",
+  "license": "Apache-2.0",
+  "attribution": "nexu-io",
+  "tier": "auto",
+  "upstream_name": "venice-image-edit",
+  "digest": "e48f3cb2c4797ed70fbd0c074655dfe6753e1c6b510a1b7eb30a26c37df8d87e",
+  "support_files": [],
+  "synced_at": "2026-12-16T01:17:32Z"
+}

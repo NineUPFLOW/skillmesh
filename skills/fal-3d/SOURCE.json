@@ -1,0 +1,16 @@
+{
+  "id": "fal-3d",
+  "origin": "upstream",
+  "source_id": "nexu-io-open-design",
+  "source": "nexu-io/open-design",
+  "source_path": "skills/fal-3d/SKILL.md",
+  "source_commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
+  "source_url": "https://github.com/nexu-io/open-design/tree/a23b2a34d55db8ffc1159d877993c630c1f55f5f/skills/fal-3d",
+  "license": "Apache-2.0",
+  "attribution": "nexu-io",
+  "tier": "auto",
+  "upstream_name": "fal-3d",
+  "digest": "1f538ed49e57bc9980b896a22d611163cb470f179453da86596d32c0a50f71ff",
+  "support_files": [],
+  "synced_at": "2026-12-16T01:17:32Z"
+}

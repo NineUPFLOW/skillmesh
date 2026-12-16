@@ -1,0 +1,16 @@
+{
+  "id": "deck-open-slide-canvas",
+  "origin": "upstream",
+  "source_id": "nexu-io-open-design",
+  "source": "nexu-io/open-design",
+  "source_path": "plugins/_official/examples/deck-open-slide-canvas/SKILL.md",
+  "source_commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
+  "source_url": "https://github.com/nexu-io/open-design/tree/a23b2a34d55db8ffc1159d877993c630c1f55f5f/plugins/_official/examples/deck-open-slide-canvas",
+  "license": "Apache-2.0",
+  "attribution": "nexu-io",
+  "tier": "auto",
+  "upstream_name": "deck-open-slide-canvas",
+  "digest": "72e6e0d8cc7502da4f927d1a7b90d216bf1e7d52b11ac7adc036fdd48bd47c5d",
+  "support_files": [],
+  "synced_at": "2026-12-16T01:17:32Z"
+}

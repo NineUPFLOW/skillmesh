@@ -2,7 +2,7 @@
 
 > SEO audits, content strategy, campaigns, analytics and growth experiments.
 
-[Back to the catalog](../README.md) · 296 skills
+[Back to the catalog](../README.md) · 311 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -170,6 +170,7 @@
 | [`ai-seo`](../skills/ai-seo/SKILL.md) | Optimize content for AI search and LLM citations across AI Overviews, ChatGPT, Perplexity, Claude, Gemini, and similar systems. Use when improving AI visibility, answer engine opti | bulk | 59 | MIT |
 | [`ai-seo-report`](../skills/ai-seo-report/SKILL.md) | Write the AI SEO Tracker report brief from live MCP data. Use when the user wants a TL;DR of AI search visibility, a weekly recap, or the same brief as the in-app Report page. Trig | bulk | 59 | MIT |
 | [`illyism-intro`](../skills/illyism-intro/SKILL.md) | Write short, Semrush-style blog post intros with journey teasers, practical relevance, and reader intent matching. Use when the user asks for /intro, a blog intro, opening paragrap | bulk | 59 | MIT |
+| [`saas-landing`](../skills/saas-landing/SKILL.md) | Single-page SaaS landing with hero, features, social proof, pricing, and CTA. Respects the active DESIGN.md color/typography/layout tokens. Trigger keywords: "saas landing", "marke | auto | 59 | Apache-2.0 |
 | [`seo-geo`](../skills/seo-geo/SKILL.md) | Optimize content for AI Overviews, ChatGPT, Perplexity, and other AI search systems. Use when improving GEO, AI citations, llms.txt readiness, crawler accessibility, and passage-le | bulk | 59 | MIT |
 | [`seo-page`](../skills/seo-page/SKILL.md) | Deep single-page SEO analysis covering on-page elements, content quality, technical meta tags, schema, images, and performance. Use when user says "analyze this page", "check page | bulk | 59 | MIT |
 | [`boring-marketing-audience-research`](../skills/boring-marketing-audience-research/SKILL.md) | Mine public conversations for audience segments and verbatim customer language. | bulk | 58 | MIT |
@@ -181,6 +182,7 @@
 | [`creative-psychology-hooks`](../skills/creative-psychology-hooks/SKILL.md) | Generate and grade ad hooks, angles and video openers with a creative psychology framework when paid social ideas need a clear mechanism instead of generic brainstorming. | bulk | 58 | MIT |
 | [`geo-audit`](../skills/geo-audit/SKILL.md) | Full website GEO+SEO audit with parallel subagent delegation. | bulk | 58 | MIT |
 | [`geo-report-pdf`](../skills/geo-report-pdf/SKILL.md) | Generate a professional PDF report from a GEO audit using pandoc + Chrome headless. | bulk | 58 | MIT |
+| [`github-dashboard`](../skills/github-dashboard/SKILL.md) | GitHub repository analytics dashboard — stars, forks, contributors, issues, pull requests, recent activity, and top contributors. Use when the brief asks for a GitHub repo dashboar | auto | 58 | Apache-2.0 |
 | [`lurkapi-ad-research`](../skills/lurkapi-ad-research/SKILL.md) | Tear down the ads a brand or market runs in the Meta, Google, LinkedIn and TikTok ad libraries via LurkAPI: live ads, long-running winners, angles, hooks, offers and tests. | bulk | 58 | MIT |
 | [`nameio-ai-visibility`](../skills/nameio-ai-visibility/SKILL.md) | Audit AI search visibility, funnel gaps, GSC/GA4 attribution, and draft page fixes through an authorized NameIO MCP connection. | bulk | 58 | MIT |
 | [`saas-pricing-strategist`](../skills/saas-pricing-strategist/SKILL.md) | Design, optimize, and test pricing strategies for SaaS products using data-driven frameworks, competitive analysis, and psychological pricing principles. | bulk | 58 | MIT |
@@ -189,6 +191,7 @@
 | [`executing-marketing-campaigns`](../skills/executing-marketing-campaigns/SKILL.md) | Plans, creates, and optimizes marketing campaigns including content strategy, social media, email, and analytics. Helps develop go-to-market strategies, campaign messaging, and per | community | 57 | MIT |
 | [`seo-fundamentals`](../skills/seo-fundamentals/SKILL.md) | SEO fundamentals, E-E-A-T, Core Web Vitals, and Google algorithm principles. | community | 57 | MIT |
 | [`seo-plan`](../skills/seo-plan/SKILL.md) | Strategic SEO planning for new or existing websites. Industry-specific templates, competitive analysis, content strategy, and implementation roadmap. Use when user says "SEO plan", | bulk | 57 | MIT |
+| [`velar-luxury-real-estate`](../skills/velar-luxury-real-estate/SKILL.md) | Use this plugin when the user wants a high-end luxury real-estate / architecture landing page with cinematic scroll choreography: a typewriter preloader that lifts away, a scroll-d | auto | 57 | Apache-2.0 |
 | [`b2b-hiring-intent-radar`](../skills/b2b-hiring-intent-radar/SKILL.md) | Query public read-only ATS feeds across 9 platforms to extract company tech-stack signals, disclosed salary bands, and B2B hiring intent. | bulk | 56 | MIT |
 | [`boring-marketing-creative`](../skills/boring-marketing-creative/SKILL.md) | Plan and produce campaign visuals, product media and short advertising videos. | bulk | 56 | MIT |
 | [`boring-marketing-direct-response-copy`](../skills/boring-marketing-direct-response-copy/SKILL.md) | Draft conversion copy from customer language, evidence and offer constraints. | bulk | 56 | MIT |
@@ -209,10 +212,15 @@
 | [`analytics-product`](../skills/analytics-product/SKILL.md) | Analytics de produto — PostHog, Mixpanel, eventos, funnels, cohorts, retencao, north star metric, OKRs e dashboards de produto. | bulk | 55 | MIT |
 | [`apify-content-analytics`](../skills/apify-content-analytics/SKILL.md) | Track engagement metrics, measure campaign ROI, and analyze content performance across Instagram, Facebook, YouTube, and TikTok. | bulk | 55 | MIT |
 | [`awesome-tools`](../skills/awesome-tools/SKILL.md) | Submit a software tool to Awesome Tools using the JSON API or browser WebMCP tools, and complete the free backlink path or review the paid listing options. | bulk | 55 | MIT |
+| [`dashboard`](../skills/dashboard/SKILL.md) | Admin / analytics dashboard in a single HTML file. Fixed left sidebar, top bar with user/search, main grid of KPI cards and one or two charts. Use when the brief asks for a "dashbo | auto | 55 | Apache-2.0 |
 | [`developer-churn`](../skills/developer-churn/SKILL.md) | When the user wants to understand, reduce, or recover from developer churn. Trigger phrases include "why developers leave," "churn rate," "win-back campaign," "at-risk users," "dev | bulk | 55 | MIT |
+| [`email-marketing`](../skills/email-marketing/SKILL.md) | A brand product-launch email — masthead with wordmark, hero image block, headline lockup with skewed-italic accent, body copy, primary CTA, and a specifications grid. Pure HTML ema | auto | 55 | Apache-2.0 |
 | [`honest-link-outreach`](../skills/honest-link-outreach/SKILL.md) | Build a qualified editorial outreach list and draft plain-text backlink requests grounded in public business relationships and page relevance. | bulk | 55 | MIT |
 | [`linkedin-content-generator`](../skills/linkedin-content-generator/SKILL.md) | AI-powered LinkedIn content suite: generate posts, carousels, newsletters, and 30-day calendars with niche-specific SEO rules and a feedback-based personal memory system. | bulk | 55 | MIT |
+| [`magazine-web-ppt`](../skills/magazine-web-ppt/SKILL.md) | For marketing and gtm work: bind launches, campaigns, events, and brand plans to growth and pipeline outcomes. Built around the core query "annual-marketing-plan", with GTM strateg | auto | 55 | Apache-2.0 |
 | [`nextjs-seo-indexing`](../skills/nextjs-seo-indexing/SKILL.md) | Fix SEO indexing issues, crawl budget problems, and Search Console coverage errors for Next.js apps. Covers canonical tags, noindex audits, sitemap health, static rendering, and in | bulk | 55 | MIT |
+| [`open-design-landing`](../skills/open-design-landing/SKILL.md) | Produce a world-class single-page editorial landing site in the Atelier Zero visual language (Monocle / Apartamento / Études editorial collage) — the same aesthetic OpenDesign uses | auto | 55 | Apache-2.0 |
+| [`open-design-landing-deck`](../skills/open-design-landing-deck/SKILL.md) | OpenDesign's brand-story deck for partners and press: why it exists, what it believes, and where design is going. Built as a decision-grade marketing & GTM deck for partners, press | auto | 55 | Apache-2.0 |
 | [`outreachagent`](../skills/outreachagent/SKILL.md) | Operate reply-aware cold outbound email workflows for AI agents with inboxes, contacts, templates, pacing, approvals, webhooks, and delivery metrics. | bulk | 55 | MIT |
 | [`parasite-and-pr`](../skills/parasite-and-pr/SKILL.md) | Prepare review-ready press, community and social syndication drafts around a verified launch or benchmark, with source and privacy checks. | bulk | 55 | MIT |
 | [`schema-markup-generator`](../skills/schema-markup-generator/SKILL.md) | Generate and implement JSON-LD structured data for web apps, blogs, FAQs, and SaaS sites. Supports WebSite, SoftwareApplication, BlogPosting, FAQPage, HowTo, and more. | bulk | 55 | MIT |
@@ -289,6 +297,8 @@
 | [`boring-marketing-keyword-research`](../skills/boring-marketing-keyword-research/SKILL.md) | Organize search queries into topic families, intent and prioritized content briefs. | bulk | 49 | MIT |
 | [`co-marketing`](../skills/co-marketing/SKILL.md) | When the user wants to find co-marketing partners, plan joint campaigns, or brainstorm partnership opportunities. | bulk | 49 | MIT |
 | [`geo-platform-optimizer`](../skills/geo-platform-optimizer/SKILL.md) | Platform-specific AI search optimization — audit and optimize for Google AI Overviews, ChatGPT, Perplexity, Gemini, and Bing Copilot individually | bulk | 49 | MIT |
+| [`html-ppt-zhangzara-broadside`](../skills/html-ppt-zhangzara-broadside/SKILL.md) | OpenDesign's product-launch announcement and press narrative — the headline, the proof points, and the call to action. Built as a decision-grade marketing & GTM deck for press, com | auto | 49 | Apache-2.0 |
+| [`html-ppt-zhangzara-coral`](../skills/html-ppt-zhangzara-coral/SKILL.md) | OpenDesign's community-growth campaign across GitHub, Discord, and X: the loops, the content calendar, and the pipeline math. Built as a decision-grade marketing & GTM deck for gro | auto | 49 | Apache-2.0 |
 | [`product-marketing`](../skills/product-marketing/SKILL.md) | When the user wants to create or update their product marketing context document. | bulk | 49 | MIT |
 | [`product-marketing-context`](../skills/product-marketing-context/SKILL.md) | Create or update a reusable product marketing context document with positioning, audience, ICP, use cases, and messaging. Use at the start of a project to avoid repeating core mark | bulk | 49 | MIT |
 | [`seo-authority-builder`](../skills/seo-authority-builder/SKILL.md) | Analyzes content for E-E-A-T signals and suggests improvements to build authority and trust. Identifies missing credibility elements. Use PROACTIVELY for YMYL topics. | bulk | 49 | MIT |
@@ -301,7 +311,12 @@
 | [`seo-technical`](../skills/seo-technical/SKILL.md) | Audit technical SEO across crawlability, indexability, security, URLs, mobile, Core Web Vitals, structured data, JavaScript rendering, and related platform signals like robots.txt | bulk | 49 | MIT |
 | [`boring-marketing-start-here`](../skills/boring-marketing-start-here/SKILL.md) | Build project marketing context from business evidence and route work to a matching skill. | bulk | 47 | MIT |
 | [`cro`](../skills/cro/SKILL.md) | When the user wants to optimize, improve, or increase conversions on any marketing page or form — including homepage, landing pages, pricing pages, feature pages, lead capture form | bulk | 47 | MIT |
+| [`fs-emerald-editorial`](../skills/fs-emerald-editorial/SKILL.md) | OpenDesign's 'design on your desk' brand-launch narrative: the market moment, the story, and the proof that converts. Built as a decision-grade marketing & GTM deck for marketing t | auto | 47 | Apache-2.0 |
+| [`huashu-pentagram-grid`](../skills/huashu-pentagram-grid/SKILL.md) | OpenDesign's positioning & messaging system: the one-line promise, the pillars, and the proof — the source of truth for all copy. Built as a decision-grade marketing & GTM deck for | auto | 47 | Apache-2.0 |
+| [`superx-audience-growth`](../skills/superx-audience-growth/SKILL.md) | SuperX 受众增长产品宣传模板：火焰点燃品牌，产品操作连续转为增长数据。 | auto | 47 | Apache-2.0 |
+| [`screenshots-marketing`](../skills/screenshots-marketing/SKILL.md) | Generate marketing screenshots with Playwright. Useful for landing-page hero shots, App Store screenshots, and changelog visuals. | auto | 46 | Apache-2.0 |
 | [`fps-shooter`](../skills/fps-shooter/SKILL.md) | Designs first-person shooter combat in any engine: hitscan vs projectiles, time-to-kill, damage falloff, recoil patterns, ADS sensitivity and lag-compensated hits. | bulk | 45 | Apache-2.0 |
+| [`deck-guizang-editorial`](../skills/deck-guizang-editorial/SKILL.md) | OpenDesign's FY26 marketing plan: brand-to-pipeline — audience, offer, channel mix, and the launch calendar that ties creative to growth. Built as a decision-grade marketing & GTM | auto | 41 | Apache-2.0 |
 
 ```bash
 curl -sL https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/<name>/SKILL.md

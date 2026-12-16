@@ -2,7 +2,7 @@
 
 > Gameplay systems, engines, level design, shaders and game art pipelines.
 
-[Back to the catalog](../README.md) · 77 skills
+[Back to the catalog](../README.md) · 81 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -18,6 +18,8 @@
 | [`shader-programming-glsl`](../skills/shader-programming-glsl/SKILL.md) | Expert guide for writing efficient GLSL shaders (Vertex/Fragment) for web and game engines, covering syntax, uniforms, and common effects. | bulk | 60 | MIT |
 | [`blender-prop-artist`](../skills/blender-prop-artist/SKILL.md) | Everyday and hero prop modeling for furniture, tools, household objects, kitbash parts, and readable game props. Use when hard-surface is too sci-fi/mechanical and the asset is a g | bulk | 59 | MIT |
 | [`blender-realistic-style`](../skills/blender-realistic-style/SKILL.md) | Photorealistic AAA art direction for Blender including photogrammetry cleanup, real-world scale, high-poly workflows, PBR accuracy, and scan optimization. Use for cinematic and AAA | bulk | 59 | MIT |
+| [`webgl-experience`](../skills/webgl-experience/SKILL.md) | A full-screen, real-time WebGL/WebGL2 experience — animated shaders, 3D scenes, generative visuals, particle fields — rendered live on the GPU with a typographic overlay. Produced | auto | 59 | Apache-2.0 |
+| [`webgl-raymarched-hero`](../skills/webgl-raymarched-hero/SKILL.md) | A real-time raymarched 3D hero — soft-shadowed morphing metaballs with a fresnel rim light, sphere-traced per pixel in a fragment shader with a slow camera orbit. No meshes, no tex | auto | 59 | Apache-2.0 |
 | [`unity-ai-game-creator`](../skills/unity-ai-game-creator/SKILL.md) | Transform raw game ideas into complete Unity projects with AI-powered asset generation, scene blueprints, music/SFX prompts, and step-by-step development procedures using Unity 6+ | bulk | 56 | MIT |
 | [`card-game`](../skills/card-game/SKILL.md) | Designs card games and deckbuilders in any engine: cards as data with one effect interpreter, deck zones, a trigger stack and seeded shuffles. | bulk | 55 | Apache-2.0 |
 | [`threejs-materials`](../skills/threejs-materials/SKILL.md) | Three.js materials - PBR, basic, phong, shader materials, material properties. Use when styling meshes, working with textures, creating custom shaders, or optimizing material perfo | bulk | 54 | MIT |
@@ -46,6 +48,7 @@
 | [`game-feel`](../skills/game-feel/SKILL.md) | Adds engine-neutral juice to a working mechanic: trauma-based screen shake, hit-stop, eased tweens, squash and stretch, and knockback. | bulk | 47 | Apache-2.0 |
 | [`roblox-datastores`](../skills/roblox-datastores/SKILL.md) | Roblox DataStoreService persistence: load on join, save on leave and BindToClose, UpdateAsync vs SetAsync, session locking and OrderedDataStore leaderboards. | bulk | 47 | Apache-2.0 |
 | [`camera-systems`](../skills/camera-systems/SKILL.md) | Builds and tunes game cameras, engine-neutral with Godot and Cinemachine 3 mappings: 2D follow with deadzone and look-ahead, third-person orbit, first-person look and split-screen. | bulk | 46 | Apache-2.0 |
+| [`fal-3d`](../skills/fal-3d/SKILL.md) | Generate 3D models from text or images via fal.ai. Useful for game assets, AR previews, product mockups, and concept sculpting. | auto | 46 | Apache-2.0 |
 | [`game-ai`](../skills/game-ai/SKILL.md) | Designs engine-neutral enemy and NPC AI: picks FSM, behavior tree, utility or GOAP, and builds perception, steering and A* pathfinding. | bulk | 46 | Apache-2.0 |
 | [`gamedev-performance-optimization`](../skills/gamedev-performance-optimization/SKILL.md) | Finds and fixes game frame-rate problems by measurement in Godot, Unity, Unreal or Roblox: CPU- vs GPU-bound, then the biggest fix (draw calls, pooling, GC spikes). | bulk | 46 | Apache-2.0 |
 | [`gamedev-router`](../skills/gamedev-router/SKILL.md) | Routes any game-development request to the right skills: detects the engine (Godot, Unity, Unreal, Ebitengine, Bevy, Phaser, PixiJS, three.js, Defold, LÖVE, pygame, Roblox) and the | bulk | 46 | Apache-2.0 |
@@ -56,6 +59,7 @@
 | [`godot-tilemap`](../skills/godot-tilemap/SKILL.md) | Godot 4.7 tile maps with TileMapLayer and TileSet: atlas sources, data layers, terrain autotiling and set_cell or local_to_map at runtime. | bulk | 46 | Apache-2.0 |
 | [`level-design`](../skills/level-design/SKILL.md) | Engine-neutral level design with Godot checks: player metrics from the real controller, key and ability gating with a soft-lock check, and pacing. | bulk | 46 | Apache-2.0 |
 | [`roblox-physics`](../skills/roblox-physics/SKILL.md) | Roblox physics and spatial queries: assemblies, constraints, collision groups, Raycast and Shapecast, and network ownership. | bulk | 46 | Apache-2.0 |
+| [`shader-dev`](../skills/shader-dev/SKILL.md) | GLSL shader techniques for ray marching, fluid simulation, particle systems, and procedural generation. Useful for hero visuals and motion stills. | auto | 46 | Apache-2.0 |
 | [`shader-programming`](../skills/shader-programming/SKILL.md) | Engine-neutral shader technique in GLSL with HLSL equivalents: how dissolve, outline, fresnel rim and post effects work, and porting GLSL to HLSL. | bulk | 46 | Apache-2.0 |
 | [`unity-input-system`](../skills/unity-input-system/SKILL.md) | Wires Unity 6.3 LTS player input with the Input System package: .inputactions assets, action maps, PlayerInput and control schemes. | bulk | 46 | Apache-2.0 |
 | [`unreal-behavior-trees`](../skills/unreal-behavior-trees/SKILL.md) | Unreal Engine 5 (UE 5.8) NPC AI with Behavior Trees, Blackboards, EQS and StateTree: decorators with Observer Aborts, C++ BTTask nodes and running trees from an AIController. | bulk | 46 | Apache-2.0 |

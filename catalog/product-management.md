@@ -2,7 +2,7 @@
 
 > PRDs, roadmaps, user stories, prioritisation and product discovery.
 
-[Back to the catalog](../README.md) · 40 skills
+[Back to the catalog](../README.md) · 46 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -27,7 +27,9 @@
 | [`spec`](../skills/spec/SKILL.md) | Turn vague intent into a precise, executable spec in five phases. Use for: spec this out, file an issue, write up a ticket. (gstack) | auto | 58 | MIT |
 | [`google-cloud-waf-cost-optimization`](../skills/google-cloud-waf-cost-optimization/SKILL.md) | Generates cost optimization guidance for Google Cloud workloads based on the Google Cloud Well-Architected Framework (WAF). Use to evaluate a workload, identify cost requirements a | community | 56 | MIT |
 | [`google-cloud-waf-reliability`](../skills/google-cloud-waf-reliability/SKILL.md) | Generates reliability-focused guidance for Google Cloud workloads based on the Google Cloud Well-Architected Framework. Use to evaluate a workload, identify reliability requirement | community | 56 | MIT |
+| [`pm-spec`](../skills/pm-spec/SKILL.md) | Product spec / PRD as a single page — problem, success metrics, scope, user stories, design notes, rollout plan, open questions. Use when the brief mentions "PRD", "spec", "product | auto | 55 | Apache-2.0 |
 | [`recommerce-second-look`](../skills/recommerce-second-look/SKILL.md) | Reassess an existing shortlist of new or pre-owned items or a planned purchase against newer evidence before commitment. Use to check changed availability, complete costs, contents | community | 55 | MIT |
+| [`replit-deck`](../skills/replit-deck/SKILL.md) | For product and technical management work: turn PRDs, roadmaps, RFCs, architecture reviews, and retros into decision documents. Built around the core query "pm-feature-business-cas | auto | 55 | Apache-2.0 |
 | [`beachhead-segment`](../skills/beachhead-segment/SKILL.md) | Choosing the first market or customer segment to win, scored on burning pain, willingness to pay, winnable share and referrals. | bulk | 52 | MIT |
 | [`growth-loops`](../skills/growth-loops/SKILL.md) | Designing how a product grows: loops that compound (viral, usage, collaboration, user-generated, referral). | bulk | 52 | MIT |
 | [`idea-os`](../skills/idea-os/SKILL.md) | Five-phase pipeline (triage → clarify → research → PRD → plan) that turns a raw idea into four linked files: clarifying questions, deep research, a PRD with non-goals and metrics, | bulk | 52 | MIT |
@@ -39,13 +41,17 @@
 | [`value-proposition`](../skills/value-proposition/SKILL.md) | Creating or testing a value proposition: the 6-part form (Who, Why, What before, How, What after, Alternatives). | bulk | 52 | MIT |
 | [`product-engineering-start-here`](../skills/product-engineering-start-here/SKILL.md) | Where to start, and what comes next, along the product lifecycle: from a new idea, new evidence, an agreed change, a bug or a release to the next step and the skill that does it. S | bulk | 51 | MIT |
 | [`product-manager`](../skills/product-manager/SKILL.md) | Review product decisions, discovery evidence and requirements, and turn them into measurable experiments or delivery plans. | bulk | 50 | MIT |
+| [`hps-true-blueprint`](../skills/hps-true-blueprint/SKILL.md) | OpenDesign's engineering blueprint: how the sandbox, sidecar, and daemon fit — the system diagram and the invariants. Built as a decision-grade product management deck for engineer | auto | 49 | Apache-2.0 |
 | [`implement`](../skills/implement/SKILL.md) | Implement a piece of work based on a PRD or set of issues. | bulk | 49 | MIT |
+| [`paperclip-workflow-coordination`](../skills/paperclip-workflow-coordination/SKILL.md) | Coordinate multi-step company workflows over Paperclip Record Databases, Responsibilities, Routines, Requirements, Snapshot-Aware Reviews, and Horizon-Bounded Task Planning using u | auto | 49 | MIT |
 | [`x402-cors-and-tags-check`](../skills/x402-cors-and-tags-check/SKILL.md) | Check that x402 CORS headers and resource tags fit client requirements. | bulk | 49 | MIT |
+| [`discovery-question-form`](../skills/discovery-question-form/SKILL.md) | Structured clarification form for unresolved material requirements. | auto | 47 | Apache-2.0 |
 | [`it-manager-hospital`](../skills/it-manager-hospital/SKILL.md) | World-class Hospital IT Management Advisor specializing in clinical safety, digital maturity (HIMSS/ONA/JCI), and HIS/PEP ecosystems. | bulk | 47 | MIT |
 | [`it-manager-pro`](../skills/it-manager-pro/SKILL.md) | Elite IT Management Advisor specializing in data-driven strategy, executive communication, and human-centric leadership for the 2026 digital era. | bulk | 47 | MIT |
 | [`product-engineering-propose`](../skills/product-engineering-propose/SKILL.md) | I have an idea', 'is this worth building', 'what next': research it and propose what to build, with sources and key screens to review. Not for agreed changes or bugs. | bulk | 47 | MIT |
 | [`requirements-writing`](../skills/requirements-writing/SKILL.md) | Write and review verifiable requirements using EARS patterns, quality checks, defect review, and traceability. | bulk | 47 | CC-BY-4.0 |
 | [`visual-novel`](../skills/visual-novel/SKILL.md) | Builds visual novels and choice-driven stories in Ren'Py or any engine: routes and endings, save-anywhere, backlog, skip-read-only and typewriter text. | bulk | 45 | Apache-2.0 |
+| [`deck-open-slide-canvas`](../skills/deck-open-slide-canvas/SKILL.md) | OpenDesign's architecture review: the local daemon + agent-runtime design, the tradeoffs, and the decision to lock. Built as a decision-grade product management deck for staff eng, | auto | 41 | Apache-2.0 |
 
 ```bash
 curl -sL https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/<name>/SKILL.md

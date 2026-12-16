@@ -1,0 +1,16 @@
+{
+  "id": "huashu-takram-soft-tech",
+  "origin": "upstream",
+  "source_id": "nexu-io-open-design",
+  "source": "nexu-io/open-design",
+  "source_path": "plugins/_official/examples/huashu-takram-soft-tech/SKILL.md",
+  "source_commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
+  "source_url": "https://github.com/nexu-io/open-design/tree/a23b2a34d55db8ffc1159d877993c630c1f55f5f/plugins/_official/examples/huashu-takram-soft-tech",
+  "license": "Apache-2.0",
+  "attribution": "nexu-io",
+  "tier": "auto",
+  "upstream_name": "huashu-takram-soft-tech",
+  "digest": "1f31da7f18bbaaea3d6708538aba6457d49ce201cade8b13af1d76df99263ad1",
+  "support_files": [],
+  "synced_at": "2026-12-16T01:17:32Z"
+}

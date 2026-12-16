@@ -2,7 +2,7 @@
 
 > n8n, Zapier, Make, cron jobs, webhooks and glue code between services.
 
-[Back to the catalog](../README.md) · 147 skills
+[Back to the catalog](../README.md) · 149 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -53,6 +53,7 @@
 | [`spline-3d-integration`](../skills/spline-3d-integration/SKILL.md) | Use when adding interactive 3D scenes from Spline.design to web projects, including React embedding and runtime control API. | bulk | 59 | MIT |
 | [`deja-history`](../skills/deja-history/SKILL.md) | Search this machine's past AI coding sessions across Claude Code, Codex, Cursor, Gemini CLI and thirty-nine other agents before editing, debugging, or denying something exists. | bulk | 58 | MIT |
 | [`google-no-code`](../skills/google-no-code/SKILL.md) | Design Google Forms and wire Apps Script triggers (onFormSubmit) for email alerts, spreadsheet logging, and dynamic questions — no code editor required. | bulk | 58 | MIT |
+| [`create-external-bot-integration`](../skills/create-external-bot-integration/SKILL.md) | Build and qualify external bots such as Dot in Paperclip. Use for two-way work, invitation, identity, wakeup, Runner lifecycle, native tools, recovery, and Cloud delivery. CLI adap | auto | 57 | MIT |
 | [`crossframe`](../skills/crossframe/SKILL.md) | Use when the user explicitly invokes CrossFrame or 跨尺度结构诊断 for Chinese-canonical structural diagnosis of complex relationships, organizations, institutions, public disputes, or lon | bulk | 57 | MIT |
 | [`crossframe-public`](../skills/crossframe-public/SKILL.md) | Use when CrossFrame Suite routes explicit Chinese analysis of public issues, platform governance, policy, institutional responsibility, appeals, or compliance evidence. | bulk | 57 | MIT |
 | [`crossframe-review`](../skills/crossframe-review/SKILL.md) | Use when explicit CrossFrame output needs review for reasoning fidelity, evidence boundaries, source anchors, concept drift, article collapse, or repair steps. | bulk | 57 | MIT |
@@ -151,6 +152,7 @@
 | [`smart-git-automation`](../skills/smart-git-automation/SKILL.md) | Smart change detection, auto branch naming, and streamlined commit/PR workflow | bulk | 49 | MIT |
 | [`cicd-automation-workflow-automate`](../skills/cicd-automation-workflow-automate/SKILL.md) | You are a workflow automation expert specializing in creating efficient CI/CD pipelines, GitHub Actions workflows, and automated development processes. Design and implement automat | bulk | 47 | MIT |
 | [`web-scraper`](../skills/web-scraper/SKILL.md) | Web scraping inteligente multi-estrategia. Extrai dados estruturados de paginas web (tabelas, listas, precos). Paginacao, monitoramento e export CSV/JSON. | bulk | 47 | MIT |
+| [`paperclip-proactive-automation`](../skills/paperclip-proactive-automation/SKILL.md) | Introspect a person's Paperclip usage and connected tools to spot recurring manual work agents can automate, qualify interest quietly in chat, interview for guardrails, and create | auto | 46 | MIT |
 | [`build-and-release`](../skills/build-and-release/SKILL.md) | Fully automate building and releasing a coding task. | auto | 34 | Apache-2.0 |
 | [`release`](../skills/release/SKILL.md) | Fully automate a release with version-bump and childhood. | auto | 26 | Apache-2.0 |
 

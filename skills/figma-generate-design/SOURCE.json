@@ -1,0 +1,16 @@
+{
+  "id": "figma-generate-design",
+  "origin": "upstream",
+  "source_id": "nexu-io-open-design",
+  "source": "nexu-io/open-design",
+  "source_path": "skills/figma-generate-design/SKILL.md",
+  "source_commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
+  "source_url": "https://github.com/nexu-io/open-design/tree/a23b2a34d55db8ffc1159d877993c630c1f55f5f/skills/figma-generate-design",
+  "license": "Apache-2.0",
+  "attribution": "nexu-io",
+  "tier": "auto",
+  "upstream_name": "figma-generate-design",
+  "digest": "f11f73124b52b5042a5f420a0089a99196140a997ace302b649de163566a7cdf",
+  "support_files": [],
+  "synced_at": "2026-12-16T01:17:32Z"
+}

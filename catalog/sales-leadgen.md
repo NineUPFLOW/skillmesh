@@ -2,7 +2,7 @@
 
 > Outbound, prospecting, CRM hygiene, discovery calls and sales collateral.
 
-[Back to the catalog](../README.md) · 25 skills
+[Back to the catalog](../README.md) · 33 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -23,6 +23,7 @@
 | [`sales-enablement`](../skills/sales-enablement/SKILL.md) | Create sales collateral such as decks, one-pagers, objection docs, demo scripts, playbooks, and proposal templates. Use when a sales team needs assets that help reps move deals for | bulk | 57 | MIT |
 | [`apify-lead-generation`](../skills/apify-lead-generation/SKILL.md) | Scrape leads from multiple platforms using Apify Actors. | bulk | 55 | MIT |
 | [`blender-export-pipeline`](../skills/blender-export-pipeline/SKILL.md) | Production export from Blender to FBX, GLTF, OBJ, USD, and Alembic with scale, pivot, rotation, normals, materials, animation, and collision verification via MCP. | bulk | 55 | MIT |
+| [`digital-eguide`](../skills/digital-eguide/SKILL.md) | A two-spread digital e-guide preview — page 1 is a cover (display title, author, "What's inside" stats, table of contents teaser); page 2 is a spread (lesson body with pull-quote a | auto | 55 | Apache-2.0 |
 | [`salesforce-automation`](../skills/salesforce-automation/SKILL.md) | Automate Salesforce tasks via Rube MCP (Composio): leads, contacts, accounts, opportunities, SOQL queries. Always search tools first for current schemas. | bulk | 53 | MIT |
 | [`zoho-crm-automation`](../skills/zoho-crm-automation/SKILL.md) | Automate Zoho CRM tasks via Rube MCP (Composio): create/update records, search contacts, manage leads, and convert leads. Always search tools first for current schemas. | bulk | 53 | MIT |
 | [`hubspot-automation`](../skills/hubspot-automation/SKILL.md) | Automate HubSpot CRM operations (contacts, companies, deals, tickets, properties) via Rube MCP using Composio integration. | bulk | 52 | MIT |
@@ -30,7 +31,14 @@
 | [`objection-preemptor`](../skills/objection-preemptor/SKILL.md) | Map customer objections and address them with evidence and choice-preserving language when a funnel, sales page, or pitch encounters recurring hesitation. | bulk | 52 | MIT |
 | [`sales-automator`](../skills/sales-automator/SKILL.md) | Draft cold emails, follow-ups, and proposal templates. Creates pricing pages, case studies, and sales scripts. Use PROACTIVELY for sales outreach or lead nurturing. | bulk | 52 | MIT |
 | [`blender-lod-pipeline`](../skills/blender-lod-pipeline/SKILL.md) | Dedicated LOD generation, naming, screen-size targets, and validation for game meshes in Blender via MCP. | bulk | 51 | MIT |
+| [`fs-electric-studio`](../skills/fs-electric-studio/SKILL.md) | OpenDesign as an enterprise design platform: a buyer-forwardable proposal for a design-org's economic buyer — pain, value, ROI, rollout. Built as a decision-grade B2B sales deck fo | auto | 51 | Apache-2.0 |
 | [`jq`](../skills/jq/SKILL.md) | Expert jq usage for JSON querying, filtering, transformation, and pipeline integration. Practical patterns for real shell workflows. | bulk | 50 | MIT |
+| [`html-ppt-zhangzara-cobalt-grid`](../skills/html-ppt-zhangzara-cobalt-grid/SKILL.md) | OpenDesign renewal + seat-expansion business case for a growing customer: realized value, usage proof, and the expansion ROI. Built as a decision-grade B2B sales deck for champion, | auto | 49 | Apache-2.0 |
+| [`huashu-bento-insight`](../skills/huashu-bento-insight/SKILL.md) | OpenDesign vs closed cloud design tools: a side-by-side displacement case on control, cost (BYOK), and lock-in. Built as a decision-grade B2B sales deck for evaluation committee. | auto | 47 | Apache-2.0 |
+| [`huashu-takram-soft-tech`](../skills/huashu-takram-soft-tech/SKILL.md) | OpenDesign procurement & security leave-behind: the one-pager-plus a buying committee can forward and approve internally. Built as a decision-grade B2B sales deck for buying commit | auto | 47 | Apache-2.0 |
+| [`od-new-generation`](../skills/od-new-generation/SKILL.md) | Default reference pipeline for the new-generation taskKind — discovery → plan → generate → critique with a critique-theater devloop. | auto | 45 | Apache-2.0 |
+| [`html-ppt-product-launch`](../skills/html-ppt-product-launch/SKILL.md) | OpenDesign Teams: a launch-and-adoption proposal for a mid-market design team weighing a switch from closed cloud tools. Built as a decision-grade B2B sales deck for design team le | auto | 44 | Apache-2.0 |
+| [`od-tune-collab`](../skills/od-tune-collab/SKILL.md) | Default reference pipeline for the tune-collab taskKind — pick a direction, patch-edit the existing artifact, critique, hand off. | auto | 44 | Apache-2.0 |
 
 ```bash
 curl -sL https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/<name>/SKILL.md

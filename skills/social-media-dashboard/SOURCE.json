@@ -1,0 +1,16 @@
+{
+  "id": "social-media-dashboard",
+  "origin": "upstream",
+  "source_id": "nexu-io-open-design",
+  "source": "nexu-io/open-design",
+  "source_path": "design-templates/social-media-dashboard/SKILL.md",
+  "source_commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
+  "source_url": "https://github.com/nexu-io/open-design/tree/a23b2a34d55db8ffc1159d877993c630c1f55f5f/design-templates/social-media-dashboard",
+  "license": "Apache-2.0",
+  "attribution": "nexu-io",
+  "tier": "auto",
+  "upstream_name": "social-media-dashboard",
+  "digest": "0a7a5be8b2d77716ece8d1539620c80c33c6287385173a4219af2c9b7fa70853",
+  "support_files": [],
+  "synced_at": "2026-12-16T01:17:32Z"
+}

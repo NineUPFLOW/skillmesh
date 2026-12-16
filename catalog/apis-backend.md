@@ -2,7 +2,7 @@
 
 > REST, GraphQL, gRPC, auth, queues, microservices and server-side architecture.
 
-[Back to the catalog](../README.md) · 269 skills
+[Back to the catalog](../README.md) · 275 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -156,12 +156,14 @@
 | [`soroban-storage-ttl-lifecycle`](../skills/soroban-storage-ttl-lifecycle/SKILL.md) | Soroban ledger state rent and TTL extension register: live state tracking, bump thresholds, rent fee reserves, and archive boundaries. | bulk | 60 | MIT |
 | [`upstash-ratelimit`](../skills/upstash-ratelimit/SKILL.md) | Add rate limiting to API routes, middleware, and edge functions with @upstash/ratelimit: sliding window, fixed window, and token bucket backed by Upstash Redis. | bulk | 60 | MIT |
 | [`upstash-redis`](../skills/upstash-redis/SKILL.md) | Use the @upstash/redis HTTP client for caching, sessions, counters, and Redis data structures from serverless and edge runtimes without connection pooling. | bulk | 60 | MIT |
+| [`worker-visualizer`](../skills/worker-visualizer/SKILL.md) | A real-time data/particle/simulation visualizer whose heavy compute runs in a Web Worker (off the main thread), optionally sharing memory with the UI via SharedArrayBuffer, and ren | auto | 59 | Apache-2.0 |
 | [`community-sweep`](../skills/community-sweep/SKILL.md) | Land community pull requests as the contributor and answer community issues on thedotmack/claude-mem. Takes stock of every open PR (the owner's own included, except the ones the ow | auto | 58 | Apache-2.0 |
 | [`fastapi-router-py`](../skills/fastapi-router-py/SKILL.md) | Create FastAPI routers following established patterns with proper authentication, response models, and HTTP status codes. | bulk | 58 | MIT |
 | [`mac-api-connection-diagnostics`](../skills/mac-api-connection-diagnostics/SKILL.md) | Diagnose an API or website connection failure from a Mac with Kilobat's read-only JSON probes before changing application code or network settings. | bulk | 58 | MIT |
 | [`mailtrap-managing-contacts`](../skills/mailtrap-managing-contacts/SKILL.md) | Manage Mailtrap contacts, lists, segments, custom fields, imports, CRM syncs, and campaign audiences through the UI or API. | bulk | 58 | MIT |
 | [`odoo-performance-tuner`](../skills/odoo-performance-tuner/SKILL.md) | Expert guide for diagnosing and fixing Odoo performance issues: slow queries, worker configuration, memory limits, PostgreSQL tuning, and profiling tools. | bulk | 58 | MIT |
 | [`odoo-rpc-api`](../skills/odoo-rpc-api/SKILL.md) | Expert on Odoo's external JSON-RPC and XML-RPC APIs. Covers authentication, model calls, record CRUD, and real-world integration examples in Python, JavaScript, and curl. | bulk | 58 | MIT |
+| [`paperclip`](../skills/paperclip/SKILL.md) | Interact with the Paperclip control plane API for task coordination and governance. Use when checking assignments, updating issue status, posting comments, delegating work, managin | auto | 58 | MIT |
 | [`pydantic-models-py`](../skills/pydantic-models-py/SKILL.md) | Create Pydantic models following the multi-model pattern for clean API contracts. | bulk | 58 | MIT |
 | [`stellar-multisig-threshold-coordinator`](../skills/stellar-multisig-threshold-coordinator/SKILL.md) | Multi-signature signer and threshold coordination register: weight configurations, master key locks, and cosigner quorum thresholds for Stellar. | bulk | 58 | MIT |
 | [`api-patterns`](../skills/api-patterns/SKILL.md) | API design principles and decision-making. REST vs GraphQL vs tRPC selection, response formats, versioning, pagination. | community | 57 | MIT |
@@ -208,6 +210,7 @@
 | [`go-rust-reverse`](../skills/go-rust-reverse/SKILL.md) | Reverse engineer stripped Go and Rust binaries: runtime recognition, pclntab/module metadata recovery, panic-string analysis, and idiomatic decompilation strategies. | bulk | 53 | MIT |
 | [`junta-leiloeiros`](../skills/junta-leiloeiros/SKILL.md) | Consulta e coleta assistida de registros públicos de leiloeiros nas 27 rotas estaduais; cobertura e atualidade exigem validação. Scraper multi-UF, banco SQLite, API FastAPI e expor | bulk | 53 | MIT |
 | [`neon-functions`](../skills/neon-functions/SKILL.md) | Long-running, serverless Node.js HTTP functions deployed onto your Neon branch, with DATABASE_URL injected automatically and compute that runs next to your data. | bulk | 53 | Apache-2.0 |
+| [`paperclip-task-bridge`](../skills/paperclip-task-bridge/SKILL.md) | Create, comment on, update, and list Paperclip tasks from Hermes using scoped Paperclip API credentials. | auto | 53 | MIT |
 | [`pwn-chain`](../skills/pwn-chain/SKILL.md) | Go from reverse engineering to a working exploit: stack/heap/kernel pwn workflows with pwntools, libc-database, ROP, and stabilization from CTF to authorized remote targets. | bulk | 53 | MIT |
 | [`runaway-guard`](../skills/runaway-guard/SKILL.md) | Cost-safety discipline for paid AI / inference APIs: treat $-cost as a third complexity dimension alongside time and space. Forces a written per-run $-cap, per-day $-cap, max-itera | bulk | 53 | Apache-2.0 |
 | [`sred-work-summary`](../skills/sred-work-summary/SKILL.md) | Go back through the previous year of work and create a Notion doc that groups relevant links into projects that can then be documented as SRED projects. | bulk | 53 | MIT |
@@ -267,10 +270,13 @@
 | [`wp-guard`](../skills/wp-guard/SKILL.md) | Review generated or changed WordPress plugins, themes, and blocks for security, internationalization, performance, and API correctness. | bulk | 49 | MIT |
 | [`api-testing-observability-api-mock`](../skills/api-testing-observability-api-mock/SKILL.md) | You are an API mocking expert specializing in realistic mock services for development, testing, and demos. Design mocks that simulate real API behavior and enable parallel developm | bulk | 47 | MIT |
 | [`chatgpt-plugin`](../skills/chatgpt-plugin/SKILL.md) | Before building, submitting or changing a ChatGPT plugin or Apps SDK app: get it through OpenAI's directory review (auth, package, OAuth, data rules, portal). | bulk | 47 | MIT |
+| [`create-connector`](../skills/create-connector/SKILL.md) | Create a Paperclip app connector end-to-end: research official docs, run a product alignment interview to pick the right track (MCP, REST adapter, managed OAuth, skills, chat, or a | auto | 47 | MIT |
 | [`flight-deck`](../skills/flight-deck/SKILL.md) | What's the status', 'where were we', a progress report or status deck; long work that must survive compaction: multi-hour runs, background jobs, waiting on a decision. | bulk | 47 | MIT |
 | [`go-playwright`](../skills/go-playwright/SKILL.md) | Expert capability for robust, stealthy, and efficient browser automation using Playwright Go. | bulk | 47 | MIT |
 | [`js-reverse`](../skills/js-reverse/SKILL.md) | Front-end JavaScript reverse engineering: locate signature chains, analyze encrypted request parameters, sample runtime behavior, and reproduce logic locally in Node for evidence-b | bulk | 47 | MIT |
 | [`release-gate`](../skills/release-gate/SKILL.md) | Before 'push it', 'ship it', a deploy, release or go-live, or calling a stage done: the gate, the owner's preview, go/no-go, promote, prove it serves, roll back. | bulk | 47 | MIT |
+| [`gif-sticker-maker`](../skills/gif-sticker-maker/SKILL.md) | Convert photos into animated GIF stickers in Funko Pop / Pop Mart style via the MiniMax API. Useful for personalized chat stickers and avatar packs. | auto | 46 | Apache-2.0 |
+| [`replicate`](../skills/replicate/SKILL.md) | Discover, compare, and run AI models using Replicate's API. Strong fit for image, audio, and video generation pipelines that swap models frequently. | auto | 46 | Apache-2.0 |
 | [`telegram`](../skills/telegram/SKILL.md) | Integracao completa com Telegram Bot API. Setup com BotFather, mensagens, webhooks, inline keyboards, grupos, canais. Boilerplates Node.js e Python. | bulk | 46 | MIT |
 | [`copilot-sdk`](../skills/copilot-sdk/SKILL.md) | Build applications that programmatically interact with GitHub Copilot. The SDK wraps the Copilot CLI via JSON-RPC, providing session management, custom tools, hooks, MCP server int | bulk | 45 | MIT |
 | [`fp-backend`](../skills/fp-backend/SKILL.md) | Functional programming patterns for Node.js/Deno backend development using fp-ts, ReaderTaskEither, and functional dependency injection | bulk | 45 | MIT |

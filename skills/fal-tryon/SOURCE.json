@@ -1,0 +1,16 @@
+{
+  "id": "fal-tryon",
+  "origin": "upstream",
+  "source_id": "nexu-io-open-design",
+  "source": "nexu-io/open-design",
+  "source_path": "skills/fal-tryon/SKILL.md",
+  "source_commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
+  "source_url": "https://github.com/nexu-io/open-design/tree/a23b2a34d55db8ffc1159d877993c630c1f55f5f/skills/fal-tryon",
+  "license": "Apache-2.0",
+  "attribution": "nexu-io",
+  "tier": "auto",
+  "upstream_name": "fal-tryon",
+  "digest": "7cbc4194c18c29f3dafa2a8ce8ebe6c32e9d16b3a85fe836539a6a0f09ae7109",
+  "support_files": [],
+  "synced_at": "2026-12-16T01:17:32Z"
+}

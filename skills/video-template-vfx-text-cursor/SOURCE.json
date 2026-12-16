@@ -1,0 +1,16 @@
+{
+  "id": "video-template-vfx-text-cursor",
+  "origin": "upstream",
+  "source_id": "nexu-io-open-design",
+  "source": "nexu-io/open-design",
+  "source_path": "plugins/_official/video-templates/vfx-text-cursor/SKILL.md",
+  "source_commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
+  "source_url": "https://github.com/nexu-io/open-design/tree/a23b2a34d55db8ffc1159d877993c630c1f55f5f/plugins/_official/video-templates/vfx-text-cursor",
+  "license": "Apache-2.0",
+  "attribution": "nexu-io",
+  "tier": "auto",
+  "upstream_name": "video-template-vfx-text-cursor",
+  "digest": "7dcfa210537a28d7f93f900c1d16e51d1c13470c9bbdf6ea8442db51e6038177",
+  "support_files": [],
+  "synced_at": "2026-12-16T01:17:32Z"
+}

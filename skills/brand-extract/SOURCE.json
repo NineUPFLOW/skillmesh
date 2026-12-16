@@ -1,0 +1,16 @@
+{
+  "id": "brand-extract",
+  "origin": "upstream",
+  "source_id": "nexu-io-open-design",
+  "source": "nexu-io/open-design",
+  "source_path": "skills/brand-extract/SKILL.md",
+  "source_commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
+  "source_url": "https://github.com/nexu-io/open-design/tree/a23b2a34d55db8ffc1159d877993c630c1f55f5f/skills/brand-extract",
+  "license": "Apache-2.0",
+  "attribution": "nexu-io",
+  "tier": "auto",
+  "upstream_name": "brand-extract",
+  "digest": "8138fcaaafed620bcf811b567f097e7a2e9a2ad79a4119acdd9ade1eb9604957",
+  "support_files": [],
+  "synced_at": "2026-12-16T01:17:31Z"
+}

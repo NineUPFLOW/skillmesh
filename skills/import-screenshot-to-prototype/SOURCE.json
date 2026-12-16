@@ -1,0 +1,16 @@
+{
+  "id": "import-screenshot-to-prototype",
+  "origin": "upstream",
+  "source_id": "nexu-io-open-design",
+  "source": "nexu-io/open-design",
+  "source_path": "plugins/spec/examples/import-screenshot-to-prototype/SKILL.md",
+  "source_commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
+  "source_url": "https://github.com/nexu-io/open-design/tree/a23b2a34d55db8ffc1159d877993c630c1f55f5f/plugins/spec/examples/import-screenshot-to-prototype",
+  "license": "MIT",
+  "attribution": "nexu-io",
+  "tier": "auto",
+  "upstream_name": "import-screenshot-to-prototype",
+  "digest": "b10d53aeef3f236ac705fffa26ee833650f86820ba7d974888f5a832417098d2",
+  "support_files": [],
+  "synced_at": "2026-12-16T01:17:32Z"
+}

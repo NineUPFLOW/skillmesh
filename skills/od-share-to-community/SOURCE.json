@@ -1,0 +1,16 @@
+{
+  "id": "od-share-to-community",
+  "origin": "upstream",
+  "source_id": "nexu-io-open-design",
+  "source": "nexu-io/open-design",
+  "source_path": "plugins/_official/scenarios/od-share-to-community/SKILL.md",
+  "source_commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
+  "source_url": "https://github.com/nexu-io/open-design/tree/a23b2a34d55db8ffc1159d877993c630c1f55f5f/plugins/_official/scenarios/od-share-to-community",
+  "license": "Apache-2.0",
+  "attribution": "nexu-io",
+  "tier": "auto",
+  "upstream_name": "od-share-to-community",
+  "digest": "9073ac4309ccf4d5ffeda68af873547b04d6366d581632e59e4ade1f38b43b16",
+  "support_files": [],
+  "synced_at": "2026-12-16T01:17:32Z"
+}

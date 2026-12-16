@@ -1,0 +1,16 @@
+{
+  "id": "motion-visual-lesson",
+  "origin": "upstream",
+  "source_id": "nexu-io-open-design",
+  "source": "nexu-io/open-design",
+  "source_path": "plugins/_official/examples/motion-visual-lesson/SKILL.md",
+  "source_commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
+  "source_url": "https://github.com/nexu-io/open-design/tree/a23b2a34d55db8ffc1159d877993c630c1f55f5f/plugins/_official/examples/motion-visual-lesson",
+  "license": "Apache-2.0",
+  "attribution": "nexu-io",
+  "tier": "auto",
+  "upstream_name": "motion-visual-lesson",
+  "digest": "1a9d9b722402e4c13f895f238626e4b23c5918e177cbdff6d3cd2b812bebb1b7",
+  "support_files": [],
+  "synced_at": "2026-12-16T01:17:32Z"
+}

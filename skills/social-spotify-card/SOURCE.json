@@ -1,0 +1,16 @@
+{
+  "id": "social-spotify-card",
+  "origin": "upstream",
+  "source_id": "nexu-io-open-design",
+  "source": "nexu-io/open-design",
+  "source_path": "plugins/_official/examples/social-spotify-card/SKILL.md",
+  "source_commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
+  "source_url": "https://github.com/nexu-io/open-design/tree/a23b2a34d55db8ffc1159d877993c630c1f55f5f/plugins/_official/examples/social-spotify-card",
+  "license": "Apache-2.0",
+  "attribution": "nexu-io",
+  "tier": "auto",
+  "upstream_name": "social-spotify-card",
+  "digest": "ef464356eb95647f0029afc4ef81b66caeab11bf99e88ffd34b454324fb5c5e0",
+  "support_files": [],
+  "synced_at": "2026-12-16T01:17:32Z"
+}

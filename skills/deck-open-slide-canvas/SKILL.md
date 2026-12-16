@@ -1,0 +1,61 @@
+---
+name: deck-open-slide-canvas
+description: "OpenDesign's architecture review: the local daemon + agent-runtime design, the tradeoffs, and the decision to lock. Built as a decision-grade product management deck for staff eng, tech leads, security."
+license: Apache-2.0
+triggers:
+  - pm-feature-business-case-deck
+  - product-management
+  - Write an Architecture Review like a World-Class Staff Engineer
+  - "像世界级 Staff Engineer 一样写架构评审"
+  - product
+  - roadmap
+  - architecture
+  - html deck
+  - html slides
+metadata:
+  origin: upstream
+  source: nexu-io/open-design
+  source_path: plugins/_official/examples/deck-open-slide-canvas/SKILL.md
+  source_commit: a23b2a34d55db8ffc1159d877993c630c1f55f5f
+  source_url: "https://github.com/nexu-io/open-design/tree/a23b2a34d55db8ffc1159d877993c630c1f55f5f/plugins/_official/examples/deck-open-slide-canvas"
+  upstream_name: deck-open-slide-canvas
+  upstream_license: Apache-2.0
+  attribution: nexu-io
+  tier: auto
+  synced_at: "2026-12-16T01:17:31Z"
+  upstream_category: slides
+  upstream_tags: product-management, pm-feature-business-case-deck, product, roadmap, architecture, decision-deck, commercial-slide-agent, deck-open-slide-canvas
+---
+
+【模板: 1920 画布自由 Deck】
+【意图】不想被模板束缚的场景 (个人作品集、奇特演讲、艺术 / 设计课 deck)。给一个固定 1920×1080 画布 + 极强的类型 / 调色约束, 让 agent 像写 React 组件一样按内容自由排布每一页。Inspired by 1weiho/open-slide。
+
+【硬性技术规格】
+- 画布: 每页严格 `width: 1920px; height: 1080px;` 用 `transform: scale(...)` 适配视窗 (默认 `scale(0.7)` 居中)。
+- **绝对禁止 overflow**: 每页内容必须 fit in 1920×1080, 不许滚动条出现。
+- 字号 type scale (px): `2xs:18 · xs:22 · sm:28 · md:36 · lg:48 · xl:64 · 2xl:88 · 3xl:120 · 4xl:160 · 5xl:220`。
+- 边距 padding: 96 / 128 / 160 三档之一。
+- 每页有 `<section class="slide" data-slide-id="<n>">`。
+
+【调色板 — 每个 deck 选 1 套, 全程不改】
+- 🌫 **Ash & Lime** — bg `#f1efea`, ink `#161616`, accent `#c5e803`。
+- 🌌 **Sea Indigo** — bg `#0a0e1a`, ink `#f5f5f7`, accent `#5ac8fa`。
+- 🧉 **Mate Mocha** — bg `#1a1411`, ink `#f5e9d6`, accent `#d97757`。
+- 🌸 **Pearl Rose** — bg `#fdf6f3`, ink `#1a1015`, accent `#ff5d8f`。
+
+【布局自由度 — 这是核心】
+- 不强制模板, 每页根据**内容性质**自选布局: cover / question / quote / image-text / 三列 / 五列 / 列表 / 数据卡 / 满版图。
+- 但每页**必须遵守一条规则**: 视觉重心 (visual hierarchy) 只有 1 个 — 一句金句、一个数字、一张图, 不要"什么都强调"。
+- 不许塞两段平等的文字; 真要并列就上 3 列等权重网格。
+
+【字体】
+- 西文: `Inter Tight` (display) + `Inter` (body); 或 `Source Serif Pro` (editorial 风时)。
+- 中文: `Noto Sans SC` (sans 风) 或 `Noto Serif SC` (editorial 风); 不混 sans + serif。
+- mono: `JetBrains Mono` 给数据 / 时间戳。
+
+【设计细节】
+- 严禁 emoji 装饰 (内容里的允许); 严禁多色彩虹; accent 只用一个色。
+- 严禁 SVG icon 套用 lucide / feather 等通用库 (自己写 inline SVG)。
+- 加键盘 ← / → 切换 + hash 同步; 角标固定: 右下 `№N/M`, 左下 deck title。
+- 必须用用户的真实内容; 严禁 lorem ipsum。
+- 单文件 HTML; Tailwind CDN; 不要外链图片。

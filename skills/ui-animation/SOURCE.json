@@ -1,0 +1,16 @@
+{
+  "id": "ui-animation",
+  "origin": "upstream",
+  "source_id": "nexu-io-open-design",
+  "source": "nexu-io/open-design",
+  "source_path": "skills/ui-animation/SKILL.md",
+  "source_commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
+  "source_url": "https://github.com/nexu-io/open-design/tree/a23b2a34d55db8ffc1159d877993c630c1f55f5f/skills/ui-animation",
+  "license": "MIT",
+  "attribution": "nexu-io",
+  "tier": "auto",
+  "upstream_name": "ui-animation",
+  "digest": "41be8fd125d53ae1e64ffd3b2c66f09be49f8c7adb550a594ff8f45ad3bf676f",
+  "support_files": [],
+  "synced_at": "2026-12-16T01:17:32Z"
+}

@@ -1,0 +1,16 @@
+{
+  "id": "ib-pitch-book",
+  "origin": "upstream",
+  "source_id": "nexu-io-open-design",
+  "source": "nexu-io/open-design",
+  "source_path": "design-templates/ib-pitch-book/SKILL.md",
+  "source_commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
+  "source_url": "https://github.com/nexu-io/open-design/tree/a23b2a34d55db8ffc1159d877993c630c1f55f5f/design-templates/ib-pitch-book",
+  "license": "Apache-2.0",
+  "attribution": "nexu-io",
+  "tier": "auto",
+  "upstream_name": "ib-pitch-book",
+  "digest": "766e8c3606e491818daa5d52b0a0841206b6b51602cfe06380b67f4b145b4e50",
+  "support_files": [],
+  "synced_at": "2026-12-16T01:17:32Z"
+}

@@ -1,0 +1,16 @@
+{
+  "id": "hallmark",
+  "origin": "upstream",
+  "source_id": "nexu-io-open-design",
+  "source": "nexu-io/open-design",
+  "source_path": "plugins/community/hallmark/SKILL.md",
+  "source_commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
+  "source_url": "https://github.com/nexu-io/open-design/tree/a23b2a34d55db8ffc1159d877993c630c1f55f5f/plugins/community/hallmark",
+  "license": "Apache-2.0",
+  "attribution": "nexu-io",
+  "tier": "auto",
+  "upstream_name": "hallmark",
+  "digest": "b18fbfee8842e8a43ba1a7fbbd9fe1ba7433d69e46d335b749211c86c5d69d45",
+  "support_files": [],
+  "synced_at": "2026-12-16T01:17:32Z"
+}

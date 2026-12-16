@@ -1,0 +1,16 @@
+{
+  "id": "trading-analysis-dashboard-template",
+  "origin": "upstream",
+  "source_id": "nexu-io-open-design",
+  "source": "nexu-io/open-design",
+  "source_path": "design-templates/trading-analysis-dashboard-template/SKILL.md",
+  "source_commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
+  "source_url": "https://github.com/nexu-io/open-design/tree/a23b2a34d55db8ffc1159d877993c630c1f55f5f/design-templates/trading-analysis-dashboard-template",
+  "license": "Apache-2.0",
+  "attribution": "nexu-io",
+  "tier": "auto",
+  "upstream_name": "trading-analysis-dashboard-template",
+  "digest": "faa1981adce113644fbab134a0a5ad53157b311fb78dff4921ac524f6ae7a19e",
+  "support_files": [],
+  "synced_at": "2026-12-16T01:17:32Z"
+}

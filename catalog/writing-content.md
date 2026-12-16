@@ -2,7 +2,7 @@
 
 > Long-form writing, editing, storytelling, copy and content repurposing.
 
-[Back to the catalog](../README.md) · 111 skills
+[Back to the catalog](../README.md) · 115 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -76,6 +76,7 @@
 | [`crossframe-notebook`](../skills/crossframe-notebook/SKILL.md) | Use when CrossFrame Suite routes explicit Chinese notes for books, theories, articles, excerpts, bidirectional reading, absorption, or conflict mapping. | bulk | 57 | MIT |
 | [`crossframe-teach`](../skills/crossframe-teach/SKILL.md) | Use when CrossFrame Suite routes explicit Chinese teaching of CrossFrame concepts, misreading boundaries, plain-language examples, signals, or exercises. | bulk | 57 | MIT |
 | [`defuddle`](../skills/defuddle/SKILL.md) | Extract clean markdown content from web pages using Defuddle CLI, removing clutter and navigation to save tokens. Use instead of WebFetch when the user provides a URL to read or an | bulk | 56 | MIT |
+| [`blog-post`](../skills/blog-post/SKILL.md) | A long-form article / blog post — masthead, hero image placeholder, article body with figures and pull quotes, author byline, related posts. Use when the brief asks for "blog", "ar | auto | 55 | Apache-2.0 |
 | [`cinetic`](../skills/cinetic/SKILL.md) | Use when directing or rendering a product video, launch film, teaser or UI animation in Remotion. Scaffold the project, plan beats, source licensed sound and verify frames and join | bulk | 55 | MIT |
 | [`photopea-embedded-editor`](../skills/photopea-embedded-editor/SKILL.md) | Embed Photopea in web apps using photopea.js. Covers embedding, file I/O, scripting, exporting, layers, text, filters, and selected Photoshop-like scripting patterns. | bulk | 55 | MIT |
 | [`youtube-summarizer`](../skills/youtube-summarizer/SKILL.md) | Extract transcripts from YouTube videos and generate comprehensive, detailed summaries using intelligent analysis frameworks | bulk | 55 | MIT |
@@ -113,10 +114,13 @@
 | [`short`](../skills/short/SKILL.md) | Rewrite the previous response more briefly while preserving the substance. | bulk | 49 | MIT |
 | [`speckit-updater`](../skills/speckit-updater/SKILL.md) | This catalog copy contains the inline guidance below, but does not include the following supporting paths. They are external prerequisites, not bundled files: | bulk | 49 | MIT |
 | [`antislop-prose-supreme`](../skills/antislop-prose-supreme/SKILL.md) | Polish Italian or English non-fiction prose without losing meaning: audit AI-slop patterns, build a falsifiable voice profile, run layered edits, and verify changes with a bundled | bulk | 47 | MIT |
+| [`od-next-media-inputs`](../skills/od-next-media-inputs/SKILL.md) | Prepare required media inputs within an existing OD Next plan. Reuse capability evidence, acquire and measure assets efficiently, and resolve asynchronous jobs without removing req | auto | 47 | Apache-2.0 |
 | [`product-inventor`](../skills/product-inventor/SKILL.md) | Product Inventor e Design Alchemist de nivel maximo — combina Product Thinking, Design Systems, UI Engineering, Psicologia Cognitiva, Storytelling e execucao impecavel nivel Jobs/A | bulk | 46 | MIT |
 | [`cv-generator`](../skills/cv-generator/SKILL.md) | Generate professional, ATS-optimized CVs for FlowCV, Canva, Google Docs, or Word. Handles multi-source merging, JD targeting, seniority adaptation, and humanized rewriting. Outputs | bulk | 44 | MIT |
 | [`wordpress-centric-high-seo-optimized-blogwriting-skill`](../skills/wordpress-centric-high-seo-optimized-blogwriting-skill/SKILL.md) | Generate clean, human-sounding, SEO-optimized WordPress blog posts with optional Yoast metadata, JSON-LD schema markup, and image SEO planning. Supports modular batch output. | bulk | 44 | MIT |
 | [`wordpress-theme-development`](../skills/wordpress-theme-development/SKILL.md) | WordPress theme development workflow covering theme architecture, template hierarchy, custom post types, block editor support, responsive design, and WordPress 7.0 features: DataVi | bulk | 44 | MIT |
+| [`simplified-english`](../skills/simplified-english/SKILL.md) | Write user-facing comments, plans, and documents in ASD-STE100 Simplified Technical English — short, unambiguous sentences with approved words and one meaning each — so readers und | auto | 43 | MIT |
+| [`article-magazine`](../skills/article-magazine/SKILL.md) | Huashu / huashu-md-html-inspired magazine article layout for turning Markdown or notes into a polished long-form HTML essay. | auto | 34 | Apache-2.0 |
 
 ```bash
 curl -sL https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/<name>/SKILL.md

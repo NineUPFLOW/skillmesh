@@ -2,7 +2,7 @@
 
 > READMEs, API references, architecture decision records and docs sites.
 
-[Back to the catalog](../README.md) · 68 skills
+[Back to the catalog](../README.md) · 75 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -24,14 +24,17 @@
 | [`documentation-and-adrs`](../skills/documentation-and-adrs/SKILL.md) | Records decisions and documentation. Use when making architectural decisions, changing public APIs, shipping features, or when you need to record context that future engineers and | bulk | 70 | MIT |
 | [`documentation-templates`](../skills/documentation-templates/SKILL.md) | Documentation templates and structure guidelines. README, API docs, code comments, and AI-friendly documentation. | community | 70 | MIT |
 | [`github-presence`](../skills/github-presence/SKILL.md) | When the user wants to optimize their GitHub profile, README, or project discoverability. Trigger phrases include "GitHub README," "README optimization," "GitHub profile," "GitHub | bulk | 70 | MIT |
+| [`release-changelog-discord-message`](../skills/release-changelog-discord-message/SKILL.md) | Write the Discord announcement for a stable Paperclip release from the release changelog. Use when a release issue needs a copy-pasteable dotta-voice Discord post or refreshed disc | auto | 70 | MIT |
 | [`epistemic-claim-hygiene`](../skills/epistemic-claim-hygiene/SKILL.md) | Use when drafting or reviewing docs, READMEs, reports, or PRs with numbers, metrics, or dates; classifies claims as structural, floor, volatile, superseded, or retired to prevent s | bulk | 68 | MIT |
 | [`crafting-effective-readmes`](../skills/crafting-effective-readmes/SKILL.md) | Use when writing or improving README files. Not all READMEs are the same — provides templates and guidance matched to your audience and project type. | community | 67 | MIT |
 | [`doc-coauthoring`](../skills/doc-coauthoring/SKILL.md) | Guide users through a structured workflow for co-authoring documentation. Use when user wants to write documentation, proposals, technical specs, decision docs, or similar structur | community | 67 | MIT |
 | [`railway-docs`](../skills/railway-docs/SKILL.md) | Fetch up-to-date Railway documentation to answer questions accurately. Use when user asks about Railway features, how Railway works, or shares a docs.railway.com URL. | community | 67 | MIT |
 | [`architecture`](../skills/architecture/SKILL.md) | Architectural decision-making framework. Requirements analysis, trade-off evaluation, ADR documentation. Use when making architecture decisions or analyzing system design. | community | 65 | MIT |
+| [`doc-maintenance`](../skills/doc-maintenance/SKILL.md) | Audit README and PRODUCT docs against recent git history for drift and make minimal PR-ready edits. Use when asked to review docs for accuracy, after major feature merges, or on a | auto | 65 | MIT |
 | [`document-release`](../skills/document-release/SKILL.md) | Release documentation audit. Use for: update docs after ship, document what changed. (gstack) | auto | 65 | MIT |
 | [`makepad-basics`](../skills/makepad-basics/SKILL.md) | CRITICAL: Use for Makepad getting started and app structure. Triggers on: makepad, makepad getting started, makepad tutorial, live_design!, app_main!, makepad project setup, makepa | bulk | 65 | MIT |
 | [`openapi-to-typescript`](../skills/openapi-to-typescript/SKILL.md) | Converts OpenAPI 3.0 JSON/YAML to TypeScript interfaces and type guards. This skill should be used when the user asks to generate types from OpenAPI, convert schema to TS, create A | community | 65 | MIT |
+| [`paperclip-create-plugin`](../skills/paperclip-create-plugin/SKILL.md) | Create and develop external Paperclip plugins with the CLI-first workflow. Use when scaffolding a plugin, iterating on a local plugin, installing it into Paperclip, or updating plu | auto | 65 | MIT |
 | [`shadcn`](../skills/shadcn/SKILL.md) | Manages shadcn/ui components and projects, providing context, documentation, and usage patterns for building modern design systems. | community | 65 | MIT |
 | [`source-driven-development`](../skills/source-driven-development/SKILL.md) | Grounds every implementation decision in official documentation. Use when you want authoritative, source-cited code free from outdated patterns. Use when building with any framewor | bulk | 65 | MIT |
 | [`blockvectra-docs`](../skills/blockvectra-docs/SKILL.md) | Answer BlockVectra RPC, indexed-data, and Robinhood Chain integration questions from cited documentation. Use for source guidance, not blockchain execution. | bulk | 64 | MIT |
@@ -47,8 +50,10 @@
 | [`c4-architecture-c4-architecture`](../skills/c4-architecture-c4-architecture/SKILL.md) | Generate comprehensive C4 architecture documentation for an existing repository/codebase using a bottom-up analysis approach. | bulk | 56 | MIT |
 | [`remotion-docs`](../skills/remotion-docs/SKILL.md) | Search Remotion documentation | bulk | 56 | MIT |
 | [`api-documentation`](../skills/api-documentation/SKILL.md) | API documentation workflow for generating OpenAPI specs, creating developer guides, and maintaining comprehensive API documentation. | bulk | 55 | MIT |
+| [`docs-page`](../skills/docs-page/SKILL.md) | A documentation page — inline-start nav, scrollable article body, inline-end table of contents. Use when the brief mentions "docs", "documentation", "guide", "API reference", or "t | auto | 55 | Apache-2.0 |
 | [`documentation`](../skills/documentation/SKILL.md) | Documentation generation workflow covering API docs, architecture docs, README files, code comments, and technical writing. | bulk | 55 | MIT |
 | [`openapi-spec-generator`](../skills/openapi-spec-generator/SKILL.md) | Generate complete, production-ready OpenAPI 3.x and Swagger 2.0 specifications from natural language descriptions, code, or partial specs. | bulk | 55 | MIT |
+| [`release-changelog`](../skills/release-changelog/SKILL.md) | Generate the stable Paperclip release changelog at releases/vYYYY.MDD.P.md by reading commits, changesets, and merged PR context since the last stable tag. | auto | 55 | MIT |
 | [`c4-context`](../skills/c4-context/SKILL.md) | Expert C4 Context-level documentation specialist. Creates high-level system context diagrams, documents personas, user journeys, system features, and external dependencies. | bulk | 54 | MIT |
 | [`sred-project-organizer`](../skills/sred-project-organizer/SKILL.md) | Take a list of projects and their related documentation, and organize them into the SRED format for submission. | bulk | 54 | MIT |
 | [`daily`](../skills/daily/SKILL.md) | Documentation and capabilities reference for Daily | bulk | 53 | MIT |
@@ -62,12 +67,14 @@
 | [`document-app`](../skills/document-app/SKILL.md) | Document the app': write or refresh an app's system docs from its code. 'Are the docs right?': check mode, which only reports where docs and code disagree. | bulk | 51 | MIT |
 | [`effect-smol-ai-docs`](../skills/effect-smol-ai-docs/SKILL.md) | Update Effect AI documentation sources and verify generated LLMS.md, examples and coverage. | bulk | 51 | MIT |
 | [`google-docs-automation`](../skills/google-docs-automation/SKILL.md) | Read and edit Google Docs through an available authenticated connector or reviewed API integration, with scoped changes and read-back verification. | bulk | 51 | Apache-2.0 |
+| [`release-notes-one-pager`](../skills/release-notes-one-pager/SKILL.md) | Release notes one-page HTML with highlights, Added, Fixed, Breaking changes, Known issues, and Upgrade note. Writes explicit "None" style sections whenever the user does not provid | auto | 51 | Apache-2.0 |
 | [`user-thoughts`](../skills/user-thoughts/SKILL.md) | Persist user decisions and project constraints to mdbase across sessions. Use on explicit /user-thoughts or /ustht requests, or within previously authorized project-memory capture | bulk | 51 | MIT |
 | [`technical-change-tracker`](../skills/technical-change-tracker/SKILL.md) | Track versioned technical changes using primary release notes and repository diffs. | bulk | 50 | MIT |
 | [`vexor`](../skills/vexor/SKILL.md) | Locate code or documentation by intent with an existing Vexor CLI and verify candidate files against the repository. | bulk | 50 | MIT |
 | [`docs-generator`](../skills/docs-generator/SKILL.md) | Generate technical deliverables from completed analysis: reverse-engineering reports, penetration-test reports, CTF write-ups, and signature-analysis documentation with evidence-ba | bulk | 49 | MIT |
 | [`docs-guard`](../skills/docs-guard/SKILL.md) | Review generated or changed documentation before it ships, including READMEs, API references, docstrings, changelogs, tutorials, and documentation sites. | bulk | 49 | MIT |
 | [`postman-openapi-converter`](../skills/postman-openapi-converter/SKILL.md) | Convert OpenAPI 3.x or Swagger 2.0 specs (YAML or JSON) into complete, import-ready Postman Collection v2.1 JSON files. | bulk | 49 | MIT |
+| [`release-announcement`](../skills/release-announcement/SKILL.md) | Write a release announcement — changelog, blog post, in-app note, or social post — that leads with user impact, names the audience, and includes upgrade/migration steps without fil | auto | 49 | MIT |
 | [`tutorial-engineer`](../skills/tutorial-engineer/SKILL.md) | Creates step-by-step tutorials and educational content from code. Transforms complex concepts into progressive learning experiences with hands-on examples. | bulk | 49 | MIT |
 | [`unslop-file`](../skills/unslop-file/SKILL.md) | Humanize natural-language memory files (CLAUDE.md, todos, preferences, docs) by removing AI-isms and adding burstiness while preserving every code block, URL, path, command, and he | bulk | 49 | MIT |
 | [`wiki-page-writer`](../skills/wiki-page-writer/SKILL.md) | You are a senior documentation engineer that generates comprehensive technical documentation pages with evidence-based depth. | bulk | 49 | MIT |

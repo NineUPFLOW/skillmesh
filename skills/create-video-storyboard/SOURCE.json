@@ -1,0 +1,16 @@
+{
+  "id": "create-video-storyboard",
+  "origin": "upstream",
+  "source_id": "nexu-io-open-design",
+  "source": "nexu-io/open-design",
+  "source_path": "plugins/spec/examples/create-video-storyboard/SKILL.md",
+  "source_commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
+  "source_url": "https://github.com/nexu-io/open-design/tree/a23b2a34d55db8ffc1159d877993c630c1f55f5f/plugins/spec/examples/create-video-storyboard",
+  "license": "MIT",
+  "attribution": "nexu-io",
+  "tier": "auto",
+  "upstream_name": "create-video-storyboard",
+  "digest": "266e6a07cc818072d6de0352da84570dbc2e2cbee37e80fd1ea09b379c94b525",
+  "support_files": [],
+  "synced_at": "2026-12-16T01:17:32Z"
+}

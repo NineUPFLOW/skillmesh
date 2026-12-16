@@ -1,0 +1,16 @@
+{
+  "id": "worker-visualizer",
+  "origin": "upstream",
+  "source_id": "nexu-io-open-design",
+  "source": "nexu-io/open-design",
+  "source_path": "design-templates/worker-visualizer/SKILL.md",
+  "source_commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
+  "source_url": "https://github.com/nexu-io/open-design/tree/a23b2a34d55db8ffc1159d877993c630c1f55f5f/design-templates/worker-visualizer",
+  "license": "Apache-2.0",
+  "attribution": "nexu-io",
+  "tier": "auto",
+  "upstream_name": "worker-visualizer",
+  "digest": "98669889b381394a60446d4240c796955cb03634cf4373e3a6c7a0de9d0f5bdc",
+  "support_files": [],
+  "synced_at": "2026-12-16T01:17:32Z"
+}

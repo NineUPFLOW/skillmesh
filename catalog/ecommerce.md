@@ -2,7 +2,7 @@
 
 > Shopify, product pages, checkout, pricing and marketplace operations.
 
-[Back to the catalog](../README.md) · 31 skills
+[Back to the catalog](../README.md) · 33 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -25,6 +25,7 @@
 | [`etsy-shop-sales-history`](../skills/etsy-shop-sales-history/SKILL.md) | Read Etsy shop sales counters, deltas, and breakout flags from Apify Actor publicrecords/etsy-shop-velocity (MCP panel snapshot). Needs an Apify token; Actor run is billed. | bulk | 56 | MIT |
 | [`odoo-shopify-integration`](../skills/odoo-shopify-integration/SKILL.md) | Connect Odoo with Shopify: sync products, inventory, orders, and customers using the Shopify API and Odoo's external API or connector modules. | bulk | 56 | MIT |
 | [`odoo-woocommerce-bridge`](../skills/odoo-woocommerce-bridge/SKILL.md) | Sync Odoo with WooCommerce: products, inventory, orders, and customers via WooCommerce REST API and Odoo external API. | bulk | 56 | MIT |
+| [`ecommerce-image-workflow`](../skills/ecommerce-image-workflow/SKILL.md) | Reference-product ecommerce image workflow for generating a compact set of product-faithful main, feature, and lifestyle images from real product reference photos. V1 requires uplo | auto | 55 | Apache-2.0 |
 | [`monetization`](../skills/monetization/SKILL.md) | Estrategia e implementacao de monetizacao para produtos digitais - Stripe, subscriptions, pricing experiments, freemium, upgrade flows, churn prevention, revenue optimization e mod | bulk | 55 | MIT |
 | [`woo-guard`](../skills/woo-guard/SKILL.md) | Review generated or changed WooCommerce extensions, payment and shipping integrations, checkout customizations, and order or product logic. | bulk | 54 | MIT |
 | [`ocfl-inventory-version-lineage-audit`](../skills/ocfl-inventory-version-lineage-audit/SKILL.md) | Compare OCFL 1.1 inventory version keys, actual directory names and head while preserving padding semantics. | bulk | 52 | MIT |
@@ -36,6 +37,7 @@
 | [`shopify-automation`](../skills/shopify-automation/SKILL.md) | Automate Shopify tasks via Rube MCP (Composio): products, orders, customers, inventory, collections. Always search tools first for current schemas. | bulk | 49 | MIT |
 | [`inventory-demand-planning`](../skills/inventory-demand-planning/SKILL.md) | Codified expertise for demand forecasting, safety stock optimisation, replenishment planning, and promotional lift estimation at multi-location retailers. | bulk | 47 | MIT |
 | [`ocfl-inventory-sidecar-fixity-verification`](../skills/ocfl-inventory-sidecar-fixity-verification/SKILL.md) | Verify a SHA-512 OCFL inventory sidecar against the exact staged inventory bytes, including line endings. | bulk | 47 | MIT |
+| [`fal-tryon`](../skills/fal-tryon/SKILL.md) | Virtual try-on — see how clothes look on a person via fal.ai's hosted try-on models. Useful for ecommerce, lookbooks, and styling experiments. | auto | 46 | Apache-2.0 |
 | [`codex-setup`](../skills/codex-setup/SKILL.md) | Verify Claude-Mem in Codex Desktop after installation or when the user asks whether this Codex checkout captures and recalls memory. Run a synthetic capture check and guide a separ | auto | 45 | Apache-2.0 |
 
 ```bash

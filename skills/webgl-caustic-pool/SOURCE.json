@@ -1,0 +1,16 @@
+{
+  "id": "webgl-caustic-pool",
+  "origin": "upstream",
+  "source_id": "nexu-io-open-design",
+  "source": "nexu-io/open-design",
+  "source_path": "plugins/_official/examples/webgl-caustic-pool/SKILL.md",
+  "source_commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
+  "source_url": "https://github.com/nexu-io/open-design/tree/a23b2a34d55db8ffc1159d877993c630c1f55f5f/plugins/_official/examples/webgl-caustic-pool",
+  "license": "Apache-2.0",
+  "attribution": "nexu-io",
+  "tier": "auto",
+  "upstream_name": "webgl-caustic-pool",
+  "digest": "26c97ce0f3338b3bffc5a5f1eb1b663e2e9c254d4489bf0d3247cf76f69f0a6b",
+  "support_files": [],
+  "synced_at": "2026-12-16T01:17:32Z"
+}

@@ -1,0 +1,16 @@
+{
+  "id": "brandkit",
+  "origin": "upstream",
+  "source_id": "nexu-io-open-design",
+  "source": "nexu-io/open-design",
+  "source_path": "skills/brandkit/SKILL.md",
+  "source_commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
+  "source_url": "https://github.com/nexu-io/open-design/tree/a23b2a34d55db8ffc1159d877993c630c1f55f5f/skills/brandkit",
+  "license": "Apache-2.0",
+  "attribution": "nexu-io",
+  "tier": "auto",
+  "upstream_name": "brandkit",
+  "digest": "e74d7c627a81a08eeb6d184381024dc830a2ea9c0b632677d9e77adfb9d94f51",
+  "support_files": [],
+  "synced_at": "2026-12-16T01:17:31Z"
+}

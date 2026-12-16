@@ -1,0 +1,16 @@
+{
+  "id": "hps-bauhaus",
+  "origin": "upstream",
+  "source_id": "nexu-io-open-design",
+  "source": "nexu-io/open-design",
+  "source_path": "plugins/_official/examples/hps-bauhaus/SKILL.md",
+  "source_commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
+  "source_url": "https://github.com/nexu-io/open-design/tree/a23b2a34d55db8ffc1159d877993c630c1f55f5f/plugins/_official/examples/hps-bauhaus",
+  "license": "Apache-2.0",
+  "attribution": "nexu-io",
+  "tier": "auto",
+  "upstream_name": "hps-bauhaus",
+  "digest": "09edafe7eb0898858058499107ccedab0847e5f2cf52d19029a94838d1ca5469",
+  "support_files": [],
+  "synced_at": "2026-12-16T01:17:32Z"
+}

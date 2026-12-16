@@ -2,7 +2,7 @@
 
 > AppSec, threat modeling, pentesting, secrets, supply chain and compliance hardening.
 
-[Back to the catalog](../README.md) · 313 skills
+[Back to the catalog](../README.md) · 316 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -72,6 +72,7 @@
 | [`azure-keyvault-secrets-ts`](../skills/azure-keyvault-secrets-ts/SKILL.md) | Manage secrets using Azure Key Vault Secrets SDK for JavaScript (@azure/keyvault-secrets). Use when storing and retrieving application secrets or configuration values. | bulk | 65 | MIT |
 | [`azure-security-keyvault-secrets-java`](../skills/azure-security-keyvault-secrets-java/SKILL.md) | Azure Key Vault Secrets Java SDK for secret management. Use when storing, retrieving, or managing passwords, API keys, connection strings, or other sensitive configuration data. | bulk | 65 | MIT |
 | [`claude-settings-audit`](../skills/claude-settings-audit/SKILL.md) | Analyze a repository to generate recommended Claude Code settings.json permissions. Use when setting up a new project, auditing existing settings, or determining which read-only ba | bulk | 65 | MIT |
+| [`deal-with-security-advisory`](../skills/deal-with-security-advisory/SKILL.md) | Handle confidential GitHub Security Advisory response for Paperclip. Use when coordinating advisory triage, private-fork fixes, CVE/publication steps, and immediate security releas | auto | 65 | MIT |
 | [`design-is`](../skills/design-is/SKILL.md) | Audit a design against Dieter Rams' ten "Good design is..." principles, then hand off a /make-plan prompt for one of three outcomes — new design, refine design, or redesign. Use wh | auto | 65 | Apache-2.0 |
 | [`ethical-hacking-methodology`](../skills/ethical-hacking-methodology/SKILL.md) | This skill should be used when the user asks to "learn ethical hacking", "understand penetration testing lifecycle", "perform reconnaissance", "conduct security scanning", "exploit | community | 65 | MIT |
 | [`metasploit-framework`](../skills/metasploit-framework/SKILL.md) | This skill should be used when the user asks to "use Metasploit for penetration testing", "exploit vulnerabilities with msfconsole", "create payloads with msfvenom", "perform post- | community | 65 | MIT |
@@ -301,6 +302,7 @@
 | [`accesslint-audit`](../skills/accesslint-audit/SKILL.md) | Find and fix WCAG 2.2 accessibility issues. Two modes — report (sweep a codebase or page, produce a prioritized written report, no edits) and fix (audit→edit→verify loop on a targe | bulk | 49 | MIT |
 | [`accesslint-diff`](../skills/accesslint-diff/SKILL.md) | Diff a live page's accessibility violations against a baseline — by default compares uncommitted changes (stash-based), or pass --branch [name] to diff against a branch. Reports on | bulk | 49 | MIT |
 | [`accesslint-scan`](../skills/accesslint-scan/SKILL.md) | Audit a live page for accessibility issues, locate each WCAG violation precisely, and return a selector-grounded fix worklist without editing. | bulk | 49 | MIT |
+| [`clone-audit-mrlv3nl4`](../skills/clone-audit-mrlv3nl4/SKILL.md) | Audit cloned or reimplemented websites for fidelity gaps, tracking scripts, source-brand and language residue, placeholders, and risky external dependencies. Use before handoff or | auto | 49 | Apache-2.0 |
 | [`codebase-audit-pre-push`](../skills/codebase-audit-pre-push/SKILL.md) | Deep audit before GitHub push: removes junk files, dead code, security holes, and optimization issues. Checks every file line-by-line for production readiness. | bulk | 49 | MIT |
 | [`email-security`](../skills/email-security/SKILL.md) | Authorized email security review: phishing analysis, SPF/DKIM/DMARC header authentication, BEC pattern investigation, and mailbox token abuse research. | bulk | 49 | MIT |
 | [`hardware-security`](../skills/hardware-security/SKILL.md) | Authorized hardware and embedded interface security research: UART/JTAG discovery, debug-pad triage, secure-boot overview, and offline firmware analysis. | bulk | 49 | MIT |
@@ -316,6 +318,7 @@
 | [`scanning-tools`](../skills/scanning-tools/SKILL.md) | Master essential security scanning tools for network discovery, vulnerability assessment, web application testing, wireless security, and compliance validation. This skill covers t | bulk | 47 | MIT |
 | [`brooks-audit`](../skills/brooks-audit/SKILL.md) | Architecture audit that maps module dependencies, checks layering integrity, and flags structural decay across a codebase, drawing on twelve classic engineering books. | bulk | 46 | MIT |
 | [`cred-omega`](../skills/cred-omega/SKILL.md) | CISO operacional enterprise para gestao total de credenciais e segredos. | bulk | 46 | MIT |
+| [`full-page-screenshot`](../skills/full-page-screenshot/SKILL.md) | Capture full-page screenshots of web pages via Chrome DevTools Protocol with zero dependencies. Useful for portfolios, case studies, and audit reports. | auto | 46 | Apache-2.0 |
 | [`security-scanning-security-sast`](../skills/security-scanning-security-sast/SKILL.md) | Static Application Security Testing (SAST) for code vulnerability analysis across multiple languages and frameworks | bulk | 46 | MIT |
 | [`007`](../skills/007/SKILL.md) | Security audit, hardening, threat modeling (STRIDE/PASTA), Red/Blue Team, OWASP checks, code review, incident response, and infrastructure security for any project. | bulk | 45 | MIT |
 | [`ponytail-audit`](../skills/ponytail-audit/SKILL.md) | Quality audit of the whole repo: bugs, security, real load, missing tests, speed, and what to delete. Most important first. | auto | 45 | MIT |

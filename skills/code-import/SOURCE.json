@@ -1,0 +1,16 @@
+{
+  "id": "code-import",
+  "origin": "upstream",
+  "source_id": "nexu-io-open-design",
+  "source": "nexu-io/open-design",
+  "source_path": "plugins/_official/atoms/code-import/SKILL.md",
+  "source_commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
+  "source_url": "https://github.com/nexu-io/open-design/tree/a23b2a34d55db8ffc1159d877993c630c1f55f5f/plugins/_official/atoms/code-import",
+  "license": "Apache-2.0",
+  "attribution": "nexu-io",
+  "tier": "auto",
+  "upstream_name": "code-import",
+  "digest": "9e60478f18388a9145b03e575ab0417a25151382491f0042d18b2362e1b2574e",
+  "support_files": [],
+  "synced_at": "2026-12-16T01:17:31Z"
+}

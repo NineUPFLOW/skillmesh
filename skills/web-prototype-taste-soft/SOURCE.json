@@ -1,0 +1,16 @@
+{
+  "id": "web-prototype-taste-soft",
+  "origin": "upstream",
+  "source_id": "nexu-io-open-design",
+  "source": "nexu-io/open-design",
+  "source_path": "design-templates/web-prototype-taste-soft/SKILL.md",
+  "source_commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
+  "source_url": "https://github.com/nexu-io/open-design/tree/a23b2a34d55db8ffc1159d877993c630c1f55f5f/design-templates/web-prototype-taste-soft",
+  "license": "Apache-2.0",
+  "attribution": "nexu-io",
+  "tier": "auto",
+  "upstream_name": "web-prototype-taste-soft",
+  "digest": "a7e3085e67863e4ddb3113c0b2831f4cc0ff61a18937d7217d8811cd1ce64c59",
+  "support_files": [],
+  "synced_at": "2026-12-16T01:17:32Z"
+}

@@ -1,0 +1,16 @@
+{
+  "id": "open-design-landing-deck",
+  "origin": "upstream",
+  "source_id": "nexu-io-open-design",
+  "source": "nexu-io/open-design",
+  "source_path": "design-templates/open-design-landing-deck/SKILL.md",
+  "source_commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
+  "source_url": "https://github.com/nexu-io/open-design/tree/a23b2a34d55db8ffc1159d877993c630c1f55f5f/design-templates/open-design-landing-deck",
+  "license": "Apache-2.0",
+  "attribution": "nexu-io",
+  "tier": "auto",
+  "upstream_name": "open-design-landing-deck",
+  "digest": "4c331da46d3f2d1b341ae2de9c661fc3d6a5c2ad0dd7cf1e77bec5d8ac7a6e4a",
+  "support_files": [],
+  "synced_at": "2026-12-16T01:17:32Z"
+}

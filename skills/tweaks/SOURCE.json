@@ -1,0 +1,16 @@
+{
+  "id": "tweaks",
+  "origin": "upstream",
+  "source_id": "nexu-io-open-design",
+  "source": "nexu-io/open-design",
+  "source_path": "design-templates/tweaks/SKILL.md",
+  "source_commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
+  "source_url": "https://github.com/nexu-io/open-design/tree/a23b2a34d55db8ffc1159d877993c630c1f55f5f/design-templates/tweaks",
+  "license": "Apache-2.0",
+  "attribution": "nexu-io",
+  "tier": "auto",
+  "upstream_name": "tweaks",
+  "digest": "090505f7efd098ea4c18eadeeaecc7ac924604c23fad9a1d2949546f1cd567cb",
+  "support_files": [],
+  "synced_at": "2026-12-16T01:17:32Z"
+}

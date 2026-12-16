@@ -1,0 +1,16 @@
+{
+  "id": "d3-visualization",
+  "origin": "upstream",
+  "source_id": "nexu-io-open-design",
+  "source": "nexu-io/open-design",
+  "source_path": "skills/d3-visualization/SKILL.md",
+  "source_commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
+  "source_url": "https://github.com/nexu-io/open-design/tree/a23b2a34d55db8ffc1159d877993c630c1f55f5f/skills/d3-visualization",
+  "license": "Apache-2.0",
+  "attribution": "nexu-io",
+  "tier": "auto",
+  "upstream_name": "d3-visualization",
+  "digest": "c4292a57eef56522fe8932dbcd1d0b97fb7c166dcc0f005b2f557da3df0700df",
+  "support_files": [],
+  "synced_at": "2026-12-16T01:17:32Z"
+}
