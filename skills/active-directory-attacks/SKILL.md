@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: davila7/claude-code-templates
   source_path: cli-tool/components/skills/security/active-directory-attacks/SKILL.md
-  source_commit: 445968c7cba5ac5517dee4991b05f5a477c26e8a
-  source_url: "https://github.com/davila7/claude-code-templates/tree/445968c7cba5ac5517dee4991b05f5a477c26e8a/cli-tool/components/skills/security/active-directory-attacks"
+  source_commit: 1a5e039970db62f018b841bc62cfc0e377ac02a9
+  source_url: "https://github.com/davila7/claude-code-templates/tree/1a5e039970db62f018b841bc62cfc0e377ac02a9/cli-tool/components/skills/security/active-directory-attacks"
   upstream_name: Active Directory Attacks
   upstream_license: MIT
   attribution: davila7
   tier: community
-  synced_at: "2026-12-16T00:44:45Z"
+  synced_at: "2026-12-16T07:22:54Z"
 ---
 
 # Active Directory Attacks
@@ -389,4 +389,4 @@ python3 printerbug.py domain.local/user:pass@target 10.10.10.12
 
 ## Additional Resources
 
-For advanced techniques including delegation attacks, GPO abuse, RODC attacks, SCCM/WSUS deployment, ADCS exploitation, trust relationships, and Linux AD integration, see [references/advanced-attacks.md](https://github.com/davila7/claude-code-templates/blob/445968c7cba5ac5517dee4991b05f5a477c26e8a/cli-tool/components/skills/security/active-directory-attacks/references/advanced-attacks.md).
+For advanced techniques including delegation attacks, GPO abuse, RODC attacks, SCCM/WSUS deployment, ADCS exploitation, trust relationships, and Linux AD integration, see [references/advanced-attacks.md](https://github.com/davila7/claude-code-templates/blob/1a5e039970db62f018b841bc62cfc0e377ac02a9/cli-tool/components/skills/security/active-directory-attacks/references/advanced-attacks.md).

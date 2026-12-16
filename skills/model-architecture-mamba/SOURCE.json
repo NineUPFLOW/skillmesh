@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/ai-research/model-architecture-mamba/SKILL.md",
-  "source_commit": "445968c7cba5ac5517dee4991b05f5a477c26e8a",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/445968c7cba5ac5517dee4991b05f5a477c26e8a/cli-tool/components/skills/ai-research/model-architecture-mamba",
+  "source_commit": "1a5e039970db62f018b841bc62cfc0e377ac02a9",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/1a5e039970db62f018b841bc62cfc0e377ac02a9/cli-tool/components/skills/ai-research/model-architecture-mamba",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "model-architecture-mamba",
-  "digest": "186851adc0b6b6d83d0845b8eae86a7f7edf28a8ec710bdc088503994a9c1d55",
+  "digest": "a1665613418d93c2c8a6ca849b5f2617abc18fcfcebed3892f21927ae34d536c",
   "support_files": [],
-  "synced_at": "2026-12-16T01:17:32Z"
+  "synced_at": "2026-12-16T08:22:54Z"
 }

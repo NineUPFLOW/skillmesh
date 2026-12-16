@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/ai-research/tokenization-sentencepiece/SKILL.md",
-  "source_commit": "445968c7cba5ac5517dee4991b05f5a477c26e8a",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/445968c7cba5ac5517dee4991b05f5a477c26e8a/cli-tool/components/skills/ai-research/tokenization-sentencepiece",
+  "source_commit": "1a5e039970db62f018b841bc62cfc0e377ac02a9",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/1a5e039970db62f018b841bc62cfc0e377ac02a9/cli-tool/components/skills/ai-research/tokenization-sentencepiece",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "tokenization-sentencepiece",
-  "digest": "763cbec83180d7463f972a37d2309122b383126aee303e58163d8144a098a437",
+  "digest": "67adfa31765e773bba837294055fe598c5a0604c42beb22235157dab0e4461ee",
   "support_files": [],
-  "synced_at": "2026-12-16T01:17:32Z"
+  "synced_at": "2026-12-16T08:22:54Z"
 }

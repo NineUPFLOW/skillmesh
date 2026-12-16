@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/ai-research/fine-tuning-llama-factory/SKILL.md",
-  "source_commit": "445968c7cba5ac5517dee4991b05f5a477c26e8a",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/445968c7cba5ac5517dee4991b05f5a477c26e8a/cli-tool/components/skills/ai-research/fine-tuning-llama-factory",
+  "source_commit": "1a5e039970db62f018b841bc62cfc0e377ac02a9",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/1a5e039970db62f018b841bc62cfc0e377ac02a9/cli-tool/components/skills/ai-research/fine-tuning-llama-factory",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "fine-tuning-llama-factory",
-  "digest": "95ea1437e1bf85b6b68b0947d9647b223bf93ba6e0945a0d011dbce0e9d5a77b",
+  "digest": "d9f6ce66c58dbc467148e3a1d265b9611050a7a0592e298b3bfaa530dd865b43",
   "support_files": [],
-  "synced_at": "2026-12-16T01:17:32Z"
+  "synced_at": "2026-12-16T08:22:54Z"
 }

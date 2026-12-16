@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/scientific/ena-database/SKILL.md",
-  "source_commit": "445968c7cba5ac5517dee4991b05f5a477c26e8a",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/445968c7cba5ac5517dee4991b05f5a477c26e8a/cli-tool/components/skills/scientific/ena-database",
+  "source_commit": "1a5e039970db62f018b841bc62cfc0e377ac02a9",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/1a5e039970db62f018b841bc62cfc0e377ac02a9/cli-tool/components/skills/scientific/ena-database",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "ena-database",
-  "digest": "f9d4f74c8d7af1e89d4b544208980e831cda0ca2b63b2c593d61c8839ebeed18",
+  "digest": "3b5506d21f10a767c3e244594210429caa5367d889f041b53a85eb0b31fbb6e2",
   "support_files": [],
-  "synced_at": "2026-12-16T01:17:32Z"
+  "synced_at": "2026-12-16T08:22:53Z"
 }

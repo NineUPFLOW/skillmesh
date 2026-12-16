@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: paperclipai/paperclip
   source_path: ".agents/skills/create-verification-skill/SKILL.md"
-  source_commit: 6293d89bf449f4bda6e4b8634253a6898b9b6b9a
-  source_url: "https://github.com/paperclipai/paperclip/tree/6293d89bf449f4bda6e4b8634253a6898b9b6b9a/.agents/skills/create-verification-skill"
+  source_commit: 17da836589cf1cf19073615a496debb12a0c90bb
+  source_url: "https://github.com/paperclipai/paperclip/tree/17da836589cf1cf19073615a496debb12a0c90bb/.agents/skills/create-verification-skill"
   upstream_name: create-verification-skill
   upstream_license: MIT
   attribution: paperclipai
   tier: auto
-  synced_at: "2026-12-16T01:17:28Z"
+  synced_at: "2026-12-16T08:22:52Z"
 ---
 
 # Create a verification skill
@@ -44,7 +44,7 @@ Write `.agents/skills/verify-<app>/SKILL.md` with YAML frontmatter (`name: verif
 
 ## 3. Seed the feature map
 
-For Paperclip, read the [map contract](https://github.com/paperclipai/paperclip/blob/6293d89bf449f4bda6e4b8634253a6898b9b6b9a/maps/README.md) and use the sibling
+For Paperclip, read the [map contract](https://github.com/paperclipai/paperclip/blob/17da836589cf1cf19073615a496debb12a0c90bb/maps/README.md) and use the sibling
 `maps/feature-map/` and `maps/agent-access-map/` directories. The generated
 verification skill consumes both maps and reports drift; maintenance owns their
 updates. Reuse existing feature files and preserve Poteto's product format. Every
@@ -61,7 +61,7 @@ map contract. Discovery generates the indexes; do not register new features in a
 central table or commit generated catalogs. Keep review/run evidence in the PR
 or evidence report and use Git for source history.
 
-For other projects, create `.agents/skills/verify-<app>/features/README.md` plus one file per user-facing feature you can identify (aim for the top 3-5 to start, from routes, commands, menus, or docs). Follow the shape in [`references/feature-map-example/`](https://github.com/paperclipai/paperclip/blob/6293d89bf449f4bda6e4b8634253a6898b9b6b9a/.agents/skills/create-verification-skill/references/feature-map-example), with a README index and one file per feature. Each file answers, from the user's point of view: what the feature is, how to reach it, how to drive it with the harness, and what observable end state proves it works. The four H2s are `Sub-features`, `How to get to it (user POV)`, `Driving it with <harness>`, and `Gotchas`. The map is the repo's maintained verification source; a proof that drives one convenient entry point is incomplete when the map lists others.
+For other projects, create `.agents/skills/verify-<app>/features/README.md` plus one file per user-facing feature you can identify (aim for the top 3-5 to start, from routes, commands, menus, or docs). Follow the shape in [`references/feature-map-example/`](https://github.com/paperclipai/paperclip/blob/17da836589cf1cf19073615a496debb12a0c90bb/.agents/skills/create-verification-skill/references/feature-map-example), with a README index and one file per feature. Each file answers, from the user's point of view: what the feature is, how to reach it, how to drive it with the harness, and what observable end state proves it works. The four H2s are `Sub-features`, `How to get to it (user POV)`, `Driving it with <harness>`, and `Gotchas`. The map is the repo's maintained verification source; a proof that drives one convenient entry point is incomplete when the map lists others.
 
 ## 4. Prove the generated skill before handing it over
 

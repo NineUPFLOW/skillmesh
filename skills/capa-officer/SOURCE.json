@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/enterprise-communication/capa-officer/SKILL.md",
-  "source_commit": "445968c7cba5ac5517dee4991b05f5a477c26e8a",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/445968c7cba5ac5517dee4991b05f5a477c26e8a/cli-tool/components/skills/enterprise-communication/capa-officer",
+  "source_commit": "1a5e039970db62f018b841bc62cfc0e377ac02a9",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/1a5e039970db62f018b841bc62cfc0e377ac02a9/cli-tool/components/skills/enterprise-communication/capa-officer",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "capa-officer",
-  "digest": "51440fecc6a8585257cd8ba26e25170357cd2bfd731ab252d03b1bcf10048410",
+  "digest": "83abd8c805a31f01136fe8fc55fdb0cdbbfccf340fbb71857186e6db6c795822",
   "support_files": [],
-  "synced_at": "2026-12-16T01:17:31Z"
+  "synced_at": "2026-12-16T08:22:53Z"
 }

@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/scientific/pufferlib/SKILL.md",
-  "source_commit": "445968c7cba5ac5517dee4991b05f5a477c26e8a",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/445968c7cba5ac5517dee4991b05f5a477c26e8a/cli-tool/components/skills/scientific/pufferlib",
+  "source_commit": "1a5e039970db62f018b841bc62cfc0e377ac02a9",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/1a5e039970db62f018b841bc62cfc0e377ac02a9/cli-tool/components/skills/scientific/pufferlib",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "pufferlib",
-  "digest": "7081031042938cc224333b26a3ecbe3c39a9d13dacbcd505e1837e525755f85a",
+  "digest": "31ff79eaea719370d079d9b1c2e7e5ecb3e69b077a20f48b5414e4252bae89bd",
   "support_files": [],
-  "synced_at": "2026-12-16T01:17:32Z"
+  "synced_at": "2026-12-16T08:22:54Z"
 }

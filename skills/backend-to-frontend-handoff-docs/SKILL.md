@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: davila7/claude-code-templates
   source_path: cli-tool/components/skills/enterprise-communication/backend-to-frontend-handoff-docs/SKILL.md
-  source_commit: 445968c7cba5ac5517dee4991b05f5a477c26e8a
-  source_url: "https://github.com/davila7/claude-code-templates/tree/445968c7cba5ac5517dee4991b05f5a477c26e8a/cli-tool/components/skills/enterprise-communication/backend-to-frontend-handoff-docs"
+  source_commit: 1a5e039970db62f018b841bc62cfc0e377ac02a9
+  source_url: "https://github.com/davila7/claude-code-templates/tree/1a5e039970db62f018b841bc62cfc0e377ac02a9/cli-tool/components/skills/enterprise-communication/backend-to-frontend-handoff-docs"
   upstream_name: backend-to-frontend-handoff-docs
   upstream_license: MIT
   attribution: davila7
   tier: community
-  synced_at: "2026-12-16T00:44:45Z"
+  synced_at: "2026-12-16T07:22:54Z"
 ---
 
 # API Handoff Mode

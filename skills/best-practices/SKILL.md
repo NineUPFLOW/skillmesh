@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: davila7/claude-code-templates
   source_path: cli-tool/components/skills/development/best-practices/SKILL.md
-  source_commit: 445968c7cba5ac5517dee4991b05f5a477c26e8a
-  source_url: "https://github.com/davila7/claude-code-templates/tree/445968c7cba5ac5517dee4991b05f5a477c26e8a/cli-tool/components/skills/development/best-practices"
+  source_commit: 1a5e039970db62f018b841bc62cfc0e377ac02a9
+  source_url: "https://github.com/davila7/claude-code-templates/tree/1a5e039970db62f018b841bc62cfc0e377ac02a9/cli-tool/components/skills/development/best-practices"
   upstream_name: best-practices
   upstream_license: MIT
   attribution: davila7
   tier: community
-  synced_at: "2026-12-16T00:44:45Z"
+  synced_at: "2026-12-16T07:22:54Z"
 ---
 
 # Best practices
@@ -588,4 +588,4 @@ findNearbyButton.addEventListener('click', async () => {
 
 - [MDN Web Security](https://developer.mozilla.org/en-US/docs/Web/Security)
 - [OWASP Top 10](https://owasp.org/www-project-top-ten/)
-- [Web Quality Audit](https://github.com/davila7/claude-code-templates/blob/445968c7cba5ac5517dee4991b05f5a477c26e8a/cli-tool/components/skills/development/web-quality-audit/SKILL.md)
+- [Web Quality Audit](https://github.com/davila7/claude-code-templates/blob/1a5e039970db62f018b841bc62cfc0e377ac02a9/cli-tool/components/skills/development/web-quality-audit/SKILL.md)

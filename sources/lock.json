@@ -15,13 +15,13 @@
     "repo": "anthropics/skills",
     "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
     "skills": 15,
-    "synced_at": "2026-12-16T00:44:39Z"
+    "synced_at": "2026-12-16T07:22:49Z"
   },
   "claude-code-templates": {
     "repo": "davila7/claude-code-templates",
-    "commit": "445968c7cba5ac5517dee4991b05f5a477c26e8a",
+    "commit": "1a5e039970db62f018b841bc62cfc0e377ac02a9",
     "skills": 837,
-    "synced_at": "2026-12-16T00:44:41Z"
+    "synced_at": "2026-12-16T07:22:51Z"
   },
   "dietrichgebert-ponytail": {
     "repo": "DietrichGebert/ponytail",
@@ -45,42 +45,42 @@
     "repo": "nexu-io/open-design",
     "commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
     "skills": 343,
-    "synced_at": "2026-12-16T01:17:28Z"
+    "synced_at": "2026-12-16T08:22:52Z"
   },
   "openhands": {
     "repo": "OpenHands/extensions",
     "commit": "a98e22f5b2a75c10cd11ca4191575b3b940974b7",
     "skills": 93,
-    "synced_at": "2026-12-16T00:44:38Z"
+    "synced_at": "2026-12-16T07:22:48Z"
   },
   "paperclipai-paperclip": {
     "repo": "paperclipai/paperclip",
-    "commit": "6293d89bf449f4bda6e4b8634253a6898b9b6b9a",
+    "commit": "17da836589cf1cf19073615a496debb12a0c90bb",
     "skills": 77,
-    "synced_at": "2026-12-16T01:17:27Z"
+    "synced_at": "2026-12-16T08:22:51Z"
   },
   "pbakaus-impeccable": {
     "repo": "pbakaus/impeccable",
     "commit": "637e3adaa1adc72a38bbb80c82e1f200f239ceec",
     "skills": 1,
-    "synced_at": "2026-12-16T01:17:25Z"
+    "synced_at": "2026-12-16T08:19:46Z"
   },
   "superpowers": {
     "repo": "obra/superpowers",
     "commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
     "skills": 15,
-    "synced_at": "2026-12-16T00:44:40Z"
+    "synced_at": "2026-12-16T07:22:49Z"
   },
   "thedotmack-claude-mem": {
     "repo": "thedotmack/claude-mem",
     "commit": "780b7497788f33795acdf4b7cb9d6c985760dbc0",
     "skills": 37,
-    "synced_at": "2026-12-16T01:17:26Z"
+    "synced_at": "2026-12-16T08:22:51Z"
   },
   "wshobson": {
     "repo": "wshobson/agents",
     "commit": "ec7a90c03fcb6a453bf79e14de611b23d04c1c53",
     "skills": 186,
-    "synced_at": "2026-12-16T00:44:40Z"
+    "synced_at": "2026-12-16T07:22:50Z"
   }
 }

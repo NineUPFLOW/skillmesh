@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: paperclipai/paperclip
   source_path: ".agents/skills/paperclip-records/SKILL.md"
-  source_commit: 6293d89bf449f4bda6e4b8634253a6898b9b6b9a
-  source_url: "https://github.com/paperclipai/paperclip/tree/6293d89bf449f4bda6e4b8634253a6898b9b6b9a/.agents/skills/paperclip-records"
+  source_commit: 17da836589cf1cf19073615a496debb12a0c90bb
+  source_url: "https://github.com/paperclipai/paperclip/tree/17da836589cf1cf19073615a496debb12a0c90bb/.agents/skills/paperclip-records"
   upstream_name: paperclip-records
   upstream_license: MIT
   attribution: paperclipai
   tier: auto
-  synced_at: "2026-12-16T01:17:28Z"
+  synced_at: "2026-12-16T08:22:52Z"
 ---
 
 # Operate Paperclip Record Databases
@@ -42,7 +42,7 @@ Always use Paperclip's **dedicated Native Runner tools** rather than shelling ou
 | **`update_record`** | Write (`standard`) | Partially update `properties`, `title`, Markdown `body`, `archived`, cross-database `relations` (`add`/`remove`), `tasks` links, or `removeAttachments` with `expectedGeneration`. |
 | **`attach_record_file`** | Write (`standard`) | Upload a workspace file (`path`) or copy an existing company/run artifact (`artifactId`) into a typed `files` `column` or onto the record's Markdown page. |
 
-*(Only fall back to `@paperclipai/shared/sdk` or `npx paperclipai records` when writing standalone TypeScript scripts or working from an external local terminal outside Paperclip Runner — see [references/tools-and-api.md](https://github.com/paperclipai/paperclip/blob/6293d89bf449f4bda6e4b8634253a6898b9b6b9a/.agents/skills/paperclip-records/references/tools-and-api.md).)*
+*(Only fall back to `@paperclipai/shared/sdk` or `npx paperclipai records` when writing standalone TypeScript scripts or working from an external local terminal outside Paperclip Runner — see [references/tools-and-api.md](https://github.com/paperclipai/paperclip/blob/17da836589cf1cf19073615a496debb12a0c90bb/.agents/skills/paperclip-records/references/tools-and-api.md).)*
 
 ---
 
@@ -149,4 +149,4 @@ Pasting local file paths or PR URLs into text properties does **not** render ima
 
 ## 4. Full Schema, View, SDK & CLI Reference
 
-Read **[references/tools-and-api.md](https://github.com/paperclipai/paperclip/blob/6293d89bf449f4bda6e4b8634253a6898b9b6b9a/.agents/skills/paperclip-records/references/tools-and-api.md)** for all 14 column `kind` configurations, filter operators, Kanban Board/Table `views` settings, `restricted` permission payloads, plus fallback SDK/REST/`pc records` CLI syntax for external scripts.
+Read **[references/tools-and-api.md](https://github.com/paperclipai/paperclip/blob/17da836589cf1cf19073615a496debb12a0c90bb/.agents/skills/paperclip-records/references/tools-and-api.md)** for all 14 column `kind` configurations, filter operators, Kanban Board/Table `views` settings, `restricted` permission payloads, plus fallback SDK/REST/`pc records` CLI syntax for external scripts.
