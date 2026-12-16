@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: thedotmack/claude-mem
   source_path: plugin/skills/how-it-works/SKILL.md
-  source_commit: 780b7497788f33795acdf4b7cb9d6c985760dbc0
-  source_url: "https://github.com/thedotmack/claude-mem/tree/780b7497788f33795acdf4b7cb9d6c985760dbc0/plugin/skills/how-it-works"
+  source_commit: c6438769910c7f796544b5fa0b5bed72238e3433
+  source_url: "https://github.com/thedotmack/claude-mem/tree/c6438769910c7f796544b5fa0b5bed72238e3433/plugin/skills/how-it-works"
   upstream_name: how-it-works
   upstream_license: Apache-2.0
   attribution: thedotmack
   tier: auto
-  synced_at: "2026-12-16T01:17:27Z"
+  synced_at: "2026-12-16T22:17:23Z"
 ---
 
 # How claude-mem works

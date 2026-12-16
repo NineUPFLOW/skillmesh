@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/scientific/transformers/SKILL.md",
-  "source_commit": "1a5e039970db62f018b841bc62cfc0e377ac02a9",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/1a5e039970db62f018b841bc62cfc0e377ac02a9/cli-tool/components/skills/scientific/transformers",
+  "source_commit": "744d10fc89807f522da9a49f6f4c7a61f5f96afd",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/744d10fc89807f522da9a49f6f4c7a61f5f96afd/cli-tool/components/skills/scientific/transformers",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "transformers",
-  "digest": "1a126f19bc331448b2229a7478dd59c4cb69adec956bd867db1038584ffc76b6",
+  "digest": "83cff266505327ed5ad47d9b47a3278a918548da84cfd54a60e4e817d73e6005",
   "support_files": [],
-  "synced_at": "2026-12-16T08:22:54Z"
+  "synced_at": "2026-12-16T22:17:27Z"
 }

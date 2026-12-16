@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/ai-research/model-architecture-torchtitan/SKILL.md",
-  "source_commit": "1a5e039970db62f018b841bc62cfc0e377ac02a9",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/1a5e039970db62f018b841bc62cfc0e377ac02a9/cli-tool/components/skills/ai-research/model-architecture-torchtitan",
+  "source_commit": "744d10fc89807f522da9a49f6f4c7a61f5f96afd",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/744d10fc89807f522da9a49f6f4c7a61f5f96afd/cli-tool/components/skills/ai-research/model-architecture-torchtitan",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "model-architecture-torchtitan",
-  "digest": "72e4e02bc4b388562d0ea86de5ac00b68a4657e2350a35ac5c44c51dfd60e605",
+  "digest": "37c7587faf1d9b1811be633f450fef93202f98237e210441b3697936765369a2",
   "support_files": [],
-  "synced_at": "2026-12-16T08:22:54Z"
+  "synced_at": "2026-12-16T22:17:26Z"
 }

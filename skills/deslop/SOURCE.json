@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/sentry/deslop/SKILL.md",
-  "source_commit": "1a5e039970db62f018b841bc62cfc0e377ac02a9",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/1a5e039970db62f018b841bc62cfc0e377ac02a9/cli-tool/components/skills/sentry/deslop",
+  "source_commit": "744d10fc89807f522da9a49f6f4c7a61f5f96afd",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/744d10fc89807f522da9a49f6f4c7a61f5f96afd/cli-tool/components/skills/sentry/deslop",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "deslop",
-  "digest": "87e0250355af804bc776fbe1ce9e4be3e475dfe13e918b537824248d38220bbf",
+  "digest": "946a3ebf400e8e61225990c2740779eef8ba2af9795919b1290dba283a90ff61",
   "support_files": [],
-  "synced_at": "2026-12-16T08:22:53Z"
+  "synced_at": "2026-12-16T22:17:26Z"
 }

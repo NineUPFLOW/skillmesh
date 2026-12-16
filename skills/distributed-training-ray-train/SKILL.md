@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: davila7/claude-code-templates
   source_path: cli-tool/components/skills/ai-research/distributed-training-ray-train/SKILL.md
-  source_commit: 1a5e039970db62f018b841bc62cfc0e377ac02a9
-  source_url: "https://github.com/davila7/claude-code-templates/tree/1a5e039970db62f018b841bc62cfc0e377ac02a9/cli-tool/components/skills/ai-research/distributed-training-ray-train"
+  source_commit: 744d10fc89807f522da9a49f6f4c7a61f5f96afd
+  source_url: "https://github.com/davila7/claude-code-templates/tree/744d10fc89807f522da9a49f6f4c7a61f5f96afd/cli-tool/components/skills/ai-research/distributed-training-ray-train"
   upstream_name: distributed-training-ray-train
   upstream_license: MIT
   attribution: davila7
   tier: community
-  synced_at: "2026-12-16T07:22:54Z"
+  synced_at: "2026-12-16T21:17:55Z"
 ---
 
 # Ray Train - Distributed Training Orchestration
@@ -382,11 +382,11 @@ dataloader = DataLoader(dataset, num_workers=8)
 
 ## Advanced topics
 
-**Multi-node setup**: See [references/multi-node.md](https://github.com/davila7/claude-code-templates/blob/1a5e039970db62f018b841bc62cfc0e377ac02a9/cli-tool/components/skills/ai-research/distributed-training-ray-train/references/multi-node.md) for Ray cluster deployment on AWS, GCP, Kubernetes, and SLURM.
+**Multi-node setup**: See [references/multi-node.md](https://github.com/davila7/claude-code-templates/blob/744d10fc89807f522da9a49f6f4c7a61f5f96afd/cli-tool/components/skills/ai-research/distributed-training-ray-train/references/multi-node.md) for Ray cluster deployment on AWS, GCP, Kubernetes, and SLURM.
 
-**Hyperparameter tuning**: See [references/hyperparameter-tuning.md](https://github.com/davila7/claude-code-templates/blob/1a5e039970db62f018b841bc62cfc0e377ac02a9/cli-tool/components/skills/ai-research/distributed-training-ray-train/references/hyperparameter-tuning.md) for Ray Tune integration, search algorithms (Optuna, HyperOpt), and population-based training.
+**Hyperparameter tuning**: See [references/hyperparameter-tuning.md](https://github.com/davila7/claude-code-templates/blob/744d10fc89807f522da9a49f6f4c7a61f5f96afd/cli-tool/components/skills/ai-research/distributed-training-ray-train/references/hyperparameter-tuning.md) for Ray Tune integration, search algorithms (Optuna, HyperOpt), and population-based training.
 
-**Custom training loops**: See [references/custom-loops.md](https://github.com/davila7/claude-code-templates/blob/1a5e039970db62f018b841bc62cfc0e377ac02a9/cli-tool/components/skills/ai-research/distributed-training-ray-train/references/custom-loops.md) for advanced Ray Train usage, custom backends, and integration with other frameworks.
+**Custom training loops**: See [references/custom-loops.md](https://github.com/davila7/claude-code-templates/blob/744d10fc89807f522da9a49f6f4c7a61f5f96afd/cli-tool/components/skills/ai-research/distributed-training-ray-train/references/custom-loops.md) for advanced Ray Train usage, custom backends, and integration with other frameworks.
 
 ## Hardware requirements
 

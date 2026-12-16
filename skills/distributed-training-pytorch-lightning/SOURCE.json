@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/ai-research/distributed-training-pytorch-lightning/SKILL.md",
-  "source_commit": "1a5e039970db62f018b841bc62cfc0e377ac02a9",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/1a5e039970db62f018b841bc62cfc0e377ac02a9/cli-tool/components/skills/ai-research/distributed-training-pytorch-lightning",
+  "source_commit": "744d10fc89807f522da9a49f6f4c7a61f5f96afd",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/744d10fc89807f522da9a49f6f4c7a61f5f96afd/cli-tool/components/skills/ai-research/distributed-training-pytorch-lightning",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "distributed-training-pytorch-lightning",
-  "digest": "8939f263534fc8225911ea5212de761caa9034623f62eafd5966aaa16d9e9bac",
+  "digest": "4c044c1644f496d585186796d7908d14d0edb1cc7406239babda553d12000d51",
   "support_files": [],
-  "synced_at": "2026-12-16T08:22:53Z"
+  "synced_at": "2026-12-16T22:17:26Z"
 }

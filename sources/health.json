@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-16T15:11:20Z",
+  "checked_at": "2026-12-16T22:17:27Z",
   "sources": [
     {
       "id": "addyosmani-agent-skills",
@@ -9,7 +9,7 @@
       "skipped": 0,
       "fetched": 0,
       "error": null,
-      "checked_at": "2026-12-16T15:06:46Z",
+      "checked_at": "2026-12-16T22:13:42Z",
       "commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
       "candidates": 0
     },
@@ -20,8 +20,8 @@
       "skills": 0,
       "skipped": 0,
       "fetched": 0,
-      "error": "GET failed: https://api.github.com/repos/sickn33/agentic-awesome-skills/git/trees/bcbb7917da926dfac810ae6025f013ef53cca5ae?recursive=1: HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-16T14:11:44Z"
+      "error": "GET failed: https://api.github.com/repos/sickn33/agentic-awesome-skills/git/trees/9e912dc563de49904dc8a58b552b6cff56a15778?recursive=1: HTTP Error 403: Forbidden",
+      "checked_at": "2026-12-16T21:17:55Z"
     },
     {
       "id": "anthropic",
@@ -31,20 +31,20 @@
       "skipped": 4,
       "fetched": 0,
       "error": null,
-      "checked_at": "2026-12-16T14:11:40Z",
+      "checked_at": "2026-12-16T21:17:44Z",
       "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
       "candidates": 19
     },
     {
       "id": "claude-code-templates",
       "repo": "davila7/claude-code-templates",
-      "status": "cached",
+      "status": "ok",
       "skills": 837,
       "skipped": 94,
       "fetched": 0,
       "error": null,
-      "checked_at": "2026-12-16T14:11:42Z",
-      "commit": "1a5e039970db62f018b841bc62cfc0e377ac02a9",
+      "checked_at": "2026-12-16T21:17:47Z",
+      "commit": "744d10fc89807f522da9a49f6f4c7a61f5f96afd",
       "candidates": 931
     },
     {
@@ -55,7 +55,7 @@
       "skipped": 0,
       "fetched": 0,
       "error": "GET failed: https://api.github.com/repos/DietrichGebert/ponytail/git/trees/c01848810e995f356b91dfcf5d1d24fa8c5dda67?recursive=1: HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-16T14:42:44Z"
+      "checked_at": "2026-12-16T21:49:39Z"
     },
     {
       "id": "garrytan-gstack",
@@ -64,8 +64,8 @@
       "skills": 0,
       "skipped": 0,
       "fetched": 0,
-      "error": "GET failed: https://api.github.com/repos/garrytan/gstack/git/trees/0018547dc8ae41c72dc3097e510484362f064f0d?recursive=1: HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-16T14:58:45Z"
+      "error": "GET failed: https://api.github.com/repos/garrytan/gstack/git/trees/20ec57dae0b91ae475d76960987983892fa0689d?recursive=1: HTTP Error 403: Forbidden",
+      "checked_at": "2026-12-16T22:05:41Z"
     },
     {
       "id": "nextlevelbuilder-ui-ux-pro-max-skill",
@@ -74,8 +74,8 @@
       "skills": 0,
       "skipped": 0,
       "fetched": 0,
-      "error": "GET failed: https://api.github.com/repos/nextlevelbuilder/ui-ux-pro-max-skill/git/trees/4c3e245ba35b05be63768977a7e185acb95d77d4?recursive=1: HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-16T14:50:45Z"
+      "error": "GET failed: https://api.github.com/repos/nextlevelbuilder/ui-ux-pro-max-skill/git/trees/9488abeb7a5cb1c24b645e9bb1bc7a6c5cc59ac1?recursive=1: HTTP Error 403: Forbidden",
+      "checked_at": "2026-12-16T21:57:40Z"
     },
     {
       "id": "nexu-io-open-design",
@@ -85,7 +85,7 @@
       "skipped": 219,
       "fetched": 0,
       "error": null,
-      "checked_at": "2026-12-16T15:11:19Z",
+      "checked_at": "2026-12-16T22:17:25Z",
       "commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
       "candidates": 562
     },
@@ -97,7 +97,7 @@
       "skipped": 0,
       "fetched": 0,
       "error": null,
-      "checked_at": "2026-12-16T14:11:39Z",
+      "checked_at": "2026-12-16T21:17:43Z",
       "commit": "a98e22f5b2a75c10cd11ca4191575b3b940974b7",
       "candidates": 93
     },
@@ -109,20 +109,20 @@
       "skipped": 13,
       "fetched": 0,
       "error": null,
-      "checked_at": "2026-12-16T15:11:17Z",
-      "commit": "e80ea98ba0bb7a4961685902d42ebe611de30303",
+      "checked_at": "2026-12-16T22:17:23Z",
+      "commit": "e2942d186ff68f9e830c3652d5be8275fa69b2fd",
       "candidates": 90
     },
     {
       "id": "pbakaus-impeccable",
       "repo": "pbakaus/impeccable",
-      "status": "cached",
+      "status": "ok",
       "skills": 1,
       "skipped": 25,
       "fetched": 0,
       "error": null,
-      "checked_at": "2026-12-16T15:11:15Z",
-      "commit": "637e3adaa1adc72a38bbb80c82e1f200f239ceec",
+      "checked_at": "2026-12-16T22:17:21Z",
+      "commit": "ff6a9cdd74d1fb27fd7986504fb6d4ec95e1a87a",
       "candidates": 26
     },
     {
@@ -133,20 +133,20 @@
       "skipped": 0,
       "fetched": 0,
       "error": null,
-      "checked_at": "2026-12-16T14:11:41Z",
+      "checked_at": "2026-12-16T21:17:45Z",
       "commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
       "candidates": 15
     },
     {
       "id": "thedotmack-claude-mem",
       "repo": "thedotmack/claude-mem",
-      "status": "cached",
+      "status": "ok",
       "skills": 37,
       "skipped": 18,
       "fetched": 0,
       "error": null,
-      "checked_at": "2026-12-16T15:11:16Z",
-      "commit": "780b7497788f33795acdf4b7cb9d6c985760dbc0",
+      "checked_at": "2026-12-16T22:17:22Z",
+      "commit": "c6438769910c7f796544b5fa0b5bed72238e3433",
       "candidates": 55
     },
     {
@@ -157,7 +157,7 @@
       "skipped": 0,
       "fetched": 0,
       "error": null,
-      "checked_at": "2026-12-16T14:11:42Z",
+      "checked_at": "2026-12-16T21:17:46Z",
       "commit": "ec7a90c03fcb6a453bf79e14de611b23d04c1c53",
       "candidates": 186
     }

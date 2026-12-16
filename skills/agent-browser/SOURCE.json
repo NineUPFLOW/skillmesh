@@ -4,13 +4,13 @@
   "source_id": "paperclipai-paperclip",
   "source": "paperclipai/paperclip",
   "source_path": "packages/skills-catalog/catalog/optional/browser/agent-browser/SKILL.md",
-  "source_commit": "e80ea98ba0bb7a4961685902d42ebe611de30303",
-  "source_url": "https://github.com/paperclipai/paperclip/tree/e80ea98ba0bb7a4961685902d42ebe611de30303/packages/skills-catalog/catalog/optional/browser/agent-browser",
+  "source_commit": "e2942d186ff68f9e830c3652d5be8275fa69b2fd",
+  "source_url": "https://github.com/paperclipai/paperclip/tree/e2942d186ff68f9e830c3652d5be8275fa69b2fd/packages/skills-catalog/catalog/optional/browser/agent-browser",
   "license": "MIT",
   "attribution": "paperclipai",
   "tier": "auto",
   "upstream_name": "agent-browser",
-  "digest": "4e47563bef02bcb288cc178cb9e94ae6e0cb66e80fe851dd2834162f03062cb8",
+  "digest": "5504a7a058515ed2933f64d0f562af1eadc5e5cd5a01c7dfe2f75683134867c4",
   "support_files": [],
-  "synced_at": "2026-12-16T15:11:20Z"
+  "synced_at": "2026-12-16T22:17:26Z"
 }

@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/web-development/blockrun/SKILL.md",
-  "source_commit": "1a5e039970db62f018b841bc62cfc0e377ac02a9",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/1a5e039970db62f018b841bc62cfc0e377ac02a9/cli-tool/components/skills/web-development/blockrun",
+  "source_commit": "744d10fc89807f522da9a49f6f4c7a61f5f96afd",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/744d10fc89807f522da9a49f6f4c7a61f5f96afd/cli-tool/components/skills/web-development/blockrun",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "blockrun",
-  "digest": "f12df01e4059e08e1ec6afadf9bb59b6b22bd38ca066dee1a18da8db3c6cbe9c",
+  "digest": "a1b0c9e7e418bfe06366e71cd8e94661f185506ede0225991b5575a35915ad80",
   "support_files": [],
-  "synced_at": "2026-12-16T08:22:53Z"
+  "synced_at": "2026-12-16T22:17:26Z"
 }

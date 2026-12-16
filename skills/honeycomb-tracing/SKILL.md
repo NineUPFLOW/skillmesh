@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: paperclipai/paperclip
   source_path: ".agents/skills/honeycomb-tracing/SKILL.md"
-  source_commit: e80ea98ba0bb7a4961685902d42ebe611de30303
-  source_url: "https://github.com/paperclipai/paperclip/tree/e80ea98ba0bb7a4961685902d42ebe611de30303/.agents/skills/honeycomb-tracing"
+  source_commit: e2942d186ff68f9e830c3652d5be8275fa69b2fd
+  source_url: "https://github.com/paperclipai/paperclip/tree/e2942d186ff68f9e830c3652d5be8275fa69b2fd/.agents/skills/honeycomb-tracing"
   upstream_name: honeycomb-tracing
   upstream_license: MIT
   attribution: paperclipai
   tier: auto
-  synced_at: "2026-12-16T15:11:19Z"
+  synced_at: "2026-12-16T22:17:25Z"
 ---
 
 # Honeycomb Tracing
@@ -26,11 +26,11 @@ replaying tasks, changing credentials, or deploying instrumentation.
 
 | Question | Start here |
 | --- | --- |
-| Why is a task slow before, during, or after model execution? | Application workflow below; [runtime setup](https://github.com/paperclipai/paperclip/blob/e80ea98ba0bb7a4961685902d42ebe611de30303/.agents/skills/honeycomb-tracing/references/runtime.md) if spans are absent |
+| Why is a task slow before, during, or after model execution? | Application workflow below; [runtime setup](https://github.com/paperclipai/paperclip/blob/e2942d186ff68f9e830c3652d5be8275fa69b2fd/.agents/skills/honeycomb-tracing/references/runtime.md) if spans are absent |
 | Why does an issue page load slowly? | Request spans plus browser timing, described below |
-| What is a page's real-user load time or SLO on a hosted instance? | Browser `page.load` spans in [browser performance tracing](https://github.com/paperclipai/paperclip/blob/e80ea98ba0bb7a4961685902d42ebe611de30303/doc/browser-performance-tracing.md) |
-| Which CI jobs or test files delay the whole suite? | [CI profiling](https://github.com/paperclipai/paperclip/blob/e80ea98ba0bb7a4961685902d42ebe611de30303/.agents/skills/honeycomb-tracing/references/ci.md) |
-| How should a trace be organized so a person can understand it? | Human-readable waterfall guidance below and [trace design](https://github.com/paperclipai/paperclip/blob/e80ea98ba0bb7a4961685902d42ebe611de30303/.agents/skills/honeycomb-tracing/references/trace-design.md) |
+| What is a page's real-user load time or SLO on a hosted instance? | Browser `page.load` spans in [browser performance tracing](https://github.com/paperclipai/paperclip/blob/e2942d186ff68f9e830c3652d5be8275fa69b2fd/doc/browser-performance-tracing.md) |
+| Which CI jobs or test files delay the whole suite? | [CI profiling](https://github.com/paperclipai/paperclip/blob/e2942d186ff68f9e830c3652d5be8275fa69b2fd/.agents/skills/honeycomb-tracing/references/ci.md) |
+| How should a trace be organized so a person can understand it? | Human-readable waterfall guidance below and [trace design](https://github.com/paperclipai/paperclip/blob/e2942d186ff68f9e830c3652d5be8275fa69b2fd/.agents/skills/honeycomb-tracing/references/trace-design.md) |
 | Where should a new span go? | Instrumentation guidance below and the code that opens the nearest existing span |
 
 Repository-relative paths and commands assume the checkout root. Span names and
@@ -131,7 +131,7 @@ API completion does not establish fast conversation reveal or rendering.
 
 A long parent span without children is an attribution gap. It does not prove
 SQL, network, or model time. For database hypotheses, use
-[fix-slow-queries](https://github.com/paperclipai/paperclip/blob/e80ea98ba0bb7a4961685902d42ebe611de30303/.agents/skills/fix-slow-queries/SKILL.md). For CPU hypotheses, use a bounded
+[fix-slow-queries](https://github.com/paperclipai/paperclip/blob/e2942d186ff68f9e830c3652d5be8275fa69b2fd/.agents/skills/fix-slow-queries/SKILL.md). For CPU hypotheses, use a bounded
 authorized profile covering the actual slow phase; a sample taken while queued
 cannot explain preparation. Low aggregate container CPU does not exclude a
 blocked Node main thread. Keep profiled diagnostics separate from unprofiled
@@ -158,7 +158,7 @@ easy to distinguish. For CI, retain workflow/job/step/file/test ownership.
   owner that covers their lifetime. Preserve documented links between separate
   attempts and provider lifecycles rather than forcing everything into one root.
 
-Read [trace design](https://github.com/paperclipai/paperclip/blob/e80ea98ba0bb7a4961685902d42ebe611de30303/.agents/skills/honeycomb-tracing/references/trace-design.md) when designing or reviewing a
+Read [trace design](https://github.com/paperclipai/paperclip/blob/e2942d186ff68f9e830c3652d5be8275fa69b2fd/.agents/skills/honeycomb-tracing/references/trace-design.md) when designing or reviewing a
 hierarchy. It includes a staging example, lifecycle pitfalls, and acceptance
 checks for the actual exported waterfall. The current Observability contract
 owns exact span names and boundaries; historical examples are not a new schema.
@@ -193,7 +193,7 @@ Run focused tests for endpoint-off behavior, parentage/concurrent-run isolation,
 failure handling, and the changed seam. Use real exported evidence to claim that
 new spans appear in Honeycomb; a unit-test tracer alone does not prove ingestion.
 For hierarchy changes, also inspect collapsed and expanded exported views using
-the [trace-design acceptance checks](https://github.com/paperclipai/paperclip/blob/e80ea98ba0bb7a4961685902d42ebe611de30303/.agents/skills/honeycomb-tracing/references/trace-design.md#verify-the-exported-waterfall).
+the [trace-design acceptance checks](https://github.com/paperclipai/paperclip/blob/e2942d186ff68f9e830c3652d5be8275fa69b2fd/.agents/skills/honeycomb-tracing/references/trace-design.md#verify-the-exported-waterfall).
 
 ## Compare and hand back useful evidence
 

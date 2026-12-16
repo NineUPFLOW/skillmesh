@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: paperclipai/paperclip
   source_path: ".agents/skills/paperclip-dev-workspace-run-verify-fix/SKILL.md"
-  source_commit: e80ea98ba0bb7a4961685902d42ebe611de30303
-  source_url: "https://github.com/paperclipai/paperclip/tree/e80ea98ba0bb7a4961685902d42ebe611de30303/.agents/skills/paperclip-dev-workspace-run-verify-fix"
+  source_commit: e2942d186ff68f9e830c3652d5be8275fa69b2fd
+  source_url: "https://github.com/paperclipai/paperclip/tree/e2942d186ff68f9e830c3652d5be8275fa69b2fd/.agents/skills/paperclip-dev-workspace-run-verify-fix"
   upstream_name: paperclip-dev-workspace-run-verify-fix
   upstream_license: MIT
   attribution: paperclipai
   tier: auto
-  synced_at: "2026-12-16T15:11:19Z"
+  synced_at: "2026-12-16T22:17:25Z"
 ---
 
 # Paperclip Dev Workspace Run / Verify / Fix

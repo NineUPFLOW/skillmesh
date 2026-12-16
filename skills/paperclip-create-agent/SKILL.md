@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: paperclipai/paperclip
   source_path: skills/paperclip-create-agent/SKILL.md
-  source_commit: e80ea98ba0bb7a4961685902d42ebe611de30303
-  source_url: "https://github.com/paperclipai/paperclip/tree/e80ea98ba0bb7a4961685902d42ebe611de30303/skills/paperclip-create-agent"
+  source_commit: e2942d186ff68f9e830c3652d5be8275fa69b2fd
+  source_url: "https://github.com/paperclipai/paperclip/tree/e2942d186ff68f9e830c3652d5be8275fa69b2fd/skills/paperclip-create-agent"
   upstream_name: paperclip-create-agent
   upstream_license: MIT
   attribution: paperclipai
   tier: auto
-  synced_at: "2026-12-16T15:11:19Z"
+  synced_at: "2026-12-16T22:17:25Z"
 ---
 
 # Paperclip Create Agent Skill
@@ -30,8 +30,9 @@ If you do not have this permission, keep the current task assigned to yourself
 and identify the missing hiring authority. A CEO or manager title does not grant
 hiring permission. Do not reassign the task or create an escalation task to bypass
 the denial. Use the applicable approval flow when available; otherwise save a
-human-input interaction on the current task with `resolverPolicy: "human_only"`
-and `continuationPolicy: "wake_assignee"`, then leave it `in_review`. Use the
+human-input interaction on the current task with `continuationPolicy: "wake_assignee"`
+(omit `resolverPolicy` for `ask_user_questions`; use `resolverPolicy: "human_only"`
+only for confirmations/reviews), then leave it `in_review`. Use the
 complete human-input payload in the `paperclip` skill; when the requesting user
 owns the decision, address it with their actual `addresseeUserId`. A human answer
 does not itself grant permission: recheck authorization before any hire.
@@ -84,9 +85,9 @@ Note naming, icon, reporting-line, and adapter conventions the company already f
 ### 4. Describe the role
 
 Use a short role paragraph for a new agent: its identity and the responsibility
-it owns. The [role examples](https://github.com/paperclipai/paperclip/blob/e80ea98ba0bb7a4961685902d42ebe611de30303/skills/paperclip-create-agent/references/agent-instruction-templates.md) are
+it owns. The [role examples](https://github.com/paperclipai/paperclip/blob/e2942d186ff68f9e830c3652d5be8275fa69b2fd/skills/paperclip-create-agent/references/agent-instruction-templates.md) are
 optional starting points; for other roles, use the
-[baseline role guide](https://github.com/paperclipai/paperclip/blob/e80ea98ba0bb7a4961685902d42ebe611de30303/skills/paperclip-create-agent/references/baseline-role-guide.md).
+[baseline role guide](https://github.com/paperclipai/paperclip/blob/e2942d186ff68f9e830c3652d5be8275fa69b2fd/skills/paperclip-create-agent/references/baseline-role-guide.md).
 
 Company-specific instructions supplied by the requester take precedence. Do not
 expand a role description into a generic operating manual. The harness supplies
@@ -162,7 +163,7 @@ curl -sS "$PAPERCLIP_API_URL/api/approvals/<approval-id>" \
 curl -sS -X POST "$PAPERCLIP_API_URL/api/approvals/<approval-id>/comments" \
   -H "Authorization: Bearer $PAPERCLIP_API_KEY" \
   -H "Content-Type: application/json" \
-  -d '{"body":"## CTO hire request submitted\n\n- Approval: [<approval-id>](https://github.com/paperclipai/paperclip/blob/e80ea98ba0bb7a4961685902d42ebe611de30303//approvals/<approval-id>)\n- Pending agent: [<agent-ref>](https://github.com/paperclipai/paperclip/blob/e80ea98ba0bb7a4961685902d42ebe611de30303//agents/<agent-url-key-or-id>)\n- Source issue: [<issue-ref>](https://github.com/paperclipai/paperclip/blob/e80ea98ba0bb7a4961685902d42ebe611de30303//issues/<issue-identifier-or-id>)\n\nUpdated prompt and adapter config per board feedback."}'
+  -d '{"body":"## CTO hire request submitted\n\n- Approval: [<approval-id>](https://github.com/paperclipai/paperclip/blob/e2942d186ff68f9e830c3652d5be8275fa69b2fd//approvals/<approval-id>)\n- Pending agent: [<agent-ref>](https://github.com/paperclipai/paperclip/blob/e2942d186ff68f9e830c3652d5be8275fa69b2fd//agents/<agent-url-key-or-id>)\n- Source issue: [<issue-ref>](https://github.com/paperclipai/paperclip/blob/e2942d186ff68f9e830c3652d5be8275fa69b2fd//issues/<issue-identifier-or-id>)\n\nUpdated prompt and adapter config per board feedback."}'
 ```
 
 If the approval already exists and needs manual linking to the issue:
