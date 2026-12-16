@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: paperclipai/paperclip
   source_path: integrations/assistant-plugins/claude/paperclip/skills/review-my-team/SKILL.md
-  source_commit: 17da836589cf1cf19073615a496debb12a0c90bb
-  source_url: "https://github.com/paperclipai/paperclip/tree/17da836589cf1cf19073615a496debb12a0c90bb/integrations/assistant-plugins/claude/paperclip/skills/review-my-team"
+  source_commit: e80ea98ba0bb7a4961685902d42ebe611de30303
+  source_url: "https://github.com/paperclipai/paperclip/tree/e80ea98ba0bb7a4961685902d42ebe611de30303/integrations/assistant-plugins/claude/paperclip/skills/review-my-team"
   upstream_name: review-my-team
   upstream_license: MIT
   attribution: paperclipai
   tier: auto
-  synced_at: "2026-12-16T08:22:52Z"
+  synced_at: "2026-12-16T15:11:19Z"
 ---
 
 Call `paperclip_connection` to identify the person and authorized company. Use that explicit company ID on every call. If the user intended a different team, reconnect to that team; selecting an agent never changes the caller's identity.

@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: paperclipai/paperclip
   source_path: integrations/assistant-plugins/claude/paperclip/skills/delegate-work/SKILL.md
-  source_commit: 17da836589cf1cf19073615a496debb12a0c90bb
-  source_url: "https://github.com/paperclipai/paperclip/tree/17da836589cf1cf19073615a496debb12a0c90bb/integrations/assistant-plugins/claude/paperclip/skills/delegate-work"
+  source_commit: e80ea98ba0bb7a4961685902d42ebe611de30303
+  source_url: "https://github.com/paperclipai/paperclip/tree/e80ea98ba0bb7a4961685902d42ebe611de30303/integrations/assistant-plugins/claude/paperclip/skills/delegate-work"
   upstream_name: delegate-work
   upstream_license: MIT
   attribution: paperclipai
   tier: auto
-  synced_at: "2026-12-16T08:22:52Z"
+  synced_at: "2026-12-16T15:11:19Z"
 ---
 
 Identify the connected person and company with `paperclip_connection`. List agents and, if relevant, projects. Select the agent suited to the requested outcome. Resolve ambiguity about team, scope or assignee with the user before creating work. Report paused or unavailable agents; do not promise they will run.
