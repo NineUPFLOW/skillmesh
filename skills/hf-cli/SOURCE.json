@@ -4,13 +4,13 @@
   "source_id": "agentic-awesome-skills",
   "source": "sickn33/agentic-awesome-skills",
   "source_path": "skills/hf-cli/SKILL.md",
-  "source_commit": "65ee05ebada115b56f09981271188e5a31868344",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/65ee05ebada115b56f09981271188e5a31868344/skills/hf-cli",
+  "source_commit": "d09d0c647a932c5200b3dc71d1b94e0c33f08b51",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/d09d0c647a932c5200b3dc71d1b94e0c33f08b51/skills/hf-cli",
   "license": "MIT",
   "attribution": "sickn33 / AAS contributors",
   "tier": "bulk",
   "upstream_name": "hf-cli",
-  "digest": "599c1275f32903e958e8bcaf751953afcd2d1e10d255beeb16aa98b2bdffb374",
+  "digest": "827ce88ffda09ce27e90e56342a35d0aac34e9ac3e75b048c6750288e5fa7819",
   "support_files": [],
-  "synced_at": "2026-12-15T23:27:40Z"
+  "synced_at": "2026-12-17T21:51:38Z"
 }

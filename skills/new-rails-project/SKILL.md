@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/new-rails-project/SKILL.md
-  source_commit: 65ee05ebada115b56f09981271188e5a31868344
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/65ee05ebada115b56f09981271188e5a31868344/skills/new-rails-project"
+  source_commit: d09d0c647a932c5200b3dc71d1b94e0c33f08b51
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/d09d0c647a932c5200b3dc71d1b94e0c33f08b51/skills/new-rails-project"
   upstream_name: new-rails-project
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-15T23:27:30Z"
+  synced_at: "2026-12-17T21:51:28Z"
 ---
 
 Generate a new Rails project named $1 in the current directory. You may reference @CLAUDE.md for general guidance, following applicable repository/host precedence; this skill cannot override higher-priority project rules.

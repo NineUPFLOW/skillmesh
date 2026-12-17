@@ -4,13 +4,13 @@
   "source_id": "agentic-awesome-skills",
   "source": "sickn33/agentic-awesome-skills",
   "source_path": "skills/azure-messaging-webpubsubservice-py/SKILL.md",
-  "source_commit": "65ee05ebada115b56f09981271188e5a31868344",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/65ee05ebada115b56f09981271188e5a31868344/skills/azure-messaging-webpubsubservice-py",
+  "source_commit": "d09d0c647a932c5200b3dc71d1b94e0c33f08b51",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/d09d0c647a932c5200b3dc71d1b94e0c33f08b51/skills/azure-messaging-webpubsubservice-py",
   "license": "MIT",
   "attribution": "sickn33 / AAS contributors",
   "tier": "bulk",
   "upstream_name": "azure-messaging-webpubsubservice-py",
-  "digest": "312ee22700afa12b80413c1aaed36019c7efc976a26ce3b19e1ea8d79f07c736",
+  "digest": "2df034987031e62ec212cb64bee8781950009403b4ecd45f7e7b0b94df83046a",
   "support_files": [],
-  "synced_at": "2026-12-15T23:27:39Z"
+  "synced_at": "2026-12-17T21:51:38Z"
 }

@@ -4,13 +4,13 @@
   "source_id": "agentic-awesome-skills",
   "source": "sickn33/agentic-awesome-skills",
   "source_path": "skills/geoparquet-metadata-validation/SKILL.md",
-  "source_commit": "65ee05ebada115b56f09981271188e5a31868344",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/65ee05ebada115b56f09981271188e5a31868344/skills/geoparquet-metadata-validation",
+  "source_commit": "d09d0c647a932c5200b3dc71d1b94e0c33f08b51",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/d09d0c647a932c5200b3dc71d1b94e0c33f08b51/skills/geoparquet-metadata-validation",
   "license": "MIT",
   "attribution": "sickn33 / AAS contributors",
   "tier": "bulk",
   "upstream_name": "geoparquet-metadata-validation",
-  "digest": "c6f6251ead9e65ab727892e8b0a3caa508b113d62afd49a4d854fc8733e79599",
+  "digest": "7a96f58b28007a44b3d935e3d4ef0e0ee264aefd6db96cb07ac99cb816830bdd",
   "support_files": [],
-  "synced_at": "2026-12-15T23:27:40Z"
+  "synced_at": "2026-12-17T21:51:38Z"
 }

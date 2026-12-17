@@ -8,13 +8,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/antigravity-workflows/SKILL.md
-  source_commit: 65ee05ebada115b56f09981271188e5a31868344
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/65ee05ebada115b56f09981271188e5a31868344/skills/antigravity-workflows"
+  source_commit: d09d0c647a932c5200b3dc71d1b94e0c33f08b51
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/d09d0c647a932c5200b3dc71d1b94e0c33f08b51/skills/antigravity-workflows"
   upstream_name: antigravity-workflows
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-15T23:27:28Z"
+  synced_at: "2026-12-17T21:51:27Z"
 ---
 
 # Antigravity Workflows
@@ -40,7 +40,7 @@ Read workflows in this order:
 
 Those paths belong to the AAS repository, not necessarily the user's project.
 When they are absent from a standalone installation, use the bundled
-[workflow cards](https://github.com/sickn33/agentic-awesome-skills/blob/65ee05ebada115b56f09981271188e5a31868344/skills/antigravity-workflows/references/workflow-cards.md). Do not invent missing files,
+[workflow cards](https://github.com/sickn33/agentic-awesome-skills/blob/d09d0c647a932c5200b3dc71d1b94e0c33f08b51/skills/antigravity-workflows/references/workflow-cards.md). Do not invent missing files,
 fetch a moving replacement silently, or create AAS documentation in the project.
 
 ## How to Run This Skill
@@ -75,7 +75,7 @@ fetch a moving replacement silently, or create AAS documentation in the project.
 - Domain-driven design request -> `design-ddd-core-domain`
 
 For a concrete selection and installer command, see the
-[reviewed-selection handoff](https://github.com/sickn33/agentic-awesome-skills/blob/65ee05ebada115b56f09981271188e5a31868344/skills/antigravity-workflows/references/workflow-cards.md#reviewed-selection-handoff).
+[reviewed-selection handoff](https://github.com/sickn33/agentic-awesome-skills/blob/d09d0c647a932c5200b3dc71d1b94e0c33f08b51/skills/antigravity-workflows/references/workflow-cards.md#reviewed-selection-handoff).
 
 ## Copy-Paste Prompts
 

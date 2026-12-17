@@ -4,13 +4,13 @@
   "source_id": "agentic-awesome-skills",
   "source": "sickn33/agentic-awesome-skills",
   "source_path": "skills/bevy-ecs/SKILL.md",
-  "source_commit": "65ee05ebada115b56f09981271188e5a31868344",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/65ee05ebada115b56f09981271188e5a31868344/skills/bevy-ecs",
+  "source_commit": "d09d0c647a932c5200b3dc71d1b94e0c33f08b51",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/d09d0c647a932c5200b3dc71d1b94e0c33f08b51/skills/bevy-ecs",
   "license": "Apache-2.0",
   "attribution": "sickn33 / AAS contributors",
   "tier": "bulk",
   "upstream_name": "bevy-ecs",
-  "digest": "f04d35116599d363ca15edf4d134b904344331f49e001468df847b0712e5931b",
+  "digest": "f5cd94f1d4a385842ce1e63a0c734a9421468e99f5a54042b7b1d44b958ae3ac",
   "support_files": [],
-  "synced_at": "2026-12-15T23:27:39Z"
+  "synced_at": "2026-12-17T21:51:38Z"
 }

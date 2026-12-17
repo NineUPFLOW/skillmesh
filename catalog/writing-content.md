@@ -2,7 +2,7 @@
 
 > Long-form writing, editing, storytelling, copy and content repurposing.
 
-[Back to the catalog](../README.md) · 115 skills
+[Back to the catalog](../README.md) · 117 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -52,6 +52,7 @@
 | [`tone-of-voice-analyzer`](../skills/tone-of-voice-analyzer/SKILL.md) | Tone of Voice Analyzer. Use when working with text and optional brand voice sample. | bulk | 64 | MIT |
 | [`gmod-addon-maker`](../skills/gmod-addon-maker/SKILL.md) | A tool for creating and managing Garry's Mod addons, including Lua scripting, content creation, and addon packaging. Use when: developing new addons, writing Lua scripts for GMod, | community | 63 | MIT |
 | [`bluebook-writing`](../skills/bluebook-writing/SKILL.md) | Write design-reading books and articles in plain language with a two-layer skeleton: a zero-terminology everyday story first, then the professional layer with formal names, mechani | bulk | 62 | MIT |
+| [`dollar-bill-texture-shader-figma`](../skills/dollar-bill-texture-shader-figma/SKILL.md) | Apply banknote-style engraving to photos with a Figma effect or WGSL. Use for fine intaglio hatching, looping guilloche and selective or full-color prints. | bulk | 62 | MIT |
 | [`renhua`](../skills/renhua/SKILL.md) | Write Chinese social posts and product copy in a real person's voice, removing AI tells. Use for 小红书, X 帖子, 日记, 朋友圈, 产品介绍, 去 AI 味, 说人话. | bulk | 62 | MIT |
 | [`seo-content`](../skills/seo-content/SKILL.md) | Content quality and E-E-A-T analysis with AI citation readiness assessment. Use when user says "content quality", "E-E-A-T", "content analysis", "readability check", "thin content" | bulk | 62 | MIT |
 | [`set-mode`](../skills/set-mode/SKILL.md) | Set the claude-mem observation mode for one project only, by writing its .claude-mem.json. Use when asked to "set mode", "change mode for this project", "use gstack mode", "Gary mo | auto | 62 | Apache-2.0 |
@@ -68,6 +69,7 @@
 | [`boost-asio-pro`](../skills/boost-asio-pro/SKILL.md) | Use when writing asynchronous C++ networking code with Boost.Asio or standalone Asio — TCP/UDP servers and clients, SSL/TLS, timers, strands, composed async ops. Covers io_context, | bulk | 59 | MIT |
 | [`crossframe-essay`](../skills/crossframe-essay/SKILL.md) | Use when explicit CrossFrame work needs a Chinese critical insight essay, commentary, concept essay, public piece, or structure-to-article draft after diagnosis. | bulk | 59 | MIT |
 | [`humanize-chinese`](../skills/humanize-chinese/SKILL.md) | Detect and rewrite AI-like Chinese text with a practical workflow for scoring, humanization, academic AIGC reduction, and style conversion. Use when the user asks to 去AI味, 降AIGC, 去 | bulk | 59 | MIT |
+| [`blender-supreme`](../skills/blender-supreme/SKILL.md) | Coordinate Blender modeling, rigging, rendering and export with bpy or Blender MCP. Route tasks to local specialists and check evaluated mesh dimensions before delivery. | bulk | 58 | MIT |
 | [`freeze`](../skills/freeze/SKILL.md) | Restrict file edits to a specific directory for the session. Use for: freeze edits to directory, lock editing scope. (gstack) | auto | 58 | MIT |
 | [`wiki-yylo`](../skills/wiki-yylo/SKILL.md) | Use YYLO Ledger wiki Records as durable project knowledge. Search before creating, classify information correctly, and make revision-safe Markdown updates without editing Ledger st | bulk | 58 | MIT |
 | [`crossframe-casebook`](../skills/crossframe-casebook/SKILL.md) | Use when CrossFrame Suite routes explicit Chinese casebook work: turning materials into reusable cases, anonymized entries, mechanisms, and retrieval indexes. | bulk | 57 | MIT |

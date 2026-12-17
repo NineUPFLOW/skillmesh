@@ -4,13 +4,13 @@
   "source_id": "paperclipai-paperclip",
   "source": "paperclipai/paperclip",
   "source_path": ".agents/skills/create-paperclip-bundled-skill/SKILL.md",
-  "source_commit": "d37934cd958f55796d2924277b88d34065b61078",
-  "source_url": "https://github.com/paperclipai/paperclip/tree/d37934cd958f55796d2924277b88d34065b61078/.agents/skills/create-paperclip-bundled-skill",
+  "source_commit": "f0e491990641558144307bf6c05f7e419fa68be7",
+  "source_url": "https://github.com/paperclipai/paperclip/tree/f0e491990641558144307bf6c05f7e419fa68be7/.agents/skills/create-paperclip-bundled-skill",
   "license": "MIT",
   "attribution": "paperclipai",
   "tier": "auto",
   "upstream_name": "create-paperclip-bundled-skill",
-  "digest": "6bb0aff5370c5919c869fd2f2777492402dee132dfc25509b6140232cd327672",
+  "digest": "5f40f55327e5bf2ef910a6f0eea9749243d87c3317e4b2401b0f2b435da994f6",
   "support_files": [],
-  "synced_at": "2026-12-17T20:43:17Z"
+  "synced_at": "2026-12-17T21:51:38Z"
 }

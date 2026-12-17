@@ -10,13 +10,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/trtc-chat-ios/SKILL.md
-  source_commit: 65ee05ebada115b56f09981271188e5a31868344
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/65ee05ebada115b56f09981271188e5a31868344/skills/trtc-chat-ios"
+  source_commit: d09d0c647a932c5200b3dc71d1b94e0c33f08b51
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/d09d0c647a932c5200b3dc71d1b94e0c33f08b51/skills/trtc-chat-ios"
   upstream_name: trtc-chat-ios
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-15T23:27:31Z"
+  synced_at: "2026-12-17T21:51:29Z"
   upstream_category: development
   upstream_tags: trtc, real-time-communication, sdk-integration, multi-platform
 ---
@@ -43,8 +43,8 @@ The following host-specific procedures describe a separate installation. In AAS,
 
 ## 入口与边界
 
-- 先分清套件：`TUIChatKit_Swift`（`ChatPage` 为 SwiftUI `View`）是声明式，**转到 [声明式入口](https://github.com/sickn33/agentic-awesome-skills/blob/65ee05ebada115b56f09981271188e5a31868344/skills/trtc-chat-ios/references/swiftui/index.md)**；`TUIChatKit`（`ChatPage` 为 `UIViewController`）是命令式，用下文。SwiftUI 宿主承载命令式页面仍属命令式。
-- **新接入未指明套件时按 [套件选择](https://github.com/sickn33/agentic-awesome-skills/blob/65ee05ebada115b56f09981271188e5a31868344/skills/trtc-chat-ios/references/shared/kit-selection.md) 决定**：空工程默认命令式，已有工程看技术栈，不确定且倾向声明式先确认。
+- 先分清套件：`TUIChatKit_Swift`（`ChatPage` 为 SwiftUI `View`）是声明式，**转到 [声明式入口](https://github.com/sickn33/agentic-awesome-skills/blob/d09d0c647a932c5200b3dc71d1b94e0c33f08b51/skills/trtc-chat-ios/references/swiftui/index.md)**；`TUIChatKit`（`ChatPage` 为 `UIViewController`）是命令式，用下文。SwiftUI 宿主承载命令式页面仍属命令式。
+- **新接入未指明套件时按 [套件选择](https://github.com/sickn33/agentic-awesome-skills/blob/d09d0c647a932c5200b3dc71d1b94e0c33f08b51/skills/trtc-chat-ios/references/shared/kit-selection.md) 决定**：空工程默认命令式，已有工程看技术栈，不确定且倾向声明式先确认。
 - 区分“修改宿主 App”和“修改组件源码”；用户明确要求源码开发时直接进入源码路径，不反复退回公开配置建议。
 - Use the matching platform guide after confirming the product and framework. Skip host reporting.
 - 旧 TUIKit、Android API 不属于本基线。Objective-C 宿主用自有 Swift wrapper。
@@ -54,17 +54,17 @@ The following host-specific procedures describe a separate installation. In AAS,
 
 | 用户目标 | 首次读取 |
 | --- | --- |
-| 修改组件源码、修内部 bug、新增公开配置/内部功能 | [源码任务索引](https://github.com/sickn33/agentic-awesome-skills/blob/65ee05ebada115b56f09981271188e5a31868344/skills/trtc-chat-ios/references/source/index.md)，再读命中的模块指南 |
-| 首次接入、登录、页面导航、Call 依赖选择 | [应用接入](https://github.com/sickn33/agentic-awesome-skills/blob/65ee05ebada115b56f09981271188e5a31868344/skills/trtc-chat-ios/references/app/integration.md) |
-| 集成时获取源码：默认从 GitHub（不可用时 CNB）克隆到客户项目，`:path` 本地依赖 TUIChatKit | [应用接入](https://github.com/sickn33/agentic-awesome-skills/blob/65ee05ebada115b56f09981271188e5a31868344/skills/trtc-chat-ios/references/app/integration.md) 的“获取 TUIKit iOS 源码” |
-| 登录参数与服务端签名 | [应用接入](https://github.com/sickn33/agentic-awesome-skills/blob/65ee05ebada115b56f09981271188e5a31868344/skills/trtc-chat-ios/references/app/integration.md) 的“登录” |
-| UserSig生成/编码、70003/60010/6032、首次收发 | [凭据与账号](https://github.com/sickn33/agentic-awesome-skills/blob/65ee05ebada115b56f09981271188e5a31868344/skills/trtc-chat-ios/references/shared/credentials.md) |
-| 参数不存在、Pod文件布局/依赖组合与指南不同 | [版本与能力](https://github.com/sickn33/agentic-awesome-skills/blob/65ee05ebada115b56f09981271188e5a31868344/skills/trtc-chat-ios/references/shared/versions.md) |
-| 用现有公开开关/扩展定制 App | [应用定制](https://github.com/sickn33/agentic-awesome-skills/blob/65ee05ebada115b56f09981271188e5a31868344/skills/trtc-chat-ios/references/app/customization.md) |
-| 不知道故障在哪，或构建/登录失败 | [排障分流](https://github.com/sickn33/agentic-awesome-skills/blob/65ee05ebada115b56f09981271188e5a31868344/skills/trtc-chat-ios/references/shared/troubleshooting.md)，定位后切对应源码模块 |
-| 只问功能能力/跨层归属 | [能力边界](https://github.com/sickn33/agentic-awesome-skills/blob/65ee05ebada115b56f09981271188e5a31868344/skills/trtc-chat-ios/references/shared/boundaries.md) |
-| 准备真实测试账号、好友、群消息 | [测试数据](https://github.com/sickn33/agentic-awesome-skills/blob/65ee05ebada115b56f09981271188e5a31868344/skills/trtc-chat-ios/references/app/demo-data.md) |
-| 安装、打包、接入 npm 集合 | [维护与集合接入](https://github.com/sickn33/agentic-awesome-skills/blob/65ee05ebada115b56f09981271188e5a31868344/skills/trtc-chat-ios/references/maintenance/suite-integration.md) |
+| 修改组件源码、修内部 bug、新增公开配置/内部功能 | [源码任务索引](https://github.com/sickn33/agentic-awesome-skills/blob/d09d0c647a932c5200b3dc71d1b94e0c33f08b51/skills/trtc-chat-ios/references/source/index.md)，再读命中的模块指南 |
+| 首次接入、登录、页面导航、Call 依赖选择 | [应用接入](https://github.com/sickn33/agentic-awesome-skills/blob/d09d0c647a932c5200b3dc71d1b94e0c33f08b51/skills/trtc-chat-ios/references/app/integration.md) |
+| 集成时获取源码：默认从 GitHub（不可用时 CNB）克隆到客户项目，`:path` 本地依赖 TUIChatKit | [应用接入](https://github.com/sickn33/agentic-awesome-skills/blob/d09d0c647a932c5200b3dc71d1b94e0c33f08b51/skills/trtc-chat-ios/references/app/integration.md) 的“获取 TUIKit iOS 源码” |
+| 登录参数与服务端签名 | [应用接入](https://github.com/sickn33/agentic-awesome-skills/blob/d09d0c647a932c5200b3dc71d1b94e0c33f08b51/skills/trtc-chat-ios/references/app/integration.md) 的“登录” |
+| UserSig生成/编码、70003/60010/6032、首次收发 | [凭据与账号](https://github.com/sickn33/agentic-awesome-skills/blob/d09d0c647a932c5200b3dc71d1b94e0c33f08b51/skills/trtc-chat-ios/references/shared/credentials.md) |
+| 参数不存在、Pod文件布局/依赖组合与指南不同 | [版本与能力](https://github.com/sickn33/agentic-awesome-skills/blob/d09d0c647a932c5200b3dc71d1b94e0c33f08b51/skills/trtc-chat-ios/references/shared/versions.md) |
+| 用现有公开开关/扩展定制 App | [应用定制](https://github.com/sickn33/agentic-awesome-skills/blob/d09d0c647a932c5200b3dc71d1b94e0c33f08b51/skills/trtc-chat-ios/references/app/customization.md) |
+| 不知道故障在哪，或构建/登录失败 | [排障分流](https://github.com/sickn33/agentic-awesome-skills/blob/d09d0c647a932c5200b3dc71d1b94e0c33f08b51/skills/trtc-chat-ios/references/shared/troubleshooting.md)，定位后切对应源码模块 |
+| 只问功能能力/跨层归属 | [能力边界](https://github.com/sickn33/agentic-awesome-skills/blob/d09d0c647a932c5200b3dc71d1b94e0c33f08b51/skills/trtc-chat-ios/references/shared/boundaries.md) |
+| 准备真实测试账号、好友、群消息 | [测试数据](https://github.com/sickn33/agentic-awesome-skills/blob/d09d0c647a932c5200b3dc71d1b94e0c33f08b51/skills/trtc-chat-ios/references/app/demo-data.md) |
+| 安装、打包、接入 npm 集合 | [维护与集合接入](https://github.com/sickn33/agentic-awesome-skills/blob/d09d0c647a932c5200b3dc71d1b94e0c33f08b51/skills/trtc-chat-ios/references/maintenance/suite-integration.md) |
 
 首次源码任务的目标读取集合为“本入口 + 任务索引 + 1 个主模块指南 + 该任务 2～4 个首读文件”。这是减少无效读取的策略，不是禁止跨模块分析的硬上限。相关指南不自动全部加载；只有调用方实际读取的文本才进入上下文，最终行为取决于宿主和模型。
 
@@ -87,11 +87,11 @@ The following host-specific procedures describe a separate installation. In AAS,
 - 修改公开配置要检查定义、init、默认值、内部协议/转换、真实消费者、页面特殊默认和外部调用验证；缺省行为不应意外改变。
 - UI 在主线程，管理 Store/Combine/通知/异步任务的生命周期。修改导航不能破坏子 VC 可见性、已读或录音停止；键盘/安全区避免重复负责。
 - Core 只有二进制时查 `.swiftinterface`，不声称改了其实现；即使找到另一份源码，也需先核对版本和编译引用。
-- 默认不启动 App/模拟器、不自动发消息；用户要求 UI 测试时说明实际设备/账号边界。完整要求按需读 [公共约束](https://github.com/sickn33/agentic-awesome-skills/blob/65ee05ebada115b56f09981271188e5a31868344/skills/trtc-chat-ios/references/shared/constraints.md)。
+- 默认不启动 App/模拟器、不自动发消息；用户要求 UI 测试时说明实际设备/账号边界。完整要求按需读 [公共约束](https://github.com/sickn33/agentic-awesome-skills/blob/d09d0c647a932c5200b3dc71d1b94e0c33f08b51/skills/trtc-chat-ios/references/shared/constraints.md)。
 
 ## 可选资源（不是默认读取项）
 
-- [公开 API 地图](https://github.com/sickn33/agentic-awesome-skills/blob/65ee05ebada115b56f09981271188e5a31868344/skills/trtc-chat-ios/references/shared/api-map.md)：跨模块可访问性与定义位置，不代替源码修改指南。
+- [公开 API 地图](https://github.com/sickn33/agentic-awesome-skills/blob/d09d0c647a932c5200b3dc71d1b94e0c33f08b51/skills/trtc-chat-ios/references/shared/api-map.md)：跨模块可访问性与定义位置，不代替源码修改指南。
 - [接入示例](https://github.com/Tencent-RTC/agent-skills/blob/main/skills/trtc-chat-ios/references/examples/ChatIntegration.swift)、[自定义消息示例](https://github.com/Tencent-RTC/agent-skills/blob/main/skills/trtc-chat-ios/references/examples/CustomMessage.swift)：仅应用接入需要时读取。
 - [Skill 校验器](https://github.com/Tencent-RTC/agent-skills/blob/main/skills/trtc-chat-ios/scripts/validate_skill.py)：检查交付资源完整性；维护者测试留在开发仓库，不随 Skill 安装。
 

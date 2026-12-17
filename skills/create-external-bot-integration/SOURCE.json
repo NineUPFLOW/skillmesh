@@ -4,13 +4,13 @@
   "source_id": "paperclipai-paperclip",
   "source": "paperclipai/paperclip",
   "source_path": ".agents/skills/create-external-bot-integration/SKILL.md",
-  "source_commit": "d37934cd958f55796d2924277b88d34065b61078",
-  "source_url": "https://github.com/paperclipai/paperclip/tree/d37934cd958f55796d2924277b88d34065b61078/.agents/skills/create-external-bot-integration",
+  "source_commit": "f0e491990641558144307bf6c05f7e419fa68be7",
+  "source_url": "https://github.com/paperclipai/paperclip/tree/f0e491990641558144307bf6c05f7e419fa68be7/.agents/skills/create-external-bot-integration",
   "license": "MIT",
   "attribution": "paperclipai",
   "tier": "auto",
   "upstream_name": "create-external-bot-integration",
-  "digest": "8fb8556c6972debcb773863efad644ed0f207fbfa19c708f098da5c4751ed96c",
+  "digest": "481a324bfaef780b7023cffbe39930947322b7a4adcde989aba16b160360efc3",
   "support_files": [],
-  "synced_at": "2026-12-17T20:43:17Z"
+  "synced_at": "2026-12-17T21:51:38Z"
 }

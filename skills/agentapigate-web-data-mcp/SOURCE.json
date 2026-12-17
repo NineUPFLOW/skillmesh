@@ -1,0 +1,16 @@
+{
+  "id": "agentapigate-web-data-mcp",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/agentapigate-web-data-mcp/SKILL.md",
+  "source_commit": "d09d0c647a932c5200b3dc71d1b94e0c33f08b51",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/d09d0c647a932c5200b3dc71d1b94e0c33f08b51/skills/agentapigate-web-data-mcp",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "agentapigate-web-data-mcp",
+  "digest": "4912d72082c5d3109b1af06b68a0b56e2f1e638d24c6b336bcdfb7058fcfb45b",
+  "support_files": [],
+  "synced_at": "2026-12-17T21:51:37Z"
+}

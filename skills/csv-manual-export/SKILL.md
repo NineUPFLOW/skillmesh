@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/csv-manual-export/SKILL.md
-  source_commit: 65ee05ebada115b56f09981271188e5a31868344
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/65ee05ebada115b56f09981271188e5a31868344/skills/csv-manual-export"
+  source_commit: d09d0c647a932c5200b3dc71d1b94e0c33f08b51
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/d09d0c647a932c5200b3dc71d1b94e0c33f08b51/skills/csv-manual-export"
   upstream_name: csv-manual-export
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-15T23:27:29Z"
+  synced_at: "2026-12-17T21:51:27Z"
   upstream_category: business
   upstream_tags: csv, export, import, template, operations, data, helper
 ---
@@ -487,7 +487,7 @@ writes text, and the user does the import.
 
 ## Common Pitfalls
 
-See the [bundled common-pitfalls reference](https://github.com/sickn33/agentic-awesome-skills/blob/65ee05ebada115b56f09981271188e5a31868344/skills/csv-manual-export/references/common-pitfalls.md) for review guidance.
+See the [bundled common-pitfalls reference](https://github.com/sickn33/agentic-awesome-skills/blob/d09d0c647a932c5200b3dc71d1b94e0c33f08b51/skills/csv-manual-export/references/common-pitfalls.md) for review guidance.
 
 ## Related Skills
 
@@ -505,4 +505,4 @@ rows unless I ask for examples, and correct quoting. Tell me which columns need 
 number or currency format on the far side. Do not add SQL, JSON or a Notion mapping.
 ```
 
-See [spreadsheet interpretation and round-trip checks](https://github.com/sickn33/agentic-awesome-skills/blob/65ee05ebada115b56f09981271188e5a31868344/skills/csv-manual-export/references/spreadsheet-round-trip.md) before exporting untrusted data.
+See [spreadsheet interpretation and round-trip checks](https://github.com/sickn33/agentic-awesome-skills/blob/d09d0c647a932c5200b3dc71d1b94e0c33f08b51/skills/csv-manual-export/references/spreadsheet-round-trip.md) before exporting untrusted data.

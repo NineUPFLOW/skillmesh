@@ -8,13 +8,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/scroll-film/SKILL.md
-  source_commit: 65ee05ebada115b56f09981271188e5a31868344
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/65ee05ebada115b56f09981271188e5a31868344/skills/scroll-film"
+  source_commit: d09d0c647a932c5200b3dc71d1b94e0c33f08b51
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/d09d0c647a932c5200b3dc71d1b94e0c33f08b51/skills/scroll-film"
   upstream_name: scroll-film
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-15T23:27:31Z"
+  synced_at: "2026-12-17T21:51:28Z"
 ---
 
 # Scroll film
@@ -48,6 +48,6 @@ Needs ffmpeg and ffprobe, Python 3.9+ and `pip install pillow numpy`. Making the
 
 ## Continue the workflow
 
-Continue with the [local guide](https://github.com/sickn33/agentic-awesome-skills/blob/65ee05ebada115b56f09981271188e5a31868344/skills/scroll-film/references/guide.md) before carrying out the remaining steps.
+Continue with the [local guide](https://github.com/sickn33/agentic-awesome-skills/blob/d09d0c647a932c5200b3dc71d1b94e0c33f08b51/skills/scroll-film/references/guide.md) before carrying out the remaining steps.
 
 Build · Phones · Loading

@@ -8,13 +8,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/3d-science-shorts/SKILL.md
-  source_commit: 65ee05ebada115b56f09981271188e5a31868344
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/65ee05ebada115b56f09981271188e5a31868344/skills/3d-science-shorts"
+  source_commit: d09d0c647a932c5200b3dc71d1b94e0c33f08b51
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/d09d0c647a932c5200b3dc71d1b94e0c33f08b51/skills/3d-science-shorts"
   upstream_name: 3d-science-shorts
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-15T23:27:28Z"
+  synced_at: "2026-12-17T21:51:27Z"
 ---
 
 # 3D Science Shorts
@@ -27,17 +27,17 @@ Use this for a short vertical explainer where timing, narration and a visible ph
 
 Ask for a shot plan comparing two pipes exposed to lava, or a local storyboard of a turtle swimming. Use the supplied examples as starting points and verify the claims before delivery.
 
-Start with the change the viewer should be able to see. In the [harbour story](https://github.com/sickn33/agentic-awesome-skills/blob/65ee05ebada115b56f09981271188e5a31868344/skills/3d-science-shorts/examples/harbour/plan.json), an empty pipe collapses on hot rock. A water-filled pipe keeps its shape. Use the same angle and scale for the pair so the audience can tell what made the difference.
+Start with the change the viewer should be able to see. In the [harbour story](https://github.com/sickn33/agentic-awesome-skills/blob/d09d0c647a932c5200b3dc71d1b94e0c33f08b51/skills/3d-science-shorts/examples/harbour/plan.json), an empty pipe collapses on hot rock. A water-filled pipe keeps its shape. Use the same angle and scale for the pair so the audience can tell what made the difference.
 
 Living stills give the film a moving picture-book look. The free pass can lift steam, roll waves and move lava. It cannot turn a head or make a machine lift a pipe. For subject action, supply a clip of the action or use the optional image-to-video step. Price each paid clip before ordering.
 
-**Choose a route first.** For illustrated stills, follow the steps below. The default prints prompts for an image app the reader chooses. It needs no image API key. Use [the local 3D workflow](https://github.com/sickn33/agentic-awesome-skills/blob/65ee05ebada115b56f09981271188e5a31868344/skills/3d-science-shorts/reference/procedural.md) for a video made entirely from scene code and local speech. That route uses `story.json`. The two routes have different build files, so give each a fresh project folder.
+**Choose a route first.** For illustrated stills, follow the steps below. The default prints prompts for an image app the reader chooses. It needs no image API key. Use [the local 3D workflow](https://github.com/sickn33/agentic-awesome-skills/blob/d09d0c647a932c5200b3dc71d1b94e0c33f08b51/skills/3d-science-shorts/reference/procedural.md) for a video made entirely from scene code and local speech. That route uses `story.json`. The two routes have different build files, so give each a fresh project folder.
 
 ## Prepare a project
 
 Run commands from this skill's directory with Python 3.11 in a project virtual environment. Replace `PROJECT` with a quoted path to a fresh folder outside this skill. Keep earlier versions and raw media. Run `python scripts/setup.py --stills --alive` for living stills. Omit `--alive` if you only need camera moves or supplied clips. If dependencies are missing, explain the free Python packages, Kokoro files and English word timer. Living stills use OpenCV and can reuse an existing `cv2` installation. With permission, run the same setup command with `--install` and repeat the check for `READY`.
 
-For the harbour clip example, copy the [plan](https://github.com/sickn33/agentic-awesome-skills/blob/65ee05ebada115b56f09981271188e5a31868344/skills/3d-science-shorts/examples/harbour/plan.json) and [sources](https://github.com/sickn33/agentic-awesome-skills/blob/65ee05ebada115b56f09981271188e5a31868344/skills/3d-science-shorts/examples/harbour/sources.md) into the project. Save the [clip narration](https://github.com/sickn33/agentic-awesome-skills/blob/65ee05ebada115b56f09981271188e5a31868344/skills/3d-science-shorts/examples/harbour/clip-script.txt) as `script.txt`. Name clips by position, starting with `clips/s01.mp4` for the hose strike. Set `clip_start` in seconds to select consecutive frames from a longer clip. Check the credit cost before generating any optional clips.
+For the harbour clip example, copy the [plan](https://github.com/sickn33/agentic-awesome-skills/blob/d09d0c647a932c5200b3dc71d1b94e0c33f08b51/skills/3d-science-shorts/examples/harbour/plan.json) and [sources](https://github.com/sickn33/agentic-awesome-skills/blob/d09d0c647a932c5200b3dc71d1b94e0c33f08b51/skills/3d-science-shorts/examples/harbour/sources.md) into the project. Save the [clip narration](https://github.com/sickn33/agentic-awesome-skills/blob/d09d0c647a932c5200b3dc71d1b94e0c33f08b51/skills/3d-science-shorts/examples/harbour/clip-script.txt) as `script.txt`. Name clips by position, starting with `clips/s01.mp4` for the hose strike. Set `clip_start` in seconds to select consecutive frames from a longer clip. Check the credit cost before generating any optional clips.
 
 ## 1. Write the script
 
@@ -58,7 +58,7 @@ Run `python scripts/voice_plan.py PROJECT`. Review estimated word starts and the
 
 ## 3. Plan the images
 
-Follow the [plan and crop guide](https://github.com/sickn33/agentic-awesome-skills/blob/65ee05ebada115b56f09981271188e5a31868344/skills/3d-science-shorts/reference/plan.md). Write one style line ending in `no text, letters, numbers, logos`, a cutaway description and a dictionary of recurring people, places and props. Give each a stable ID. Mark one person with "hero": true alongside their description in the cast entry. Show that person in the first shot, working in the middle and seeing the outcome at the end. Repeat the same physical description across views. Keep characters original, clothing and props unbranded, and anatomy schematic.
+Follow the [plan and crop guide](https://github.com/sickn33/agentic-awesome-skills/blob/d09d0c647a932c5200b3dc71d1b94e0c33f08b51/skills/3d-science-shorts/reference/plan.md). Write one style line ending in `no text, letters, numbers, logos`, a cutaway description and a dictionary of recurring people, places and props. Give each a stable ID. Mark one person with "hero": true alongside their description in the cast entry. Show that person in the first shot, working in the middle and seeing the outcome at the end. Repeat the same physical description across views. Keep characters original, clothing and props unbranded, and anatomy schematic.
 
 In each shot, put the exact spoken words in `say`, describe the new camera angle and positions in `image`, and write a physical action for an optional clip in `motion`. Use a place reference only when that setting is visible. Slice open the scene in place for a cutaway. Keep the same machine crop whenever it reappears. List the visible IDs in `cast` once each and set `cutaway` to true or false. Specify who stands where, which hand touches the prop, where the light comes from and how the background gives scale. Keep faces and the important action away from the caption area around 69% of the image height.
 
@@ -80,7 +80,7 @@ Open every crop. Reject fragments of adjacent people, a second object or a sheet
 
 Run `python scripts/stills.py PROJECT` for the numbered prompts, separate crop lists and destinations. Start each as a NEW shot. Carry over appearance from the crops and let the shot description determine the framing. Attach only the files in the matching `refs_for/sNN.txt`. Save clean 1080 by 1920 PNGs starting at `shots/s01.png`. Keep lettering, labels and captions out of the pictures.
 
-Default to manual generation. The [stills guide](https://github.com/sickn33/agentic-awesome-skills/blob/65ee05ebada115b56f09981271188e5a31868344/skills/3d-science-shorts/reference/stills.md) explains fitting files and the optional paid providers. For a paid request, quote the cost and identify the files that would leave the machine. Only the reader can approve it interactively. Keep credentials out of prompts and project files.
+Default to manual generation. The [stills guide](https://github.com/sickn33/agentic-awesome-skills/blob/d09d0c647a932c5200b3dc71d1b94e0c33f08b51/skills/3d-science-shorts/reference/stills.md) explains fitting files and the optional paid providers. For a paid request, quote the cost and identify the files that would leave the machine. Only the reader can approve it interactively. Keep credentials out of prompts and project files.
 
 ## 6. Check the pictures together
 
@@ -88,7 +88,7 @@ Run `python scripts/stills.py PROJECT check`. Review the newest sheet in `build/
 
 ## 7. Make living stills locally
 
-Open each finished PNG. Follow [living stills](https://github.com/sickn33/agentic-awesome-skills/blob/65ee05ebada115b56f09981271188e5a31868344/skills/3d-science-shorts/reference/alive.md) to add an `alive` object to each shot that needs a local effect. Box only the pixels that should move. For the harbour opening, follow the jet from the brass nozzle to the rock. Keep the gloves and helmet outside the spray mask. Measure the boxes on the actual artwork.
+Open each finished PNG. Follow [living stills](https://github.com/sickn33/agentic-awesome-skills/blob/d09d0c647a932c5200b3dc71d1b94e0c33f08b51/skills/3d-science-shorts/reference/alive.md) to add an `alive` object to each shot that needs a local effect. Box only the pixels that should move. For the harbour opening, follow the jet from the brass nozzle to the rock. Keep the gloves and helmet outside the spray mask. Measure the boxes on the actual artwork.
 
 ```sh
 python scripts/alive.py PROJECT --masks
@@ -100,11 +100,11 @@ Check the mask previews in `build/masks/` before running the second command. Rep
 
 ## 8. Edit and deliver
 
-On each finished image, mark faces, bodies and the key action with `avoid` rectangles. Existing `faces` boxes also work. Check the example boxes against the actual pictures and adjust them. For a changing measurement, put a [counter](https://github.com/sickn33/agentic-awesome-skills/blob/65ee05ebada115b56f09981271188e5a31868344/skills/3d-science-shorts/reference/edit.md#animate-a-measured-value) in the `overlays` list for that shot. Use sourced values and leave the upper third clear. To reach a value as the narrator says it, set `word` on the counter. Check that the number holds long enough to read after the word.
+On each finished image, mark faces, bodies and the key action with `avoid` rectangles. Existing `faces` boxes also work. Check the example boxes against the actual pictures and adjust them. For a changing measurement, put a [counter](https://github.com/sickn33/agentic-awesome-skills/blob/d09d0c647a932c5200b3dc71d1b94e0c33f08b51/skills/3d-science-shorts/reference/edit.md#animate-a-measured-value) in the `overlays` list for that shot. Use sourced values and leave the upper third clear. To reach a value as the narrator says it, set `word` on the counter. Check that the number holds long enough to read after the word.
 
-Run `python scripts/edit.py PROJECT`. See [editing and captions](https://github.com/sickn33/agentic-awesome-skills/blob/65ee05ebada115b56f09981271188e5a31868344/skills/3d-science-shorts/reference/edit.md) for clip and framing controls. The editor times each shot to its words, applies camera motion to stills and uses matching local `clips/sNN.mp4` files when available. Use `--stills-only` to ignore the clips. If the reader wants to animate shots elsewhere, give them the individual `motion` lines. Quote any paid service and wait for permission before submitting material.
+Run `python scripts/edit.py PROJECT`. See [editing and captions](https://github.com/sickn33/agentic-awesome-skills/blob/d09d0c647a932c5200b3dc71d1b94e0c33f08b51/skills/3d-science-shorts/reference/edit.md) for clip and framing controls. The editor times each shot to its words, applies camera motion to stills and uses matching local `clips/sNN.mp4` files when available. Use `--stills-only` to ignore the clips. If the reader wants to animate shots elsewhere, give them the individual `motion` lines. Quote any paid service and wait for permission before submitting material.
 
-Keep the narration alone by default. If the reader supplies a short whoosh and requests it, add `--fx FILE` to the edit command. See [cut sounds](https://github.com/sickn33/agentic-awesome-skills/blob/65ee05ebada115b56f09981271188e5a31868344/skills/3d-science-shorts/reference/edit.md#add-your-own-whoosh-at-cuts) for timing and levels.
+Keep the narration alone by default. If the reader supplies a short whoosh and requests it, add `--fx FILE` to the edit command. See [cut sounds](https://github.com/sickn33/agentic-awesome-skills/blob/d09d0c647a932c5200b3dc71d1b94e0c33f08b51/skills/3d-science-shorts/reference/edit.md#add-your-own-whoosh-at-cuts) for timing and levels.
 
 Check every cut, whip and long-shot punch at full size. Review the short white captions with shadow, especially first and last words, phrase breaks and faces. Keep the captions at a consistent lower-middle height. With whip cuts, check that captions and counters clear the blurred frames. Use `--cuts hard` for a clean cut, especially if a counter must land on a word right at the cut. Check labels, units and the first and last values against the sources. Check the exported soundtrack loudness and true peak. Deliver the MP4, cover, contact sheet, plan, exact script and source notes. Report any unverified details. Leave publication to the reader.
 
@@ -114,6 +114,6 @@ English timing estimates need a listening pass. Treat the geometry as illustrati
 
 ## Provenance
 
-Adapted from the MIT-licensed TheOardley kit, archive SHA-256 `db62dae793dfbd6f3d8e226fc71198a6d257d1e9b9f000107c9652be4db60e31`. See [LICENSE](LICENSE) and [Three.js notices](https://github.com/sickn33/agentic-awesome-skills/blob/65ee05ebada115b56f09981271188e5a31868344/skills/3d-science-shorts/renderer/vendor/LICENSE).
+Adapted from the MIT-licensed TheOardley kit, archive SHA-256 `db62dae793dfbd6f3d8e226fc71198a6d257d1e9b9f000107c9652be4db60e31`. See [LICENSE](LICENSE) and [Three.js notices](https://github.com/sickn33/agentic-awesome-skills/blob/d09d0c647a932c5200b3dc71d1b94e0c33f08b51/skills/3d-science-shorts/renderer/vendor/LICENSE).
 
 The renderer uses local MIT builds from the three npm package. The r160 module uses the compact distribution to fit the review limit. Both r128 and r160 draw UUID words from Web Crypto. The renderer needs a current browser with `crypto.getRandomValues`. All other library code is unchanged.

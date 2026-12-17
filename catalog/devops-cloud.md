@@ -2,7 +2,7 @@
 
 > CI/CD, containers, Kubernetes, Terraform, observability and incident response.
 
-[Back to the catalog](../README.md) · 342 skills
+[Back to the catalog](../README.md) · 344 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -51,8 +51,10 @@
 | [`cf-crawl`](../skills/cf-crawl/SKILL.md) | Crawl entire websites using Cloudflare Browser Rendering /crawl API. Initiates async crawl jobs, polls for completion, and saves results as markdown files. Useful for ingesting doc | community | 70 | MIT |
 | [`cloudflare-workers`](../skills/cloudflare-workers/SKILL.md) | Build and deploy edge functions with Cloudflare Workers and Wrangler. Use for APIs, cron jobs, and edge middleware. | bulk | 70 | MIT |
 | [`convex-backend`](../skills/convex-backend/SKILL.md) | Build reactive backends with Convex functions, schema validation, auth integration, and deployment workflows. Use when building real-time apps with type-safe server functions and a | bulk | 70 | MIT |
+| [`dora-metrics`](../skills/dora-metrics/SKILL.md) | Compute a repo's five DORA metrics from git history and real deploy records, rate them against DORA 2024 levels, and explain each change failure. Use for delivery metrics questions | bulk | 70 | MIT |
 | [`firebase-app-platform`](../skills/firebase-app-platform/SKILL.md) | Build and operate apps on Firebase using Auth, Firestore, Cloud Functions, and Hosting. Use when building mobile/web backends with managed services, real-time data sync, or serverl | bulk | 70 | MIT |
 | [`mlops-mlflow`](../skills/mlops-mlflow/SKILL.md) | Track ML experiments, manage model registry with versioning, deploy models to production, and reproduce experiments with MLflow - framework-agnostic ML lifecycle platform | community | 70 | MIT |
+| [`rds-pg14-audit`](../skills/rds-pg14-audit/SKILL.md) | Estimate AWS RDS PostgreSQL 11-14 Extended Support surcharges from Terraform, CDK, CloudFormation or instance JSON. Use when asked what staying on RDS PostgreSQL 14 will cost. | bulk | 70 | MIT |
 | [`terraform-aws`](../skills/terraform-aws/SKILL.md) | Provision AWS infrastructure with Terraform. Create modules, manage state, and implement IaC best practices. Use when deploying AWS resources declaratively. | bulk | 70 | MIT |
 | [`github-stale-ci-pr-closer`](../skills/github-stale-ci-pr-closer/SKILL.md) | Warn and close abandoned pull requests whose required CI remains failing. | core | 69 | MIT |
 | [`incident-reporting-navigator`](../skills/incident-reporting-navigator/SKILL.md) | Use when a security incident, data breach, or actively exploited vulnerability raises the question "who must we notify, where, and by when?" Screens one incident across the EU repo | community | 69 | CC-BY-4.0 |

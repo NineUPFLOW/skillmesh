@@ -4,13 +4,13 @@
   "source_id": "paperclipai-paperclip",
   "source": "paperclipai/paperclip",
   "source_path": "skills/paperclip-proactive-automation/SKILL.md",
-  "source_commit": "d37934cd958f55796d2924277b88d34065b61078",
-  "source_url": "https://github.com/paperclipai/paperclip/tree/d37934cd958f55796d2924277b88d34065b61078/skills/paperclip-proactive-automation",
+  "source_commit": "f0e491990641558144307bf6c05f7e419fa68be7",
+  "source_url": "https://github.com/paperclipai/paperclip/tree/f0e491990641558144307bf6c05f7e419fa68be7/skills/paperclip-proactive-automation",
   "license": "MIT",
   "attribution": "paperclipai",
   "tier": "auto",
   "upstream_name": "paperclip-proactive-automation",
-  "digest": "6216bfced286bcb4a9f48a620f56d331b71e18153c95bb59c7f983cba1a7d50b",
+  "digest": "435717d5af4e700e72e4d4ca1e661c46177f2aaf2d331d885d1265a4a1903741",
   "support_files": [],
-  "synced_at": "2026-12-17T20:43:17Z"
+  "synced_at": "2026-12-17T21:51:39Z"
 }

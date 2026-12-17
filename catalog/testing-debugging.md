@@ -2,7 +2,7 @@
 
 > Unit, integration and e2e tests, TDD, flaky tests, debugging and profiling.
 
-[Back to the catalog](../README.md) · 167 skills
+[Back to the catalog](../README.md) · 170 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -87,10 +87,13 @@
 | [`ai-prompt-regression-testing`](../skills/ai-prompt-regression-testing/SKILL.md) | Use when comparing prompt changes against a fixed evaluation set: record actual model settings, required checks, missing results, judge limitations and case-level regression eviden | bulk | 58 | MIT |
 | [`e2e`](../skills/e2e/SKILL.md) | Write, run and debug e2e tests for web and iOS/Android apps that mix plain-language agent steps with exact assertions, replaying cached agent steps without model calls. | bulk | 58 | Apache-2.0 |
 | [`mock-hunter`](../skills/mock-hunter/SKILL.md) | Audit a live web page in five phases (catalog, click, trace, classify, report) to identify mock data, hardcoded values, LLM-generated metrics, and broken endpoints. Outputs a markd | bulk | 58 | MIT |
+| [`testmu-embody`](../skills/testmu-embody/SKILL.md) | Lease a real iPhone, Android phone, iOS Simulator, Android emulator, macOS VM or Linux desktop through the TestMu Embody MCP server to run, debug and check apps. | bulk | 58 | Apache-2.0 |
 | [`csharp-pro`](../skills/csharp-pro/SKILL.md) | Write modern C# code with advanced features like records, pattern matching, and async/await. Optimizes .NET applications, implements enterprise patterns, and ensures comprehensive | community | 57 | MIT |
 | [`test-detect`](../skills/test-detect/SKILL.md) | Auto-detect testing framework and run relevant tests. Identifies Jest, Vitest, Playwright, Cypress, pytest, Go test, and others. Can run all tests, specific file tests, or generate | community | 57 | MIT |
+| [`inspect-ai-regression-check`](../skills/inspect-ai-regression-check/SKILL.md) | Compare two saved Inspect AI evaluation logs against a planned roster. Find regressions hidden by unchanged accuracy, account for missing scores and optionally make a replay for re | bulk | 56 | MIT |
 | [`mobilebox-cloud-phones`](../skills/mobilebox-cloud-phones/SKILL.md) | Drive a Mobilebox cloud Android phone or iOS simulator over MCP or REST: create it, read the screen, tap and type, install an app, then delete it. Needs a Mobilebox account. | bulk | 56 | MIT |
 | [`the-honoured-one`](../skills/the-honoured-one/SKILL.md) | Forces the AI to fully load context and read relevant files before performing complex, multi-file tasks, architectural changes, or debugging. Prevents acting on assumptions. | bulk | 56 | MIT |
+| [`visual-diff-gate-lite`](../skills/visual-diff-gate-lite/SKILL.md) | Verify a visual claim (screen, page, render, image) against a real reference capture across eight defect classes before reporting it matching, correct, or fixed. MATCH, DEFECT, or | bulk | 56 | MIT |
 | [`azure-microsoft-playwright-testing-ts`](../skills/azure-microsoft-playwright-testing-ts/SKILL.md) | Run Playwright tests at scale with cloud-hosted browsers and integrated Azure portal reporting. | bulk | 55 | MIT |
 | [`azure-resource-manager-playwright-dotnet`](../skills/azure-resource-manager-playwright-dotnet/SKILL.md) | Azure Resource Manager SDK for Microsoft Playwright Testing in .NET. | bulk | 55 | MIT |
 | [`bash-scripting`](../skills/bash-scripting/SKILL.md) | Bash scripting workflow for creating production-ready shell scripts with defensive patterns, error handling, and testing. | bulk | 55 | MIT |

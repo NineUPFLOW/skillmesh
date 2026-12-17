@@ -2,7 +2,7 @@
 
 > Image generation, editing, video production, animation and audio.
 
-[Back to the catalog](../README.md) · 270 skills
+[Back to the catalog](../README.md) · 275 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -69,6 +69,7 @@
 | [`ai-photo-restyler`](../skills/ai-photo-restyler/SKILL.md) | Install and use the official Photo to Anime package, pinned by digest, for paid hosted work on the Beatra service. | bulk | 60 | MIT-0 |
 | [`ai-podcast-voiceover`](../skills/ai-podcast-voiceover/SKILL.md) | Install and use the official AI Podcast Voiceover package, pinned by digest, for paid hosted work on the Beatra service. | bulk | 60 | MIT-0 |
 | [`ai-storyboard-generator`](../skills/ai-storyboard-generator/SKILL.md) | Install and use the official AI Storyboard Generator package, pinned by digest, for paid hosted work on the Beatra service. | bulk | 60 | MIT-0 |
+| [`astra-video-rough-cut-budget-guard`](../skills/astra-video-rough-cut-budget-guard/SKILL.md) | Pre-chunk long raw videos locally with FFmpeg/FFprobe (or the zero-dependency MIT astra-video-guard CLI) to stay under GPT-6.3 Astra's 272K input-token pricing cliff, produce bound | bulk | 60 | MIT |
 | [`beatra`](../skills/beatra/SKILL.md) | Install and use the official AI Media Generator package, pinned by digest, for paid hosted work on the Beatra service. | bulk | 60 | MIT-0 |
 | [`beatra-ai-video-studio`](../skills/beatra-ai-video-studio/SKILL.md) | Install and use the official Beatra AI Video Studio package, pinned by digest, for paid text-to-video, image-to-video, and video edit or extend jobs on the hosted Beatra service. | bulk | 60 | MIT-0 |
 | [`ecommerce-listing-image-set`](../skills/ecommerce-listing-image-set/SKILL.md) | Install and use the official Ecommerce Product Images package, pinned by digest, for paid hosted work on the Beatra service. | bulk | 60 | MIT-0 |
@@ -82,10 +83,13 @@
 | [`muapi-media`](../skills/muapi-media/SKILL.md) | Generate images and videos with MuAPI's schema-driven asynchronous media API while protecting keys, polling, and output downloads. | bulk | 60 | MIT |
 | [`music-generation-studio`](../skills/music-generation-studio/SKILL.md) | Install and use the official AI Music Generator package, pinned by digest, for paid hosted work on the Beatra service. | bulk | 60 | MIT-0 |
 | [`photo-slideshow`](../skills/photo-slideshow/SKILL.md) | Use for photo slideshow requests such as “make a photo slideshow”, “turn photos into a video”. | bulk | 60 | MIT |
+| [`podcast-splitscreen-916-reframe`](../skills/podcast-splitscreen-916-reframe/SKILL.md) | Convert 16:9 two-speaker podcasts into 1080x1920 (9:16) stacked split-screen Shorts locally via FFmpeg with distortion-free 1080x960 halves, 1-frame alignment proof, -14 LUFS loudn | bulk | 60 | MIT |
 | [`poster-design-studio`](../skills/poster-design-studio/SKILL.md) | Install and use the official AI Poster Maker package, pinned by digest, for paid hosted work on the Beatra service. | bulk | 60 | MIT-0 |
 | [`product-photo-studio`](../skills/product-photo-studio/SKILL.md) | Install and use the official AI Product Photography package, pinned by digest, for paid hosted work on the Beatra service. | bulk | 60 | MIT-0 |
 | [`pronounce-word`](../skills/pronounce-word/SKILL.md) | Speak an English word or developer term aloud via the say-it CLI, using a community pronunciation dictionary so names like kubectl, GIF or Pydantic come out the way engineers actua | bulk | 60 | MIT |
 | [`remotion-create`](../skills/remotion-create/SKILL.md) | Create a new Remotion video | bulk | 60 | MIT |
+| [`runware-media`](../skills/runware-media/SKILL.md) | Generate images, videos, audio and 3D through the Runware API: read the model's public schema and price, estimate the price, get approval, submit once as an async task, poll and do | bulk | 60 | MIT |
+| [`scenepond-media`](../skills/scenepond-media/SKILL.md) | Generate voiced AI videos (Seedance 2.5, HappyWan 45s lip-sync) and 4K images through Scenepond's asynchronous tasks API with live schema checks and idempotent polling. | bulk | 60 | MIT |
 | [`suno-lyrics-to-song`](../skills/suno-lyrics-to-song/SKILL.md) | Install and use the official Lyrics to Song package, pinned by digest, for paid hosted work on the Beatra service. | bulk | 60 | MIT-0 |
 | [`talking-avatar-video`](../skills/talking-avatar-video/SKILL.md) | Install and use the official Talking Avatar Video package, pinned by digest, for paid hosted work on the Beatra service. | bulk | 60 | MIT-0 |
 | [`video-annotator`](../skills/video-annotator/SKILL.md) | Local frame-accurate video review workbench over stdio MCP (pinned by commit): draw boxes, target moves, arrows, or ranges, verify v1 vs v2 pixel diffs, run FFmpeg QC, and export E | bulk | 60 | MIT |
@@ -151,6 +155,7 @@
 | [`youtube-notetaker`](../skills/youtube-notetaker/SKILL.md) | Turn YouTube talks into local study notes with slides, transcripts, editable annotations, and a markdown-backed viewer. | bulk | 55 | MIT |
 | [`ai-video-pricing`](../skills/ai-video-pricing/SKILL.md) | Query live AI video model pricing, direct API floors, and 1x-3x retry-adjusted cost-per-clip budgets using AIVideoWatch MCP or REST API. | bulk | 54 | CC-BY-4.0 |
 | [`cutline-drops`](../skills/cutline-drops/SKILL.md) | Check public short-video metrics, flag unusual engagement and estimate clipping payouts with Cutline MCP. Paid x402 verification requires explicit approval. | bulk | 54 | MIT |
+| [`magic-hour-image-to-video`](../skills/magic-hour-image-to-video/SKILL.md) | Animate a still frame into video with Magic Hour MCP or API: inspect the start frame first, direct subject and camera motion, and verify the rendered clip. | bulk | 54 | MIT |
 | [`openshorts-local-clip-pipeline`](../skills/openshorts-local-clip-pipeline/SKILL.md) | Deploy and operate mutonby/openshorts (MIT) locally via Docker Compose for watermark-free long-to-short 9:16 video clipping, active face-tracking or split-screen podcast framing, a | bulk | 54 | MIT |
 | [`threejs-animation`](../skills/threejs-animation/SKILL.md) | Three.js animation - keyframe animation, skeletal animation, morph targets, animation mixing. Use when animating objects, playing GLTF animations, creating procedural motion, or bl | bulk | 54 | MIT |
 | [`video-template-frame-bold-poster`](../skills/video-template-frame-bold-poster/SKILL.md) | Use this plugin when the user wants a "Bold Poster Frame" HyperFrames motion video — A 1970s European editorial poster in motion — a red rule draws across, a giant tilted figure dr | auto | 54 | Apache-2.0 |

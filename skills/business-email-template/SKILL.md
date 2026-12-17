@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/business-email-template/SKILL.md
-  source_commit: 65ee05ebada115b56f09981271188e5a31868344
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/65ee05ebada115b56f09981271188e5a31868344/skills/business-email-template"
+  source_commit: d09d0c647a932c5200b3dc71d1b94e0c33f08b51
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/d09d0c647a932c5200b3dc71d1b94e0c33f08b51/skills/business-email-template"
   upstream_name: business-email-template
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-15T23:27:29Z"
+  synced_at: "2026-12-17T21:51:27Z"
   upstream_category: business
   upstream_tags: sme, email, templates, spf, dkim, dmarc, deliverability, spam, accessibility, plain-text, mjml, csv
 ---
@@ -457,7 +457,7 @@ last month our invoice emails started going to spam.
 
 ## Common Pitfalls
 
-See the [bundled common-pitfalls reference](https://github.com/sickn33/agentic-awesome-skills/blob/65ee05ebada115b56f09981271188e5a31868344/skills/business-email-template/references/common-pitfalls.md) for review and troubleshooting guidance.
+See the [bundled common-pitfalls reference](https://github.com/sickn33/agentic-awesome-skills/blob/d09d0c647a932c5200b3dc71d1b94e0c33f08b51/skills/business-email-template/references/common-pitfalls.md) for review and troubleshooting guidance.
 
 ## Related Skills
 

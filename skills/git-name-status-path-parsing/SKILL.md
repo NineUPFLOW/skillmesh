@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/git-name-status-path-parsing/SKILL.md
-  source_commit: 65ee05ebada115b56f09981271188e5a31868344
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/65ee05ebada115b56f09981271188e5a31868344/skills/git-name-status-path-parsing"
+  source_commit: d09d0c647a932c5200b3dc71d1b94e0c33f08b51
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/d09d0c647a932c5200b3dc71d1b94e0c33f08b51/skills/git-name-status-path-parsing"
   upstream_name: git-name-status-path-parsing
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-15T23:27:30Z"
+  synced_at: "2026-12-17T21:51:28Z"
   upstream_category: development
   upstream_tags: git, tooling, ci, testing
 ---
@@ -54,7 +54,7 @@ Use fixture pairs with spaces or Unicode, a cross-directory rename, at least one
 
 ## Examples
 
-A synthetic commit moves `library/old name.txt` to `reports/résumé 2026.txt`. Routing only the destination misses the library owner. The [worked Git fixture](https://github.com/sickn33/agentic-awesome-skills/blob/65ee05ebada115b56f09981271188e5a31868344/skills/git-name-status-path-parsing/references/verify-name-status-paths.md) uses real Git output and checks both endpoint paths.
+A synthetic commit moves `library/old name.txt` to `reports/résumé 2026.txt`. Routing only the destination misses the library owner. The [worked Git fixture](https://github.com/sickn33/agentic-awesome-skills/blob/d09d0c647a932c5200b3dc71d1b94e0c33f08b51/skills/git-name-status-path-parsing/references/verify-name-status-paths.md) uses real Git output and checks both endpoint paths.
 
 ## Limitations
 

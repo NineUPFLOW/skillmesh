@@ -8,13 +8,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/remotion-video/SKILL.md
-  source_commit: 65ee05ebada115b56f09981271188e5a31868344
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/65ee05ebada115b56f09981271188e5a31868344/skills/remotion-video"
+  source_commit: d09d0c647a932c5200b3dc71d1b94e0c33f08b51
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/d09d0c647a932c5200b3dc71d1b94e0c33f08b51/skills/remotion-video"
   upstream_name: remotion-video
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-15T23:27:31Z"
+  synced_at: "2026-12-17T21:51:28Z"
 ---
 
 # Remotion (Programmatic Video)
@@ -51,6 +51,6 @@ Two films made from one-line prompts, for scale:
 
 ## Continue the workflow
 
-Continue with the [local guide](https://github.com/sickn33/agentic-awesome-skills/blob/65ee05ebada115b56f09981271188e5a31868344/skills/remotion-video/references/guide.md) before carrying out the remaining steps.
+Continue with the [local guide](https://github.com/sickn33/agentic-awesome-skills/blob/d09d0c647a932c5200b3dc71d1b94e0c33f08b51/skills/remotion-video/references/guide.md) before carrying out the remaining steps.
 
 Core techniques · Deliver & verify (rendered stills → MP4) · Quick reference

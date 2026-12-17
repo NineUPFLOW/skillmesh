@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/sqlite-versioned-write-conflicts/SKILL.md
-  source_commit: 65ee05ebada115b56f09981271188e5a31868344
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/65ee05ebada115b56f09981271188e5a31868344/skills/sqlite-versioned-write-conflicts"
+  source_commit: d09d0c647a932c5200b3dc71d1b94e0c33f08b51
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/d09d0c647a932c5200b3dc71d1b94e0c33f08b51/skills/sqlite-versioned-write-conflicts"
   upstream_name: sqlite-versioned-write-conflicts
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-15T23:27:31Z"
+  synced_at: "2026-12-17T21:51:29Z"
   upstream_category: development
   upstream_tags: sqlite, concurrency, versioning, data-integrity, optimistic-locking
 ---
@@ -58,7 +58,7 @@ Make a stale edit observable by including the expected version in the database u
 
 ## Example
 
-[Detect a stale update across two SQLite connections](https://github.com/sickn33/agentic-awesome-skills/blob/65ee05ebada115b56f09981271188e5a31868344/skills/sqlite-versioned-write-conflicts/references/compare-two-versioned-edits.md) verifies the original overwrite, the conflict response, a safe recomputation for a simple additive operation, and a stale edit after deletion and reinsertion.
+[Detect a stale update across two SQLite connections](https://github.com/sickn33/agentic-awesome-skills/blob/d09d0c647a932c5200b3dc71d1b94e0c33f08b51/skills/sqlite-versioned-write-conflicts/references/compare-two-versioned-edits.md) verifies the original overwrite, the conflict response, a safe recomputation for a simple additive operation, and a stale edit after deletion and reinsertion.
 
 ## Limitations
 

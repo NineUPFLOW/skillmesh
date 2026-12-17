@@ -8,13 +8,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/svg-animation/SKILL.md
-  source_commit: 65ee05ebada115b56f09981271188e5a31868344
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/65ee05ebada115b56f09981271188e5a31868344/skills/svg-animation"
+  source_commit: d09d0c647a932c5200b3dc71d1b94e0c33f08b51
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/d09d0c647a932c5200b3dc71d1b94e0c33f08b51/skills/svg-animation"
   upstream_name: svg-animation
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-15T23:27:31Z"
+  synced_at: "2026-12-17T21:51:29Z"
 ---
 
 # SVG Animation
@@ -78,6 +78,6 @@ For hand-authored morphs (icon toggles), keep both paths with identical command 
 
 ## Continue the workflow
 
-Continue with the [local guide](https://github.com/sickn33/agentic-awesome-skills/blob/65ee05ebada115b56f09981271188e5a31868344/skills/svg-animation/references/guide.md) before carrying out the remaining steps.
+Continue with the [local guide](https://github.com/sickn33/agentic-awesome-skills/blob/d09d0c647a932c5200b3dc71d1b94e0c33f08b51/skills/svg-animation/references/guide.md) before carrying out the remaining steps.
 
 Implementation choice (pick fast) · Authoring and optimization · Deliver & verify (standalone HTML)

@@ -4,13 +4,13 @@
   "source_id": "agentic-awesome-skills",
   "source": "sickn33/agentic-awesome-skills",
   "source_path": "skills/powershell-json-timestamp-roundtrip/SKILL.md",
-  "source_commit": "65ee05ebada115b56f09981271188e5a31868344",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/65ee05ebada115b56f09981271188e5a31868344/skills/powershell-json-timestamp-roundtrip",
+  "source_commit": "d09d0c647a932c5200b3dc71d1b94e0c33f08b51",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/d09d0c647a932c5200b3dc71d1b94e0c33f08b51/skills/powershell-json-timestamp-roundtrip",
   "license": "MIT",
   "attribution": "sickn33 / AAS contributors",
   "tier": "bulk",
   "upstream_name": "powershell-json-timestamp-roundtrip",
-  "digest": "236f4c87fe649c29d5ffb8b5d2a1d0db0ef2f49aac8bfdd33cf0b213f66e6d8a",
+  "digest": "9dcad4a9194e0ab971d582b0d30b492a69b28d0c820cf75b2ab02d90572cef28",
   "support_files": [],
-  "synced_at": "2026-12-15T23:27:41Z"
+  "synced_at": "2026-12-17T21:51:39Z"
 }

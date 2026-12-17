@@ -8,13 +8,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/hig-components-search/SKILL.md
-  source_commit: 65ee05ebada115b56f09981271188e5a31868344
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/65ee05ebada115b56f09981271188e5a31868344/skills/hig-components-search"
+  source_commit: d09d0c647a932c5200b3dc71d1b94e0c33f08b51
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/d09d0c647a932c5200b3dc71d1b94e0c33f08b51/skills/hig-components-search"
   upstream_name: hig-components-search
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-15T23:27:30Z"
+  synced_at: "2026-12-17T21:51:28Z"
 ---
 
 # Apple HIG: Navigation Components
@@ -43,9 +43,9 @@ Check for `.claude/apple-design-context.md` before asking questions. Use existin
 
 | Reference | Topic | Key content |
 |---|---|---|
-| [search-fields.md](https://github.com/sickn33/agentic-awesome-skills/blob/65ee05ebada115b56f09981271188e5a31868344/skills/hig-components-search/references/search-fields.md) | Search fields | Scopes, tokens, instant results, placement |
-| [page-controls.md](https://github.com/sickn33/agentic-awesome-skills/blob/65ee05ebada115b56f09981271188e5a31868344/skills/hig-components-search/references/page-controls.md) | Page controls | Dot indicators, flat page sequences |
-| [path-controls.md](https://github.com/sickn33/agentic-awesome-skills/blob/65ee05ebada115b56f09981271188e5a31868344/skills/hig-components-search/references/path-controls.md) | Path controls | Breadcrumbs, ancestor navigation |
+| [search-fields.md](https://github.com/sickn33/agentic-awesome-skills/blob/d09d0c647a932c5200b3dc71d1b94e0c33f08b51/skills/hig-components-search/references/search-fields.md) | Search fields | Scopes, tokens, instant results, placement |
+| [page-controls.md](https://github.com/sickn33/agentic-awesome-skills/blob/d09d0c647a932c5200b3dc71d1b94e0c33f08b51/skills/hig-components-search/references/page-controls.md) | Page controls | Dot indicators, flat page sequences |
+| [path-controls.md](https://github.com/sickn33/agentic-awesome-skills/blob/d09d0c647a932c5200b3dc71d1b94e0c33f08b51/skills/hig-components-search/references/path-controls.md) | Path controls | Breadcrumbs, ancestor navigation |
 
 ## Output Format
 

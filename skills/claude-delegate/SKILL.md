@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/claude-delegate/SKILL.md
-  source_commit: 65ee05ebada115b56f09981271188e5a31868344
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/65ee05ebada115b56f09981271188e5a31868344/skills/claude-delegate"
+  source_commit: d09d0c647a932c5200b3dc71d1b94e0c33f08b51
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/d09d0c647a932c5200b3dc71d1b94e0c33f08b51/skills/claude-delegate"
   upstream_name: claude-delegate
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-15T23:27:29Z"
+  synced_at: "2026-12-17T21:51:27Z"
   upstream_category: agent-orchestration
 ---
 
@@ -64,7 +64,7 @@ configuration because the relay does not use `--bare`. It does **not** generical
 `AGENTS.md`. Read `AGENTS.md` yourself and copy every load-bearing constraint and the real gate
 commands into the brief. Tell the implementer not to commit. Keep one task per brief.
 
-Template and details: [references/writing-the-brief.md](https://github.com/sickn33/agentic-awesome-skills/blob/65ee05ebada115b56f09981271188e5a31868344/skills/claude-delegate/references/writing-the-brief.md).
+Template and details: [references/writing-the-brief.md](https://github.com/sickn33/agentic-awesome-skills/blob/d09d0c647a932c5200b3dc71d1b94e0c33f08b51/skills/claude-delegate/references/writing-the-brief.md).
 
 ### 2. Dispatch
 
@@ -86,7 +86,7 @@ node "<reviewed-runtime>/scripts/relay.mjs" --brief brief.txt --cd /path/to/repo
 
 The relay runs `claude -p --output-format stream-json --verbose`, sends the brief through stdin, and
 writes artifacts under the system temp directory by default. It never uses `--bg` or `--bare`, and it
-never commits. See [references/dispatch-and-poll.md](https://github.com/sickn33/agentic-awesome-skills/blob/65ee05ebada115b56f09981271188e5a31868344/skills/claude-delegate/references/dispatch-and-poll.md).
+never commits. See [references/dispatch-and-poll.md](https://github.com/sickn33/agentic-awesome-skills/blob/d09d0c647a932c5200b3dc71d1b94e0c33f08b51/skills/claude-delegate/references/dispatch-and-poll.md).
 
 ### 3. Wait
 
@@ -110,7 +110,7 @@ Treat the implementer's report and gate outcomes as claims:
 - Inspect untracked and staged content as well as the ordinary diff.
 - Run relevant guard skills if installed.
 
-Full checklist: [references/review-and-land.md](https://github.com/sickn33/agentic-awesome-skills/blob/65ee05ebada115b56f09981271188e5a31868344/skills/claude-delegate/references/review-and-land.md).
+Full checklist: [references/review-and-land.md](https://github.com/sickn33/agentic-awesome-skills/blob/d09d0c647a932c5200b3dc71d1b94e0c33f08b51/skills/claude-delegate/references/review-and-land.md).
 
 ### 5. Land
 
@@ -167,13 +167,13 @@ provides a cross-orchestrator contract — self-contained brief → dispatch →
 
 ## References
 
-- [references/writing-the-brief.md](https://github.com/sickn33/agentic-awesome-skills/blob/65ee05ebada115b56f09981271188e5a31868344/skills/claude-delegate/references/writing-the-brief.md) — context, `CLAUDE.md` versus
+- [references/writing-the-brief.md](https://github.com/sickn33/agentic-awesome-skills/blob/d09d0c647a932c5200b3dc71d1b94e0c33f08b51/skills/claude-delegate/references/writing-the-brief.md) — context, `CLAUDE.md` versus
   `AGENTS.md`, real gates, report contract, and delta briefs.
-- [references/dispatch-and-poll.md](https://github.com/sickn33/agentic-awesome-skills/blob/65ee05ebada115b56f09981271188e5a31868344/skills/claude-delegate/references/dispatch-and-poll.md) — flags, profiles, artifacts,
+- [references/dispatch-and-poll.md](https://github.com/sickn33/agentic-awesome-skills/blob/d09d0c647a932c5200b3dc71d1b94e0c33f08b51/skills/claude-delegate/references/dispatch-and-poll.md) — flags, profiles, artifacts,
   `result.json`, polling, and failure recovery.
-- [references/review-and-land.md](https://github.com/sickn33/agentic-awesome-skills/blob/65ee05ebada115b56f09981271188e5a31868344/skills/claude-delegate/references/review-and-land.md) — generated-code review, the commit
+- [references/review-and-land.md](https://github.com/sickn33/agentic-awesome-skills/blob/d09d0c647a932c5200b3dc71d1b94e0c33f08b51/skills/claude-delegate/references/review-and-land.md) — generated-code review, the commit
   boundary, and session rework.
-- [references/multi-task-queues.md](https://github.com/sickn33/agentic-awesome-skills/blob/65ee05ebada115b56f09981271188e5a31868344/skills/claude-delegate/references/multi-task-queues.md) — sequential queues, progress
+- [references/multi-task-queues.md](https://github.com/sickn33/agentic-awesome-skills/blob/d09d0c647a932c5200b3dc71d1b94e0c33f08b51/skills/claude-delegate/references/multi-task-queues.md) — sequential queues, progress
   tracking, constraint carry-forward, and final coherence.
 
 

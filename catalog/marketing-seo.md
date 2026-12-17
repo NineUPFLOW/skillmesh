@@ -2,7 +2,7 @@
 
 > SEO audits, content strategy, campaigns, analytics and growth experiments.
 
-[Back to the catalog](../README.md) · 311 skills
+[Back to the catalog](../README.md) · 312 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -162,7 +162,6 @@
 | [`multi-layer-seo-governance`](../skills/multi-layer-seo-governance/SKILL.md) | Govern cross-layer technical SEO across edge/CDN, backend API, SSR frontend, and CMS teams with ownership maps, decision locks, status discipline, and audit triage. | bulk | 60 | MIT |
 | [`proof-kb`](../skills/proof-kb/SKILL.md) | Maintain a source-linked knowledge base of first-hand SEO evidence and update pages that depend on superseded facts. | bulk | 60 | MIT |
 | [`reddit-serp`](../skills/reddit-serp/SKILL.md) | Find relevant public Reddit threads in search or citation reports and draft transparent practitioner replies for user review. | bulk | 60 | MIT |
-| [`socialclaw`](../skills/socialclaw/SKILL.md) | Agent-first social media publishing skill — schedule and publish posts across the listed platforms (X, LinkedIn, Instagram, Facebook Pages, TikTok, Discord, Telegram, YouTube, Redd | bulk | 60 | MIT |
 | [`youtube-seo`](../skills/youtube-seo/SKILL.md) | Use an authorized recording or transcript to draft YouTube titles, timestamped chapters, launch posts and verified video structured data. | bulk | 60 | MIT |
 | [`youtube-seo-optimizer`](../skills/youtube-seo-optimizer/SKILL.md) | Generate complete YouTube & podcast SEO packages with live-researched keywords — titles, descriptions, tags, hashtags, chapters, and audit fixes. Use for new or underperforming con | bulk | 60 | MIT |
 | [`youtube-sponsor-discovery`](../skills/youtube-sponsor-discovery/SKILL.md) | Find brands that likely sponsored a YouTube video, channel's recent uploads, or niche, using the paid-promotion flag and description text via the Fetchproof API. | bulk | 60 | MIT |
@@ -185,6 +184,7 @@
 | [`github-dashboard`](../skills/github-dashboard/SKILL.md) | GitHub repository analytics dashboard — stars, forks, contributors, issues, pull requests, recent activity, and top contributors. Use when the brief asks for a GitHub repo dashboar | auto | 58 | Apache-2.0 |
 | [`lurkapi-ad-research`](../skills/lurkapi-ad-research/SKILL.md) | Tear down the ads a brand or market runs in the Meta, Google, LinkedIn and TikTok ad libraries via LurkAPI: live ads, long-running winners, angles, hooks, offers and tests. | bulk | 58 | MIT |
 | [`nameio-ai-visibility`](../skills/nameio-ai-visibility/SKILL.md) | Audit AI search visibility, funnel gaps, GSC/GA4 attribution, and draft page fixes through an authorized NameIO MCP connection. | bulk | 58 | MIT |
+| [`parrotrank`](../skills/parrotrank/SKILL.md) | Run offline aeo-lint technical checks and authorized ParrotRank MCP or CLI queries for Google SERP ranks, Core Web Vitals, and 4-engine AI citations. | bulk | 58 | MIT |
 | [`saas-pricing-strategist`](../skills/saas-pricing-strategist/SKILL.md) | Design, optimize, and test pricing strategies for SaaS products using data-driven frameworks, competitive analysis, and psychological pricing principles. | bulk | 58 | MIT |
 | [`sequenzy-email-marketing`](../skills/sequenzy-email-marketing/SKILL.md) | Operate Sequenzy email campaigns through an authorized CLI or MCP connection: inspect audiences, prepare drafts, schedule approved sends, and verify delivery results. | bulk | 58 | MIT |
 | [`unslop-commit`](../skills/unslop-commit/SKILL.md) | Rewrites commit messages so they sound like a careful human engineer wrote them. Strips AI/marketing slop ("comprehensive solution", "robust implementation", "leverage", "enhance", | bulk | 58 | MIT |
@@ -204,6 +204,7 @@
 | [`linkedin-post-writer`](../skills/linkedin-post-writer/SKILL.md) | Draft LinkedIn posts from 16 illustrative hook formulas mapped to engagement goals (comments, reposts, likes, saves), with optional formatting conventions and an AI-tell scrub pass | bulk | 56 | MIT |
 | [`omentir-linkedin-outreach`](../skills/omentir-linkedin-outreach/SKILL.md) | Run LinkedIn prospecting and outreach through the Omentir MCP server: find people, score fit, draft messages, and check campaigns. Never signs into LinkedIn. | bulk | 56 | MIT |
 | [`publora-social-posting`](../skills/publora-social-posting/SKILL.md) | Draft, schedule or publish one post to LinkedIn, X, Instagram, Threads, TikTok, YouTube, Facebook, Bluesky, Mastodon or Telegram through the Publora MCP server. | bulk | 56 | MIT |
+| [`rizamo-social-publishing`](../skills/rizamo-social-publishing/SKILL.md) | Publish, schedule and measure social media posts and answer comments through Rizamo's MCP server or REST API, with the user's yes before anything goes live. | bulk | 56 | MIT |
 | [`saascity-launch-audit`](../skills/saascity-launch-audit/SKILL.md) | Audit homepage launch readiness, filter 1,600+ startup directories by Ahrefs DR and dofollow status via SaaSCity's keyless MCP, and check live directory backlinks. | bulk | 56 | MIT |
 | [`taisly-social-media-posting`](../skills/taisly-social-media-posting/SKILL.md) | Use Taisly Agent Kit to prepare and publish approved short-form video posts across TikTok, Instagram Reels, YouTube Shorts, X, and Facebook. | bulk | 56 | MIT |
 | [`tiktok-slideshows`](../skills/tiktok-slideshows/SKILL.md) | Plan TikTok and Instagram photo slideshows that bring users to an app: hooks, slide-by-slide recipes, picture briefs, captions and a read-the-numbers loop. | bulk | 56 | MIT |

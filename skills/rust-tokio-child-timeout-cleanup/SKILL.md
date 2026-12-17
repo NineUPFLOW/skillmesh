@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/rust-tokio-child-timeout-cleanup/SKILL.md
-  source_commit: 65ee05ebada115b56f09981271188e5a31868344
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/65ee05ebada115b56f09981271188e5a31868344/skills/rust-tokio-child-timeout-cleanup"
+  source_commit: d09d0c647a932c5200b3dc71d1b94e0c33f08b51
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/d09d0c647a932c5200b3dc71d1b94e0c33f08b51/skills/rust-tokio-child-timeout-cleanup"
   upstream_name: rust-tokio-child-timeout-cleanup
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-15T23:27:31Z"
+  synced_at: "2026-12-17T21:51:28Z"
   upstream_category: development
   upstream_tags: rust, tokio, child-process, timeout, cancellation
 ---
@@ -58,7 +58,7 @@ metadata:
 
 ## Example
 
-[Wait for termination after a timeout](https://github.com/sickn33/agentic-awesome-skills/blob/65ee05ebada115b56f09981271188e5a31868344/skills/rust-tokio-child-timeout-cleanup/references/wait-for-termination-after-timeout.md) runs itself as a helper process. The drop-only variant still accepts input and emits a completion marker. The explicit stop path observes termination and EOF.
+[Wait for termination after a timeout](https://github.com/sickn33/agentic-awesome-skills/blob/d09d0c647a932c5200b3dc71d1b94e0c33f08b51/skills/rust-tokio-child-timeout-cleanup/references/wait-for-termination-after-timeout.md) runs itself as a helper process. The drop-only variant still accepts input and emits a completion marker. The explicit stop path observes termination and EOF.
 
 ## Limitations
 

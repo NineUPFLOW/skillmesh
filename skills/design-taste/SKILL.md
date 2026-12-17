@@ -21,13 +21,13 @@ metadata:
   origin: upstream
   source: garrytan/gstack
   source_path: design-taste/SKILL.md
-  source_commit: 20ec57dae0b91ae475d76960987983892fa0689d
-  source_url: "https://github.com/garrytan/gstack/tree/20ec57dae0b91ae475d76960987983892fa0689d/design-taste"
+  source_commit: f734b468a282d88cbfe40612012b2e78b6dfe342
+  source_url: "https://github.com/garrytan/gstack/tree/f734b468a282d88cbfe40612012b2e78b6dfe342/design-taste"
   upstream_name: design-taste
   upstream_license: MIT
   attribution: garrytan
   tier: auto
-  synced_at: "2026-12-16T23:17:23Z"
+  synced_at: "2026-12-17T21:51:32Z"
   upstream_tags: extract design taste, match reference site style, taste specimen canvas, extract palette and fonts from url
 ---
 
@@ -72,7 +72,7 @@ DONE/DONE_WITH_CONCERNS/BLOCKED/NEEDS_CONTEXT;last,PLAN MODE EXCEPTION;--outcome
 ```bash
 ~/.claude/skills/gstack/bin/gstack-skill-end --skill SKILL_NAME --outcome OUTCOME --session-id ID --tel-start TS --used-browse YN --error-message "E" --failed-step "S" --exit-reason R --invoked I --model-family F --checks C 2>/dev/null || true
 ```
-- Ask one decision per `AskUserQuestion`: body:ELI10:,Recommendation: X because <why>,"Pros / cons:" (✅/❌),Net:,"options differ in kind" if kind-based;option label:(recommended);headless=BLOCKED;CONDUCTOR_SESSION: true=prose+STOP;QUESTION_TUNING: true=`gstack-question-preference`,`<gstack-qid:id>`;Full:~/.claude/skills/gstack/references/preamble-full.md
+- Ask one decision per `AskUserQuestion`: body:ELI10:,Recommendation: X because <why>,"Pros / cons:" (✅/❌),Net:,"options differ in kind" if kind-based;option label:(recommended);headless=BLOCKED;CONDUCTOR_SESSION: true=prose+STOP;QUESTION_TUNING: true=`gstack-question-preference`,`<gstack-qid:id>`;Recoverable:undo harm?,unknown!=reversible,keep controls;Full:~/.claude/skills/gstack/references/preamble-full.md
 
 # /design-taste — Reference Taste Specimen Canvas
 

@@ -2,7 +2,7 @@
 
 > Note-taking, task management, personal knowledge and focus systems.
 
-[Back to the catalog](../README.md) · 495 skills
+[Back to the catalog](../README.md) · 497 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -220,10 +220,12 @@
 | [`finite-batch-job`](../skills/finite-batch-job/SKILL.md) | Turn a long list of identical items into a scheduled job that processes a quota per run, logs each run and switches itself off when the queue is empty. | bulk | 58 | MIT |
 | [`gbrain`](../skills/gbrain/SKILL.md) | Bring the user's GBrain pages into Claude-Mem as observations, then search them with mem-search. Use when the user wants to import, feed or sync their GBrain (garrytan/gbrain) into | auto | 58 | Apache-2.0 |
 | [`luci`](../skills/luci/SKILL.md) | Search and summarize local desktop screen history, app activity, and bot-free meeting transcripts via the Luci CLI and ~/.Life notes. | bulk | 58 | MIT |
+| [`nidooffice`](../skills/nidooffice/SKILL.md) | Create, read, audit, convert and edit local DOCX, XLSX, PPTX and PDF files via NidoOffice CLI and MCP without cloud uploads. | bulk | 58 | MIT |
 | [`odoo-manufacturing-advisor`](../skills/odoo-manufacturing-advisor/SKILL.md) | Expert guide for Odoo Manufacturing: Bills of Materials (BoM), Work Centers, routings, MRP planning, and production order workflows. | bulk | 58 | MIT |
 | [`odoo-purchase-workflow`](../skills/odoo-purchase-workflow/SKILL.md) | Expert guide for Odoo Purchase: RFQ → PO → Receipt → Vendor Bill workflow, purchase agreements, vendor price lists, and 3-way matching. | bulk | 58 | MIT |
 | [`odoo-upgrade-advisor`](../skills/odoo-upgrade-advisor/SKILL.md) | Step-by-step Odoo version upgrade advisor: pre-upgrade checklist, community vs enterprise upgrade path, OCA module compatibility, and post-upgrade validation. | bulk | 58 | MIT |
 | [`plan-tune`](../skills/plan-tune/SKILL.md) | Self-tuning question sensitivity + developer psychographic for gstack (v1: observational). Use for: tune questions, stop asking me that. (gstack) | auto | 58 | MIT |
+| [`podcast-local-notes`](../skills/podcast-local-notes/SKILL.md) | Transcribe podcasts locally with zero-HF_TOKEN diarization, synthesize bilingual structured notes in 8 languages, and export to Obsidian, Notion, Readwise, Anki, or SRT. | bulk | 58 | MIT |
 | [`retro`](../skills/retro/SKILL.md) | Weekly engineering retrospective. Use for: weekly retro, what did we ship. (gstack) | auto | 58 | MIT |
 | [`rich-elicitation`](../skills/rich-elicitation/SKILL.md) | Asks clarifying questions in multiple rounds before starting ambiguous tasks. Fires when 2+ task dimensions each have 3+ viable answers. | bulk | 58 | MIT |
 | [`screenpipe`](../skills/screenpipe/SKILL.md) | Search screen and audio history recorded by Screenpipe and optionally save selected context into claude-mem. Use when the user asks to recall desktop activity, a meeting, or someth | auto | 58 | Apache-2.0 |

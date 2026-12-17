@@ -4,13 +4,13 @@
   "source_id": "agentic-awesome-skills",
   "source": "sickn33/agentic-awesome-skills",
   "source_path": "skills/apify-generate-output-schema/SKILL.md",
-  "source_commit": "65ee05ebada115b56f09981271188e5a31868344",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/65ee05ebada115b56f09981271188e5a31868344/skills/apify-generate-output-schema",
+  "source_commit": "d09d0c647a932c5200b3dc71d1b94e0c33f08b51",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/d09d0c647a932c5200b3dc71d1b94e0c33f08b51/skills/apify-generate-output-schema",
   "license": "MIT",
   "attribution": "sickn33 / AAS contributors",
   "tier": "bulk",
   "upstream_name": "apify-generate-output-schema",
-  "digest": "2c1ec69aca897a0ec0653673a45f723a74e93419cc8adb6f323e1b8c4c3dc1e0",
+  "digest": "74dea916f341144c67a7de3d7ab4a1a52b66bbb31b7e1cdb88ec0336a314ea27",
   "support_files": [],
-  "synced_at": "2026-12-15T23:27:38Z"
+  "synced_at": "2026-12-17T21:51:37Z"
 }

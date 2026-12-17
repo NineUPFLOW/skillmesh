@@ -1,0 +1,16 @@
+{
+  "id": "difftorule",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/difftorule/SKILL.md",
+  "source_commit": "d09d0c647a932c5200b3dc71d1b94e0c33f08b51",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/d09d0c647a932c5200b3dc71d1b94e0c33f08b51/skills/difftorule",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "difftorule",
+  "digest": "cbcd0d070620f137739ea6866d80d2f91cf9f7007758c1e7119712c876a0aa63",
+  "support_files": [],
+  "synced_at": "2026-12-17T21:51:38Z"
+}

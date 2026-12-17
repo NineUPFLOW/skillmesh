@@ -2,7 +2,7 @@
 
 > Model serving, fine-tuning, inference cost, evals, observability and guardrails.
 
-[Back to the catalog](../README.md) · 151 skills
+[Back to the catalog](../README.md) · 152 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -126,6 +126,7 @@
 | [`smart-explore`](../skills/smart-explore/SKILL.md) | Token-optimized structural code search using tree-sitter AST parsing. Use instead of reading full files when you need to understand code structure, find functions, or explore a cod | auto | 55 | Apache-2.0 |
 | [`token-map`](../skills/token-map/SKILL.md) | Map an extracted Figma / source-code token bag onto the active OD design system, producing a deterministic mapping the generate stage can consume. | auto | 55 | Apache-2.0 |
 | [`trl-training`](../skills/trl-training/SKILL.md) | Train and fine-tune transformer language models using TRL (Transformers Reinforcement Learning). Supports SFT, DPO, GRPO, KTO, RLOO and Reward Model training via CLI commands. | bulk | 55 | Apache-2.0 |
+| [`yolf`](../skills/yolf/SKILL.md) | Set up, verify, and use YOLF for training-free adaptive small-object detection on high-resolution, aerial, satellite, and surveillance imagery. | bulk | 55 | Apache-2.0 |
 | [`finetune-llm`](../skills/finetune-llm/SKILL.md) | Fine-tune or post-train an LLM against measured VRAM budgets: probe the GPU, pick the engine, hash the data, smoke test, train instrumented, verify with a neutral evaluator. | bulk | 54 | MIT |
 | [`geminiignore-finops`](../skills/geminiignore-finops/SKILL.md) | Configure and optimize .geminiignore files for AI context window efficiency and token cost reduction (FinOps). | bulk | 54 | MIT |
 | [`computer-vision-expert`](../skills/computer-vision-expert/SKILL.md) | Computer vision pipeline design and evaluation. Specialized in YOLO26, Segment Anything 3 (SAM 3), Vision Language Models, and real-time spatial analysis. | bulk | 52 | MIT |

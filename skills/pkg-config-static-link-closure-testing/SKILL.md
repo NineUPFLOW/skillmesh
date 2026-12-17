@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/pkg-config-static-link-closure-testing/SKILL.md
-  source_commit: 65ee05ebada115b56f09981271188e5a31868344
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/65ee05ebada115b56f09981271188e5a31868344/skills/pkg-config-static-link-closure-testing"
+  source_commit: d09d0c647a932c5200b3dc71d1b94e0c33f08b51
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/d09d0c647a932c5200b3dc71d1b94e0c33f08b51/skills/pkg-config-static-link-closure-testing"
   upstream_name: pkg-config-static-link-closure-testing
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-15T23:27:31Z"
+  synced_at: "2026-12-17T21:51:28Z"
   upstream_category: development
   upstream_tags: pkg-config, static-linking, native
 ---
@@ -33,7 +33,7 @@ Reproduce a downstream unresolved symbol caused by a missing private link depend
 
 ## Prerequisites
 
-Supply ordered library flags from isolated pkg-config calls, the independently declared expected flags and the recorded result of an approved static fixture link and consumer run. The harness uses Python 3.12 and its standard library. Use [the verification reference](https://github.com/sickn33/agentic-awesome-skills/blob/65ee05ebada115b56f09981271188e5a31868344/skills/pkg-config-static-link-closure-testing/references/verification.md) for the input contract and runnable block.
+Supply ordered library flags from isolated pkg-config calls, the independently declared expected flags and the recorded result of an approved static fixture link and consumer run. The harness uses Python 3.12 and its standard library. Use [the verification reference](https://github.com/sickn33/agentic-awesome-skills/blob/d09d0c647a932c5200b3dc71d1b94e0c33f08b51/skills/pkg-config-static-link-closure-testing/references/verification.md) for the input contract and runnable block.
 
 ## How It Works
 

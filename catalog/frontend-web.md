@@ -2,7 +2,7 @@
 
 > React, Vue, Svelte, Next.js, CSS, accessibility and browser performance.
 
-[Back to the catalog](../README.md) · 244 skills
+[Back to the catalog](../README.md) · 246 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -35,6 +35,7 @@
 | [`react-useeffect`](../skills/react-useeffect/SKILL.md) | React useEffect best practices from official docs. Use when writing/reviewing useEffect, useState for derived values, data fetching, or state synchronization. Teaches when NOT to u | community | 68 | MIT |
 | [`senior-frontend`](../skills/senior-frontend/SKILL.md) | You MUST use this whenever you build, change or review user interface code, including small UI tweaks and when the user is in a hurry: pages, components, forms, lists, tables, moda | community | 67 | MIT |
 | [`algolia-search`](../skills/algolia-search/SKILL.md) | Expert patterns for Algolia search implementation, indexing strategies, React InstantSearch, and relevance tuning Use when: adding search to, algolia, instantsearch, search api, se | community | 66 | MIT |
+| [`browser-dst-fold-check`](../skills/browser-dst-fold-check/SKILL.md) | Check whether a browser agenda distinguishes two bookings in the repeated hour when daylight saving time ends. Use when the same local time appears twice or a slot seems missing. | bulk | 66 | MIT |
 | [`angular`](../skills/angular/SKILL.md) | Modern Angular (v20+) expert with deep knowledge of Signals, Standalone Components, Zoneless applications, SSR/Hydration, and reactive patterns. | community | 65 | MIT |
 | [`bright-data-best-practices`](../skills/bright-data-best-practices/SKILL.md) | Build production-ready Bright Data integrations with best practices baked in. Reference documentation for developers using coding assistants (Claude Code, Cursor, etc.) to implemen | community | 65 | MIT |
 | [`cc-skill-frontend-patterns`](../skills/cc-skill-frontend-patterns/SKILL.md) | Frontend development patterns for React, Next.js, state management, performance optimization, and UI best practices. | community | 65 | MIT |
@@ -92,6 +93,7 @@
 | [`webgl-neon-grid`](../skills/webgl-neon-grid/SKILL.md) | A real-time synthwave scene — a perspective floor grid scrolling toward a banded retro sun under a neon starfield, all from one fragment shader. No textures. Rendered as a single s | auto | 59 | Apache-2.0 |
 | [`webgl-particle-galaxy`](../skills/webgl-particle-galaxy/SKILL.md) | A real-time particle galaxy — tens of thousands of additive-blended GPU points spiraling around a bright core, their orbits solved entirely in the vertex shader (from gl_VertexID), | auto | 59 | Apache-2.0 |
 | [`browse`](../skills/browse/SKILL.md) | Drive a real browser via Aside: open pages, click flows, take screenshots, check console. Use for: browse a page, open this url, take page screenshot. (gstack) | auto | 58 | MIT |
+| [`genie-4-live-world`](../skills/genie-4-live-world/SKILL.md) | Build or migrate interactive Genie 4 worlds using Live Interactions, scoped browser tokens, WebRTC or WebSocket, keyboard controls and explicit session shutdown. | bulk | 58 | Apache-2.0 |
 | [`lightweight-charts-react-components`](../skills/lightweight-charts-react-components/SKILL.md) | Build and debug React financial charts with realtime candles, viewport-preserving history, indicator panes, markers, and chart API refs using lightweight-charts-react-components. | bulk | 58 | MIT |
 | [`mobbin`](../skills/mobbin/SKILL.md) | Find real app screens, user flows and website sections on Mobbin through the Mobbin MCP server, to ground UI design and code in shipped products. | bulk | 58 | MIT |
 | [`odoo-automated-tests`](../skills/odoo-automated-tests/SKILL.md) | Write and run Odoo automated tests using TransactionCase, HttpCase, and browser tour tests. Covers test data setup, mocking, and CI integration. | bulk | 58 | MIT |

@@ -8,13 +8,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/godot-tilemap/SKILL.md
-  source_commit: 65ee05ebada115b56f09981271188e5a31868344
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/65ee05ebada115b56f09981271188e5a31868344/skills/godot-tilemap"
+  source_commit: d09d0c647a932c5200b3dc71d1b94e0c33f08b51
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/d09d0c647a932c5200b3dc71d1b94e0c33f08b51/skills/godot-tilemap"
   upstream_name: godot-tilemap
   upstream_license: Apache-2.0
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-15T23:27:30Z"
+  synced_at: "2026-12-17T21:51:28Z"
 ---
 
 # Godot TileMap (4.7 TileMapLayer)
@@ -69,6 +69,6 @@ design practice → `level-design`; 3D grids → `godot-3d-essentials` (GridMap)
 
 ## Continue the workflow
 
-Continue with the [local guide](https://github.com/sickn33/agentic-awesome-skills/blob/65ee05ebada115b56f09981271188e5a31868344/skills/godot-tilemap/references/guide.md) before carrying out the remaining steps.
+Continue with the [local guide](https://github.com/sickn33/agentic-awesome-skills/blob/d09d0c647a932c5200b3dc71d1b94e0c33f08b51/skills/godot-tilemap/references/guide.md) before carrying out the remaining steps.
 
 Gotchas · References · Related skills

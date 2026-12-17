@@ -4,13 +4,13 @@
   "source_id": "agentic-awesome-skills",
   "source": "sickn33/agentic-awesome-skills",
   "source_path": "skills/xss-html-injection/SKILL.md",
-  "source_commit": "65ee05ebada115b56f09981271188e5a31868344",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/65ee05ebada115b56f09981271188e5a31868344/skills/xss-html-injection",
+  "source_commit": "d09d0c647a932c5200b3dc71d1b94e0c33f08b51",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/d09d0c647a932c5200b3dc71d1b94e0c33f08b51/skills/xss-html-injection",
   "license": "MIT",
   "attribution": "sickn33 / AAS contributors",
   "tier": "bulk",
   "upstream_name": "xss-html-injection",
-  "digest": "6a062bb1a39d8ac888aa64f3909290a89d65b20418e81d6156b24020919dc2f3",
+  "digest": "65f1c56129015835ac5cb23f2a18fb296d147601c8d6956853d14c704767b037",
   "support_files": [],
-  "synced_at": "2026-12-15T23:27:42Z"
+  "synced_at": "2026-12-17T21:51:39Z"
 }

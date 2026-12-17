@@ -10,13 +10,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/trtc-ai-service/SKILL.md
-  source_commit: 65ee05ebada115b56f09981271188e5a31868344
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/65ee05ebada115b56f09981271188e5a31868344/skills/trtc-ai-service"
+  source_commit: d09d0c647a932c5200b3dc71d1b94e0c33f08b51
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/d09d0c647a932c5200b3dc71d1b94e0c33f08b51/skills/trtc-ai-service"
   upstream_name: trtc-ai-service
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-15T23:27:31Z"
+  synced_at: "2026-12-17T21:51:29Z"
   upstream_category: development
   upstream_tags: trtc, real-time-communication, sdk-integration, multi-platform
 ---
@@ -318,11 +318,11 @@ On failure, ask the user to fix the entry **in `.env`** and reply — never ask 
 
 ## Integration and verification
 
-See [integration and verification](https://github.com/sickn33/agentic-awesome-skills/blob/65ee05ebada115b56f09981271188e5a31868344/skills/trtc-ai-service/references/integration-and-verification.md) for the applicable steps, required inputs and checks.
+See [integration and verification](https://github.com/sickn33/agentic-awesome-skills/blob/d09d0c647a932c5200b3dc71d1b94e0c33f08b51/skills/trtc-ai-service/references/integration-and-verification.md) for the applicable steps, required inputs and checks.
 
 ## Troubleshooting
 
-See [troubleshooting](https://github.com/sickn33/agentic-awesome-skills/blob/65ee05ebada115b56f09981271188e5a31868344/skills/trtc-ai-service/references/troubleshooting.md) for the applicable steps, required inputs and checks.
+See [troubleshooting](https://github.com/sickn33/agentic-awesome-skills/blob/d09d0c647a932c5200b3dc71d1b94e0c33f08b51/skills/trtc-ai-service/references/troubleshooting.md) for the applicable steps, required inputs and checks.
 
 ## 12. AI Tool Whitelist (Mandatory)
 

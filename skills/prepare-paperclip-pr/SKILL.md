@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: paperclipai/paperclip
   source_path: ".agents/skills/prepare-paperclip-pr/SKILL.md"
-  source_commit: d37934cd958f55796d2924277b88d34065b61078
-  source_url: "https://github.com/paperclipai/paperclip/tree/d37934cd958f55796d2924277b88d34065b61078/.agents/skills/prepare-paperclip-pr"
+  source_commit: f0e491990641558144307bf6c05f7e419fa68be7
+  source_url: "https://github.com/paperclipai/paperclip/tree/f0e491990641558144307bf6c05f7e419fa68be7/.agents/skills/prepare-paperclip-pr"
   upstream_name: prepare-paperclip-pr
   upstream_license: MIT
   attribution: paperclipai
   tier: auto
-  synced_at: "2026-12-17T20:43:15Z"
+  synced_at: "2026-12-17T21:51:36Z"
 ---
 
 # Prepare Paperclip PR

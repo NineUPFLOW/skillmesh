@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/sybil-glm53-offload-setup/SKILL.md
-  source_commit: 65ee05ebada115b56f09981271188e5a31868344
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/65ee05ebada115b56f09981271188e5a31868344/skills/sybil-glm53-offload-setup"
+  source_commit: d09d0c647a932c5200b3dc71d1b94e0c33f08b51
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/d09d0c647a932c5200b3dc71d1b94e0c33f08b51/skills/sybil-glm53-offload-setup"
   upstream_name: sybil-glm53-offload-setup
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-15T23:27:31Z"
+  synced_at: "2026-12-17T21:51:29Z"
   upstream_category: ai-ml
 ---
 
@@ -43,11 +43,11 @@ This is a single-host GLM-5.3-Flash recipe. It gives no measured guarantee on di
 
 ## Bundled resources
 
-Use the bundled [installation recipe](https://github.com/sickn33/agentic-awesome-skills/blob/65ee05ebada115b56f09981271188e5a31868344/skills/sybil-glm53-offload-setup/docs/setup.md) for pinned image and weight revisions, local preflight, store verification, container launch and score collection. [Tier architecture](https://github.com/sickn33/agentic-awesome-skills/blob/65ee05ebada115b56f09981271188e5a31868344/skills/sybil-glm53-offload-setup/docs/how-it-works.md), [troubleshooting](https://github.com/sickn33/agentic-awesome-skills/blob/65ee05ebada115b56f09981271188e5a31868344/skills/sybil-glm53-offload-setup/docs/troubleshooting.md), and [measured results](https://github.com/sickn33/agentic-awesome-skills/blob/65ee05ebada115b56f09981271188e5a31868344/skills/sybil-glm53-offload-setup/docs/results.md) are included. The benchmarks run against a compatible local server. The published container and model checkpoint are normal runtime dependencies.
+Use the bundled [installation recipe](https://github.com/sickn33/agentic-awesome-skills/blob/d09d0c647a932c5200b3dc71d1b94e0c33f08b51/skills/sybil-glm53-offload-setup/docs/setup.md) for pinned image and weight revisions, local preflight, store verification, container launch and score collection. [Tier architecture](https://github.com/sickn33/agentic-awesome-skills/blob/d09d0c647a932c5200b3dc71d1b94e0c33f08b51/skills/sybil-glm53-offload-setup/docs/how-it-works.md), [troubleshooting](https://github.com/sickn33/agentic-awesome-skills/blob/d09d0c647a932c5200b3dc71d1b94e0c33f08b51/skills/sybil-glm53-offload-setup/docs/troubleshooting.md), and [measured results](https://github.com/sickn33/agentic-awesome-skills/blob/d09d0c647a932c5200b3dc71d1b94e0c33f08b51/skills/sybil-glm53-offload-setup/docs/results.md) are included. The benchmarks run against a compatible local server. The published container and model checkpoint are normal runtime dependencies.
 
-Pass the installed `bench/sweep.py` and `bench/score_ref_panel.py` explicit loopback URLs and a fresh workspace output path. These scripts can replace existing output files. For an authorized `--update-best`, also pass `--best` pointing to a dedicated workspace copy to keep installed files unchanged. The [reference panel](https://github.com/sickn33/agentic-awesome-skills/blob/65ee05ebada115b56f09981271188e5a31868344/skills/sybil-glm53-offload-setup/reference/glm-5.3-flash-exl3-ref-panel.json) and `bench/stream_rate.py` are included. Use `docker/preflight.py` on an existing Linux scratch filesystem when checking direct I/O.
+Pass the installed `bench/sweep.py` and `bench/score_ref_panel.py` explicit loopback URLs and a fresh workspace output path. These scripts can replace existing output files. For an authorized `--update-best`, also pass `--best` pointing to a dedicated workspace copy to keep installed files unchanged. The [reference panel](https://github.com/sickn33/agentic-awesome-skills/blob/d09d0c647a932c5200b3dc71d1b94e0c33f08b51/skills/sybil-glm53-offload-setup/reference/glm-5.3-flash-exl3-ref-panel.json) and `bench/stream_rate.py` are included. Use `docker/preflight.py` on an existing Linux scratch filesystem when checking direct I/O.
 
-The panel path is a manifest for [part 1](https://github.com/sickn33/agentic-awesome-skills/blob/65ee05ebada115b56f09981271188e5a31868344/skills/sybil-glm53-offload-setup/reference/glm-5.3-flash-exl3-ref-panel.part1.json) and [part 2](https://github.com/sickn33/agentic-awesome-skills/blob/65ee05ebada115b56f09981271188e5a31868344/skills/sybil-glm53-offload-setup/reference/glm-5.3-flash-exl3-ref-panel.part2.json). Keep all three files together. The bundled scorer verifies the original bytes before use and also accepts standalone JSON arrays. Other consumers expecting an array should use `load_panel` or concatenate the two arrays in order.
+The panel path is a manifest for [part 1](https://github.com/sickn33/agentic-awesome-skills/blob/d09d0c647a932c5200b3dc71d1b94e0c33f08b51/skills/sybil-glm53-offload-setup/reference/glm-5.3-flash-exl3-ref-panel.part1.json) and [part 2](https://github.com/sickn33/agentic-awesome-skills/blob/d09d0c647a932c5200b3dc71d1b94e0c33f08b51/skills/sybil-glm53-offload-setup/reference/glm-5.3-flash-exl3-ref-panel.part2.json). Keep all three files together. The bundled scorer verifies the original bytes before use and also accepts standalone JSON arrays. Other consumers expecting an array should use `load_panel` or concatenate the two arrays in order.
 
 ## Source
 

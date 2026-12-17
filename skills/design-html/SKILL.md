@@ -18,13 +18,13 @@ metadata:
   origin: upstream
   source: garrytan/gstack
   source_path: design-html/SKILL.md
-  source_commit: 20ec57dae0b91ae475d76960987983892fa0689d
-  source_url: "https://github.com/garrytan/gstack/tree/20ec57dae0b91ae475d76960987983892fa0689d/design-html"
+  source_commit: f734b468a282d88cbfe40612012b2e78b6dfe342
+  source_url: "https://github.com/garrytan/gstack/tree/f734b468a282d88cbfe40612012b2e78b6dfe342/design-html"
   upstream_name: design-html
   upstream_license: MIT
   attribution: garrytan
   tier: auto
-  synced_at: "2026-12-16T23:17:23Z"
+  synced_at: "2026-12-17T21:51:32Z"
   upstream_tags: build the design, code the mockup, make design real
 ---
 
@@ -33,7 +33,7 @@ metadata:
 
 ## Shared preamble (load first)
 
-This skill follows gstack shared preamble `e9d45b034bd7` (Claims Need Evidence, ground rules, state root, completion status and AskUserQuestion pointer). A section or subsection here with a shared heading replaces the shared one. Unless the next line loaded that file: if your Read of that file, headed by this id, is still in context, do not read it again; otherwise Read `~/.claude/skills/gstack/design-html/sections/preamble.md` in full before the command below.
+This skill follows gstack shared preamble `45dd687aefbf` (Claims Need Evidence, ground rules, state root, completion status and AskUserQuestion pointer). A section or subsection here with a shared heading replaces the shared one. Unless the next line loaded that file: if your Read of that file, headed by this id, is still in context, do not read it again; otherwise Read `~/.claude/skills/gstack/design-html/sections/preamble.md` in full before the command below.
 
 !`~/.claude/skills/gstack/bin/gstack-skill-load preamble ~/.claude/skills/gstack/design-html/sections/preamble.md`
 

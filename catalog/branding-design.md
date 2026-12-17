@@ -2,7 +2,7 @@
 
 > Brand identity, visual systems, typography, illustration and design ops.
 
-[Back to the catalog](../README.md) · 87 skills
+[Back to the catalog](../README.md) · 89 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -41,11 +41,13 @@
 | [`magazine-poster`](../skills/magazine-poster/SKILL.md) | An editorial-style poster — newsprint paper, dateline, oversized serif headline with a struck-through word and italic accent, a 2-column body block, and 6 numbered sections with an | auto | 55 | Apache-2.0 |
 | [`agent-reels`](../skills/agent-reels/SKILL.md) | Find animation and video references on 1human, consult a human-agent shared library, and contribute public creations only with prior owner permission. | bulk | 54 | MIT |
 | [`better-writing`](../skills/better-writing/SKILL.md) | Writes and reviews interface copy, from labels and errors to empty states and confirmations, so it matches the product's voice and tells people what to do next. | bulk | 54 | MIT |
+| [`blender-medical-animation`](../skills/blender-medical-animation/SKILL.md) | Create educational 3D anatomy animations in Blender with Python, including exploded views, tracked labels, anatomical mesh checks and verified FFmpeg exports. | bulk | 54 | MIT |
 | [`design-md`](../skills/design-md/SKILL.md) | Analyze Stitch projects and synthesize a semantic design system into DESIGN.md files | bulk | 54 | MIT |
 | [`design-research-check`](../skills/design-research-check/SKILL.md) | Research real design references before redesigning a page that looks generic or AI-made, then build the chosen direction and check the render. | bulk | 54 | MIT |
 | [`design-token-alias-validation`](../skills/design-token-alias-validation/SKILL.md) | Audit DTCG 2025.10 design-token alias chains offline across curly-brace references, JSON Pointer $ref, $extends, group $type inheritance, cycles, missing targets, and type mismatch | bulk | 54 | MIT |
 | [`dotlottie-bundle-validation`](../skills/dotlottie-bundle-validation/SKILL.md) | Audit local dotLottie 2.0 (.lottie) ZIP archives offline for manifest schema, declared animations, image assets, themes, state machines, duplicate entries, and path safety. | bulk | 54 | MIT |
 | [`interface-review`](../skills/interface-review/SKILL.md) | Reviews a branch, pull request or uncommitted change for the interface problems it introduced or regressed, across accessibility, layout, writing, typography, color and UI. | bulk | 54 | MIT |
+| [`isometric-technical-svg`](../skills/isometric-technical-svg/SKILL.md) | Draw dimension-driven isometric SVG diagrams of hardware, stacked modules and exploded assemblies with aligned details, readable outlines and a fitted viewBox. | bulk | 54 | MIT |
 | [`threejs-postprocessing`](../skills/threejs-postprocessing/SKILL.md) | Three.js post-processing - EffectComposer, bloom, DOF, screen effects. Use when adding visual effects, color grading, blur, glow, or creating custom screen-space shaders. | bulk | 54 | MIT |
 | [`video-template-frame-logo-outro`](../skills/video-template-frame-logo-outro/SKILL.md) | Use this plugin when the user wants a "Logo Outro Frame" HyperFrames motion video — Segmented logo assembly, glow bloom, and tagline reveal for video outros or brand closing frames | auto | 54 | Apache-2.0 |
 | [`better-accessibility`](../skills/better-accessibility/SKILL.md) | Reviews and fixes keyboard and focus behavior, ARIA, accessible names, forms, screen-reader announcements, motion and zoom against WCAG 2.2. | bulk | 52 | MIT |

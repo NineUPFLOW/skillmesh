@@ -2,7 +2,7 @@
 
 > Shopify, product pages, checkout, pricing and marketplace operations.
 
-[Back to the catalog](../README.md) · 33 skills
+[Back to the catalog](../README.md) · 34 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -13,6 +13,7 @@
 | [`shopify-firebase-app`](../skills/shopify-firebase-app/SKILL.md) | Scaffold, extend and deploy Shopify embedded apps on Firebase with Nitrogen. Use for a Shopify app on Cloud Functions, Firestore and Hosting, or inside a Nitrogen project. | bulk | 70 | MIT |
 | [`doordash-allergy-shield`](../skills/doordash-allergy-shield/SKILL.md) | Persistent dietary safety layer for DoorDash CLI (dd-cli) ordering. Stores a personal/household dietary profile (allergens with severity tiers, diets, dislikes) that every cart is | community | 69 | MIT |
 | [`doordash-order-playbooks`](../skills/doordash-order-playbooks/SKILL.md) | Named, context-bound saved DoorDash orders ("post-gym", "late-night deploy") recalled through the DoorDash CLI (dd-cli) with a mandatory cart-diff before any checkout link is hande | community | 69 | MIT |
+| [`shopify-jan1-audit`](../skills/shopify-jan1-audit/SKILL.md) | Audit a Shopify app repo for the January 2027 network access and token deadlines, webhook version and GDPR topics. Use when asked if an app is ready or could be delisted. | bulk | 68 | MIT |
 | [`shopify-apps`](../skills/shopify-apps/SKILL.md) | Expert patterns for Shopify app development including Remix/React Router apps, embedded apps with App Bridge, webhook handling, GraphQL Admin API, Polaris components, billing, and | community | 67 | MIT |
 | [`abc-xyz-segmentation`](../skills/abc-xyz-segmentation/SKILL.md) | Segment a SKU portfolio on value (ABC) and demand variability (XYZ), produce the 9-box with a planning policy per cell, and reallocate planner attention accordingly. Use when the u | community | 65 | MIT |
 | [`apify-ecommerce`](../skills/apify-ecommerce/SKILL.md) | Extract product data, prices, reviews, and seller information from any e-commerce platform using Apify's E-commerce Scraping Tool. | bulk | 60 | MIT |

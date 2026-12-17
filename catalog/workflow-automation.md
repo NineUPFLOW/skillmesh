@@ -2,7 +2,7 @@
 
 > n8n, Zapier, Make, cron jobs, webhooks and glue code between services.
 
-[Back to the catalog](../README.md) · 149 skills
+[Back to the catalog](../README.md) · 150 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -87,6 +87,7 @@
 | [`runapi-cli`](../skills/runapi-cli/SKILL.md) | Generate AI images, videos, and music/audio from agents using the RunAPI CLI. | bulk | 55 | Apache-2.0 |
 | [`tmux`](../skills/tmux/SKILL.md) | Expert tmux session, window, and pane management for terminal multiplexing, persistent remote workflows, and shell scripting automation. | bulk | 55 | MIT |
 | [`apify-integration-development`](../skills/apify-integration-development/SKILL.md) | Design an Apify Actor integration for another application, from choosing the integration pattern to handling run results. | bulk | 54 | MIT |
+| [`computer-use-mini`](../skills/computer-use-mini/SKILL.md) | Drive a real signed-in Chrome browser, background desktop GUI, persistent PTY shells, and local files via the computer-use-mini (mini-mcpd) Streamable HTTP MCP server. | bulk | 54 | MIT |
 | [`ddd-context-mapping`](../skills/ddd-context-mapping/SKILL.md) | Map relationships between bounded contexts and define integration contracts using DDD context mapping patterns. | bulk | 54 | MIT |
 | [`skeleton-first`](../skills/skeleton-first/SKILL.md) | Prove a data/AI/agent workflow end to end on a tiny sample, find cheap wins, then scale in cost-gated steps within budget. | bulk | 54 | MIT |
 | [`activecampaign-automation`](../skills/activecampaign-automation/SKILL.md) | Automate ActiveCampaign tasks via Rube MCP (Composio): manage contacts, tags, list subscriptions, automation enrollment, and tasks. Always search tools first for current schemas. | bulk | 53 | MIT |

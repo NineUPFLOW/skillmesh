@@ -2,7 +2,7 @@
 
 > AppSec, threat modeling, pentesting, secrets, supply chain and compliance hardening.
 
-[Back to the catalog](../README.md) · 316 skills
+[Back to the catalog](../README.md) · 318 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -211,6 +211,7 @@
 | [`google-cloud-waf-security`](../skills/google-cloud-waf-security/SKILL.md) | Generates security-focused guidance for Google Cloud workloads based on the Google Cloud Well-Architected Framework (WAF). Use to evaluate a workload, identify security requirement | community | 56 | MIT |
 | [`hunt-captcha-bypass`](../skills/hunt-captcha-bypass/SKILL.md) | > **⚠️ AUTHORIZED USE ONLY** > This skill is for educational purposes or authorized security assessments only. > You must have explicit, written permission from the system owner be | bulk | 56 | MIT |
 | [`hunt-html-injection`](../skills/hunt-html-injection/SKILL.md) | > **⚠️ AUTHORIZED USE ONLY** > This skill is for educational purposes or authorized security assessments only. > You must have explicit, written permission from the system owner be | bulk | 56 | MIT |
+| [`og-social-card-audit`](../skills/og-social-card-audit/SKILL.md) | Audit a web repository's OpenGraph/Twitter social preview cards, favicon/PWA icon matrix (180x180, 192x192, 512x512), relative og:image bugs, and oversized (>500 KB) LCP images off | bulk | 56 | MIT |
 | [`recon-scope-triage`](../skills/recon-scope-triage/SKILL.md) | Triage ASM/recon output for ownership before testing | bulk | 56 | MIT |
 | [`redteam-mindset`](../skills/redteam-mindset/SKILL.md) | Red-team operator discipline | bulk | 56 | MIT |
 | [`skill-audit`](../skills/skill-audit/SKILL.md) | Pre-install review framework for AI agent skills: inspect complete content, permissions, dependencies and suspicious behavior before activation. | bulk | 56 | MIT |
@@ -244,6 +245,7 @@
 | [`security-audit-static`](../skills/security-audit-static/SKILL.md) | Only when a security audit is asked for (ship-check asks by name; a release proposes one, never runs it): a static audit of AI-built code against its documented trust boundaries. | bulk | 53 | MIT |
 | [`vmware-vcenter-attack`](../skills/vmware-vcenter-attack/SKILL.md) | VMware vSphere / vCenter Server external attack matrix | bulk | 53 | MIT |
 | [`appstream-desktop-launchable-audit`](../skills/appstream-desktop-launchable-audit/SKILL.md) | Compare declared AppStream desktop-id launchables with the desktop files staged for the same release. | bulk | 52 | MIT |
+| [`au-privacy-adm-compliance`](../skills/au-privacy-adm-compliance/SKILL.md) | Audit Australian software, AI workflows, and privacy policies against Privacy Act APP 1.7-1.9 ADM, APP 8 cross-border, ATO ABN/GST, and call-recording rules. | bulk | 52 | MIT |
 | [`bagit-declaration-encoding-audit`](../skills/bagit-declaration-encoding-audit/SKILL.md) | Check the two-line BagIt 1.0 declaration against a defined ASCII-compatible UTF-8 tag-file profile. | bulk | 52 | MIT |
 | [`bagit-payload-oxum-audit`](../skills/bagit-payload-oxum-audit/SKILL.md) | Recompute the payload's octet and stream counts and compare them with the supplied BagIt Payload-Oxum value. | bulk | 52 | MIT |
 | [`email-deliverability-gate`](../skills/email-deliverability-gate/SKILL.md) | Audit draft emails for unfilled placeholders, invalid recipient signals, deceptive Re:/Fwd: prefixes, spam triggers, and binding commitments before draft staging. | bulk | 52 | MIT |

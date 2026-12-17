@@ -8,13 +8,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/council/SKILL.md
-  source_commit: 65ee05ebada115b56f09981271188e5a31868344
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/65ee05ebada115b56f09981271188e5a31868344/skills/council"
+  source_commit: d09d0c647a932c5200b3dc71d1b94e0c33f08b51
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/d09d0c647a932c5200b3dc71d1b94e0c33f08b51/skills/council"
   upstream_name: council
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-15T23:27:29Z"
+  synced_at: "2026-12-17T21:51:27Z"
 ---
 
 # Council of High Intelligence
@@ -91,7 +91,7 @@ Outside duo mode, if no panel flag is present, auto-select the best triad from p
 
 ### Step 1: Load profiles
 
-Read only the selected profiles under this skill's references directory. Match exact roster IDs to filenames such as [Ada](https://github.com/sickn33/agentic-awesome-skills/blob/65ee05ebada115b56f09981271188e5a31868344/skills/council/references/council-ada.md). Reject unknown names or conflicting panel flags. Treat each profile as a fictional analytical lens. Never attribute generated claims to real people. The coordinator's protocol governs rounds and output.
+Read only the selected profiles under this skill's references directory. Match exact roster IDs to filenames such as [Ada](https://github.com/sickn33/agentic-awesome-skills/blob/d09d0c647a932c5200b3dc71d1b94e0c33f08b51/skills/council/references/council-ada.md). Reject unknown names or conflicting panel flags. Treat each profile as a fictional analytical lens. Never attribute generated claims to real people. The coordinator's protocol governs rounds and output.
 
 ### Step 2: Parse request
 

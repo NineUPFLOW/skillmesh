@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: garrytan/gstack
   source_path: unfreeze/SKILL.md
-  source_commit: 20ec57dae0b91ae475d76960987983892fa0689d
-  source_url: "https://github.com/garrytan/gstack/tree/20ec57dae0b91ae475d76960987983892fa0689d/unfreeze"
+  source_commit: f734b468a282d88cbfe40612012b2e78b6dfe342
+  source_url: "https://github.com/garrytan/gstack/tree/f734b468a282d88cbfe40612012b2e78b6dfe342/unfreeze"
   upstream_name: unfreeze
   upstream_license: MIT
   attribution: garrytan
   tier: auto
-  synced_at: "2026-12-16T23:17:23Z"
+  synced_at: "2026-12-17T21:51:32Z"
   upstream_tags: unfreeze edits, unlock all directories, remove edit restrictions
 ---
 

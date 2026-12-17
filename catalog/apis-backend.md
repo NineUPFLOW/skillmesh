@@ -2,7 +2,7 @@
 
 > REST, GraphQL, gRPC, auth, queues, microservices and server-side architecture.
 
-[Back to the catalog](../README.md) · 275 skills
+[Back to the catalog](../README.md) · 276 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -175,6 +175,7 @@
 | [`laravel-expert`](../skills/laravel-expert/SKILL.md) | Senior Laravel Engineer role for production-grade, maintainable, and idiomatic Laravel solutions. Focuses on clean architecture, security, performance, and modern standards (Larave | community | 57 | MIT |
 | [`ruby-pro`](../skills/ruby-pro/SKILL.md) | Write idiomatic Ruby code with metaprogramming, Rails patterns, and performance optimization. Specializes in Ruby on Rails, gem development, and testing frameworks. | community | 57 | MIT |
 | [`server-management`](../skills/server-management/SKILL.md) | Server management principles and decision-making. Process management, monitoring strategy, and scaling decisions. Teaches thinking, not commands. | community | 57 | MIT |
+| [`gemini-api-cli`](../skills/gemini-api-cli/SKILL.md) | Use the gemini-api shell client to preview Gemini requests, analyze files, transcribe recordings, generate media and inspect managed agent runs. | bulk | 56 | Apache-2.0 |
 | [`2slides-ppt-generator`](../skills/2slides-ppt-generator/SKILL.md) | AI-powered presentation generation via the 2slides API — create slides from text, match a reference image style, summarize documents into decks, add AI voice narration, and export | bulk | 55 | MIT |
 | [`agentflow`](../skills/agentflow/SKILL.md) | Orchestrate autonomous AI development pipelines through your Kanban board (Asana, GitHub Projects, Linear). Manages multi-worker Claude Code dispatch, deterministic quality gates, | bulk | 55 | MIT |
 | [`api-endpoint-builder`](../skills/api-endpoint-builder/SKILL.md) | Builds reviewable REST API endpoint scaffolds with validation, error handling, authentication, and documentation. Follows best practices for security and scalability. | bulk | 55 | MIT |

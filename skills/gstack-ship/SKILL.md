@@ -19,13 +19,13 @@ metadata:
   origin: upstream
   source: garrytan/gstack
   source_path: ship/SKILL.md
-  source_commit: 20ec57dae0b91ae475d76960987983892fa0689d
-  source_url: "https://github.com/garrytan/gstack/tree/20ec57dae0b91ae475d76960987983892fa0689d/ship"
+  source_commit: f734b468a282d88cbfe40612012b2e78b6dfe342
+  source_url: "https://github.com/garrytan/gstack/tree/f734b468a282d88cbfe40612012b2e78b6dfe342/ship"
   upstream_name: gstack-ship
   upstream_license: MIT
   attribution: garrytan
   tier: auto
-  synced_at: "2026-12-16T23:17:23Z"
+  synced_at: "2026-12-17T21:51:32Z"
   upstream_tags: ship it, create a pr, push to main
 ---
 
@@ -34,7 +34,7 @@ metadata:
 
 ## Shared preamble (load first)
 
-This skill follows gstack shared preamble `e9d45b034bd7` (Claims Need Evidence, ground rules, state root, completion status and AskUserQuestion pointer). A section or subsection here with a shared heading replaces the shared one. Unless the next line loaded that file: if your Read of that file, headed by this id, is still in context, do not read it again; otherwise Read `~/.claude/skills/gstack/ship/sections/preamble.md` in full before the command below.
+This skill follows gstack shared preamble `45dd687aefbf` (Claims Need Evidence, ground rules, state root, completion status and AskUserQuestion pointer). A section or subsection here with a shared heading replaces the shared one. Unless the next line loaded that file: if your Read of that file, headed by this id, is still in context, do not read it again; otherwise Read `~/.claude/skills/gstack/ship/sections/preamble.md` in full before the command below.
 
 !`~/.claude/skills/gstack/bin/gstack-skill-load preamble ~/.claude/skills/gstack/ship/sections/preamble.md`
 
@@ -76,6 +76,8 @@ STOP blocks advancement until the stated repair/resume route clears; answer AskU
 **Route:** integrate (1–3) → test and review (4–11.5) → prepare the release (12–15) → verify frozen content (16) → push and publish (17–21). Every invocation repeats Steps 1–16 unless Step 1 carry binds HEAD; Steps 12/17/19 dedupe only, not verify. Keep one private Markdown record outside the tree.
 
 **Policy:** only a finding that would fail a test, break production, or lose data or secrets blocks (`NO FINDINGS` = done; converge-gated or `fixed2`). Follow `gstack-review-plan` `DISPATCH:` (`<100L` non-security/non-gate = `light`). Never hand-poll `subagent_list`, `subagent_get`, or `pr_get_checks` in a loop: use one `wait`. `gstack-ship-receipt write` & `gstack-ship-queue ready --no-screen` are idempotent at same head/base. An outside review reporting `unverified` or `unavailable` is listed as missing coverage, never a pass. Opt-in escalation: `gstack-models classify --git-diff --base origin/<base>` (25–100 USD/leg, `max_hops: 2`). **Budget:** `--token-cap`/`--resume`/`--continue` → `gstack-ship-budget start`, `check` (`verdict=`), `close`, `sections/budget-handoff.md`.
+
+**Recoverable speed:** can harm be undone?
 
 ## Section index — Read each section when its situation applies
 

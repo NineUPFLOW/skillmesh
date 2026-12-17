@@ -2,7 +2,7 @@
 
 > Writing prompts, designing skills, evaluation of instructions, context engineering.
 
-[Back to the catalog](../README.md) · 155 skills
+[Back to the catalog](../README.md) · 153 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -113,7 +113,6 @@
 | [`developer-audience-context`](../skills/developer-audience-context/SKILL.md) | When the user wants to establish or update their developer audience context. Also use when starting any other developer marketing skill to ensure foundational context is loaded. | bulk | 59 | MIT |
 | [`write-skill`](../skills/write-skill/SKILL.md) | Write or slim an agent skill without bloat: edit ladder, levels, drift and size checks, full diets. Use for: write a skill, improve this skill. (gstack) | auto | 59 | MIT |
 | [`hallmark`](../skills/hallmark/SKILL.md) | Anti-AI-slop design skill for greenfield pages, audits, redesigns, and design extraction from URLs or screenshots. Use when the user asks to build a new app or landing page, wants | auto | 58 | Apache-2.0 |
-| [`skill-issue`](../skills/skill-issue/SKILL.md) | Find out why a coding-agent skill won't fire — grade each SKILL.md A–F on activation, simulate which skill a prompt triggers, and flag collisions where one silently shadows another | bulk | 58 | MIT |
 | [`doc-chaser-lite`](../skills/doc-chaser-lite/SKILL.md) | Free lite skill — drafts one friendly (level-1) client document-request email for a single tax client from a short brief plus the practice profile. A strict subset of client-doc-ch | community | 57 | MIT |
 | [`reducing-entropy`](../skills/reducing-entropy/SKILL.md) | Manual-only skill for minimizing total codebase size. Only activate when explicitly requested by user. Measures success by final code amount, not effort. Bias toward deletion. | community | 57 | MIT |
 | [`skill-writer`](../skills/skill-writer/SKILL.md) | Create and improve agent skills following the Agent Skills specification. Use when asked to create, write, or update skills. | bulk | 57 | MIT |
@@ -121,7 +120,6 @@
 | [`web-to-markdown`](../skills/web-to-markdown/SKILL.md) | Use ONLY when the user explicitly says: 'use the skill web-to-markdown ...' (or 'use a skill web-to-markdown ...'). Converts webpage URLs to clean Markdown by calling the local web | community | 57 | MIT |
 | [`create-verification-skill`](../skills/create-verification-skill/SKILL.md) | Generate a project-local verification skill that drives your app the way a user does — any language, framework, or platform. Use for /create-verification-skill, "make a control ski | auto | 56 | MIT |
 | [`skill-check`](../skills/skill-check/SKILL.md) | Validate Claude Code skills against the agentskills specification. Catches structural, semantic, and naming issues before users do. | bulk | 56 | MIT |
-| [`skill-optimizer`](../skills/skill-optimizer/SKILL.md) | Diagnose and optimize Agent Skills (SKILL.md) with real session data and research-backed static analysis. Works with Claude Code, Codex, and any Agent Skills-compatible agent. | bulk | 56 | MIT |
 | [`skill-porter`](../skills/skill-porter/SKILL.md) | Preview conservative tool-name translations and copy complete local skill bundles for manual adaptation to Google Antigravity. | bulk | 56 | MIT |
 | [`appium-skill`](../skills/appium-skill/SKILL.md) | Generates production-grade Appium mobile automation scripts for Android and iOS in Java, Python, or JavaScript. Supports real device and emulator testing locally and on TestMu AI c | bulk | 55 | MIT |
 | [`monopoly`](../skills/monopoly/SKILL.md) | MONOPOLY is a Senior System Design Engineer skill for architecting, reviewing, and scaling systems. Triggers on requests involving architecture, databases, scaling, microservices, | bulk | 55 | MIT |

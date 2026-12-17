@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/bug-bounty/SKILL.md
-  source_commit: 65ee05ebada115b56f09981271188e5a31868344
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/65ee05ebada115b56f09981271188e5a31868344/skills/bug-bounty"
+  source_commit: d09d0c647a932c5200b3dc71d1b94e0c33f08b51
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/d09d0c647a932c5200b3dc71d1b94e0c33f08b51/skills/bug-bounty"
   upstream_name: bug-bounty
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-15T23:27:29Z"
+  synced_at: "2026-12-17T21:51:27Z"
   upstream_category: security
 ---
 
@@ -89,7 +89,7 @@ approved channel, not testing the credential against production services.
 
 ## Report and handoff
 
-Use [detailed evidence guidance](https://github.com/sickn33/agentic-awesome-skills/blob/65ee05ebada115b56f09981271188e5a31868344/skills/bug-bounty/references/details.md). Include prerequisites,
+Use [detailed evidence guidance](https://github.com/sickn33/agentic-awesome-skills/blob/d09d0c647a932c5200b3dc71d1b94e0c33f08b51/skills/bug-bounty/references/details.md). Include prerequisites,
 exact affected version/location, safe reproduction, evidence, bounded impact,
 remaining uncertainty and remediation. Calculate the full CVSS vector using the
 program's requested version; do not assign severity from vulnerability name alone.

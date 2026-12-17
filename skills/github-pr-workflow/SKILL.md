@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: paperclipai/paperclip
   source_path: packages/skills-catalog/catalog/bundled/software-development/github-pr-workflow/SKILL.md
-  source_commit: d37934cd958f55796d2924277b88d34065b61078
-  source_url: "https://github.com/paperclipai/paperclip/tree/d37934cd958f55796d2924277b88d34065b61078/packages/skills-catalog/catalog/bundled/software-development/github-pr-workflow"
+  source_commit: f0e491990641558144307bf6c05f7e419fa68be7
+  source_url: "https://github.com/paperclipai/paperclip/tree/f0e491990641558144307bf6c05f7e419fa68be7/packages/skills-catalog/catalog/bundled/software-development/github-pr-workflow"
   upstream_name: github-pr-workflow
   upstream_license: MIT
   attribution: paperclipai
   tier: auto
-  synced_at: "2026-12-17T20:43:15Z"
+  synced_at: "2026-12-17T21:51:36Z"
   upstream_tags: github, pull-requests, code-review, release
 ---
 

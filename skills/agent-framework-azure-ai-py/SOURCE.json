@@ -4,13 +4,13 @@
   "source_id": "agentic-awesome-skills",
   "source": "sickn33/agentic-awesome-skills",
   "source_path": "skills/agent-framework-azure-ai-py/SKILL.md",
-  "source_commit": "65ee05ebada115b56f09981271188e5a31868344",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/65ee05ebada115b56f09981271188e5a31868344/skills/agent-framework-azure-ai-py",
+  "source_commit": "d09d0c647a932c5200b3dc71d1b94e0c33f08b51",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/d09d0c647a932c5200b3dc71d1b94e0c33f08b51/skills/agent-framework-azure-ai-py",
   "license": "MIT",
   "attribution": "sickn33 / AAS contributors",
   "tier": "bulk",
   "upstream_name": "agent-framework-azure-ai-py",
-  "digest": "cccc147ebafc5719d9e90bccf8017e7b04f0a8d1e63007b3822eef12059b1503",
+  "digest": "be35c7ecad5d723220904f3bed1c5723d16617ab8706030c24d7d0571cc34e1b",
   "support_files": [],
-  "synced_at": "2026-12-15T23:27:38Z"
+  "synced_at": "2026-12-17T21:51:37Z"
 }

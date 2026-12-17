@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/eu-web-compliance/SKILL.md
-  source_commit: 65ee05ebada115b56f09981271188e5a31868344
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/65ee05ebada115b56f09981271188e5a31868344/skills/eu-web-compliance"
+  source_commit: d09d0c647a932c5200b3dc71d1b94e0c33f08b51
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/d09d0c647a932c5200b3dc71d1b94e0c33f08b51/skills/eu-web-compliance"
   upstream_name: eu-web-compliance
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-15T23:27:29Z"
+  synced_at: "2026-12-17T21:51:27Z"
   upstream_category: development
   upstream_tags: gdpr, cnil, accessibility, wcag, eaa, compliance, frontend
 ---
@@ -42,7 +42,7 @@ Use this skill when implementing or reviewing EU web compliance patterns in Next
    ```
    After installation, resolve `scripts/audit-compliance.mjs` relative to this `SKILL.md` and pass the application directory explicitly. Record the command, file count and static findings. An empty scan provides no coverage. If scanning fails, resolve the path or read error and repeat. The script flags heuristic static patterns only (known tracker URLs, un-gated embeds, remote Google Fonts, missing `alt`/`label` attributes, unnamed controls, and clickable `div`/`span` elements); it does not execute code or verify runtime consent state or full WCAG conformance.
 2. **Triage static findings by severity.** In static output, **Blocker** flags an un-gated tracker pattern or a critical access barrier such as an unnamed control. **High** flags live third-party embeds or remote Google Fonts. **Medium** flags fragile custom click handlers on `div`/`span`. Escalate a keyboard barrier that prevents checkout to Blocker. Record file/line or route, evidence and proposed fix. Confirm framework bindings, accessible names and vendor gates in the rendered application.
-3. **Fix the cause.** Use the [consent patterns](https://github.com/sickn33/agentic-awesome-skills/blob/65ee05ebada115b56f09981271188e5a31868344/skills/eu-web-compliance/references/gdpr-consent-patterns.md) and [accessibility checklist](https://github.com/sickn33/agentic-awesome-skills/blob/65ee05ebada115b56f09981271188e5a31868344/skills/eu-web-compliance/references/eaa-accessibility-checklist.md). Apply the footer contract below. Make essential routes work with optional processing refused. For dynamically loaded resources verify SSR markup, hydration, navigation and the tag manager configuration.
+3. **Fix the cause.** Use the [consent patterns](https://github.com/sickn33/agentic-awesome-skills/blob/d09d0c647a932c5200b3dc71d1b94e0c33f08b51/skills/eu-web-compliance/references/gdpr-consent-patterns.md) and [accessibility checklist](https://github.com/sickn33/agentic-awesome-skills/blob/d09d0c647a932c5200b3dc71d1b94e0c33f08b51/skills/eu-web-compliance/references/eaa-accessibility-checklist.md). Apply the footer contract below. Make essential routes work with optional processing refused. For dynamically loaded resources verify SSR markup, hydration, navigation and the tag manager configuration.
 4. **Re-scan and perform runtime checks.** Run the static scanner again to confirm before/after counts. A `100%` clean-file rate only means zero heuristic static findings in the scanned files; it is not a compliance or runtime pass. Inspect the live browser network/storage on fresh entry, refusal, per-purpose acceptance and withdrawal, and test keyboard-only journeys, accessible names, contrast and legal links. Report before/after static counts, outstanding High/Medium findings, any static false positives with evidence, and manual checks performed or pending. Track confirmed runtime and manual findings separately and resolve them before sign-off.
 
 ## Footer contract

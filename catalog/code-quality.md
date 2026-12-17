@@ -2,7 +2,7 @@
 
 > Code review, refactoring, linting, static analysis and maintainability.
 
-[Back to the catalog](../README.md) · 164 skills
+[Back to the catalog](../README.md) · 167 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -82,6 +82,7 @@
 | [`ask-copilot`](../skills/ask-copilot/SKILL.md) | Use GitHub Copilot CLI in non-interactive mode to ask questions, review code, or generate snippets without manual interaction. | bulk | 58 | MIT |
 | [`debate-review`](../skills/debate-review/SKILL.md) | Two-model debate review of a GitHub PR, GitLab MR, Azure DevOps PR, or local working tree, posted as inline comments or printed. Use for any PR/MR review request, or a local review | bulk | 58 | MIT |
 | [`devex-review`](../skills/devex-review/SKILL.md) | Live developer experience audit. Use for: live dx audit, test developer experience. (gstack) | auto | 58 | MIT |
+| [`gemlatch-delegate`](../skills/gemlatch-delegate/SKILL.md) | Delegate read-only repo recon, code review, or second opinions to Gemini Web via GemLatch to preserve scarce host quota. | bulk | 58 | MIT |
 | [`gh-review-requests`](../skills/gh-review-requests/SKILL.md) | Fetch unread GitHub notifications for open PRs where review is requested from a specified team or opened by a team member. Use when asked to "find PRs I need to review", "show my r | bulk | 58 | MIT |
 | [`html-ppt-retro-quarterly-review`](../skills/html-ppt-retro-quarterly-review/SKILL.md) | Retro Quarterly Review presentation template in a bold blue + orange editorial language. Use when users ask for a high-impact quarterly review / roadmap deck with heavyweight slab | auto | 58 | Apache-2.0 |
 | [`openclaw-github-repo-commander`](../skills/openclaw-github-repo-commander/SKILL.md) | 7-stage super workflow for GitHub repo audit, cleanup, PR review, and competitor analysis | bulk | 58 | MIT |
@@ -100,6 +101,7 @@
 | [`code-refactoring-tech-debt`](../skills/code-refactoring-tech-debt/SKILL.md) | Identify technical debt from actual code and change history, estimate its impact, and prioritize bounded improvements with explicit assumptions. | bulk | 55 | MIT |
 | [`code-review-ai-ai-review`](../skills/code-review-ai-ai-review/SKILL.md) | Review pull requests with source inspection, available static analysis and evidence-backed AI assistance; report actionable bugs, security risks and unverified coverage. | bulk | 55 | MIT |
 | [`codebase-cleanup-tech-debt`](../skills/codebase-cleanup-tech-debt/SKILL.md) | Compatibility alias of code-refactoring-tech-debt. Estimate technical debt from code and change history and prioritize improvements. | bulk | 55 | MIT |
+| [`complexity-killer`](../skills/complexity-killer/SKILL.md) | Rank safe simplifications across CI, hooks, rules, and docs: cost, harm, safe cut, and rollback. Read-only. (gstack) | auto | 55 | MIT |
 | [`doubt-driven-development`](../skills/doubt-driven-development/SKILL.md) | Subjects every non-trivial decision to a fresh-context adversarial review before it stands. | bulk | 55 | MIT |
 | [`kanban-board`](../skills/kanban-board/SKILL.md) | Kanban / task board with columns (To do / In progress / In review / Done), draggable-looking cards, assignee avatars, swimlanes, and a top filter bar. Use when the brief mentions " | auto | 55 | Apache-2.0 |
 | [`lemmaly`](../skills/lemmaly/SKILL.md) | Algorithm-first discipline: state Big-O, data structure, and algorithm family BEFORE writing loops, queries, or recursion. Catches O(n^2), N+1, and brute-force defaults. | bulk | 55 | Apache-2.0 |
@@ -107,6 +109,7 @@
 | [`sharp-edges`](../skills/sharp-edges/SKILL.md) | Review misuse-prone security APIs, configuration defaults, cryptographic interfaces and authentication ergonomics; verify concrete failure paths and version assumptions. | bulk | 55 | MIT |
 | [`thick-client`](../skills/thick-client/SKILL.md) | Authorized security testing of desktop thick clients: local storage, update channels, IPC, traffic interception, and client-side trust-boundary review. | bulk | 55 | MIT |
 | [`ui-lint`](../skills/ui-lint/SKILL.md) | Quick automated lint — detects common design system violations in seconds | bulk | 55 | MIT |
+| [`light-rsi`](../skills/light-rsi/SKILL.md) | Keep acceptance criteria and review prompts with a project, then have fresh sessions check raw results across repeated rounds. | bulk | 54 | MIT |
 | [`complexity-cuts`](../skills/complexity-cuts/SKILL.md) | Lower Big-O on existing code via a one-transformation-at-a-time playbook with verify-revert-stop. For new code use lemmaly; for math-level wins escalate to mathguard. | bulk | 53 | Apache-2.0 |
 | [`macos-menubar-tuist-app`](../skills/macos-menubar-tuist-app/SKILL.md) | Build, refactor, or review SwiftUI macOS menubar apps that use Tuist. | bulk | 53 | MIT |
 | [`maintain-codex-wiki`](../skills/maintain-codex-wiki/SKILL.md) | Maintain a review-first engineering wiki with provenance, citation-aware queries, explicit capture and promotion, and deterministic checks. | bulk | 53 | MIT |

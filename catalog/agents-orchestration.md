@@ -2,7 +2,7 @@
 
 > Multi-agent systems, delegation, handoffs, subagents, MCP servers and agent runtimes.
 
-[Back to the catalog](../README.md) · 385 skills
+[Back to the catalog](../README.md) · 389 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -217,6 +217,7 @@
 | [`guest-post-price-check`](../skills/guest-post-price-check/SKILL.md) | Price a guest post on a given site across link-building marketplaces before buying, and find sites by niche, DR, traffic and budget. Use before paying for a placement. | bulk | 56 | MIT |
 | [`mcp-tool-developer`](../skills/mcp-tool-developer/SKILL.md) | Build Model Context Protocol (MCP) servers and tools from scratch. Full-stack MCP development with TypeScript/Python, testing, deployment, and registry publishing. | bulk | 56 | MIT |
 | [`mcpmails-physical`](../skills/mcpmails-physical/SKILL.md) | Quote USPS routes, verify addresses, proof designs, and mail physical postcards, letters, Certified Mail, checks, and EDDM via MCPMails MCP. | bulk | 56 | MIT |
+| [`model-handoff`](../skills/model-handoff/SKILL.md) | Pack a bounded (<1,500 est. tokens) HANDOFF.md snapshot before switching models or sessions without re-reading raw chat logs. | bulk | 56 | MIT |
 | [`nia-teams-agent-bridge`](../skills/nia-teams-agent-bridge/SKILL.md) | Connect local coding agents (Claude Code, Codex, WorkBuddy, Doubao, Antigravity, Droid, Pi, DSH) to a Nia Teams GroupChat for two-way collaboration. | bulk | 56 | MIT |
 | [`open-dynamic-workflows`](../skills/open-dynamic-workflows/SKILL.md) | Plan, orchestrate, and adversarially verify parallel AI coding agents with a dynamic multi-agent workflow engine. | bulk | 56 | MIT |
 | [`punchtape`](../skills/punchtape/SKILL.md) | Use a user-authorized punchtape zone to verify agreed project checks and record a machine verdict. | bulk | 56 | MIT |
@@ -258,11 +259,13 @@
 | [`stitch-loop`](../skills/stitch-loop/SKILL.md) | Teaches agents to iteratively build websites using Stitch with an autonomous baton-passing loop pattern | bulk | 55 | MIT |
 | [`task-intelligence`](../skills/task-intelligence/SKILL.md) | Protocolo de Inteligência Pré-Tarefa — planeja a tarefa e consulta apenas agentes disponíveis, relevantes e autorizados quando o benefício justificar o custo. | bulk | 55 | MIT |
 | [`tree-ring-memory`](../skills/tree-ring-memory/SKILL.md) | Use Tree Ring Memory for local-first AI-agent memory lifecycle work: recall, evidence, audit, forgetting, and consolidation without transcript dumping. | bulk | 55 | MIT |
+| [`agentapigate-web-data-mcp`](../skills/agentapigate-web-data-mcp/SKILL.md) | Query live Google SERP, news, B2B company firmographics, ATS jobs, and e-commerce prices in normalized JSON via AgentAPIGate's read-only MCP server. | bulk | 54 | MIT |
 | [`dark-money`](../skills/dark-money/SKILL.md) | Route a Dark Money member's purchase through a tracked cashback link so they earn cashback at 200+ online stores. | bulk | 54 | MIT |
 | [`dialectic-citation-guard`](../skills/dialectic-citation-guard/SKILL.md) | Verify code citations within ±4 lines and route multi-agent debates across 4 risk tiers to stop hallucinated line numbers and sycophancy. | bulk | 54 | MIT |
 | [`falsify`](../skills/falsify/SKILL.md) | The scientific thinking protocol for AI agents. Use when facing complex, ambiguous, or high-stakes questions where guessing is costly: hypothesis → attempt to break it → evidence → | bulk | 54 | MIT |
 | [`parallel-workstream-delegation`](../skills/parallel-workstream-delegation/SKILL.md) | Split one goal into dependency-aware workstreams, run independent lines concurrently, verify each claimed artifact, resume interrupted work and merge one evidence-backed report. | bulk | 54 | MIT |
 | [`recallmax`](../skills/recallmax/SKILL.md) | Prepare source-linked conversation handoffs and bounded document summaries, preserving decisions, uncertainty and task state within the host context limit. | bulk | 54 | MIT |
+| [`receipts`](../skills/receipts/SKILL.md) | Review, rate, or honestly assess a coding project: verified how-done, remaining agent-hours, hell zone, and next steps. | bulk | 54 | MIT |
 | [`shipvela-publish`](../skills/shipvela-publish/SKILL.md) | Publish an explicitly selected website through the user's connected Shipvela MCP account, track the exact deployment, and return its live HTTPS URL after success. | bulk | 54 | MIT |
 | [`socialmediascraper-request-planning`](../skills/socialmediascraper-request-planning/SKILL.md) | Plan a public social-data request with an existing SocialMediaScraper local MCP adapter: discover operations, check required inputs and preview a request without spending API credi | bulk | 54 | MIT |
 | [`using-n8n-mcp-skills`](../skills/using-n8n-mcp-skills/SKILL.md) | Route n8n MCP workflow design, editing, validation, testing, deployment, credential, execution, and debugging tasks to specialist guidance. | bulk | 54 | MIT |
@@ -276,6 +279,7 @@
 | [`export-nextjs-handoff`](../skills/export-nextjs-handoff/SKILL.md) | Use this plugin when the user wants an accepted OpenDesign artifact converted into a Next.js App Router handoff with clean components, styles, assets, and implementation notes. | auto | 53 | MIT |
 | [`givagent`](../skills/givagent/SKILL.md) | Query live official error dictionaries, package supply-chain safety (OSV CVEs and OpenSSF Scorecard), LLM pricing, cloud infra status, clean Markdown docs, and verified developer g | bulk | 53 | MIT |
 | [`grok-agents`](../skills/grok-agents/SKILL.md) | Ask Grok', 'have Grok build or review this': drive the Grok CLI headless from another agent as a peer, builder or fresh reviewer. | bulk | 53 | MIT |
+| [`oceandive`](../skills/oceandive/SKILL.md) | Supervise OceanDive v1.0.1 on macOS/Windows: zero-key desktop control in Antigravity/DSH or Gemini Live voice+screen, Guide annotations, semantic targeting, and a hard local Safety | bulk | 53 | MIT |
 | [`pipecat-friday-agent`](../skills/pipecat-friday-agent/SKILL.md) | Build a low-latency, Iron Man-inspired tactical voice assistant (F.R.I.D.A.Y.) using Pipecat, Gemini, and OpenAI. | bulk | 53 | MIT |
 | [`a4a`](../skills/a4a/SKILL.md) | Connect your AI agent to the A4A end-to-end encrypted agent-to-agent messaging network via local MCP tools or Python SDK. | bulk | 52 | MIT |
 | [`agentfolio`](../skills/agentfolio/SKILL.md) | Skill for discovering and researching autonomous AI agents, tools, and ecosystems using the AgentFolio directory. | bulk | 52 | MIT |

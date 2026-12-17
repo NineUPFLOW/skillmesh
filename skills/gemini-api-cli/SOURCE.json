@@ -1,0 +1,16 @@
+{
+  "id": "gemini-api-cli",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/gemini-api-cli/SKILL.md",
+  "source_commit": "d09d0c647a932c5200b3dc71d1b94e0c33f08b51",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/d09d0c647a932c5200b3dc71d1b94e0c33f08b51/skills/gemini-api-cli",
+  "license": "Apache-2.0",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "gemini-api-cli",
+  "digest": "1331c6ccfb1a6f64753e80fb60015a1f8dbb463e04d5fa2e823b5082da47ce22",
+  "support_files": [],
+  "synced_at": "2026-12-17T21:51:38Z"
+}

@@ -1,0 +1,16 @@
+{
+  "id": "browser-dst-fold-check",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/browser-dst-fold-check/SKILL.md",
+  "source_commit": "d09d0c647a932c5200b3dc71d1b94e0c33f08b51",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/d09d0c647a932c5200b3dc71d1b94e0c33f08b51/skills/browser-dst-fold-check",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "browser-dst-fold-check",
+  "digest": "fd1b6788fe96f2ceb418bff80ed6a21dc2aad76958fc640cc6949e913e8fe321",
+  "support_files": [],
+  "synced_at": "2026-12-17T21:51:38Z"
+}

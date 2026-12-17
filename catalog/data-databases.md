@@ -2,7 +2,7 @@
 
 > SQL, schema design, migrations, analytics engineering and data pipelines.
 
-[Back to the catalog](../README.md) · 206 skills
+[Back to the catalog](../README.md) · 208 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -114,11 +114,11 @@
 | [`apify-youtube-transcript-scraper`](../skills/apify-youtube-transcript-scraper/SKILL.md) | Get YouTube captions, timestamped quotations, SRT/VTT and translated transcripts for videos, channels and playlists through the harshmaur/youtube-transcript-scraper Apify Actor. | bulk | 60 | MIT |
 | [`city2graph`](../skills/city2graph/SKILL.md) | Build, combine, and analyse urban and spatial networks in Python with City2Graph: streets, morphology, GTFS/OSM transit, OD flows, proximity, and PyG. | bulk | 60 | BSD-3-Clause |
 | [`claimable-postgres`](../skills/claimable-postgres/SKILL.md) | Provision instant temporary Postgres databases via Claimable Postgres by Neon (neon.new) with no login, signup, or credit card. Supports REST API, CLI, and SDK. | bulk | 60 | Apache-2.0 |
+| [`difftorule`](../skills/difftorule/SKILL.md) | Infer deterministic business rules and restricted SQL from before/after CSV/XLSX diffs, resolve ambiguity with Q(x), and gate 3-lane updates. | bulk | 60 | MIT |
 | [`glasser`](../skills/glasser/SKILL.md) | Search, inspect, and run third-party data APIs through one CLI when the environment has no suitable integration. | bulk | 60 | MIT |
 | [`lumify-odds`](../skills/lumify-odds/SKILL.md) | Lumify's hosted sports MCP/REST API for sportsbook odds, line-movement history, public betting splits, and player props across MLB, NFL, NBA, NHL, soccer, tennis, NCAAF, NCAAB. Rea | bulk | 60 | MIT |
 | [`odoo-backup-strategy`](../skills/odoo-backup-strategy/SKILL.md) | Complete Odoo backup and restore strategy: database dumps, filestore backup, automated scheduling, cloud storage upload, and tested restore procedures. | bulk | 60 | MIT |
 | [`postgres-readonly-queries`](../skills/postgres-readonly-queries/SKILL.md) | Execute safe read-only SQL queries against PostgreSQL databases with multi-connection support and defense-in-depth write protection. | bulk | 60 | Apache-2.0 |
-| [`sql-sentinel`](../skills/sql-sentinel/SKILL.md) | Audit SQL for the cost & performance anti-patterns that burn warehouse credits. Scores warehouse health 0-100 and outputs a prioritized cost-reduction plan for BigQuery, Snowflake, | bulk | 60 | MIT |
 | [`tweetapi`](../skills/tweetapi/SKILL.md) | Look up public Twitter/X profiles, tweets, search results, lists, communities and Spaces with TweetAPI's REST API or hosted MCP server. Read-only: no posting or account access. | bulk | 60 | MIT |
 | [`cloud-sql-basics`](../skills/cloud-sql-basics/SKILL.md) | Creates and manages Cloud SQL instances for MySQL, PostgreSQL, and SQL Server. Handles backups, high availability, and secure connectivity for relational database workloads on Goog | community | 59 | MIT |
 | [`alloydb-basics`](../skills/alloydb-basics/SKILL.md) | Manages clusters, instances, and backups for AlloyDB for PostgreSQL, and integrates with AlloyDB MCP tools for automated database operations including AI-powered search and vector | community | 58 | MIT |
@@ -127,6 +127,8 @@
 | [`nexrad-mosaic-access`](../skills/nexrad-mosaic-access/SKILL.md) | Access official NOAA/NCEP MRMS radar and multisensor composites for a region and time; validate product, grid, domain, quality, timestamp, and provenance. | bulk | 58 | MIT |
 | [`odoo-module-developer`](../skills/odoo-module-developer/SKILL.md) | Expert guide for creating custom Odoo modules. Covers __manifest__.py, model inheritance, ORM patterns, and module structure best practices. | bulk | 58 | MIT |
 | [`odoo-orm-expert`](../skills/odoo-orm-expert/SKILL.md) | Master Odoo ORM patterns: search, browse, create, write, domain filters, computed fields, and performance-safe query techniques. | bulk | 58 | MIT |
+| [`parlayapi-archive-coverage`](../skills/parlayapi-archive-coverage/SKILL.md) | Check historical sports odds coverage for an exact sport and source in ParlayAPI. Use before a backtest to catch empty source filters, date gaps and rows without verified prices. | bulk | 58 | MIT |
+| [`takhrij`](../skills/takhrij/SKILL.md) | Verify Quranic verses, classical Arabic hadith citations, and known fabrications offline before emitting or merging text using the takhrij CLI or MCP. | bulk | 58 | MIT |
 | [`fix-slow-queries`](../skills/fix-slow-queries/SKILL.md) | Diagnose and fix slow Paperclip PostgreSQL queries using Cloud and Neon evidence, local reproduction, performance and result comparisons, regression tests, and a PR with passing ch | auto | 57 | MIT |
 | [`hmdb-database`](../skills/hmdb-database/SKILL.md) | Access Human Metabolome Database (220K+ metabolites). Search by name/ID/structure, retrieve chemical properties, biomarker data, NMR/MS spectra, pathways, for metabolomics and iden | community | 57 | MIT |
 | [`nosql-expert`](../skills/nosql-expert/SKILL.md) | Expert guidance for distributed NoSQL databases (Cassandra, DynamoDB). Focuses on mental models, query-first modeling, single-table design, and avoiding hot partitions in high-scal | community | 57 | MIT |

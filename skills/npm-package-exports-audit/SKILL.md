@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/npm-package-exports-audit/SKILL.md
-  source_commit: 65ee05ebada115b56f09981271188e5a31868344
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/65ee05ebada115b56f09981271188e5a31868344/skills/npm-package-exports-audit"
+  source_commit: d09d0c647a932c5200b3dc71d1b94e0c33f08b51
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/d09d0c647a932c5200b3dc71d1b94e0c33f08b51/skills/npm-package-exports-audit"
   upstream_name: npm-package-exports-audit
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-15T23:27:30Z"
+  synced_at: "2026-12-17T21:51:28Z"
   upstream_category: development
   upstream_tags: npm, exports, esm, commonjs, typescript, package-audit
 ---
@@ -59,11 +59,11 @@ Never substitute the workspace `package.json`, `src/` layout, or a fresh `npm pa
 
 1. Read `package/package.json` and the member file list **directly from the target `.tgz` archive** without extracting files or following symlinks (use an explicitly bounded, maintained, non-extracting reader on untrusted `.tgz` files; limit `readTarballSnapshot` / `staticAuditPackedTarball` strictly to trusted synthetic fixtures). Source directories often drift from already-built `.tgz` artifacts, and build tooling can rewrite `publishConfig.exports` or `workspace:*` ranges during packing.
 2. **Synthetic-fixture `exports` inspection & authoritative runtime checks:** In trusted synthetic fixtures, `collectExportLeaves` / `staticAuditPackedTarball` inspect literal `exports` targets against tarball members, check `"types"` before runtime conditions and `"default"` last at each nesting object level, check wildcard patterns (`*`), and record `null` exclusions. For fallback arrays, `collectExportLeaves` uses a **narrow synthetic-fixture heuristic** that marks later array items as shadowed only after seeing a preceding string starting with `./`; it does **not** implement general Node.js package-target validation, active-condition selection, nested target resolution, or full fallback-array semantics, and `missingRequired` / `missingFallback` are fixture inspection results rather than authoritative general resolver classifications. Keep real installed-consumer runtime checks (for example confirming `["./missing.cjs", "./present.cjs"]` fails CommonJS `require` with `MODULE_NOT_FOUND` even when `./present.cjs` exists) as authoritative for the specific cases they exercise.
-3. **Manual manifest checklist (separate from `exports` harness):** verify `main`, `module`, top-level `types`, `bin`, and `dependencies` for unresolved `workspace:*` or `catalog:` ranges inside the packed `package/package.json`. See [exports condition matrix](https://github.com/sickn33/agentic-awesome-skills/blob/65ee05ebada115b56f09981271188e5a31868344/skills/npm-package-exports-audit/references/exports-condition-matrix.md).
+3. **Manual manifest checklist (separate from `exports` harness):** verify `main`, `module`, top-level `types`, `bin`, and `dependencies` for unresolved `workspace:*` or `catalog:` ranges inside the packed `package/package.json`. See [exports condition matrix](https://github.com/sickn33/agentic-awesome-skills/blob/d09d0c647a932c5200b3dc71d1b94e0c33f08b51/skills/npm-package-exports-audit/references/exports-condition-matrix.md).
 
 ### 2. Verify trusted packed tarballs with isolated consumers
 
-For trusted, authorized packages (or synthetic test fixtures), follow [packed consumer verification](https://github.com/sickn33/agentic-awesome-skills/blob/65ee05ebada115b56f09981271188e5a31868344/skills/npm-package-exports-audit/references/packed-consumer-verification.md):
+For trusted, authorized packages (or synthetic test fixtures), follow [packed consumer verification](https://github.com/sickn33/agentic-awesome-skills/blob/d09d0c647a932c5200b3dc71d1b94e0c33f08b51/skills/npm-package-exports-audit/references/packed-consumer-verification.md):
 
 1. On **trusted, authorized** local source only, build the target `.tgz` artifact (`npm pack --ignore-scripts --pack-destination <tmp>`) or audit an existing trusted tarball.
 2. Create isolated temporary consumer directories **outside** the monorepo workspace with `NODE_PATH` and `NODE_OPTIONS` cleared so workspace symlinks, root `node_modules`, and `tsconfig.json` `paths` cannot mask missing files.
@@ -82,7 +82,7 @@ Separate verified results from untested surfaces:
 
 ## Examples
 
-Inspect a broken vs fixed package tarball using the self-contained harness in [packed consumer verification](https://github.com/sickn33/agentic-awesome-skills/blob/65ee05ebada115b56f09981271188e5a31868344/skills/npm-package-exports-audit/references/packed-consumer-verification.md):
+Inspect a broken vs fixed package tarball using the self-contained harness in [packed consumer verification](https://github.com/sickn33/agentic-awesome-skills/blob/d09d0c647a932c5200b3dc71d1b94e0c33f08b51/skills/npm-package-exports-audit/references/packed-consumer-verification.md):
 
 ```text
 User request: "Check why our library tarball works in ESM imports but fails in CommonJS consumers."
