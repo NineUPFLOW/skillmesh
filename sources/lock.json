@@ -35,6 +35,12 @@
     "skills": 71,
     "synced_at": "2026-12-16T23:17:22Z"
   },
+  "healthvietnam": {
+    "repo": "healthvietnam/healthvietnam.com",
+    "commit": "cb384e8cb3a7a889f04489cb3bb5f943768b107b",
+    "skills": 5,
+    "synced_at": "2026-12-17T13:16:26Z"
+  },
   "nextlevelbuilder-ui-ux-pro-max-skill": {
     "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
     "commit": "a998fdd65285114bf17fd79e608201307db60550",

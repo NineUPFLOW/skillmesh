@@ -1,16 +1,16 @@
 {
   "generated_at": "2026-12-17T00:00:00Z",
-  "skills": 4849,
+  "skills": 4854,
   "categories": 34,
-  "sources": 14,
+  "sources": 15,
   "by_tier": {
     "bulk": 3161,
-    "community": 837,
+    "community": 842,
     "auto": 542,
     "core": 309
   },
   "by_category": {
-    "productivity": 495,
+    "productivity": 499,
     "agents-orchestration": 385,
     "devops-cloud": 342,
     "security": 316,
@@ -19,7 +19,7 @@
     "image-video": 270,
     "frontend-web": 244,
     "data-databases": 206,
-    "research-analysis": 190,
+    "research-analysis": 191,
     "testing-debugging": 167,
     "code-quality": 164,
     "prompt-engineering": 155,
@@ -49,7 +49,7 @@
     "MIT": 4230,
     "Apache-2.0": 570,
     "MIT-0": 29,
-    "CC-BY-4.0": 11,
+    "CC-BY-4.0": 16,
     "BSD-3-Clause": 4,
     "CC0-1.0": 3,
     "MIT OR Apache-2.0": 1,
@@ -68,10 +68,11 @@
     "obra/superpowers": 15,
     "DietrichGebert/ponytail": 7,
     "nextlevelbuilder/ui-ux-pro-max-skill": 5,
+    "healthvietnam/healthvietnam.com": 5,
     "addyosmani/agent-skills": 1,
     "pbakaus/impeccable": 1
   },
-  "total_skill_bytes": 39365829,
+  "total_skill_bytes": 39380485,
   "github": {
     "repo": "NineUPFLOW/skillmesh",
     "stars": 0,
@@ -83,5 +84,5 @@
     "pushed_at": "2026-12-17T10:37:56Z",
     "checked_at": "2026-12-17T12:52:18Z"
   },
-  "version": "1.34.4849"
+  "version": "1.34.4854"
 }

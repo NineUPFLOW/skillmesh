@@ -1,7 +1,7 @@
 {
   "generated_at": "2026-12-17T00:00:00Z",
   "repo": "https://github.com/NineUPFLOW/skillmesh",
-  "count": 4849,
+  "count": 4854,
   "categories": [
     {
       "slug": "agents-orchestration",
@@ -32119,9 +32119,9 @@
       ],
       "updated": "2026-12-15",
       "related": [
-        "risk-management-specialist",
+        "medical-qa-research",
         "hipaa-compliance",
-        "multimodal-llava"
+        "risk-management-specialist"
       ]
     },
     {
@@ -89378,6 +89378,42 @@
       ]
     },
     {
+      "name": "lab-result-interpreter",
+      "description": "Interpret routine clinical lab results (HbA1c, lipid panel, kidney eGFR CKD-EPI 2021, liver FIB-4, HOMA-IR/TyG insulin resistance, and SI mmol/L vs mg/dL units) using Health Vietnam's peer-reviewed calculators and methodology in 8 languages.",
+      "category": "productivity",
+      "tags": [
+        "lab",
+        "result",
+        "interpreter",
+        "interpret",
+        "routine",
+        "clinical",
+        "results",
+        "hba1c",
+        "lipid",
+        "panel"
+      ],
+      "tier": "community",
+      "quality": 54,
+      "license": "CC-BY-4.0",
+      "risk": "unknown",
+      "origin": "upstream",
+      "source": "healthvietnam/healthvietnam.com",
+      "source_url": "https://github.com/healthvietnam/healthvietnam.com/tree/cb384e8cb3a7a889f04489cb3bb5f943768b107b/skills/lab-result-interpreter",
+      "path": "skills/lab-result-interpreter/SKILL.md",
+      "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/lab-result-interpreter/SKILL.md",
+      "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/lab-result-interpreter",
+      "files": [
+        "SKILL.md"
+      ],
+      "updated": "2026-12-17",
+      "related": [
+        "superpowers-lab",
+        "error-handling-patterns",
+        "sea-multilingual-health-navigator"
+      ]
+    },
+    {
       "name": "labarchive-integration",
       "description": "Electronic lab notebook API integration. Access notebooks, manage entries/attachments, backup notebooks, integrate with Protocols.io/Jupyter/REDCap, for programmatic ELN workflows.",
       "category": "workflow-automation",
@@ -97762,6 +97798,41 @@
       ]
     },
     {
+      "name": "maternal-and-family-wellness",
+      "description": "Support pregnancy due-date & milestone tracking, blood pressure & MAP classification (VNHA/ESC), 90-minute sleep & hydration planning, and MET exercise heart-rate zones using Health Vietnam's verified calculators and 8-language guides.",
+      "category": "productivity",
+      "tags": [
+        "maternal",
+        "family",
+        "wellness",
+        "support",
+        "pregnancy",
+        "due-date",
+        "milestone",
+        "tracking",
+        "blood",
+        "pressure"
+      ],
+      "tier": "community",
+      "quality": 53,
+      "license": "CC-BY-4.0",
+      "risk": "unknown",
+      "origin": "upstream",
+      "source": "healthvietnam/healthvietnam.com",
+      "source_url": "https://github.com/healthvietnam/healthvietnam.com/tree/cb384e8cb3a7a889f04489cb3bb5f943768b107b/skills/maternal-and-family-wellness",
+      "path": "skills/maternal-and-family-wellness/SKILL.md",
+      "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/maternal-and-family-wellness/SKILL.md",
+      "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/maternal-and-family-wellness",
+      "files": [
+        "SKILL.md"
+      ],
+      "updated": "2026-12-17",
+      "related": [
+        "notion-spec-to-implementation",
+        "health-wellness"
+      ]
+    },
+    {
       "name": "mathguard",
       "description": "Math-heavy escalation for n >= 10^6 — Bloom, HyperLogLog, Count-Min, MinHash/LSH, FFT, JL projection, sweep line. Use when classical O(n log n) is the floor and approximate or math wins.",
       "category": "productivity",
@@ -98693,6 +98764,42 @@
         "od-next-media-inputs",
         "reelcue",
         "imagera-media"
+      ]
+    },
+    {
+      "name": "medical-qa-research",
+      "description": "Answer evidence-based medical, condition, symptom, medication, and preventive care questions in 8 languages (vi, en, zh, th, id, lo, km, my) using Health Vietnam's curated clinical library, with mandatory canonical citations and red-flag safety screening.",
+      "category": "research-analysis",
+      "tags": [
+        "research",
+        "medical",
+        "answer",
+        "evidence-based",
+        "condition",
+        "symptom",
+        "medication",
+        "preventive",
+        "care",
+        "questions"
+      ],
+      "tier": "community",
+      "quality": 54,
+      "license": "CC-BY-4.0",
+      "risk": "unknown",
+      "origin": "upstream",
+      "source": "healthvietnam/healthvietnam.com",
+      "source_url": "https://github.com/healthvietnam/healthvietnam.com/tree/cb384e8cb3a7a889f04489cb3bb5f943768b107b/skills/medical-qa-research",
+      "path": "skills/medical-qa-research/SKILL.md",
+      "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/medical-qa-research/SKILL.md",
+      "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/medical-qa-research",
+      "files": [
+        "SKILL.md"
+      ],
+      "updated": "2026-12-17",
+      "related": [
+        "claude-ally-health",
+        "wiki-qa",
+        "faq-generator"
       ]
     },
     {
@@ -107153,6 +107260,38 @@
         "SKILL.md"
       ],
       "updated": "2026-12-15",
+      "related": []
+    },
+    {
+      "name": "nutrition-and-diet-planner",
+      "description": "Calculate WHO Asia-Pacific BMI, BMR, TDEE, waist-to-height visceral fat risk, GLP-1/fitness protein targets, and daily macro/fiber splits, paired with evidence-based nutrition guides in 8 languages from Health Vietnam.",
+      "category": "productivity",
+      "tags": [
+        "nutrition",
+        "diet",
+        "planner",
+        "calculate",
+        "asia-pacific",
+        "bmi",
+        "bmr",
+        "tdee",
+        "waist-to-height",
+        "visceral"
+      ],
+      "tier": "community",
+      "quality": 53,
+      "license": "CC-BY-4.0",
+      "risk": "unknown",
+      "origin": "upstream",
+      "source": "healthvietnam/healthvietnam.com",
+      "source_url": "https://github.com/healthvietnam/healthvietnam.com/tree/cb384e8cb3a7a889f04489cb3bb5f943768b107b/skills/nutrition-and-diet-planner",
+      "path": "skills/nutrition-and-diet-planner/SKILL.md",
+      "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/nutrition-and-diet-planner/SKILL.md",
+      "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/nutrition-and-diet-planner",
+      "files": [
+        "SKILL.md"
+      ],
+      "updated": "2026-12-17",
       "related": []
     },
     {
@@ -138800,6 +138939,40 @@
       ]
     },
     {
+      "name": "sea-multilingual-health-navigator",
+      "description": "Navigate 28 clinical specialties, 131 sub-specialties, 961 A-Z health topics, and evidence-based guides across 8 Southeast Asian & international languages (vi, en, zh, th, id, lo, km, my) on Health Vietnam.",
+      "category": "productivity",
+      "tags": [
+        "sea",
+        "multilingual",
+        "health",
+        "navigator",
+        "navigate",
+        "clinical",
+        "specialties",
+        "sub-specialties",
+        "a-z",
+        "topics"
+      ],
+      "tier": "community",
+      "quality": 52,
+      "license": "CC-BY-4.0",
+      "risk": "unknown",
+      "origin": "upstream",
+      "source": "healthvietnam/healthvietnam.com",
+      "source_url": "https://github.com/healthvietnam/healthvietnam.com/tree/cb384e8cb3a7a889f04489cb3bb5f943768b107b/skills/sea-multilingual-health-navigator",
+      "path": "skills/sea-multilingual-health-navigator/SKILL.md",
+      "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/sea-multilingual-health-navigator/SKILL.md",
+      "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/sea-multilingual-health-navigator",
+      "files": [
+        "SKILL.md"
+      ],
+      "updated": "2026-12-17",
+      "related": [
+        "lab-result-interpreter"
+      ]
+    },
+    {
       "name": "seaborn",
       "description": "Statistical visualization. Scatter, box, violin, heatmaps, pair plots, regression, correlation matrices, KDE, faceted plots, for exploratory analysis and publication figures.",
       "category": "testing-debugging",
@@ -150661,8 +150834,8 @@
       "updated": "2026-12-15",
       "related": [
         "scientific-critical-thinking",
-        "claude-agent-lab",
-        "seoagent"
+        "lab-result-interpreter",
+        "claude-agent-lab"
       ]
     },
     {

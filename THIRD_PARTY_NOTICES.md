@@ -18,6 +18,7 @@ catalog tooling, the site and the skills marked `origin: skillmesh` are MIT lice
 | [obra/superpowers](https://github.com/obra/superpowers) | 15 | MIT | Jesse Vincent (obra) |
 | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | 7 | MIT | DietrichGebert |
 | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | 5 | MIT | nextlevelbuilder |
+| [healthvietnam/healthvietnam.com](https://github.com/healthvietnam/healthvietnam.com) | 5 | CC-BY-4.0 | Health Vietnam |
 | [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) | 1 | MIT | addyosmani |
 | [pbakaus/impeccable](https://github.com/pbakaus/impeccable) | 1 | Apache-2.0 | pbakaus |
 

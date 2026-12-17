@@ -1,0 +1,16 @@
+{
+  "id": "medical-qa-research",
+  "origin": "upstream",
+  "source_id": "healthvietnam",
+  "source": "healthvietnam/healthvietnam.com",
+  "source_path": "skills/medical-qa-research/SKILL.md",
+  "source_commit": "cb384e8cb3a7a889f04489cb3bb5f943768b107b",
+  "source_url": "https://github.com/healthvietnam/healthvietnam.com/tree/cb384e8cb3a7a889f04489cb3bb5f943768b107b/skills/medical-qa-research",
+  "license": "CC-BY-4.0",
+  "attribution": "Health Vietnam",
+  "tier": "community",
+  "upstream_name": "medical-qa-research",
+  "digest": "9b388805b4798698ef67c17c38ab9fcfc393e421bd8b4e58753ab8f0d506e238",
+  "support_files": [],
+  "synced_at": "2026-12-17T13:16:29Z"
+}

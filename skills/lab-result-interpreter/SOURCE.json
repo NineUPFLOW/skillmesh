@@ -1,0 +1,16 @@
+{
+  "id": "lab-result-interpreter",
+  "origin": "upstream",
+  "source_id": "healthvietnam",
+  "source": "healthvietnam/healthvietnam.com",
+  "source_path": "skills/lab-result-interpreter/SKILL.md",
+  "source_commit": "cb384e8cb3a7a889f04489cb3bb5f943768b107b",
+  "source_url": "https://github.com/healthvietnam/healthvietnam.com/tree/cb384e8cb3a7a889f04489cb3bb5f943768b107b/skills/lab-result-interpreter",
+  "license": "CC-BY-4.0",
+  "attribution": "Health Vietnam",
+  "tier": "community",
+  "upstream_name": "lab-result-interpreter",
+  "digest": "98d008a62b55e7aaf30d6f16c1ba5866e8fee0b4f7c93cbafca1546de09208aa",
+  "support_files": [],
+  "synced_at": "2026-12-17T13:16:29Z"
+}

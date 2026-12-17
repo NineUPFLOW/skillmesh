@@ -19,13 +19,13 @@
     <path d="M786.2 214.5 Q740.5 337.6 707.5 508.2" stroke-opacity="0.26" stroke-width="1.32"/>
     <path d="M707.5 508.2 Q569.8 508.2 492.5 508.2" stroke-opacity="0.25" stroke-width="1.29"/>
     <path d="M786.2 429.5 Q701.8 253.2 600.0 107.0" stroke-opacity="0.25" stroke-width="1.26"/>
+    <path d="M492.5 135.8 Q543.9 345.1 600.0 537.0" stroke-opacity="0.24" stroke-width="1.25"/>
     <path d="M385.0 322.0 Q453.8 255.0 492.5 135.8" stroke-opacity="0.24" stroke-width="1.24"/>
-    <path d="M492.5 135.8 Q543.9 345.1 600.0 537.0" stroke-opacity="0.24" stroke-width="1.24"/>
     <path d="M707.5 135.8 Q753.2 258.9 786.2 429.5" stroke-opacity="0.24" stroke-width="1.24"/>
-    <path d="M492.5 135.8 Q578.7 130.1 600.0 107.0" stroke-opacity="0.24" stroke-width="1.22"/>
+    <path d="M492.5 135.8 Q578.7 130.1 600.0 107.0" stroke-opacity="0.24" stroke-width="1.21"/>
+    <path d="M413.8 214.5 Q498.2 390.8 600.0 537.0" stroke-opacity="0.23" stroke-width="1.18"/>
     <path d="M413.8 429.5 Q413.8 352.2 413.8 214.5" stroke-opacity="0.23" stroke-width="1.18"/>
     <path d="M385.0 322.0 Q509.9 231.9 600.0 107.0" stroke-opacity="0.23" stroke-width="1.18"/>
-    <path d="M413.8 214.5 Q498.2 390.8 600.0 537.0" stroke-opacity="0.22" stroke-width="1.15"/>
     <path d="M707.5 135.8 Q651.4 327.7 600.0 537.0" stroke-opacity="0.22" stroke-width="1.15"/>
     <path d="M600.0 107.0 Q656.1 298.9 707.5 508.2" stroke-opacity="0.22" stroke-width="1.15"/>
     <path d="M786.2 214.5 Q633.0 355.0 492.5 508.2" stroke-opacity="0.22" stroke-width="1.14"/>
@@ -36,25 +36,25 @@
   </g>
   <circle cx="600.0" cy="107.0" r="28.0" fill="#12160f" stroke="#c6f24e" stroke-opacity="0.85" stroke-width="1.5"/>
   <circle cx="600.0" cy="107.0" r="21.0" fill="#c6f24e" fill-opacity="0.10"/>
-  <text x="642.0" y="111.0" text-anchor="start" font-family="ui-monospace, Menlo, monospace" font-size="11" fill="#a4ab98">Productivity<tspan fill="#5f665a" dx="6">495</tspan></text>
+  <text x="642.0" y="111.0" text-anchor="start" font-family="ui-monospace, Menlo, monospace" font-size="11" fill="#a4ab98">Productivity<tspan fill="#5f665a" dx="6">499</tspan></text>
   <circle cx="707.5" cy="135.8" r="25.6" fill="#12160f" stroke="#c6f24e" stroke-opacity="0.85" stroke-width="1.5"/>
   <circle cx="707.5" cy="135.8" r="18.6" fill="#c6f24e" fill-opacity="0.10"/>
   <text x="747.1" y="139.8" text-anchor="start" font-family="ui-monospace, Menlo, monospace" font-size="11" fill="#a4ab98">Agents &amp; Orchestration<tspan fill="#5f665a" dx="6">385</tspan></text>
-  <circle cx="786.2" cy="214.5" r="22.9" fill="#12160f" stroke="#c6f24e" stroke-opacity="0.85" stroke-width="1.5"/>
-  <circle cx="786.2" cy="214.5" r="15.9" fill="#c6f24e" fill-opacity="0.10"/>
-  <text x="823.1" y="218.5" text-anchor="start" font-family="ui-monospace, Menlo, monospace" font-size="11" fill="#a4ab98">APIs &amp; Backend<tspan fill="#5f665a" dx="6">275</tspan></text>
+  <circle cx="786.2" cy="214.5" r="22.8" fill="#12160f" stroke="#c6f24e" stroke-opacity="0.85" stroke-width="1.5"/>
+  <circle cx="786.2" cy="214.5" r="15.8" fill="#c6f24e" fill-opacity="0.10"/>
+  <text x="823.0" y="218.5" text-anchor="start" font-family="ui-monospace, Menlo, monospace" font-size="11" fill="#a4ab98">APIs &amp; Backend<tspan fill="#5f665a" dx="6">275</tspan></text>
   <circle cx="815.0" cy="322.0" r="24.6" fill="#12160f" stroke="#c6f24e" stroke-opacity="0.85" stroke-width="1.5"/>
   <circle cx="815.0" cy="322.0" r="17.6" fill="#c6f24e" fill-opacity="0.10"/>
   <text x="853.6" y="326.0" text-anchor="start" font-family="ui-monospace, Menlo, monospace" font-size="11" fill="#a4ab98">DevOps &amp; Cloud<tspan fill="#5f665a" dx="6">342</tspan></text>
   <circle cx="786.2" cy="429.5" r="22.0" fill="#12160f" stroke="#c6f24e" stroke-opacity="0.85" stroke-width="1.5"/>
   <circle cx="786.2" cy="429.5" r="15.0" fill="#c6f24e" fill-opacity="0.10"/>
   <text x="822.2" y="433.5" text-anchor="start" font-family="ui-monospace, Menlo, monospace" font-size="11" fill="#a4ab98">Frontend &amp; Web Apps<tspan fill="#5f665a" dx="6">244</tspan></text>
-  <circle cx="707.5" cy="508.2" r="24.0" fill="#12160f" stroke="#c6f24e" stroke-opacity="0.85" stroke-width="1.5"/>
-  <circle cx="707.5" cy="508.2" r="17.0" fill="#c6f24e" fill-opacity="0.10"/>
-  <text x="745.5" y="512.2" text-anchor="start" font-family="ui-monospace, Menlo, monospace" font-size="11" fill="#a4ab98">Security<tspan fill="#5f665a" dx="6">316</tspan></text>
+  <circle cx="707.5" cy="508.2" r="23.9" fill="#12160f" stroke="#c6f24e" stroke-opacity="0.85" stroke-width="1.5"/>
+  <circle cx="707.5" cy="508.2" r="16.9" fill="#c6f24e" fill-opacity="0.10"/>
+  <text x="745.4" y="512.2" text-anchor="start" font-family="ui-monospace, Menlo, monospace" font-size="11" fill="#a4ab98">Security<tspan fill="#5f665a" dx="6">316</tspan></text>
   <circle cx="600.0" cy="537.0" r="20.4" fill="#12160f" stroke="#c6f24e" stroke-opacity="0.85" stroke-width="1.5"/>
   <circle cx="600.0" cy="537.0" r="13.4" fill="#c6f24e" fill-opacity="0.10"/>
-  <text x="634.4" y="541.0" text-anchor="start" font-family="ui-monospace, Menlo, monospace" font-size="11" fill="#a4ab98">Research &amp; Analysis<tspan fill="#5f665a" dx="6">190</tspan></text>
+  <text x="634.4" y="541.0" text-anchor="start" font-family="ui-monospace, Menlo, monospace" font-size="11" fill="#a4ab98">Research &amp; Analysis<tspan fill="#5f665a" dx="6">191</tspan></text>
   <circle cx="492.5" cy="508.2" r="19.6" fill="#12160f" stroke="#c6f24e" stroke-opacity="0.85" stroke-width="1.5"/>
   <circle cx="492.5" cy="508.2" r="12.6" fill="#c6f24e" fill-opacity="0.10"/>
   <text x="458.9" y="512.2" text-anchor="end" font-family="ui-monospace, Menlo, monospace" font-size="11" fill="#a4ab98">Testing &amp; Debugging<tspan fill="#5f665a" dx="6">167</tspan></text>
@@ -64,10 +64,10 @@
   <circle cx="385.0" cy="322.0" r="20.9" fill="#12160f" stroke="#c6f24e" stroke-opacity="0.85" stroke-width="1.5"/>
   <circle cx="385.0" cy="322.0" r="13.9" fill="#c6f24e" fill-opacity="0.10"/>
   <text x="350.1" y="326.0" text-anchor="end" font-family="ui-monospace, Menlo, monospace" font-size="11" fill="#a4ab98">Data &amp; Databases<tspan fill="#5f665a" dx="6">206</tspan></text>
-  <circle cx="413.8" cy="214.5" r="19.2" fill="#12160f" stroke="#c6f24e" stroke-opacity="0.85" stroke-width="1.5"/>
-  <circle cx="413.8" cy="214.5" r="12.2" fill="#c6f24e" fill-opacity="0.10"/>
-  <text x="380.6" y="218.5" text-anchor="end" font-family="ui-monospace, Menlo, monospace" font-size="11" fill="#a4ab98">Prompt &amp; Skill Engineer…<tspan fill="#5f665a" dx="6">155</tspan></text>
-  <circle cx="492.5" cy="135.8" r="23.9" fill="#12160f" stroke="#c6f24e" stroke-opacity="0.85" stroke-width="1.5"/>
-  <circle cx="492.5" cy="135.8" r="16.9" fill="#c6f24e" fill-opacity="0.10"/>
-  <text x="454.6" y="139.8" text-anchor="end" font-family="ui-monospace, Menlo, monospace" font-size="11" fill="#a4ab98">Marketing &amp; SEO<tspan fill="#5f665a" dx="6">311</tspan></text>
+  <circle cx="413.8" cy="214.5" r="19.1" fill="#12160f" stroke="#c6f24e" stroke-opacity="0.85" stroke-width="1.5"/>
+  <circle cx="413.8" cy="214.5" r="12.1" fill="#c6f24e" fill-opacity="0.10"/>
+  <text x="380.7" y="218.5" text-anchor="end" font-family="ui-monospace, Menlo, monospace" font-size="11" fill="#a4ab98">Prompt &amp; Skill Engineer…<tspan fill="#5f665a" dx="6">155</tspan></text>
+  <circle cx="492.5" cy="135.8" r="23.8" fill="#12160f" stroke="#c6f24e" stroke-opacity="0.85" stroke-width="1.5"/>
+  <circle cx="492.5" cy="135.8" r="16.8" fill="#c6f24e" fill-opacity="0.10"/>
+  <text x="454.7" y="139.8" text-anchor="end" font-family="ui-monospace, Menlo, monospace" font-size="11" fill="#a4ab98">Marketing &amp; SEO<tspan fill="#5f665a" dx="6">311</tspan></text>
 </svg>
