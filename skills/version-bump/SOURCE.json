@@ -4,13 +4,13 @@
   "source_id": "thedotmack-claude-mem",
   "source": "thedotmack/claude-mem",
   "source_path": "plugin/skills/version-bump/SKILL.md",
-  "source_commit": "439263fb29e67bf84860ec53634f3604c47cfffc",
-  "source_url": "https://github.com/thedotmack/claude-mem/tree/439263fb29e67bf84860ec53634f3604c47cfffc/plugin/skills/version-bump",
+  "source_commit": "58b0d9c6e4a37ee79aae205a291c4c555083ed70",
+  "source_url": "https://github.com/thedotmack/claude-mem/tree/58b0d9c6e4a37ee79aae205a291c4c555083ed70/plugin/skills/version-bump",
   "license": "Apache-2.0",
   "attribution": "thedotmack",
   "tier": "auto",
   "upstream_name": "version-bump",
-  "digest": "17986271baf28aab9d467b8a7547dc4e8d2d3c24a8158df449ea0954711d0f1a",
+  "digest": "284e17eb6861e9f4bbf25a1dcf2dd520303fd6c73aff5990d36683f5e012d1d6",
   "support_files": [],
-  "synced_at": "2026-12-17T10:36:47Z"
+  "synced_at": "2026-12-17T20:43:17Z"
 }

@@ -4,13 +4,13 @@
   "source_id": "thedotmack-claude-mem",
   "source": "thedotmack/claude-mem",
   "source_path": "plugin/skills/childhood/SKILL.md",
-  "source_commit": "439263fb29e67bf84860ec53634f3604c47cfffc",
-  "source_url": "https://github.com/thedotmack/claude-mem/tree/439263fb29e67bf84860ec53634f3604c47cfffc/plugin/skills/childhood",
+  "source_commit": "58b0d9c6e4a37ee79aae205a291c4c555083ed70",
+  "source_url": "https://github.com/thedotmack/claude-mem/tree/58b0d9c6e4a37ee79aae205a291c4c555083ed70/plugin/skills/childhood",
   "license": "Apache-2.0",
   "attribution": "thedotmack",
   "tier": "auto",
   "upstream_name": "childhood",
-  "digest": "8b89ab168c1d19421762b5ca6ed3b0071dcc4da35d0f2af3f6f1182d5a42cf5d",
+  "digest": "115a783764952b5047868d13f36971a329f229ed5333e460de762cff60915ab9",
   "support_files": [],
-  "synced_at": "2026-12-17T10:36:46Z"
+  "synced_at": "2026-12-17T20:43:17Z"
 }

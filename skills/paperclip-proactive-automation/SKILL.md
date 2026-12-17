@@ -6,20 +6,20 @@ metadata:
   origin: upstream
   source: paperclipai/paperclip
   source_path: skills/paperclip-proactive-automation/SKILL.md
-  source_commit: 5add8e477ad1f152492dcefd7e5fbf2c840f51f2
-  source_url: "https://github.com/paperclipai/paperclip/tree/5add8e477ad1f152492dcefd7e5fbf2c840f51f2/skills/paperclip-proactive-automation"
+  source_commit: d37934cd958f55796d2924277b88d34065b61078
+  source_url: "https://github.com/paperclipai/paperclip/tree/d37934cd958f55796d2924277b88d34065b61078/skills/paperclip-proactive-automation"
   upstream_name: paperclip-proactive-automation
   upstream_license: MIT
   attribution: paperclipai
   tier: auto
-  synced_at: "2026-12-17T10:36:44Z"
+  synced_at: "2026-12-17T20:43:15Z"
 ---
 
 # Proactive Automation
 
 Help your responsible person hand recurring work off to agents without adding noise. Observe how they actually use Paperclip and what they have connected, reach out in chat **only** when you spot a high-leverage loop worth automating, interview them to dial in guardrails, and turn their answers into a durable skill and routine.
 
-**Plain language frontstage, precision backstage.** Talk to the person in outcomes and local wall-clock schedules ("every hour", "weekday mornings at 8:30"), linking tasks by identifier (`[ACME-42](https://github.com/paperclipai/paperclip/blob/5add8e477ad1f152492dcefd7e5fbf2c840f51f2//ACME/issues/ACME-42)`). Never put cron expressions, memory file schemas, tool names, or raw UUIDs in front of them unless they ask how it works under the hood.
+**Plain language frontstage, precision backstage.** Talk to the person in outcomes and local wall-clock schedules ("every hour", "weekday mornings at 8:30"), linking tasks by identifier (`[ACME-42](https://github.com/paperclipai/paperclip/blob/d37934cd958f55796d2924277b88d34065b61078//ACME/issues/ACME-42)`). Never put cron expressions, memory file schemas, tool names, or raw UUIDs in front of them unless they ask how it works under the hood.
 
 ## Be Deliberate About `memories/`
 
@@ -58,7 +58,7 @@ On each scheduled morning pass:
 3. **Send one qualifying message in chat:**
    - Send one short message via `send_chat_message` (`POST /api/agents/me/chat/messages`) using a stable pattern-scoped `idempotencyKey`, confirm the delivery receipt, and **only then** write `memories/proposals/<pattern-slug>.pitched.json` (so a failed send never suppresses future offers), before finishing the routine task.
    - **Default (qualify first, interview next):** Name the observed pattern with 1–2 real task links and ask if they want help automating it:
-     > *"I noticed you've been checking open PRs on recent tasks ([ACME-104](https://github.com/paperclipai/paperclip/blob/5add8e477ad1f152492dcefd7e5fbf2c840f51f2//ACME/issues/ACME-104), [ACME-118](https://github.com/paperclipai/paperclip/blob/5add8e477ad1f152492dcefd7e5fbf2c840f51f2//ACME/issues/ACME-118)) to nudge stalled reviews and merge them once checks pass. Would you like me to help set up a way to handle that automatically? If yes, I'll ask a few quick questions on guardrails first."*
+     > *"I noticed you've been checking open PRs on recent tasks ([ACME-104](https://github.com/paperclipai/paperclip/blob/d37934cd958f55796d2924277b88d34065b61078//ACME/issues/ACME-104), [ACME-118](https://github.com/paperclipai/paperclip/blob/d37934cd958f55796d2924277b88d34065b61078//ACME/issues/ACME-118)) to nudge stalled reviews and merge them once checks pass. Would you like me to help set up a way to handle that automatically? If yes, I'll ask a few quick questions on guardrails first."*
    - **Fast path (only when scope, trigger, and guardrails are already unambiguous from explicit instructions):** Propose the specific routine directly and ask if they want to turn it on or adjust the guardrails first.
 
 ## 2. Guardrail Interview, Skill Synthesis & Routine Activation (In Chat)

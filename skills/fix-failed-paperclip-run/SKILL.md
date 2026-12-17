@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: paperclipai/paperclip
   source_path: ".agents/skills/fix-failed-paperclip-run/SKILL.md"
-  source_commit: 5add8e477ad1f152492dcefd7e5fbf2c840f51f2
-  source_url: "https://github.com/paperclipai/paperclip/tree/5add8e477ad1f152492dcefd7e5fbf2c840f51f2/.agents/skills/fix-failed-paperclip-run"
+  source_commit: d37934cd958f55796d2924277b88d34065b61078
+  source_url: "https://github.com/paperclipai/paperclip/tree/d37934cd958f55796d2924277b88d34065b61078/.agents/skills/fix-failed-paperclip-run"
   upstream_name: fix-failed-paperclip-run
   upstream_license: MIT
   attribution: paperclipai
   tier: auto
-  synced_at: "2026-12-17T10:36:44Z"
+  synced_at: "2026-12-17T20:43:15Z"
 ---
 
 # Fix Failed Paperclip Run
@@ -48,7 +48,7 @@ available tools and records before asking the user for missing information:
 - Which endpoint is authorized: verified fix and green PR, or also rollout and
   recovery. Preserve the requested work and success criteria throughout.
 
-Use the [bounded run diagnostics reference](https://github.com/paperclipai/paperclip/blob/5add8e477ad1f152492dcefd7e5fbf2c840f51f2/skills/paperclip/references/run-diagnostics.md)
+Use the [bounded run diagnostics reference](https://github.com/paperclipai/paperclip/blob/d37934cd958f55796d2924277b88d34065b61078/skills/paperclip/references/run-diagnostics.md)
 for the repository's existing run, event, log, and recovery reads.
 
 Use authorized diagnostic access. If company scoping blocks a read, use an
@@ -103,7 +103,7 @@ already covered by existing work. Preserve all three invariants:
 - Genuine approval, credential, budget, and dependency blockers remain effective.
 - Recovery and continuation are bounded and cannot recursively recover themselves.
 
-Consult [failure patterns](https://github.com/paperclipai/paperclip/blob/5add8e477ad1f152492dcefd7e5fbf2c840f51f2/.agents/skills/fix-failed-paperclip-run/references/failure-patterns.md) for matching mechanisms
+Consult [failure patterns](https://github.com/paperclipai/paperclip/blob/d37934cd958f55796d2924277b88d34065b61078/.agents/skills/fix-failed-paperclip-run/references/failure-patterns.md) for matching mechanisms
 and test oracles. Treat them as hypotheses to check, not a catalog of explanations.
 
 ## 3. Prove the bug before changing production code
