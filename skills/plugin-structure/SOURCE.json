@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/development/plugin-structure/SKILL.md",
-  "source_commit": "744d10fc89807f522da9a49f6f4c7a61f5f96afd",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/744d10fc89807f522da9a49f6f4c7a61f5f96afd/cli-tool/components/skills/development/plugin-structure",
+  "source_commit": "f03154597224a79e3f1cc19b83858800702f60d2",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/f03154597224a79e3f1cc19b83858800702f60d2/cli-tool/components/skills/development/plugin-structure",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "Plugin Structure",
-  "digest": "9b3e9bb8f5eed260c63d0cd8ed7cf202043e2848141c52106577959473f8339e",
+  "digest": "eff2ac0d1cf7983d74b90f2731d4b114ec4099e834c6501747e96cbb9d07fcf2",
   "support_files": [],
-  "synced_at": "2026-12-16T22:17:26Z"
+  "synced_at": "2026-12-17T10:36:46Z"
 }

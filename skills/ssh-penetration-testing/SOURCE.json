@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/security/ssh-penetration-testing/SKILL.md",
-  "source_commit": "744d10fc89807f522da9a49f6f4c7a61f5f96afd",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/744d10fc89807f522da9a49f6f4c7a61f5f96afd/cli-tool/components/skills/security/ssh-penetration-testing",
+  "source_commit": "f03154597224a79e3f1cc19b83858800702f60d2",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/f03154597224a79e3f1cc19b83858800702f60d2/cli-tool/components/skills/security/ssh-penetration-testing",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "SSH Penetration Testing",
-  "digest": "50f4e544525c2405a4561c60cd0be763a5e21400b10f6b16692d752d37f8a1ed",
+  "digest": "85ac410d4824a33b5aad3b3c90cb7590ea1e67c4f94302b98ba57db80d6d02e8",
   "support_files": [],
-  "synced_at": "2026-12-16T22:17:27Z"
+  "synced_at": "2026-12-17T10:36:47Z"
 }

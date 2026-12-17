@@ -84,7 +84,7 @@ the panel.
 | **Skills** | 4,849 |
 | **Categories** | 34 |
 | **Sources** | 14 |
-| **Rebuilt** | 2026-12-16 |
+| **Rebuilt** | 2026-12-17 |
 
 **Every skill is also a plain file.** `index.json` holds the full catalog, `skills.jsonl`
 holds one record per line, and `llms.txt` is a compact map for agents that prefer prose.

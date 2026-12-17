@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/scientific/opentargets-database/SKILL.md",
-  "source_commit": "744d10fc89807f522da9a49f6f4c7a61f5f96afd",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/744d10fc89807f522da9a49f6f4c7a61f5f96afd/cli-tool/components/skills/scientific/opentargets-database",
+  "source_commit": "f03154597224a79e3f1cc19b83858800702f60d2",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/f03154597224a79e3f1cc19b83858800702f60d2/cli-tool/components/skills/scientific/opentargets-database",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "opentargets-database",
-  "digest": "d5f0e9f802cb17bb0d2c706a9f62aa33a09e75c7fe60972a241c409d22805be4",
+  "digest": "3e36620f1d0c9acf0536db40c7ef0c569c7184e31333f66d8eba2bbd6271df97",
   "support_files": [],
-  "synced_at": "2026-12-16T22:17:26Z"
+  "synced_at": "2026-12-17T10:36:46Z"
 }

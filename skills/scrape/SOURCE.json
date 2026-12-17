@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/web-data/scrape/SKILL.md",
-  "source_commit": "744d10fc89807f522da9a49f6f4c7a61f5f96afd",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/744d10fc89807f522da9a49f6f4c7a61f5f96afd/cli-tool/components/skills/web-data/scrape",
+  "source_commit": "f03154597224a79e3f1cc19b83858800702f60d2",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/f03154597224a79e3f1cc19b83858800702f60d2/cli-tool/components/skills/web-data/scrape",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "scrape",
-  "digest": "df54e4f403867edeff301fc517bfd00c94ca4d2b22a8846253c4901a8e8db7e1",
+  "digest": "9d2a0d74c89cfc9ecc2484fb1ea83f72ee6b23fd12e27df0dee0954dee764e7a",
   "support_files": [],
-  "synced_at": "2026-12-16T22:17:27Z"
+  "synced_at": "2026-12-17T10:36:47Z"
 }

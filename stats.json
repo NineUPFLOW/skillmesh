@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T00:00:00Z",
+  "generated_at": "2026-12-17T00:00:00Z",
   "skills": 4849,
   "categories": 34,
   "sources": 14,
@@ -71,7 +71,7 @@
     "addyosmani/agent-skills": 1,
     "pbakaus/impeccable": 1
   },
-  "total_skill_bytes": 39366704,
+  "total_skill_bytes": 39365829,
   "github": {
     "repo": "NineUPFLOW/skillmesh",
     "stars": 0,

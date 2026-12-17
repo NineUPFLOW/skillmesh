@@ -4,7 +4,7 @@
     <title>skillmesh — new agent skills</title>
     <link>https://github.com/NineUPFLOW/skillmesh</link>
     <description>Freshly synced skills from the skillmesh catalog.</description>
-    <lastBuildDate>Wed, 16 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 00:00:00 +0000</lastBuildDate>
     <item>
       <title>ab-test-setup</title>
       <link>https://github.com/NineUPFLOW/skillmesh/tree/main/skills/ab-test-setup</link>
@@ -16,12 +16,6 @@
       <link>https://github.com/NineUPFLOW/skillmesh/tree/main/skills/adaptyv</link>
       <guid>https://github.com/NineUPFLOW/skillmesh/tree/main/skills/adaptyv</guid>
       <description>Cloud laboratory platform for automated protein testing and validation. Use when designing proteins and needing experimental validation including binding assays, expression testing, thermostability measurements, enzyme activity assays, or protein sequence optimization. Also use for submitting experiments via API, tracking experiment status, downloading results, optimizing protein sequences for better expression using computational tools (NetSolP, SoluProt, SolubleMPNN, ESM), or managing protein design workflows with wet-lab validation.</description>
-    </item>
-    <item>
-      <title>agent-development</title>
-      <link>https://github.com/NineUPFLOW/skillmesh/tree/main/skills/agent-development</link>
-      <guid>https://github.com/NineUPFLOW/skillmesh/tree/main/skills/agent-development</guid>
-      <description>This skill should be used when the user asks to "create an agent", "add an agent", "write a subagent", "agent frontmatter", "when to use description", "agent examples", "agent tools", "agent colors", "autonomous agent", or needs guidance on agent structure, system prompts, triggering conditions, or agent development best practices for Claude Code plugins.</description>
     </item>
     <item>
       <title>agent-messaging</title>
@@ -184,6 +178,12 @@
       <link>https://github.com/NineUPFLOW/skillmesh/tree/main/skills/emerging-techniques-model-pruning</link>
       <guid>https://github.com/NineUPFLOW/skillmesh/tree/main/skills/emerging-techniques-model-pruning</guid>
       <description>Reduce LLM size and accelerate inference using pruning techniques like Wanda and SparseGPT. Use when compressing models without retraining, achieving 50% sparsity with minimal accuracy loss, or enabling faster inference on hardware accelerators. Covers unstructured pruning, structured pruning, N:M sparsity, magnitude pruning, and one-shot methods.</description>
+    </item>
+    <item>
+      <title>emerging-techniques-moe-training</title>
+      <link>https://github.com/NineUPFLOW/skillmesh/tree/main/skills/emerging-techniques-moe-training</link>
+      <guid>https://github.com/NineUPFLOW/skillmesh/tree/main/skills/emerging-techniques-moe-training</guid>
+      <description>Train Mixture of Experts (MoE) models using DeepSpeed or HuggingFace. Use when training large-scale models with limited compute (5× cost reduction vs dense models), implementing sparse architectures like Mixtral 8x7B or DeepSeek-V3, or scaling model capacity without proportional compute increase. Covers MoE architectures, routing mechanisms, load balancing, expert parallelism, and inference optimization.</description>
     </item>
   </channel>
 </rss>

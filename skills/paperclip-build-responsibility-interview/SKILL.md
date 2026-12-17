@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: paperclipai/paperclip
   source_path: ".agents/skills/paperclip-build-responsibility-interview/SKILL.md"
-  source_commit: 2a8a9ff6e6b1a93274ad7be0cab5fd91ca837021
-  source_url: "https://github.com/paperclipai/paperclip/tree/2a8a9ff6e6b1a93274ad7be0cab5fd91ca837021/.agents/skills/paperclip-build-responsibility-interview"
+  source_commit: 5add8e477ad1f152492dcefd7e5fbf2c840f51f2
+  source_url: "https://github.com/paperclipai/paperclip/tree/5add8e477ad1f152492dcefd7e5fbf2c840f51f2/.agents/skills/paperclip-build-responsibility-interview"
   upstream_name: paperclip-build-responsibility-interview
   upstream_license: MIT
   attribution: paperclipai
   tier: auto
-  synced_at: "2026-12-16T23:17:29Z"
+  synced_at: "2026-12-17T10:36:44Z"
 ---
 
 # Build Out a Responsibility With a User
@@ -84,7 +84,7 @@ Take as many short turns as needed to understand how the work really runs today,
 
 **Disposition of humility:** Treat every suggestion you offer as a disposable strawman that gives the user something concrete to react to — never lecture them on how their team "should" work, and never argue with or re-propose something they dropped or said no to. Gently invite correction (*"You know where this breaks in real life better than I do — push back anywhere my strawman misses the mark"*).
 
-**Pacing rule — 3–4 questions max per turn:** Never dump a 12-question intake questionnaire, and never wire routines while the workflow is still blurry. Across short conversational rounds (using [references/responsibility-archetypes.md](https://github.com/paperclipai/paperclip/blob/2a8a9ff6e6b1a93274ad7be0cab5fd91ca837021/.agents/skills/paperclip-build-responsibility-interview/references/responsibility-archetypes.md) as background inspiration, never as a rigid template), clarify:
+**Pacing rule — 3–4 questions max per turn:** Never dump a 12-question intake questionnaire, and never wire routines while the workflow is still blurry. Across short conversational rounds (using [references/responsibility-archetypes.md](https://github.com/paperclipai/paperclip/blob/5add8e477ad1f152492dcefd7e5fbf2c840f51f2/.agents/skills/paperclip-build-responsibility-interview/references/responsibility-archetypes.md) as background inspiration, never as a rigid template), clarify:
 
 1. **Failure modes & standing rules (`Standards`):** *"If nobody watched this for a month, what would quietly go wrong first?"* What standing quality bar, voice/non-claims, or escalation rules apply every time?
 2. **Trackers & outside services:** Which existing Paperclip trackers should we link/reuse vs. create (composing with **`paperclip-model-records-interview`** when new trackers or fields are needed)? Which external apps, repos, analytics tools, or publishing accounts touch this work — even if unsupported today? *(Backstage: check `connections_search` and log missing connectors via `submit_suggestion` right away, without dumping OAuth setup cards on Turn 1.)*
@@ -95,7 +95,7 @@ Take as many short turns as needed to understand how the work really runs today,
 
 People rarely state their full quality rubric in an abstract interview — they recognize it when reacting to concrete work. Whenever the responsibility involves new writing, research, triage, or judgment-heavy output:
 
-1. **Connect just-in-time:** Connect *only* the one external service needed for this trial right now (following the connection & escape-hatch ladder in [references/responsibility-archetypes.md](https://github.com/paperclipai/paperclip/blob/2a8a9ff6e6b1a93274ad7be0cab5fd91ca837021/.agents/skills/paperclip-build-responsibility-interview/references/responsibility-archetypes.md); never ask for raw secrets in chat).
+1. **Connect just-in-time:** Connect *only* the one external service needed for this trial right now (following the connection & escape-hatch ladder in [references/responsibility-archetypes.md](https://github.com/paperclipai/paperclip/blob/5add8e477ad1f152492dcefd7e5fbf2c840f51f2/.agents/skills/paperclip-build-responsibility-interview/references/responsibility-archetypes.md); never ask for raw secrets in chat).
 2. **Trial on 1 real item & offer options where taste matters:** Draft or adapt a focused `<verb>-<object>` skill and run it on **1 real item** from the user's work. Where positioning, tone, or taste matters, show **2–3 distinct takes (`Option A / B / C`)** and ask humbly: *"Which is closest to good enough, and what makes the others miss?"*
 3. **Route their feedback to the right home:**
    - Cross-cutting voice, positioning boundaries, and escalation rules → Responsibility **`Standards`** (`standardsMarkdown`).
@@ -169,5 +169,5 @@ When a user messages from an existing Responsibility, Routine drawer, Database d
 
 ## Additional References
 
-- **[references/responsibility-archetypes.md](https://github.com/paperclipai/paperclip/blob/2a8a9ff6e6b1a93274ad7be0cab5fd91ca837021/.agents/skills/paperclip-build-responsibility-interview/references/responsibility-archetypes.md):** Just-in-time service connection ladder, real-case rubric calibration (`Option A / B / C` → Standards vs. Skill vs. Requirement), optional Evaluation judgment, and Starter vs. Scaled responsibility blueprints (**Feature Launches**, **Organic Discovery / AEO**, **PR & Release Readiness**, **Customer Support**, **Hiring**, and **Production Reliability**).
+- **[references/responsibility-archetypes.md](https://github.com/paperclipai/paperclip/blob/5add8e477ad1f152492dcefd7e5fbf2c840f51f2/.agents/skills/paperclip-build-responsibility-interview/references/responsibility-archetypes.md):** Just-in-time service connection ladder, real-case rubric calibration (`Option A / B / C` → Standards vs. Skill vs. Requirement), optional Evaluation judgment, and Starter vs. Scaled responsibility blueprints (**Feature Launches**, **Organic Discovery / AEO**, **PR & Release Readiness**, **Customer Support**, **Hiring**, and **Production Reliability**).
 - **Sibling skills:** **`paperclip-model-records-interview`** (collaborative Record Database modeling), **`paperclip-workflow-coordination`** (backstage Requirements, Reviews, Event Triggers, and Frontier Task execution), and **`paperclip-records`** (Record Database CRUD).

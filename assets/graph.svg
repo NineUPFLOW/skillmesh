@@ -4,16 +4,16 @@
   <text x="28" y="54" font-family="ui-monospace, Menlo, monospace" font-size="10" fill="#4d5348">EDGES ARE COMPUTED NEIGHBOUR LINKS · NODE AREA IS SKILL COUNT</text>
   <g stroke="#c6f24e" stroke-linecap="round" fill="none">
     <path d="M786.2 214.5 Q719.2 145.7 600.0 107.0" stroke-opacity="0.50" stroke-width="2.40"/>
-    <path d="M707.5 135.8 Q686.2 112.7 600.0 107.0" stroke-opacity="0.48" stroke-width="2.29"/>
+    <path d="M707.5 135.8 Q686.2 112.7 600.0 107.0" stroke-opacity="0.47" stroke-width="2.28"/>
     <path d="M786.2 214.5 Q809.3 235.8 815.0 322.0" stroke-opacity="0.42" stroke-width="2.04"/>
     <path d="M815.0 322.0 Q746.2 389.0 707.5 508.2" stroke-opacity="0.39" stroke-width="1.89"/>
-    <path d="M815.0 322.0 Q605.7 373.4 413.8 429.5" stroke-opacity="0.34" stroke-width="1.69"/>
+    <path d="M815.0 322.0 Q605.7 373.4 413.8 429.5" stroke-opacity="0.34" stroke-width="1.68"/>
     <path d="M815.0 322.0 Q724.9 197.1 600.0 107.0" stroke-opacity="0.30" stroke-width="1.51"/>
     <path d="M600.0 107.0 Q548.6 316.3 492.5 508.2" stroke-opacity="0.30" stroke-width="1.49"/>
     <path d="M600.0 107.0 Q600.0 322.0 600.0 537.0" stroke-opacity="0.29" stroke-width="1.47"/>
     <path d="M600.0 107.0 Q533.0 175.8 413.8 214.5" stroke-opacity="0.29" stroke-width="1.46"/>
-    <path d="M707.5 135.8 Q584.4 181.5 413.8 214.5" stroke-opacity="0.28" stroke-width="1.42"/>
-    <path d="M707.5 135.8 Q770.6 151.4 786.2 214.5" stroke-opacity="0.28" stroke-width="1.39"/>
+    <path d="M707.5 135.8 Q584.4 181.5 413.8 214.5" stroke-opacity="0.27" stroke-width="1.38"/>
+    <path d="M707.5 135.8 Q770.6 151.4 786.2 214.5" stroke-opacity="0.27" stroke-width="1.38"/>
     <path d="M413.8 429.5 Q515.6 283.3 600.0 107.0" stroke-opacity="0.27" stroke-width="1.38"/>
     <path d="M786.2 214.5 Q594.3 270.6 385.0 322.0" stroke-opacity="0.27" stroke-width="1.35"/>
     <path d="M786.2 214.5 Q740.5 337.6 707.5 508.2" stroke-opacity="0.26" stroke-width="1.32"/>
@@ -26,9 +26,9 @@
     <path d="M413.8 429.5 Q413.8 352.2 413.8 214.5" stroke-opacity="0.23" stroke-width="1.18"/>
     <path d="M385.0 322.0 Q509.9 231.9 600.0 107.0" stroke-opacity="0.23" stroke-width="1.18"/>
     <path d="M413.8 214.5 Q498.2 390.8 600.0 537.0" stroke-opacity="0.22" stroke-width="1.15"/>
+    <path d="M707.5 135.8 Q651.4 327.7 600.0 537.0" stroke-opacity="0.22" stroke-width="1.15"/>
     <path d="M600.0 107.0 Q656.1 298.9 707.5 508.2" stroke-opacity="0.22" stroke-width="1.15"/>
     <path d="M786.2 214.5 Q633.0 355.0 492.5 508.2" stroke-opacity="0.22" stroke-width="1.14"/>
-    <path d="M707.5 135.8 Q651.4 327.7 600.0 537.0" stroke-opacity="0.22" stroke-width="1.14"/>
     <path d="M786.2 214.5 Q786.2 291.8 786.2 429.5" stroke-opacity="0.22" stroke-width="1.13"/>
     <path d="M413.8 214.5 Q446.8 385.1 492.5 508.2" stroke-opacity="0.22" stroke-width="1.13"/>
     <path d="M385.0 322.0 Q600.0 322.0 815.0 322.0" stroke-opacity="0.21" stroke-width="1.10"/>
