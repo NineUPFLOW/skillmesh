@@ -1,0 +1,16 @@
+{
+  "id": "nutrition-and-diet-planner",
+  "origin": "upstream",
+  "source_id": "healthvietnam",
+  "source": "healthvietnam/healthvietnam.com",
+  "source_path": "skills/nutrition-and-diet-planner/SKILL.md",
+  "source_commit": "cb384e8cb3a7a889f04489cb3bb5f943768b107b",
+  "source_url": "https://github.com/healthvietnam/healthvietnam.com/tree/cb384e8cb3a7a889f04489cb3bb5f943768b107b/skills/nutrition-and-diet-planner",
+  "license": "CC-BY-4.0",
+  "attribution": "Health Vietnam",
+  "tier": "community",
+  "upstream_name": "nutrition-and-diet-planner",
+  "digest": "bb7db09bf65fe419d7fd123b14252899badd57875d1395c0d53816966c1b14bc",
+  "support_files": [],
+  "synced_at": "2026-12-17T13:16:29Z"
+}

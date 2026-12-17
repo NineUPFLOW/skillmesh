@@ -1,0 +1,16 @@
+{
+  "id": "maternal-and-family-wellness",
+  "origin": "upstream",
+  "source_id": "healthvietnam",
+  "source": "healthvietnam/healthvietnam.com",
+  "source_path": "skills/maternal-and-family-wellness/SKILL.md",
+  "source_commit": "cb384e8cb3a7a889f04489cb3bb5f943768b107b",
+  "source_url": "https://github.com/healthvietnam/healthvietnam.com/tree/cb384e8cb3a7a889f04489cb3bb5f943768b107b/skills/maternal-and-family-wellness",
+  "license": "CC-BY-4.0",
+  "attribution": "Health Vietnam",
+  "tier": "community",
+  "upstream_name": "maternal-and-family-wellness",
+  "digest": "71363f14f120b883097446c0a018a2e443d81ba0898eef33f407aad5e9d3b35f",
+  "support_files": [],
+  "synced_at": "2026-12-17T13:16:29Z"
+}

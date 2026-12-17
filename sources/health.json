@@ -1,165 +1,17 @@
 {
-  "checked_at": "2026-12-17T10:36:47Z",
+  "checked_at": "2026-12-17T13:16:29Z",
   "sources": [
     {
-      "id": "addyosmani-agent-skills",
-      "repo": "addyosmani/agent-skills",
-      "status": "cached",
-      "skills": 1,
-      "skipped": 0,
-      "fetched": 0,
-      "error": null,
-      "checked_at": "2026-12-17T10:34:26Z",
-      "commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
-      "candidates": 0
-    },
-    {
-      "id": "agentic-awesome-skills",
-      "repo": "sickn33/agentic-awesome-skills",
-      "status": "error",
-      "skills": 0,
-      "skipped": 0,
-      "fetched": 0,
-      "error": "GET failed: https://api.github.com/repos/sickn33/agentic-awesome-skills/git/trees/e86d4366bfe2f6d1370e4adf94a76f1f2e812e41?recursive=1: HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-17T09:37:05Z"
-    },
-    {
-      "id": "anthropic",
-      "repo": "anthropics/skills",
-      "status": "cached",
-      "skills": 15,
-      "skipped": 4,
-      "fetched": 0,
-      "error": null,
-      "checked_at": "2026-12-17T09:36:54Z",
-      "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
-      "candidates": 19
-    },
-    {
-      "id": "claude-code-templates",
-      "repo": "davila7/claude-code-templates",
+      "id": "healthvietnam",
+      "repo": "healthvietnam/healthvietnam.com",
       "status": "ok",
-      "skills": 837,
-      "skipped": 94,
-      "fetched": 0,
-      "error": null,
-      "checked_at": "2026-12-17T09:36:57Z",
-      "commit": "f03154597224a79e3f1cc19b83858800702f60d2",
-      "candidates": 931
-    },
-    {
-      "id": "dietrichgebert-ponytail",
-      "repo": "DietrichGebert/ponytail",
-      "status": "error",
-      "skills": 0,
-      "skipped": 0,
-      "fetched": 0,
-      "error": "GET failed: https://api.github.com/repos/DietrichGebert/ponytail/git/trees/c01848810e995f356b91dfcf5d1d24fa8c5dda67?recursive=1: HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-17T10:10:23Z"
-    },
-    {
-      "id": "garrytan-gstack",
-      "repo": "garrytan/gstack",
-      "status": "error",
-      "skills": 0,
-      "skipped": 0,
-      "fetched": 0,
-      "error": "GET failed: https://api.github.com/repos/garrytan/gstack/git/trees/8c75edb19ec645133e8fb4c3a3cdffae596f121f?recursive=1: HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-17T10:26:24Z"
-    },
-    {
-      "id": "nextlevelbuilder-ui-ux-pro-max-skill",
-      "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
-      "status": "error",
-      "skills": 0,
-      "skipped": 0,
-      "fetched": 0,
-      "error": "GET failed: https://api.github.com/repos/nextlevelbuilder/ui-ux-pro-max-skill/git/trees/b8120d26abb98dd435d8fdc47f780e44475b357b?recursive=1: HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-17T10:18:24Z"
-    },
-    {
-      "id": "nexu-io-open-design",
-      "repo": "nexu-io/open-design",
-      "status": "cached",
-      "skills": 343,
-      "skipped": 219,
-      "fetched": 0,
-      "error": null,
-      "checked_at": "2026-12-17T10:36:44Z",
-      "commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
-      "candidates": 562
-    },
-    {
-      "id": "openhands",
-      "repo": "OpenHands/extensions",
-      "status": "cached",
-      "skills": 93,
+      "skills": 5,
       "skipped": 0,
       "fetched": 0,
       "error": null,
-      "checked_at": "2026-12-17T09:36:53Z",
-      "commit": "a98e22f5b2a75c10cd11ca4191575b3b940974b7",
-      "candidates": 93
-    },
-    {
-      "id": "paperclipai-paperclip",
-      "repo": "paperclipai/paperclip",
-      "status": "ok",
-      "skills": 77,
-      "skipped": 13,
-      "fetched": 0,
-      "error": null,
-      "checked_at": "2026-12-17T10:36:41Z",
-      "commit": "5add8e477ad1f152492dcefd7e5fbf2c840f51f2",
-      "candidates": 90
-    },
-    {
-      "id": "pbakaus-impeccable",
-      "repo": "pbakaus/impeccable",
-      "status": "ok",
-      "skills": 1,
-      "skipped": 25,
-      "fetched": 0,
-      "error": null,
-      "checked_at": "2026-12-17T10:36:38Z",
-      "commit": "476a2f7f355f3787f9239d553344305d546c070d",
-      "candidates": 26
-    },
-    {
-      "id": "superpowers",
-      "repo": "obra/superpowers",
-      "status": "cached",
-      "skills": 15,
-      "skipped": 0,
-      "fetched": 0,
-      "error": null,
-      "checked_at": "2026-12-17T09:36:55Z",
-      "commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
-      "candidates": 15
-    },
-    {
-      "id": "thedotmack-claude-mem",
-      "repo": "thedotmack/claude-mem",
-      "status": "ok",
-      "skills": 37,
-      "skipped": 18,
-      "fetched": 0,
-      "error": null,
-      "checked_at": "2026-12-17T10:36:39Z",
-      "commit": "439263fb29e67bf84860ec53634f3604c47cfffc",
-      "candidates": 55
-    },
-    {
-      "id": "wshobson",
-      "repo": "wshobson/agents",
-      "status": "cached",
-      "skills": 186,
-      "skipped": 0,
-      "fetched": 0,
-      "error": null,
-      "checked_at": "2026-12-17T09:36:56Z",
-      "commit": "ec7a90c03fcb6a453bf79e14de611b23d04c1c53",
-      "candidates": 186
+      "checked_at": "2026-12-17T13:16:26Z",
+      "commit": "cb384e8cb3a7a889f04489cb3bb5f943768b107b",
+      "candidates": 5
     }
   ]
 }

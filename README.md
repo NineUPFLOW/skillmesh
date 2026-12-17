@@ -5,7 +5,7 @@
 <h1 align="center">skillmesh</h1>
 
 <p align="center">A self-updating mesh of skills for AI agents.<br>
-<sub>4,849 skills · 34 categories · 14 upstream repositories · rebuilt every night</sub></p>
+<sub>4,854 skills · 34 categories · 15 upstream repositories · rebuilt every night</sub></p>
 
 <p align="center">
   <a href="stats.json"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FNineUPFLOW%2Fskillmesh%2Fmain%2Fstats.json&query=%24.skills&label=skills&style=flat-square&color=c6f24e&labelColor=0a0b09" alt="skills"></a>
@@ -29,7 +29,7 @@ A skill is a folder with a `SKILL.md` inside: YAML frontmatter plus instructions
 loads when a task matches. No SDK, no server, no vendor lock-in. Any agent that can read a
 file can use one.
 
-skillmesh keeps 4,849 of them in 34 categories, pulled from 14
+skillmesh keeps 4,854 of them in 34 categories, pulled from 15
 upstream repositories. Every skill carries the commit it came from, a licence record and a
 validation result, so you can trust what you copy.
 
@@ -68,7 +68,7 @@ Claude Code can take the whole catalog from this repository:
 ```
 
 Codex and other agents that read a `plugin.json` can point at `.codex-plugin/plugin.json`.
-The catalog version is `1.34.4849` and it moves as the catalog grows.
+The catalog version is `1.34.4854` and it moves as the catalog grows.
 
 ## The catalogue
 
@@ -81,9 +81,9 @@ the panel.
 
 | | |
 | --- | --- |
-| **Skills** | 4,849 |
+| **Skills** | 4,854 |
 | **Categories** | 34 |
-| **Sources** | 14 |
+| **Sources** | 15 |
 | **Rebuilt** | 2026-12-17 |
 
 **Every skill is also a plain file.** `index.json` holds the full catalog, `skills.jsonl`
@@ -141,7 +141,7 @@ description overlap — and the three closest ones are written into `index.json`
 schema can lead to migrations, indexing and query tuning without you knowing the names.
 
 Nothing is hand-curated: the graph is recomputed on every build, which is why it covers
-all 4,849 skills rather than the ones somebody remembered to cross-link.
+all 4,854 skills rather than the ones somebody remembered to cross-link.
 
 <p align="center"><img src="assets/graph.svg" width="100%" alt="Category map: the twelve best-connected categories drawn in a ring, linked by computed neighbour edges, node size showing skill count"></p>
 
@@ -161,6 +161,7 @@ all 4,849 skills rather than the ones somebody remembered to cross-link.
 | [obra/superpowers](https://github.com/obra/superpowers) | `█░░░░░░░░░` 15 | MIT |
 | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | `█░░░░░░░░░` 7 | MIT |
 | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | `█░░░░░░░░░` 5 | MIT |
+| [healthvietnam/healthvietnam.com](https://github.com/healthvietnam/healthvietnam.com) | `█░░░░░░░░░` 5 | CC-BY-4.0 |
 | [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) | `█░░░░░░░░░` 1 | MIT |
 | [pbakaus/impeccable](https://github.com/pbakaus/impeccable) | `█░░░░░░░░░` 1 | Apache-2.0 |
 
@@ -176,7 +177,7 @@ paid marketplaces or from sites that disallow crawling.
 
 | Category | Skills | What lives here |
 | --- | --- | --- |
-| ⚡ [Productivity](catalog/productivity.md) | `██████████████` 495 | Note-taking, task management, personal knowledge and focus systems. |
+| ⚡ [Productivity](catalog/productivity.md) | `██████████████` 499 | Note-taking, task management, personal knowledge and focus systems. |
 | 🧠 [Agents & Orchestration](catalog/agents-orchestration.md) | `███████████░░░` 385 | Multi-agent systems, delegation, handoffs, subagents, MCP servers and agent runtimes. |
 | ☁️ [DevOps & Cloud](catalog/devops-cloud.md) | `██████████░░░░` 342 | CI/CD, containers, Kubernetes, Terraform, observability and incident response. |
 | 🛡️ [Security](catalog/security.md) | `█████████░░░░░` 316 | AppSec, threat modeling, pentesting, secrets, supply chain and compliance hardening. |
@@ -185,7 +186,7 @@ paid marketplaces or from sites that disallow crawling.
 | 🎬 [Image & Video](catalog/image-video.md) | `████████░░░░░░` 270 | Image generation, editing, video production, animation and audio. |
 | 🖥️ [Frontend & Web Apps](catalog/frontend-web.md) | `███████░░░░░░░` 244 | React, Vue, Svelte, Next.js, CSS, accessibility and browser performance. |
 | 🗄️ [Data & Databases](catalog/data-databases.md) | `██████░░░░░░░░` 206 | SQL, schema design, migrations, analytics engineering and data pipelines. |
-| 🔬 [Research & Analysis](catalog/research-analysis.md) | `█████░░░░░░░░░` 190 | Literature review, competitive analysis, data analysis and evidence gathering. |
+| 🔬 [Research & Analysis](catalog/research-analysis.md) | `█████░░░░░░░░░` 191 | Literature review, competitive analysis, data analysis and evidence gathering. |
 | 🧪 [Testing & Debugging](catalog/testing-debugging.md) | `█████░░░░░░░░░` 167 | Unit, integration and e2e tests, TDD, flaky tests, debugging and profiling. |
 | 🔍 [Code Quality & Review](catalog/code-quality.md) | `█████░░░░░░░░░` 164 | Code review, refactoring, linting, static analysis and maintainability. |
 | ✍️ [Prompt & Skill Engineering](catalog/prompt-engineering.md) | `████░░░░░░░░░░` 155 | Writing prompts, designing skills, evaluation of instructions, context engineering. |

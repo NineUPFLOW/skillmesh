@@ -174,6 +174,18 @@
       "homepage": "https://github.com/nexu-io/open-design",
       "include": "^(?:.*/)?[^/]+/SKILL\\.md$",
       "discovered_at": "2026-12-16"
+    },
+    {
+      "id": "healthvietnam",
+      "repo": "healthvietnam/healthvietnam.com",
+      "ref": "main",
+      "tier": "community",
+      "license": "CC-BY-4.0",
+      "license_file": "LICENSE",
+      "attribution": "Health Vietnam",
+      "homepage": "https://github.com/healthvietnam/healthvietnam.com",
+      "include": "^skills/[^/]+/SKILL\\.md$",
+      "support_files": true
     }
   ]
 }

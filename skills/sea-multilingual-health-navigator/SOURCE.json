@@ -1,0 +1,16 @@
+{
+  "id": "sea-multilingual-health-navigator",
+  "origin": "upstream",
+  "source_id": "healthvietnam",
+  "source": "healthvietnam/healthvietnam.com",
+  "source_path": "skills/sea-multilingual-health-navigator/SKILL.md",
+  "source_commit": "cb384e8cb3a7a889f04489cb3bb5f943768b107b",
+  "source_url": "https://github.com/healthvietnam/healthvietnam.com/tree/cb384e8cb3a7a889f04489cb3bb5f943768b107b/skills/sea-multilingual-health-navigator",
+  "license": "CC-BY-4.0",
+  "attribution": "Health Vietnam",
+  "tier": "community",
+  "upstream_name": "sea-multilingual-health-navigator",
+  "digest": "013e8766060f7b4a682ea5c747106c7844aed34d51d2a03e148713596c9e0985",
+  "support_files": [],
+  "synced_at": "2026-12-17T13:16:29Z"
+}

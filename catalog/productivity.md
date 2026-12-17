@@ -2,7 +2,7 @@
 
 > Note-taking, task management, personal knowledge and focus systems.
 
-[Back to the catalog](../README.md) · 495 skills
+[Back to the catalog](../README.md) · 499 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -286,6 +286,7 @@
 | [`ddd-strategic-design`](../skills/ddd-strategic-design/SKILL.md) | Design DDD strategic artifacts including subdomains, bounded contexts, and ubiquitous language for complex business domains. | bulk | 54 | MIT |
 | [`decision-navigator`](../skills/decision-navigator/SKILL.md) | Guide stuck or overwhelmed users through targeted branching questions until they reach concrete next steps. | bulk | 54 | MIT |
 | [`keepmacawake`](../skills/keepmacawake/SKILL.md) | Keep a MacBook with Apple silicon awake with the lid closed during a long agent task, with the keepmacawake command of the Keep Mac Awake app. | bulk | 54 | MIT |
+| [`lab-result-interpreter`](../skills/lab-result-interpreter/SKILL.md) | Interpret routine clinical lab results (HbA1c, lipid panel, kidney eGFR CKD-EPI 2021, liver FIB-4, HOMA-IR/TyG insulin resistance, and SI mmol/L vs mg/dL units) using Health Vietna | community | 54 | CC-BY-4.0 |
 | [`longbridge-derivatives`](../skills/longbridge-derivatives/SKILL.md) | Read option chains, implied volatility and Greeks using Longbridge derivatives data. | bulk | 54 | MIT |
 | [`meeting-distiller-pro`](../skills/meeting-distiller-pro/SKILL.md) | Transform messy meeting notes and transcripts into structured action items, decisions, and follow-ups, with gaps flagged for confirmation. | bulk | 54 | MIT |
 | [`movie-coupon`](../skills/movie-coupon/SKILL.md) | Fetch movie ticket coupons from platforms like Taopiaopiao and Maoyan. Returns coupon links and QR code images for users to redeem via WeChat. | bulk | 54 | MIT |
@@ -312,6 +313,8 @@
 | [`fal-workflow`](../skills/fal-workflow/SKILL.md) | Generate workflow JSON files for chaining AI models | bulk | 53 | MIT |
 | [`family-health-analyzer`](../skills/family-health-analyzer/SKILL.md) | 整理家族病史和已知健康记录，识别需要医生或遗传咨询师评估的线索，不计算未经验证的个体发病概率 | bulk | 53 | MIT |
 | [`infinity`](../skills/infinity/SKILL.md) | Enforces a strict input boundary protocol (detect, classify, filter, verify) to ensure untrusted data never reaches business logic raw. | bulk | 53 | MIT |
+| [`maternal-and-family-wellness`](../skills/maternal-and-family-wellness/SKILL.md) | Support pregnancy due-date & milestone tracking, blood pressure & MAP classification (VNHA/ESC), 90-minute sleep & hydration planning, and MET exercise heart-rate zones using Healt | community | 53 | CC-BY-4.0 |
+| [`nutrition-and-diet-planner`](../skills/nutrition-and-diet-planner/SKILL.md) | Calculate WHO Asia-Pacific BMI, BMR, TDEE, waist-to-height visceral fat risk, GLP-1/fitness protein targets, and daily macro/fiber splits, paired with evidence-based nutrition guid | community | 53 | CC-BY-4.0 |
 | [`share-github-pr`](../skills/share-github-pr/SKILL.md) | Use this plugin when the user wants to package an accepted plugin or artifact as a GitHub pull request for OpenDesign or another target repository. | auto | 53 | MIT |
 | [`00-andruia-consultant`](../skills/00-andruia-consultant/SKILL.md) | Usar al iniciar o mejorar un proyecto de IA: diagnostica código y restricciones, propone skills existentes y redacta tareas y un plan de implementación en español. | bulk | 52 | MIT |
 | [`accept-session`](../skills/accept-session/SKILL.md) | Independently verify one increment against its agreed scope and Definition of Done. | bulk | 52 | MIT |
@@ -363,6 +366,7 @@
 | [`ralph-loop-yylo`](../skills/ralph-loop-yylo/SKILL.md) | Execute exactly one explicitly assigned YYLO Ledger task through the Ralph loop to a validated queued commit. Use only when the user explicitly requests ralph-loop-yylo. | bulk | 52 | MIT |
 | [`returns-reverse-logistics`](../skills/returns-reverse-logistics/SKILL.md) | Codified expertise for returns authorisation, receipt and inspection, disposition decisions, refund processing, fraud detection, and warranty claims management. | bulk | 52 | MIT |
 | [`satori`](../skills/satori/SKILL.md) | Use supportive, non-diagnostic reflection informed by Satori's philosophical and psychological lenses. | bulk | 52 | Apache-2.0 |
+| [`sea-multilingual-health-navigator`](../skills/sea-multilingual-health-navigator/SKILL.md) | Navigate 28 clinical specialties, 131 sub-specialties, 961 A-Z health topics, and evidence-based guides across 8 Southeast Asian & international languages (vi, en, zh, th, id, lo, | community | 52 | CC-BY-4.0 |
 | [`sequence-psychologist`](../skills/sequence-psychologist/SKILL.md) | Plan email nurture and multi-touch communication sequences when each message should build trust and prepare the next decision. | bulk | 52 | MIT |
 | [`social-proof-architect`](../skills/social-proof-architect/SKILL.md) | Select and place genuine testimonials, case studies, and other proof when an audience needs evidence at specific trust barriers. | bulk | 52 | MIT |
 | [`trust-calibrator`](../skills/trust-calibrator/SKILL.md) | Diagnose audience trust barriers and calibrate proof, certainty, and credibility signals when messaging overclaims or fails to reassure. | bulk | 52 | MIT |

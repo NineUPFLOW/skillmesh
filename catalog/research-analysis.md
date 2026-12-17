@@ -2,7 +2,7 @@
 
 > Literature review, competitive analysis, data analysis and evidence gathering.
 
-[Back to the catalog](../README.md) · 190 skills
+[Back to the catalog](../README.md) · 191 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -147,6 +147,7 @@
 | [`flash-compare`](../skills/flash-compare/SKILL.md) | Compare products before buying: check OEM specs against owner reports, load tests and verified reviews, then keep at most two and reject the rest with one-line causes. | bulk | 54 | MIT |
 | [`latex-paper-conversion`](../skills/latex-paper-conversion/SKILL.md) | This skill should be used when the user asks to convert an academic paper in LaTeX from one format (e.g., Springer, IPOL) to another format (e.g., MDPI, IEEE, Nature). It automates | bulk | 54 | MIT |
 | [`longbridge-research`](../skills/longbridge-research/SKILL.md) | Inspect analyst ratings, earnings estimates and company events with Longbridge research tools. | bulk | 54 | MIT |
+| [`medical-qa-research`](../skills/medical-qa-research/SKILL.md) | Answer evidence-based medical, condition, symptom, medication, and preventive care questions in 8 languages (vi, en, zh, th, id, lo, km, my) using Health Vietnam's curated clinical | community | 54 | CC-BY-4.0 |
 | [`wiki-builder`](../skills/wiki-builder/SKILL.md) | Create and maintain reusable research wikis with source provenance, configurable structure, and local markdown outputs. | bulk | 53 | MIT |
 | [`windows-ad`](../skills/windows-ad/SKILL.md) | Authorized Active Directory and Windows identity attacks: Kerberos abuse, AD CS escalation, BloodHound path analysis, NTLM relay, and domain privilege-escalation research. | bulk | 53 | MIT |
 | [`alternatives-pages`](../skills/alternatives-pages/SKILL.md) | Create "[Competitor] alternative" and comparison pages for developer tools. Build honest, high-converting comparison content that ranks for competitive search terms. | bulk | 52 | MIT |
