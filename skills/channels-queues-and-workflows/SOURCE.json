@@ -4,13 +4,13 @@
   "source_id": "paperclipai-paperclip",
   "source": "paperclipai/paperclip",
   "source_path": ".agents/skills/channels-queues-and-workflows/SKILL.md",
-  "source_commit": "c2a8234d1f91e4c5aa6444f0b730e98546eae633",
-  "source_url": "https://github.com/paperclipai/paperclip/tree/c2a8234d1f91e4c5aa6444f0b730e98546eae633/.agents/skills/channels-queues-and-workflows",
+  "source_commit": "c2b219dfe1e7106470863bbb1814f3ac79f94634",
+  "source_url": "https://github.com/paperclipai/paperclip/tree/c2b219dfe1e7106470863bbb1814f3ac79f94634/.agents/skills/channels-queues-and-workflows",
   "license": "MIT",
   "attribution": "paperclipai",
   "tier": "auto",
   "upstream_name": "channels-queues-and-workflows",
-  "digest": "34c554fbadacbaf89ddcfff7bb9d5f1880565532cce9ab69f878aa49167df1c2",
+  "digest": "465ef093d7c9736ae3b33a31b6282d3e63cfe42d9852d6850f8309aa19fe07f1",
   "support_files": [],
-  "synced_at": "2026-12-18T10:24:36Z"
+  "synced_at": "2026-12-18T20:44:37Z"
 }

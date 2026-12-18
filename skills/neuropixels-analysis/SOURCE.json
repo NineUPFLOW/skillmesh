@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/scientific/neuropixels-analysis/SKILL.md",
-  "source_commit": "aa4f43b2fb211ada74327b1e205e56deb3d52c37",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/aa4f43b2fb211ada74327b1e205e56deb3d52c37/cli-tool/components/skills/scientific/neuropixels-analysis",
+  "source_commit": "a9c0cda8aae4fde060f2dfd715767341eda1188f",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/a9c0cda8aae4fde060f2dfd715767341eda1188f/cli-tool/components/skills/scientific/neuropixels-analysis",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "neuropixels-analysis",
-  "digest": "5bc2ff69d3a4558c20d4c1dea385cad814bd39831a532bf9f91d519859f5f5e3",
+  "digest": "07673b23449d78b32fb0b4d0cdea81c6ec944d2affaf86f46ab63c3e2ca7cd69",
   "support_files": [],
-  "synced_at": "2026-12-18T10:24:37Z"
+  "synced_at": "2026-12-18T20:44:37Z"
 }

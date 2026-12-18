@@ -4,13 +4,13 @@
   "source_id": "paperclipai-paperclip",
   "source": "paperclipai/paperclip",
   "source_path": "packages/skills-catalog/catalog/bundled/software-development/github-pr-workflow/SKILL.md",
-  "source_commit": "c2a8234d1f91e4c5aa6444f0b730e98546eae633",
-  "source_url": "https://github.com/paperclipai/paperclip/tree/c2a8234d1f91e4c5aa6444f0b730e98546eae633/packages/skills-catalog/catalog/bundled/software-development/github-pr-workflow",
+  "source_commit": "c2b219dfe1e7106470863bbb1814f3ac79f94634",
+  "source_url": "https://github.com/paperclipai/paperclip/tree/c2b219dfe1e7106470863bbb1814f3ac79f94634/packages/skills-catalog/catalog/bundled/software-development/github-pr-workflow",
   "license": "MIT",
   "attribution": "paperclipai",
   "tier": "auto",
   "upstream_name": "github-pr-workflow",
-  "digest": "1eda30d64077a3fe6cff3504878ed1180f06ee3808610ef5143b396c125fd59f",
+  "digest": "80698d5b8bf0e6fac6f700a3096a31414aec132a260e3324dec5a3673fe4ec39",
   "support_files": [],
-  "synced_at": "2026-12-18T10:24:36Z"
+  "synced_at": "2026-12-18T20:44:37Z"
 }

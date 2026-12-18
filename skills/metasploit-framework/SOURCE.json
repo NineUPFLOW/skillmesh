@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/security/metasploit-framework/SKILL.md",
-  "source_commit": "aa4f43b2fb211ada74327b1e205e56deb3d52c37",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/aa4f43b2fb211ada74327b1e205e56deb3d52c37/cli-tool/components/skills/security/metasploit-framework",
+  "source_commit": "a9c0cda8aae4fde060f2dfd715767341eda1188f",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/a9c0cda8aae4fde060f2dfd715767341eda1188f/cli-tool/components/skills/security/metasploit-framework",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "Metasploit Framework",
-  "digest": "9da169e3508f6ed40c6b9c530138d286d0ff7060e8ce8de27f22db3dc098d60d",
+  "digest": "50e1891b830ed52eb77e3dc00ede07da849585f0de636e77a80a02d94481fd40",
   "support_files": [],
-  "synced_at": "2026-12-18T10:24:36Z"
+  "synced_at": "2026-12-18T20:44:37Z"
 }

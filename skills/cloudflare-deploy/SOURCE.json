@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/development/cloudflare-deploy/SKILL.md",
-  "source_commit": "aa4f43b2fb211ada74327b1e205e56deb3d52c37",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/aa4f43b2fb211ada74327b1e205e56deb3d52c37/cli-tool/components/skills/development/cloudflare-deploy",
+  "source_commit": "a9c0cda8aae4fde060f2dfd715767341eda1188f",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/a9c0cda8aae4fde060f2dfd715767341eda1188f/cli-tool/components/skills/development/cloudflare-deploy",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "cloudflare-deploy",
-  "digest": "8635901c0245596b839c735920708d759a735d998a4646203a01c67bdc839856",
+  "digest": "7de89a8f706d2fda18a03880ff626b80d3e2da58be7b93ca4d50f67b4103d610",
   "support_files": [],
-  "synced_at": "2026-12-18T10:24:36Z"
+  "synced_at": "2026-12-18T20:44:37Z"
 }

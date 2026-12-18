@@ -4,13 +4,13 @@
   "source_id": "paperclipai-paperclip",
   "source": "paperclipai/paperclip",
   "source_path": ".agents/skills/terminal-bench-loop/SKILL.md",
-  "source_commit": "c2a8234d1f91e4c5aa6444f0b730e98546eae633",
-  "source_url": "https://github.com/paperclipai/paperclip/tree/c2a8234d1f91e4c5aa6444f0b730e98546eae633/.agents/skills/terminal-bench-loop",
+  "source_commit": "c2b219dfe1e7106470863bbb1814f3ac79f94634",
+  "source_url": "https://github.com/paperclipai/paperclip/tree/c2b219dfe1e7106470863bbb1814f3ac79f94634/.agents/skills/terminal-bench-loop",
   "license": "MIT",
   "attribution": "paperclipai",
   "tier": "auto",
   "upstream_name": "terminal-bench-loop",
-  "digest": "99adc5d6d20c56fb695592e963174a6697016b43e68634685af59bd254fbed6c",
+  "digest": "7752463fb8f675ed1fad7d8da40b396f475e12414d3ee888b3b8e85ba10a2012",
   "support_files": [],
-  "synced_at": "2026-12-18T10:24:37Z"
+  "synced_at": "2026-12-18T20:44:38Z"
 }

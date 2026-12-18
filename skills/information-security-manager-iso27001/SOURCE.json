@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/enterprise-communication/information-security-manager-iso27001/SKILL.md",
-  "source_commit": "aa4f43b2fb211ada74327b1e205e56deb3d52c37",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/aa4f43b2fb211ada74327b1e205e56deb3d52c37/cli-tool/components/skills/enterprise-communication/information-security-manager-iso27001",
+  "source_commit": "a9c0cda8aae4fde060f2dfd715767341eda1188f",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/a9c0cda8aae4fde060f2dfd715767341eda1188f/cli-tool/components/skills/enterprise-communication/information-security-manager-iso27001",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "information-security-manager-iso27001",
-  "digest": "530288e24356db66d3b3936a8279260c6c5c42e45a5f83c565ebbe8b636bce78",
+  "digest": "d6660eabe9be3f737939da65f52c1136d1c5be7ee8d21e0635996699eef5c83a",
   "support_files": [],
-  "synced_at": "2026-12-18T10:24:36Z"
+  "synced_at": "2026-12-18T20:44:37Z"
 }

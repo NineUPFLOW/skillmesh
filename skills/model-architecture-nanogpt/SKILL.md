@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: davila7/claude-code-templates
   source_path: cli-tool/components/skills/ai-research/model-architecture-nanogpt/SKILL.md
-  source_commit: aa4f43b2fb211ada74327b1e205e56deb3d52c37
-  source_url: "https://github.com/davila7/claude-code-templates/tree/aa4f43b2fb211ada74327b1e205e56deb3d52c37/cli-tool/components/skills/ai-research/model-architecture-nanogpt"
+  source_commit: a9c0cda8aae4fde060f2dfd715767341eda1188f
+  source_url: "https://github.com/davila7/claude-code-templates/tree/a9c0cda8aae4fde060f2dfd715767341eda1188f/cli-tool/components/skills/ai-research/model-architecture-nanogpt"
   upstream_name: model-architecture-nanogpt
   upstream_license: MIT
   attribution: davila7
   tier: community
-  synced_at: "2026-12-18T09:24:56Z"
+  synced_at: "2026-12-18T19:44:39Z"
 ---
 
 # nanoGPT - Minimalist GPT Training
@@ -260,11 +260,11 @@ init_from = 'gpt2'  # Valid: gpt2, gpt2-medium, gpt2-large, gpt2-xl
 
 ## Advanced topics
 
-**Model architecture**: See [references/architecture.md](https://github.com/davila7/claude-code-templates/blob/aa4f43b2fb211ada74327b1e205e56deb3d52c37/cli-tool/components/skills/ai-research/model-architecture-nanogpt/references/architecture.md) for GPT block structure, multi-head attention, and MLP layers explained simply.
+**Model architecture**: See [references/architecture.md](https://github.com/davila7/claude-code-templates/blob/a9c0cda8aae4fde060f2dfd715767341eda1188f/cli-tool/components/skills/ai-research/model-architecture-nanogpt/references/architecture.md) for GPT block structure, multi-head attention, and MLP layers explained simply.
 
-**Training loop**: See [references/training.md](https://github.com/davila7/claude-code-templates/blob/aa4f43b2fb211ada74327b1e205e56deb3d52c37/cli-tool/components/skills/ai-research/model-architecture-nanogpt/references/training.md) for learning rate schedule, gradient accumulation, and distributed data parallel setup.
+**Training loop**: See [references/training.md](https://github.com/davila7/claude-code-templates/blob/a9c0cda8aae4fde060f2dfd715767341eda1188f/cli-tool/components/skills/ai-research/model-architecture-nanogpt/references/training.md) for learning rate schedule, gradient accumulation, and distributed data parallel setup.
 
-**Data preparation**: See [references/data.md](https://github.com/davila7/claude-code-templates/blob/aa4f43b2fb211ada74327b1e205e56deb3d52c37/cli-tool/components/skills/ai-research/model-architecture-nanogpt/references/data.md) for tokenization strategies (character-level vs BPE) and binary format details.
+**Data preparation**: See [references/data.md](https://github.com/davila7/claude-code-templates/blob/a9c0cda8aae4fde060f2dfd715767341eda1188f/cli-tool/components/skills/ai-research/model-architecture-nanogpt/references/data.md) for tokenization strategies (character-level vs BPE) and binary format details.
 
 ## Hardware requirements
 
