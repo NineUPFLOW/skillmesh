@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/ai-research/rag-sentence-transformers/SKILL.md",
-  "source_commit": "f03154597224a79e3f1cc19b83858800702f60d2",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/f03154597224a79e3f1cc19b83858800702f60d2/cli-tool/components/skills/ai-research/rag-sentence-transformers",
+  "source_commit": "aa4f43b2fb211ada74327b1e205e56deb3d52c37",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/aa4f43b2fb211ada74327b1e205e56deb3d52c37/cli-tool/components/skills/ai-research/rag-sentence-transformers",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "rag-sentence-transformers",
-  "digest": "cec279db3bbba75faa5869ccc121e24bf78e969208d3ccfd44c1baf811a4a86b",
+  "digest": "ce537ec51ed24a4f116ecfc9975ec2dd84f59f007bf7ad3e17bc9f60cab2217e",
   "support_files": [],
-  "synced_at": "2026-12-17T10:36:47Z"
+  "synced_at": "2026-12-18T10:24:37Z"
 }

@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: davila7/claude-code-templates
   source_path: cli-tool/components/skills/creative-design/patentfig/SKILL.md
-  source_commit: f03154597224a79e3f1cc19b83858800702f60d2
-  source_url: "https://github.com/davila7/claude-code-templates/tree/f03154597224a79e3f1cc19b83858800702f60d2/cli-tool/components/skills/creative-design/patentfig"
+  source_commit: aa4f43b2fb211ada74327b1e205e56deb3d52c37
+  source_url: "https://github.com/davila7/claude-code-templates/tree/aa4f43b2fb211ada74327b1e205e56deb3d52c37/cli-tool/components/skills/creative-design/patentfig"
   upstream_name: patentfig
   upstream_license: MIT
   attribution: davila7
   tier: community
-  synced_at: "2026-12-17T09:37:05Z"
+  synced_at: "2026-12-18T09:24:56Z"
 ---
 
 # PatentFig AI API
@@ -85,7 +85,7 @@ curl -s -X POST https://patentfig.ai/api/v1/vectorize \
 
 **Convert (20 credits)** — filing-ready raster: `POST /convert` with `format` (`png`/`tiff`/`pdf`) and `dpi` (300 or 600).
 
-Full parameter tables for every endpoint: see [references/endpoints.md](https://github.com/davila7/claude-code-templates/blob/f03154597224a79e3f1cc19b83858800702f60d2/cli-tool/components/skills/creative-design/patentfig/references/endpoints.md). Machine-readable spec: https://patentfig.ai/api/openapi.yaml
+Full parameter tables for every endpoint: see [references/endpoints.md](https://github.com/davila7/claude-code-templates/blob/aa4f43b2fb211ada74327b1e205e56deb3d52c37/cli-tool/components/skills/creative-design/patentfig/references/endpoints.md). Machine-readable spec: https://patentfig.ai/api/openapi.yaml
 
 ## Operational rules
 

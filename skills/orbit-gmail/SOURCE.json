@@ -4,13 +4,13 @@
   "source_id": "nexu-io-open-design",
   "source": "nexu-io/open-design",
   "source_path": "design-templates/orbit-gmail/SKILL.md",
-  "source_commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
-  "source_url": "https://github.com/nexu-io/open-design/tree/a23b2a34d55db8ffc1159d877993c630c1f55f5f/design-templates/orbit-gmail",
+  "source_commit": "cf58d3857424853f2307c92566c48cdd314c2c12",
+  "source_url": "https://github.com/nexu-io/open-design/tree/cf58d3857424853f2307c92566c48cdd314c2c12/design-templates/orbit-gmail",
   "license": "Apache-2.0",
   "attribution": "nexu-io",
   "tier": "auto",
   "upstream_name": "orbit-gmail",
-  "digest": "6d79f2aa66d89a0e45240f0df676c0c22681b1628909ae7251659eec144f5d1f",
+  "digest": "d7a290329047898772f7ff56ee432667746204fa9566c4d054ac99ab534bad9e",
   "support_files": [],
-  "synced_at": "2026-12-16T01:17:32Z"
+  "synced_at": "2026-12-18T10:24:37Z"
 }

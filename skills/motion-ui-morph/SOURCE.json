@@ -4,13 +4,13 @@
   "source_id": "nexu-io-open-design",
   "source": "nexu-io/open-design",
   "source_path": "plugins/_official/examples/motion-ui-morph/SKILL.md",
-  "source_commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
-  "source_url": "https://github.com/nexu-io/open-design/tree/a23b2a34d55db8ffc1159d877993c630c1f55f5f/plugins/_official/examples/motion-ui-morph",
+  "source_commit": "cf58d3857424853f2307c92566c48cdd314c2c12",
+  "source_url": "https://github.com/nexu-io/open-design/tree/cf58d3857424853f2307c92566c48cdd314c2c12/plugins/_official/examples/motion-ui-morph",
   "license": "Apache-2.0",
   "attribution": "nexu-io",
   "tier": "auto",
   "upstream_name": "motion-ui-morph",
-  "digest": "38c9f9bf548ba343ef37319d8d2b3ec78c8c1bc694b4882aae825bc8c5816031",
+  "digest": "17b55a03219f11298f684f78785775de5d3599eedd6df8fb1f1ec834818be921",
   "support_files": [],
-  "synced_at": "2026-12-16T01:17:32Z"
+  "synced_at": "2026-12-18T10:24:36Z"
 }

@@ -4,13 +4,13 @@
   "source_id": "paperclipai-paperclip",
   "source": "paperclipai/paperclip",
   "source_path": "packages/adapters/hermes/skills/paperclip-task-bridge/SKILL.md",
-  "source_commit": "f0e491990641558144307bf6c05f7e419fa68be7",
-  "source_url": "https://github.com/paperclipai/paperclip/tree/f0e491990641558144307bf6c05f7e419fa68be7/packages/adapters/hermes/skills/paperclip-task-bridge",
+  "source_commit": "c2a8234d1f91e4c5aa6444f0b730e98546eae633",
+  "source_url": "https://github.com/paperclipai/paperclip/tree/c2a8234d1f91e4c5aa6444f0b730e98546eae633/packages/adapters/hermes/skills/paperclip-task-bridge",
   "license": "MIT",
   "attribution": "paperclipai",
   "tier": "auto",
   "upstream_name": "paperclip-task-bridge",
-  "digest": "47dedd9b3d3aa8cf8a7db208e9d2ef09087951a16b289a356f5adf18f781a51d",
+  "digest": "836793bff4db962aa90ed98894fed30831ae4f45bbf11819c42c946e8237953b",
   "support_files": [],
-  "synced_at": "2026-12-17T21:51:39Z"
+  "synced_at": "2026-12-18T10:24:37Z"
 }

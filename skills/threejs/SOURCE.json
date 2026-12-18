@@ -4,13 +4,13 @@
   "source_id": "nexu-io-open-design",
   "source": "nexu-io/open-design",
   "source_path": "skills/threejs/SKILL.md",
-  "source_commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
-  "source_url": "https://github.com/nexu-io/open-design/tree/a23b2a34d55db8ffc1159d877993c630c1f55f5f/skills/threejs",
+  "source_commit": "cf58d3857424853f2307c92566c48cdd314c2c12",
+  "source_url": "https://github.com/nexu-io/open-design/tree/cf58d3857424853f2307c92566c48cdd314c2c12/skills/threejs",
   "license": "Apache-2.0",
   "attribution": "nexu-io",
   "tier": "auto",
   "upstream_name": "threejs",
-  "digest": "5aad0091611dcf17c307abdc2a5ccfc694c183a590f9279446aff04901c7c7ab",
+  "digest": "0e88ead1ddee8f8372689f1890ca226de263b6ec59e0c63d4b6b75bc489afdae",
   "support_files": [],
-  "synced_at": "2026-12-16T01:17:32Z"
+  "synced_at": "2026-12-18T10:24:37Z"
 }

@@ -4,13 +4,13 @@
   "source_id": "nexu-io-open-design",
   "source": "nexu-io/open-design",
   "source_path": "plugins/_official/examples/webgl-liquid-metal/SKILL.md",
-  "source_commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
-  "source_url": "https://github.com/nexu-io/open-design/tree/a23b2a34d55db8ffc1159d877993c630c1f55f5f/plugins/_official/examples/webgl-liquid-metal",
+  "source_commit": "cf58d3857424853f2307c92566c48cdd314c2c12",
+  "source_url": "https://github.com/nexu-io/open-design/tree/cf58d3857424853f2307c92566c48cdd314c2c12/plugins/_official/examples/webgl-liquid-metal",
   "license": "Apache-2.0",
   "attribution": "nexu-io",
   "tier": "auto",
   "upstream_name": "webgl-liquid-metal",
-  "digest": "ad963d2651b6e648e9f5666b368065c897372d0cfda48fb05bed787d398f1015",
+  "digest": "e1ba869c48b565ace8819052f5508b89006cc7ade98998a32022840d4a31d651",
   "support_files": [],
-  "synced_at": "2026-12-16T01:17:32Z"
+  "synced_at": "2026-12-18T10:24:37Z"
 }

@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/development/javascript-mastery/SKILL.md",
-  "source_commit": "f03154597224a79e3f1cc19b83858800702f60d2",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/f03154597224a79e3f1cc19b83858800702f60d2/cli-tool/components/skills/development/javascript-mastery",
+  "source_commit": "aa4f43b2fb211ada74327b1e205e56deb3d52c37",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/aa4f43b2fb211ada74327b1e205e56deb3d52c37/cli-tool/components/skills/development/javascript-mastery",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "javascript-mastery",
-  "digest": "066c6ee4cd1e76d453862c6b680f35b96c5cb9a5f5286f2c699b4c7fb7f238e8",
+  "digest": "7a6567bcaec591eb5dd640e89c488a03b76656f39e368cf513a8d1fc8e0de021",
   "support_files": [],
-  "synced_at": "2026-12-17T10:36:46Z"
+  "synced_at": "2026-12-18T10:24:36Z"
 }

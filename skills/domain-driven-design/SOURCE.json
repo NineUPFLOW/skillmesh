@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/development/domain-driven-design/SKILL.md",
-  "source_commit": "f03154597224a79e3f1cc19b83858800702f60d2",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/f03154597224a79e3f1cc19b83858800702f60d2/cli-tool/components/skills/development/domain-driven-design",
+  "source_commit": "aa4f43b2fb211ada74327b1e205e56deb3d52c37",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/aa4f43b2fb211ada74327b1e205e56deb3d52c37/cli-tool/components/skills/development/domain-driven-design",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "domain-driven-design",
-  "digest": "4920f0abd546d8e32ab956f56f42a921a1dc878695d2dbbdf648c4f7828798f4",
+  "digest": "d81e2e68635fa56c627eca96a6b04fafc6fb98c9dbd117636c6909fcaf9789b2",
   "support_files": [],
-  "synced_at": "2026-12-17T10:36:46Z"
+  "synced_at": "2026-12-18T10:24:36Z"
 }

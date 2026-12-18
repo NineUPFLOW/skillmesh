@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/ai-research/infrastructure-modal/SKILL.md",
-  "source_commit": "f03154597224a79e3f1cc19b83858800702f60d2",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/f03154597224a79e3f1cc19b83858800702f60d2/cli-tool/components/skills/ai-research/infrastructure-modal",
+  "source_commit": "aa4f43b2fb211ada74327b1e205e56deb3d52c37",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/aa4f43b2fb211ada74327b1e205e56deb3d52c37/cli-tool/components/skills/ai-research/infrastructure-modal",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "infrastructure-modal",
-  "digest": "903dab0c47002dfa99f68ae2944ce2d86a73be0a52d1ec7a2a8f304ddaac6b08",
+  "digest": "e974bbff8b416b87fc06ea0e8489a7bfcfee724f5bfd1379611c295b425528e6",
   "support_files": [],
-  "synced_at": "2026-12-17T10:36:46Z"
+  "synced_at": "2026-12-18T10:24:36Z"
 }

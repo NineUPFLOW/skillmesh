@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/career/resume-bullet-writer/SKILL.md",
-  "source_commit": "f03154597224a79e3f1cc19b83858800702f60d2",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/f03154597224a79e3f1cc19b83858800702f60d2/cli-tool/components/skills/career/resume-bullet-writer",
+  "source_commit": "aa4f43b2fb211ada74327b1e205e56deb3d52c37",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/aa4f43b2fb211ada74327b1e205e56deb3d52c37/cli-tool/components/skills/career/resume-bullet-writer",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "resume-bullet-writer",
-  "digest": "b33d4ff6edca421b1d361e49d91a2d5ed2dbb2eeb9e390304199786a91180787",
+  "digest": "bb03119f345dce0bdf0d2361a49981fdbe7489890b1c4001060569448ef840af",
   "support_files": [],
-  "synced_at": "2026-12-17T10:36:47Z"
+  "synced_at": "2026-12-18T10:24:37Z"
 }

@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: davila7/claude-code-templates
   source_path: cli-tool/components/skills/ai-research/distributed-training-megatron-core/SKILL.md
-  source_commit: f03154597224a79e3f1cc19b83858800702f60d2
-  source_url: "https://github.com/davila7/claude-code-templates/tree/f03154597224a79e3f1cc19b83858800702f60d2/cli-tool/components/skills/ai-research/distributed-training-megatron-core"
+  source_commit: aa4f43b2fb211ada74327b1e205e56deb3d52c37
+  source_url: "https://github.com/davila7/claude-code-templates/tree/aa4f43b2fb211ada74327b1e205e56deb3d52c37/cli-tool/components/skills/ai-research/distributed-training-megatron-core"
   upstream_name: distributed-training-megatron-core
   upstream_license: MIT
   attribution: davila7
   tier: community
-  synced_at: "2026-12-17T09:37:05Z"
+  synced_at: "2026-12-18T09:24:56Z"
 ---
 
 # Megatron-Core - Large-Scale LLM Training
@@ -341,13 +341,13 @@ Stabilize training:
 
 ## Advanced topics
 
-**Parallelism strategies**: See [references/parallelism-guide.md](https://github.com/davila7/claude-code-templates/blob/f03154597224a79e3f1cc19b83858800702f60d2/cli-tool/components/skills/ai-research/distributed-training-megatron-core/references/parallelism-guide.md) for detailed comparison of TP/PP/DP/CP/EP with performance analysis and when to use each.
+**Parallelism strategies**: See [references/parallelism-guide.md](https://github.com/davila7/claude-code-templates/blob/aa4f43b2fb211ada74327b1e205e56deb3d52c37/cli-tool/components/skills/ai-research/distributed-training-megatron-core/references/parallelism-guide.md) for detailed comparison of TP/PP/DP/CP/EP with performance analysis and when to use each.
 
-**Performance benchmarks**: See [references/benchmarks.md](https://github.com/davila7/claude-code-templates/blob/f03154597224a79e3f1cc19b83858800702f60d2/cli-tool/components/skills/ai-research/distributed-training-megatron-core/references/benchmarks.md) for MFU numbers across different model sizes and GPU configurations.
+**Performance benchmarks**: See [references/benchmarks.md](https://github.com/davila7/claude-code-templates/blob/aa4f43b2fb211ada74327b1e205e56deb3d52c37/cli-tool/components/skills/ai-research/distributed-training-megatron-core/references/benchmarks.md) for MFU numbers across different model sizes and GPU configurations.
 
-**Production configurations**: See [references/production-examples.md](https://github.com/davila7/claude-code-templates/blob/f03154597224a79e3f1cc19b83858800702f60d2/cli-tool/components/skills/ai-research/distributed-training-megatron-core/references/production-examples.md) for real-world setups from LLaMA 3 405B, Nemotron-4 340B, and DeepSeek-V3 671B.
+**Production configurations**: See [references/production-examples.md](https://github.com/davila7/claude-code-templates/blob/aa4f43b2fb211ada74327b1e205e56deb3d52c37/cli-tool/components/skills/ai-research/distributed-training-megatron-core/references/production-examples.md) for real-world setups from LLaMA 3 405B, Nemotron-4 340B, and DeepSeek-V3 671B.
 
-**Training recipes**: See [references/training-recipes.md](https://github.com/davila7/claude-code-templates/blob/f03154597224a79e3f1cc19b83858800702f60d2/cli-tool/components/skills/ai-research/distributed-training-megatron-core/references/training-recipes.md) for complete hyperparameter configurations for GPT/LLaMA/Mixtral architectures.
+**Training recipes**: See [references/training-recipes.md](https://github.com/davila7/claude-code-templates/blob/aa4f43b2fb211ada74327b1e205e56deb3d52c37/cli-tool/components/skills/ai-research/distributed-training-megatron-core/references/training-recipes.md) for complete hyperparameter configurations for GPT/LLaMA/Mixtral architectures.
 
 ## Hardware requirements
 

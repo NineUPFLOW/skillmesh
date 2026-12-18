@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: davila7/claude-code-templates
   source_path: cli-tool/components/skills/creative-design/draw-io/SKILL.md
-  source_commit: f03154597224a79e3f1cc19b83858800702f60d2
-  source_url: "https://github.com/davila7/claude-code-templates/tree/f03154597224a79e3f1cc19b83858800702f60d2/cli-tool/components/skills/creative-design/draw-io"
+  source_commit: aa4f43b2fb211ada74327b1e205e56deb3d52c37
+  source_url: "https://github.com/davila7/claude-code-templates/tree/aa4f43b2fb211ada74327b1e205e56deb3d52c37/cli-tool/components/skills/creative-design/draw-io"
   upstream_name: draw-io
   upstream_license: MIT
   attribution: davila7
   tier: community
-  synced_at: "2026-12-17T09:37:05Z"
+  synced_at: "2026-12-18T09:24:56Z"
 ---
 
 # draw.io Diagram Skill
@@ -40,7 +40,7 @@ style="text;html=1;fontSize=27;fontFamily=Noto Sans JP;"
 
 ## 3. Conversion Commands
 
-See conversion script at [scripts/convert-drawio-to-png.sh](https://github.com/davila7/claude-code-templates/blob/f03154597224a79e3f1cc19b83858800702f60d2/cli-tool/components/skills/creative-design/draw-io/scripts/convert-drawio-to-png.sh).
+See conversion script at [scripts/convert-drawio-to-png.sh](https://github.com/davila7/claude-code-templates/blob/aa4f43b2fb211ada74327b1e205e56deb3d52c37/cli-tool/components/skills/creative-design/draw-io/scripts/convert-drawio-to-png.sh).
 
 ```sh
 # Convert all .drawio files
@@ -248,9 +248,9 @@ Good example (sufficient margin):
 
 ## 7. Reference
 
-- [Layout Guidelines](https://github.com/davila7/claude-code-templates/blob/f03154597224a79e3f1cc19b83858800702f60d2/cli-tool/components/skills/creative-design/draw-io/references/layout-guidelines.md)
-- [AWS Icons](https://github.com/davila7/claude-code-templates/blob/f03154597224a79e3f1cc19b83858800702f60d2/cli-tool/components/skills/creative-design/draw-io/references/aws-icons.md)
-- [AWS Icon Search Script](https://github.com/davila7/claude-code-templates/blob/f03154597224a79e3f1cc19b83858800702f60d2/cli-tool/components/skills/creative-design/draw-io/scripts/find_aws_icon.py)
+- [Layout Guidelines](https://github.com/davila7/claude-code-templates/blob/aa4f43b2fb211ada74327b1e205e56deb3d52c37/cli-tool/components/skills/creative-design/draw-io/references/layout-guidelines.md)
+- [AWS Icons](https://github.com/davila7/claude-code-templates/blob/aa4f43b2fb211ada74327b1e205e56deb3d52c37/cli-tool/components/skills/creative-design/draw-io/references/aws-icons.md)
+- [AWS Icon Search Script](https://github.com/davila7/claude-code-templates/blob/aa4f43b2fb211ada74327b1e205e56deb3d52c37/cli-tool/components/skills/creative-design/draw-io/scripts/find_aws_icon.py)
 
 AWS icon search examples:
 

@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: nexu-io/open-design
   source_path: plugins/_official/examples/motion-superx-audience-growth/SKILL.md
-  source_commit: a23b2a34d55db8ffc1159d877993c630c1f55f5f
-  source_url: "https://github.com/nexu-io/open-design/tree/a23b2a34d55db8ffc1159d877993c630c1f55f5f/plugins/_official/examples/motion-superx-audience-growth"
+  source_commit: cf58d3857424853f2307c92566c48cdd314c2c12
+  source_url: "https://github.com/nexu-io/open-design/tree/cf58d3857424853f2307c92566c48cdd314c2c12/plugins/_official/examples/motion-superx-audience-growth"
   upstream_name: superx-audience-growth
   upstream_license: Apache-2.0
   attribution: nexu-io
   tier: auto
-  synced_at: "2026-12-16T01:17:31Z"
+  synced_at: "2026-12-18T10:24:36Z"
 ---
 
 从 `example.html` 开始改编，它是本模板的完整影片。保留单画布、GSAP 主时间轴与纯时间函数 `render(t)`；默认内容完整保留 SuperX 原片身份。

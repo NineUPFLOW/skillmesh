@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/utilities/geo-fundamentals/SKILL.md",
-  "source_commit": "f03154597224a79e3f1cc19b83858800702f60d2",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/f03154597224a79e3f1cc19b83858800702f60d2/cli-tool/components/skills/utilities/geo-fundamentals",
+  "source_commit": "aa4f43b2fb211ada74327b1e205e56deb3d52c37",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/aa4f43b2fb211ada74327b1e205e56deb3d52c37/cli-tool/components/skills/utilities/geo-fundamentals",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "geo-fundamentals",
-  "digest": "160a8a315265e115931b15a973beca5b034ffce850f49882c948435a0036ad2a",
+  "digest": "c7c78771e9b39fd7c76fbd3327373b027a235d685ef6447146f2679c0e91a207",
   "support_files": [],
-  "synced_at": "2026-12-17T10:36:46Z"
+  "synced_at": "2026-12-18T10:24:36Z"
 }

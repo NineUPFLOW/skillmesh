@@ -4,13 +4,13 @@
   "source_id": "paperclipai-paperclip",
   "source": "paperclipai/paperclip",
   "source_path": ".agents/skills/add-runner-eval/SKILL.md",
-  "source_commit": "f0e491990641558144307bf6c05f7e419fa68be7",
-  "source_url": "https://github.com/paperclipai/paperclip/tree/f0e491990641558144307bf6c05f7e419fa68be7/.agents/skills/add-runner-eval",
+  "source_commit": "c2a8234d1f91e4c5aa6444f0b730e98546eae633",
+  "source_url": "https://github.com/paperclipai/paperclip/tree/c2a8234d1f91e4c5aa6444f0b730e98546eae633/.agents/skills/add-runner-eval",
   "license": "MIT",
   "attribution": "paperclipai",
   "tier": "auto",
   "upstream_name": "add-runner-eval",
-  "digest": "6ec11f28bca3fbd06f45f5fdab0d18a14bbd4dda8f56637001ec6a2d0869d340",
+  "digest": "19272e70e516914c2888b7d1ced90bf3dadc10f67a079e6c5663515c14fa029d",
   "support_files": [],
-  "synced_at": "2026-12-17T21:51:37Z"
+  "synced_at": "2026-12-18T10:24:36Z"
 }

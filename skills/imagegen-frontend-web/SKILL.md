@@ -7,13 +7,13 @@ metadata:
   origin: upstream
   source: nexu-io/open-design
   source_path: skills/imagegen-frontend-web/SKILL.md
-  source_commit: a23b2a34d55db8ffc1159d877993c630c1f55f5f
-  source_url: "https://github.com/nexu-io/open-design/tree/a23b2a34d55db8ffc1159d877993c630c1f55f5f/skills/imagegen-frontend-web"
+  source_commit: cf58d3857424853f2307c92566c48cdd314c2c12
+  source_url: "https://github.com/nexu-io/open-design/tree/cf58d3857424853f2307c92566c48cdd314c2c12/skills/imagegen-frontend-web"
   upstream_name: imagegen-frontend-web
   upstream_license: Apache-2.0
   attribution: nexu-io
   tier: auto
-  synced_at: "2026-12-16T01:17:31Z"
+  synced_at: "2026-12-18T10:24:36Z"
   upstream_tags: website image reference, landing page comp, web design reference, section images
 ---
 

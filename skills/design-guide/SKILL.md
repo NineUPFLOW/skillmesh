@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: paperclipai/paperclip
   source_path: ".claude/skills/design-guide/SKILL.md"
-  source_commit: f0e491990641558144307bf6c05f7e419fa68be7
-  source_url: "https://github.com/paperclipai/paperclip/tree/f0e491990641558144307bf6c05f7e419fa68be7/.claude/skills/design-guide"
+  source_commit: c2a8234d1f91e4c5aa6444f0b730e98546eae633
+  source_url: "https://github.com/paperclipai/paperclip/tree/c2a8234d1f91e4c5aa6444f0b730e98546eae633/.claude/skills/design-guide"
   upstream_name: design-guide
   upstream_license: MIT
   attribution: paperclipai
   tier: auto
-  synced_at: "2026-12-17T21:51:36Z"
+  synced_at: "2026-12-18T10:24:33Z"
 ---
 
 # Paperclip Design Guide
@@ -140,7 +140,7 @@ Three tiers:
 2. **Custom composites** (`ui/src/components/`) — StatusBadge, EntityRow, MetricCard, etc. These capture Paperclip-specific design language.
 3. **Page components** (`ui/src/pages/`) — Compose primitives and composites into full views.
 
-**See [references/component-index.md](https://github.com/paperclipai/paperclip/blob/f0e491990641558144307bf6c05f7e419fa68be7/.claude/skills/design-guide/references/component-index.md) for the complete component inventory with usage guidance.**
+**See [references/component-index.md](https://github.com/paperclipai/paperclip/blob/c2a8234d1f91e4c5aa6444f0b730e98546eae633/.claude/skills/design-guide/references/component-index.md) for the complete component inventory with usage guidance.**
 
 ### When to Create a New Component
 
@@ -320,7 +320,7 @@ This is the living showcase of every component and pattern in the app. It is the
 
 ## 11. Component Index
 
-**See [references/component-index.md](https://github.com/paperclipai/paperclip/blob/f0e491990641558144307bf6c05f7e419fa68be7/.claude/skills/design-guide/references/component-index.md) for the full component inventory.**
+**See [references/component-index.md](https://github.com/paperclipai/paperclip/blob/c2a8234d1f91e4c5aa6444f0b730e98546eae633/.claude/skills/design-guide/references/component-index.md) for the full component inventory.**
 
 When you create a new reusable component:
 1. Add it to the component index reference file

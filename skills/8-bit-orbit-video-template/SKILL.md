@@ -14,13 +14,13 @@ metadata:
   origin: upstream
   source: nexu-io/open-design
   source_path: skills/8-bit-orbit-video-template/SKILL.md
-  source_commit: a23b2a34d55db8ffc1159d877993c630c1f55f5f
-  source_url: "https://github.com/nexu-io/open-design/tree/a23b2a34d55db8ffc1159d877993c630c1f55f5f/skills/8-bit-orbit-video-template"
+  source_commit: cf58d3857424853f2307c92566c48cdd314c2c12
+  source_url: "https://github.com/nexu-io/open-design/tree/cf58d3857424853f2307c92566c48cdd314c2c12/skills/8-bit-orbit-video-template"
   upstream_name: 8-bit-orbit-video-template
   upstream_license: Apache-2.0
   attribution: nexu-io
   tier: auto
-  synced_at: "2026-12-16T01:17:31Z"
+  synced_at: "2026-12-18T10:24:36Z"
   upstream_tags: "hyperframes video template, video template, pixel motion deck, retro presentation video, Hyperframes 模板, 视频模板, 像素风动效"
 ---
 

@@ -4,13 +4,13 @@
   "source_id": "nexu-io-open-design",
   "source": "nexu-io/open-design",
   "source_path": "apps/daemon/tests/fixtures/plugin-fixtures/sample-plugin/SKILL.md",
-  "source_commit": "a23b2a34d55db8ffc1159d877993c630c1f55f5f",
-  "source_url": "https://github.com/nexu-io/open-design/tree/a23b2a34d55db8ffc1159d877993c630c1f55f5f/apps/daemon/tests/fixtures/plugin-fixtures/sample-plugin",
+  "source_commit": "cf58d3857424853f2307c92566c48cdd314c2c12",
+  "source_url": "https://github.com/nexu-io/open-design/tree/cf58d3857424853f2307c92566c48cdd314c2c12/apps/daemon/tests/fixtures/plugin-fixtures/sample-plugin",
   "license": "Apache-2.0",
   "attribution": "nexu-io",
   "tier": "auto",
   "upstream_name": "sample-plugin",
-  "digest": "04848fd3fe80b18dfd0cff05963d15a93624e7aab6e0f90f7c58ce3ba72dff7b",
+  "digest": "776d8a1277b414d9ff9c8ee7a3f1a117a0ec5a9c1c53a45e818cf1d72314e23c",
   "support_files": [],
-  "synced_at": "2026-12-16T01:17:32Z"
+  "synced_at": "2026-12-18T10:24:37Z"
 }

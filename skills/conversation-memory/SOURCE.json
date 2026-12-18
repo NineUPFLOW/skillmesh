@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/ai-research/conversation-memory/SKILL.md",
-  "source_commit": "f03154597224a79e3f1cc19b83858800702f60d2",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/f03154597224a79e3f1cc19b83858800702f60d2/cli-tool/components/skills/ai-research/conversation-memory",
+  "source_commit": "aa4f43b2fb211ada74327b1e205e56deb3d52c37",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/aa4f43b2fb211ada74327b1e205e56deb3d52c37/cli-tool/components/skills/ai-research/conversation-memory",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "conversation-memory",
-  "digest": "26c5899a442159c49ce8949afb1e198333f22a239817fa4ab500969491572ec5",
+  "digest": "02be0b2661ebe9f9a291f8fd83193ba053169aec3b2b294fa0b0518fc4e8e5e2",
   "support_files": [],
-  "synced_at": "2026-12-17T10:36:46Z"
+  "synced_at": "2026-12-18T10:24:36Z"
 }

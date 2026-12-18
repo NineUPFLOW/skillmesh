@@ -4,13 +4,13 @@
   "source_id": "pbakaus-impeccable",
   "source": "pbakaus/impeccable",
   "source_path": ".agents/skills/impeccable/SKILL.md",
-  "source_commit": "c4e8ace6101d33025a047676096752e8d470cc74",
-  "source_url": "https://github.com/pbakaus/impeccable/tree/c4e8ace6101d33025a047676096752e8d470cc74/.agents/skills/impeccable",
+  "source_commit": "e27f603ee6259fd7a7bc1429b9006a1bb3f16bca",
+  "source_url": "https://github.com/pbakaus/impeccable/tree/e27f603ee6259fd7a7bc1429b9006a1bb3f16bca/.agents/skills/impeccable",
   "license": "Apache-2.0",
   "attribution": "pbakaus",
   "tier": "auto",
   "upstream_name": "impeccable",
-  "digest": "aa57c0a9402a7fb74dc2ef8a417523262d195941f6b39db05da54bf2ee5f7a52",
+  "digest": "e20663bf80fb9713137cfbb556f02c53b5f3731bbb4c612947321002214c5a8d",
   "support_files": [],
-  "synced_at": "2026-12-17T20:43:17Z"
+  "synced_at": "2026-12-18T10:24:36Z"
 }

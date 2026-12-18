@@ -7,13 +7,13 @@ metadata:
   origin: upstream
   source: nexu-io/open-design
   source_path: design-templates/saas-landing/SKILL.md
-  source_commit: a23b2a34d55db8ffc1159d877993c630c1f55f5f
-  source_url: "https://github.com/nexu-io/open-design/tree/a23b2a34d55db8ffc1159d877993c630c1f55f5f/design-templates/saas-landing"
+  source_commit: cf58d3857424853f2307c92566c48cdd314c2c12
+  source_url: "https://github.com/nexu-io/open-design/tree/cf58d3857424853f2307c92566c48cdd314c2c12/design-templates/saas-landing"
   upstream_name: saas-landing
   upstream_license: Apache-2.0
   attribution: nexu-io
   tier: auto
-  synced_at: "2026-12-16T01:17:31Z"
+  synced_at: "2026-12-18T10:24:36Z"
   upstream_tags: saas landing, marketing page, product landing
 ---
 
@@ -87,4 +87,4 @@ Things to notice:
 - DESIGN.md is treated as a collaborator, not an override. The skill gives the agent authority to override when the brief conflicts, but never to invent new tokens.
 - `data-od-id` tagging is how we wire elements to comment mode. Skills that want comment-mode compatibility must annotate their output.
 
-See [`../../docs/skills-protocol.md`](https://github.com/nexu-io/open-design/blob/a23b2a34d55db8ffc1159d877993c630c1f55f5f/docs/skills-protocol.md) for the full protocol.
+See [`../../docs/skills-protocol.md`](https://github.com/nexu-io/open-design/blob/cf58d3857424853f2307c92566c48cdd314c2c12/docs/skills-protocol.md) for the full protocol.

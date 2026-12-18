@@ -16,28 +16,28 @@ metadata:
   origin: upstream
   source: nexu-io/open-design
   source_path: design-templates/html-ppt-course-module/SKILL.md
-  source_commit: a23b2a34d55db8ffc1159d877993c630c1f55f5f
-  source_url: "https://github.com/nexu-io/open-design/tree/a23b2a34d55db8ffc1159d877993c630c1f55f5f/design-templates/html-ppt-course-module"
+  source_commit: cf58d3857424853f2307c92566c48cdd314c2c12
+  source_url: "https://github.com/nexu-io/open-design/tree/cf58d3857424853f2307c92566c48cdd314c2c12/design-templates/html-ppt-course-module"
   upstream_name: html-ppt-course-module
   upstream_license: Apache-2.0
   attribution: nexu-io
   tier: auto
-  synced_at: "2026-12-16T01:17:31Z"
+  synced_at: "2026-12-18T10:24:36Z"
   upstream_tags: professional-training, employee-onboarding-deck, education, training-deck, workshop, course-module, decision-deck, commercial-slide-agent, html-ppt-course-module
 ---
 
 # HTML PPT · Course Module
 
-A focused entry point into the [`html-ppt`](https://github.com/nexu-io/open-design/blob/a23b2a34d55db8ffc1159d877993c630c1f55f5f/design-templates/html-ppt/SKILL.md) master skill that lands the user directly on the **`course-module`** full-deck template.
+A focused entry point into the [`html-ppt`](https://github.com/nexu-io/open-design/blob/cf58d3857424853f2307c92566c48cdd314c2c12/design-templates/html-ppt/SKILL.md) master skill that lands the user directly on the **`course-module`** full-deck template.
 
 ## When this card is picked
 
-The Examples gallery wires "Use this prompt" to the example_prompt above. When you accept that prompt, this card is the right pick if the user wants exactly the visual identity of `course-module` (see the upstream [full-decks catalog](https://github.com/nexu-io/open-design/blob/a23b2a34d55db8ffc1159d877993c630c1f55f5f/design-templates/html-ppt/references/full-decks.md) for screenshots and rationale).
+The Examples gallery wires "Use this prompt" to the example_prompt above. When you accept that prompt, this card is the right pick if the user wants exactly the visual identity of `course-module` (see the upstream [full-decks catalog](https://github.com/nexu-io/open-design/blob/cf58d3857424853f2307c92566c48cdd314c2c12/design-templates/html-ppt/references/full-decks.md) for screenshots and rationale).
 
 ## How to author the deck
 
 1. **Read the master skill first.** All authoring rules live in
-   [`design-templates/html-ppt/SKILL.md`](https://github.com/nexu-io/open-design/blob/a23b2a34d55db8ffc1159d877993c630c1f55f5f/design-templates/html-ppt/SKILL.md) — content/audience checklist,
+   [`design-templates/html-ppt/SKILL.md`](https://github.com/nexu-io/open-design/blob/cf58d3857424853f2307c92566c48cdd314c2c12/design-templates/html-ppt/SKILL.md) — content/audience checklist,
    token rules, layout reuse, presenter mode, the keyboard runtime, and the
    "never put presenter-only text on the slide" rule.
 2. **Start from the matching template folder:**

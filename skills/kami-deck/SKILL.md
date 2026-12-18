@@ -16,30 +16,30 @@ metadata:
   origin: upstream
   source: nexu-io/open-design
   source_path: design-templates/kami-deck/SKILL.md
-  source_commit: a23b2a34d55db8ffc1159d877993c630c1f55f5f
-  source_url: "https://github.com/nexu-io/open-design/tree/a23b2a34d55db8ffc1159d877993c630c1f55f5f/design-templates/kami-deck"
+  source_commit: cf58d3857424853f2307c92566c48cdd314c2c12
+  source_url: "https://github.com/nexu-io/open-design/tree/cf58d3857424853f2307c92566c48cdd314c2c12/design-templates/kami-deck"
   upstream_name: kami-deck
   upstream_license: Apache-2.0
   attribution: nexu-io
   tier: auto
-  synced_at: "2026-12-16T01:17:31Z"
+  synced_at: "2026-12-18T10:24:36Z"
   upstream_tags: academic-research, academic-review-deck, research, grant, review, decision-deck, commercial-slide-agent, kami-deck
 ---
 
 # kami-deck
 
-Sister skill to [`kami-landing`](https://github.com/nexu-io/open-design/blob/a23b2a34d55db8ffc1159d877993c630c1f55f5f/design-templates/kami-landing). Produces a single
+Sister skill to [`kami-landing`](https://github.com/nexu-io/open-design/blob/cf58d3857424853f2307c92566c48cdd314c2c12/design-templates/kami-landing). Produces a single
 self-contained HTML file: a horizontal magazine-style swipe deck in
 the **kami (紙 / 纸)** design system — print rhythm, ink-blue accent,
 serif at one weight, no italic, no cool grays.
 
 The navigation model is intentionally borrowed from the
-[`guizang-ppt`](https://github.com/nexu-io/open-design/blob/a23b2a34d55db8ffc1159d877993c630c1f55f5f/design-templates/guizang-ppt) skill — `←/→` arrow keys, wheel /
+[`guizang-ppt`](https://github.com/nexu-io/open-design/blob/cf58d3857424853f2307c92566c48cdd314c2c12/design-templates/guizang-ppt) skill — `←/→` arrow keys, wheel /
 swipe, ESC for the overview grid. The aesthetic stays kami: parchment
 content slides, ink-blue cover and chapter slides, serif everywhere.
 
 > **Design system source of truth:**
-> [`design-systems/kami/DESIGN.md`](https://github.com/nexu-io/open-design/blob/a23b2a34d55db8ffc1159d877993c630c1f55f5f/design-systems/kami/DESIGN.md).
+> [`design-systems/kami/DESIGN.md`](https://github.com/nexu-io/open-design/blob/cf58d3857424853f2307c92566c48cdd314c2c12/design-systems/kami/DESIGN.md).
 > Read it before shipping. Tokens, type rules, and forbidden colors
 > all live there. Slide-specific scale ratios (macro × 1.6,
 > letter-spacing × 0.6 vs. print) are documented in §3 "Hierarchy"
@@ -101,7 +101,7 @@ Ask in two rounds (don't dump the whole list at once):
 
 ### 2. Pick the language stack
 
-Same as [`kami-landing`](https://github.com/nexu-io/open-design/blob/a23b2a34d55db8ffc1159d877993c630c1f55f5f/design-templates/kami-landing/SKILL.md#2-pick-the-language-stack):
+Same as [`kami-landing`](https://github.com/nexu-io/open-design/blob/cf58d3857424853f2307c92566c48cdd314c2c12/design-templates/kami-landing/SKILL.md#2-pick-the-language-stack):
 EN → Charter, zh-CN → TsangerJinKai02 / Source Han Serif, ja →
 YuMincho. JA also overrides `--olive` to `#4d4c48` because YuMincho
 strokes are thinner.
@@ -114,7 +114,7 @@ Output a single file with all CSS inline. Mirror the structure of
 
 The runtime script (keyboard / wheel / touch nav, dot indicator,
 progress bar, ESC overview) should match the model documented in
-[`open-design-landing-deck/scripts/compose.ts`](https://github.com/nexu-io/open-design/blob/a23b2a34d55db8ffc1159d877993c630c1f55f5f/design-templates/open-design-landing-deck/scripts/compose.ts).
+[`open-design-landing-deck/scripts/compose.ts`](https://github.com/nexu-io/open-design/blob/cf58d3857424853f2307c92566c48cdd314c2c12/design-templates/open-design-landing-deck/scripts/compose.ts).
 Do **not** reuse the open-design-landing-deck CSS; the visual
 language is different.
 
@@ -150,9 +150,9 @@ language is different.
 
 ## See also
 
-- [`kami-landing`](https://github.com/nexu-io/open-design/blob/a23b2a34d55db8ffc1159d877993c630c1f55f5f/design-templates/kami-landing) — long-form one-pager sister skill.
-- [`design-systems/kami/DESIGN.md`](https://github.com/nexu-io/open-design/blob/a23b2a34d55db8ffc1159d877993c630c1f55f5f/design-systems/kami/DESIGN.md) — token spec.
-- [`open-design-landing-deck`](https://github.com/nexu-io/open-design/blob/a23b2a34d55db8ffc1159d877993c630c1f55f5f/design-templates/open-design-landing-deck) — same
+- [`kami-landing`](https://github.com/nexu-io/open-design/blob/cf58d3857424853f2307c92566c48cdd314c2c12/design-templates/kami-landing) — long-form one-pager sister skill.
+- [`design-systems/kami/DESIGN.md`](https://github.com/nexu-io/open-design/blob/cf58d3857424853f2307c92566c48cdd314c2c12/design-systems/kami/DESIGN.md) — token spec.
+- [`open-design-landing-deck`](https://github.com/nexu-io/open-design/blob/cf58d3857424853f2307c92566c48cdd314c2c12/design-templates/open-design-landing-deck) — same
   horizontal swipe nav model, different visual language (Atelier Zero).
 - Upstream: [`tw93/kami`](https://github.com/tw93/kami) — original
   Claude skill (MIT). Kami's slides.py template documents the macro

@@ -14,13 +14,13 @@ metadata:
   origin: upstream
   source: nexu-io/open-design
   source_path: skills/swiss-user-research-video-template/SKILL.md
-  source_commit: a23b2a34d55db8ffc1159d877993c630c1f55f5f
-  source_url: "https://github.com/nexu-io/open-design/tree/a23b2a34d55db8ffc1159d877993c630c1f55f5f/skills/swiss-user-research-video-template"
+  source_commit: cf58d3857424853f2307c92566c48cdd314c2c12
+  source_url: "https://github.com/nexu-io/open-design/tree/cf58d3857424853f2307c92566c48cdd314c2c12/skills/swiss-user-research-video-template"
   upstream_name: swiss-user-research-video-template
   upstream_license: Apache-2.0
   attribution: nexu-io
   tier: auto
-  synced_at: "2026-12-16T01:17:31Z"
+  synced_at: "2026-12-18T10:24:36Z"
   upstream_tags: "swiss user research template, editorial research deck template, minimal user research slides, warm paper swiss style, research synthesis template, 瑞士风用户研究模板, 高级调性研究汇报"
 ---
 
