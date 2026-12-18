@@ -1,0 +1,16 @@
+{
+  "id": "compose-migration-preflight",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/compose-migration-preflight/SKILL.md",
+  "source_commit": "b1facf792d8ac7b663a0a70d8590b505e6d9d1f1",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/b1facf792d8ac7b663a0a70d8590b505e6d9d1f1/skills/compose-migration-preflight",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "compose-migration-preflight",
+  "digest": "bc51ddc4884364adcba38a58a3d3a4fbb6e6775056de58b6a40aba3000038709",
+  "support_files": [],
+  "synced_at": "2026-12-18T21:52:51Z"
+}

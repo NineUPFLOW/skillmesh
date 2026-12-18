@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/file-write-crash-testing/SKILL.md
-  source_commit: d09d0c647a932c5200b3dc71d1b94e0c33f08b51
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/d09d0c647a932c5200b3dc71d1b94e0c33f08b51/skills/file-write-crash-testing"
+  source_commit: b1facf792d8ac7b663a0a70d8590b505e6d9d1f1
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/b1facf792d8ac7b663a0a70d8590b505e6d9d1f1/skills/file-write-crash-testing"
   upstream_name: file-write-crash-testing
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-17T21:51:28Z"
+  synced_at: "2026-12-18T21:52:41Z"
   upstream_category: development
   upstream_tags: atomic-writes, fault-injection, python, windows, data-integrity
 ---
@@ -57,7 +57,7 @@ Verify which complete version a fresh reader sees after an interrupted file upda
 
 ## Example
 
-[Interrupt a JSON state update on both sides of publication](https://github.com/sickn33/agentic-awesome-skills/blob/d09d0c647a932c5200b3dc71d1b94e0c33f08b51/skills/file-write-crash-testing/references/interrupt-a-json-replacement.md) compares a truncated direct write with a pre-replacement interruption, a post-replacement interruption and ordinary completion.
+[Interrupt a JSON state update on both sides of publication](https://github.com/sickn33/agentic-awesome-skills/blob/b1facf792d8ac7b663a0a70d8590b505e6d9d1f1/skills/file-write-crash-testing/references/interrupt-a-json-replacement.md) compares a truncated direct write with a pre-replacement interruption, a post-replacement interruption and ordinary completion.
 
 ## Limitations
 

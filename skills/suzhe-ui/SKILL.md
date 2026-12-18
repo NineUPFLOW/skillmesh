@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/suzhe-ui/SKILL.md
-  source_commit: d09d0c647a932c5200b3dc71d1b94e0c33f08b51
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/d09d0c647a932c5200b3dc71d1b94e0c33f08b51/skills/suzhe-ui"
+  source_commit: b1facf792d8ac7b663a0a70d8590b505e6d9d1f1
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/b1facf792d8ac7b663a0a70d8590b505e6d9d1f1/skills/suzhe-ui"
   upstream_name: suzhe-ui
   upstream_license: Apache-2.0
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-17T21:51:29Z"
+  synced_at: "2026-12-18T21:52:42Z"
   upstream_category: frontend
   upstream_tags: frontend, ui-ux, design-systems, typography, cjk, motion, web-performance
 ---

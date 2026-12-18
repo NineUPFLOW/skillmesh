@@ -6,18 +6,18 @@ metadata:
   origin: upstream
   source: paperclipai/paperclip
   source_path: ".agents/skills/review-storybook/SKILL.md"
-  source_commit: c2b219dfe1e7106470863bbb1814f3ac79f94634
-  source_url: "https://github.com/paperclipai/paperclip/tree/c2b219dfe1e7106470863bbb1814f3ac79f94634/.agents/skills/review-storybook"
+  source_commit: 38b383ff5f75c5f7d91879c01a70580b2f7290c5
+  source_url: "https://github.com/paperclipai/paperclip/tree/38b383ff5f75c5f7d91879c01a70580b2f7290c5/.agents/skills/review-storybook"
   upstream_name: review-storybook
   upstream_license: MIT
   attribution: paperclipai
   tier: auto
-  synced_at: "2026-12-18T20:44:36Z"
+  synced_at: "2026-12-18T21:52:50Z"
 ---
 
 # Review Storybook
 
-Read the [catalog contract](https://github.com/paperclipai/paperclip/blob/c2b219dfe1e7106470863bbb1814f3ac79f94634/maps/storybook-map/README.md) and find the
+Read the [catalog contract](https://github.com/paperclipai/paperclip/blob/38b383ff5f75c5f7d91879c01a70580b2f7290c5/maps/storybook-map/README.md) and find the
 requested capability in its generated index. Check the relevant feature recipe,
 production subject, and story before driving it. Catalog status is prior review
 context, not proof of the current revision. This skill consumes the maps/catalog;
@@ -36,7 +36,7 @@ classifications, recipe links, and actual suite navigation. Compare built entry 
 before/after so existing links survive. Generated Overview pages do not establish
 new example coverage.
 
-Use [the existing Storybook commands](https://github.com/paperclipai/paperclip/blob/c2b219dfe1e7106470863bbb1814f3ac79f94634/doc/DEVELOPING.md#storybook):
+Use [the existing Storybook commands](https://github.com/paperclipai/paperclip/blob/38b383ff5f75c5f7d91879c01a70580b2f7290c5/doc/DEVELOPING.md#storybook):
 `pnpm build-storybook`, or an owned Storybook dev server on an available local
 port. Use the built `ui/storybook-static/index.json` for actual story IDs and
 links. Do not trust an unrelated server on the default port. Keep the process

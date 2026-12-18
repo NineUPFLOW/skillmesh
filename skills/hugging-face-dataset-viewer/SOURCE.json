@@ -4,13 +4,13 @@
   "source_id": "agentic-awesome-skills",
   "source": "sickn33/agentic-awesome-skills",
   "source_path": "skills/hugging-face-dataset-viewer/SKILL.md",
-  "source_commit": "d09d0c647a932c5200b3dc71d1b94e0c33f08b51",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/d09d0c647a932c5200b3dc71d1b94e0c33f08b51/skills/hugging-face-dataset-viewer",
+  "source_commit": "b1facf792d8ac7b663a0a70d8590b505e6d9d1f1",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/b1facf792d8ac7b663a0a70d8590b505e6d9d1f1/skills/hugging-face-dataset-viewer",
   "license": "Apache-2.0",
   "attribution": "sickn33 / AAS contributors",
   "tier": "bulk",
   "upstream_name": "hugging-face-dataset-viewer",
-  "digest": "38b8bfa78c8874df06e405cc121b1bfd1b885171c8e447067f1dd31429295b1e",
+  "digest": "4381cf77592a7c327717b270c1888d3091ff60beffa4e469d87a996fa180bebb",
   "support_files": [],
-  "synced_at": "2026-12-17T21:51:38Z"
+  "synced_at": "2026-12-18T21:52:51Z"
 }

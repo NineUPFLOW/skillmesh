@@ -8,13 +8,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/eas-update-insights/SKILL.md
-  source_commit: d09d0c647a932c5200b3dc71d1b94e0c33f08b51
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/d09d0c647a932c5200b3dc71d1b94e0c33f08b51/skills/eas-update-insights"
+  source_commit: b1facf792d8ac7b663a0a70d8590b505e6d9d1f1
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/b1facf792d8ac7b663a0a70d8590b505e6d9d1f1/skills/eas-update-insights"
   upstream_name: eas-update-insights
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-17T21:51:27Z"
+  synced_at: "2026-12-18T21:52:41Z"
 ---
 
 # EAS Update Insights
@@ -112,7 +112,7 @@ eas update:insights 03d5dfcf-736c-475a-8730-af039c3f4d06
 
 Top level: `groupId`, `timespan` (`start`, `end`, `daysBack`), and `platforms[]` with one entry per platform the group was published to. Each platform entry has `updateId`, `totals` (`uniqueUsers`, `installs`, `failedInstalls`, `crashRatePercent`), `payload` (`launchAssetCount`, `averageUpdatePayloadBytes`), and a `daily[]` time series of `{ date, installs, failedInstalls }`.
 
-For the complete schema and field reference, see [references/update-insights-schema.md](https://github.com/sickn33/agentic-awesome-skills/blob/d09d0c647a932c5200b3dc71d1b94e0c33f08b51/skills/eas-update-insights/references/update-insights-schema.md).
+For the complete schema and field reference, see [references/update-insights-schema.md](https://github.com/sickn33/agentic-awesome-skills/blob/b1facf792d8ac7b663a0a70d8590b505e6d9d1f1/skills/eas-update-insights/references/update-insights-schema.md).
 
 Fields that matter for health assessment:
 
@@ -165,7 +165,7 @@ eas channel:insights --channel production --runtime-version 1.0.6
 
 Top level: `channel`, `runtimeVersion`, `timespan`, `embeddedUpdateTotalUniqueUsers`, `otaTotalUniqueUsers`, `mostPopularUpdates[]` (each with `rank`, `groupId`, `message`, `platform`, `totalUniqueUsers`), `cumulativeMetricsAtLastTimestamp[]`, plus chart-shaped `uniqueUsersOverTime` and `cumulativeMetricsOverTime` objects with `labels` and `datasets`.
 
-For the complete schema and field reference, see [references/channel-insights-schema.md](https://github.com/sickn33/agentic-awesome-skills/blob/d09d0c647a932c5200b3dc71d1b94e0c33f08b51/skills/eas-update-insights/references/channel-insights-schema.md).
+For the complete schema and field reference, see [references/channel-insights-schema.md](https://github.com/sickn33/agentic-awesome-skills/blob/b1facf792d8ac7b663a0a70d8590b505e6d9d1f1/skills/eas-update-insights/references/channel-insights-schema.md).
 
 Fields that matter:
 

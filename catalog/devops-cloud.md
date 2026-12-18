@@ -2,7 +2,7 @@
 
 > CI/CD, containers, Kubernetes, Terraform, observability and incident response.
 
-[Back to the catalog](../README.md) · 344 skills
+[Back to the catalog](../README.md) · 346 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -239,6 +239,7 @@
 | [`azure-ai-projects-py`](../skills/azure-ai-projects-py/SKILL.md) | Build AI applications on Microsoft Foundry using the azure-ai-projects SDK. | bulk | 56 | MIT |
 | [`c4-container`](../skills/c4-container/SKILL.md) | Expert C4 Container-level documentation specialist. | bulk | 56 | MIT |
 | [`cloudflare-workers-expert`](../skills/cloudflare-workers-expert/SKILL.md) | Expert in Cloudflare Workers and the Edge Computing ecosystem. Covers Wrangler, KV, D1, Durable Objects, and R2 storage. | bulk | 56 | MIT |
+| [`compose-migration-preflight`](../skills/compose-migration-preflight/SKILL.md) | Compare two secret-stripped normalized Docker Compose JSON snapshots before moving a service, renaming a project, or splitting a stack. | bulk | 56 | MIT |
 | [`logbrew-debug-production`](../skills/logbrew-debug-production/SKILL.md) | Debug a production error with LogBrew evidence: find the issue, read its stack and first release, pull its trace and logs, fix it, then check new events stop. | bulk | 56 | MIT |
 | [`pre-ship-gate`](../skills/pre-ship-gate/SKILL.md) | A ship gate that runs before any production deploy: checks the silent failure modes that make a deploy 'succeed' while prod stays broken, then verifies the live revision instead of | bulk | 56 | MIT |
 | [`ai-inference-service-mesh`](../skills/ai-inference-service-mesh/SKILL.md) | Use verified service mesh patterns for AI inference traffic management, mTLS, canary releases, policy enforcement, and cross-cluster resilience. | bulk | 55 | MIT |
@@ -302,6 +303,7 @@
 | [`threat-hunting`](../skills/threat-hunting/SKILL.md) | Blue-team threat hunting: detection engineering with Sigma/YARA, SIEM query design, and validation of incident detections against known technique patterns. | bulk | 55 | MIT |
 | [`vector-database-ops`](../skills/vector-database-ops/SKILL.md) | Deploy, manage, and optimize vector databases for AI applications. | bulk | 55 | MIT |
 | [`verify-paperclip`](../skills/verify-paperclip/SKILL.md) | Verify Paperclip from a source checkout, published npm install, or existing staging or production stack. Select the environment, data state, version, and platform; drive real UI or | auto | 55 | MIT |
+| [`aglit`](../skills/aglit/SKILL.md) | Set up remote control of Mac and Windows computers with the Aglit CLI, then control one or many of them from a web Console or phone app. | bulk | 54 | MIT |
 | [`azure-maps-search-dotnet`](../skills/azure-maps-search-dotnet/SKILL.md) | Azure Maps SDK for .NET. Location-based services including geocoding, routing, rendering, geolocation, and weather. Use for address search, directions, map tiles, IP geolocation, a | bulk | 54 | MIT |
 | [`azure-search-documents-py`](../skills/azure-search-documents-py/SKILL.md) | Azure AI Search SDK for Python. Use for vector search, hybrid search, semantic ranking, indexing, and skillsets. | bulk | 54 | MIT |
 | [`fedora-hyprland-installer`](../skills/fedora-hyprland-installer/SKILL.md) | Install, configure, verify, repair, update, and uninstall Hyprland on Fedora Linux with GPU-aware detection (NVIDIA/AMD/Intel). | bulk | 54 | MIT |

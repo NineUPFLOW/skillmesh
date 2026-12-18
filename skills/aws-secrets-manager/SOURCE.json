@@ -4,13 +4,13 @@
   "source_id": "agentic-awesome-skills",
   "source": "sickn33/agentic-awesome-skills",
   "source_path": "skills/aws-secrets-manager/SKILL.md",
-  "source_commit": "d09d0c647a932c5200b3dc71d1b94e0c33f08b51",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/d09d0c647a932c5200b3dc71d1b94e0c33f08b51/skills/aws-secrets-manager",
+  "source_commit": "b1facf792d8ac7b663a0a70d8590b505e6d9d1f1",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/b1facf792d8ac7b663a0a70d8590b505e6d9d1f1/skills/aws-secrets-manager",
   "license": "MIT",
   "attribution": "sickn33 / AAS contributors",
   "tier": "bulk",
   "upstream_name": "aws-secrets-manager",
-  "digest": "0da60f0091f16e2989fd414eb3f5b632e8a9d30b3e23db50650e1d8a7ef4faed",
+  "digest": "64b5c9d3eb88d8cf238a08ba263daa42d2d475209604fbef41aa833570ad0773",
   "support_files": [],
-  "synced_at": "2026-12-17T21:51:37Z"
+  "synced_at": "2026-12-18T21:52:51Z"
 }

@@ -10,13 +10,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/fp-refactor/SKILL.md
-  source_commit: d09d0c647a932c5200b3dc71d1b94e0c33f08b51
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/d09d0c647a932c5200b3dc71d1b94e0c33f08b51/skills/fp-refactor"
+  source_commit: b1facf792d8ac7b663a0a70d8590b505e6d9d1f1
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/b1facf792d8ac7b663a0a70d8590b505e6d9d1f1/skills/fp-refactor"
   upstream_name: fp-refactor
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-17T21:51:28Z"
+  synced_at: "2026-12-18T21:52:41Z"
   upstream_tags: fp-ts, refactoring, functional-programming, typescript, migration, either, option, task, reader
 ---
 
@@ -26,7 +26,7 @@ This skill provides comprehensive patterns and strategies for migrating existing
 
 ## Detailed Guide
 
-Read [the detailed guide](https://github.com/sickn33/agentic-awesome-skills/blob/d09d0c647a932c5200b3dc71d1b94e0c33f08b51/skills/fp-refactor/references/detailed-guide.md) before executing this skill. It retains the complete procedure and reference material. Treat its safety, prerequisites, and validation requirements as mandatory. For focused work, load the relevant sections; for end-to-end work, read the guide completely.
+Read [the detailed guide](https://github.com/sickn33/agentic-awesome-skills/blob/b1facf792d8ac7b663a0a70d8590b505e6d9d1f1/skills/fp-refactor/references/detailed-guide.md) before executing this skill. It retains the complete procedure and reference material. Treat its safety, prerequisites, and validation requirements as mandatory. For focused work, load the relevant sections; for end-to-end work, read the guide completely.
 
 ## When to Use
 - You are refactoring an existing imperative TypeScript codebase toward fp-ts patterns.

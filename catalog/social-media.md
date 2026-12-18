@@ -2,7 +2,7 @@
 
 > Posts, threads, scheduling, community management and platform playbooks.
 
-[Back to the catalog](../README.md) · 48 skills
+[Back to the catalog](../README.md) · 49 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -22,6 +22,7 @@
 | [`data-feeds`](../skills/data-feeds/SKILL.md) | Extract structured data from 40+ websites including Amazon, LinkedIn, Instagram, TikTok, Facebook, YouTube, and more. Uses Bright Data's Web Data APIs with automatic polling. Retur | community | 70 | MIT |
 | [`ad-creative`](../skills/ad-creative/SKILL.md) | Create, iterate, and scale paid ad creative for Google Ads, Meta, LinkedIn, TikTok, and similar platforms. Use when generating headlines, descriptions, primary text, or large sets | bulk | 65 | MIT |
 | [`last30days`](../skills/last30days/SKILL.md) | Use for recent news, trending discussions, recommendations or tool-specific prompts from the last 30 days. Compare Reddit, X and web sources, verify dates and cite findings. | bulk | 64 | MIT |
+| [`runaway-stopper`](../skills/runaway-stopper/SKILL.md) | Observe Capy thread/subagent spend and stalls; stop or rotate stuck jobs safely. Use for: find runaway threads, stop runaway jobs. (gstack) | auto | 63 | MIT |
 | [`x-research`](../skills/x-research/SKILL.md) | X/Twitter public sentiment research for recent market, company, product, or community discourse. Use when the brief asks what people are saying on X, Twitter sentiment, CT sentimen | auto | 61 | Apache-2.0 |
 | [`adhx`](../skills/adhx/SKILL.md) | Fetch any X/Twitter post as clean LLM-friendly JSON. Converts x.com, twitter.com, or adhx.com links into structured data with full article content, author info, and engagement metr | bulk | 60 | MIT |
 | [`getyoutubetranscript`](../skills/getyoutubetranscript/SKILL.md) | Fetch YouTube transcripts in any caption language a video has, search YouTube, and list channel videos, Shorts, live streams, posts and playlists via the GetYouTubeTranscript API. | bulk | 60 | MIT |

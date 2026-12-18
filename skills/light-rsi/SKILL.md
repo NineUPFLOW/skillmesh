@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/light-rsi/SKILL.md
-  source_commit: d09d0c647a932c5200b3dc71d1b94e0c33f08b51
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/d09d0c647a932c5200b3dc71d1b94e0c33f08b51/skills/light-rsi"
+  source_commit: b1facf792d8ac7b663a0a70d8590b505e6d9d1f1
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/b1facf792d8ac7b663a0a70d8590b505e6d9d1f1/skills/light-rsi"
   upstream_name: light-rsi
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-17T21:51:28Z"
+  synced_at: "2026-12-18T21:52:41Z"
   upstream_category: development
   upstream_tags: review, verification, workflow, project-files
 ---
@@ -64,7 +64,7 @@ reviewer session but still claims independent evaluation.
 
 ### 1. Establish the project loop
 
-Read [the project protocol](https://github.com/sickn33/agentic-awesome-skills/blob/d09d0c647a932c5200b3dc71d1b94e0c33f08b51/skills/light-rsi/references/protocol.md). When the user explicitly
+Read [the project protocol](https://github.com/sickn33/agentic-awesome-skills/blob/b1facf792d8ac7b663a0a70d8590b505e6d9d1f1/skills/light-rsi/references/protocol.md). When the user explicitly
 asks to set up or change `.light-rsi/`, resolve the target project root first.
 Create only the selected project's files. Preserve an existing file and report
 the conflict before replacing or merging it.
@@ -81,7 +81,7 @@ unchanged unless the user changes the objective or acceptance criteria.
 
 The evaluator starts with no implementer history. Give it the goal, constraints,
 artifact paths, approved commands and the relevant prompt from
-[the evaluator prompt](https://github.com/sickn33/agentic-awesome-skills/blob/d09d0c647a932c5200b3dc71d1b94e0c33f08b51/skills/light-rsi/references/prompts/evaluator.md). Do not give it the
+[the evaluator prompt](https://github.com/sickn33/agentic-awesome-skills/blob/b1facf792d8ac7b663a0a70d8590b505e6d9d1f1/skills/light-rsi/references/prompts/evaluator.md). Do not give it the
 implementer's summary, proposed diagnosis or expected verdict. It checks each
 criterion against files and observed command results, then returns `can stop`
 or `cannot stop` with evidence.
@@ -91,8 +91,8 @@ check. Any change to the reviewed artifacts requires another fresh evaluation.
 Close only when every done criterion passes, no material unknown remains and
 the evaluator reports no higher-value action.
 
-Use [the research prompt](https://github.com/sickn33/agentic-awesome-skills/blob/d09d0c647a932c5200b3dc71d1b94e0c33f08b51/skills/light-rsi/references/prompts/web-research.md) for a separate
-evidence question and [the document-review prompt](https://github.com/sickn33/agentic-awesome-skills/blob/d09d0c647a932c5200b3dc71d1b94e0c33f08b51/skills/light-rsi/references/prompts/document-reviewer.md)
+Use [the research prompt](https://github.com/sickn33/agentic-awesome-skills/blob/b1facf792d8ac7b663a0a70d8590b505e6d9d1f1/skills/light-rsi/references/prompts/web-research.md) for a separate
+evidence question and [the document-review prompt](https://github.com/sickn33/agentic-awesome-skills/blob/b1facf792d8ac7b663a0a70d8590b505e6d9d1f1/skills/light-rsi/references/prompts/document-reviewer.md)
 for high-impact factual documents. Neither reviewer edits project files.
 
 ### 3. Preserve only reusable loop experience
@@ -119,7 +119,7 @@ checks. The fresh evaluator receives that goal and a disposable database, not
 the implementer's test summary. A failure on the second import prevents
 `can stop`.
 
-The [duplicate-order walkthrough](https://github.com/sickn33/agentic-awesome-skills/blob/d09d0c647a932c5200b3dc71d1b94e0c33f08b51/skills/light-rsi/references/duplicate-order-walkthrough.md)
+The [duplicate-order walkthrough](https://github.com/sickn33/agentic-awesome-skills/blob/b1facf792d8ac7b663a0a70d8590b505e6d9d1f1/skills/light-rsi/references/duplicate-order-walkthrough.md)
 shows the setup, first review, fix and fresh re-check. Its outputs are
 illustrative, not measured results.
 

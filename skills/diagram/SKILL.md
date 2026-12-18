@@ -20,13 +20,13 @@ metadata:
   origin: upstream
   source: garrytan/gstack
   source_path: diagram/SKILL.md
-  source_commit: f734b468a282d88cbfe40612012b2e78b6dfe342
-  source_url: "https://github.com/garrytan/gstack/tree/f734b468a282d88cbfe40612012b2e78b6dfe342/diagram"
+  source_commit: 5f8995cc2232539f9e991e1f7c05064f63d2663a
+  source_url: "https://github.com/garrytan/gstack/tree/5f8995cc2232539f9e991e1f7c05064f63d2663a/diagram"
   upstream_name: diagram
   upstream_license: MIT
   attribution: garrytan
   tier: auto
-  synced_at: "2026-12-17T21:51:32Z"
+  synced_at: "2026-12-18T21:52:45Z"
   upstream_tags: make a diagram, draw a diagram, create a flowchart, diagram this, visualize this flow, architecture diagram
 ---
 

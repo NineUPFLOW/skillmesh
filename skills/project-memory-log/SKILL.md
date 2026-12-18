@@ -10,13 +10,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/project-memory-log/SKILL.md
-  source_commit: d09d0c647a932c5200b3dc71d1b94e0c33f08b51
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/d09d0c647a932c5200b3dc71d1b94e0c33f08b51/skills/project-memory-log"
+  source_commit: b1facf792d8ac7b663a0a70d8590b505e6d9d1f1
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/b1facf792d8ac7b663a0a70d8590b505e6d9d1f1/skills/project-memory-log"
   upstream_name: project-memory-log
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-17T21:51:28Z"
+  synced_at: "2026-12-18T21:52:42Z"
   upstream_category: productivity
   upstream_tags: project-memory, document-catalog, traceability, local-workflow
 ---
@@ -79,7 +79,7 @@ Maintain the catalog as follows:
 - Exclude dependencies, caches, build output, temporary exports, and disposable drafts.
 - Refreshing the catalog alone never requires moving, deleting, or rewriting source documents.
 
-Use [record-formats.md](https://github.com/sickn33/agentic-awesome-skills/blob/d09d0c647a932c5200b3dc71d1b94e0c33f08b51/skills/project-memory-log/references/record-formats.md) when initializing the records. Preserve an existing equivalent format instead of replacing it with the template.
+Use [record-formats.md](https://github.com/sickn33/agentic-awesome-skills/blob/b1facf792d8ac7b663a0a70d8590b505e6d9d1f1/skills/project-memory-log/references/record-formats.md) when initializing the records. Preserve an existing equivalent format instead of replacing it with the template.
 
 ## Record What Actually Happened
 
@@ -112,7 +112,7 @@ Avoid a duplicate handoff document:
 Continue the resource-management project. Find the current guide before writing another summary, and append the actual changes and remaining checks to the existing operation log.
 ```
 
-A sanitized historical case is provided in [example-notes.md](https://github.com/sickn33/agentic-awesome-skills/blob/d09d0c647a932c5200b3dc71d1b94e0c33f08b51/skills/project-memory-log/references/example-notes.md), with an [operation log excerpt](https://github.com/sickn33/agentic-awesome-skills/blob/d09d0c647a932c5200b3dc71d1b94e0c33f08b51/skills/project-memory-log/references/example-operation-log.md) and [document catalog excerpt](https://github.com/sickn33/agentic-awesome-skills/blob/d09d0c647a932c5200b3dc71d1b94e0c33f08b51/skills/project-memory-log/references/example-document-catalog.md).
+A sanitized historical case is provided in [example-notes.md](https://github.com/sickn33/agentic-awesome-skills/blob/b1facf792d8ac7b663a0a70d8590b505e6d9d1f1/skills/project-memory-log/references/example-notes.md), with an [operation log excerpt](https://github.com/sickn33/agentic-awesome-skills/blob/b1facf792d8ac7b663a0a70d8590b505e6d9d1f1/skills/project-memory-log/references/example-operation-log.md) and [document catalog excerpt](https://github.com/sickn33/agentic-awesome-skills/blob/b1facf792d8ac7b663a0a70d8590b505e6d9d1f1/skills/project-memory-log/references/example-document-catalog.md).
 
 ## Limitations
 

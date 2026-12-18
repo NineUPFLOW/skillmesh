@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/design-how-token-mapping/SKILL.md
-  source_commit: d09d0c647a932c5200b3dc71d1b94e0c33f08b51
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/d09d0c647a932c5200b3dc71d1b94e0c33f08b51/skills/design-how-token-mapping"
+  source_commit: b1facf792d8ac7b663a0a70d8590b505e6d9d1f1
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/b1facf792d8ac7b663a0a70d8590b505e6d9d1f1/skills/design-how-token-mapping"
   upstream_name: design-how-token-mapping
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-17T21:51:27Z"
+  synced_at: "2026-12-18T21:52:41Z"
   upstream_category: design
 ---
 
@@ -41,7 +41,7 @@ This is a report. Do not edit files or create tokens. A missing theme or unresol
 
 ## Bundled resources
 
-Apply the bundled [mapping rules](https://github.com/sickn33/agentic-awesome-skills/blob/d09d0c647a932c5200b3dc71d1b94e0c33f08b51/skills/design-how-token-mapping/references/mapping-rules.md). Use the glossary in the installed `design-how-build-design-system` sibling when available.
+Apply the bundled [mapping rules](https://github.com/sickn33/agentic-awesome-skills/blob/b1facf792d8ac7b663a0a70d8590b505e6d9d1f1/skills/design-how-token-mapping/references/mapping-rules.md). Use the glossary in the installed `design-how-build-design-system` sibling when available.
 
 ## Source
 

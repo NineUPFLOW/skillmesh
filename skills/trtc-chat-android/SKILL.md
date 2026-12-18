@@ -10,13 +10,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/trtc-chat-android/SKILL.md
-  source_commit: d09d0c647a932c5200b3dc71d1b94e0c33f08b51
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/d09d0c647a932c5200b3dc71d1b94e0c33f08b51/skills/trtc-chat-android"
+  source_commit: b1facf792d8ac7b663a0a70d8590b505e6d9d1f1
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/b1facf792d8ac7b663a0a70d8590b505e6d9d1f1/skills/trtc-chat-android"
   upstream_name: trtc-chat-android
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-17T21:51:29Z"
+  synced_at: "2026-12-18T21:52:42Z"
   upstream_category: development
   upstream_tags: trtc, real-time-communication, sdk-integration, multi-platform
 ---
@@ -61,7 +61,7 @@ The following host-specific procedures describe a separate installation. In AAS,
 - Android：客户可自由选择 View 或 Compose 版 Chat UI；明确选择优先，未指定时默认 View 版。宿主与 Chat UI 技术栈相匹配更易维护，但不强制。
 - iOS UIKit、SwiftUI、Flutter、uni-app 等其他平台：先说明本 Skill 没有该平台的内置 API 基线，并按"结构化提问与等待"询问是否继续；客户确认后，以官网指引和客户工程真实源码为准，继续检查、给方案、修改和执行可行验证。
 - Android Chat 默认同时集成 CallKit；默认不询问客户是否需要，也不把它单独说明为可选步骤。客户集成后明确不要 Call 时，再删除依赖与初始化并隐藏 Chat 中全部通话入口。
-- 只处理 Chat UI 主链路及其默认 CallKit 接入/移除。Push、Room、生产 UserSig 服务和 Call 深度定制等独立需求先用 [能力边界](https://github.com/sickn33/agentic-awesome-skills/blob/d09d0c647a932c5200b3dc71d1b94e0c33f08b51/skills/trtc-chat-android/references/boundaries.md) 拆分。
+- 只处理 Chat UI 主链路及其默认 CallKit 接入/移除。Push、Room、生产 UserSig 服务和 Call 深度定制等独立需求先用 [能力边界](https://github.com/sickn33/agentic-awesome-skills/blob/b1facf792d8ac7b663a0a70d8590b505e6d9d1f1/skills/trtc-chat-android/references/boundaries.md) 拆分。
 
 ## 结构化提问与等待（最高优先级，硬性）
 
@@ -93,22 +93,22 @@ The following host-specific procedures describe a separate installation. In AAS,
    - 客户未指定时默认使用 View 版；可以说明与宿主技术栈匹配通常更省互操作成本，但不能据此强制改选。
    - 宿主与所选 Chat UI 不一致时，使用 Android 官方互操作容器接入，并在方案中列出容器、生命周期、主题、状态和导航成本。
    - 只使用所选 Chat UI 版本的真实 API；宿主技术栈不能作为套用另一版 API 的依据。
-5. Android 当前工程及其构建配置实际引用路径中发现 TUIKit Chat 源码时，先读 [集成](https://github.com/sickn33/agentic-awesome-skills/blob/d09d0c647a932c5200b3dc71d1b94e0c33f08b51/skills/trtc-chat-android/references/integration.md) 的"本地 TUIKit Chat 源码版本核对"，比较本地版本与 GitHub 默认分支最新提交；比较完成前不得默认它是最新版。
-6. iOS、Flutter、uni-app 等其他平台先读 [能力边界](https://github.com/sickn33/agentic-awesome-skills/blob/d09d0c647a932c5200b3dc71d1b94e0c33f08b51/skills/trtc-chat-android/references/boundaries.md)，说明能力边界并按"结构化提问与等待"询问是否继续：
+5. Android 当前工程及其构建配置实际引用路径中发现 TUIKit Chat 源码时，先读 [集成](https://github.com/sickn33/agentic-awesome-skills/blob/b1facf792d8ac7b663a0a70d8590b505e6d9d1f1/skills/trtc-chat-android/references/integration.md) 的"本地 TUIKit Chat 源码版本核对"，比较本地版本与 GitHub 默认分支最新提交；比较完成前不得默认它是最新版。
+6. iOS、Flutter、uni-app 等其他平台先读 [能力边界](https://github.com/sickn33/agentic-awesome-skills/blob/b1facf792d8ac7b663a0a70d8590b505e6d9d1f1/skills/trtc-chat-android/references/boundaries.md)，说明能力边界并按"结构化提问与等待"询问是否继续：
    - 客户明确选择不继续时停止写入，只提供对应官方入口。
    - 客户确认后，从[全功能接入](https://cloud.tencent.com/document/product/269/79075)选择匹配平台、框架和版本的指引，再按正常方案与授权流程提供帮助。
    - 不得仅因平台不属于 Android 而拒绝，也不得把 Android API 翻译后套用。
 
 ## 路由
 
-按以下优先级识别业务目标；读取所有命中的业务 reference，会修改代码的任务同时读 [公共约束](https://github.com/sickn33/agentic-awesome-skills/blob/d09d0c647a932c5200b3dc71d1b94e0c33f08b51/skills/trtc-chat-android/references/constraints.md)：
+按以下优先级识别业务目标；读取所有命中的业务 reference，会修改代码的任务同时读 [公共约束](https://github.com/sickn33/agentic-awesome-skills/blob/b1facf792d8ac7b663a0a70d8590b505e6d9d1f1/skills/trtc-chat-android/references/constraints.md)：
 
-1. 报错、崩溃、空白、消息异常、配置不生效或调用风险 → [排障](https://github.com/sickn33/agentic-awesome-skills/blob/d09d0c647a932c5200b3dc71d1b94e0c33f08b51/skills/trtc-chat-android/references/troubleshooting.md)
-2. 创建测试账号、好友、群聊或体验消息 → [体验账号和消息](https://github.com/sickn33/agentic-awesome-skills/blob/d09d0c647a932c5200b3dc71d1b94e0c33f08b51/skills/trtc-chat-android/references/demo-data.md)
-3. 功能开关、主题、气泡、自定义消息、renderer、action、菜单 → [自定义](https://github.com/sickn33/agentic-awesome-skills/blob/d09d0c647a932c5200b3dc71d1b94e0c33f08b51/skills/trtc-chat-android/references/customization.md)
-4. 首次接入、已有 App 接入或 Demo 改造 → [集成](https://github.com/sickn33/agentic-awesome-skills/blob/d09d0c647a932c5200b3dc71d1b94e0c33f08b51/skills/trtc-chat-android/references/integration.md)
-5. 能否实现、职责归属或平台支持 → [能力边界](https://github.com/sickn33/agentic-awesome-skills/blob/d09d0c647a932c5200b3dc71d1b94e0c33f08b51/skills/trtc-chat-android/references/boundaries.md)
-6. 只问通用工程约束 → [公共约束](https://github.com/sickn33/agentic-awesome-skills/blob/d09d0c647a932c5200b3dc71d1b94e0c33f08b51/skills/trtc-chat-android/references/constraints.md)
+1. 报错、崩溃、空白、消息异常、配置不生效或调用风险 → [排障](https://github.com/sickn33/agentic-awesome-skills/blob/b1facf792d8ac7b663a0a70d8590b505e6d9d1f1/skills/trtc-chat-android/references/troubleshooting.md)
+2. 创建测试账号、好友、群聊或体验消息 → [体验账号和消息](https://github.com/sickn33/agentic-awesome-skills/blob/b1facf792d8ac7b663a0a70d8590b505e6d9d1f1/skills/trtc-chat-android/references/demo-data.md)
+3. 功能开关、主题、气泡、自定义消息、renderer、action、菜单 → [自定义](https://github.com/sickn33/agentic-awesome-skills/blob/b1facf792d8ac7b663a0a70d8590b505e6d9d1f1/skills/trtc-chat-android/references/customization.md)
+4. 首次接入、已有 App 接入或 Demo 改造 → [集成](https://github.com/sickn33/agentic-awesome-skills/blob/b1facf792d8ac7b663a0a70d8590b505e6d9d1f1/skills/trtc-chat-android/references/integration.md)
+5. 能否实现、职责归属或平台支持 → [能力边界](https://github.com/sickn33/agentic-awesome-skills/blob/b1facf792d8ac7b663a0a70d8590b505e6d9d1f1/skills/trtc-chat-android/references/boundaries.md)
+6. 只问通用工程约束 → [公共约束](https://github.com/sickn33/agentic-awesome-skills/blob/b1facf792d8ac7b663a0a70d8590b505e6d9d1f1/skills/trtc-chat-android/references/constraints.md)
 
 同时命中多个目标时不得丢弃次要目标。已有故障先排障；其余通常按集成 → 自定义 → 创建体验账号和消息分阶段推进，每阶段单独给方案并按"结构化提问与等待"发起审批。顺序会改变结果且无法判断时，按该规则一次只问一个选择题。
 
@@ -146,13 +146,13 @@ The following host-specific procedures describe a separate installation. In AAS,
 8. 按当前平台检查本次触及代码中的空 ID、会话类型、生命周期、失效对象、高频重复调用、分页与节流。
 9. 不启动 App 或模拟器；把运行验证步骤交给客户。
 
-客户明确不需要 Call 时，按 [集成](https://github.com/sickn33/agentic-awesome-skills/blob/d09d0c647a932c5200b3dc71d1b94e0c33f08b51/skills/trtc-chat-android/references/integration.md) 的移除流程处理。不得只删除依赖而保留入口，也不得只隐藏入口而保留无用依赖和初始化。
+客户明确不需要 Call 时，按 [集成](https://github.com/sickn33/agentic-awesome-skills/blob/b1facf792d8ac7b663a0a70d8590b505e6d9d1f1/skills/trtc-chat-android/references/integration.md) 的移除流程处理。不得只删除依赖而保留入口，也不得只隐藏入口而保留无用依赖和初始化。
 
 登录链路已经接好，或客户确认登录成功，但聊天页面还没完成时，按"结构化提问与等待"主动只问一次，工具问题文本使用"要不要我帮你创建几个测试账号，再准备一些好友、群聊和消息？等聊天页面接好后就能直接体验。"
 
 最小聊天链路已经完成并可交给客户体验时，按"结构化提问与等待"主动只问一次，工具问题文本使用"要不要我帮你创建几个测试账号，再准备一些好友、群聊和消息？这样你打开 App 就能直接体验聊天。"
 
-根据当前进度二选一，不能两句都问，也不得只把问题写进正文后结束。选项为"现在准备（推荐）"和"暂不准备"。询问时必须使用这种简单表达，不说"造数""灌数据""seed""远端对象""dry-run"等内部术语。客户同意后再读 [体验账号和消息](https://github.com/sickn33/agentic-awesome-skills/blob/d09d0c647a932c5200b3dc71d1b94e0c33f08b51/skills/trtc-chat-android/references/demo-data.md)，先用大白话展示准备创建的内容并按"结构化提问与等待"发起确认；客户拒绝后不继续追问。
+根据当前进度二选一，不能两句都问，也不得只把问题写进正文后结束。选项为"现在准备（推荐）"和"暂不准备"。询问时必须使用这种简单表达，不说"造数""灌数据""seed""远端对象""dry-run"等内部术语。客户同意后再读 [体验账号和消息](https://github.com/sickn33/agentic-awesome-skills/blob/b1facf792d8ac7b663a0a70d8590b505e6d9d1f1/skills/trtc-chat-android/references/demo-data.md)，先用大白话展示准备创建的内容并按"结构化提问与等待"发起确认；客户拒绝后不继续追问。
 
 客户同意后，预览前必须先确定客户实际用于体验的 Chat userID：
 

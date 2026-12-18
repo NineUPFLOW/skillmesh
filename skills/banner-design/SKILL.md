@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: nextlevelbuilder/ui-ux-pro-max-skill
   source_path: ".claude/skills/banner-design/SKILL.md"
-  source_commit: b8120d26abb98dd435d8fdc47f780e44475b357b
-  source_url: "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/tree/b8120d26abb98dd435d8fdc47f780e44475b357b/.claude/skills/banner-design"
+  source_commit: babcba7506f82f64221d38b2899698dcd046bced
+  source_url: "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/tree/babcba7506f82f64221d38b2899698dcd046bced/.claude/skills/banner-design"
   upstream_name: banner-design
   upstream_license: MIT
   attribution: nextlevelbuilder
   tier: auto
-  synced_at: "2026-12-17T21:51:31Z"
+  synced_at: "2026-12-18T21:52:44Z"
 ---
 
 # Banner Design - Multi-Format Creative Banner System

@@ -1,0 +1,16 @@
+{
+  "id": "joinguard",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/joinguard/SKILL.md",
+  "source_commit": "b1facf792d8ac7b663a0a70d8590b505e6d9d1f1",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/b1facf792d8ac7b663a0a70d8590b505e6d9d1f1/skills/joinguard",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "joinguard",
+  "digest": "657b46091372b0a2050e45f3c8432d4f506feeb90c10b51ea99a753eed68f179",
+  "support_files": [],
+  "synced_at": "2026-12-18T21:52:51Z"
+}

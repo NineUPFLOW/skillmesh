@@ -10,13 +10,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/ccc/SKILL.md
-  source_commit: d09d0c647a932c5200b3dc71d1b94e0c33f08b51
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/d09d0c647a932c5200b3dc71d1b94e0c33f08b51/skills/ccc"
+  source_commit: b1facf792d8ac7b663a0a70d8590b505e6d9d1f1
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/b1facf792d8ac7b663a0a70d8590b505e6d9d1f1/skills/ccc"
   upstream_name: ccc
   upstream_license: Apache-2.0
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-17T21:51:27Z"
+  synced_at: "2026-12-18T21:52:40Z"
   upstream_category: development
   upstream_tags: code-search, semantic-search, ast, tree-sitter, embeddings, indexing, context-engineering, mcp, cli, claude-code, codex, cursor
 ---
@@ -91,16 +91,16 @@ Search results include file paths and line ranges. To explore a result in more d
 
 ## Settings
 
-To view or edit embedding model configuration, include/exclude patterns, or language overrides, see [settings.md](https://github.com/sickn33/agentic-awesome-skills/blob/d09d0c647a932c5200b3dc71d1b94e0c33f08b51/skills/ccc/references/settings.md).
+To view or edit embedding model configuration, include/exclude patterns, or language overrides, see [settings.md](https://github.com/sickn33/agentic-awesome-skills/blob/b1facf792d8ac7b663a0a70d8590b505e6d9d1f1/skills/ccc/references/settings.md).
 
 ## Management & Troubleshooting
 
-For installation, initialization, daemon management, troubleshooting, and cleanup commands, see [management.md](https://github.com/sickn33/agentic-awesome-skills/blob/d09d0c647a932c5200b3dc71d1b94e0c33f08b51/skills/ccc/references/management.md).
+For installation, initialization, daemon management, troubleshooting, and cleanup commands, see [management.md](https://github.com/sickn33/agentic-awesome-skills/blob/b1facf792d8ac7b663a0a70d8590b505e6d9d1f1/skills/ccc/references/management.md).
 
 ## Limitations
 
-- Needs the `ccc` CLI (`pipx install 'cocoindex-code[full]'` or `uv tool install 'cocoindex-code[full]'`, Python 3.11 or newer). When it is missing, the agent can only point the user to the installation steps in [management.md](https://github.com/sickn33/agentic-awesome-skills/blob/d09d0c647a932c5200b3dc71d1b94e0c33f08b51/skills/ccc/references/management.md).
+- Needs the `ccc` CLI (`pipx install 'cocoindex-code[full]'` or `uv tool install 'cocoindex-code[full]'`, Python 3.11 or newer). When it is missing, the agent can only point the user to the installation steps in [management.md](https://github.com/sickn33/agentic-awesome-skills/blob/b1facf792d8ac7b663a0a70d8590b505e6d9d1f1/skills/ccc/references/management.md).
 - The first `ccc init` on a machine prompts for the embedding provider and model unless `--litellm-model` is given. The `[full]` extra downloads a local model (about 1 GB of torch and transformers dependencies); the slim install needs a cloud embedding provider and an API key, and code chunks are then sent to that provider.
 - `ccc init` and `ccc index` write `.cocoindex_code/` (settings and index) inside the project and add it to `.gitignore`. Switching the embedding model changes the vector dimensions, so `ccc reset && ccc index` is required afterwards.
-- `ccc search` covers only the current working directory below the project root unless `--path` widens it, and only the file types in the project's `include_patterns` (see [settings.md](https://github.com/sickn33/agentic-awesome-skills/blob/d09d0c647a932c5200b3dc71d1b94e0c33f08b51/skills/ccc/references/settings.md)).
+- `ccc search` covers only the current working directory below the project root unless `--path` widens it, and only the file types in the project's `include_patterns` (see [settings.md](https://github.com/sickn33/agentic-awesome-skills/blob/b1facf792d8ac7b663a0a70d8590b505e6d9d1f1/skills/ccc/references/settings.md)).
 - cocoindex-code sends anonymous usage telemetry through CocoIndex (no code, paths, queries or results); `COCOINDEX_DISABLE_USAGE_TRACKING=1` turns it off.

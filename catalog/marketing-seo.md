@@ -2,7 +2,7 @@
 
 > SEO audits, content strategy, campaigns, analytics and growth experiments.
 
-[Back to the catalog](../README.md) · 312 skills
+[Back to the catalog](../README.md) · 314 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -203,6 +203,7 @@
 | [`geo-content`](../skills/geo-content/SKILL.md) | Content quality and E-E-A-T assessment for AI citability — evaluate experience, expertise, authoritativeness, trustworthiness, and content structure | bulk | 56 | MIT |
 | [`linkedin-post-writer`](../skills/linkedin-post-writer/SKILL.md) | Draft LinkedIn posts from 16 illustrative hook formulas mapped to engagement goals (comments, reposts, likes, saves), with optional formatting conventions and an AI-tell scrub pass | bulk | 56 | MIT |
 | [`omentir-linkedin-outreach`](../skills/omentir-linkedin-outreach/SKILL.md) | Run LinkedIn prospecting and outreach through the Omentir MCP server: find people, score fit, draft messages, and check campaigns. Never signs into LinkedIn. | bulk | 56 | MIT |
+| [`postcapy`](../skills/postcapy/SKILL.md) | Use Postcapy to draft social posts from release notes, check channel constraints, find open calendar slots, schedule approved posts and review performance. | bulk | 56 | MIT |
 | [`publora-social-posting`](../skills/publora-social-posting/SKILL.md) | Draft, schedule or publish one post to LinkedIn, X, Instagram, Threads, TikTok, YouTube, Facebook, Bluesky, Mastodon or Telegram through the Publora MCP server. | bulk | 56 | MIT |
 | [`rizamo-social-publishing`](../skills/rizamo-social-publishing/SKILL.md) | Publish, schedule and measure social media posts and answer comments through Rizamo's MCP server or REST API, with the user's yes before anything goes live. | bulk | 56 | MIT |
 | [`saascity-launch-audit`](../skills/saascity-launch-audit/SKILL.md) | Audit homepage launch readiness, filter 1,600+ startup directories by Ahrefs DR and dofollow status via SaaSCity's keyless MCP, and check live directory backlinks. | bulk | 56 | MIT |
@@ -244,6 +245,7 @@
 | [`diff-marketing`](../skills/diff-marketing/SKILL.md) | Turn verified shipped Git changes into customer-facing launch drafts for blogs, newsletters, social posts and documentation. | bulk | 54 | MIT |
 | [`geo-brand-mentions`](../skills/geo-brand-mentions/SKILL.md) | Brand mention and authority scanner for AI visibility. | bulk | 54 | MIT |
 | [`landing-page-design`](../skills/landing-page-design/SKILL.md) | Plan and build conversion-focused landing pages with intake, proof-based copy, explicit page structure, and the ELAYA visual system. | bulk | 54 | MIT |
+| [`local-business-demo-pitch`](../skills/local-business-demo-pitch/SKILL.md) | Run demo-first local business outreach: verify a shop's facts, build a demo site, draft a pitch for human approval, and track follow-ups. Use to find first website clients. | bulk | 54 | MIT |
 | [`lognorm`](../skills/lognorm/SKILL.md) | Work a site's SEO and AI-visibility (GEO) backlog through the hosted LogNorm MCP server: audits, fixes, content, AI-answer tracking. | bulk | 54 | MIT |
 | [`nitrosend-email-platform-migration`](../skills/nitrosend-email-platform-migration/SKILL.md) | Move contacts from MailerLite, Brevo, Kit, ActiveCampaign, HubSpot or any CSV export to Nitrosend, importing opt-outs first and only subscribed contacts after. | bulk | 54 | MIT |
 | [`nitrosend-klaviyo-migration`](../skills/nitrosend-klaviyo-migration/SKILL.md) | Move email marketing from Klaviyo to Nitrosend: bring suppressed profiles across first, import subscribed profiles by list, then rebuild flows as inactive drafts. | bulk | 54 | MIT |

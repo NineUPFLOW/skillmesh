@@ -1,0 +1,16 @@
+{
+  "id": "scrapingrabbit",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/scrapingrabbit/SKILL.md",
+  "source_commit": "b1facf792d8ac7b663a0a70d8590b505e6d9d1f1",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/b1facf792d8ac7b663a0a70d8590b505e6d9d1f1/skills/scrapingrabbit",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "scrapingrabbit",
+  "digest": "743376ae888460ebb966b4f704d49018837ee690c88d1bc5a574996c472945e2",
+  "support_files": [],
+  "synced_at": "2026-12-18T21:52:52Z"
+}

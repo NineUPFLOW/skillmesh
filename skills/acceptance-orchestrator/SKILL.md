@@ -8,13 +8,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/acceptance-orchestrator/SKILL.md
-  source_commit: d09d0c647a932c5200b3dc71d1b94e0c33f08b51
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/d09d0c647a932c5200b3dc71d1b94e0c33f08b51/skills/acceptance-orchestrator"
+  source_commit: b1facf792d8ac7b663a0a70d8590b505e6d9d1f1
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/b1facf792d8ac7b663a0a70d8590b505e6d9d1f1/skills/acceptance-orchestrator"
   upstream_name: acceptance-orchestrator
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-17T21:51:27Z"
+  synced_at: "2026-12-18T21:52:40Z"
 ---
 
 # Acceptance Orchestrator
@@ -39,6 +39,12 @@ Core rule: **do not optimize for "code changed"; optimize for "DoD proven".**
 Deployment and PR monitoring are project-specific capabilities, not bundled sub-skills.
 Use the repository's actual deployment and review procedures; the legacy names
 `deploy-dev`, `pr-watch`, `pr-review-autopilot`, and `git-ship` are not available in AAS.
+
+During an orchestrated run, the issue gate, stop conditions, and human gates in this
+file take precedence over the sub-skills' own stop and continue rules:
+- a `draft` issue stops the run, including independent work that `create-issue-gate` would continue
+- missing user-provided acceptance criteria require human confirmation, even where `closed-loop-delivery` would propose a default and proceed
+- each pass through the `closed-loop-delivery` workflow that ends with the DoD still failing counts as one full round toward the limit of `2`
 
 ## Inputs
 

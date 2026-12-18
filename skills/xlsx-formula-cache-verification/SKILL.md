@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/xlsx-formula-cache-verification/SKILL.md
-  source_commit: d09d0c647a932c5200b3dc71d1b94e0c33f08b51
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/d09d0c647a932c5200b3dc71d1b94e0c33f08b51/skills/xlsx-formula-cache-verification"
+  source_commit: b1facf792d8ac7b663a0a70d8590b505e6d9d1f1
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/b1facf792d8ac7b663a0a70d8590b505e6d9d1f1/skills/xlsx-formula-cache-verification"
   upstream_name: xlsx-formula-cache-verification
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-17T21:51:29Z"
+  synced_at: "2026-12-18T21:52:42Z"
   upstream_category: development
   upstream_tags: spreadsheet, xlsx, data, testing
 ---
@@ -56,7 +56,7 @@ Run the target consumer with a small synthetic workbook and independently verify
 
 ## Examples
 
-A generated report contains `=A2*B2` for 3 items at 14 units each. The formula text survives export, but a stored-value reader sees 0 in the default cache. The [worked workbook fixture](https://github.com/sickn33/agentic-awesome-skills/blob/d09d0c647a932c5200b3dc71d1b94e0c33f08b51/skills/xlsx-formula-cache-verification/references/verify-xlsx-formula-cache.md) preserves both the formula and its expected result of 42, with a genuine zero control.
+A generated report contains `=A2*B2` for 3 items at 14 units each. The formula text survives export, but a stored-value reader sees 0 in the default cache. The [worked workbook fixture](https://github.com/sickn33/agentic-awesome-skills/blob/b1facf792d8ac7b663a0a70d8590b505e6d9d1f1/skills/xlsx-formula-cache-verification/references/verify-xlsx-formula-cache.md) preserves both the formula and its expected result of 42, with a genuine zero control.
 
 ## Limitations
 

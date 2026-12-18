@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/gemlatch-delegate/SKILL.md
-  source_commit: d09d0c647a932c5200b3dc71d1b94e0c33f08b51
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/d09d0c647a932c5200b3dc71d1b94e0c33f08b51/skills/gemlatch-delegate"
+  source_commit: b1facf792d8ac7b663a0a70d8590b505e6d9d1f1
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/b1facf792d8ac7b663a0a70d8590b505e6d9d1f1/skills/gemlatch-delegate"
   upstream_name: gemlatch-delegate
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-17T21:51:28Z"
+  synced_at: "2026-12-18T21:52:41Z"
   upstream_category: development
   upstream_tags: gemini-web, code-review, repository-recon, delegation, mcp
 ---
@@ -60,7 +60,7 @@ approval cards.
   it with your app's name in `--mention`).
 - The gateway has a public HTTPS tunnel exposing `/mcp/<key>` to Gemini Web.
 - `gemlatch doctor --port 3006 --cdp-port 9222` passes required checks. See
-  [references/setup.md](https://github.com/sickn33/agentic-awesome-skills/blob/d09d0c647a932c5200b3dc71d1b94e0c33f08b51/skills/gemlatch-delegate/references/setup.md) if setting up from scratch.
+  [references/setup.md](https://github.com/sickn33/agentic-awesome-skills/blob/b1facf792d8ac7b663a0a70d8590b505e6d9d1f1/skills/gemlatch-delegate/references/setup.md) if setting up from scratch.
 - Setup requires network access to Gemini Web and a public HTTPS tunnel. Repo
   files selected for the task are read by Gemini Web outside the host machine
   and consume the signed-in account's Gemini Web quota; no paid API key is
@@ -148,7 +148,7 @@ Read `<REPORT_JSON>` and inspect `status`, `exit_code`, `summary`, `risk_points`
 | 5 | Timed out | Check status; retry once with a larger timeout (240–300) |
 | 7 | `completed_unreported` / invalid nonce-delimited answer | Cancel the residual task, then retry with a clearer task file |
 | 12 | Trigger/submission failed | Refresh the Gemini Web tab (or ask the user to), then retry |
-| Other | Gateway/CDP/tunnel error | See [references/troubleshooting.md](https://github.com/sickn33/agentic-awesome-skills/blob/d09d0c647a932c5200b3dc71d1b94e0c33f08b51/skills/gemlatch-delegate/references/troubleshooting.md) |
+| Other | Gateway/CDP/tunnel error | See [references/troubleshooting.md](https://github.com/sickn33/agentic-awesome-skills/blob/b1facf792d8ac7b663a0a70d8590b505e6d9d1f1/skills/gemlatch-delegate/references/troubleshooting.md) |
 
 ## Examples
 
@@ -222,5 +222,5 @@ Flow:
   in this skill directory).
 - Gateway implementation: [DicSeek/gemlatch](https://github.com/DicSeek/gemlatch).
   This skill is not affiliated with GemLatch or Google.
-- Setup and troubleshooting references: [references/setup.md](https://github.com/sickn33/agentic-awesome-skills/blob/d09d0c647a932c5200b3dc71d1b94e0c33f08b51/skills/gemlatch-delegate/references/setup.md)
-  and [references/troubleshooting.md](https://github.com/sickn33/agentic-awesome-skills/blob/d09d0c647a932c5200b3dc71d1b94e0c33f08b51/skills/gemlatch-delegate/references/troubleshooting.md).
+- Setup and troubleshooting references: [references/setup.md](https://github.com/sickn33/agentic-awesome-skills/blob/b1facf792d8ac7b663a0a70d8590b505e6d9d1f1/skills/gemlatch-delegate/references/setup.md)
+  and [references/troubleshooting.md](https://github.com/sickn33/agentic-awesome-skills/blob/b1facf792d8ac7b663a0a70d8590b505e6d9d1f1/skills/gemlatch-delegate/references/troubleshooting.md).

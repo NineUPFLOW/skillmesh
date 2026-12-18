@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/blender-supreme/SKILL.md
-  source_commit: d09d0c647a932c5200b3dc71d1b94e0c33f08b51
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/d09d0c647a932c5200b3dc71d1b94e0c33f08b51/skills/blender-supreme"
+  source_commit: b1facf792d8ac7b663a0a70d8590b505e6d9d1f1
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/b1facf792d8ac7b663a0a70d8590b505e6d9d1f1/skills/blender-supreme"
   upstream_name: blender-supreme
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-17T21:51:27Z"
+  synced_at: "2026-12-18T21:52:40Z"
   upstream_category: content
   upstream_tags: blender, bpy, modeling, rendering
 ---
@@ -30,15 +30,15 @@ Workflow inspired by [Rhino's Blender course on X](https://x.com/0xRhinoX/status
 
 ## Select specialists by stage
 
-This skill works by itself. For Blender work, use the [specialist map](https://github.com/sickn33/agentic-awesome-skills/blob/d09d0c647a932c5200b3dc71d1b94e0c33f08b51/skills/blender-supreme/references/routing.md) to select only the roles needed at each stage. If a local Python 3 interpreter and filesystem are available, set SKILL_DIR to the directory containing this file and run `python3 "$SKILL_DIR/scripts/route.py" api` followed by the relevant roles. Read the selected guides as needed. For a built-in result, follow the map's optional AAS Core and GitHub lookup order when outside guidance would help. Offline, use the built-in result immediately.
+This skill works by itself. For Blender work, use the [specialist map](https://github.com/sickn33/agentic-awesome-skills/blob/b1facf792d8ac7b663a0a70d8590b505e6d9d1f1/skills/blender-supreme/references/routing.md) to select only the roles needed at each stage. If a local Python 3 interpreter and filesystem are available, set SKILL_DIR to the directory containing this file and run `python3 "$SKILL_DIR/scripts/route.py" api` followed by the relevant roles. Read the selected guides as needed. For a built-in result, follow the map's optional AAS Core and GitHub lookup order when outside guidance would help. Offline, use the built-in result immediately.
 
-Without shell access, look for the matching IDs in the host's available skills or read sibling guides directly. If no specialist is available, use the [standalone procedures](https://github.com/sickn33/agentic-awesome-skills/blob/d09d0c647a932c5200b3dc71d1b94e0c33f08b51/skills/blender-supreme/references/standalone.md) and the stage guides below. Blender itself is required to execute or verify Blender operations.
+Without shell access, look for the matching IDs in the host's available skills or read sibling guides directly. If no specialist is available, use the [standalone procedures](https://github.com/sickn33/agentic-awesome-skills/blob/b1facf792d8ac7b663a0a70d8590b505e6d9d1f1/skills/blender-supreme/references/standalone.md) and the stage guides below. Blender itself is required to execute or verify Blender operations.
 
 Keep the brief, measurements and preview decisions consistent across stages. Use specialists for technical details. Check new or modified meshes with the `qa` role before delivery. Skip launching Blender for purely informational questions.
 
 ## Choose a working mode
 
-- **Live session**. When Blender MCP is available, list the objects and compare them with the expected scene. Save a copy before editing because the bridge executes Python. Confirm changes with a fresh inventory and viewport capture. See [troubleshooting](https://github.com/sickn33/agentic-awesome-skills/blob/d09d0c647a932c5200b3dc71d1b94e0c33f08b51/skills/blender-supreme/references/troubleshooting.md) for setup and connection issues.
+- **Live session**. When Blender MCP is available, list the objects and compare them with the expected scene. Save a copy before editing because the bridge executes Python. Confirm changes with a fresh inventory and viewport capture. See [troubleshooting](https://github.com/sickn33/agentic-awesome-skills/blob/b1facf792d8ac7b663a0a70d8590b505e6d9d1f1/skills/blender-supreme/references/troubleshooting.md) for setup and connection issues.
 - **Repeatable build**. Use background Blender for long jobs. Locate `blender` on PATH or `/Applications/Blender.app/Contents/MacOS/Blender` on macOS. Check the version and available bpy properties. Set BLENDER to the executable path and run, for example,
 
 ```sh
@@ -82,9 +82,9 @@ The report covers evaluated meshes and instances in the current view layer's dep
 
 ## 3–7. Complete the requested workflow
 
-- [Environments and characters](https://github.com/sickn33/agentic-awesome-skills/blob/d09d0c647a932c5200b3dc71d1b94e0c33f08b51/skills/blender-supreme/references/modeling.md) covers urban generators, cleanup, rigging and deformation tests.
-- [Camera and motion](https://github.com/sickn33/agentic-awesome-skills/blob/d09d0c647a932c5200b3dc71d1b94e0c33f08b51/skills/blender-supreme/references/cinematography.md) covers materials, lighting, turntables, assembly animation and short films.
-- [Delivery](https://github.com/sickn33/agentic-awesome-skills/blob/d09d0c647a932c5200b3dc71d1b94e0c33f08b51/skills/blender-supreme/references/export.md) covers web, game engines and 3D printing.
+- [Environments and characters](https://github.com/sickn33/agentic-awesome-skills/blob/b1facf792d8ac7b663a0a70d8590b505e6d9d1f1/skills/blender-supreme/references/modeling.md) covers urban generators, cleanup, rigging and deformation tests.
+- [Camera and motion](https://github.com/sickn33/agentic-awesome-skills/blob/b1facf792d8ac7b663a0a70d8590b505e6d9d1f1/skills/blender-supreme/references/cinematography.md) covers materials, lighting, turntables, assembly animation and short films.
+- [Delivery](https://github.com/sickn33/agentic-awesome-skills/blob/b1facf792d8ac7b663a0a70d8590b505e6d9d1f1/skills/blender-supreme/references/export.md) covers web, game engines and 3D printing.
 
 Reopen the saved artifact and verify the requested result. Deliver the requested files with relevant measurements and any limits on verification. If Blender or image inspection is unavailable, distinguish prepared scripts from results you actually verified.
 

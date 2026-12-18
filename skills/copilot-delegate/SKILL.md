@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/copilot-delegate/SKILL.md
-  source_commit: d09d0c647a932c5200b3dc71d1b94e0c33f08b51
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/d09d0c647a932c5200b3dc71d1b94e0c33f08b51/skills/copilot-delegate"
+  source_commit: b1facf792d8ac7b663a0a70d8590b505e6d9d1f1
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/b1facf792d8ac7b663a0a70d8590b505e6d9d1f1/skills/copilot-delegate"
   upstream_name: copilot-delegate
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-17T21:51:27Z"
+  synced_at: "2026-12-18T21:52:40Z"
   upstream_category: agent-orchestration
 ---
 
@@ -75,7 +75,7 @@ Run these five steps per task. Steps 1, 4, and 5 require judgment; 2 and 3 are m
 Copilot sees only the text you send. It cannot read your conversation: the brief must stand alone
 with the goal, current state, what to change, what to leave untouched, the project's **real**
 gates, and a report contract. Keep each brief to a single task. Write it to a file and pass it as
-the relay's `--brief`. See [references/writing-the-brief.md](https://github.com/sickn33/agentic-awesome-skills/blob/d09d0c647a932c5200b3dc71d1b94e0c33f08b51/skills/copilot-delegate/references/writing-the-brief.md).
+the relay's `--brief`. See [references/writing-the-brief.md](https://github.com/sickn33/agentic-awesome-skills/blob/b1facf792d8ac7b663a0a70d8590b505e6d9d1f1/skills/copilot-delegate/references/writing-the-brief.md).
 
 ### 2. Dispatch
 
@@ -94,7 +94,7 @@ node "<reviewed-runtime>/scripts/relay.mjs" --brief brief.txt --cd /path/to/repo
 ```
 
 The child's cwd pins the workspace. The relay writes artifacts under the system temp dir by
-default and never commits. See [references/dispatch-and-poll.md](https://github.com/sickn33/agentic-awesome-skills/blob/d09d0c647a932c5200b3dc71d1b94e0c33f08b51/skills/copilot-delegate/references/dispatch-and-poll.md).
+default and never commits. See [references/dispatch-and-poll.md](https://github.com/sickn33/agentic-awesome-skills/blob/b1facf792d8ac7b663a0a70d8590b505e6d9d1f1/skills/copilot-delegate/references/dispatch-and-poll.md).
 
 ### 3. Wait for completion
 
@@ -112,7 +112,7 @@ field of `result.json`.
 - Read the diff against the brief, starting with `touchedFiles`.
 - Run relevant guard skills if installed.
 
-See [references/review-and-land.md](https://github.com/sickn33/agentic-awesome-skills/blob/d09d0c647a932c5200b3dc71d1b94e0c33f08b51/skills/copilot-delegate/references/review-and-land.md).
+See [references/review-and-land.md](https://github.com/sickn33/agentic-awesome-skills/blob/b1facf792d8ac7b663a0a70d8590b505e6d9d1f1/skills/copilot-delegate/references/review-and-land.md).
 
 ### 5. Land it
 
@@ -147,13 +147,13 @@ the human first instead of encoding it in a brief.
 
 ## References
 
-- [references/writing-the-brief.md](https://github.com/sickn33/agentic-awesome-skills/blob/d09d0c647a932c5200b3dc71d1b94e0c33f08b51/skills/copilot-delegate/references/writing-the-brief.md) — structure, scope, gates,
+- [references/writing-the-brief.md](https://github.com/sickn33/agentic-awesome-skills/blob/b1facf792d8ac7b663a0a70d8590b505e6d9d1f1/skills/copilot-delegate/references/writing-the-brief.md) — structure, scope, gates,
   brief delivery.
-- [references/dispatch-and-poll.md](https://github.com/sickn33/agentic-awesome-skills/blob/d09d0c647a932c5200b3dc71d1b94e0c33f08b51/skills/copilot-delegate/references/dispatch-and-poll.md) — flags, artifacts,
+- [references/dispatch-and-poll.md](https://github.com/sickn33/agentic-awesome-skills/blob/b1facf792d8ac7b663a0a70d8590b505e6d9d1f1/skills/copilot-delegate/references/dispatch-and-poll.md) — flags, artifacts,
   `result.json`, and failure recovery.
-- [references/review-and-land.md](https://github.com/sickn33/agentic-awesome-skills/blob/d09d0c647a932c5200b3dc71d1b94e0c33f08b51/skills/copilot-delegate/references/review-and-land.md) — what to verify before calling
+- [references/review-and-land.md](https://github.com/sickn33/agentic-awesome-skills/blob/b1facf792d8ac7b663a0a70d8590b505e6d9d1f1/skills/copilot-delegate/references/review-and-land.md) — what to verify before calling
   the diff done, at the end of a run.
-- [references/multi-task-queues.md](https://github.com/sickn33/agentic-awesome-skills/blob/d09d0c647a932c5200b3dc71d1b94e0c33f08b51/skills/copilot-delegate/references/multi-task-queues.md) — sequential queues,
+- [references/multi-task-queues.md](https://github.com/sickn33/agentic-awesome-skills/blob/b1facf792d8ac7b663a0a70d8590b505e6d9d1f1/skills/copilot-delegate/references/multi-task-queues.md) — sequential queues,
   constraint carry-forward, progress tracking, and the final coherence pass.
 
 

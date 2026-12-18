@@ -2,7 +2,7 @@
 
 > Literature review, competitive analysis, data analysis and evidence gathering.
 
-[Back to the catalog](../README.md) · 190 skills
+[Back to the catalog](../README.md) · 191 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -62,6 +62,7 @@
 | [`zarr-python`](../skills/zarr-python/SKILL.md) | Chunked N-D arrays for cloud storage. Compressed arrays, parallel I/O, S3/GCS integration, NumPy/Dask/Xarray compatible, for large-scale scientific computing pipelines. | community | 70 | MIT |
 | [`capa-officer`](../skills/capa-officer/SKILL.md) | Senior CAPA Officer specialist for managing Corrective and Preventive Actions within Quality Management Systems. Provides CAPA process management, root cause analysis, effectivenes | community | 69 | MIT |
 | [`dsh-deepread`](../skills/dsh-deepread/SKILL.md) | Use for evidence-first reading of articles, books, PDFs, web pages, or document sets, with knowledge maps and Feynman checks. | bulk | 68 | MIT |
+| [`mare-liberum`](../skills/mare-liberum/SKILL.md) | Ask a public, shared index which source fits a lookup before searching the web. Use for package versions, API docs, law texts, repositories or public data when the user accepts an | bulk | 68 | MIT |
 | [`ml-paper-writing`](../skills/ml-paper-writing/SKILL.md) | Write publication-ready ML/AI papers for NeurIPS, ICML, ICLR, ACL, AAAI, COLM. Use when drafting papers from research repos, structuring arguments, verifying citations, or preparin | community | 68 | MIT |
 | [`tradeoff-analysis`](../skills/tradeoff-analysis/SKILL.md) | Use for tradeoff analysis, or when the user must pick between concrete options: "A or B?", "which library should we use?", "build vs buy", "compare these approaches". Scores option | community | 67 | MIT |
 | [`benchmark`](../skills/benchmark/SKILL.md) | Web performance regression detection. Use for: web performance benchmark, check page speed. (gstack) | auto | 65 | MIT |

@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/dollar-bill-texture-shader-figma/SKILL.md
-  source_commit: d09d0c647a932c5200b3dc71d1b94e0c33f08b51
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/d09d0c647a932c5200b3dc71d1b94e0c33f08b51/skills/dollar-bill-texture-shader-figma"
+  source_commit: b1facf792d8ac7b663a0a70d8590b505e6d9d1f1
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/b1facf792d8ac7b663a0a70d8590b505e6d9d1f1/skills/dollar-bill-texture-shader-figma"
   upstream_name: dollar-bill-texture-shader-figma
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-17T21:51:27Z"
+  synced_at: "2026-12-18T21:52:41Z"
   upstream_category: content
   upstream_tags: figma, wgsl, engraving, shaders
 ---
@@ -41,7 +41,7 @@ When an editable example is available in the user's Figma file, preserve its eff
 
 For a new native Figma shader, use the Figma shader authoring workflow and its current scaffold. Choose an **effect** to process an image. Use a fill only for a standalone procedural pattern. Keep text and interface elements outside the effect unless the user wants them engraved.
 
-For custom code, insert [engrave.wgsl](https://github.com/sickn33/agentic-awesome-skills/blob/d09d0c647a932c5200b3dc71d1b94e0c33f08b51/skills/dollar-bill-texture-shader-figma/assets/engrave.wgsl) into the fragment module after its directives. Keep the host bindings and entry point. Call dbPrint unconditionally because its strokes use screen derivatives. Pass premultiplied RGBA, layer-local pixel coordinates divided by renderScale, and a two-axis luminance difference. Sample one point on either side of the center for each axis, unpremultiply before dbLuma and substitute center luminance for transparent neighbors. Use the same color space for samples and palette values. The output is premultiplied.
+For custom code, insert [engrave.wgsl](https://github.com/sickn33/agentic-awesome-skills/blob/b1facf792d8ac7b663a0a70d8590b505e6d9d1f1/skills/dollar-bill-texture-shader-figma/assets/engrave.wgsl) into the fragment module after its directives. Keep the host bindings and entry point. Call dbPrint unconditionally because its strokes use screen derivatives. Pass premultiplied RGBA, layer-local pixel coordinates divided by renderScale, and a two-axis luminance difference. Sample one point on either side of the center for each axis, unpremultiply before dbLuma and substitute center luminance for transparent neighbors. Use the same color space for samples and palette values. The output is premultiplied.
 
 ## Starting controls
 

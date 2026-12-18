@@ -1,38 +1,38 @@
 {
   "generated_at": "2026-12-18T00:00:00Z",
-  "skills": 4881,
+  "skills": 4893,
   "categories": 34,
   "sources": 14,
   "by_tier": {
-    "bulk": 3192,
+    "bulk": 3204,
     "community": 837,
     "auto": 543,
     "core": 309
   },
   "by_category": {
-    "productivity": 497,
+    "productivity": 496,
     "agents-orchestration": 389,
-    "devops-cloud": 344,
+    "devops-cloud": 346,
     "security": 318,
-    "marketing-seo": 312,
-    "apis-backend": 276,
-    "image-video": 275,
+    "marketing-seo": 314,
+    "image-video": 278,
+    "apis-backend": 277,
     "frontend-web": 246,
-    "data-databases": 208,
-    "research-analysis": 190,
+    "data-databases": 210,
+    "research-analysis": 191,
     "testing-debugging": 170,
     "code-quality": 167,
     "prompt-engineering": 153,
-    "llm-ops": 152,
+    "llm-ops": 151,
     "workflow-automation": 150,
-    "business-ops": 129,
+    "business-ops": 130,
     "writing-content": 117,
     "ux-ui-design": 97,
     "branding-design": 89,
-    "mobile": 84,
+    "mobile": 85,
     "game-development": 81,
     "technical-docs": 75,
-    "social-media": 48,
+    "social-media": 49,
     "product-management": 46,
     "legal-compliance": 45,
     "finance-accounting": 37,
@@ -46,7 +46,7 @@
     "translation": 8
   },
   "by_license": {
-    "MIT": 4258,
+    "MIT": 4270,
     "Apache-2.0": 574,
     "MIT-0": 29,
     "CC-BY-4.0": 11,
@@ -56,7 +56,7 @@
     "Apache-2.0 OR MIT": 1
   },
   "by_source": {
-    "sickn33/agentic-awesome-skills": 3192,
+    "sickn33/agentic-awesome-skills": 3204,
     "davila7/claude-code-templates": 837,
     "nexu-io/open-design": 343,
     "wshobson/agents": 186,
@@ -71,7 +71,7 @@
     "addyosmani/agent-skills": 1,
     "pbakaus/impeccable": 1
   },
-  "total_skill_bytes": 39609790,
+  "total_skill_bytes": 39712773,
   "github": {
     "repo": "NineUPFLOW/skillmesh",
     "stars": 0,
@@ -83,5 +83,5 @@
     "pushed_at": "2026-12-18T10:25:36Z",
     "checked_at": "2026-12-18T12:32:05Z"
   },
-  "version": "1.34.4881"
+  "version": "1.34.4893"
 }

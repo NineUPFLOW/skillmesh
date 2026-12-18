@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: nextlevelbuilder/ui-ux-pro-max-skill
   source_path: ".claude/skills/design/SKILL.md"
-  source_commit: b8120d26abb98dd435d8fdc47f780e44475b357b
-  source_url: "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/tree/b8120d26abb98dd435d8fdc47f780e44475b357b/.claude/skills/design"
+  source_commit: babcba7506f82f64221d38b2899698dcd046bced
+  source_url: "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/tree/babcba7506f82f64221d38b2899698dcd046bced/.claude/skills/design"
   upstream_name: design
   upstream_license: MIT
   attribution: nextlevelbuilder
   tier: auto
-  synced_at: "2026-12-17T21:51:31Z"
+  synced_at: "2026-12-18T21:52:44Z"
 ---
 
 # Design
@@ -338,7 +338,7 @@ logo workflow leaves at the provider default.
 
 MartLLM (formerly UberLLM, still selected with `--provider uberllm`) uses the OpenAI-compatible `POST /v1/images/generations` route with
 `response_format: b64_json`, so the image comes back in the answer and nothing
-else is downloaded. The default model is `google/venice-nano-banana-2-lite`;
+else is downloaded. The default model is `google/nano-banana-2-lite`;
 `--uberllm-model` takes any image model id from
 `https://api.martllm.com/v1/models?type=image` (`GET /v1/models/<id>` shows the
 aspect ratios each model accepts). Live prices: https://martllm.com/models.

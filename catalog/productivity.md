@@ -2,7 +2,7 @@
 
 > Note-taking, task management, personal knowledge and focus systems.
 
-[Back to the catalog](../README.md) · 497 skills
+[Back to the catalog](../README.md) · 496 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -295,7 +295,6 @@
 | [`oss-hunter`](../skills/oss-hunter/SKILL.md) | Automatically hunt for high-impact OSS contribution opportunities in trending repositories. | bulk | 54 | MIT |
 | [`pptx-deck-creation`](../skills/pptx-deck-creation/SKILL.md) | Create editable, production-ready PPTX decks with narrative planning, explicit layout specs, asset guidance, and quality checks. | bulk | 54 | MIT |
 | [`scarf-single-cell`](../skills/scarf-single-cell/SKILL.md) | Analyze single-cell RNA-seq at million-cell scale with Scarf: out-of-core Zarr stores on disk or object storage, provenance-tracked artifacts, audited QC, clustering, markers and d | bulk | 54 | BSD-3-Clause |
-| [`session-reels`](../skills/session-reels/SKILL.md) | Turn selected local Claude Code sessions into a private swipeable reel feed with reviewed MP4 export. | bulk | 54 | MIT |
 | [`standup`](../skills/standup/SKILL.md) | Facilitate a read-only standup across git worktrees, branches, or PRs to compare changes and produce one consolidation plan. | auto | 54 | Apache-2.0 |
 | [`threejs-fundamentals`](../skills/threejs-fundamentals/SKILL.md) | Three.js scene setup, cameras, renderer, Object3D hierarchy, coordinate systems. Use when setting up 3D scenes, creating cameras, configuring renderers, managing object hierarchies | bulk | 54 | MIT |
 | [`threejs-geometry`](../skills/threejs-geometry/SKILL.md) | Three.js geometry creation - built-in shapes, BufferGeometry, custom geometry, instancing. Use when creating 3D shapes, working with vertices, building custom meshes, or optimizing | bulk | 54 | MIT |

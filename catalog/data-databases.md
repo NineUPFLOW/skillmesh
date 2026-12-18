@@ -2,7 +2,7 @@
 
 > SQL, schema design, migrations, analytics engineering and data pipelines.
 
-[Back to the catalog](../README.md) · 208 skills
+[Back to the catalog](../README.md) · 210 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -103,6 +103,7 @@
 | [`data-engineer`](../skills/data-engineer/SKILL.md) | Build scalable data pipelines, modern data warehouses, and real-time streaming architectures. Implements Apache Spark, dbt, Airflow, and cloud-native data platforms. | community | 62 | MIT |
 | [`database-architect`](../skills/database-architect/SKILL.md) | Expert database architect specializing in data layer design from scratch, technology selection, schema modeling, and scalable database architectures. | community | 62 | MIT |
 | [`database-optimizer`](../skills/database-optimizer/SKILL.md) | Expert database optimizer specializing in modern performance tuning, query optimization, and scalable architectures. | community | 62 | MIT |
+| [`joinguard`](../skills/joinguard/SKILL.md) | Answer data questions from a SQL database with checked SQL. Use for how much, how many, top or trend questions, or to check an analytics query before trusting it. | bulk | 62 | MIT |
 | [`optim-agent`](../skills/optim-agent/SKILL.md) | Guide agent-driven parameter optimization for configurable systems with measurable objectives. Use for HPO, inference tuning, simulations, or RL/control experiments. | bulk | 62 | MIT |
 | [`sql-pro`](../skills/sql-pro/SKILL.md) | Master modern SQL with cloud-native databases, OLTP/OLAP optimization, and advanced query techniques. Expert in performance tuning, data modeling, and hybrid analytical systems. | community | 62 | MIT |
 | [`cloud-sync`](../skills/cloud-sync/SKILL.md) | Set up or check claude-mem cloud sync with cmem.ai Pro. Use when the user says "set up cloud sync", "sync my memories", "cmem pro", "cloud backup", "sync status", or wants their me | auto | 61 | Apache-2.0 |
@@ -119,6 +120,7 @@
 | [`lumify-odds`](../skills/lumify-odds/SKILL.md) | Lumify's hosted sports MCP/REST API for sportsbook odds, line-movement history, public betting splits, and player props across MLB, NFL, NBA, NHL, soccer, tennis, NCAAF, NCAAB. Rea | bulk | 60 | MIT |
 | [`odoo-backup-strategy`](../skills/odoo-backup-strategy/SKILL.md) | Complete Odoo backup and restore strategy: database dumps, filestore backup, automated scheduling, cloud storage upload, and tested restore procedures. | bulk | 60 | MIT |
 | [`postgres-readonly-queries`](../skills/postgres-readonly-queries/SKILL.md) | Execute safe read-only SQL queries against PostgreSQL databases with multi-connection support and defense-in-depth write protection. | bulk | 60 | Apache-2.0 |
+| [`scrapingrabbit`](../skills/scrapingrabbit/SKILL.md) | Fetch public web data as JSON (YouTube transcripts, social profiles, Amazon and Walmart products, Google Maps, News and Trends, SEO checks) through the paid ScrapingRabbit API. | bulk | 60 | MIT |
 | [`tweetapi`](../skills/tweetapi/SKILL.md) | Look up public Twitter/X profiles, tweets, search results, lists, communities and Spaces with TweetAPI's REST API or hosted MCP server. Read-only: no posting or account access. | bulk | 60 | MIT |
 | [`cloud-sql-basics`](../skills/cloud-sql-basics/SKILL.md) | Creates and manages Cloud SQL instances for MySQL, PostgreSQL, and SQL Server. Handles backups, high availability, and secure connectivity for relational database workloads on Goog | community | 59 | MIT |
 | [`alloydb-basics`](../skills/alloydb-basics/SKILL.md) | Manages clusters, instances, and backups for AlloyDB for PostgreSQL, and integrates with AlloyDB MCP tools for automated database operations including AI-powered search and vector | community | 58 | MIT |

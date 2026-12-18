@@ -8,13 +8,13 @@ metadata:
   origin: upstream
   source: sickn33/agentic-awesome-skills
   source_path: skills/last30days/SKILL.md
-  source_commit: d09d0c647a932c5200b3dc71d1b94e0c33f08b51
-  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/d09d0c647a932c5200b3dc71d1b94e0c33f08b51/skills/last30days"
+  source_commit: b1facf792d8ac7b663a0a70d8590b505e6d9d1f1
+  source_url: "https://github.com/sickn33/agentic-awesome-skills/tree/b1facf792d8ac7b663a0a70d8590b505e6d9d1f1/skills/last30days"
   upstream_name: last30days
   upstream_license: MIT
   attribution: sickn33 / AAS contributors
   tier: bulk
-  synced_at: "2026-12-17T21:51:28Z"
+  synced_at: "2026-12-18T21:52:41Z"
 ---
 
 # Research the last 30 days
@@ -56,7 +56,7 @@ Wait for the selected command to finish. Inspect its exit status, mode, date ran
 
 **Step 3: Search the permitted web sources**
 
-Use the [query patterns and reporting examples](https://github.com/sickn33/agentic-awesome-skills/blob/d09d0c647a932c5200b3dc71d1b94e0c33f08b51/skills/last30days/references/search-patterns.md) for news, named recommendations, community discussions or prompt research. Open each source used as evidence. Verify publication and event dates separately against the UTC window. The script uses today's date and the date 30 days earlier as inclusive boundaries. For a strict 30-calendar-date request, exclude the extra boundary date. Avoid duplicate searches of already covered discussions. Do not silently substitute a new provider on failure.
+Use the [query patterns and reporting examples](https://github.com/sickn33/agentic-awesome-skills/blob/b1facf792d8ac7b663a0a70d8590b505e6d9d1f1/skills/last30days/references/search-patterns.md) for news, named recommendations, community discussions or prompt research. Open each source used as evidence. Verify publication and event dates separately against the UTC window. The script uses today's date and the date 30 days earlier as inclusive boundaries. For a strict 30-calendar-date request, exclude the extra boundary date. Avoid duplicate searches of already covered discussions. Do not silently substitute a new provider on failure.
 
 **Step 4: Verify and synthesize**
 

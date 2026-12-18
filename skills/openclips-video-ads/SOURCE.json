@@ -1,0 +1,16 @@
+{
+  "id": "openclips-video-ads",
+  "origin": "upstream",
+  "source_id": "agentic-awesome-skills",
+  "source": "sickn33/agentic-awesome-skills",
+  "source_path": "skills/openclips-video-ads/SKILL.md",
+  "source_commit": "b1facf792d8ac7b663a0a70d8590b505e6d9d1f1",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/b1facf792d8ac7b663a0a70d8590b505e6d9d1f1/skills/openclips-video-ads",
+  "license": "MIT",
+  "attribution": "sickn33 / AAS contributors",
+  "tier": "bulk",
+  "upstream_name": "openclips-video-ads",
+  "digest": "3635634354c90a70608b4a75d9bb512042b59e3348c71cd2d61d22f7b2db76ea",
+  "support_files": [],
+  "synced_at": "2026-12-18T21:52:51Z"
+}

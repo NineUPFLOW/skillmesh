@@ -2,7 +2,7 @@
 
 > iOS, Android, React Native, Flutter and mobile release workflows.
 
-[Back to the catalog](../README.md) · 84 skills
+[Back to the catalog](../README.md) · 85 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -39,6 +39,7 @@
 | [`ios-fix`](../skills/ios-fix/SKILL.md) | Autonomous iOS bug fixer. Use for: fix this ios bug, patch the iphone app. (gstack) | auto | 59 | MIT |
 | [`movekit`](../skills/movekit/SKILL.md) | Import MoveKit looping 3D exercise animations, posters, and metadata into web or mobile apps and build exercise pickers and muted video players. | bulk | 58 | MIT |
 | [`expo-deployment`](../skills/expo-deployment/SKILL.md) | Deploy Expo apps to production | community | 57 | MIT |
+| [`redock-mobile-workflow`](../skills/redock-mobile-workflow/SKILL.md) | Hand off a live coding task to a phone over SSH or Mosh. Verify session continuity, catch wrong-project previews and give a short reconnect plan. | bulk | 56 | MIT |
 | [`trtc-call`](../skills/trtc-call/SKILL.md) | Integrate TRTC Call (TUICallKit) into a Flutter or native iOS Swift app: 1v1 and group audio/video calls, embedding a call button in IM chat, feature extension and troubleshooting. | bulk | 56 | MIT |
 | [`trtc-chat-android`](../skills/trtc-chat-android/SKILL.md) | Android Chat (IM) integration for TUIKit: View/Compose UI integration, customization, troubleshooting, demo data and capability boundaries. | bulk | 56 | MIT |
 | [`trtc-chat-ios`](../skills/trtc-chat-ios/SKILL.md) | Integrate or troubleshoot Tencent TUIChatKit for iOS, tracing UIKit and SwiftUI components, configuration and source changes. | bulk | 56 | MIT |

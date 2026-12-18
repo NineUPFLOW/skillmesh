@@ -2,7 +2,7 @@
 
 > REST, GraphQL, gRPC, auth, queues, microservices and server-side architecture.
 
-[Back to the catalog](../README.md) · 276 skills
+[Back to the catalog](../README.md) · 277 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -163,6 +163,7 @@
 | [`mailtrap-managing-contacts`](../skills/mailtrap-managing-contacts/SKILL.md) | Manage Mailtrap contacts, lists, segments, custom fields, imports, CRM syncs, and campaign audiences through the UI or API. | bulk | 58 | MIT |
 | [`odoo-performance-tuner`](../skills/odoo-performance-tuner/SKILL.md) | Expert guide for diagnosing and fixing Odoo performance issues: slow queries, worker configuration, memory limits, PostgreSQL tuning, and profiling tools. | bulk | 58 | MIT |
 | [`odoo-rpc-api`](../skills/odoo-rpc-api/SKILL.md) | Expert on Odoo's external JSON-RPC and XML-RPC APIs. Covers authentication, model calls, record CRUD, and real-world integration examples in Python, JavaScript, and curl. | bulk | 58 | MIT |
+| [`packopt`](../skills/packopt/SKILL.md) | Optimize parcel cartonization, estimate carrier DIM weight and pallet Ti-Hi loads, and screen packaging geometry against the EU PPWR Article 24(1) benchmark. | bulk | 58 | MIT |
 | [`paperclip`](../skills/paperclip/SKILL.md) | Interact with the Paperclip control plane API for task coordination and governance. Use when checking assignments, updating issue status, posting comments, delegating work, managin | auto | 58 | MIT |
 | [`pydantic-models-py`](../skills/pydantic-models-py/SKILL.md) | Create Pydantic models following the multi-model pattern for clean API contracts. | bulk | 58 | MIT |
 | [`stellar-multisig-threshold-coordinator`](../skills/stellar-multisig-threshold-coordinator/SKILL.md) | Multi-signature signer and threshold coordination register: weight configurations, master key locks, and cosigner quorum thresholds for Stellar. | bulk | 58 | MIT |

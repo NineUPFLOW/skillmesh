@@ -2,7 +2,7 @@
 
 > Image generation, editing, video production, animation and audio.
 
-[Back to the catalog](../README.md) · 275 skills
+[Back to the catalog](../README.md) · 278 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -153,9 +153,12 @@
 | [`remotion-video`](../skills/remotion-video/SKILL.md) | Use for remotion video requests such as “make a video with Remotion”, “create a programmatic/data-driven video in React”. | bulk | 55 | MIT |
 | [`sprite-animation`](../skills/sprite-animation/SKILL.md) | A pixel / sprite-style animated explainer slide — full-bleed cream stage, bold display year, animated pixel-art mascot (e.g. Hanafuda card, mushroom, or 8-bit console), kinetic Jap | auto | 55 | Apache-2.0 |
 | [`youtube-notetaker`](../skills/youtube-notetaker/SKILL.md) | Turn YouTube talks into local study notes with slides, transcripts, editable annotations, and a markdown-backed viewer. | bulk | 55 | MIT |
+| [`youtube-shorts-originality-firstframe-audit`](../skills/youtube-shorts-originality-firstframe-audit/SKILL.md) | Audit a YouTube Short before upload with local FFmpeg: scan the first 3.2s for black frames and silence, render a 4-frame 0-3s hook strip PNG, then export a 1080x1920 master with s | bulk | 55 | MIT |
 | [`ai-video-pricing`](../skills/ai-video-pricing/SKILL.md) | Query live AI video model pricing, direct API floors, and 1x-3x retry-adjusted cost-per-clip budgets using AIVideoWatch MCP or REST API. | bulk | 54 | CC-BY-4.0 |
 | [`cutline-drops`](../skills/cutline-drops/SKILL.md) | Check public short-video metrics, flag unusual engagement and estimate clipping payouts with Cutline MCP. Paid x402 verification requires explicit approval. | bulk | 54 | MIT |
+| [`genmagic-media`](../skills/genmagic-media/SKILL.md) | Generate AI videos, images, music, speech, and vector assets via GenMagic OpenAI-compatible REST API, MCP server, or keyless MPP/x402 endpoints. | bulk | 54 | MIT |
 | [`magic-hour-image-to-video`](../skills/magic-hour-image-to-video/SKILL.md) | Animate a still frame into video with Magic Hour MCP or API: inspect the start frame first, direct subject and camera motion, and verify the rendered clip. | bulk | 54 | MIT |
+| [`openclips-video-ads`](../skills/openclips-video-ads/SKILL.md) | Produce brand-consistent AI video ads, short-form reels, thumbnails, and carousels with OpenClips via hosted OAuth MCP or local MIT 9-tool engine with exact upfront Credit quotes. | bulk | 54 | MIT |
 | [`openshorts-local-clip-pipeline`](../skills/openshorts-local-clip-pipeline/SKILL.md) | Deploy and operate mutonby/openshorts (MIT) locally via Docker Compose for watermark-free long-to-short 9:16 video clipping, active face-tracking or split-screen podcast framing, a | bulk | 54 | MIT |
 | [`threejs-animation`](../skills/threejs-animation/SKILL.md) | Three.js animation - keyframe animation, skeletal animation, morph targets, animation mixing. Use when animating objects, playing GLTF animations, creating procedural motion, or bl | bulk | 54 | MIT |
 | [`video-template-frame-bold-poster`](../skills/video-template-frame-bold-poster/SKILL.md) | Use this plugin when the user wants a "Bold Poster Frame" HyperFrames motion video — A 1970s European editorial poster in motion — a red rule draws across, a giant tilted figure dr | auto | 54 | Apache-2.0 |

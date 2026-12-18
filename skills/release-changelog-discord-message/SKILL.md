@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: paperclipai/paperclip
   source_path: ".agents/skills/release-changelog-discord-message/SKILL.md"
-  source_commit: c2b219dfe1e7106470863bbb1814f3ac79f94634
-  source_url: "https://github.com/paperclipai/paperclip/tree/c2b219dfe1e7106470863bbb1814f3ac79f94634/.agents/skills/release-changelog-discord-message"
+  source_commit: 38b383ff5f75c5f7d91879c01a70580b2f7290c5
+  source_url: "https://github.com/paperclipai/paperclip/tree/38b383ff5f75c5f7d91879c01a70580b2f7290c5/.agents/skills/release-changelog-discord-message"
   upstream_name: release-changelog-discord-message
   upstream_license: MIT
   attribution: paperclipai
   tier: auto
-  synced_at: "2026-12-18T20:44:36Z"
+  synced_at: "2026-12-18T21:52:50Z"
 ---
 
 # Release Discord Announcement Skill

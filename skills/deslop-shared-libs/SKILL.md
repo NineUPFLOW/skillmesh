@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: garrytan/gstack
   source_path: deslop-shared-libs/SKILL.md
-  source_commit: f734b468a282d88cbfe40612012b2e78b6dfe342
-  source_url: "https://github.com/garrytan/gstack/tree/f734b468a282d88cbfe40612012b2e78b6dfe342/deslop-shared-libs"
+  source_commit: 5f8995cc2232539f9e991e1f7c05064f63d2663a
+  source_url: "https://github.com/garrytan/gstack/tree/5f8995cc2232539f9e991e1f7c05064f63d2663a/deslop-shared-libs"
   upstream_name: deslop-shared-libs
   upstream_license: MIT
   attribution: garrytan
   tier: auto
-  synced_at: "2026-12-17T21:51:32Z"
+  synced_at: "2026-12-18T21:52:45Z"
   upstream_tags: find code worth sharing, shared-code extraction opportunities
 ---
 
