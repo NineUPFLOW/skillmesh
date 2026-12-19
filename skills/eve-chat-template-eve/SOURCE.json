@@ -4,13 +4,13 @@
   "source_id": "thedotmack-claude-mem",
   "source": "thedotmack/claude-mem",
   "source_path": "integrations/eve/template/.agents/skills/eve-chat-template-eve/SKILL.md",
-  "source_commit": "b8430d8264e5fefb16af075099e9c3d59c2a8f22",
-  "source_url": "https://github.com/thedotmack/claude-mem/tree/b8430d8264e5fefb16af075099e9c3d59c2a8f22/integrations/eve/template/.agents/skills/eve-chat-template-eve",
+  "source_commit": "8b5e000cce0bea311be7dad46aade75baef099d9",
+  "source_url": "https://github.com/thedotmack/claude-mem/tree/8b5e000cce0bea311be7dad46aade75baef099d9/integrations/eve/template/.agents/skills/eve-chat-template-eve",
   "license": "Apache-2.0",
   "attribution": "thedotmack",
   "tier": "auto",
   "upstream_name": "eve-chat-template-eve",
-  "digest": "1635cd84a39aad46fc8a67d3d536915cdd2b471120f210bb28ba1f6a1dc60c4d",
+  "digest": "502437130441f793e93b4e691a3f52a15afa8464b1cf78695d5f6f0aefedf760",
   "support_files": [],
-  "synced_at": "2026-12-19T10:02:02Z"
+  "synced_at": "2026-12-19T19:23:14Z"
 }

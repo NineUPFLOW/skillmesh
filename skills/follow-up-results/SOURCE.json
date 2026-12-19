@@ -4,13 +4,13 @@
   "source_id": "paperclipai-paperclip",
   "source": "paperclipai/paperclip",
   "source_path": "integrations/assistant-plugins/claude/paperclip/skills/follow-up-results/SKILL.md",
-  "source_commit": "11236f82575473f334401d12f379bc9d37ac0d26",
-  "source_url": "https://github.com/paperclipai/paperclip/tree/11236f82575473f334401d12f379bc9d37ac0d26/integrations/assistant-plugins/claude/paperclip/skills/follow-up-results",
+  "source_commit": "9e7dd99d1ae07117eefb0436ffa734fbe4cdb8f8",
+  "source_url": "https://github.com/paperclipai/paperclip/tree/9e7dd99d1ae07117eefb0436ffa734fbe4cdb8f8/integrations/assistant-plugins/claude/paperclip/skills/follow-up-results",
   "license": "MIT",
   "attribution": "paperclipai",
   "tier": "auto",
   "upstream_name": "follow-up-results",
-  "digest": "93d14cf374180a2c462a60747ce407dfd13502de331fa4130689bd5b04b0cb83",
+  "digest": "d1315019652aeecd662b999a70dfae9928e8f3453a9f2817bef4fa21cda00635",
   "support_files": [],
-  "synced_at": "2026-12-19T10:02:02Z"
+  "synced_at": "2026-12-19T19:23:14Z"
 }

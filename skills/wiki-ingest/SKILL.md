@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: paperclipai/paperclip
   source_path: packages/plugins/plugin-llm-wiki/skills/wiki-ingest/SKILL.md
-  source_commit: 11236f82575473f334401d12f379bc9d37ac0d26
-  source_url: "https://github.com/paperclipai/paperclip/tree/11236f82575473f334401d12f379bc9d37ac0d26/packages/plugins/plugin-llm-wiki/skills/wiki-ingest"
+  source_commit: 9e7dd99d1ae07117eefb0436ffa734fbe4cdb8f8
+  source_url: "https://github.com/paperclipai/paperclip/tree/9e7dd99d1ae07117eefb0436ffa734fbe4cdb8f8/packages/plugins/plugin-llm-wiki/skills/wiki-ingest"
   upstream_name: wiki-ingest
   upstream_license: MIT
   attribution: paperclipai
   tier: auto
-  synced_at: "2026-12-19T10:01:57Z"
+  synced_at: "2026-12-19T19:23:13Z"
 ---
 
 # Wiki Ingest

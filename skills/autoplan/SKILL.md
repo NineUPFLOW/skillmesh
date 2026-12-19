@@ -18,13 +18,13 @@ metadata:
   origin: upstream
   source: garrytan/gstack
   source_path: autoplan/SKILL.md
-  source_commit: 5f8995cc2232539f9e991e1f7c05064f63d2663a
-  source_url: "https://github.com/garrytan/gstack/tree/5f8995cc2232539f9e991e1f7c05064f63d2663a/autoplan"
+  source_commit: ae125f22caad46c8313a9f9857efa0bcf2f90f80
+  source_url: "https://github.com/garrytan/gstack/tree/ae125f22caad46c8313a9f9857efa0bcf2f90f80/autoplan"
   upstream_name: autoplan
   upstream_license: MIT
   attribution: garrytan
   tier: auto
-  synced_at: "2026-12-18T21:52:45Z"
+  synced_at: "2026-12-19T19:23:08Z"
   upstream_tags: autoplan, review plan, automatic review pipeline
 ---
 

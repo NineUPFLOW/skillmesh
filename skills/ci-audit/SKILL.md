@@ -15,13 +15,13 @@ metadata:
   origin: upstream
   source: garrytan/gstack
   source_path: ci-audit/SKILL.md
-  source_commit: 5f8995cc2232539f9e991e1f7c05064f63d2663a
-  source_url: "https://github.com/garrytan/gstack/tree/5f8995cc2232539f9e991e1f7c05064f63d2663a/ci-audit"
+  source_commit: ae125f22caad46c8313a9f9857efa0bcf2f90f80
+  source_url: "https://github.com/garrytan/gstack/tree/ae125f22caad46c8313a9f9857efa0bcf2f90f80/ci-audit"
   upstream_name: ci-audit
   upstream_license: MIT
   attribution: garrytan
   tier: auto
-  synced_at: "2026-12-18T21:52:45Z"
+  synced_at: "2026-12-19T19:23:08Z"
   upstream_tags: ci audit, ci speed, why is ci slow, ci cost audit, audit github actions
 ---
 

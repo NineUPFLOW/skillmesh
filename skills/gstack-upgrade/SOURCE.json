@@ -4,13 +4,13 @@
   "source_id": "garrytan-gstack",
   "source": "garrytan/gstack",
   "source_path": "gstack-upgrade/SKILL.md",
-  "source_commit": "5f8995cc2232539f9e991e1f7c05064f63d2663a",
-  "source_url": "https://github.com/garrytan/gstack/tree/5f8995cc2232539f9e991e1f7c05064f63d2663a/gstack-upgrade",
+  "source_commit": "ae125f22caad46c8313a9f9857efa0bcf2f90f80",
+  "source_url": "https://github.com/garrytan/gstack/tree/ae125f22caad46c8313a9f9857efa0bcf2f90f80/gstack-upgrade",
   "license": "MIT",
   "attribution": "garrytan",
   "tier": "auto",
   "upstream_name": "gstack-upgrade",
-  "digest": "b99bc1ee5ff3e9e57e007e081e0fa45d4ae39768485d0cefcc2dde0560f1c7d0",
+  "digest": "0e450c7f292eb79b29b95ac9b8934ae5b333cab28cdd2925f149004f9a9bc1ff",
   "support_files": [],
-  "synced_at": "2026-12-18T21:52:51Z"
+  "synced_at": "2026-12-19T19:23:14Z"
 }

@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: thedotmack/claude-mem
   source_path: plugin/skills/wowerpoint/SKILL.md
-  source_commit: b8430d8264e5fefb16af075099e9c3d59c2a8f22
-  source_url: "https://github.com/thedotmack/claude-mem/tree/b8430d8264e5fefb16af075099e9c3d59c2a8f22/plugin/skills/wowerpoint"
+  source_commit: 8b5e000cce0bea311be7dad46aade75baef099d9
+  source_url: "https://github.com/thedotmack/claude-mem/tree/8b5e000cce0bea311be7dad46aade75baef099d9/plugin/skills/wowerpoint"
   upstream_name: wowerpoint
   upstream_license: Apache-2.0
   attribution: thedotmack
   tier: auto
-  synced_at: "2026-12-19T10:01:56Z"
+  synced_at: "2026-12-19T19:23:11Z"
 ---
 
 # Wowerpoint
