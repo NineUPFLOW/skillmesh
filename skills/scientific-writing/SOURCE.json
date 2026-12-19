@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/scientific/scientific-writing/SKILL.md",
-  "source_commit": "a9c0cda8aae4fde060f2dfd715767341eda1188f",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/a9c0cda8aae4fde060f2dfd715767341eda1188f/cli-tool/components/skills/scientific/scientific-writing",
+  "source_commit": "98fdb7011376923435410664bda4f85e8f7c3e6f",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/98fdb7011376923435410664bda4f85e8f7c3e6f/cli-tool/components/skills/scientific/scientific-writing",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "scientific-writing",
-  "digest": "d1f0a909449fa2d726bc07f422542b50635ccf5d21bf8092bdc1acef1c5d542b",
+  "digest": "9f07419e1ea0d49bccb1adb8b78e903c43aa89a132cfa6cdf954882dc0f77758",
   "support_files": [],
-  "synced_at": "2026-12-18T20:44:38Z"
+  "synced_at": "2026-12-19T10:02:03Z"
 }

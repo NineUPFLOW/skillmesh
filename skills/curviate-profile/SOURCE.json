@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/curviate/curviate-profile/SKILL.md",
-  "source_commit": "a9c0cda8aae4fde060f2dfd715767341eda1188f",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/a9c0cda8aae4fde060f2dfd715767341eda1188f/cli-tool/components/skills/curviate/curviate-profile",
+  "source_commit": "98fdb7011376923435410664bda4f85e8f7c3e6f",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/98fdb7011376923435410664bda4f85e8f7c3e6f/cli-tool/components/skills/curviate/curviate-profile",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "curviate-profile",
-  "digest": "b2cbd28378ecc3dc73840c42c39963ed9ff743b926af3be97d8f76bca1992c62",
+  "digest": "cd3b005e1f599032e91018b7e6cd5caa3caeac1801cfb939f8498114bc763aae",
   "support_files": [],
-  "synced_at": "2026-12-18T20:44:37Z"
+  "synced_at": "2026-12-19T10:02:02Z"
 }

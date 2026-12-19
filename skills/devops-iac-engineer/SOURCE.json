@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/development/devops-iac-engineer/SKILL.md",
-  "source_commit": "a9c0cda8aae4fde060f2dfd715767341eda1188f",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/a9c0cda8aae4fde060f2dfd715767341eda1188f/cli-tool/components/skills/development/devops-iac-engineer",
+  "source_commit": "98fdb7011376923435410664bda4f85e8f7c3e6f",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/98fdb7011376923435410664bda4f85e8f7c3e6f/cli-tool/components/skills/development/devops-iac-engineer",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "devops-iac-engineer",
-  "digest": "76c277b05ac0696e99691e8b347b6110786d2380a9fa051f4ed89ee831710d71",
+  "digest": "97eadb1da34c9c7057b5aef1facf62d283be982b32f3339288c3c527edf9d09c",
   "support_files": [],
-  "synced_at": "2026-12-18T20:44:37Z"
+  "synced_at": "2026-12-19T10:02:02Z"
 }

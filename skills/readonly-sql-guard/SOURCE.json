@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/database/readonly-sql-guard/SKILL.md",
-  "source_commit": "a9c0cda8aae4fde060f2dfd715767341eda1188f",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/a9c0cda8aae4fde060f2dfd715767341eda1188f/cli-tool/components/skills/database/readonly-sql-guard",
+  "source_commit": "98fdb7011376923435410664bda4f85e8f7c3e6f",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/98fdb7011376923435410664bda4f85e8f7c3e6f/cli-tool/components/skills/database/readonly-sql-guard",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "readonly-sql-guard",
-  "digest": "df9a70f00aa11e7cec76d25be372cc6ccce07084433b723ca512c99a310c8dde",
+  "digest": "d317b611b6395d0247c38f77ba8d65236c46d5eec43adc0b0e81d072f4558bba",
   "support_files": [],
-  "synced_at": "2026-12-18T20:44:38Z"
+  "synced_at": "2026-12-19T10:02:03Z"
 }

@@ -4,13 +4,13 @@
   "source_id": "nexu-io-open-design",
   "source": "nexu-io/open-design",
   "source_path": "plugins/_official/video-templates/frame-data-rollup/SKILL.md",
-  "source_commit": "cf58d3857424853f2307c92566c48cdd314c2c12",
-  "source_url": "https://github.com/nexu-io/open-design/tree/cf58d3857424853f2307c92566c48cdd314c2c12/plugins/_official/video-templates/frame-data-rollup",
+  "source_commit": "7f5c0c0d96313388847a0a3aa66a87b7fb6b020d",
+  "source_url": "https://github.com/nexu-io/open-design/tree/7f5c0c0d96313388847a0a3aa66a87b7fb6b020d/plugins/_official/video-templates/frame-data-rollup",
   "license": "Apache-2.0",
   "attribution": "nexu-io",
   "tier": "auto",
   "upstream_name": "video-template-frame-data-rollup",
-  "digest": "121c58eee2832dc66f7053d207c3271270f330f09ae8c71c4f8b8f68c2f0d970",
+  "digest": "82067d792f3be4b12bc2d0adb0ca592b1f2263aaa6c5fcb4ce828377fce4ce7a",
   "support_files": [],
-  "synced_at": "2026-12-18T10:24:37Z"
+  "synced_at": "2026-12-19T10:02:03Z"
 }

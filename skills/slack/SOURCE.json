@@ -4,13 +4,13 @@
   "source_id": "paperclipai-paperclip",
   "source": "paperclipai/paperclip",
   "source_path": "skills/slack/SKILL.md",
-  "source_commit": "38b383ff5f75c5f7d91879c01a70580b2f7290c5",
-  "source_url": "https://github.com/paperclipai/paperclip/tree/38b383ff5f75c5f7d91879c01a70580b2f7290c5/skills/slack",
+  "source_commit": "11236f82575473f334401d12f379bc9d37ac0d26",
+  "source_url": "https://github.com/paperclipai/paperclip/tree/11236f82575473f334401d12f379bc9d37ac0d26/skills/slack",
   "license": "MIT",
   "attribution": "paperclipai",
   "tier": "auto",
   "upstream_name": "slack",
-  "digest": "b6515c7ee4e8de579a6a67833e8ca6cd0a212fb601b89829be6b7e06838f766c",
+  "digest": "a559477ffdf3b95a504d75e983663f21689456b4a11eb37c41c6e1a2313845c0",
   "support_files": [],
-  "synced_at": "2026-12-18T21:52:52Z"
+  "synced_at": "2026-12-19T10:02:03Z"
 }

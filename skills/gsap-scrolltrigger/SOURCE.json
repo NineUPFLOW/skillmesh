@@ -4,13 +4,13 @@
   "source_id": "nexu-io-open-design",
   "source": "nexu-io/open-design",
   "source_path": "skills/gsap-scrolltrigger/SKILL.md",
-  "source_commit": "cf58d3857424853f2307c92566c48cdd314c2c12",
-  "source_url": "https://github.com/nexu-io/open-design/tree/cf58d3857424853f2307c92566c48cdd314c2c12/skills/gsap-scrolltrigger",
+  "source_commit": "7f5c0c0d96313388847a0a3aa66a87b7fb6b020d",
+  "source_url": "https://github.com/nexu-io/open-design/tree/7f5c0c0d96313388847a0a3aa66a87b7fb6b020d/skills/gsap-scrolltrigger",
   "license": "MIT",
   "attribution": "nexu-io",
   "tier": "auto",
   "upstream_name": "gsap-scrolltrigger",
-  "digest": "ff7e4709ebb68d6f074761deddc30abae011a3727f6ff06dfbea15744c0a4ac6",
+  "digest": "3d2332fa061528541af92d2829ce561734a2c3040ed29c2fe2e7b6e697737c47",
   "support_files": [],
-  "synced_at": "2026-12-18T10:24:36Z"
+  "synced_at": "2026-12-19T10:02:02Z"
 }

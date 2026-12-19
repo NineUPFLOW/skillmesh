@@ -4,13 +4,13 @@
   "source_id": "nexu-io-open-design",
   "source": "nexu-io/open-design",
   "source_path": "plugins/_official/video-templates/frame-electric-studio/SKILL.md",
-  "source_commit": "cf58d3857424853f2307c92566c48cdd314c2c12",
-  "source_url": "https://github.com/nexu-io/open-design/tree/cf58d3857424853f2307c92566c48cdd314c2c12/plugins/_official/video-templates/frame-electric-studio",
+  "source_commit": "7f5c0c0d96313388847a0a3aa66a87b7fb6b020d",
+  "source_url": "https://github.com/nexu-io/open-design/tree/7f5c0c0d96313388847a0a3aa66a87b7fb6b020d/plugins/_official/video-templates/frame-electric-studio",
   "license": "Apache-2.0",
   "attribution": "nexu-io",
   "tier": "auto",
   "upstream_name": "video-template-frame-electric-studio",
-  "digest": "8e80e166dfae8ad159c8e072720f9d0e7a8ee344b66b28c585dcf40ec0dc68d7",
+  "digest": "70d04cc66be7e2afdbc4da79c71a964c39037e6bbb8e0d7ebfd796a2d6381101",
   "support_files": [],
-  "synced_at": "2026-12-18T10:24:37Z"
+  "synced_at": "2026-12-19T10:02:03Z"
 }

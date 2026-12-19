@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/database/postgres-schema-design/SKILL.md",
-  "source_commit": "a9c0cda8aae4fde060f2dfd715767341eda1188f",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/a9c0cda8aae4fde060f2dfd715767341eda1188f/cli-tool/components/skills/database/postgres-schema-design",
+  "source_commit": "98fdb7011376923435410664bda4f85e8f7c3e6f",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/98fdb7011376923435410664bda4f85e8f7c3e6f/cli-tool/components/skills/database/postgres-schema-design",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "postgres-schema-design",
-  "digest": "89ab55e61625f79fc3562028198f2b42e8f61bb23c886274a49b927d709afdf0",
+  "digest": "24bf20163b49809ca3079a1f99475c7d90acda733abb4c77ca463033e004cef0",
   "support_files": [],
-  "synced_at": "2026-12-18T20:44:38Z"
+  "synced_at": "2026-12-19T10:02:03Z"
 }

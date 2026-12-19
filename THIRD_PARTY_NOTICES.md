@@ -13,7 +13,7 @@ catalog tooling, the site and the skills marked `origin: skillmesh` are MIT lice
 | [OpenHands/extensions](https://github.com/OpenHands/extensions) | 93 | Apache-2.0, MIT | OpenHands |
 | [paperclipai/paperclip](https://github.com/paperclipai/paperclip) | 77 | MIT | paperclipai |
 | [garrytan/gstack](https://github.com/garrytan/gstack) | 72 | MIT | garrytan |
-| [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem) | 37 | Apache-2.0 | thedotmack |
+| [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem) | 38 | Apache-2.0 | thedotmack |
 | [anthropics/skills](https://github.com/anthropics/skills) | 15 | Apache-2.0 | Anthropic |
 | [obra/superpowers](https://github.com/obra/superpowers) | 15 | MIT | Jesse Vincent (obra) |
 | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | 7 | MIT | DietrichGebert |

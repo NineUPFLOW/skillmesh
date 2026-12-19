@@ -4,13 +4,13 @@
   "source_id": "nexu-io-open-design",
   "source": "nexu-io/open-design",
   "source_path": "plugins/_official/examples/vfx-text-cursor/SKILL.md",
-  "source_commit": "cf58d3857424853f2307c92566c48cdd314c2c12",
-  "source_url": "https://github.com/nexu-io/open-design/tree/cf58d3857424853f2307c92566c48cdd314c2c12/plugins/_official/examples/vfx-text-cursor",
+  "source_commit": "7f5c0c0d96313388847a0a3aa66a87b7fb6b020d",
+  "source_url": "https://github.com/nexu-io/open-design/tree/7f5c0c0d96313388847a0a3aa66a87b7fb6b020d/plugins/_official/examples/vfx-text-cursor",
   "license": "Apache-2.0",
   "attribution": "nexu-io",
   "tier": "auto",
   "upstream_name": "vfx-text-cursor",
-  "digest": "c9fff2084ebd4f903ae7cc81715140cb6bd2ca385755a56c67742620b8820f9b",
+  "digest": "242c2576b7647ad743f6589c46aa8f7dcb72ab6c76f76ae8f3c473deb3847450",
   "support_files": [],
-  "synced_at": "2026-12-18T10:24:37Z"
+  "synced_at": "2026-12-19T10:02:03Z"
 }

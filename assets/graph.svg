@@ -4,7 +4,7 @@
   <text x="28" y="54" font-family="ui-monospace, Menlo, monospace" font-size="10" fill="#4d5348">EDGES ARE COMPUTED NEIGHBOUR LINKS · NODE AREA IS SKILL COUNT</text>
   <g stroke="#c6f24e" stroke-linecap="round" fill="none">
     <path d="M786.2 214.5 Q719.2 145.7 600.0 107.0" stroke-opacity="0.50" stroke-width="2.40"/>
-    <path d="M707.5 135.8 Q686.2 112.7 600.0 107.0" stroke-opacity="0.47" stroke-width="2.27"/>
+    <path d="M707.5 135.8 Q686.2 112.7 600.0 107.0" stroke-opacity="0.47" stroke-width="2.26"/>
     <path d="M786.2 214.5 Q809.3 235.8 815.0 322.0" stroke-opacity="0.42" stroke-width="2.05"/>
     <path d="M815.0 322.0 Q791.9 343.3 786.2 429.5" stroke-opacity="0.40" stroke-width="1.94"/>
     <path d="M815.0 322.0 Q605.7 373.4 413.8 429.5" stroke-opacity="0.34" stroke-width="1.70"/>
@@ -36,7 +36,7 @@
   </g>
   <circle cx="600.0" cy="107.0" r="28.0" fill="#12160f" stroke="#c6f24e" stroke-opacity="0.85" stroke-width="1.5"/>
   <circle cx="600.0" cy="107.0" r="21.0" fill="#c6f24e" fill-opacity="0.10"/>
-  <text x="642.0" y="111.0" text-anchor="start" font-family="ui-monospace, Menlo, monospace" font-size="11" fill="#a4ab98">Productivity<tspan fill="#5f665a" dx="6">496</tspan></text>
+  <text x="642.0" y="111.0" text-anchor="start" font-family="ui-monospace, Menlo, monospace" font-size="11" fill="#a4ab98">Productivity<tspan fill="#5f665a" dx="6">497</tspan></text>
   <circle cx="707.5" cy="135.8" r="25.7" fill="#12160f" stroke="#c6f24e" stroke-opacity="0.85" stroke-width="1.5"/>
   <circle cx="707.5" cy="135.8" r="18.7" fill="#c6f24e" fill-opacity="0.10"/>
   <text x="747.2" y="139.8" text-anchor="start" font-family="ui-monospace, Menlo, monospace" font-size="11" fill="#a4ab98">Agents &amp; Orchestration<tspan fill="#5f665a" dx="6">389</tspan></text>

@@ -2,7 +2,7 @@
 
 > Note-taking, task management, personal knowledge and focus systems.
 
-[Back to the catalog](../README.md) · 496 skills
+[Back to the catalog](../README.md) · 497 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -494,6 +494,7 @@
 | [`rehabilitation-analyzer`](../skills/rehabilitation-analyzer/SKILL.md) | 分析康复训练数据、识别康复模式、评估康复进展，并提供个性化康复建议 | bulk | 44 | MIT |
 | [`slack`](../skills/slack/SKILL.md) | Use the assigned Slack bot from Slack conversations, Paperclip tasks, and routines to read shared discussions and collaborate. | auto | 44 | MIT |
 | [`tcm-constitution-analyzer`](../skills/tcm-constitution-analyzer/SKILL.md) | 分析中医体质数据、识别体质类型、评估体质特征,并提供个性化养生建议。支持与营养、运动、睡眠等健康数据的关联分析。 | bulk | 44 | MIT |
+| [`memory`](../skills/memory/SKILL.md) | Search and save Claude-Mem observations from a goose session. | auto | 43 | Apache-2.0 |
 | [`od-plugin-contribute-open-design`](../skills/od-plugin-contribute-open-design/SKILL.md) | Open a pull request adding a local OpenDesign plugin to the OpenDesign community catalog using gh CLI. | auto | 42 | Apache-2.0 |
 | [`od-plugin-publish-github`](../skills/od-plugin-publish-github/SKILL.md) | Publish a local OpenDesign plugin to a new public GitHub repository using gh CLI. | auto | 42 | Apache-2.0 |
 | [`follow-up-results`](../skills/follow-up-results/SKILL.md) | Find progress or deliverables from earlier Paperclip work and add user-requested feedback with human attribution. | auto | 41 | MIT |

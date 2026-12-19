@@ -4,13 +4,13 @@
   "source_id": "paperclipai-paperclip",
   "source": "paperclipai/paperclip",
   "source_path": "packages/plugins/plugin-llm-wiki/skills/wiki-lint/SKILL.md",
-  "source_commit": "38b383ff5f75c5f7d91879c01a70580b2f7290c5",
-  "source_url": "https://github.com/paperclipai/paperclip/tree/38b383ff5f75c5f7d91879c01a70580b2f7290c5/packages/plugins/plugin-llm-wiki/skills/wiki-lint",
+  "source_commit": "11236f82575473f334401d12f379bc9d37ac0d26",
+  "source_url": "https://github.com/paperclipai/paperclip/tree/11236f82575473f334401d12f379bc9d37ac0d26/packages/plugins/plugin-llm-wiki/skills/wiki-lint",
   "license": "MIT",
   "attribution": "paperclipai",
   "tier": "auto",
   "upstream_name": "wiki-lint",
-  "digest": "499e0bc74db2322210b95bfea50af4b3513c4297514e88a91fcd11fc02be96d0",
+  "digest": "7bb48c2672d406f9f75da5fecfa9db7b7d8bb54cfda7e7bb65b24acc82454d03",
   "support_files": [],
-  "synced_at": "2026-12-18T21:52:52Z"
+  "synced_at": "2026-12-19T10:02:03Z"
 }

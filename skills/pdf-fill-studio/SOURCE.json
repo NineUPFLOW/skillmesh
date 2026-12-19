@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/document-processing/pdf-fill-studio/SKILL.md",
-  "source_commit": "a9c0cda8aae4fde060f2dfd715767341eda1188f",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/a9c0cda8aae4fde060f2dfd715767341eda1188f/cli-tool/components/skills/document-processing/pdf-fill-studio",
+  "source_commit": "98fdb7011376923435410664bda4f85e8f7c3e6f",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/98fdb7011376923435410664bda4f85e8f7c3e6f/cli-tool/components/skills/document-processing/pdf-fill-studio",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "pdf-fill-studio",
-  "digest": "e4c95d2db03aa7242fc1bbe8b6c639907704187293f2b4e0d25c562bea87260e",
+  "digest": "600bf6d000f0d6810b4254d439b8bcd931a7bca44f0c90e504d87f42742af45e",
   "support_files": [],
-  "synced_at": "2026-12-18T20:44:37Z"
+  "synced_at": "2026-12-19T10:02:03Z"
 }

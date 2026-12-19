@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/scientific/bioservices/SKILL.md",
-  "source_commit": "a9c0cda8aae4fde060f2dfd715767341eda1188f",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/a9c0cda8aae4fde060f2dfd715767341eda1188f/cli-tool/components/skills/scientific/bioservices",
+  "source_commit": "98fdb7011376923435410664bda4f85e8f7c3e6f",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/98fdb7011376923435410664bda4f85e8f7c3e6f/cli-tool/components/skills/scientific/bioservices",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "bioservices",
-  "digest": "9fa649ee7ef98968b0fdab05e4ac4e64916637f4ec7cbc10b708c4657832e681",
+  "digest": "0f3a192aa7d92896858f6af914c8327ca12988a4ca6dcc1227a981940ca85d47",
   "support_files": [],
-  "synced_at": "2026-12-18T20:44:37Z"
+  "synced_at": "2026-12-19T10:02:02Z"
 }

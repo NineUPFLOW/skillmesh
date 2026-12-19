@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/web-development/segment-cdp/SKILL.md",
-  "source_commit": "a9c0cda8aae4fde060f2dfd715767341eda1188f",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/a9c0cda8aae4fde060f2dfd715767341eda1188f/cli-tool/components/skills/web-development/segment-cdp",
+  "source_commit": "98fdb7011376923435410664bda4f85e8f7c3e6f",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/98fdb7011376923435410664bda4f85e8f7c3e6f/cli-tool/components/skills/web-development/segment-cdp",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "segment-cdp",
-  "digest": "db4b0c279b6dceefaba4e1e05a1ca4ecde6fe2be5da2c32b4925176a0f214360",
+  "digest": "e2a88c9e7fda350f7943d86532ddc6f332592ea110ea6cbccc9dc20986e214b3",
   "support_files": [],
-  "synced_at": "2026-12-18T20:44:38Z"
+  "synced_at": "2026-12-19T10:02:03Z"
 }

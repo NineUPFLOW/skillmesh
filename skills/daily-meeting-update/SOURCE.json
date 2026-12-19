@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/enterprise-communication/daily-meeting-update/SKILL.md",
-  "source_commit": "a9c0cda8aae4fde060f2dfd715767341eda1188f",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/a9c0cda8aae4fde060f2dfd715767341eda1188f/cli-tool/components/skills/enterprise-communication/daily-meeting-update",
+  "source_commit": "98fdb7011376923435410664bda4f85e8f7c3e6f",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/98fdb7011376923435410664bda4f85e8f7c3e6f/cli-tool/components/skills/enterprise-communication/daily-meeting-update",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "daily-meeting-update",
-  "digest": "09bf403bd15535a9d6c63f92f9dcd7e9a5b0d420326778781d9d9ec900b6b901",
+  "digest": "e849f5f9786a1512f1d68a1eea9353c7d6231d8e80445b40e87277af38c183f7",
   "support_files": [],
-  "synced_at": "2026-12-18T20:44:37Z"
+  "synced_at": "2026-12-19T10:02:02Z"
 }

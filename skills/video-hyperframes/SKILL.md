@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: nexu-io/open-design
   source_path: plugins/_official/examples/video-hyperframes/SKILL.md
-  source_commit: cf58d3857424853f2307c92566c48cdd314c2c12
-  source_url: "https://github.com/nexu-io/open-design/tree/cf58d3857424853f2307c92566c48cdd314c2c12/plugins/_official/examples/video-hyperframes"
+  source_commit: 7f5c0c0d96313388847a0a3aa66a87b7fb6b020d
+  source_url: "https://github.com/nexu-io/open-design/tree/7f5c0c0d96313388847a0a3aa66a87b7fb6b020d/plugins/_official/examples/video-hyperframes"
   upstream_name: video-hyperframes
   upstream_license: Apache-2.0
   attribution: nexu-io
   tier: auto
-  synced_at: "2026-12-18T10:24:36Z"
+  synced_at: "2026-12-19T10:02:02Z"
   upstream_category: video
   upstream_tags: "video, hyperframes, remotion, 视频"
 ---
