@@ -6,20 +6,20 @@ metadata:
   origin: upstream
   source: paperclipai/paperclip
   source_path: ".agents/skills/maintain-storybook/SKILL.md"
-  source_commit: 9e7dd99d1ae07117eefb0436ffa734fbe4cdb8f8
-  source_url: "https://github.com/paperclipai/paperclip/tree/9e7dd99d1ae07117eefb0436ffa734fbe4cdb8f8/.agents/skills/maintain-storybook"
+  source_commit: 238d2070210fce02e4cba48366a3e51a0458983f
+  source_url: "https://github.com/paperclipai/paperclip/tree/238d2070210fce02e4cba48366a3e51a0458983f/.agents/skills/maintain-storybook"
   upstream_name: maintain-storybook
   upstream_license: MIT
   attribution: paperclipai
   tier: auto
-  synced_at: "2026-12-19T19:23:13Z"
+  synced_at: "2026-12-19T22:10:09Z"
 ---
 
 # Maintain Storybook
 
-Read the [Storybook catalog contract](https://github.com/paperclipai/paperclip/blob/9e7dd99d1ae07117eefb0436ffa734fbe4cdb8f8/maps/storybook-map/README.md),
-the relevant [feature recipes](https://github.com/paperclipai/paperclip/blob/9e7dd99d1ae07117eefb0436ffa734fbe4cdb8f8/maps/feature-map/README.md), and
-[DESIGN.md](https://github.com/paperclipai/paperclip/blob/9e7dd99d1ae07117eefb0436ffa734fbe4cdb8f8/DESIGN.md). The feature map is an upstream input. This skill
+Read the [Storybook catalog contract](https://github.com/paperclipai/paperclip/blob/238d2070210fce02e4cba48366a3e51a0458983f/maps/storybook-map/README.md),
+the relevant [feature recipes](https://github.com/paperclipai/paperclip/blob/238d2070210fce02e4cba48366a3e51a0458983f/maps/feature-map/README.md), and
+[DESIGN.md](https://github.com/paperclipai/paperclip/blob/238d2070210fce02e4cba48366a3e51a0458983f/DESIGN.md). The feature map is an upstream input. This skill
 owns stories, their fixtures/support, and `maps/storybook-map/`; it does not edit
 the feature or agent-access maps. Report upstream drift to
 `maintain-verification-skill` with source evidence.

@@ -4,13 +4,13 @@
   "source_id": "paperclipai-paperclip",
   "source": "paperclipai/paperclip",
   "source_path": "packages/plugins/plugin-llm-wiki/skills/wiki-ingest/SKILL.md",
-  "source_commit": "9e7dd99d1ae07117eefb0436ffa734fbe4cdb8f8",
-  "source_url": "https://github.com/paperclipai/paperclip/tree/9e7dd99d1ae07117eefb0436ffa734fbe4cdb8f8/packages/plugins/plugin-llm-wiki/skills/wiki-ingest",
+  "source_commit": "238d2070210fce02e4cba48366a3e51a0458983f",
+  "source_url": "https://github.com/paperclipai/paperclip/tree/238d2070210fce02e4cba48366a3e51a0458983f/packages/plugins/plugin-llm-wiki/skills/wiki-ingest",
   "license": "MIT",
   "attribution": "paperclipai",
   "tier": "auto",
   "upstream_name": "wiki-ingest",
-  "digest": "b57d6f2ffea97e008b9ff3a3a8329b2409e0dd06e5ed9fd13548bf27b0512abe",
+  "digest": "5105c96d828bc986069df16192ae95276532432d62fbdceac532dec8b2687e8d",
   "support_files": [],
-  "synced_at": "2026-12-19T19:23:14Z"
+  "synced_at": "2026-12-19T22:10:11Z"
 }

@@ -4,13 +4,13 @@
   "source_id": "thedotmack-claude-mem",
   "source": "thedotmack/claude-mem",
   "source_path": "plugin/skills/design-is/SKILL.md",
-  "source_commit": "8b5e000cce0bea311be7dad46aade75baef099d9",
-  "source_url": "https://github.com/thedotmack/claude-mem/tree/8b5e000cce0bea311be7dad46aade75baef099d9/plugin/skills/design-is",
+  "source_commit": "6345a53d7706d886201272fcf275d52acdc09af2",
+  "source_url": "https://github.com/thedotmack/claude-mem/tree/6345a53d7706d886201272fcf275d52acdc09af2/plugin/skills/design-is",
   "license": "Apache-2.0",
   "attribution": "thedotmack",
   "tier": "auto",
   "upstream_name": "design-is",
-  "digest": "b75eceb2d19f233158e343af5a41c16795a11b537906799f0f32bb0928e5029b",
+  "digest": "0524900543405d10785b6a23208303186d5e90023d93ae29ef838d6c46d04a32",
   "support_files": [],
-  "synced_at": "2026-12-19T19:23:14Z"
+  "synced_at": "2026-12-19T22:10:11Z"
 }

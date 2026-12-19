@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: thedotmack/claude-mem
   source_path: claude-mem-cursor/skills/install/SKILL.md
-  source_commit: 8b5e000cce0bea311be7dad46aade75baef099d9
-  source_url: "https://github.com/thedotmack/claude-mem/tree/8b5e000cce0bea311be7dad46aade75baef099d9/claude-mem-cursor/skills/install"
+  source_commit: 6345a53d7706d886201272fcf275d52acdc09af2
+  source_url: "https://github.com/thedotmack/claude-mem/tree/6345a53d7706d886201272fcf275d52acdc09af2/claude-mem-cursor/skills/install"
   upstream_name: claude-mem-install
   upstream_license: Apache-2.0
   attribution: thedotmack
   tier: auto
-  synced_at: "2026-12-19T19:23:11Z"
+  synced_at: "2026-12-19T22:10:07Z"
 ---
 
 # Install claude-mem on Cursor

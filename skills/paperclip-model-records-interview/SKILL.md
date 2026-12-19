@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: paperclipai/paperclip
   source_path: ".agents/skills/paperclip-model-records-interview/SKILL.md"
-  source_commit: 9e7dd99d1ae07117eefb0436ffa734fbe4cdb8f8
-  source_url: "https://github.com/paperclipai/paperclip/tree/9e7dd99d1ae07117eefb0436ffa734fbe4cdb8f8/.agents/skills/paperclip-model-records-interview"
+  source_commit: 238d2070210fce02e4cba48366a3e51a0458983f
+  source_url: "https://github.com/paperclipai/paperclip/tree/238d2070210fce02e4cba48366a3e51a0458983f/.agents/skills/paperclip-model-records-interview"
   upstream_name: paperclip-model-records-interview
   upstream_license: MIT
   attribution: paperclipai
   tier: auto
-  synced_at: "2026-12-19T19:23:13Z"
+  synced_at: "2026-12-19T22:10:09Z"
 ---
 
 # Model Record Databases With a User
@@ -78,7 +78,7 @@ Take as many conversational turns as you need to get a clear, detailed picture o
 
 **Disposition of humility:** Treat your strawman ideas as disposable starting points that make it easy for the user to react — never lecture them about how their process "should" run. Gently invite disagreement when reflecting back their workflow (*"You know your business better than me, so please push back or correct any details I got wrong"*).
 
-**Pacing rule — 3–4 questions max per turn:** Never dump a 12-question intake form in one message, and never rush to create databases while key parts of their workflow are still blurry. Across **as many short turns as needed**, reflect back what you understood so far, sharpen your proposed strawman (using [references/domain-archetypes.md](https://github.com/paperclipai/paperclip/blob/9e7dd99d1ae07117eefb0436ffa734fbe4cdb8f8/.agents/skills/paperclip-model-records-interview/references/domain-archetypes.md) as background inspiration, never as a cookie-cutter template), and ask **at most 3–4 focused, plain-language questions per turn** covering areas such as:
+**Pacing rule — 3–4 questions max per turn:** Never dump a 12-question intake form in one message, and never rush to create databases while key parts of their workflow are still blurry. Across **as many short turns as needed**, reflect back what you understood so far, sharpen your proposed strawman (using [references/domain-archetypes.md](https://github.com/paperclipai/paperclip/blob/238d2070210fce02e4cba48366a3e51a0458983f/.agents/skills/paperclip-model-records-interview/references/domain-archetypes.md) as background inspiration, never as a cookie-cutter template), and ask **at most 3–4 focused, plain-language questions per turn** covering areas such as:
 
 - **Existing trackers & current workflow:** Which existing Paperclip trackers (found in Step 1) or external sheets/docs they want to reuse, replace, or connect to, and how the process runs step-by-step today.
 - **Core nouns & right-sizing:** Which durable objects actually earn their own tracker today versus staying a field, a Markdown section, or a linked Task (e.g., *"Do we need separate Waves and reusable Media Assets trackers right now, or start with Campaigns and Deliverables?"*).
@@ -142,5 +142,5 @@ Once the user confirms, provision backstage using the built-in Record Database t
 
 ## Additional References
 
-- **[references/domain-archetypes.md](https://github.com/paperclipai/paperclip/blob/9e7dd99d1ae07117eefb0436ffa734fbe4cdb8f8/.agents/skills/paperclip-model-records-interview/references/domain-archetypes.md):** Starter vs. Scaled patterns for **Feature Campaigns**, **AEO/SEO**, **Pull Requests**, **Customer Support**, **Hiring/Sourcing**, and **Sentry Bugs** — use as background judgment during interviews, never as rigid templates.
+- **[references/domain-archetypes.md](https://github.com/paperclipai/paperclip/blob/238d2070210fce02e4cba48366a3e51a0458983f/.agents/skills/paperclip-model-records-interview/references/domain-archetypes.md):** Starter vs. Scaled patterns for **Feature Campaigns**, **AEO/SEO**, **Pull Requests**, **Customer Support**, **Hiring/Sourcing**, and **Sentry Bugs** — use as background judgment during interviews, never as rigid templates.
 - **Sibling skill `paperclip-records`:** Built-in Native Runner tool patterns and schemas for querying, upserting, linking, attaching media, and evolving Record Databases.

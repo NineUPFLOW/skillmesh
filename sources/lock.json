@@ -3,7 +3,7 @@
     "repo": "addyosmani/agent-skills",
     "commit": "6d9652ef3c1d10676d2bd61284e66c86cd3c6b41",
     "skills": 1,
-    "synced_at": "2026-12-19T19:23:08Z"
+    "synced_at": "2026-12-19T22:10:04Z"
   },
   "agentic-awesome-skills": {
     "repo": "sickn33/agentic-awesome-skills",
@@ -15,13 +15,13 @@
     "repo": "anthropics/skills",
     "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
     "skills": 15,
-    "synced_at": "2026-12-19T19:06:07Z"
+    "synced_at": "2026-12-19T21:17:42Z"
   },
   "claude-code-templates": {
     "repo": "davila7/claude-code-templates",
     "commit": "98fdb7011376923435410664bda4f85e8f7c3e6f",
     "skills": 837,
-    "synced_at": "2026-12-19T19:06:09Z"
+    "synced_at": "2026-12-19T21:17:44Z"
   },
   "dietrichgebert-ponytail": {
     "repo": "DietrichGebert/ponytail",
@@ -45,42 +45,42 @@
     "repo": "nexu-io/open-design",
     "commit": "7f5c0c0d96313388847a0a3aa66a87b7fb6b020d",
     "skills": 343,
-    "synced_at": "2026-12-19T19:23:13Z"
+    "synced_at": "2026-12-19T22:10:09Z"
   },
   "openhands": {
     "repo": "OpenHands/extensions",
     "commit": "a98e22f5b2a75c10cd11ca4191575b3b940974b7",
     "skills": 93,
-    "synced_at": "2026-12-19T19:06:07Z"
+    "synced_at": "2026-12-19T21:17:41Z"
   },
   "paperclipai-paperclip": {
     "repo": "paperclipai/paperclip",
-    "commit": "9e7dd99d1ae07117eefb0436ffa734fbe4cdb8f8",
+    "commit": "238d2070210fce02e4cba48366a3e51a0458983f",
     "skills": 77,
-    "synced_at": "2026-12-19T19:23:11Z"
+    "synced_at": "2026-12-19T22:10:07Z"
   },
   "pbakaus-impeccable": {
     "repo": "pbakaus/impeccable",
     "commit": "46fe6de8d5e75961bf8c950f2b6126ca9044c7a6",
     "skills": 1,
-    "synced_at": "2026-12-19T19:23:09Z"
+    "synced_at": "2026-12-19T22:10:05Z"
   },
   "superpowers": {
     "repo": "obra/superpowers",
     "commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
     "skills": 15,
-    "synced_at": "2026-12-19T19:06:08Z"
+    "synced_at": "2026-12-19T21:17:43Z"
   },
   "thedotmack-claude-mem": {
     "repo": "thedotmack/claude-mem",
-    "commit": "8b5e000cce0bea311be7dad46aade75baef099d9",
+    "commit": "6345a53d7706d886201272fcf275d52acdc09af2",
     "skills": 38,
-    "synced_at": "2026-12-19T19:23:09Z"
+    "synced_at": "2026-12-19T22:10:06Z"
   },
   "wshobson": {
     "repo": "wshobson/agents",
     "commit": "ec7a90c03fcb6a453bf79e14de611b23d04c1c53",
     "skills": 186,
-    "synced_at": "2026-12-19T19:06:09Z"
+    "synced_at": "2026-12-19T21:17:44Z"
   }
 }
