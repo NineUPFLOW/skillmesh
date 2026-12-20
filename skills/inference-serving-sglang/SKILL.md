@@ -8,13 +8,13 @@ metadata:
   origin: upstream
   source: davila7/claude-code-templates
   source_path: cli-tool/components/skills/ai-research/inference-serving-sglang/SKILL.md
-  source_commit: 1700a93c87f85bd3a2902ef1d6e27a63bd8ac8d1
-  source_url: "https://github.com/davila7/claude-code-templates/tree/1700a93c87f85bd3a2902ef1d6e27a63bd8ac8d1/cli-tool/components/skills/ai-research/inference-serving-sglang"
+  source_commit: e91df4fb103ca249186403051f702418ac5f130b
+  source_url: "https://github.com/davila7/claude-code-templates/tree/e91df4fb103ca249186403051f702418ac5f130b/cli-tool/components/skills/ai-research/inference-serving-sglang"
   upstream_name: inference-serving-sglang
   upstream_license: MIT
   attribution: davila7
   tier: community
-  synced_at: "2026-12-20T09:14:48Z"
+  synced_at: "2026-12-20T19:18:25Z"
   upstream_tags: Inference Serving, SGLang, Structured Generation, RadixAttention, Prefix Caching, Constrained Decoding, Agents, JSON Output, Fast Inference, Production Scale
 ---
 
@@ -438,9 +438,9 @@ response = client.chat.completions.create(
 
 ## References
 
-- **[Structured Generation Guide](https://github.com/davila7/claude-code-templates/blob/1700a93c87f85bd3a2902ef1d6e27a63bd8ac8d1/cli-tool/components/skills/ai-research/inference-serving-sglang/references/structured-generation.md)** - JSON schemas, regex, grammars, validation
-- **[RadixAttention Deep Dive](https://github.com/davila7/claude-code-templates/blob/1700a93c87f85bd3a2902ef1d6e27a63bd8ac8d1/cli-tool/components/skills/ai-research/inference-serving-sglang/references/radix-attention.md)** - How it works, optimization, benchmarks
-- **[Production Deployment](https://github.com/davila7/claude-code-templates/blob/1700a93c87f85bd3a2902ef1d6e27a63bd8ac8d1/cli-tool/components/skills/ai-research/inference-serving-sglang/references/deployment.md)** - Multi-GPU, monitoring, autoscaling
+- **[Structured Generation Guide](https://github.com/davila7/claude-code-templates/blob/e91df4fb103ca249186403051f702418ac5f130b/cli-tool/components/skills/ai-research/inference-serving-sglang/references/structured-generation.md)** - JSON schemas, regex, grammars, validation
+- **[RadixAttention Deep Dive](https://github.com/davila7/claude-code-templates/blob/e91df4fb103ca249186403051f702418ac5f130b/cli-tool/components/skills/ai-research/inference-serving-sglang/references/radix-attention.md)** - How it works, optimization, benchmarks
+- **[Production Deployment](https://github.com/davila7/claude-code-templates/blob/e91df4fb103ca249186403051f702418ac5f130b/cli-tool/components/skills/ai-research/inference-serving-sglang/references/deployment.md)** - Multi-GPU, monitoring, autoscaling
 
 ## Resources
 

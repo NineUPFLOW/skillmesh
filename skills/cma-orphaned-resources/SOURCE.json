@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/development/cma-orphaned-resources/SKILL.md",
-  "source_commit": "1700a93c87f85bd3a2902ef1d6e27a63bd8ac8d1",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/1700a93c87f85bd3a2902ef1d6e27a63bd8ac8d1/cli-tool/components/skills/development/cma-orphaned-resources",
+  "source_commit": "e91df4fb103ca249186403051f702418ac5f130b",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/e91df4fb103ca249186403051f702418ac5f130b/cli-tool/components/skills/development/cma-orphaned-resources",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "cma-orphaned-resources",
-  "digest": "7ed3fb5519af0d641eac23793e28292176fd361de95ebc2f7f732ff86f68b607",
+  "digest": "30a1e69e1562f87abf00a2990e89ba4db32e469574849733663e14977d86ce57",
   "support_files": [],
-  "synced_at": "2026-12-20T10:14:26Z"
+  "synced_at": "2026-12-20T20:18:22Z"
 }

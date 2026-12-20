@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/scientific/uniprot-database/SKILL.md",
-  "source_commit": "1700a93c87f85bd3a2902ef1d6e27a63bd8ac8d1",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/1700a93c87f85bd3a2902ef1d6e27a63bd8ac8d1/cli-tool/components/skills/scientific/uniprot-database",
+  "source_commit": "e91df4fb103ca249186403051f702418ac5f130b",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/e91df4fb103ca249186403051f702418ac5f130b/cli-tool/components/skills/scientific/uniprot-database",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "uniprot-database",
-  "digest": "e4f57c30c6217394b530eef8324e1d49e01481105af6787df85b7f48a7844908",
+  "digest": "2a59be955d6db069a6ce840b3ad805f22bdd675e73367bb66491fc947abd48b6",
   "support_files": [],
-  "synced_at": "2026-12-20T10:14:26Z"
+  "synced_at": "2026-12-20T20:18:22Z"
 }

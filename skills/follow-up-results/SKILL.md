@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: paperclipai/paperclip
   source_path: integrations/assistant-plugins/claude/paperclip/skills/follow-up-results/SKILL.md
-  source_commit: 66fb55b2c35c896d5e58706cbafbdb19d17b8dd1
-  source_url: "https://github.com/paperclipai/paperclip/tree/66fb55b2c35c896d5e58706cbafbdb19d17b8dd1/integrations/assistant-plugins/claude/paperclip/skills/follow-up-results"
+  source_commit: a38502604a69834796fa3ee2037dacc73702fcfc
+  source_url: "https://github.com/paperclipai/paperclip/tree/a38502604a69834796fa3ee2037dacc73702fcfc/integrations/assistant-plugins/claude/paperclip/skills/follow-up-results"
   upstream_name: follow-up-results
   upstream_license: MIT
   attribution: paperclipai
   tier: auto
-  synced_at: "2026-12-20T10:14:24Z"
+  synced_at: "2026-12-20T20:18:20Z"
 ---
 
 Identify the connected company with `paperclip_connection`. Locate the task by its durable ID or `paperclip_search_tasks`, then use `paperclip_read_task`, `paperclip_list_deliverables` and `paperclip_read_document` to inspect progress and actual outputs. Do not rely on memory of another conversation or equate task creation with completion.

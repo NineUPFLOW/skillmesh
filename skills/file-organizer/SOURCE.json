@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/productivity/file-organizer/SKILL.md",
-  "source_commit": "1700a93c87f85bd3a2902ef1d6e27a63bd8ac8d1",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/1700a93c87f85bd3a2902ef1d6e27a63bd8ac8d1/cli-tool/components/skills/productivity/file-organizer",
+  "source_commit": "e91df4fb103ca249186403051f702418ac5f130b",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/e91df4fb103ca249186403051f702418ac5f130b/cli-tool/components/skills/productivity/file-organizer",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "file-organizer",
-  "digest": "a6afbe268fda07b31fa6aabc4fe3df15eba1676447a9686672fcceeb5d68bd66",
+  "digest": "c51769d34d2a1d1b77dd3f3065f72ac171d9a452f7dad656e8a056811bd657c0",
   "support_files": [],
-  "synced_at": "2026-12-20T10:14:26Z"
+  "synced_at": "2026-12-20T20:18:22Z"
 }

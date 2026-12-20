@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/enterprise-communication/mdr-745-specialist/SKILL.md",
-  "source_commit": "1700a93c87f85bd3a2902ef1d6e27a63bd8ac8d1",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/1700a93c87f85bd3a2902ef1d6e27a63bd8ac8d1/cli-tool/components/skills/enterprise-communication/mdr-745-specialist",
+  "source_commit": "e91df4fb103ca249186403051f702418ac5f130b",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/e91df4fb103ca249186403051f702418ac5f130b/cli-tool/components/skills/enterprise-communication/mdr-745-specialist",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "mdr-745-specialist",
-  "digest": "65260a106dd1ca96cfb6414d4f0e40fb61d7ebf4c8a0e14a58435d4e4eacc64e",
+  "digest": "545df6d0a63fcd25dc0f017b7519e493ca1c3d4eab22884e8096f4ab08aa4e84",
   "support_files": [],
-  "synced_at": "2026-12-20T10:14:26Z"
+  "synced_at": "2026-12-20T20:18:22Z"
 }

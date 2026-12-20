@@ -4,13 +4,13 @@
   "source_id": "paperclipai-paperclip",
   "source": "paperclipai/paperclip",
   "source_path": "packages/plugins/plugin-llm-wiki/skills/index-refresh/SKILL.md",
-  "source_commit": "66fb55b2c35c896d5e58706cbafbdb19d17b8dd1",
-  "source_url": "https://github.com/paperclipai/paperclip/tree/66fb55b2c35c896d5e58706cbafbdb19d17b8dd1/packages/plugins/plugin-llm-wiki/skills/index-refresh",
+  "source_commit": "a38502604a69834796fa3ee2037dacc73702fcfc",
+  "source_url": "https://github.com/paperclipai/paperclip/tree/a38502604a69834796fa3ee2037dacc73702fcfc/packages/plugins/plugin-llm-wiki/skills/index-refresh",
   "license": "MIT",
   "attribution": "paperclipai",
   "tier": "auto",
   "upstream_name": "index-refresh",
-  "digest": "7cadbd93d83a0f2defb225600ea601ca4d36d5167dba069838cd0636daa06058",
+  "digest": "29a4d90eacd2102b6d3566929b2a029728d9401040e5acbb62d381d25fc57b97",
   "support_files": [],
-  "synced_at": "2026-12-20T10:14:26Z"
+  "synced_at": "2026-12-20T20:18:22Z"
 }

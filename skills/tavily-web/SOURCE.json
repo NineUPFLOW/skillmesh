@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/web-development/tavily-web/SKILL.md",
-  "source_commit": "1700a93c87f85bd3a2902ef1d6e27a63bd8ac8d1",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/1700a93c87f85bd3a2902ef1d6e27a63bd8ac8d1/cli-tool/components/skills/web-development/tavily-web",
+  "source_commit": "e91df4fb103ca249186403051f702418ac5f130b",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/e91df4fb103ca249186403051f702418ac5f130b/cli-tool/components/skills/web-development/tavily-web",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "tavily-web",
-  "digest": "f8dd75110c29ca1f87f118107cefc9717532490515bf9c2bc37a28151f8c18f1",
+  "digest": "ff0b9b800db02423fa83013c279865104193d35cb73648806537bd9285e6b61b",
   "support_files": [],
-  "synced_at": "2026-12-20T10:14:26Z"
+  "synced_at": "2026-12-20T20:18:22Z"
 }

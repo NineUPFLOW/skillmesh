@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/web-data/wealthville-pool-scoring/SKILL.md",
-  "source_commit": "1700a93c87f85bd3a2902ef1d6e27a63bd8ac8d1",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/1700a93c87f85bd3a2902ef1d6e27a63bd8ac8d1/cli-tool/components/skills/web-data/wealthville-pool-scoring",
+  "source_commit": "e91df4fb103ca249186403051f702418ac5f130b",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/e91df4fb103ca249186403051f702418ac5f130b/cli-tool/components/skills/web-data/wealthville-pool-scoring",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "wealthville-pool-scoring",
-  "digest": "d8f653ab432c7977ac733247fbb71ff591490754da024c1783d53de442c560ee",
+  "digest": "d26aa2d40fc94fe93118390cfb6b739249d93679b3d095b18fae134c2af095bc",
   "support_files": [],
-  "synced_at": "2026-12-20T10:14:26Z"
+  "synced_at": "2026-12-20T20:18:22Z"
 }

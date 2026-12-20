@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/security/shodan-reconnaissance/SKILL.md",
-  "source_commit": "1700a93c87f85bd3a2902ef1d6e27a63bd8ac8d1",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/1700a93c87f85bd3a2902ef1d6e27a63bd8ac8d1/cli-tool/components/skills/security/shodan-reconnaissance",
+  "source_commit": "e91df4fb103ca249186403051f702418ac5f130b",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/e91df4fb103ca249186403051f702418ac5f130b/cli-tool/components/skills/security/shodan-reconnaissance",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "shodan-reconnaissance",
-  "digest": "f97b225fe71a6c8321aea0e55575d8dfb6d6ef71163a6a7f23f8067a02a5bddd",
+  "digest": "854beda5a47c788acf62c37707147d3a2477e8139bc27d80666fb049577ab722",
   "support_files": [],
-  "synced_at": "2026-12-20T10:14:26Z"
+  "synced_at": "2026-12-20T20:18:22Z"
 }
