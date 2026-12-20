@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: thedotmack/claude-mem
   source_path: plugin/skills/codex-setup/SKILL.md
-  source_commit: 4409a54e5379626af3bb2df74a2cfe693e5edfc2
-  source_url: "https://github.com/thedotmack/claude-mem/tree/4409a54e5379626af3bb2df74a2cfe693e5edfc2/plugin/skills/codex-setup"
+  source_commit: bc67a834f4d9dbd199b44779da9b5db59b975653
+  source_url: "https://github.com/thedotmack/claude-mem/tree/bc67a834f4d9dbd199b44779da9b5db59b975653/plugin/skills/codex-setup"
   upstream_name: codex-setup
   upstream_license: Apache-2.0
   attribution: thedotmack
   tier: auto
-  synced_at: "2026-12-20T20:18:18Z"
+  synced_at: "2026-12-20T22:18:19Z"
 ---
 
 # Verify Claude-Mem in Codex Desktop
