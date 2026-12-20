@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: davila7/claude-code-templates
   source_path: cli-tool/components/skills/creative-design/interactive-portfolio/SKILL.md
-  source_commit: 98fdb7011376923435410664bda4f85e8f7c3e6f
-  source_url: "https://github.com/davila7/claude-code-templates/tree/98fdb7011376923435410664bda4f85e8f7c3e6f/cli-tool/components/skills/creative-design/interactive-portfolio"
+  source_commit: 1700a93c87f85bd3a2902ef1d6e27a63bd8ac8d1
+  source_url: "https://github.com/davila7/claude-code-templates/tree/1700a93c87f85bd3a2902ef1d6e27a63bd8ac8d1/cli-tool/components/skills/creative-design/interactive-portfolio"
   upstream_name: interactive-portfolio
   upstream_license: MIT
   attribution: davila7
   tier: community
-  synced_at: "2026-12-19T09:02:19Z"
+  synced_at: "2026-12-20T09:14:48Z"
 ---
 
 # Interactive Portfolio

@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/database/postgresql/SKILL.md",
-  "source_commit": "98fdb7011376923435410664bda4f85e8f7c3e6f",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/98fdb7011376923435410664bda4f85e8f7c3e6f/cli-tool/components/skills/database/postgresql",
+  "source_commit": "1700a93c87f85bd3a2902ef1d6e27a63bd8ac8d1",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/1700a93c87f85bd3a2902ef1d6e27a63bd8ac8d1/cli-tool/components/skills/database/postgresql",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "postgresql",
-  "digest": "8c9332332e1a3facf339b71b57132ff7897af3e3b412798aa0e5ed3a413d76dc",
+  "digest": "eccbb1bf47f0bf87a5a3206487ba2a51ba4d000a1ac4fd1680df3bd542d25ef3",
   "support_files": [],
-  "synced_at": "2026-12-19T10:02:03Z"
+  "synced_at": "2026-12-20T10:14:26Z"
 }

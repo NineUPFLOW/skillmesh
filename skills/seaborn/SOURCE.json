@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/scientific/seaborn/SKILL.md",
-  "source_commit": "98fdb7011376923435410664bda4f85e8f7c3e6f",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/98fdb7011376923435410664bda4f85e8f7c3e6f/cli-tool/components/skills/scientific/seaborn",
+  "source_commit": "1700a93c87f85bd3a2902ef1d6e27a63bd8ac8d1",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/1700a93c87f85bd3a2902ef1d6e27a63bd8ac8d1/cli-tool/components/skills/scientific/seaborn",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "seaborn",
-  "digest": "bdd7941abec4ab7fbcc151e4e766e19f43d0ae7b159a5900b16fc54bf1c8829c",
+  "digest": "15097b578d31ad105dc8467e61ffb9a96a624e3e9529929e3a9b2ecc32612296",
   "support_files": [],
-  "synced_at": "2026-12-19T10:02:03Z"
+  "synced_at": "2026-12-20T10:14:26Z"
 }

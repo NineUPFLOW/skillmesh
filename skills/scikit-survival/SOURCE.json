@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/scientific/scikit-survival/SKILL.md",
-  "source_commit": "98fdb7011376923435410664bda4f85e8f7c3e6f",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/98fdb7011376923435410664bda4f85e8f7c3e6f/cli-tool/components/skills/scientific/scikit-survival",
+  "source_commit": "1700a93c87f85bd3a2902ef1d6e27a63bd8ac8d1",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/1700a93c87f85bd3a2902ef1d6e27a63bd8ac8d1/cli-tool/components/skills/scientific/scikit-survival",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "scikit-survival",
-  "digest": "36d7b5863140f60634490729dced0a2a2228845289324a2d15edc644a8baddd2",
+  "digest": "4c21f7e237957664b75b3621cff667980cfaf9fc1cf1275c5afa8b073446ebdc",
   "support_files": [],
-  "synced_at": "2026-12-19T10:02:03Z"
+  "synced_at": "2026-12-20T10:14:26Z"
 }

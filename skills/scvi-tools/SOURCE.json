@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/scientific/scvi-tools/SKILL.md",
-  "source_commit": "98fdb7011376923435410664bda4f85e8f7c3e6f",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/98fdb7011376923435410664bda4f85e8f7c3e6f/cli-tool/components/skills/scientific/scvi-tools",
+  "source_commit": "1700a93c87f85bd3a2902ef1d6e27a63bd8ac8d1",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/1700a93c87f85bd3a2902ef1d6e27a63bd8ac8d1/cli-tool/components/skills/scientific/scvi-tools",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "scvi-tools",
-  "digest": "ee4eb3eff3a6a4c12aec8401f214a48a9d911220321626c0a330d9a459c6801d",
+  "digest": "909a95a0dab66ebe295e2a6bc5773c206a0384a2f02ac683aba07e1461b68af1",
   "support_files": [],
-  "synced_at": "2026-12-19T10:02:03Z"
+  "synced_at": "2026-12-20T10:14:26Z"
 }

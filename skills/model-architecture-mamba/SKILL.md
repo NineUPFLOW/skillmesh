@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: davila7/claude-code-templates
   source_path: cli-tool/components/skills/ai-research/model-architecture-mamba/SKILL.md
-  source_commit: 98fdb7011376923435410664bda4f85e8f7c3e6f
-  source_url: "https://github.com/davila7/claude-code-templates/tree/98fdb7011376923435410664bda4f85e8f7c3e6f/cli-tool/components/skills/ai-research/model-architecture-mamba"
+  source_commit: 1700a93c87f85bd3a2902ef1d6e27a63bd8ac8d1
+  source_url: "https://github.com/davila7/claude-code-templates/tree/1700a93c87f85bd3a2902ef1d6e27a63bd8ac8d1/cli-tool/components/skills/ai-research/model-architecture-mamba"
   upstream_name: model-architecture-mamba
   upstream_license: MIT
   attribution: davila7
   tier: community
-  synced_at: "2026-12-19T09:02:19Z"
+  synced_at: "2026-12-20T09:14:48Z"
 ---
 
 # Mamba - Selective State Space Models
@@ -233,11 +233,11 @@ model = MambaLMHeadModel.from_pretrained("state-spaces/mamba-2.8b")
 
 ## Advanced topics
 
-**Selective SSM**: See [references/selective-ssm.md](https://github.com/davila7/claude-code-templates/blob/98fdb7011376923435410664bda4f85e8f7c3e6f/cli-tool/components/skills/ai-research/model-architecture-mamba/references/selective-ssm.md) for mathematical formulation, state-space equations, and how selectivity enables O(n) complexity.
+**Selective SSM**: See [references/selective-ssm.md](https://github.com/davila7/claude-code-templates/blob/1700a93c87f85bd3a2902ef1d6e27a63bd8ac8d1/cli-tool/components/skills/ai-research/model-architecture-mamba/references/selective-ssm.md) for mathematical formulation, state-space equations, and how selectivity enables O(n) complexity.
 
-**Mamba-2 architecture**: See [references/mamba2-details.md](https://github.com/davila7/claude-code-templates/blob/98fdb7011376923435410664bda4f85e8f7c3e6f/cli-tool/components/skills/ai-research/model-architecture-mamba/references/mamba2-details.md) for multi-head structure, tensor parallelism, and distributed training setup.
+**Mamba-2 architecture**: See [references/mamba2-details.md](https://github.com/davila7/claude-code-templates/blob/1700a93c87f85bd3a2902ef1d6e27a63bd8ac8d1/cli-tool/components/skills/ai-research/model-architecture-mamba/references/mamba2-details.md) for multi-head structure, tensor parallelism, and distributed training setup.
 
-**Performance optimization**: See [references/performance.md](https://github.com/davila7/claude-code-templates/blob/98fdb7011376923435410664bda4f85e8f7c3e6f/cli-tool/components/skills/ai-research/model-architecture-mamba/references/performance.md) for hardware-aware design, CUDA kernels, and memory efficiency techniques.
+**Performance optimization**: See [references/performance.md](https://github.com/davila7/claude-code-templates/blob/1700a93c87f85bd3a2902ef1d6e27a63bd8ac8d1/cli-tool/components/skills/ai-research/model-architecture-mamba/references/performance.md) for hardware-aware design, CUDA kernels, and memory efficiency techniques.
 
 ## Hardware requirements
 

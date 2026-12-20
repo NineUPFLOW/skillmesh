@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: paperclipai/paperclip
   source_path: ".agents/skills/paperclip-records/SKILL.md"
-  source_commit: 238d2070210fce02e4cba48366a3e51a0458983f
-  source_url: "https://github.com/paperclipai/paperclip/tree/238d2070210fce02e4cba48366a3e51a0458983f/.agents/skills/paperclip-records"
+  source_commit: 66fb55b2c35c896d5e58706cbafbdb19d17b8dd1
+  source_url: "https://github.com/paperclipai/paperclip/tree/66fb55b2c35c896d5e58706cbafbdb19d17b8dd1/.agents/skills/paperclip-records"
   upstream_name: paperclip-records
   upstream_license: MIT
   attribution: paperclipai
   tier: auto
-  synced_at: "2026-12-19T22:10:09Z"
+  synced_at: "2026-12-20T10:14:24Z"
 ---
 
 # Operate Paperclip Record Databases
@@ -42,7 +42,7 @@ Always use Paperclip's **dedicated Native Runner tools** rather than shelling ou
 | **`update_record`** | Write (`standard`) | Partially update `properties`, `title`, Markdown `body`, `archived`, cross-database `relations` (`add`/`remove`), `tasks` links, or `removeAttachments` with `expectedGeneration`. |
 | **`attach_record_file`** | Write (`standard`) | Upload a workspace file (`path`) or copy an existing company/run artifact (`artifactId`) into a typed `files` `column` or onto the record's Markdown page. |
 
-*(Only fall back to `@paperclipai/shared/sdk` or `npx paperclipai records` when writing standalone TypeScript scripts or working from an external local terminal outside Paperclip Runner — see [references/tools-and-api.md](https://github.com/paperclipai/paperclip/blob/238d2070210fce02e4cba48366a3e51a0458983f/.agents/skills/paperclip-records/references/tools-and-api.md).)*
+*(Only fall back to `@paperclipai/shared/sdk` or `npx paperclipai records` when writing standalone TypeScript scripts or working from an external local terminal outside Paperclip Runner — see [references/tools-and-api.md](https://github.com/paperclipai/paperclip/blob/66fb55b2c35c896d5e58706cbafbdb19d17b8dd1/.agents/skills/paperclip-records/references/tools-and-api.md).)*
 
 ---
 
@@ -77,7 +77,7 @@ Humans edit record Markdown pages (like Campaign Messaging Briefs and Deliverabl
 ### 6. Keep active work in Tasks, link them (`work` | `origin` | `output` | `related`), and link Records in Markdown
 - At the start of a task run, call **`query_records`** with `{}` to check if records are already linked to your active task.
 - Link tasks to the records they act on (`work`), came from (`origin`), produced (`output`), or reference (`related`) via `tasks: [{ "issueId": "ACME-142", "relationship": "work" }]` on **`upsert_record`** or **`update_record`**.
-- **Link records in comments and question cards:** `query_records`, `get_record`, `upsert_record`, `update_record`, and `attach_record_file` each return a canonical `href` (`/<PREFIX>/records/item/<recordId>`). Whenever you mention a record in a comment, `ask_user_questions` card, or `request_confirmation` card, render it as a Markdown link `[Record Title](https://github.com/paperclipai/paperclip/blob/238d2070210fce02e4cba48366a3e51a0458983f//<PREFIX>/records/item/<recordId>)` (or `/<PREFIX>/records/<dbPath>?record=<recordId>`) so humans get an instant hover preview card and one-click in-app navigation. Never reference a record by name alone when asking for review or approval.
+- **Link records in comments and question cards:** `query_records`, `get_record`, `upsert_record`, `update_record`, and `attach_record_file` each return a canonical `href` (`/<PREFIX>/records/item/<recordId>`). Whenever you mention a record in a comment, `ask_user_questions` card, or `request_confirmation` card, render it as a Markdown link `[Record Title](https://github.com/paperclipai/paperclip/blob/66fb55b2c35c896d5e58706cbafbdb19d17b8dd1//<PREFIX>/records/item/<recordId>)` (or `/<PREFIX>/records/<dbPath>?record=<recordId>`) so humans get an instant hover preview card and one-click in-app navigation. Never reference a record by name alone when asking for review or approval.
 
 ### 7. Attach real binary media via `attach_record_file`
 Pasting local file paths or PR URLs into text properties does **not** render image thumbnails or inline video players on Kanban cards or Record Pages.
@@ -150,4 +150,4 @@ Pasting local file paths or PR URLs into text properties does **not** render ima
 
 ## 4. Full Schema, View, SDK & CLI Reference
 
-Read **[references/tools-and-api.md](https://github.com/paperclipai/paperclip/blob/238d2070210fce02e4cba48366a3e51a0458983f/.agents/skills/paperclip-records/references/tools-and-api.md)** for all 14 column `kind` configurations, filter operators, Kanban Board/Table `views` settings, `restricted` permission payloads, plus fallback SDK/REST/`pc records` CLI syntax for external scripts.
+Read **[references/tools-and-api.md](https://github.com/paperclipai/paperclip/blob/66fb55b2c35c896d5e58706cbafbdb19d17b8dd1/.agents/skills/paperclip-records/references/tools-and-api.md)** for all 14 column `kind` configurations, filter operators, Kanban Board/Table `views` settings, `restricted` permission payloads, plus fallback SDK/REST/`pc records` CLI syntax for external scripts.

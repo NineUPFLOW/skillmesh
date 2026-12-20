@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: davila7/claude-code-templates
   source_path: cli-tool/components/skills/development/cma-orphaned-resources/SKILL.md
-  source_commit: 98fdb7011376923435410664bda4f85e8f7c3e6f
-  source_url: "https://github.com/davila7/claude-code-templates/tree/98fdb7011376923435410664bda4f85e8f7c3e6f/cli-tool/components/skills/development/cma-orphaned-resources"
+  source_commit: 1700a93c87f85bd3a2902ef1d6e27a63bd8ac8d1
+  source_url: "https://github.com/davila7/claude-code-templates/tree/1700a93c87f85bd3a2902ef1d6e27a63bd8ac8d1/cli-tool/components/skills/development/cma-orphaned-resources"
   upstream_name: cma-orphaned-resources
   upstream_license: MIT
   attribution: davila7
   tier: community
-  synced_at: "2026-12-19T09:02:20Z"
+  synced_at: "2026-12-20T09:14:48Z"
 ---
 
 # CMA Orphaned Resources
@@ -48,7 +48,7 @@ user has seen the exact ids and said yes.**
    (`--prefix`). An account is often shared by several projects and people.
 6. **State each check's limits.** The report ends with a "Limits of this audit"
    section; do not drop it when you summarize. See
-   [references/checks.md](https://github.com/davila7/claude-code-templates/blob/98fdb7011376923435410664bda4f85e8f7c3e6f/cli-tool/components/skills/development/cma-orphaned-resources/references/checks.md).
+   [references/checks.md](https://github.com/davila7/claude-code-templates/blob/1700a93c87f85bd3a2902ef1d6e27a63bd8ac8d1/cli-tool/components/skills/development/cma-orphaned-resources/references/checks.md).
 
 ## Requirements
 
@@ -102,7 +102,7 @@ python3 scripts/analyze.py /path/to/inventory.json --prefix tutorial- --prefix d
 Without `--prefix` or `--propose-all`, the findings are complete and the
 proposals are empty. That is the intended default (rule 5).
 
-The eight checks, defined exactly in [references/checks.md](https://github.com/davila7/claude-code-templates/blob/98fdb7011376923435410664bda4f85e8f7c3e6f/cli-tool/components/skills/development/cma-orphaned-resources/references/checks.md):
+The eight checks, defined exactly in [references/checks.md](https://github.com/davila7/claude-code-templates/blob/1700a93c87f85bd3a2902ef1d6e27a63bd8ac8d1/cli-tool/components/skills/development/cma-orphaned-resources/references/checks.md):
 
 1. Duplicate agents (same name; same or different config)
 2. Duplicate environments
@@ -173,7 +173,7 @@ or custom skills on your own: the report lists them for the user to decide.
 ## After the audit
 
 Cleaning up fixes what exists; it does not stop it from coming back.
-[references/prevention.md](https://github.com/davila7/claude-code-templates/blob/98fdb7011376923435410664bda4f85e8f7c3e6f/cli-tool/components/skills/development/cma-orphaned-resources/references/prevention.md) maps the cloud providers'
+[references/prevention.md](https://github.com/davila7/claude-code-templates/blob/1700a93c87f85bd3a2902ef1d6e27a63bd8ac8d1/cli-tool/components/skills/development/cma-orphaned-resources/references/prevention.md) maps the cloud providers'
 practices (label at creation, infrastructure as code, clean up in the same
 run, audit on a schedule) to Claude Managed Agents. Offer it once the report is
 delivered.

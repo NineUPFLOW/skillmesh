@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: paperclipai/paperclip
   source_path: packages/skills-catalog/catalog/optional/content/simplified-english/SKILL.md
-  source_commit: 238d2070210fce02e4cba48366a3e51a0458983f
-  source_url: "https://github.com/paperclipai/paperclip/tree/238d2070210fce02e4cba48366a3e51a0458983f/packages/skills-catalog/catalog/optional/content/simplified-english"
+  source_commit: 66fb55b2c35c896d5e58706cbafbdb19d17b8dd1
+  source_url: "https://github.com/paperclipai/paperclip/tree/66fb55b2c35c896d5e58706cbafbdb19d17b8dd1/packages/skills-catalog/catalog/optional/content/simplified-english"
   upstream_name: simplified-english
   upstream_license: MIT
   attribution: paperclipai
   tier: auto
-  synced_at: "2026-12-19T22:10:09Z"
+  synced_at: "2026-12-20T10:14:24Z"
   upstream_tags: writing, communication, clarity, style
 ---
 

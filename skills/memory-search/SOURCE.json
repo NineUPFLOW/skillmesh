@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/ai-maestro/memory-search/SKILL.md",
-  "source_commit": "98fdb7011376923435410664bda4f85e8f7c3e6f",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/98fdb7011376923435410664bda4f85e8f7c3e6f/cli-tool/components/skills/ai-maestro/memory-search",
+  "source_commit": "1700a93c87f85bd3a2902ef1d6e27a63bd8ac8d1",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/1700a93c87f85bd3a2902ef1d6e27a63bd8ac8d1/cli-tool/components/skills/ai-maestro/memory-search",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "memory-search",
-  "digest": "7bb94b61f28634192d27f86cdb8b6e94e6d09f8e4cb7c8b8a62f8c9a438db134",
+  "digest": "77b3378ea9f7958b4e0f95f8cf8732d00a408342b58876bf3400c1e07afe19c4",
   "support_files": [],
-  "synced_at": "2026-12-19T10:02:03Z"
+  "synced_at": "2026-12-20T10:14:26Z"
 }

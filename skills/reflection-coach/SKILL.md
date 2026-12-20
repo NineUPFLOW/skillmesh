@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: paperclipai/paperclip
   source_path: packages/skills-catalog/catalog/bundled/paperclip-operations/reflection-coach/SKILL.md
-  source_commit: 238d2070210fce02e4cba48366a3e51a0458983f
-  source_url: "https://github.com/paperclipai/paperclip/tree/238d2070210fce02e4cba48366a3e51a0458983f/packages/skills-catalog/catalog/bundled/paperclip-operations/reflection-coach"
+  source_commit: 66fb55b2c35c896d5e58706cbafbdb19d17b8dd1
+  source_url: "https://github.com/paperclipai/paperclip/tree/66fb55b2c35c896d5e58706cbafbdb19d17b8dd1/packages/skills-catalog/catalog/bundled/paperclip-operations/reflection-coach"
   upstream_name: reflection-coach
   upstream_license: MIT
   attribution: paperclipai
   tier: auto
-  synced_at: "2026-12-19T22:10:09Z"
+  synced_at: "2026-12-20T10:14:24Z"
   upstream_tags: paperclip, reflection, coaching, agents, skills
 ---
 
@@ -130,8 +130,8 @@ Create a document attached to the **reflection issue** (never the target's issue
 **Pattern (1 sentence, quotable):**
 **Root cause hypothesis:**
 **Evidence (≥2):**
-- [PAP-NNN](https://github.com/paperclipai/paperclip/blob/238d2070210fce02e4cba48366a3e51a0458983f//PAP/issues/PAP-NNN) — "<verbatim fragment>"
-- [PAP-MMM](https://github.com/paperclipai/paperclip/blob/238d2070210fce02e4cba48366a3e51a0458983f//PAP/issues/PAP-MMM) — "<verbatim fragment>"
+- [PAP-NNN](https://github.com/paperclipai/paperclip/blob/66fb55b2c35c896d5e58706cbafbdb19d17b8dd1//PAP/issues/PAP-NNN) — "<verbatim fragment>"
+- [PAP-MMM](https://github.com/paperclipai/paperclip/blob/66fb55b2c35c896d5e58706cbafbdb19d17b8dd1//PAP/issues/PAP-MMM) — "<verbatim fragment>"
 
 **Proposed change:**
 - Target surface: AGENTS.md | skill:<slug> | both | tool-description:<tool>
@@ -141,7 +141,7 @@ Create a document attached to the **reflection issue** (never the target's issue
     ```
 
 **Expected still-passes (replay):**
-- [PAP-XXX](https://github.com/paperclipai/paperclip/blob/238d2070210fce02e4cba48366a3e51a0458983f//PAP/issues/PAP-XXX), [PAP-YYY](https://github.com/paperclipai/paperclip/blob/238d2070210fce02e4cba48366a3e51a0458983f//PAP/issues/PAP-YYY)
+- [PAP-XXX](https://github.com/paperclipai/paperclip/blob/66fb55b2c35c896d5e58706cbafbdb19d17b8dd1//PAP/issues/PAP-XXX), [PAP-YYY](https://github.com/paperclipai/paperclip/blob/66fb55b2c35c896d5e58706cbafbdb19d17b8dd1//PAP/issues/PAP-YYY)
 
 **Why this change, not something bigger:**
 (1–2 sentences on why you didn't rewrite more.)

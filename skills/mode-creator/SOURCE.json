@@ -4,13 +4,13 @@
   "source_id": "thedotmack-claude-mem",
   "source": "thedotmack/claude-mem",
   "source_path": "plugin/skills/mode-creator/SKILL.md",
-  "source_commit": "6345a53d7706d886201272fcf275d52acdc09af2",
-  "source_url": "https://github.com/thedotmack/claude-mem/tree/6345a53d7706d886201272fcf275d52acdc09af2/plugin/skills/mode-creator",
+  "source_commit": "60071f3c9151cf004e2aafb3d9801b6d77c639c8",
+  "source_url": "https://github.com/thedotmack/claude-mem/tree/60071f3c9151cf004e2aafb3d9801b6d77c639c8/plugin/skills/mode-creator",
   "license": "Apache-2.0",
   "attribution": "thedotmack",
   "tier": "auto",
   "upstream_name": "mode-creator",
-  "digest": "6664312a3e1e80e16e4e84822b10fe84812dd2a2b080e3f8c4e0330e486f956e",
+  "digest": "7257d69b5123d7cf23273880276f498ef1f18df9450a47668cf6603d36d196bb",
   "support_files": [],
-  "synced_at": "2026-12-19T22:10:11Z"
+  "synced_at": "2026-12-20T10:14:26Z"
 }
