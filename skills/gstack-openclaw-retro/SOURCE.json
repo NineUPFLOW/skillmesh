@@ -4,13 +4,13 @@
   "source_id": "garrytan-gstack",
   "source": "garrytan/gstack",
   "source_path": "openclaw/skills/gstack-openclaw-retro/SKILL.md",
-  "source_commit": "ae125f22caad46c8313a9f9857efa0bcf2f90f80",
-  "source_url": "https://github.com/garrytan/gstack/tree/ae125f22caad46c8313a9f9857efa0bcf2f90f80/openclaw/skills/gstack-openclaw-retro",
+  "source_commit": "0b18d90abcfb72052adc6e0ecdca8547f862d7c5",
+  "source_url": "https://github.com/garrytan/gstack/tree/0b18d90abcfb72052adc6e0ecdca8547f862d7c5/openclaw/skills/gstack-openclaw-retro",
   "license": "MIT",
   "attribution": "garrytan",
   "tier": "auto",
   "upstream_name": "gstack-openclaw-retro",
-  "digest": "707def0879f93369fe0759afe80a11564b55ed3e56d63d2fdc12bced2a19516e",
+  "digest": "2e4a6360d0d05cf4327a52f440ad0db4991a1d968fb6819f8a52b4cfdbe8ef44",
   "support_files": [],
-  "synced_at": "2026-12-19T19:23:14Z"
+  "synced_at": "2026-12-21T23:17:30Z"
 }

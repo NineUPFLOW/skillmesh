@@ -4,13 +4,13 @@
   "source_id": "paperclipai-paperclip",
   "source": "paperclipai/paperclip",
   "source_path": "integrations/assistant-plugins/claude/paperclip/skills/delegate-work/SKILL.md",
-  "source_commit": "bf3f7a9df9af51bde07a37df5b5f0a47cc0bde29",
-  "source_url": "https://github.com/paperclipai/paperclip/tree/bf3f7a9df9af51bde07a37df5b5f0a47cc0bde29/integrations/assistant-plugins/claude/paperclip/skills/delegate-work",
+  "source_commit": "9f00481d10bbf051c88c019b606c38b20bc7fa64",
+  "source_url": "https://github.com/paperclipai/paperclip/tree/9f00481d10bbf051c88c019b606c38b20bc7fa64/integrations/assistant-plugins/claude/paperclip/skills/delegate-work",
   "license": "MIT",
   "attribution": "paperclipai",
   "tier": "auto",
   "upstream_name": "delegate-work",
-  "digest": "bb4435ef1e18ac6174b12068aa7c5dda7f17effaa2c9939561b8d6e73ee280e9",
+  "digest": "bac5cb4157b5cc8be71c2a0c8b916170678d621cf3e06330e4403b8da8a903cf",
   "support_files": [],
-  "synced_at": "2026-12-21T22:17:31Z"
+  "synced_at": "2026-12-21T23:17:30Z"
 }

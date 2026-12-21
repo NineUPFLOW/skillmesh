@@ -4,13 +4,13 @@
   "source_id": "thedotmack-claude-mem",
   "source": "thedotmack/claude-mem",
   "source_path": ".claude/skills/community-sweep/SKILL.md",
-  "source_commit": "f887eaa68c19f856c231693b2d1fafc451e92524",
-  "source_url": "https://github.com/thedotmack/claude-mem/tree/f887eaa68c19f856c231693b2d1fafc451e92524/.claude/skills/community-sweep",
+  "source_commit": "843ccb2054b96759a53e4a717bb762768a14b575",
+  "source_url": "https://github.com/thedotmack/claude-mem/tree/843ccb2054b96759a53e4a717bb762768a14b575/.claude/skills/community-sweep",
   "license": "Apache-2.0",
   "attribution": "thedotmack",
   "tier": "auto",
   "upstream_name": "community-sweep",
-  "digest": "51e0ea67f3851a398b0d92afb7c4bbbe6fb9066cf9e0471d8ee13e9d989cf1ec",
+  "digest": "402cef078480271330a1f9600579e8921f9cd65a90fefc04631739750d2bdbcf",
   "support_files": [],
-  "synced_at": "2026-12-21T22:17:29Z"
+  "synced_at": "2026-12-21T23:17:30Z"
 }

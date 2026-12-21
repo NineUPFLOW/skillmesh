@@ -4,13 +4,13 @@
   "source_id": "paperclipai-paperclip",
   "source": "paperclipai/paperclip",
   "source_path": ".agents/skills/check-pr/SKILL.md",
-  "source_commit": "bf3f7a9df9af51bde07a37df5b5f0a47cc0bde29",
-  "source_url": "https://github.com/paperclipai/paperclip/tree/bf3f7a9df9af51bde07a37df5b5f0a47cc0bde29/.agents/skills/check-pr",
+  "source_commit": "9f00481d10bbf051c88c019b606c38b20bc7fa64",
+  "source_url": "https://github.com/paperclipai/paperclip/tree/9f00481d10bbf051c88c019b606c38b20bc7fa64/.agents/skills/check-pr",
   "license": "MIT",
   "attribution": "paperclipai",
   "tier": "auto",
   "upstream_name": "check-pr",
-  "digest": "32f781a718f17cfeee133640750c874886187bbf3909f01ad7b0c9b2f73e8a00",
+  "digest": "03974660dacb2f82366301036713339773d32b2e1cbf9503bb1f5663f22e3bfb",
   "support_files": [],
-  "synced_at": "2026-12-21T22:17:29Z"
+  "synced_at": "2026-12-21T23:17:30Z"
 }

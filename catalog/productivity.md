@@ -203,7 +203,6 @@
 | [`workflow-yylo`](../skills/workflow-yylo/SKILL.md) | Create and maintain validated YYLO Ledger workflow Records while keeping storage, execution, and run evidence as separate explicit boundaries. | bulk | 60 | MIT |
 | [`avalonia-viewmodels-zafiro`](../skills/avalonia-viewmodels-zafiro/SKILL.md) | Optimal ViewModel and Wizard creation patterns for Avalonia using Zafiro and ReactiveUI. | community | 59 | MIT |
 | [`blender-horror-style`](../skills/blender-horror-style/SKILL.md) | Psychological horror art direction for Blender assets inspired by Silent Hill, Resident Evil, Chilla's Art, Fear to Fathom, and Iron Lung. Use for sparse industrial environments, a | bulk | 59 | MIT |
-| [`careful`](../skills/careful/SKILL.md) | Safety guardrails for destructive commands (not for general coding cautions). Use for: careful mode, warn before destructive, safety mode. (gstack) | auto | 59 | MIT |
 | [`composition-patterns`](../skills/composition-patterns/SKILL.md) | Use when working with composition-patterns tasks or workflows | bulk | 59 | MIT |
 | [`grilling`](../skills/grilling/SKILL.md) | Interview the user relentlessly about a plan or design. Use when the user wants to stress-test a plan before building, or uses any 'grill' trigger phrases. | bulk | 59 | MIT |
 | [`red-team-tactics`](../skills/red-team-tactics/SKILL.md) | Red team tactics principles based on MITRE ATT&CK. Attack phases, detection evasion, reporting. | community | 59 | MIT |
@@ -230,11 +229,11 @@
 | [`rich-elicitation`](../skills/rich-elicitation/SKILL.md) | Asks clarifying questions in multiple rounds before starting ambiguous tasks. Fires when 2+ task dimensions each have 3+ viable answers. | bulk | 58 | MIT |
 | [`screenpipe`](../skills/screenpipe/SKILL.md) | Search screen and audio history recorded by Screenpipe and optionally save selected context into claude-mem. Use when the user asks to recall desktop activity, a meeting, or someth | auto | 58 | Apache-2.0 |
 | [`c-pro`](../skills/c-pro/SKILL.md) | Write efficient C code with proper memory management, pointer | community | 57 | MIT |
+| [`careful`](../skills/careful/SKILL.md) | Safety guardrails for destructive commands (not for general coding cautions). Use for: careful mode, warn before destructive, safety mode. (gstack) | auto | 57 | MIT |
 | [`cpp-pro`](../skills/cpp-pro/SKILL.md) | Write idiomatic C++ code with modern features, RAII, smart pointers, and STL algorithms. Handles templates, move semantics, and performance optimization. | community | 57 | MIT |
 | [`fine-tuning-unsloth`](../skills/fine-tuning-unsloth/SKILL.md) | Expert guidance for fast fine-tuning with Unsloth - 2-5x faster training, 50-80% less memory, LoRA/QLoRA optimization | community | 57 | MIT |
 | [`geo-fundamentals`](../skills/geo-fundamentals/SKILL.md) | Generative Engine Optimization for AI search engines (ChatGPT, Claude, Perplexity). | community | 57 | MIT |
 | [`gstack-openclaw-office-hours`](../skills/gstack-openclaw-office-hours/SKILL.md) | Use when asked to brainstorm, evaluate whether an idea is worth building, run office hours, or think through a new product idea or design direction before any code is written. | auto | 57 | MIT |
-| [`guard`](../skills/guard/SKILL.md) | Full safety mode: destructive command warnings + directory-scoped edits. Use for: full safety mode, guard against mistakes. (gstack) | auto | 57 | MIT |
 | [`haskell-pro`](../skills/haskell-pro/SKILL.md) | Expert Haskell engineer specializing in advanced type systems, pure | community | 57 | MIT |
 | [`monorepo-architect`](../skills/monorepo-architect/SKILL.md) | Expert in monorepo architecture, build systems, and dependency management at scale. Masters Nx, Turborepo, Bazel, and Lerna for efficient multi-project development. Use PROACTIVELY | community | 57 | MIT |
 | [`paperclip-distill`](../skills/paperclip-distill/SKILL.md) | Use when an operation issue is a Paperclip cursor-window, distill, or backfill. Turn source-bundled Paperclip activity into wiki-insightful project standups, durable project pages, | auto | 57 | MIT |
@@ -252,7 +251,6 @@
 | [`remotion-captions`](../skills/remotion-captions/SKILL.md) | Transcribing, displaying and animating captions | bulk | 56 | MIT |
 | [`time-ledger`](../skills/time-ledger/SKILL.md) | Natural-language time tracking: parse what the user says they did into Activity/Minutes/Date rows in their own Notion database — asking instead of guessing when unsure. | bulk | 56 | MIT |
 | [`trading-ledger`](../skills/trading-ledger/SKILL.md) | A trading journal that captures the decision, not just the fill: thesis, plan, and emotion at the moment of entry, written to the user's own Notion database; reviews grade decision | bulk | 56 | MIT |
-| [`unfreeze`](../skills/unfreeze/SKILL.md) | Clear the freeze boundary set by /freeze, allowing edits to all directories again. Use for: unfreeze edits, unlock all directories. (gstack) | auto | 56 | MIT |
 | [`wgm`](../skills/wgm/SKILL.md) | Turns a rough request into working software via a governed build loop: align first, plan, then iterate one task at a time with deterministic backpressure and holdout-scenario judgi | bulk | 56 | MIT |
 | [`after-effects`](../skills/after-effects/SKILL.md) | Use for after effects requests such as “write an After Effects expression”, “make a wiggle / loopOut / inertial bounce”. | bulk | 55 | MIT |
 | [`conductor-new-track`](../skills/conductor-new-track/SKILL.md) | Create a new track with specification and phased implementation plan | bulk | 55 | MIT |
@@ -266,6 +264,7 @@
 | [`fitness-analyzer`](../skills/fitness-analyzer/SKILL.md) | 分析运动数据、识别运动模式、评估健身进展，并提供个性化训练建议。支持与慢性病数据的关联分析。 | bulk | 55 | MIT |
 | [`fp-pragmatic`](../skills/fp-pragmatic/SKILL.md) | A practical, jargon-free guide to functional programming - the 80/20 approach that gets results without the academic overhead | bulk | 55 | MIT |
 | [`fp-ts-errors`](../skills/fp-ts-errors/SKILL.md) | Handle errors as values using fp-ts Either and TaskEither for cleaner, more predictable TypeScript code. Use when implementing error handling patterns with fp-ts. | bulk | 55 | MIT |
+| [`guard`](../skills/guard/SKILL.md) | Full safety mode: destructive command warnings + directory-scoped edits. Use for: full safety mode, guard against mistakes. (gstack) | auto | 55 | MIT |
 | [`hugging-face-dataset-viewer`](../skills/hugging-face-dataset-viewer/SKILL.md) | Hugging Face Dataset Viewer | bulk | 55 | Apache-2.0 |
 | [`issues`](../skills/issues/SKILL.md) | Interact with GitHub issues - create, list, and view issues. | bulk | 55 | MIT |
 | [`linux-troubleshooting`](../skills/linux-troubleshooting/SKILL.md) | Linux system troubleshooting workflow for diagnosing and resolving system issues, performance problems, and service failures. | bulk | 55 | MIT |
@@ -302,6 +301,7 @@
 | [`threejs-textures`](../skills/threejs-textures/SKILL.md) | Three.js textures - texture types, UV mapping, environment maps, texture settings. Use when working with images, UV coordinates, cubemaps, HDR environments, or texture optimization | bulk | 54 | MIT |
 | [`travel-planner`](../skills/travel-planner/SKILL.md) | 旅行/行程规划需求时使用:规划去某地旅行、X天X城、带老人孩子、自驾、假期安排等。产出逐日行程表、预算估算(经济/舒适/奢华三档)、交通住宿建议、景点美食清单。必须先问预算,预算未确认只输出问题清单;事实数据带来源和查询日期。 | bulk | 54 | MIT |
 | [`understand-project-yylo`](../skills/understand-project-yylo/SKILL.md) | Inspect the current product architecture, dependencies, and validation loops before planning or implementing a requested change. | bulk | 54 | MIT |
+| [`unfreeze`](../skills/unfreeze/SKILL.md) | Clear the freeze boundary set by /freeze, allowing edits to all directories again. Use for: unfreeze edits, unlock all directories. (gstack) | auto | 54 | MIT |
 | [`viboscope`](../skills/viboscope/SKILL.md) | Psychological compatibility matching — find cofounders, collaborators, and friends with explicit consent and unverified provider scoring | bulk | 54 | MIT |
 | [`yeet`](../skills/yeet/SKILL.md) | Use only when the user explicitly asks to stage, commit, push, and open a GitHub pull request in one flow using the GitHub CLI (`gh`). | community | 54 | MIT |
 | [`ai-analyzer`](../skills/ai-analyzer/SKILL.md) | AI驱动的综合健康分析系统，整合多维度健康数据、识别异常模式、整理风险因素、提供一般性健康信息。支持智能问答和AI健康报告生成。 | bulk | 53 | MIT |

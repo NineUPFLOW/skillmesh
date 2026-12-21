@@ -4,13 +4,13 @@
   "source_id": "paperclipai-paperclip",
   "source": "paperclipai/paperclip",
   "source_path": ".agents/skills/deal-with-security-advisory/SKILL.md",
-  "source_commit": "bf3f7a9df9af51bde07a37df5b5f0a47cc0bde29",
-  "source_url": "https://github.com/paperclipai/paperclip/tree/bf3f7a9df9af51bde07a37df5b5f0a47cc0bde29/.agents/skills/deal-with-security-advisory",
+  "source_commit": "9f00481d10bbf051c88c019b606c38b20bc7fa64",
+  "source_url": "https://github.com/paperclipai/paperclip/tree/9f00481d10bbf051c88c019b606c38b20bc7fa64/.agents/skills/deal-with-security-advisory",
   "license": "MIT",
   "attribution": "paperclipai",
   "tier": "auto",
   "upstream_name": "deal-with-security-advisory",
-  "digest": "fc0628928c7e09c7196b1c89ee12453079a28e23f71337ee95ae27f7814dda73",
+  "digest": "ea6595cc44d999ffdbbdfb626fcbcadb0ee288f276fb942fd82c675713a2a1c4",
   "support_files": [],
-  "synced_at": "2026-12-21T22:17:30Z"
+  "synced_at": "2026-12-21T23:17:30Z"
 }

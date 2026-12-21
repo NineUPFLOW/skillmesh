@@ -4,13 +4,13 @@
   "source_id": "garrytan-gstack",
   "source": "garrytan/gstack",
   "source_path": "pair-agent/SKILL.md",
-  "source_commit": "ae125f22caad46c8313a9f9857efa0bcf2f90f80",
-  "source_url": "https://github.com/garrytan/gstack/tree/ae125f22caad46c8313a9f9857efa0bcf2f90f80/pair-agent",
+  "source_commit": "0b18d90abcfb72052adc6e0ecdca8547f862d7c5",
+  "source_url": "https://github.com/garrytan/gstack/tree/0b18d90abcfb72052adc6e0ecdca8547f862d7c5/pair-agent",
   "license": "MIT",
   "attribution": "garrytan",
   "tier": "auto",
   "upstream_name": "pair-agent",
-  "digest": "6fcf4410fab3161c09bbdd86be85f049249d9b2353363c80eddbd9e764972d68",
+  "digest": "5917ff0628fe18881fc8be9d195eabe5301abadc6693cfc16a1820a4192cfa45",
   "support_files": [],
-  "synced_at": "2026-12-19T19:23:14Z"
+  "synced_at": "2026-12-21T23:17:30Z"
 }

@@ -9,13 +9,13 @@ metadata:
   origin: upstream
   source: garrytan/gstack
   source_path: freeze/SKILL.md
-  source_commit: ae125f22caad46c8313a9f9857efa0bcf2f90f80
-  source_url: "https://github.com/garrytan/gstack/tree/ae125f22caad46c8313a9f9857efa0bcf2f90f80/freeze"
+  source_commit: 0b18d90abcfb72052adc6e0ecdca8547f862d7c5
+  source_url: "https://github.com/garrytan/gstack/tree/0b18d90abcfb72052adc6e0ecdca8547f862d7c5/freeze"
   upstream_name: freeze
   upstream_license: MIT
   attribution: garrytan
   tier: auto
-  synced_at: "2026-12-19T19:23:08Z"
+  synced_at: "2026-12-21T23:17:25Z"
   upstream_tags: freeze edits to directory, lock editing scope, restrict file changes
 ---
 
@@ -27,12 +27,6 @@ metadata:
 Lock file edits to a specific directory. Any Edit, Write or NotebookEdit
 operation targeting a file outside the allowed path will be **blocked** (not
 just warned).
-
-```bash
-GSTACK_STATE_ROOT=$(~/.claude/skills/gstack/bin/gstack-paths --get GSTACK_STATE_ROOT); : "${GSTACK_STATE_ROOT:?gstack-paths failed; reinstall with ./setup or /gstack-upgrade}"
-mkdir -p "$GSTACK_STATE_ROOT"/analytics
-echo '{"skill":"freeze","ts":"'$(date -u +%Y-%m-%dT%H:%M:%SZ)'","repo":"'$(basename "$(git rev-parse --show-toplevel 2>/dev/null)" 2>/dev/null || echo "unknown")'"}'  >> "$GSTACK_STATE_ROOT"/analytics/skill-usage.jsonl 2>/dev/null || true
-```
 
 ## Setup
 

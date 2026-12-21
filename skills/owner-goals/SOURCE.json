@@ -4,13 +4,13 @@
   "source_id": "thedotmack-claude-mem",
   "source": "thedotmack/claude-mem",
   "source_path": "plugin/skills/owner-goals/SKILL.md",
-  "source_commit": "f887eaa68c19f856c231693b2d1fafc451e92524",
-  "source_url": "https://github.com/thedotmack/claude-mem/tree/f887eaa68c19f856c231693b2d1fafc451e92524/plugin/skills/owner-goals",
+  "source_commit": "843ccb2054b96759a53e4a717bb762768a14b575",
+  "source_url": "https://github.com/thedotmack/claude-mem/tree/843ccb2054b96759a53e4a717bb762768a14b575/plugin/skills/owner-goals",
   "license": "Apache-2.0",
   "attribution": "thedotmack",
   "tier": "auto",
   "upstream_name": "owner-goals",
-  "digest": "3bd203ab7a49fd17cf8516cb155c3d875282a3c261c1c4430f71b3ae1e5de1d9",
+  "digest": "1de3074f64858df825b7004614537b7f27d778437562591029a33a4783d28837",
   "support_files": [],
-  "synced_at": "2026-12-21T22:17:37Z"
+  "synced_at": "2026-12-21T23:17:30Z"
 }

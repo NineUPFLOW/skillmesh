@@ -16,13 +16,13 @@ metadata:
   origin: upstream
   source: garrytan/gstack
   source_path: plan-ceo-review/SKILL.md
-  source_commit: ae125f22caad46c8313a9f9857efa0bcf2f90f80
-  source_url: "https://github.com/garrytan/gstack/tree/ae125f22caad46c8313a9f9857efa0bcf2f90f80/plan-ceo-review"
+  source_commit: 0b18d90abcfb72052adc6e0ecdca8547f862d7c5
+  source_url: "https://github.com/garrytan/gstack/tree/0b18d90abcfb72052adc6e0ecdca8547f862d7c5/plan-ceo-review"
   upstream_name: plan-ceo-review
   upstream_license: MIT
   attribution: garrytan
   tier: auto
-  synced_at: "2026-12-19T19:23:08Z"
+  synced_at: "2026-12-21T23:17:25Z"
   upstream_tags: think bigger, expand scope, strategy review, rethink this plan
 ---
 
@@ -99,7 +99,7 @@ Review only. Do not change code or implement.
 * Data models follow their queries, integrity rules and update boundaries, not file count: fields queried, constrained or updated on their own get explicit columns or tables; JSON suits a document read and written whole.
 * New codepaths need logs, metrics or traces and threat modeling.
 * Concrete harm only: never invent restrictions without concrete named harm (e.g. public exposure, unauthorized external send, secret leak, authz/injection/DoS, data loss/destructive action, spend, or account risk; vague caution/unconfirmed policy is not harm). Authorized analysis sending the user's own/internal records to configured AI model endpoints is not public exposure (still flag explicit opt-outs, public commits/posts, secret leaks, destructive actions, or product code routing end-user data to unauthorized third parties). Narrowing options state coverage cost and never default `(recommended)` without named harm.
-* Plan partial deploys, rollbacks, feature flags, and ASCII comments for complex state/pipelines.
+* Plan partial deploys, rollbacks, and ASCII comments for complex state/pipelines.
 
 ## Priority hierarchy
 Complete every required stage, decision gate and output. Shorten only optional

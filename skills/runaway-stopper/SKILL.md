@@ -13,13 +13,13 @@ metadata:
   origin: upstream
   source: garrytan/gstack
   source_path: runaway-stopper/SKILL.md
-  source_commit: ae125f22caad46c8313a9f9857efa0bcf2f90f80
-  source_url: "https://github.com/garrytan/gstack/tree/ae125f22caad46c8313a9f9857efa0bcf2f90f80/runaway-stopper"
+  source_commit: 0b18d90abcfb72052adc6e0ecdca8547f862d7c5
+  source_url: "https://github.com/garrytan/gstack/tree/0b18d90abcfb72052adc6e0ecdca8547f862d7c5/runaway-stopper"
   upstream_name: runaway-stopper
   upstream_license: MIT
   attribution: garrytan
   tier: auto
-  synced_at: "2026-12-19T19:23:08Z"
+  synced_at: "2026-12-21T23:17:25Z"
   upstream_tags: find runaway threads, stop runaway jobs, rotate this thread, token sweep
 ---
 
