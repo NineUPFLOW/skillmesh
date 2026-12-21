@@ -4,13 +4,13 @@
   "source_id": "thedotmack-claude-mem",
   "source": "thedotmack/claude-mem",
   "source_path": "claude-mem-cursor/skills/agent-cost-report/SKILL.md",
-  "source_commit": "ce4fb23abd492ba9a8ac90b0ca38d74891d7a811",
-  "source_url": "https://github.com/thedotmack/claude-mem/tree/ce4fb23abd492ba9a8ac90b0ca38d74891d7a811/claude-mem-cursor/skills/agent-cost-report",
+  "source_commit": "f887eaa68c19f856c231693b2d1fafc451e92524",
+  "source_url": "https://github.com/thedotmack/claude-mem/tree/f887eaa68c19f856c231693b2d1fafc451e92524/claude-mem-cursor/skills/agent-cost-report",
   "license": "Apache-2.0",
   "attribution": "thedotmack",
   "tier": "auto",
   "upstream_name": "agent-cost-report",
-  "digest": "155e998a26036b9096358b1662b969d05f0fdd31691497c384cb1cf26e368689",
+  "digest": "72763e87edf5f253d18211c0e7e9ffe91d765a9ddcbae5becfef8720fcc4dd9a",
   "support_files": [],
-  "synced_at": "2026-12-21T11:22:35Z"
+  "synced_at": "2026-12-21T22:17:27Z"
 }

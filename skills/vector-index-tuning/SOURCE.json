@@ -4,15 +4,15 @@
   "source_id": "wshobson",
   "source": "wshobson/agents",
   "source_path": "plugins/llm-application-dev/skills/vector-index-tuning/SKILL.md",
-  "source_commit": "ec7a90c03fcb6a453bf79e14de611b23d04c1c53",
-  "source_url": "https://github.com/wshobson/agents/tree/ec7a90c03fcb6a453bf79e14de611b23d04c1c53/plugins/llm-application-dev/skills/vector-index-tuning",
+  "source_commit": "9b7e23a38c2224c4e5d04bcda73b690a529f9e97",
+  "source_url": "https://github.com/wshobson/agents/tree/9b7e23a38c2224c4e5d04bcda73b690a529f9e97/plugins/llm-application-dev/skills/vector-index-tuning",
   "license": "MIT",
   "attribution": "wshobson",
   "tier": "core",
   "upstream_name": "vector-index-tuning",
-  "digest": "7f654b1850efbdb1e443a5098c50d66f242e7ffdebdbe1cc72cae6e4db46dbb3",
+  "digest": "db3720159bc2249ef113f78351c5350a44a40230ec4c81c91d2de9d99eb56d57",
   "support_files": [
     "references/details.md"
   ],
-  "synced_at": "2026-12-14T19:58:01Z"
+  "synced_at": "2026-12-21T22:17:46Z"
 }

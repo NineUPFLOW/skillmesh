@@ -4,18 +4,18 @@
   "source_id": "wshobson",
   "source": "wshobson/agents",
   "source_path": "plugins/accessibility-compliance/skills/screen-reader-testing/SKILL.md",
-  "source_commit": "ec7a90c03fcb6a453bf79e14de611b23d04c1c53",
-  "source_url": "https://github.com/wshobson/agents/tree/ec7a90c03fcb6a453bf79e14de611b23d04c1c53/plugins/accessibility-compliance/skills/screen-reader-testing",
+  "source_commit": "9b7e23a38c2224c4e5d04bcda73b690a529f9e97",
+  "source_url": "https://github.com/wshobson/agents/tree/9b7e23a38c2224c4e5d04bcda73b690a529f9e97/plugins/accessibility-compliance/skills/screen-reader-testing",
   "license": "MIT",
   "attribution": "wshobson",
   "tier": "core",
   "upstream_name": "screen-reader-testing",
-  "digest": "31e1454e7f1512b74d8410bf7d21c2d577739e7c46bc4a78e7477b2c19377f00",
+  "digest": "1c43902bd8766691ceeb9099decedf4f1c9d8ba41d64208d586ca36a4410fa51",
   "support_files": [
     "references/jaws-talkback.md",
     "references/nvda.md",
     "references/voiceover-ios.md",
     "references/voiceover.md"
   ],
-  "synced_at": "2026-12-14T19:57:58Z"
+  "synced_at": "2026-12-21T22:17:42Z"
 }

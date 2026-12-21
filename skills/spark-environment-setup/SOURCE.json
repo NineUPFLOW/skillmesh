@@ -4,16 +4,16 @@
   "source_id": "wshobson",
   "source": "wshobson/agents",
   "source_path": "plugins/dgx-spark-ops/skills/spark-environment-setup/SKILL.md",
-  "source_commit": "ec7a90c03fcb6a453bf79e14de611b23d04c1c53",
-  "source_url": "https://github.com/wshobson/agents/tree/ec7a90c03fcb6a453bf79e14de611b23d04c1c53/plugins/dgx-spark-ops/skills/spark-environment-setup",
+  "source_commit": "9b7e23a38c2224c4e5d04bcda73b690a529f9e97",
+  "source_url": "https://github.com/wshobson/agents/tree/9b7e23a38c2224c4e5d04bcda73b690a529f9e97/plugins/dgx-spark-ops/skills/spark-environment-setup",
   "license": "MIT",
   "attribution": "wshobson",
   "tier": "core",
   "upstream_name": "spark-environment-setup",
-  "digest": "686f165d7e8b7bf6e9ccd67b6d9314c28c60a8d393e8761c86639c6bb4b7720c",
+  "digest": "d4a603269c862caf82a2e71d94e97cce62bf52038bfd7beb6c22e38d24294566",
   "support_files": [
     "references/container-workflow.md",
     "references/stack-matrix.md"
   ],
-  "synced_at": "2026-12-14T19:57:59Z"
+  "synced_at": "2026-12-21T22:17:43Z"
 }

@@ -4,13 +4,13 @@
   "source_id": "thedotmack-claude-mem",
   "source": "thedotmack/claude-mem",
   "source_path": "plugin/skills/cloud-sync/SKILL.md",
-  "source_commit": "ce4fb23abd492ba9a8ac90b0ca38d74891d7a811",
-  "source_url": "https://github.com/thedotmack/claude-mem/tree/ce4fb23abd492ba9a8ac90b0ca38d74891d7a811/plugin/skills/cloud-sync",
+  "source_commit": "f887eaa68c19f856c231693b2d1fafc451e92524",
+  "source_url": "https://github.com/thedotmack/claude-mem/tree/f887eaa68c19f856c231693b2d1fafc451e92524/plugin/skills/cloud-sync",
   "license": "Apache-2.0",
   "attribution": "thedotmack",
   "tier": "auto",
   "upstream_name": "cloud-sync",
-  "digest": "f8ea34ebc36150b9eeeaffe2b3e560ba67b94aae8b9bdd467eeda5643a31721c",
+  "digest": "4cf7b8d2d9e2fb4f93b47b3c411de38a486eb6e749f69c5c9e1ae5a0263ce595",
   "support_files": [],
-  "synced_at": "2026-12-21T11:22:36Z"
+  "synced_at": "2026-12-21T22:17:29Z"
 }

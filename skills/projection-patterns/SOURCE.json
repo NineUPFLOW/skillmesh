@@ -4,15 +4,15 @@
   "source_id": "wshobson",
   "source": "wshobson/agents",
   "source_path": "plugins/backend-development/skills/projection-patterns/SKILL.md",
-  "source_commit": "ec7a90c03fcb6a453bf79e14de611b23d04c1c53",
-  "source_url": "https://github.com/wshobson/agents/tree/ec7a90c03fcb6a453bf79e14de611b23d04c1c53/plugins/backend-development/skills/projection-patterns",
+  "source_commit": "9b7e23a38c2224c4e5d04bcda73b690a529f9e97",
+  "source_url": "https://github.com/wshobson/agents/tree/9b7e23a38c2224c4e5d04bcda73b690a529f9e97/plugins/backend-development/skills/projection-patterns",
   "license": "MIT",
   "attribution": "wshobson",
   "tier": "core",
   "upstream_name": "projection-patterns",
-  "digest": "7252349f7e6f5e48e2b04c94b1dc80a6203ce674d9ecf384fbddfba9e0e4e50e",
+  "digest": "5d95c36c3f61d949f9b488145e6077a38eeb501d6afbbe883e348c2df638f4f5",
   "support_files": [
     "references/details.md"
   ],
-  "synced_at": "2026-12-14T19:57:56Z"
+  "synced_at": "2026-12-21T22:17:39Z"
 }

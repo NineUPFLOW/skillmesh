@@ -4,13 +4,13 @@
   "source_id": "paperclipai-paperclip",
   "source": "paperclipai/paperclip",
   "source_path": "packages/plugins/plugin-llm-wiki/skills/wiki-maintainer/SKILL.md",
-  "source_commit": "06a20e504d8f1e8440e96482c97fa1cfa48c7ed5",
-  "source_url": "https://github.com/paperclipai/paperclip/tree/06a20e504d8f1e8440e96482c97fa1cfa48c7ed5/packages/plugins/plugin-llm-wiki/skills/wiki-maintainer",
+  "source_commit": "bf3f7a9df9af51bde07a37df5b5f0a47cc0bde29",
+  "source_url": "https://github.com/paperclipai/paperclip/tree/bf3f7a9df9af51bde07a37df5b5f0a47cc0bde29/packages/plugins/plugin-llm-wiki/skills/wiki-maintainer",
   "license": "MIT",
   "attribution": "paperclipai",
   "tier": "auto",
   "upstream_name": "LLM Wiki Maintainer",
-  "digest": "a1d6539cdd9bf8430c00964fbb313b163a567400f9745a4a1e934c5c34053307",
+  "digest": "78d7f9c157ab4449c54dd9d12a75b28f883cafcdb089d347eae9da1789c4fce1",
   "support_files": [],
-  "synced_at": "2026-12-21T11:22:36Z"
+  "synced_at": "2026-12-21T22:17:35Z"
 }

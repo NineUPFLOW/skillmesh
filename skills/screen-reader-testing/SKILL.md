@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: wshobson/agents
   source_path: plugins/accessibility-compliance/skills/screen-reader-testing/SKILL.md
-  source_commit: ec7a90c03fcb6a453bf79e14de611b23d04c1c53
-  source_url: "https://github.com/wshobson/agents/tree/ec7a90c03fcb6a453bf79e14de611b23d04c1c53/plugins/accessibility-compliance/skills/screen-reader-testing"
+  source_commit: 9b7e23a38c2224c4e5d04bcda73b690a529f9e97
+  source_url: "https://github.com/wshobson/agents/tree/9b7e23a38c2224c4e5d04bcda73b690a529f9e97/plugins/accessibility-compliance/skills/screen-reader-testing"
   upstream_name: screen-reader-testing
   upstream_license: MIT
   attribution: wshobson
   tier: core
-  synced_at: "2026-12-14T18:58:05Z"
+  synced_at: "2026-12-21T21:17:42Z"
 ---
 
 # Screen Reader Testing
@@ -62,73 +62,48 @@ Comprehensive Coverage:
 | **Focus/Forms**    | Interact with controls | Filling forms     |
 | **Application**    | Custom widgets         | ARIA applications |
 
-Before testing on macOS, read [VoiceOver setup, commands, and checklists](https://github.com/wshobson/agents/blob/ec7a90c03fcb6a453bf79e14de611b23d04c1c53/plugins/accessibility-compliance/skills/screen-reader-testing/references/voiceover.md).
+Before testing on macOS, read [VoiceOver setup, commands, and checklists](https://github.com/wshobson/agents/blob/9b7e23a38c2224c4e5d04bcda73b690a529f9e97/plugins/accessibility-compliance/skills/screen-reader-testing/references/voiceover.md).
 
-For the required iOS Safari coverage, read [VoiceOver touch setup and gestures](https://github.com/wshobson/agents/blob/ec7a90c03fcb6a453bf79e14de611b23d04c1c53/plugins/accessibility-compliance/skills/screen-reader-testing/references/voiceover-ios.md).
+For the required iOS Safari coverage, read [VoiceOver touch setup and gestures](https://github.com/wshobson/agents/blob/9b7e23a38c2224c4e5d04bcda73b690a529f9e97/plugins/accessibility-compliance/skills/screen-reader-testing/references/voiceover-ios.md).
 
-Before testing with NVDA, read [NVDA setup, modes, commands, and test scripts](https://github.com/wshobson/agents/blob/ec7a90c03fcb6a453bf79e14de611b23d04c1c53/plugins/accessibility-compliance/skills/screen-reader-testing/references/nvda.md).
+Before testing with NVDA, read [NVDA setup, modes, commands, and test scripts](https://github.com/wshobson/agents/blob/9b7e23a38c2224c4e5d04bcda73b690a529f9e97/plugins/accessibility-compliance/skills/screen-reader-testing/references/nvda.md).
 
-Before testing with JAWS or TalkBack, read [platform setup and commands](https://github.com/wshobson/agents/blob/ec7a90c03fcb6a453bf79e14de611b23d04c1c53/plugins/accessibility-compliance/skills/screen-reader-testing/references/jaws-talkback.md).
+Before testing with JAWS or TalkBack, read [platform setup and commands](https://github.com/wshobson/agents/blob/9b7e23a38c2224c4e5d04bcda73b690a529f9e97/plugins/accessibility-compliance/skills/screen-reader-testing/references/jaws-talkback.md).
 
 ## Common Test Scenarios
 
 ### 1. Modal Dialog
 
+Use the keyboard to open the dialog. Check that focus lands on the heading
+and the screen reader announces the dialog name. The heading accepts focus
+on open but stays out of the Tab order.
+
 ```html
-<!-- Accessible modal structure -->
-<div
-  role="dialog"
-  aria-modal="true"
+<button id="open-dialog" type="button">Delete item</button>
+<dialog
+  id="confirm-delete"
   aria-labelledby="dialog-title"
   aria-describedby="dialog-desc"
 >
-  <h2 id="dialog-title">Confirm Delete</h2>
+  <h2 id="dialog-title" tabindex="-1" autofocus>Confirm Delete</h2>
   <p id="dialog-desc">This action cannot be undone.</p>
-  <button>Cancel</button>
-  <button>Delete</button>
-</div>
+  <form method="dialog">
+    <button value="cancel">Cancel</button>
+    <button value="delete">Delete</button>
+  </form>
+</dialog>
+
+<script>
+  const modal = document.getElementById("confirm-delete");
+  document.getElementById("open-dialog").addEventListener("click", () => {
+    modal.showModal();
+  });
+</script>
 ```
 
-```javascript
-// Focus management
-function openModal(modal) {
-  // Store last focused element
-  lastFocus = document.activeElement;
-
-  // Move focus to modal
-  modal.querySelector("h2").focus();
-
-  // Trap focus
-  modal.addEventListener("keydown", trapFocus);
-}
-
-function closeModal(modal) {
-  // Return focus
-  lastFocus.focus();
-}
-
-function trapFocus(e) {
-  if (e.key === "Tab") {
-    const focusable = modal.querySelectorAll(
-      'button, [href], input, select, textarea, [tabindex]:not([tabindex="-1"])',
-    );
-    const first = focusable[0];
-    const last = focusable[focusable.length - 1];
-
-    if (e.shiftKey && document.activeElement === first) {
-      last.focus();
-      e.preventDefault();
-    } else if (!e.shiftKey && document.activeElement === last) {
-      first.focus();
-      e.preventDefault();
-    }
-  }
-
-  if (e.key === "Escape") {
-    closeModal(modal);
-  }
-}
-```
+Press Tab to reach Cancel, then Delete. Check that Tab and Shift+Tab cannot
+reach the page behind the dialog. Press Escape to dismiss it and verify
+that focus returns to the button that opened it.
 
 ### 2. Live Regions
 

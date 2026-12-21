@@ -4,15 +4,15 @@
   "source_id": "wshobson",
   "source": "wshobson/agents",
   "source_path": "plugins/data-engineering/skills/dbt-transformation-patterns/SKILL.md",
-  "source_commit": "ec7a90c03fcb6a453bf79e14de611b23d04c1c53",
-  "source_url": "https://github.com/wshobson/agents/tree/ec7a90c03fcb6a453bf79e14de611b23d04c1c53/plugins/data-engineering/skills/dbt-transformation-patterns",
+  "source_commit": "9b7e23a38c2224c4e5d04bcda73b690a529f9e97",
+  "source_url": "https://github.com/wshobson/agents/tree/9b7e23a38c2224c4e5d04bcda73b690a529f9e97/plugins/data-engineering/skills/dbt-transformation-patterns",
   "license": "MIT",
   "attribution": "wshobson",
   "tier": "core",
   "upstream_name": "dbt-transformation-patterns",
-  "digest": "89678a50700e29bfd808de2c6bccfe2586ee8e4dc07c5d489ea1f6b94b3c196b",
+  "digest": "868ad5de23251750af3f4b7915b79cb8141291c0a411eaa93aeca5b3fe679d07",
   "support_files": [
     "references/details.md"
   ],
-  "synced_at": "2026-12-14T19:57:50Z"
+  "synced_at": "2026-12-21T22:17:30Z"
 }

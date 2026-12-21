@@ -4,15 +4,15 @@
   "source_id": "wshobson",
   "source": "wshobson/agents",
   "source_path": "plugins/blockchain-web3/skills/web3-testing/SKILL.md",
-  "source_commit": "ec7a90c03fcb6a453bf79e14de611b23d04c1c53",
-  "source_url": "https://github.com/wshobson/agents/tree/ec7a90c03fcb6a453bf79e14de611b23d04c1c53/plugins/blockchain-web3/skills/web3-testing",
+  "source_commit": "9b7e23a38c2224c4e5d04bcda73b690a529f9e97",
+  "source_url": "https://github.com/wshobson/agents/tree/9b7e23a38c2224c4e5d04bcda73b690a529f9e97/plugins/blockchain-web3/skills/web3-testing",
   "license": "MIT",
   "attribution": "wshobson",
   "tier": "core",
   "upstream_name": "web3-testing",
-  "digest": "d948b46cf4718084532bc2536577136009800699a668ce8189a9fdf59a392889",
+  "digest": "85be3c286d17b48677ef941fd52643d04392c9ec9657a05ed03925b3dc945ed9",
   "support_files": [
     "references/details.md"
   ],
-  "synced_at": "2026-12-14T19:58:02Z"
+  "synced_at": "2026-12-21T22:17:47Z"
 }

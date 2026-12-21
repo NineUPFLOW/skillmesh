@@ -4,15 +4,15 @@
   "source_id": "wshobson",
   "source": "wshobson/agents",
   "source_path": "plugins/python-development/skills/python-background-jobs/SKILL.md",
-  "source_commit": "ec7a90c03fcb6a453bf79e14de611b23d04c1c53",
-  "source_url": "https://github.com/wshobson/agents/tree/ec7a90c03fcb6a453bf79e14de611b23d04c1c53/plugins/python-development/skills/python-background-jobs",
+  "source_commit": "9b7e23a38c2224c4e5d04bcda73b690a529f9e97",
+  "source_url": "https://github.com/wshobson/agents/tree/9b7e23a38c2224c4e5d04bcda73b690a529f9e97/plugins/python-development/skills/python-background-jobs",
   "license": "MIT",
   "attribution": "wshobson",
   "tier": "core",
   "upstream_name": "python-background-jobs",
-  "digest": "28bac6e2fc5c9c5bb45cf8ba5cefcf3693551274d6b00cc5155e7fd94be2c620",
+  "digest": "5a65b78db02249a89daada26a388d286ee636bec07c70a69697601a5fa295ea3",
   "support_files": [
     "references/details.md"
   ],
-  "synced_at": "2026-12-14T19:57:56Z"
+  "synced_at": "2026-12-21T22:17:39Z"
 }

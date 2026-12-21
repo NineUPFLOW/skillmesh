@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: paperclipai/paperclip
   source_path: skills/slack/SKILL.md
-  source_commit: 06a20e504d8f1e8440e96482c97fa1cfa48c7ed5
-  source_url: "https://github.com/paperclipai/paperclip/tree/06a20e504d8f1e8440e96482c97fa1cfa48c7ed5/skills/slack"
+  source_commit: bf3f7a9df9af51bde07a37df5b5f0a47cc0bde29
+  source_url: "https://github.com/paperclipai/paperclip/tree/bf3f7a9df9af51bde07a37df5b5f0a47cc0bde29/skills/slack"
   upstream_name: slack
   upstream_license: MIT
   attribution: paperclipai
   tier: auto
-  synced_at: "2026-12-21T11:22:35Z"
+  synced_at: "2026-12-21T22:17:26Z"
 ---
 
 # Slack task tools

@@ -4,15 +4,15 @@
   "source_id": "wshobson",
   "source": "wshobson/agents",
   "source_path": "plugins/hr-legal-compliance/skills/gdpr-data-handling/SKILL.md",
-  "source_commit": "ec7a90c03fcb6a453bf79e14de611b23d04c1c53",
-  "source_url": "https://github.com/wshobson/agents/tree/ec7a90c03fcb6a453bf79e14de611b23d04c1c53/plugins/hr-legal-compliance/skills/gdpr-data-handling",
+  "source_commit": "9b7e23a38c2224c4e5d04bcda73b690a529f9e97",
+  "source_url": "https://github.com/wshobson/agents/tree/9b7e23a38c2224c4e5d04bcda73b690a529f9e97/plugins/hr-legal-compliance/skills/gdpr-data-handling",
   "license": "MIT",
   "attribution": "wshobson",
   "tier": "core",
   "upstream_name": "gdpr-data-handling",
-  "digest": "785414d14638bf83912188beb2370fbf9f3bf3e63e41210e0bcaf9431c66126d",
+  "digest": "1e9fd645556aecb0b8775ec22298e54a26806f7dd1eba8cba3557d63b45044ad",
   "support_files": [
     "references/details.md"
   ],
-  "synced_at": "2026-12-14T19:57:51Z"
+  "synced_at": "2026-12-21T22:17:32Z"
 }

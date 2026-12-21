@@ -6,26 +6,26 @@ metadata:
   origin: upstream
   source: paperclipai/paperclip
   source_path: ".agents/skills/verify-paperclip/SKILL.md"
-  source_commit: 06a20e504d8f1e8440e96482c97fa1cfa48c7ed5
-  source_url: "https://github.com/paperclipai/paperclip/tree/06a20e504d8f1e8440e96482c97fa1cfa48c7ed5/.agents/skills/verify-paperclip"
+  source_commit: bf3f7a9df9af51bde07a37df5b5f0a47cc0bde29
+  source_url: "https://github.com/paperclipai/paperclip/tree/bf3f7a9df9af51bde07a37df5b5f0a47cc0bde29/.agents/skills/verify-paperclip"
   upstream_name: verify-paperclip
   upstream_license: MIT
   attribution: paperclipai
   tier: auto
-  synced_at: "2026-12-21T11:22:35Z"
+  synced_at: "2026-12-21T22:17:26Z"
 ---
 
 # Verify Paperclip
 
-Read the [map contract](https://github.com/paperclipai/paperclip/blob/06a20e504d8f1e8440e96482c97fa1cfa48c7ed5/maps/README.md), then use the
-[feature map](https://github.com/paperclipai/paperclip/blob/06a20e504d8f1e8440e96482c97fa1cfa48c7ed5/maps/feature-map/README.md) to select user verification
+Read the [map contract](https://github.com/paperclipai/paperclip/blob/bf3f7a9df9af51bde07a37df5b5f0a47cc0bde29/maps/README.md), then use the
+[feature map](https://github.com/paperclipai/paperclip/blob/bf3f7a9df9af51bde07a37df5b5f0a47cc0bde29/maps/feature-map/README.md) to select user verification
 recipes. For API/agent access, read the same-named
-[agent access companion](https://github.com/paperclipai/paperclip/blob/06a20e504d8f1e8440e96482c97fa1cfa48c7ed5/maps/agent-access-map/README.md) and use the
+[agent access companion](https://github.com/paperclipai/paperclip/blob/bf3f7a9df9af51bde07a37df5b5f0a47cc0bde29/maps/agent-access-map/README.md) and use the
 actual permitted agent identity, target and work mode. Follow existing API/runner/MCP
 fixtures for access proof; a board request does not prove agent access. Report
 recipe or access drift with evidence; map updates belong to
-[maintain-verification-skill](https://github.com/paperclipai/paperclip/blob/06a20e504d8f1e8440e96482c97fa1cfa48c7ed5/.agents/skills/maintain-verification-skill/SKILL.md).
-Read [development instructions](https://github.com/paperclipai/paperclip/blob/06a20e504d8f1e8440e96482c97fa1cfa48c7ed5/doc/DEVELOPING.md) for current commands.
+[maintain-verification-skill](https://github.com/paperclipai/paperclip/blob/bf3f7a9df9af51bde07a37df5b5f0a47cc0bde29/.agents/skills/maintain-verification-skill/SKILL.md).
+Read [development instructions](https://github.com/paperclipai/paperclip/blob/bf3f7a9df9af51bde07a37df5b5f0a47cc0bde29/doc/DEVELOPING.md) for current commands.
 
 ## Select the verification target
 
@@ -51,13 +51,13 @@ Record these independent dimensions together:
 
 | Target | Use it to prove | Procedure |
 | --- | --- | --- |
-| Checkout dev server, existing or cloned data | Source behavior against existing state | [Checkout modes](https://github.com/paperclipai/paperclip/blob/06a20e504d8f1e8440e96482c97fa1cfa48c7ed5/.agents/skills/verify-paperclip/references/verification-targets.md#checkout-and-data-modes) |
+| Checkout dev server, existing or cloned data | Source behavior against existing state | [Checkout modes](https://github.com/paperclipai/paperclip/blob/bf3f7a9df9af51bde07a37df5b5f0a47cc0bde29/.agents/skills/verify-paperclip/references/verification-targets.md#checkout-and-data-modes) |
 | Checkout with fresh empty data | First-run onboarding and subsequent features | [Launch](#launch-an-empty-checkout-instance) below |
-| Checkout test drive, fresh seed or reused data | Features with a configured company/CEO | [Checkout modes](https://github.com/paperclipai/paperclip/blob/06a20e504d8f1e8440e96482c97fa1cfa48c7ed5/.agents/skills/verify-paperclip/references/verification-targets.md#checkout-and-data-modes) |
-| Published npm canary | End-user installation of a specific prerelease | [npm verification](https://github.com/paperclipai/paperclip/blob/06a20e504d8f1e8440e96482c97fa1cfa48c7ed5/.agents/skills/verify-paperclip/references/npm-install.md) |
-| Published npm stable (`latest`) | End-user installation of the released package | [npm verification](https://github.com/paperclipai/paperclip/blob/06a20e504d8f1e8440e96482c97fa1cfa48c7ed5/.agents/skills/verify-paperclip/references/npm-install.md) |
-| Existing staging stack | Deployed build, hosted auth, flags, integrations | [Hosted verification](https://github.com/paperclipai/paperclip/blob/06a20e504d8f1e8440e96482c97fa1cfa48c7ed5/.agents/skills/verify-paperclip/references/verification-targets.md#staging-and-production) |
-| Existing production stack | Current production journey within the authorized scope | [Hosted verification](https://github.com/paperclipai/paperclip/blob/06a20e504d8f1e8440e96482c97fa1cfa48c7ed5/.agents/skills/verify-paperclip/references/verification-targets.md#staging-and-production) |
+| Checkout test drive, fresh seed or reused data | Features with a configured company/CEO | [Checkout modes](https://github.com/paperclipai/paperclip/blob/bf3f7a9df9af51bde07a37df5b5f0a47cc0bde29/.agents/skills/verify-paperclip/references/verification-targets.md#checkout-and-data-modes) |
+| Published npm canary | End-user installation of a specific prerelease | [npm verification](https://github.com/paperclipai/paperclip/blob/bf3f7a9df9af51bde07a37df5b5f0a47cc0bde29/.agents/skills/verify-paperclip/references/npm-install.md) |
+| Published npm stable (`latest`) | End-user installation of the released package | [npm verification](https://github.com/paperclipai/paperclip/blob/bf3f7a9df9af51bde07a37df5b5f0a47cc0bde29/.agents/skills/verify-paperclip/references/npm-install.md) |
+| Existing staging stack | Deployed build, hosted auth, flags, integrations | [Hosted verification](https://github.com/paperclipai/paperclip/blob/bf3f7a9df9af51bde07a37df5b5f0a47cc0bde29/.agents/skills/verify-paperclip/references/verification-targets.md#staging-and-production) |
+| Existing production stack | Current production journey within the authorized scope | [Hosted verification](https://github.com/paperclipai/paperclip/blob/bf3f7a9df9af51bde07a37df5b5f0a47cc0bde29/.agents/skills/verify-paperclip/references/verification-targets.md#staging-and-production) |
 
 Fresh data does not imply a fresh install. A seeded test drive does not prove
 onboarding. A source build does not prove npm packaging. A passing staging check
@@ -66,7 +66,7 @@ npm install. Report only the combinations actually exercised.
 
 ## Deployment handoff
 
-For hosted testing accounts, read [QA accounts and credentials](https://github.com/paperclipai/paperclip/blob/06a20e504d8f1e8440e96482c97fa1cfa48c7ed5/.agents/skills/verify-paperclip/references/hosted-qa-accounts.md).
+For hosted testing accounts, read [QA accounts and credentials](https://github.com/paperclipai/paperclip/blob/bf3f7a9df9af51bde07a37df5b5f0a47cc0bde29/.agents/skills/verify-paperclip/references/hosted-qa-accounts.md).
 The testing environment has an AgentMail inbox on the allowed `paperclipbots.com`
 domain and a persistent QA workspace at `https://qa.test.paperclip.app`. Use the
 dedicated QA identity and normal email-code login. The expected 1Password service
@@ -92,7 +92,7 @@ checks possible on the supplied target without inventing deploy commands.
 A verification request alone does not authorize deployment, npm publication,
 fleet-default changes, or a production rollout. Preserve explicit deployment
 instructions already given. Publishing npm packages belongs to the existing
-[release skill](https://github.com/paperclipai/paperclip/blob/06a20e504d8f1e8440e96482c97fa1cfa48c7ed5/.agents/skills/release/SKILL.md); installing one does not require publishing it.
+[release skill](https://github.com/paperclipai/paperclip/blob/bf3f7a9df9af51bde07a37df5b5f0a47cc0bde29/.agents/skills/release/SKILL.md); installing one does not require publishing it.
 
 ## Launch an empty checkout instance
 
@@ -122,13 +122,13 @@ the empty database; readiness can take longer on the first run.
 This path starts an empty instance without model credentials. Create company and
 agent state through the journey being checked. A UI check that stops before model
 execution does not prove an agent run. For a preconfigured company/CEO and live
-model work, use the documented [test-drive](https://github.com/paperclipai/paperclip/blob/06a20e504d8f1e8440e96482c97fa1cfa48c7ed5/doc/DEVELOPING.md#one-command-isolated-manual-test-drive)
+model work, use the documented [test-drive](https://github.com/paperclipai/paperclip/blob/bf3f7a9df9af51bde07a37df5b5f0a47cc0bde29/doc/DEVELOPING.md#one-command-isolated-manual-test-drive)
 command with an authorized environment-backed credential and `--no-browser`.
 Record its printed data directory, URL, runtime PID and commit before driving;
 never use a fake credential to claim provider verification.
 
 For Paperclip-managed reusable services, follow
-[dev-workspace run/verify/fix](https://github.com/paperclipai/paperclip/blob/06a20e504d8f1e8440e96482c97fa1cfa48c7ed5/.agents/skills/paperclip-dev-workspace-run-verify-fix/SKILL.md)
+[dev-workspace run/verify/fix](https://github.com/paperclipai/paperclip/blob/bf3f7a9df9af51bde07a37df5b5f0a47cc0bde29/.agents/skills/paperclip-dev-workspace-run-verify-fix/SKILL.md)
 instead of launching a second server. Its cloned-data/login requirements differ
 from this empty local instance.
 
@@ -205,7 +205,7 @@ surfaces. A full maintenance pass must exercise every mapped feature or report
 incomplete coverage.
 
 For Paperclip-assigned work, attach important proof through
-[the artifact workflow](https://github.com/paperclipai/paperclip/blob/06a20e504d8f1e8440e96482c97fa1cfa48c7ed5/doc/AGENT-ARTIFACTS.md). Keep runtime results in
+[the artifact workflow](https://github.com/paperclipai/paperclip/blob/bf3f7a9df9af51bde07a37df5b5f0a47cc0bde29/doc/AGENT-ARTIFACTS.md). Keep runtime results in
 the evidence directory or issue, not in the map. The generated
 `maps/generated/coverage.json` lists page references, not live test health.
 

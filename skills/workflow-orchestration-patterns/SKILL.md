@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: wshobson/agents
   source_path: plugins/backend-development/skills/workflow-orchestration-patterns/SKILL.md
-  source_commit: ec7a90c03fcb6a453bf79e14de611b23d04c1c53
-  source_url: "https://github.com/wshobson/agents/tree/ec7a90c03fcb6a453bf79e14de611b23d04c1c53/plugins/backend-development/skills/workflow-orchestration-patterns"
+  source_commit: 9b7e23a38c2224c4e5d04bcda73b690a529f9e97
+  source_url: "https://github.com/wshobson/agents/tree/9b7e23a38c2224c4e5d04bcda73b690a529f9e97/plugins/backend-development/skills/workflow-orchestration-patterns"
   upstream_name: workflow-orchestration-patterns
   upstream_license: MIT
   attribution: wshobson
   tier: core
-  synced_at: "2026-12-14T18:58:05Z"
+  synced_at: "2026-12-21T21:17:42Z"
 ---
 
 # Workflow Orchestration Patterns
@@ -65,7 +65,7 @@ Detailed pattern documentation lives in `references/details.md`. Read that file 
 **Workflow Violations**:
 
 - Using `datetime.now()` instead of `workflow.now()`
-- Threading or async operations in workflow code
+- Threading or blocking calls in workflow code (workflows are `async def`)
 - Calling external APIs directly from workflow
 - Non-deterministic logic in workflows
 

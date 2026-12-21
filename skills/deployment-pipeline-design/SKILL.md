@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: wshobson/agents
   source_path: plugins/cicd-automation/skills/deployment-pipeline-design/SKILL.md
-  source_commit: ec7a90c03fcb6a453bf79e14de611b23d04c1c53
-  source_url: "https://github.com/wshobson/agents/tree/ec7a90c03fcb6a453bf79e14de611b23d04c1c53/plugins/cicd-automation/skills/deployment-pipeline-design"
+  source_commit: 9b7e23a38c2224c4e5d04bcda73b690a529f9e97
+  source_url: "https://github.com/wshobson/agents/tree/9b7e23a38c2224c4e5d04bcda73b690a529f9e97/plugins/cicd-automation/skills/deployment-pipeline-design"
   upstream_name: deployment-pipeline-design
   upstream_license: MIT
   attribution: wshobson
   tier: core
-  synced_at: "2026-12-14T18:58:05Z"
+  synced_at: "2026-12-21T21:17:42Z"
 ---
 
 # Deployment Pipeline Design
@@ -109,7 +109,7 @@ Never run destructive migrations (DROP COLUMN, ALTER NOT NULL) until the old cod
 
 For platform-specific pipeline configurations, multi-region promotion workflows, and advanced Argo Rollouts patterns, see:
 
-- [`references/advanced-strategies.md`](https://github.com/wshobson/agents/blob/ec7a90c03fcb6a453bf79e14de611b23d04c1c53/plugins/cicd-automation/skills/deployment-pipeline-design/references/advanced-strategies.md) — Extended YAML examples, platform-specific configs (GitHub Actions, GitLab CI, Azure Pipelines), multi-region canary patterns, and database migration rollback strategies
+- [`references/advanced-strategies.md`](https://github.com/wshobson/agents/blob/9b7e23a38c2224c4e5d04bcda73b690a529f9e97/plugins/cicd-automation/skills/deployment-pipeline-design/references/advanced-strategies.md) — Extended YAML examples, platform-specific configs (GitHub Actions, GitLab CI, Azure Pipelines), multi-region canary patterns, and database migration rollback strategies
 
 ## Related Skills
 

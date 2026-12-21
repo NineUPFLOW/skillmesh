@@ -4,15 +4,15 @@
   "source_id": "wshobson",
   "source": "wshobson/agents",
   "source_path": "plugins/python-development/skills/uv-package-manager/SKILL.md",
-  "source_commit": "ec7a90c03fcb6a453bf79e14de611b23d04c1c53",
-  "source_url": "https://github.com/wshobson/agents/tree/ec7a90c03fcb6a453bf79e14de611b23d04c1c53/plugins/python-development/skills/uv-package-manager",
+  "source_commit": "9b7e23a38c2224c4e5d04bcda73b690a529f9e97",
+  "source_url": "https://github.com/wshobson/agents/tree/9b7e23a38c2224c4e5d04bcda73b690a529f9e97/plugins/python-development/skills/uv-package-manager",
   "license": "MIT",
   "attribution": "wshobson",
   "tier": "core",
   "upstream_name": "uv-package-manager",
-  "digest": "2df5fc720d92588b36bcb0cf4a1b6c301ba694882cd1ea475cc736c6ccf994ff",
+  "digest": "62e512c1691ed07688729cc75d112bc2c230058690e1ff6ad9d34cff67889b62",
   "support_files": [
     "references/advanced-patterns.md"
   ],
-  "synced_at": "2026-12-14T19:58:01Z"
+  "synced_at": "2026-12-21T22:17:46Z"
 }

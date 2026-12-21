@@ -4,18 +4,18 @@
   "source_id": "wshobson",
   "source": "wshobson/agents",
   "source_path": "plugins/ui-design/skills/responsive-design/SKILL.md",
-  "source_commit": "ec7a90c03fcb6a453bf79e14de611b23d04c1c53",
-  "source_url": "https://github.com/wshobson/agents/tree/ec7a90c03fcb6a453bf79e14de611b23d04c1c53/plugins/ui-design/skills/responsive-design",
+  "source_commit": "9b7e23a38c2224c4e5d04bcda73b690a529f9e97",
+  "source_url": "https://github.com/wshobson/agents/tree/9b7e23a38c2224c4e5d04bcda73b690a529f9e97/plugins/ui-design/skills/responsive-design",
   "license": "MIT",
   "attribution": "wshobson",
   "tier": "core",
   "upstream_name": "responsive-design",
-  "digest": "87ae3b940bb51dfc73a4125e876c3d2501307cf2997f4c65ab02af97924a6074",
+  "digest": "02f5be76a5f40c32f0dca1a8b15dc12fe1d244c9725bdfe89a48a666810ec82e",
   "support_files": [
     "references/breakpoint-strategies.md",
     "references/container-queries.md",
     "references/details.md",
     "references/fluid-layouts.md"
   ],
-  "synced_at": "2026-12-14T19:57:58Z"
+  "synced_at": "2026-12-21T22:17:41Z"
 }

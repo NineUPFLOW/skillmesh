@@ -4,15 +4,15 @@
   "source_id": "wshobson",
   "source": "wshobson/agents",
   "source_path": "plugins/payment-processing/skills/paypal-integration/SKILL.md",
-  "source_commit": "ec7a90c03fcb6a453bf79e14de611b23d04c1c53",
-  "source_url": "https://github.com/wshobson/agents/tree/ec7a90c03fcb6a453bf79e14de611b23d04c1c53/plugins/payment-processing/skills/paypal-integration",
+  "source_commit": "9b7e23a38c2224c4e5d04bcda73b690a529f9e97",
+  "source_url": "https://github.com/wshobson/agents/tree/9b7e23a38c2224c4e5d04bcda73b690a529f9e97/plugins/payment-processing/skills/paypal-integration",
   "license": "MIT",
   "attribution": "wshobson",
   "tier": "core",
   "upstream_name": "paypal-integration",
-  "digest": "cf502457bea98e88739eb635c90396af814ee27a3e446850eb4c4d6eabd702da",
+  "digest": "c459191e192a9b8bdcd8f81b7dd98db1c6620a4ceff809fbfe84173be47fa774",
   "support_files": [
     "references/details.md"
   ],
-  "synced_at": "2026-12-14T19:57:55Z"
+  "synced_at": "2026-12-21T22:17:37Z"
 }

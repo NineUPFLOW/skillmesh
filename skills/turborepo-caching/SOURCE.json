@@ -4,13 +4,13 @@
   "source_id": "wshobson",
   "source": "wshobson/agents",
   "source_path": "plugins/developer-essentials/skills/turborepo-caching/SKILL.md",
-  "source_commit": "ec7a90c03fcb6a453bf79e14de611b23d04c1c53",
-  "source_url": "https://github.com/wshobson/agents/tree/ec7a90c03fcb6a453bf79e14de611b23d04c1c53/plugins/developer-essentials/skills/turborepo-caching",
+  "source_commit": "9b7e23a38c2224c4e5d04bcda73b690a529f9e97",
+  "source_url": "https://github.com/wshobson/agents/tree/9b7e23a38c2224c4e5d04bcda73b690a529f9e97/plugins/developer-essentials/skills/turborepo-caching",
   "license": "MIT",
   "attribution": "wshobson",
   "tier": "core",
   "upstream_name": "turborepo-caching",
-  "digest": "6a0db5553a9432451316af01c468394d87a0e9840e4ae18d059249aec18cb7ba",
+  "digest": "5287b5922c10e59792a67fb23c6e84d35b9c5f96bc2c3ef141bf1cfe74e27077",
   "support_files": [],
-  "synced_at": "2026-12-14T19:58:01Z"
+  "synced_at": "2026-12-21T22:17:46Z"
 }

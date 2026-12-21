@@ -4,15 +4,15 @@
   "source_id": "wshobson",
   "source": "wshobson/agents",
   "source_path": "plugins/frontend-mobile-development/skills/react-native-architecture/SKILL.md",
-  "source_commit": "ec7a90c03fcb6a453bf79e14de611b23d04c1c53",
-  "source_url": "https://github.com/wshobson/agents/tree/ec7a90c03fcb6a453bf79e14de611b23d04c1c53/plugins/frontend-mobile-development/skills/react-native-architecture",
+  "source_commit": "9b7e23a38c2224c4e5d04bcda73b690a529f9e97",
+  "source_url": "https://github.com/wshobson/agents/tree/9b7e23a38c2224c4e5d04bcda73b690a529f9e97/plugins/frontend-mobile-development/skills/react-native-architecture",
   "license": "MIT",
   "attribution": "wshobson",
   "tier": "core",
   "upstream_name": "react-native-architecture",
-  "digest": "bb0b02b3980a4656682f331758fa07f8c07df48e980fca65a55a194449c4796a",
+  "digest": "356f6837e3575d4658073b2b063ece9d54d7fae51a0fbe43e6237c9d0c688436",
   "support_files": [
     "references/details.md"
   ],
-  "synced_at": "2026-12-14T19:57:57Z"
+  "synced_at": "2026-12-21T22:17:41Z"
 }

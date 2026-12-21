@@ -4,13 +4,13 @@
   "source_id": "wshobson",
   "source": "wshobson/agents",
   "source_path": "plugins/kubernetes-operations/skills/k8s-manifest-generator/SKILL.md",
-  "source_commit": "ec7a90c03fcb6a453bf79e14de611b23d04c1c53",
-  "source_url": "https://github.com/wshobson/agents/tree/ec7a90c03fcb6a453bf79e14de611b23d04c1c53/plugins/kubernetes-operations/skills/k8s-manifest-generator",
+  "source_commit": "9b7e23a38c2224c4e5d04bcda73b690a529f9e97",
+  "source_url": "https://github.com/wshobson/agents/tree/9b7e23a38c2224c4e5d04bcda73b690a529f9e97/plugins/kubernetes-operations/skills/k8s-manifest-generator",
   "license": "MIT",
   "attribution": "wshobson",
   "tier": "core",
   "upstream_name": "k8s-manifest-generator",
-  "digest": "051d1149dbae20b6f8a2aeeb7692ee903379f33a4b6136b607cc47074da8e773",
+  "digest": "d51dd8d439b8564dd94c86a5f897cb110678f0783f81234d0a06bf9972ef88c2",
   "support_files": [
     "assets/configmap-template.yaml",
     "assets/deployment-template.yaml",
@@ -19,5 +19,5 @@
     "references/details.md",
     "references/service-spec.md"
   ],
-  "synced_at": "2026-12-14T19:57:53Z"
+  "synced_at": "2026-12-21T22:17:34Z"
 }

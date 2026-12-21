@@ -4,15 +4,15 @@
   "source_id": "wshobson",
   "source": "wshobson/agents",
   "source_path": "plugins/python-development/skills/python-type-safety/SKILL.md",
-  "source_commit": "ec7a90c03fcb6a453bf79e14de611b23d04c1c53",
-  "source_url": "https://github.com/wshobson/agents/tree/ec7a90c03fcb6a453bf79e14de611b23d04c1c53/plugins/python-development/skills/python-type-safety",
+  "source_commit": "9b7e23a38c2224c4e5d04bcda73b690a529f9e97",
+  "source_url": "https://github.com/wshobson/agents/tree/9b7e23a38c2224c4e5d04bcda73b690a529f9e97/plugins/python-development/skills/python-type-safety",
   "license": "MIT",
   "attribution": "wshobson",
   "tier": "core",
   "upstream_name": "python-type-safety",
-  "digest": "a4a89685d04bef632366e091ea6705dfa688def697ddb002bd9a62e47f107192",
+  "digest": "55a16244bd71adb6d2f11fc2f67c9d24d0413850e2c9d3e7f24e21bae4b2866c",
   "support_files": [
     "references/details.md"
   ],
-  "synced_at": "2026-12-14T19:57:57Z"
+  "synced_at": "2026-12-21T22:17:41Z"
 }

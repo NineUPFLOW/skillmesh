@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: wshobson/agents
   source_path: plugins/data-engineering/skills/airflow-dag-patterns/SKILL.md
-  source_commit: ec7a90c03fcb6a453bf79e14de611b23d04c1c53
-  source_url: "https://github.com/wshobson/agents/tree/ec7a90c03fcb6a453bf79e14de611b23d04c1c53/plugins/data-engineering/skills/airflow-dag-patterns"
+  source_commit: 9b7e23a38c2224c4e5d04bcda73b690a529f9e97
+  source_url: "https://github.com/wshobson/agents/tree/9b7e23a38c2224c4e5d04bcda73b690a529f9e97/plugins/data-engineering/skills/airflow-dag-patterns"
   upstream_name: airflow-dag-patterns
   upstream_license: MIT
   attribution: wshobson
   tier: core
-  synced_at: "2026-12-14T18:58:05Z"
+  synced_at: "2026-12-21T21:17:42Z"
 ---
 
 # Apache Airflow DAG Patterns
@@ -61,20 +61,31 @@ task1 >> task3 >> task4
 ```python
 # dags/example_dag.py
 from datetime import datetime, timedelta
-from airflow import DAG
-from airflow.operators.python import PythonOperator
-from airflow.operators.empty import EmptyOperator
+from airflow.sdk import DAG
+from airflow.providers.standard.operators.python import PythonOperator
+from airflow.providers.standard.operators.empty import EmptyOperator
+from airflow.providers.smtp.notifications.smtp import SmtpNotifier
 
 default_args = {
     'owner': 'data-team',
     'depends_on_past': False,
-    'email_on_failure': True,
-    'email_on_retry': False,
+    # Airflow 3 deprecates email/email_on_failure; use a notifier (SMTP, Slack, ...).
+    # SmtpNotifier needs the SMTP provider, an SMTP connection (smtp_default) and a
+    # sender (from_email here or in the connection extra)
+    'on_failure_callback': SmtpNotifier(
+        from_email='airflow@example.com', to='data-team@example.com'
+    ),
     'retries': 3,
     'retry_delay': timedelta(minutes=5),
     'retry_exponential_backoff': True,
     'max_retry_delay': timedelta(hours=1),
 }
+
+# Module level, so tests can import it (a function defined inside `with DAG` cannot be)
+def extract_data(**context):
+    ds = context.get('ds')  # None when an Airflow 3 run has no logical date
+    # Extract logic here
+    return {'records': 1000}
 
 with DAG(
     dag_id='example_etl',
@@ -88,11 +99,6 @@ with DAG(
 ) as dag:
 
     start = EmptyOperator(task_id='start')
-
-    def extract_data(**context):
-        execution_date = context['ds']
-        # Extract logic here
-        return {'records': 1000}
 
     extract = PythonOperator(
         task_id='extract',
@@ -114,7 +120,7 @@ Detailed pattern documentation lives in `references/details.md`. Read that file 
 
 - **Use TaskFlow API** - Cleaner code, automatic XCom
 - **Set timeouts** - Prevent zombie tasks
-- **Use `mode='reschedule'`** - For sensors, free up workers
+- **Use `deferrable=True`** - For sensors, free up workers; needs a running triggerer (use `mode='reschedule'` when no triggerer runs or a sensor has no deferrable mode)
 - **Test DAGs** - Unit tests and integration tests
 - **Idempotent tasks** - Safe to retry
 

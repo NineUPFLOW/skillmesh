@@ -4,16 +4,16 @@
   "source_id": "wshobson",
   "source": "wshobson/agents",
   "source_path": "plugins/cloud-infrastructure/skills/multi-cloud-architecture/SKILL.md",
-  "source_commit": "ec7a90c03fcb6a453bf79e14de611b23d04c1c53",
-  "source_url": "https://github.com/wshobson/agents/tree/ec7a90c03fcb6a453bf79e14de611b23d04c1c53/plugins/cloud-infrastructure/skills/multi-cloud-architecture",
+  "source_commit": "9b7e23a38c2224c4e5d04bcda73b690a529f9e97",
+  "source_url": "https://github.com/wshobson/agents/tree/9b7e23a38c2224c4e5d04bcda73b690a529f9e97/plugins/cloud-infrastructure/skills/multi-cloud-architecture",
   "license": "MIT",
   "attribution": "wshobson",
   "tier": "core",
   "upstream_name": "multi-cloud-architecture",
-  "digest": "23c17a35e3339d52731181386cca283750a90d50f45f5ca255a47b9ee34e97c0",
+  "digest": "d22ecab1c573eda1b2e406527a8b5efedd7b1fdef790b40d09b22915dbc25a16",
   "support_files": [
     "references/multi-cloud-patterns.md",
     "references/service-comparison.md"
   ],
-  "synced_at": "2026-12-14T19:57:54Z"
+  "synced_at": "2026-12-21T22:17:36Z"
 }

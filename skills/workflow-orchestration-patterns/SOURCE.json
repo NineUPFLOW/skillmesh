@@ -4,15 +4,15 @@
   "source_id": "wshobson",
   "source": "wshobson/agents",
   "source_path": "plugins/backend-development/skills/workflow-orchestration-patterns/SKILL.md",
-  "source_commit": "ec7a90c03fcb6a453bf79e14de611b23d04c1c53",
-  "source_url": "https://github.com/wshobson/agents/tree/ec7a90c03fcb6a453bf79e14de611b23d04c1c53/plugins/backend-development/skills/workflow-orchestration-patterns",
+  "source_commit": "9b7e23a38c2224c4e5d04bcda73b690a529f9e97",
+  "source_url": "https://github.com/wshobson/agents/tree/9b7e23a38c2224c4e5d04bcda73b690a529f9e97/plugins/backend-development/skills/workflow-orchestration-patterns",
   "license": "MIT",
   "attribution": "wshobson",
   "tier": "core",
   "upstream_name": "workflow-orchestration-patterns",
-  "digest": "37cbaa6a4b6f3810229d351ddf79cb379abbf5be3a16eb32236950edcf1cbedc",
+  "digest": "30b231003e35686b3ffb39d0fdba52bf3d883ffe252ae678cc53b343326a7296",
   "support_files": [
     "references/details.md"
   ],
-  "synced_at": "2026-12-14T19:58:02Z"
+  "synced_at": "2026-12-21T22:17:47Z"
 }
