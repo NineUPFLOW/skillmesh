@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/development/monorepo-architect/SKILL.md",
-  "source_commit": "e91df4fb103ca249186403051f702418ac5f130b",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/e91df4fb103ca249186403051f702418ac5f130b/cli-tool/components/skills/development/monorepo-architect",
+  "source_commit": "3a8472fa2cf869ed66292ca31a2a81bd18af1366",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/3a8472fa2cf869ed66292ca31a2a81bd18af1366/cli-tool/components/skills/development/monorepo-architect",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "monorepo-architect",
-  "digest": "79b013d54c65c496113a96b3426bd16c8b1c28a61818075df16b5203ce28300b",
+  "digest": "bc05f9b0f60a9ed4c9140e9800aa3164dd673f4a8174af5c1657f22dc76bb781",
   "support_files": [],
-  "synced_at": "2026-12-20T20:18:22Z"
+  "synced_at": "2026-12-21T11:22:36Z"
 }

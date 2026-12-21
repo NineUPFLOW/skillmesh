@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/scientific/alphafold-database/SKILL.md",
-  "source_commit": "e91df4fb103ca249186403051f702418ac5f130b",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/e91df4fb103ca249186403051f702418ac5f130b/cli-tool/components/skills/scientific/alphafold-database",
+  "source_commit": "3a8472fa2cf869ed66292ca31a2a81bd18af1366",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/3a8472fa2cf869ed66292ca31a2a81bd18af1366/cli-tool/components/skills/scientific/alphafold-database",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "alphafold-database",
-  "digest": "0e39e0f2f71995c06f0e47780258fe188a9f30652cddbdf6b6d015db4bfe2fe0",
+  "digest": "ad5bdb43e2552cfd08f5f72a28612240b5aea38db0fadce83d0ed230778106ff",
   "support_files": [],
-  "synced_at": "2026-12-20T20:18:22Z"
+  "synced_at": "2026-12-21T11:22:36Z"
 }

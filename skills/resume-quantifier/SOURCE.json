@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/career/resume-quantifier/SKILL.md",
-  "source_commit": "e91df4fb103ca249186403051f702418ac5f130b",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/e91df4fb103ca249186403051f702418ac5f130b/cli-tool/components/skills/career/resume-quantifier",
+  "source_commit": "3a8472fa2cf869ed66292ca31a2a81bd18af1366",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/3a8472fa2cf869ed66292ca31a2a81bd18af1366/cli-tool/components/skills/career/resume-quantifier",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "resume-quantifier",
-  "digest": "75accab5589e5ddd574e92405b2d05247312d51a9d1bc4fdea2dcee72f79bae1",
+  "digest": "7708baee8ed3fcc6b4a088dccccbcf9c43ac0804dcab8ddeba5b91ed3a9a8cf4",
   "support_files": [],
-  "synced_at": "2026-12-20T20:18:22Z"
+  "synced_at": "2026-12-21T11:22:36Z"
 }

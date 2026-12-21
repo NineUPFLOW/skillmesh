@@ -4,13 +4,13 @@
   "source_id": "paperclipai-paperclip",
   "source": "paperclipai/paperclip",
   "source_path": "packages/skills-catalog/catalog/bundled/paperclip-operations/issue-triage/SKILL.md",
-  "source_commit": "d25195faa1486b77e4aedb03bab807959bb9f44d",
-  "source_url": "https://github.com/paperclipai/paperclip/tree/d25195faa1486b77e4aedb03bab807959bb9f44d/packages/skills-catalog/catalog/bundled/paperclip-operations/issue-triage",
+  "source_commit": "06a20e504d8f1e8440e96482c97fa1cfa48c7ed5",
+  "source_url": "https://github.com/paperclipai/paperclip/tree/06a20e504d8f1e8440e96482c97fa1cfa48c7ed5/packages/skills-catalog/catalog/bundled/paperclip-operations/issue-triage",
   "license": "MIT",
   "attribution": "paperclipai",
   "tier": "auto",
   "upstream_name": "issue-triage",
-  "digest": "9df502cdb8a1f305f6a13b24bdddece2d19afcc4b3b01771be0f49665b287c05",
+  "digest": "ef5e4c926bceeef9c548ba6539e72eb5790d573e5d91f5ddc3a9cc4f64838962",
   "support_files": [],
-  "synced_at": "2026-12-20T22:18:22Z"
+  "synced_at": "2026-12-21T11:22:36Z"
 }

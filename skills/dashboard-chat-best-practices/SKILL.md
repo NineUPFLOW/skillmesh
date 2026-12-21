@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: thedotmack/claude-mem
   source_path: integrations/eve/template/.agents/skills/dashboard-chat-best-practices/SKILL.md
-  source_commit: bc67a834f4d9dbd199b44779da9b5db59b975653
-  source_url: "https://github.com/thedotmack/claude-mem/tree/bc67a834f4d9dbd199b44779da9b5db59b975653/integrations/eve/template/.agents/skills/dashboard-chat-best-practices"
+  source_commit: ce4fb23abd492ba9a8ac90b0ca38d74891d7a811
+  source_url: "https://github.com/thedotmack/claude-mem/tree/ce4fb23abd492ba9a8ac90b0ca38d74891d7a811/integrations/eve/template/.agents/skills/dashboard-chat-best-practices"
   upstream_name: dashboard-chat-best-practices
   upstream_license: Apache-2.0
   attribution: thedotmack
   tier: auto
-  synced_at: "2026-12-20T22:18:19Z"
+  synced_at: "2026-12-21T11:22:33Z"
 ---
 
 # Dashboard Chat Best Practices

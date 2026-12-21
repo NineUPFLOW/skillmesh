@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: davila7/claude-code-templates
   source_path: cli-tool/components/skills/ai-research/fine-tuning-peft/SKILL.md
-  source_commit: e91df4fb103ca249186403051f702418ac5f130b
-  source_url: "https://github.com/davila7/claude-code-templates/tree/e91df4fb103ca249186403051f702418ac5f130b/cli-tool/components/skills/ai-research/fine-tuning-peft"
+  source_commit: 3a8472fa2cf869ed66292ca31a2a81bd18af1366
+  source_url: "https://github.com/davila7/claude-code-templates/tree/3a8472fa2cf869ed66292ca31a2a81bd18af1366/cli-tool/components/skills/ai-research/fine-tuning-peft"
   upstream_name: fine-tuning-peft
   upstream_license: MIT
   attribution: davila7
   tier: community
-  synced_at: "2026-12-20T19:18:25Z"
+  synced_at: "2026-12-21T10:22:58Z"
 ---
 
 # PEFT (Parameter-Efficient Fine-Tuning)
@@ -426,8 +426,8 @@ TrainingArguments(learning_rate=1e-4)
 
 ## References
 
-- **[Advanced Usage](https://github.com/davila7/claude-code-templates/blob/e91df4fb103ca249186403051f702418ac5f130b/cli-tool/components/skills/ai-research/fine-tuning-peft/references/advanced-usage.md)** - DoRA, LoftQ, rank stabilization, custom modules
-- **[Troubleshooting](https://github.com/davila7/claude-code-templates/blob/e91df4fb103ca249186403051f702418ac5f130b/cli-tool/components/skills/ai-research/fine-tuning-peft/references/troubleshooting.md)** - Common errors, debugging, optimization
+- **[Advanced Usage](https://github.com/davila7/claude-code-templates/blob/3a8472fa2cf869ed66292ca31a2a81bd18af1366/cli-tool/components/skills/ai-research/fine-tuning-peft/references/advanced-usage.md)** - DoRA, LoftQ, rank stabilization, custom modules
+- **[Troubleshooting](https://github.com/davila7/claude-code-templates/blob/3a8472fa2cf869ed66292ca31a2a81bd18af1366/cli-tool/components/skills/ai-research/fine-tuning-peft/references/troubleshooting.md)** - Common errors, debugging, optimization
 
 ## Resources
 

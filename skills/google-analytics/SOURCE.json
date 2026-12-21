@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/analytics/google-analytics/SKILL.md",
-  "source_commit": "e91df4fb103ca249186403051f702418ac5f130b",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/e91df4fb103ca249186403051f702418ac5f130b/cli-tool/components/skills/analytics/google-analytics",
+  "source_commit": "3a8472fa2cf869ed66292ca31a2a81bd18af1366",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/3a8472fa2cf869ed66292ca31a2a81bd18af1366/cli-tool/components/skills/analytics/google-analytics",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "google-analytics",
-  "digest": "273d473bc61008836d3de13a2dbd6cf6226d2a4edd02a5d054e094445c9b9f6c",
+  "digest": "acc948e9a2823ba9375f69c58c00cab8afab14666303d4e5dd2b1ce66876cfdc",
   "support_files": [],
-  "synced_at": "2026-12-20T20:18:22Z"
+  "synced_at": "2026-12-21T11:22:36Z"
 }

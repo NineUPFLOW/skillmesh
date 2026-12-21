@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/scientific/literature-review/SKILL.md",
-  "source_commit": "e91df4fb103ca249186403051f702418ac5f130b",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/e91df4fb103ca249186403051f702418ac5f130b/cli-tool/components/skills/scientific/literature-review",
+  "source_commit": "3a8472fa2cf869ed66292ca31a2a81bd18af1366",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/3a8472fa2cf869ed66292ca31a2a81bd18af1366/cli-tool/components/skills/scientific/literature-review",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "literature-review",
-  "digest": "bb885842d252c97ad92599e9fe65ce6ce7fa15dfd7262e18e8eaa7e16adb99f3",
+  "digest": "763c55b29120f2ddd33c56afc2ced1f0873014a7438a8e45727e22ef6d1d4ccc",
   "support_files": [],
-  "synced_at": "2026-12-20T20:18:22Z"
+  "synced_at": "2026-12-21T11:22:36Z"
 }

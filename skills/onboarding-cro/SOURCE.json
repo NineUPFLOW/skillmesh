@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/business-marketing/onboarding-cro/SKILL.md",
-  "source_commit": "e91df4fb103ca249186403051f702418ac5f130b",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/e91df4fb103ca249186403051f702418ac5f130b/cli-tool/components/skills/business-marketing/onboarding-cro",
+  "source_commit": "3a8472fa2cf869ed66292ca31a2a81bd18af1366",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/3a8472fa2cf869ed66292ca31a2a81bd18af1366/cli-tool/components/skills/business-marketing/onboarding-cro",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "onboarding-cro",
-  "digest": "08827f51ba5698a6ac332cad6bcf91d561d040eddc6fee43332fba1200a9a01e",
+  "digest": "238d0c0c71526b25a752646aec40a3c8e2ce449ba674231b3172606bc7287340",
   "support_files": [],
-  "synced_at": "2026-12-20T20:18:22Z"
+  "synced_at": "2026-12-21T11:22:36Z"
 }

@@ -4,13 +4,13 @@
   "source_id": "thedotmack-claude-mem",
   "source": "thedotmack/claude-mem",
   "source_path": "plugin/skills/weekly-digests/SKILL.md",
-  "source_commit": "bc67a834f4d9dbd199b44779da9b5db59b975653",
-  "source_url": "https://github.com/thedotmack/claude-mem/tree/bc67a834f4d9dbd199b44779da9b5db59b975653/plugin/skills/weekly-digests",
+  "source_commit": "ce4fb23abd492ba9a8ac90b0ca38d74891d7a811",
+  "source_url": "https://github.com/thedotmack/claude-mem/tree/ce4fb23abd492ba9a8ac90b0ca38d74891d7a811/plugin/skills/weekly-digests",
   "license": "Apache-2.0",
   "attribution": "thedotmack",
   "tier": "auto",
   "upstream_name": "weekly-digests",
-  "digest": "e82e06e04325b398b2d277c1e3d83cf92d4844290a944a09ceedc6b5b1789b47",
+  "digest": "f2fe1b7826c3ce6872e290dbf5ac6a73168c7e409bc2dc1a679a3240b16ca5f8",
   "support_files": [],
-  "synced_at": "2026-12-20T22:18:22Z"
+  "synced_at": "2026-12-21T11:22:36Z"
 }

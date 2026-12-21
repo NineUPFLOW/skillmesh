@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: paperclipai/paperclip
   source_path: packages/plugins/plugin-llm-wiki/skills/wiki-maintainer/SKILL.md
-  source_commit: d25195faa1486b77e4aedb03bab807959bb9f44d
-  source_url: "https://github.com/paperclipai/paperclip/tree/d25195faa1486b77e4aedb03bab807959bb9f44d/packages/plugins/plugin-llm-wiki/skills/wiki-maintainer"
+  source_commit: 06a20e504d8f1e8440e96482c97fa1cfa48c7ed5
+  source_url: "https://github.com/paperclipai/paperclip/tree/06a20e504d8f1e8440e96482c97fa1cfa48c7ed5/packages/plugins/plugin-llm-wiki/skills/wiki-maintainer"
   upstream_name: LLM Wiki Maintainer
   upstream_license: MIT
   attribution: paperclipai
   tier: auto
-  synced_at: "2026-12-20T22:18:21Z"
+  synced_at: "2026-12-21T11:22:35Z"
 ---
 
 # LLM Wiki Maintainer

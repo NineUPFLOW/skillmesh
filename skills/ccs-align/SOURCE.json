@@ -4,13 +4,13 @@
   "source_id": "thedotmack-claude-mem",
   "source": "thedotmack/claude-mem",
   "source_path": "plugin/skills/ccs-align/SKILL.md",
-  "source_commit": "bc67a834f4d9dbd199b44779da9b5db59b975653",
-  "source_url": "https://github.com/thedotmack/claude-mem/tree/bc67a834f4d9dbd199b44779da9b5db59b975653/plugin/skills/ccs-align",
+  "source_commit": "ce4fb23abd492ba9a8ac90b0ca38d74891d7a811",
+  "source_url": "https://github.com/thedotmack/claude-mem/tree/ce4fb23abd492ba9a8ac90b0ca38d74891d7a811/plugin/skills/ccs-align",
   "license": "Apache-2.0",
   "attribution": "thedotmack",
   "tier": "auto",
   "upstream_name": "ccs-align",
-  "digest": "47ba632c03a9f7989c8f5047d5fc2d187b90d8b38417e337c57d5b0c3f6a90b8",
+  "digest": "aca317dd4ca5efef1e2a0fa001a9490c8a41780a6d0a918e70dc57b54c2fdd0b",
   "support_files": [],
-  "synced_at": "2026-12-20T22:18:22Z"
+  "synced_at": "2026-12-21T11:22:36Z"
 }

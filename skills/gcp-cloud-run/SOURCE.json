@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/development/gcp-cloud-run/SKILL.md",
-  "source_commit": "e91df4fb103ca249186403051f702418ac5f130b",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/e91df4fb103ca249186403051f702418ac5f130b/cli-tool/components/skills/development/gcp-cloud-run",
+  "source_commit": "3a8472fa2cf869ed66292ca31a2a81bd18af1366",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/3a8472fa2cf869ed66292ca31a2a81bd18af1366/cli-tool/components/skills/development/gcp-cloud-run",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "gcp-cloud-run",
-  "digest": "17d6d818948bb82aa0fefaae52005da53c7b7490e7eca8772ec6b1f0418bf237",
+  "digest": "7c9dca90cd09188861a627262bb4c1407c3cad9ca65d548e3a8dd79353781391",
   "support_files": [],
-  "synced_at": "2026-12-20T20:18:22Z"
+  "synced_at": "2026-12-21T11:22:36Z"
 }

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T22:18:22Z",
+  "generated_at": "2026-12-21T11:22:36Z",
   "duplicates": [
     {
       "slug": "2026",
@@ -92,12 +92,6 @@
       "same_content": false
     },
     {
-      "slug": "api-and-interface-design",
-      "kept": "agentic-awesome-skills:api-and-interface-design",
-      "dropped": "addyosmani/agent-skills:skills/api-and-interface-design/SKILL.md",
-      "same_content": false
-    },
-    {
       "slug": "api-design-principles",
       "kept": "wshobson:api-design-principles",
       "dropped": "davila7/claude-code-templates:cli-tool/components/skills/development/api-design-principles/SKILL.md",
@@ -176,12 +170,6 @@
       "same_content": false
     },
     {
-      "slug": "browser-testing-with-devtools",
-      "kept": "agentic-awesome-skills:browser-testing-with-devtools",
-      "dropped": "addyosmani/agent-skills:skills/browser-testing-with-devtools/SKILL.md",
-      "same_content": false
-    },
-    {
       "slug": "build",
       "kept": "agentic-awesome-skills:build",
       "dropped": "thedotmack/claude-mem:plugin/skills/build/SKILL.md",
@@ -212,12 +200,6 @@
       "same_content": false
     },
     {
-      "slug": "ci-cd-and-automation",
-      "kept": "agentic-awesome-skills:ci-cd-and-automation",
-      "dropped": "addyosmani/agent-skills:skills/ci-cd-and-automation/SKILL.md",
-      "same_content": false
-    },
-    {
       "slug": "claude-api",
       "kept": "anthropic:claude-api",
       "dropped": "davila7/claude-code-templates:cli-tool/components/skills/development/claude-api/SKILL.md",
@@ -242,21 +224,9 @@
       "same_content": false
     },
     {
-      "slug": "code-review-and-quality",
-      "kept": "agentic-awesome-skills:code-review-and-quality",
-      "dropped": "addyosmani/agent-skills:skills/code-review-and-quality/SKILL.md",
-      "same_content": false
-    },
-    {
       "slug": "code-review-excellence",
       "kept": "wshobson:code-review-excellence",
       "dropped": "davila7/claude-code-templates:cli-tool/components/skills/productivity/code-review-excellence/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "code-simplification",
-      "kept": "agentic-awesome-skills:code-simplification",
-      "dropped": "addyosmani/agent-skills:skills/code-simplification/SKILL.md",
       "same_content": false
     },
     {
@@ -269,18 +239,6 @@
       "slug": "competitive-ads-extractor",
       "kept": "claude-code-templates:competitive-ads-extractor",
       "dropped": "nexu-io/open-design:skills/competitive-ads-extractor/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "constraint-driven-development",
-      "kept": "agentic-awesome-skills:constraint-driven-development",
-      "dropped": "addyosmani/agent-skills:skills/constraint-driven-development/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "context-engineering",
-      "kept": "agentic-awesome-skills:context-engineering",
-      "dropped": "addyosmani/agent-skills:skills/context-engineering/SKILL.md",
       "same_content": false
     },
     {
@@ -326,12 +284,6 @@
       "same_content": false
     },
     {
-      "slug": "debugging-and-error-recovery",
-      "kept": "agentic-awesome-skills:debugging-and-error-recovery",
-      "dropped": "addyosmani/agent-skills:skills/debugging-and-error-recovery/SKILL.md",
-      "same_content": false
-    },
-    {
       "slug": "debugging-strategies",
       "kept": "wshobson:debugging-strategies",
       "dropped": "davila7/claude-code-templates:cli-tool/components/skills/productivity/debugging-strategies/SKILL.md",
@@ -365,12 +317,6 @@
       "slug": "delegate-work",
       "kept": "paperclipai/paperclip:integrations/assistant-plugins/claude/paperclip/skills/delegate-work/SKILL.md",
       "dropped": "paperclipai/paperclip:integrations/assistant-plugins/shared/skills/delegate-work/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "deprecation-and-migration",
-      "kept": "agentic-awesome-skills:deprecation-and-migration",
-      "dropped": "addyosmani/agent-skills:skills/deprecation-and-migration/SKILL.md",
       "same_content": false
     },
     {
@@ -452,12 +398,6 @@
       "same_content": false
     },
     {
-      "slug": "documentation-and-adrs",
-      "kept": "agentic-awesome-skills:documentation-and-adrs",
-      "dropped": "addyosmani/agent-skills:skills/documentation-and-adrs/SKILL.md",
-      "same_content": false
-    },
-    {
       "slug": "docx",
       "kept": "anthropic:docx",
       "dropped": "nexu-io/open-design:skills/docx/SKILL.md",
@@ -467,12 +407,6 @@
       "slug": "domain-name-brainstormer",
       "kept": "claude-code-templates:domain-name-brainstormer",
       "dropped": "nexu-io/open-design:skills/domain-name-brainstormer/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "doubt-driven-development",
-      "kept": "agentic-awesome-skills:doubt-driven-development",
-      "dropped": "addyosmani/agent-skills:skills/doubt-driven-development/SKILL.md",
       "same_content": false
     },
     {
@@ -644,12 +578,6 @@
       "same_content": false
     },
     {
-      "slug": "frontend-ui-engineering",
-      "kept": "agentic-awesome-skills:frontend-ui-engineering",
-      "dropped": "addyosmani/agent-skills:skills/frontend-ui-engineering/SKILL.md",
-      "same_content": false
-    },
-    {
       "slug": "full-output-enforcement",
       "kept": "agentic-awesome-skills:full-output-enforcement",
       "dropped": "nexu-io/open-design:skills/output-skill/SKILL.md",
@@ -659,12 +587,6 @@
       "slug": "gamified-app",
       "kept": "nexu-io/open-design:design-templates/gamified-app/SKILL.md",
       "dropped": "nexu-io/open-design:plugins/_official/examples/gamified-app/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "git-workflow-and-versioning",
-      "kept": "agentic-awesome-skills:git-workflow-and-versioning",
-      "dropped": "addyosmani/agent-skills:skills/git-workflow-and-versioning/SKILL.md",
       "same_content": false
     },
     {
@@ -1052,12 +974,6 @@
       "same_content": false
     },
     {
-      "slug": "idea-refine",
-      "kept": "agentic-awesome-skills:idea-refine",
-      "dropped": "addyosmani/agent-skills:skills/idea-refine/SKILL.md",
-      "same_content": false
-    },
-    {
       "slug": "image-enhancer",
       "kept": "claude-code-templates:image-enhancer",
       "dropped": "nexu-io/open-design:skills/image-enhancer/SKILL.md",
@@ -1094,12 +1010,6 @@
       "same_content": false
     },
     {
-      "slug": "incremental-implementation",
-      "kept": "agentic-awesome-skills:incremental-implementation",
-      "dropped": "addyosmani/agent-skills:skills/incremental-implementation/SKILL.md",
-      "same_content": false
-    },
-    {
       "slug": "industrial-brutalist-ui",
       "kept": "agentic-awesome-skills:industrial-brutalist-ui",
       "dropped": "nexu-io/open-design:skills/brutalist-skill/SKILL.md",
@@ -1109,12 +1019,6 @@
       "slug": "internal-comms",
       "kept": "anthropic:internal-comms",
       "dropped": "davila7/claude-code-templates:cli-tool/components/skills/enterprise-communication/internal-comms/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "interview-me",
-      "kept": "agentic-awesome-skills:interview-me",
-      "dropped": "addyosmani/agent-skills:skills/interview-me/SKILL.md",
       "same_content": false
     },
     {
@@ -1292,12 +1196,6 @@
       "same_content": false
     },
     {
-      "slug": "observability-and-instrumentation",
-      "kept": "agentic-awesome-skills:observability-and-instrumentation",
-      "dropped": "addyosmani/agent-skills:skills/observability-and-instrumentation/SKILL.md",
-      "same_content": false
-    },
-    {
       "slug": "open-design-landing",
       "kept": "nexu-io/open-design:design-templates/open-design-landing/SKILL.md",
       "dropped": "nexu-io/open-design:plugins/_official/examples/open-design-landing/SKILL.md",
@@ -1364,21 +1262,9 @@
       "same_content": false
     },
     {
-      "slug": "performance-optimization",
-      "kept": "agentic-awesome-skills:performance-optimization",
-      "dropped": "addyosmani/agent-skills:skills/performance-optimization/SKILL.md",
-      "same_content": false
-    },
-    {
       "slug": "plan-design-review",
       "kept": "garrytan-gstack:plan-design-review",
       "dropped": "nexu-io/open-design:skills/plan-design-review/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "planning-and-task-breakdown",
-      "kept": "agentic-awesome-skills:planning-and-task-breakdown",
-      "dropped": "addyosmani/agent-skills:skills/planning-and-task-breakdown/SKILL.md",
       "same_content": false
     },
     {
@@ -1556,18 +1442,6 @@
       "same_content": false
     },
     {
-      "slug": "security-and-hardening",
-      "kept": "agentic-awesome-skills:security-and-hardening",
-      "dropped": "addyosmani/agent-skills:skills/security-and-hardening/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "shipping-and-launch",
-      "kept": "agentic-awesome-skills:shipping-and-launch",
-      "dropped": "addyosmani/agent-skills:skills/shipping-and-launch/SKILL.md",
-      "same_content": false
-    },
-    {
       "slug": "simple-deck",
       "kept": "nexu-io/open-design:design-templates/simple-deck/SKILL.md",
       "dropped": "nexu-io/open-design:plugins/_official/examples/simple-deck/SKILL.md",
@@ -1658,18 +1532,6 @@
       "same_content": false
     },
     {
-      "slug": "source-driven-development",
-      "kept": "agentic-awesome-skills:source-driven-development",
-      "dropped": "addyosmani/agent-skills:skills/source-driven-development/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "spec-driven-development",
-      "kept": "agentic-awesome-skills:spec-driven-development",
-      "dropped": "addyosmani/agent-skills:skills/spec-driven-development/SKILL.md",
-      "same_content": false
-    },
-    {
       "slug": "speech",
       "kept": "claude-code-templates:speech",
       "dropped": "nexu-io/open-design:skills/speech/SKILL.md",
@@ -1748,12 +1610,6 @@
       "same_content": false
     },
     {
-      "slug": "test-driven-development",
-      "kept": "superpowers:test-driven-development",
-      "dropped": "addyosmani/agent-skills:skills/test-driven-development/SKILL.md",
-      "same_content": false
-    },
-    {
       "slug": "theme-factory",
       "kept": "openhands:theme-factory",
       "dropped": "anthropics/skills:skills/theme-factory/SKILL.md",
@@ -1793,12 +1649,6 @@
       "slug": "ui-ux-pro-max",
       "kept": "claude-code-templates:ui-ux-pro-max",
       "dropped": "nexu-io/open-design:skills/ui-ux-pro-max/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "using-agent-skills",
-      "kept": "agentic-awesome-skills:using-agent-skills",
-      "dropped": "addyosmani/agent-skills:skills/using-agent-skills/SKILL.md",
       "same_content": false
     },
     {

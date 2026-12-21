@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/development/agent-md-refactor/SKILL.md",
-  "source_commit": "e91df4fb103ca249186403051f702418ac5f130b",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/e91df4fb103ca249186403051f702418ac5f130b/cli-tool/components/skills/development/agent-md-refactor",
+  "source_commit": "3a8472fa2cf869ed66292ca31a2a81bd18af1366",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/3a8472fa2cf869ed66292ca31a2a81bd18af1366/cli-tool/components/skills/development/agent-md-refactor",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "agent-md-refactor",
-  "digest": "2486f40e622576b21494d16ee554d5f424bd40eab576c459a0e44c31f27bb801",
+  "digest": "5d0fd854af2d21a14d912a13978d427f61121ab8eb975c06b3cb6cca3987bab9",
   "support_files": [],
-  "synced_at": "2026-12-20T20:18:21Z"
+  "synced_at": "2026-12-21T11:22:35Z"
 }

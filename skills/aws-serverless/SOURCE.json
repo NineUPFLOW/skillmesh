@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/development/aws-serverless/SKILL.md",
-  "source_commit": "e91df4fb103ca249186403051f702418ac5f130b",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/e91df4fb103ca249186403051f702418ac5f130b/cli-tool/components/skills/development/aws-serverless",
+  "source_commit": "3a8472fa2cf869ed66292ca31a2a81bd18af1366",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/3a8472fa2cf869ed66292ca31a2a81bd18af1366/cli-tool/components/skills/development/aws-serverless",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "aws-serverless",
-  "digest": "0ce439d8f8947c5a529e34f749ce77167fd0e02737c8d0793719e931850f8767",
+  "digest": "8ee1110bbd9d7f29004aad8a2b8590dc16615de8b8a5c7c75fa0f1d7507fac58",
   "support_files": [],
-  "synced_at": "2026-12-20T20:18:22Z"
+  "synced_at": "2026-12-21T11:22:36Z"
 }
