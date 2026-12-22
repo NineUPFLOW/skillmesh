@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/career/healthcare-job-search/SKILL.md",
-  "source_commit": "3a8472fa2cf869ed66292ca31a2a81bd18af1366",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/3a8472fa2cf869ed66292ca31a2a81bd18af1366/cli-tool/components/skills/career/healthcare-job-search",
+  "source_commit": "ab51299514b05a9f85972951b98f197d4eecfbb8",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/ab51299514b05a9f85972951b98f197d4eecfbb8/cli-tool/components/skills/career/healthcare-job-search",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "healthcare-job-search",
-  "digest": "ed5b4d3554f533fbd18631f3a40597ee1f9572be6c9bb80eeb81c9221ed2f46c",
+  "digest": "22648efde49c6e4d23caa8141ad5d5e9f1975b99b574c166ccce418b055c94d3",
   "support_files": [],
-  "synced_at": "2026-12-21T11:22:36Z"
+  "synced_at": "2026-12-22T11:00:10Z"
 }

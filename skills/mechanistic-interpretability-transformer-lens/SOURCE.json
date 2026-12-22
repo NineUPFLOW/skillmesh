@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/ai-research/mechanistic-interpretability-transformer-lens/SKILL.md",
-  "source_commit": "3a8472fa2cf869ed66292ca31a2a81bd18af1366",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/3a8472fa2cf869ed66292ca31a2a81bd18af1366/cli-tool/components/skills/ai-research/mechanistic-interpretability-transformer-lens",
+  "source_commit": "ab51299514b05a9f85972951b98f197d4eecfbb8",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/ab51299514b05a9f85972951b98f197d4eecfbb8/cli-tool/components/skills/ai-research/mechanistic-interpretability-transformer-lens",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "mechanistic-interpretability-transformer-lens",
-  "digest": "c80ad5029708c0ff74301d926d8d309bbacb50bfa550f197f850e91fd8ac06bf",
+  "digest": "255eac5f31053c1fd1b6e68bcd06f5efa960711b2ac3a439ecb287ce3cdbd62d",
   "support_files": [],
-  "synced_at": "2026-12-21T11:22:36Z"
+  "synced_at": "2026-12-22T11:00:10Z"
 }

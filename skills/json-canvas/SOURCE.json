@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/document-processing/json-canvas/SKILL.md",
-  "source_commit": "3a8472fa2cf869ed66292ca31a2a81bd18af1366",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/3a8472fa2cf869ed66292ca31a2a81bd18af1366/cli-tool/components/skills/document-processing/json-canvas",
+  "source_commit": "ab51299514b05a9f85972951b98f197d4eecfbb8",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/ab51299514b05a9f85972951b98f197d4eecfbb8/cli-tool/components/skills/document-processing/json-canvas",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "json-canvas",
-  "digest": "dca43f0b60d2b39d01fbbe50e86901a4c0ac3724132d20b29ab7c1dbc6f445d5",
+  "digest": "c03f505a0f4667612b12c062da200c3eb0ab76731d4017112369652e1042e9b6",
   "support_files": [],
-  "synced_at": "2026-12-21T11:22:36Z"
+  "synced_at": "2026-12-22T11:00:10Z"
 }

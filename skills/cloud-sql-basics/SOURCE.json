@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/database/cloud-sql-basics/SKILL.md",
-  "source_commit": "3a8472fa2cf869ed66292ca31a2a81bd18af1366",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/3a8472fa2cf869ed66292ca31a2a81bd18af1366/cli-tool/components/skills/database/cloud-sql-basics",
+  "source_commit": "ab51299514b05a9f85972951b98f197d4eecfbb8",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/ab51299514b05a9f85972951b98f197d4eecfbb8/cli-tool/components/skills/database/cloud-sql-basics",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "cloud-sql-basics",
-  "digest": "c564dbe62cadbce9976f3bc1ef4ea805816f511366a37c39c703b41c9d61b6c8",
+  "digest": "a949958758a305425c9f3b068b784f849ae5594c750db244bbde57fb83708eb6",
   "support_files": [],
-  "synced_at": "2026-12-21T11:22:36Z"
+  "synced_at": "2026-12-22T11:00:10Z"
 }

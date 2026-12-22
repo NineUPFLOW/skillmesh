@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/enterprise-communication/data-privacy-compliance/SKILL.md",
-  "source_commit": "3a8472fa2cf869ed66292ca31a2a81bd18af1366",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/3a8472fa2cf869ed66292ca31a2a81bd18af1366/cli-tool/components/skills/enterprise-communication/data-privacy-compliance",
+  "source_commit": "ab51299514b05a9f85972951b98f197d4eecfbb8",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/ab51299514b05a9f85972951b98f197d4eecfbb8/cli-tool/components/skills/enterprise-communication/data-privacy-compliance",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "data-privacy-compliance",
-  "digest": "ca238c0aa76ef14dbda1064f0e4630da0ace9d4122e9efc2baf914953a100094",
+  "digest": "5c4e0227c2201f0bafa55fa313f15663c40e80073c2ced196f39652f6f580e62",
   "support_files": [],
-  "synced_at": "2026-12-21T11:22:36Z"
+  "synced_at": "2026-12-22T11:00:10Z"
 }

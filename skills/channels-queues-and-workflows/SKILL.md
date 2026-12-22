@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: paperclipai/paperclip
   source_path: ".agents/skills/channels-queues-and-workflows/SKILL.md"
-  source_commit: 9f00481d10bbf051c88c019b606c38b20bc7fa64
-  source_url: "https://github.com/paperclipai/paperclip/tree/9f00481d10bbf051c88c019b606c38b20bc7fa64/.agents/skills/channels-queues-and-workflows"
+  source_commit: 347af3a06e23414e1d922a95a8faca2a57c82543
+  source_url: "https://github.com/paperclipai/paperclip/tree/347af3a06e23414e1d922a95a8faca2a57c82543/.agents/skills/channels-queues-and-workflows"
   upstream_name: channels-queues-and-workflows
   upstream_license: MIT
   attribution: paperclipai
   tier: auto
-  synced_at: "2026-12-21T23:17:29Z"
+  synced_at: "2026-12-22T11:00:08Z"
 ---
 
 # Channels, Queues, and Workflows

@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/development/linux-shell-scripting/SKILL.md",
-  "source_commit": "3a8472fa2cf869ed66292ca31a2a81bd18af1366",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/3a8472fa2cf869ed66292ca31a2a81bd18af1366/cli-tool/components/skills/development/linux-shell-scripting",
+  "source_commit": "ab51299514b05a9f85972951b98f197d4eecfbb8",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/ab51299514b05a9f85972951b98f197d4eecfbb8/cli-tool/components/skills/development/linux-shell-scripting",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "Linux Production Shell Scripts",
-  "digest": "9420a982774de1fdbccd2a98f738af7155f61f7f09843409b4120375c4950b3f",
+  "digest": "1ee104f1a2ccd43d32b98919aa8f028906c261da230525f3c4d949f109bc7e5c",
   "support_files": [],
-  "synced_at": "2026-12-21T11:22:36Z"
+  "synced_at": "2026-12-22T11:00:10Z"
 }

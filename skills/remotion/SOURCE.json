@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/video/remotion/SKILL.md",
-  "source_commit": "3a8472fa2cf869ed66292ca31a2a81bd18af1366",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/3a8472fa2cf869ed66292ca31a2a81bd18af1366/cli-tool/components/skills/video/remotion",
+  "source_commit": "ab51299514b05a9f85972951b98f197d4eecfbb8",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/ab51299514b05a9f85972951b98f197d4eecfbb8/cli-tool/components/skills/video/remotion",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "remotion",
-  "digest": "7fb10a26a8c5cee6300c9d3141e3a2a4b28f19d37b9dc7fba0237208fa038193",
+  "digest": "a2803f26d648c44ff98a457b22e824e2f690b171e31c390df71c60e49a6695a4",
   "support_files": [],
-  "synced_at": "2026-12-21T11:22:36Z"
+  "synced_at": "2026-12-22T11:00:10Z"
 }

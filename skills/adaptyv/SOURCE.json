@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/scientific/adaptyv/SKILL.md",
-  "source_commit": "3a8472fa2cf869ed66292ca31a2a81bd18af1366",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/3a8472fa2cf869ed66292ca31a2a81bd18af1366/cli-tool/components/skills/scientific/adaptyv",
+  "source_commit": "ab51299514b05a9f85972951b98f197d4eecfbb8",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/ab51299514b05a9f85972951b98f197d4eecfbb8/cli-tool/components/skills/scientific/adaptyv",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "adaptyv",
-  "digest": "ffc8a1b19c58979aac88f4da5544a45ae0de360cde5473e8d73fccb3df2394a2",
+  "digest": "d28df8c44e1fc016511d8ad9ade990dbf859cf356e6ad3c93613b7e1102fc52a",
   "support_files": [],
-  "synced_at": "2026-12-21T11:22:35Z"
+  "synced_at": "2026-12-22T11:00:10Z"
 }

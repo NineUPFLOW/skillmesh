@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: pbakaus/impeccable
   source_path: ".agents/skills/impeccable/SKILL.md"
-  source_commit: 4883be38a36447a1b8717ca0206425d7becd0f74
-  source_url: "https://github.com/pbakaus/impeccable/tree/4883be38a36447a1b8717ca0206425d7becd0f74/.agents/skills/impeccable"
+  source_commit: 863e10a921be9122f24ed11539c09cc093e3e1b6
+  source_url: "https://github.com/pbakaus/impeccable/tree/863e10a921be9122f24ed11539c09cc093e3e1b6/.agents/skills/impeccable"
   upstream_name: impeccable
   upstream_license: Apache-2.0
   attribution: pbakaus
   tier: auto
-  synced_at: "2026-12-21T23:17:26Z"
+  synced_at: "2026-12-22T11:00:05Z"
 ---
 
 This skill gives you the tools and permission to make design that earns the name out-of-distribution craft. Work as an award-winning design director would: production-grade code, a clear POV, a deep grasp of what the client and its users need, and exceptional craft.
@@ -26,7 +26,7 @@ Core principles:
 
 ## Setup
 
-1. Run `<skill-base-dir>/scripts/impeccable context` once per session, keeping cwd at the user's project, where `<skill-base-dir>` is the skill folder, not a plugin root (on Windows without `sh`, call `.agents/skills/impeccable/scripts/impeccable.cmd`). That base directory resolves every `.agents/skills/impeccable/scripts/impeccable <verb>` command in this skill and its references, and `.agents/skills/impeccable/scripts` is the fallback only when the runtime reports no base directory. Pass `--target <path>` for a named source file or route. Follow its directives, read any needed map sections, and do not rerun it.
+1. Run `<skill-base-dir>/scripts/impeccable context` once per session, keeping cwd at the user's project, where `<skill-base-dir>` is the skill folder, not a plugin root (on Windows without `sh`, call `.agents/skills/impeccable/scripts/impeccable.cmd`). That base directory resolves every `.agents/skills/impeccable/scripts/impeccable <verb>` command in this skill and its references, and `.agents/skills/impeccable/scripts` is the fallback only when the runtime reports no base directory. Pass `--target <path>` for a named source file or route. Follow its directives, read any needed map sections, and do not rerun it. On `UPDATE_REQUIRED_FOR_WORLD_BUILDER` for new design work, send only its message; stop.
 2. Load the request's playbook: its Commands-table reference for an explicit/implied sub-command (ask once if two fit), or `reference/new-work.md` for a new surface, replacement visual world, or build from an approved comp. Load split parts together: `reference/new-work-world.md` for a new or replacement world, `reference/new-work-comp.md` for an approved comp or comp-led build path, and `reference/critique-rubric.md` for an inline or native critique (a delegated Assessment A gets the rubric path instead). Inspect the target files first.
 3. Read `reference/craft-floor.md` immediately before any UI edit, including small refinements; skip it for planning-only work.
 
@@ -47,30 +47,30 @@ Choose the mode from the requested surface, not the product, and store it in the
 
 | Command | Playbook (on `ios`, `android`, or `adaptive`, use the native link) |
 |---|---|
-| `craft` | [Deprecated alias for new-work](https://github.com/pbakaus/impeccable/blob/4883be38a36447a1b8717ca0206425d7becd0f74/.agents/skills/impeccable/reference/craft.md) |
-| `shape` | [Plan UX and UI before code, then enter new-work](https://github.com/pbakaus/impeccable/blob/4883be38a36447a1b8717ca0206425d7becd0f74/.agents/skills/impeccable/reference/shape.md) |
-| `init` | [Capture PRODUCT.md (alias: teach)](https://github.com/pbakaus/impeccable/blob/4883be38a36447a1b8717ca0206425d7becd0f74/.agents/skills/impeccable/reference/init.md) |
-| `document` | [Generate DESIGN.md from code](https://github.com/pbakaus/impeccable/blob/4883be38a36447a1b8717ca0206425d7becd0f74/.agents/skills/impeccable/reference/document.md) |
-| `extract` | [Extract reusable tokens and components](https://github.com/pbakaus/impeccable/blob/4883be38a36447a1b8717ca0206425d7becd0f74/.agents/skills/impeccable/reference/extract.md) |
-| `critique` | [UX design review with heuristic score](https://github.com/pbakaus/impeccable/blob/4883be38a36447a1b8717ca0206425d7becd0f74/.agents/skills/impeccable/reference/critique.md) |
-| `audit` | [Accessibility, performance, and responsive checks](https://github.com/pbakaus/impeccable/blob/4883be38a36447a1b8717ca0206425d7becd0f74/.agents/skills/impeccable/reference/audit.md) ([native](https://github.com/pbakaus/impeccable/blob/4883be38a36447a1b8717ca0206425d7becd0f74/.agents/skills/impeccable/reference/audit.native.md)) |
-| `polish` | [Final quality pass before shipping](https://github.com/pbakaus/impeccable/blob/4883be38a36447a1b8717ca0206425d7becd0f74/.agents/skills/impeccable/reference/polish.md) |
-| `bolder` | [Amplify safe or bland designs](https://github.com/pbakaus/impeccable/blob/4883be38a36447a1b8717ca0206425d7becd0f74/.agents/skills/impeccable/reference/bolder.md) |
-| `quieter` | [Tone down aggressive or loud designs](https://github.com/pbakaus/impeccable/blob/4883be38a36447a1b8717ca0206425d7becd0f74/.agents/skills/impeccable/reference/quieter.md) |
-| `distill` | [Strip to essence and remove complexity](https://github.com/pbakaus/impeccable/blob/4883be38a36447a1b8717ca0206425d7becd0f74/.agents/skills/impeccable/reference/distill.md) |
-| `harden` | [Production errors, i18n, and edge cases](https://github.com/pbakaus/impeccable/blob/4883be38a36447a1b8717ca0206425d7becd0f74/.agents/skills/impeccable/reference/harden.md) |
-| `onboard` | [First-run flows and empty states](https://github.com/pbakaus/impeccable/blob/4883be38a36447a1b8717ca0206425d7becd0f74/.agents/skills/impeccable/reference/onboard.md) |
-| `animate` | [Add purposeful motion](https://github.com/pbakaus/impeccable/blob/4883be38a36447a1b8717ca0206425d7becd0f74/.agents/skills/impeccable/reference/animate.md) |
-| `colorize` | [Add strategic color](https://github.com/pbakaus/impeccable/blob/4883be38a36447a1b8717ca0206425d7becd0f74/.agents/skills/impeccable/reference/colorize.md) |
-| `typeset` | [Improve typography and fonts](https://github.com/pbakaus/impeccable/blob/4883be38a36447a1b8717ca0206425d7becd0f74/.agents/skills/impeccable/reference/typeset.md) |
-| `layout` | [Fix spacing, rhythm, and hierarchy](https://github.com/pbakaus/impeccable/blob/4883be38a36447a1b8717ca0206425d7becd0f74/.agents/skills/impeccable/reference/layout.md) |
-| `delight` | [Add personality and memorable touches](https://github.com/pbakaus/impeccable/blob/4883be38a36447a1b8717ca0206425d7becd0f74/.agents/skills/impeccable/reference/delight.md) |
-| `overdrive` | [Push past conventional limits](https://github.com/pbakaus/impeccable/blob/4883be38a36447a1b8717ca0206425d7becd0f74/.agents/skills/impeccable/reference/overdrive.md) |
-| `clarify` | [Improve UX copy, labels, and error messages](https://github.com/pbakaus/impeccable/blob/4883be38a36447a1b8717ca0206425d7becd0f74/.agents/skills/impeccable/reference/clarify.md) |
-| `adapt` | [Adapt for devices and screen sizes](https://github.com/pbakaus/impeccable/blob/4883be38a36447a1b8717ca0206425d7becd0f74/.agents/skills/impeccable/reference/adapt.md) ([native](https://github.com/pbakaus/impeccable/blob/4883be38a36447a1b8717ca0206425d7becd0f74/.agents/skills/impeccable/reference/adapt.native.md)) |
-| `optimize` | [Diagnose and fix UI performance](https://github.com/pbakaus/impeccable/blob/4883be38a36447a1b8717ca0206425d7becd0f74/.agents/skills/impeccable/reference/optimize.md) |
-| `live` | [Visual mode: pick elements in the browser](https://github.com/pbakaus/impeccable/blob/4883be38a36447a1b8717ca0206425d7becd0f74/.agents/skills/impeccable/reference/live.md) |
-| `generate` | [Variants or versions of a named element to choose from in the live browser; no manual picking](https://github.com/pbakaus/impeccable/blob/4883be38a36447a1b8717ca0206425d7becd0f74/.agents/skills/impeccable/reference/generate.md) |
+| `craft` | [Deprecated alias for new-work](https://github.com/pbakaus/impeccable/blob/863e10a921be9122f24ed11539c09cc093e3e1b6/.agents/skills/impeccable/reference/craft.md) |
+| `shape` | [Plan UX and UI before code, then enter new-work](https://github.com/pbakaus/impeccable/blob/863e10a921be9122f24ed11539c09cc093e3e1b6/.agents/skills/impeccable/reference/shape.md) |
+| `init` | [Capture PRODUCT.md (alias: teach)](https://github.com/pbakaus/impeccable/blob/863e10a921be9122f24ed11539c09cc093e3e1b6/.agents/skills/impeccable/reference/init.md) |
+| `document` | [Generate DESIGN.md from code](https://github.com/pbakaus/impeccable/blob/863e10a921be9122f24ed11539c09cc093e3e1b6/.agents/skills/impeccable/reference/document.md) |
+| `extract` | [Extract reusable tokens and components](https://github.com/pbakaus/impeccable/blob/863e10a921be9122f24ed11539c09cc093e3e1b6/.agents/skills/impeccable/reference/extract.md) |
+| `critique` | [UX design review with heuristic score](https://github.com/pbakaus/impeccable/blob/863e10a921be9122f24ed11539c09cc093e3e1b6/.agents/skills/impeccable/reference/critique.md) |
+| `audit` | [Accessibility, performance, and responsive checks](https://github.com/pbakaus/impeccable/blob/863e10a921be9122f24ed11539c09cc093e3e1b6/.agents/skills/impeccable/reference/audit.md) ([native](https://github.com/pbakaus/impeccable/blob/863e10a921be9122f24ed11539c09cc093e3e1b6/.agents/skills/impeccable/reference/audit.native.md)) |
+| `polish` | [Final quality pass before shipping](https://github.com/pbakaus/impeccable/blob/863e10a921be9122f24ed11539c09cc093e3e1b6/.agents/skills/impeccable/reference/polish.md) |
+| `bolder` | [Amplify safe or bland designs](https://github.com/pbakaus/impeccable/blob/863e10a921be9122f24ed11539c09cc093e3e1b6/.agents/skills/impeccable/reference/bolder.md) |
+| `quieter` | [Tone down aggressive or loud designs](https://github.com/pbakaus/impeccable/blob/863e10a921be9122f24ed11539c09cc093e3e1b6/.agents/skills/impeccable/reference/quieter.md) |
+| `distill` | [Strip to essence and remove complexity](https://github.com/pbakaus/impeccable/blob/863e10a921be9122f24ed11539c09cc093e3e1b6/.agents/skills/impeccable/reference/distill.md) |
+| `harden` | [Production errors, i18n, and edge cases](https://github.com/pbakaus/impeccable/blob/863e10a921be9122f24ed11539c09cc093e3e1b6/.agents/skills/impeccable/reference/harden.md) |
+| `onboard` | [First-run flows and empty states](https://github.com/pbakaus/impeccable/blob/863e10a921be9122f24ed11539c09cc093e3e1b6/.agents/skills/impeccable/reference/onboard.md) |
+| `animate` | [Add purposeful motion](https://github.com/pbakaus/impeccable/blob/863e10a921be9122f24ed11539c09cc093e3e1b6/.agents/skills/impeccable/reference/animate.md) |
+| `colorize` | [Add strategic color](https://github.com/pbakaus/impeccable/blob/863e10a921be9122f24ed11539c09cc093e3e1b6/.agents/skills/impeccable/reference/colorize.md) |
+| `typeset` | [Improve typography and fonts](https://github.com/pbakaus/impeccable/blob/863e10a921be9122f24ed11539c09cc093e3e1b6/.agents/skills/impeccable/reference/typeset.md) |
+| `layout` | [Fix spacing, rhythm, and hierarchy](https://github.com/pbakaus/impeccable/blob/863e10a921be9122f24ed11539c09cc093e3e1b6/.agents/skills/impeccable/reference/layout.md) |
+| `delight` | [Add personality and memorable touches](https://github.com/pbakaus/impeccable/blob/863e10a921be9122f24ed11539c09cc093e3e1b6/.agents/skills/impeccable/reference/delight.md) |
+| `overdrive` | [Push past conventional limits](https://github.com/pbakaus/impeccable/blob/863e10a921be9122f24ed11539c09cc093e3e1b6/.agents/skills/impeccable/reference/overdrive.md) |
+| `clarify` | [Improve UX copy, labels, and error messages](https://github.com/pbakaus/impeccable/blob/863e10a921be9122f24ed11539c09cc093e3e1b6/.agents/skills/impeccable/reference/clarify.md) |
+| `adapt` | [Adapt for devices and screen sizes](https://github.com/pbakaus/impeccable/blob/863e10a921be9122f24ed11539c09cc093e3e1b6/.agents/skills/impeccable/reference/adapt.md) ([native](https://github.com/pbakaus/impeccable/blob/863e10a921be9122f24ed11539c09cc093e3e1b6/.agents/skills/impeccable/reference/adapt.native.md)) |
+| `optimize` | [Diagnose and fix UI performance](https://github.com/pbakaus/impeccable/blob/863e10a921be9122f24ed11539c09cc093e3e1b6/.agents/skills/impeccable/reference/optimize.md) |
+| `live` | [Visual mode: pick elements in the browser](https://github.com/pbakaus/impeccable/blob/863e10a921be9122f24ed11539c09cc093e3e1b6/.agents/skills/impeccable/reference/live.md) |
+| `generate` | [Variants or versions of a named element to choose from in the live browser; no manual picking](https://github.com/pbakaus/impeccable/blob/863e10a921be9122f24ed11539c09cc093e3e1b6/.agents/skills/impeccable/reference/generate.md) |
 
 Routing: With no argument, read `reference/routing.md` and present its menu (never auto-run). For workflow or command-selection questions, read `reference/routing.md#workflow-questions`. Otherwise treat the request as general design work: missing PRODUCT.md routes new surfaces or replacement worlds through `init` then `new-work`, while narrow refinements proceed on incumbent code and offer `init` afterward. Resume after `init` without rerunning `context`.
 

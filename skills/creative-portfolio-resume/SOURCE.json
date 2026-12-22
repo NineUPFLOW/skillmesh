@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/career/creative-portfolio-resume/SKILL.md",
-  "source_commit": "3a8472fa2cf869ed66292ca31a2a81bd18af1366",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/3a8472fa2cf869ed66292ca31a2a81bd18af1366/cli-tool/components/skills/career/creative-portfolio-resume",
+  "source_commit": "ab51299514b05a9f85972951b98f197d4eecfbb8",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/ab51299514b05a9f85972951b98f197d4eecfbb8/cli-tool/components/skills/career/creative-portfolio-resume",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "creative-portfolio-resume",
-  "digest": "e87de651692096753a43c77a2573863fbfd34928fdf564442afac0247d71eea4",
+  "digest": "12f2408cf3ebf3ff89f8a269ccc586158afad2183252a6941bf0963e0bd57727",
   "support_files": [],
-  "synced_at": "2026-12-21T11:22:36Z"
+  "synced_at": "2026-12-22T11:00:10Z"
 }

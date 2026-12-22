@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: thedotmack/claude-mem
   source_path: plugin/skills/weekly-digests/SKILL.md
-  source_commit: 843ccb2054b96759a53e4a717bb762768a14b575
-  source_url: "https://github.com/thedotmack/claude-mem/tree/843ccb2054b96759a53e4a717bb762768a14b575/plugin/skills/weekly-digests"
+  source_commit: ca767124e6c71dfce2b30241bda64d73cdebaaeb
+  source_url: "https://github.com/thedotmack/claude-mem/tree/ca767124e6c71dfce2b30241bda64d73cdebaaeb/plugin/skills/weekly-digests"
   upstream_name: weekly-digests
   upstream_license: Apache-2.0
   attribution: thedotmack
   tier: auto
-  synced_at: "2026-12-21T23:17:27Z"
+  synced_at: "2026-12-22T11:00:06Z"
 ---
 
 # Weekly Digests

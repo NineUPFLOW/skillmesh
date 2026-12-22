@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/development/openapi-to-typescript/SKILL.md",
-  "source_commit": "3a8472fa2cf869ed66292ca31a2a81bd18af1366",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/3a8472fa2cf869ed66292ca31a2a81bd18af1366/cli-tool/components/skills/development/openapi-to-typescript",
+  "source_commit": "ab51299514b05a9f85972951b98f197d4eecfbb8",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/ab51299514b05a9f85972951b98f197d4eecfbb8/cli-tool/components/skills/development/openapi-to-typescript",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "openapi-to-typescript",
-  "digest": "d5997f4134d2c617a3689ac8da6a3da21614889ddc0e4497e664599f78df80ed",
+  "digest": "fd43ba39078958b5f47ec8e9f7358b98e52bdbe9c32e3f3e60e740611f9a86e1",
   "support_files": [],
-  "synced_at": "2026-12-21T11:22:36Z"
+  "synced_at": "2026-12-22T11:00:10Z"
 }

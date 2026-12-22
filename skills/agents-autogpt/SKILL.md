@@ -8,13 +8,13 @@ metadata:
   origin: upstream
   source: davila7/claude-code-templates
   source_path: cli-tool/components/skills/ai-research/agents-autogpt/SKILL.md
-  source_commit: 3a8472fa2cf869ed66292ca31a2a81bd18af1366
-  source_url: "https://github.com/davila7/claude-code-templates/tree/3a8472fa2cf869ed66292ca31a2a81bd18af1366/cli-tool/components/skills/ai-research/agents-autogpt"
+  source_commit: ab51299514b05a9f85972951b98f197d4eecfbb8
+  source_url: "https://github.com/davila7/claude-code-templates/tree/ab51299514b05a9f85972951b98f197d4eecfbb8/cli-tool/components/skills/ai-research/agents-autogpt"
   upstream_name: agents-autogpt
   upstream_license: MIT
   attribution: davila7
   tier: community
-  synced_at: "2026-12-21T10:22:58Z"
+  synced_at: "2026-12-22T10:00:41Z"
   upstream_tags: Agents, AutoGPT, Autonomous Agents, Workflow Automation, Visual Builder, AI Platform
 ---
 
@@ -402,8 +402,8 @@ docker compose restart executor
 
 ## References
 
-- **[Advanced Usage](https://github.com/davila7/claude-code-templates/blob/3a8472fa2cf869ed66292ca31a2a81bd18af1366/cli-tool/components/skills/ai-research/agents-autogpt/references/advanced-usage.md)** - Custom blocks, deployment, scaling
-- **[Troubleshooting](https://github.com/davila7/claude-code-templates/blob/3a8472fa2cf869ed66292ca31a2a81bd18af1366/cli-tool/components/skills/ai-research/agents-autogpt/references/troubleshooting.md)** - Common issues, debugging
+- **[Advanced Usage](https://github.com/davila7/claude-code-templates/blob/ab51299514b05a9f85972951b98f197d4eecfbb8/cli-tool/components/skills/ai-research/agents-autogpt/references/advanced-usage.md)** - Custom blocks, deployment, scaling
+- **[Troubleshooting](https://github.com/davila7/claude-code-templates/blob/ab51299514b05a9f85972951b98f197d4eecfbb8/cli-tool/components/skills/ai-research/agents-autogpt/references/troubleshooting.md)** - Common issues, debugging
 
 ## Resources
 

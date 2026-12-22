@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: thedotmack/claude-mem
   source_path: claude-mem-grok-bot/skills/host-observer/SKILL.md
-  source_commit: 843ccb2054b96759a53e4a717bb762768a14b575
-  source_url: "https://github.com/thedotmack/claude-mem/tree/843ccb2054b96759a53e4a717bb762768a14b575/claude-mem-grok-bot/skills/host-observer"
+  source_commit: ca767124e6c71dfce2b30241bda64d73cdebaaeb
+  source_url: "https://github.com/thedotmack/claude-mem/tree/ca767124e6c71dfce2b30241bda64d73cdebaaeb/claude-mem-grok-bot/skills/host-observer"
   upstream_name: host-observer
   upstream_license: Apache-2.0
   attribution: thedotmack
   tier: auto
-  synced_at: "2026-12-21T23:17:27Z"
+  synced_at: "2026-12-22T11:00:06Z"
 ---
 
 # Host observer (Grok Bot)
