@@ -1,0 +1,16 @@
+{
+  "id": "cuboid-carousel",
+  "origin": "upstream",
+  "source_id": "heygen-com-hyperframes",
+  "source": "heygen-com/hyperframes",
+  "source_path": "registry/blocks/cuboid-carousel/SKILL.md",
+  "source_commit": "ecc826eb9704e5755d8c6640851de3b3b55606d0",
+  "source_url": "https://github.com/heygen-com/hyperframes/tree/ecc826eb9704e5755d8c6640851de3b3b55606d0/registry/blocks/cuboid-carousel",
+  "license": "Apache-2.0",
+  "attribution": "heygen-com",
+  "tier": "auto",
+  "upstream_name": "cuboid-carousel",
+  "digest": "fb4e17cf040a01914fa22414a91b6f167bf70cbdc78eb9a8b8d69390c9b5552b",
+  "support_files": [],
+  "synced_at": "2026-12-22T13:00:17Z"
+}

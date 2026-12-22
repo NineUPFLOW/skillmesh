@@ -2,7 +2,7 @@
 
 > READMEs, API references, architecture decision records and docs sites.
 
-[Back to the catalog](../README.md) · 75 skills
+[Back to the catalog](../README.md) · 76 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -30,6 +30,7 @@
 | [`doc-coauthoring`](../skills/doc-coauthoring/SKILL.md) | Guide users through a structured workflow for co-authoring documentation. Use when user wants to write documentation, proposals, technical specs, decision docs, or similar structur | community | 67 | MIT |
 | [`railway-docs`](../skills/railway-docs/SKILL.md) | Fetch up-to-date Railway documentation to answer questions accurately. Use when user asks about Railway features, how Railway works, or shares a docs.railway.com URL. | community | 67 | MIT |
 | [`architecture`](../skills/architecture/SKILL.md) | Architectural decision-making framework. Requirements analysis, trade-off evaluation, ADR documentation. Use when making architecture decisions or analyzing system design. | community | 65 | MIT |
+| [`changelog-video`](../skills/changelog-video/SKILL.md) | Turn a weekly changelog .md into a finished branded changelog video (square 1080, ~45-60s, Annie VO, animated brand background, mock-UI visualizations, lowkey captions). Use when t | auto | 65 | Apache-2.0 |
 | [`doc-maintenance`](../skills/doc-maintenance/SKILL.md) | Audit README and PRODUCT docs against recent git history for drift and make minimal PR-ready edits. Use when asked to review docs for accuracy, after major feature merges, or on a | auto | 65 | MIT |
 | [`document-release`](../skills/document-release/SKILL.md) | Release documentation audit. Use for: update docs after ship, document what changed. (gstack) | auto | 65 | MIT |
 | [`makepad-basics`](../skills/makepad-basics/SKILL.md) | CRITICAL: Use for Makepad getting started and app structure. Triggers on: makepad, makepad getting started, makepad tutorial, live_design!, app_main!, makepad project setup, makepa | bulk | 65 | MIT |

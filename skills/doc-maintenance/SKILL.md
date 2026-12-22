@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: paperclipai/paperclip
   source_path: ".agents/skills/doc-maintenance/SKILL.md"
-  source_commit: 347af3a06e23414e1d922a95a8faca2a57c82543
-  source_url: "https://github.com/paperclipai/paperclip/tree/347af3a06e23414e1d922a95a8faca2a57c82543/.agents/skills/doc-maintenance"
+  source_commit: 53a000759582b3345f7909de379115b64253552f
+  source_url: "https://github.com/paperclipai/paperclip/tree/53a000759582b3345f7909de379115b64253552f/.agents/skills/doc-maintenance"
   upstream_name: doc-maintenance
   upstream_license: MIT
   attribution: paperclipai
   tier: auto
-  synced_at: "2026-12-22T11:00:08Z"
+  synced_at: "2026-12-22T13:00:12Z"
 ---
 
 # Doc Maintenance Skill

@@ -2,7 +2,7 @@
 
 > Writing prompts, designing skills, evaluation of instructions, context engineering.
 
-[Back to the catalog](../README.md) · 153 skills
+[Back to the catalog](../README.md) · 164 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -145,6 +145,7 @@
 | [`logic-fix-all`](../skills/logic-fix-all/SKILL.md) | Autonomous repository-wide audit-and-fix pipeline: health → review → locate/explain → fix → diff-verify → iterate until clean. Starts with a mandatory consent prompt (token-intensi | bulk | 51 | MIT |
 | [`orbit-linear`](../skills/orbit-linear/SKILL.md) | Open Orbit briefing skill — selected by the Orbit pipeline when Linear is the user's only connected connector, or when the user explicitly scopes their daily digest to Linear. Pull | auto | 51 | Apache-2.0 |
 | [`sharp-coder`](../skills/sharp-coder/SKILL.md) | Two-layer performance skill combining disciplined THINK layer (surgical edits, simplicity) and terse SPEAK layer (caveman compression). Triggers on requests for brevity, token effi | bulk | 51 | MIT |
+| [`taste-style-type`](../skills/taste-style-type/SKILL.md) | Use for type directions in Taste Skill and pages led by lettering. | auto | 51 | MIT |
 | [`varlock-claude-skill`](../skills/varlock-claude-skill/SKILL.md) | Secure environment variable management with explicit checks to reduce secret exposure in Claude sessions, terminals, logs, or git commits | bulk | 51 | MIT |
 | [`x-article-publisher-skill`](../skills/x-article-publisher-skill/SKILL.md) | Publish articles to X/Twitter | bulk | 51 | MIT |
 | [`push-skill-to-github`](../skills/push-skill-to-github/SKILL.md) | Commit and push skill changes to the configured skills repository after review and validation. | bulk | 50 | MIT |
@@ -154,11 +155,21 @@
 | [`skill-suggester`](../skills/skill-suggester/SKILL.md) | Scan prompt history for recurring patterns and unmet needs, then propose new skills or command templates | bulk | 49 | MIT |
 | [`hand-drawn-diagrams`](../skills/hand-drawn-diagrams/SKILL.md) | Generate hand-drawn Excalidraw diagrams from a prompt — animated SVG, hosted edit link, and PNG export. Works with Claude Code, Codex, Gemini CLI, and any agent supporting standard | auto | 46 | Apache-2.0 |
 | [`anti-sycophancy`](../skills/anti-sycophancy/SKILL.md) | Eliminate sycophantic agreement patterns in AI responses. Load via /skill anti-sycophancy. | bulk | 45 | MIT |
+| [`captions-overlay`](../skills/captions-overlay/SKILL.md) | Overlay doctrine for captions in HyperFrames videos — the caption MODEL (drop / rail / embed) and the rule that captions are an OVERLAY composited on top of the film, never a reser | auto | 45 | Apache-2.0 |
 | [`mem-setup`](../skills/mem-setup/SKILL.md) | This skill should be used when the user asks to "set up claude-mem", "pair claude-mem", "connect cmem", "add my cmem key", "set up cloud sync in Cowork" or in the Claude app, or pr | auto | 45 | Apache-2.0 |
 | [`prompt-motion-gallery`](../skills/prompt-motion-gallery/SKILL.md) | Prompt Motion 网页作品浏览与形态变换演示。 | auto | 45 | Apache-2.0 |
 | [`linear-claude-skill`](../skills/linear-claude-skill/SKILL.md) | Manage Linear issues, projects, and teams | bulk | 44 | MIT |
 | [`sdk-dx`](../skills/sdk-dx/SKILL.md) | Design SDKs that developers love to use—APIs that feel native, error messages that guide, and experiences that reduce friction. This skill covers creating SDKs that drive adoption | bulk | 44 | MIT |
 | [`sample-plugin`](../skills/sample-plugin/SKILL.md) | Phase 1 sample plugin synthesizing a SKILL.md frontmatter for backwards-compat tests. | auto | 42 | Apache-2.0 |
+| [`taste-style-character`](../skills/taste-style-character/SKILL.md) | Use with character directions in Taste Skill for original figures that teach an interaction or react to state. | auto | 41 | MIT |
+| [`taste-style-index`](../skills/taste-style-index/SKILL.md) | Use with index directions in Taste Skill for a portfolio, catalogue, publication or schedule. | auto | 41 | MIT |
+| [`taste-style-objects`](../skills/taste-style-objects/SKILL.md) | Use with object directions in Taste Skill for a product, material sample or still life. | auto | 41 | MIT |
+| [`taste-style-operations`](../skills/taste-style-operations/SKILL.md) | Use with Taste Skill operations directions for scheduling, reconciliation, allocation, monitoring or review. | auto | 41 | MIT |
+| [`taste-style-photographic`](../skills/taste-style-photographic/SKILL.md) | Frame photos or film for Taste Skill on phones and desktops. | auto | 41 | MIT |
+| [`taste-style-print`](../skills/taste-style-print/SKILL.md) | Use with print directions in Taste Skill for posters, publications and invitations. | auto | 41 | MIT |
+| [`taste-style-signal`](../skills/taste-style-signal/SKILL.md) | Use with signal directions in Taste Skill for software marketing, sound and data examples. | auto | 41 | MIT |
+| [`taste-style-space`](../skills/taste-style-space/SKILL.md) | Frame architecture, venues and routes in Taste Skill. | auto | 41 | MIT |
+| [`taste-style-workspace`](../skills/taste-style-workspace/SKILL.md) | Use with workspace directions in Taste Skill for editors, settings, dashboards and queues. | auto | 41 | MIT |
 
 ```bash
 curl -sL https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/<name>/SKILL.md

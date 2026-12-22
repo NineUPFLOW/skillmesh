@@ -4,17 +4,17 @@
   "source_id": "openhands",
   "source": "OpenHands/extensions",
   "source_path": "skills/frontend-design/SKILL.md",
-  "source_commit": "a98e22f5b2a75c10cd11ca4191575b3b940974b7",
-  "source_url": "https://github.com/OpenHands/extensions/tree/a98e22f5b2a75c10cd11ca4191575b3b940974b7/skills/frontend-design",
+  "source_commit": "249254e38baf8246f673b7191e6617a3be44ac94",
+  "source_url": "https://github.com/OpenHands/extensions/tree/249254e38baf8246f673b7191e6617a3be44ac94/skills/frontend-design",
   "license": "MIT",
   "attribution": "OpenHands",
   "tier": "core",
   "upstream_name": "frontend-design",
-  "digest": "5a3ba4332dc9d02966c575ca88c58faa6fcc6dbfd8dee65d83a55902eda6440c",
+  "digest": "759ddf82aad1615084be311d979a5d1353667fb2a930a61dd336c7938f0bf9a6",
   "support_files": [
     ".plugin/plugin.json",
     "LICENSE.txt",
     "README.md"
   ],
-  "synced_at": "2026-12-15T12:59:52Z"
+  "synced_at": "2026-12-22T13:00:19Z"
 }

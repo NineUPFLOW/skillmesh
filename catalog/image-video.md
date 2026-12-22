@@ -2,7 +2,7 @@
 
 > Image generation, editing, video production, animation and audio.
 
-[Back to the catalog](../README.md) · 278 skills
+[Back to the catalog](../README.md) · 282 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -118,6 +118,7 @@
 | [`nsfw-ai-spicyapi`](../skills/nsfw-ai-spicyapi/SKILL.md) | Generate adult (18+) images, image-to-video clips and image edits through the SpicyAPI API, with a cost quote before every paid run and adults-only / consent rules. | bulk | 58 | MIT |
 | [`podcast-generation`](../skills/podcast-generation/SKILL.md) | Generate real audio narratives from text content using Azure OpenAI's Realtime API. | bulk | 58 | MIT |
 | [`seek-and-analyze-video`](../skills/seek-and-analyze-video/SKILL.md) | Seek and analyze video content using Memories.ai Large Visual Memory Model for persistent video intelligence | bulk | 58 | MIT |
+| [`style-sampling`](../skills/style-sampling/SKILL.md) | Make a new episode in a proven video style - Collage Explainer, Finance Explainer, Animated Science Explainer, 3D Brand Explainer, 3D True Crime - on the person's topic. Use for "a | auto | 58 | Apache-2.0 |
 | [`sync-lipsync`](../skills/sync-lipsync/SKILL.md) | Lip-sync an existing video of a real person to new audio or a typed script with sync. labs through its hosted MCP server, quoting the cost and waiting for approval first. | bulk | 58 | MIT |
 | [`text-message-animation`](../skills/text-message-animation/SKILL.md) | Use for text message animation requests such as “make a fake text message video”, “animate an iMessage conversation”. | bulk | 58 | MIT |
 | [`veida-image-studio`](../skills/veida-image-studio/SKILL.md) | Compose structured text-to-image and photo-edit prompts, and connect MCP-capable agents to the hosted Veida AI endpoint for image generation and photo editing. | bulk | 58 | MIT |
@@ -222,13 +223,16 @@
 | [`reel-map-route`](../skills/reel-map-route/SKILL.md) | Makes a 3D map animation for a reel. | bulk | 51 | MIT |
 | [`reel-minecraft`](../skills/reel-minecraft/SKILL.md) | Makes a Minecraft-style blocky voxel animation for a reel. | bulk | 51 | MIT |
 | [`reel-minimalistic-graphics`](../skills/reel-minimalistic-graphics/SKILL.md) | Makes a minimal black-and-white line-art animation for a reel. | bulk | 51 | MIT |
+| [`taste-image-direction`](../skills/taste-image-direction/SKILL.md) | Compose local photographs into an editorial sequence for a place, project or product. Use it when crop, scale and the relationship between frames can show more than a uniform galle | auto | 51 | MIT |
 | [`ui-animation`](../skills/ui-animation/SKILL.md) | Implement, review, and measure UI motion. Reconstruct easing, springs and gestures from a recording using bundled frame extraction, tracking and curve-fitting tools when available. | auto | 51 | MIT |
 | [`video-shortform`](../skills/video-shortform/SKILL.md) | Short-form video generation skill — 3-10 second clips for product reveals, motion teasers, ambient loops. Defaults to Seedance 2 but works the same with Kling 3 / 4, Veo 3 or Sora | auto | 51 | Apache-2.0 |
+| [`orbit-card`](../skills/orbit-card/SKILL.md) | A single feature card orbits a dot sphere on approved Blender camera motion. HyperFrames block, 1920×1080, 10s, 4 variables. | auto | 50 | Apache-2.0 |
 | [`video-content-extractor`](../skills/video-content-extractor/SKILL.md) | Extract key frames from MP4 videos at configurable intervals, run Tesseract OCR, and generate structured Markdown reports with video metadata and timestamped text transcripts. | bulk | 50 | MIT |
 | [`film-crew`](../skills/film-crew/SKILL.md) | Turn a one-line AI video idea into a shot list and per-shot, model-ready prompts via a film crew (director, DP, gaffer, editor, script supervisor). Also fixes failing video prompts | bulk | 49 | MIT |
 | [`godot-audio`](../skills/godot-audio/SKILL.md) | Godot 4.7 audio APIs: AudioStreamPlayer 2D and 3D, the bus layout, AudioServer volume and mute, polyphony, looping imports and playback position for beat sync. | bulk | 49 | Apache-2.0 |
 | [`hps-memphis-pop`](../skills/hps-memphis-pop/SKILL.md) | A pop-culture retrospective on how 1980s design language shaped today's apps — the scenes, the turning point, and the takeaway. Built as a decision-grade story deck for talk audien | auto | 49 | Apache-2.0 |
 | [`hps-retro-tv`](../skills/hps-retro-tv/SKILL.md) | A family history told through five decades of home movies — the opening question, the eras, and what the footage reveals. Built as a decision-grade story deck for family, close fri | auto | 49 | Apache-2.0 |
+| [`motion-doctrine`](../skills/motion-doctrine/SKILL.md) | GATEWAY — load FIRST before composing any HyperFrames animation or video. The high-level motion law that makes a multi-scene video feel like ONE continuous camera move instead of a | auto | 49 | Apache-2.0 |
 | [`reel-zach-3d-films`](../skills/reel-zach-3d-films/SKILL.md) | Build a vertical Three.js cartoon explainer with original props, slow-motion effects and word-timed captions. | bulk | 49 | MIT |
 | [`stability-ai`](../skills/stability-ai/SKILL.md) | Geracao de imagens via Stability AI (SD3.5, Ultra, Core). Text-to-image, img2img, inpainting, upscale, remove-bg, search-replace. 15 estilos artisticos. | bulk | 49 | MIT |
 | [`unity-animation`](../skills/unity-animation/SKILL.md) | Unity 6.3 LTS character animation with the Animator (Mecanim): states and transitions, blend trees, Avatar Mask layers, root motion and humanoid IK. | bulk | 49 | Apache-2.0 |

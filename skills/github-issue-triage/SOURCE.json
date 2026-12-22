@@ -4,13 +4,13 @@
   "source_id": "openhands",
   "source": "OpenHands/extensions",
   "source_path": "skills/github-issue-triage/SKILL.md",
-  "source_commit": "a98e22f5b2a75c10cd11ca4191575b3b940974b7",
-  "source_url": "https://github.com/OpenHands/extensions/tree/a98e22f5b2a75c10cd11ca4191575b3b940974b7/skills/github-issue-triage",
+  "source_commit": "249254e38baf8246f673b7191e6617a3be44ac94",
+  "source_url": "https://github.com/OpenHands/extensions/tree/249254e38baf8246f673b7191e6617a3be44ac94/skills/github-issue-triage",
   "license": "MIT",
   "attribution": "OpenHands",
   "tier": "core",
   "upstream_name": "github-issue-triage",
-  "digest": "2d31608fb75103b4cefaedc2d179fbc2c8bfad6dba4cc929b79145f41fcef15d",
+  "digest": "06b6fc1b4515c6e500c879b881bd12d6c1d8a92956a3c1016b76296d6e87ca67",
   "support_files": [
     ".plugin/plugin.json",
     "README.md",
@@ -20,5 +20,5 @@
     "scripts/triage_publication.py",
     "scripts/worker.py"
   ],
-  "synced_at": "2026-12-15T12:59:53Z"
+  "synced_at": "2026-12-22T13:00:20Z"
 }

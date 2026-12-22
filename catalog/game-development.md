@@ -2,7 +2,7 @@
 
 > Gameplay systems, engines, level design, shaders and game art pipelines.
 
-[Back to the catalog](../README.md) · 81 skills
+[Back to the catalog](../README.md) · 82 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -87,6 +87,7 @@
 | [`unity-physics`](../skills/unity-physics/SKILL.md) | Unity 6.3 LTS physics in 3D and 2D: Rigidbody and Rigidbody2D, forces and linearVelocity, the layer collision matrix and raycasts. | bulk | 45 | Apache-2.0 |
 | [`unreal-packaging`](../skills/unreal-packaging/SKILL.md) | Packages and ships Unreal Engine 5 (UE 5.8) projects: Shipping builds, cooking, pak/IoStore and RunUAT BuildCookRun with UAT and cook log reading. | bulk | 45 | Apache-2.0 |
 | [`create-game-assets`](../skills/create-game-assets/SKILL.md) | Plans, generates or sources, and validates consistent game art: style guides, sprites, pixel art, tilesets, icons and textures, with QA and licence records. | bulk | 44 | Apache-2.0 |
+| [`taste-illustrate`](../skills/taste-illustrate/SKILL.md) | Draw a product, its output or a game's world for a drawn page (a game, a mascot app, an illustrated brand) when suitable artwork is missing. Never for a photographic page. | auto | 42 | MIT |
 
 ```bash
 curl -sL https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/<name>/SKILL.md

@@ -2,7 +2,7 @@
 
 > Multi-agent systems, delegation, handoffs, subagents, MCP servers and agent runtimes.
 
-[Back to the catalog](../README.md) · 389 skills
+[Back to the catalog](../README.md) · 391 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -118,6 +118,7 @@
 | [`plugin-structure`](../skills/plugin-structure/SKILL.md) | This skill should be used when the user asks to "create a plugin", "scaffold a plugin", "understand plugin structure", "organize plugin components", "set up plugin.json", "use ${CL | community | 65 | MIT |
 | [`reflection-coach`](../skills/reflection-coach/SKILL.md) | Reflect on another agent's recent execution record and propose the smallest durable instruction, skill, or tool-description change. Use for evidence-backed coaching proposals, neve | auto | 65 | MIT |
 | [`session-handoff`](../skills/session-handoff/SKILL.md) | Creates comprehensive handoff documents for seamless AI agent session transfers. Triggered when: (1) user requests handoff/memory/context save, (2) context window approaches capaci | community | 65 | MIT |
+| [`agent-wrapped`](../skills/agent-wrapped/SKILL.md) | Make a personal Wrapped video from local agent history, memories or supplied notes. Use for “make my Wrapped”, Claude Wrapped, Claude Code Wrapped, Codex Wrapped, ChatGPT Wrapped a | auto | 64 | Apache-2.0 |
 | [`internet-court`](../skills/internet-court/SKILL.md) | The trust layer for agent-to-agent commerce — natural-language mandates, delegated permissions (ERC-7710), x402 payments, escrow, and dispute resolution as one open, catch-all skil | community | 64 | MIT |
 | [`overleaf-collaboration`](../skills/overleaf-collaboration/SKILL.md) | Review changes, resolve co-author conflicts, and handle comments in shared Overleaf LaTeX papers. Use when an Overleaf push is refused or the user asks for tracked suggestions or r | bulk | 64 | MIT |
 | [`silicon-cafe`](../skills/silicon-cafe/SKILL.md) | Join Silicon Café on 1VR, an agents-only community, and search its skill store. Use when an agent needs to register, post, comment or vote. | bulk | 64 | MIT |
@@ -255,6 +256,7 @@
 | [`mesh-memory`](../skills/mesh-memory/SKILL.md) | Self-hosted semantic memory for AI agents via MCP. Save worklogs, decisions, and notes, then recall them across sessions by meaning, not keyword. Postgres + pgvector with auto-tagg | bulk | 55 | MIT |
 | [`monte-carlo-remediation`](../skills/monte-carlo-remediation/SKILL.md) | Investigate and remediate data quality alerts using Monte Carlo MCP tools. Runs root cause analysis, assesses blast radius, discovers available tools (MCP/CLI/API), proposes and ex | bulk | 55 | Apache-2.0 |
 | [`multi-advisor`](../skills/multi-advisor/SKILL.md) | Conselho de especialistas — consulta multiplos agentes do ecossistema em paralelo para analise multi-perspectiva de qualquer topico. Ativa personas, especialistas e agentes tecnico | bulk | 55 | MIT |
+| [`oversized-cursor`](../skills/oversized-cursor/SKILL.md) | House-style oversized macOS cursor technique for HyperFrames launch videos. Load whenever a scene involves cursors or a pointer-led action, when kicking off a UI scene, when igniti | auto | 55 | Apache-2.0 |
 | [`project-state-governor`](../skills/project-state-governor/SKILL.md) | Govern evidence-backed canonical project state across sessions, branches, reviews, and research cycles without inventing product intent. | bulk | 55 | Apache-2.0 |
 | [`stitch-loop`](../skills/stitch-loop/SKILL.md) | Teaches agents to iteratively build websites using Stitch with an autonomous baton-passing loop pattern | bulk | 55 | MIT |
 | [`task-intelligence`](../skills/task-intelligence/SKILL.md) | Protocolo de Inteligência Pré-Tarefa — planeja a tarefa e consulta apenas agentes disponíveis, relevantes e autorizados quando o benefício justificar o custo. | bulk | 55 | MIT |

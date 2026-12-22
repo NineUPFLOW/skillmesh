@@ -2,7 +2,7 @@
 
 > User research, wireframes, interaction design, usability and design critique.
 
-[Back to the catalog](../README.md) · 97 skills
+[Back to the catalog](../README.md) · 98 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -75,6 +75,7 @@
 | [`web-prototype`](../skills/web-prototype/SKILL.md) | General-purpose desktop web prototype. Single self-contained HTML file built by copying the seed `assets/template.html` and pasting section layouts from `references/layouts.md`. De | auto | 51 | Apache-2.0 |
 | [`blender-frutiger-aero-style`](../skills/blender-frutiger-aero-style/SKILL.md) | Frutiger Aero art direction for Blender with glossy skeuomorphism, aqua UI cues, nature-tech optimism, and mid-2000s futurism. | bulk | 50 | MIT |
 | [`nerdzao-elite-gemini-high`](../skills/nerdzao-elite-gemini-high/SKILL.md) | Modo Elite Coder + UX Pixel-Perfect otimizado especificamente para Gemini 3.1 Pro High. Workflow completo com foco em qualidade máxima e eficiência de tokens. | bulk | 50 | MIT |
+| [`wireframe-portal-title`](../skills/wireframe-portal-title/SKILL.md) | A wireframe portal bursts open, the title comes through, then its letters swap into a second phrase. HyperFrames block, 1920×1080, 8s, 9 variables. | auto | 50 | Apache-2.0 |
 | [`design-critique`](../skills/design-critique/SKILL.md) | Give a structured product design critique — user job clarity, hierarchy, affordance, error states, accessibility, and consistency — focused on what to change, in what order, and wh | auto | 49 | MIT |
 | [`deterministic-design`](../skills/deterministic-design/SKILL.md) | Measure rendered UI layout with reproducible spatial metrics and a separately assessed usability review; distinguish measurements from subjective judgments and user tests. | bulk | 49 | MIT |
 | [`prototype-fast`](../skills/prototype-fast/SKILL.md) | Builds a throwaway playable prototype in about an hour to answer one question, usually "is this mechanic fun?": a one-question brief, a greybox, a debug HUD, a playtest and a keep, | bulk | 49 | Apache-2.0 |

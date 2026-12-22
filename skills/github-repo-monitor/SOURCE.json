@@ -4,13 +4,13 @@
   "source_id": "openhands",
   "source": "OpenHands/extensions",
   "source_path": "skills/github-repo-monitor/SKILL.md",
-  "source_commit": "a98e22f5b2a75c10cd11ca4191575b3b940974b7",
-  "source_url": "https://github.com/OpenHands/extensions/tree/a98e22f5b2a75c10cd11ca4191575b3b940974b7/skills/github-repo-monitor",
+  "source_commit": "249254e38baf8246f673b7191e6617a3be44ac94",
+  "source_url": "https://github.com/OpenHands/extensions/tree/249254e38baf8246f673b7191e6617a3be44ac94/skills/github-repo-monitor",
   "license": "MIT",
   "attribution": "OpenHands",
   "tier": "core",
   "upstream_name": "github-repo-monitor",
-  "digest": "96293a7481ae606abc990e7b97fd4e8460e38eb61c13f7e29c8e260a8f864c1d",
+  "digest": "c266885944a11c870cdb0af0cf8cb2b31deda3b9eeea795badd804a11338c12e",
   "support_files": [
     ".plugin/plugin.json",
     "README.md",
@@ -22,5 +22,5 @@
     "scripts/main.py",
     "tests/test_main.py"
   ],
-  "synced_at": "2026-12-15T12:59:53Z"
+  "synced_at": "2026-12-22T13:00:20Z"
 }

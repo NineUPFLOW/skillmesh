@@ -2,7 +2,7 @@
 
 > Note-taking, task management, personal knowledge and focus systems.
 
-[Back to the catalog](../README.md) · 497 skills
+[Back to the catalog](../README.md) · 502 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -401,6 +401,7 @@
 | [`ponytail-help`](../skills/ponytail-help/SKILL.md) | Quick reference for ponytail's modes, skills, and commands. One-shot display. | auto | 51 | MIT |
 | [`reel-dan-koe`](../skills/reel-dan-koe/SKILL.md) | Makes Dan Koe style minimal black-and-white line art for a reel. | bulk | 51 | MIT |
 | [`setup-help`](../skills/setup-help/SKILL.md) | Walk a user through setup or installation one step at a time with the remaining steps visible. | bulk | 51 | MIT |
+| [`taste-data-picture`](../skills/taste-data-picture/SKILL.md) | Make a page claim visible as a time trace, comparison, range, schedule or meter. Use it when the reader needs to see a relationship between quantities or events. | auto | 51 | MIT |
 | [`threejs-gltf-loading`](../skills/threejs-gltf-loading/SKILL.md) | Loads glTF/GLB models into three.js r187 and plays their animations: GLTFLoader, DRACO, Meshopt and KTX2 decoders, AnimationMixer cross-fades and SkeletonUtils clones. | bulk | 51 | Apache-2.0 |
 | [`threejs-materials-lighting`](../skills/threejs-materials-lighting/SKILL.md) | Lights and shades three.js r187 scenes: standard, physical and unlit materials, lights, shadows, HDR environment lighting and tone mapping. | bulk | 51 | Apache-2.0 |
 | [`time-machine-recovery`](../skills/time-machine-recovery/SKILL.md) | Diagnose failed or stalled macOS Time Machine backups and recover space on local APFS destinations that remain full after backup deletion. | bulk | 51 | MIT |
@@ -419,6 +420,9 @@
 | [`blender-genre-strategy-sim`](../skills/blender-genre-strategy-sim/SKILL.md) | Art direction for strategy, RTS, turn-based strategy, tower defense, MOBA, city builder, colony sim, and simulation games in Blender. | bulk | 50 | MIT |
 | [`blender-neon-retrofuturism`](../skills/blender-neon-retrofuturism/SKILL.md) | Neon, vaporwave, synthwave, and retrofuturistic mood/art direction for Blender with grid horizons, chrome, and dusk palettes. | bulk | 50 | MIT |
 | [`blender-visual-console-eras`](../skills/blender-visual-console-eras/SKILL.md) | Visual era art direction for Blender covering PS1–PS5 stylistic cues, retro arcade, DOS, CRT, VHS, and film-grain presentation. | bulk | 50 | MIT |
+| [`canopy-part-title`](../skills/canopy-part-title/SKILL.md) | Leaves sweep through the frame and part to reveal the headline. HyperFrames block, 1920×1080, 12s, 11 variables. | auto | 50 | Apache-2.0 |
+| [`code-slice-hero`](../skills/code-slice-hero/SKILL.md) | A tiled headline surface flips cell by cell under a sweeping depth field to reveal the rear headline. HyperFrames block, 1920×1080, 8s, 18 variables. | auto | 50 | Apache-2.0 |
+| [`glass-shard-title`](../skills/glass-shard-title/SKILL.md) | Glass shards fly in through fog and tile themselves into the headline. HyperFrames block, 1920×1080, 12.16s, 19 variables. | auto | 50 | Apache-2.0 |
 | [`lightning-channel-factories`](../skills/lightning-channel-factories/SKILL.md) | Technical reference on Lightning Network channel factories, multi-party channels, LSP architectures, and Bitcoin Layer 2 scaling without soft forks. Covers Decker-Wattenhofer, time | bulk | 50 | MIT |
 | [`oral-health-analyzer`](../skills/oral-health-analyzer/SKILL.md) | 分析口腔健康数据、识别口腔问题模式、评估口腔健康状况、提供个性化口腔健康建议。支持与营养、慢性病、用药等其他健康数据的关联分析。 | bulk | 50 | MIT |
 | [`patch-edit`](../skills/patch-edit/SKILL.md) | Apply one rewrite-plan step at a time as small reviewable file edits, never rewriting whole files when a localised change suffices. | auto | 50 | Apache-2.0 |
@@ -451,6 +455,7 @@
 | [`carrier-relationship-management`](../skills/carrier-relationship-management/SKILL.md) | Codified expertise for managing carrier portfolios, negotiating freight rates, tracking carrier performance, allocating freight, and maintaining strategic carrier relationships. | bulk | 47 | MIT |
 | [`conductor-manage`](../skills/conductor-manage/SKILL.md) | Manage track lifecycle: archive, restore, delete, rename, and cleanup | bulk | 47 | MIT |
 | [`cursor-rig`](../skills/cursor-rig/SKILL.md) | Makes a painted or illustrated character turn its head to follow the visitor's cursor, looking like one continuous painting that moves, without a 3D model or face tracking. | bulk | 47 | MIT |
+| [`cut-the-curve`](../skills/cut-the-curve/SKILL.md) | The technique catalog: five velocity-matched SEAMS (zoom-through, INVERSE zoom-through, cut-the-curve, waterfall cut, rack-focus blur-cut) plus the two in-scene techniques — waterf | auto | 47 | Apache-2.0 |
 | [`git-pr-workflows-pr-enhance`](../skills/git-pr-workflows-pr-enhance/SKILL.md) | Improve pull request descriptions, reviewability, change scope, and supporting validation evidence. | bulk | 47 | MIT |
 | [`issue-triage`](../skills/issue-triage/SKILL.md) | Triage Paperclip inbox issues that are stale, blocked, in-review, or assigned-but-not-progressing, and decide a single next action per issue (resume, reassign, unblock, escalate, o | auto | 47 | MIT |
 | [`live-dashboard`](../skills/live-dashboard/SKILL.md) | Notion-style team dashboard rendered as a Live Artifact. A single-page, self-contained HTML dashboard with KPIs, a 7-day sparkline, a real-time activity feed and a linked-database | auto | 47 | Apache-2.0 |

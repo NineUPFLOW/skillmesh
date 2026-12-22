@@ -2,7 +2,7 @@
 
 > Brand identity, visual systems, typography, illustration and design ops.
 
-[Back to the catalog](../README.md) · 89 skills
+[Back to the catalog](../README.md) · 91 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -94,6 +94,8 @@
 | [`webgl-voronoi-cells`](../skills/webgl-voronoi-cells/SKILL.md) | A self-contained WebGL2 hero: a living Voronoi network with drifting feature points, palette-keyed cells and glowing boundaries; move the cursor to push the cells. | auto | 46 | Apache-2.0 |
 | [`wpds`](../skills/wpds/SKILL.md) | WordPress Design System. Apply WordPress's official design tokens, typography, and component patterns to themes and sites. | auto | 46 | Apache-2.0 |
 | [`direction-picker`](../skills/direction-picker/SKILL.md) | Resolves the visual direction at the plan stage from the brief and design system, without asking the user. | auto | 43 | Apache-2.0 |
+| [`frost-sequence-camera-orbit`](../skills/frost-sequence-camera-orbit/SKILL.md) | An orbiting camera follows an ice logo as it breaks apart, reforms into two text moments, and fades. HyperFrames block, 1920×1080, 22.5s, 216 variables. | auto | 43 | Apache-2.0 |
+| [`taste-brand-mark`](../skills/taste-brand-mark/SKILL.md) | Construct a one-colour logo, wordmark, lockups and favicon for a client whose page has no existing identity. | auto | 41 | MIT |
 | [`poster-hero`](../skills/poster-hero/SKILL.md) | Vertical poster or Moments-style share image with strong visual impact. | auto | 34 | Apache-2.0 |
 
 ```bash

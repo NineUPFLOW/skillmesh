@@ -4,17 +4,17 @@
   "source_id": "openhands",
   "source": "OpenHands/extensions",
   "source_path": "skills/notion/SKILL.md",
-  "source_commit": "a98e22f5b2a75c10cd11ca4191575b3b940974b7",
-  "source_url": "https://github.com/OpenHands/extensions/tree/a98e22f5b2a75c10cd11ca4191575b3b940974b7/skills/notion",
+  "source_commit": "249254e38baf8246f673b7191e6617a3be44ac94",
+  "source_url": "https://github.com/OpenHands/extensions/tree/249254e38baf8246f673b7191e6617a3be44ac94/skills/notion",
   "license": "MIT",
   "attribution": "OpenHands",
   "tier": "core",
   "upstream_name": "notion",
-  "digest": "2b3008ce5db312e6e0bca5dd55a59f67648d221ebd332b1810497f19b566ecbe",
+  "digest": "6aa3dbcd5bf732599f104902c743a770ccf95cb0d4024ae8d9290337e3c54ddc",
   "support_files": [
     ".plugin/plugin.json",
     "README.md",
     "references/windows.md"
   ],
-  "synced_at": "2026-12-15T12:59:55Z"
+  "synced_at": "2026-12-22T13:00:23Z"
 }

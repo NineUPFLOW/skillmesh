@@ -2,7 +2,7 @@
 
 > Long-form writing, editing, storytelling, copy and content repurposing.
 
-[Back to the catalog](../README.md) · 117 skills
+[Back to the catalog](../README.md) · 119 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -105,11 +105,13 @@
 | [`seo-content-auditor`](../skills/seo-content-auditor/SKILL.md) | Analyzes provided content for quality, E-E-A-T signals, and SEO best practices. Scores content and provides improvement recommendations based on established guidelines. | bulk | 52 | MIT |
 | [`seo-content-writer`](../skills/seo-content-writer/SKILL.md) | Writes SEO-optimized content based on provided keywords and topic briefs. Creates engaging, comprehensive content following best practices. Use PROACTIVELY for content creation tas | bulk | 52 | MIT |
 | [`subject-line-psychologist`](../skills/subject-line-psychologist/SKILL.md) | Draft email subject lines and notification copy matched to audience and sequence position when earning attention requires clarity and truthful curiosity. | bulk | 52 | MIT |
+| [`taste-copywriting`](../skills/taste-copywriting/SKILL.md) | Write or edit website and interface copy in ordinary language. Use for landing pages, portfolios, product descriptions, navigation, buttons, forms, errors and dashboards. Keep fact | auto | 52 | MIT |
 | [`work-humanizer`](../skills/work-humanizer/SKILL.md) | Make this sound human', 'less AI': edit AI-sounding work writing so a careful person could have written it, without changing what it says. | bulk | 52 | MIT |
 | [`writing-great-skills`](../skills/writing-great-skills/SKILL.md) | Reference for writing and editing skills well — the vocabulary and principles that make a skill predictable. | bulk | 52 | MIT |
 | [`blender-body-horror-style`](../skills/blender-body-horror-style/SKILL.md) | Body horror art direction for Blender focusing on flesh wrongness, mutation, fusion, and visceral material storytelling. | bulk | 51 | MIT |
 | [`blender-folk-horror-style`](../skills/blender-folk-horror-style/SKILL.md) | Folk horror art direction for Blender with rural ritual uncanny, pastoral daylight dread, and community-wrongness storytelling. | bulk | 51 | MIT |
 | [`seo-aeo-content-cluster`](../skills/seo-aeo-content-cluster/SKILL.md) | Builds a topical authority map from business goals, search intent, existing content, and gaps, then prioritises foundational and supporting pages. | bulk | 51 | MIT |
+| [`cuboid-carousel`](../skills/cuboid-carousel/SKILL.md) | A chain of bevelled cuboids rides a travelling wave as a content carousel. HyperFrames block, 1920×1080, 6.666666666666667s, 40 variables. | auto | 50 | Apache-2.0 |
 | [`longbridge-content`](../skills/longbridge-content/SKILL.md) | Latest news articles, regulatory filings, community discussion topics for listed stocks, and SEC EDGAR filing analysis (10-K/10-Q/8-K/proxy/Form 4) via Longbridge. | bulk | 49 | MIT |
 | [`seo-content-planner`](../skills/seo-content-planner/SKILL.md) | Creates comprehensive content outlines and topic clusters for SEO. Plans content calendars and identifies topic gaps. Use PROACTIVELY for content strategy and planning. | bulk | 49 | MIT |
 | [`seo-content-refresher`](../skills/seo-content-refresher/SKILL.md) | Identifies outdated elements in provided content and suggests updates to maintain freshness. Finds statistics, dates, and examples that need updating. Use PROACTIVELY for older con | bulk | 49 | MIT |

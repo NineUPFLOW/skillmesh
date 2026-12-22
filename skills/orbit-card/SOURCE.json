@@ -1,0 +1,16 @@
+{
+  "id": "orbit-card",
+  "origin": "upstream",
+  "source_id": "heygen-com-hyperframes",
+  "source": "heygen-com/hyperframes",
+  "source_path": "registry/blocks/orbit-card/SKILL.md",
+  "source_commit": "ecc826eb9704e5755d8c6640851de3b3b55606d0",
+  "source_url": "https://github.com/heygen-com/hyperframes/tree/ecc826eb9704e5755d8c6640851de3b3b55606d0/registry/blocks/orbit-card",
+  "license": "Apache-2.0",
+  "attribution": "heygen-com",
+  "tier": "auto",
+  "upstream_name": "orbit-card",
+  "digest": "af1df41461b2437befb261b187d645a651a2c11e24a1cd2794470d9ecb1861a1",
+  "support_files": [],
+  "synced_at": "2026-12-22T13:00:24Z"
+}

@@ -1,0 +1,16 @@
+{
+  "id": "wireframe-portal-title",
+  "origin": "upstream",
+  "source_id": "heygen-com-hyperframes",
+  "source": "heygen-com/hyperframes",
+  "source_path": "registry/blocks/wireframe-portal-title/SKILL.md",
+  "source_commit": "ecc826eb9704e5755d8c6640851de3b3b55606d0",
+  "source_url": "https://github.com/heygen-com/hyperframes/tree/ecc826eb9704e5755d8c6640851de3b3b55606d0/registry/blocks/wireframe-portal-title",
+  "license": "Apache-2.0",
+  "attribution": "heygen-com",
+  "tier": "auto",
+  "upstream_name": "wireframe-portal-title",
+  "digest": "a38b2104f3edb5ce0f04965b2f4692a65a9ff67cd903cc2c2156aebec7bfade2",
+  "support_files": [],
+  "synced_at": "2026-12-22T13:00:29Z"
+}

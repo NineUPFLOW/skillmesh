@@ -4,16 +4,16 @@
   "source_id": "openhands",
   "source": "OpenHands/extensions",
   "source_path": "skills/evidence-based-citations/SKILL.md",
-  "source_commit": "a98e22f5b2a75c10cd11ca4191575b3b940974b7",
-  "source_url": "https://github.com/OpenHands/extensions/tree/a98e22f5b2a75c10cd11ca4191575b3b940974b7/skills/evidence-based-citations",
+  "source_commit": "249254e38baf8246f673b7191e6617a3be44ac94",
+  "source_url": "https://github.com/OpenHands/extensions/tree/249254e38baf8246f673b7191e6617a3be44ac94/skills/evidence-based-citations",
   "license": "MIT",
   "attribution": "OpenHands",
   "tier": "core",
   "upstream_name": "evidence-based-citations",
-  "digest": "2db7006aa0922cc9c7c81126719207cb2cdbacbfbcd45779d365701e94392310",
+  "digest": "b631ef4ae51bdff6f15f2478aa30f11fe939682ba13cfea996031542d9acb69a",
   "support_files": [
     ".plugin/plugin.json",
     "README.md"
   ],
-  "synced_at": "2026-12-15T12:59:52Z"
+  "synced_at": "2026-12-22T13:00:18Z"
 }

@@ -7,13 +7,13 @@ metadata:
   origin: upstream
   source: OpenHands/extensions
   source_path: plugins/onboarding/skills/improve-agent-readiness/SKILL.md
-  source_commit: a98e22f5b2a75c10cd11ca4191575b3b940974b7
-  source_url: "https://github.com/OpenHands/extensions/tree/a98e22f5b2a75c10cd11ca4191575b3b940974b7/plugins/onboarding/skills/improve-agent-readiness"
+  source_commit: 249254e38baf8246f673b7191e6617a3be44ac94
+  source_url: "https://github.com/OpenHands/extensions/tree/249254e38baf8246f673b7191e6617a3be44ac94/plugins/onboarding/skills/improve-agent-readiness"
   upstream_name: improve-agent-readiness
   upstream_license: MIT
   attribution: OpenHands
   tier: core
-  synced_at: "2026-12-15T11:59:48Z"
+  synced_at: "2026-12-22T12:05:02Z"
   upstream_tags: improve-agent-readiness, agent onboarding
 ---
 

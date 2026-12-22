@@ -8,13 +8,13 @@ metadata:
   origin: upstream
   source: OpenHands/extensions
   source_path: plugins/migration-scoring/skills/score-quality/SKILL.md
-  source_commit: a98e22f5b2a75c10cd11ca4191575b3b940974b7
-  source_url: "https://github.com/OpenHands/extensions/tree/a98e22f5b2a75c10cd11ca4191575b3b940974b7/plugins/migration-scoring/skills/score-quality"
+  source_commit: 249254e38baf8246f673b7191e6617a3be44ac94
+  source_url: "https://github.com/OpenHands/extensions/tree/249254e38baf8246f673b7191e6617a3be44ac94/plugins/migration-scoring/skills/score-quality"
   upstream_name: score-quality
   upstream_license: MIT
   attribution: OpenHands
   tier: core
-  synced_at: "2026-12-15T11:59:48Z"
+  synced_at: "2026-12-22T12:05:02Z"
   upstream_tags: migration quality, migration score, coverage score, correctness score
 ---
 
@@ -22,7 +22,7 @@ Evaluate migration quality by scoring coverage and correctness for each source-t
 
 **Prerequisite**: A migration mapping file must exist (see `migration-mapping` skill).
 
-See [references/scoring-criteria.md](https://github.com/OpenHands/extensions/blob/a98e22f5b2a75c10cd11ca4191575b3b940974b7/plugins/migration-scoring/skills/score-quality/references/scoring-criteria.md) for the 1-5 scoring scales.
+See [references/scoring-criteria.md](https://github.com/OpenHands/extensions/blob/249254e38baf8246f673b7191e6617a3be44ac94/plugins/migration-scoring/skills/score-quality/references/scoring-criteria.md) for the 1-5 scoring scales.
 
 ## Output Format
 

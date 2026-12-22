@@ -4,13 +4,13 @@
   "source_id": "openhands",
   "source": "OpenHands/extensions",
   "source_path": "skills/github-stale-ci-pr-closer/SKILL.md",
-  "source_commit": "a98e22f5b2a75c10cd11ca4191575b3b940974b7",
-  "source_url": "https://github.com/OpenHands/extensions/tree/a98e22f5b2a75c10cd11ca4191575b3b940974b7/skills/github-stale-ci-pr-closer",
+  "source_commit": "249254e38baf8246f673b7191e6617a3be44ac94",
+  "source_url": "https://github.com/OpenHands/extensions/tree/249254e38baf8246f673b7191e6617a3be44ac94/skills/github-stale-ci-pr-closer",
   "license": "MIT",
   "attribution": "OpenHands",
   "tier": "core",
   "upstream_name": "github-stale-ci-pr-closer",
-  "digest": "0a52791fd4c73c6c6e83a98f21effb721715a7b840d53d47982487605c02d015",
+  "digest": "7135af0fe69de9e6ecab9c5aadc94ff7ebb2d9ea8eb1c56cee8ffe9129808642",
   "support_files": [
     ".plugin/plugin.json",
     "README.md",
@@ -18,5 +18,5 @@
     "scripts/worker.py",
     "tests/test_worker.py"
   ],
-  "synced_at": "2026-12-15T12:59:53Z"
+  "synced_at": "2026-12-22T13:00:21Z"
 }

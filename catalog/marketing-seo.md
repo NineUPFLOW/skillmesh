@@ -2,7 +2,7 @@
 
 > SEO audits, content strategy, campaigns, analytics and growth experiments.
 
-[Back to the catalog](../README.md) · 314 skills
+[Back to the catalog](../README.md) · 315 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -320,6 +320,7 @@
 | [`screenshots-marketing`](../skills/screenshots-marketing/SKILL.md) | Generate marketing screenshots with Playwright. Useful for landing-page hero shots, App Store screenshots, and changelog visuals. | auto | 46 | Apache-2.0 |
 | [`fps-shooter`](../skills/fps-shooter/SKILL.md) | Designs first-person shooter combat in any engine: hitscan vs projectiles, time-to-kill, damage falloff, recoil patterns, ADS sensitivity and lag-compensated hits. | bulk | 45 | Apache-2.0 |
 | [`deck-guizang-editorial`](../skills/deck-guizang-editorial/SKILL.md) | OpenDesign's FY26 marketing plan: brand-to-pipeline — audience, offer, channel mix, and the launch calendar that ties creative to growth. Built as a decision-grade marketing & GTM | auto | 41 | Apache-2.0 |
+| [`taste-mascot`](../skills/taste-mascot/SKILL.md) | Draw an original SVG brand character and a small family of poses when a landing page has a recurring role for a host or guide. | auto | 41 | MIT |
 
 ```bash
 curl -sL https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/<name>/SKILL.md

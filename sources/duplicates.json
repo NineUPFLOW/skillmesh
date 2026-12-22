@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T11:00:10Z",
+  "generated_at": "2026-12-22T13:00:29Z",
   "duplicates": [
     {
       "slug": "2026",
@@ -188,6 +188,12 @@
       "same_content": false
     },
     {
+      "slug": "captions-overlay",
+      "kept": "heygen-com/hyperframes:.agents/skills/captions-overlay/SKILL.md",
+      "dropped": "heygen-com/hyperframes:.claude/skills/captions-overlay/SKILL.md",
+      "same_content": false
+    },
+    {
       "slug": "card-twitter",
       "kept": "nexu-io/open-design:plugins/_official/examples/card-twitter/SKILL.md",
       "dropped": "nexu-io/open-design:skills/card-twitter/SKILL.md",
@@ -197,6 +203,12 @@
       "slug": "card-xiaohongshu",
       "kept": "nexu-io/open-design:plugins/_official/examples/card-xiaohongshu/SKILL.md",
       "dropped": "nexu-io/open-design:skills/card-xiaohongshu/SKILL.md",
+      "same_content": false
+    },
+    {
+      "slug": "changelog-video",
+      "kept": "heygen-com/hyperframes:.agents/skills/changelog-video/SKILL.md",
+      "dropped": "heygen-com/hyperframes:.claude/skills/changelog-video/SKILL.md",
       "same_content": false
     },
     {
@@ -251,6 +263,12 @@
       "slug": "critique",
       "kept": "nexu-io/open-design:design-templates/critique/SKILL.md",
       "dropped": "nexu-io/open-design:plugins/_official/examples/critique/SKILL.md",
+      "same_content": false
+    },
+    {
+      "slug": "cut-the-curve",
+      "kept": "heygen-com/hyperframes:.agents/skills/cut-the-curve/SKILL.md",
+      "dropped": "heygen-com/hyperframes:.claude/skills/cut-the-curve/SKILL.md",
       "same_content": false
     },
     {
@@ -347,6 +365,12 @@
       "slug": "design-taste-frontend",
       "kept": "agentic-awesome-skills:design-taste-frontend",
       "dropped": "nexu-io/open-design:skills/taste-skill/SKILL.md",
+      "same_content": false
+    },
+    {
+      "slug": "design-taste-frontend",
+      "kept": "agentic-awesome-skills:design-taste-frontend",
+      "dropped": "Leonxlnx/taste-skill:skills/taste-skill/SKILL.md",
       "same_content": false
     },
     {
@@ -467,6 +491,12 @@
       "slug": "fal-upscale",
       "kept": "agentic-awesome-skills:fal-upscale",
       "dropped": "nexu-io/open-design:skills/fal-upscale/SKILL.md",
+      "same_content": false
+    },
+    {
+      "slug": "figma",
+      "kept": "claude-code-templates:figma",
+      "dropped": "heygen-com/hyperframes:skills/figma/SKILL.md",
       "same_content": false
     },
     {
@@ -968,6 +998,24 @@
       "same_content": false
     },
     {
+      "slug": "hyperframes",
+      "kept": "agentic-awesome-skills:hyperframes",
+      "dropped": "heygen-com/hyperframes:skills/hyperframes/SKILL.md",
+      "same_content": false
+    },
+    {
+      "slug": "hyperframes-cli",
+      "kept": "agentic-awesome-skills:hyperframes-cli",
+      "dropped": "heygen-com/hyperframes:skills/hyperframes-cli/SKILL.md",
+      "same_content": false
+    },
+    {
+      "slug": "hyperframes-registry",
+      "kept": "agentic-awesome-skills:hyperframes-registry",
+      "dropped": "heygen-com/hyperframes:skills/hyperframes-registry/SKILL.md",
+      "same_content": false
+    },
+    {
       "slug": "ib-pitch-book",
       "kept": "nexu-io/open-design:design-templates/ib-pitch-book/SKILL.md",
       "dropped": "nexu-io/open-design:plugins/_official/examples/ib-pitch-book/SKILL.md",
@@ -1112,6 +1160,12 @@
       "same_content": false
     },
     {
+      "slug": "media-use",
+      "kept": "agentic-awesome-skills:media-use",
+      "dropped": "heygen-com/hyperframes:skills/media-use/SKILL.md",
+      "same_content": false
+    },
+    {
       "slug": "meeting-notes",
       "kept": "agentic-awesome-skills:meeting-notes",
       "dropped": "nexu-io/open-design:design-templates/meeting-notes/SKILL.md",
@@ -1169,6 +1223,12 @@
       "slug": "mockup-device-3d",
       "kept": "nexu-io/open-design:plugins/_official/examples/mockup-device-3d/SKILL.md",
       "dropped": "nexu-io/open-design:skills/mockup-device-3d/SKILL.md",
+      "same_content": false
+    },
+    {
+      "slug": "motion-doctrine",
+      "kept": "heygen-com/hyperframes:.agents/skills/motion-doctrine/SKILL.md",
+      "dropped": "heygen-com/hyperframes:.claude/skills/motion-doctrine/SKILL.md",
       "same_content": false
     },
     {
@@ -1235,6 +1295,12 @@
       "slug": "orbit-notion",
       "kept": "nexu-io/open-design:design-templates/orbit-notion/SKILL.md",
       "dropped": "nexu-io/open-design:plugins/_official/examples/orbit-notion/SKILL.md",
+      "same_content": false
+    },
+    {
+      "slug": "oversized-cursor",
+      "kept": "heygen-com/hyperframes:.agents/skills/oversized-cursor/SKILL.md",
+      "dropped": "heygen-com/hyperframes:.claude/skills/oversized-cursor/SKILL.md",
       "same_content": false
     },
     {
@@ -1376,6 +1442,12 @@
       "same_content": false
     },
     {
+      "slug": "remotion-to-hyperframes",
+      "kept": "agentic-awesome-skills:remotion-to-hyperframes",
+      "dropped": "heygen-com/hyperframes:skills/remotion-to-hyperframes/SKILL.md",
+      "same_content": false
+    },
+    {
       "slug": "replit-deck",
       "kept": "nexu-io/open-design:design-templates/replit-deck/SKILL.md",
       "dropped": "nexu-io/open-design:plugins/_official/examples/replit-deck/SKILL.md",
@@ -1391,6 +1463,12 @@
       "slug": "resume-modern",
       "kept": "nexu-io/open-design:plugins/_official/examples/resume-modern/SKILL.md",
       "dropped": "nexu-io/open-design:skills/resume-modern/SKILL.md",
+      "same_content": false
+    },
+    {
+      "slug": "reverse-any-video",
+      "kept": "agentic-awesome-skills:reverse-any-video",
+      "dropped": "heygen-com/hyperframes:skills/reverse-any-video/SKILL.md",
       "same_content": false
     },
     {
@@ -1433,6 +1511,12 @@
       "slug": "screenshot",
       "kept": "claude-code-templates:screenshot",
       "dropped": "nexu-io/open-design:skills/screenshot/SKILL.md",
+      "same_content": false
+    },
+    {
+      "slug": "seam-craft",
+      "kept": "heygen-com/hyperframes:.agents/skills/seam-craft/SKILL.md",
+      "dropped": "heygen-com/hyperframes:.claude/skills/seam-craft/SKILL.md",
       "same_content": false
     },
     {
@@ -1487,6 +1571,12 @@
       "slug": "slides",
       "kept": "nextlevelbuilder-ui-ux-pro-max-skill:slides",
       "dropped": "nexu-io/open-design:skills/slides/SKILL.md",
+      "same_content": false
+    },
+    {
+      "slug": "slideshow",
+      "kept": "agentic-awesome-skills:slideshow",
+      "dropped": "heygen-com/hyperframes:skills/slideshow/SKILL.md",
       "same_content": false
     },
     {

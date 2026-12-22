@@ -6,20 +6,20 @@ metadata:
   origin: upstream
   source: paperclipai/paperclip
   source_path: ".agents/skills/create-connector/SKILL.md"
-  source_commit: 347af3a06e23414e1d922a95a8faca2a57c82543
-  source_url: "https://github.com/paperclipai/paperclip/tree/347af3a06e23414e1d922a95a8faca2a57c82543/.agents/skills/create-connector"
+  source_commit: 53a000759582b3345f7909de379115b64253552f
+  source_url: "https://github.com/paperclipai/paperclip/tree/53a000759582b3345f7909de379115b64253552f/.agents/skills/create-connector"
   upstream_name: create-connector
   upstream_license: MIT
   attribution: paperclipai
   tier: auto
-  synced_at: "2026-12-22T11:00:08Z"
+  synced_at: "2026-12-22T13:00:12Z"
 ---
 
 # Create a Paperclip Connector
 
 Build a Paperclip connector so it works the way a user expects — not just by wrapping the first MCP URL you find.
 
-This skill is a thin dispatcher over the canonical contract in [CONNECTOR-PLAYBOOK.md](https://github.com/paperclipai/paperclip/blob/347af3a06e23414e1d922a95a8faca2a57c82543/doc/connections/CONNECTOR-PLAYBOOK.md). Read the playbook first; do not duplicate or bypass its rules.
+This skill is a thin dispatcher over the canonical contract in [CONNECTOR-PLAYBOOK.md](https://github.com/paperclipai/paperclip/blob/53a000759582b3345f7909de379115b64253552f/doc/connections/CONNECTOR-PLAYBOOK.md). Read the playbook first; do not duplicate or bypass its rules.
 
 ## Workflow Checklist
 
@@ -34,32 +34,32 @@ This skill is a thin dispatcher over the canonical contract in [CONNECTOR-PLAYBO
 
 ## Mandatory Stop Gates
 
-1. **STOP GATE 1 (Before coding):** Follow [Phase 0 in CONNECTOR-PLAYBOOK.md](https://github.com/paperclipai/paperclip/blob/347af3a06e23414e1d922a95a8faca2a57c82543/doc/connections/CONNECTOR-PLAYBOOK.md#phase-0-research-first-then-interview). Fill out [brief-template.md](brief-template.md) with cited official docs, lead with a single recommended track, and wait for the requester to confirm the brief before editing any file.
+1. **STOP GATE 1 (Before coding):** Follow [Phase 0 in CONNECTOR-PLAYBOOK.md](https://github.com/paperclipai/paperclip/blob/53a000759582b3345f7909de379115b64253552f/doc/connections/CONNECTOR-PLAYBOOK.md#phase-0-research-first-then-interview). Fill out [brief-template.md](brief-template.md) with cited official docs, lead with a single recommended track, and wait for the requester to confirm the brief before editing any file.
 2. **STOP GATE 2 (Vendor app registration / Track C):** If the provider requires a Paperclip-owned OAuth app or vendor verification, pause and give the user the exact callback URI (`https://my.paperclip.app/v1/connector/oauth/<provider>/callback`), required scopes, and AWS Secrets Manager target. Never fabricate or commit credentials.
-3. **STOP GATE 3 (Interactive OAuth / live proof):** When real browser sign-in or a scoped test credential is needed for the [Production Validation](https://github.com/paperclipai/paperclip/blob/347af3a06e23414e1d922a95a8faca2a57c82543/doc/connections/CONNECTOR-PLAYBOOK.md#step-9-align-with-production-validation) walk in an isolated instance (`paperclipai worktree init && pnpm dev`), ask the user to complete sign-in rather than guessing or skipping live proof.
+3. **STOP GATE 3 (Interactive OAuth / live proof):** When real browser sign-in or a scoped test credential is needed for the [Production Validation](https://github.com/paperclipai/paperclip/blob/53a000759582b3345f7909de379115b64253552f/doc/connections/CONNECTOR-PLAYBOOK.md#step-9-align-with-production-validation) walk in an isolated instance (`paperclipai worktree init && pnpm dev`), ask the user to complete sign-in rather than guessing or skipping live proof.
 
 ## Track Guides (Load Only What Applies)
 
-After STOP GATE 1 is approved, read **only** the matching track guide(s) alongside [CONNECTOR-PLAYBOOK.md](https://github.com/paperclipai/paperclip/blob/347af3a06e23414e1d922a95a8faca2a57c82543/doc/connections/CONNECTOR-PLAYBOOK.md):
+After STOP GATE 1 is approved, read **only** the matching track guide(s) alongside [CONNECTOR-PLAYBOOK.md](https://github.com/paperclipai/paperclip/blob/53a000759582b3345f7909de379115b64253552f/doc/connections/CONNECTOR-PLAYBOOK.md):
 
 | Track | When selected | Guide |
 | --- | --- | --- |
-| **A — Curated Remote MCP** | Official Cloud-reachable HTTP MCP server fits `AppDefinition` | [tracks/remote-mcp.md](https://github.com/paperclipai/paperclip/blob/347af3a06e23414e1d922a95a8faca2a57c82543/doc/connections/tracks/remote-mcp.md) |
-| **B — Reviewed Native REST Adapter** | No hosted MCP, or official MCP misses core user jobs | [tracks/rest-adapter.md](https://github.com/paperclipai/paperclip/blob/347af3a06e23414e1d922a95a8faca2a57c82543/doc/connections/tracks/rest-adapter.md) |
-| **C — Managed OAuth & Multi-Service Suites** | Needs Paperclip Cloud broker or combined multi-service consent | [tracks/managed-oauth-suite.md](https://github.com/paperclipai/paperclip/blob/347af3a06e23414e1d922a95a8faca2a57c82543/doc/connections/tracks/managed-oauth-suite.md) |
-| **D — Connector Skills & Agent Instructions** | Agents need standing guidance or bundled skill + resource assignment | [tracks/connector-skills.md](https://github.com/paperclipai/paperclip/blob/347af3a06e23414e1d922a95a8faca2a57c82543/doc/connections/tracks/connector-skills.md) |
-| **E — Chat & Conversation Channels** | Two-way messaging surface with Q01–Q11 coverage | [tracks/chat-channel.md](https://github.com/paperclipai/paperclip/blob/347af3a06e23414e1d922a95a8faca2a57c82543/doc/connections/tracks/chat-channel.md) |
-| **F — Local-Only / Aggregators** | Desktop-only MCP, closed partner gate, or Composio/Arcade routing | [tracks/local-and-aggregators.md](https://github.com/paperclipai/paperclip/blob/347af3a06e23414e1d922a95a8faca2a57c82543/doc/connections/tracks/local-and-aggregators.md) |
-| **Deep Reference** | Full `AppDefinition` field tables, troubleshooting, proposal template | [tracks/app-definition-reference.md](https://github.com/paperclipai/paperclip/blob/347af3a06e23414e1d922a95a8faca2a57c82543/doc/connections/tracks/app-definition-reference.md) |
+| **A — Curated Remote MCP** | Official Cloud-reachable HTTP MCP server fits `AppDefinition` | [tracks/remote-mcp.md](https://github.com/paperclipai/paperclip/blob/53a000759582b3345f7909de379115b64253552f/doc/connections/tracks/remote-mcp.md) |
+| **B — Reviewed Native REST Adapter** | No hosted MCP, or official MCP misses core user jobs | [tracks/rest-adapter.md](https://github.com/paperclipai/paperclip/blob/53a000759582b3345f7909de379115b64253552f/doc/connections/tracks/rest-adapter.md) |
+| **C — Managed OAuth & Multi-Service Suites** | Needs Paperclip Cloud broker or combined multi-service consent | [tracks/managed-oauth-suite.md](https://github.com/paperclipai/paperclip/blob/53a000759582b3345f7909de379115b64253552f/doc/connections/tracks/managed-oauth-suite.md) |
+| **D — Connector Skills & Agent Instructions** | Agents need standing guidance or bundled skill + resource assignment | [tracks/connector-skills.md](https://github.com/paperclipai/paperclip/blob/53a000759582b3345f7909de379115b64253552f/doc/connections/tracks/connector-skills.md) |
+| **E — Chat & Conversation Channels** | Two-way messaging surface with Q01–Q11 coverage | [tracks/chat-channel.md](https://github.com/paperclipai/paperclip/blob/53a000759582b3345f7909de379115b64253552f/doc/connections/tracks/chat-channel.md) |
+| **F — Local-Only / Aggregators** | Desktop-only MCP, closed partner gate, or Composio/Arcade routing | [tracks/local-and-aggregators.md](https://github.com/paperclipai/paperclip/blob/53a000759582b3345f7909de379115b64253552f/doc/connections/tracks/local-and-aggregators.md) |
+| **Deep Reference** | Full `AppDefinition` field tables, troubleshooting, proposal template | [tracks/app-definition-reference.md](https://github.com/paperclipai/paperclip/blob/53a000759582b3345f7909de379115b64253552f/doc/connections/tracks/app-definition-reference.md) |
 
 > **Catalog regeneration note (Track A):** `pnpm connections:ingest-app-definitions` requires a local `paperclip-content` research checkout (or `PAPERCLIP_CONTENT_TEMPLATES`). Without the external research corpus, run `pnpm connections:ingest-app-definitions --definitions-only` to regenerate definitions while preserving the checked-in ingestion report.
 
 ## Verification & PR Handoff
 
-1. Run the verification ladder from [CONNECTOR-PLAYBOOK.md §Definition of Done](https://github.com/paperclipai/paperclip/blob/347af3a06e23414e1d922a95a8faca2a57c82543/doc/connections/CONNECTOR-PLAYBOOK.md#definition-of-done):
+1. Run the verification ladder from [CONNECTOR-PLAYBOOK.md §Definition of Done](https://github.com/paperclipai/paperclip/blob/53a000759582b3345f7909de379115b64253552f/doc/connections/CONNECTOR-PLAYBOOK.md#definition-of-done):
    - `node scripts/check-app-brand-assets.mjs`
    - `pnpm check:token-gates`
    - Focused Vitest suites for manifest, server/gateway/auth/SSRF/company-isolation, UI (`AppsConnect.test.tsx`, `Browse.test.tsx`), and your new connector tests
    - `pnpm verify` (and `pnpm test:e2e` if routing, setup, or OAuth UI changed)
-2. Complete the [Production Validation](https://github.com/paperclipai/paperclip/blob/347af3a06e23414e1d922a95a8faca2a57c82543/doc/connections/CONNECTOR-PLAYBOOK.md#step-9-align-with-production-validation) walk and record the evidence matrix.
-3. Hand off commit, checks, and PR creation to [prepare-paperclip-pr](https://github.com/paperclipai/paperclip/blob/347af3a06e23414e1d922a95a8faca2a57c82543/.agents/skills/prepare-paperclip-pr/SKILL.md), including the Production Validation matrix and any `paperclip-cloud` broker deployment order notes in the PR body.
+2. Complete the [Production Validation](https://github.com/paperclipai/paperclip/blob/53a000759582b3345f7909de379115b64253552f/doc/connections/CONNECTOR-PLAYBOOK.md#step-9-align-with-production-validation) walk and record the evidence matrix.
+3. Hand off commit, checks, and PR creation to [prepare-paperclip-pr](https://github.com/paperclipai/paperclip/blob/53a000759582b3345f7909de379115b64253552f/.agents/skills/prepare-paperclip-pr/SKILL.md), including the Production Validation matrix and any `paperclip-cloud` broker deployment order notes in the PR body.

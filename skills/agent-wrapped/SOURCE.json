@@ -1,0 +1,16 @@
+{
+  "id": "agent-wrapped",
+  "origin": "upstream",
+  "source_id": "heygen-com-hyperframes",
+  "source": "heygen-com/hyperframes",
+  "source_path": "skills/community/agent-wrapped/SKILL.md",
+  "source_commit": "ecc826eb9704e5755d8c6640851de3b3b55606d0",
+  "source_url": "https://github.com/heygen-com/hyperframes/tree/ecc826eb9704e5755d8c6640851de3b3b55606d0/skills/community/agent-wrapped",
+  "license": "Apache-2.0",
+  "attribution": "heygen-com",
+  "tier": "auto",
+  "upstream_name": "agent-wrapped",
+  "digest": "90f11db3b4fb949850674bb1c6b34e5b9512c7ab9cb5d7565d21b0c996031f23",
+  "support_files": [],
+  "synced_at": "2026-12-22T13:00:16Z"
+}

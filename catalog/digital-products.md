@@ -2,7 +2,7 @@
 
 > Info products, templates, licensing, launches and productized services.
 
-[Back to the catalog](../README.md) · 25 skills
+[Back to the catalog](../README.md) · 26 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -31,6 +31,7 @@
 | [`prepare-paperclip-pr`](../skills/prepare-paperclip-pr/SKILL.md) | Prepare a Paperclip branch for PR with commits, template body, and checks. | auto | 47 | MIT |
 | [`repo-launch-video`](../skills/repo-launch-video/SKILL.md) | Make a short launch or release video for a software project from its own repository. | bulk | 46 | MIT |
 | [`html-ppt-course-module`](../skills/html-ppt-course-module/SKILL.md) | A first-30-days onboarding module for new hospitality hires — the behaviors, the practice, the checks, and the manager follow-up. Built as a decision-grade professional training de | auto | 44 | Apache-2.0 |
+| [`seam-craft`](../skills/seam-craft/SKILL.md) | Render-correctness doctrine for scene-to-scene seams in HyperFrames launch videos — the prerequisites that make transitions composite correctly on the master timeline. Load when as | auto | 44 | Apache-2.0 |
 
 ```bash
 curl -sL https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/<name>/SKILL.md

@@ -1,0 +1,16 @@
+{
+  "id": "taste-style-character",
+  "origin": "upstream",
+  "source_id": "leonxlnx-taste-skill",
+  "source": "Leonxlnx/taste-skill",
+  "source_path": "skills/taste-skill/subskills/character/SKILL.md",
+  "source_commit": "bada7b70eb0c0f0d59ebfeac5c3022d54646b0eb",
+  "source_url": "https://github.com/Leonxlnx/taste-skill/tree/bada7b70eb0c0f0d59ebfeac5c3022d54646b0eb/skills/taste-skill/subskills/character",
+  "license": "MIT",
+  "attribution": "Leonxlnx",
+  "tier": "auto",
+  "upstream_name": "taste-style-character",
+  "digest": "08cb29bad735cbf565d4635764c9eb1124942ddbb0a2f4da343013c5d0ef8e43",
+  "support_files": [],
+  "synced_at": "2026-12-22T13:00:28Z"
+}
