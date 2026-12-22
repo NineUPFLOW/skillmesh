@@ -4,15 +4,15 @@
   "source_id": "wshobson",
   "source": "wshobson/agents",
   "source_path": "plugins/blockchain-web3/skills/solidity-security/SKILL.md",
-  "source_commit": "9b7e23a38c2224c4e5d04bcda73b690a529f9e97",
-  "source_url": "https://github.com/wshobson/agents/tree/9b7e23a38c2224c4e5d04bcda73b690a529f9e97/plugins/blockchain-web3/skills/solidity-security",
+  "source_commit": "d2134682052f6bdac2e97e3357d7faa7fb5d79a2",
+  "source_url": "https://github.com/wshobson/agents/tree/d2134682052f6bdac2e97e3357d7faa7fb5d79a2/plugins/blockchain-web3/skills/solidity-security",
   "license": "MIT",
   "attribution": "wshobson",
   "tier": "core",
   "upstream_name": "solidity-security",
-  "digest": "c1948cecf7344f550834453c0406865b902800ddcfa9bb4ee64c53726a37df87",
+  "digest": "ede493fcc2f5fefcdb29806c0f80fd2429385b2d2e4d68d67b763b0fa3f99bae",
   "support_files": [
     "references/details.md"
   ],
-  "synced_at": "2026-12-21T22:17:43Z"
+  "synced_at": "2026-12-22T21:50:49Z"
 }

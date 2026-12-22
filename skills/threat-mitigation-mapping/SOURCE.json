@@ -4,15 +4,15 @@
   "source_id": "wshobson",
   "source": "wshobson/agents",
   "source_path": "plugins/security-scanning/skills/threat-mitigation-mapping/SKILL.md",
-  "source_commit": "9b7e23a38c2224c4e5d04bcda73b690a529f9e97",
-  "source_url": "https://github.com/wshobson/agents/tree/9b7e23a38c2224c4e5d04bcda73b690a529f9e97/plugins/security-scanning/skills/threat-mitigation-mapping",
+  "source_commit": "d2134682052f6bdac2e97e3357d7faa7fb5d79a2",
+  "source_url": "https://github.com/wshobson/agents/tree/d2134682052f6bdac2e97e3357d7faa7fb5d79a2/plugins/security-scanning/skills/threat-mitigation-mapping",
   "license": "MIT",
   "attribution": "wshobson",
   "tier": "core",
   "upstream_name": "threat-mitigation-mapping",
-  "digest": "be7e4dee8bbf3eab08e5f3245ec35103e97a5c0927a1a0e09eebd524647a4729",
+  "digest": "8914bb834085a32ea3ddeea5a70af44baa87c909616a2d33ca8fc1d225e4308c",
   "support_files": [
     "references/details.md"
   ],
-  "synced_at": "2026-12-21T22:17:45Z"
+  "synced_at": "2026-12-22T21:50:52Z"
 }

@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: paperclipai/paperclip
   source_path: ".agents/skills/create-agent-adapter/SKILL.md"
-  source_commit: 53a000759582b3345f7909de379115b64253552f
-  source_url: "https://github.com/paperclipai/paperclip/tree/53a000759582b3345f7909de379115b64253552f/.agents/skills/create-agent-adapter"
+  source_commit: 1aa28bc82caaf2e06584036022a4e2fa53a2bda8
+  source_url: "https://github.com/paperclipai/paperclip/tree/1aa28bc82caaf2e06584036022a4e2fa53a2bda8/.agents/skills/create-agent-adapter"
   upstream_name: create-agent-adapter
   upstream_license: MIT
   attribution: paperclipai
   tier: auto
-  synced_at: "2026-12-22T13:00:12Z"
+  synced_at: "2026-12-22T21:50:14Z"
 ---
 
 # Creating a Paperclip Agent Adapter

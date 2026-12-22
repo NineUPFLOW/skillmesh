@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/workflow-automation/n8n/n8n-code-javascript/SKILL.md",
-  "source_commit": "ab51299514b05a9f85972951b98f197d4eecfbb8",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/ab51299514b05a9f85972951b98f197d4eecfbb8/cli-tool/components/skills/workflow-automation/n8n/n8n-code-javascript",
+  "source_commit": "70927355f27b692842e73e5acad9f19aeac882bf",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/70927355f27b692842e73e5acad9f19aeac882bf/cli-tool/components/skills/workflow-automation/n8n/n8n-code-javascript",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "n8n-code-javascript",
-  "digest": "bcd8dc0ade3d20e07e3e780827a863f62beb9bd2e6fef4efb61efa81b861e264",
+  "digest": "42ed5372ac168812b856c94e8d33fadb6ef0a0ea18f0d1ec59b07dc936f66118",
   "support_files": [],
-  "synced_at": "2026-12-22T11:00:10Z"
+  "synced_at": "2026-12-22T21:50:38Z"
 }

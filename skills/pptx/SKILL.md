@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: anthropics/skills
   source_path: skills/pptx/SKILL.md
-  source_commit: c82f95bc9d46711013adb11f692bcd915f559ce0
-  source_url: "https://github.com/anthropics/skills/tree/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/pptx"
+  source_commit: 719bc4d770751e89b8937629f83a2f87bcdef070
+  source_url: "https://github.com/anthropics/skills/tree/719bc4d770751e89b8937629f83a2f87bcdef070/skills/pptx"
   upstream_name: pptx
   upstream_license: Apache-2.0
   attribution: Anthropic
   tier: core
-  synced_at: "2026-12-04T21:17:30Z"
+  synced_at: "2026-12-22T20:50:09Z"
 ---
 
 # PPTX creation, editing, and analysis

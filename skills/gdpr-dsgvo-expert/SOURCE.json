@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/enterprise-communication/gdpr-dsgvo-expert/SKILL.md",
-  "source_commit": "ab51299514b05a9f85972951b98f197d4eecfbb8",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/ab51299514b05a9f85972951b98f197d4eecfbb8/cli-tool/components/skills/enterprise-communication/gdpr-dsgvo-expert",
+  "source_commit": "70927355f27b692842e73e5acad9f19aeac882bf",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/70927355f27b692842e73e5acad9f19aeac882bf/cli-tool/components/skills/enterprise-communication/gdpr-dsgvo-expert",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "gdpr-dsgvo-expert",
-  "digest": "8cfe5c0cc50becf55334e7ea729c218fa197ae6c3e5d2692f37a184881e69267",
+  "digest": "fe2ba39807a7203e503a665e451f1634235b5777ec57aa905a9cbc55719d8e22",
   "support_files": [],
-  "synced_at": "2026-12-22T11:00:10Z"
+  "synced_at": "2026-12-22T21:50:31Z"
 }

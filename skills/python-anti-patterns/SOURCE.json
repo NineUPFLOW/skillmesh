@@ -4,13 +4,13 @@
   "source_id": "wshobson",
   "source": "wshobson/agents",
   "source_path": "plugins/python-development/skills/python-anti-patterns/SKILL.md",
-  "source_commit": "9b7e23a38c2224c4e5d04bcda73b690a529f9e97",
-  "source_url": "https://github.com/wshobson/agents/tree/9b7e23a38c2224c4e5d04bcda73b690a529f9e97/plugins/python-development/skills/python-anti-patterns",
+  "source_commit": "d2134682052f6bdac2e97e3357d7faa7fb5d79a2",
+  "source_url": "https://github.com/wshobson/agents/tree/d2134682052f6bdac2e97e3357d7faa7fb5d79a2/plugins/python-development/skills/python-anti-patterns",
   "license": "MIT",
   "attribution": "wshobson",
   "tier": "core",
   "upstream_name": "python-anti-patterns",
-  "digest": "4c563adbb747b20ca3730127ee65f9d25bef2787fc0e7149f0f3b99eb2547cfd",
+  "digest": "5813c31ef43573d2fdef9ed2be608b0d02171ef890271b1655e4bc87959e3406",
   "support_files": [],
-  "synced_at": "2026-12-21T22:17:39Z"
+  "synced_at": "2026-12-22T21:50:42Z"
 }

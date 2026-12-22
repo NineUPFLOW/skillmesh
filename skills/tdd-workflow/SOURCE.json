@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/development/tdd-workflow/SKILL.md",
-  "source_commit": "ab51299514b05a9f85972951b98f197d4eecfbb8",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/ab51299514b05a9f85972951b98f197d4eecfbb8/cli-tool/components/skills/development/tdd-workflow",
+  "source_commit": "70927355f27b692842e73e5acad9f19aeac882bf",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/70927355f27b692842e73e5acad9f19aeac882bf/cli-tool/components/skills/development/tdd-workflow",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "tdd-workflow",
-  "digest": "9535af3ac9b6479956d4df4e71489f6994ee7d86fb96c46551684060ed69524d",
+  "digest": "87a3018e47b16e2b7338e7bb279bd28ef2d0baf2328b89d12a4c50dcca06d7cc",
   "support_files": [],
-  "synced_at": "2026-12-22T11:00:10Z"
+  "synced_at": "2026-12-22T21:50:51Z"
 }

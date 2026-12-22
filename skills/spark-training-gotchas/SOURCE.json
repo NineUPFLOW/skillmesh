@@ -4,16 +4,16 @@
   "source_id": "wshobson",
   "source": "wshobson/agents",
   "source_path": "plugins/dgx-spark-ops/skills/spark-training-gotchas/SKILL.md",
-  "source_commit": "9b7e23a38c2224c4e5d04bcda73b690a529f9e97",
-  "source_url": "https://github.com/wshobson/agents/tree/9b7e23a38c2224c4e5d04bcda73b690a529f9e97/plugins/dgx-spark-ops/skills/spark-training-gotchas",
+  "source_commit": "d2134682052f6bdac2e97e3357d7faa7fb5d79a2",
+  "source_url": "https://github.com/wshobson/agents/tree/d2134682052f6bdac2e97e3357d7faa7fb5d79a2/plugins/dgx-spark-ops/skills/spark-training-gotchas",
   "license": "MIT",
   "attribution": "wshobson",
   "tier": "core",
   "upstream_name": "spark-training-gotchas",
-  "digest": "0c07a1181eb7a837a982420d90dd77ecbdec3bf710c84ac2518c57765fb005b7",
+  "digest": "e0a899fb346b833256ca59a24da6933637e2f35e654638df9fe96d4f1d81d495",
   "support_files": [
     "assets/preflight.sh",
     "references/gotcha-checks.md"
   ],
-  "synced_at": "2026-12-21T22:17:44Z"
+  "synced_at": "2026-12-22T21:50:49Z"
 }

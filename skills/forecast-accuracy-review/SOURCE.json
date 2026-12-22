@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/operations/forecast-accuracy-review/SKILL.md",
-  "source_commit": "ab51299514b05a9f85972951b98f197d4eecfbb8",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/ab51299514b05a9f85972951b98f197d4eecfbb8/cli-tool/components/skills/operations/forecast-accuracy-review",
+  "source_commit": "70927355f27b692842e73e5acad9f19aeac882bf",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/70927355f27b692842e73e5acad9f19aeac882bf/cli-tool/components/skills/operations/forecast-accuracy-review",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "forecast-accuracy-review",
-  "digest": "fe20b36f7c03809ed78010b3e949b8af080f6c2c52c61ba998869fdf9dea1a9f",
+  "digest": "b251be5592bc4bef2d4d3840fef195befa243086c1ab260dac6b3e4c1ebfe5a0",
   "support_files": [],
-  "synced_at": "2026-12-22T11:00:10Z"
+  "synced_at": "2026-12-22T21:50:31Z"
 }

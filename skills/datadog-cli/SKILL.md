@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: davila7/claude-code-templates
   source_path: cli-tool/components/skills/ai-research/datadog-cli/SKILL.md
-  source_commit: ab51299514b05a9f85972951b98f197d4eecfbb8
-  source_url: "https://github.com/davila7/claude-code-templates/tree/ab51299514b05a9f85972951b98f197d4eecfbb8/cli-tool/components/skills/ai-research/datadog-cli"
+  source_commit: 70927355f27b692842e73e5acad9f19aeac882bf
+  source_url: "https://github.com/davila7/claude-code-templates/tree/70927355f27b692842e73e5acad9f19aeac882bf/cli-tool/components/skills/ai-research/datadog-cli"
   upstream_name: datadog-cli
   upstream_license: MIT
   attribution: davila7
   tier: community
-  synced_at: "2026-12-22T10:00:41Z"
+  synced_at: "2026-12-22T20:50:21Z"
 ---
 
 # Datadog CLI
@@ -22,11 +22,11 @@ A CLI tool for AI agents to debug and triage using Datadog logs and metrics.
 ## Required Reading
 
 **You MUST read the relevant reference docs before using any command:**
-- [Log Commands](https://github.com/davila7/claude-code-templates/blob/ab51299514b05a9f85972951b98f197d4eecfbb8/cli-tool/components/skills/ai-research/datadog-cli/references/logs-commands.md)
-- [Metrics](https://github.com/davila7/claude-code-templates/blob/ab51299514b05a9f85972951b98f197d4eecfbb8/cli-tool/components/skills/ai-research/datadog-cli/references/metrics.md)
-- [Query Syntax](https://github.com/davila7/claude-code-templates/blob/ab51299514b05a9f85972951b98f197d4eecfbb8/cli-tool/components/skills/ai-research/datadog-cli/references/query-syntax.md)
-- [Workflows](https://github.com/davila7/claude-code-templates/blob/ab51299514b05a9f85972951b98f197d4eecfbb8/cli-tool/components/skills/ai-research/datadog-cli/references/workflows.md)
-- [Dashboards](https://github.com/davila7/claude-code-templates/blob/ab51299514b05a9f85972951b98f197d4eecfbb8/cli-tool/components/skills/ai-research/datadog-cli/references/dashboards.md)
+- [Log Commands](https://github.com/davila7/claude-code-templates/blob/70927355f27b692842e73e5acad9f19aeac882bf/cli-tool/components/skills/ai-research/datadog-cli/references/logs-commands.md)
+- [Metrics](https://github.com/davila7/claude-code-templates/blob/70927355f27b692842e73e5acad9f19aeac882bf/cli-tool/components/skills/ai-research/datadog-cli/references/metrics.md)
+- [Query Syntax](https://github.com/davila7/claude-code-templates/blob/70927355f27b692842e73e5acad9f19aeac882bf/cli-tool/components/skills/ai-research/datadog-cli/references/query-syntax.md)
+- [Workflows](https://github.com/davila7/claude-code-templates/blob/70927355f27b692842e73e5acad9f19aeac882bf/cli-tool/components/skills/ai-research/datadog-cli/references/workflows.md)
+- [Dashboards](https://github.com/davila7/claude-code-templates/blob/70927355f27b692842e73e5acad9f19aeac882bf/cli-tool/components/skills/ai-research/datadog-cli/references/dashboards.md)
 
 ## Setup
 
@@ -136,4 +136,4 @@ npx @leoflores/datadog-cli logs context --timestamp "2024-01-15T10:30:00Z" --ser
 npx @leoflores/datadog-cli logs trace --id "TRACE_ID" --pretty
 ```
 
-See [workflows.md](https://github.com/davila7/claude-code-templates/blob/ab51299514b05a9f85972951b98f197d4eecfbb8/cli-tool/components/skills/ai-research/datadog-cli/references/workflows.md) for more debugging workflows.
+See [workflows.md](https://github.com/davila7/claude-code-templates/blob/70927355f27b692842e73e5acad9f19aeac882bf/cli-tool/components/skills/ai-research/datadog-cli/references/workflows.md) for more debugging workflows.

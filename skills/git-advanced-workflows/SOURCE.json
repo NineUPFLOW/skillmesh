@@ -4,15 +4,15 @@
   "source_id": "wshobson",
   "source": "wshobson/agents",
   "source_path": "plugins/developer-essentials/skills/git-advanced-workflows/SKILL.md",
-  "source_commit": "9b7e23a38c2224c4e5d04bcda73b690a529f9e97",
-  "source_url": "https://github.com/wshobson/agents/tree/9b7e23a38c2224c4e5d04bcda73b690a529f9e97/plugins/developer-essentials/skills/git-advanced-workflows",
+  "source_commit": "d2134682052f6bdac2e97e3357d7faa7fb5d79a2",
+  "source_url": "https://github.com/wshobson/agents/tree/d2134682052f6bdac2e97e3357d7faa7fb5d79a2/plugins/developer-essentials/skills/git-advanced-workflows",
   "license": "MIT",
   "attribution": "wshobson",
   "tier": "core",
   "upstream_name": "git-advanced-workflows",
-  "digest": "8a80cf3dc18b85fc8cf55d9956ba9ad7e651242831e803830b81e04f023d8773",
+  "digest": "4891e2078d6ad881e91407e06a183e02ea68f259a476b7b2828524c40a63fcfb",
   "support_files": [
     "references/details.md"
   ],
-  "synced_at": "2026-12-21T22:17:33Z"
+  "synced_at": "2026-12-22T21:50:31Z"
 }

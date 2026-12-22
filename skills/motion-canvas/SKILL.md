@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: davila7/claude-code-templates
   source_path: cli-tool/components/skills/video/motion-canvas/SKILL.md
-  source_commit: ab51299514b05a9f85972951b98f197d4eecfbb8
-  source_url: "https://github.com/davila7/claude-code-templates/tree/ab51299514b05a9f85972951b98f197d4eecfbb8/cli-tool/components/skills/video/motion-canvas"
+  source_commit: 70927355f27b692842e73e5acad9f19aeac882bf
+  source_url: "https://github.com/davila7/claude-code-templates/tree/70927355f27b692842e73e5acad9f19aeac882bf/cli-tool/components/skills/video/motion-canvas"
   upstream_name: motion-canvas
   upstream_license: MIT
   attribution: davila7
   tier: community
-  synced_at: "2026-12-22T10:00:41Z"
+  synced_at: "2026-12-22T20:50:21Z"
 ---
 
 # Motion Canvas - Production-Ready Video Creation with TypeScript
@@ -295,9 +295,9 @@ npm install --save-dev @motion-canvas/ui
 Read individual rule files for detailed explanations and code examples:
 
 ### Core Animation Concepts
-- **[references/generators.md](https://github.com/davila7/claude-code-templates/blob/ab51299514b05a9f85972951b98f197d4eecfbb8/cli-tool/components/skills/video/motion-canvas/references/generators.md)** - Generator functions for describing animations
-- **[references/signals.md](https://github.com/davila7/claude-code-templates/blob/ab51299514b05a9f85972951b98f197d4eecfbb8/cli-tool/components/skills/video/motion-canvas/references/signals.md)** - Reactive signals for dynamic properties and dependencies
-- **[references/animations.md](https://github.com/davila7/claude-code-templates/blob/ab51299514b05a9f85972951b98f197d4eecfbb8/cli-tool/components/skills/video/motion-canvas/references/animations.md)** - Tweening properties and creating smooth animations
+- **[references/generators.md](https://github.com/davila7/claude-code-templates/blob/70927355f27b692842e73e5acad9f19aeac882bf/cli-tool/components/skills/video/motion-canvas/references/generators.md)** - Generator functions for describing animations
+- **[references/signals.md](https://github.com/davila7/claude-code-templates/blob/70927355f27b692842e73e5acad9f19aeac882bf/cli-tool/components/skills/video/motion-canvas/references/signals.md)** - Reactive signals for dynamic properties and dependencies
+- **[references/animations.md](https://github.com/davila7/claude-code-templates/blob/70927355f27b692842e73e5acad9f19aeac882bf/cli-tool/components/skills/video/motion-canvas/references/animations.md)** - Tweening properties and creating smooth animations
 
 For additional topics like scenes, shapes, text rendering, audio synchronization, and advanced features, refer to the comprehensive [Motion Canvas official documentation](https://motioncanvas.io/docs).
 

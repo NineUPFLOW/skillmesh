@@ -4,13 +4,13 @@
   "source_id": "paperclipai-paperclip",
   "source": "paperclipai/paperclip",
   "source_path": "skills/paperclip-converting-plans-to-tasks/SKILL.md",
-  "source_commit": "53a000759582b3345f7909de379115b64253552f",
-  "source_url": "https://github.com/paperclipai/paperclip/tree/53a000759582b3345f7909de379115b64253552f/skills/paperclip-converting-plans-to-tasks",
+  "source_commit": "1aa28bc82caaf2e06584036022a4e2fa53a2bda8",
+  "source_url": "https://github.com/paperclipai/paperclip/tree/1aa28bc82caaf2e06584036022a4e2fa53a2bda8/skills/paperclip-converting-plans-to-tasks",
   "license": "MIT",
   "attribution": "paperclipai",
   "tier": "auto",
   "upstream_name": "paperclip-converting-plans-to-tasks",
-  "digest": "16ae41ac9b70087b22c8ab1207bc62e6355a99a2148ba12dc1004a57b9c78f0d",
+  "digest": "14a2bf95969bf511a13c476b9c6218dadc758809cf831e1dfb0e52e69cca8c66",
   "support_files": [],
-  "synced_at": "2026-12-22T13:00:24Z"
+  "synced_at": "2026-12-22T21:50:39Z"
 }

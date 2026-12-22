@@ -4,13 +4,13 @@
   "source_id": "thedotmack-claude-mem",
   "source": "thedotmack/claude-mem",
   "source_path": "claude-mem-cursor/skills/mem-search/SKILL.md",
-  "source_commit": "6091875d4241e6096e217d619fd4bfee5b870e7c",
-  "source_url": "https://github.com/thedotmack/claude-mem/tree/6091875d4241e6096e217d619fd4bfee5b870e7c/claude-mem-cursor/skills/mem-search",
+  "source_commit": "23341f9a15587c505350b76884b9aeee872f8279",
+  "source_url": "https://github.com/thedotmack/claude-mem/tree/23341f9a15587c505350b76884b9aeee872f8279/claude-mem-cursor/skills/mem-search",
   "license": "Apache-2.0",
   "attribution": "thedotmack",
   "tier": "auto",
   "upstream_name": "mem-search",
-  "digest": "e4c82463134a69b608ba86c8fa74dd9b9061cd003845f8cdc0033c1aa700fd33",
+  "digest": "a2b72042685a1693bfeaead3f0d45e30e83c0633f47333017f103c152f21eca6",
   "support_files": [],
-  "synced_at": "2026-12-22T13:00:23Z"
+  "synced_at": "2026-12-22T21:50:36Z"
 }

@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/security/xss-html-injection/SKILL.md",
-  "source_commit": "ab51299514b05a9f85972951b98f197d4eecfbb8",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/ab51299514b05a9f85972951b98f197d4eecfbb8/cli-tool/components/skills/security/xss-html-injection",
+  "source_commit": "70927355f27b692842e73e5acad9f19aeac882bf",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/70927355f27b692842e73e5acad9f19aeac882bf/cli-tool/components/skills/security/xss-html-injection",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "Cross-Site Scripting and HTML Injection Testing",
-  "digest": "4a4c34e638068cf981477bfc5d519ec54ca2b748b503354316a1b49ae20f100a",
+  "digest": "0093051cbecca8674e19c6845afdb3f0d656f26e49c1a09dc006ad8ec66a3e93",
   "support_files": [],
-  "synced_at": "2026-12-22T11:00:10Z"
+  "synced_at": "2026-12-22T21:50:26Z"
 }

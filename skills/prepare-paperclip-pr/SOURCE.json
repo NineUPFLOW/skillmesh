@@ -4,13 +4,13 @@
   "source_id": "paperclipai-paperclip",
   "source": "paperclipai/paperclip",
   "source_path": ".agents/skills/prepare-paperclip-pr/SKILL.md",
-  "source_commit": "53a000759582b3345f7909de379115b64253552f",
-  "source_url": "https://github.com/paperclipai/paperclip/tree/53a000759582b3345f7909de379115b64253552f/.agents/skills/prepare-paperclip-pr",
+  "source_commit": "1aa28bc82caaf2e06584036022a4e2fa53a2bda8",
+  "source_url": "https://github.com/paperclipai/paperclip/tree/1aa28bc82caaf2e06584036022a4e2fa53a2bda8/.agents/skills/prepare-paperclip-pr",
   "license": "MIT",
   "attribution": "paperclipai",
   "tier": "auto",
   "upstream_name": "prepare-paperclip-pr",
-  "digest": "7deb7730cd44cd8d48f3a71dc43cbf065a77a55acb2ab0407197152b59e10290",
+  "digest": "ec9791d86df7781db1b6576ba244a5cdaa082abf8c57f2a076a181dd0409a3ab",
   "support_files": [],
-  "synced_at": "2026-12-22T13:00:24Z"
+  "synced_at": "2026-12-22T21:50:41Z"
 }

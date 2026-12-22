@@ -4,17 +4,17 @@
   "source_id": "anthropic",
   "source": "anthropics/skills",
   "source_path": "skills/algorithmic-art/SKILL.md",
-  "source_commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
-  "source_url": "https://github.com/anthropics/skills/tree/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/algorithmic-art",
+  "source_commit": "719bc4d770751e89b8937629f83a2f87bcdef070",
+  "source_url": "https://github.com/anthropics/skills/tree/719bc4d770751e89b8937629f83a2f87bcdef070/skills/algorithmic-art",
   "license": "Apache-2.0",
   "attribution": "Anthropic",
   "tier": "core",
   "upstream_name": "algorithmic-art",
-  "digest": "52c64ec22f2d6523e92910700ceb358dd81a3b6c5b84d50ec80f9512f9713607",
+  "digest": "e40f131f03fb5752292019905f0f43507810bffdf631c9425ff944f866f7091e",
   "support_files": [
     "LICENSE.txt",
     "templates/generator_template.js",
     "templates/viewer.html"
   ],
-  "synced_at": "2026-12-04T21:17:54Z"
+  "synced_at": "2026-12-22T21:50:19Z"
 }

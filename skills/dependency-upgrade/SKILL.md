@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: wshobson/agents
   source_path: plugins/framework-migration/skills/dependency-upgrade/SKILL.md
-  source_commit: 9b7e23a38c2224c4e5d04bcda73b690a529f9e97
-  source_url: "https://github.com/wshobson/agents/tree/9b7e23a38c2224c4e5d04bcda73b690a529f9e97/plugins/framework-migration/skills/dependency-upgrade"
+  source_commit: d2134682052f6bdac2e97e3357d7faa7fb5d79a2
+  source_url: "https://github.com/wshobson/agents/tree/d2134682052f6bdac2e97e3357d7faa7fb5d79a2/plugins/framework-migration/skills/dependency-upgrade"
   upstream_name: dependency-upgrade
   upstream_license: MIT
   attribution: wshobson
   tier: core
-  synced_at: "2026-12-21T21:17:42Z"
+  synced_at: "2026-12-22T20:50:12Z"
 ---
 
 # Dependency Upgrade

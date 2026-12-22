@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: heygen-com/hyperframes
   source_path: ".agents/skills/cut-the-curve/SKILL.md"
-  source_commit: ecc826eb9704e5755d8c6640851de3b3b55606d0
-  source_url: "https://github.com/heygen-com/hyperframes/tree/ecc826eb9704e5755d8c6640851de3b3b55606d0/.agents/skills/cut-the-curve"
+  source_commit: 78fec5a956e868cfec6798552cfac1b682d0ed69
+  source_url: "https://github.com/heygen-com/hyperframes/tree/78fec5a956e868cfec6798552cfac1b682d0ed69/.agents/skills/cut-the-curve"
   upstream_name: cut-the-curve
   upstream_license: Apache-2.0
   attribution: heygen-com
   tier: auto
-  synced_at: "2026-12-22T13:00:14Z"
+  synced_at: "2026-12-22T21:50:18Z"
 ---
 
 # Cut the Curve — the technique catalog

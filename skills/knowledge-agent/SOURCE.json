@@ -4,13 +4,13 @@
   "source_id": "thedotmack-claude-mem",
   "source": "thedotmack/claude-mem",
   "source_path": "plugin/skills/knowledge-agent/SKILL.md",
-  "source_commit": "6091875d4241e6096e217d619fd4bfee5b870e7c",
-  "source_url": "https://github.com/thedotmack/claude-mem/tree/6091875d4241e6096e217d619fd4bfee5b870e7c/plugin/skills/knowledge-agent",
+  "source_commit": "23341f9a15587c505350b76884b9aeee872f8279",
+  "source_url": "https://github.com/thedotmack/claude-mem/tree/23341f9a15587c505350b76884b9aeee872f8279/plugin/skills/knowledge-agent",
   "license": "Apache-2.0",
   "attribution": "thedotmack",
   "tier": "auto",
   "upstream_name": "knowledge-agent",
-  "digest": "8b4137d89080da896bf185fa4dad3e544ed75784a4a8611747c6c18319dec759",
+  "digest": "2ddf3933b509b57785e522455fc9e0a3bd2b3d86029369a4aab448df266fcf43",
   "support_files": [],
-  "synced_at": "2026-12-22T13:00:22Z"
+  "synced_at": "2026-12-22T21:50:35Z"
 }

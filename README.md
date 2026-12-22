@@ -152,11 +152,11 @@ all 4,925 skills rather than the ones somebody remembered to cross-link.
 | [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) | `██████████` 3204 | MIT, Apache-2.0 +6 |
 | [davila7/claude-code-templates](https://github.com/davila7/claude-code-templates) | `███░░░░░░░` 837 | MIT, CC-BY-4.0 +1 |
 | [nexu-io/open-design](https://github.com/nexu-io/open-design) | `█░░░░░░░░░` 343 | Apache-2.0, MIT |
-| [wshobson/agents](https://github.com/wshobson/agents) | `█░░░░░░░░░` 186 | MIT |
+| [wshobson/agents](https://github.com/wshobson/agents) | `█░░░░░░░░░` 185 | MIT |
 | [OpenHands/extensions](https://github.com/OpenHands/extensions) | `█░░░░░░░░░` 93 | MIT, Apache-2.0 |
 | [paperclipai/paperclip](https://github.com/paperclipai/paperclip) | `█░░░░░░░░░` 77 | MIT |
 | [garrytan/gstack](https://github.com/garrytan/gstack) | `█░░░░░░░░░` 72 | MIT |
-| [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem) | `█░░░░░░░░░` 38 | Apache-2.0 |
+| [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem) | `█░░░░░░░░░` 39 | Apache-2.0 |
 | [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) | `█░░░░░░░░░` 16 | MIT |
 | [anthropics/skills](https://github.com/anthropics/skills) | `█░░░░░░░░░` 15 | Apache-2.0 |
 | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | `█░░░░░░░░░` 15 | Apache-2.0 |
@@ -179,10 +179,10 @@ paid marketplaces or from sites that disallow crawling.
 | Category | Skills | What lives here |
 | --- | --- | --- |
 | ⚡ [Productivity](catalog/productivity.md) | `██████████████` 502 | Note-taking, task management, personal knowledge and focus systems. |
-| 🧠 [Agents & Orchestration](catalog/agents-orchestration.md) | `███████████░░░` 391 | Multi-agent systems, delegation, handoffs, subagents, MCP servers and agent runtimes. |
+| 🧠 [Agents & Orchestration](catalog/agents-orchestration.md) | `███████████░░░` 392 | Multi-agent systems, delegation, handoffs, subagents, MCP servers and agent runtimes. |
 | ☁️ [DevOps & Cloud](catalog/devops-cloud.md) | `██████████░░░░` 346 | CI/CD, containers, Kubernetes, Terraform, observability and incident response. |
 | 🛡️ [Security](catalog/security.md) | `█████████░░░░░` 318 | AppSec, threat modeling, pentesting, secrets, supply chain and compliance hardening. |
-| 📈 [Marketing & SEO](catalog/marketing-seo.md) | `█████████░░░░░` 315 | SEO audits, content strategy, campaigns, analytics and growth experiments. |
+| 📈 [Marketing & SEO](catalog/marketing-seo.md) | `█████████░░░░░` 314 | SEO audits, content strategy, campaigns, analytics and growth experiments. |
 | 🎬 [Image & Video](catalog/image-video.md) | `████████░░░░░░` 282 | Image generation, editing, video production, animation and audio. |
 | 🔌 [APIs & Backend](catalog/apis-backend.md) | `████████░░░░░░` 277 | REST, GraphQL, gRPC, auth, queues, microservices and server-side architecture. |
 | 🖥️ [Frontend & Web Apps](catalog/frontend-web.md) | `███████░░░░░░░` 246 | React, Vue, Svelte, Next.js, CSS, accessibility and browser performance. |

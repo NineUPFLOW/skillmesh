@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: paperclipai/paperclip
   source_path: ".agents/skills/directions-lab/SKILL.md"
-  source_commit: 53a000759582b3345f7909de379115b64253552f
-  source_url: "https://github.com/paperclipai/paperclip/tree/53a000759582b3345f7909de379115b64253552f/.agents/skills/directions-lab"
+  source_commit: 1aa28bc82caaf2e06584036022a4e2fa53a2bda8
+  source_url: "https://github.com/paperclipai/paperclip/tree/1aa28bc82caaf2e06584036022a4e2fa53a2bda8/.agents/skills/directions-lab"
   upstream_name: directions-lab
   upstream_license: MIT
   attribution: paperclipai
   tier: auto
-  synced_at: "2026-12-22T13:00:12Z"
+  synced_at: "2026-12-22T21:50:14Z"
 ---
 
 # Directions lab

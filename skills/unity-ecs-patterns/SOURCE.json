@@ -4,15 +4,15 @@
   "source_id": "wshobson",
   "source": "wshobson/agents",
   "source_path": "plugins/game-development/skills/unity-ecs-patterns/SKILL.md",
-  "source_commit": "9b7e23a38c2224c4e5d04bcda73b690a529f9e97",
-  "source_url": "https://github.com/wshobson/agents/tree/9b7e23a38c2224c4e5d04bcda73b690a529f9e97/plugins/game-development/skills/unity-ecs-patterns",
+  "source_commit": "d2134682052f6bdac2e97e3357d7faa7fb5d79a2",
+  "source_url": "https://github.com/wshobson/agents/tree/d2134682052f6bdac2e97e3357d7faa7fb5d79a2/plugins/game-development/skills/unity-ecs-patterns",
   "license": "MIT",
   "attribution": "wshobson",
   "tier": "core",
   "upstream_name": "unity-ecs-patterns",
-  "digest": "c6570a6d3c78b8f1fe8d5c91d15d1b16aa62d14206f89fa7024a40633fd3db33",
+  "digest": "0925bb67e8e32b3c796924823aa81e09cfa5852a698688a7877349aeaf1af02b",
   "support_files": [
     "references/details.md"
   ],
-  "synced_at": "2026-12-21T22:17:46Z"
+  "synced_at": "2026-12-22T21:50:53Z"
 }

@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: thedotmack/claude-mem
   source_path: plugin/skills/version-bump/SKILL.md
-  source_commit: 6091875d4241e6096e217d619fd4bfee5b870e7c
-  source_url: "https://github.com/thedotmack/claude-mem/tree/6091875d4241e6096e217d619fd4bfee5b870e7c/plugin/skills/version-bump"
+  source_commit: 23341f9a15587c505350b76884b9aeee872f8279
+  source_url: "https://github.com/thedotmack/claude-mem/tree/23341f9a15587c505350b76884b9aeee872f8279/plugin/skills/version-bump"
   upstream_name: version-bump
   upstream_license: Apache-2.0
   attribution: thedotmack
   tier: auto
-  synced_at: "2026-12-22T13:00:10Z"
+  synced_at: "2026-12-22T21:50:11Z"
 ---
 
 # Version Bump & Release Workflow
@@ -54,6 +54,7 @@ If either check fails, stop and tell the user this skill does not apply here.
     - `.qoder-plugin/plugin.json` — Qoder plugin manifest
     - `plugin/.qoder-plugin/plugin.json` — bundled Qoder plugin manifest
     - `openclaw/openclaw.plugin.json` — OpenClaw plugin manifest
+    - `server.json` — MCP Registry listing: the top-level version and `packages[0].version`
     - `.grok-plugin/plugin.json` — Grok plugin manifest
     - `claude-mem-cursor/.cursor-plugin/plugin.json` — Cursor plugin manifest
     - `claude-mem-cloud/.cursor-plugin/plugin.json` — hosted Cursor connector manifest

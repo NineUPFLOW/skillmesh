@@ -4,15 +4,15 @@
   "source_id": "anthropic",
   "source": "anthropics/skills",
   "source_path": "skills/discernment-nudge/SKILL.md",
-  "source_commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
-  "source_url": "https://github.com/anthropics/skills/tree/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/discernment-nudge",
+  "source_commit": "719bc4d770751e89b8937629f83a2f87bcdef070",
+  "source_url": "https://github.com/anthropics/skills/tree/719bc4d770751e89b8937629f83a2f87bcdef070/skills/discernment-nudge",
   "license": "Apache-2.0",
   "attribution": "Anthropic",
   "tier": "core",
   "upstream_name": "discernment-nudge",
-  "digest": "91aa7ad20b11b4e53a560d47713809ad521fb662dbdd4aaeb2926c18c42ad573",
+  "digest": "5138220f183f49783bf7ee67d9062449a5d6c182895b50386eee519af07eec1c",
   "support_files": [
     "LICENSE.txt"
   ],
-  "synced_at": "2026-12-04T21:17:55Z"
+  "synced_at": "2026-12-22T21:50:28Z"
 }

@@ -4,13 +4,13 @@
   "source_id": "anthropic",
   "source": "anthropics/skills",
   "source_path": "skills/slack-gif-creator/SKILL.md",
-  "source_commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
-  "source_url": "https://github.com/anthropics/skills/tree/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/slack-gif-creator",
+  "source_commit": "719bc4d770751e89b8937629f83a2f87bcdef070",
+  "source_url": "https://github.com/anthropics/skills/tree/719bc4d770751e89b8937629f83a2f87bcdef070/skills/slack-gif-creator",
   "license": "Apache-2.0",
   "attribution": "Anthropic",
   "tier": "core",
   "upstream_name": "slack-gif-creator",
-  "digest": "b0165c8cd281b2bd9565bbad029f01a612771f0345e78159dac22c1a8b3dd13f",
+  "digest": "d4ac2b098e6cc2b7c11b7c6d7a106d2aa352de26db7c11a0ee2828554975d36e",
   "support_files": [
     "LICENSE.txt",
     "core/easing.py",
@@ -19,5 +19,5 @@
     "core/validators.py",
     "requirements.txt"
   ],
-  "synced_at": "2026-12-04T21:17:56Z"
+  "synced_at": "2026-12-22T21:50:48Z"
 }

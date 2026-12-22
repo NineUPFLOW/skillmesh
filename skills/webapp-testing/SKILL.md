@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: anthropics/skills
   source_path: skills/webapp-testing/SKILL.md
-  source_commit: c82f95bc9d46711013adb11f692bcd915f559ce0
-  source_url: "https://github.com/anthropics/skills/tree/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/webapp-testing"
+  source_commit: 719bc4d770751e89b8937629f83a2f87bcdef070
+  source_url: "https://github.com/anthropics/skills/tree/719bc4d770751e89b8937629f83a2f87bcdef070/skills/webapp-testing"
   upstream_name: webapp-testing
   upstream_license: Apache-2.0
   attribution: Anthropic
   tier: core
-  synced_at: "2026-12-04T21:17:30Z"
+  synced_at: "2026-12-22T20:50:09Z"
 ---
 
 # Web Application Testing

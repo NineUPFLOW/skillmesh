@@ -4,15 +4,15 @@
   "source_id": "wshobson",
   "source": "wshobson/agents",
   "source_path": "plugins/reverse-engineering/skills/memory-forensics/SKILL.md",
-  "source_commit": "9b7e23a38c2224c4e5d04bcda73b690a529f9e97",
-  "source_url": "https://github.com/wshobson/agents/tree/9b7e23a38c2224c4e5d04bcda73b690a529f9e97/plugins/reverse-engineering/skills/memory-forensics",
+  "source_commit": "d2134682052f6bdac2e97e3357d7faa7fb5d79a2",
+  "source_url": "https://github.com/wshobson/agents/tree/d2134682052f6bdac2e97e3357d7faa7fb5d79a2/plugins/reverse-engineering/skills/memory-forensics",
   "license": "MIT",
   "attribution": "wshobson",
   "tier": "core",
   "upstream_name": "memory-forensics",
-  "digest": "9e5f8199692262dc1a89bfde881f7414f277e127fe9f93713fe4d7e566a3fcda",
+  "digest": "8e5d2121fc8336e37bd1743c9196ee57c133b7d1644b118290421fc83ae01674",
   "support_files": [
     "references/details.md"
   ],
-  "synced_at": "2026-12-21T22:17:35Z"
+  "synced_at": "2026-12-22T21:50:36Z"
 }

@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: davila7/claude-code-templates
   source_path: cli-tool/components/skills/video/manim/SKILL.md
-  source_commit: ab51299514b05a9f85972951b98f197d4eecfbb8
-  source_url: "https://github.com/davila7/claude-code-templates/tree/ab51299514b05a9f85972951b98f197d4eecfbb8/cli-tool/components/skills/video/manim"
+  source_commit: 70927355f27b692842e73e5acad9f19aeac882bf
+  source_url: "https://github.com/davila7/claude-code-templates/tree/70927355f27b692842e73e5acad9f19aeac882bf/cli-tool/components/skills/video/manim"
   upstream_name: manim
   upstream_license: MIT
   attribution: davila7
   tier: community
-  synced_at: "2026-12-22T10:00:41Z"
+  synced_at: "2026-12-22T20:50:21Z"
 ---
 
 # Manim Community - Mathematical Animation Engine
@@ -59,10 +59,10 @@ Manim allows you to create animations using:
 Read individual rule files for detailed explanations and code examples:
 
 ### Core Concepts
-- **[references/scenes.md](https://github.com/davila7/claude-code-templates/blob/ab51299514b05a9f85972951b98f197d4eecfbb8/cli-tool/components/skills/video/manim/references/scenes.md)** - Creating scenes and organizing animations
-- **[references/mobjects.md](https://github.com/davila7/claude-code-templates/blob/ab51299514b05a9f85972951b98f197d4eecfbb8/cli-tool/components/skills/video/manim/references/mobjects.md)** - Understanding mathematical objects and shapes
-- **[references/animations.md](https://github.com/davila7/claude-code-templates/blob/ab51299514b05a9f85972951b98f197d4eecfbb8/cli-tool/components/skills/video/manim/references/animations.md)** - Core animation types and techniques
-- **[references/latex.md](https://github.com/davila7/claude-code-templates/blob/ab51299514b05a9f85972951b98f197d4eecfbb8/cli-tool/components/skills/video/manim/references/latex.md)** - Rendering LaTeX equations and formulas
+- **[references/scenes.md](https://github.com/davila7/claude-code-templates/blob/70927355f27b692842e73e5acad9f19aeac882bf/cli-tool/components/skills/video/manim/references/scenes.md)** - Creating scenes and organizing animations
+- **[references/mobjects.md](https://github.com/davila7/claude-code-templates/blob/70927355f27b692842e73e5acad9f19aeac882bf/cli-tool/components/skills/video/manim/references/mobjects.md)** - Understanding mathematical objects and shapes
+- **[references/animations.md](https://github.com/davila7/claude-code-templates/blob/70927355f27b692842e73e5acad9f19aeac882bf/cli-tool/components/skills/video/manim/references/animations.md)** - Core animation types and techniques
+- **[references/latex.md](https://github.com/davila7/claude-code-templates/blob/70927355f27b692842e73e5acad9f19aeac882bf/cli-tool/components/skills/video/manim/references/latex.md)** - Rendering LaTeX equations and formulas
 
 For additional topics including transforms, timing, shapes, coordinate systems, 3D animations, camera movement, and advanced features, refer to the comprehensive [Manim Community documentation](https://docs.manim.community/).
 

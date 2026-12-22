@@ -2,7 +2,7 @@
 
 > Multi-agent systems, delegation, handoffs, subagents, MCP servers and agent runtimes.
 
-[Back to the catalog](../README.md) · 391 skills
+[Back to the catalog](../README.md) · 392 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -392,6 +392,7 @@
 | [`llm-council`](../skills/llm-council/SKILL.md) | Run Fireworks-hosted open-weight model councils that compare responses and synthesize a final answer. | bulk | 46 | MIT |
 | [`polis-protocol-a-self-optimizing-city-of-agents`](../skills/polis-protocol-a-self-optimizing-city-of-agents/SKILL.md) | Polis Protocol: A Self-Optimizing City of Agents | bulk | 46 | MIT |
 | [`ecl-harness-engineer`](../skills/ecl-harness-engineer/SKILL.md) | Create or audit ECL Agent Harness infrastructure: AGENTS.md, change tracking, repository guidance, lint checks, CI gates, and agent handoff docs. | bulk | 45 | MIT |
+| [`repo-index-trace`](../skills/repo-index-trace/SKILL.md) | Locate code, check blast radius (dependents and dependencies), read line-numbered snippets, and see current reviewed checkout decisions in one call using the opt-in `repo_index_tra | auto | 44 | Apache-2.0 |
 | [`alpha`](../skills/alpha/SKILL.md) | Fixture dispatcher with a mode table and forced-read references. | auto | 43 | MIT |
 | [`deck-swiss-international`](../skills/deck-swiss-international/SKILL.md) | OpenDesign's FY26 board pre-read: the open-core bet, growth vs burn, and the one decision the board must approve. Built as a decision-grade corporate strategy deck for board, CEO, | auto | 41 | Apache-2.0 |
 | [`delegate-work`](../skills/delegate-work/SKILL.md) | Delegate user-requested work to an existing Paperclip agent, with a durable task reference and clear execution expectations. | auto | 41 | MIT |

@@ -4,13 +4,13 @@
   "source_id": "wshobson",
   "source": "wshobson/agents",
   "source_path": "plugins/cloud-infrastructure/skills/linkerd-patterns/SKILL.md",
-  "source_commit": "9b7e23a38c2224c4e5d04bcda73b690a529f9e97",
-  "source_url": "https://github.com/wshobson/agents/tree/9b7e23a38c2224c4e5d04bcda73b690a529f9e97/plugins/cloud-infrastructure/skills/linkerd-patterns",
+  "source_commit": "d2134682052f6bdac2e97e3357d7faa7fb5d79a2",
+  "source_url": "https://github.com/wshobson/agents/tree/d2134682052f6bdac2e97e3357d7faa7fb5d79a2/plugins/cloud-infrastructure/skills/linkerd-patterns",
   "license": "MIT",
   "attribution": "wshobson",
   "tier": "core",
   "upstream_name": "linkerd-patterns",
-  "digest": "e0441de56bf4d54a3755c88db33790013ea210c296d8487fb9020d33fdb665c5",
+  "digest": "6aa8bc287758818edc1a0bd4c6fc2ea4c02ededcb85bd5988c5b595475fee385",
   "support_files": [],
-  "synced_at": "2026-12-21T22:17:35Z"
+  "synced_at": "2026-12-22T21:50:35Z"
 }

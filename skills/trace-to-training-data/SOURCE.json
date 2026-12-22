@@ -4,15 +4,15 @@
   "source_id": "wshobson",
   "source": "wshobson/agents",
   "source_path": "plugins/llm-finetuning/skills/trace-to-training-data/SKILL.md",
-  "source_commit": "9b7e23a38c2224c4e5d04bcda73b690a529f9e97",
-  "source_url": "https://github.com/wshobson/agents/tree/9b7e23a38c2224c4e5d04bcda73b690a529f9e97/plugins/llm-finetuning/skills/trace-to-training-data",
+  "source_commit": "d2134682052f6bdac2e97e3357d7faa7fb5d79a2",
+  "source_url": "https://github.com/wshobson/agents/tree/d2134682052f6bdac2e97e3357d7faa7fb5d79a2/plugins/llm-finetuning/skills/trace-to-training-data",
   "license": "MIT",
   "attribution": "wshobson",
   "tier": "core",
   "upstream_name": "trace-to-training-data",
-  "digest": "d7773c8d9f308498e5a6470b64b733474a28f53cf16c20ad1d95f3b80e2717b2",
+  "digest": "f79f3e774a63f7f183951051997339dca633e76fa13880c7c9bd7b9167b53e40",
   "support_files": [
     "references/conversion-recipes.md"
   ],
-  "synced_at": "2026-12-21T22:17:46Z"
+  "synced_at": "2026-12-22T21:50:52Z"
 }

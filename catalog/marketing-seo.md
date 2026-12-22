@@ -2,11 +2,10 @@
 
 > SEO audits, content strategy, campaigns, analytics and growth experiments.
 
-[Back to the catalog](../README.md) · 315 skills
+[Back to the catalog](../README.md) · 314 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
-| [`brand-landingpage`](../skills/brand-landingpage/SKILL.md) | Brand-first landing page designer — runs a brand-identity interview (colors, typography, shape language), then generates and iterates on a polished landing page via Stitch with dep | core | 89 | MIT |
 | [`file-conversion`](../skills/file-conversion/SKILL.md) | Use when the user needs a local file converted between common image, audio, video, document, or data formats. Select installed tools, preserve originals, and verify the output. | core | 88 | MIT |
 | [`google-analytics`](../skills/google-analytics/SKILL.md) | Analyze Google Analytics data, review website performance metrics, identify traffic patterns, and suggest data-driven improvements. Use when the user asks about analytics, website | community | 80 | MIT |
 | [`paywall-upgrade-cro`](../skills/paywall-upgrade-cro/SKILL.md) | When the user wants to create or optimize in-app paywalls, upgrade screens, upsell modals, or feature gates. Also use when the user mentions "paywall," "upgrade screen," "upgrade m | community | 80 | MIT |

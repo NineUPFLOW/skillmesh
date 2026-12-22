@@ -7,13 +7,13 @@ metadata:
   origin: upstream
   source: davila7/claude-code-templates
   source_path: cli-tool/components/skills/development/react-dev/SKILL.md
-  source_commit: ab51299514b05a9f85972951b98f197d4eecfbb8
-  source_url: "https://github.com/davila7/claude-code-templates/tree/ab51299514b05a9f85972951b98f197d4eecfbb8/cli-tool/components/skills/development/react-dev"
+  source_commit: 70927355f27b692842e73e5acad9f19aeac882bf
+  source_url: "https://github.com/davila7/claude-code-templates/tree/70927355f27b692842e73e5acad9f19aeac882bf/cli-tool/components/skills/development/react-dev"
   upstream_name: react-dev
   upstream_license: MIT
   attribution: davila7
   tier: community
-  synced_at: "2026-12-22T10:00:41Z"
+  synced_at: "2026-12-22T20:50:21Z"
 ---
 
 # React TypeScript
@@ -72,7 +72,7 @@ function UserProfile({ userPromise }: { userPromise: Promise<User> }) {
 }
 ```
 
-See [react-19-patterns.md](https://github.com/davila7/claude-code-templates/blob/ab51299514b05a9f85972951b98f197d4eecfbb8/cli-tool/components/skills/development/react-dev/references/react-19-patterns.md) for useOptimistic, useTransition, migration checklist.
+See [react-19-patterns.md](https://github.com/davila7/claude-code-templates/blob/70927355f27b692842e73e5acad9f19aeac882bf/cli-tool/components/skills/development/react-dev/references/react-19-patterns.md) for useOptimistic, useTransition, migration checklist.
 
 </react_19_changes>
 
@@ -144,7 +144,7 @@ function handleKeyDown(e: React.KeyboardEvent<HTMLInputElement>) {
 }
 ```
 
-See [event-handlers.md](https://github.com/davila7/claude-code-templates/blob/ab51299514b05a9f85972951b98f197d4eecfbb8/cli-tool/components/skills/development/react-dev/references/event-handlers.md) for focus, drag, clipboard, touch, wheel events.
+See [event-handlers.md](https://github.com/davila7/claude-code-templates/blob/70927355f27b692842e73e5acad9f19aeac882bf/cli-tool/components/skills/development/react-dev/references/event-handlers.md) for focus, drag, clipboard, touch, wheel events.
 
 </event_handlers>
 
@@ -201,7 +201,7 @@ function useUser() {
 }
 ```
 
-See [hooks.md](https://github.com/davila7/claude-code-templates/blob/ab51299514b05a9f85972951b98f197d4eecfbb8/cli-tool/components/skills/development/react-dev/references/hooks.md) for useCallback, useMemo, useImperativeHandle, useSyncExternalStore.
+See [hooks.md](https://github.com/davila7/claude-code-templates/blob/70927355f27b692842e73e5acad9f19aeac882bf/cli-tool/components/skills/development/react-dev/references/hooks.md) for useCallback, useMemo, useImperativeHandle, useSyncExternalStore.
 
 </hooks_typing>
 
@@ -256,7 +256,7 @@ function List<T extends HasId>({ items }: { items: T[] }) {
 }
 ```
 
-See [generic-components.md](https://github.com/davila7/claude-code-templates/blob/ab51299514b05a9f85972951b98f197d4eecfbb8/cli-tool/components/skills/development/react-dev/examples/generic-components.md) for Select, List, Modal, FormField patterns.
+See [generic-components.md](https://github.com/davila7/claude-code-templates/blob/70927355f27b692842e73e5acad9f19aeac882bf/cli-tool/components/skills/development/react-dev/examples/generic-components.md) for Select, List, Modal, FormField patterns.
 
 </generic_components>
 
@@ -317,7 +317,7 @@ function UserProfile({ userPromise }: { userPromise: Promise<User> }) {
 }
 ```
 
-See [server-components.md](https://github.com/davila7/claude-code-templates/blob/ab51299514b05a9f85972951b98f197d4eecfbb8/cli-tool/components/skills/development/react-dev/examples/server-components.md) for parallel fetching, streaming, error boundaries.
+See [server-components.md](https://github.com/davila7/claude-code-templates/blob/70927355f27b692842e73e5acad9f19aeac882bf/cli-tool/components/skills/development/react-dev/examples/server-components.md) for parallel fetching, streaming, error boundaries.
 
 </server_components>
 
@@ -363,7 +363,7 @@ export default function UserPage({ loaderData }: Route.ComponentProps) {
 }
 ```
 
-See [tanstack-router.md](https://github.com/davila7/claude-code-templates/blob/ab51299514b05a9f85972951b98f197d4eecfbb8/cli-tool/components/skills/development/react-dev/references/tanstack-router.md) for TanStack patterns and [react-router.md](https://github.com/davila7/claude-code-templates/blob/ab51299514b05a9f85972951b98f197d4eecfbb8/cli-tool/components/skills/development/react-dev/references/react-router.md) for React Router patterns.
+See [tanstack-router.md](https://github.com/davila7/claude-code-templates/blob/70927355f27b692842e73e5acad9f19aeac882bf/cli-tool/components/skills/development/react-dev/references/tanstack-router.md) for TanStack patterns and [react-router.md](https://github.com/davila7/claude-code-templates/blob/70927355f27b692842e73e5acad9f19aeac882bf/cli-tool/components/skills/development/react-dev/references/react-router.md) for React Router patterns.
 
 </routing>
 
@@ -392,12 +392,12 @@ NEVER:
 
 <references>
 
-- [hooks.md](https://github.com/davila7/claude-code-templates/blob/ab51299514b05a9f85972951b98f197d4eecfbb8/cli-tool/components/skills/development/react-dev/references/hooks.md) - useState, useRef, useReducer, useContext, custom hooks
-- [event-handlers.md](https://github.com/davila7/claude-code-templates/blob/ab51299514b05a9f85972951b98f197d4eecfbb8/cli-tool/components/skills/development/react-dev/references/event-handlers.md) - all event types, generic handlers
-- [react-19-patterns.md](https://github.com/davila7/claude-code-templates/blob/ab51299514b05a9f85972951b98f197d4eecfbb8/cli-tool/components/skills/development/react-dev/references/react-19-patterns.md) - useActionState, use(), useOptimistic, migration
-- [generic-components.md](https://github.com/davila7/claude-code-templates/blob/ab51299514b05a9f85972951b98f197d4eecfbb8/cli-tool/components/skills/development/react-dev/examples/generic-components.md) - Table, Select, List, Modal patterns
-- [server-components.md](https://github.com/davila7/claude-code-templates/blob/ab51299514b05a9f85972951b98f197d4eecfbb8/cli-tool/components/skills/development/react-dev/examples/server-components.md) - async components, Server Actions, streaming
-- [tanstack-router.md](https://github.com/davila7/claude-code-templates/blob/ab51299514b05a9f85972951b98f197d4eecfbb8/cli-tool/components/skills/development/react-dev/references/tanstack-router.md) - TanStack Router typed routes, search params, navigation
-- [react-router.md](https://github.com/davila7/claude-code-templates/blob/ab51299514b05a9f85972951b98f197d4eecfbb8/cli-tool/components/skills/development/react-dev/references/react-router.md) - React Router v7 loaders, actions, type generation, forms
+- [hooks.md](https://github.com/davila7/claude-code-templates/blob/70927355f27b692842e73e5acad9f19aeac882bf/cli-tool/components/skills/development/react-dev/references/hooks.md) - useState, useRef, useReducer, useContext, custom hooks
+- [event-handlers.md](https://github.com/davila7/claude-code-templates/blob/70927355f27b692842e73e5acad9f19aeac882bf/cli-tool/components/skills/development/react-dev/references/event-handlers.md) - all event types, generic handlers
+- [react-19-patterns.md](https://github.com/davila7/claude-code-templates/blob/70927355f27b692842e73e5acad9f19aeac882bf/cli-tool/components/skills/development/react-dev/references/react-19-patterns.md) - useActionState, use(), useOptimistic, migration
+- [generic-components.md](https://github.com/davila7/claude-code-templates/blob/70927355f27b692842e73e5acad9f19aeac882bf/cli-tool/components/skills/development/react-dev/examples/generic-components.md) - Table, Select, List, Modal patterns
+- [server-components.md](https://github.com/davila7/claude-code-templates/blob/70927355f27b692842e73e5acad9f19aeac882bf/cli-tool/components/skills/development/react-dev/examples/server-components.md) - async components, Server Actions, streaming
+- [tanstack-router.md](https://github.com/davila7/claude-code-templates/blob/70927355f27b692842e73e5acad9f19aeac882bf/cli-tool/components/skills/development/react-dev/references/tanstack-router.md) - TanStack Router typed routes, search params, navigation
+- [react-router.md](https://github.com/davila7/claude-code-templates/blob/70927355f27b692842e73e5acad9f19aeac882bf/cli-tool/components/skills/development/react-dev/references/react-router.md) - React Router v7 loaders, actions, type generation, forms
 
 </references>

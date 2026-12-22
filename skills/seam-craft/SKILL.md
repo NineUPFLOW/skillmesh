@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: heygen-com/hyperframes
   source_path: ".agents/skills/seam-craft/SKILL.md"
-  source_commit: ecc826eb9704e5755d8c6640851de3b3b55606d0
-  source_url: "https://github.com/heygen-com/hyperframes/tree/ecc826eb9704e5755d8c6640851de3b3b55606d0/.agents/skills/seam-craft"
+  source_commit: 78fec5a956e868cfec6798552cfac1b682d0ed69
+  source_url: "https://github.com/heygen-com/hyperframes/tree/78fec5a956e868cfec6798552cfac1b682d0ed69/.agents/skills/seam-craft"
   upstream_name: seam-craft
   upstream_license: Apache-2.0
   attribution: heygen-com
   tier: auto
-  synced_at: "2026-12-22T13:00:14Z"
+  synced_at: "2026-12-22T21:50:18Z"
 ---
 
 # Seam Craft — render prerequisites for scene-to-scene transitions
