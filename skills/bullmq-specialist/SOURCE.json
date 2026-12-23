@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/development/bullmq-specialist/SKILL.md",
-  "source_commit": "70927355f27b692842e73e5acad9f19aeac882bf",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/70927355f27b692842e73e5acad9f19aeac882bf/cli-tool/components/skills/development/bullmq-specialist",
+  "source_commit": "43fe0c7e06d3d4fdc85615b780a78ff16c50b568",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/43fe0c7e06d3d4fdc85615b780a78ff16c50b568/cli-tool/components/skills/development/bullmq-specialist",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "bullmq-specialist",
-  "digest": "536aa8c888aa06b2fb6bf9aba484b6959aeece7181b3d15843fefe5169e3de71",
+  "digest": "9246c3cbe66e424f2f4bb95b5ddcb49ff26a4b5ce7e88971e8fab6d7a5111a0a",
   "support_files": [],
-  "synced_at": "2026-12-22T21:50:23Z"
+  "synced_at": "2026-12-23T10:48:08Z"
 }

@@ -4,15 +4,15 @@
   "source_id": "wshobson",
   "source": "wshobson/agents",
   "source_path": "plugins/ship-mate/skills/scan/SKILL.md",
-  "source_commit": "d2134682052f6bdac2e97e3357d7faa7fb5d79a2",
-  "source_url": "https://github.com/wshobson/agents/tree/d2134682052f6bdac2e97e3357d7faa7fb5d79a2/plugins/ship-mate/skills/scan",
+  "source_commit": "1f81e6c0ec110edb0886e731aefe325604aac4a7",
+  "source_url": "https://github.com/wshobson/agents/tree/1f81e6c0ec110edb0886e731aefe325604aac4a7/plugins/ship-mate/skills/scan",
   "license": "MIT",
   "attribution": "wshobson",
   "tier": "core",
   "upstream_name": "scan",
-  "digest": "95380e6d92472dafa48de2b3535e7a6bc13c95785826ad81716c471c16ebb044",
+  "digest": "ec690f927b7aea2592fe57826e1eaa5e0d91673b6aeec55cd456442e01e9b2a1",
   "support_files": [
     "references/agents-template.md"
   ],
-  "synced_at": "2026-12-22T21:50:46Z"
+  "synced_at": "2026-12-23T10:48:18Z"
 }

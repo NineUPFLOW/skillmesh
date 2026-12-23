@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/scientific/arboreto/SKILL.md",
-  "source_commit": "70927355f27b692842e73e5acad9f19aeac882bf",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/70927355f27b692842e73e5acad9f19aeac882bf/cli-tool/components/skills/scientific/arboreto",
+  "source_commit": "43fe0c7e06d3d4fdc85615b780a78ff16c50b568",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/43fe0c7e06d3d4fdc85615b780a78ff16c50b568/cli-tool/components/skills/scientific/arboreto",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "arboreto",
-  "digest": "e517337efdfc6008e6affd968d0ac45ec2bf1837e398373f0392d7389135380a",
+  "digest": "0e618c4711bc89db16743d231177f76603b05fdc370baffd1b3811434b20be33",
   "support_files": [],
-  "synced_at": "2026-12-22T21:50:20Z"
+  "synced_at": "2026-12-23T10:48:07Z"
 }

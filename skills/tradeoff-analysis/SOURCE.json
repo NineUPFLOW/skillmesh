@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/productivity/tradeoff-analysis/SKILL.md",
-  "source_commit": "70927355f27b692842e73e5acad9f19aeac882bf",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/70927355f27b692842e73e5acad9f19aeac882bf/cli-tool/components/skills/productivity/tradeoff-analysis",
+  "source_commit": "43fe0c7e06d3d4fdc85615b780a78ff16c50b568",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/43fe0c7e06d3d4fdc85615b780a78ff16c50b568/cli-tool/components/skills/productivity/tradeoff-analysis",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "tradeoff-analysis",
-  "digest": "a0483ef472d43ee9df87ad6b9f0ac2b516f027c2f343719e051646bf34cd2afa",
+  "digest": "9b74c4b36ebb04b9084f9813bdd0b3b6bc4f410b9e6aa04893186f1ce65dea8d",
   "support_files": [],
-  "synced_at": "2026-12-22T21:50:53Z"
+  "synced_at": "2026-12-23T10:48:21Z"
 }

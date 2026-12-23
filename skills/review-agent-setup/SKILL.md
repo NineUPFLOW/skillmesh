@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: wshobson/agents
   source_path: plugins/review-agent-governance/skills/review-agent-setup/SKILL.md
-  source_commit: d2134682052f6bdac2e97e3357d7faa7fb5d79a2
-  source_url: "https://github.com/wshobson/agents/tree/d2134682052f6bdac2e97e3357d7faa7fb5d79a2/plugins/review-agent-governance/skills/review-agent-setup"
+  source_commit: 1f81e6c0ec110edb0886e731aefe325604aac4a7
+  source_url: "https://github.com/wshobson/agents/tree/1f81e6c0ec110edb0886e731aefe325604aac4a7/plugins/review-agent-governance/skills/review-agent-setup"
   upstream_name: review-agent-setup
   upstream_license: MIT
   attribution: wshobson
   tier: core
-  synced_at: "2026-12-22T20:50:13Z"
+  synced_at: "2026-12-23T09:48:25Z"
 ---
 
 # review-agent-governance — Setup

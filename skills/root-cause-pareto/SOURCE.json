@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/operations/root-cause-pareto/SKILL.md",
-  "source_commit": "70927355f27b692842e73e5acad9f19aeac882bf",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/70927355f27b692842e73e5acad9f19aeac882bf/cli-tool/components/skills/operations/root-cause-pareto",
+  "source_commit": "43fe0c7e06d3d4fdc85615b780a78ff16c50b568",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/43fe0c7e06d3d4fdc85615b780a78ff16c50b568/cli-tool/components/skills/operations/root-cause-pareto",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "root-cause-pareto",
-  "digest": "6aa513e5f1039952c7b4f1fa3b32989d9dbe86287ef0db23f8aaac49f7be94f8",
+  "digest": "45e9498ff02d2a922737667930f0ffa7b7fb64e8f6fd94498659a58ebac75683",
   "support_files": [],
-  "synced_at": "2026-12-22T21:50:46Z"
+  "synced_at": "2026-12-23T10:48:18Z"
 }

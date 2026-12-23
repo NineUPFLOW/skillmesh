@@ -4,16 +4,16 @@
   "source_id": "wshobson",
   "source": "wshobson/agents",
   "source_path": "plugins/agent-teams/skills/parallel-feature-development/SKILL.md",
-  "source_commit": "d2134682052f6bdac2e97e3357d7faa7fb5d79a2",
-  "source_url": "https://github.com/wshobson/agents/tree/d2134682052f6bdac2e97e3357d7faa7fb5d79a2/plugins/agent-teams/skills/parallel-feature-development",
+  "source_commit": "1f81e6c0ec110edb0886e731aefe325604aac4a7",
+  "source_url": "https://github.com/wshobson/agents/tree/1f81e6c0ec110edb0886e731aefe325604aac4a7/plugins/agent-teams/skills/parallel-feature-development",
   "license": "MIT",
   "attribution": "wshobson",
   "tier": "core",
   "upstream_name": "parallel-feature-development",
-  "digest": "b2a1b030b634140dc94ccf798f8fc0f182adf5ef70c11ff413168c3a816d9913",
+  "digest": "323ccac7a21ad7e4d153521fbb9fd6a7bfa7130cef988e4f051edee50d6e66b1",
   "support_files": [
     "references/file-ownership.md",
     "references/merge-strategies.md"
   ],
-  "synced_at": "2026-12-22T21:50:39Z"
+  "synced_at": "2026-12-23T10:48:15Z"
 }

@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/productivity/reducing-entropy/SKILL.md",
-  "source_commit": "70927355f27b692842e73e5acad9f19aeac882bf",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/70927355f27b692842e73e5acad9f19aeac882bf/cli-tool/components/skills/productivity/reducing-entropy",
+  "source_commit": "43fe0c7e06d3d4fdc85615b780a78ff16c50b568",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/43fe0c7e06d3d4fdc85615b780a78ff16c50b568/cli-tool/components/skills/productivity/reducing-entropy",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "reducing-entropy",
-  "digest": "421f748b3d6a057b0fcee44d057c6fef3c09719bd5a1cda8b67cfc06325aebcf",
+  "digest": "8368ff9e9a6dab7b8cb1a9a79ec9aa177fbea5de83c067167c4626eaf86102b1",
   "support_files": [],
-  "synced_at": "2026-12-22T21:50:45Z"
+  "synced_at": "2026-12-23T10:48:18Z"
 }

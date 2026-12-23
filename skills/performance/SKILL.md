@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: davila7/claude-code-templates
   source_path: cli-tool/components/skills/development/performance/SKILL.md
-  source_commit: 70927355f27b692842e73e5acad9f19aeac882bf
-  source_url: "https://github.com/davila7/claude-code-templates/tree/70927355f27b692842e73e5acad9f19aeac882bf/cli-tool/components/skills/development/performance"
+  source_commit: 43fe0c7e06d3d4fdc85615b780a78ff16c50b568
+  source_url: "https://github.com/davila7/claude-code-templates/tree/43fe0c7e06d3d4fdc85615b780a78ff16c50b568/cli-tool/components/skills/development/performance"
   upstream_name: performance
   upstream_license: MIT
   attribution: davila7
   tier: community
-  synced_at: "2026-12-22T20:50:21Z"
+  synced_at: "2026-12-23T09:48:29Z"
 ---
 
 # Performance optimization
@@ -366,4 +366,4 @@ onCLS(console.log);
 
 ## References
 
-For Core Web Vitals specific optimizations, see [Core Web Vitals](https://github.com/davila7/claude-code-templates/blob/70927355f27b692842e73e5acad9f19aeac882bf/cli-tool/components/skills/development/core-web-vitals/SKILL.md).
+For Core Web Vitals specific optimizations, see [Core Web Vitals](https://github.com/davila7/claude-code-templates/blob/43fe0c7e06d3d4fdc85615b780a78ff16c50b568/cli-tool/components/skills/development/core-web-vitals/SKILL.md).

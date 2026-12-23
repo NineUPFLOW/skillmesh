@@ -4,16 +4,16 @@
   "source_id": "wshobson",
   "source": "wshobson/agents",
   "source_path": "plugins/python-development/skills/python-packaging/SKILL.md",
-  "source_commit": "d2134682052f6bdac2e97e3357d7faa7fb5d79a2",
-  "source_url": "https://github.com/wshobson/agents/tree/d2134682052f6bdac2e97e3357d7faa7fb5d79a2/plugins/python-development/skills/python-packaging",
+  "source_commit": "1f81e6c0ec110edb0886e731aefe325604aac4a7",
+  "source_url": "https://github.com/wshobson/agents/tree/1f81e6c0ec110edb0886e731aefe325604aac4a7/plugins/python-development/skills/python-packaging",
   "license": "MIT",
   "attribution": "wshobson",
   "tier": "core",
   "upstream_name": "python-packaging",
-  "digest": "f3c52050c7e753f7352735f3763d1c2f28ae3ef09221a5a3ed961577a0ff3d41",
+  "digest": "121d51a63abdd4009f6e23a24570ad07a3323419108602afc73e44c62cdd7ff8",
   "support_files": [
     "references/advanced-patterns.md",
     "references/details.md"
   ],
-  "synced_at": "2026-12-22T21:50:43Z"
+  "synced_at": "2026-12-23T10:48:17Z"
 }

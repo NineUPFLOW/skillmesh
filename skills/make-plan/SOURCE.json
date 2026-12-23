@@ -4,13 +4,13 @@
   "source_id": "thedotmack-claude-mem",
   "source": "thedotmack/claude-mem",
   "source_path": "plugin/skills/make-plan/SKILL.md",
-  "source_commit": "23341f9a15587c505350b76884b9aeee872f8279",
-  "source_url": "https://github.com/thedotmack/claude-mem/tree/23341f9a15587c505350b76884b9aeee872f8279/plugin/skills/make-plan",
+  "source_commit": "fc5ef456b2bb6a2932aadf9cd509e4a65fc99bfa",
+  "source_url": "https://github.com/thedotmack/claude-mem/tree/fc5ef456b2bb6a2932aadf9cd509e4a65fc99bfa/plugin/skills/make-plan",
   "license": "Apache-2.0",
   "attribution": "thedotmack",
   "tier": "auto",
   "upstream_name": "make-plan",
-  "digest": "646004ed63f4cfb885c060cb8a3b03428df88980cce5a9c2279d948b045a6174",
+  "digest": "77f2737f2100f7d9f09c83bc1dc2481234fc4f01543700e2471e3226a6f45851",
   "support_files": [],
-  "synced_at": "2026-12-22T21:50:35Z"
+  "synced_at": "2026-12-23T10:48:13Z"
 }

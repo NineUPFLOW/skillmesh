@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/ai-research/rag-milvus/SKILL.md",
-  "source_commit": "70927355f27b692842e73e5acad9f19aeac882bf",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/70927355f27b692842e73e5acad9f19aeac882bf/cli-tool/components/skills/ai-research/rag-milvus",
+  "source_commit": "43fe0c7e06d3d4fdc85615b780a78ff16c50b568",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/43fe0c7e06d3d4fdc85615b780a78ff16c50b568/cli-tool/components/skills/ai-research/rag-milvus",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "rag-milvus",
-  "digest": "f93c8b84f1b75bf4ef3971cf801868643acc6b4c1373d7889cd31f61fcc49baa",
+  "digest": "d1b84ab708dc0e82c087b18ddcbfbda1b4c2a820897e5deb9f611874a3baf31f",
   "support_files": [],
-  "synced_at": "2026-12-22T21:50:45Z"
+  "synced_at": "2026-12-23T10:48:17Z"
 }

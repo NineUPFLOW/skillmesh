@@ -4,15 +4,15 @@
   "source_id": "wshobson",
   "source": "wshobson/agents",
   "source_path": "plugins/developer-essentials/skills/e2e-testing-patterns/SKILL.md",
-  "source_commit": "d2134682052f6bdac2e97e3357d7faa7fb5d79a2",
-  "source_url": "https://github.com/wshobson/agents/tree/d2134682052f6bdac2e97e3357d7faa7fb5d79a2/plugins/developer-essentials/skills/e2e-testing-patterns",
+  "source_commit": "1f81e6c0ec110edb0886e731aefe325604aac4a7",
+  "source_url": "https://github.com/wshobson/agents/tree/1f81e6c0ec110edb0886e731aefe325604aac4a7/plugins/developer-essentials/skills/e2e-testing-patterns",
   "license": "MIT",
   "attribution": "wshobson",
   "tier": "core",
   "upstream_name": "e2e-testing-patterns",
-  "digest": "a0e2f616773ec98b900308d0b6a17e7f37c0cc10c95386ce570b49345e32e1da",
+  "digest": "6578ae5797e3fac18c819ece1aae2a289f4e28c59163feaccd5837ad591332fc",
   "support_files": [
     "references/details.md"
   ],
-  "synced_at": "2026-12-22T21:50:29Z"
+  "synced_at": "2026-12-23T10:48:10Z"
 }

@@ -4,15 +4,15 @@
   "source_id": "wshobson",
   "source": "wshobson/agents",
   "source_path": "plugins/llm-application-dev/skills/embedding-strategies/SKILL.md",
-  "source_commit": "d2134682052f6bdac2e97e3357d7faa7fb5d79a2",
-  "source_url": "https://github.com/wshobson/agents/tree/d2134682052f6bdac2e97e3357d7faa7fb5d79a2/plugins/llm-application-dev/skills/embedding-strategies",
+  "source_commit": "1f81e6c0ec110edb0886e731aefe325604aac4a7",
+  "source_url": "https://github.com/wshobson/agents/tree/1f81e6c0ec110edb0886e731aefe325604aac4a7/plugins/llm-application-dev/skills/embedding-strategies",
   "license": "MIT",
   "attribution": "wshobson",
   "tier": "core",
   "upstream_name": "embedding-strategies",
-  "digest": "374c1b111af8007449bcac27fb3120743e0d9580c4e9ccfb5569bb0a82e54ff4",
+  "digest": "196ad1e01868a1f76c8e396aa32d64c430bc679199ba3b9dca4c06e296b29c6e",
   "support_files": [
     "references/details.md"
   ],
-  "synced_at": "2026-12-22T21:50:29Z"
+  "synced_at": "2026-12-23T10:48:10Z"
 }

@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: davila7/claude-code-templates
   source_path: cli-tool/components/skills/ai-research/inference-serving-llama-cpp/SKILL.md
-  source_commit: 70927355f27b692842e73e5acad9f19aeac882bf
-  source_url: "https://github.com/davila7/claude-code-templates/tree/70927355f27b692842e73e5acad9f19aeac882bf/cli-tool/components/skills/ai-research/inference-serving-llama-cpp"
+  source_commit: 43fe0c7e06d3d4fdc85615b780a78ff16c50b568
+  source_url: "https://github.com/davila7/claude-code-templates/tree/43fe0c7e06d3d4fdc85615b780a78ff16c50b568/cli-tool/components/skills/ai-research/inference-serving-llama-cpp"
   upstream_name: inference-serving-llama-cpp
   upstream_license: MIT
   attribution: davila7
   tier: community
-  synced_at: "2026-12-22T20:50:21Z"
+  synced_at: "2026-12-23T09:48:29Z"
 ---
 
 # llama.cpp
@@ -252,9 +252,9 @@ cat prompts.txt | ./llama-cli \
 
 ## References
 
-- **[Quantization Guide](https://github.com/davila7/claude-code-templates/blob/70927355f27b692842e73e5acad9f19aeac882bf/cli-tool/components/skills/ai-research/inference-serving-llama-cpp/references/quantization.md)** - GGUF formats, conversion, quality comparison
-- **[Server Deployment](https://github.com/davila7/claude-code-templates/blob/70927355f27b692842e73e5acad9f19aeac882bf/cli-tool/components/skills/ai-research/inference-serving-llama-cpp/references/server.md)** - API endpoints, Docker, monitoring
-- **[Optimization](https://github.com/davila7/claude-code-templates/blob/70927355f27b692842e73e5acad9f19aeac882bf/cli-tool/components/skills/ai-research/inference-serving-llama-cpp/references/optimization.md)** - Performance tuning, hybrid CPU+GPU
+- **[Quantization Guide](https://github.com/davila7/claude-code-templates/blob/43fe0c7e06d3d4fdc85615b780a78ff16c50b568/cli-tool/components/skills/ai-research/inference-serving-llama-cpp/references/quantization.md)** - GGUF formats, conversion, quality comparison
+- **[Server Deployment](https://github.com/davila7/claude-code-templates/blob/43fe0c7e06d3d4fdc85615b780a78ff16c50b568/cli-tool/components/skills/ai-research/inference-serving-llama-cpp/references/server.md)** - API endpoints, Docker, monitoring
+- **[Optimization](https://github.com/davila7/claude-code-templates/blob/43fe0c7e06d3d4fdc85615b780a78ff16c50b568/cli-tool/components/skills/ai-research/inference-serving-llama-cpp/references/optimization.md)** - Performance tuning, hybrid CPU+GPU
 
 ## Resources
 

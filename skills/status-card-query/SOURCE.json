@@ -4,13 +4,13 @@
   "source_id": "paperclipai-paperclip",
   "source": "paperclipai/paperclip",
   "source_path": "packages/skills-catalog/catalog/bundled/paperclip-operations/status-card-query/SKILL.md",
-  "source_commit": "1aa28bc82caaf2e06584036022a4e2fa53a2bda8",
-  "source_url": "https://github.com/paperclipai/paperclip/tree/1aa28bc82caaf2e06584036022a4e2fa53a2bda8/packages/skills-catalog/catalog/bundled/paperclip-operations/status-card-query",
+  "source_commit": "f0579a6a74aa837a83dbf95fa4c664cd32260776",
+  "source_url": "https://github.com/paperclipai/paperclip/tree/f0579a6a74aa837a83dbf95fa4c664cd32260776/packages/skills-catalog/catalog/bundled/paperclip-operations/status-card-query",
   "license": "MIT",
   "attribution": "paperclipai",
   "tier": "auto",
   "upstream_name": "status-card-query",
-  "digest": "2adde71f7a40e1151cc6669143eb773ade0b3829c0e1d18d51ec3e36d898c4d3",
+  "digest": "68f3a8c9e97b17192bdfddaf2cd7991613bb61a425b03a4535699326a619cf44",
   "support_files": [],
-  "synced_at": "2026-12-22T21:50:50Z"
+  "synced_at": "2026-12-23T10:48:20Z"
 }

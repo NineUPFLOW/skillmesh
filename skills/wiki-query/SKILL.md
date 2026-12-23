@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: paperclipai/paperclip
   source_path: packages/plugins/plugin-llm-wiki/skills/wiki-query/SKILL.md
-  source_commit: 1aa28bc82caaf2e06584036022a4e2fa53a2bda8
-  source_url: "https://github.com/paperclipai/paperclip/tree/1aa28bc82caaf2e06584036022a4e2fa53a2bda8/packages/plugins/plugin-llm-wiki/skills/wiki-query"
+  source_commit: f0579a6a74aa837a83dbf95fa4c664cd32260776
+  source_url: "https://github.com/paperclipai/paperclip/tree/f0579a6a74aa837a83dbf95fa4c664cd32260776/packages/plugins/plugin-llm-wiki/skills/wiki-query"
   upstream_name: wiki-query
   upstream_license: MIT
   attribution: paperclipai
   tier: auto
-  synced_at: "2026-12-22T21:50:14Z"
+  synced_at: "2026-12-23T10:48:03Z"
 ---
 
 # Wiki Query

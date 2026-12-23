@@ -4,15 +4,15 @@
   "source_id": "wshobson",
   "source": "wshobson/agents",
   "source_path": "plugins/llm-application-dev/skills/langchain-architecture/SKILL.md",
-  "source_commit": "d2134682052f6bdac2e97e3357d7faa7fb5d79a2",
-  "source_url": "https://github.com/wshobson/agents/tree/d2134682052f6bdac2e97e3357d7faa7fb5d79a2/plugins/llm-application-dev/skills/langchain-architecture",
+  "source_commit": "1f81e6c0ec110edb0886e731aefe325604aac4a7",
+  "source_url": "https://github.com/wshobson/agents/tree/1f81e6c0ec110edb0886e731aefe325604aac4a7/plugins/llm-application-dev/skills/langchain-architecture",
   "license": "MIT",
   "attribution": "wshobson",
   "tier": "core",
   "upstream_name": "langchain-architecture",
-  "digest": "114a40b33eb5bd044d14a0a7404749e8473d826515ef87e94bc5e6c01acf571d",
+  "digest": "6cdafce15875c86d28aed87ba9e5579d741d3fd68f113960f893ff09bbfe7aea",
   "support_files": [
     "references/details.md"
   ],
-  "synced_at": "2026-12-22T21:50:35Z"
+  "synced_at": "2026-12-23T10:48:13Z"
 }

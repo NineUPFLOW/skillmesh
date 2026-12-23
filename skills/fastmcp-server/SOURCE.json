@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/development/fastmcp-server/SKILL.md",
-  "source_commit": "70927355f27b692842e73e5acad9f19aeac882bf",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/70927355f27b692842e73e5acad9f19aeac882bf/cli-tool/components/skills/development/fastmcp-server",
+  "source_commit": "43fe0c7e06d3d4fdc85615b780a78ff16c50b568",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/43fe0c7e06d3d4fdc85615b780a78ff16c50b568/cli-tool/components/skills/development/fastmcp-server",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "fastmcp-server",
-  "digest": "72e8cb2a78d7c39009c678141db8069575a77c37616ba72a880b9ce9ad8307a7",
+  "digest": "74e09b0390c5b2376d8b28636a087f1dbfb80af993bfe0f4538e5dce894f4c0a",
   "support_files": [],
-  "synced_at": "2026-12-22T21:50:30Z"
+  "synced_at": "2026-12-23T10:48:11Z"
 }

@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/sentry/iterate-pr/SKILL.md",
-  "source_commit": "70927355f27b692842e73e5acad9f19aeac882bf",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/70927355f27b692842e73e5acad9f19aeac882bf/cli-tool/components/skills/sentry/iterate-pr",
+  "source_commit": "43fe0c7e06d3d4fdc85615b780a78ff16c50b568",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/43fe0c7e06d3d4fdc85615b780a78ff16c50b568/cli-tool/components/skills/sentry/iterate-pr",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "iterate-pr",
-  "digest": "132705c7a80f59ca7fd64768b9032da9384dd94ed33b1372c4c3eb82eb427ab1",
+  "digest": "122d8116b5eeb5db91fc34b2dc45930ed825c9b2338e5457fd5c93ae8d05a567",
   "support_files": [],
-  "synced_at": "2026-12-22T21:50:34Z"
+  "synced_at": "2026-12-23T10:48:12Z"
 }

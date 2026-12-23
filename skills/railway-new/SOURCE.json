@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/railway/new/SKILL.md",
-  "source_commit": "70927355f27b692842e73e5acad9f19aeac882bf",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/70927355f27b692842e73e5acad9f19aeac882bf/cli-tool/components/skills/railway/new",
+  "source_commit": "43fe0c7e06d3d4fdc85615b780a78ff16c50b568",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/43fe0c7e06d3d4fdc85615b780a78ff16c50b568/cli-tool/components/skills/railway/new",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "railway-new",
-  "digest": "77ebe9a2372c8edc1658a480f4f9ca09bf58b694384a3cc1d1cb61ccf44c7f2f",
+  "digest": "ac684ff3fe9d38eeabafb94659c5f2aef29e0c265bba54b36c0ad57231ce15e8",
   "support_files": [],
-  "synced_at": "2026-12-22T21:50:45Z"
+  "synced_at": "2026-12-23T10:48:17Z"
 }

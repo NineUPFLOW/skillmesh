@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/business-marketing/ai-directory-submitter/SKILL.md",
-  "source_commit": "70927355f27b692842e73e5acad9f19aeac882bf",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/70927355f27b692842e73e5acad9f19aeac882bf/cli-tool/components/skills/business-marketing/ai-directory-submitter",
+  "source_commit": "43fe0c7e06d3d4fdc85615b780a78ff16c50b568",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/43fe0c7e06d3d4fdc85615b780a78ff16c50b568/cli-tool/components/skills/business-marketing/ai-directory-submitter",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "ai-directory-submitter",
-  "digest": "ca50af051f99ce574f46848fd1a9f16d515cbb791239bfbd1cbcfea75dd7a187",
+  "digest": "1a80b0f789b03862625116c3d580acd3175b47a9f7820c19a97feeb4b1afd17e",
   "support_files": [],
-  "synced_at": "2026-12-22T21:50:19Z"
+  "synced_at": "2026-12-23T10:48:07Z"
 }

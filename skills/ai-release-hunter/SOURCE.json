@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/ai-research/ai-release-hunter/SKILL.md",
-  "source_commit": "70927355f27b692842e73e5acad9f19aeac882bf",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/70927355f27b692842e73e5acad9f19aeac882bf/cli-tool/components/skills/ai-research/ai-release-hunter",
+  "source_commit": "43fe0c7e06d3d4fdc85615b780a78ff16c50b568",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/43fe0c7e06d3d4fdc85615b780a78ff16c50b568/cli-tool/components/skills/ai-research/ai-release-hunter",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "ai-release-hunter",
-  "digest": "7b658ab7043250d7e3023bc6a526cf4f8b52a34d91a0e8d2214ebc0b929338b6",
+  "digest": "81635100c69fa26c57faf7a9de76110fdfb7ba5fe3a58c616748a9c79633223f",
   "support_files": [],
-  "synced_at": "2026-12-22T21:50:19Z"
+  "synced_at": "2026-12-23T10:48:07Z"
 }

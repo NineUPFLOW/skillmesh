@@ -4,17 +4,17 @@
   "source_id": "wshobson",
   "source": "wshobson/agents",
   "source_path": "plugins/ui-design/skills/web-component-design/SKILL.md",
-  "source_commit": "d2134682052f6bdac2e97e3357d7faa7fb5d79a2",
-  "source_url": "https://github.com/wshobson/agents/tree/d2134682052f6bdac2e97e3357d7faa7fb5d79a2/plugins/ui-design/skills/web-component-design",
+  "source_commit": "1f81e6c0ec110edb0886e731aefe325604aac4a7",
+  "source_url": "https://github.com/wshobson/agents/tree/1f81e6c0ec110edb0886e731aefe325604aac4a7/plugins/ui-design/skills/web-component-design",
   "license": "MIT",
   "attribution": "wshobson",
   "tier": "core",
   "upstream_name": "web-component-design",
-  "digest": "14c25bf5d10f388da689ae21a30279022aedaa019f8273aec73c7c52d89e87dc",
+  "digest": "081d98276cb0b160f5ef7c3113db18783aa807b2a3e0bd1cdc72985bd3b0f2f1",
   "support_files": [
     "references/accessibility-patterns.md",
     "references/component-patterns.md",
     "references/css-styling-approaches.md"
   ],
-  "synced_at": "2026-12-22T21:50:55Z"
+  "synced_at": "2026-12-23T10:48:22Z"
 }

@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: wshobson/agents
   source_path: plugins/frontend-mobile-development/skills/react-state-management/SKILL.md
-  source_commit: d2134682052f6bdac2e97e3357d7faa7fb5d79a2
-  source_url: "https://github.com/wshobson/agents/tree/d2134682052f6bdac2e97e3357d7faa7fb5d79a2/plugins/frontend-mobile-development/skills/react-state-management"
+  source_commit: 1f81e6c0ec110edb0886e731aefe325604aac4a7
+  source_url: "https://github.com/wshobson/agents/tree/1f81e6c0ec110edb0886e731aefe325604aac4a7/plugins/frontend-mobile-development/skills/react-state-management"
   upstream_name: react-state-management
   upstream_license: MIT
   attribution: wshobson
   tier: core
-  synced_at: "2026-12-22T20:50:12Z"
+  synced_at: "2026-12-23T09:48:25Z"
 ---
 
 # React State Management

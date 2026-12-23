@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: wshobson/agents
   source_path: plugins/reverse-engineering/skills/protocol-reverse-engineering/SKILL.md
-  source_commit: d2134682052f6bdac2e97e3357d7faa7fb5d79a2
-  source_url: "https://github.com/wshobson/agents/tree/d2134682052f6bdac2e97e3357d7faa7fb5d79a2/plugins/reverse-engineering/skills/protocol-reverse-engineering"
+  source_commit: 1f81e6c0ec110edb0886e731aefe325604aac4a7
+  source_url: "https://github.com/wshobson/agents/tree/1f81e6c0ec110edb0886e731aefe325604aac4a7/plugins/reverse-engineering/skills/protocol-reverse-engineering"
   upstream_name: protocol-reverse-engineering
   upstream_license: MIT
   attribution: wshobson
   tier: core
-  synced_at: "2026-12-22T20:50:12Z"
+  synced_at: "2026-12-23T09:48:25Z"
 ---
 
 # Protocol Reverse Engineering
@@ -170,9 +170,9 @@ MongoDB     - BSON documents with specific header
 +--------+--------+--------+--------+
 ```
 
-Before binary protocol or encryption analysis, read [parsers, structure identification, and TLS techniques](https://github.com/wshobson/agents/blob/d2134682052f6bdac2e97e3357d7faa7fb5d79a2/plugins/reverse-engineering/skills/protocol-reverse-engineering/references/binary-encryption-analysis.md).
+Before binary protocol or encryption analysis, read [parsers, structure identification, and TLS techniques](https://github.com/wshobson/agents/blob/1f81e6c0ec110edb0886e731aefe325604aac4a7/plugins/reverse-engineering/skills/protocol-reverse-engineering/references/binary-encryption-analysis.md).
 
-Before documenting a protocol or writing a dissector, read [the specification template and Lua example](https://github.com/wshobson/agents/blob/d2134682052f6bdac2e97e3357d7faa7fb5d79a2/plugins/reverse-engineering/skills/protocol-reverse-engineering/references/protocol-documentation.md).
+Before documenting a protocol or writing a dissector, read [the specification template and Lua example](https://github.com/wshobson/agents/blob/1f81e6c0ec110edb0886e731aefe325604aac4a7/plugins/reverse-engineering/skills/protocol-reverse-engineering/references/protocol-documentation.md).
 
 ## Active Testing
 

@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/scientific/flowio/SKILL.md",
-  "source_commit": "70927355f27b692842e73e5acad9f19aeac882bf",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/70927355f27b692842e73e5acad9f19aeac882bf/cli-tool/components/skills/scientific/flowio",
+  "source_commit": "43fe0c7e06d3d4fdc85615b780a78ff16c50b568",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/43fe0c7e06d3d4fdc85615b780a78ff16c50b568/cli-tool/components/skills/scientific/flowio",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "flowio",
-  "digest": "e6f102169fdf361cd12de3a468800f70f85311db99aee4b8e3605030f1dfd5cb",
+  "digest": "c09e5e3fe0f2e6d443357fde1c4370108daf6d6f9fd9bc88385a4e26325d9904",
   "support_files": [],
-  "synced_at": "2026-12-22T21:50:31Z"
+  "synced_at": "2026-12-23T10:48:11Z"
 }

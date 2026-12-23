@@ -1,0 +1,16 @@
+{
+  "id": "top-of-mind",
+  "origin": "upstream",
+  "source_id": "thedotmack-claude-mem",
+  "source": "thedotmack/claude-mem",
+  "source_path": "cowork/skills/top-of-mind/SKILL.md",
+  "source_commit": "fc5ef456b2bb6a2932aadf9cd509e4a65fc99bfa",
+  "source_url": "https://github.com/thedotmack/claude-mem/tree/fc5ef456b2bb6a2932aadf9cd509e4a65fc99bfa/cowork/skills/top-of-mind",
+  "license": "Apache-2.0",
+  "attribution": "thedotmack",
+  "tier": "auto",
+  "upstream_name": "top-of-mind",
+  "digest": "809386528015dbacb4891826129815b503597fafb9a8024b52000c37c3c6bf77",
+  "support_files": [],
+  "synced_at": "2026-12-23T10:48:21Z"
+}

@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/web-development/astro/SKILL.md",
-  "source_commit": "70927355f27b692842e73e5acad9f19aeac882bf",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/70927355f27b692842e73e5acad9f19aeac882bf/cli-tool/components/skills/web-development/astro",
+  "source_commit": "43fe0c7e06d3d4fdc85615b780a78ff16c50b568",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/43fe0c7e06d3d4fdc85615b780a78ff16c50b568/cli-tool/components/skills/web-development/astro",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "astro",
-  "digest": "8efb7abd1b848ff77286c4810e43665b54e191d6976b2575ff609d41f0887f81",
+  "digest": "653c497fdba607321ed947234eccb7f626ed4a3952575750d73076abc22b3170",
   "support_files": [],
-  "synced_at": "2026-12-22T21:50:20Z"
+  "synced_at": "2026-12-23T10:48:07Z"
 }

@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: paperclipai/paperclip
   source_path: packages/skills-catalog/catalog/bundled/product/wireframe/SKILL.md
-  source_commit: 1aa28bc82caaf2e06584036022a4e2fa53a2bda8
-  source_url: "https://github.com/paperclipai/paperclip/tree/1aa28bc82caaf2e06584036022a4e2fa53a2bda8/packages/skills-catalog/catalog/bundled/product/wireframe"
+  source_commit: f0579a6a74aa837a83dbf95fa4c664cd32260776
+  source_url: "https://github.com/paperclipai/paperclip/tree/f0579a6a74aa837a83dbf95fa4c664cd32260776/packages/skills-catalog/catalog/bundled/product/wireframe"
   upstream_name: wireframe
   upstream_license: MIT
   attribution: paperclipai
   tier: auto
-  synced_at: "2026-12-22T21:50:14Z"
+  synced_at: "2026-12-23T10:48:03Z"
   upstream_tags: design, wireframe, ux, prototyping, svg
 ---
 

@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/ai-research/jira/SKILL.md",
-  "source_commit": "70927355f27b692842e73e5acad9f19aeac882bf",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/70927355f27b692842e73e5acad9f19aeac882bf/cli-tool/components/skills/ai-research/jira",
+  "source_commit": "43fe0c7e06d3d4fdc85615b780a78ff16c50b568",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/43fe0c7e06d3d4fdc85615b780a78ff16c50b568/cli-tool/components/skills/ai-research/jira",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "jira",
-  "digest": "b73f348cbdfdd0364b7fcc4c98f092c4d4cb420e3d4ee8d1e52eaa6e38cf21d2",
+  "digest": "84ef0808d0d043ea5ae67c77d774bc7993f2ae672009f73d8544e5f67b47375d",
   "support_files": [],
-  "synced_at": "2026-12-22T21:50:34Z"
+  "synced_at": "2026-12-23T10:48:13Z"
 }

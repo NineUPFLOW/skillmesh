@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/career/tech-resume-optimizer/SKILL.md",
-  "source_commit": "70927355f27b692842e73e5acad9f19aeac882bf",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/70927355f27b692842e73e5acad9f19aeac882bf/cli-tool/components/skills/career/tech-resume-optimizer",
+  "source_commit": "43fe0c7e06d3d4fdc85615b780a78ff16c50b568",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/43fe0c7e06d3d4fdc85615b780a78ff16c50b568/cli-tool/components/skills/career/tech-resume-optimizer",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "tech-resume-optimizer",
-  "digest": "be2e3549d9185b563e406ce1adc4d11d00ad59c138d6fec5f6dd67e7ec6c926d",
+  "digest": "2b8b0230ea95428af7c6f8a794cdd89f69be5c15ecdf5f98e96f2642bff92389",
   "support_files": [],
-  "synced_at": "2026-12-22T21:50:51Z"
+  "synced_at": "2026-12-23T10:48:21Z"
 }

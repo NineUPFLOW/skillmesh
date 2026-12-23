@@ -4,16 +4,16 @@
   "source_id": "wshobson",
   "source": "wshobson/agents",
   "source_path": "plugins/llm-finetuning/skills/finetuning-method-selection/SKILL.md",
-  "source_commit": "d2134682052f6bdac2e97e3357d7faa7fb5d79a2",
-  "source_url": "https://github.com/wshobson/agents/tree/d2134682052f6bdac2e97e3357d7faa7fb5d79a2/plugins/llm-finetuning/skills/finetuning-method-selection",
+  "source_commit": "1f81e6c0ec110edb0886e731aefe325604aac4a7",
+  "source_url": "https://github.com/wshobson/agents/tree/1f81e6c0ec110edb0886e731aefe325604aac4a7/plugins/llm-finetuning/skills/finetuning-method-selection",
   "license": "MIT",
   "attribution": "wshobson",
   "tier": "core",
   "upstream_name": "finetuning-method-selection",
-  "digest": "d79b264769e0ba1913686b7bc13658dea2f8f7e1962d5edd9683a0e37f9f24e7",
+  "digest": "d5631c7aa6f3f1537ad7c2afe5516563750f95be2e80a7217da36a37bf8bbcce",
   "support_files": [
     "references/memory-math.md",
     "references/model-catalog.md"
   ],
-  "synced_at": "2026-12-22T21:50:31Z"
+  "synced_at": "2026-12-23T10:48:11Z"
 }

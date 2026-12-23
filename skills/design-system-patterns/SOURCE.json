@@ -4,18 +4,18 @@
   "source_id": "wshobson",
   "source": "wshobson/agents",
   "source_path": "plugins/ui-design/skills/design-system-patterns/SKILL.md",
-  "source_commit": "d2134682052f6bdac2e97e3357d7faa7fb5d79a2",
-  "source_url": "https://github.com/wshobson/agents/tree/d2134682052f6bdac2e97e3357d7faa7fb5d79a2/plugins/ui-design/skills/design-system-patterns",
+  "source_commit": "1f81e6c0ec110edb0886e731aefe325604aac4a7",
+  "source_url": "https://github.com/wshobson/agents/tree/1f81e6c0ec110edb0886e731aefe325604aac4a7/plugins/ui-design/skills/design-system-patterns",
   "license": "MIT",
   "attribution": "wshobson",
   "tier": "core",
   "upstream_name": "design-system-patterns",
-  "digest": "9201f50cd7702a687d1c84b7f3aad419d6360b4635751643d4dca76aa264b93e",
+  "digest": "63b465be2a7ed174e5fb60e25738c47c8847c00dcfaa8ddd164a360683706011",
   "support_files": [
     "references/component-architecture.md",
     "references/design-tokens.md",
     "references/details.md",
     "references/theming-architecture.md"
   ],
-  "synced_at": "2026-12-22T21:50:28Z"
+  "synced_at": "2026-12-23T10:48:10Z"
 }

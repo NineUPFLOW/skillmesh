@@ -4,15 +4,15 @@
   "source_id": "wshobson",
   "source": "wshobson/agents",
   "source_path": "plugins/pptx-deck-creation/skills/pptx-deck-context/SKILL.md",
-  "source_commit": "d2134682052f6bdac2e97e3357d7faa7fb5d79a2",
-  "source_url": "https://github.com/wshobson/agents/tree/d2134682052f6bdac2e97e3357d7faa7fb5d79a2/plugins/pptx-deck-creation/skills/pptx-deck-context",
+  "source_commit": "1f81e6c0ec110edb0886e731aefe325604aac4a7",
+  "source_url": "https://github.com/wshobson/agents/tree/1f81e6c0ec110edb0886e731aefe325604aac4a7/plugins/pptx-deck-creation/skills/pptx-deck-context",
   "license": "MIT",
   "attribution": "wshobson",
   "tier": "core",
   "upstream_name": "pptx-deck-context",
-  "digest": "190c6f338905a146389bd21711245193f1304249b95a17d856f274c16328ca78",
+  "digest": "2ca37919ddd21c67c212cc98ab4e533aa4bfa41ac55a2f39af3b801df9773879",
   "support_files": [
     "references/design-profiles.md"
   ],
-  "synced_at": "2026-12-22T21:50:41Z"
+  "synced_at": "2026-12-23T10:48:15Z"
 }

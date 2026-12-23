@@ -2,7 +2,7 @@
 
 > Writing prompts, designing skills, evaluation of instructions, context engineering.
 
-[Back to the catalog](../README.md) · 164 skills
+[Back to the catalog](../README.md) · 165 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -132,6 +132,7 @@
 | [`maintain-verification-skill`](../skills/maintain-verification-skill/SKILL.md) | Keep a project's verification skill and product/agent access maps aligned with current source and real evidence. Use for /maintain-verification-skill, auditing the verify skill, or | auto | 54 | MIT |
 | [`create-runner-adapter`](../skills/create-runner-adapter/SKILL.md) | Add a new harness/provider integration to native Paperclip Runner, from requirements and protocol research through implementation, packaging, and real end-to-end acceptance. Use fo | auto | 53 | MIT |
 | [`pypict-skill`](../skills/pypict-skill/SKILL.md) | Pairwise test generation | bulk | 53 | MIT |
+| [`top-of-mind`](../skills/top-of-mind/SKILL.md) | Keep the user's standing rules and the tools for their jobs in top of mind, the short list cmem.ai checks on every prompt. Use when the user repeats a rule, corrects a reach for th | auto | 53 | Apache-2.0 |
 | [`10-andruia-skill-smith`](../skills/10-andruia-skill-smith/SKILL.md) | Usar para crear o mejorar una skill de Andru.ia: define entradas y resultados, redacta SKILL.md con ejemplos y límites, valida la estructura y prepara una PR. | bulk | 52 | MIT |
 | [`context-manager`](../skills/context-manager/SKILL.md) | Elite AI context engineering specialist mastering dynamic context management, vector databases, knowledge graphs, and intelligent memory systems. | bulk | 52 | MIT |
 | [`ffuf-claude-skill`](../skills/ffuf-claude-skill/SKILL.md) | Web fuzzing with ffuf | bulk | 52 | MIT |

@@ -20,7 +20,7 @@ Machine entry points:
 ## Categories
 
 - [Agents & Orchestration](https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/catalog/agents-orchestration.md): 392 skills — Multi-agent systems, delegation, handoffs, subagents, MCP servers and agent runtimes.
-- [Prompt & Skill Engineering](https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/catalog/prompt-engineering.md): 164 skills — Writing prompts, designing skills, evaluation of instructions, context engineering.
+- [Prompt & Skill Engineering](https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/catalog/prompt-engineering.md): 165 skills — Writing prompts, designing skills, evaluation of instructions, context engineering.
 - [LLM Ops](https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/catalog/llm-ops.md): 151 skills — Model serving, fine-tuning, inference cost, evals, observability and guardrails.
 - [Frontend & Web Apps](https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/catalog/frontend-web.md): 246 skills — React, Vue, Svelte, Next.js, CSS, accessibility and browser performance.
 - [Mobile Development](https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/catalog/mobile.md): 85 skills — iOS, Android, React Native, Flutter and mobile release workflows.

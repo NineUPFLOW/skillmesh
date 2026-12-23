@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: wshobson/agents
   source_path: plugins/llm-application-dev/skills/rag-implementation/SKILL.md
-  source_commit: d2134682052f6bdac2e97e3357d7faa7fb5d79a2
-  source_url: "https://github.com/wshobson/agents/tree/d2134682052f6bdac2e97e3357d7faa7fb5d79a2/plugins/llm-application-dev/skills/rag-implementation"
+  source_commit: 1f81e6c0ec110edb0886e731aefe325604aac4a7
+  source_url: "https://github.com/wshobson/agents/tree/1f81e6c0ec110edb0886e731aefe325604aac4a7/plugins/llm-application-dev/skills/rag-implementation"
   upstream_name: rag-implementation
   upstream_license: MIT
   attribution: wshobson
   tier: core
-  synced_at: "2026-12-22T20:50:12Z"
+  synced_at: "2026-12-23T09:48:25Z"
 ---
 
 # RAG Implementation
@@ -78,6 +78,15 @@ Master Retrieval-Augmented Generation (RAG) to build LLM applications that provi
 - **Cohere Rerank**: API-based reranking
 - **Maximal Marginal Relevance (MMR)**: Diversity + relevance
 - **LLM-based**: Use LLM to score relevance
+
+### 5. Document Ingestion
+
+**Purpose**: Convert web documentation into Markdown `Document` objects before chunking
+
+**Options:**
+
+- **Static pages**: Fetch with `httpx` and convert cleaned HTML to Markdown with `markdownify`
+- **JavaScript-rendered pages**: Render with Playwright before converting to Markdown
 
 ## Quick Start with LangGraph
 

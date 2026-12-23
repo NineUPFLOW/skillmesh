@@ -4,13 +4,13 @@
   "source_id": "heygen-com-hyperframes",
   "source": "heygen-com/hyperframes",
   "source_path": ".agents/skills/oversized-cursor/SKILL.md",
-  "source_commit": "78fec5a956e868cfec6798552cfac1b682d0ed69",
-  "source_url": "https://github.com/heygen-com/hyperframes/tree/78fec5a956e868cfec6798552cfac1b682d0ed69/.agents/skills/oversized-cursor",
+  "source_commit": "c0a47f10f427f87c9b08ce7f035fbf15b81329e5",
+  "source_url": "https://github.com/heygen-com/hyperframes/tree/c0a47f10f427f87c9b08ce7f035fbf15b81329e5/.agents/skills/oversized-cursor",
   "license": "Apache-2.0",
   "attribution": "heygen-com",
   "tier": "auto",
   "upstream_name": "oversized-cursor",
-  "digest": "bddc4dc7918606e9e4c7a6968b0fd0f5b8faf318b4a3d74a12569686a42f0484",
+  "digest": "0fd762cd1f5d56b790cba674eaa0880faf9afc33c36ca0d013acffba17ce42ec",
   "support_files": [],
-  "synced_at": "2026-12-22T21:50:39Z"
+  "synced_at": "2026-12-23T10:48:15Z"
 }

@@ -4,15 +4,15 @@
   "source_id": "wshobson",
   "source": "wshobson/agents",
   "source_path": "plugins/business-analytics/skills/data-storytelling/SKILL.md",
-  "source_commit": "d2134682052f6bdac2e97e3357d7faa7fb5d79a2",
-  "source_url": "https://github.com/wshobson/agents/tree/d2134682052f6bdac2e97e3357d7faa7fb5d79a2/plugins/business-analytics/skills/data-storytelling",
+  "source_commit": "1f81e6c0ec110edb0886e731aefe325604aac4a7",
+  "source_url": "https://github.com/wshobson/agents/tree/1f81e6c0ec110edb0886e731aefe325604aac4a7/plugins/business-analytics/skills/data-storytelling",
   "license": "MIT",
   "attribution": "wshobson",
   "tier": "core",
   "upstream_name": "data-storytelling",
-  "digest": "5bd49edc101707ccdf8bd9b09acee02bb7f8a16545bb1fd0aae5df3a1f74fe97",
+  "digest": "6ac9205c135bc807a66fcc37b3447c209a68001e6fac42dc1f3f331c136cfe02",
   "support_files": [
     "references/details.md"
   ],
-  "synced_at": "2026-12-22T21:50:26Z"
+  "synced_at": "2026-12-23T10:48:09Z"
 }

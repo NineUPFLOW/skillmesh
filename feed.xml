@@ -4,7 +4,7 @@
     <title>skillmesh — new agent skills</title>
     <link>https://github.com/NineUPFLOW/skillmesh</link>
     <description>Freshly synced skills from the skillmesh catalog.</description>
-    <lastBuildDate>Tue, 22 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 00:00:00 +0000</lastBuildDate>
     <item>
       <title>async-python-patterns</title>
       <link>https://github.com/NineUPFLOW/skillmesh/tree/main/skills/async-python-patterns</link>
@@ -34,12 +34,6 @@
       <link>https://github.com/NineUPFLOW/skillmesh/tree/main/skills/mobile-ios-design</link>
       <guid>https://github.com/NineUPFLOW/skillmesh/tree/main/skills/mobile-ios-design</guid>
       <description>Master iOS Human Interface Guidelines and SwiftUI patterns for building native iOS apps. Use when designing iOS interfaces, implementing SwiftUI views, or ensuring apps follow Apple's design principles.</description>
-    </item>
-    <item>
-      <title>pdf</title>
-      <link>https://github.com/NineUPFLOW/skillmesh/tree/main/skills/pdf</link>
-      <guid>https://github.com/NineUPFLOW/skillmesh/tree/main/skills/pdf</guid>
-      <description>Use this skill whenever the user wants to do anything with PDF files. This includes reading or extracting text/tables from PDFs, combining or merging multiple PDFs into one, splitting PDFs apart, rotating pages, adding watermarks, creating new PDFs, filling PDF forms, encrypting/decrypting PDFs, extracting images, and OCR on scanned PDFs to make them searchable. If the user mentions a .pdf file or asks to produce one, use this skill.</description>
     </item>
     <item>
       <title>postmortem-writing</title>
@@ -100,12 +94,6 @@
       <link>https://github.com/NineUPFLOW/skillmesh/tree/main/skills/python-type-safety</link>
       <guid>https://github.com/NineUPFLOW/skillmesh/tree/main/skills/python-type-safety</guid>
       <description>Python type safety with type hints, generics, protocols, and strict type checking. Use when adding type annotations, implementing generic classes, defining structural interfaces, or configuring mypy/pyright.</description>
-    </item>
-    <item>
-      <title>skill-creator</title>
-      <link>https://github.com/NineUPFLOW/skillmesh/tree/main/skills/skill-creator</link>
-      <guid>https://github.com/NineUPFLOW/skillmesh/tree/main/skills/skill-creator</guid>
-      <description>This skill should be used when the user wants to "add a skill", "create a skill", "make a new skill", "write a new skill", "improve skill description", "organize skill content", or needs guidance on skill structure, progressive disclosure, or skill development best practices. Use this (not add-skill) when authoring a new skill from scratch rather than importing one from a GitHub URL.</description>
     </item>
     <item>
       <title>startup-financial-modeling</title>
@@ -180,10 +168,22 @@
       <description>Use this skill when designing or reviewing a PostgreSQL-specific schema. Covers best-practices, data types, indexing, constraints, performance patterns, and advanced features</description>
     </item>
     <item>
-      <title>prd</title>
-      <link>https://github.com/NineUPFLOW/skillmesh/tree/main/skills/prd</link>
-      <guid>https://github.com/NineUPFLOW/skillmesh/tree/main/skills/prd</guid>
-      <description>Generate a Product Requirements Document (PRD) for a new feature. Use when planning a feature, starting a new project, or when asked to create a PRD.</description>
+      <title>react-native-architecture</title>
+      <link>https://github.com/NineUPFLOW/skillmesh/tree/main/skills/react-native-architecture</link>
+      <guid>https://github.com/NineUPFLOW/skillmesh/tree/main/skills/react-native-architecture</guid>
+      <description>Build production React Native apps with Expo, navigation, native modules, offline sync, and cross-platform patterns. Use when developing mobile apps, implementing native integrations, or architecting React Native projects.</description>
+    </item>
+    <item>
+      <title>react-state-management</title>
+      <link>https://github.com/NineUPFLOW/skillmesh/tree/main/skills/react-state-management</link>
+      <guid>https://github.com/NineUPFLOW/skillmesh/tree/main/skills/react-state-management</guid>
+      <description>Master modern React state management with Redux Toolkit, Zustand, Jotai, and React Query. Use when setting up global state, managing server state, or choosing between state management solutions.</description>
+    </item>
+    <item>
+      <title>rust-async-patterns</title>
+      <link>https://github.com/NineUPFLOW/skillmesh/tree/main/skills/rust-async-patterns</link>
+      <guid>https://github.com/NineUPFLOW/skillmesh/tree/main/skills/rust-async-patterns</guid>
+      <description>Master Rust async programming with Tokio, async traits, error handling, and concurrent patterns. Use when building async Rust applications, implementing concurrent systems, or debugging async code.</description>
     </item>
   </channel>
 </rss>
