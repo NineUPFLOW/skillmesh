@@ -4,15 +4,15 @@
   "source_id": "wshobson",
   "source": "wshobson/agents",
   "source_path": "plugins/observability-monitoring/skills/prometheus-configuration/SKILL.md",
-  "source_commit": "1f81e6c0ec110edb0886e731aefe325604aac4a7",
-  "source_url": "https://github.com/wshobson/agents/tree/1f81e6c0ec110edb0886e731aefe325604aac4a7/plugins/observability-monitoring/skills/prometheus-configuration",
+  "source_commit": "b7bfe79fde3152296515e75c97d45edc59a73361",
+  "source_url": "https://github.com/wshobson/agents/tree/b7bfe79fde3152296515e75c97d45edc59a73361/plugins/observability-monitoring/skills/prometheus-configuration",
   "license": "MIT",
   "attribution": "wshobson",
   "tier": "core",
   "upstream_name": "prometheus-configuration",
-  "digest": "e3b99696728042b1926b32b74b7b34c9e6d87066e9fdad8a8e3c2d22ac2de065",
+  "digest": "b34765dae4d38841ad0ed562681d20e1debf23a0ffc0920c07353f8cbdc02342",
   "support_files": [
     "references/details.md"
   ],
-  "synced_at": "2026-12-23T10:48:16Z"
+  "synced_at": "2026-12-23T21:38:57Z"
 }

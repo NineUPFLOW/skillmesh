@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: wshobson/agents
   source_path: plugins/business-analytics/skills/kpi-dashboard-design/SKILL.md
-  source_commit: 1f81e6c0ec110edb0886e731aefe325604aac4a7
-  source_url: "https://github.com/wshobson/agents/tree/1f81e6c0ec110edb0886e731aefe325604aac4a7/plugins/business-analytics/skills/kpi-dashboard-design"
+  source_commit: b7bfe79fde3152296515e75c97d45edc59a73361
+  source_url: "https://github.com/wshobson/agents/tree/b7bfe79fde3152296515e75c97d45edc59a73361/plugins/business-analytics/skills/kpi-dashboard-design"
   upstream_name: kpi-dashboard-design
   upstream_license: MIT
   attribution: wshobson
   tier: core
-  synced_at: "2026-12-23T09:48:25Z"
+  synced_at: "2026-12-23T20:38:43Z"
 ---
 
 # KPI Dashboard Design
@@ -95,7 +95,8 @@ The most common cause is inconsistent treatment of annual plans. Finance may pro
 
 ```sql
 -- Explicit formula shown in tooltip / data dictionary
--- Annual plans: divide total contract value by 12
+-- amount = recurring charge per billing interval, not total contract value
+-- Annual plans: divide by 12 (a $24,000 two-year contract is $12,000 a year, $1,000 MRR)
 -- Quarterly plans: divide by 3
 -- Monthly plans: use as-is
 CASE subscription_interval
@@ -117,7 +118,9 @@ The dashboard likely tracks system uptime (a lagging indicator) but not user-fac
 
 ### Retention cohort looks flat — no variation between cohorts
 
-Check whether the cohort query is partitioning by signup month correctly. A common bug is using `created_at::date` instead of `DATE_TRUNC('month', created_at)`, which groups by day and produces cohorts too small to show trends:
+If every cell reads 100%, check the denominator first. A cohort size counted after grouping by activity month only includes active users, so the rate is always 100%. Count each cohort once, before joining activity (see the cohort query in `references/details.md`).
+
+If the numbers vary but are noisy, check whether the cohort query is partitioning by signup month correctly. A common bug is using `created_at::date` instead of `DATE_TRUNC('month', created_at)`, which groups by day and produces cohorts too small to show trends:
 
 ```sql
 -- Wrong: too granular, cohorts are too small

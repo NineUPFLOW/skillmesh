@@ -15,13 +15,13 @@ metadata:
   origin: upstream
   source: nexu-io/open-design
   source_path: skills/reference-design-contract/SKILL.md
-  source_commit: 7f5c0c0d96313388847a0a3aa66a87b7fb6b020d
-  source_url: "https://github.com/nexu-io/open-design/tree/7f5c0c0d96313388847a0a3aa66a87b7fb6b020d/skills/reference-design-contract"
+  source_commit: 10d1412092580a9d57a48a20ef1bd57c1094a634
+  source_url: "https://github.com/nexu-io/open-design/tree/10d1412092580a9d57a48a20ef1bd57c1094a634/skills/reference-design-contract"
   upstream_name: reference-design-contract
   upstream_license: Apache-2.0
   attribution: nexu-io
   tier: auto
-  synced_at: "2026-12-19T10:02:02Z"
+  synced_at: "2026-12-23T21:38:47Z"
   upstream_tags: "design contract, reference design brief, style contract, visual direction handoff, turn references into DESIGN.md, make it feel like this, 做同款但不照抄, 把参考图转成设计规范"
 ---
 

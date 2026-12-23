@@ -4,13 +4,13 @@
   "source_id": "wshobson",
   "source": "wshobson/agents",
   "source_path": "plugins/security-scanning/skills/sast-configuration/SKILL.md",
-  "source_commit": "1f81e6c0ec110edb0886e731aefe325604aac4a7",
-  "source_url": "https://github.com/wshobson/agents/tree/1f81e6c0ec110edb0886e731aefe325604aac4a7/plugins/security-scanning/skills/sast-configuration",
+  "source_commit": "b7bfe79fde3152296515e75c97d45edc59a73361",
+  "source_url": "https://github.com/wshobson/agents/tree/b7bfe79fde3152296515e75c97d45edc59a73361/plugins/security-scanning/skills/sast-configuration",
   "license": "MIT",
   "attribution": "wshobson",
   "tier": "core",
   "upstream_name": "sast-configuration",
-  "digest": "4dcb966c96418f7e48d2859ab03d8efbb063a3d357e1bcbac5a1333024944bdf",
+  "digest": "24efb467c3f9b1159e0bb412df9f1a5fae144c1b08730e7dc81408538028e522",
   "support_files": [],
-  "synced_at": "2026-12-23T10:48:18Z"
+  "synced_at": "2026-12-23T21:38:58Z"
 }

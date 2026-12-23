@@ -4,16 +4,16 @@
   "source_id": "wshobson",
   "source": "wshobson/agents",
   "source_path": "plugins/incident-response/skills/postmortem-writing/SKILL.md",
-  "source_commit": "1f81e6c0ec110edb0886e731aefe325604aac4a7",
-  "source_url": "https://github.com/wshobson/agents/tree/1f81e6c0ec110edb0886e731aefe325604aac4a7/plugins/incident-response/skills/postmortem-writing",
+  "source_commit": "b7bfe79fde3152296515e75c97d45edc59a73361",
+  "source_url": "https://github.com/wshobson/agents/tree/b7bfe79fde3152296515e75c97d45edc59a73361/plugins/incident-response/skills/postmortem-writing",
   "license": "MIT",
   "attribution": "wshobson",
   "tier": "core",
   "upstream_name": "postmortem-writing",
-  "digest": "4e58412c2008c9722dff6cfc63058a58c174c96c5e11de6ad0163e0046e8d966",
+  "digest": "777a2b23bf211fa3e5ff797c96d416dce5ee2ca200b9bbba9bc151467c5d1cb9",
   "support_files": [
     "references/acceptance-examples.md",
     "references/details.md"
   ],
-  "synced_at": "2026-12-23T10:48:15Z"
+  "synced_at": "2026-12-23T21:38:56Z"
 }

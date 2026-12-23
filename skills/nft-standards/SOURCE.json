@@ -4,15 +4,15 @@
   "source_id": "wshobson",
   "source": "wshobson/agents",
   "source_path": "plugins/blockchain-web3/skills/nft-standards/SKILL.md",
-  "source_commit": "1f81e6c0ec110edb0886e731aefe325604aac4a7",
-  "source_url": "https://github.com/wshobson/agents/tree/1f81e6c0ec110edb0886e731aefe325604aac4a7/plugins/blockchain-web3/skills/nft-standards",
+  "source_commit": "b7bfe79fde3152296515e75c97d45edc59a73361",
+  "source_url": "https://github.com/wshobson/agents/tree/b7bfe79fde3152296515e75c97d45edc59a73361/plugins/blockchain-web3/skills/nft-standards",
   "license": "MIT",
   "attribution": "wshobson",
   "tier": "core",
   "upstream_name": "nft-standards",
-  "digest": "9220dc7acca0badc30071c07a4e70a1c13138ef72dddfa57411181cbad1fe211",
+  "digest": "62cc265b152a6e8a50e2cef150561a06270e25851687fba7736af68084474c3a",
   "support_files": [
     "references/details.md"
   ],
-  "synced_at": "2026-12-23T10:48:14Z"
+  "synced_at": "2026-12-23T21:38:55Z"
 }

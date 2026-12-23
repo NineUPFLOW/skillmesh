@@ -4,13 +4,13 @@
   "source_id": "nexu-io-open-design",
   "source": "nexu-io/open-design",
   "source_path": "skills/replicate/SKILL.md",
-  "source_commit": "7f5c0c0d96313388847a0a3aa66a87b7fb6b020d",
-  "source_url": "https://github.com/nexu-io/open-design/tree/7f5c0c0d96313388847a0a3aa66a87b7fb6b020d/skills/replicate",
+  "source_commit": "10d1412092580a9d57a48a20ef1bd57c1094a634",
+  "source_url": "https://github.com/nexu-io/open-design/tree/10d1412092580a9d57a48a20ef1bd57c1094a634/skills/replicate",
   "license": "Apache-2.0",
   "attribution": "nexu-io",
   "tier": "auto",
   "upstream_name": "replicate",
-  "digest": "04223753c5508232974a95693626c688e6ecd12e10a45270fc801a54d5df5bcb",
+  "digest": "5478c35e35e8bf1af458bd122eb276dcdfea2bcf70a4fbc88607d8390cc18d56",
   "support_files": [],
-  "synced_at": "2026-12-19T10:02:03Z"
+  "synced_at": "2026-12-23T21:38:58Z"
 }

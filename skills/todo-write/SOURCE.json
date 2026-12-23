@@ -4,13 +4,13 @@
   "source_id": "nexu-io-open-design",
   "source": "nexu-io/open-design",
   "source_path": "plugins/_official/atoms/todo-write/SKILL.md",
-  "source_commit": "7f5c0c0d96313388847a0a3aa66a87b7fb6b020d",
-  "source_url": "https://github.com/nexu-io/open-design/tree/7f5c0c0d96313388847a0a3aa66a87b7fb6b020d/plugins/_official/atoms/todo-write",
+  "source_commit": "10d1412092580a9d57a48a20ef1bd57c1094a634",
+  "source_url": "https://github.com/nexu-io/open-design/tree/10d1412092580a9d57a48a20ef1bd57c1094a634/plugins/_official/atoms/todo-write",
   "license": "Apache-2.0",
   "attribution": "nexu-io",
   "tier": "auto",
   "upstream_name": "todo-write",
-  "digest": "a7e086c60228a59e8e3293f9b7143486e681f5664dec12360d20d0e6b41f2cca",
+  "digest": "3f159b8f23a2c924357a46b250fa3a9edc8b2ceaeb9157efefa32f6ba4e21b1a",
   "support_files": [],
-  "synced_at": "2026-12-19T10:02:03Z"
+  "synced_at": "2026-12-23T21:39:01Z"
 }

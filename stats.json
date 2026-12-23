@@ -6,19 +6,19 @@
   "by_tier": {
     "bulk": 3204,
     "community": 837,
-    "auto": 577,
-    "core": 308
+    "auto": 576,
+    "core": 309
   },
   "by_category": {
-    "productivity": 502,
-    "agents-orchestration": 392,
+    "productivity": 501,
+    "agents-orchestration": 393,
     "devops-cloud": 346,
     "security": 318,
     "marketing-seo": 314,
     "image-video": 282,
     "apis-backend": 277,
     "frontend-web": 246,
-    "data-databases": 210,
+    "data-databases": 209,
     "research-analysis": 191,
     "testing-debugging": 170,
     "code-quality": 167,
@@ -35,7 +35,7 @@
     "social-media": 49,
     "product-management": 46,
     "legal-compliance": 45,
-    "finance-accounting": 37,
+    "finance-accounting": 38,
     "ecommerce": 34,
     "sales-leadgen": 33,
     "education": 28,
@@ -46,8 +46,8 @@
     "translation": 8
   },
   "by_license": {
-    "MIT": 4285,
-    "Apache-2.0": 592,
+    "MIT": 4284,
+    "Apache-2.0": 593,
     "MIT-0": 29,
     "CC-BY-4.0": 11,
     "BSD-3-Clause": 4,
@@ -59,11 +59,11 @@
     "sickn33/agentic-awesome-skills": 3204,
     "davila7/claude-code-templates": 837,
     "nexu-io/open-design": 343,
-    "wshobson/agents": 185,
+    "wshobson/agents": 186,
     "OpenHands/extensions": 93,
-    "paperclipai/paperclip": 77,
+    "paperclipai/paperclip": 75,
     "garrytan/gstack": 72,
-    "thedotmack/claude-mem": 40,
+    "thedotmack/claude-mem": 41,
     "Leonxlnx/taste-skill": 16,
     "anthropics/skills": 15,
     "heygen-com/hyperframes": 15,
@@ -73,7 +73,7 @@
     "addyosmani/agent-skills": 1,
     "pbakaus/impeccable": 1
   },
-  "total_skill_bytes": 39869647,
+  "total_skill_bytes": 39872251,
   "github": {
     "repo": "NineUPFLOW/skillmesh",
     "stars": 0,

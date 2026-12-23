@@ -2,7 +2,7 @@
 
 > Multi-agent systems, delegation, handoffs, subagents, MCP servers and agent runtimes.
 
-[Back to the catalog](../README.md) · 392 skills
+[Back to the catalog](../README.md) · 393 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -183,6 +183,7 @@
 | [`blender-materials`](../skills/blender-materials/SKILL.md) | Blender PBR and stylized material creation for metal, wood, concrete, fabric, glass, dirt, rust, and procedural shaders. Use for look development, material reuse, and production sh | bulk | 59 | MIT |
 | [`blender-sculpting`](../skills/blender-sculpting/SKILL.md) | Blender sculpting for organic and hard surface detail using Dyntopo, multiresolution, brushes, alpha workflow, wrinkles, and damage. Use when high-frequency surface detail is neede | bulk | 59 | MIT |
 | [`claude-code-guide`](../skills/claude-code-guide/SKILL.md) | Master guide for using Claude Code effectively. Includes configuration templates, prompting strategies "Thinking" keywords, debugging techniques, and best practices for interacting | community | 59 | MIT |
+| [`claude-mem-core`](../skills/claude-mem-core/SKILL.md) | How the claude-mem core works, for agents developing in this repo. Use when changing capture, the observer, storage, search, context injection, the viewer/My Work, integrations, in | auto | 59 | Apache-2.0 |
 | [`git-context-controller`](../skills/git-context-controller/SKILL.md) | Git Context Controller (GCC) - Manages agent memory as a versioned file system under .GCC/. This skill should be used when working on multi-step projects that benefit from structur | community | 59 | MIT |
 | [`mcp-builder-ms`](../skills/mcp-builder-ms/SKILL.md) | Use this skill when building MCP servers to integrate external APIs or services, whether in Python (FastMCP) or Node/TypeScript (MCP SDK). | bulk | 59 | MIT |
 | [`orca-replay`](../skills/orca-replay/SKILL.md) | Answers questions about a past agent run from its recording rather than from memory, and replays or forks that run. Use when asked why an earlier run did something, or to reproduce | bulk | 59 | Apache-2.0 |

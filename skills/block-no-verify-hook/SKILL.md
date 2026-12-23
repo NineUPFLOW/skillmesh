@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: wshobson/agents
   source_path: plugins/block-no-verify/skills/block-no-verify-hook/SKILL.md
-  source_commit: 1f81e6c0ec110edb0886e731aefe325604aac4a7
-  source_url: "https://github.com/wshobson/agents/tree/1f81e6c0ec110edb0886e731aefe325604aac4a7/plugins/block-no-verify/skills/block-no-verify-hook"
+  source_commit: b7bfe79fde3152296515e75c97d45edc59a73361
+  source_url: "https://github.com/wshobson/agents/tree/b7bfe79fde3152296515e75c97d45edc59a73361/plugins/block-no-verify/skills/block-no-verify-hook"
   upstream_name: block-no-verify-hook
   upstream_license: MIT
   attribution: wshobson
   tier: core
-  synced_at: "2026-12-23T09:48:25Z"
+  synced_at: "2026-12-23T20:38:43Z"
 ---
 
 # Block No-Verify Hook
@@ -93,53 +93,43 @@ Add the following to your project's `.claude/settings.json`:
 
 ## Installation
 
-### Per-Project Setup
+Run this script from your project root. It adds the hook to `.claude/settings.json` and keeps every other setting. If the file isn't valid JSON, the script stops and doesn't change it.
 
-Create or update `.claude/settings.json` in your project root:
-
-```bash
-mkdir -p .claude
-cat > .claude/settings.json << 'EOF'
-{
-  "hooks": {
-    "PreToolUse": [
-      {
-        "matcher": "Bash",
-        "hooks": [
-          {
-            "type": "command",
-            "command": "if grep -qE '\"command\"[[:space:]]*:[[:space:]]*\"([^\"\\\\]|\\\\.)*(--no-(ver|g)|commit([^\"\\\\]|\\\\.)*([[:space:]]|\\\\[tn])-[a-zA-Z]*n)'; then echo 'BLOCKED: --no-verify and --no-gpg-sign flags are not allowed. Run the commit without bypass flags so that pre-commit hooks execute properly.' >&2; exit 2; fi"
-          }
-        ]
-      }
-    ]
-  }
-}
-EOF
-```
-
-### Global Setup
-
-To enforce across all projects, add to `~/.claude/settings.json`:
+To cover all your projects, set `SETTINGS=~/.claude/settings.json` instead.
 
 ```bash
-mkdir -p ~/.claude
-cat > ~/.claude/settings.json << 'EOF'
+SETTINGS=.claude/settings.json
+mkdir -p "$(dirname "$SETTINGS")"
+python3 - "$SETTINGS" << 'EOF'
+import json, os, sys
+
+HOOK = json.loads(r'''
 {
-  "hooks": {
-    "PreToolUse": [
-      {
-        "matcher": "Bash",
-        "hooks": [
-          {
-            "type": "command",
-            "command": "if grep -qE '\"command\"[[:space:]]*:[[:space:]]*\"([^\"\\\\]|\\\\.)*(--no-(ver|g)|commit([^\"\\\\]|\\\\.)*([[:space:]]|\\\\[tn])-[a-zA-Z]*n)'; then echo 'BLOCKED: --no-verify and --no-gpg-sign flags are not allowed. Run the commit without bypass flags so that pre-commit hooks execute properly.' >&2; exit 2; fi"
-          }
-        ]
-      }
-    ]
-  }
+  "matcher": "Bash",
+  "hooks": [
+    {
+      "type": "command",
+      "command": "if grep -qE '\"command\"[[:space:]]*:[[:space:]]*\"([^\"\\\\]|\\\\.)*(--no-(ver|g)|commit([^\"\\\\]|\\\\.)*([[:space:]]|\\\\[tn])-[a-zA-Z]*n)'; then echo 'BLOCKED: --no-verify and --no-gpg-sign flags are not allowed. Run the commit without bypass flags so that pre-commit hooks execute properly.' >&2; exit 2; fi"
+    }
+  ]
 }
+''')
+
+path = sys.argv[1]
+settings = {}
+if os.path.exists(path):
+    with open(path, encoding="utf-8") as f:
+        settings = json.load(f)
+
+entries = settings.setdefault("hooks", {}).setdefault("PreToolUse", [])
+if HOOK in entries:
+    print("The hook is already in", path)
+else:
+    entries.append(HOOK)
+    text = json.dumps(settings, indent=2, ensure_ascii=False) + "\n"
+    with open(path, "w", encoding="utf-8") as f:
+        f.write(text)
+    print("Added the hook to", path)
 EOF
 ```
 

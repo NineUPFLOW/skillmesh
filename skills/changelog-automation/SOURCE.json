@@ -4,15 +4,15 @@
   "source_id": "wshobson",
   "source": "wshobson/agents",
   "source_path": "plugins/documentation-generation/skills/changelog-automation/SKILL.md",
-  "source_commit": "1f81e6c0ec110edb0886e731aefe325604aac4a7",
-  "source_url": "https://github.com/wshobson/agents/tree/1f81e6c0ec110edb0886e731aefe325604aac4a7/plugins/documentation-generation/skills/changelog-automation",
+  "source_commit": "b7bfe79fde3152296515e75c97d45edc59a73361",
+  "source_url": "https://github.com/wshobson/agents/tree/b7bfe79fde3152296515e75c97d45edc59a73361/plugins/documentation-generation/skills/changelog-automation",
   "license": "MIT",
   "attribution": "wshobson",
   "tier": "core",
   "upstream_name": "changelog-automation",
-  "digest": "432303a00f7427072b1a1e81a9c83b672d0929cdec4c798e6f9e6c485bb19d55",
+  "digest": "a90a44a090c0f36055646518835c9b74bb12f705bdd4ea69d8357852ca65223c",
   "support_files": [
     "references/details.md"
   ],
-  "synced_at": "2026-12-23T10:48:08Z"
+  "synced_at": "2026-12-23T21:38:51Z"
 }

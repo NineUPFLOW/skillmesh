@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: wshobson/agents
   source_path: plugins/cicd-automation/skills/github-actions-templates/SKILL.md
-  source_commit: 1f81e6c0ec110edb0886e731aefe325604aac4a7
-  source_url: "https://github.com/wshobson/agents/tree/1f81e6c0ec110edb0886e731aefe325604aac4a7/plugins/cicd-automation/skills/github-actions-templates"
+  source_commit: b7bfe79fde3152296515e75c97d45edc59a73361
+  source_url: "https://github.com/wshobson/agents/tree/b7bfe79fde3152296515e75c97d45edc59a73361/plugins/cicd-automation/skills/github-actions-templates"
   upstream_name: github-actions-templates
   upstream_license: MIT
   attribution: wshobson
   tier: core
-  synced_at: "2026-12-23T09:48:25Z"
+  synced_at: "2026-12-23T20:38:43Z"
 ---
 
 # GitHub Actions Templates
@@ -273,7 +273,7 @@ jobs:
       - uses: actions/checkout@v4
 
       - name: Run Trivy vulnerability scanner
-        uses: aquasecurity/trivy-action@0.28.0
+        uses: aquasecurity/trivy-action@ed142fd0673e97e23eac54620cfb913e5ce36c25 # v0.36.0
         with:
           scan-type: "fs"
           scan-ref: "."

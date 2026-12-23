@@ -4,15 +4,15 @@
   "source_id": "wshobson",
   "source": "wshobson/agents",
   "source_path": "plugins/developer-essentials/skills/debugging-strategies/SKILL.md",
-  "source_commit": "1f81e6c0ec110edb0886e731aefe325604aac4a7",
-  "source_url": "https://github.com/wshobson/agents/tree/1f81e6c0ec110edb0886e731aefe325604aac4a7/plugins/developer-essentials/skills/debugging-strategies",
+  "source_commit": "b7bfe79fde3152296515e75c97d45edc59a73361",
+  "source_url": "https://github.com/wshobson/agents/tree/b7bfe79fde3152296515e75c97d45edc59a73361/plugins/developer-essentials/skills/debugging-strategies",
   "license": "MIT",
   "attribution": "wshobson",
   "tier": "core",
   "upstream_name": "debugging-strategies",
-  "digest": "97a39aa0e7b97f394abe65efdf70fc7d1bea48d8b241fb483b20ba2ba4adc749",
+  "digest": "a870591d54e310248485721e7848b413bb29a33fd943b61549aef0ee64302a28",
   "support_files": [
     "references/tools-and-techniques.md"
   ],
-  "synced_at": "2026-12-23T10:48:10Z"
+  "synced_at": "2026-12-23T21:38:52Z"
 }

@@ -7,13 +7,13 @@ metadata:
   origin: upstream
   source: nexu-io/open-design
   source_path: design-templates/email-marketing/SKILL.md
-  source_commit: 7f5c0c0d96313388847a0a3aa66a87b7fb6b020d
-  source_url: "https://github.com/nexu-io/open-design/tree/7f5c0c0d96313388847a0a3aa66a87b7fb6b020d/design-templates/email-marketing"
+  source_commit: 10d1412092580a9d57a48a20ef1bd57c1094a634
+  source_url: "https://github.com/nexu-io/open-design/tree/10d1412092580a9d57a48a20ef1bd57c1094a634/design-templates/email-marketing"
   upstream_name: email-marketing
   upstream_license: Apache-2.0
   attribution: nexu-io
   tier: auto
-  synced_at: "2026-12-19T10:02:02Z"
+  synced_at: "2026-12-23T21:38:47Z"
   upstream_tags: "email, email template, newsletter, email blast, product launch email, mjml, 邮件营销, 邮件模板"
 ---
 

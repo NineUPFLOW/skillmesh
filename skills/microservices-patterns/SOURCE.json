@@ -4,15 +4,15 @@
   "source_id": "wshobson",
   "source": "wshobson/agents",
   "source_path": "plugins/backend-development/skills/microservices-patterns/SKILL.md",
-  "source_commit": "1f81e6c0ec110edb0886e731aefe325604aac4a7",
-  "source_url": "https://github.com/wshobson/agents/tree/1f81e6c0ec110edb0886e731aefe325604aac4a7/plugins/backend-development/skills/microservices-patterns",
+  "source_commit": "b7bfe79fde3152296515e75c97d45edc59a73361",
+  "source_url": "https://github.com/wshobson/agents/tree/b7bfe79fde3152296515e75c97d45edc59a73361/plugins/backend-development/skills/microservices-patterns",
   "license": "MIT",
   "attribution": "wshobson",
   "tier": "core",
   "upstream_name": "microservices-patterns",
-  "digest": "9019fdcef8e5da86ec9478ccd41e761d9843933d979ada50cd356ede8d2d6bd6",
+  "digest": "24d975714dde655abeeedcced646a4c9cb66f24b2c2d080c5c30f0e6500aa52b",
   "support_files": [
     "references/details.md"
   ],
-  "synced_at": "2026-12-23T10:48:14Z"
+  "synced_at": "2026-12-23T21:38:55Z"
 }

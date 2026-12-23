@@ -4,13 +4,13 @@
   "source_id": "paperclipai-paperclip",
   "source": "paperclipai/paperclip",
   "source_path": ".agents/skills/honeycomb-tracing/SKILL.md",
-  "source_commit": "f0579a6a74aa837a83dbf95fa4c664cd32260776",
-  "source_url": "https://github.com/paperclipai/paperclip/tree/f0579a6a74aa837a83dbf95fa4c664cd32260776/.agents/skills/honeycomb-tracing",
+  "source_commit": "82eb03f10ebeee8586d28773d235545fff9051c8",
+  "source_url": "https://github.com/paperclipai/paperclip/tree/82eb03f10ebeee8586d28773d235545fff9051c8/.agents/skills/honeycomb-tracing",
   "license": "MIT",
   "attribution": "paperclipai",
   "tier": "auto",
   "upstream_name": "honeycomb-tracing",
-  "digest": "b852ac4bb27da141fda4ffdb0efbd663203afe7882dcdd652617984d09db6c97",
+  "digest": "938408c051282d696786388fa43a9c1086552962159332fc7dac480b8807ca1a",
   "support_files": [],
-  "synced_at": "2026-12-23T10:48:12Z"
+  "synced_at": "2026-12-23T21:38:54Z"
 }

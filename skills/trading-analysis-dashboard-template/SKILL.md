@@ -14,13 +14,13 @@ metadata:
   origin: upstream
   source: nexu-io/open-design
   source_path: design-templates/trading-analysis-dashboard-template/SKILL.md
-  source_commit: 7f5c0c0d96313388847a0a3aa66a87b7fb6b020d
-  source_url: "https://github.com/nexu-io/open-design/tree/7f5c0c0d96313388847a0a3aa66a87b7fb6b020d/design-templates/trading-analysis-dashboard-template"
+  source_commit: 10d1412092580a9d57a48a20ef1bd57c1094a634
+  source_url: "https://github.com/nexu-io/open-design/tree/10d1412092580a9d57a48a20ef1bd57c1094a634/design-templates/trading-analysis-dashboard-template"
   upstream_name: trading-analysis-dashboard-template
   upstream_license: Apache-2.0
   attribution: nexu-io
   tier: auto
-  synced_at: "2026-12-19T10:02:02Z"
+  synced_at: "2026-12-23T21:38:47Z"
   upstream_tags: "trading analysis dashboard template, wall street dashboard template, financial terminal template, trading cockpit template, 交易分析面板模板, 华尔街风格看板, 高科技金融 dashboard 模板"
 ---
 

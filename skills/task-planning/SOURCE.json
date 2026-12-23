@@ -4,13 +4,13 @@
   "source_id": "paperclipai-paperclip",
   "source": "paperclipai/paperclip",
   "source_path": "packages/skills-catalog/catalog/bundled/paperclip-operations/task-planning/SKILL.md",
-  "source_commit": "f0579a6a74aa837a83dbf95fa4c664cd32260776",
-  "source_url": "https://github.com/paperclipai/paperclip/tree/f0579a6a74aa837a83dbf95fa4c664cd32260776/packages/skills-catalog/catalog/bundled/paperclip-operations/task-planning",
+  "source_commit": "82eb03f10ebeee8586d28773d235545fff9051c8",
+  "source_url": "https://github.com/paperclipai/paperclip/tree/82eb03f10ebeee8586d28773d235545fff9051c8/packages/skills-catalog/catalog/bundled/paperclip-operations/task-planning",
   "license": "MIT",
   "attribution": "paperclipai",
   "tier": "auto",
   "upstream_name": "task-planning",
-  "digest": "b6b6692ab9cdf6a9f8cfabf114a4d11acdccb4143556c5b17a2f65f8ec8b851a",
+  "digest": "60fb6fd4aadeb1b5d3fc2513a04479fc2cf1b7cb332430c2d5fc108ced5c0b67",
   "support_files": [],
-  "synced_at": "2026-12-23T10:48:20Z"
+  "synced_at": "2026-12-23T21:39:00Z"
 }

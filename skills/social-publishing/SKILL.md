@@ -1,18 +1,18 @@
 ---
 name: social-publishing
-description: Schedule and publish social media posts across 13 platforms (X, LinkedIn, Instagram, Facebook Pages, TikTok, Discord, Telegram, YouTube, Reddit, WordPress, Pinterest) via the SocialClaw API. Use when the user wants to publish, schedule, or manage social media content programmatically. Requires SOCIALCLAW_API_KEY.
+description: Schedule and publish social media posts across 13 platforms (X, LinkedIn, Instagram, Facebook Pages, TikTok, Discord, Telegram, YouTube, Reddit, WordPress, Pinterest) via the SocialClaw API. Use when the user wants to publish, schedule, or manage social media content programmatically. Requires SC_API_KEY.
 license: MIT
 metadata:
   origin: upstream
   source: wshobson/agents
   source_path: plugins/social-publishing/skills/social-publishing/SKILL.md
-  source_commit: 1f81e6c0ec110edb0886e731aefe325604aac4a7
-  source_url: "https://github.com/wshobson/agents/tree/1f81e6c0ec110edb0886e731aefe325604aac4a7/plugins/social-publishing/skills/social-publishing"
+  source_commit: b7bfe79fde3152296515e75c97d45edc59a73361
+  source_url: "https://github.com/wshobson/agents/tree/b7bfe79fde3152296515e75c97d45edc59a73361/plugins/social-publishing/skills/social-publishing"
   upstream_name: social-publishing
   upstream_license: MIT
   attribution: wshobson
   tier: core
-  synced_at: "2026-12-23T09:48:25Z"
+  synced_at: "2026-12-23T20:38:43Z"
 ---
 
 # Social Publishing
@@ -47,14 +47,18 @@ Use this skill when the user wants to:
 ## Setup
 
 ```bash
-# Install via npx
-npx skills add ndesv21/socialclaw
+# Install via npx, pinned to the commit we reviewed
+npx skills@1.11.0 add ndesv21/socialclaw@2071b1046251633205e894e974202ca54a79278a --skill socialclaw
 
 # Or install as package
 npm install socialclaw@0.1.12
 
 # Set your workspace API key
-export SOCIALCLAW_API_KEY=your_key_here
+export SC_API_KEY=your_key_here
+
+# Only for the command line tool, which doesn't read the variable. Skip this on a shared
+# machine: other users can see the key while it runs, and may be able to read the saved copy.
+npx socialclaw@0.1.12 login --api-key "$SC_API_KEY"
 ```
 
 Get a workspace API key at [getsocialclaw.com](https://getsocialclaw.com).
@@ -104,7 +108,7 @@ I'll provide copy for each day.
 
 ## Guidelines
 
-1. **One key, all platforms** — SOCIALCLAW_API_KEY authenticates across all connected accounts
+1. **One key, all platforms** — SC_API_KEY authenticates across all connected accounts
 2. **Platform-native copy** — Adapt tone and format for each platform rather than copy-pasting
 3. **Validate timing** — Always confirm schedule before submission to avoid rate limit errors
 4. **Media reuse** — Upload assets once and reference by ID across multiple posts

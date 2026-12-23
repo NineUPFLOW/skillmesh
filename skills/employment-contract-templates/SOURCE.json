@@ -4,15 +4,15 @@
   "source_id": "wshobson",
   "source": "wshobson/agents",
   "source_path": "plugins/hr-legal-compliance/skills/employment-contract-templates/SKILL.md",
-  "source_commit": "1f81e6c0ec110edb0886e731aefe325604aac4a7",
-  "source_url": "https://github.com/wshobson/agents/tree/1f81e6c0ec110edb0886e731aefe325604aac4a7/plugins/hr-legal-compliance/skills/employment-contract-templates",
+  "source_commit": "b7bfe79fde3152296515e75c97d45edc59a73361",
+  "source_url": "https://github.com/wshobson/agents/tree/b7bfe79fde3152296515e75c97d45edc59a73361/plugins/hr-legal-compliance/skills/employment-contract-templates",
   "license": "MIT",
   "attribution": "wshobson",
   "tier": "core",
   "upstream_name": "employment-contract-templates",
-  "digest": "4c2c514dcbe14fe510c83c0ca8958994d523c4c94b279d3c17f01db1e779116d",
+  "digest": "90f1f3914f08673f373fd4600c1142ba5303b2f0abce0223e0fd70ef3451c13c",
   "support_files": [
     "references/details.md"
   ],
-  "synced_at": "2026-12-23T10:48:10Z"
+  "synced_at": "2026-12-23T21:38:52Z"
 }

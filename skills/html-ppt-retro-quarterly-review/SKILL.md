@@ -14,13 +14,13 @@ metadata:
   origin: upstream
   source: nexu-io/open-design
   source_path: skills/html-ppt-retro-quarterly-review/SKILL.md
-  source_commit: 7f5c0c0d96313388847a0a3aa66a87b7fb6b020d
-  source_url: "https://github.com/nexu-io/open-design/tree/7f5c0c0d96313388847a0a3aa66a87b7fb6b020d/skills/html-ppt-retro-quarterly-review"
+  source_commit: 10d1412092580a9d57a48a20ef1bd57c1094a634
+  source_url: "https://github.com/nexu-io/open-design/tree/10d1412092580a9d57a48a20ef1bd57c1094a634/skills/html-ppt-retro-quarterly-review"
   upstream_name: html-ppt-retro-quarterly-review
   upstream_license: Apache-2.0
   attribution: nexu-io
   tier: auto
-  synced_at: "2026-12-19T10:02:02Z"
+  synced_at: "2026-12-23T21:38:47Z"
   upstream_tags: "retro quarterly review, quarterly review template, roadmap slide style, blue orange presentation, vintage business deck, 季度复盘复古风, 蓝橙复古汇报模板"
 ---
 

@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: thedotmack/claude-mem
   source_path: plugin/skills/request-progress/SKILL.md
-  source_commit: fc5ef456b2bb6a2932aadf9cd509e4a65fc99bfa
-  source_url: "https://github.com/thedotmack/claude-mem/tree/fc5ef456b2bb6a2932aadf9cd509e4a65fc99bfa/plugin/skills/request-progress"
+  source_commit: 132fd826e6b55396ce81bcc3619bc6d75f072b37
+  source_url: "https://github.com/thedotmack/claude-mem/tree/132fd826e6b55396ce81bcc3619bc6d75f072b37/plugin/skills/request-progress"
   upstream_name: request-progress
   upstream_license: Apache-2.0
   attribution: thedotmack
   tier: auto
-  synced_at: "2026-12-23T10:48:02Z"
+  synced_at: "2026-12-23T21:38:43Z"
 ---
 
 # Request Progress

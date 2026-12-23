@@ -4,16 +4,16 @@
   "source_id": "wshobson",
   "source": "wshobson/agents",
   "source_path": "plugins/documentation-generation/skills/architecture-decision-records/SKILL.md",
-  "source_commit": "1f81e6c0ec110edb0886e731aefe325604aac4a7",
-  "source_url": "https://github.com/wshobson/agents/tree/1f81e6c0ec110edb0886e731aefe325604aac4a7/plugins/documentation-generation/skills/architecture-decision-records",
+  "source_commit": "b7bfe79fde3152296515e75c97d45edc59a73361",
+  "source_url": "https://github.com/wshobson/agents/tree/b7bfe79fde3152296515e75c97d45edc59a73361/plugins/documentation-generation/skills/architecture-decision-records",
   "license": "MIT",
   "attribution": "wshobson",
   "tier": "core",
   "upstream_name": "architecture-decision-records",
-  "digest": "bea6d0384afe7dd094293c4ff2e971ef3a41d7a61ed741b1d0bdc088826d9f49",
+  "digest": "26f96b59088dfd7a9a225bfd2ff71262ef290c04e34b07c699947a5bfa194ef1",
   "support_files": [
     "references/decision-templates.md",
     "references/deprecation-rfc-templates.md"
   ],
-  "synced_at": "2026-12-23T10:48:07Z"
+  "synced_at": "2026-12-23T21:38:50Z"
 }

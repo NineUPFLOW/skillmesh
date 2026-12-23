@@ -4,15 +4,15 @@
   "source_id": "wshobson",
   "source": "wshobson/agents",
   "source_path": "plugins/pptx-deck-creation/skills/pptx-visual-assets/SKILL.md",
-  "source_commit": "1f81e6c0ec110edb0886e731aefe325604aac4a7",
-  "source_url": "https://github.com/wshobson/agents/tree/1f81e6c0ec110edb0886e731aefe325604aac4a7/plugins/pptx-deck-creation/skills/pptx-visual-assets",
+  "source_commit": "b7bfe79fde3152296515e75c97d45edc59a73361",
+  "source_url": "https://github.com/wshobson/agents/tree/b7bfe79fde3152296515e75c97d45edc59a73361/plugins/pptx-deck-creation/skills/pptx-visual-assets",
   "license": "MIT",
   "attribution": "wshobson",
   "tier": "core",
   "upstream_name": "pptx-visual-assets",
-  "digest": "a24c5345fbc856cbf97b64ae5f07b0f791b15a8d7714bb140fbd7129cceb2c76",
+  "digest": "1cb7d598cc0739b8c7b2a92882b2de97e95ba8684cc02bee0e3219136482a2e8",
   "support_files": [
     "references/asset-guidance.md"
   ],
-  "synced_at": "2026-12-23T10:48:16Z"
+  "synced_at": "2026-12-23T21:38:56Z"
 }

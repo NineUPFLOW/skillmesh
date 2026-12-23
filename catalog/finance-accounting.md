@@ -2,11 +2,12 @@
 
 > Bookkeeping, invoicing, budgeting, forecasting and financial modelling.
 
-[Back to the catalog](../README.md) · 37 skills
+[Back to the catalog](../README.md) · 38 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
 | [`executive-resume-writer`](../skills/executive-resume-writer/SKILL.md) | Create C-suite and VP-level resumes emphasizing strategic leadership, P&L ownership, and board-level impact. Use when the user mentions executive, C-suite, CEO, CFO, CTO, VP, direc | community | 80 | MIT |
+| [`forecast-audit`](../skills/forecast-audit/SKILL.md) | Audit matched forecast backtests when changing the history window may change which origins get scored. Use when comparing forecast runs, backtest revisions, or forecast error repor | core | 79 | MIT |
 | [`invoice-organizer`](../skills/invoice-organizer/SKILL.md) | Automatically organizes invoices and receipts for tax preparation by reading messy files, extracting key information, renaming them consistently, and sorting them into logical fold | community | 70 | MIT |
 | [`forecast-accuracy-review`](../skills/forecast-accuracy-review/SKILL.md) | Evaluate demand-forecast quality honestly - WMAPE, bias and Forecast Value Added against a naive benchmark over a rolling-origin backtest. Use when the user mentions forecast accur | community | 65 | MIT |
 | [`traderspy-market-briefing`](../skills/traderspy-market-briefing/SKILL.md) | Crypto market briefing from live TraderSpy data: majors, funding, open interest, top-trader lean, fresh AI signals and screener movers. Use for "what's happening in crypto" or a re | bulk | 64 | MIT |

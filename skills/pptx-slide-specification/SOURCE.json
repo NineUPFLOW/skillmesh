@@ -4,15 +4,15 @@
   "source_id": "wshobson",
   "source": "wshobson/agents",
   "source_path": "plugins/pptx-deck-creation/skills/pptx-slide-specification/SKILL.md",
-  "source_commit": "1f81e6c0ec110edb0886e731aefe325604aac4a7",
-  "source_url": "https://github.com/wshobson/agents/tree/1f81e6c0ec110edb0886e731aefe325604aac4a7/plugins/pptx-deck-creation/skills/pptx-slide-specification",
+  "source_commit": "b7bfe79fde3152296515e75c97d45edc59a73361",
+  "source_url": "https://github.com/wshobson/agents/tree/b7bfe79fde3152296515e75c97d45edc59a73361/plugins/pptx-deck-creation/skills/pptx-slide-specification",
   "license": "MIT",
   "attribution": "wshobson",
   "tier": "core",
   "upstream_name": "pptx-slide-specification",
-  "digest": "a302d23a4f47290acbe6971e188271b6564740b856859e7d0bd541f440c252e8",
+  "digest": "26b72c29a83ed40cf4b002e0d9bff79385604c6a23ead5a9ceccac6497dfa0b8",
   "support_files": [
     "references/layout-contract.md"
   ],
-  "synced_at": "2026-12-23T10:48:16Z"
+  "synced_at": "2026-12-23T21:38:56Z"
 }

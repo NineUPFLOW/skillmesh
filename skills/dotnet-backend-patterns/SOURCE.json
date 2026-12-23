@@ -4,16 +4,16 @@
   "source_id": "wshobson",
   "source": "wshobson/agents",
   "source_path": "plugins/dotnet-contribution/skills/dotnet-backend-patterns/SKILL.md",
-  "source_commit": "1f81e6c0ec110edb0886e731aefe325604aac4a7",
-  "source_url": "https://github.com/wshobson/agents/tree/1f81e6c0ec110edb0886e731aefe325604aac4a7/plugins/dotnet-contribution/skills/dotnet-backend-patterns",
+  "source_commit": "b7bfe79fde3152296515e75c97d45edc59a73361",
+  "source_url": "https://github.com/wshobson/agents/tree/b7bfe79fde3152296515e75c97d45edc59a73361/plugins/dotnet-contribution/skills/dotnet-backend-patterns",
   "license": "MIT",
   "attribution": "wshobson",
   "tier": "core",
   "upstream_name": "dotnet-backend-patterns",
-  "digest": "5f15b6351f5f8cc35efd3feae86a755503a09a13a76488eb72ed08daf1a226ee",
+  "digest": "540a589c1107822d31c4e29b678c098833d31ce1388fbb7f27a6df94343cc493",
   "support_files": [
     "references/dapper-patterns.md",
     "references/ef-core-best-practices.md"
   ],
-  "synced_at": "2026-12-23T10:48:10Z"
+  "synced_at": "2026-12-23T21:38:52Z"
 }

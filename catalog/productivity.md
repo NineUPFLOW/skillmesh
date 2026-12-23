@@ -2,7 +2,7 @@
 
 > Note-taking, task management, personal knowledge and focus systems.
 
-[Back to the catalog](../README.md) · 502 skills
+[Back to the catalog](../README.md) · 501 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -449,7 +449,6 @@
 | [`windows-shell-reliability`](../skills/windows-shell-reliability/SKILL.md) | Reliable command execution on Windows: paths, encoding, and common binary pitfalls. | bulk | 49 | MIT |
 | [`x402-bazaar-check`](../skills/x402-bazaar-check/SKILL.md) | Check x402 Bazaar discovery metadata before expecting a resource listing. | bulk | 49 | MIT |
 | [`love2d-core`](../skills/love2d-core/SKILL.md) | Builds and debugs LÖVE (Love2D) 11.x games in Lua: main.lua callbacks, conf.lua, fixed steps, crisp pixel-art scaling, love.filesystem saves and a scripted run. | bulk | 48 | Apache-2.0 |
-| [`summarize-status`](../skills/summarize-status/SKILL.md) | Write a short, colloquial summary for a Paperclip summary slot: open with the 1–3 specific, concrete actions the reader needs to take right now to unblock the work, then a brief pl | auto | 48 | MIT |
 | [`threejs-scene`](../skills/threejs-scene/SKILL.md) | Builds real-time 3D websites in three.js from code alone, with no model files. | bulk | 48 | MIT |
 | [`app-lifecycle`](../skills/app-lifecycle/SKILL.md) | Planning a SaaS stage, 'what's next', 'where are we', calling a stage done: the detailed path from an idea to production, each stage with its done-when. | bulk | 47 | MIT |
 | [`carrier-relationship-management`](../skills/carrier-relationship-management/SKILL.md) | Codified expertise for managing carrier portfolios, negotiating freight rates, tracking carrier performance, allocating freight, and maintaining strategic carrier relationships. | bulk | 47 | MIT |

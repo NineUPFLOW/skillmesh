@@ -4,15 +4,15 @@
   "source_id": "wshobson",
   "source": "wshobson/agents",
   "source_path": "plugins/accessibility-compliance/skills/wcag-audit-patterns/SKILL.md",
-  "source_commit": "1f81e6c0ec110edb0886e731aefe325604aac4a7",
-  "source_url": "https://github.com/wshobson/agents/tree/1f81e6c0ec110edb0886e731aefe325604aac4a7/plugins/accessibility-compliance/skills/wcag-audit-patterns",
+  "source_commit": "b7bfe79fde3152296515e75c97d45edc59a73361",
+  "source_url": "https://github.com/wshobson/agents/tree/b7bfe79fde3152296515e75c97d45edc59a73361/plugins/accessibility-compliance/skills/wcag-audit-patterns",
   "license": "MIT",
   "attribution": "wshobson",
   "tier": "core",
   "upstream_name": "wcag-audit-patterns",
-  "digest": "b75bb15450319c5707043e12a96811db1a9ed41ad67d0884e00037e93a769013",
+  "digest": "40a513dc611f770e3a357c8ff7e431d9f24c50cd64788338274585ab3215beb9",
   "support_files": [
     "references/details.md"
   ],
-  "synced_at": "2026-12-23T10:48:22Z"
+  "synced_at": "2026-12-23T21:39:01Z"
 }

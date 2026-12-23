@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: paperclipai/paperclip
   source_path: packages/skills-catalog/catalog/bundled/paperclip-operations/task-planning/SKILL.md
-  source_commit: f0579a6a74aa837a83dbf95fa4c664cd32260776
-  source_url: "https://github.com/paperclipai/paperclip/tree/f0579a6a74aa837a83dbf95fa4c664cd32260776/packages/skills-catalog/catalog/bundled/paperclip-operations/task-planning"
+  source_commit: 82eb03f10ebeee8586d28773d235545fff9051c8
+  source_url: "https://github.com/paperclipai/paperclip/tree/82eb03f10ebeee8586d28773d235545fff9051c8/packages/skills-catalog/catalog/bundled/paperclip-operations/task-planning"
   upstream_name: task-planning
   upstream_license: MIT
   attribution: paperclipai
   tier: auto
-  synced_at: "2026-12-23T10:48:03Z"
+  synced_at: "2026-12-23T21:38:44Z"
   upstream_tags: paperclip, planning, issues, delegation
 ---
 

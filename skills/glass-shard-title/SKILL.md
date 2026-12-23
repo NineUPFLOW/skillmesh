@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: heygen-com/hyperframes
   source_path: registry/blocks/glass-shard-title/SKILL.md
-  source_commit: c0a47f10f427f87c9b08ce7f035fbf15b81329e5
-  source_url: "https://github.com/heygen-com/hyperframes/tree/c0a47f10f427f87c9b08ce7f035fbf15b81329e5/registry/blocks/glass-shard-title"
+  source_commit: 0e006ebca2a784192e1f67d52ac4123971f172ba
+  source_url: "https://github.com/heygen-com/hyperframes/tree/0e006ebca2a784192e1f67d52ac4123971f172ba/registry/blocks/glass-shard-title"
   upstream_name: glass-shard-title
   upstream_license: Apache-2.0
   attribution: heygen-com
   tier: auto
-  synced_at: "2026-12-23T10:48:07Z"
+  synced_at: "2026-12-23T21:38:50Z"
 ---
 
 # Glass Shard Title

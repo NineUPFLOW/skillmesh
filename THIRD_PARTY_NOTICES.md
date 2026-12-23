@@ -9,11 +9,11 @@ catalog tooling, the site and the skills marked `origin: skillmesh` are MIT lice
 | [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) | 3204 | Apache-2.0, Apache-2.0 OR MIT, BSD-3-Clause, CC-BY-4.0, CC0-1.0, MIT, MIT OR Apache-2.0, MIT-0 | sickn33 / AAS contributors |
 | [davila7/claude-code-templates](https://github.com/davila7/claude-code-templates) | 837 | Apache-2.0, CC-BY-4.0, MIT | davila7 |
 | [nexu-io/open-design](https://github.com/nexu-io/open-design) | 343 | Apache-2.0, MIT | nexu-io |
-| [wshobson/agents](https://github.com/wshobson/agents) | 185 | MIT | wshobson |
+| [wshobson/agents](https://github.com/wshobson/agents) | 186 | MIT | wshobson |
 | [OpenHands/extensions](https://github.com/OpenHands/extensions) | 93 | Apache-2.0, MIT | OpenHands |
-| [paperclipai/paperclip](https://github.com/paperclipai/paperclip) | 77 | MIT | paperclipai |
+| [paperclipai/paperclip](https://github.com/paperclipai/paperclip) | 75 | MIT | paperclipai |
 | [garrytan/gstack](https://github.com/garrytan/gstack) | 72 | MIT | garrytan |
-| [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem) | 40 | Apache-2.0 | thedotmack |
+| [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem) | 41 | Apache-2.0 | thedotmack |
 | [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) | 16 | MIT | Leonxlnx |
 | [anthropics/skills](https://github.com/anthropics/skills) | 15 | Apache-2.0 | Anthropic |
 | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | 15 | Apache-2.0 | heygen-com |

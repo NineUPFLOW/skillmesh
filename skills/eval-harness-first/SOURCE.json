@@ -4,16 +4,16 @@
   "source_id": "wshobson",
   "source": "wshobson/agents",
   "source_path": "plugins/llm-finetuning/skills/eval-harness-first/SKILL.md",
-  "source_commit": "1f81e6c0ec110edb0886e731aefe325604aac4a7",
-  "source_url": "https://github.com/wshobson/agents/tree/1f81e6c0ec110edb0886e731aefe325604aac4a7/plugins/llm-finetuning/skills/eval-harness-first",
+  "source_commit": "b7bfe79fde3152296515e75c97d45edc59a73361",
+  "source_url": "https://github.com/wshobson/agents/tree/b7bfe79fde3152296515e75c97d45edc59a73361/plugins/llm-finetuning/skills/eval-harness-first",
   "license": "MIT",
   "attribution": "wshobson",
   "tier": "core",
   "upstream_name": "eval-harness-first",
-  "digest": "1be716b3ded600f1865c3eddcaeebf5ecc934b269b220b6821ef82d0eca2a7d6",
+  "digest": "8ccd2a0a4e8a6b39de26c6057099de38c1abd84fb367daf8b3d2d5f45f656db6",
   "support_files": [
     "references/grader-templates.md",
     "references/judge-calibration.md"
   ],
-  "synced_at": "2026-12-23T10:48:11Z"
+  "synced_at": "2026-12-23T21:38:53Z"
 }

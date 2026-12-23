@@ -4,15 +4,15 @@
   "source_id": "wshobson",
   "source": "wshobson/agents",
   "source_path": "plugins/developer-essentials/skills/monorepo-management/SKILL.md",
-  "source_commit": "1f81e6c0ec110edb0886e731aefe325604aac4a7",
-  "source_url": "https://github.com/wshobson/agents/tree/1f81e6c0ec110edb0886e731aefe325604aac4a7/plugins/developer-essentials/skills/monorepo-management",
+  "source_commit": "b7bfe79fde3152296515e75c97d45edc59a73361",
+  "source_url": "https://github.com/wshobson/agents/tree/b7bfe79fde3152296515e75c97d45edc59a73361/plugins/developer-essentials/skills/monorepo-management",
   "license": "MIT",
   "attribution": "wshobson",
   "tier": "core",
   "upstream_name": "monorepo-management",
-  "digest": "9508db9fbc4937d55ed7aa5bec34bb0145c4375c2cdd9f69b9e392dc91a6f32c",
+  "digest": "588123a0e78368d23f6c0bd223018a42396d58dcdd9ec4ca12079801b52e1356",
   "support_files": [
     "references/details.md"
   ],
-  "synced_at": "2026-12-23T10:48:14Z"
+  "synced_at": "2026-12-23T21:38:55Z"
 }

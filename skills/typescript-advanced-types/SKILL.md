@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: wshobson/agents
   source_path: plugins/javascript-typescript/skills/typescript-advanced-types/SKILL.md
-  source_commit: 1f81e6c0ec110edb0886e731aefe325604aac4a7
-  source_url: "https://github.com/wshobson/agents/tree/1f81e6c0ec110edb0886e731aefe325604aac4a7/plugins/javascript-typescript/skills/typescript-advanced-types"
+  source_commit: b7bfe79fde3152296515e75c97d45edc59a73361
+  source_url: "https://github.com/wshobson/agents/tree/b7bfe79fde3152296515e75c97d45edc59a73361/plugins/javascript-typescript/skills/typescript-advanced-types"
   upstream_name: typescript-advanced-types
   upstream_license: MIT
   attribution: wshobson
   tier: core
-  synced_at: "2026-12-23T09:48:25Z"
+  synced_at: "2026-12-23T20:38:43Z"
 ---
 
 # TypeScript Advanced Types
@@ -69,12 +69,23 @@ logLength({ length: 10 }); // OK: object has length
 **Multiple Type Parameters:**
 
 ```typescript
-function merge<T, U>(obj1: T, obj2: U): T & U {
-  return { ...obj1, ...obj2 };
+// When both objects have the same key, obj2 wins, as in the spread below.
+// `extends unknown` looks at each member of a union on its own, so no member loses its fields.
+// `Required<U>` rejects optional keys in obj2: if one is missing, obj1's value would stay.
+type Merge<T, U> = T extends unknown
+  ? U extends unknown
+    ? Omit<T, keyof U> & U
+    : never
+  : never;
+
+function merge<T extends object, U extends object & Required<U>>(obj1: T, obj2: U): Merge<T, U> {
+  return { ...obj1, ...obj2 } as unknown as Merge<T, U>;
 }
 
 const merged = merge({ name: "John" }, { age: 30 });
-// Type: { name: string } & { age: number }
+// Type: Omit<{ name: string }, "age"> & { age: number }
+// merge({ age: "x" }, {} as { age?: number });  // Error: obj2 has an optional key
+// merge(new Date(), {}).getTime();              // Compiles, but throws: methods are not copied
 ```
 
 ### 2. Conditional Types
@@ -110,25 +121,6 @@ type ToArray<T> = T extends any ? T[] : never;
 
 type StrOrNumArray = ToArray<string | number>;
 // Type: string[] | number[]
-```
-
-**Nested Conditions:**
-
-```typescript
-type TypeName<T> = T extends string
-  ? "string"
-  : T extends number
-    ? "number"
-    : T extends boolean
-      ? "boolean"
-      : T extends undefined
-        ? "undefined"
-        : T extends Function
-          ? "function"
-          : "object";
-
-type T1 = TypeName<string>; // "string"
-type T2 = TypeName<() => void>; // "function"
 ```
 
 ### 3. Mapped Types
@@ -219,29 +211,6 @@ type CapitalizedName = Capitalize<"john">; // "John"
 type UncapitalizedName = Uncapitalize<"John">; // "john"
 ```
 
-**Path Building:**
-
-```typescript
-type Path<T> = T extends object
-  ? {
-      [K in keyof T]: K extends string ? `${K}` | `${K}.${Path<T[K]>}` : never;
-    }[keyof T]
-  : never;
-
-interface Config {
-  server: {
-    host: string;
-    port: number;
-  };
-  database: {
-    url: string;
-  };
-}
-
-type ConfigPath = Path<Config>;
-// Type: "server" | "database" | "server.host" | "server.port" | "database.url"
-```
-
 ### 5. Utility Types
 
 **Built-in Utility Types:**
@@ -284,7 +253,7 @@ type PageInfo = Record<"home" | "about", { title: string }>;
 
 ## Detailed worked examples and patterns
 
-Detailed sections (starting with `## Advanced Patterns`) live in `references/details.md`. Read that file when the navigation summary above is insufficient.
+`references/details.md` has the advanced patterns (event emitter, API client, builder, deep types, validation), nested conditions, path building and type testing. Read that file when the summary above is insufficient.
 
 ## Best Practices
 
@@ -298,27 +267,6 @@ Detailed sections (starting with `## Advanced Patterns`) live in `references/det
 8. **Document complex types**: Add JSDoc comments
 9. **Use strict mode**: Enable all strict compiler options
 10. **Test your types**: Use type tests to verify type behavior
-
-## Type Testing
-
-```typescript
-// Type assertion tests
-type AssertEqual<T, U> = [T] extends [U]
-  ? [U] extends [T]
-    ? true
-    : false
-  : false;
-
-type Test1 = AssertEqual<string, string>; // true
-type Test2 = AssertEqual<string, number>; // false
-type Test3 = AssertEqual<string | number, string>; // false
-
-// Expect error helper
-type ExpectError<T extends never> = T;
-
-// Example usage
-type ShouldError = ExpectError<AssertEqual<string, number>>;
-```
 
 ## Common Pitfalls
 

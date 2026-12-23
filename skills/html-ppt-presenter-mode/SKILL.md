@@ -16,28 +16,28 @@ metadata:
   origin: upstream
   source: nexu-io/open-design
   source_path: design-templates/html-ppt-presenter-mode-reveal/SKILL.md
-  source_commit: 7f5c0c0d96313388847a0a3aa66a87b7fb6b020d
-  source_url: "https://github.com/nexu-io/open-design/tree/7f5c0c0d96313388847a0a3aa66a87b7fb6b020d/design-templates/html-ppt-presenter-mode-reveal"
+  source_commit: 10d1412092580a9d57a48a20ef1bd57c1094a634
+  source_url: "https://github.com/nexu-io/open-design/tree/10d1412092580a9d57a48a20ef1bd57c1094a634/design-templates/html-ppt-presenter-mode-reveal"
   upstream_name: html-ppt-presenter-mode
   upstream_license: Apache-2.0
   attribution: nexu-io
   tier: auto
-  synced_at: "2026-12-19T10:02:02Z"
+  synced_at: "2026-12-23T21:38:47Z"
   upstream_tags: ai-literacy, enterprise-ai-copilot-rollout-brief, ai, copilot, workflow, decision-deck, commercial-slide-agent, html-ppt-presenter-mode-reveal
 ---
 
 # HTML PPT · Presenter Mode (演讲者模式)
 
-A focused entry point into the [`html-ppt`](https://github.com/nexu-io/open-design/blob/7f5c0c0d96313388847a0a3aa66a87b7fb6b020d/design-templates/html-ppt/SKILL.md) master skill that lands the user directly on the **`presenter-mode-reveal`** full-deck template.
+A focused entry point into the [`html-ppt`](https://github.com/nexu-io/open-design/blob/10d1412092580a9d57a48a20ef1bd57c1094a634/design-templates/html-ppt/SKILL.md) master skill that lands the user directly on the **`presenter-mode-reveal`** full-deck template.
 
 ## When this card is picked
 
-The Examples gallery wires "Use this prompt" to the example_prompt above. When you accept that prompt, this card is the right pick if the user wants exactly the visual identity of `presenter-mode-reveal` (see the upstream [full-decks catalog](https://github.com/nexu-io/open-design/blob/7f5c0c0d96313388847a0a3aa66a87b7fb6b020d/design-templates/html-ppt/references/full-decks.md) for screenshots and rationale).
+The Examples gallery wires "Use this prompt" to the example_prompt above. When you accept that prompt, this card is the right pick if the user wants exactly the visual identity of `presenter-mode-reveal` (see the upstream [full-decks catalog](https://github.com/nexu-io/open-design/blob/10d1412092580a9d57a48a20ef1bd57c1094a634/design-templates/html-ppt/references/full-decks.md) for screenshots and rationale).
 
 ## How to author the deck
 
 1. **Read the master skill first.** All authoring rules live in
-   [`design-templates/html-ppt/SKILL.md`](https://github.com/nexu-io/open-design/blob/7f5c0c0d96313388847a0a3aa66a87b7fb6b020d/design-templates/html-ppt/SKILL.md) — content/audience checklist,
+   [`design-templates/html-ppt/SKILL.md`](https://github.com/nexu-io/open-design/blob/10d1412092580a9d57a48a20ef1bd57c1094a634/design-templates/html-ppt/SKILL.md) — content/audience checklist,
    token rules, layout reuse, presenter mode, the keyboard runtime, and the
    "never put presenter-only text on the slide" rule.
 2. **Start from the matching template folder:**

@@ -151,11 +151,11 @@ Codex и другие агенты, которые читают `plugin.json`, �
 | [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) | `██████████` 3204 | MIT, Apache-2.0 +6 |
 | [davila7/claude-code-templates](https://github.com/davila7/claude-code-templates) | `███░░░░░░░` 837 | MIT, CC-BY-4.0 +1 |
 | [nexu-io/open-design](https://github.com/nexu-io/open-design) | `█░░░░░░░░░` 343 | Apache-2.0, MIT |
-| [wshobson/agents](https://github.com/wshobson/agents) | `█░░░░░░░░░` 185 | MIT |
+| [wshobson/agents](https://github.com/wshobson/agents) | `█░░░░░░░░░` 186 | MIT |
 | [OpenHands/extensions](https://github.com/OpenHands/extensions) | `█░░░░░░░░░` 93 | MIT, Apache-2.0 |
-| [paperclipai/paperclip](https://github.com/paperclipai/paperclip) | `█░░░░░░░░░` 77 | MIT |
+| [paperclipai/paperclip](https://github.com/paperclipai/paperclip) | `█░░░░░░░░░` 75 | MIT |
 | [garrytan/gstack](https://github.com/garrytan/gstack) | `█░░░░░░░░░` 72 | MIT |
-| [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem) | `█░░░░░░░░░` 40 | Apache-2.0 |
+| [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem) | `█░░░░░░░░░` 41 | Apache-2.0 |
 | [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) | `█░░░░░░░░░` 16 | MIT |
 | [anthropics/skills](https://github.com/anthropics/skills) | `█░░░░░░░░░` 15 | Apache-2.0 |
 | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | `█░░░░░░░░░` 15 | Apache-2.0 |
@@ -177,15 +177,15 @@ Apache-2.0, BSD, ISC, CC0 или CC-BY. Копилефт, source-available, пр
 
 | Категория | Навыков | Что здесь лежит |
 | --- | --- | --- |
-| ⚡ [Продуктивность](catalog/productivity.md) | `██████████████` 502 | Заметки, задачи, личная база знаний и системы фокуса. |
-| 🧠 [Агенты и оркестрация](catalog/agents-orchestration.md) | `███████████░░░` 392 | Мультиагентные системы, делегирование, передача задач, сабагенты, MCP-серверы и рантаймы. |
+| ⚡ [Продуктивность](catalog/productivity.md) | `██████████████` 501 | Заметки, задачи, личная база знаний и системы фокуса. |
+| 🧠 [Агенты и оркестрация](catalog/agents-orchestration.md) | `███████████░░░` 393 | Мультиагентные системы, делегирование, передача задач, сабагенты, MCP-серверы и рантаймы. |
 | ☁️ [DevOps и облака](catalog/devops-cloud.md) | `██████████░░░░` 346 | CI/CD, контейнеры, Kubernetes, Terraform, наблюдаемость и инциденты. |
 | 🛡️ [Безопасность](catalog/security.md) | `█████████░░░░░` 318 | AppSec, модели угроз, пентест, секреты, цепочка поставок и комплаенс. |
 | 📈 [Маркетинг и SEO](catalog/marketing-seo.md) | `█████████░░░░░` 314 | SEO-аудит, контент-стратегия, кампании, аналитика и рост. |
 | 🎬 [Изображения и видео](catalog/image-video.md) | `████████░░░░░░` 282 | Генерация и обработка изображений, видео, анимация и звук. |
 | 🔌 [API и бэкенд](catalog/apis-backend.md) | `████████░░░░░░` 277 | REST, GraphQL, gRPC, авторизация, очереди, микросервисы и серверная архитектура. |
 | 🖥️ [Фронтенд и веб](catalog/frontend-web.md) | `███████░░░░░░░` 246 | React, Vue, Svelte, Next.js, CSS, доступность и производительность в браузере. |
-| 🗄️ [Данные и базы](catalog/data-databases.md) | `██████░░░░░░░░` 210 | SQL, проектирование схем, миграции, аналитика и пайплайны данных. |
+| 🗄️ [Данные и базы](catalog/data-databases.md) | `██████░░░░░░░░` 209 | SQL, проектирование схем, миграции, аналитика и пайплайны данных. |
 | 🔬 [Исследования и аналитика](catalog/research-analysis.md) | `█████░░░░░░░░░` 191 | Обзоры литературы, конкурентный анализ, работа с данными и доказательства. |
 | 🧪 [Тесты и отладка](catalog/testing-debugging.md) | `█████░░░░░░░░░` 170 | Юнит-, интеграционные и e2e-тесты, TDD, флаки, отладка и профилирование. |
 | 🔍 [Качество кода](catalog/code-quality.md) | `█████░░░░░░░░░` 167 | Ревью, рефакторинг, линтеры, статический анализ и поддерживаемость. |
@@ -202,7 +202,7 @@ Apache-2.0, BSD, ISC, CC0 или CC-BY. Копилефт, source-available, пр
 | 💬 [Соцсети](catalog/social-media.md) | `█░░░░░░░░░░░░░` 49 | Посты, треды, планирование, работа с сообществом и площадки. |
 | 🗺️ [Продукт-менеджмент](catalog/product-management.md) | `█░░░░░░░░░░░░░` 46 | PRD, роадмапы, пользовательские истории, приоритизация и дискавери. |
 | ⚖️ [Право и комплаенс](catalog/legal-compliance.md) | `█░░░░░░░░░░░░░` 45 | Договоры, приватность, GDPR, политики и карты требований. |
-| 💰 [Финансы и учёт](catalog/finance-accounting.md) | `█░░░░░░░░░░░░░` 37 | Бухгалтерия, счета, бюджеты, прогнозы и финансовые модели. |
+| 💰 [Финансы и учёт](catalog/finance-accounting.md) | `█░░░░░░░░░░░░░` 38 | Бухгалтерия, счета, бюджеты, прогнозы и финансовые модели. |
 | 🛒 [Электронная коммерция](catalog/ecommerce.md) | `█░░░░░░░░░░░░░` 34 | Shopify, карточки товаров, чекаут, цены и маркетплейсы. |
 | 🤝 [Продажи и лиды](catalog/sales-leadgen.md) | `█░░░░░░░░░░░░░` 33 | Аутрич, поиск клиентов, гигиена CRM, звонки и материалы для продаж. |
 | 🎓 [Образование](catalog/education.md) | `█░░░░░░░░░░░░░` 28 | Учебные программы, объяснения, тесты, тьюторинг и учебные системы. |

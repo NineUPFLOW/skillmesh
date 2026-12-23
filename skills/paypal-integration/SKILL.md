@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: wshobson/agents
   source_path: plugins/payment-processing/skills/paypal-integration/SKILL.md
-  source_commit: 1f81e6c0ec110edb0886e731aefe325604aac4a7
-  source_url: "https://github.com/wshobson/agents/tree/1f81e6c0ec110edb0886e731aefe325604aac4a7/plugins/payment-processing/skills/paypal-integration"
+  source_commit: b7bfe79fde3152296515e75c97d45edc59a73361
+  source_url: "https://github.com/wshobson/agents/tree/b7bfe79fde3152296515e75c97d45edc59a73361/plugins/payment-processing/skills/paypal-integration"
   upstream_name: paypal-integration
   upstream_license: MIT
   attribution: wshobson
   tier: core
-  synced_at: "2026-12-23T09:48:25Z"
+  synced_at: "2026-12-23T20:38:43Z"
 ---
 
 # PayPal Integration
@@ -72,6 +72,8 @@ Master PayPal payment integration including Express Checkout, IPN handling, recu
 
 ## Quick Start
 
+Create and capture the order on your server. The buyer can change anything that the browser sends, so the browser must never set the price.
+
 ```javascript
 // Frontend - PayPal Smart Buttons
 <div id="paypal-button-container"></div>
@@ -79,60 +81,73 @@ Master PayPal payment integration including Express Checkout, IPN handling, recu
 <script src="https://www.paypal.com/sdk/js?client-id=YOUR_CLIENT_ID&currency=USD"></script>
 <script>
   paypal.Buttons({
-    createOrder: function(data, actions) {
-      return actions.order.create({
-        purchase_units: [{
-          amount: {
-            value: '25.00'
-          }
-        }]
+    createOrder: async function() {
+      // Send what the buyer wants, not what it costs
+      const response = await fetch('/api/paypal/orders', {
+        method: 'POST',
+        headers: {'Content-Type': 'application/json'},
+        body: JSON.stringify({productId: 'YOUR_PRODUCT_ID'})
       });
+      const order = await response.json();
+      return order.id;
     },
-    onApprove: function(data, actions) {
-      return actions.order.capture().then(function(details) {
-        // Payment successful
-        console.log('Transaction completed by ' + details.payer.name.given_name);
-
-        // Send to backend for verification
-        fetch('/api/paypal/capture', {
-          method: 'POST',
-          headers: {'Content-Type': 'application/json'},
-          body: JSON.stringify({orderID: data.orderID})
-        });
+    onApprove: async function(data, actions) {
+      const response = await fetch('/api/paypal/capture', {
+        method: 'POST',
+        headers: {'Content-Type': 'application/json'},
+        body: JSON.stringify({orderID: data.orderID})
       });
+      const result = await response.json();
+      // The payment method was declined, so let the buyer pick another one
+      if (result.error?.details?.[0]?.issue === 'INSTRUMENT_DECLINED') {
+        return actions.restart();
+      }
+      console.log('Payment ' + result.status);
     }
   }).render('#paypal-button-container');
 </script>
 ```
 
 ```python
-# Backend - Verify and capture order
-from paypalrestsdk import Payment
-import paypalrestsdk
+# Backend - Create the order, then capture and check it
+# PayPalClient is in references/details.md
+from decimal import Decimal
 
-paypalrestsdk.configure({
-    "mode": "sandbox",  # or "live"
-    "client_id": "YOUR_CLIENT_ID",
-    "client_secret": "YOUR_CLIENT_SECRET"
-})
+client = PayPalClient("YOUR_CLIENT_ID", "YOUR_CLIENT_SECRET", mode="sandbox")
+
+def create_paypal_order(product_id):
+    """Create a PayPal order with the price from your database."""
+    price = get_product_price(product_id)  # Decimal, e.g., Decimal("25.00")
+    order = client.create_order(price, currency="USD")
+    save_pending_order(order["id"], product_id, price)
+    return {"id": order["id"]}
 
 def capture_paypal_order(order_id):
-    """Capture a PayPal order."""
-    payment = Payment.find(order_id)
+    """Capture a PayPal order and check what was paid."""
+    pending = get_pending_order(order_id)
+    if pending is None:
+        return {"status": "failed", "error": "Unknown order"}
 
-    if payment.execute({"payer_id": payment.payer.payer_info.payer_id}):
-        # Payment successful
-        return {
-            'status': 'success',
-            'transaction_id': payment.id,
-            'amount': payment.transactions[0].amount.total
-        }
-    else:
-        # Payment failed
-        return {
-            'status': 'failed',
-            'error': payment.error
-        }
+    order = client.capture_order(order_id)
+    if order.get("status") != "COMPLETED":
+        return {"status": "failed", "error": order}
+
+    capture = order["purchase_units"][0]["payments"]["captures"][0]
+    paid = capture["amount"]
+    if (
+        capture["status"] != "COMPLETED"
+        or paid["currency_code"] != "USD"
+        or Decimal(paid["value"]) != pending.price
+    ):
+        return {"status": "failed", "error": "Payment is incomplete or doesn't match the order"}
+
+    # Deliver the product you saved, not one that the browser names
+    return {
+        "status": "success",
+        "transaction_id": capture["id"],
+        "product_id": pending.product_id,
+        "amount": paid["value"],
+    }
 ```
 
 ## Detailed patterns and worked examples

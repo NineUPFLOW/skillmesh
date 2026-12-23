@@ -4,15 +4,15 @@
   "source_id": "wshobson",
   "source": "wshobson/agents",
   "source_path": "plugins/startup-business-analyst/skills/competitive-landscape/SKILL.md",
-  "source_commit": "1f81e6c0ec110edb0886e731aefe325604aac4a7",
-  "source_url": "https://github.com/wshobson/agents/tree/1f81e6c0ec110edb0886e731aefe325604aac4a7/plugins/startup-business-analyst/skills/competitive-landscape",
+  "source_commit": "b7bfe79fde3152296515e75c97d45edc59a73361",
+  "source_url": "https://github.com/wshobson/agents/tree/b7bfe79fde3152296515e75c97d45edc59a73361/plugins/startup-business-analyst/skills/competitive-landscape",
   "license": "MIT",
   "attribution": "wshobson",
   "tier": "core",
   "upstream_name": "competitive-landscape",
-  "digest": "e21c43a9c175977c7fb04e69499f83711955b2db88747ea737e52fbcdb9a147a",
+  "digest": "f9cf0731175d534fa430d88cabde785093ea8a186279f36531240a90a1fe5dc2",
   "support_files": [
     "references/market-forces-and-blue-ocean.md"
   ],
-  "synced_at": "2026-12-23T10:48:09Z"
+  "synced_at": "2026-12-23T21:38:51Z"
 }

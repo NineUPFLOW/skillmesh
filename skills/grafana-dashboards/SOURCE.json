@@ -4,13 +4,13 @@
   "source_id": "wshobson",
   "source": "wshobson/agents",
   "source_path": "plugins/observability-monitoring/skills/grafana-dashboards/SKILL.md",
-  "source_commit": "1f81e6c0ec110edb0886e731aefe325604aac4a7",
-  "source_url": "https://github.com/wshobson/agents/tree/1f81e6c0ec110edb0886e731aefe325604aac4a7/plugins/observability-monitoring/skills/grafana-dashboards",
+  "source_commit": "b7bfe79fde3152296515e75c97d45edc59a73361",
+  "source_url": "https://github.com/wshobson/agents/tree/b7bfe79fde3152296515e75c97d45edc59a73361/plugins/observability-monitoring/skills/grafana-dashboards",
   "license": "MIT",
   "attribution": "wshobson",
   "tier": "core",
   "upstream_name": "grafana-dashboards",
-  "digest": "f19ad827d029e88edb0a445cdf8af577294aa2de73f5c61bf5ddc1fcf66636b4",
+  "digest": "0e9e60910d68e386e083d20c50c9efbf59863a26a25f92b8ec7a777716c2e849",
   "support_files": [],
-  "synced_at": "2026-12-23T10:48:12Z"
+  "synced_at": "2026-12-23T21:38:53Z"
 }

@@ -152,11 +152,11 @@ all 4,926 skills rather than the ones somebody remembered to cross-link.
 | [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) | `██████████` 3204 | MIT, Apache-2.0 +6 |
 | [davila7/claude-code-templates](https://github.com/davila7/claude-code-templates) | `███░░░░░░░` 837 | MIT, CC-BY-4.0 +1 |
 | [nexu-io/open-design](https://github.com/nexu-io/open-design) | `█░░░░░░░░░` 343 | Apache-2.0, MIT |
-| [wshobson/agents](https://github.com/wshobson/agents) | `█░░░░░░░░░` 185 | MIT |
+| [wshobson/agents](https://github.com/wshobson/agents) | `█░░░░░░░░░` 186 | MIT |
 | [OpenHands/extensions](https://github.com/OpenHands/extensions) | `█░░░░░░░░░` 93 | MIT, Apache-2.0 |
-| [paperclipai/paperclip](https://github.com/paperclipai/paperclip) | `█░░░░░░░░░` 77 | MIT |
+| [paperclipai/paperclip](https://github.com/paperclipai/paperclip) | `█░░░░░░░░░` 75 | MIT |
 | [garrytan/gstack](https://github.com/garrytan/gstack) | `█░░░░░░░░░` 72 | MIT |
-| [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem) | `█░░░░░░░░░` 40 | Apache-2.0 |
+| [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem) | `█░░░░░░░░░` 41 | Apache-2.0 |
 | [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) | `█░░░░░░░░░` 16 | MIT |
 | [anthropics/skills](https://github.com/anthropics/skills) | `█░░░░░░░░░` 15 | Apache-2.0 |
 | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | `█░░░░░░░░░` 15 | Apache-2.0 |
@@ -178,15 +178,15 @@ paid marketplaces or from sites that disallow crawling.
 
 | Category | Skills | What lives here |
 | --- | --- | --- |
-| ⚡ [Productivity](catalog/productivity.md) | `██████████████` 502 | Note-taking, task management, personal knowledge and focus systems. |
-| 🧠 [Agents & Orchestration](catalog/agents-orchestration.md) | `███████████░░░` 392 | Multi-agent systems, delegation, handoffs, subagents, MCP servers and agent runtimes. |
+| ⚡ [Productivity](catalog/productivity.md) | `██████████████` 501 | Note-taking, task management, personal knowledge and focus systems. |
+| 🧠 [Agents & Orchestration](catalog/agents-orchestration.md) | `███████████░░░` 393 | Multi-agent systems, delegation, handoffs, subagents, MCP servers and agent runtimes. |
 | ☁️ [DevOps & Cloud](catalog/devops-cloud.md) | `██████████░░░░` 346 | CI/CD, containers, Kubernetes, Terraform, observability and incident response. |
 | 🛡️ [Security](catalog/security.md) | `█████████░░░░░` 318 | AppSec, threat modeling, pentesting, secrets, supply chain and compliance hardening. |
 | 📈 [Marketing & SEO](catalog/marketing-seo.md) | `█████████░░░░░` 314 | SEO audits, content strategy, campaigns, analytics and growth experiments. |
 | 🎬 [Image & Video](catalog/image-video.md) | `████████░░░░░░` 282 | Image generation, editing, video production, animation and audio. |
 | 🔌 [APIs & Backend](catalog/apis-backend.md) | `████████░░░░░░` 277 | REST, GraphQL, gRPC, auth, queues, microservices and server-side architecture. |
 | 🖥️ [Frontend & Web Apps](catalog/frontend-web.md) | `███████░░░░░░░` 246 | React, Vue, Svelte, Next.js, CSS, accessibility and browser performance. |
-| 🗄️ [Data & Databases](catalog/data-databases.md) | `██████░░░░░░░░` 210 | SQL, schema design, migrations, analytics engineering and data pipelines. |
+| 🗄️ [Data & Databases](catalog/data-databases.md) | `██████░░░░░░░░` 209 | SQL, schema design, migrations, analytics engineering and data pipelines. |
 | 🔬 [Research & Analysis](catalog/research-analysis.md) | `█████░░░░░░░░░` 191 | Literature review, competitive analysis, data analysis and evidence gathering. |
 | 🧪 [Testing & Debugging](catalog/testing-debugging.md) | `█████░░░░░░░░░` 170 | Unit, integration and e2e tests, TDD, flaky tests, debugging and profiling. |
 | 🔍 [Code Quality & Review](catalog/code-quality.md) | `█████░░░░░░░░░` 167 | Code review, refactoring, linting, static analysis and maintainability. |
@@ -203,7 +203,7 @@ paid marketplaces or from sites that disallow crawling.
 | 💬 [Social Media](catalog/social-media.md) | `█░░░░░░░░░░░░░` 49 | Posts, threads, scheduling, community management and platform playbooks. |
 | 🗺️ [Product Management](catalog/product-management.md) | `█░░░░░░░░░░░░░` 46 | PRDs, roadmaps, user stories, prioritisation and product discovery. |
 | ⚖️ [Legal & Compliance](catalog/legal-compliance.md) | `█░░░░░░░░░░░░░` 45 | Contracts, privacy, GDPR, policy drafting and regulatory mapping. |
-| 💰 [Finance & Accounting](catalog/finance-accounting.md) | `█░░░░░░░░░░░░░` 37 | Bookkeeping, invoicing, budgeting, forecasting and financial modelling. |
+| 💰 [Finance & Accounting](catalog/finance-accounting.md) | `█░░░░░░░░░░░░░` 38 | Bookkeeping, invoicing, budgeting, forecasting and financial modelling. |
 | 🛒 [E-commerce](catalog/ecommerce.md) | `█░░░░░░░░░░░░░` 34 | Shopify, product pages, checkout, pricing and marketplace operations. |
 | 🤝 [Sales & Lead Gen](catalog/sales-leadgen.md) | `█░░░░░░░░░░░░░` 33 | Outbound, prospecting, CRM hygiene, discovery calls and sales collateral. |
 | 🎓 [Education & Learning](catalog/education.md) | `█░░░░░░░░░░░░░` 28 | Curriculum design, explanations, quizzes, tutoring and study systems. |

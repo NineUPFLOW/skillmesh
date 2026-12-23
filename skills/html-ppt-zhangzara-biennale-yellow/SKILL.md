@@ -16,13 +16,13 @@ metadata:
   origin: upstream
   source: nexu-io/open-design
   source_path: design-templates/html-ppt-zhangzara-biennale-yellow/SKILL.md
-  source_commit: 7f5c0c0d96313388847a0a3aa66a87b7fb6b020d
-  source_url: "https://github.com/nexu-io/open-design/tree/7f5c0c0d96313388847a0a3aa66a87b7fb6b020d/design-templates/html-ppt-zhangzara-biennale-yellow"
+  source_commit: 10d1412092580a9d57a48a20ef1bd57c1094a634
+  source_url: "https://github.com/nexu-io/open-design/tree/10d1412092580a9d57a48a20ef1bd57c1094a634/design-templates/html-ppt-zhangzara-biennale-yellow"
   upstream_name: html-ppt-zhangzara-biennale-yellow
   upstream_license: Apache-2.0
   attribution: nexu-io
   tier: auto
-  synced_at: "2026-12-19T10:02:02Z"
+  synced_at: "2026-12-23T21:38:47Z"
   upstream_tags: design-craft, board-upgrade-deck-rescue, design, brand, visual-system, decision-deck, commercial-slide-agent, html-ppt-zhangzara-biennale-yellow
 ---
 

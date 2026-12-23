@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: wshobson/agents
   source_path: plugins/machine-learning-ops/skills/recsys-pipeline-architect/SKILL.md
-  source_commit: 1f81e6c0ec110edb0886e731aefe325604aac4a7
-  source_url: "https://github.com/wshobson/agents/tree/1f81e6c0ec110edb0886e731aefe325604aac4a7/plugins/machine-learning-ops/skills/recsys-pipeline-architect"
+  source_commit: b7bfe79fde3152296515e75c97d45edc59a73361
+  source_url: "https://github.com/wshobson/agents/tree/b7bfe79fde3152296515e75c97d45edc59a73361/plugins/machine-learning-ops/skills/recsys-pipeline-architect"
   upstream_name: recsys-pipeline-architect
   upstream_license: MIT
   attribution: wshobson
   tier: core
-  synced_at: "2026-12-23T09:48:25Z"
+  synced_at: "2026-12-23T20:38:43Z"
 ---
 
 # Recsys Pipeline Architect
@@ -126,12 +126,3 @@ User has a queue of incoming task suggestions, wants to rank by "what should thi
 ### Notification triage (offline-batch job)
 
 User wants a daily digest that picks the top 10 from the last 24h queue. Offline-batch pipeline. Source = queue, filters = age/dedup/eligibility, scorer = urgency × user-affinity, selector = top 10, side effect = email send (still async).
-
-## Upstream
-
-This skill is a single-file adapter for the upstream repository, which ships 5 load-on-demand reference docs and 3 runnable example scaffolds (Strapi v5 / Go / Python — every one green on its test suite, 9/9 tests total).
-
-- **Upstream:** https://github.com/mturac/recsys-pipeline-architect
-- **Release:** v0.1.0 (MIT)
-- **References:** interfaces in 4 languages (TS/Go/Python/Rust), multi-action scoring, candidate isolation, filter cookbook (12 patterns), scorer cookbook
-- **Cross-platform install:** `npx skills add mturac/recsys-pipeline-architect`
