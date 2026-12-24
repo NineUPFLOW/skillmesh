@@ -4,13 +4,13 @@
   "source_id": "nexu-io-open-design",
   "source": "nexu-io/open-design",
   "source_path": "plugins/spec/examples/create-image-campaign/SKILL.md",
-  "source_commit": "10d1412092580a9d57a48a20ef1bd57c1094a634",
-  "source_url": "https://github.com/nexu-io/open-design/tree/10d1412092580a9d57a48a20ef1bd57c1094a634/plugins/spec/examples/create-image-campaign",
+  "source_commit": "9b62052db1238c0566b7087552e494636193cb7a",
+  "source_url": "https://github.com/nexu-io/open-design/tree/9b62052db1238c0566b7087552e494636193cb7a/plugins/spec/examples/create-image-campaign",
   "license": "MIT",
   "attribution": "nexu-io",
   "tier": "auto",
   "upstream_name": "create-image-campaign",
-  "digest": "4fd38f123262f728523bfc9cf6e6240478a134b641a72b65143d08e6031c1349",
+  "digest": "058ce65034c6f30f75cd042fcce81ccad6895904f21fdddf56af14c57f57647e",
   "support_files": [],
-  "synced_at": "2026-12-23T21:38:51Z"
+  "synced_at": "2026-12-24T11:05:28Z"
 }

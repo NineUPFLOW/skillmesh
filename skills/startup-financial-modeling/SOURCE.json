@@ -4,15 +4,15 @@
   "source_id": "wshobson",
   "source": "wshobson/agents",
   "source_path": "plugins/startup-business-analyst/skills/startup-financial-modeling/SKILL.md",
-  "source_commit": "b7bfe79fde3152296515e75c97d45edc59a73361",
-  "source_url": "https://github.com/wshobson/agents/tree/b7bfe79fde3152296515e75c97d45edc59a73361/plugins/startup-business-analyst/skills/startup-financial-modeling",
+  "source_commit": "dcc9d9131f7005a1b21e215919c591c916f7900f",
+  "source_url": "https://github.com/wshobson/agents/tree/dcc9d9131f7005a1b21e215919c591c916f7900f/plugins/startup-business-analyst/skills/startup-financial-modeling",
   "license": "MIT",
   "attribution": "wshobson",
   "tier": "core",
   "upstream_name": "startup-financial-modeling",
-  "digest": "a16e99487158fa2e2ecde8aa3c8409d3c7840a8ee07abffc0faea8cfa9f90910",
+  "digest": "cb4391435fd601d3ad79c30be7d8c1fbdcde42f9b7ecd646892f32ac7e30d930",
   "support_files": [
     "references/details.md"
   ],
-  "synced_at": "2026-12-23T21:39:00Z"
+  "synced_at": "2026-12-24T11:05:41Z"
 }

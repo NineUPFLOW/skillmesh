@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/productivity/planning-with-files/SKILL.md",
-  "source_commit": "43fe0c7e06d3d4fdc85615b780a78ff16c50b568",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/43fe0c7e06d3d4fdc85615b780a78ff16c50b568/cli-tool/components/skills/productivity/planning-with-files",
+  "source_commit": "4db90de4b8d0d853e265bad4395258049dcd5cc0",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/4db90de4b8d0d853e265bad4395258049dcd5cc0/cli-tool/components/skills/productivity/planning-with-files",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "planning-with-files",
-  "digest": "bcdb3344b5fb71aa43f6c7f059d625710b45c9ce72a03871f0db6903cd9b0ac0",
+  "digest": "d5f7ea3a1cd9c0c7c10da55ca8bd1f32954035b530e22ec9f64a9b13fd60318a",
   "support_files": [],
-  "synced_at": "2026-12-23T10:48:15Z"
+  "synced_at": "2026-12-24T11:05:36Z"
 }

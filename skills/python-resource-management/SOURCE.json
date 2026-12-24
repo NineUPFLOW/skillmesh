@@ -4,15 +4,15 @@
   "source_id": "wshobson",
   "source": "wshobson/agents",
   "source_path": "plugins/python-development/skills/python-resource-management/SKILL.md",
-  "source_commit": "b7bfe79fde3152296515e75c97d45edc59a73361",
-  "source_url": "https://github.com/wshobson/agents/tree/b7bfe79fde3152296515e75c97d45edc59a73361/plugins/python-development/skills/python-resource-management",
+  "source_commit": "dcc9d9131f7005a1b21e215919c591c916f7900f",
+  "source_url": "https://github.com/wshobson/agents/tree/dcc9d9131f7005a1b21e215919c591c916f7900f/plugins/python-development/skills/python-resource-management",
   "license": "MIT",
   "attribution": "wshobson",
   "tier": "core",
   "upstream_name": "python-resource-management",
-  "digest": "b04e266179e2212f9c0259a6102f8dce2bdd9ab20a0422f086b5e56230914cf0",
+  "digest": "eee9537dc6c1c319451d542fa5de085f15a6aba30cafa8fce268edd3e7d6feac",
   "support_files": [
     "references/details.md"
   ],
-  "synced_at": "2026-12-23T21:38:57Z"
+  "synced_at": "2026-12-24T11:05:38Z"
 }

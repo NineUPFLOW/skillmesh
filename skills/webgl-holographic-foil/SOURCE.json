@@ -4,13 +4,13 @@
   "source_id": "nexu-io-open-design",
   "source": "nexu-io/open-design",
   "source_path": "plugins/_official/examples/webgl-holographic-foil/SKILL.md",
-  "source_commit": "10d1412092580a9d57a48a20ef1bd57c1094a634",
-  "source_url": "https://github.com/nexu-io/open-design/tree/10d1412092580a9d57a48a20ef1bd57c1094a634/plugins/_official/examples/webgl-holographic-foil",
+  "source_commit": "9b62052db1238c0566b7087552e494636193cb7a",
+  "source_url": "https://github.com/nexu-io/open-design/tree/9b62052db1238c0566b7087552e494636193cb7a/plugins/_official/examples/webgl-holographic-foil",
   "license": "Apache-2.0",
   "attribution": "nexu-io",
   "tier": "auto",
   "upstream_name": "webgl-holographic-foil",
-  "digest": "55136801de3bce28a3ae1402ab24c162006956b6b37556530e120fe2acd317a5",
+  "digest": "e5ac2cc275b391d694e6d978fb93ec3a5bd090450b252fa66485ba3fe9cde946",
   "support_files": [],
-  "synced_at": "2026-12-23T21:39:02Z"
+  "synced_at": "2026-12-24T11:05:44Z"
 }

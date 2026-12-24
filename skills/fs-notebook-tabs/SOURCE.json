@@ -4,13 +4,13 @@
   "source_id": "nexu-io-open-design",
   "source": "nexu-io/open-design",
   "source_path": "plugins/_official/examples/fs-notebook-tabs/SKILL.md",
-  "source_commit": "10d1412092580a9d57a48a20ef1bd57c1094a634",
-  "source_url": "https://github.com/nexu-io/open-design/tree/10d1412092580a9d57a48a20ef1bd57c1094a634/plugins/_official/examples/fs-notebook-tabs",
+  "source_commit": "9b62052db1238c0566b7087552e494636193cb7a",
+  "source_url": "https://github.com/nexu-io/open-design/tree/9b62052db1238c0566b7087552e494636193cb7a/plugins/_official/examples/fs-notebook-tabs",
   "license": "Apache-2.0",
   "attribution": "nexu-io",
   "tier": "auto",
   "upstream_name": "fs-notebook-tabs",
-  "digest": "4d4f34505c147005629d588e1b17ca029c60d12730fbeef0eb30578b8dfa6b12",
+  "digest": "6e6975155d09daefdddc24a8f97c3ba5a41cd3b5ff8195f0073f6d43b5fecf8a",
   "support_files": [],
-  "synced_at": "2026-12-23T21:38:53Z"
+  "synced_at": "2026-12-24T11:05:31Z"
 }

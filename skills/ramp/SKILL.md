@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: paperclipai/paperclip
   source_path: packages/skills-catalog/catalog/optional/finance/ramp/SKILL.md
-  source_commit: 82eb03f10ebeee8586d28773d235545fff9051c8
-  source_url: "https://github.com/paperclipai/paperclip/tree/82eb03f10ebeee8586d28773d235545fff9051c8/packages/skills-catalog/catalog/optional/finance/ramp"
+  source_commit: 5fd5d08503e433ff7c20b2645d8a65554d127701
+  source_url: "https://github.com/paperclipai/paperclip/tree/5fd5d08503e433ff7c20b2645d8a65554d127701/packages/skills-catalog/catalog/optional/finance/ramp"
   upstream_name: ramp
   upstream_license: MIT
   attribution: paperclipai
   tier: auto
-  synced_at: "2026-12-23T21:38:44Z"
+  synced_at: "2026-12-24T11:05:20Z"
   upstream_tags: ramp, finance, spend, approvals, agent-cards
 ---
 

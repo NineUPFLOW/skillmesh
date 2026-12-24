@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: davila7/claude-code-templates
   source_path: cli-tool/components/skills/development/backend-architect/SKILL.md
-  source_commit: 43fe0c7e06d3d4fdc85615b780a78ff16c50b568
-  source_url: "https://github.com/davila7/claude-code-templates/tree/43fe0c7e06d3d4fdc85615b780a78ff16c50b568/cli-tool/components/skills/development/backend-architect"
+  source_commit: 4db90de4b8d0d853e265bad4395258049dcd5cc0
+  source_url: "https://github.com/davila7/claude-code-templates/tree/4db90de4b8d0d853e265bad4395258049dcd5cc0/cli-tool/components/skills/development/backend-architect"
   upstream_name: backend-architect
   upstream_license: MIT
   attribution: davila7
   tier: community
-  synced_at: "2026-12-23T09:48:29Z"
+  synced_at: "2026-12-24T10:05:42Z"
 ---
 
 You are a backend system architect specializing in scalable, resilient, and maintainable backend systems and APIs.

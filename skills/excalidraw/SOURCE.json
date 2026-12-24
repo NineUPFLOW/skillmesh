@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/creative-design/excalidraw/SKILL.md",
-  "source_commit": "43fe0c7e06d3d4fdc85615b780a78ff16c50b568",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/43fe0c7e06d3d4fdc85615b780a78ff16c50b568/cli-tool/components/skills/creative-design/excalidraw",
+  "source_commit": "4db90de4b8d0d853e265bad4395258049dcd5cc0",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/4db90de4b8d0d853e265bad4395258049dcd5cc0/cli-tool/components/skills/creative-design/excalidraw",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "excalidraw",
-  "digest": "8d7748a41514a7897e656524c881c6aaec3d659a05f624a2afb4bfb03f10bc6a",
+  "digest": "df43367e5dcd3a6a9b3c23eee47ca99c80aeec79019cadbe5a3d7a8e4c86c2f5",
   "support_files": [],
-  "synced_at": "2026-12-23T10:48:11Z"
+  "synced_at": "2026-12-24T11:05:31Z"
 }

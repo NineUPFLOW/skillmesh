@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/development/senior-prompt-engineer/SKILL.md",
-  "source_commit": "43fe0c7e06d3d4fdc85615b780a78ff16c50b568",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/43fe0c7e06d3d4fdc85615b780a78ff16c50b568/cli-tool/components/skills/development/senior-prompt-engineer",
+  "source_commit": "4db90de4b8d0d853e265bad4395258049dcd5cc0",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/4db90de4b8d0d853e265bad4395258049dcd5cc0/cli-tool/components/skills/development/senior-prompt-engineer",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "senior-prompt-engineer",
-  "digest": "b83c7392c5ae966713ef98b301724d9564821fe0495774209a3e296a6bd8daca",
+  "digest": "4625ed7fb09ae3739729ea16e579107231b3f6190d90619dd95b7be732f22ac1",
   "support_files": [],
-  "synced_at": "2026-12-23T10:48:18Z"
+  "synced_at": "2026-12-24T11:05:40Z"
 }

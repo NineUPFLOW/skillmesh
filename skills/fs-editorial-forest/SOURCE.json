@@ -4,13 +4,13 @@
   "source_id": "nexu-io-open-design",
   "source": "nexu-io/open-design",
   "source_path": "plugins/_official/examples/fs-editorial-forest/SKILL.md",
-  "source_commit": "10d1412092580a9d57a48a20ef1bd57c1094a634",
-  "source_url": "https://github.com/nexu-io/open-design/tree/10d1412092580a9d57a48a20ef1bd57c1094a634/plugins/_official/examples/fs-editorial-forest",
+  "source_commit": "9b62052db1238c0566b7087552e494636193cb7a",
+  "source_url": "https://github.com/nexu-io/open-design/tree/9b62052db1238c0566b7087552e494636193cb7a/plugins/_official/examples/fs-editorial-forest",
   "license": "Apache-2.0",
   "attribution": "nexu-io",
   "tier": "auto",
   "upstream_name": "fs-editorial-forest",
-  "digest": "f81ec7fdf2df107355a24dfb0278add0f55d51b7b18a24be408730627f821ccf",
+  "digest": "2a23801b22b562f52bf664f4a5557c41ae6cb9026b9c5e93db8b66d78ac5531a",
   "support_files": [],
-  "synced_at": "2026-12-23T21:38:53Z"
+  "synced_at": "2026-12-24T11:05:31Z"
 }

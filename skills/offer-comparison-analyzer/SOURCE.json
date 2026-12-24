@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/career/offer-comparison-analyzer/SKILL.md",
-  "source_commit": "43fe0c7e06d3d4fdc85615b780a78ff16c50b568",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/43fe0c7e06d3d4fdc85615b780a78ff16c50b568/cli-tool/components/skills/career/offer-comparison-analyzer",
+  "source_commit": "4db90de4b8d0d853e265bad4395258049dcd5cc0",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/4db90de4b8d0d853e265bad4395258049dcd5cc0/cli-tool/components/skills/career/offer-comparison-analyzer",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "offer-comparison-analyzer",
-  "digest": "724f989c9d6c03c1377ad885058989b4a3c2d47d85c06facda95a980f1611024",
+  "digest": "89796907a544fb4e5c745ec927e6c1094cf0d4ebf860ca05278c121f69a5fa4b",
   "support_files": [],
-  "synced_at": "2026-12-23T10:48:15Z"
+  "synced_at": "2026-12-24T11:05:35Z"
 }

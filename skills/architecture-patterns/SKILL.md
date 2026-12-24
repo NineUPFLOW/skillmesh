@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: wshobson/agents
   source_path: plugins/backend-development/skills/architecture-patterns/SKILL.md
-  source_commit: b7bfe79fde3152296515e75c97d45edc59a73361
-  source_url: "https://github.com/wshobson/agents/tree/b7bfe79fde3152296515e75c97d45edc59a73361/plugins/backend-development/skills/architecture-patterns"
+  source_commit: dcc9d9131f7005a1b21e215919c591c916f7900f
+  source_url: "https://github.com/wshobson/agents/tree/dcc9d9131f7005a1b21e215919c591c916f7900f/plugins/backend-development/skills/architecture-patterns"
   upstream_name: architecture-patterns
   upstream_license: MIT
   attribution: wshobson
   tier: core
-  synced_at: "2026-12-23T20:38:43Z"
+  synced_at: "2026-12-24T10:05:37Z"
 ---
 
 # Architecture Patterns
@@ -166,7 +166,7 @@ If the `Order` context is importing `User` entities from the `Identity` context,
 
 For detailed DDD bounded context mapping, full multi-service project trees, Anti-Corruption Layer implementations, and Onion Architecture comparisons, see:
 
-- [`references/advanced-patterns.md`](https://github.com/wshobson/agents/blob/b7bfe79fde3152296515e75c97d45edc59a73361/plugins/backend-development/skills/architecture-patterns/references/advanced-patterns.md)
+- [`references/advanced-patterns.md`](https://github.com/wshobson/agents/blob/dcc9d9131f7005a1b21e215919c591c916f7900f/plugins/backend-development/skills/architecture-patterns/references/advanced-patterns.md)
 
 ## Related Skills
 

@@ -4,17 +4,17 @@
   "source_id": "wshobson",
   "source": "wshobson/agents",
   "source_path": "plugins/avoid-ai-writing/skills/avoid-ai-writing/SKILL.md",
-  "source_commit": "b7bfe79fde3152296515e75c97d45edc59a73361",
-  "source_url": "https://github.com/wshobson/agents/tree/b7bfe79fde3152296515e75c97d45edc59a73361/plugins/avoid-ai-writing/skills/avoid-ai-writing",
+  "source_commit": "dcc9d9131f7005a1b21e215919c591c916f7900f",
+  "source_url": "https://github.com/wshobson/agents/tree/dcc9d9131f7005a1b21e215919c591c916f7900f/plugins/avoid-ai-writing/skills/avoid-ai-writing",
   "license": "MIT",
   "attribution": "wshobson",
   "tier": "core",
   "upstream_name": "avoid-ai-writing",
-  "digest": "ea825d18fc2fa84b931e67c9acaadacb576686490c4e8d199fadb5015c63077f",
+  "digest": "dcb4b873dbc79001d2f350bad88eaff4be008813b3a0195518bbfd2071a31526",
   "support_files": [
     "references/pattern-catalog.md",
     "references/profiles.md",
     "references/word-tiers.md"
   ],
-  "synced_at": "2026-12-23T21:38:50Z"
+  "synced_at": "2026-12-24T11:05:27Z"
 }

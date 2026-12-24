@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/development/gke-basics/SKILL.md",
-  "source_commit": "43fe0c7e06d3d4fdc85615b780a78ff16c50b568",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/43fe0c7e06d3d4fdc85615b780a78ff16c50b568/cli-tool/components/skills/development/gke-basics",
+  "source_commit": "4db90de4b8d0d853e265bad4395258049dcd5cc0",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/4db90de4b8d0d853e265bad4395258049dcd5cc0/cli-tool/components/skills/development/gke-basics",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "gke-basics",
-  "digest": "102ccbb6bdfea1379be4fa4a42e34a487f5b2330af6acb9ee8cf4b2974ad6a5d",
+  "digest": "e18c098b3a7e81f03b61541a6bcf82616932b677fd2d093e7188cc640306d621",
   "support_files": [],
-  "synced_at": "2026-12-23T10:48:11Z"
+  "synced_at": "2026-12-24T11:05:31Z"
 }

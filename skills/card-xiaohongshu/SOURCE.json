@@ -4,13 +4,13 @@
   "source_id": "nexu-io-open-design",
   "source": "nexu-io/open-design",
   "source_path": "plugins/_official/examples/card-xiaohongshu/SKILL.md",
-  "source_commit": "10d1412092580a9d57a48a20ef1bd57c1094a634",
-  "source_url": "https://github.com/nexu-io/open-design/tree/10d1412092580a9d57a48a20ef1bd57c1094a634/plugins/_official/examples/card-xiaohongshu",
+  "source_commit": "9b62052db1238c0566b7087552e494636193cb7a",
+  "source_url": "https://github.com/nexu-io/open-design/tree/9b62052db1238c0566b7087552e494636193cb7a/plugins/_official/examples/card-xiaohongshu",
   "license": "Apache-2.0",
   "attribution": "nexu-io",
   "tier": "auto",
   "upstream_name": "card-xiaohongshu",
-  "digest": "7d9b6aec4ec9deb13c64145e9245085eb2f4f8d3ec637511f89cff84abdb0c31",
+  "digest": "2c2ba3ccf77d54c39dce90923de7616c8089b6e3dd41cf90a56c865dfa68a1c5",
   "support_files": [],
-  "synced_at": "2026-12-23T21:38:51Z"
+  "synced_at": "2026-12-24T11:05:27Z"
 }

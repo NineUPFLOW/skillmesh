@@ -4,16 +4,16 @@
   "source_id": "wshobson",
   "source": "wshobson/agents",
   "source_path": "plugins/llm-finetuning/skills/grpo-rlvr-training/SKILL.md",
-  "source_commit": "b7bfe79fde3152296515e75c97d45edc59a73361",
-  "source_url": "https://github.com/wshobson/agents/tree/b7bfe79fde3152296515e75c97d45edc59a73361/plugins/llm-finetuning/skills/grpo-rlvr-training",
+  "source_commit": "dcc9d9131f7005a1b21e215919c591c916f7900f",
+  "source_url": "https://github.com/wshobson/agents/tree/dcc9d9131f7005a1b21e215919c591c916f7900f/plugins/llm-finetuning/skills/grpo-rlvr-training",
   "license": "MIT",
   "attribution": "wshobson",
   "tier": "core",
   "upstream_name": "grpo-rlvr-training",
-  "digest": "4d4a3642f8e735db6c5a8d9e8f349d87d4f192f95ae64dd30b280ca5a9f819a6",
+  "digest": "9af16cc3f9060a9b3cab9c3c0f78580891960e36379de3273c9de79b0b20b172",
   "support_files": [
     "references/grpo-memory.md",
     "references/reward-functions.md"
   ],
-  "synced_at": "2026-12-23T21:38:53Z"
+  "synced_at": "2026-12-24T11:05:32Z"
 }

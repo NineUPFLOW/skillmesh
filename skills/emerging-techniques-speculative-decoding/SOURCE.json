@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/ai-research/emerging-techniques-speculative-decoding/SKILL.md",
-  "source_commit": "43fe0c7e06d3d4fdc85615b780a78ff16c50b568",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/43fe0c7e06d3d4fdc85615b780a78ff16c50b568/cli-tool/components/skills/ai-research/emerging-techniques-speculative-decoding",
+  "source_commit": "4db90de4b8d0d853e265bad4395258049dcd5cc0",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/4db90de4b8d0d853e265bad4395258049dcd5cc0/cli-tool/components/skills/ai-research/emerging-techniques-speculative-decoding",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "emerging-techniques-speculative-decoding",
-  "digest": "26cf9ad04e46193731f81e8f8547f1a298a9224a9b217789229b4e9b80536d48",
+  "digest": "2159968e4b36820641e693145bf61347a2db5053f0f947f815f8ffede73707af",
   "support_files": [],
-  "synced_at": "2026-12-23T10:48:10Z"
+  "synced_at": "2026-12-24T11:05:30Z"
 }

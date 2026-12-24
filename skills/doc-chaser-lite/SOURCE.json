@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/productivity/doc-chaser-lite/SKILL.md",
-  "source_commit": "43fe0c7e06d3d4fdc85615b780a78ff16c50b568",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/43fe0c7e06d3d4fdc85615b780a78ff16c50b568/cli-tool/components/skills/productivity/doc-chaser-lite",
+  "source_commit": "4db90de4b8d0d853e265bad4395258049dcd5cc0",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/4db90de4b8d0d853e265bad4395258049dcd5cc0/cli-tool/components/skills/productivity/doc-chaser-lite",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "doc-chaser-lite",
-  "digest": "1d03778368e3c6fd646611d8bf66075935ffda263e097c1477e3b237cce202f4",
+  "digest": "68a6a98fad5485488549cd05a7f93439156b3995e1b99928c42e5eceafae0a58",
   "support_files": [],
-  "synced_at": "2026-12-23T10:48:10Z"
+  "synced_at": "2026-12-24T11:05:30Z"
 }

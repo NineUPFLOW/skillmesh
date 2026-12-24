@@ -4,16 +4,16 @@
   "source_id": "wshobson",
   "source": "wshobson/agents",
   "source_path": "plugins/hermes-tweet/skills/hermes-tweet/SKILL.md",
-  "source_commit": "b7bfe79fde3152296515e75c97d45edc59a73361",
-  "source_url": "https://github.com/wshobson/agents/tree/b7bfe79fde3152296515e75c97d45edc59a73361/plugins/hermes-tweet/skills/hermes-tweet",
+  "source_commit": "dcc9d9131f7005a1b21e215919c591c916f7900f",
+  "source_url": "https://github.com/wshobson/agents/tree/dcc9d9131f7005a1b21e215919c591c916f7900f/plugins/hermes-tweet/skills/hermes-tweet",
   "license": "MIT",
   "attribution": "wshobson",
   "tier": "core",
   "upstream_name": "hermes-tweet",
-  "digest": "7d4ec60adee4d241686b29ea9f190fa969db96990e128d717ff1ca0e50070bcf",
+  "digest": "39a8a57e667cc003b3f632eac20b8770f95b7ef80aaff0b7d72088c652a9c1c5",
   "support_files": [
     "references/endpoint-contract.md",
     "references/workflows.md"
   ],
-  "synced_at": "2026-12-23T21:38:54Z"
+  "synced_at": "2026-12-24T11:05:32Z"
 }

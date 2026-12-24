@@ -4,15 +4,15 @@
   "source_id": "wshobson",
   "source": "wshobson/agents",
   "source_path": "plugins/developer-essentials/skills/bazel-build-optimization/SKILL.md",
-  "source_commit": "b7bfe79fde3152296515e75c97d45edc59a73361",
-  "source_url": "https://github.com/wshobson/agents/tree/b7bfe79fde3152296515e75c97d45edc59a73361/plugins/developer-essentials/skills/bazel-build-optimization",
+  "source_commit": "dcc9d9131f7005a1b21e215919c591c916f7900f",
+  "source_url": "https://github.com/wshobson/agents/tree/dcc9d9131f7005a1b21e215919c591c916f7900f/plugins/developer-essentials/skills/bazel-build-optimization",
   "license": "MIT",
   "attribution": "wshobson",
   "tier": "core",
   "upstream_name": "bazel-build-optimization",
-  "digest": "7c6ec9a3ccbd1c55006485d4e8c4ba01de5adb63e7482be0188ae087d559749b",
+  "digest": "05b7eceb2607573f3928e1c93e5406c588e4baef992fa49b832650b7b7857916",
   "support_files": [
     "references/details.md"
   ],
-  "synced_at": "2026-12-23T21:38:51Z"
+  "synced_at": "2026-12-24T11:05:27Z"
 }

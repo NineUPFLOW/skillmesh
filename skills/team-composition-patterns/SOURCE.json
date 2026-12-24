@@ -4,16 +4,16 @@
   "source_id": "wshobson",
   "source": "wshobson/agents",
   "source_path": "plugins/agent-teams/skills/team-composition-patterns/SKILL.md",
-  "source_commit": "b7bfe79fde3152296515e75c97d45edc59a73361",
-  "source_url": "https://github.com/wshobson/agents/tree/b7bfe79fde3152296515e75c97d45edc59a73361/plugins/agent-teams/skills/team-composition-patterns",
+  "source_commit": "dcc9d9131f7005a1b21e215919c591c916f7900f",
+  "source_url": "https://github.com/wshobson/agents/tree/dcc9d9131f7005a1b21e215919c591c916f7900f/plugins/agent-teams/skills/team-composition-patterns",
   "license": "MIT",
   "attribution": "wshobson",
   "tier": "core",
   "upstream_name": "team-composition-patterns",
-  "digest": "1edd54936e1f1cab9a4aead7844a7c440cef553518f815121ae7b2bf318b0a88",
+  "digest": "43d81d85239faeaa1bdc6ba7637763975f13dbc9d3d0fccad890fb8e8add4926",
   "support_files": [
     "references/agent-type-selection.md",
     "references/preset-teams.md"
   ],
-  "synced_at": "2026-12-23T21:39:00Z"
+  "synced_at": "2026-12-24T11:05:42Z"
 }

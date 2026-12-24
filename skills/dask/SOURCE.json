@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/scientific/dask/SKILL.md",
-  "source_commit": "43fe0c7e06d3d4fdc85615b780a78ff16c50b568",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/43fe0c7e06d3d4fdc85615b780a78ff16c50b568/cli-tool/components/skills/scientific/dask",
+  "source_commit": "4db90de4b8d0d853e265bad4395258049dcd5cc0",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/4db90de4b8d0d853e265bad4395258049dcd5cc0/cli-tool/components/skills/scientific/dask",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "dask",
-  "digest": "05b52b717984fcf4702e758391d6b81592ea20095e3789c9003d69d3c8926a39",
+  "digest": "932f9f84c4e1de549d341048e148f1d8784a724290092570cd90a92e71ad97fb",
   "support_files": [],
-  "synced_at": "2026-12-23T10:48:09Z"
+  "synced_at": "2026-12-24T11:05:28Z"
 }

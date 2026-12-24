@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/scientific/torch_geometric/SKILL.md",
-  "source_commit": "43fe0c7e06d3d4fdc85615b780a78ff16c50b568",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/43fe0c7e06d3d4fdc85615b780a78ff16c50b568/cli-tool/components/skills/scientific/torch_geometric",
+  "source_commit": "4db90de4b8d0d853e265bad4395258049dcd5cc0",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/4db90de4b8d0d853e265bad4395258049dcd5cc0/cli-tool/components/skills/scientific/torch_geometric",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "torch-geometric",
-  "digest": "33d0df4b1153c8edc42d6504e158683d8fd5ca2d1d7c79eeda2c206992a24f30",
+  "digest": "4fe4adcd618e0a4fbda785c6f3f1a32bf9bae1ef1475be6f1b0f6c27b0aa8738",
   "support_files": [],
-  "synced_at": "2026-12-23T10:48:21Z"
+  "synced_at": "2026-12-24T11:05:43Z"
 }

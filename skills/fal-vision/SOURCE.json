@@ -4,13 +4,13 @@
   "source_id": "nexu-io-open-design",
   "source": "nexu-io/open-design",
   "source_path": "skills/fal-vision/SKILL.md",
-  "source_commit": "10d1412092580a9d57a48a20ef1bd57c1094a634",
-  "source_url": "https://github.com/nexu-io/open-design/tree/10d1412092580a9d57a48a20ef1bd57c1094a634/skills/fal-vision",
+  "source_commit": "9b62052db1238c0566b7087552e494636193cb7a",
+  "source_url": "https://github.com/nexu-io/open-design/tree/9b62052db1238c0566b7087552e494636193cb7a/skills/fal-vision",
   "license": "Apache-2.0",
   "attribution": "nexu-io",
   "tier": "auto",
   "upstream_name": "fal-vision",
-  "digest": "dfa6bfd9caa6f8ee00b0d62a7f62184d2283bc82400b7e6b4d66f5cb0d6062a4",
+  "digest": "44e4e0c97c52744f0f235ab2d14e982b0fc3f279e4ad19efb43764bfcdac60bd",
   "support_files": [],
-  "synced_at": "2026-12-23T21:38:53Z"
+  "synced_at": "2026-12-24T11:05:31Z"
 }

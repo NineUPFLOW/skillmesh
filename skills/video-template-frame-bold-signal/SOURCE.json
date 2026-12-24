@@ -4,13 +4,13 @@
   "source_id": "nexu-io-open-design",
   "source": "nexu-io/open-design",
   "source_path": "plugins/_official/video-templates/frame-bold-signal/SKILL.md",
-  "source_commit": "10d1412092580a9d57a48a20ef1bd57c1094a634",
-  "source_url": "https://github.com/nexu-io/open-design/tree/10d1412092580a9d57a48a20ef1bd57c1094a634/plugins/_official/video-templates/frame-bold-signal",
+  "source_commit": "9b62052db1238c0566b7087552e494636193cb7a",
+  "source_url": "https://github.com/nexu-io/open-design/tree/9b62052db1238c0566b7087552e494636193cb7a/plugins/_official/video-templates/frame-bold-signal",
   "license": "Apache-2.0",
   "attribution": "nexu-io",
   "tier": "auto",
   "upstream_name": "video-template-frame-bold-signal",
-  "digest": "d0b59ff563635ee0b183a615a482c696c9e00ef8d5238bd600ba9d3fe9a75170",
+  "digest": "cda6c25a78225006462f94db708644dc55b0119cfd6ef0735a1ad80efbaee65c",
   "support_files": [],
-  "synced_at": "2026-12-23T21:39:01Z"
+  "synced_at": "2026-12-24T11:05:43Z"
 }

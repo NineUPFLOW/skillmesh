@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/development/i18n-localization/SKILL.md",
-  "source_commit": "43fe0c7e06d3d4fdc85615b780a78ff16c50b568",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/43fe0c7e06d3d4fdc85615b780a78ff16c50b568/cli-tool/components/skills/development/i18n-localization",
+  "source_commit": "4db90de4b8d0d853e265bad4395258049dcd5cc0",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/4db90de4b8d0d853e265bad4395258049dcd5cc0/cli-tool/components/skills/development/i18n-localization",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "i18n-localization",
-  "digest": "51d5333fb69ddd1bdd2c2b9793ac3a93e7b7d6027ee96c102bbbd66413daadf9",
+  "digest": "0f52e9b94dbf6ee4fa33ecad4eddebefe6de02417f502f9280860a5ddbbc5a88",
   "support_files": [],
-  "synced_at": "2026-12-23T10:48:12Z"
+  "synced_at": "2026-12-24T11:05:32Z"
 }

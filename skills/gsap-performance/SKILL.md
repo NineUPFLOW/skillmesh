@@ -17,13 +17,13 @@ metadata:
   origin: upstream
   source: nexu-io/open-design
   source_path: skills/gsap-performance/SKILL.md
-  source_commit: 10d1412092580a9d57a48a20ef1bd57c1094a634
-  source_url: "https://github.com/nexu-io/open-design/tree/10d1412092580a9d57a48a20ef1bd57c1094a634/skills/gsap-performance"
+  source_commit: 9b62052db1238c0566b7087552e494636193cb7a
+  source_url: "https://github.com/nexu-io/open-design/tree/9b62052db1238c0566b7087552e494636193cb7a/skills/gsap-performance"
   upstream_name: gsap-performance
   upstream_license: MIT
   attribution: nexu-io
   tier: auto
-  synced_at: "2026-12-23T21:38:47Z"
+  synced_at: "2026-12-24T11:05:23Z"
   upstream_tags: "动效, 动画, motion, 动效性能, 动画卡顿, gsap performance, animation jank, 60fps animation, will-change, layout thrashing"
 ---
 

@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: wshobson/agents
   source_path: plugins/llm-finetuning/skills/preference-optimization/SKILL.md
-  source_commit: b7bfe79fde3152296515e75c97d45edc59a73361
-  source_url: "https://github.com/wshobson/agents/tree/b7bfe79fde3152296515e75c97d45edc59a73361/plugins/llm-finetuning/skills/preference-optimization"
+  source_commit: dcc9d9131f7005a1b21e215919c591c916f7900f
+  source_url: "https://github.com/wshobson/agents/tree/dcc9d9131f7005a1b21e215919c591c916f7900f/plugins/llm-finetuning/skills/preference-optimization"
   upstream_name: preference-optimization
   upstream_license: MIT
   attribution: wshobson
   tier: core
-  synced_at: "2026-12-23T20:38:43Z"
+  synced_at: "2026-12-24T10:05:37Z"
 ---
 
 # Preference Optimization

@@ -15,13 +15,13 @@ metadata:
   origin: upstream
   source: nexu-io/open-design
   source_path: skills/research-decision-room/SKILL.md
-  source_commit: 10d1412092580a9d57a48a20ef1bd57c1094a634
-  source_url: "https://github.com/nexu-io/open-design/tree/10d1412092580a9d57a48a20ef1bd57c1094a634/skills/research-decision-room"
+  source_commit: 9b62052db1238c0566b7087552e494636193cb7a
+  source_url: "https://github.com/nexu-io/open-design/tree/9b62052db1238c0566b7087552e494636193cb7a/skills/research-decision-room"
   upstream_name: research-decision-room
   upstream_license: Apache-2.0
   attribution: nexu-io
   tier: auto
-  synced_at: "2026-12-23T21:38:47Z"
+  synced_at: "2026-12-24T11:05:23Z"
   upstream_tags: research decision room, user research synthesis, research synthesis dashboard, evidence-backed product decision, interview synthesis, opportunity solution tree, usability findings dashboard, qualitative research board
 ---
 

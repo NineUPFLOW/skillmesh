@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/development/manifest/SKILL.md",
-  "source_commit": "43fe0c7e06d3d4fdc85615b780a78ff16c50b568",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/43fe0c7e06d3d4fdc85615b780a78ff16c50b568/cli-tool/components/skills/development/manifest",
+  "source_commit": "4db90de4b8d0d853e265bad4395258049dcd5cc0",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/4db90de4b8d0d853e265bad4395258049dcd5cc0/cli-tool/components/skills/development/manifest",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "manifest",
-  "digest": "8d0443e308a81f5ef5eea79ff3ca31c66e7390b7b1b99dd30a7509004c9d8775",
+  "digest": "d24a994de074694330d6bcb024f9462427ed4c2117a40a8be543089fe7d91537",
   "support_files": [],
-  "synced_at": "2026-12-23T10:48:13Z"
+  "synced_at": "2026-12-24T11:05:33Z"
 }

@@ -4,13 +4,13 @@
   "source_id": "nexu-io-open-design",
   "source": "nexu-io/open-design",
   "source_path": "skills/pr-feedback-quality-gate/SKILL.md",
-  "source_commit": "10d1412092580a9d57a48a20ef1bd57c1094a634",
-  "source_url": "https://github.com/nexu-io/open-design/tree/10d1412092580a9d57a48a20ef1bd57c1094a634/skills/pr-feedback-quality-gate",
+  "source_commit": "9b62052db1238c0566b7087552e494636193cb7a",
+  "source_url": "https://github.com/nexu-io/open-design/tree/9b62052db1238c0566b7087552e494636193cb7a/skills/pr-feedback-quality-gate",
   "license": "Apache-2.0",
   "attribution": "nexu-io",
   "tier": "auto",
   "upstream_name": "pr-feedback-quality-gate",
-  "digest": "cbb6e00e983cf2efcdf4cc395133b93e2f66b4a5b709bec12216c21b04e10447",
+  "digest": "50180f7bbc7e61e3c5eac6b4f57785cfbf8d23704eabf8983ab9a4c8333a4706",
   "support_files": [],
-  "synced_at": "2026-12-23T21:38:56Z"
+  "synced_at": "2026-12-24T11:05:37Z"
 }

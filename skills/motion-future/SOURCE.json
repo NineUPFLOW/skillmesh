@@ -4,13 +4,13 @@
   "source_id": "nexu-io-open-design",
   "source": "nexu-io/open-design",
   "source_path": "plugins/_official/examples/motion-future/SKILL.md",
-  "source_commit": "10d1412092580a9d57a48a20ef1bd57c1094a634",
-  "source_url": "https://github.com/nexu-io/open-design/tree/10d1412092580a9d57a48a20ef1bd57c1094a634/plugins/_official/examples/motion-future",
+  "source_commit": "9b62052db1238c0566b7087552e494636193cb7a",
+  "source_url": "https://github.com/nexu-io/open-design/tree/9b62052db1238c0566b7087552e494636193cb7a/plugins/_official/examples/motion-future",
   "license": "Apache-2.0",
   "attribution": "nexu-io",
   "tier": "auto",
   "upstream_name": "motion-future",
-  "digest": "cc1f31b211987e9186fb7a82c6703a04da35fff9ad8dff4575d82170b5cfe231",
+  "digest": "ea5cdad168d7a598f10e73c23a6ed9827ddc1c6a85226e5564cd34dfb92dd170",
   "support_files": [],
-  "synced_at": "2026-12-23T21:38:55Z"
+  "synced_at": "2026-12-24T11:05:34Z"
 }

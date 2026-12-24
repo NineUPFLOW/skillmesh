@@ -4,15 +4,15 @@
   "source_id": "wshobson",
   "source": "wshobson/agents",
   "source_path": "plugins/quantitative-trading/skills/risk-metrics-calculation/SKILL.md",
-  "source_commit": "b7bfe79fde3152296515e75c97d45edc59a73361",
-  "source_url": "https://github.com/wshobson/agents/tree/b7bfe79fde3152296515e75c97d45edc59a73361/plugins/quantitative-trading/skills/risk-metrics-calculation",
+  "source_commit": "dcc9d9131f7005a1b21e215919c591c916f7900f",
+  "source_url": "https://github.com/wshobson/agents/tree/dcc9d9131f7005a1b21e215919c591c916f7900f/plugins/quantitative-trading/skills/risk-metrics-calculation",
   "license": "MIT",
   "attribution": "wshobson",
   "tier": "core",
   "upstream_name": "risk-metrics-calculation",
-  "digest": "2a987c6d18f21b33545f560559c064fe7bbcac7705023f70e5b26f8ca724d4dc",
+  "digest": "8d738a8b065aa9904be880d1649560b9950b50a19ceb9c601031e0a01dc08837",
   "support_files": [
     "references/details.md"
   ],
-  "synced_at": "2026-12-23T21:38:58Z"
+  "synced_at": "2026-12-24T11:05:39Z"
 }

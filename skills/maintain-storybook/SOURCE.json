@@ -4,13 +4,13 @@
   "source_id": "paperclipai-paperclip",
   "source": "paperclipai/paperclip",
   "source_path": ".agents/skills/maintain-storybook/SKILL.md",
-  "source_commit": "82eb03f10ebeee8586d28773d235545fff9051c8",
-  "source_url": "https://github.com/paperclipai/paperclip/tree/82eb03f10ebeee8586d28773d235545fff9051c8/.agents/skills/maintain-storybook",
+  "source_commit": "5fd5d08503e433ff7c20b2645d8a65554d127701",
+  "source_url": "https://github.com/paperclipai/paperclip/tree/5fd5d08503e433ff7c20b2645d8a65554d127701/.agents/skills/maintain-storybook",
   "license": "MIT",
   "attribution": "paperclipai",
   "tier": "auto",
   "upstream_name": "maintain-storybook",
-  "digest": "33108e1752ca636d404fdd4ceba78427762a7ffcbc52b09b9002b142634a9743",
+  "digest": "938ba775657d79ecc4973a017543e5bf6004a9bf0535c420cb7a189e504755c3",
   "support_files": [],
-  "synced_at": "2026-12-23T21:38:54Z"
+  "synced_at": "2026-12-24T11:05:33Z"
 }

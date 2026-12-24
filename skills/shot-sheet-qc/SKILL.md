@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: wshobson/agents
   source_path: plugins/motion-design/skills/shot-sheet-qc/SKILL.md
-  source_commit: b7bfe79fde3152296515e75c97d45edc59a73361
-  source_url: "https://github.com/wshobson/agents/tree/b7bfe79fde3152296515e75c97d45edc59a73361/plugins/motion-design/skills/shot-sheet-qc"
+  source_commit: dcc9d9131f7005a1b21e215919c591c916f7900f
+  source_url: "https://github.com/wshobson/agents/tree/dcc9d9131f7005a1b21e215919c591c916f7900f/plugins/motion-design/skills/shot-sheet-qc"
   upstream_name: shot-sheet-qc
   upstream_license: MIT
   attribution: wshobson
   tier: core
-  synced_at: "2026-12-23T20:38:43Z"
+  synced_at: "2026-12-24T10:05:37Z"
 ---
 
 # Shot sheet planning and render QC

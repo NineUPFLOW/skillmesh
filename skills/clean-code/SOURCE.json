@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/development/clean-code/SKILL.md",
-  "source_commit": "43fe0c7e06d3d4fdc85615b780a78ff16c50b568",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/43fe0c7e06d3d4fdc85615b780a78ff16c50b568/cli-tool/components/skills/development/clean-code",
+  "source_commit": "4db90de4b8d0d853e265bad4395258049dcd5cc0",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/4db90de4b8d0d853e265bad4395258049dcd5cc0/cli-tool/components/skills/development/clean-code",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "clean-code",
-  "digest": "6f8351c0a6efce08d079b27f7a3f7d7bac32ace2878d6fa9dff1b29edb72abec",
+  "digest": "a6606bb8da47fc14bec8e6cd3cef84d447fcd52ec2b6ac75e4ecf9e3ccd8fa1a",
   "support_files": [],
-  "synced_at": "2026-12-23T10:48:09Z"
+  "synced_at": "2026-12-24T11:05:28Z"
 }

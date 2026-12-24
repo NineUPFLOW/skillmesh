@@ -4,15 +4,15 @@
   "source_id": "wshobson",
   "source": "wshobson/agents",
   "source_path": "plugins/llm-application-dev/skills/rag-implementation/SKILL.md",
-  "source_commit": "b7bfe79fde3152296515e75c97d45edc59a73361",
-  "source_url": "https://github.com/wshobson/agents/tree/b7bfe79fde3152296515e75c97d45edc59a73361/plugins/llm-application-dev/skills/rag-implementation",
+  "source_commit": "dcc9d9131f7005a1b21e215919c591c916f7900f",
+  "source_url": "https://github.com/wshobson/agents/tree/dcc9d9131f7005a1b21e215919c591c916f7900f/plugins/llm-application-dev/skills/rag-implementation",
   "license": "MIT",
   "attribution": "wshobson",
   "tier": "core",
   "upstream_name": "rag-implementation",
-  "digest": "8c76c794893249e22b56f381993a978e42539ec4d938aa61966b80b4cdcbc504",
+  "digest": "a01800233b8224d5fc1de8c5e4a5c626e031debbac8d4de92139415900ca39f7",
   "support_files": [
     "references/details.md"
   ],
-  "synced_at": "2026-12-23T21:38:58Z"
+  "synced_at": "2026-12-24T11:05:39Z"
 }

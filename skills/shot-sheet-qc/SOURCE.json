@@ -4,17 +4,17 @@
   "source_id": "wshobson",
   "source": "wshobson/agents",
   "source_path": "plugins/motion-design/skills/shot-sheet-qc/SKILL.md",
-  "source_commit": "b7bfe79fde3152296515e75c97d45edc59a73361",
-  "source_url": "https://github.com/wshobson/agents/tree/b7bfe79fde3152296515e75c97d45edc59a73361/plugins/motion-design/skills/shot-sheet-qc",
+  "source_commit": "dcc9d9131f7005a1b21e215919c591c916f7900f",
+  "source_url": "https://github.com/wshobson/agents/tree/dcc9d9131f7005a1b21e215919c591c916f7900f/plugins/motion-design/skills/shot-sheet-qc",
   "license": "MIT",
   "attribution": "wshobson",
   "tier": "core",
   "upstream_name": "shot-sheet-qc",
-  "digest": "93348310d620f6a29a61e6b5806c4e25faea7abca47914104ed953278fe754b5",
+  "digest": "97b73d545a41306d23a0d492d5b16020bede546b6842fe537b6a736114f381ce",
   "support_files": [
     "references/contact-sheet-qc.md",
     "references/example.md",
     "references/shot-sheet-template.md"
   ],
-  "synced_at": "2026-12-23T21:38:59Z"
+  "synced_at": "2026-12-24T11:05:40Z"
 }

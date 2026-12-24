@@ -17,13 +17,13 @@ metadata:
   origin: upstream
   source: nexu-io/open-design
   source_path: design-templates/x-research/SKILL.md
-  source_commit: 10d1412092580a9d57a48a20ef1bd57c1094a634
-  source_url: "https://github.com/nexu-io/open-design/tree/10d1412092580a9d57a48a20ef1bd57c1094a634/design-templates/x-research"
+  source_commit: 9b62052db1238c0566b7087552e494636193cb7a
+  source_url: "https://github.com/nexu-io/open-design/tree/9b62052db1238c0566b7087552e494636193cb7a/design-templates/x-research"
   upstream_name: x-research
   upstream_license: Apache-2.0
   attribution: nexu-io
   tier: auto
-  synced_at: "2026-12-23T21:38:47Z"
+  synced_at: "2026-12-24T11:05:23Z"
   upstream_tags: "x research, twitter sentiment, x/twitter, what people are saying on x, what twitter says, ct sentiment, public sentiment, social sentiment, 推特情绪, X 上怎么说"
 ---
 

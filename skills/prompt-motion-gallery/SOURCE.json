@@ -4,13 +4,13 @@
   "source_id": "nexu-io-open-design",
   "source": "nexu-io/open-design",
   "source_path": "plugins/_official/examples/motion-prompt-motion-gallery/SKILL.md",
-  "source_commit": "10d1412092580a9d57a48a20ef1bd57c1094a634",
-  "source_url": "https://github.com/nexu-io/open-design/tree/10d1412092580a9d57a48a20ef1bd57c1094a634/plugins/_official/examples/motion-prompt-motion-gallery",
+  "source_commit": "9b62052db1238c0566b7087552e494636193cb7a",
+  "source_url": "https://github.com/nexu-io/open-design/tree/9b62052db1238c0566b7087552e494636193cb7a/plugins/_official/examples/motion-prompt-motion-gallery",
   "license": "Apache-2.0",
   "attribution": "nexu-io",
   "tier": "auto",
   "upstream_name": "prompt-motion-gallery",
-  "digest": "f99cd831af23da7b04bdf70def0f7cc8c91a878171c5186f347788bc297854f7",
+  "digest": "a9c9963ee34b2e6fc752ce618ddaf0da6d6ec61d4ffe8018bf8263d4092acbd4",
   "support_files": [],
-  "synced_at": "2026-12-23T21:38:57Z"
+  "synced_at": "2026-12-24T11:05:37Z"
 }

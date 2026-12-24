@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: heygen-com/hyperframes
   source_path: ".agents/skills/captions-overlay/SKILL.md"
-  source_commit: 0e006ebca2a784192e1f67d52ac4123971f172ba
-  source_url: "https://github.com/heygen-com/hyperframes/tree/0e006ebca2a784192e1f67d52ac4123971f172ba/.agents/skills/captions-overlay"
+  source_commit: 10def708f10b225f43243c1076ce219ebb77c9b6
+  source_url: "https://github.com/heygen-com/hyperframes/tree/10def708f10b225f43243c1076ce219ebb77c9b6/.agents/skills/captions-overlay"
   upstream_name: captions-overlay
   upstream_license: Apache-2.0
   attribution: heygen-com
   tier: auto
-  synced_at: "2026-12-23T21:38:50Z"
+  synced_at: "2026-12-24T11:05:25Z"
 ---
 
 # Captions Overlay Doctrine

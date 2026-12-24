@@ -4,16 +4,16 @@
   "source_id": "wshobson",
   "source": "wshobson/agents",
   "source_path": "plugins/agent-teams/skills/task-coordination-strategies/SKILL.md",
-  "source_commit": "b7bfe79fde3152296515e75c97d45edc59a73361",
-  "source_url": "https://github.com/wshobson/agents/tree/b7bfe79fde3152296515e75c97d45edc59a73361/plugins/agent-teams/skills/task-coordination-strategies",
+  "source_commit": "dcc9d9131f7005a1b21e215919c591c916f7900f",
+  "source_url": "https://github.com/wshobson/agents/tree/dcc9d9131f7005a1b21e215919c591c916f7900f/plugins/agent-teams/skills/task-coordination-strategies",
   "license": "MIT",
   "attribution": "wshobson",
   "tier": "core",
   "upstream_name": "task-coordination-strategies",
-  "digest": "cb99cd1b54720238531fcfdbe1a7c23ca87cff82f1632473888a99070f1dc800",
+  "digest": "22f665db1052b5e781ac6686a212bbc0bcc751e7ebf88a885708195dead0dde9",
   "support_files": [
     "references/dependency-graphs.md",
     "references/task-decomposition.md"
   ],
-  "synced_at": "2026-12-23T21:39:00Z"
+  "synced_at": "2026-12-24T11:05:42Z"
 }

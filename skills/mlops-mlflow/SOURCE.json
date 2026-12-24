@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/ai-research/mlops-mlflow/SKILL.md",
-  "source_commit": "43fe0c7e06d3d4fdc85615b780a78ff16c50b568",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/43fe0c7e06d3d4fdc85615b780a78ff16c50b568/cli-tool/components/skills/ai-research/mlops-mlflow",
+  "source_commit": "4db90de4b8d0d853e265bad4395258049dcd5cc0",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/4db90de4b8d0d853e265bad4395258049dcd5cc0/cli-tool/components/skills/ai-research/mlops-mlflow",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "mlops-mlflow",
-  "digest": "c522274d8fd7baaaea2dda7b393788befd20eff5cd08faebb9dbf25f8befc755",
+  "digest": "21b2a117270e3a0040814eb9a4a42ef92cca0ca67c76130ddb9a4acf755b092d",
   "support_files": [],
-  "synced_at": "2026-12-23T10:48:14Z"
+  "synced_at": "2026-12-24T11:05:34Z"
 }

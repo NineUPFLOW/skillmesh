@@ -4,13 +4,13 @@
   "source_id": "paperclipai-paperclip",
   "source": "paperclipai/paperclip",
   "source_path": "packages/skills-catalog/catalog/bundled/paperclip-operations/reflection-coach/SKILL.md",
-  "source_commit": "82eb03f10ebeee8586d28773d235545fff9051c8",
-  "source_url": "https://github.com/paperclipai/paperclip/tree/82eb03f10ebeee8586d28773d235545fff9051c8/packages/skills-catalog/catalog/bundled/paperclip-operations/reflection-coach",
+  "source_commit": "5fd5d08503e433ff7c20b2645d8a65554d127701",
+  "source_url": "https://github.com/paperclipai/paperclip/tree/5fd5d08503e433ff7c20b2645d8a65554d127701/packages/skills-catalog/catalog/bundled/paperclip-operations/reflection-coach",
   "license": "MIT",
   "attribution": "paperclipai",
   "tier": "auto",
   "upstream_name": "reflection-coach",
-  "digest": "6b9f6b9879f1de2c423456f10d171dcc0ac2fa20c864f1b7f2af16ddb4b7c5a3",
+  "digest": "4a36145357e534960da5a2e0ec534695665002b6e8ef496d21843406197db059",
   "support_files": [],
-  "synced_at": "2026-12-23T21:38:58Z"
+  "synced_at": "2026-12-24T11:05:39Z"
 }

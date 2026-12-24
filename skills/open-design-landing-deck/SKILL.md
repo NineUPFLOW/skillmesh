@@ -16,25 +16,25 @@ metadata:
   origin: upstream
   source: nexu-io/open-design
   source_path: design-templates/open-design-landing-deck/SKILL.md
-  source_commit: 10d1412092580a9d57a48a20ef1bd57c1094a634
-  source_url: "https://github.com/nexu-io/open-design/tree/10d1412092580a9d57a48a20ef1bd57c1094a634/design-templates/open-design-landing-deck"
+  source_commit: 9b62052db1238c0566b7087552e494636193cb7a
+  source_url: "https://github.com/nexu-io/open-design/tree/9b62052db1238c0566b7087552e494636193cb7a/design-templates/open-design-landing-deck"
   upstream_name: open-design-landing-deck
   upstream_license: Apache-2.0
   attribution: nexu-io
   tier: auto
-  synced_at: "2026-12-23T21:38:47Z"
+  synced_at: "2026-12-24T11:05:23Z"
   upstream_tags: marketing-gtm, annual-marketing-plan, marketing, launch, campaign, pipeline, decision-deck, commercial-slide-agent, open-design-landing-deck
 ---
 
 # open-design-landing-deck
 
-Sister skill to [`open-design-landing`](https://github.com/nexu-io/open-design/blob/10d1412092580a9d57a48a20ef1bd57c1094a634/design-templates/open-design-landing). Same
+Sister skill to [`open-design-landing`](https://github.com/nexu-io/open-design/blob/9b62052db1238c0566b7087552e494636193cb7a/design-templates/open-design-landing). Same
 Atelier Zero visual system (warm paper, Inter Tight + Playfair Display,
 italic-serif emphasis, coral dots), but paginated as a **horizontal
 magazine-style swipe deck** instead of a long scrolling page.
 
 The navigation model is intentionally borrowed from the
-[`guizang-ppt`](https://github.com/nexu-io/open-design/blob/10d1412092580a9d57a48a20ef1bd57c1094a634/design-templates/guizang-ppt) skill — `←/→` arrow keys, wheel /
+[`guizang-ppt`](https://github.com/nexu-io/open-design/blob/9b62052db1238c0566b7087552e494636193cb7a/design-templates/guizang-ppt) skill — `←/→` arrow keys, wheel /
 swipe, ESC for the overview grid — so it feels like a print magazine
 flipping page by page rather than a web slide deck scrolling.
 
@@ -173,7 +173,7 @@ writes one self-contained HTML file.
 
 ## See also
 
-- [`open-design-landing`](https://github.com/nexu-io/open-design/blob/10d1412092580a9d57a48a20ef1bd57c1094a634/design-templates/open-design-landing) — landing page sister skill.
-- [`guizang-ppt`](https://github.com/nexu-io/open-design/blob/10d1412092580a9d57a48a20ef1bd57c1094a634/design-templates/guizang-ppt) — the magazine-deck navigation
+- [`open-design-landing`](https://github.com/nexu-io/open-design/blob/9b62052db1238c0566b7087552e494636193cb7a/design-templates/open-design-landing) — landing page sister skill.
+- [`guizang-ppt`](https://github.com/nexu-io/open-design/blob/9b62052db1238c0566b7087552e494636193cb7a/design-templates/guizang-ppt) — the magazine-deck navigation
   pattern this skill borrows.
-- [`design-systems/atelier-zero/DESIGN.md`](https://github.com/nexu-io/open-design/blob/10d1412092580a9d57a48a20ef1bd57c1094a634/design-systems/atelier-zero/DESIGN.md) — token spec.
+- [`design-systems/atelier-zero/DESIGN.md`](https://github.com/nexu-io/open-design/blob/9b62052db1238c0566b7087552e494636193cb7a/design-systems/atelier-zero/DESIGN.md) — token spec.

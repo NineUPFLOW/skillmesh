@@ -4,17 +4,17 @@
   "source_id": "wshobson",
   "source": "wshobson/agents",
   "source_path": "plugins/content-marketing/skills/social-evidence-research/SKILL.md",
-  "source_commit": "b7bfe79fde3152296515e75c97d45edc59a73361",
-  "source_url": "https://github.com/wshobson/agents/tree/b7bfe79fde3152296515e75c97d45edc59a73361/plugins/content-marketing/skills/social-evidence-research",
+  "source_commit": "dcc9d9131f7005a1b21e215919c591c916f7900f",
+  "source_url": "https://github.com/wshobson/agents/tree/dcc9d9131f7005a1b21e215919c591c916f7900f/plugins/content-marketing/skills/social-evidence-research",
   "license": "MIT",
   "attribution": "wshobson",
   "tier": "core",
   "upstream_name": "social-evidence-research",
-  "digest": "9194f80641d04469b65e82f0cab6d07ac9476c79669c97fd59d2049cec14e70c",
+  "digest": "fb69b8b5a2cdf2c316469d3ac72a2e24b6be5bd42ce625c41cc4d682f979c9fa",
   "support_files": [
     "references/acceptance-examples.md",
     "references/evidence-record.md",
     "references/report-template.md"
   ],
-  "synced_at": "2026-12-23T21:38:59Z"
+  "synced_at": "2026-12-24T11:05:41Z"
 }

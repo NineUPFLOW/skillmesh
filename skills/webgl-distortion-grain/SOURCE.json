@@ -4,13 +4,13 @@
   "source_id": "nexu-io-open-design",
   "source": "nexu-io/open-design",
   "source_path": "plugins/_official/examples/webgl-distortion-grain/SKILL.md",
-  "source_commit": "10d1412092580a9d57a48a20ef1bd57c1094a634",
-  "source_url": "https://github.com/nexu-io/open-design/tree/10d1412092580a9d57a48a20ef1bd57c1094a634/plugins/_official/examples/webgl-distortion-grain",
+  "source_commit": "9b62052db1238c0566b7087552e494636193cb7a",
+  "source_url": "https://github.com/nexu-io/open-design/tree/9b62052db1238c0566b7087552e494636193cb7a/plugins/_official/examples/webgl-distortion-grain",
   "license": "Apache-2.0",
   "attribution": "nexu-io",
   "tier": "auto",
   "upstream_name": "webgl-distortion-grain",
-  "digest": "48f629f9a1633ef927a24920abd6d857bfcb67719265444fe8b806f1a83f9bb2",
+  "digest": "c1164db89574272cbab8ed715d9dd4e334538cf6f8a544e37dfc010ee63e0648",
   "support_files": [],
-  "synced_at": "2026-12-23T21:39:02Z"
+  "synced_at": "2026-12-24T11:05:44Z"
 }

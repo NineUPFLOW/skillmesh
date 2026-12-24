@@ -4,13 +4,13 @@
   "source_id": "nexu-io-open-design",
   "source": "nexu-io/open-design",
   "source_path": "plugins/_official/examples/webgl-neon-grid/SKILL.md",
-  "source_commit": "10d1412092580a9d57a48a20ef1bd57c1094a634",
-  "source_url": "https://github.com/nexu-io/open-design/tree/10d1412092580a9d57a48a20ef1bd57c1094a634/plugins/_official/examples/webgl-neon-grid",
+  "source_commit": "9b62052db1238c0566b7087552e494636193cb7a",
+  "source_url": "https://github.com/nexu-io/open-design/tree/9b62052db1238c0566b7087552e494636193cb7a/plugins/_official/examples/webgl-neon-grid",
   "license": "Apache-2.0",
   "attribution": "nexu-io",
   "tier": "auto",
   "upstream_name": "webgl-neon-grid",
-  "digest": "2929af147037fe508cc70ff8905ef1b23f546938248cefb08f795fe4dac3c379",
+  "digest": "da0604b8929afacd458c89788a4c88f9f53212a14292751a019f0b78d6eb09c6",
   "support_files": [],
-  "synced_at": "2026-12-23T21:39:02Z"
+  "synced_at": "2026-12-24T11:05:44Z"
 }

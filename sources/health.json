@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-23T21:39:02Z",
+  "checked_at": "2026-12-24T11:05:44Z",
   "sources": [
     {
       "id": "addyosmani-agent-skills",
@@ -9,7 +9,7 @@
       "skipped": 0,
       "fetched": 0,
       "error": "GET failed: https://api.github.com/repos/addyosmani/agent-skills/git/trees/702dac3bb2282d8c88c003acb15070e21331cd08?recursive=1: HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-23T21:26:35Z"
+      "checked_at": "2026-12-24T10:57:44Z"
     },
     {
       "id": "agentic-awesome-skills",
@@ -18,8 +18,8 @@
       "skills": 0,
       "skipped": 0,
       "fetched": 0,
-      "error": "GET failed: https://api.github.com/repos/sickn33/agentic-awesome-skills/git/trees/8541e6cb52478b697adc040a184cb50ef56f4c82?recursive=1: HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-23T20:38:44Z"
+      "error": "GET failed: https://api.github.com/repos/sickn33/agentic-awesome-skills/git/trees/54be09274df37038ade1f223ba635fa60f57e998?recursive=1: HTTP Error 403: Forbidden",
+      "checked_at": "2026-12-24T10:05:42Z"
     },
     {
       "id": "anthropic",
@@ -29,20 +29,20 @@
       "skipped": 0,
       "fetched": 0,
       "error": null,
-      "checked_at": "2026-12-23T20:38:41Z",
+      "checked_at": "2026-12-24T10:05:34Z",
       "commit": "719bc4d770751e89b8937629f83a2f87bcdef070",
       "candidates": 0
     },
     {
       "id": "claude-code-templates",
       "repo": "davila7/claude-code-templates",
-      "status": "cached",
+      "status": "ok",
       "skills": 837,
       "skipped": 94,
       "fetched": 0,
       "error": null,
-      "checked_at": "2026-12-23T20:38:44Z",
-      "commit": "43fe0c7e06d3d4fdc85615b780a78ff16c50b568",
+      "checked_at": "2026-12-24T10:05:37Z",
+      "commit": "4db90de4b8d0d853e265bad4395258049dcd5cc0",
       "candidates": 931
     },
     {
@@ -53,7 +53,7 @@
       "skipped": 0,
       "fetched": 0,
       "error": "GET failed: https://api.github.com/repos/DietrichGebert/ponytail/git/trees/c01848810e995f356b91dfcf5d1d24fa8c5dda67?recursive=1: HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-23T21:02:33Z"
+      "checked_at": "2026-12-24T10:33:42Z"
     },
     {
       "id": "garrytan-gstack",
@@ -62,8 +62,8 @@
       "skills": 0,
       "skipped": 0,
       "fetched": 0,
-      "error": "GET failed: https://api.github.com/repos/garrytan/gstack/git/trees/2f3e220ad09c1b9a468193d9f8c3e1991ee537dc?recursive=1: HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-23T21:18:34Z"
+      "error": "GET failed: https://api.github.com/repos/garrytan/gstack/git/trees/225af3000430af6e11444301a2f7144c9fbe424b?recursive=1: HTTP Error 403: Forbidden",
+      "checked_at": "2026-12-24T10:49:43Z"
     },
     {
       "id": "heygen-com-hyperframes",
@@ -73,8 +73,8 @@
       "skipped": 15,
       "fetched": 0,
       "error": null,
-      "checked_at": "2026-12-23T21:38:48Z",
-      "commit": "0e006ebca2a784192e1f67d52ac4123971f172ba",
+      "checked_at": "2026-12-24T11:05:24Z",
+      "commit": "10def708f10b225f43243c1076ce219ebb77c9b6",
       "candidates": 30
     },
     {
@@ -85,7 +85,7 @@
       "skipped": 1,
       "fetched": 0,
       "error": null,
-      "checked_at": "2026-12-23T21:38:47Z",
+      "checked_at": "2026-12-24T11:05:23Z",
       "commit": "bada7b70eb0c0f0d59ebfeac5c3022d54646b0eb",
       "candidates": 17
     },
@@ -96,8 +96,8 @@
       "skills": 0,
       "skipped": 0,
       "fetched": 0,
-      "error": "GET failed: https://api.github.com/repos/nextlevelbuilder/ui-ux-pro-max-skill/git/trees/96cb393334889490f551333ebbc0257852df712e?recursive=1: HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-23T21:10:34Z"
+      "error": "GET failed: https://api.github.com/repos/nextlevelbuilder/ui-ux-pro-max-skill/git/trees/813772fca40395c162d07851e652ce9f01d1c0f1?recursive=1: HTTP Error 403: Forbidden",
+      "checked_at": "2026-12-24T10:41:43Z"
     },
     {
       "id": "nexu-io-open-design",
@@ -107,8 +107,8 @@
       "skipped": 219,
       "fetched": 0,
       "error": null,
-      "checked_at": "2026-12-23T21:38:44Z",
-      "commit": "10d1412092580a9d57a48a20ef1bd57c1094a634",
+      "checked_at": "2026-12-24T11:05:20Z",
+      "commit": "9b62052db1238c0566b7087552e494636193cb7a",
       "candidates": 562
     },
     {
@@ -119,7 +119,7 @@
       "skipped": 0,
       "fetched": 0,
       "error": null,
-      "checked_at": "2026-12-23T20:38:40Z",
+      "checked_at": "2026-12-24T10:05:33Z",
       "commit": "249254e38baf8246f673b7191e6617a3be44ac94",
       "candidates": 93
     },
@@ -131,8 +131,8 @@
       "skipped": 13,
       "fetched": 0,
       "error": null,
-      "checked_at": "2026-12-23T21:38:43Z",
-      "commit": "82eb03f10ebeee8586d28773d235545fff9051c8",
+      "checked_at": "2026-12-24T11:05:18Z",
+      "commit": "5fd5d08503e433ff7c20b2645d8a65554d127701",
       "candidates": 88
     },
     {
@@ -143,8 +143,8 @@
       "skipped": 25,
       "fetched": 0,
       "error": null,
-      "checked_at": "2026-12-23T21:34:35Z",
-      "commit": "3c761b60f7ef4c27c8254692b7138b63ff9a90df",
+      "checked_at": "2026-12-24T11:05:16Z",
+      "commit": "a6ee310ec2cd7dd51334d47a111dd25fc38ecdef",
       "candidates": 26
     },
     {
@@ -155,7 +155,7 @@
       "skipped": 0,
       "fetched": 0,
       "error": null,
-      "checked_at": "2026-12-23T20:38:42Z",
+      "checked_at": "2026-12-24T10:05:35Z",
       "commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
       "candidates": 15
     },
@@ -167,8 +167,8 @@
       "skipped": 19,
       "fetched": 0,
       "error": null,
-      "checked_at": "2026-12-23T21:38:42Z",
-      "commit": "132fd826e6b55396ce81bcc3619bc6d75f072b37",
+      "checked_at": "2026-12-24T11:05:17Z",
+      "commit": "a8a1336fcdbf0f1bdd7bd0ec3ba1ba989f2ba726",
       "candidates": 60
     },
     {
@@ -179,8 +179,8 @@
       "skipped": 0,
       "fetched": 0,
       "error": null,
-      "checked_at": "2026-12-23T20:38:42Z",
-      "commit": "b7bfe79fde3152296515e75c97d45edc59a73361",
+      "checked_at": "2026-12-24T10:05:36Z",
+      "commit": "dcc9d9131f7005a1b21e215919c591c916f7900f",
       "candidates": 186
     }
   ]

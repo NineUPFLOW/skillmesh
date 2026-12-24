@@ -4,13 +4,13 @@
   "source_id": "wshobson",
   "source": "wshobson/agents",
   "source_path": "plugins/machine-learning-ops/skills/recsys-pipeline-architect/SKILL.md",
-  "source_commit": "b7bfe79fde3152296515e75c97d45edc59a73361",
-  "source_url": "https://github.com/wshobson/agents/tree/b7bfe79fde3152296515e75c97d45edc59a73361/plugins/machine-learning-ops/skills/recsys-pipeline-architect",
+  "source_commit": "dcc9d9131f7005a1b21e215919c591c916f7900f",
+  "source_url": "https://github.com/wshobson/agents/tree/dcc9d9131f7005a1b21e215919c591c916f7900f/plugins/machine-learning-ops/skills/recsys-pipeline-architect",
   "license": "MIT",
   "attribution": "wshobson",
   "tier": "core",
   "upstream_name": "recsys-pipeline-architect",
-  "digest": "39dc6b87e23a862cc42a0769844d63eee2081bde04c41e9194b97be4326b0117",
+  "digest": "800e8c73ac8e37589316a0b74fd4d49cfdf35c1ed2bb97c97ae59f5bbeb143d9",
   "support_files": [],
-  "synced_at": "2026-12-23T21:38:58Z"
+  "synced_at": "2026-12-24T11:05:39Z"
 }

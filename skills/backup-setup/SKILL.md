@@ -7,13 +7,13 @@ metadata:
   origin: upstream
   source: thedotmack/claude-mem
   source_path: plugin/skills/backup-setup/SKILL.md
-  source_commit: 132fd826e6b55396ce81bcc3619bc6d75f072b37
-  source_url: "https://github.com/thedotmack/claude-mem/tree/132fd826e6b55396ce81bcc3619bc6d75f072b37/plugin/skills/backup-setup"
+  source_commit: a8a1336fcdbf0f1bdd7bd0ec3ba1ba989f2ba726
+  source_url: "https://github.com/thedotmack/claude-mem/tree/a8a1336fcdbf0f1bdd7bd0ec3ba1ba989f2ba726/plugin/skills/backup-setup"
   upstream_name: backup-setup
   upstream_license: Apache-2.0
   attribution: thedotmack
   tier: auto
-  synced_at: "2026-12-23T21:38:43Z"
+  synced_at: "2026-12-24T11:05:18Z"
 ---
 
 # Backups (local snapshots)

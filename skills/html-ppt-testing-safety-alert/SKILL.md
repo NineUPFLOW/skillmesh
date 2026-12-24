@@ -16,28 +16,28 @@ metadata:
   origin: upstream
   source: nexu-io/open-design
   source_path: design-templates/html-ppt-testing-safety-alert/SKILL.md
-  source_commit: 10d1412092580a9d57a48a20ef1bd57c1094a634
-  source_url: "https://github.com/nexu-io/open-design/tree/10d1412092580a9d57a48a20ef1bd57c1094a634/design-templates/html-ppt-testing-safety-alert"
+  source_commit: 9b62052db1238c0566b7087552e494636193cb7a
+  source_url: "https://github.com/nexu-io/open-design/tree/9b62052db1238c0566b7087552e494636193cb7a/design-templates/html-ppt-testing-safety-alert"
   upstream_name: html-ppt-testing-safety-alert
   upstream_license: Apache-2.0
   attribution: nexu-io
   tier: auto
-  synced_at: "2026-12-23T21:38:47Z"
+  synced_at: "2026-12-24T11:05:23Z"
   upstream_tags: government-policy, policy-briefing-deck, policy, regulatory, risk-review, decision-deck, commercial-slide-agent, html-ppt-testing-safety-alert
 ---
 
 # HTML PPT · 红琥珀警示
 
-A focused entry point into the [`html-ppt`](https://github.com/nexu-io/open-design/blob/10d1412092580a9d57a48a20ef1bd57c1094a634/design-templates/html-ppt/SKILL.md) master skill that lands the user directly on the **`testing-safety-alert`** full-deck template.
+A focused entry point into the [`html-ppt`](https://github.com/nexu-io/open-design/blob/9b62052db1238c0566b7087552e494636193cb7a/design-templates/html-ppt/SKILL.md) master skill that lands the user directly on the **`testing-safety-alert`** full-deck template.
 
 ## When this card is picked
 
-The Examples gallery wires "Use this prompt" to the example_prompt above. When you accept that prompt, this card is the right pick if the user wants exactly the visual identity of `testing-safety-alert` (see the upstream [full-decks catalog](https://github.com/nexu-io/open-design/blob/10d1412092580a9d57a48a20ef1bd57c1094a634/design-templates/html-ppt/references/full-decks.md) for screenshots and rationale).
+The Examples gallery wires "Use this prompt" to the example_prompt above. When you accept that prompt, this card is the right pick if the user wants exactly the visual identity of `testing-safety-alert` (see the upstream [full-decks catalog](https://github.com/nexu-io/open-design/blob/9b62052db1238c0566b7087552e494636193cb7a/design-templates/html-ppt/references/full-decks.md) for screenshots and rationale).
 
 ## How to author the deck
 
 1. **Read the master skill first.** All authoring rules live in
-   [`design-templates/html-ppt/SKILL.md`](https://github.com/nexu-io/open-design/blob/10d1412092580a9d57a48a20ef1bd57c1094a634/design-templates/html-ppt/SKILL.md) — content/audience checklist,
+   [`design-templates/html-ppt/SKILL.md`](https://github.com/nexu-io/open-design/blob/9b62052db1238c0566b7087552e494636193cb7a/design-templates/html-ppt/SKILL.md) — content/audience checklist,
    token rules, layout reuse, presenter mode, the keyboard runtime, and the
    "never put presenter-only text on the slide" rule.
 2. **Start from the matching template folder:**

@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: paperclipai/paperclip
   source_path: ".agents/skills/paperclip-create-plugin/SKILL.md"
-  source_commit: 82eb03f10ebeee8586d28773d235545fff9051c8
-  source_url: "https://github.com/paperclipai/paperclip/tree/82eb03f10ebeee8586d28773d235545fff9051c8/.agents/skills/paperclip-create-plugin"
+  source_commit: 5fd5d08503e433ff7c20b2645d8a65554d127701
+  source_url: "https://github.com/paperclipai/paperclip/tree/5fd5d08503e433ff7c20b2645d8a65554d127701/.agents/skills/paperclip-create-plugin"
   upstream_name: paperclip-create-plugin
   upstream_license: MIT
   attribution: paperclipai
   tier: auto
-  synced_at: "2026-12-23T21:38:44Z"
+  synced_at: "2026-12-24T11:05:20Z"
 ---
 
 # Create and develop a Paperclip plugin

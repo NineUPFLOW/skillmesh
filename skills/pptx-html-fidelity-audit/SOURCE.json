@@ -4,13 +4,13 @@
   "source_id": "nexu-io-open-design",
   "source": "nexu-io/open-design",
   "source_path": "plugins/_official/examples/pptx-html-fidelity-audit/SKILL.md",
-  "source_commit": "10d1412092580a9d57a48a20ef1bd57c1094a634",
-  "source_url": "https://github.com/nexu-io/open-design/tree/10d1412092580a9d57a48a20ef1bd57c1094a634/plugins/_official/examples/pptx-html-fidelity-audit",
+  "source_commit": "9b62052db1238c0566b7087552e494636193cb7a",
+  "source_url": "https://github.com/nexu-io/open-design/tree/9b62052db1238c0566b7087552e494636193cb7a/plugins/_official/examples/pptx-html-fidelity-audit",
   "license": "Apache-2.0",
   "attribution": "nexu-io",
   "tier": "auto",
   "upstream_name": "pptx-html-fidelity-audit",
-  "digest": "2251882786a8067a8c137c0da16520acbd59d23406a54bd3e3070837db391bf6",
+  "digest": "dc9aacf26833b8bd17c0462c1bf9d8388afc6aa4fb2c790d40ca0cdc5413b9cf",
   "support_files": [],
-  "synced_at": "2026-12-23T21:38:56Z"
+  "synced_at": "2026-12-24T11:05:36Z"
 }

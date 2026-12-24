@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/video/motion-canvas/SKILL.md",
-  "source_commit": "43fe0c7e06d3d4fdc85615b780a78ff16c50b568",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/43fe0c7e06d3d4fdc85615b780a78ff16c50b568/cli-tool/components/skills/video/motion-canvas",
+  "source_commit": "4db90de4b8d0d853e265bad4395258049dcd5cc0",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/4db90de4b8d0d853e265bad4395258049dcd5cc0/cli-tool/components/skills/video/motion-canvas",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "motion-canvas",
-  "digest": "fb74dd0ebd874e8907a303c6fbca300085e553b9506adcf27a7a41670077de00",
+  "digest": "e29ffc425ee45ed7d044a47bd585a1f9da41578aea6ee52449b90f80a920b0fb",
   "support_files": [],
-  "synced_at": "2026-12-23T10:48:14Z"
+  "synced_at": "2026-12-24T11:05:34Z"
 }

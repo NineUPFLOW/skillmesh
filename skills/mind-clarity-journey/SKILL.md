@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: nexu-io/open-design
   source_path: plugins/_official/examples/motion-mind-clarity-journey/SKILL.md
-  source_commit: 10d1412092580a9d57a48a20ef1bd57c1094a634
-  source_url: "https://github.com/nexu-io/open-design/tree/10d1412092580a9d57a48a20ef1bd57c1094a634/plugins/_official/examples/motion-mind-clarity-journey"
+  source_commit: 9b62052db1238c0566b7087552e494636193cb7a
+  source_url: "https://github.com/nexu-io/open-design/tree/9b62052db1238c0566b7087552e494636193cb7a/plugins/_official/examples/motion-mind-clarity-journey"
   upstream_name: mind-clarity-journey
   upstream_license: Apache-2.0
   attribution: nexu-io
   tier: auto
-  synced_at: "2026-12-23T21:38:47Z"
+  synced_at: "2026-12-24T11:05:23Z"
 ---
 
 以 `example.html` 为影片起点；保留单 canvas 与 GSAP 主时钟，按 `CFG` 调整内容。

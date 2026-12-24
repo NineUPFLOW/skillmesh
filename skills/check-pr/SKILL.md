@@ -8,13 +8,13 @@ metadata:
   origin: upstream
   source: paperclipai/paperclip
   source_path: ".agents/skills/check-pr/SKILL.md"
-  source_commit: 82eb03f10ebeee8586d28773d235545fff9051c8
-  source_url: "https://github.com/paperclipai/paperclip/tree/82eb03f10ebeee8586d28773d235545fff9051c8/.agents/skills/check-pr"
+  source_commit: 5fd5d08503e433ff7c20b2645d8a65554d127701
+  source_url: "https://github.com/paperclipai/paperclip/tree/5fd5d08503e433ff7c20b2645d8a65554d127701/.agents/skills/check-pr"
   upstream_name: check-pr
   upstream_license: MIT
   attribution: paperclipai
   tier: auto
-  synced_at: "2026-12-23T21:38:44Z"
+  synced_at: "2026-12-24T11:05:20Z"
 ---
 
 # Check PR
@@ -306,7 +306,7 @@ After addressing comments, resolve the corresponding review threads.
 p4 review -c <CL_NUMBER>
 ```
 
-**GitHub** - fetch unresolved thread IDs (paginate if needed - see [the GraphQL reference](https://github.com/paperclipai/paperclip/blob/82eb03f10ebeee8586d28773d235545fff9051c8/.agents/skills/check-pr/references/graphql-queries.md)):
+**GitHub** - fetch unresolved thread IDs (paginate if needed - see [the GraphQL reference](https://github.com/paperclipai/paperclip/blob/5fd5d08503e433ff7c20b2645d8a65554d127701/.agents/skills/check-pr/references/graphql-queries.md)):
 
 ```bash
 gh api graphql -f query='
@@ -343,7 +343,7 @@ mutation {
 
 Batch multiple resolutions into a single mutation using aliases (`t1`, `t2`, etc.).
 
-**GitLab** - fetch unresolved discussions (see [the GitLab API reference](https://github.com/paperclipai/paperclip/blob/82eb03f10ebeee8586d28773d235545fff9051c8/.agents/skills/check-pr/references/gitlab-api.md)):
+**GitLab** - fetch unresolved discussions (see [the GitLab API reference](https://github.com/paperclipai/paperclip/blob/5fd5d08503e433ff7c20b2645d8a65554d127701/.agents/skills/check-pr/references/gitlab-api.md)):
 
 ```bash
 glab api "projects/:fullpath/merge_requests/<MR_IID>/discussions?per_page=100"
