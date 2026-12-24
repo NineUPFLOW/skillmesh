@@ -4,15 +4,15 @@
   "source_id": "wshobson",
   "source": "wshobson/agents",
   "source_path": "plugins/javascript-typescript/skills/typescript-advanced-types/SKILL.md",
-  "source_commit": "dcc9d9131f7005a1b21e215919c591c916f7900f",
-  "source_url": "https://github.com/wshobson/agents/tree/dcc9d9131f7005a1b21e215919c591c916f7900f/plugins/javascript-typescript/skills/typescript-advanced-types",
+  "source_commit": "a9ef5575c0232ded3cc5fcdce09bc4cef249d1b5",
+  "source_url": "https://github.com/wshobson/agents/tree/a9ef5575c0232ded3cc5fcdce09bc4cef249d1b5/plugins/javascript-typescript/skills/typescript-advanced-types",
   "license": "MIT",
   "attribution": "wshobson",
   "tier": "core",
   "upstream_name": "typescript-advanced-types",
-  "digest": "f402a32468fdf58211f24af837673669d957bec46ffc9027e1b27cb17c5a3951",
+  "digest": "1f0cd7623125d596f1329322cd248f30e0afff00a9513a3c6e5d2afe88634b02",
   "support_files": [
     "references/details.md"
   ],
-  "synced_at": "2026-12-24T11:05:43Z"
+  "synced_at": "2026-12-24T21:38:41Z"
 }

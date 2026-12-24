@@ -4,13 +4,13 @@
   "source_id": "paperclipai-paperclip",
   "source": "paperclipai/paperclip",
   "source_path": ".agents/skills/garden-inbox/SKILL.md",
-  "source_commit": "5fd5d08503e433ff7c20b2645d8a65554d127701",
-  "source_url": "https://github.com/paperclipai/paperclip/tree/5fd5d08503e433ff7c20b2645d8a65554d127701/.agents/skills/garden-inbox",
+  "source_commit": "976ff74e162f5cb3a742dc8d8af9a95f7e1a166b",
+  "source_url": "https://github.com/paperclipai/paperclip/tree/976ff74e162f5cb3a742dc8d8af9a95f7e1a166b/.agents/skills/garden-inbox",
   "license": "MIT",
   "attribution": "paperclipai",
   "tier": "auto",
   "upstream_name": "garden-inbox",
-  "digest": "bcdca7b5f493000c46a78e39e252cddde3292ff70df8a99dc448c5e5a7f9d799",
+  "digest": "8404314408ad006f4af32217fce0ffd82b7269563cf8030831ebd91358d8ad26",
   "support_files": [],
-  "synced_at": "2026-12-24T11:05:31Z"
+  "synced_at": "2026-12-24T21:38:20Z"
 }

@@ -4,13 +4,13 @@
   "source_id": "nexu-io-open-design",
   "source": "nexu-io/open-design",
   "source_path": "plugins/_official/examples/huashu-bento-insight/SKILL.md",
-  "source_commit": "9b62052db1238c0566b7087552e494636193cb7a",
-  "source_url": "https://github.com/nexu-io/open-design/tree/9b62052db1238c0566b7087552e494636193cb7a/plugins/_official/examples/huashu-bento-insight",
+  "source_commit": "d135716440d37817a35256debba056e291543eff",
+  "source_url": "https://github.com/nexu-io/open-design/tree/d135716440d37817a35256debba056e291543eff/plugins/_official/examples/huashu-bento-insight",
   "license": "Apache-2.0",
   "attribution": "nexu-io",
   "tier": "auto",
   "upstream_name": "huashu-bento-insight",
-  "digest": "7d94ef385b3a346cbf163c0568c1baf504ddec6ffff2d973deb25e991b109469",
+  "digest": "b3907fed960220dffd249eb68ab5cf6d7d5adf7f125c81eb623ab3ea5a29987c",
   "support_files": [],
-  "synced_at": "2026-12-24T11:05:32Z"
+  "synced_at": "2026-12-24T21:38:22Z"
 }

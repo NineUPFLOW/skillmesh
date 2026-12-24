@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/ai-research/mechanistic-interpretability-saelens/SKILL.md",
-  "source_commit": "4db90de4b8d0d853e265bad4395258049dcd5cc0",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/4db90de4b8d0d853e265bad4395258049dcd5cc0/cli-tool/components/skills/ai-research/mechanistic-interpretability-saelens",
+  "source_commit": "2d26f609423074c07bcc5efa5c67e76a331f93de",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/2d26f609423074c07bcc5efa5c67e76a331f93de/cli-tool/components/skills/ai-research/mechanistic-interpretability-saelens",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "mechanistic-interpretability-saelens",
-  "digest": "b5128b0b56b2bead6f9dc7fc9aa02d2d3e66be730812ef0bac0d5087e778a130",
+  "digest": "38996fba269c449162cbb6ef4b147def49f3cb6b6b30800896f73f81aae4d03e",
   "support_files": [],
-  "synced_at": "2026-12-24T11:05:33Z"
+  "synced_at": "2026-12-24T21:38:24Z"
 }

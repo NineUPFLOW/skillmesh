@@ -7,13 +7,13 @@ metadata:
   origin: upstream
   source: davila7/claude-code-templates
   source_path: cli-tool/components/skills/ai-research/ai-release-hunter/SKILL.md
-  source_commit: 4db90de4b8d0d853e265bad4395258049dcd5cc0
-  source_url: "https://github.com/davila7/claude-code-templates/tree/4db90de4b8d0d853e265bad4395258049dcd5cc0/cli-tool/components/skills/ai-research/ai-release-hunter"
+  source_commit: 2d26f609423074c07bcc5efa5c67e76a331f93de
+  source_url: "https://github.com/davila7/claude-code-templates/tree/2d26f609423074c07bcc5efa5c67e76a331f93de/cli-tool/components/skills/ai-research/ai-release-hunter"
   upstream_name: ai-release-hunter
   upstream_license: MIT
   attribution: davila7
   tier: community
-  synced_at: "2026-12-24T10:05:42Z"
+  synced_at: "2026-12-24T20:38:09Z"
 ---
 
 # AI Release Hunter (Anthropic + Meta + Vercel + OpenAI + Google + Hacker News)

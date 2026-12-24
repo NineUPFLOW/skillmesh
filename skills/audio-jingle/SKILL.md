@@ -7,13 +7,13 @@ metadata:
   origin: upstream
   source: nexu-io/open-design
   source_path: design-templates/audio-jingle/SKILL.md
-  source_commit: 9b62052db1238c0566b7087552e494636193cb7a
-  source_url: "https://github.com/nexu-io/open-design/tree/9b62052db1238c0566b7087552e494636193cb7a/design-templates/audio-jingle"
+  source_commit: d135716440d37817a35256debba056e291543eff
+  source_url: "https://github.com/nexu-io/open-design/tree/d135716440d37817a35256debba056e291543eff/design-templates/audio-jingle"
   upstream_name: audio-jingle
   upstream_license: Apache-2.0
   attribution: nexu-io
   tier: auto
-  synced_at: "2026-12-24T11:05:23Z"
+  synced_at: "2026-12-24T21:38:08Z"
   upstream_tags: "music, jingle, bed, voiceover, tts, sound effect, 音乐, 配音, 音效"
 ---
 

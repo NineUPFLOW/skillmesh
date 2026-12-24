@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/ai-research/autonomous-agents/SKILL.md",
-  "source_commit": "4db90de4b8d0d853e265bad4395258049dcd5cc0",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/4db90de4b8d0d853e265bad4395258049dcd5cc0/cli-tool/components/skills/ai-research/autonomous-agents",
+  "source_commit": "2d26f609423074c07bcc5efa5c67e76a331f93de",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/2d26f609423074c07bcc5efa5c67e76a331f93de/cli-tool/components/skills/ai-research/autonomous-agents",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "autonomous-agents",
-  "digest": "2f113267c8f4176350031b34e5c75423dd4a76e804e4a4c3d5a93d68eed67a80",
+  "digest": "843907b9803c34f7ca671c62c82bff75a538ff8a3a2ba655a43b2e9473e9677d",
   "support_files": [],
-  "synced_at": "2026-12-24T11:05:27Z"
+  "synced_at": "2026-12-24T21:38:13Z"
 }

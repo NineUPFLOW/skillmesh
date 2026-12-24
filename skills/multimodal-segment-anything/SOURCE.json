@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/ai-research/multimodal-segment-anything/SKILL.md",
-  "source_commit": "4db90de4b8d0d853e265bad4395258049dcd5cc0",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/4db90de4b8d0d853e265bad4395258049dcd5cc0/cli-tool/components/skills/ai-research/multimodal-segment-anything",
+  "source_commit": "2d26f609423074c07bcc5efa5c67e76a331f93de",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/2d26f609423074c07bcc5efa5c67e76a331f93de/cli-tool/components/skills/ai-research/multimodal-segment-anything",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "multimodal-segment-anything",
-  "digest": "acc9bccb4d5bfe3a5660528dd19e1768a242945d0d593e1dc1295d11c7f266b3",
+  "digest": "16a4ff32d1520743bab7a77958b9b157ad16b5cb34286add19f0af538161718e",
   "support_files": [],
-  "synced_at": "2026-12-24T11:05:35Z"
+  "synced_at": "2026-12-24T21:38:26Z"
 }

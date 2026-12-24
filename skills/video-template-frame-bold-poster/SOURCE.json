@@ -4,13 +4,13 @@
   "source_id": "nexu-io-open-design",
   "source": "nexu-io/open-design",
   "source_path": "plugins/_official/video-templates/frame-bold-poster/SKILL.md",
-  "source_commit": "9b62052db1238c0566b7087552e494636193cb7a",
-  "source_url": "https://github.com/nexu-io/open-design/tree/9b62052db1238c0566b7087552e494636193cb7a/plugins/_official/video-templates/frame-bold-poster",
+  "source_commit": "d135716440d37817a35256debba056e291543eff",
+  "source_url": "https://github.com/nexu-io/open-design/tree/d135716440d37817a35256debba056e291543eff/plugins/_official/video-templates/frame-bold-poster",
   "license": "Apache-2.0",
   "attribution": "nexu-io",
   "tier": "auto",
   "upstream_name": "video-template-frame-bold-poster",
-  "digest": "ff3530ac49118718c17ec5b5fc5a0ad4e98ee409db09e70b6dbb9c21bcaf21b6",
+  "digest": "61611d081177aafd85a8ed4e76b124c828fbd25c0e0303661c1de81c07a30134",
   "support_files": [],
-  "synced_at": "2026-12-24T11:05:43Z"
+  "synced_at": "2026-12-24T21:38:41Z"
 }

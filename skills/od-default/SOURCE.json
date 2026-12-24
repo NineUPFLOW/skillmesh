@@ -4,13 +4,13 @@
   "source_id": "nexu-io-open-design",
   "source": "nexu-io/open-design",
   "source_path": "plugins/_official/scenarios/od-default/SKILL.md",
-  "source_commit": "9b62052db1238c0566b7087552e494636193cb7a",
-  "source_url": "https://github.com/nexu-io/open-design/tree/9b62052db1238c0566b7087552e494636193cb7a/plugins/_official/scenarios/od-default",
+  "source_commit": "d135716440d37817a35256debba056e291543eff",
+  "source_url": "https://github.com/nexu-io/open-design/tree/d135716440d37817a35256debba056e291543eff/plugins/_official/scenarios/od-default",
   "license": "Apache-2.0",
   "attribution": "nexu-io",
   "tier": "auto",
   "upstream_name": "od-default",
-  "digest": "b01deb54453a0b9e2e39d566c0badda40fbce4a9bc146b39fa8ad70854a22d71",
+  "digest": "6accd0994615c24e36dd6fbc575319db9452152f436227126e2f8d9c70f9576c",
   "support_files": [],
-  "synced_at": "2026-12-24T11:05:35Z"
+  "synced_at": "2026-12-24T21:38:27Z"
 }

@@ -4,16 +4,16 @@
   "source_id": "wshobson",
   "source": "wshobson/agents",
   "source_path": "plugins/llm-finetuning/skills/dataset-curation/SKILL.md",
-  "source_commit": "dcc9d9131f7005a1b21e215919c591c916f7900f",
-  "source_url": "https://github.com/wshobson/agents/tree/dcc9d9131f7005a1b21e215919c591c916f7900f/plugins/llm-finetuning/skills/dataset-curation",
+  "source_commit": "a9ef5575c0232ded3cc5fcdce09bc4cef249d1b5",
+  "source_url": "https://github.com/wshobson/agents/tree/a9ef5575c0232ded3cc5fcdce09bc4cef249d1b5/plugins/llm-finetuning/skills/dataset-curation",
   "license": "MIT",
   "attribution": "wshobson",
   "tier": "core",
   "upstream_name": "dataset-curation",
-  "digest": "849bb5e6cb1d2562f82ed667a5cf1a7ed618b89979886601ce32b67bef21a569",
+  "digest": "3bf20e28ab53099062916aed61ff175a3847806f71be414648e57396a8207ea0",
   "support_files": [
     "references/formats-and-templates.md",
     "references/synthetic-data.md"
   ],
-  "synced_at": "2026-12-24T11:05:29Z"
+  "synced_at": "2026-12-24T21:38:17Z"
 }

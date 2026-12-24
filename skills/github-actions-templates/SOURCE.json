@@ -4,13 +4,13 @@
   "source_id": "wshobson",
   "source": "wshobson/agents",
   "source_path": "plugins/cicd-automation/skills/github-actions-templates/SKILL.md",
-  "source_commit": "dcc9d9131f7005a1b21e215919c591c916f7900f",
-  "source_url": "https://github.com/wshobson/agents/tree/dcc9d9131f7005a1b21e215919c591c916f7900f/plugins/cicd-automation/skills/github-actions-templates",
+  "source_commit": "a9ef5575c0232ded3cc5fcdce09bc4cef249d1b5",
+  "source_url": "https://github.com/wshobson/agents/tree/a9ef5575c0232ded3cc5fcdce09bc4cef249d1b5/plugins/cicd-automation/skills/github-actions-templates",
   "license": "MIT",
   "attribution": "wshobson",
   "tier": "core",
   "upstream_name": "github-actions-templates",
-  "digest": "1a0150bcf005b8a4299859b42d4981d3778f9f01c96f40b60ae81ad9cbcd825b",
+  "digest": "0f0e00a9cd4394137d7b58bad185a4449502ed9322d1c43cef17156d71b24e35",
   "support_files": [],
-  "synced_at": "2026-12-24T11:05:31Z"
+  "synced_at": "2026-12-24T21:38:20Z"
 }

@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: wshobson/agents
   source_path: plugins/llm-application-dev/skills/rag-implementation/SKILL.md
-  source_commit: dcc9d9131f7005a1b21e215919c591c916f7900f
-  source_url: "https://github.com/wshobson/agents/tree/dcc9d9131f7005a1b21e215919c591c916f7900f/plugins/llm-application-dev/skills/rag-implementation"
+  source_commit: a9ef5575c0232ded3cc5fcdce09bc4cef249d1b5
+  source_url: "https://github.com/wshobson/agents/tree/a9ef5575c0232ded3cc5fcdce09bc4cef249d1b5/plugins/llm-application-dev/skills/rag-implementation"
   upstream_name: rag-implementation
   upstream_license: MIT
   attribution: wshobson
   tier: core
-  synced_at: "2026-12-24T10:05:37Z"
+  synced_at: "2026-12-24T20:38:00Z"
 ---
 
 # RAG Implementation
@@ -106,7 +106,7 @@ class RAGState(TypedDict):
     answer: str
 
 # Initialize components
-llm = ChatAnthropic(model="claude-sonnet-5")
+llm = ChatAnthropic(model="claude-sonnet-5-6")
 embeddings = VoyageAIEmbeddings(model="voyage-3-large")
 vectorstore = PineconeVectorStore(index_name="docs", embedding=embeddings)
 retriever = vectorstore.as_retriever(search_kwargs={"k": 4})
@@ -136,7 +136,7 @@ async def generate(state: RAGState) -> RAGState:
         question=state["question"]
     )
     response = await llm.ainvoke(messages)
-    return {"answer": response.content}
+    return {"answer": response.text}
 
 # Build RAG graph
 builder = StateGraph(RAGState)

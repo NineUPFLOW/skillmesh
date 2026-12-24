@@ -4,13 +4,13 @@
   "source_id": "nexu-io-open-design",
   "source": "nexu-io/open-design",
   "source_path": "plugins/_official/video-templates/frame-decision-tree/SKILL.md",
-  "source_commit": "9b62052db1238c0566b7087552e494636193cb7a",
-  "source_url": "https://github.com/nexu-io/open-design/tree/9b62052db1238c0566b7087552e494636193cb7a/plugins/_official/video-templates/frame-decision-tree",
+  "source_commit": "d135716440d37817a35256debba056e291543eff",
+  "source_url": "https://github.com/nexu-io/open-design/tree/d135716440d37817a35256debba056e291543eff/plugins/_official/video-templates/frame-decision-tree",
   "license": "Apache-2.0",
   "attribution": "nexu-io",
   "tier": "auto",
   "upstream_name": "video-template-frame-decision-tree",
-  "digest": "0c4940c968a2257d7bd62097cb51ade57915d826c787b452ab8b50a9b9bd9772",
+  "digest": "ef79f3cb4e46b174c10ccf7c4c983d554967b180e03b4886a7be6722eca64cf0",
   "support_files": [],
-  "synced_at": "2026-12-24T11:05:43Z"
+  "synced_at": "2026-12-24T21:38:41Z"
 }

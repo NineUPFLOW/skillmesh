@@ -4,13 +4,13 @@
   "source_id": "nexu-io-open-design",
   "source": "nexu-io/open-design",
   "source_path": "skills/youtube-clipper/SKILL.md",
-  "source_commit": "9b62052db1238c0566b7087552e494636193cb7a",
-  "source_url": "https://github.com/nexu-io/open-design/tree/9b62052db1238c0566b7087552e494636193cb7a/skills/youtube-clipper",
+  "source_commit": "d135716440d37817a35256debba056e291543eff",
+  "source_url": "https://github.com/nexu-io/open-design/tree/d135716440d37817a35256debba056e291543eff/skills/youtube-clipper",
   "license": "Apache-2.0",
   "attribution": "nexu-io",
   "tier": "auto",
   "upstream_name": "youtube-clipper",
-  "digest": "952bafc2887a3c1b058ea76de7cce9726db945f623f5794f63f6b38db9972cd6",
+  "digest": "c99a9ef59bb5d0e8dea726fc6aadd027c192322469c4d3804d15331cdf700dc4",
   "support_files": [],
-  "synced_at": "2026-12-24T11:05:44Z"
+  "synced_at": "2026-12-24T21:38:43Z"
 }

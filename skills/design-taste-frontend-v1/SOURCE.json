@@ -4,13 +4,13 @@
   "source_id": "nexu-io-open-design",
   "source": "nexu-io/open-design",
   "source_path": "skills/taste-skill-v1/SKILL.md",
-  "source_commit": "9b62052db1238c0566b7087552e494636193cb7a",
-  "source_url": "https://github.com/nexu-io/open-design/tree/9b62052db1238c0566b7087552e494636193cb7a/skills/taste-skill-v1",
+  "source_commit": "d135716440d37817a35256debba056e291543eff",
+  "source_url": "https://github.com/nexu-io/open-design/tree/d135716440d37817a35256debba056e291543eff/skills/taste-skill-v1",
   "license": "Apache-2.0",
   "attribution": "nexu-io",
   "tier": "auto",
   "upstream_name": "design-taste-frontend-v1",
-  "digest": "063170bc69f97b78cbf0bd8450a917c9e8fa16858f1efac74da6fcc75365d642",
+  "digest": "eab33f42ace40bcebcbb09b22308f353f9fb7e2b9cc9b164ac1565ac44afef6a",
   "support_files": [],
-  "synced_at": "2026-12-24T11:05:30Z"
+  "synced_at": "2026-12-24T21:38:18Z"
 }

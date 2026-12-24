@@ -7,13 +7,13 @@ metadata:
   origin: upstream
   source: nexu-io/open-design
   source_path: skills/oil-motion/SKILL.md
-  source_commit: 9b62052db1238c0566b7087552e494636193cb7a
-  source_url: "https://github.com/nexu-io/open-design/tree/9b62052db1238c0566b7087552e494636193cb7a/skills/oil-motion"
+  source_commit: d135716440d37817a35256debba056e291543eff
+  source_url: "https://github.com/nexu-io/open-design/tree/d135716440d37817a35256debba056e291543eff/skills/oil-motion"
   upstream_name: oil-motion
   upstream_license: MIT
   attribution: nexu-io
   tier: auto
-  synced_at: "2026-12-24T11:05:23Z"
+  synced_at: "2026-12-24T21:38:08Z"
   upstream_tags: "oil-motion, 动效, 动画, motion, oil, 滚动, 拖动, 交互媒体, 序列帧"
 ---
 
@@ -51,9 +51,9 @@ OIL_MOTION="<本次 SKILL.md 所在绝对目录>"
 
 ### 1. 锁定用户意图
 
-用户只有模糊目标时，先读 [references/concepts.md](https://github.com/nexu-io/open-design/blob/9b62052db1238c0566b7087552e494636193cb7a/skills/oil-motion/references/concepts.md)，给出最多三个真正不同的方向；要求已经明确时直接写 Concept Contract。
+用户只有模糊目标时，先读 [references/concepts.md](https://github.com/nexu-io/open-design/blob/d135716440d37817a35256debba056e291543eff/skills/oil-motion/references/concepts.md)，给出最多三个真正不同的方向；要求已经明确时直接写 Concept Contract。
 
-需要外部案例启发时，按表达目的选读 [references/motion-patterns.md](https://github.com/nexu-io/open-design/blob/9b62052db1238c0566b7087552e494636193cb7a/skills/oil-motion/references/motion-patterns.md)。先分清哪些变化属于素材本身、哪些只是容器编排或 UI 状态，只有前者进入生成流程。
+需要外部案例启发时，按表达目的选读 [references/motion-patterns.md](https://github.com/nexu-io/open-design/blob/d135716440d37817a35256debba056e291543eff/skills/oil-motion/references/motion-patterns.md)。先分清哪些变化属于素材本身、哪些只是容器编排或 UI 状态，只有前者进入生成流程。
 
 ```yaml
 subject_count: <number>
@@ -75,7 +75,7 @@ destination: <页面位置、最大显示尺寸和目标设备>
 
 判断规则：
 
-- `aspect_ratio` 取自 `destination` 的真实容器：横向全屏或 Hero 通常是 `16:9`，竖屏全屏是 `9:16`，卡片、头像等方形视窗是 `1:1`；不要未经确认就默认 `1:1`。容器比例与生成比例不一致时，在合同中写明裁切或补边策略。锁定后关键帧尺寸、视频画幅和编译输出都沿用同一比例，尺寸对照见 [references/prompting.md](https://github.com/nexu-io/open-design/blob/9b62052db1238c0566b7087552e494636193cb7a/skills/oil-motion/references/prompting.md)。
+- `aspect_ratio` 取自 `destination` 的真实容器：横向全屏或 Hero 通常是 `16:9`，竖屏全屏是 `9:16`，卡片、头像等方形视窗是 `1:1`；不要未经确认就默认 `1:1`。容器比例与生成比例不一致时，在合同中写明裁切或补边策略。锁定后关键帧尺寸、视频画幅和编译输出都沿用同一比例，尺寸对照见 [references/prompting.md](https://github.com/nexu-io/open-design/blob/d135716440d37817a35256debba056e291543eff/skills/oil-motion/references/prompting.md)。
 - `scrub`：输入值与时间轴位置持续对应，输入停止时画面停在当前位置。
 - `segment-play`：输入选择下一状态，片段随后按时间播放；反向输入应从当前画面撤回，不得换源硬切。
 - `autonomous`：动画由时间推进，交互只负责开始、暂停或切换状态。
@@ -114,7 +114,7 @@ reduced_motion: <静态替代状态>
 
 `parameter_space` 描述素材时间轴，不描述页面布局：`linear` 是有起止的时间轴，`circular` 是闭环，`2d` 是二维采样，`discrete` 是互不连续的状态。不要把二维或无序状态压成一条线性视频。
 
-`frame_policy` 与 `target_fps` 的取舍标准见 [references/optimization.md](https://github.com/nexu-io/open-design/blob/9b62052db1238c0566b7087552e494636193cb7a/skills/oil-motion/references/optimization.md)。
+`frame_policy` 与 `target_fps` 的取舍标准见 [references/optimization.md](https://github.com/nexu-io/open-design/blob/d135716440d37817a35256debba056e291543eff/skills/oil-motion/references/optimization.md)。
 
 整组位移、缩放、旋转、裁切和时间映射由程序完成；关节、结构、材质、接触和遮挡变化由生成模型完成。如果只移动整张图不能保持自然，就生成完整动作，不继续叠加 CSS 补丁。
 
@@ -125,11 +125,11 @@ reduced_motion: <静态替代状态>
 - `delivery.selected`：`baked-video | chroma-video | alpha-atlas`。
 - `runtime.controller`：`frame-scrub | segment-playback | autonomous-playback`。
 
-格式选择与播放方式是两件事，不得互相推断。命令和决策顺序见 [references/delivery-selection.md](https://github.com/nexu-io/open-design/blob/9b62052db1238c0566b7087552e494636193cb7a/skills/oil-motion/references/delivery-selection.md)。按结果只读取一条媒体路线：
+格式选择与播放方式是两件事，不得互相推断。命令和决策顺序见 [references/delivery-selection.md](https://github.com/nexu-io/open-design/blob/d135716440d37817a35256debba056e291543eff/skills/oil-motion/references/delivery-selection.md)。按结果只读取一条媒体路线：
 
-- `alpha-atlas`：[references/alpha-atlas.md](https://github.com/nexu-io/open-design/blob/9b62052db1238c0566b7087552e494636193cb7a/skills/oil-motion/references/alpha-atlas.md)
-- `chroma-video`：[references/chroma-video.md](https://github.com/nexu-io/open-design/blob/9b62052db1238c0566b7087552e494636193cb7a/skills/oil-motion/references/chroma-video.md)
-- `baked-video`：[references/baked-video.md](https://github.com/nexu-io/open-design/blob/9b62052db1238c0566b7087552e494636193cb7a/skills/oil-motion/references/baked-video.md)
+- `alpha-atlas`：[references/alpha-atlas.md](https://github.com/nexu-io/open-design/blob/d135716440d37817a35256debba056e291543eff/skills/oil-motion/references/alpha-atlas.md)
+- `chroma-video`：[references/chroma-video.md](https://github.com/nexu-io/open-design/blob/d135716440d37817a35256debba056e291543eff/skills/oil-motion/references/chroma-video.md)
+- `baked-video`：[references/baked-video.md](https://github.com/nexu-io/open-design/blob/d135716440d37817a35256debba056e291543eff/skills/oil-motion/references/baked-video.md)
 
 ### 4. 制作关键帧
 
@@ -137,31 +137,31 @@ reduced_motion: <静态替代状态>
 2. 生成并验收 `K0…Kn`；每段只承担一个主要语义变化，片段 `i` 使用 `Ki → Ki+1`。`clip_continuity: chain` 时，第 2 段起的首帧改用上一段验收后的实际尾帧，尾帧仍是计划关键帧。
 3. 用宿主可用图片工具生成关键帧：按 `aspect_ratio` 传尺寸，并核对脚本报告的实际宽高比；尺寸至少覆盖最大 CSS 尺寸乘目标 DPR。真实产品、既定角色或上一张关键帧用 `--image` 作为参考输入，不只凭文字描述。
 4. `background_owner: page` 请求透明输出，并实际检查 Alpha 通道；不得先生成色底再反向抠图。视频模型需要色键输入时，由 `composite_alpha_keyframe.py` 从透明源合成副本。`background_owner: video` 使用不透明场景输出，场景直接画进关键帧。
-5. 命令、尺寸对照、提示词、首尾帧模式和提交方式见 [references/prompting.md](https://github.com/nexu-io/open-design/blob/9b62052db1238c0566b7087552e494636193cb7a/skills/oil-motion/references/prompting.md)。宿主自带的图片工具同样能输出真实 Alpha 并接受参考图时也可以使用，验收标准不变。已有视频或序列帧时跳过生成，保留原始素材并从分析开始。
+5. 命令、尺寸对照、提示词、首尾帧模式和提交方式见 [references/prompting.md](https://github.com/nexu-io/open-design/blob/d135716440d37817a35256debba056e291543eff/skills/oil-motion/references/prompting.md)。宿主自带的图片工具同样能输出真实 Alpha 并接受参考图时也可以使用，验收标准不变。已有视频或序列帧时跳过生成，保留原始素材并从分析开始。
 
 ### 5. 先做 Pilot
 
-批量生成前，只完成第一组关键帧、第一段视频，并按已选路线挂载到真实页面。按 [references/qa.md](https://github.com/nexu-io/open-design/blob/9b62052db1238c0566b7087552e494636193cb7a/skills/oil-motion/references/qa.md) 通过 Pilot 硬门后才能量产；失败就修正上游，不在运行时掩盖。
+批量生成前，只完成第一组关键帧、第一段视频，并按已选路线挂载到真实页面。按 [references/qa.md](https://github.com/nexu-io/open-design/blob/d135716440d37817a35256debba056e291543eff/skills/oil-motion/references/qa.md) 通过 Pilot 硬门后才能量产；失败就修正上游，不在运行时掩盖。
 
 ### 6. 生成并逐段验收
 
-按 [references/prompting.md](https://github.com/nexu-io/open-design/blob/9b62052db1238c0566b7087552e494636193cb7a/skills/oil-motion/references/prompting.md) 生成母版，按 [references/qa.md](https://github.com/nexu-io/open-design/blob/9b62052db1238c0566b7087552e494636193cb7a/skills/oil-motion/references/qa.md) 验收内容与连续帧链。`chain` 模式必须同时验证生成输入接力和相邻成片解码后的输出接缝；任一失败都停止后续生产。
+按 [references/prompting.md](https://github.com/nexu-io/open-design/blob/d135716440d37817a35256debba056e291543eff/skills/oil-motion/references/prompting.md) 生成母版，按 [references/qa.md](https://github.com/nexu-io/open-design/blob/d135716440d37817a35256debba056e291543eff/skills/oil-motion/references/qa.md) 验收内容与连续帧链。`chain` 模式必须同时验证生成输入接力和相邻成片解码后的输出接缝；任一失败都停止后续生产。
 
 ### 7. 帧准备、清理与编译时间轴
 
-按 [references/optimization.md](https://github.com/nexu-io/open-design/blob/9b62052db1238c0566b7087552e494636193cb7a/skills/oil-motion/references/optimization.md) 执行 `frame_policy`（插帧出现重影或伪影时退回 `native` 或重新生成），再按已选媒体路线清理和编译。所有裁剪和拼接都要检查新产生的相邻帧；不得用一次远距离跳帧替代缓慢尾部变化。
+按 [references/optimization.md](https://github.com/nexu-io/open-design/blob/d135716440d37817a35256debba056e291543eff/skills/oil-motion/references/optimization.md) 执行 `frame_policy`（插帧出现重影或伪影时退回 `native` 或重新生成），再按已选媒体路线清理和编译。所有裁剪和拼接都要检查新产生的相邻帧；不得用一次远距离跳帧替代缓慢尾部变化。
 
-编译后生成 `build/timeline.json`，字段语义只以 [references/runtime.md](https://github.com/nexu-io/open-design/blob/9b62052db1238c0566b7087552e494636193cb7a/skills/oil-motion/references/runtime.md) 的时间轴规范为准。时间值必须由最终编译结果生成，不手工抄写。
+编译后生成 `build/timeline.json`，字段语义只以 [references/runtime.md](https://github.com/nexu-io/open-design/blob/d135716440d37817a35256debba056e291543eff/skills/oil-motion/references/runtime.md) 的时间轴规范为准。时间值必须由最终编译结果生成，不手工抄写。
 
 ### 8. 接入运行时
 
-从 [assets/interactive-motion.ts](https://github.com/nexu-io/open-design/blob/9b62052db1238c0566b7087552e494636193cb7a/skills/oil-motion/assets/interactive-motion.ts) 的对应控制器开始实现（`frame-scrub` 管理随动与最短环形距离，`segment-playback` 管理分段与反向）；分步手势使用 [assets/step-gesture.ts](https://github.com/nexu-io/open-design/blob/9b62052db1238c0566b7087552e494636193cb7a/skills/oil-motion/assets/step-gesture.ts)。输入映射、分段播放、反向、取消、预加载和降级只以 [references/runtime.md](https://github.com/nexu-io/open-design/blob/9b62052db1238c0566b7087552e494636193cb7a/skills/oil-motion/references/runtime.md) 为准。
+从 [assets/interactive-motion.ts](https://github.com/nexu-io/open-design/blob/d135716440d37817a35256debba056e291543eff/skills/oil-motion/assets/interactive-motion.ts) 的对应控制器开始实现（`frame-scrub` 管理随动与最短环形距离，`segment-playback` 管理分段与反向）；分步手势使用 [assets/step-gesture.ts](https://github.com/nexu-io/open-design/blob/d135716440d37817a35256debba056e291543eff/skills/oil-motion/assets/step-gesture.ts)。输入映射、分段播放、反向、取消、预加载和降级只以 [references/runtime.md](https://github.com/nexu-io/open-design/blob/d135716440d37817a35256debba056e291543eff/skills/oil-motion/references/runtime.md) 为准。
 
 ### 9. 最终验收
 
-按 [references/qa.md](https://github.com/nexu-io/open-design/blob/9b62052db1238c0566b7087552e494636193cb7a/skills/oil-motion/references/qa.md) 在目标 CSS 尺寸、DPR、冷缓存、快速反向、移动端和资源失败条件下验收。页面导航、时间控制、媒体格式和连续性分别检查，不用一种检查代替另一种。
+按 [references/qa.md](https://github.com/nexu-io/open-design/blob/d135716440d37817a35256debba056e291543eff/skills/oil-motion/references/qa.md) 在目标 CSS 尺寸、DPR、冷缓存、快速反向、移动端和资源失败条件下验收。页面导航、时间控制、媒体格式和连续性分别检查，不用一种检查代替另一种。
 
-需要动画原理展示页时，读 [references/explainer.md](https://github.com/nexu-io/open-design/blob/9b62052db1238c0566b7087552e494636193cb7a/skills/oil-motion/references/explainer.md) 并使用 `create_explainer.py`。
+需要动画原理展示页时，读 [references/explainer.md](https://github.com/nexu-io/open-design/blob/d135716440d37817a35256debba056e291543eff/skills/oil-motion/references/explainer.md) 并使用 `create_explainer.py`。
 
 ## 交付
 

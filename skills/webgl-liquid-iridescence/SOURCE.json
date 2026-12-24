@@ -4,13 +4,13 @@
   "source_id": "nexu-io-open-design",
   "source": "nexu-io/open-design",
   "source_path": "plugins/_official/examples/webgl-liquid-iridescence/SKILL.md",
-  "source_commit": "9b62052db1238c0566b7087552e494636193cb7a",
-  "source_url": "https://github.com/nexu-io/open-design/tree/9b62052db1238c0566b7087552e494636193cb7a/plugins/_official/examples/webgl-liquid-iridescence",
+  "source_commit": "d135716440d37817a35256debba056e291543eff",
+  "source_url": "https://github.com/nexu-io/open-design/tree/d135716440d37817a35256debba056e291543eff/plugins/_official/examples/webgl-liquid-iridescence",
   "license": "Apache-2.0",
   "attribution": "nexu-io",
   "tier": "auto",
   "upstream_name": "webgl-liquid-iridescence",
-  "digest": "f87a41a0a4cc903251adb1d6c9b6e287806f7206b6154f94be0d999df7bbfca9",
+  "digest": "94c05e3f562f80787ad68e30802507bb645fc4121beadf978fdae7168e317eed",
   "support_files": [],
-  "synced_at": "2026-12-24T11:05:44Z"
+  "synced_at": "2026-12-24T21:38:42Z"
 }

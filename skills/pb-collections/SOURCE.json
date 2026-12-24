@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/pocketbase/pb-collections/SKILL.md",
-  "source_commit": "4db90de4b8d0d853e265bad4395258049dcd5cc0",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/4db90de4b8d0d853e265bad4395258049dcd5cc0/cli-tool/components/skills/pocketbase/pb-collections",
+  "source_commit": "2d26f609423074c07bcc5efa5c67e76a331f93de",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/2d26f609423074c07bcc5efa5c67e76a331f93de/cli-tool/components/skills/pocketbase/pb-collections",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "pb-collections",
-  "digest": "212bda5d772338dc108a4158212c88566b593801460f297383b7053c9eaa746c",
+  "digest": "53629437595046d7b6e8626e2f53303ffd7211f893d1a2bfd4ff9c035d2716a1",
   "support_files": [],
-  "synced_at": "2026-12-24T11:05:36Z"
+  "synced_at": "2026-12-24T21:38:28Z"
 }

@@ -4,13 +4,13 @@
   "source_id": "nexu-io-open-design",
   "source": "nexu-io/open-design",
   "source_path": "plugins/spec/examples/create-live-artifact-ops/SKILL.md",
-  "source_commit": "9b62052db1238c0566b7087552e494636193cb7a",
-  "source_url": "https://github.com/nexu-io/open-design/tree/9b62052db1238c0566b7087552e494636193cb7a/plugins/spec/examples/create-live-artifact-ops",
+  "source_commit": "d135716440d37817a35256debba056e291543eff",
+  "source_url": "https://github.com/nexu-io/open-design/tree/d135716440d37817a35256debba056e291543eff/plugins/spec/examples/create-live-artifact-ops",
   "license": "MIT",
   "attribution": "nexu-io",
   "tier": "auto",
   "upstream_name": "create-live-artifact-ops",
-  "digest": "10a6d9f6808ab6fe00e96222e096017f11a8330ba4c4ff86e159db72c6f57a33",
+  "digest": "80ddb422d6e0d9802973b0873483a27abe95fe3a43beee8500e8ee36821ff16b",
   "support_files": [],
-  "synced_at": "2026-12-24T11:05:28Z"
+  "synced_at": "2026-12-24T21:38:16Z"
 }

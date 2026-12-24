@@ -7,13 +7,13 @@ metadata:
   origin: upstream
   source: wshobson/agents
   source_path: plugins/startup-business-analyst/skills/startup-financial-modeling/SKILL.md
-  source_commit: dcc9d9131f7005a1b21e215919c591c916f7900f
-  source_url: "https://github.com/wshobson/agents/tree/dcc9d9131f7005a1b21e215919c591c916f7900f/plugins/startup-business-analyst/skills/startup-financial-modeling"
+  source_commit: a9ef5575c0232ded3cc5fcdce09bc4cef249d1b5
+  source_url: "https://github.com/wshobson/agents/tree/a9ef5575c0232ded3cc5fcdce09bc4cef249d1b5/plugins/startup-business-analyst/skills/startup-financial-modeling"
   upstream_name: startup-financial-modeling
   upstream_license: MIT
   attribution: wshobson
   tier: core
-  synced_at: "2026-12-24T10:05:37Z"
+  synced_at: "2026-12-24T20:38:00Z"
 ---
 
 # Startup Financial Modeling
@@ -88,8 +88,8 @@ ARR = MRR × 12
 **Formula:**
 
 ```
-Runway = Current Cash Balance / Monthly Burn Rate
-Monthly Burn = Monthly Revenue - Monthly Expenses
+Runway = Current Cash Balance / Monthly Burn Rate (only if burn is positive)
+Monthly Burn = Monthly Expenses - Monthly Revenue
 ```
 
 ### Headcount Planning
@@ -175,9 +175,9 @@ Originally a 2763-byte section in this SKILL.md. Moved to `references/details.md
 **Example Projection:**
 
 ```
-Year 1: $500K ARR, 50 customers, $100K MRR by Dec
-Year 2: $2.5M ARR, 200 customers, $208K MRR by Dec
-Year 3: $8M ARR, 600 customers, $667K MRR by Dec
+Year 1: $500K ARR, 50 customers, $42K MRR by Dec
+Year 2: $1.5M ARR, 150 customers, $125K MRR by Dec
+Year 3: $3M ARR, 300 customers, $250K MRR by Dec
 ```
 
 ### Marketplace Financial Model
@@ -333,7 +333,7 @@ To create a startup financial model:
 2. **Project revenue** - Cohort-based with retention
 3. **Model costs** - COGS, S&M, R&D, G&A by month
 4. **Plan headcount** - Hiring by role and department
-5. **Calculate cash flow** - Revenue - expenses = burn/runway
+5. **Calculate cash flow** - Expenses - revenue = burn, then runway
 6. **Compute metrics** - CAC, LTV, burn multiple, runway
 7. **Create scenarios** - Conservative, base, optimistic
 8. **Validate assumptions** - Sanity check and benchmark

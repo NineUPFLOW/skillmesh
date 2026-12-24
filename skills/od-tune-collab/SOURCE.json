@@ -4,13 +4,13 @@
   "source_id": "nexu-io-open-design",
   "source": "nexu-io/open-design",
   "source_path": "plugins/_official/scenarios/od-tune-collab/SKILL.md",
-  "source_commit": "9b62052db1238c0566b7087552e494636193cb7a",
-  "source_url": "https://github.com/nexu-io/open-design/tree/9b62052db1238c0566b7087552e494636193cb7a/plugins/_official/scenarios/od-tune-collab",
+  "source_commit": "d135716440d37817a35256debba056e291543eff",
+  "source_url": "https://github.com/nexu-io/open-design/tree/d135716440d37817a35256debba056e291543eff/plugins/_official/scenarios/od-tune-collab",
   "license": "Apache-2.0",
   "attribution": "nexu-io",
   "tier": "auto",
   "upstream_name": "od-tune-collab",
-  "digest": "d454f41aaf682ed19d436c3dbf69a43bb0671bda9ec4ba4ce7123a943c29b7fe",
+  "digest": "91f63db019d35ac01187afb914400126e96909e7d6a046be37604894f2f6f1d7",
   "support_files": [],
-  "synced_at": "2026-12-24T11:05:35Z"
+  "synced_at": "2026-12-24T21:38:27Z"
 }

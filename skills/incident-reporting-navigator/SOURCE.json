@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/security/incident-reporting-navigator/SKILL.md",
-  "source_commit": "4db90de4b8d0d853e265bad4395258049dcd5cc0",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/4db90de4b8d0d853e265bad4395258049dcd5cc0/cli-tool/components/skills/security/incident-reporting-navigator",
+  "source_commit": "2d26f609423074c07bcc5efa5c67e76a331f93de",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/2d26f609423074c07bcc5efa5c67e76a331f93de/cli-tool/components/skills/security/incident-reporting-navigator",
   "license": "CC-BY-4.0",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "incident-reporting-navigator",
-  "digest": "4f8b680fd55ed1351e4951da297f93e1dbcbc0b96af4cfd7ab96a8015faf2a8b",
+  "digest": "22ecb902165b747ad68739c61c46d5e3b2f9ddfcd27c40b2ac83810f3dbb3b76",
   "support_files": [],
-  "synced_at": "2026-12-24T11:05:32Z"
+  "synced_at": "2026-12-24T21:38:22Z"
 }

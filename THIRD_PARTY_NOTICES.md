@@ -11,7 +11,7 @@ catalog tooling, the site and the skills marked `origin: skillmesh` are MIT lice
 | [nexu-io/open-design](https://github.com/nexu-io/open-design) | 343 | Apache-2.0, MIT | nexu-io |
 | [wshobson/agents](https://github.com/wshobson/agents) | 186 | MIT | wshobson |
 | [OpenHands/extensions](https://github.com/OpenHands/extensions) | 93 | Apache-2.0, MIT | OpenHands |
-| [paperclipai/paperclip](https://github.com/paperclipai/paperclip) | 75 | MIT | paperclipai |
+| [paperclipai/paperclip](https://github.com/paperclipai/paperclip) | 76 | MIT | paperclipai |
 | [garrytan/gstack](https://github.com/garrytan/gstack) | 72 | MIT | garrytan |
 | [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem) | 41 | Apache-2.0 | thedotmack |
 | [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) | 16 | MIT | Leonxlnx |

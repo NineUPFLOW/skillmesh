@@ -7,7 +7,7 @@
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
 | [`python-configuration`](../skills/python-configuration/SKILL.md) | Python configuration management via environment variables and typed settings. Use when externalizing config, setting up pydantic-settings, managing secrets, or implementing environ | core | 98 | MIT |
-| [`k8s-security-policies`](../skills/k8s-security-policies/SKILL.md) | Implement Kubernetes security policies including NetworkPolicy, PodSecurityPolicy, and RBAC for production-grade security. Use when securing Kubernetes clusters, implementing netwo | core | 93 | MIT |
+| [`k8s-security-policies`](../skills/k8s-security-policies/SKILL.md) | Implement Kubernetes security policies including NetworkPolicy, Pod Security Standards, and RBAC for production-grade security. Use when securing Kubernetes clusters, implementing | core | 93 | MIT |
 | [`signed-audit-trails-recipe`](../skills/signed-audit-trails-recipe/SKILL.md) | Step-by-step cookbook for setting up cryptographically signed audit trails on Claude Code tool calls. Use when explaining, evaluating, or demonstrating the pattern before committin | core | 93 | MIT |
 | [`wcag-audit-patterns`](../skills/wcag-audit-patterns/SKILL.md) | Conduct WCAG 2.2 accessibility audits with automated testing, manual verification, and remediation guidance. Use when auditing websites for accessibility, fixing WCAG violations, o | core | 91 | MIT |
 | [`sast-configuration`](../skills/sast-configuration/SKILL.md) | Configure Static Application Security Testing (SAST) tools for automated vulnerability detection in application code. Use when setting up security scanning, implementing DevSecOps | core | 90 | MIT |

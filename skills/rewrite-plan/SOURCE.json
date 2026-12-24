@@ -4,13 +4,13 @@
   "source_id": "nexu-io-open-design",
   "source": "nexu-io/open-design",
   "source_path": "plugins/_official/atoms/rewrite-plan/SKILL.md",
-  "source_commit": "9b62052db1238c0566b7087552e494636193cb7a",
-  "source_url": "https://github.com/nexu-io/open-design/tree/9b62052db1238c0566b7087552e494636193cb7a/plugins/_official/atoms/rewrite-plan",
+  "source_commit": "d135716440d37817a35256debba056e291543eff",
+  "source_url": "https://github.com/nexu-io/open-design/tree/d135716440d37817a35256debba056e291543eff/plugins/_official/atoms/rewrite-plan",
   "license": "Apache-2.0",
   "attribution": "nexu-io",
   "tier": "auto",
   "upstream_name": "rewrite-plan",
-  "digest": "3643b1684150c1cedd19c3823a5b000cb93ef8bafd19d197d37507a3f7427a3e",
+  "digest": "9935e9f52d818213c2a8adb58c597c3ef525e12f1fe34108fce5f8a02084445f",
   "support_files": [],
-  "synced_at": "2026-12-24T11:05:39Z"
+  "synced_at": "2026-12-24T21:38:34Z"
 }

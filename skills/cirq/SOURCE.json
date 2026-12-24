@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/scientific/cirq/SKILL.md",
-  "source_commit": "4db90de4b8d0d853e265bad4395258049dcd5cc0",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/4db90de4b8d0d853e265bad4395258049dcd5cc0/cli-tool/components/skills/scientific/cirq",
+  "source_commit": "2d26f609423074c07bcc5efa5c67e76a331f93de",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/2d26f609423074c07bcc5efa5c67e76a331f93de/cli-tool/components/skills/scientific/cirq",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "cirq",
-  "digest": "cf86139bd9ae0dddcad40aee67e5c301ec51fa04749caa9afc39e08f83d65b48",
+  "digest": "c0a469bf7d4f07b3616550559fad093fb3c7f25752907387d66d778d02bda34f",
   "support_files": [],
-  "synced_at": "2026-12-24T11:05:28Z"
+  "synced_at": "2026-12-24T21:38:15Z"
 }

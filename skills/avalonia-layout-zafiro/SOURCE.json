@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/development/avalonia-layout-zafiro/SKILL.md",
-  "source_commit": "4db90de4b8d0d853e265bad4395258049dcd5cc0",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/4db90de4b8d0d853e265bad4395258049dcd5cc0/cli-tool/components/skills/development/avalonia-layout-zafiro",
+  "source_commit": "2d26f609423074c07bcc5efa5c67e76a331f93de",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/2d26f609423074c07bcc5efa5c67e76a331f93de/cli-tool/components/skills/development/avalonia-layout-zafiro",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "avalonia-layout-zafiro",
-  "digest": "7d456dd84a91389885a67f26db3c8488716200aa9d8d8cda3e29bba7f61ef65a",
+  "digest": "5351d4cf6e177da5d71236c167e9e77e7cd1ab772150c4fc4aa57d0e51108dad",
   "support_files": [],
-  "synced_at": "2026-12-24T11:05:27Z"
+  "synced_at": "2026-12-24T21:38:13Z"
 }

@@ -4,16 +4,16 @@
   "source_id": "wshobson",
   "source": "wshobson/agents",
   "source_path": "plugins/javascript-typescript/skills/modern-javascript-patterns/SKILL.md",
-  "source_commit": "dcc9d9131f7005a1b21e215919c591c916f7900f",
-  "source_url": "https://github.com/wshobson/agents/tree/dcc9d9131f7005a1b21e215919c591c916f7900f/plugins/javascript-typescript/skills/modern-javascript-patterns",
+  "source_commit": "a9ef5575c0232ded3cc5fcdce09bc4cef249d1b5",
+  "source_url": "https://github.com/wshobson/agents/tree/a9ef5575c0232ded3cc5fcdce09bc4cef249d1b5/plugins/javascript-typescript/skills/modern-javascript-patterns",
   "license": "MIT",
   "attribution": "wshobson",
   "tier": "core",
   "upstream_name": "modern-javascript-patterns",
-  "digest": "09e322e05aa406126eea9a3be1ab7d8999207b8872cd0ad7299bd43e3580db8a",
+  "digest": "7beee690304fe2582027d15088d0a5193aa54648c18a510e1e8314593e553496",
   "support_files": [
     "references/advanced-patterns.md",
     "references/details.md"
   ],
-  "synced_at": "2026-12-24T11:05:34Z"
+  "synced_at": "2026-12-24T21:38:25Z"
 }

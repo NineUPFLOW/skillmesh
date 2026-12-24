@@ -4,15 +4,15 @@
   "source_id": "wshobson",
   "source": "wshobson/agents",
   "source_path": "plugins/systems-programming/skills/go-concurrency-patterns/SKILL.md",
-  "source_commit": "dcc9d9131f7005a1b21e215919c591c916f7900f",
-  "source_url": "https://github.com/wshobson/agents/tree/dcc9d9131f7005a1b21e215919c591c916f7900f/plugins/systems-programming/skills/go-concurrency-patterns",
+  "source_commit": "a9ef5575c0232ded3cc5fcdce09bc4cef249d1b5",
+  "source_url": "https://github.com/wshobson/agents/tree/a9ef5575c0232ded3cc5fcdce09bc4cef249d1b5/plugins/systems-programming/skills/go-concurrency-patterns",
   "license": "MIT",
   "attribution": "wshobson",
   "tier": "core",
   "upstream_name": "go-concurrency-patterns",
-  "digest": "badc307d70afe45e9b6dc61e4025d9cbd1d487f21d3195dae9ae08549101aa53",
+  "digest": "b3fda552dea1732fa2a6601ab97c702ce01bfd512bb52cbc58ccc6c007d5597e",
   "support_files": [
     "references/details.md"
   ],
-  "synced_at": "2026-12-24T11:05:31Z"
+  "synced_at": "2026-12-24T21:38:21Z"
 }

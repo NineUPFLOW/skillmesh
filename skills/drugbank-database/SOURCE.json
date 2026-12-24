@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/scientific/drugbank-database/SKILL.md",
-  "source_commit": "4db90de4b8d0d853e265bad4395258049dcd5cc0",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/4db90de4b8d0d853e265bad4395258049dcd5cc0/cli-tool/components/skills/scientific/drugbank-database",
+  "source_commit": "2d26f609423074c07bcc5efa5c67e76a331f93de",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/2d26f609423074c07bcc5efa5c67e76a331f93de/cli-tool/components/skills/scientific/drugbank-database",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "drugbank-database",
-  "digest": "99e9ceed60bcc019854d12089ff53c20f07a165ae975459fd767890d2c41edf2",
+  "digest": "2bfc180bf89ae5554b7ec9f4690b6644c7d503e21ae56126c8fa5825a4704fe1",
   "support_files": [],
-  "synced_at": "2026-12-24T11:05:30Z"
+  "synced_at": "2026-12-24T21:38:18Z"
 }

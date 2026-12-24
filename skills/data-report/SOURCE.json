@@ -4,13 +4,13 @@
   "source_id": "nexu-io-open-design",
   "source": "nexu-io/open-design",
   "source_path": "plugins/_official/examples/data-report/SKILL.md",
-  "source_commit": "9b62052db1238c0566b7087552e494636193cb7a",
-  "source_url": "https://github.com/nexu-io/open-design/tree/9b62052db1238c0566b7087552e494636193cb7a/plugins/_official/examples/data-report",
+  "source_commit": "d135716440d37817a35256debba056e291543eff",
+  "source_url": "https://github.com/nexu-io/open-design/tree/d135716440d37817a35256debba056e291543eff/plugins/_official/examples/data-report",
   "license": "Apache-2.0",
   "attribution": "nexu-io",
   "tier": "auto",
   "upstream_name": "data-report",
-  "digest": "9d9eb5cd8e57e26f41490d396ffe91aa480cccdf8b68078e4ebee7aeb31c705c",
+  "digest": "719e4cb96d84dc06f47be9fc57ad503c697a98baec2620922dec1e027dc7b29e",
   "support_files": [],
-  "synced_at": "2026-12-24T11:05:29Z"
+  "synced_at": "2026-12-24T21:38:16Z"
 }

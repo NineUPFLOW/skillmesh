@@ -4,13 +4,13 @@
   "source_id": "thedotmack-claude-mem",
   "source": "thedotmack/claude-mem",
   "source_path": "integrations/goose-plugin/skills/memory/SKILL.md",
-  "source_commit": "a8a1336fcdbf0f1bdd7bd0ec3ba1ba989f2ba726",
-  "source_url": "https://github.com/thedotmack/claude-mem/tree/a8a1336fcdbf0f1bdd7bd0ec3ba1ba989f2ba726/integrations/goose-plugin/skills/memory",
+  "source_commit": "05a4dbf46d87c6ab0ee55f79f3d400842f29c4fc",
+  "source_url": "https://github.com/thedotmack/claude-mem/tree/05a4dbf46d87c6ab0ee55f79f3d400842f29c4fc/integrations/goose-plugin/skills/memory",
   "license": "Apache-2.0",
   "attribution": "thedotmack",
   "tier": "auto",
   "upstream_name": "memory",
-  "digest": "1ed17e1f5850906bd13e90c807b06b6d866f37b233c616f32156c274318396ce",
+  "digest": "16e464f639e82d3e6f77fdf771e4df3f06c6d308969c13191e7574ec5ea32abc",
   "support_files": [],
-  "synced_at": "2026-12-24T11:05:33Z"
+  "synced_at": "2026-12-24T21:38:24Z"
 }

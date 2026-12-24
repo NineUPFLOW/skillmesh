@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/enterprise-communication/quality-documentation-manager/SKILL.md",
-  "source_commit": "4db90de4b8d0d853e265bad4395258049dcd5cc0",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/4db90de4b8d0d853e265bad4395258049dcd5cc0/cli-tool/components/skills/enterprise-communication/quality-documentation-manager",
+  "source_commit": "2d26f609423074c07bcc5efa5c67e76a331f93de",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/2d26f609423074c07bcc5efa5c67e76a331f93de/cli-tool/components/skills/enterprise-communication/quality-documentation-manager",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "quality-documentation-manager",
-  "digest": "daedf0dc8a7910ff88e1f07eaa1ee7eb0a08fffa75c1acf227f941585d5d19cd",
+  "digest": "1bc0a1a2a58bb292ef0ec4511f1face83a4eca760f63893db6e6640d0e61a3a2",
   "support_files": [],
-  "synced_at": "2026-12-24T11:05:38Z"
+  "synced_at": "2026-12-24T21:38:33Z"
 }

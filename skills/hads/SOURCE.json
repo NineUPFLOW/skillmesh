@@ -4,13 +4,13 @@
   "source_id": "wshobson",
   "source": "wshobson/agents",
   "source_path": "plugins/documentation-standards/skills/hads/SKILL.md",
-  "source_commit": "dcc9d9131f7005a1b21e215919c591c916f7900f",
-  "source_url": "https://github.com/wshobson/agents/tree/dcc9d9131f7005a1b21e215919c591c916f7900f/plugins/documentation-standards/skills/hads",
+  "source_commit": "a9ef5575c0232ded3cc5fcdce09bc4cef249d1b5",
+  "source_url": "https://github.com/wshobson/agents/tree/a9ef5575c0232ded3cc5fcdce09bc4cef249d1b5/plugins/documentation-standards/skills/hads",
   "license": "MIT",
   "attribution": "wshobson",
   "tier": "core",
   "upstream_name": "hads",
-  "digest": "55d219d968f99c290baebfdbda335cf6a18dfa4a91d53ad572ff5c4fce613c07",
+  "digest": "a3d31627602a7897f49dc08cf89cd0dff9cdc12c46860b0574d48fbbb7a59237",
   "support_files": [],
-  "synced_at": "2026-12-24T11:05:32Z"
+  "synced_at": "2026-12-24T21:38:21Z"
 }

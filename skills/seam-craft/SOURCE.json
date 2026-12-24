@@ -4,13 +4,13 @@
   "source_id": "heygen-com-hyperframes",
   "source": "heygen-com/hyperframes",
   "source_path": ".agents/skills/seam-craft/SKILL.md",
-  "source_commit": "10def708f10b225f43243c1076ce219ebb77c9b6",
-  "source_url": "https://github.com/heygen-com/hyperframes/tree/10def708f10b225f43243c1076ce219ebb77c9b6/.agents/skills/seam-craft",
+  "source_commit": "4419b2ecd94820e0c3bd5d75b16fba79f0c2fbf3",
+  "source_url": "https://github.com/heygen-com/hyperframes/tree/4419b2ecd94820e0c3bd5d75b16fba79f0c2fbf3/.agents/skills/seam-craft",
   "license": "Apache-2.0",
   "attribution": "heygen-com",
   "tier": "auto",
   "upstream_name": "seam-craft",
-  "digest": "1d9af8f11661ef5a504193f35dd115425340a2f9389e6956d9f7174fc796f8ba",
+  "digest": "da97458e6d7c57b458ebddf99941fabd582f72baea84bab192bf11d7d082f9db",
   "support_files": [],
-  "synced_at": "2026-12-24T11:05:40Z"
+  "synced_at": "2026-12-24T21:38:35Z"
 }

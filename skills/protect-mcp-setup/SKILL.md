@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: wshobson/agents
   source_path: plugins/protect-mcp/skills/protect-mcp-setup/SKILL.md
-  source_commit: dcc9d9131f7005a1b21e215919c591c916f7900f
-  source_url: "https://github.com/wshobson/agents/tree/dcc9d9131f7005a1b21e215919c591c916f7900f/plugins/protect-mcp/skills/protect-mcp-setup"
+  source_commit: a9ef5575c0232ded3cc5fcdce09bc4cef249d1b5
+  source_url: "https://github.com/wshobson/agents/tree/a9ef5575c0232ded3cc5fcdce09bc4cef249d1b5/plugins/protect-mcp/skills/protect-mcp-setup"
   upstream_name: protect-mcp-setup
   upstream_license: MIT
   attribution: wshobson
   tier: core
-  synced_at: "2026-12-24T10:05:37Z"
+  synced_at: "2026-12-24T20:38:00Z"
 ---
 
 # protect-mcp — Policy Enforcement + Signed Receipts
@@ -60,7 +60,7 @@ claude plugin install wshobson/agents/protect-mcp
 # 3. Create the signing key once (protect-mcp 0.32.5 sign does not create it).
 #    An existing key is never replaced. See references/receipt-format.md to rotate.
 if [ ! -e ./protect-mcp.key ]; then
-  d=$(mktemp -d) && npx protect-mcp@0.32.5 init --dir "$d" && mv "$d/keys/gateway.json" ./protect-mcp.key
+  d=$(mktemp -d) && (cd / && npx protect-mcp@0.32.5 init --dir "$d") && mv "$d/keys/gateway.json" ./protect-mcp.key
 fi
 chmod 600 ./protect-mcp.key
 echo "/protect-mcp.key" >> .gitignore
@@ -208,7 +208,9 @@ Verify every receipt against the public key in `./protect-mcp.key`:
 
 ```bash
 PUB=$(node -p 'JSON.parse(require("fs").readFileSync("./protect-mcp.key")).publicKey')
-npx @veritasacta/verify@0.11.1 --replay-chain ./receipts/receipts.jsonl --key "$PUB"
+# npx runs programs from node_modules in the current folder and its parents first.
+# Start it in /, because the agent can write in the project and in /tmp.
+(cd / && npx @veritasacta/verify@0.11.1 --replay-chain "$OLDPWD/receipts/receipts.jsonl" --key "$PUB")
 # Exit 0 = every receipt verified
 # Exit 1 = a receipt failed (tampered, wrong key, or malformed line)
 # Exit 2 = the file could not be read
@@ -226,7 +228,7 @@ takes one receipt in its own file, e.g., from
 ## Receipt Format
 
 Each receipt is one line of `./receipts/receipts.jsonl`. See
-[`references/receipt-format.md`](https://github.com/wshobson/agents/blob/dcc9d9131f7005a1b21e215919c591c916f7900f/plugins/protect-mcp/skills/protect-mcp-setup/references/receipt-format.md) for a sample.
+[`references/receipt-format.md`](https://github.com/wshobson/agents/blob/a9ef5575c0232ded3cc5fcdce09bc4cef249d1b5/plugins/protect-mcp/skills/protect-mcp-setup/references/receipt-format.md) for a sample.
 
 - **Ed25519** signatures (RFC 8032) over the canonical `payload`
 - **JCS canonicalization** (RFC 8785) before signing

@@ -4,13 +4,13 @@
   "source_id": "paperclipai-paperclip",
   "source": "paperclipai/paperclip",
   "source_path": ".agents/skills/add-product-e2e-eval/SKILL.md",
-  "source_commit": "5fd5d08503e433ff7c20b2645d8a65554d127701",
-  "source_url": "https://github.com/paperclipai/paperclip/tree/5fd5d08503e433ff7c20b2645d8a65554d127701/.agents/skills/add-product-e2e-eval",
+  "source_commit": "976ff74e162f5cb3a742dc8d8af9a95f7e1a166b",
+  "source_url": "https://github.com/paperclipai/paperclip/tree/976ff74e162f5cb3a742dc8d8af9a95f7e1a166b/.agents/skills/add-product-e2e-eval",
   "license": "MIT",
   "attribution": "paperclipai",
   "tier": "auto",
   "upstream_name": "add-product-e2e-eval",
-  "digest": "c0845a19e0d56ae7a1857d57863a49c1ca3d9d48e50f3a78775a2f494ee29e94",
+  "digest": "dd74343d648a317515f68121618925b9a0b5975260f3526d4353a5d8a5d4aeb4",
   "support_files": [],
-  "synced_at": "2026-12-24T11:05:25Z"
+  "synced_at": "2026-12-24T21:38:11Z"
 }

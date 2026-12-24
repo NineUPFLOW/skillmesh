@@ -36,7 +36,7 @@
   </g>
   <circle cx="600.0" cy="107.0" r="28.0" fill="#12160f" stroke="#c6f24e" stroke-opacity="0.85" stroke-width="1.5"/>
   <circle cx="600.0" cy="107.0" r="21.0" fill="#c6f24e" fill-opacity="0.10"/>
-  <text x="642.0" y="111.0" text-anchor="start" font-family="ui-monospace, Menlo, monospace" font-size="11" fill="#a4ab98">Productivity<tspan fill="#5f665a" dx="6">501</tspan></text>
+  <text x="642.0" y="111.0" text-anchor="start" font-family="ui-monospace, Menlo, monospace" font-size="11" fill="#a4ab98">Productivity<tspan fill="#5f665a" dx="6">502</tspan></text>
   <circle cx="707.5" cy="135.8" r="25.7" fill="#12160f" stroke="#c6f24e" stroke-opacity="0.85" stroke-width="1.5"/>
   <circle cx="707.5" cy="135.8" r="18.7" fill="#c6f24e" fill-opacity="0.10"/>
   <text x="747.2" y="139.8" text-anchor="start" font-family="ui-monospace, Menlo, monospace" font-size="11" fill="#a4ab98">Agents &amp; Orchestration<tspan fill="#5f665a" dx="6">393</tspan></text>
@@ -52,9 +52,9 @@
   <circle cx="707.5" cy="508.2" r="22.0" fill="#12160f" stroke="#c6f24e" stroke-opacity="0.85" stroke-width="1.5"/>
   <circle cx="707.5" cy="508.2" r="15.0" fill="#c6f24e" fill-opacity="0.10"/>
   <text x="743.5" y="512.2" text-anchor="start" font-family="ui-monospace, Menlo, monospace" font-size="11" fill="#a4ab98">Frontend &amp; Web Apps<tspan fill="#5f665a" dx="6">246</tspan></text>
-  <circle cx="600.0" cy="537.0" r="19.7" fill="#12160f" stroke="#c6f24e" stroke-opacity="0.85" stroke-width="1.5"/>
-  <circle cx="600.0" cy="537.0" r="12.7" fill="#c6f24e" fill-opacity="0.10"/>
-  <text x="633.7" y="541.0" text-anchor="start" font-family="ui-monospace, Menlo, monospace" font-size="11" fill="#a4ab98">Testing &amp; Debugging<tspan fill="#5f665a" dx="6">170</tspan></text>
+  <circle cx="600.0" cy="537.0" r="19.6" fill="#12160f" stroke="#c6f24e" stroke-opacity="0.85" stroke-width="1.5"/>
+  <circle cx="600.0" cy="537.0" r="12.6" fill="#c6f24e" fill-opacity="0.10"/>
+  <text x="633.6" y="541.0" text-anchor="start" font-family="ui-monospace, Menlo, monospace" font-size="11" fill="#a4ab98">Testing &amp; Debugging<tspan fill="#5f665a" dx="6">170</tspan></text>
   <circle cx="492.5" cy="508.2" r="20.3" fill="#12160f" stroke="#c6f24e" stroke-opacity="0.85" stroke-width="1.5"/>
   <circle cx="492.5" cy="508.2" r="13.3" fill="#c6f24e" fill-opacity="0.10"/>
   <text x="458.2" y="512.2" text-anchor="end" font-family="ui-monospace, Menlo, monospace" font-size="11" fill="#a4ab98">Research &amp; Analysis<tspan fill="#5f665a" dx="6">191</tspan></text>

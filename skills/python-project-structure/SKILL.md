@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: wshobson/agents
   source_path: plugins/python-development/skills/python-project-structure/SKILL.md
-  source_commit: dcc9d9131f7005a1b21e215919c591c916f7900f
-  source_url: "https://github.com/wshobson/agents/tree/dcc9d9131f7005a1b21e215919c591c916f7900f/plugins/python-development/skills/python-project-structure"
+  source_commit: a9ef5575c0232ded3cc5fcdce09bc4cef249d1b5
+  source_url: "https://github.com/wshobson/agents/tree/a9ef5575c0232ded3cc5fcdce09bc4cef249d1b5/plugins/python-development/skills/python-project-structure"
   upstream_name: python-project-structure
   upstream_license: MIT
   attribution: wshobson
   tier: core
-  synced_at: "2026-12-24T10:05:37Z"
+  synced_at: "2026-12-24T20:38:00Z"
 ---
 
 # Python Project Structure & Module Architecture
@@ -87,9 +87,9 @@ Define the public interface for every module. Unlisted members are internal impl
 
 ```python
 # mypackage/services/__init__.py
-from .user_service import UserService
-from .order_service import OrderService
-from .exceptions import ServiceError, ValidationError
+from mypackage.services.user_service import UserService
+from mypackage.services.order_service import OrderService
+from mypackage.services.exceptions import ServiceError, ValidationError
 
 __all__ = [
     "UserService",
@@ -99,7 +99,7 @@ __all__ = [
 ]
 
 # Internal helpers remain private by omission
-# from .internal_helpers import _validate_input  # Not exported
+# from mypackage.services.internal_helpers import _validate_input  # Not exported
 ```
 
 ### Pattern 3: Flat Directory Structure
@@ -168,9 +168,9 @@ Use `__init__.py` to provide a clean public interface for package consumers.
 # mypackage/__init__.py
 """MyPackage - A library for doing useful things."""
 
-from .core import MainClass, HelperClass
-from .exceptions import PackageError, ConfigError
-from .config import Settings
+from mypackage.core import MainClass, HelperClass
+from mypackage.exceptions import PackageError, ConfigError
+from mypackage.config import Settings
 
 __all__ = [
     "MainClass",

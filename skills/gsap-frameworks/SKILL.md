@@ -17,13 +17,13 @@ metadata:
   origin: upstream
   source: nexu-io/open-design
   source_path: skills/gsap-frameworks/SKILL.md
-  source_commit: 9b62052db1238c0566b7087552e494636193cb7a
-  source_url: "https://github.com/nexu-io/open-design/tree/9b62052db1238c0566b7087552e494636193cb7a/skills/gsap-frameworks"
+  source_commit: d135716440d37817a35256debba056e291543eff
+  source_url: "https://github.com/nexu-io/open-design/tree/d135716440d37817a35256debba056e291543eff/skills/gsap-frameworks"
   upstream_name: gsap-frameworks
   upstream_license: MIT
   attribution: nexu-io
   tier: auto
-  synced_at: "2026-12-24T11:05:23Z"
+  synced_at: "2026-12-24T21:38:08Z"
   upstream_tags: "动效, 动画, motion, vue 动效, svelte 动效, gsap vue, gsap svelte, nuxt animation, sveltekit animation, framework animation"
 ---
 

@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: wshobson/agents
   source_path: plugins/cloud-infrastructure/skills/istio-traffic-management/SKILL.md
-  source_commit: dcc9d9131f7005a1b21e215919c591c916f7900f
-  source_url: "https://github.com/wshobson/agents/tree/dcc9d9131f7005a1b21e215919c591c916f7900f/plugins/cloud-infrastructure/skills/istio-traffic-management"
+  source_commit: a9ef5575c0232ded3cc5fcdce09bc4cef249d1b5
+  source_url: "https://github.com/wshobson/agents/tree/a9ef5575c0232ded3cc5fcdce09bc4cef249d1b5/plugins/cloud-infrastructure/skills/istio-traffic-management"
   upstream_name: istio-traffic-management
   upstream_license: MIT
   attribution: wshobson
   tier: core
-  synced_at: "2026-12-24T10:05:37Z"
+  synced_at: "2026-12-24T20:38:00Z"
 ---
 
 # Istio Traffic Management
@@ -204,6 +204,20 @@ spec:
         subset: v2
       mirrorPercentage:
         value: 100.0
+---
+apiVersion: networking.istio.io/v1beta1
+kind: DestinationRule
+metadata:
+  name: mirror-traffic-dr
+spec:
+  host: my-service
+  subsets:
+    - name: v1
+      labels:
+        version: v1
+    - name: v2
+      labels:
+        version: v2
 ```
 
 ### Template 6: Fault Injection
@@ -306,7 +320,7 @@ spec:
 - **Start simple** - Add complexity incrementally
 - **Use subsets** - Version your services clearly
 - **Set timeouts** - Always configure reasonable timeouts
-- **Enable retries** - But with backoff and limits
+- **Enable retries** - But with limits. Retries already back off. Istio 1.26 and later let you set the wait with `retries.backoff`
 - **Monitor** - Use Kiali and Jaeger for visibility
 
 ### Don'ts

@@ -4,15 +4,15 @@
   "source_id": "wshobson",
   "source": "wshobson/agents",
   "source_path": "plugins/database-design/skills/postgresql-table-design/SKILL.md",
-  "source_commit": "dcc9d9131f7005a1b21e215919c591c916f7900f",
-  "source_url": "https://github.com/wshobson/agents/tree/dcc9d9131f7005a1b21e215919c591c916f7900f/plugins/database-design/skills/postgresql-table-design",
+  "source_commit": "a9ef5575c0232ded3cc5fcdce09bc4cef249d1b5",
+  "source_url": "https://github.com/wshobson/agents/tree/a9ef5575c0232ded3cc5fcdce09bc4cef249d1b5/plugins/database-design/skills/postgresql-table-design",
   "license": "MIT",
   "attribution": "wshobson",
   "tier": "core",
   "upstream_name": "postgresql-table-design",
-  "digest": "78ac10c8100ca6ddae0385a16f201a4c8e70e5344b91a9835e2eccbf6322af53",
+  "digest": "bcc2679c08ca26fb246e2e8d22e3208b7ff7cfc25c57345fa258f831c2eb008e",
   "support_files": [
     "references/details.md"
   ],
-  "synced_at": "2026-12-24T11:05:36Z"
+  "synced_at": "2026-12-24T21:38:28Z"
 }

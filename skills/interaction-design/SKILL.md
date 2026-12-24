@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: wshobson/agents
   source_path: plugins/ui-design/skills/interaction-design/SKILL.md
-  source_commit: dcc9d9131f7005a1b21e215919c591c916f7900f
-  source_url: "https://github.com/wshobson/agents/tree/dcc9d9131f7005a1b21e215919c591c916f7900f/plugins/ui-design/skills/interaction-design"
+  source_commit: a9ef5575c0232ded3cc5fcdce09bc4cef249d1b5
+  source_url: "https://github.com/wshobson/agents/tree/a9ef5575c0232ded3cc5fcdce09bc4cef249d1b5/plugins/ui-design/skills/interaction-design"
   upstream_name: interaction-design
   upstream_license: MIT
   attribution: wshobson
   tier: core
-  synced_at: "2026-12-24T10:05:37Z"
+  synced_at: "2026-12-24T20:38:00Z"
 ---
 
 # Interaction Design
@@ -148,11 +148,11 @@ function Toggle({ checked, onChange }) {
 ```tsx
 import { AnimatePresence, motion } from "framer-motion";
 
-function PageTransition({ children, key }) {
+function PageTransition({ children, pageKey }) {
   return (
     <AnimatePresence mode="wait">
       <motion.div
-        key={key}
+        key={pageKey}
         initial={{ opacity: 0, y: 20 }}
         animate={{ opacity: 1, y: 0 }}
         exit={{ opacity: 0, y: -20 }}
@@ -170,6 +170,8 @@ function PageTransition({ children, key }) {
 **Ripple effect on click**:
 
 ```tsx
+import { useState } from "react";
+
 function RippleButton({ children, onClick }) {
   const [ripples, setRipples] = useState([]);
 
@@ -193,7 +195,7 @@ function RippleButton({ children, onClick }) {
       {ripples.map((ripple) => (
         <span
           key={ripple.id}
-          className="absolute bg-white/30 rounded-full animate-ripple"
+          className="absolute w-5 h-5 -ml-2.5 -mt-2.5 bg-white/30 rounded-full animate-ripple"
           style={{ left: ripple.x, top: ripple.y }}
         />
       ))}
@@ -257,8 +259,22 @@ function SwipeCard({ children, onDismiss }) {
   }
 }
 
+@keyframes ripple {
+  from {
+    transform: scale(0);
+    opacity: 1;
+  }
+  to {
+    transform: scale(4);
+    opacity: 0;
+  }
+}
+
 .animate-fadeIn {
   animation: fadeIn 0.3s ease-out;
+}
+.animate-ripple {
+  animation: ripple 0.6s ease-out forwards;
 }
 .animate-pulse {
   animation: pulse 2s ease-in-out infinite;

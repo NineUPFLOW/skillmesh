@@ -4,15 +4,15 @@
   "source_id": "wshobson",
   "source": "wshobson/agents",
   "source_path": "plugins/python-development/skills/python-observability/SKILL.md",
-  "source_commit": "dcc9d9131f7005a1b21e215919c591c916f7900f",
-  "source_url": "https://github.com/wshobson/agents/tree/dcc9d9131f7005a1b21e215919c591c916f7900f/plugins/python-development/skills/python-observability",
+  "source_commit": "a9ef5575c0232ded3cc5fcdce09bc4cef249d1b5",
+  "source_url": "https://github.com/wshobson/agents/tree/a9ef5575c0232ded3cc5fcdce09bc4cef249d1b5/plugins/python-development/skills/python-observability",
   "license": "MIT",
   "attribution": "wshobson",
   "tier": "core",
   "upstream_name": "python-observability",
-  "digest": "c5ae4cc57b348580c8428faf1ca8e4144849d86854547da05c7020776a946f21",
+  "digest": "fb51159b0aa3815f3bc077e8219a0d840da3fcc858c9ee71c4126fa311a58ef3",
   "support_files": [
     "references/details.md"
   ],
-  "synced_at": "2026-12-24T11:05:38Z"
+  "synced_at": "2026-12-24T21:38:32Z"
 }

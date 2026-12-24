@@ -7,13 +7,13 @@ metadata:
   origin: upstream
   source: wshobson/agents
   source_path: plugins/startup-business-analyst/skills/startup-metrics-framework/SKILL.md
-  source_commit: dcc9d9131f7005a1b21e215919c591c916f7900f
-  source_url: "https://github.com/wshobson/agents/tree/dcc9d9131f7005a1b21e215919c591c916f7900f/plugins/startup-business-analyst/skills/startup-metrics-framework"
+  source_commit: a9ef5575c0232ded3cc5fcdce09bc4cef249d1b5
+  source_url: "https://github.com/wshobson/agents/tree/a9ef5575c0232ded3cc5fcdce09bc4cef249d1b5/plugins/startup-business-analyst/skills/startup-metrics-framework"
   upstream_name: startup-metrics-framework
   upstream_license: MIT
   attribution: wshobson
   tier: core
-  synced_at: "2026-12-24T10:05:37Z"
+  synced_at: "2026-12-24T20:38:00Z"
 ---
 
 # Startup Metrics Framework
@@ -24,7 +24,7 @@ Comprehensive guide to tracking, calculating, and optimizing key performance met
 
 Track the right metrics at the right stage. Focus on unit economics, growth efficiency, and cash management metrics that matter for fundraising and operational excellence.
 
-For every startup analysis, first read [universal revenue, unit-economics, and cash metrics](https://github.com/wshobson/agents/blob/dcc9d9131f7005a1b21e215919c591c916f7900f/plugins/startup-business-analyst/skills/startup-metrics-framework/references/universal-and-saas-metrics.md); also apply its SaaS section when relevant.
+For every startup analysis, first read [universal revenue, unit-economics, and cash metrics](https://github.com/wshobson/agents/blob/a9ef5575c0232ded3cc5fcdce09bc4cef249d1b5/plugins/startup-business-analyst/skills/startup-metrics-framework/references/universal-and-saas-metrics.md); also apply its SaaS section when relevant.
 
 ## Marketplace Metrics
 
@@ -228,7 +228,7 @@ Pipeline Coverage = Total Pipeline Value / Quota
 2. Unit economics (LTV:CAC > 3, payback < 18 months)
 3. Net dollar retention (> 100%)
 4. Burn multiple (< 2.0)
-5. Magic number (> 0.5)
+5. Magic number (> 0.5 at least, > 0.75 is efficient)
 
 **Mature tracking:**
 

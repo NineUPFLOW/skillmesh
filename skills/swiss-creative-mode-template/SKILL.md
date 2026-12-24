@@ -13,13 +13,13 @@ metadata:
   origin: upstream
   source: nexu-io/open-design
   source_path: skills/swiss-creative-mode-template/SKILL.md
-  source_commit: 9b62052db1238c0566b7087552e494636193cb7a
-  source_url: "https://github.com/nexu-io/open-design/tree/9b62052db1238c0566b7087552e494636193cb7a/skills/swiss-creative-mode-template"
+  source_commit: d135716440d37817a35256debba056e291543eff
+  source_url: "https://github.com/nexu-io/open-design/tree/d135716440d37817a35256debba056e291543eff/skills/swiss-creative-mode-template"
   upstream_name: swiss-creative-mode-template
   upstream_license: Apache-2.0
   attribution: nexu-io
   tier: auto
-  synced_at: "2026-12-24T11:05:23Z"
+  synced_at: "2026-12-24T21:38:08Z"
   upstream_tags: "swiss creative mode template, editorial presentation template, brutalist deck style html, creative mode deck, 瑞士风演示模板, 高级设计语言模板"
 ---
 

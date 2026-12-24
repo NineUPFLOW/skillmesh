@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: heygen-com/hyperframes
   source_path: registry/blocks/canopy-part-title/SKILL.md
-  source_commit: 10def708f10b225f43243c1076ce219ebb77c9b6
-  source_url: "https://github.com/heygen-com/hyperframes/tree/10def708f10b225f43243c1076ce219ebb77c9b6/registry/blocks/canopy-part-title"
+  source_commit: 4419b2ecd94820e0c3bd5d75b16fba79f0c2fbf3
+  source_url: "https://github.com/heygen-com/hyperframes/tree/4419b2ecd94820e0c3bd5d75b16fba79f0c2fbf3/registry/blocks/canopy-part-title"
   upstream_name: canopy-part-title
   upstream_license: Apache-2.0
   attribution: heygen-com
   tier: auto
-  synced_at: "2026-12-24T11:05:25Z"
+  synced_at: "2026-12-24T21:38:11Z"
 ---
 
 # Canopy Part Title

@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: wshobson/agents
   source_path: plugins/llm-application-dev/skills/prompt-engineering-patterns/SKILL.md
-  source_commit: dcc9d9131f7005a1b21e215919c591c916f7900f
-  source_url: "https://github.com/wshobson/agents/tree/dcc9d9131f7005a1b21e215919c591c916f7900f/plugins/llm-application-dev/skills/prompt-engineering-patterns"
+  source_commit: a9ef5575c0232ded3cc5fcdce09bc4cef249d1b5
+  source_url: "https://github.com/wshobson/agents/tree/a9ef5575c0232ded3cc5fcdce09bc4cef249d1b5/plugins/llm-application-dev/skills/prompt-engineering-patterns"
   upstream_name: prompt-engineering-patterns
   upstream_license: MIT
   attribution: wshobson
   tier: core
-  synced_at: "2026-12-24T10:05:37Z"
+  synced_at: "2026-12-24T20:38:00Z"
 ---
 
 # Prompt Engineering Patterns
@@ -93,8 +93,8 @@ class SQLQuery(BaseModel):
     tables_used: list[str] = Field(description="List of tables referenced")
 
 # Initialize model with structured output
-llm = ChatAnthropic(model="claude-sonnet-5")
-structured_llm = llm.with_structured_output(SQLQuery)
+llm = ChatAnthropic(model="claude-sonnet-5-6")
+structured_llm = llm.with_structured_output(SQLQuery, method="json_schema")
 
 # Create prompt template
 prompt = ChatPromptTemplate.from_messages([

@@ -2,7 +2,7 @@
 
 > Note-taking, task management, personal knowledge and focus systems.
 
-[Back to the catalog](../README.md) · 501 skills
+[Back to the catalog](../README.md) · 502 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -480,6 +480,7 @@
 | [`defold-core`](../skills/defold-core/SKILL.md) | Builds and debugs Defold 1.14 games in Lua: collections, game objects, input focus, msg.post messaging, factories, collection proxies and Bob builds. | bulk | 45 | Apache-2.0 |
 | [`fp-errors`](../skills/fp-errors/SKILL.md) | Stop throwing everywhere - handle errors as values using Either and TaskEither for cleaner, more predictable code | bulk | 45 | MIT |
 | [`hf-cli`](../skills/hf-cli/SKILL.md) | Use the Hugging Face hf CLI to inspect Hub repositories, manage local downloads or prepare an authorized upload. | bulk | 45 | MIT |
+| [`microsoft-teams`](../skills/microsoft-teams/SKILL.md) | Use the assigned Microsoft Teams bot from Teams conversations, Paperclip tasks, and routines to read shared discussions and collaborate. | auto | 45 | MIT |
 | [`nutrition-analyzer`](../skills/nutrition-analyzer/SKILL.md) | 分析营养数据、识别营养模式、评估营养状况，并提供个性化营养建议。支持与运动、睡眠、慢性病数据的关联分析。 | bulk | 45 | MIT |
 | [`od-default`](../skills/od-default/SKILL.md) | Hidden fallback scenario for free-form Home prompts. Infer the task type and ask only when routing is materially ambiguous. | auto | 45 | Apache-2.0 |
 | [`platformer`](../skills/platformer/SKILL.md) | Designs 2D platformers in any engine: jump feel (coyote time, jump buffering, variable height, fall gravity, corner correction), wall jumps, hazards, checkpoints and one-way platfo | bulk | 45 | Apache-2.0 |

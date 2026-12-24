@@ -4,15 +4,15 @@
   "source_id": "wshobson",
   "source": "wshobson/agents",
   "source_path": "plugins/observability-monitoring/skills/distributed-tracing/SKILL.md",
-  "source_commit": "dcc9d9131f7005a1b21e215919c591c916f7900f",
-  "source_url": "https://github.com/wshobson/agents/tree/dcc9d9131f7005a1b21e215919c591c916f7900f/plugins/observability-monitoring/skills/distributed-tracing",
+  "source_commit": "a9ef5575c0232ded3cc5fcdce09bc4cef249d1b5",
+  "source_url": "https://github.com/wshobson/agents/tree/a9ef5575c0232ded3cc5fcdce09bc4cef249d1b5/plugins/observability-monitoring/skills/distributed-tracing",
   "license": "MIT",
   "attribution": "wshobson",
   "tier": "core",
   "upstream_name": "distributed-tracing",
-  "digest": "e4d21279a9411778538746528229f775b7ee3fa9a1994465f8b4016257ef36b5",
+  "digest": "7edde9bcbf1eaf90fbb9482086d28a6c26eeb8e3b2ad6d5573b370059d9dd648",
   "support_files": [
     "references/details.md"
   ],
-  "synced_at": "2026-12-24T11:05:30Z"
+  "synced_at": "2026-12-24T21:38:18Z"
 }

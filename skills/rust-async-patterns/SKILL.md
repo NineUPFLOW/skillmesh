@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: wshobson/agents
   source_path: plugins/systems-programming/skills/rust-async-patterns/SKILL.md
-  source_commit: dcc9d9131f7005a1b21e215919c591c916f7900f
-  source_url: "https://github.com/wshobson/agents/tree/dcc9d9131f7005a1b21e215919c591c916f7900f/plugins/systems-programming/skills/rust-async-patterns"
+  source_commit: a9ef5575c0232ded3cc5fcdce09bc4cef249d1b5
+  source_url: "https://github.com/wshobson/agents/tree/a9ef5575c0232ded3cc5fcdce09bc4cef249d1b5/plugins/systems-programming/skills/rust-async-patterns"
   upstream_name: rust-async-patterns
   upstream_license: MIT
   attribution: wshobson
   tier: core
-  synced_at: "2026-12-24T10:05:37Z"
+  synced_at: "2026-12-24T20:38:00Z"
 ---
 
 # Rust Async Patterns
@@ -59,6 +59,11 @@ async-trait = "0.1"
 anyhow = "1.0"
 tracing = "0.1"
 tracing-subscriber = "0.3"
+thiserror = "2.0"
+tokio-util = "0.7"
+async-stream = "0.3"
+reqwest = "0.13"
+sqlx = { version = "0.9", features = ["runtime-tokio", "postgres"] }
 ```
 
 ```rust
