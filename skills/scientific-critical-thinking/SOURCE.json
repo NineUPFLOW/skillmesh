@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/scientific/scientific-critical-thinking/SKILL.md",
-  "source_commit": "2d26f609423074c07bcc5efa5c67e76a331f93de",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/2d26f609423074c07bcc5efa5c67e76a331f93de/cli-tool/components/skills/scientific/scientific-critical-thinking",
+  "source_commit": "1c7e268428bedd77ebac16662747a78780ea95f3",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/1c7e268428bedd77ebac16662747a78780ea95f3/cli-tool/components/skills/scientific/scientific-critical-thinking",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "scientific-critical-thinking",
-  "digest": "bb79a0144d4388a6c5cfcbd69fcc72257797be2e6c14d71af962fc3b3fc12359",
+  "digest": "e7d42f3e462b8827be45980380ddba4be3d2512a88c0c8905d5dd2b44de2d7e1",
   "support_files": [],
-  "synced_at": "2026-12-24T21:38:35Z"
+  "synced_at": "2026-12-25T11:13:10Z"
 }

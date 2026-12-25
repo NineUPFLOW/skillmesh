@@ -16,13 +16,13 @@ metadata:
   origin: upstream
   source: nexu-io/open-design
   source_path: design-templates/html-ppt/SKILL.md
-  source_commit: d135716440d37817a35256debba056e291543eff
-  source_url: "https://github.com/nexu-io/open-design/tree/d135716440d37817a35256debba056e291543eff/design-templates/html-ppt"
+  source_commit: 43b970b4769fb848cb8e551e2b03a8d587cf3cfb
+  source_url: "https://github.com/nexu-io/open-design/tree/43b970b4769fb848cb8e551e2b03a8d587cf3cfb/design-templates/html-ppt"
   upstream_name: html-ppt
   upstream_license: Apache-2.0
   attribution: nexu-io
   tier: auto
-  synced_at: "2026-12-24T21:38:08Z"
+  synced_at: "2026-12-25T11:13:07Z"
   upstream_tags: consulting, consulting-final-deck, consulting-deliverable, strategy, client, decision-deck, commercial-slide-agent, html-ppt
 ---
 
@@ -61,7 +61,7 @@ text/notes into a presentable deck. Prefer this over building from scratch.
 
 If the user mentions any of: **演讲 / 分享 / 讲稿 / 逐字稿 / speaker notes / presenter view / 演讲者视图 / 提词器**, or says things like "我要去给团队讲 xxx", "要做一场技术分享", "怕讲不流畅", "想要一份带逐字稿的 PPT" — **use the `presenter-mode-reveal` full-deck template** and write 150–300 words of 逐字稿 in each slide's `<aside class="notes">`.
 
-See [references/presenter-mode.md](https://github.com/nexu-io/open-design/blob/d135716440d37817a35256debba056e291543eff/design-templates/html-ppt/references/presenter-mode.md) for the full authoring guide including the 3 rules of speaker script writing:
+See [references/presenter-mode.md](https://github.com/nexu-io/open-design/blob/43b970b4769fb848cb8e551e2b03a8d587cf3cfb/design-templates/html-ppt/references/presenter-mode.md) for the full authoring guide including the 3 rules of speaker script writing:
 1. **不是讲稿，是提示信号** — 加粗核心词 + 过渡句独立成段
 2. **每页 150–300 字** — 2–3 分钟/页的节奏
 3. **用口语，不用书面语** — "因此"→"所以"，"该方案"→"这个方案"
@@ -128,18 +128,18 @@ immediately.
    ```html
    <link rel="stylesheet" id="theme-link" href="../assets/themes/aurora.css">
    ```
-   Catalog in [references/themes.md](https://github.com/nexu-io/open-design/blob/d135716440d37817a35256debba056e291543eff/design-templates/html-ppt/references/themes.md).
+   Catalog in [references/themes.md](https://github.com/nexu-io/open-design/blob/43b970b4769fb848cb8e551e2b03a8d587cf3cfb/design-templates/html-ppt/references/themes.md).
 3. **Pick layouts.** Copy `<section class="slide">...</section>` blocks out of
    files in `templates/single-page/` into your deck. Replace the demo data.
-   Catalog in [references/layouts.md](https://github.com/nexu-io/open-design/blob/d135716440d37817a35256debba056e291543eff/design-templates/html-ppt/references/layouts.md).
+   Catalog in [references/layouts.md](https://github.com/nexu-io/open-design/blob/43b970b4769fb848cb8e551e2b03a8d587cf3cfb/design-templates/html-ppt/references/layouts.md).
 4. **Add animations.** Put `data-anim="fade-up"` (or `class="anim-fade-up"`) on
    any element. On `<ul>`/grids, use `anim-stagger-list` for sequenced reveals.
    For canvas FX, use `<div data-fx="knowledge-graph">...</div>` and include
    `<script src="../assets/animations/fx-runtime.js"></script>`.
-   Catalog in [references/animations.md](https://github.com/nexu-io/open-design/blob/d135716440d37817a35256debba056e291543eff/design-templates/html-ppt/references/animations.md).
+   Catalog in [references/animations.md](https://github.com/nexu-io/open-design/blob/43b970b4769fb848cb8e551e2b03a8d587cf3cfb/design-templates/html-ppt/references/animations.md).
 5. **Use a full-deck template.** Copy `templates/full-decks/<name>/` into
    `examples/my-talk/` as a starting point. Each folder is self-contained with
-   scoped CSS. Catalog in [references/full-decks.md](https://github.com/nexu-io/open-design/blob/d135716440d37817a35256debba056e291543eff/design-templates/html-ppt/references/full-decks.md)
+   scoped CSS. Catalog in [references/full-decks.md](https://github.com/nexu-io/open-design/blob/43b970b4769fb848cb8e551e2b03a8d587cf3cfb/design-templates/html-ppt/references/full-decks.md)
    and gallery at `templates/full-decks-index.html`.
 6. **Render to PNG.**
    ```bash
@@ -173,19 +173,19 @@ immediately.
 
 ## Writing guide
 
-See [references/authoring-guide.md](https://github.com/nexu-io/open-design/blob/d135716440d37817a35256debba056e291543eff/design-templates/html-ppt/references/authoring-guide.md) for a
+See [references/authoring-guide.md](https://github.com/nexu-io/open-design/blob/43b970b4769fb848cb8e551e2b03a8d587cf3cfb/design-templates/html-ppt/references/authoring-guide.md) for a
 step-by-step walkthrough: file structure, naming, how to transform an outline
 into a deck, how to choose layouts and themes per audience, how to do a
 Chinese + English deck, and how to export.
 
 ## Catalogs (load when needed)
 
-- [references/themes.md](https://github.com/nexu-io/open-design/blob/d135716440d37817a35256debba056e291543eff/design-templates/html-ppt/references/themes.md) — all 36 themes with when-to-use.
-- [references/layouts.md](https://github.com/nexu-io/open-design/blob/d135716440d37817a35256debba056e291543eff/design-templates/html-ppt/references/layouts.md) — all 31 layout types.
-- [references/animations.md](https://github.com/nexu-io/open-design/blob/d135716440d37817a35256debba056e291543eff/design-templates/html-ppt/references/animations.md) — 27 CSS + 20 canvas FX animations.
-- [references/full-decks.md](https://github.com/nexu-io/open-design/blob/d135716440d37817a35256debba056e291543eff/design-templates/html-ppt/references/full-decks.md) — all 15 full-deck templates.
-- [references/presenter-mode.md](https://github.com/nexu-io/open-design/blob/d135716440d37817a35256debba056e291543eff/design-templates/html-ppt/references/presenter-mode.md) — **演讲者模式 + 逐字稿编写指南（技术分享/演讲必看）**.
-- [references/authoring-guide.md](https://github.com/nexu-io/open-design/blob/d135716440d37817a35256debba056e291543eff/design-templates/html-ppt/references/authoring-guide.md) — full workflow.
+- [references/themes.md](https://github.com/nexu-io/open-design/blob/43b970b4769fb848cb8e551e2b03a8d587cf3cfb/design-templates/html-ppt/references/themes.md) — all 36 themes with when-to-use.
+- [references/layouts.md](https://github.com/nexu-io/open-design/blob/43b970b4769fb848cb8e551e2b03a8d587cf3cfb/design-templates/html-ppt/references/layouts.md) — all 31 layout types.
+- [references/animations.md](https://github.com/nexu-io/open-design/blob/43b970b4769fb848cb8e551e2b03a8d587cf3cfb/design-templates/html-ppt/references/animations.md) — 27 CSS + 20 canvas FX animations.
+- [references/full-decks.md](https://github.com/nexu-io/open-design/blob/43b970b4769fb848cb8e551e2b03a8d587cf3cfb/design-templates/html-ppt/references/full-decks.md) — all 15 full-deck templates.
+- [references/presenter-mode.md](https://github.com/nexu-io/open-design/blob/43b970b4769fb848cb8e551e2b03a8d587cf3cfb/design-templates/html-ppt/references/presenter-mode.md) — **演讲者模式 + 逐字稿编写指南（技术分享/演讲必看）**.
+- [references/authoring-guide.md](https://github.com/nexu-io/open-design/blob/43b970b4769fb848cb8e551e2b03a8d587cf3cfb/design-templates/html-ppt/references/authoring-guide.md) — full workflow.
 
 ## File structure
 

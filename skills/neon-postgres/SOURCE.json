@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/development/neon-postgres/SKILL.md",
-  "source_commit": "2d26f609423074c07bcc5efa5c67e76a331f93de",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/2d26f609423074c07bcc5efa5c67e76a331f93de/cli-tool/components/skills/development/neon-postgres",
+  "source_commit": "1c7e268428bedd77ebac16662747a78780ea95f3",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/1c7e268428bedd77ebac16662747a78780ea95f3/cli-tool/components/skills/development/neon-postgres",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "neon-postgres",
-  "digest": "03480a8a54f0ba3c88bc42c379d7553f5b170a83eb47304a0a06d75b3a73ead6",
+  "digest": "11cd7ebc8d5d81b525c5f2cdfc2c5201eb301322cfc6939edf26d672efbb419a",
   "support_files": [],
-  "synced_at": "2026-12-24T21:38:26Z"
+  "synced_at": "2026-12-25T11:13:09Z"
 }

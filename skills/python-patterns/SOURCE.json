@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/development/python-patterns/SKILL.md",
-  "source_commit": "2d26f609423074c07bcc5efa5c67e76a331f93de",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/2d26f609423074c07bcc5efa5c67e76a331f93de/cli-tool/components/skills/development/python-patterns",
+  "source_commit": "1c7e268428bedd77ebac16662747a78780ea95f3",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/1c7e268428bedd77ebac16662747a78780ea95f3/cli-tool/components/skills/development/python-patterns",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "python-patterns",
-  "digest": "87a38df36f10144f201cacb7f5f390343bdb92bba2b8f9b38986df2bf6f63607",
+  "digest": "6fc53de32d1aea3eaaa51d9ef69bf7d757eab9d8dd5d14cd0c5efc8fc77406ff",
   "support_files": [],
-  "synced_at": "2026-12-24T21:38:32Z"
+  "synced_at": "2026-12-25T11:13:09Z"
 }

@@ -7,13 +7,13 @@ metadata:
   origin: upstream
   source: davila7/claude-code-templates
   source_path: cli-tool/components/skills/enterprise-communication/difficult-workplace-conversations/SKILL.md
-  source_commit: 2d26f609423074c07bcc5efa5c67e76a331f93de
-  source_url: "https://github.com/davila7/claude-code-templates/tree/2d26f609423074c07bcc5efa5c67e76a331f93de/cli-tool/components/skills/enterprise-communication/difficult-workplace-conversations"
+  source_commit: 1c7e268428bedd77ebac16662747a78780ea95f3
+  source_url: "https://github.com/davila7/claude-code-templates/tree/1c7e268428bedd77ebac16662747a78780ea95f3/cli-tool/components/skills/enterprise-communication/difficult-workplace-conversations"
   upstream_name: difficult-workplace-conversations
   upstream_license: MIT
   attribution: davila7
   tier: community
-  synced_at: "2026-12-24T20:38:09Z"
+  synced_at: "2026-12-25T10:13:31Z"
 ---
 
 # Difficult Conversations Skill
@@ -170,10 +170,10 @@ Escalate when:
 
 ### Detailed Frameworks
 
-- **[Conversation Framework](https://github.com/davila7/claude-code-templates/blob/2d26f609423074c07bcc5efa5c67e76a331f93de/cli-tool/components/skills/enterprise-communication/difficult-workplace-conversations/references/conversation-framework.md)**: Complete three-phase framework with scripts and examples
-- **[Preparation Template](https://github.com/davila7/claude-code-templates/blob/2d26f609423074c07bcc5efa5c67e76a331f93de/cli-tool/components/skills/enterprise-communication/difficult-workplace-conversations/references/preparation-template.md)**: Worksheet for preparing before difficult conversations
-- **[Delivery Scripts](https://github.com/davila7/claude-code-templates/blob/2d26f609423074c07bcc5efa5c67e76a331f93de/cli-tool/components/skills/enterprise-communication/difficult-workplace-conversations/references/delivery-scripts.md)**: Opening lines, response handling, reframing techniques
-- **[Emotional Regulation](https://github.com/davila7/claude-code-templates/blob/2d26f609423074c07bcc5efa5c67e76a331f93de/cli-tool/components/skills/enterprise-communication/difficult-workplace-conversations/references/emotional-regulation.md)**: Managing your own emotions before and during
+- **[Conversation Framework](https://github.com/davila7/claude-code-templates/blob/1c7e268428bedd77ebac16662747a78780ea95f3/cli-tool/components/skills/enterprise-communication/difficult-workplace-conversations/references/conversation-framework.md)**: Complete three-phase framework with scripts and examples
+- **[Preparation Template](https://github.com/davila7/claude-code-templates/blob/1c7e268428bedd77ebac16662747a78780ea95f3/cli-tool/components/skills/enterprise-communication/difficult-workplace-conversations/references/preparation-template.md)**: Worksheet for preparing before difficult conversations
+- **[Delivery Scripts](https://github.com/davila7/claude-code-templates/blob/1c7e268428bedd77ebac16662747a78780ea95f3/cli-tool/components/skills/enterprise-communication/difficult-workplace-conversations/references/delivery-scripts.md)**: Opening lines, response handling, reframing techniques
+- **[Emotional Regulation](https://github.com/davila7/claude-code-templates/blob/1c7e268428bedd77ebac16662747a78780ea95f3/cli-tool/components/skills/enterprise-communication/difficult-workplace-conversations/references/emotional-regulation.md)**: Managing your own emotions before and during
 
 ## See Also
 

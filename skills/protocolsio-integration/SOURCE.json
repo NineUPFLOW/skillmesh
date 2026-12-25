@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/scientific/protocolsio-integration/SKILL.md",
-  "source_commit": "2d26f609423074c07bcc5efa5c67e76a331f93de",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/2d26f609423074c07bcc5efa5c67e76a331f93de/cli-tool/components/skills/scientific/protocolsio-integration",
+  "source_commit": "1c7e268428bedd77ebac16662747a78780ea95f3",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/1c7e268428bedd77ebac16662747a78780ea95f3/cli-tool/components/skills/scientific/protocolsio-integration",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "protocolsio-integration",
-  "digest": "d3fc9c8d304c0dc36bab42bdca10eb0c65295251dc11233bd31b2e5b2f4b8356",
+  "digest": "6ad743088282906178401b2455a4ff0224800ddb05c4cba6d95823b6a0189532",
   "support_files": [],
-  "synced_at": "2026-12-24T21:38:31Z"
+  "synced_at": "2026-12-25T11:13:09Z"
 }

@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/development/react-patterns/SKILL.md",
-  "source_commit": "2d26f609423074c07bcc5efa5c67e76a331f93de",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/2d26f609423074c07bcc5efa5c67e76a331f93de/cli-tool/components/skills/development/react-patterns",
+  "source_commit": "1c7e268428bedd77ebac16662747a78780ea95f3",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/1c7e268428bedd77ebac16662747a78780ea95f3/cli-tool/components/skills/development/react-patterns",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "react-patterns",
-  "digest": "2c4dae3574b2e4079e09a2fa80f3367b974021f065962a3527dba8851b7e4c67",
+  "digest": "9ceff8abb992ada9332e452df68d2b1d5167d0b203e997ae4148e89f286b0ae5",
   "support_files": [],
-  "synced_at": "2026-12-24T21:38:34Z"
+  "synced_at": "2026-12-25T11:13:09Z"
 }

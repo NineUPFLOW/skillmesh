@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/ai-research/context7-auto-research/SKILL.md",
-  "source_commit": "2d26f609423074c07bcc5efa5c67e76a331f93de",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/2d26f609423074c07bcc5efa5c67e76a331f93de/cli-tool/components/skills/ai-research/context7-auto-research",
+  "source_commit": "1c7e268428bedd77ebac16662747a78780ea95f3",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/1c7e268428bedd77ebac16662747a78780ea95f3/cli-tool/components/skills/ai-research/context7-auto-research",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "context7-auto-research",
-  "digest": "7e437baf8b979ef30971f2ce300d7235dde2aa16295a3b77d9a01912249fedbd",
+  "digest": "1a1c45259b6313ea05b1e56f284c08fd6fdfe6b2a1ad2d74b59ceb3f8b620f1e",
   "support_files": [],
-  "synced_at": "2026-12-24T21:38:15Z"
+  "synced_at": "2026-12-25T11:13:09Z"
 }

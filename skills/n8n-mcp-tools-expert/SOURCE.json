@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/workflow-automation/n8n/n8n-mcp-tools-expert/SKILL.md",
-  "source_commit": "2d26f609423074c07bcc5efa5c67e76a331f93de",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/2d26f609423074c07bcc5efa5c67e76a331f93de/cli-tool/components/skills/workflow-automation/n8n/n8n-mcp-tools-expert",
+  "source_commit": "1c7e268428bedd77ebac16662747a78780ea95f3",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/1c7e268428bedd77ebac16662747a78780ea95f3/cli-tool/components/skills/workflow-automation/n8n/n8n-mcp-tools-expert",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "n8n-mcp-tools-expert",
-  "digest": "12cc175079933484731f9a8fc269f9bdc57d313f5a64c6114384ef4568fbd50b",
+  "digest": "6c5f590581e78fae3b52debcf426cc26dafe47b168f7c0e4fd09072d27f71eb5",
   "support_files": [],
-  "synced_at": "2026-12-24T21:38:26Z"
+  "synced_at": "2026-12-25T11:13:09Z"
 }

@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/ai-research/optimization-gptq/SKILL.md",
-  "source_commit": "2d26f609423074c07bcc5efa5c67e76a331f93de",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/2d26f609423074c07bcc5efa5c67e76a331f93de/cli-tool/components/skills/ai-research/optimization-gptq",
+  "source_commit": "1c7e268428bedd77ebac16662747a78780ea95f3",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/1c7e268428bedd77ebac16662747a78780ea95f3/cli-tool/components/skills/ai-research/optimization-gptq",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "optimization-gptq",
-  "digest": "9c8eebf5ac719f7b8add47b01cd44060896f573bbe3c0c8c9e3ad902406d87ff",
+  "digest": "6fb247a76ab5e466441e44eda9477e2814906e064109cde0f02c12e6314c4ca0",
   "support_files": [],
-  "synced_at": "2026-12-24T21:38:27Z"
+  "synced_at": "2026-12-25T11:13:09Z"
 }

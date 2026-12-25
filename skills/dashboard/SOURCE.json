@@ -4,13 +4,13 @@
   "source_id": "nexu-io-open-design",
   "source": "nexu-io/open-design",
   "source_path": "design-templates/dashboard/SKILL.md",
-  "source_commit": "d135716440d37817a35256debba056e291543eff",
-  "source_url": "https://github.com/nexu-io/open-design/tree/d135716440d37817a35256debba056e291543eff/design-templates/dashboard",
+  "source_commit": "43b970b4769fb848cb8e551e2b03a8d587cf3cfb",
+  "source_url": "https://github.com/nexu-io/open-design/tree/43b970b4769fb848cb8e551e2b03a8d587cf3cfb/design-templates/dashboard",
   "license": "Apache-2.0",
   "attribution": "nexu-io",
   "tier": "auto",
   "upstream_name": "dashboard",
-  "digest": "10232aa147bdd372ebabfcd67d9f6799a1ce77ad8c1fb4d64008f18282e2f351",
+  "digest": "2cd85abbd7f162195063637da8056bafe044a323670164dda3f976e155cb2e88",
   "support_files": [],
-  "synced_at": "2026-12-24T21:38:16Z"
+  "synced_at": "2026-12-25T11:13:09Z"
 }

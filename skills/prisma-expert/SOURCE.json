@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/development/prisma-expert/SKILL.md",
-  "source_commit": "2d26f609423074c07bcc5efa5c67e76a331f93de",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/2d26f609423074c07bcc5efa5c67e76a331f93de/cli-tool/components/skills/development/prisma-expert",
+  "source_commit": "1c7e268428bedd77ebac16662747a78780ea95f3",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/1c7e268428bedd77ebac16662747a78780ea95f3/cli-tool/components/skills/development/prisma-expert",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "prisma-expert",
-  "digest": "9ab9a6d48a9401c57c428af2415c5060b8dc18e0a396f25ef28adaf8b1d6a572",
+  "digest": "de8f68b7ea861f39ae833d6cb08aa97831960e94cc4ea23f849600960a8d501c",
   "support_files": [],
-  "synced_at": "2026-12-24T21:38:30Z"
+  "synced_at": "2026-12-25T11:13:09Z"
 }

@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/workflow-automation/dependabot-review/SKILL.md",
-  "source_commit": "2d26f609423074c07bcc5efa5c67e76a331f93de",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/2d26f609423074c07bcc5efa5c67e76a331f93de/cli-tool/components/skills/workflow-automation/dependabot-review",
+  "source_commit": "1c7e268428bedd77ebac16662747a78780ea95f3",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/1c7e268428bedd77ebac16662747a78780ea95f3/cli-tool/components/skills/workflow-automation/dependabot-review",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "dependabot-review",
-  "digest": "7125849efd4b91a4ae315f8f74a9af59b23bddd3e71d25c61ecab9a43a335897",
+  "digest": "ed08258334bcff6af284ee922fe0e0fd8f7814b12d25829bd0b30074e58d093e",
   "support_files": [],
-  "synced_at": "2026-12-24T21:38:17Z"
+  "synced_at": "2026-12-25T11:13:09Z"
 }

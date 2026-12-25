@@ -4,13 +4,13 @@
   "source_id": "nexu-io-open-design",
   "source": "nexu-io/open-design",
   "source_path": "design-templates/webgl-experience/SKILL.md",
-  "source_commit": "d135716440d37817a35256debba056e291543eff",
-  "source_url": "https://github.com/nexu-io/open-design/tree/d135716440d37817a35256debba056e291543eff/design-templates/webgl-experience",
+  "source_commit": "43b970b4769fb848cb8e551e2b03a8d587cf3cfb",
+  "source_url": "https://github.com/nexu-io/open-design/tree/43b970b4769fb848cb8e551e2b03a8d587cf3cfb/design-templates/webgl-experience",
   "license": "Apache-2.0",
   "attribution": "nexu-io",
   "tier": "auto",
   "upstream_name": "webgl-experience",
-  "digest": "2ddd812672e9ca563baa5fef00817cde259f7f2d8a66ae87aec490e31b609c6a",
+  "digest": "11d23f8fb6ffe77f88c9825e65b0c985af1694887c44fe87b9cfd2e48f9871d9",
   "support_files": [],
-  "synced_at": "2026-12-24T21:38:42Z"
+  "synced_at": "2026-12-25T11:13:10Z"
 }

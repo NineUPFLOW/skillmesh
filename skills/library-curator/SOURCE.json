@@ -4,13 +4,13 @@
   "source_id": "nexu-io-open-design",
   "source": "nexu-io/open-design",
   "source_path": "skills/library-curator/SKILL.md",
-  "source_commit": "d135716440d37817a35256debba056e291543eff",
-  "source_url": "https://github.com/nexu-io/open-design/tree/d135716440d37817a35256debba056e291543eff/skills/library-curator",
+  "source_commit": "43b970b4769fb848cb8e551e2b03a8d587cf3cfb",
+  "source_url": "https://github.com/nexu-io/open-design/tree/43b970b4769fb848cb8e551e2b03a8d587cf3cfb/skills/library-curator",
   "license": "Apache-2.0",
   "attribution": "nexu-io",
   "tier": "auto",
   "upstream_name": "library-curator",
-  "digest": "6a9d64b134ffdb85201c397bb5b44fb7c0351fd2db75d1312eeb5d4223befa14",
+  "digest": "c27a1e5eeef8f48bf4f0ce9e159917dbc9a75623098816d4684c4c8a7fec1e09",
   "support_files": [],
-  "synced_at": "2026-12-24T21:38:24Z"
+  "synced_at": "2026-12-25T11:13:09Z"
 }

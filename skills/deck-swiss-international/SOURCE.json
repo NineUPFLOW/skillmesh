@@ -4,13 +4,13 @@
   "source_id": "nexu-io-open-design",
   "source": "nexu-io/open-design",
   "source_path": "plugins/_official/examples/deck-swiss-international/SKILL.md",
-  "source_commit": "d135716440d37817a35256debba056e291543eff",
-  "source_url": "https://github.com/nexu-io/open-design/tree/d135716440d37817a35256debba056e291543eff/plugins/_official/examples/deck-swiss-international",
+  "source_commit": "43b970b4769fb848cb8e551e2b03a8d587cf3cfb",
+  "source_url": "https://github.com/nexu-io/open-design/tree/43b970b4769fb848cb8e551e2b03a8d587cf3cfb/plugins/_official/examples/deck-swiss-international",
   "license": "Apache-2.0",
   "attribution": "nexu-io",
   "tier": "auto",
   "upstream_name": "deck-swiss-international",
-  "digest": "c98e6a43861fa810c4097f1164112d410de6a9b682e2b33db88b42f41efad37b",
+  "digest": "6d8cef2b318acf2bcc0322ac49ca679709187edcf4f10e6e8dcde64a0b58c2d5",
   "support_files": [],
-  "synced_at": "2026-12-24T21:38:17Z"
+  "synced_at": "2026-12-25T11:13:09Z"
 }

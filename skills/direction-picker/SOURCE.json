@@ -4,13 +4,13 @@
   "source_id": "nexu-io-open-design",
   "source": "nexu-io/open-design",
   "source_path": "plugins/_official/atoms/direction-picker/SKILL.md",
-  "source_commit": "d135716440d37817a35256debba056e291543eff",
-  "source_url": "https://github.com/nexu-io/open-design/tree/d135716440d37817a35256debba056e291543eff/plugins/_official/atoms/direction-picker",
+  "source_commit": "43b970b4769fb848cb8e551e2b03a8d587cf3cfb",
+  "source_url": "https://github.com/nexu-io/open-design/tree/43b970b4769fb848cb8e551e2b03a8d587cf3cfb/plugins/_official/atoms/direction-picker",
   "license": "Apache-2.0",
   "attribution": "nexu-io",
   "tier": "auto",
   "upstream_name": "direction-picker",
-  "digest": "9f77916d83bbea8926652d375e38e02e8cb213006a13c646c70a758ee6970688",
+  "digest": "dabdd757c5429f7d1b2c5c8f997f34433da67105aa63b183c5004afb1deaa620",
   "support_files": [],
-  "synced_at": "2026-12-24T21:38:18Z"
+  "synced_at": "2026-12-25T11:13:09Z"
 }

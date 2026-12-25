@@ -4,13 +4,13 @@
   "source_id": "nexu-io-open-design",
   "source": "nexu-io/open-design",
   "source_path": "plugins/_official/examples/webgl-horizontal-parallax/SKILL.md",
-  "source_commit": "d135716440d37817a35256debba056e291543eff",
-  "source_url": "https://github.com/nexu-io/open-design/tree/d135716440d37817a35256debba056e291543eff/plugins/_official/examples/webgl-horizontal-parallax",
+  "source_commit": "43b970b4769fb848cb8e551e2b03a8d587cf3cfb",
+  "source_url": "https://github.com/nexu-io/open-design/tree/43b970b4769fb848cb8e551e2b03a8d587cf3cfb/plugins/_official/examples/webgl-horizontal-parallax",
   "license": "Apache-2.0",
   "attribution": "nexu-io",
   "tier": "auto",
   "upstream_name": "webgl-horizontal-parallax",
-  "digest": "233e02188d59323b21a1247e277fdd66d9f8e836da3ae1cc755db78fcaec047a",
+  "digest": "1f7bb9b44ec9106bfcf98d6ad66fa0426b6f348d478ec26969e469bccb8f2d93",
   "support_files": [],
-  "synced_at": "2026-12-24T21:38:42Z"
+  "synced_at": "2026-12-25T11:13:10Z"
 }

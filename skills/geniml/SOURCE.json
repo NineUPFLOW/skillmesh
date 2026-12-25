@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/scientific/geniml/SKILL.md",
-  "source_commit": "2d26f609423074c07bcc5efa5c67e76a331f93de",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/2d26f609423074c07bcc5efa5c67e76a331f93de/cli-tool/components/skills/scientific/geniml",
+  "source_commit": "1c7e268428bedd77ebac16662747a78780ea95f3",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/1c7e268428bedd77ebac16662747a78780ea95f3/cli-tool/components/skills/scientific/geniml",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "geniml",
-  "digest": "3af07e15e56230b338a2b8b9b115f17c5bba78b111334671bed2c81f34159311",
+  "digest": "8de3fe6d33854aebf08269975b639a73e3e881b027168f57baca94ac2933f87d",
   "support_files": [],
-  "synced_at": "2026-12-24T21:38:20Z"
+  "synced_at": "2026-12-25T11:13:09Z"
 }

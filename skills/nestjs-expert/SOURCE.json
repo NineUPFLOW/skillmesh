@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/development/nestjs-expert/SKILL.md",
-  "source_commit": "2d26f609423074c07bcc5efa5c67e76a331f93de",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/2d26f609423074c07bcc5efa5c67e76a331f93de/cli-tool/components/skills/development/nestjs-expert",
+  "source_commit": "1c7e268428bedd77ebac16662747a78780ea95f3",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/1c7e268428bedd77ebac16662747a78780ea95f3/cli-tool/components/skills/development/nestjs-expert",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "nestjs-expert",
-  "digest": "24b2690a1c18ddfd81f9ea8666bb917754406fc21e8135667a8d3fd7c777c1dd",
+  "digest": "dbc65adb373571959941ec6b71b78e188ebef6ee4ecda1ad131bb4699fc9ffdf",
   "support_files": [],
-  "synced_at": "2026-12-24T21:38:26Z"
+  "synced_at": "2026-12-25T11:13:09Z"
 }

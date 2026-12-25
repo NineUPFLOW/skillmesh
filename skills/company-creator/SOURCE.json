@@ -4,13 +4,13 @@
   "source_id": "paperclipai-paperclip",
   "source": "paperclipai/paperclip",
   "source_path": ".agents/skills/company-creator/SKILL.md",
-  "source_commit": "976ff74e162f5cb3a742dc8d8af9a95f7e1a166b",
-  "source_url": "https://github.com/paperclipai/paperclip/tree/976ff74e162f5cb3a742dc8d8af9a95f7e1a166b/.agents/skills/company-creator",
+  "source_commit": "6e6cfcfcb7b7b4749bfc0e450ace16ba6801ca08",
+  "source_url": "https://github.com/paperclipai/paperclip/tree/6e6cfcfcb7b7b4749bfc0e450ace16ba6801ca08/.agents/skills/company-creator",
   "license": "MIT",
   "attribution": "paperclipai",
   "tier": "auto",
   "upstream_name": "company-creator",
-  "digest": "454e73e7e3b61ee3e1a101420107c308b82c875b736780d821614cf613de79d9",
+  "digest": "7f8bf923a48dde206a4cef5730e5f0c0a7127e3b5878567a83c7c9267cefc719",
   "support_files": [],
-  "synced_at": "2026-12-24T21:38:15Z"
+  "synced_at": "2026-12-25T11:13:09Z"
 }

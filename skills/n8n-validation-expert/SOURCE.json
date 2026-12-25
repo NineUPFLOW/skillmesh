@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/workflow-automation/n8n/n8n-validation-expert/SKILL.md",
-  "source_commit": "2d26f609423074c07bcc5efa5c67e76a331f93de",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/2d26f609423074c07bcc5efa5c67e76a331f93de/cli-tool/components/skills/workflow-automation/n8n/n8n-validation-expert",
+  "source_commit": "1c7e268428bedd77ebac16662747a78780ea95f3",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/1c7e268428bedd77ebac16662747a78780ea95f3/cli-tool/components/skills/workflow-automation/n8n/n8n-validation-expert",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "n8n-validation-expert",
-  "digest": "d38eed7289b963694588171d933064d1c51e61a26ab4facabe020d7bcc434bb7",
+  "digest": "10f90eefefee3a4b7a468bfbdb711d8455579b65e2b5c8c857420928a1beffbf",
   "support_files": [],
-  "synced_at": "2026-12-24T21:38:26Z"
+  "synced_at": "2026-12-25T11:13:09Z"
 }

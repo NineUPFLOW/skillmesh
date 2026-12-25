@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/development/graphql/SKILL.md",
-  "source_commit": "2d26f609423074c07bcc5efa5c67e76a331f93de",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/2d26f609423074c07bcc5efa5c67e76a331f93de/cli-tool/components/skills/development/graphql",
+  "source_commit": "1c7e268428bedd77ebac16662747a78780ea95f3",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/1c7e268428bedd77ebac16662747a78780ea95f3/cli-tool/components/skills/development/graphql",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "graphql",
-  "digest": "e8600d56ee43b57e1c5fa5bbe398ffad889bed6ac4461aa013a38b18e6e914db",
+  "digest": "de34a2a62908ee212be8ff3dbd9487edafc769f4486058356786b30a298359ab",
   "support_files": [],
-  "synced_at": "2026-12-24T21:38:21Z"
+  "synced_at": "2026-12-25T11:13:09Z"
 }

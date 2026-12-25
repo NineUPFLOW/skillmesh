@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/development/jupyter-notebook/SKILL.md",
-  "source_commit": "2d26f609423074c07bcc5efa5c67e76a331f93de",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/2d26f609423074c07bcc5efa5c67e76a331f93de/cli-tool/components/skills/development/jupyter-notebook",
+  "source_commit": "1c7e268428bedd77ebac16662747a78780ea95f3",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/1c7e268428bedd77ebac16662747a78780ea95f3/cli-tool/components/skills/development/jupyter-notebook",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "jupyter-notebook",
-  "digest": "3c14cba3e91a6c770d9b6bd26ecca7d6508e53255d3f58ffc9a177fb630c94b7",
+  "digest": "27cc10a4e32e01b41c003411484f383206b8c3e25fa309219bca68b414137ba1",
   "support_files": [],
-  "synced_at": "2026-12-24T21:38:23Z"
+  "synced_at": "2026-12-25T11:13:09Z"
 }

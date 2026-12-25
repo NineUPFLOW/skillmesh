@@ -4,13 +4,13 @@
   "source_id": "paperclipai-paperclip",
   "source": "paperclipai/paperclip",
   "source_path": ".agents/skills/maintain-verification-skill/SKILL.md",
-  "source_commit": "976ff74e162f5cb3a742dc8d8af9a95f7e1a166b",
-  "source_url": "https://github.com/paperclipai/paperclip/tree/976ff74e162f5cb3a742dc8d8af9a95f7e1a166b/.agents/skills/maintain-verification-skill",
+  "source_commit": "6e6cfcfcb7b7b4749bfc0e450ace16ba6801ca08",
+  "source_url": "https://github.com/paperclipai/paperclip/tree/6e6cfcfcb7b7b4749bfc0e450ace16ba6801ca08/.agents/skills/maintain-verification-skill",
   "license": "MIT",
   "attribution": "paperclipai",
   "tier": "auto",
   "upstream_name": "maintain-verification-skill",
-  "digest": "81b31fa085e5e7605249dd4c1f000b076f241c3537ec6faa096623db82e94540",
+  "digest": "9bf09c7f71b3be8d52a9383657edfe400b4c8610f9ebf7393e96b3ae15223544",
   "support_files": [],
-  "synced_at": "2026-12-24T21:38:24Z"
+  "synced_at": "2026-12-25T11:13:09Z"
 }

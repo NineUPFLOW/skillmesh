@@ -4,13 +4,13 @@
   "source_id": "nexu-io-open-design",
   "source": "nexu-io/open-design",
   "source_path": "plugins/spec/examples/refine-critique-loop/SKILL.md",
-  "source_commit": "d135716440d37817a35256debba056e291543eff",
-  "source_url": "https://github.com/nexu-io/open-design/tree/d135716440d37817a35256debba056e291543eff/plugins/spec/examples/refine-critique-loop",
+  "source_commit": "43b970b4769fb848cb8e551e2b03a8d587cf3cfb",
+  "source_url": "https://github.com/nexu-io/open-design/tree/43b970b4769fb848cb8e551e2b03a8d587cf3cfb/plugins/spec/examples/refine-critique-loop",
   "license": "MIT",
   "attribution": "nexu-io",
   "tier": "auto",
   "upstream_name": "refine-critique-loop",
-  "digest": "b9a6d89be6f5f43c0ae7b99482b68bb2568ddd352ec93b3bc8dc2bb019296e94",
+  "digest": "c85c3258851035b1ef02497bea1ca8b5c655d77adaed7bcdf6d70fd03db32d51",
   "support_files": [],
-  "synced_at": "2026-12-24T21:38:34Z"
+  "synced_at": "2026-12-25T11:13:09Z"
 }

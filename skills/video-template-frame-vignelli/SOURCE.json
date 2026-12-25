@@ -4,13 +4,13 @@
   "source_id": "nexu-io-open-design",
   "source": "nexu-io/open-design",
   "source_path": "plugins/_official/video-templates/frame-vignelli/SKILL.md",
-  "source_commit": "d135716440d37817a35256debba056e291543eff",
-  "source_url": "https://github.com/nexu-io/open-design/tree/d135716440d37817a35256debba056e291543eff/plugins/_official/video-templates/frame-vignelli",
+  "source_commit": "43b970b4769fb848cb8e551e2b03a8d587cf3cfb",
+  "source_url": "https://github.com/nexu-io/open-design/tree/43b970b4769fb848cb8e551e2b03a8d587cf3cfb/plugins/_official/video-templates/frame-vignelli",
   "license": "Apache-2.0",
   "attribution": "nexu-io",
   "tier": "auto",
   "upstream_name": "video-template-frame-vignelli",
-  "digest": "b8d06783452d399370ecd9aa19a8b7f5182e687dcd16ac58edb75f8bf5937d8e",
+  "digest": "d04d3c35ed73caed1b7feeb210f99e1b5cdd88822a19415f1e5495cfcf87c664",
   "support_files": [],
-  "synced_at": "2026-12-24T21:38:41Z"
+  "synced_at": "2026-12-25T11:13:10Z"
 }

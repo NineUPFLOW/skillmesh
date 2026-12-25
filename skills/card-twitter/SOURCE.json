@@ -4,13 +4,13 @@
   "source_id": "nexu-io-open-design",
   "source": "nexu-io/open-design",
   "source_path": "plugins/_official/examples/card-twitter/SKILL.md",
-  "source_commit": "d135716440d37817a35256debba056e291543eff",
-  "source_url": "https://github.com/nexu-io/open-design/tree/d135716440d37817a35256debba056e291543eff/plugins/_official/examples/card-twitter",
+  "source_commit": "43b970b4769fb848cb8e551e2b03a8d587cf3cfb",
+  "source_url": "https://github.com/nexu-io/open-design/tree/43b970b4769fb848cb8e551e2b03a8d587cf3cfb/plugins/_official/examples/card-twitter",
   "license": "Apache-2.0",
   "attribution": "nexu-io",
   "tier": "auto",
   "upstream_name": "card-twitter",
-  "digest": "09ac3d134ee5f16c228a3e40995c6534183357b3dc4c4317ccc01f7e2a7f535b",
+  "digest": "2dc8d0d3f2d72e029299dbe23f0815013caa47709fa45cd16fadc26fc087a3cd",
   "support_files": [],
-  "synced_at": "2026-12-24T21:38:14Z"
+  "synced_at": "2026-12-25T11:13:09Z"
 }

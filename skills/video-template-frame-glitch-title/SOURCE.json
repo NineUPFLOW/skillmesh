@@ -4,13 +4,13 @@
   "source_id": "nexu-io-open-design",
   "source": "nexu-io/open-design",
   "source_path": "plugins/_official/video-templates/frame-glitch-title/SKILL.md",
-  "source_commit": "d135716440d37817a35256debba056e291543eff",
-  "source_url": "https://github.com/nexu-io/open-design/tree/d135716440d37817a35256debba056e291543eff/plugins/_official/video-templates/frame-glitch-title",
+  "source_commit": "43b970b4769fb848cb8e551e2b03a8d587cf3cfb",
+  "source_url": "https://github.com/nexu-io/open-design/tree/43b970b4769fb848cb8e551e2b03a8d587cf3cfb/plugins/_official/video-templates/frame-glitch-title",
   "license": "Apache-2.0",
   "attribution": "nexu-io",
   "tier": "auto",
   "upstream_name": "video-template-frame-glitch-title",
-  "digest": "de3d4e3409e454b4275c3ecaa897b04b205cd3ef923b080506fed167c280fb57",
+  "digest": "5c5991a47d5a223b6fc7f9ab32f26da7f5cdc85442d93d92ab1af79d0d42b221",
   "support_files": [],
-  "synced_at": "2026-12-24T21:38:41Z"
+  "synced_at": "2026-12-25T11:13:10Z"
 }

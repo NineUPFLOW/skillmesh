@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/scientific/labarchive-integration/SKILL.md",
-  "source_commit": "2d26f609423074c07bcc5efa5c67e76a331f93de",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/2d26f609423074c07bcc5efa5c67e76a331f93de/cli-tool/components/skills/scientific/labarchive-integration",
+  "source_commit": "1c7e268428bedd77ebac16662747a78780ea95f3",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/1c7e268428bedd77ebac16662747a78780ea95f3/cli-tool/components/skills/scientific/labarchive-integration",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "labarchive-integration",
-  "digest": "56a6e49fcd617abcd2d0703107c2b01a4f7e260ae33c22427b5eeaa7c455cb39",
+  "digest": "19aa33acb866970a88674f71b6a4646e1314303f74eddbfb11dfd6730d6fe74f",
   "support_files": [],
-  "synced_at": "2026-12-24T21:38:23Z"
+  "synced_at": "2026-12-25T11:13:09Z"
 }

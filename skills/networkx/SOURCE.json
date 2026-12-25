@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/scientific/networkx/SKILL.md",
-  "source_commit": "2d26f609423074c07bcc5efa5c67e76a331f93de",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/2d26f609423074c07bcc5efa5c67e76a331f93de/cli-tool/components/skills/scientific/networkx",
+  "source_commit": "1c7e268428bedd77ebac16662747a78780ea95f3",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/1c7e268428bedd77ebac16662747a78780ea95f3/cli-tool/components/skills/scientific/networkx",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "networkx",
-  "digest": "876b5745d6a94678f4049a3edad6a2f145833a1de731483be3b722a54ed51542",
+  "digest": "c55c8d3939d07e0767202f069138fbd1300f8059cabde4b6514309857b212b16",
   "support_files": [],
-  "synced_at": "2026-12-24T21:38:26Z"
+  "synced_at": "2026-12-25T11:13:09Z"
 }

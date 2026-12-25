@@ -4,13 +4,13 @@
   "source_id": "thedotmack-claude-mem",
   "source": "thedotmack/claude-mem",
   "source_path": "cowork/skills/mem-setup/SKILL.md",
-  "source_commit": "05a4dbf46d87c6ab0ee55f79f3d400842f29c4fc",
-  "source_url": "https://github.com/thedotmack/claude-mem/tree/05a4dbf46d87c6ab0ee55f79f3d400842f29c4fc/cowork/skills/mem-setup",
+  "source_commit": "feb58442ae72024d0884a0b6abd25b57ff4b1fc4",
+  "source_url": "https://github.com/thedotmack/claude-mem/tree/feb58442ae72024d0884a0b6abd25b57ff4b1fc4/cowork/skills/mem-setup",
   "license": "Apache-2.0",
   "attribution": "thedotmack",
   "tier": "auto",
   "upstream_name": "mem-setup",
-  "digest": "16cf4d236d2d1eae56f55b9b9846b1aad157dcc4d15581c21489741038663b56",
+  "digest": "171a3efe4625d2debd1c8c6a707ea00ce28421a2f094b6923b1a96d24e653a19",
   "support_files": [],
-  "synced_at": "2026-12-24T21:38:24Z"
+  "synced_at": "2026-12-25T11:13:09Z"
 }

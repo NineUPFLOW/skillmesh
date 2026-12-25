@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/scientific/scanpy/SKILL.md",
-  "source_commit": "2d26f609423074c07bcc5efa5c67e76a331f93de",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/2d26f609423074c07bcc5efa5c67e76a331f93de/cli-tool/components/skills/scientific/scanpy",
+  "source_commit": "1c7e268428bedd77ebac16662747a78780ea95f3",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/1c7e268428bedd77ebac16662747a78780ea95f3/cli-tool/components/skills/scientific/scanpy",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "scanpy",
-  "digest": "51e41f55195439f94a10bef850d194a693f32629ca3e05b093bbf470969e24ee",
+  "digest": "2e8711cc2dc163c2897fb3d34cc0091eecfaa6561e082f663ca057f97eca663b",
   "support_files": [],
-  "synced_at": "2026-12-24T21:38:35Z"
+  "synced_at": "2026-12-25T11:13:10Z"
 }

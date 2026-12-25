@@ -17,13 +17,13 @@ metadata:
   origin: upstream
   source: nexu-io/open-design
   source_path: design-templates/kami-landing/SKILL.md
-  source_commit: d135716440d37817a35256debba056e291543eff
-  source_url: "https://github.com/nexu-io/open-design/tree/d135716440d37817a35256debba056e291543eff/design-templates/kami-landing"
+  source_commit: 43b970b4769fb848cb8e551e2b03a8d587cf3cfb
+  source_url: "https://github.com/nexu-io/open-design/tree/43b970b4769fb848cb8e551e2b03a8d587cf3cfb/design-templates/kami-landing"
   upstream_name: kami-landing
   upstream_license: Apache-2.0
   attribution: nexu-io
   tier: auto
-  synced_at: "2026-12-24T21:38:08Z"
+  synced_at: "2026-12-25T11:13:07Z"
   upstream_tags: "kami, 紙, 纸, paper one-pager, 白皮书, white paper, parchment landing, editorial document, print-grade page, kami landing"
 ---
 
@@ -34,7 +34,7 @@ The aesthetic borrows from editorial print, technical white papers,
 and old typewritten correspondence — the goal is *good content on
 good paper*, not *modern app UI*.
 
-> **Design system source of truth:** [`design-systems/kami/DESIGN.md`](https://github.com/nexu-io/open-design/blob/d135716440d37817a35256debba056e291543eff/design-systems/kami/DESIGN.md).
+> **Design system source of truth:** [`design-systems/kami/DESIGN.md`](https://github.com/nexu-io/open-design/blob/43b970b4769fb848cb8e551e2b03a8d587cf3cfb/design-systems/kami/DESIGN.md).
 > Read it before shipping. Tokens, type rules, the "ten invariants",
 > and forbidden colors all live there.
 
@@ -174,8 +174,8 @@ design-templates/kami-landing/
 
 ## See also
 
-- [`design-systems/kami/DESIGN.md`](https://github.com/nexu-io/open-design/blob/d135716440d37817a35256debba056e291543eff/design-systems/kami/DESIGN.md) — the full token spec.
-- [`design-templates/kami-deck/`](https://github.com/nexu-io/open-design/blob/d135716440d37817a35256debba056e291543eff/design-templates/kami-deck) — sister skill that produces a
+- [`design-systems/kami/DESIGN.md`](https://github.com/nexu-io/open-design/blob/43b970b4769fb848cb8e551e2b03a8d587cf3cfb/design-systems/kami/DESIGN.md) — the full token spec.
+- [`design-templates/kami-deck/`](https://github.com/nexu-io/open-design/blob/43b970b4769fb848cb8e551e2b03a8d587cf3cfb/design-templates/kami-deck) — sister skill that produces a
   slide deck in the same kami language.
 - Upstream: [`tw93/kami`](https://github.com/tw93/kami) — original
   Claude skill (MIT) that the design system adapts.

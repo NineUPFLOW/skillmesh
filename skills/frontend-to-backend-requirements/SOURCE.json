@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/enterprise-communication/frontend-to-backend-requirements/SKILL.md",
-  "source_commit": "2d26f609423074c07bcc5efa5c67e76a331f93de",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/2d26f609423074c07bcc5efa5c67e76a331f93de/cli-tool/components/skills/enterprise-communication/frontend-to-backend-requirements",
+  "source_commit": "1c7e268428bedd77ebac16662747a78780ea95f3",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/1c7e268428bedd77ebac16662747a78780ea95f3/cli-tool/components/skills/enterprise-communication/frontend-to-backend-requirements",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "frontend-to-backend-requirements",
-  "digest": "7e38fc033cdb6d5968a1ed8fda21a227f71c286f2cbc207dff2aa1c3d8aef2c9",
+  "digest": "aaea0aa6f20814b3fa1fe360dc29567e027c7807668d64c07c4eb6f993d6fcd0",
   "support_files": [],
-  "synced_at": "2026-12-24T21:38:20Z"
+  "synced_at": "2026-12-25T11:13:09Z"
 }

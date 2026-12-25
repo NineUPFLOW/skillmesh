@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/business-marketing/signup-flow-cro/SKILL.md",
-  "source_commit": "2d26f609423074c07bcc5efa5c67e76a331f93de",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/2d26f609423074c07bcc5efa5c67e76a331f93de/cli-tool/components/skills/business-marketing/signup-flow-cro",
+  "source_commit": "1c7e268428bedd77ebac16662747a78780ea95f3",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/1c7e268428bedd77ebac16662747a78780ea95f3/cli-tool/components/skills/business-marketing/signup-flow-cro",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "signup-flow-cro",
-  "digest": "b8f58d7faf9ca5c7ad3caeb2dae75c26457487143320d43aafb21df2493ae18a",
+  "digest": "e200d1321798c3ccc1729e93c87403fdab1c5ef86c67929be16040792e750c61",
   "support_files": [],
-  "synced_at": "2026-12-24T21:38:36Z"
+  "synced_at": "2026-12-25T11:13:10Z"
 }

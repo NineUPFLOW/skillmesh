@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/database/alloydb-basics/SKILL.md",
-  "source_commit": "2d26f609423074c07bcc5efa5c67e76a331f93de",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/2d26f609423074c07bcc5efa5c67e76a331f93de/cli-tool/components/skills/database/alloydb-basics",
+  "source_commit": "1c7e268428bedd77ebac16662747a78780ea95f3",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/1c7e268428bedd77ebac16662747a78780ea95f3/cli-tool/components/skills/database/alloydb-basics",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "alloydb-basics",
-  "digest": "3247b74496e00686a41ae214c5719568a2caac69682ad1406a689b1e8a7449a8",
+  "digest": "cd791293a0b1495f7600c5cd0470083e21ba3d0387708271343c0a7ece871bbc",
   "support_files": [],
-  "synced_at": "2026-12-24T21:38:11Z"
+  "synced_at": "2026-12-25T11:13:09Z"
 }

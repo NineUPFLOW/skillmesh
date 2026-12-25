@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/development/react-useeffect/SKILL.md",
-  "source_commit": "2d26f609423074c07bcc5efa5c67e76a331f93de",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/2d26f609423074c07bcc5efa5c67e76a331f93de/cli-tool/components/skills/development/react-useeffect",
+  "source_commit": "1c7e268428bedd77ebac16662747a78780ea95f3",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/1c7e268428bedd77ebac16662747a78780ea95f3/cli-tool/components/skills/development/react-useeffect",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "react-useeffect",
-  "digest": "b0f8f9366da95c4c12450b8566373c674b3130da1f5a4a23a1825d616c7bd6af",
+  "digest": "79c5849a20c925c5dc36aa6a77c0d23dd7cd48bc8a738356037f2453f3627085",
   "support_files": [],
-  "synced_at": "2026-12-24T21:38:34Z"
+  "synced_at": "2026-12-25T11:13:09Z"
 }

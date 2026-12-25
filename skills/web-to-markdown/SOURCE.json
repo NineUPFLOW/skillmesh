@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/development/web-to-markdown/SKILL.md",
-  "source_commit": "2d26f609423074c07bcc5efa5c67e76a331f93de",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/2d26f609423074c07bcc5efa5c67e76a331f93de/cli-tool/components/skills/development/web-to-markdown",
+  "source_commit": "1c7e268428bedd77ebac16662747a78780ea95f3",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/1c7e268428bedd77ebac16662747a78780ea95f3/cli-tool/components/skills/development/web-to-markdown",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "web-to-markdown",
-  "digest": "38fa37c47ab7cebdf62e44d21e900bd58e8acfef85d1c3c7b943d297acaba759",
+  "digest": "0a350e704db0f578e8d60c3485b980225df8c4ca15791db7a1fb3c365e50697c",
   "support_files": [],
-  "synced_at": "2026-12-24T21:38:42Z"
+  "synced_at": "2026-12-25T11:13:10Z"
 }

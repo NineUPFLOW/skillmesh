@@ -4,13 +4,13 @@
   "source_id": "nexu-io-open-design",
   "source": "nexu-io/open-design",
   "source_path": "skills/minimax-pdf/SKILL.md",
-  "source_commit": "d135716440d37817a35256debba056e291543eff",
-  "source_url": "https://github.com/nexu-io/open-design/tree/d135716440d37817a35256debba056e291543eff/skills/minimax-pdf",
+  "source_commit": "43b970b4769fb848cb8e551e2b03a8d587cf3cfb",
+  "source_url": "https://github.com/nexu-io/open-design/tree/43b970b4769fb848cb8e551e2b03a8d587cf3cfb/skills/minimax-pdf",
   "license": "Apache-2.0",
   "attribution": "nexu-io",
   "tier": "auto",
   "upstream_name": "minimax-pdf",
-  "digest": "337bdff20977a70bf0adebdca200e4dcca19b59192492373d95978543631a780",
+  "digest": "d4bd7daa31e63f4c97eaead399f1bbc5b42895547750db8891ab14545a159c9b",
   "support_files": [],
-  "synced_at": "2026-12-24T21:38:25Z"
+  "synced_at": "2026-12-25T11:13:09Z"
 }

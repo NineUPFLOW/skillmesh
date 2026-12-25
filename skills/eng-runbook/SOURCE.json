@@ -4,13 +4,13 @@
   "source_id": "nexu-io-open-design",
   "source": "nexu-io/open-design",
   "source_path": "design-templates/eng-runbook/SKILL.md",
-  "source_commit": "d135716440d37817a35256debba056e291543eff",
-  "source_url": "https://github.com/nexu-io/open-design/tree/d135716440d37817a35256debba056e291543eff/design-templates/eng-runbook",
+  "source_commit": "43b970b4769fb848cb8e551e2b03a8d587cf3cfb",
+  "source_url": "https://github.com/nexu-io/open-design/tree/43b970b4769fb848cb8e551e2b03a8d587cf3cfb/design-templates/eng-runbook",
   "license": "Apache-2.0",
   "attribution": "nexu-io",
   "tier": "auto",
   "upstream_name": "eng-runbook",
-  "digest": "ed4a1a85830d56dd31880054fc081b6d0341e1edacc2fc5ab8f5b93e5457586a",
+  "digest": "e2e39a4e85c760f2214302a8dd6615ca4b2da7cdf6e3c4ecca9b1b3fc0e4fcb9",
   "support_files": [],
-  "synced_at": "2026-12-24T21:38:19Z"
+  "synced_at": "2026-12-25T11:13:09Z"
 }

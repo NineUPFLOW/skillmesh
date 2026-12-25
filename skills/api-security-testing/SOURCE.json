@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/security/api-security-testing/SKILL.md",
-  "source_commit": "2d26f609423074c07bcc5efa5c67e76a331f93de",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/2d26f609423074c07bcc5efa5c67e76a331f93de/cli-tool/components/skills/security/api-security-testing",
+  "source_commit": "1c7e268428bedd77ebac16662747a78780ea95f3",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/1c7e268428bedd77ebac16662747a78780ea95f3/cli-tool/components/skills/security/api-security-testing",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "api-security-testing",
-  "digest": "5835632f0f5af3b60e099e046b5c1990fc74a9ff3af4967d3bb4baa83bfa127f",
+  "digest": "4ad8a1a1fcecf5affcd2dac6d9a6f15f041387ffd5bf62b3a614055b4474e9d4",
   "support_files": [],
-  "synced_at": "2026-12-24T21:38:12Z"
+  "synced_at": "2026-12-25T11:13:09Z"
 }

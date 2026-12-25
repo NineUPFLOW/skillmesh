@@ -16,28 +16,28 @@ metadata:
   origin: upstream
   source: nexu-io/open-design
   source_path: design-templates/html-ppt-hermes-cyber-terminal/SKILL.md
-  source_commit: d135716440d37817a35256debba056e291543eff
-  source_url: "https://github.com/nexu-io/open-design/tree/d135716440d37817a35256debba056e291543eff/design-templates/html-ppt-hermes-cyber-terminal"
+  source_commit: 43b970b4769fb848cb8e551e2b03a8d587cf3cfb
+  source_url: "https://github.com/nexu-io/open-design/tree/43b970b4769fb848cb8e551e2b03a8d587cf3cfb/design-templates/html-ppt-hermes-cyber-terminal"
   upstream_name: html-ppt-hermes-cyber-terminal
   upstream_license: Apache-2.0
   attribution: nexu-io
   tier: auto
-  synced_at: "2026-12-24T21:38:08Z"
+  synced_at: "2026-12-25T11:13:07Z"
   upstream_tags: ai-literacy, enterprise-ai-copilot-rollout-brief, ai, copilot, workflow, decision-deck, commercial-slide-agent, html-ppt-hermes-cyber-terminal
 ---
 
 # HTML PPT · 暗终端测评
 
-A focused entry point into the [`html-ppt`](https://github.com/nexu-io/open-design/blob/d135716440d37817a35256debba056e291543eff/design-templates/html-ppt/SKILL.md) master skill that lands the user directly on the **`hermes-cyber-terminal`** full-deck template.
+A focused entry point into the [`html-ppt`](https://github.com/nexu-io/open-design/blob/43b970b4769fb848cb8e551e2b03a8d587cf3cfb/design-templates/html-ppt/SKILL.md) master skill that lands the user directly on the **`hermes-cyber-terminal`** full-deck template.
 
 ## When this card is picked
 
-The Examples gallery wires "Use this prompt" to the example_prompt above. When you accept that prompt, this card is the right pick if the user wants exactly the visual identity of `hermes-cyber-terminal` (see the upstream [full-decks catalog](https://github.com/nexu-io/open-design/blob/d135716440d37817a35256debba056e291543eff/design-templates/html-ppt/references/full-decks.md) for screenshots and rationale).
+The Examples gallery wires "Use this prompt" to the example_prompt above. When you accept that prompt, this card is the right pick if the user wants exactly the visual identity of `hermes-cyber-terminal` (see the upstream [full-decks catalog](https://github.com/nexu-io/open-design/blob/43b970b4769fb848cb8e551e2b03a8d587cf3cfb/design-templates/html-ppt/references/full-decks.md) for screenshots and rationale).
 
 ## How to author the deck
 
 1. **Read the master skill first.** All authoring rules live in
-   [`design-templates/html-ppt/SKILL.md`](https://github.com/nexu-io/open-design/blob/d135716440d37817a35256debba056e291543eff/design-templates/html-ppt/SKILL.md) — content/audience checklist,
+   [`design-templates/html-ppt/SKILL.md`](https://github.com/nexu-io/open-design/blob/43b970b4769fb848cb8e551e2b03a8d587cf3cfb/design-templates/html-ppt/SKILL.md) — content/audience checklist,
    token rules, layout reuse, presenter mode, the keyboard runtime, and the
    "never put presenter-only text on the slide" rule.
 2. **Start from the matching template folder:**

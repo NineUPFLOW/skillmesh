@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: nexu-io/open-design
   source_path: plugins/spec/examples/refine-critique-loop/SKILL.md
-  source_commit: d135716440d37817a35256debba056e291543eff
-  source_url: "https://github.com/nexu-io/open-design/tree/d135716440d37817a35256debba056e291543eff/plugins/spec/examples/refine-critique-loop"
+  source_commit: 43b970b4769fb848cb8e551e2b03a8d587cf3cfb
+  source_url: "https://github.com/nexu-io/open-design/tree/43b970b4769fb848cb8e551e2b03a8d587cf3cfb/plugins/spec/examples/refine-critique-loop"
   upstream_name: refine-critique-loop
   upstream_license: MIT
   attribution: nexu-io
   tier: auto
-  synced_at: "2026-12-24T21:38:08Z"
+  synced_at: "2026-12-25T11:13:07Z"
 ---
 
 # Refine Critique Loop

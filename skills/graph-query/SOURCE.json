@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/ai-maestro/graph-query/SKILL.md",
-  "source_commit": "2d26f609423074c07bcc5efa5c67e76a331f93de",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/2d26f609423074c07bcc5efa5c67e76a331f93de/cli-tool/components/skills/ai-maestro/graph-query",
+  "source_commit": "1c7e268428bedd77ebac16662747a78780ea95f3",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/1c7e268428bedd77ebac16662747a78780ea95f3/cli-tool/components/skills/ai-maestro/graph-query",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "graph-query",
-  "digest": "955df82930a582177951cb386633653f99cb526b43d7ef856923e41160212e18",
+  "digest": "4422a2fb222b1932f393d72620308ae9b8ae6ab57729a5eb28bfca3c8d88818c",
   "support_files": [],
-  "synced_at": "2026-12-24T21:38:21Z"
+  "synced_at": "2026-12-25T11:13:09Z"
 }

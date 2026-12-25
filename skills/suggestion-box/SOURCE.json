@@ -4,13 +4,13 @@
   "source_id": "paperclipai-paperclip",
   "source": "paperclipai/paperclip",
   "source_path": "skills/suggestion-box/SKILL.md",
-  "source_commit": "976ff74e162f5cb3a742dc8d8af9a95f7e1a166b",
-  "source_url": "https://github.com/paperclipai/paperclip/tree/976ff74e162f5cb3a742dc8d8af9a95f7e1a166b/skills/suggestion-box",
+  "source_commit": "6e6cfcfcb7b7b4749bfc0e450ace16ba6801ca08",
+  "source_url": "https://github.com/paperclipai/paperclip/tree/6e6cfcfcb7b7b4749bfc0e450ace16ba6801ca08/skills/suggestion-box",
   "license": "MIT",
   "attribution": "paperclipai",
   "tier": "auto",
   "upstream_name": "suggestion-box",
-  "digest": "4d1f8fd2d095fff5560358e83092054a087627e2149cc71f6cbb85e53baa151c",
+  "digest": "7149a761fe4cee100f4d72ed87a964b9a231ee76840792b9bf90fc21ceae7e7c",
   "support_files": [],
-  "synced_at": "2026-12-24T21:38:38Z"
+  "synced_at": "2026-12-25T11:13:10Z"
 }

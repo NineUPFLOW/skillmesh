@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/web-development/tanstack-query-expert/SKILL.md",
-  "source_commit": "2d26f609423074c07bcc5efa5c67e76a331f93de",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/2d26f609423074c07bcc5efa5c67e76a331f93de/cli-tool/components/skills/web-development/tanstack-query-expert",
+  "source_commit": "1c7e268428bedd77ebac16662747a78780ea95f3",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/1c7e268428bedd77ebac16662747a78780ea95f3/cli-tool/components/skills/web-development/tanstack-query-expert",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "tanstack-query-expert",
-  "digest": "6d94977ac48a99cb9af9c1e7c8cf2ad56b1368bd18f1de727e9d08641efe2f2d",
+  "digest": "a2ea1a2a64c80e350ffde7afb94fb88993159daeaef59708b5ddb60a564d5026",
   "support_files": [],
-  "synced_at": "2026-12-24T21:38:39Z"
+  "synced_at": "2026-12-25T11:13:10Z"
 }

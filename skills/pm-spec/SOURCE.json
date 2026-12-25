@@ -4,13 +4,13 @@
   "source_id": "nexu-io-open-design",
   "source": "nexu-io/open-design",
   "source_path": "design-templates/pm-spec/SKILL.md",
-  "source_commit": "d135716440d37817a35256debba056e291543eff",
-  "source_url": "https://github.com/nexu-io/open-design/tree/d135716440d37817a35256debba056e291543eff/design-templates/pm-spec",
+  "source_commit": "43b970b4769fb848cb8e551e2b03a8d587cf3cfb",
+  "source_url": "https://github.com/nexu-io/open-design/tree/43b970b4769fb848cb8e551e2b03a8d587cf3cfb/design-templates/pm-spec",
   "license": "Apache-2.0",
   "attribution": "nexu-io",
   "tier": "auto",
   "upstream_name": "pm-spec",
-  "digest": "b8b6ba11623573303b589d10177e3b18c945ee142cdb1e6e34ce7340619bd2d6",
+  "digest": "41d5f4afae97eb483ed1e99e12ac1f29eabe5a1af1d88a809407c74f03b70235",
   "support_files": [],
-  "synced_at": "2026-12-24T21:38:28Z"
+  "synced_at": "2026-12-25T11:13:09Z"
 }

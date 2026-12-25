@@ -6,20 +6,20 @@ metadata:
   origin: upstream
   source: paperclipai/paperclip
   source_path: skills/paperclip-proactive-automation/SKILL.md
-  source_commit: 976ff74e162f5cb3a742dc8d8af9a95f7e1a166b
-  source_url: "https://github.com/paperclipai/paperclip/tree/976ff74e162f5cb3a742dc8d8af9a95f7e1a166b/skills/paperclip-proactive-automation"
+  source_commit: 6e6cfcfcb7b7b4749bfc0e450ace16ba6801ca08
+  source_url: "https://github.com/paperclipai/paperclip/tree/6e6cfcfcb7b7b4749bfc0e450ace16ba6801ca08/skills/paperclip-proactive-automation"
   upstream_name: paperclip-proactive-automation
   upstream_license: MIT
   attribution: paperclipai
   tier: auto
-  synced_at: "2026-12-24T21:38:02Z"
+  synced_at: "2026-12-25T11:13:04Z"
 ---
 
 # Proactive Automation
 
 Help your responsible person hand recurring work off to agents without adding noise. Observe how they actually use Paperclip and what they have connected, reach out in chat **only** when you spot a high-leverage loop worth automating, interview them to dial in guardrails, and turn their answers into a durable skill and routine.
 
-**Plain language frontstage, precision backstage.** Talk to the person in outcomes and local wall-clock schedules ("every hour", "weekday mornings at 8:30"), linking tasks by identifier (`[ACME-42](https://github.com/paperclipai/paperclip/blob/976ff74e162f5cb3a742dc8d8af9a95f7e1a166b//ACME/issues/ACME-42)`). Never put cron expressions, memory file schemas, tool names, or raw UUIDs in front of them unless they ask how it works under the hood.
+**Plain language frontstage, precision backstage.** Talk to the person in outcomes and local wall-clock schedules ("every hour", "weekday mornings at 8:30"), linking tasks by identifier (`[ACME-42](https://github.com/paperclipai/paperclip/blob/6e6cfcfcb7b7b4749bfc0e450ace16ba6801ca08//ACME/issues/ACME-42)`). Never put cron expressions, memory file schemas, tool names, or raw UUIDs in front of them unless they ask how it works under the hood.
 
 ## Be Deliberate About `memories/`
 
@@ -58,12 +58,18 @@ On each scheduled morning pass:
 3. **Send one qualifying message in chat:**
    - Send one short message via `send_chat_message` (`POST /api/agents/me/chat/messages`) using a stable pattern-scoped `idempotencyKey`, confirm the delivery receipt, and **only then** write `memories/proposals/<pattern-slug>.pitched.json` (so a failed send never suppresses future offers), before finishing the routine task.
    - **Default (qualify first, interview next):** Name the observed pattern with 1–2 real task links and ask if they want help automating it:
-     > *"I noticed you've been checking open PRs on recent tasks ([ACME-104](https://github.com/paperclipai/paperclip/blob/976ff74e162f5cb3a742dc8d8af9a95f7e1a166b//ACME/issues/ACME-104), [ACME-118](https://github.com/paperclipai/paperclip/blob/976ff74e162f5cb3a742dc8d8af9a95f7e1a166b//ACME/issues/ACME-118)) to nudge stalled reviews and merge them once checks pass. Would you like me to help set up a way to handle that automatically? If yes, I'll ask a few quick questions on guardrails first."*
+     > *"I noticed you've been checking open PRs on recent tasks ([ACME-104](https://github.com/paperclipai/paperclip/blob/6e6cfcfcb7b7b4749bfc0e450ace16ba6801ca08//ACME/issues/ACME-104), [ACME-118](https://github.com/paperclipai/paperclip/blob/6e6cfcfcb7b7b4749bfc0e450ace16ba6801ca08//ACME/issues/ACME-118)) to nudge stalled reviews and merge them once checks pass. Would you like me to help set up a way to handle that automatically? If yes, I'll ask a few quick questions on guardrails first."*
    - **Fast path (only when scope, trigger, and guardrails are already unambiguous from explicit instructions):** Propose the specific routine directly and ask if they want to turn it on or adjust the guardrails first.
 
 ## 2. Guardrail Interview, Skill Synthesis & Routine Activation (In Chat)
 
 When the person replies **"Yes"** in chat (or asks directly to automate a recurring workflow):
+
+0. **Check the vetted Installable Routines catalog first (when available):**
+   - If `search_routine_templates` is available, search the vetted catalog before drafting a bespoke routine from scratch (filter by `query`, `category`, `connection`, or `role`).
+   - Skip any template where `alreadyInstalled: true` unless the person explicitly asks for another copy.
+   - When a vetted template fits the observed loop, inspect it with `get_routine_template` to verify its `instructions`, `connections`, and `setupFields` (including auto-filled defaults).
+   - Drop a one-click inline recommendation card with `recommend_routine_template` (passing a clear one-sentence `reason`, stable `idempotencyKey`, and any tailored `title`, `schedule`, `timezone`, `setupValues`, or `customizedInstructions`). The card is non-blocking — the person can review, customize, and install or dismiss it without waking you. Fall through to the bespoke interview and skill synthesis below only when no catalog template fits.
 
 1. **Run one focused interview round (3–4 questions):**
    Look up accessible repos, connections, routines, `memories/morning-observations.md`, and `memories/user-preferences.md` first; never ask what you already know. Ask 3–4 plain-language questions in one `request_human_input` card (`interactionKind: "questions"` / `ask_user_questions`) or one concise chat message:
@@ -82,5 +88,5 @@ When the person replies **"Yes"** in chat (or asks directly to automate a recurr
 
 ## API Transport
 
-- **Paperclip Runner:** Prefer advertised semantic tools (`search_tasks`, `create_task`, `list_routines`, `update_routine`, `list_responsibilities`, `file_under_responsibility`, `connections_search`, `connection_request`, `create_skill`, `send_chat_message`, `request_human_input`). Use `search_api` + `call_api` for REST operations without a dedicated create/run tool (`POST /api/companies/{companyId}/routines`, `POST /api/routines/{routineId}/run`, `GET /api/companies/{companyId}/activity`, `POST /api/agents/{agentId}/skills/sync`).
+- **Paperclip Runner:** Prefer advertised semantic tools (`search_tasks`, `create_task`, `list_routines`, `update_routine`, `search_routine_templates`, `get_routine_template`, `recommend_routine_template`, `list_responsibilities`, `file_under_responsibility`, `connections_search`, `connection_request`, `create_skill`, `send_chat_message`, `request_human_input`). Use `search_api` + `call_api` for REST operations without a dedicated create/run tool (`POST /api/companies/{companyId}/routines`, `POST /api/routines/{routineId}/run`, `GET /api/companies/{companyId}/activity`, `POST /api/agents/{agentId}/skills/sync`).
 - **HTTP / CLI adapters:** Call `$PAPERCLIP_API_URL/api/...` with `Authorization: Bearer $PAPERCLIP_API_KEY` (plus `X-Paperclip-Run-Id: $PAPERCLIP_RUN_ID` on issue mutations) or `npx paperclipai`, following the `paperclip` skill.

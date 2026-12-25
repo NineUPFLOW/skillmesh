@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/security/api-security-best-practices/SKILL.md",
-  "source_commit": "2d26f609423074c07bcc5efa5c67e76a331f93de",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/2d26f609423074c07bcc5efa5c67e76a331f93de/cli-tool/components/skills/security/api-security-best-practices",
+  "source_commit": "1c7e268428bedd77ebac16662747a78780ea95f3",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/1c7e268428bedd77ebac16662747a78780ea95f3/cli-tool/components/skills/security/api-security-best-practices",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "api-security-best-practices",
-  "digest": "e16f87b7352ca8621b3c1cfdaf3e87e9eba0884ba7d21bf7faf72425c7a0d02a",
+  "digest": "eb21f96bdaecd19db1fdf7ea87f8d1aa344c67a62f144df3b359745e8cc8c3e8",
   "support_files": [],
-  "synced_at": "2026-12-24T21:38:12Z"
+  "synced_at": "2026-12-25T11:13:09Z"
 }

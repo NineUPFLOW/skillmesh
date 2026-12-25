@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/scientific/pptx-posters/SKILL.md",
-  "source_commit": "2d26f609423074c07bcc5efa5c67e76a331f93de",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/2d26f609423074c07bcc5efa5c67e76a331f93de/cli-tool/components/skills/scientific/pptx-posters",
+  "source_commit": "1c7e268428bedd77ebac16662747a78780ea95f3",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/1c7e268428bedd77ebac16662747a78780ea95f3/cli-tool/components/skills/scientific/pptx-posters",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "pptx-posters",
-  "digest": "3df3fba4ca083d41e21cd8f7bebc8eeccc57b53443ef604a10606cda1a6f5672",
+  "digest": "cdba8c520c5eb98c67bc34276f862ae15b04ff183d396578942c848b6c00b2fe",
   "support_files": [],
-  "synced_at": "2026-12-24T21:38:29Z"
+  "synced_at": "2026-12-25T11:13:09Z"
 }

@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/development/playwright-java/SKILL.md",
-  "source_commit": "2d26f609423074c07bcc5efa5c67e76a331f93de",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/2d26f609423074c07bcc5efa5c67e76a331f93de/cli-tool/components/skills/development/playwright-java",
+  "source_commit": "1c7e268428bedd77ebac16662747a78780ea95f3",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/1c7e268428bedd77ebac16662747a78780ea95f3/cli-tool/components/skills/development/playwright-java",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "playwright-java",
-  "digest": "2bb72d1c9d4046fe18d21b524bb8ee6ced6e4d5d0db19c3c883d8121a68a6295",
+  "digest": "66f27c18291f57005bfdb7f2cd033bee9d9d510b8fd12193310565d4e7fa0e72",
   "support_files": [],
-  "synced_at": "2026-12-24T21:38:28Z"
+  "synced_at": "2026-12-25T11:13:09Z"
 }

@@ -7,13 +7,13 @@ metadata:
   origin: upstream
   source: nexu-io/open-design
   source_path: skills/ui-animation/SKILL.md
-  source_commit: d135716440d37817a35256debba056e291543eff
-  source_url: "https://github.com/nexu-io/open-design/tree/d135716440d37817a35256debba056e291543eff/skills/ui-animation"
+  source_commit: 43b970b4769fb848cb8e551e2b03a8d587cf3cfb
+  source_url: "https://github.com/nexu-io/open-design/tree/43b970b4769fb848cb8e551e2b03a8d587cf3cfb/skills/ui-animation"
   upstream_name: ui-animation
   upstream_license: MIT
   attribution: nexu-io
   tier: auto
-  synced_at: "2026-12-24T21:38:08Z"
+  synced_at: "2026-12-25T11:13:07Z"
   upstream_tags: "ui-animation, animation, motion, 动效, 动画, 录屏, 动效复刻, 缓动, spring, easing, gesture"
 ---
 
@@ -39,24 +39,24 @@ checks that could not be performed explicitly.
 
 | File | Read when |
 | --- | --- |
-| [references/decision-framework.md](https://github.com/nexu-io/open-design/blob/d135716440d37817a35256debba056e291543eff/skills/ui-animation/references/decision-framework.md) | Default: deciding whether/why to animate, picking easing character; also the Discovery sweep ("where should this animate") |
-| [references/spring-animations.md](https://github.com/nexu-io/open-design/blob/d135716440d37817a35256debba056e291543eff/skills/ui-animation/references/spring-animations.md) | Spring physics, Motion `useSpring`, configuring spring params, Apple damping/response values, asymmetric open/close character, interruption mechanics |
-| [references/component-patterns.md](https://github.com/nexu-io/open-design/blob/d135716440d37817a35256debba056e291543eff/skills/ui-animation/references/component-patterns.md) | Buttons, toasts, crossfades, list stagger and removal, hover, step forms, Motion layout morphs and auto height, 3D |
-| [references/clip-path-techniques.md](https://github.com/nexu-io/open-design/blob/d135716440d37817a35256debba056e291543eff/skills/ui-animation/references/clip-path-techniques.md) | clip-path for reveals, tabs, hold-to-delete, comparison sliders |
-| [references/gesture-drag.md](https://github.com/nexu-io/open-design/blob/d135716440d37817a35256debba056e291543eff/skills/ui-animation/references/gesture-drag.md) | Drag, swipe-to-dismiss, momentum, pointer capture, velocity handoff, momentum projection, rotary/knob drag, detents, carousel `touch-action` |
-| [references/scroll-animations.md](https://github.com/nexu-io/open-design/blob/d135716440d37817a35256debba056e291543eff/skills/ui-animation/references/scroll-animations.md) | Scroll-triggered reveals, scrubbed/scroll-driven animation (`animation-timeline`, `useScroll`), parallax, sticky scrollytelling, and when a scroll animation shouldn't exist |
-| [references/performance-deep-dive.md](https://github.com/nexu-io/open-design/blob/d135716440d37817a35256debba056e291543eff/skills/ui-animation/references/performance-deep-dive.md) | Jank, CSS vs JS, WAAPI, CSS variables trap, Framer Motion caveats |
-| [references/debugging-symptoms.md](https://github.com/nexu-io/open-design/blob/d135716440d37817a35256debba056e291543eff/skills/ui-animation/references/debugging-symptoms.md) | An animation feels off and the cause isn't named: symptom-indexed tables for sluggish, robotic, cheap, jumpy, and misfiring motion |
-| [references/svg-animation.md](https://github.com/nexu-io/open-design/blob/d135716440d37817a35256debba056e291543eff/skills/ui-animation/references/svg-animation.md) | Animating vector art: line drawing (`stroke-dashoffset`), SVG transform-origin traps, path morphing, shakes, ambient life |
-| [references/review-format.md](https://github.com/nexu-io/open-design/blob/d135716440d37817a35256debba056e291543eff/skills/ui-animation/references/review-format.md) | Reviewing animation code: ten standards (each with flag-on-sight triggers), Before/After/Why table, Block/Approve verdict |
-| [references/contextual-animations.md](https://github.com/nexu-io/open-design/blob/d135716440d37817a35256debba056e291543eff/skills/ui-animation/references/contextual-animations.md) | Contextual icon swaps, word-level stagger entrances, peripheral de-emphasis, fixed-offset exits |
-| [references/transition-recipes.md](https://github.com/nexu-io/open-design/blob/d135716440d37817a35256debba056e291543eff/skills/ui-animation/references/transition-recipes.md) | Installing a CSS transition: container morph, card resize, badge, dropdown and tooltip (with library origin variables), modal (with `@starting-style` entry), panel and drawer, page slide, icon swap, number pop-in, odometer roll, text swap, success, avatar hover, error shake |
-| [references/measurement-guide.md](https://github.com/nexu-io/open-design/blob/d135716440d37817a35256debba056e291543eff/skills/ui-animation/references/measurement-guide.md) | Reverse-engineer: what to measure, eye vs script, reading `metrics.json`, choosing an ROI |
-| [references/curve-fitting.md](https://github.com/nexu-io/open-design/blob/d135716440d37817a35256debba056e291543eff/skills/ui-animation/references/curve-fitting.md) | Reverse-engineer: reading `fit_curves.py` output, spring vs bezier, judging fit error, asymmetric open/close |
-| [references/code-output.md](https://github.com/nexu-io/open-design/blob/d135716440d37817a35256debba056e291543eff/skills/ui-animation/references/code-output.md) | Reverse-engineer: emitting code for CSS, Motion/Framer Motion, SwiftUI, React Native, UIKit |
-| [references/choreography.md](https://github.com/nexu-io/open-design/blob/d135716440d37817a35256debba056e291543eff/skills/ui-animation/references/choreography.md) | Reverse-engineer: multi-element/multi-phase motion: staggers, blur-before-move, per-edge settling |
-| [references/vocabulary.md](https://github.com/nexu-io/open-design/blob/d135716440d37817a35256debba056e291543eff/skills/ui-animation/references/vocabulary.md) | Naming a motion effect the user describes vaguely ("what's it called when...") |
-| [references/interface-sfx.md](https://github.com/nexu-io/open-design/blob/d135716440d37817a35256debba056e291543eff/skills/ui-animation/references/interface-sfx.md) | Click sounds, interface audio, UI SFX, haptic-plus-sound, or "why is the web afraid of sound" |
+| [references/decision-framework.md](https://github.com/nexu-io/open-design/blob/43b970b4769fb848cb8e551e2b03a8d587cf3cfb/skills/ui-animation/references/decision-framework.md) | Default: deciding whether/why to animate, picking easing character; also the Discovery sweep ("where should this animate") |
+| [references/spring-animations.md](https://github.com/nexu-io/open-design/blob/43b970b4769fb848cb8e551e2b03a8d587cf3cfb/skills/ui-animation/references/spring-animations.md) | Spring physics, Motion `useSpring`, configuring spring params, Apple damping/response values, asymmetric open/close character, interruption mechanics |
+| [references/component-patterns.md](https://github.com/nexu-io/open-design/blob/43b970b4769fb848cb8e551e2b03a8d587cf3cfb/skills/ui-animation/references/component-patterns.md) | Buttons, toasts, crossfades, list stagger and removal, hover, step forms, Motion layout morphs and auto height, 3D |
+| [references/clip-path-techniques.md](https://github.com/nexu-io/open-design/blob/43b970b4769fb848cb8e551e2b03a8d587cf3cfb/skills/ui-animation/references/clip-path-techniques.md) | clip-path for reveals, tabs, hold-to-delete, comparison sliders |
+| [references/gesture-drag.md](https://github.com/nexu-io/open-design/blob/43b970b4769fb848cb8e551e2b03a8d587cf3cfb/skills/ui-animation/references/gesture-drag.md) | Drag, swipe-to-dismiss, momentum, pointer capture, velocity handoff, momentum projection, rotary/knob drag, detents, carousel `touch-action` |
+| [references/scroll-animations.md](https://github.com/nexu-io/open-design/blob/43b970b4769fb848cb8e551e2b03a8d587cf3cfb/skills/ui-animation/references/scroll-animations.md) | Scroll-triggered reveals, scrubbed/scroll-driven animation (`animation-timeline`, `useScroll`), parallax, sticky scrollytelling, and when a scroll animation shouldn't exist |
+| [references/performance-deep-dive.md](https://github.com/nexu-io/open-design/blob/43b970b4769fb848cb8e551e2b03a8d587cf3cfb/skills/ui-animation/references/performance-deep-dive.md) | Jank, CSS vs JS, WAAPI, CSS variables trap, Framer Motion caveats |
+| [references/debugging-symptoms.md](https://github.com/nexu-io/open-design/blob/43b970b4769fb848cb8e551e2b03a8d587cf3cfb/skills/ui-animation/references/debugging-symptoms.md) | An animation feels off and the cause isn't named: symptom-indexed tables for sluggish, robotic, cheap, jumpy, and misfiring motion |
+| [references/svg-animation.md](https://github.com/nexu-io/open-design/blob/43b970b4769fb848cb8e551e2b03a8d587cf3cfb/skills/ui-animation/references/svg-animation.md) | Animating vector art: line drawing (`stroke-dashoffset`), SVG transform-origin traps, path morphing, shakes, ambient life |
+| [references/review-format.md](https://github.com/nexu-io/open-design/blob/43b970b4769fb848cb8e551e2b03a8d587cf3cfb/skills/ui-animation/references/review-format.md) | Reviewing animation code: ten standards (each with flag-on-sight triggers), Before/After/Why table, Block/Approve verdict |
+| [references/contextual-animations.md](https://github.com/nexu-io/open-design/blob/43b970b4769fb848cb8e551e2b03a8d587cf3cfb/skills/ui-animation/references/contextual-animations.md) | Contextual icon swaps, word-level stagger entrances, peripheral de-emphasis, fixed-offset exits |
+| [references/transition-recipes.md](https://github.com/nexu-io/open-design/blob/43b970b4769fb848cb8e551e2b03a8d587cf3cfb/skills/ui-animation/references/transition-recipes.md) | Installing a CSS transition: container morph, card resize, badge, dropdown and tooltip (with library origin variables), modal (with `@starting-style` entry), panel and drawer, page slide, icon swap, number pop-in, odometer roll, text swap, success, avatar hover, error shake |
+| [references/measurement-guide.md](https://github.com/nexu-io/open-design/blob/43b970b4769fb848cb8e551e2b03a8d587cf3cfb/skills/ui-animation/references/measurement-guide.md) | Reverse-engineer: what to measure, eye vs script, reading `metrics.json`, choosing an ROI |
+| [references/curve-fitting.md](https://github.com/nexu-io/open-design/blob/43b970b4769fb848cb8e551e2b03a8d587cf3cfb/skills/ui-animation/references/curve-fitting.md) | Reverse-engineer: reading `fit_curves.py` output, spring vs bezier, judging fit error, asymmetric open/close |
+| [references/code-output.md](https://github.com/nexu-io/open-design/blob/43b970b4769fb848cb8e551e2b03a8d587cf3cfb/skills/ui-animation/references/code-output.md) | Reverse-engineer: emitting code for CSS, Motion/Framer Motion, SwiftUI, React Native, UIKit |
+| [references/choreography.md](https://github.com/nexu-io/open-design/blob/43b970b4769fb848cb8e551e2b03a8d587cf3cfb/skills/ui-animation/references/choreography.md) | Reverse-engineer: multi-element/multi-phase motion: staggers, blur-before-move, per-edge settling |
+| [references/vocabulary.md](https://github.com/nexu-io/open-design/blob/43b970b4769fb848cb8e551e2b03a8d587cf3cfb/skills/ui-animation/references/vocabulary.md) | Naming a motion effect the user describes vaguely ("what's it called when...") |
+| [references/interface-sfx.md](https://github.com/nexu-io/open-design/blob/43b970b4769fb848cb8e551e2b03a8d587cf3cfb/skills/ui-animation/references/interface-sfx.md) | Click sounds, interface audio, UI SFX, haptic-plus-sound, or "why is the web afraid of sound" |
 
 ## Core rules
 
@@ -86,7 +86,7 @@ checks that could not be performed explicitly.
 - Never animate layout properties (`width`, `height`, `top`, `left`); they trigger layout recalc every frame. (Exception: a deliberate container tween, see the card-resize and container-morph recipes.)
 - Never use `transition: all`; it animates unintended properties and silently adopts future ones. List them explicitly.
 - Avoid `filter` animation for core interactions; if unavoidable keep blur ≤ 20px (heavy blur is expensive, especially in Safari).
-- SVG: apply transforms on a `<g>` wrapper with `transform-box: fill-box; transform-origin: center`; without it they rotate/scale around the canvas origin. Line drawing, path morphing, and the Motion SVG origin override live in [references/svg-animation.md](https://github.com/nexu-io/open-design/blob/d135716440d37817a35256debba056e291543eff/skills/ui-animation/references/svg-animation.md).
+- SVG: apply transforms on a `<g>` wrapper with `transform-box: fill-box; transform-origin: center`; without it they rotate/scale around the canvas origin. Line drawing, path morphing, and the Motion SVG origin override live in [references/svg-animation.md](https://github.com/nexu-io/open-design/blob/43b970b4769fb848cb8e551e2b03a8d587cf3cfb/skills/ui-animation/references/svg-animation.md).
 - `transform: scale()` also scales children (icons, text, borders scale proportionally), unlike `width`/`height`: a feature for press feedback, but account for it when an inner element must stay fixed-size.
 - Disable transitions during theme switches (`[data-theme-switching] * { transition: none !important }`), or every themed property animates at once. Force a reflow (`void document.body.offsetHeight`) after the flip and remove the override on the next frame, or use `next-themes` `disableTransitionOnChange`.
 
@@ -119,7 +119,7 @@ Avoid `ease-in` for UI: it starts slow, so the element lags the user's action an
 
 ## Transition decision rules
 
-Match the UI element first, then pick the recipe from [references/transition-recipes.md](https://github.com/nexu-io/open-design/blob/d135716440d37817a35256debba056e291543eff/skills/ui-animation/references/transition-recipes.md):
+Match the UI element first, then pick the recipe from [references/transition-recipes.md](https://github.com/nexu-io/open-design/blob/43b970b4769fb848cb8e551e2b03a8d587cf3cfb/skills/ui-animation/references/transition-recipes.md):
 
 | UI pattern | Recipe |
 |---|---|
@@ -142,14 +142,14 @@ Prefer lower-overhead transitions (CSS-only) unless the design requires JS orche
 
 ## Spatial and sequencing
 
-- Popover `transform-origin` at the trigger (modals stay `center`), dialog/menu entrances from `scale(0.9-0.96)` not `scale(0)` (small popovers at the low end, full dialogs at the high end: a large surface already travels far in absolute pixels), and 30-50ms staggers (total under 300ms, most important element leading). Full rules and code in [references/transition-recipes.md](https://github.com/nexu-io/open-design/blob/d135716440d37817a35256debba056e291543eff/skills/ui-animation/references/transition-recipes.md) and [references/contextual-animations.md](https://github.com/nexu-io/open-design/blob/d135716440d37817a35256debba056e291543eff/skills/ui-animation/references/contextual-animations.md).
+- Popover `transform-origin` at the trigger (modals stay `center`), dialog/menu entrances from `scale(0.9-0.96)` not `scale(0)` (small popovers at the low end, full dialogs at the high end: a large surface already travels far in absolute pixels), and 30-50ms staggers (total under 300ms, most important element leading). Full rules and code in [references/transition-recipes.md](https://github.com/nexu-io/open-design/blob/43b970b4769fb848cb8e551e2b03a8d587cf3cfb/skills/ui-animation/references/transition-recipes.md) and [references/contextual-animations.md](https://github.com/nexu-io/open-design/blob/43b970b4769fb848cb8e551e2b03a8d587cf3cfb/skills/ui-animation/references/contextual-animations.md).
 - **Paired elements rule:** elements that animate together (modal + overlay, tooltip + arrow, FAB + label) must share easing and duration. Mismatched timing is the usual cause of "something feels off".
 
 ## Accessibility
 
 - Gate hover (motion and paint) behind `@media (hover: hover) and (pointer: fine)`, or touch devices replay hover on tap. Inspect the generated CSS before adding a gate; Tailwind v4 already wraps `hover:` in `@media (hover: hover)`.
 - During direct manipulation, keep the element locked to the pointer with no easing; add easing only after release.
-- Optional interface SFX: sparse, gesture-unlocked, additive confirmation only. See [references/interface-sfx.md](https://github.com/nexu-io/open-design/blob/d135716440d37817a35256debba056e291543eff/skills/ui-animation/references/interface-sfx.md).
+- Optional interface SFX: sparse, gesture-unlocked, additive confirmation only. See [references/interface-sfx.md](https://github.com/nexu-io/open-design/blob/43b970b4769fb848cb8e551e2b03a8d587cf3cfb/skills/ui-animation/references/interface-sfx.md).
 
 ## Performance
 
@@ -158,7 +158,7 @@ Prefer lower-overhead transitions (CSS-only) unless the design requires JS orche
 - Do not animate drag via CSS variables on a container; every update recalculates styles for all children. Set `transform` directly on the moving element.
 - Motion `x`/`y` values are the default for axis movement and drag (they bypass React re-renders). Use a full `transform` string when one owner must combine multiple transform functions, interop with non-Motion code, or survive a busy main thread: the shorthands run on `requestAnimationFrame` and drop frames when motion coincides with navigation, data loading, or hydration; CSS/WAAPI stay smooth there.
 - Motion that janks only sometimes (on open, during navigation, while data lands) is usually a long task sharing the tick, not a costly animation. Don't start an animation and expensive work in the same tick: start the motion, let a frame land, then do the work, or defer it to `transitionend`.
-- See [references/performance-deep-dive.md](https://github.com/nexu-io/open-design/blob/d135716440d37817a35256debba056e291543eff/skills/ui-animation/references/performance-deep-dive.md) for WAAPI, compositing layers, long tasks during animation, and the CSS vs JS comparison table.
+- See [references/performance-deep-dive.md](https://github.com/nexu-io/open-design/blob/43b970b4769fb848cb8e551e2b03a8d587cf3cfb/skills/ui-animation/references/performance-deep-dive.md) for WAAPI, compositing layers, long tasks during animation, and the CSS vs JS comparison table.
 
 ## Anti-patterns
 
@@ -168,7 +168,7 @@ High-signal failures not covered above:
 - Hard stops on drag boundaries feel broken; apply friction/damping so movement diminishes past it (see gesture-drag reference).
 - Animating both a container and staggering its children: pick one entrance per container. If the panel slides in, its content should already be visible on arrival.
 - Tooltip animation after the first is open: subsequent tooltips in the group open instantly, or the toolbar feels laggy.
-- Scroll-revealing product UI, above-the-fold content, or every section of a page: scroll reveals belong to a few chosen moments on marketing surfaces, run once, and never re-animate on scroll-up (see [references/scroll-animations.md](https://github.com/nexu-io/open-design/blob/d135716440d37817a35256debba056e291543eff/skills/ui-animation/references/scroll-animations.md)).
+- Scroll-revealing product UI, above-the-fold content, or every section of a page: scroll reveals belong to a few chosen moments on marketing surfaces, run once, and never re-animate on scroll-up (see [references/scroll-animations.md](https://github.com/nexu-io/open-design/blob/43b970b4769fb848cb8e551e2b03a8d587cf3cfb/skills/ui-animation/references/scroll-animations.md)).
 - Easing or duration on scrubbed (scroll-driven) motion: scroll position is the clock, so any curve or duration makes it lag the scrollbar. `linear` and no duration is correct there, and only there.
 - Reduced motion handled only in CSS: Motion's JS-driven animations ignore a `@media (prefers-reduced-motion)` block, so the CSS gate passes review while spatial travel still plays. Wrap the app in `<MotionConfig reducedMotion="user">` or branch on `useReducedMotion()`. The opposite overcorrection, a global `* { transition: none !important }` under reduce, also strips the opacity and colour feedback that reduced motion keeps.
 - Installing `framer-motion` for new work: the package is now `motion` and React imports come from `motion/react`. The old package still resolves, so a mixed codebase compiles while shipping two copies of the library.
@@ -186,11 +186,11 @@ Animation progress:
 - [ ] Step 5: Validate timing, interruption, and device behavior
 ```
 
-1. Answer the four questions in [references/decision-framework.md](https://github.com/nexu-io/open-design/blob/d135716440d37817a35256debba056e291543eff/skills/ui-animation/references/decision-framework.md): animate? purpose? easing? speed?
+1. Answer the four questions in [references/decision-framework.md](https://github.com/nexu-io/open-design/blob/43b970b4769fb848cb8e551e2b03a8d587cf3cfb/skills/ui-animation/references/decision-framework.md): animate? purpose? easing? speed?
 2. Pick duration from the easing defaults table above. If the value is contested, dial it live in the DevTools bezier editor (Chrome or Firefox; Safari has none) against the real component, then paste the literal into source beside the other timing constants: a DevTools edit dies on navigation.
 3. Choose implementation: CSS transition > WAAPI > spring > keyframe > JS.
 4. Load the reference for your component or technique.
-5. When reviewing, apply the strict posture in [references/review-format.md](https://github.com/nexu-io/open-design/blob/d135716440d37817a35256debba056e291543eff/skills/ui-animation/references/review-format.md): measure against the ten standards, output the Before/After/Why table, then a tiered verdict ending in a Block/Approve decision.
+5. When reviewing, apply the strict posture in [references/review-format.md](https://github.com/nexu-io/open-design/blob/43b970b4769fb848cb8e551e2b03a8d587cf3cfb/skills/ui-animation/references/review-format.md): measure against the ten standards, output the Before/After/Why table, then a tiered verdict ending in a Block/Approve decision.
 
 ## Validation
 

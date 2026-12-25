@@ -4,13 +4,13 @@
   "source_id": "nexu-io-open-design",
   "source": "nexu-io/open-design",
   "source_path": "plugins/_official/examples/huashu-annual-letter/SKILL.md",
-  "source_commit": "d135716440d37817a35256debba056e291543eff",
-  "source_url": "https://github.com/nexu-io/open-design/tree/d135716440d37817a35256debba056e291543eff/plugins/_official/examples/huashu-annual-letter",
+  "source_commit": "43b970b4769fb848cb8e551e2b03a8d587cf3cfb",
+  "source_url": "https://github.com/nexu-io/open-design/tree/43b970b4769fb848cb8e551e2b03a8d587cf3cfb/plugins/_official/examples/huashu-annual-letter",
   "license": "Apache-2.0",
   "attribution": "nexu-io",
   "tier": "auto",
   "upstream_name": "huashu-annual-letter",
-  "digest": "9dd6e23655de552b9a3f408d1a155ee81b14007ed6aadca045c045b746125327",
+  "digest": "ce01c02d2ed6a4838b3bde1569b62495a68e544373e655b4e61d51f2e63b5b2d",
   "support_files": [],
-  "synced_at": "2026-12-24T21:38:22Z"
+  "synced_at": "2026-12-25T11:13:09Z"
 }

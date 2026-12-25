@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: heygen-com/hyperframes
   source_path: registry/blocks/wireframe-portal-title/SKILL.md
-  source_commit: 4419b2ecd94820e0c3bd5d75b16fba79f0c2fbf3
-  source_url: "https://github.com/heygen-com/hyperframes/tree/4419b2ecd94820e0c3bd5d75b16fba79f0c2fbf3/registry/blocks/wireframe-portal-title"
+  source_commit: 7c09b18988346d5a7d28bf47c5b6b4b5bfd6149a
+  source_url: "https://github.com/heygen-com/hyperframes/tree/7c09b18988346d5a7d28bf47c5b6b4b5bfd6149a/registry/blocks/wireframe-portal-title"
   upstream_name: wireframe-portal-title
   upstream_license: Apache-2.0
   attribution: heygen-com
   tier: auto
-  synced_at: "2026-12-24T21:38:11Z"
+  synced_at: "2026-12-25T11:13:09Z"
 ---
 
 # Wireframe Portal Title

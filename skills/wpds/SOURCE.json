@@ -4,13 +4,13 @@
   "source_id": "nexu-io-open-design",
   "source": "nexu-io/open-design",
   "source_path": "skills/wpds/SKILL.md",
-  "source_commit": "d135716440d37817a35256debba056e291543eff",
-  "source_url": "https://github.com/nexu-io/open-design/tree/d135716440d37817a35256debba056e291543eff/skills/wpds",
+  "source_commit": "43b970b4769fb848cb8e551e2b03a8d587cf3cfb",
+  "source_url": "https://github.com/nexu-io/open-design/tree/43b970b4769fb848cb8e551e2b03a8d587cf3cfb/skills/wpds",
   "license": "Apache-2.0",
   "attribution": "nexu-io",
   "tier": "auto",
   "upstream_name": "wpds",
-  "digest": "3ba7f9a685bcbb7dca5edd72485fbbeaa336bbc542c8301c550e9af663ef8f10",
+  "digest": "7db30b4c1f50e8eb3cada47a45ac4a66f2ca7587ce31659ecad5e19fc7c340bb",
   "support_files": [],
-  "synced_at": "2026-12-24T21:38:43Z"
+  "synced_at": "2026-12-25T11:13:10Z"
 }
