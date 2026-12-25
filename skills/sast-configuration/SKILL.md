@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: wshobson/agents
   source_path: plugins/security-scanning/skills/sast-configuration/SKILL.md
-  source_commit: a9ef5575c0232ded3cc5fcdce09bc4cef249d1b5
-  source_url: "https://github.com/wshobson/agents/tree/a9ef5575c0232ded3cc5fcdce09bc4cef249d1b5/plugins/security-scanning/skills/sast-configuration"
+  source_commit: 6bd882757248cbe78282d8625b61fec169bf3045
+  source_url: "https://github.com/wshobson/agents/tree/6bd882757248cbe78282d8625b61fec169bf3045/plugins/security-scanning/skills/sast-configuration"
   upstream_name: sast-configuration
   upstream_license: MIT
   attribution: wshobson
   tier: core
-  synced_at: "2026-12-24T20:38:00Z"
+  synced_at: "2026-12-25T20:32:10Z"
 ---
 
 # SAST Configuration
@@ -188,8 +188,8 @@ semgrep --config p/pci-dss --json -o pci-scan-results.json
 
 ## Related Skills
 
-- [STRIDE Analysis Patterns](https://github.com/wshobson/agents/blob/a9ef5575c0232ded3cc5fcdce09bc4cef249d1b5/plugins/security-scanning/skills/stride-analysis-patterns/SKILL.md)
-- [Threat Mitigation Mapping](https://github.com/wshobson/agents/blob/a9ef5575c0232ded3cc5fcdce09bc4cef249d1b5/plugins/security-scanning/skills/threat-mitigation-mapping/SKILL.md)
+- [STRIDE Analysis Patterns](https://github.com/wshobson/agents/blob/6bd882757248cbe78282d8625b61fec169bf3045/plugins/security-scanning/skills/stride-analysis-patterns/SKILL.md)
+- [Threat Mitigation Mapping](https://github.com/wshobson/agents/blob/6bd882757248cbe78282d8625b61fec169bf3045/plugins/security-scanning/skills/threat-mitigation-mapping/SKILL.md)
 
 ## Tool Comparison
 

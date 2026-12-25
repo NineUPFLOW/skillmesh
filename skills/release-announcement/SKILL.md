@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: paperclipai/paperclip
   source_path: packages/skills-catalog/catalog/optional/content/release-announcement/SKILL.md
-  source_commit: 6e6cfcfcb7b7b4749bfc0e450ace16ba6801ca08
-  source_url: "https://github.com/paperclipai/paperclip/tree/6e6cfcfcb7b7b4749bfc0e450ace16ba6801ca08/packages/skills-catalog/catalog/optional/content/release-announcement"
+  source_commit: 58f98b451d7e27170655564cd18b9f3aa89643fe
+  source_url: "https://github.com/paperclipai/paperclip/tree/58f98b451d7e27170655564cd18b9f3aa89643fe/packages/skills-catalog/catalog/optional/content/release-announcement"
   upstream_name: release-announcement
   upstream_license: MIT
   attribution: paperclipai
   tier: auto
-  synced_at: "2026-12-25T11:13:04Z"
+  synced_at: "2026-12-25T21:32:12Z"
   upstream_tags: release, changelog, announcement, communication
 ---
 

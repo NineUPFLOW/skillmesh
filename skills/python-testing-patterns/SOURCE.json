@@ -4,16 +4,16 @@
   "source_id": "wshobson",
   "source": "wshobson/agents",
   "source_path": "plugins/python-development/skills/python-testing-patterns/SKILL.md",
-  "source_commit": "a9ef5575c0232ded3cc5fcdce09bc4cef249d1b5",
-  "source_url": "https://github.com/wshobson/agents/tree/a9ef5575c0232ded3cc5fcdce09bc4cef249d1b5/plugins/python-development/skills/python-testing-patterns",
+  "source_commit": "6bd882757248cbe78282d8625b61fec169bf3045",
+  "source_url": "https://github.com/wshobson/agents/tree/6bd882757248cbe78282d8625b61fec169bf3045/plugins/python-development/skills/python-testing-patterns",
   "license": "MIT",
   "attribution": "wshobson",
   "tier": "core",
   "upstream_name": "python-testing-patterns",
-  "digest": "d4eab1f5dcfcb92d3c8800222be3495b32d74a5c4440485ad7dac8105ecd82ce",
+  "digest": "16071e71f97c15060cc4bf89ba33c5e3564151248fbb5ed470ae29d37e973b42",
   "support_files": [
     "references/advanced-patterns.md",
     "references/details.md"
   ],
-  "synced_at": "2026-12-24T21:38:32Z"
+  "synced_at": "2026-12-25T21:32:23Z"
 }

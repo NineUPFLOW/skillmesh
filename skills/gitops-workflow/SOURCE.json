@@ -4,16 +4,16 @@
   "source_id": "wshobson",
   "source": "wshobson/agents",
   "source_path": "plugins/kubernetes-operations/skills/gitops-workflow/SKILL.md",
-  "source_commit": "a9ef5575c0232ded3cc5fcdce09bc4cef249d1b5",
-  "source_url": "https://github.com/wshobson/agents/tree/a9ef5575c0232ded3cc5fcdce09bc4cef249d1b5/plugins/kubernetes-operations/skills/gitops-workflow",
+  "source_commit": "6bd882757248cbe78282d8625b61fec169bf3045",
+  "source_url": "https://github.com/wshobson/agents/tree/6bd882757248cbe78282d8625b61fec169bf3045/plugins/kubernetes-operations/skills/gitops-workflow",
   "license": "MIT",
   "attribution": "wshobson",
   "tier": "core",
   "upstream_name": "gitops-workflow",
-  "digest": "dfa0300514fd9ce548ae8accc7d4bb9fe1330708da8096a85bbd2e76a26494e1",
+  "digest": "2305e165bd2b12398e52f3df5d8b8e9ea87c18bf61048b6f33677f045c828f8e",
   "support_files": [
     "references/argocd-setup.md",
     "references/sync-policies.md"
   ],
-  "synced_at": "2026-12-24T21:38:20Z"
+  "synced_at": "2026-12-25T21:32:18Z"
 }

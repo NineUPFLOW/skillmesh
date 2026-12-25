@@ -4,13 +4,13 @@
   "source_id": "paperclipai-paperclip",
   "source": "paperclipai/paperclip",
   "source_path": "packages/skills-catalog/catalog/bundled/product/wireframe/SKILL.md",
-  "source_commit": "6e6cfcfcb7b7b4749bfc0e450ace16ba6801ca08",
-  "source_url": "https://github.com/paperclipai/paperclip/tree/6e6cfcfcb7b7b4749bfc0e450ace16ba6801ca08/packages/skills-catalog/catalog/bundled/product/wireframe",
+  "source_commit": "58f98b451d7e27170655564cd18b9f3aa89643fe",
+  "source_url": "https://github.com/paperclipai/paperclip/tree/58f98b451d7e27170655564cd18b9f3aa89643fe/packages/skills-catalog/catalog/bundled/product/wireframe",
   "license": "MIT",
   "attribution": "paperclipai",
   "tier": "auto",
   "upstream_name": "wireframe",
-  "digest": "bc2b059a183ce04aa51c5b6a7199013885a63ce5e12873b859f248d1210be8d2",
+  "digest": "b278e453016346fde08c1e29308ca4167f24a0d0cc8f3635f4f9c02c65d59227",
   "support_files": [],
-  "synced_at": "2026-12-25T11:13:10Z"
+  "synced_at": "2026-12-25T21:32:28Z"
 }

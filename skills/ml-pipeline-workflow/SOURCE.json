@@ -4,13 +4,13 @@
   "source_id": "wshobson",
   "source": "wshobson/agents",
   "source_path": "plugins/machine-learning-ops/skills/ml-pipeline-workflow/SKILL.md",
-  "source_commit": "a9ef5575c0232ded3cc5fcdce09bc4cef249d1b5",
-  "source_url": "https://github.com/wshobson/agents/tree/a9ef5575c0232ded3cc5fcdce09bc4cef249d1b5/plugins/machine-learning-ops/skills/ml-pipeline-workflow",
+  "source_commit": "6bd882757248cbe78282d8625b61fec169bf3045",
+  "source_url": "https://github.com/wshobson/agents/tree/6bd882757248cbe78282d8625b61fec169bf3045/plugins/machine-learning-ops/skills/ml-pipeline-workflow",
   "license": "MIT",
   "attribution": "wshobson",
   "tier": "core",
   "upstream_name": "ml-pipeline-workflow",
-  "digest": "d10894f27aa6977b759f5fe9367a87d6c8d4f539428c6d441654c87862bfc0f5",
+  "digest": "c7b5a34ec8d27b8dcf3d6a73c100a9b3aefa72397cc486ea77492d5b6367f34f",
   "support_files": [],
-  "synced_at": "2026-12-24T21:38:25Z"
+  "synced_at": "2026-12-25T21:32:20Z"
 }

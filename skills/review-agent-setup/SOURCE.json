@@ -4,13 +4,13 @@
   "source_id": "wshobson",
   "source": "wshobson/agents",
   "source_path": "plugins/review-agent-governance/skills/review-agent-setup/SKILL.md",
-  "source_commit": "a9ef5575c0232ded3cc5fcdce09bc4cef249d1b5",
-  "source_url": "https://github.com/wshobson/agents/tree/a9ef5575c0232ded3cc5fcdce09bc4cef249d1b5/plugins/review-agent-governance/skills/review-agent-setup",
+  "source_commit": "6bd882757248cbe78282d8625b61fec169bf3045",
+  "source_url": "https://github.com/wshobson/agents/tree/6bd882757248cbe78282d8625b61fec169bf3045/plugins/review-agent-governance/skills/review-agent-setup",
   "license": "MIT",
   "attribution": "wshobson",
   "tier": "core",
   "upstream_name": "review-agent-setup",
-  "digest": "7c599f3f10cffb5c5285813c05a2caf90946970b68a2e8694d6b6f3124737d04",
+  "digest": "d601b3fc22a45d8efbc9f8361511a07d5e2621f5f40476c4c245f8204a0ebcd2",
   "support_files": [],
-  "synced_at": "2026-12-24T21:38:34Z"
+  "synced_at": "2026-12-25T21:32:24Z"
 }

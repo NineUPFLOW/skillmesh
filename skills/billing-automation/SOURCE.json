@@ -4,15 +4,15 @@
   "source_id": "wshobson",
   "source": "wshobson/agents",
   "source_path": "plugins/payment-processing/skills/billing-automation/SKILL.md",
-  "source_commit": "a9ef5575c0232ded3cc5fcdce09bc4cef249d1b5",
-  "source_url": "https://github.com/wshobson/agents/tree/a9ef5575c0232ded3cc5fcdce09bc4cef249d1b5/plugins/payment-processing/skills/billing-automation",
+  "source_commit": "6bd882757248cbe78282d8625b61fec169bf3045",
+  "source_url": "https://github.com/wshobson/agents/tree/6bd882757248cbe78282d8625b61fec169bf3045/plugins/payment-processing/skills/billing-automation",
   "license": "MIT",
   "attribution": "wshobson",
   "tier": "core",
   "upstream_name": "billing-automation",
-  "digest": "171155c9e50f75fe067486c3a9cdea8c4434a115fbe2d5e83077dc9647a63b96",
+  "digest": "78e4090e06fdf5c26e5413b5b03f0bd509ac8cb60ff0d16aeaa7104920ff2430",
   "support_files": [
     "references/details.md"
   ],
-  "synced_at": "2026-12-24T21:38:14Z"
+  "synced_at": "2026-12-25T21:32:16Z"
 }

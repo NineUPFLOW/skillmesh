@@ -4,13 +4,13 @@
   "source_id": "thedotmack-claude-mem",
   "source": "thedotmack/claude-mem",
   "source_path": "plugin/skills/oh-my-issues/SKILL.md",
-  "source_commit": "feb58442ae72024d0884a0b6abd25b57ff4b1fc4",
-  "source_url": "https://github.com/thedotmack/claude-mem/tree/feb58442ae72024d0884a0b6abd25b57ff4b1fc4/plugin/skills/oh-my-issues",
+  "source_commit": "4aeb076dfcd218e93fa9cbf848b5f46fcf6f343c",
+  "source_url": "https://github.com/thedotmack/claude-mem/tree/4aeb076dfcd218e93fa9cbf848b5f46fcf6f343c/plugin/skills/oh-my-issues",
   "license": "Apache-2.0",
   "attribution": "thedotmack",
   "tier": "auto",
   "upstream_name": "oh-my-issues",
-  "digest": "d6f70c2523fcc8caf54d735fcf1d3e6eaa31f19814aa352b1f3b41a9540d5654",
+  "digest": "b343103bbdb61e76d6542682f9d29f6fe5c9524a0eee6b5070e65e2f7595d904",
   "support_files": [],
-  "synced_at": "2026-12-25T11:13:09Z"
+  "synced_at": "2026-12-25T21:32:21Z"
 }

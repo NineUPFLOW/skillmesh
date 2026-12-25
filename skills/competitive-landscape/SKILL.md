@@ -7,13 +7,13 @@ metadata:
   origin: upstream
   source: wshobson/agents
   source_path: plugins/startup-business-analyst/skills/competitive-landscape/SKILL.md
-  source_commit: a9ef5575c0232ded3cc5fcdce09bc4cef249d1b5
-  source_url: "https://github.com/wshobson/agents/tree/a9ef5575c0232ded3cc5fcdce09bc4cef249d1b5/plugins/startup-business-analyst/skills/competitive-landscape"
+  source_commit: 6bd882757248cbe78282d8625b61fec169bf3045
+  source_url: "https://github.com/wshobson/agents/tree/6bd882757248cbe78282d8625b61fec169bf3045/plugins/startup-business-analyst/skills/competitive-landscape"
   upstream_name: competitive-landscape
   upstream_license: MIT
   attribution: wshobson
   tier: core
-  synced_at: "2026-12-24T20:38:00Z"
+  synced_at: "2026-12-25T20:32:10Z"
 ---
 
 # Competitive Landscape Analysis
@@ -24,7 +24,7 @@ Comprehensive frameworks for analyzing competition, identifying differentiation 
 
 Understand competitive dynamics using proven frameworks (Porter's Five Forces, Blue Ocean Strategy, positioning maps) to identify opportunities and craft defensible competitive advantages.
 
-Before evaluating market forces or creating a blue-ocean strategy, read [the five-forces and blue-ocean frameworks](https://github.com/wshobson/agents/blob/a9ef5575c0232ded3cc5fcdce09bc4cef249d1b5/plugins/startup-business-analyst/skills/competitive-landscape/references/market-forces-and-blue-ocean.md).
+Before evaluating market forces or creating a blue-ocean strategy, read [the five-forces and blue-ocean frameworks](https://github.com/wshobson/agents/blob/6bd882757248cbe78282d8625b61fec169bf3045/plugins/startup-business-analyst/skills/competitive-landscape/references/market-forces-and-blue-ocean.md).
 
 ## Competitive Positioning
 

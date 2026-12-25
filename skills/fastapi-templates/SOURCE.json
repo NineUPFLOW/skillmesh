@@ -4,15 +4,15 @@
   "source_id": "wshobson",
   "source": "wshobson/agents",
   "source_path": "plugins/api-scaffolding/skills/fastapi-templates/SKILL.md",
-  "source_commit": "a9ef5575c0232ded3cc5fcdce09bc4cef249d1b5",
-  "source_url": "https://github.com/wshobson/agents/tree/a9ef5575c0232ded3cc5fcdce09bc4cef249d1b5/plugins/api-scaffolding/skills/fastapi-templates",
+  "source_commit": "6bd882757248cbe78282d8625b61fec169bf3045",
+  "source_url": "https://github.com/wshobson/agents/tree/6bd882757248cbe78282d8625b61fec169bf3045/plugins/api-scaffolding/skills/fastapi-templates",
   "license": "MIT",
   "attribution": "wshobson",
   "tier": "core",
   "upstream_name": "fastapi-templates",
-  "digest": "09a6716125205943d4014641f59076ade9b812b1712aaf591be9fd6004901e8c",
+  "digest": "bfaac39e20ce5f0d41a9734f2f117aa7cca87f3c3e52988e92fe4e8e3785a4b2",
   "support_files": [
     "references/details.md"
   ],
-  "synced_at": "2026-12-24T21:38:20Z"
+  "synced_at": "2026-12-25T21:32:18Z"
 }

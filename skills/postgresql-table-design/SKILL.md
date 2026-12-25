@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: wshobson/agents
   source_path: plugins/database-design/skills/postgresql-table-design/SKILL.md
-  source_commit: a9ef5575c0232ded3cc5fcdce09bc4cef249d1b5
-  source_url: "https://github.com/wshobson/agents/tree/a9ef5575c0232ded3cc5fcdce09bc4cef249d1b5/plugins/database-design/skills/postgresql-table-design"
+  source_commit: 6bd882757248cbe78282d8625b61fec169bf3045
+  source_url: "https://github.com/wshobson/agents/tree/6bd882757248cbe78282d8625b61fec169bf3045/plugins/database-design/skills/postgresql-table-design"
   upstream_name: postgresql-table-design
   upstream_license: MIT
   attribution: wshobson
   tier: core
-  synced_at: "2026-12-24T20:38:00Z"
+  synced_at: "2026-12-25T20:32:10Z"
 ---
 
 # PostgreSQL Table Design

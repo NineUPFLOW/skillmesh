@@ -4,15 +4,15 @@
   "source_id": "wshobson",
   "source": "wshobson/agents",
   "source_path": "plugins/security-scanning/skills/attack-tree-construction/SKILL.md",
-  "source_commit": "a9ef5575c0232ded3cc5fcdce09bc4cef249d1b5",
-  "source_url": "https://github.com/wshobson/agents/tree/a9ef5575c0232ded3cc5fcdce09bc4cef249d1b5/plugins/security-scanning/skills/attack-tree-construction",
+  "source_commit": "6bd882757248cbe78282d8625b61fec169bf3045",
+  "source_url": "https://github.com/wshobson/agents/tree/6bd882757248cbe78282d8625b61fec169bf3045/plugins/security-scanning/skills/attack-tree-construction",
   "license": "MIT",
   "attribution": "wshobson",
   "tier": "core",
   "upstream_name": "attack-tree-construction",
-  "digest": "539fad0f5105f95379b758ebfab1a8783cbb8777bdc6887a05c72598e98ce1cd",
+  "digest": "bc35e88f165e8f3650c57a6f36d2bd1275d0ad2df4d0329057a2f872311f31f7",
   "support_files": [
     "references/details.md"
   ],
-  "synced_at": "2026-12-24T21:38:13Z"
+  "synced_at": "2026-12-25T21:32:15Z"
 }

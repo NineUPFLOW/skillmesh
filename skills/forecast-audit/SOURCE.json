@@ -4,13 +4,13 @@
   "source_id": "wshobson",
   "source": "wshobson/agents",
   "source_path": "plugins/quantitative-trading/skills/forecast-audit/SKILL.md",
-  "source_commit": "a9ef5575c0232ded3cc5fcdce09bc4cef249d1b5",
-  "source_url": "https://github.com/wshobson/agents/tree/a9ef5575c0232ded3cc5fcdce09bc4cef249d1b5/plugins/quantitative-trading/skills/forecast-audit",
+  "source_commit": "6bd882757248cbe78282d8625b61fec169bf3045",
+  "source_url": "https://github.com/wshobson/agents/tree/6bd882757248cbe78282d8625b61fec169bf3045/plugins/quantitative-trading/skills/forecast-audit",
   "license": "MIT",
   "attribution": "wshobson",
   "tier": "core",
   "upstream_name": "forecast-audit",
-  "digest": "e71c8b27830a58dc85a18942b1cf0107c9d4f352d5110a83112a021e997e7a1b",
+  "digest": "a036e0ecde2546cfb87fe05490a8a122c3da9195cb46bdbf0c4b0343113f4e99",
   "support_files": [],
-  "synced_at": "2026-12-24T21:38:20Z"
+  "synced_at": "2026-12-25T21:32:18Z"
 }

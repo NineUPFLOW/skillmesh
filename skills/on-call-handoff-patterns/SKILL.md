@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: wshobson/agents
   source_path: plugins/incident-response/skills/on-call-handoff-patterns/SKILL.md
-  source_commit: a9ef5575c0232ded3cc5fcdce09bc4cef249d1b5
-  source_url: "https://github.com/wshobson/agents/tree/a9ef5575c0232ded3cc5fcdce09bc4cef249d1b5/plugins/incident-response/skills/on-call-handoff-patterns"
+  source_commit: 6bd882757248cbe78282d8625b61fec169bf3045
+  source_url: "https://github.com/wshobson/agents/tree/6bd882757248cbe78282d8625b61fec169bf3045/plugins/incident-response/skills/on-call-handoff-patterns"
   upstream_name: on-call-handoff-patterns
   upstream_license: MIT
   attribution: wshobson
   tier: core
-  synced_at: "2026-12-24T20:38:00Z"
+  synced_at: "2026-12-25T20:32:10Z"
 ---
 
 # On-Call Handoff Patterns
@@ -78,5 +78,5 @@ Add a standard step: outgoing engineer fires a test alert and confirms incoming 
 
 ## Related Skills
 
-- [incident-runbook-templates](https://github.com/wshobson/agents/blob/a9ef5575c0232ded3cc5fcdce09bc4cef249d1b5/plugins/incident-response/skills/incident-runbook-templates/SKILL.md) — Runbooks for the incidents that are handed over mid-response
-- [postmortem-writing](https://github.com/wshobson/agents/blob/a9ef5575c0232ded3cc5fcdce09bc4cef249d1b5/plugins/incident-response/skills/postmortem-writing/SKILL.md) — Turn resolved incidents from the shift into structured postmortems
+- [incident-runbook-templates](https://github.com/wshobson/agents/blob/6bd882757248cbe78282d8625b61fec169bf3045/plugins/incident-response/skills/incident-runbook-templates/SKILL.md) — Runbooks for the incidents that are handed over mid-response
+- [postmortem-writing](https://github.com/wshobson/agents/blob/6bd882757248cbe78282d8625b61fec169bf3045/plugins/incident-response/skills/postmortem-writing/SKILL.md) — Turn resolved incidents from the shift into structured postmortems

@@ -4,15 +4,15 @@
   "source_id": "wshobson",
   "source": "wshobson/agents",
   "source_path": "plugins/systems-programming/skills/rust-async-patterns/SKILL.md",
-  "source_commit": "a9ef5575c0232ded3cc5fcdce09bc4cef249d1b5",
-  "source_url": "https://github.com/wshobson/agents/tree/a9ef5575c0232ded3cc5fcdce09bc4cef249d1b5/plugins/systems-programming/skills/rust-async-patterns",
+  "source_commit": "6bd882757248cbe78282d8625b61fec169bf3045",
+  "source_url": "https://github.com/wshobson/agents/tree/6bd882757248cbe78282d8625b61fec169bf3045/plugins/systems-programming/skills/rust-async-patterns",
   "license": "MIT",
   "attribution": "wshobson",
   "tier": "core",
   "upstream_name": "rust-async-patterns",
-  "digest": "3616f13f7e56ce2b3a8c63287f68113a74b58250f4095683a13cc98581edfcf1",
+  "digest": "7e81fe234ee183408e90e8a4b8258805936771c8e40f2f3835e60114b3b739e8",
   "support_files": [
     "references/details.md"
   ],
-  "synced_at": "2026-12-24T21:38:34Z"
+  "synced_at": "2026-12-25T21:32:24Z"
 }

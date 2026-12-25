@@ -4,16 +4,16 @@
   "source_id": "wshobson",
   "source": "wshobson/agents",
   "source_path": "plugins/game-development/skills/godot-gdscript-patterns/SKILL.md",
-  "source_commit": "a9ef5575c0232ded3cc5fcdce09bc4cef249d1b5",
-  "source_url": "https://github.com/wshobson/agents/tree/a9ef5575c0232ded3cc5fcdce09bc4cef249d1b5/plugins/game-development/skills/godot-gdscript-patterns",
+  "source_commit": "6bd882757248cbe78282d8625b61fec169bf3045",
+  "source_url": "https://github.com/wshobson/agents/tree/6bd882757248cbe78282d8625b61fec169bf3045/plugins/game-development/skills/godot-gdscript-patterns",
   "license": "MIT",
   "attribution": "wshobson",
   "tier": "core",
   "upstream_name": "godot-gdscript-patterns",
-  "digest": "73dec0e56a8afa6758c813a52f133ca9b6f38cd1e1b0e3bf2a6075624f48551a",
+  "digest": "5d0c5f726d580a09fb14ca5f1707fd55dd58571b15805924d182343ba0691bdf",
   "support_files": [
     "references/advanced-patterns.md",
     "references/details.md"
   ],
-  "synced_at": "2026-12-24T21:38:21Z"
+  "synced_at": "2026-12-25T21:32:18Z"
 }

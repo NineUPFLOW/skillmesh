@@ -4,15 +4,15 @@
   "source_id": "wshobson",
   "source": "wshobson/agents",
   "source_path": "plugins/agent-teams/skills/multi-reviewer-patterns/SKILL.md",
-  "source_commit": "a9ef5575c0232ded3cc5fcdce09bc4cef249d1b5",
-  "source_url": "https://github.com/wshobson/agents/tree/a9ef5575c0232ded3cc5fcdce09bc4cef249d1b5/plugins/agent-teams/skills/multi-reviewer-patterns",
+  "source_commit": "6bd882757248cbe78282d8625b61fec169bf3045",
+  "source_url": "https://github.com/wshobson/agents/tree/6bd882757248cbe78282d8625b61fec169bf3045/plugins/agent-teams/skills/multi-reviewer-patterns",
   "license": "MIT",
   "attribution": "wshobson",
   "tier": "core",
   "upstream_name": "multi-reviewer-patterns",
-  "digest": "e23a0ce928044a16947cdc95c0ffe4cb2755f15d2909598ae47ffcd8bc6f5a78",
+  "digest": "2c048da3aa17e4663e0830b9140be603a505331f2787a6c6cf7e60190e395b80",
   "support_files": [
     "references/review-dimensions.md"
   ],
-  "synced_at": "2026-12-24T21:38:26Z"
+  "synced_at": "2026-12-25T21:32:21Z"
 }

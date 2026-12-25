@@ -4,15 +4,15 @@
   "source_id": "wshobson",
   "source": "wshobson/agents",
   "source_path": "plugins/shell-scripting/skills/shellcheck-configuration/SKILL.md",
-  "source_commit": "a9ef5575c0232ded3cc5fcdce09bc4cef249d1b5",
-  "source_url": "https://github.com/wshobson/agents/tree/a9ef5575c0232ded3cc5fcdce09bc4cef249d1b5/plugins/shell-scripting/skills/shellcheck-configuration",
+  "source_commit": "6bd882757248cbe78282d8625b61fec169bf3045",
+  "source_url": "https://github.com/wshobson/agents/tree/6bd882757248cbe78282d8625b61fec169bf3045/plugins/shell-scripting/skills/shellcheck-configuration",
   "license": "MIT",
   "attribution": "wshobson",
   "tier": "core",
   "upstream_name": "shellcheck-configuration",
-  "digest": "f6545f98dfc2911dba93a95ff5cfa58670bb299f0126ef330c5cd35244b4632b",
+  "digest": "4700e9ced2feb49a935659e4f9bf538821b209ef5b55e3bcd1191c366e0fd9b0",
   "support_files": [
     "references/details.md"
   ],
-  "synced_at": "2026-12-24T21:38:36Z"
+  "synced_at": "2026-12-25T21:32:25Z"
 }

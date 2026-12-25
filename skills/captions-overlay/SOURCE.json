@@ -4,13 +4,13 @@
   "source_id": "heygen-com-hyperframes",
   "source": "heygen-com/hyperframes",
   "source_path": ".agents/skills/captions-overlay/SKILL.md",
-  "source_commit": "7c09b18988346d5a7d28bf47c5b6b4b5bfd6149a",
-  "source_url": "https://github.com/heygen-com/hyperframes/tree/7c09b18988346d5a7d28bf47c5b6b4b5bfd6149a/.agents/skills/captions-overlay",
+  "source_commit": "94f8b01cb1f16ec3491891b890a95d30db82838f",
+  "source_url": "https://github.com/heygen-com/hyperframes/tree/94f8b01cb1f16ec3491891b890a95d30db82838f/.agents/skills/captions-overlay",
   "license": "Apache-2.0",
   "attribution": "heygen-com",
   "tier": "auto",
   "upstream_name": "captions-overlay",
-  "digest": "a6e3068c6fdf9e2ecf7b339d7b67709c92b6664ae9137c0b25f918f4ef56b6a1",
+  "digest": "bc09fb6aa6b90bfcdc9d125b62923b308b335222224451c7ae6ccfce55657357",
   "support_files": [],
-  "synced_at": "2026-12-25T11:13:09Z"
+  "synced_at": "2026-12-25T21:32:16Z"
 }

@@ -4,15 +4,15 @@
   "source_id": "wshobson",
   "source": "wshobson/agents",
   "source_path": "plugins/llm-finetuning/skills/quantized-export/SKILL.md",
-  "source_commit": "a9ef5575c0232ded3cc5fcdce09bc4cef249d1b5",
-  "source_url": "https://github.com/wshobson/agents/tree/a9ef5575c0232ded3cc5fcdce09bc4cef249d1b5/plugins/llm-finetuning/skills/quantized-export",
+  "source_commit": "6bd882757248cbe78282d8625b61fec169bf3045",
+  "source_url": "https://github.com/wshobson/agents/tree/6bd882757248cbe78282d8625b61fec169bf3045/plugins/llm-finetuning/skills/quantized-export",
   "license": "MIT",
   "attribution": "wshobson",
   "tier": "core",
   "upstream_name": "quantized-export",
-  "digest": "909bc4acb4ab545a0700b41973c101557ec3486be127ff1dd2b0ff3a4a24927a",
+  "digest": "20e312beb7a95f12035caf0288ebbf5c8862153a4391932fbe35c3f268c12458",
   "support_files": [
     "references/export-commands.md"
   ],
-  "synced_at": "2026-12-24T21:38:33Z"
+  "synced_at": "2026-12-25T21:32:24Z"
 }

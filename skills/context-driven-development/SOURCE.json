@@ -4,16 +4,16 @@
   "source_id": "wshobson",
   "source": "wshobson/agents",
   "source_path": "plugins/conductor/skills/context-driven-development/SKILL.md",
-  "source_commit": "a9ef5575c0232ded3cc5fcdce09bc4cef249d1b5",
-  "source_url": "https://github.com/wshobson/agents/tree/a9ef5575c0232ded3cc5fcdce09bc4cef249d1b5/plugins/conductor/skills/context-driven-development",
+  "source_commit": "6bd882757248cbe78282d8625b61fec169bf3045",
+  "source_url": "https://github.com/wshobson/agents/tree/6bd882757248cbe78282d8625b61fec169bf3045/plugins/conductor/skills/context-driven-development",
   "license": "MIT",
   "attribution": "wshobson",
   "tier": "core",
   "upstream_name": "context-driven-development",
-  "digest": "f78385f21ac04ffc1e79682bed36cab8b9516b6b8efb3d3f7f74624740cc3dce",
+  "digest": "b16b3c838cb4faa1ab104754d3f89efa30b974319db4436bc09c16100e298c6e",
   "support_files": [
     "references/artifact-templates.md",
     "references/details.md"
   ],
-  "synced_at": "2026-12-24T21:38:15Z"
+  "synced_at": "2026-12-25T21:32:16Z"
 }

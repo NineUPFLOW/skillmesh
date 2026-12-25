@@ -4,15 +4,15 @@
   "source_id": "wshobson",
   "source": "wshobson/agents",
   "source_path": "plugins/agent-teams/skills/parallel-debugging/SKILL.md",
-  "source_commit": "a9ef5575c0232ded3cc5fcdce09bc4cef249d1b5",
-  "source_url": "https://github.com/wshobson/agents/tree/a9ef5575c0232ded3cc5fcdce09bc4cef249d1b5/plugins/agent-teams/skills/parallel-debugging",
+  "source_commit": "6bd882757248cbe78282d8625b61fec169bf3045",
+  "source_url": "https://github.com/wshobson/agents/tree/6bd882757248cbe78282d8625b61fec169bf3045/plugins/agent-teams/skills/parallel-debugging",
   "license": "MIT",
   "attribution": "wshobson",
   "tier": "core",
   "upstream_name": "parallel-debugging",
-  "digest": "93929ff01cafe8f036b6ce1aa06ee92f9d12d7ecfd7c7b49b47f65707d3d33c9",
+  "digest": "cf0fe1506249a170cafd1a63096a7c013c46341ce25ea3ec5a7e6126828bc24b",
   "support_files": [
     "references/hypothesis-testing.md"
   ],
-  "synced_at": "2026-12-24T21:38:28Z"
+  "synced_at": "2026-12-25T21:32:21Z"
 }

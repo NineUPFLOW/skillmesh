@@ -4,15 +4,15 @@
   "source_id": "wshobson",
   "source": "wshobson/agents",
   "source_path": "plugins/pptx-deck-creation/skills/pptx-quality-gates/SKILL.md",
-  "source_commit": "a9ef5575c0232ded3cc5fcdce09bc4cef249d1b5",
-  "source_url": "https://github.com/wshobson/agents/tree/a9ef5575c0232ded3cc5fcdce09bc4cef249d1b5/plugins/pptx-deck-creation/skills/pptx-quality-gates",
+  "source_commit": "6bd882757248cbe78282d8625b61fec169bf3045",
+  "source_url": "https://github.com/wshobson/agents/tree/6bd882757248cbe78282d8625b61fec169bf3045/plugins/pptx-deck-creation/skills/pptx-quality-gates",
   "license": "MIT",
   "attribution": "wshobson",
   "tier": "core",
   "upstream_name": "pptx-quality-gates",
-  "digest": "bd8d3359b798d30a789efef8526aab4dbac585fb508ddc92d38b118c922d24a9",
+  "digest": "18fcd9bef8de3ee8bfa3d8b250dab2e2363e9d82b33556839d419b8607e0f541",
   "support_files": [
     "references/audit-checklist.md"
   ],
-  "synced_at": "2026-12-24T21:38:29Z"
+  "synced_at": "2026-12-25T21:32:22Z"
 }
