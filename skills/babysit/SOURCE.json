@@ -4,13 +4,13 @@
   "source_id": "thedotmack-claude-mem",
   "source": "thedotmack/claude-mem",
   "source_path": "plugin/skills/babysit/SKILL.md",
-  "source_commit": "a3fcb72db8e03b851f3ff57bc3d85619baf6bd41",
-  "source_url": "https://github.com/thedotmack/claude-mem/tree/a3fcb72db8e03b851f3ff57bc3d85619baf6bd41/plugin/skills/babysit",
+  "source_commit": "e9e96c8465aa92e8ba18f5b467e0f3b2be53ace4",
+  "source_url": "https://github.com/thedotmack/claude-mem/tree/e9e96c8465aa92e8ba18f5b467e0f3b2be53ace4/plugin/skills/babysit",
   "license": "Apache-2.0",
   "attribution": "thedotmack",
   "tier": "auto",
   "upstream_name": "babysit",
-  "digest": "fe0e58acd6dfa99dd9c8196a22b00fa331b155a3e05355bc8d8956cbff2d8079",
+  "digest": "39e187a4253c5016bc2b2885e66fe3e1240233452b94298da6ef023822628e1b",
   "support_files": [],
-  "synced_at": "2026-12-26T20:24:39Z"
+  "synced_at": "2026-12-26T22:24:43Z"
 }

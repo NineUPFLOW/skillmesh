@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: paperclipai/paperclip
   source_path: packages/skills-catalog/catalog/bundled/quality/qa-acceptance/SKILL.md
-  source_commit: a2730db9e5198b8c44dc7057f4e8cd0849c19c94
-  source_url: "https://github.com/paperclipai/paperclip/tree/a2730db9e5198b8c44dc7057f4e8cd0849c19c94/packages/skills-catalog/catalog/bundled/quality/qa-acceptance"
+  source_commit: fa3cf3fabfbfd6d1839f3141333100e71a9fcbd5
+  source_url: "https://github.com/paperclipai/paperclip/tree/fa3cf3fabfbfd6d1839f3141333100e71a9fcbd5/packages/skills-catalog/catalog/bundled/quality/qa-acceptance"
   upstream_name: qa-acceptance
   upstream_license: MIT
   attribution: paperclipai
   tier: auto
-  synced_at: "2026-12-26T20:24:36Z"
+  synced_at: "2026-12-26T22:24:40Z"
   upstream_tags: qa, acceptance, validation, testing
 ---
 

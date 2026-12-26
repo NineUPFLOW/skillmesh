@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: paperclipai/paperclip
   source_path: ".agents/skills/terminal-bench-loop/SKILL.md"
-  source_commit: a2730db9e5198b8c44dc7057f4e8cd0849c19c94
-  source_url: "https://github.com/paperclipai/paperclip/tree/a2730db9e5198b8c44dc7057f4e8cd0849c19c94/.agents/skills/terminal-bench-loop"
+  source_commit: fa3cf3fabfbfd6d1839f3141333100e71a9fcbd5
+  source_url: "https://github.com/paperclipai/paperclip/tree/fa3cf3fabfbfd6d1839f3141333100e71a9fcbd5/.agents/skills/terminal-bench-loop"
   upstream_name: terminal-bench-loop
   upstream_license: MIT
   attribution: paperclipai
   tier: auto
-  synced_at: "2026-12-26T20:24:36Z"
+  synced_at: "2026-12-26T22:24:40Z"
 ---
 
 # Terminal-Bench Loop

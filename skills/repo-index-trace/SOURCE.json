@@ -4,13 +4,13 @@
   "source_id": "thedotmack-claude-mem",
   "source": "thedotmack/claude-mem",
   "source_path": "plugin/skills/repo-index-trace/SKILL.md",
-  "source_commit": "a3fcb72db8e03b851f3ff57bc3d85619baf6bd41",
-  "source_url": "https://github.com/thedotmack/claude-mem/tree/a3fcb72db8e03b851f3ff57bc3d85619baf6bd41/plugin/skills/repo-index-trace",
+  "source_commit": "e9e96c8465aa92e8ba18f5b467e0f3b2be53ace4",
+  "source_url": "https://github.com/thedotmack/claude-mem/tree/e9e96c8465aa92e8ba18f5b467e0f3b2be53ace4/plugin/skills/repo-index-trace",
   "license": "Apache-2.0",
   "attribution": "thedotmack",
   "tier": "auto",
   "upstream_name": "repo-index-trace",
-  "digest": "001121c18913e33f258d4d735e354ba820bbe522c392bd81385de05654ea03e3",
+  "digest": "91f5aa6fc31d56dfd776d2ea37378d1bbdc765e802d9fb08f58e9f3eea94468b",
   "support_files": [],
-  "synced_at": "2026-12-26T20:24:39Z"
+  "synced_at": "2026-12-26T22:24:43Z"
 }

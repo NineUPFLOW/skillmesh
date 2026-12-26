@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: thedotmack/claude-mem
   source_path: ".claude/skills/community-sweep/SKILL.md"
-  source_commit: a3fcb72db8e03b851f3ff57bc3d85619baf6bd41
-  source_url: "https://github.com/thedotmack/claude-mem/tree/a3fcb72db8e03b851f3ff57bc3d85619baf6bd41/.claude/skills/community-sweep"
+  source_commit: e9e96c8465aa92e8ba18f5b467e0f3b2be53ace4
+  source_url: "https://github.com/thedotmack/claude-mem/tree/e9e96c8465aa92e8ba18f5b467e0f3b2be53ace4/.claude/skills/community-sweep"
   upstream_name: community-sweep
   upstream_license: Apache-2.0
   attribution: thedotmack
   tier: auto
-  synced_at: "2026-12-26T20:24:35Z"
+  synced_at: "2026-12-26T22:24:38Z"
 ---
 
 # Community Sweep

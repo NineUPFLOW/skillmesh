@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: thedotmack/claude-mem
   source_path: claude-mem-cursor/skills/mem-search/SKILL.md
-  source_commit: a3fcb72db8e03b851f3ff57bc3d85619baf6bd41
-  source_url: "https://github.com/thedotmack/claude-mem/tree/a3fcb72db8e03b851f3ff57bc3d85619baf6bd41/claude-mem-cursor/skills/mem-search"
+  source_commit: e9e96c8465aa92e8ba18f5b467e0f3b2be53ace4
+  source_url: "https://github.com/thedotmack/claude-mem/tree/e9e96c8465aa92e8ba18f5b467e0f3b2be53ace4/claude-mem-cursor/skills/mem-search"
   upstream_name: mem-search
   upstream_license: Apache-2.0
   attribution: thedotmack
   tier: auto
-  synced_at: "2026-12-26T20:24:35Z"
+  synced_at: "2026-12-26T22:24:38Z"
 ---
 
 # mem-search
