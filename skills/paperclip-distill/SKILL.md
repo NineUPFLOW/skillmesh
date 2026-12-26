@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: paperclipai/paperclip
   source_path: packages/plugins/plugin-llm-wiki/skills/paperclip-distill/SKILL.md
-  source_commit: 58f98b451d7e27170655564cd18b9f3aa89643fe
-  source_url: "https://github.com/paperclipai/paperclip/tree/58f98b451d7e27170655564cd18b9f3aa89643fe/packages/plugins/plugin-llm-wiki/skills/paperclip-distill"
+  source_commit: 02addd8598d34401ba0189cb210de657222c7361
+  source_url: "https://github.com/paperclipai/paperclip/tree/02addd8598d34401ba0189cb210de657222c7361/packages/plugins/plugin-llm-wiki/skills/paperclip-distill"
   upstream_name: paperclip-distill
   upstream_license: MIT
   attribution: paperclipai
   tier: auto
-  synced_at: "2026-12-25T21:32:12Z"
+  synced_at: "2026-12-26T10:42:28Z"
 ---
 
 # Paperclip Distill

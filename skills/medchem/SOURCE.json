@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/scientific/medchem/SKILL.md",
-  "source_commit": "1c7e268428bedd77ebac16662747a78780ea95f3",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/1c7e268428bedd77ebac16662747a78780ea95f3/cli-tool/components/skills/scientific/medchem",
+  "source_commit": "cb08c023d4c199525594e5953866ed242fe9a165",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/cb08c023d4c199525594e5953866ed242fe9a165/cli-tool/components/skills/scientific/medchem",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "medchem",
-  "digest": "4e1a2afe8adfb66270527fa4ef97288f29e052df5a60d9754fa38575134ba57f",
+  "digest": "649ef22cc043de3d42430cfa9d1c6911f6adba3640e1dc441b7ac2f6a412fb78",
   "support_files": [],
-  "synced_at": "2026-12-25T11:13:09Z"
+  "synced_at": "2026-12-26T10:42:33Z"
 }

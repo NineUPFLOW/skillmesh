@@ -7,13 +7,13 @@ metadata:
   origin: upstream
   source: davila7/claude-code-templates
   source_path: cli-tool/components/skills/railway/new/SKILL.md
-  source_commit: 1c7e268428bedd77ebac16662747a78780ea95f3
-  source_url: "https://github.com/davila7/claude-code-templates/tree/1c7e268428bedd77ebac16662747a78780ea95f3/cli-tool/components/skills/railway/new"
+  source_commit: cb08c023d4c199525594e5953866ed242fe9a165
+  source_url: "https://github.com/davila7/claude-code-templates/tree/cb08c023d4c199525594e5953866ed242fe9a165/cli-tool/components/skills/railway/new"
   upstream_name: railway-new
   upstream_license: MIT
   attribution: davila7
   tier: community
-  synced_at: "2026-12-25T10:13:31Z"
+  synced_at: "2026-12-26T09:42:51Z"
 ---
 
 # New Project / Service / Database
@@ -233,8 +233,8 @@ Flow:
 
 ### Configure Based on Project Type
 
-Reference [railpack.md](https://github.com/davila7/claude-code-templates/blob/1c7e268428bedd77ebac16662747a78780ea95f3/cli-tool/components/skills/railway/reference/railpack.md) for build configuration.
-Reference [monorepo.md](https://github.com/davila7/claude-code-templates/blob/1c7e268428bedd77ebac16662747a78780ea95f3/cli-tool/components/skills/railway/reference/monorepo.md) for monorepo patterns.
+Reference [railpack.md](https://github.com/davila7/claude-code-templates/blob/cb08c023d4c199525594e5953866ed242fe9a165/cli-tool/components/skills/railway/reference/railpack.md) for build configuration.
+Reference [monorepo.md](https://github.com/davila7/claude-code-templates/blob/cb08c023d4c199525594e5953866ed242fe9a165/cli-tool/components/skills/railway/reference/monorepo.md) for monorepo patterns.
 
 **Static site (Vite, CRA, Astro static):**
 
@@ -276,7 +276,7 @@ Reference [monorepo.md](https://github.com/davila7/claude-code-templates/blob/1c
   - Turborepo: `turbo run build --filter=<package>`
 - Set watch paths to prevent unnecessary rebuilds
 
-See [monorepo.md](https://github.com/davila7/claude-code-templates/blob/1c7e268428bedd77ebac16662747a78780ea95f3/cli-tool/components/skills/railway/reference/monorepo.md) for detailed patterns.
+See [monorepo.md](https://github.com/davila7/claude-code-templates/blob/cb08c023d4c199525594e5953866ed242fe9a165/cli-tool/components/skills/railway/reference/monorepo.md) for detailed patterns.
 
 ## Project Setup Guidance
 
@@ -302,7 +302,7 @@ Check for existing project files:
 
 ### Scaffolding Hints
 
-If no code exists, suggest minimal patterns from [railpack.md](https://github.com/davila7/claude-code-templates/blob/1c7e268428bedd77ebac16662747a78780ea95f3/cli-tool/components/skills/railway/reference/railpack.md):
+If no code exists, suggest minimal patterns from [railpack.md](https://github.com/davila7/claude-code-templates/blob/cb08c023d4c199525594e5953866ed242fe9a165/cli-tool/components/skills/railway/reference/railpack.md):
 
 **Static site:**
 

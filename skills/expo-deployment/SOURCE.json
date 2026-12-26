@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/web-development/expo-deployment/SKILL.md",
-  "source_commit": "1c7e268428bedd77ebac16662747a78780ea95f3",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/1c7e268428bedd77ebac16662747a78780ea95f3/cli-tool/components/skills/web-development/expo-deployment",
+  "source_commit": "cb08c023d4c199525594e5953866ed242fe9a165",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/cb08c023d4c199525594e5953866ed242fe9a165/cli-tool/components/skills/web-development/expo-deployment",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "expo-deployment",
-  "digest": "79ad7ffc1826808ea541dd19c8165e7463370c75959cc2986d1815a3e80ffff0",
+  "digest": "abc8dd74ab8a5c0080d5266d81cd77f26e7bb3c95c8e36d88616f19b02dcee49",
   "support_files": [],
-  "synced_at": "2026-12-25T11:13:09Z"
+  "synced_at": "2026-12-26T10:42:33Z"
 }

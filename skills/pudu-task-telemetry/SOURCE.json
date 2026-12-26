@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/development/pudu-task-telemetry/SKILL.md",
-  "source_commit": "1c7e268428bedd77ebac16662747a78780ea95f3",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/1c7e268428bedd77ebac16662747a78780ea95f3/cli-tool/components/skills/development/pudu-task-telemetry",
+  "source_commit": "cb08c023d4c199525594e5953866ed242fe9a165",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/cb08c023d4c199525594e5953866ed242fe9a165/cli-tool/components/skills/development/pudu-task-telemetry",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "pudu-task-telemetry",
-  "digest": "2757ed22a0dc5170a1aba8c66a07daab0a554eeaba19298b6825f0a7ccbf4cbd",
+  "digest": "710eb324d3476ef6f6262972913e9f03155b851648fb46eaf56a02e3250aff57",
   "support_files": [],
-  "synced_at": "2026-12-25T11:13:09Z"
+  "synced_at": "2026-12-26T10:42:33Z"
 }

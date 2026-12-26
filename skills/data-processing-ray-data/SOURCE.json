@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/ai-research/data-processing-ray-data/SKILL.md",
-  "source_commit": "1c7e268428bedd77ebac16662747a78780ea95f3",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/1c7e268428bedd77ebac16662747a78780ea95f3/cli-tool/components/skills/ai-research/data-processing-ray-data",
+  "source_commit": "cb08c023d4c199525594e5953866ed242fe9a165",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/cb08c023d4c199525594e5953866ed242fe9a165/cli-tool/components/skills/ai-research/data-processing-ray-data",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "data-processing-ray-data",
-  "digest": "95df56a318ab4e100ee8e0b3362ee3aba31ddabc1635f23a42ea70a0a55081c9",
+  "digest": "87f6a0cb860bd975dc99f8750407d1960c2e808ba9d4c625f89b569161c6eb74",
   "support_files": [],
-  "synced_at": "2026-12-25T11:13:09Z"
+  "synced_at": "2026-12-26T10:42:33Z"
 }

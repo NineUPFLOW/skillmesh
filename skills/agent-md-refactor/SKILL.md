@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: davila7/claude-code-templates
   source_path: cli-tool/components/skills/development/agent-md-refactor/SKILL.md
-  source_commit: 1c7e268428bedd77ebac16662747a78780ea95f3
-  source_url: "https://github.com/davila7/claude-code-templates/tree/1c7e268428bedd77ebac16662747a78780ea95f3/cli-tool/components/skills/development/agent-md-refactor"
+  source_commit: cb08c023d4c199525594e5953866ed242fe9a165
+  source_url: "https://github.com/davila7/claude-code-templates/tree/cb08c023d4c199525594e5953866ed242fe9a165/cli-tool/components/skills/development/agent-md-refactor"
   upstream_name: agent-md-refactor
   upstream_license: MIT
   attribution: davila7
   tier: community
-  synced_at: "2026-12-25T10:13:31Z"
+  synced_at: "2026-12-26T09:42:51Z"
 ---
 
 # Agent MD Refactor
@@ -148,11 +148,11 @@ One-sentence description of the project.
 ## Detailed Instructions
 
 For specific guidelines, see:
-- [TypeScript Conventions](https://github.com/davila7/claude-code-templates/blob/1c7e268428bedd77ebac16662747a78780ea95f3/cli-tool/components/skills/development/agent-md-refactor/.claude/typescript.md)
-- [Testing Guidelines](https://github.com/davila7/claude-code-templates/blob/1c7e268428bedd77ebac16662747a78780ea95f3/cli-tool/components/skills/development/agent-md-refactor/.claude/testing.md)
-- [Code Style](https://github.com/davila7/claude-code-templates/blob/1c7e268428bedd77ebac16662747a78780ea95f3/cli-tool/components/skills/development/agent-md-refactor/.claude/code-style.md)
-- [Git Workflow](https://github.com/davila7/claude-code-templates/blob/1c7e268428bedd77ebac16662747a78780ea95f3/cli-tool/components/skills/development/agent-md-refactor/.claude/git-workflow.md)
-- [Architecture Patterns](https://github.com/davila7/claude-code-templates/blob/1c7e268428bedd77ebac16662747a78780ea95f3/cli-tool/components/skills/development/agent-md-refactor/.claude/architecture.md)
+- [TypeScript Conventions](https://github.com/davila7/claude-code-templates/blob/cb08c023d4c199525594e5953866ed242fe9a165/cli-tool/components/skills/development/agent-md-refactor/.claude/typescript.md)
+- [Testing Guidelines](https://github.com/davila7/claude-code-templates/blob/cb08c023d4c199525594e5953866ed242fe9a165/cli-tool/components/skills/development/agent-md-refactor/.claude/testing.md)
+- [Code Style](https://github.com/davila7/claude-code-templates/blob/cb08c023d4c199525594e5953866ed242fe9a165/cli-tool/components/skills/development/agent-md-refactor/.claude/code-style.md)
+- [Git Workflow](https://github.com/davila7/claude-code-templates/blob/cb08c023d4c199525594e5953866ed242fe9a165/cli-tool/components/skills/development/agent-md-refactor/.claude/git-workflow.md)
+- [Architecture Patterns](https://github.com/davila7/claude-code-templates/blob/cb08c023d4c199525594e5953866ed242fe9a165/cli-tool/components/skills/development/agent-md-refactor/.claude/architecture.md)
 ```
 
 **Each linked file template:**
@@ -277,9 +277,9 @@ React dashboard for real-time analytics visualization.
 - `pnpm build` - Production build
 
 ## Guidelines
-- [Code Style](https://github.com/davila7/claude-code-templates/blob/1c7e268428bedd77ebac16662747a78780ea95f3/cli-tool/components/skills/development/agent-md-refactor/.claude/code-style.md)
-- [Testing](https://github.com/davila7/claude-code-templates/blob/1c7e268428bedd77ebac16662747a78780ea95f3/cli-tool/components/skills/development/agent-md-refactor/.claude/testing.md)
-- [TypeScript](https://github.com/davila7/claude-code-templates/blob/1c7e268428bedd77ebac16662747a78780ea95f3/cli-tool/components/skills/development/agent-md-refactor/.claude/typescript.md)
+- [Code Style](https://github.com/davila7/claude-code-templates/blob/cb08c023d4c199525594e5953866ed242fe9a165/cli-tool/components/skills/development/agent-md-refactor/.claude/code-style.md)
+- [Testing](https://github.com/davila7/claude-code-templates/blob/cb08c023d4c199525594e5953866ed242fe9a165/cli-tool/components/skills/development/agent-md-refactor/.claude/testing.md)
+- [TypeScript](https://github.com/davila7/claude-code-templates/blob/cb08c023d4c199525594e5953866ed242fe9a165/cli-tool/components/skills/development/agent-md-refactor/.claude/typescript.md)
 ```
 
 ---

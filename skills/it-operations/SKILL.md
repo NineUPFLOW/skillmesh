@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: davila7/claude-code-templates
   source_path: cli-tool/components/skills/development/it-operations/SKILL.md
-  source_commit: 1c7e268428bedd77ebac16662747a78780ea95f3
-  source_url: "https://github.com/davila7/claude-code-templates/tree/1c7e268428bedd77ebac16662747a78780ea95f3/cli-tool/components/skills/development/it-operations"
+  source_commit: cb08c023d4c199525594e5953866ed242fe9a165
+  source_url: "https://github.com/davila7/claude-code-templates/tree/cb08c023d4c199525594e5953866ed242fe9a165/cli-tool/components/skills/development/it-operations"
   upstream_name: it-operations
   upstream_license: MIT
   attribution: davila7
   tier: community
-  synced_at: "2026-12-25T10:13:31Z"
+  synced_at: "2026-12-26T09:42:51Z"
 ---
 
 # IT Operations Expert
@@ -417,16 +417,16 @@ Emergency Change Process:
 ## Reference Files
 
 For detailed technical guidance, see:
-- [reference/monitoring.md](https://github.com/davila7/claude-code-templates/blob/1c7e268428bedd77ebac16662747a78780ea95f3/cli-tool/components/skills/development/it-operations/reference/monitoring.md) - Observability, metrics, alerting, and dashboard design
-- [reference/incident-management.md](https://github.com/davila7/claude-code-templates/blob/1c7e268428bedd77ebac16662747a78780ea95f3/cli-tool/components/skills/development/it-operations/reference/incident-management.md) - Incident response, root cause analysis, post-mortems
-- [reference/infrastructure.md](https://github.com/davila7/claude-code-templates/blob/1c7e268428bedd77ebac16662747a78780ea95f3/cli-tool/components/skills/development/it-operations/reference/infrastructure.md) - Server management, network operations, capacity planning
-- [reference/automation.md](https://github.com/davila7/claude-code-templates/blob/1c7e268428bedd77ebac16662747a78780ea95f3/cli-tool/components/skills/development/it-operations/reference/automation.md) - Scripting, configuration management, orchestration tools
-- [reference/backup-recovery.md](https://github.com/davila7/claude-code-templates/blob/1c7e268428bedd77ebac16662747a78780ea95f3/cli-tool/components/skills/development/it-operations/reference/backup-recovery.md) - Backup strategies, disaster recovery, business continuity
+- [reference/monitoring.md](https://github.com/davila7/claude-code-templates/blob/cb08c023d4c199525594e5953866ed242fe9a165/cli-tool/components/skills/development/it-operations/reference/monitoring.md) - Observability, metrics, alerting, and dashboard design
+- [reference/incident-management.md](https://github.com/davila7/claude-code-templates/blob/cb08c023d4c199525594e5953866ed242fe9a165/cli-tool/components/skills/development/it-operations/reference/incident-management.md) - Incident response, root cause analysis, post-mortems
+- [reference/infrastructure.md](https://github.com/davila7/claude-code-templates/blob/cb08c023d4c199525594e5953866ed242fe9a165/cli-tool/components/skills/development/it-operations/reference/infrastructure.md) - Server management, network operations, capacity planning
+- [reference/automation.md](https://github.com/davila7/claude-code-templates/blob/cb08c023d4c199525594e5953866ed242fe9a165/cli-tool/components/skills/development/it-operations/reference/automation.md) - Scripting, configuration management, orchestration tools
+- [reference/backup-recovery.md](https://github.com/davila7/claude-code-templates/blob/cb08c023d4c199525594e5953866ed242fe9a165/cli-tool/components/skills/development/it-operations/reference/backup-recovery.md) - Backup strategies, disaster recovery, business continuity
 
 ## Getting Started
 
-1. **For New Infrastructure**: Start with [reference/infrastructure.md](https://github.com/davila7/claude-code-templates/blob/1c7e268428bedd77ebac16662747a78780ea95f3/cli-tool/components/skills/development/it-operations/reference/infrastructure.md) for setup guidance
-2. **For Monitoring Setup**: Review [reference/monitoring.md](https://github.com/davila7/claude-code-templates/blob/1c7e268428bedd77ebac16662747a78780ea95f3/cli-tool/components/skills/development/it-operations/reference/monitoring.md) for observability strategy
-3. **For Incident Response**: See [reference/incident-management.md](https://github.com/davila7/claude-code-templates/blob/1c7e268428bedd77ebac16662747a78780ea95f3/cli-tool/components/skills/development/it-operations/reference/incident-management.md) for procedures
-4. **For Automation Projects**: Check [reference/automation.md](https://github.com/davila7/claude-code-templates/blob/1c7e268428bedd77ebac16662747a78780ea95f3/cli-tool/components/skills/development/it-operations/reference/automation.md) for tooling recommendations
-5. **For DR Planning**: Consult [reference/backup-recovery.md](https://github.com/davila7/claude-code-templates/blob/1c7e268428bedd77ebac16662747a78780ea95f3/cli-tool/components/skills/development/it-operations/reference/backup-recovery.md) for recovery strategies
+1. **For New Infrastructure**: Start with [reference/infrastructure.md](https://github.com/davila7/claude-code-templates/blob/cb08c023d4c199525594e5953866ed242fe9a165/cli-tool/components/skills/development/it-operations/reference/infrastructure.md) for setup guidance
+2. **For Monitoring Setup**: Review [reference/monitoring.md](https://github.com/davila7/claude-code-templates/blob/cb08c023d4c199525594e5953866ed242fe9a165/cli-tool/components/skills/development/it-operations/reference/monitoring.md) for observability strategy
+3. **For Incident Response**: See [reference/incident-management.md](https://github.com/davila7/claude-code-templates/blob/cb08c023d4c199525594e5953866ed242fe9a165/cli-tool/components/skills/development/it-operations/reference/incident-management.md) for procedures
+4. **For Automation Projects**: Check [reference/automation.md](https://github.com/davila7/claude-code-templates/blob/cb08c023d4c199525594e5953866ed242fe9a165/cli-tool/components/skills/development/it-operations/reference/automation.md) for tooling recommendations
+5. **For DR Planning**: Consult [reference/backup-recovery.md](https://github.com/davila7/claude-code-templates/blob/cb08c023d4c199525594e5953866ed242fe9a165/cli-tool/components/skills/development/it-operations/reference/backup-recovery.md) for recovery strategies

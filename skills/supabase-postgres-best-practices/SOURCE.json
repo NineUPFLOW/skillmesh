@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/database/supabase-postgres-best-practices/SKILL.md",
-  "source_commit": "1c7e268428bedd77ebac16662747a78780ea95f3",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/1c7e268428bedd77ebac16662747a78780ea95f3/cli-tool/components/skills/database/supabase-postgres-best-practices",
+  "source_commit": "cb08c023d4c199525594e5953866ed242fe9a165",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/cb08c023d4c199525594e5953866ed242fe9a165/cli-tool/components/skills/database/supabase-postgres-best-practices",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "supabase-postgres-best-practices",
-  "digest": "e5b603a7e0f7c2d4f174f95687db42a6b0ed375c0bf22f36ed3e2f919b400cce",
+  "digest": "07d7f55d02df00e0605179e325df17b30665d31eec4290446fe190e551c5e8ca",
   "support_files": [],
-  "synced_at": "2026-12-25T11:13:10Z"
+  "synced_at": "2026-12-26T10:42:33Z"
 }

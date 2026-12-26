@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/development/convex/SKILL.md",
-  "source_commit": "1c7e268428bedd77ebac16662747a78780ea95f3",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/1c7e268428bedd77ebac16662747a78780ea95f3/cli-tool/components/skills/development/convex",
+  "source_commit": "cb08c023d4c199525594e5953866ed242fe9a165",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/cb08c023d4c199525594e5953866ed242fe9a165/cli-tool/components/skills/development/convex",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "convex",
-  "digest": "2e98d7bdb05273de23f9771bae44dfc0a6bbf114bb77a97b5b835f2fde1b8028",
+  "digest": "739a31b4605688134d05116e4fab8e57edf53a42e356c32da3a11d323b58e674",
   "support_files": [],
-  "synced_at": "2026-12-25T11:13:09Z"
+  "synced_at": "2026-12-26T10:42:33Z"
 }

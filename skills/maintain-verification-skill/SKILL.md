@@ -6,23 +6,23 @@ metadata:
   origin: upstream
   source: paperclipai/paperclip
   source_path: ".agents/skills/maintain-verification-skill/SKILL.md"
-  source_commit: 58f98b451d7e27170655564cd18b9f3aa89643fe
-  source_url: "https://github.com/paperclipai/paperclip/tree/58f98b451d7e27170655564cd18b9f3aa89643fe/.agents/skills/maintain-verification-skill"
+  source_commit: 02addd8598d34401ba0189cb210de657222c7361
+  source_url: "https://github.com/paperclipai/paperclip/tree/02addd8598d34401ba0189cb210de657222c7361/.agents/skills/maintain-verification-skill"
   upstream_name: maintain-verification-skill
   upstream_license: MIT
   attribution: paperclipai
   tier: auto
-  synced_at: "2026-12-25T21:32:12Z"
+  synced_at: "2026-12-26T10:42:28Z"
 ---
 
 # Maintain a verification skill and its maps
 
 Keep user journeys and agent access aligned with the app. For Paperclip, read the
-[map contract](https://github.com/paperclipai/paperclip/blob/58f98b451d7e27170655564cd18b9f3aa89643fe/maps/README.md), the
-[feature index](https://github.com/paperclipai/paperclip/blob/58f98b451d7e27170655564cd18b9f3aa89643fe/maps/feature-map/README.md), and the
-[agent access index](https://github.com/paperclipai/paperclip/blob/58f98b451d7e27170655564cd18b9f3aa89643fe/maps/agent-access-map/README.md). These are sibling
+[map contract](https://github.com/paperclipai/paperclip/blob/02addd8598d34401ba0189cb210de657222c7361/maps/README.md), the
+[feature index](https://github.com/paperclipai/paperclip/blob/02addd8598d34401ba0189cb210de657222c7361/maps/feature-map/README.md), and the
+[agent access index](https://github.com/paperclipai/paperclip/blob/02addd8598d34401ba0189cb210de657222c7361/maps/agent-access-map/README.md). These are sibling
 maps under `maps/`, with the same area filenames and capability IDs. Preserve
-[Poteto's product format](https://github.com/paperclipai/paperclip/blob/58f98b451d7e27170655564cd18b9f3aa89643fe/.agents/skills/create-verification-skill/references/feature-map-example).
+[Poteto's product format](https://github.com/paperclipai/paperclip/blob/02addd8598d34401ba0189cb210de657222c7361/.agents/skills/create-verification-skill/references/feature-map-example).
 Agent companions follow the shared contract; they do not duplicate user recipes.
 
 An API endpoint, an OpenAPI actor label, a declared scenario tool and an admitted

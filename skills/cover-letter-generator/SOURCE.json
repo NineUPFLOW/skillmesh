@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/career/cover-letter-generator/SKILL.md",
-  "source_commit": "1c7e268428bedd77ebac16662747a78780ea95f3",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/1c7e268428bedd77ebac16662747a78780ea95f3/cli-tool/components/skills/career/cover-letter-generator",
+  "source_commit": "cb08c023d4c199525594e5953866ed242fe9a165",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/cb08c023d4c199525594e5953866ed242fe9a165/cli-tool/components/skills/career/cover-letter-generator",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "cover-letter-generator",
-  "digest": "89e955d490283c3b3afae192b3dab67a2d10947fa0e636f46ba24ed7d4846050",
+  "digest": "dadfef70c1606f5d8ec97b8fe098d9c4d57f3f3013f1a0655e2c00776955ed4e",
   "support_files": [],
-  "synced_at": "2026-12-25T11:13:09Z"
+  "synced_at": "2026-12-26T10:42:33Z"
 }

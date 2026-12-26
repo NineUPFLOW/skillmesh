@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/scientific/zarr-python/SKILL.md",
-  "source_commit": "1c7e268428bedd77ebac16662747a78780ea95f3",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/1c7e268428bedd77ebac16662747a78780ea95f3/cli-tool/components/skills/scientific/zarr-python",
+  "source_commit": "cb08c023d4c199525594e5953866ed242fe9a165",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/cb08c023d4c199525594e5953866ed242fe9a165/cli-tool/components/skills/scientific/zarr-python",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "zarr-python",
-  "digest": "eb3c132591bde5470f28b4df285c52bcab74b25d21854df49d39d2e745709bca",
+  "digest": "d8d292235f1c5231c620744ed7a6f13ecd6cf9dbcd9aaf5f2fcd431a9560779f",
   "support_files": [],
-  "synced_at": "2026-12-25T11:13:10Z"
+  "synced_at": "2026-12-26T10:42:33Z"
 }

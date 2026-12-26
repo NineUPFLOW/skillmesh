@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/development/screenshot-feature-extractor/SKILL.md",
-  "source_commit": "1c7e268428bedd77ebac16662747a78780ea95f3",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/1c7e268428bedd77ebac16662747a78780ea95f3/cli-tool/components/skills/development/screenshot-feature-extractor",
+  "source_commit": "cb08c023d4c199525594e5953866ed242fe9a165",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/cb08c023d4c199525594e5953866ed242fe9a165/cli-tool/components/skills/development/screenshot-feature-extractor",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "screenshot-feature-extractor",
-  "digest": "ec50f02cc03bcaf141bfacb1cabcedf2a06faf734a870ecff0f32532b6cd0329",
+  "digest": "79f58b8e638fbaba67928c7e8fe769737d249c40aed9caa94a44c00f634c85c3",
   "support_files": [],
-  "synced_at": "2026-12-25T11:13:10Z"
+  "synced_at": "2026-12-26T10:42:33Z"
 }

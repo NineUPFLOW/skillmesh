@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/productivity/pre-mortem/SKILL.md",
-  "source_commit": "1c7e268428bedd77ebac16662747a78780ea95f3",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/1c7e268428bedd77ebac16662747a78780ea95f3/cli-tool/components/skills/productivity/pre-mortem",
+  "source_commit": "cb08c023d4c199525594e5953866ed242fe9a165",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/cb08c023d4c199525594e5953866ed242fe9a165/cli-tool/components/skills/productivity/pre-mortem",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "pre-mortem",
-  "digest": "f92bfb64c9d5d753e42ab21aa69b622c693e7d7c4d21976ce66a214451d50de9",
+  "digest": "d0b9e8ba76a48badcf143396ab63263f720ddbdbd24ca71b7cef5e3ce0638977",
   "support_files": [],
-  "synced_at": "2026-12-25T11:13:09Z"
+  "synced_at": "2026-12-26T10:42:33Z"
 }

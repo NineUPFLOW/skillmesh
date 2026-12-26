@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: paperclipai/paperclip
   source_path: ".agents/skills/fix-slow-queries/SKILL.md"
-  source_commit: 58f98b451d7e27170655564cd18b9f3aa89643fe
-  source_url: "https://github.com/paperclipai/paperclip/tree/58f98b451d7e27170655564cd18b9f3aa89643fe/.agents/skills/fix-slow-queries"
+  source_commit: 02addd8598d34401ba0189cb210de657222c7361
+  source_url: "https://github.com/paperclipai/paperclip/tree/02addd8598d34401ba0189cb210de657222c7361/.agents/skills/fix-slow-queries"
   upstream_name: fix-slow-queries
   upstream_license: MIT
   attribution: paperclipai
   tier: auto
-  synced_at: "2026-12-25T21:32:12Z"
+  synced_at: "2026-12-26T10:42:28Z"
 ---
 
 # Fix Slow Queries
@@ -36,7 +36,7 @@ is an intermediate result. Respect a narrower request for diagnosis only.
 
 ## 2. Find the actual database and rank the work
 
-Read [Cloud discovery](https://github.com/paperclipai/paperclip/blob/58f98b451d7e27170655564cd18b9f3aa89643fe/.agents/skills/fix-slow-queries/references/cloud-discovery.md) when starting from a hosted
+Read [Cloud discovery](https://github.com/paperclipai/paperclip/blob/02addd8598d34401ba0189cb210de657222c7361/.agents/skills/fix-slow-queries/references/cloud-discovery.md) when starting from a hosted
 workspace. Follow the chain from Paperclip Cloud fleet admin to the stack's Neon
 project, branch, endpoint, database, and runtime role. Record the corresponding
 application deployment and time window. Do not reuse IDs from a previous run.
@@ -78,7 +78,7 @@ removing a lock or polling loop is not a query optimization by itself.
 
 ## 4. Reproduce the baseline locally
 
-Read [Local proof](https://github.com/paperclipai/paperclip/blob/58f98b451d7e27170655564cd18b9f3aa89643fe/.agents/skills/fix-slow-queries/references/local-proof.md) before building or changing the
+Read [Local proof](https://github.com/paperclipai/paperclip/blob/02addd8598d34401ba0189cb210de657222c7361/.agents/skills/fix-slow-queries/references/local-proof.md) before building or changing the
 benchmark. Use disposable real PostgreSQL and synthetic data with representative
 row counts, selectivity, and payload sizes. Record the PostgreSQL version and
 any difference from the hosted server.
@@ -119,7 +119,7 @@ alternatives are insufficient. Do not add startup scripts, boot-time DDL, or
 recurring backfills to bypass the migration constraint.
 
 If a migration remains necessary, follow the database migration rules and the
-production-size timing procedure in [Local proof](https://github.com/paperclipai/paperclip/blob/58f98b451d7e27170655564cd18b9f3aa89643fe/.agents/skills/fix-slow-queries/references/local-proof.md).
+production-size timing procedure in [Local proof](https://github.com/paperclipai/paperclip/blob/02addd8598d34401ba0189cb210de657222c7361/.agents/skills/fix-slow-queries/references/local-proof.md).
 Measure the complete migration, including index builds, backfills, and lock waits.
 First optimize a migration exceeding the roughly one-to-two-minute budget; if
 it cannot be brought within an acceptable duration, flag it for human review
@@ -150,9 +150,9 @@ what completed locally versus on the final commit in CI.
 
 ## 7. Create the PR and carry it through checks
 
-Use [prepare-paperclip-pr](https://github.com/paperclipai/paperclip/blob/58f98b451d7e27170655564cd18b9f3aa89643fe/.agents/skills/prepare-paperclip-pr/SKILL.md) for public Paperclip
-changes, [check-pr](https://github.com/paperclipai/paperclip/blob/58f98b451d7e27170655564cd18b9f3aa89643fe/.agents/skills/check-pr/SKILL.md) for feedback, and
-[prcheckloop](https://github.com/paperclipai/paperclip/blob/58f98b451d7e27170655564cd18b9f3aa89643fe/.agents/skills/prcheckloop/SKILL.md) for checks. Follow the owning repository's
+Use [prepare-paperclip-pr](https://github.com/paperclipai/paperclip/blob/02addd8598d34401ba0189cb210de657222c7361/.agents/skills/prepare-paperclip-pr/SKILL.md) for public Paperclip
+changes, [check-pr](https://github.com/paperclipai/paperclip/blob/02addd8598d34401ba0189cb210de657222c7361/.agents/skills/check-pr/SKILL.md) for feedback, and
+[prcheckloop](https://github.com/paperclipai/paperclip/blob/02addd8598d34401ba0189cb210de657222c7361/.agents/skills/prcheckloop/SKILL.md) for checks. Follow the owning repository's
 workflow instead when the fix belongs in `paperclip-cloud`.
 
 - Use the full PR template. Include cause, contract, benchmark command, baseline

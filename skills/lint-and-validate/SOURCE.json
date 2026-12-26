@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/development/lint-and-validate/SKILL.md",
-  "source_commit": "1c7e268428bedd77ebac16662747a78780ea95f3",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/1c7e268428bedd77ebac16662747a78780ea95f3/cli-tool/components/skills/development/lint-and-validate",
+  "source_commit": "cb08c023d4c199525594e5953866ed242fe9a165",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/cb08c023d4c199525594e5953866ed242fe9a165/cli-tool/components/skills/development/lint-and-validate",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "lint-and-validate",
-  "digest": "6f4f2db66fe2905f6eb7b25a0c7db3f90f689e0fb1987ac47bb99d7d44a06f99",
+  "digest": "04ead3d4b32837065d4172420ea60d27c5ad8afdea6e24f76542dc1a36b3405a",
   "support_files": [],
-  "synced_at": "2026-12-25T11:13:09Z"
+  "synced_at": "2026-12-26T10:42:33Z"
 }

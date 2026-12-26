@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: davila7/claude-code-templates
   source_path: cli-tool/components/skills/ai-research/model-architecture-rwkv/SKILL.md
-  source_commit: 1c7e268428bedd77ebac16662747a78780ea95f3
-  source_url: "https://github.com/davila7/claude-code-templates/tree/1c7e268428bedd77ebac16662747a78780ea95f3/cli-tool/components/skills/ai-research/model-architecture-rwkv"
+  source_commit: cb08c023d4c199525594e5953866ed242fe9a165
+  source_url: "https://github.com/davila7/claude-code-templates/tree/cb08c023d4c199525594e5953866ed242fe9a165/cli-tool/components/skills/ai-research/model-architecture-rwkv"
   upstream_name: model-architecture-rwkv
   upstream_license: MIT
   attribution: davila7
   tier: community
-  synced_at: "2026-12-25T10:13:31Z"
+  synced_at: "2026-12-26T09:42:51Z"
 ---
 
 # RWKV - Receptance Weighted Key Value
@@ -230,11 +230,11 @@ out2, state = model.forward(tokens2, state)  # Has context from tokens1
 
 ## Advanced topics
 
-**Time-mixing and channel-mixing**: See [references/architecture-details.md](https://github.com/davila7/claude-code-templates/blob/1c7e268428bedd77ebac16662747a78780ea95f3/cli-tool/components/skills/ai-research/model-architecture-rwkv/references/architecture-details.md) for WKV operation, time-decay mechanism, and receptance gates.
+**Time-mixing and channel-mixing**: See [references/architecture-details.md](https://github.com/davila7/claude-code-templates/blob/cb08c023d4c199525594e5953866ed242fe9a165/cli-tool/components/skills/ai-research/model-architecture-rwkv/references/architecture-details.md) for WKV operation, time-decay mechanism, and receptance gates.
 
-**State management**: See [references/state-management.md](https://github.com/davila7/claude-code-templates/blob/1c7e268428bedd77ebac16662747a78780ea95f3/cli-tool/components/skills/ai-research/model-architecture-rwkv/references/state-management.md) for att_x_prev, att_kv, ffn_x_prev states, and numerical stability considerations.
+**State management**: See [references/state-management.md](https://github.com/davila7/claude-code-templates/blob/cb08c023d4c199525594e5953866ed242fe9a165/cli-tool/components/skills/ai-research/model-architecture-rwkv/references/state-management.md) for att_x_prev, att_kv, ffn_x_prev states, and numerical stability considerations.
 
-**RWKV-7 improvements**: See [references/rwkv7.md](https://github.com/davila7/claude-code-templates/blob/1c7e268428bedd77ebac16662747a78780ea95f3/cli-tool/components/skills/ai-research/model-architecture-rwkv/references/rwkv7.md) for latest architectural improvements (March 2025) and multimodal capabilities.
+**RWKV-7 improvements**: See [references/rwkv7.md](https://github.com/davila7/claude-code-templates/blob/cb08c023d4c199525594e5953866ed242fe9a165/cli-tool/components/skills/ai-research/model-architecture-rwkv/references/rwkv7.md) for latest architectural improvements (March 2025) and multimodal capabilities.
 
 ## Hardware requirements
 

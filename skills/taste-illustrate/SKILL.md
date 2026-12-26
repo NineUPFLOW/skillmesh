@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: Leonxlnx/taste-skill
   source_path: skills/taste-skill/subskills/illustrate/SKILL.md
-  source_commit: bada7b70eb0c0f0d59ebfeac5c3022d54646b0eb
-  source_url: "https://github.com/Leonxlnx/taste-skill/tree/bada7b70eb0c0f0d59ebfeac5c3022d54646b0eb/skills/taste-skill/subskills/illustrate"
+  source_commit: 033b4aa63209158a6a8dd90c8a20bc2e782efbca
+  source_url: "https://github.com/Leonxlnx/taste-skill/tree/033b4aa63209158a6a8dd90c8a20bc2e782efbca/skills/taste-skill/subskills/illustrate"
   upstream_name: taste-illustrate
   upstream_license: MIT
   attribution: Leonxlnx
   tier: auto
-  synced_at: "2026-12-22T13:00:13Z"
+  synced_at: "2026-12-26T10:42:31Z"
 ---
 
 # Illustrate

@@ -4,13 +4,13 @@
   "source_id": "paperclipai-paperclip",
   "source": "paperclipai/paperclip",
   "source_path": ".agents/skills/paperclip-model-records-interview/SKILL.md",
-  "source_commit": "58f98b451d7e27170655564cd18b9f3aa89643fe",
-  "source_url": "https://github.com/paperclipai/paperclip/tree/58f98b451d7e27170655564cd18b9f3aa89643fe/.agents/skills/paperclip-model-records-interview",
+  "source_commit": "02addd8598d34401ba0189cb210de657222c7361",
+  "source_url": "https://github.com/paperclipai/paperclip/tree/02addd8598d34401ba0189cb210de657222c7361/.agents/skills/paperclip-model-records-interview",
   "license": "MIT",
   "attribution": "paperclipai",
   "tier": "auto",
   "upstream_name": "paperclip-model-records-interview",
-  "digest": "7d1ca45f3050f811cf5bf1b3fc3053ad0598eed190aacf354d90c0c04961b636",
+  "digest": "a1c809e5084e6ec62c89aa5e89eac01fcf658f5ccb2e87347a4c9e41634f7401",
   "support_files": [],
-  "synced_at": "2026-12-25T21:32:21Z"
+  "synced_at": "2026-12-26T10:42:33Z"
 }

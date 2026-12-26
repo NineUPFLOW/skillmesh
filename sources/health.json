@@ -1,15 +1,17 @@
 {
-  "checked_at": "2026-12-25T21:32:28Z",
+  "checked_at": "2026-12-26T10:42:33Z",
   "sources": [
     {
       "id": "addyosmani-agent-skills",
       "repo": "addyosmani/agent-skills",
-      "status": "error",
-      "skills": 0,
+      "status": "cached",
+      "skills": 1,
       "skipped": 0,
       "fetched": 0,
-      "error": "GET failed: https://api.github.com/repos/addyosmani/agent-skills/git/trees/702dac3bb2282d8c88c003acb15070e21331cd08?recursive=1: HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-25T21:23:53Z"
+      "error": null,
+      "checked_at": "2026-12-26T10:42:22Z",
+      "commit": "702dac3bb2282d8c88c003acb15070e21331cd08",
+      "candidates": 0
     },
     {
       "id": "agentic-awesome-skills",
@@ -18,8 +20,8 @@
       "skills": 0,
       "skipped": 0,
       "fetched": 0,
-      "error": "GET failed: https://api.github.com/repos/sickn33/agentic-awesome-skills/git/trees/bdf5db20ff29ad93da97459f1b0377c8a29f0a7c?recursive=1: HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-25T20:32:12Z"
+      "error": "GET failed: https://api.github.com/repos/sickn33/agentic-awesome-skills/git/trees/3ad2bb32e4481f1767908d6b4bd76474e349de00?recursive=1: HTTP Error 403: Forbidden",
+      "checked_at": "2026-12-26T09:42:51Z"
     },
     {
       "id": "anthropic",
@@ -29,20 +31,20 @@
       "skipped": 0,
       "fetched": 0,
       "error": null,
-      "checked_at": "2026-12-25T20:32:07Z",
+      "checked_at": "2026-12-26T09:42:42Z",
       "commit": "719bc4d770751e89b8937629f83a2f87bcdef070",
       "candidates": 0
     },
     {
       "id": "claude-code-templates",
       "repo": "davila7/claude-code-templates",
-      "status": "cached",
+      "status": "ok",
       "skills": 837,
       "skipped": 94,
       "fetched": 0,
       "error": null,
-      "checked_at": "2026-12-25T20:32:10Z",
-      "commit": "1c7e268428bedd77ebac16662747a78780ea95f3",
+      "checked_at": "2026-12-26T09:42:45Z",
+      "commit": "cb08c023d4c199525594e5953866ed242fe9a165",
       "candidates": 931
     },
     {
@@ -53,7 +55,7 @@
       "skipped": 0,
       "fetched": 0,
       "error": "GET failed: https://api.github.com/repos/DietrichGebert/ponytail/git/trees/c01848810e995f356b91dfcf5d1d24fa8c5dda67?recursive=1: HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-25T20:59:51Z"
+      "checked_at": "2026-12-26T10:19:10Z"
     },
     {
       "id": "garrytan-gstack",
@@ -62,8 +64,8 @@
       "skills": 0,
       "skipped": 0,
       "fetched": 0,
-      "error": "GET failed: https://api.github.com/repos/garrytan/gstack/git/trees/5e799b65190b66681baa41d6810e049fb21b4ea0?recursive=1: HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-25T21:15:52Z"
+      "error": "GET failed: https://api.github.com/repos/garrytan/gstack/git/trees/bbac75df8ca20f8bb4500d7c1814aeb13d4609a9?recursive=1: HTTP Error 403: Forbidden",
+      "checked_at": "2026-12-26T10:35:12Z"
     },
     {
       "id": "heygen-com-hyperframes",
@@ -73,20 +75,20 @@
       "skipped": 15,
       "fetched": 0,
       "error": null,
-      "checked_at": "2026-12-25T21:32:13Z",
-      "commit": "94f8b01cb1f16ec3491891b890a95d30db82838f",
+      "checked_at": "2026-12-26T10:42:31Z",
+      "commit": "a407c084a6075ca87f1cbca4b59f9b30b5b8f303",
       "candidates": 30
     },
     {
       "id": "leonxlnx-taste-skill",
       "repo": "Leonxlnx/taste-skill",
-      "status": "cached",
+      "status": "ok",
       "skills": 16,
       "skipped": 1,
       "fetched": 0,
       "error": null,
-      "checked_at": "2026-12-25T21:32:13Z",
-      "commit": "bada7b70eb0c0f0d59ebfeac5c3022d54646b0eb",
+      "checked_at": "2026-12-26T10:42:29Z",
+      "commit": "033b4aa63209158a6a8dd90c8a20bc2e782efbca",
       "candidates": 17
     },
     {
@@ -96,8 +98,8 @@
       "skills": 0,
       "skipped": 0,
       "fetched": 0,
-      "error": "GET failed: https://api.github.com/repos/nextlevelbuilder/ui-ux-pro-max-skill/git/trees/320c80e692ff2a57f8a6ad53d3b300f57d0acc38?recursive=1: HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-25T21:07:51Z"
+      "error": "GET failed: https://api.github.com/repos/nextlevelbuilder/ui-ux-pro-max-skill/git/trees/05005b894a4aea3a95158811623df70d3e7ce00d?recursive=1: HTTP Error 403: Forbidden",
+      "checked_at": "2026-12-26T10:27:11Z"
     },
     {
       "id": "nexu-io-open-design",
@@ -107,7 +109,7 @@
       "skipped": 219,
       "fetched": 0,
       "error": null,
-      "checked_at": "2026-12-25T21:32:12Z",
+      "checked_at": "2026-12-26T10:42:28Z",
       "commit": "43b970b4769fb848cb8e551e2b03a8d587cf3cfb",
       "candidates": 562
     },
@@ -119,7 +121,7 @@
       "skipped": 0,
       "fetched": 0,
       "error": null,
-      "checked_at": "2026-12-25T20:32:07Z",
+      "checked_at": "2026-12-26T09:42:41Z",
       "commit": "249254e38baf8246f673b7191e6617a3be44ac94",
       "candidates": 93
     },
@@ -131,8 +133,8 @@
       "skipped": 13,
       "fetched": 0,
       "error": null,
-      "checked_at": "2026-12-25T21:32:10Z",
-      "commit": "58f98b451d7e27170655564cd18b9f3aa89643fe",
+      "checked_at": "2026-12-26T10:42:26Z",
+      "commit": "02addd8598d34401ba0189cb210de657222c7361",
       "candidates": 89
     },
     {
@@ -143,8 +145,8 @@
       "skipped": 25,
       "fetched": 0,
       "error": null,
-      "checked_at": "2026-12-25T21:31:54Z",
-      "commit": "baf94cc174f06237455ae511b7c0fff5ee38390f",
+      "checked_at": "2026-12-26T10:42:23Z",
+      "commit": "db524262c0fb5816e768eb54929d5ff7bcd0b143",
       "candidates": 26
     },
     {
@@ -155,7 +157,7 @@
       "skipped": 0,
       "fetched": 0,
       "error": null,
-      "checked_at": "2026-12-25T20:32:08Z",
+      "checked_at": "2026-12-26T09:42:43Z",
       "commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
       "candidates": 15
     },
@@ -167,19 +169,19 @@
       "skipped": 19,
       "fetched": 0,
       "error": null,
-      "checked_at": "2026-12-25T21:32:09Z",
-      "commit": "4aeb076dfcd218e93fa9cbf848b5f46fcf6f343c",
+      "checked_at": "2026-12-26T10:42:24Z",
+      "commit": "f84429dbf537040e98ea6d906b67a925ec8e444c",
       "candidates": 60
     },
     {
       "id": "wshobson",
       "repo": "wshobson/agents",
-      "status": "ok",
+      "status": "cached",
       "skills": 186,
       "skipped": 0,
       "fetched": 0,
       "error": null,
-      "checked_at": "2026-12-25T20:32:09Z",
+      "checked_at": "2026-12-26T09:42:44Z",
       "commit": "6bd882757248cbe78282d8625b61fec169bf3045",
       "candidates": 186
     }

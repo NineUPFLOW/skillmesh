@@ -4,13 +4,13 @@
   "source_id": "paperclipai-paperclip",
   "source": "paperclipai/paperclip",
   "source_path": "skills/microsoft-teams/SKILL.md",
-  "source_commit": "58f98b451d7e27170655564cd18b9f3aa89643fe",
-  "source_url": "https://github.com/paperclipai/paperclip/tree/58f98b451d7e27170655564cd18b9f3aa89643fe/skills/microsoft-teams",
+  "source_commit": "02addd8598d34401ba0189cb210de657222c7361",
+  "source_url": "https://github.com/paperclipai/paperclip/tree/02addd8598d34401ba0189cb210de657222c7361/skills/microsoft-teams",
   "license": "MIT",
   "attribution": "paperclipai",
   "tier": "auto",
   "upstream_name": "microsoft-teams",
-  "digest": "3c9fa344eb717cc65b5654124c5dc967ba9a6c7dfe585d5cbaf6b2a920a4f356",
+  "digest": "0a0cac5a0fa590ce4bcc3b5f19bf01b6871f6ed66318b9c23014d0849367edf3",
   "support_files": [],
-  "synced_at": "2026-12-25T21:32:20Z"
+  "synced_at": "2026-12-26T10:42:33Z"
 }

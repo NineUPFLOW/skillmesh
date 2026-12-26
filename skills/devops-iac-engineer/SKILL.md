@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: davila7/claude-code-templates
   source_path: cli-tool/components/skills/development/devops-iac-engineer/SKILL.md
-  source_commit: 1c7e268428bedd77ebac16662747a78780ea95f3
-  source_url: "https://github.com/davila7/claude-code-templates/tree/1c7e268428bedd77ebac16662747a78780ea95f3/cli-tool/components/skills/development/devops-iac-engineer"
+  source_commit: cb08c023d4c199525594e5953866ed242fe9a165
+  source_url: "https://github.com/davila7/claude-code-templates/tree/cb08c023d4c199525594e5953866ed242fe9a165/cli-tool/components/skills/development/devops-iac-engineer"
   upstream_name: devops-iac-engineer
   upstream_license: MIT
   attribution: davila7
   tier: community
-  synced_at: "2026-12-25T10:13:31Z"
+  synced_at: "2026-12-26T09:42:51Z"
 ---
 
 # DevOps IaC Engineer
@@ -21,13 +21,13 @@ This Skill helps DevOps teams design, implement, and maintain cloud infrastructu
 
 ## Quick Navigation
 
-- **Terraform & IaC**: See [terraform.md](https://github.com/davila7/claude-code-templates/blob/1c7e268428bedd77ebac16662747a78780ea95f3/cli-tool/components/skills/development/devops-iac-engineer/reference/terraform.md) for Terraform best practices and patterns
-- **Kubernetes & Containers**: See [kubernetes.md](https://github.com/davila7/claude-code-templates/blob/1c7e268428bedd77ebac16662747a78780ea95f3/cli-tool/components/skills/development/devops-iac-engineer/reference/kubernetes.md) for container orchestration
-- **Cloud Platforms**: See [cloud_platforms.md](https://github.com/davila7/claude-code-templates/blob/1c7e268428bedd77ebac16662747a78780ea95f3/cli-tool/components/skills/development/devops-iac-engineer/reference/cloud_platforms.md) for AWS, Azure, GCP guidance
-- **CI/CD Pipelines**: See [cicd.md](https://github.com/davila7/claude-code-templates/blob/1c7e268428bedd77ebac16662747a78780ea95f3/cli-tool/components/skills/development/devops-iac-engineer/reference/cicd.md) for pipeline design and GitOps
-- **Observability**: See [observability.md](https://github.com/davila7/claude-code-templates/blob/1c7e268428bedd77ebac16662747a78780ea95f3/cli-tool/components/skills/development/devops-iac-engineer/reference/observability.md) for monitoring and logging
-- **Security**: See [security.md](https://github.com/davila7/claude-code-templates/blob/1c7e268428bedd77ebac16662747a78780ea95f3/cli-tool/components/skills/development/devops-iac-engineer/reference/security.md) for DevSecOps practices
-- **Templates & Tools**: See [templates.md](https://github.com/davila7/claude-code-templates/blob/1c7e268428bedd77ebac16662747a78780ea95f3/cli-tool/components/skills/development/devops-iac-engineer/reference/templates.md) for ready-to-use templates
+- **Terraform & IaC**: See [terraform.md](https://github.com/davila7/claude-code-templates/blob/cb08c023d4c199525594e5953866ed242fe9a165/cli-tool/components/skills/development/devops-iac-engineer/reference/terraform.md) for Terraform best practices and patterns
+- **Kubernetes & Containers**: See [kubernetes.md](https://github.com/davila7/claude-code-templates/blob/cb08c023d4c199525594e5953866ed242fe9a165/cli-tool/components/skills/development/devops-iac-engineer/reference/kubernetes.md) for container orchestration
+- **Cloud Platforms**: See [cloud_platforms.md](https://github.com/davila7/claude-code-templates/blob/cb08c023d4c199525594e5953866ed242fe9a165/cli-tool/components/skills/development/devops-iac-engineer/reference/cloud_platforms.md) for AWS, Azure, GCP guidance
+- **CI/CD Pipelines**: See [cicd.md](https://github.com/davila7/claude-code-templates/blob/cb08c023d4c199525594e5953866ed242fe9a165/cli-tool/components/skills/development/devops-iac-engineer/reference/cicd.md) for pipeline design and GitOps
+- **Observability**: See [observability.md](https://github.com/davila7/claude-code-templates/blob/cb08c023d4c199525594e5953866ed242fe9a165/cli-tool/components/skills/development/devops-iac-engineer/reference/observability.md) for monitoring and logging
+- **Security**: See [security.md](https://github.com/davila7/claude-code-templates/blob/cb08c023d4c199525594e5953866ed242fe9a165/cli-tool/components/skills/development/devops-iac-engineer/reference/security.md) for DevSecOps practices
+- **Templates & Tools**: See [templates.md](https://github.com/davila7/claude-code-templates/blob/cb08c023d4c199525594e5953866ed242fe9a165/cli-tool/components/skills/development/devops-iac-engineer/reference/templates.md) for ready-to-use templates
 
 ## Core Principles
 
@@ -65,7 +65,7 @@ When implementing infrastructure, follow this structured approach:
 
 4. **Implement Infrastructure**
    - Create modular, reusable IaC code
-   - Follow security best practices (see [security.md](https://github.com/davila7/claude-code-templates/blob/1c7e268428bedd77ebac16662747a78780ea95f3/cli-tool/components/skills/development/devops-iac-engineer/reference/security.md))
+   - Follow security best practices (see [security.md](https://github.com/davila7/claude-code-templates/blob/cb08c023d4c199525594e5953866ed242fe9a165/cli-tool/components/skills/development/devops-iac-engineer/reference/security.md))
    - Implement proper state management and versioning
    - Use consistent naming and tagging conventions
    - Document code and create README files
@@ -133,9 +133,9 @@ When implementing infrastructure, follow this structured approach:
 
 ## Next Steps
 
-1. Start with [terraform.md](https://github.com/davila7/claude-code-templates/blob/1c7e268428bedd77ebac16662747a78780ea95f3/cli-tool/components/skills/development/devops-iac-engineer/reference/terraform.md) if you're implementing infrastructure as code
-2. Use [kubernetes.md](https://github.com/davila7/claude-code-templates/blob/1c7e268428bedd77ebac16662747a78780ea95f3/cli-tool/components/skills/development/devops-iac-engineer/reference/kubernetes.md) for container orchestration
-3. Reference [templates.md](https://github.com/davila7/claude-code-templates/blob/1c7e268428bedd77ebac16662747a78780ea95f3/cli-tool/components/skills/development/devops-iac-engineer/reference/templates.md) for ready-to-use configurations
-4. Check [observability.md](https://github.com/davila7/claude-code-templates/blob/1c7e268428bedd77ebac16662747a78780ea95f3/cli-tool/components/skills/development/devops-iac-engineer/reference/observability.md) to set up monitoring
+1. Start with [terraform.md](https://github.com/davila7/claude-code-templates/blob/cb08c023d4c199525594e5953866ed242fe9a165/cli-tool/components/skills/development/devops-iac-engineer/reference/terraform.md) if you're implementing infrastructure as code
+2. Use [kubernetes.md](https://github.com/davila7/claude-code-templates/blob/cb08c023d4c199525594e5953866ed242fe9a165/cli-tool/components/skills/development/devops-iac-engineer/reference/kubernetes.md) for container orchestration
+3. Reference [templates.md](https://github.com/davila7/claude-code-templates/blob/cb08c023d4c199525594e5953866ed242fe9a165/cli-tool/components/skills/development/devops-iac-engineer/reference/templates.md) for ready-to-use configurations
+4. Check [observability.md](https://github.com/davila7/claude-code-templates/blob/cb08c023d4c199525594e5953866ed242fe9a165/cli-tool/components/skills/development/devops-iac-engineer/reference/observability.md) to set up monitoring
 
 **Note**: Always verify current infrastructure state, security requirements, and compliance needs before implementing changes. This Skill provides frameworks and best practices but should be adapted to your organization's specific requirements.

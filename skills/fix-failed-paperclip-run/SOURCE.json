@@ -4,13 +4,13 @@
   "source_id": "paperclipai-paperclip",
   "source": "paperclipai/paperclip",
   "source_path": ".agents/skills/fix-failed-paperclip-run/SKILL.md",
-  "source_commit": "58f98b451d7e27170655564cd18b9f3aa89643fe",
-  "source_url": "https://github.com/paperclipai/paperclip/tree/58f98b451d7e27170655564cd18b9f3aa89643fe/.agents/skills/fix-failed-paperclip-run",
+  "source_commit": "02addd8598d34401ba0189cb210de657222c7361",
+  "source_url": "https://github.com/paperclipai/paperclip/tree/02addd8598d34401ba0189cb210de657222c7361/.agents/skills/fix-failed-paperclip-run",
   "license": "MIT",
   "attribution": "paperclipai",
   "tier": "auto",
   "upstream_name": "fix-failed-paperclip-run",
-  "digest": "3dddbaa857d1548070fa181af155552f789f1df2b32e6005aff15a59af1a42ae",
+  "digest": "157ba24cfbc7194fd289490b90dc8ba59da39f90afa9fa2085365293cd2c3178",
   "support_files": [],
-  "synced_at": "2026-12-25T21:32:18Z"
+  "synced_at": "2026-12-26T10:42:33Z"
 }

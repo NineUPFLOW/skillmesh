@@ -4,13 +4,13 @@
   "source_id": "paperclipai-paperclip",
   "source": "paperclipai/paperclip",
   "source_path": "packages/skills-catalog/catalog/optional/product/design-critique/SKILL.md",
-  "source_commit": "58f98b451d7e27170655564cd18b9f3aa89643fe",
-  "source_url": "https://github.com/paperclipai/paperclip/tree/58f98b451d7e27170655564cd18b9f3aa89643fe/packages/skills-catalog/catalog/optional/product/design-critique",
+  "source_commit": "02addd8598d34401ba0189cb210de657222c7361",
+  "source_url": "https://github.com/paperclipai/paperclip/tree/02addd8598d34401ba0189cb210de657222c7361/packages/skills-catalog/catalog/optional/product/design-critique",
   "license": "MIT",
   "attribution": "paperclipai",
   "tier": "auto",
   "upstream_name": "design-critique",
-  "digest": "0c3b63eb5faa77f257056c4dda3a87788304bb771aa0261a86bc449ab6e4cc3a",
+  "digest": "ae7da46a4c09f1fa6c2a456fadf0b33e3f1f2147295efb0a3a8938e06b7f4752",
   "support_files": [],
-  "synced_at": "2026-12-25T21:32:17Z"
+  "synced_at": "2026-12-26T10:42:33Z"
 }

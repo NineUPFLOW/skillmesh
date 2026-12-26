@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: paperclipai/paperclip
   source_path: ".agents/skills/company-creator/SKILL.md"
-  source_commit: 58f98b451d7e27170655564cd18b9f3aa89643fe
-  source_url: "https://github.com/paperclipai/paperclip/tree/58f98b451d7e27170655564cd18b9f3aa89643fe/.agents/skills/company-creator"
+  source_commit: 02addd8598d34401ba0189cb210de657222c7361
+  source_url: "https://github.com/paperclipai/paperclip/tree/02addd8598d34401ba0189cb210de657222c7361/.agents/skills/company-creator"
   upstream_name: company-creator
   upstream_license: MIT
   attribution: paperclipai
   tier: auto
-  synced_at: "2026-12-25T21:32:12Z"
+  synced_at: "2026-12-26T10:42:28Z"
 ---
 
 # Company Creator
@@ -35,7 +35,7 @@ The user describes what they want. Interview them to flesh out the vision, then 
 
 The user provides a git repo URL, local path, or tweet. Analyze the repo, then create a company that wraps it.
 
-See [references/from-repo-guide.md](https://github.com/paperclipai/paperclip/blob/58f98b451d7e27170655564cd18b9f3aa89643fe/.agents/skills/company-creator/references/from-repo-guide.md) for detailed repo analysis steps.
+See [references/from-repo-guide.md](https://github.com/paperclipai/paperclip/blob/02addd8598d34401ba0189cb210de657222c7361/.agents/skills/company-creator/references/from-repo-guide.md) for detailed repo analysis steps.
 
 ## Process
 
@@ -102,9 +102,9 @@ Before generating any files, read the normative spec:
 docs/companies/companies-spec.md
 ```
 
-Also read the quick reference: [references/companies-spec.md](https://github.com/paperclipai/paperclip/blob/58f98b451d7e27170655564cd18b9f3aa89643fe/.agents/skills/company-creator/references/companies-spec.md)
+Also read the quick reference: [references/companies-spec.md](https://github.com/paperclipai/paperclip/blob/02addd8598d34401ba0189cb210de657222c7361/.agents/skills/company-creator/references/companies-spec.md)
 
-And the example: [references/example-company.md](https://github.com/paperclipai/paperclip/blob/58f98b451d7e27170655564cd18b9f3aa89643fe/.agents/skills/company-creator/references/example-company.md)
+And the example: [references/example-company.md](https://github.com/paperclipai/paperclip/blob/02addd8598d34401ba0189cb210de657222c7361/.agents/skills/company-creator/references/example-company.md)
 
 ### Step 4: Generate the Package
 

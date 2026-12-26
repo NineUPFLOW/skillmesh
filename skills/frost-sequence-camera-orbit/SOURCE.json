@@ -4,13 +4,13 @@
   "source_id": "heygen-com-hyperframes",
   "source": "heygen-com/hyperframes",
   "source_path": "registry/blocks/frost-sequence-camera-orbit/SKILL.md",
-  "source_commit": "94f8b01cb1f16ec3491891b890a95d30db82838f",
-  "source_url": "https://github.com/heygen-com/hyperframes/tree/94f8b01cb1f16ec3491891b890a95d30db82838f/registry/blocks/frost-sequence-camera-orbit",
+  "source_commit": "a407c084a6075ca87f1cbca4b59f9b30b5b8f303",
+  "source_url": "https://github.com/heygen-com/hyperframes/tree/a407c084a6075ca87f1cbca4b59f9b30b5b8f303/registry/blocks/frost-sequence-camera-orbit",
   "license": "Apache-2.0",
   "attribution": "heygen-com",
   "tier": "auto",
   "upstream_name": "frost-sequence-camera-orbit",
-  "digest": "0a83c554a2aca22d52cf78a2db7fa375244b8d1f7ffec086d03fc94f1a2c6a57",
+  "digest": "7f97554a185fb5517ada4d59956ed1aae856e14dcbcccbdc094691d36f93dd04",
   "support_files": [],
-  "synced_at": "2026-12-25T21:32:18Z"
+  "synced_at": "2026-12-26T10:42:33Z"
 }
