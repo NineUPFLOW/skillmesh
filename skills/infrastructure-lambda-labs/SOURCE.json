@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/ai-research/infrastructure-lambda-labs/SKILL.md",
-  "source_commit": "cb08c023d4c199525594e5953866ed242fe9a165",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/cb08c023d4c199525594e5953866ed242fe9a165/cli-tool/components/skills/ai-research/infrastructure-lambda-labs",
+  "source_commit": "92349f8774110457ef2d4b3fa985d4de4aa73407",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/92349f8774110457ef2d4b3fa985d4de4aa73407/cli-tool/components/skills/ai-research/infrastructure-lambda-labs",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "infrastructure-lambda-labs",
-  "digest": "8b04a85d9325e7c84402bc03523acfa70f3cb04270d7eafcca4751a2c1f18ff2",
+  "digest": "50c7bf18695e8e50d1770de7f8069d19f0eb06c896b88f43055885ce380b6e69",
   "support_files": [],
-  "synced_at": "2026-12-26T10:42:33Z"
+  "synced_at": "2026-12-26T20:24:39Z"
 }

@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/scientific/clinicaltrials-database/SKILL.md",
-  "source_commit": "cb08c023d4c199525594e5953866ed242fe9a165",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/cb08c023d4c199525594e5953866ed242fe9a165/cli-tool/components/skills/scientific/clinicaltrials-database",
+  "source_commit": "92349f8774110457ef2d4b3fa985d4de4aa73407",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/92349f8774110457ef2d4b3fa985d4de4aa73407/cli-tool/components/skills/scientific/clinicaltrials-database",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "clinicaltrials-database",
-  "digest": "063541017116ea1d15f4df36c92a1e75de542ebd06f948da169530bf3fc041f0",
+  "digest": "7c0a2a89c123a9c415e65ac8c9b18bf2dbcb30f4ad402d902289a69a2f1c151b",
   "support_files": [],
-  "synced_at": "2026-12-26T10:42:32Z"
+  "synced_at": "2026-12-26T20:24:39Z"
 }

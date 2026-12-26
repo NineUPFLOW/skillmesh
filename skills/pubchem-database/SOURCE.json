@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/scientific/pubchem-database/SKILL.md",
-  "source_commit": "cb08c023d4c199525594e5953866ed242fe9a165",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/cb08c023d4c199525594e5953866ed242fe9a165/cli-tool/components/skills/scientific/pubchem-database",
+  "source_commit": "92349f8774110457ef2d4b3fa985d4de4aa73407",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/92349f8774110457ef2d4b3fa985d4de4aa73407/cli-tool/components/skills/scientific/pubchem-database",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "pubchem-database",
-  "digest": "6abad11d5f03a5365ed479bbdf77bb1dc79a55f60f530788343eaad774f22538",
+  "digest": "3075b2c349a92c667031340b101e3924baca74eff649c5bc9eb736b075101930",
   "support_files": [],
-  "synced_at": "2026-12-26T10:42:33Z"
+  "synced_at": "2026-12-26T20:24:39Z"
 }

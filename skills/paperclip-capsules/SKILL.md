@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: paperclipai/paperclip
   source_path: packages/skills-catalog/catalog/bundled/product/paperclip-capsules/SKILL.md
-  source_commit: 02addd8598d34401ba0189cb210de657222c7361
-  source_url: "https://github.com/paperclipai/paperclip/tree/02addd8598d34401ba0189cb210de657222c7361/packages/skills-catalog/catalog/bundled/product/paperclip-capsules"
+  source_commit: a2730db9e5198b8c44dc7057f4e8cd0849c19c94
+  source_url: "https://github.com/paperclipai/paperclip/tree/a2730db9e5198b8c44dc7057f4e8cd0849c19c94/packages/skills-catalog/catalog/bundled/product/paperclip-capsules"
   upstream_name: paperclip-capsules
   upstream_license: MIT
   attribution: paperclipai
   tier: auto
-  synced_at: "2026-12-26T10:42:28Z"
+  synced_at: "2026-12-26T20:24:36Z"
   upstream_tags: paperclip, brand, capsules, agents, visual-design, hyperframes
 ---
 

@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: davila7/claude-code-templates
   source_path: cli-tool/components/skills/ai-research/optimization-gguf/SKILL.md
-  source_commit: cb08c023d4c199525594e5953866ed242fe9a165
-  source_url: "https://github.com/davila7/claude-code-templates/tree/cb08c023d4c199525594e5953866ed242fe9a165/cli-tool/components/skills/ai-research/optimization-gguf"
+  source_commit: 92349f8774110457ef2d4b3fa985d4de4aa73407
+  source_url: "https://github.com/davila7/claude-code-templates/tree/92349f8774110457ef2d4b3fa985d4de4aa73407/cli-tool/components/skills/ai-research/optimization-gguf"
   upstream_name: optimization-gguf
   upstream_license: MIT
   attribution: davila7
   tier: community
-  synced_at: "2026-12-26T09:42:51Z"
+  synced_at: "2026-12-26T19:24:38Z"
 ---
 
 # GGUF - Quantization Format for llama.cpp
@@ -422,8 +422,8 @@ python server.py --model model-q4_k_m.gguf --loader llama.cpp --n-gpu-layers 35
 
 ## References
 
-- **[Advanced Usage](https://github.com/davila7/claude-code-templates/blob/cb08c023d4c199525594e5953866ed242fe9a165/cli-tool/components/skills/ai-research/optimization-gguf/references/advanced-usage.md)** - Batching, speculative decoding, custom builds
-- **[Troubleshooting](https://github.com/davila7/claude-code-templates/blob/cb08c023d4c199525594e5953866ed242fe9a165/cli-tool/components/skills/ai-research/optimization-gguf/references/troubleshooting.md)** - Common issues, debugging, benchmarks
+- **[Advanced Usage](https://github.com/davila7/claude-code-templates/blob/92349f8774110457ef2d4b3fa985d4de4aa73407/cli-tool/components/skills/ai-research/optimization-gguf/references/advanced-usage.md)** - Batching, speculative decoding, custom builds
+- **[Troubleshooting](https://github.com/davila7/claude-code-templates/blob/92349f8774110457ef2d4b3fa985d4de4aa73407/cli-tool/components/skills/ai-research/optimization-gguf/references/troubleshooting.md)** - Common issues, debugging, benchmarks
 
 ## Resources
 

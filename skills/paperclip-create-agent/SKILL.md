@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: paperclipai/paperclip
   source_path: skills/paperclip-create-agent/SKILL.md
-  source_commit: 02addd8598d34401ba0189cb210de657222c7361
-  source_url: "https://github.com/paperclipai/paperclip/tree/02addd8598d34401ba0189cb210de657222c7361/skills/paperclip-create-agent"
+  source_commit: a2730db9e5198b8c44dc7057f4e8cd0849c19c94
+  source_url: "https://github.com/paperclipai/paperclip/tree/a2730db9e5198b8c44dc7057f4e8cd0849c19c94/skills/paperclip-create-agent"
   upstream_name: paperclip-create-agent
   upstream_license: MIT
   attribution: paperclipai
   tier: auto
-  synced_at: "2026-12-26T10:42:28Z"
+  synced_at: "2026-12-26T20:24:36Z"
 ---
 
 # Paperclip Create Agent Skill
@@ -85,9 +85,9 @@ Note naming, icon, reporting-line, and adapter conventions the company already f
 ### 4. Describe the role
 
 Use a short role paragraph for a new agent: its identity and the responsibility
-it owns. The [role examples](https://github.com/paperclipai/paperclip/blob/02addd8598d34401ba0189cb210de657222c7361/skills/paperclip-create-agent/references/agent-instruction-templates.md) are
+it owns. The [role examples](https://github.com/paperclipai/paperclip/blob/a2730db9e5198b8c44dc7057f4e8cd0849c19c94/skills/paperclip-create-agent/references/agent-instruction-templates.md) are
 optional starting points; for other roles, use the
-[baseline role guide](https://github.com/paperclipai/paperclip/blob/02addd8598d34401ba0189cb210de657222c7361/skills/paperclip-create-agent/references/baseline-role-guide.md).
+[baseline role guide](https://github.com/paperclipai/paperclip/blob/a2730db9e5198b8c44dc7057f4e8cd0849c19c94/skills/paperclip-create-agent/references/baseline-role-guide.md).
 
 Company-specific instructions supplied by the requester take precedence. Do not
 expand a role description into a generic operating manual. The harness supplies
@@ -163,7 +163,7 @@ curl -sS "$PAPERCLIP_API_URL/api/approvals/<approval-id>" \
 curl -sS -X POST "$PAPERCLIP_API_URL/api/approvals/<approval-id>/comments" \
   -H "Authorization: Bearer $PAPERCLIP_API_KEY" \
   -H "Content-Type: application/json" \
-  -d '{"body":"## CTO hire request submitted\n\n- Approval: [<approval-id>](https://github.com/paperclipai/paperclip/blob/02addd8598d34401ba0189cb210de657222c7361//approvals/<approval-id>)\n- Pending agent: [<agent-ref>](https://github.com/paperclipai/paperclip/blob/02addd8598d34401ba0189cb210de657222c7361//agents/<agent-url-key-or-id>)\n- Source issue: [<issue-ref>](https://github.com/paperclipai/paperclip/blob/02addd8598d34401ba0189cb210de657222c7361//issues/<issue-identifier-or-id>)\n\nUpdated prompt and adapter config per board feedback."}'
+  -d '{"body":"## CTO hire request submitted\n\n- Approval: [<approval-id>](https://github.com/paperclipai/paperclip/blob/a2730db9e5198b8c44dc7057f4e8cd0849c19c94//approvals/<approval-id>)\n- Pending agent: [<agent-ref>](https://github.com/paperclipai/paperclip/blob/a2730db9e5198b8c44dc7057f4e8cd0849c19c94//agents/<agent-url-key-or-id>)\n- Source issue: [<issue-ref>](https://github.com/paperclipai/paperclip/blob/a2730db9e5198b8c44dc7057f4e8cd0849c19c94//issues/<issue-identifier-or-id>)\n\nUpdated prompt and adapter config per board feedback."}'
 ```
 
 If the approval already exists and needs manual linking to the issue:

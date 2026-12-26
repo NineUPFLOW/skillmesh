@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/scientific/pyhealth/SKILL.md",
-  "source_commit": "cb08c023d4c199525594e5953866ed242fe9a165",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/cb08c023d4c199525594e5953866ed242fe9a165/cli-tool/components/skills/scientific/pyhealth",
+  "source_commit": "92349f8774110457ef2d4b3fa985d4de4aa73407",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/92349f8774110457ef2d4b3fa985d4de4aa73407/cli-tool/components/skills/scientific/pyhealth",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "pyhealth",
-  "digest": "0b04cbcbe4d0506b5371cdd9019739fa75b9867c4c3300017c401e29acb87f4e",
+  "digest": "1286a52651ada05552cf47c0f0eb91dac810310a7eecb4029c7cec2830bbd96a",
   "support_files": [],
-  "synced_at": "2026-12-26T10:42:33Z"
+  "synced_at": "2026-12-26T20:24:39Z"
 }

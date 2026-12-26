@@ -14,13 +14,13 @@ metadata:
   origin: upstream
   source: thedotmack/claude-mem
   source_path: claude-mem-cursor/skills/agent-cost-report/SKILL.md
-  source_commit: f84429dbf537040e98ea6d906b67a925ec8e444c
-  source_url: "https://github.com/thedotmack/claude-mem/tree/f84429dbf537040e98ea6d906b67a925ec8e444c/claude-mem-cursor/skills/agent-cost-report"
+  source_commit: a3fcb72db8e03b851f3ff57bc3d85619baf6bd41
+  source_url: "https://github.com/thedotmack/claude-mem/tree/a3fcb72db8e03b851f3ff57bc3d85619baf6bd41/claude-mem-cursor/skills/agent-cost-report"
   upstream_name: agent-cost-report
   upstream_license: Apache-2.0
   attribution: thedotmack
   tier: auto
-  synced_at: "2026-12-26T10:42:26Z"
+  synced_at: "2026-12-26T20:24:35Z"
 ---
 
 # Agent Cost Report

@@ -2,7 +2,7 @@
 
 > Note-taking, task management, personal knowledge and focus systems.
 
-[Back to the catalog](../README.md) · 502 skills
+[Back to the catalog](../README.md) · 503 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -105,6 +105,7 @@
 | [`create-branch`](../skills/create-branch/SKILL.md) | Create a git branch following Sentry naming conventions. Use when asked to "create a branch", "new branch", "start a branch", "make a branch", "switch to a new branch", or when sta | bulk | 68 | MIT |
 | [`templates`](../skills/templates/SKILL.md) | Project scaffolding templates for new applications. Use when creating new projects from scratch. Contains 12 templates for various tech stacks. | community | 68 | MIT |
 | [`chisle`](../skills/chisle/SKILL.md) | Maximum-efficiency dev mode: terse zero-fluff prose + YAGNI/ladder-first code. Use when user says "chisle mode", "activate chisle", "chislify", "be efficient", "be minimal", "no fl | community | 67 | MIT |
+| [`family-tree-builder`](../skills/family-tree-builder/SKILL.md) | Use when someone wants to trace their ancestors, search FamilySearch or other genealogy sources, or build an interactive family tree where each person opens to show their details a | community | 67 | MIT |
 | [`file-organizer`](../skills/file-organizer/SKILL.md) | Intelligently organizes files and folders by understanding context, finding duplicates, and suggesting better organizational structures. Use when user wants to clean up directories | community | 67 | MIT |
 | [`five-whys`](../skills/five-whys/SKILL.md) | Use for the 5 Whys, or when the user wants the root cause of a failure: "why did this happen?", "this keeps breaking", "write the postmortem", "find the real cause". Asks why repea | community | 67 | MIT |
 | [`git-pushing`](../skills/git-pushing/SKILL.md) | Stage, commit, and push git changes with conventional commit messages. Use when user wants to commit and push changes, mentions pushing to remote, or asks to save and push their wo | community | 67 | MIT |

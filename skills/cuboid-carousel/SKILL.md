@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: heygen-com/hyperframes
   source_path: registry/blocks/cuboid-carousel/SKILL.md
-  source_commit: a407c084a6075ca87f1cbca4b59f9b30b5b8f303
-  source_url: "https://github.com/heygen-com/hyperframes/tree/a407c084a6075ca87f1cbca4b59f9b30b5b8f303/registry/blocks/cuboid-carousel"
+  source_commit: 1a0fc873f781b06a92e3c664e4c3d3c6b8d7c618
+  source_url: "https://github.com/heygen-com/hyperframes/tree/1a0fc873f781b06a92e3c664e4c3d3c6b8d7c618/registry/blocks/cuboid-carousel"
   upstream_name: cuboid-carousel
   upstream_license: Apache-2.0
   attribution: heygen-com
   tier: auto
-  synced_at: "2026-12-26T10:42:32Z"
+  synced_at: "2026-12-26T20:24:38Z"
 ---
 
 # Cuboid Carousel

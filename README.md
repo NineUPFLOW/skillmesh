@@ -5,7 +5,7 @@
 <h1 align="center">skillmesh</h1>
 
 <p align="center">A self-updating mesh of skills for AI agents.<br>
-<sub>4,927 skills · 34 categories · 16 upstream repositories · rebuilt every night</sub></p>
+<sub>4,928 skills · 34 categories · 16 upstream repositories · rebuilt every night</sub></p>
 
 <p align="center">
   <a href="stats.json"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FNineUPFLOW%2Fskillmesh%2Fmain%2Fstats.json&query=%24.skills&label=skills&style=flat-square&color=c6f24e&labelColor=0a0b09" alt="skills"></a>
@@ -29,7 +29,7 @@ A skill is a folder with a `SKILL.md` inside: YAML frontmatter plus instructions
 loads when a task matches. No SDK, no server, no vendor lock-in. Any agent that can read a
 file can use one.
 
-skillmesh keeps 4,927 of them in 34 categories, pulled from 16
+skillmesh keeps 4,928 of them in 34 categories, pulled from 16
 upstream repositories. Every skill carries the commit it came from, a licence record and a
 validation result, so you can trust what you copy.
 
@@ -68,7 +68,7 @@ Claude Code can take the whole catalog from this repository:
 ```
 
 Codex and other agents that read a `plugin.json` can point at `.codex-plugin/plugin.json`.
-The catalog version is `1.34.4927` and it moves as the catalog grows.
+The catalog version is `1.34.4928` and it moves as the catalog grows.
 
 ## The catalogue
 
@@ -81,7 +81,7 @@ the panel.
 
 | | |
 | --- | --- |
-| **Skills** | 4,927 |
+| **Skills** | 4,928 |
 | **Categories** | 34 |
 | **Sources** | 16 |
 | **Rebuilt** | 2026-12-26 |
@@ -141,7 +141,7 @@ description overlap — and the three closest ones are written into `index.json`
 schema can lead to migrations, indexing and query tuning without you knowing the names.
 
 Nothing is hand-curated: the graph is recomputed on every build, which is why it covers
-all 4,927 skills rather than the ones somebody remembered to cross-link.
+all 4,928 skills rather than the ones somebody remembered to cross-link.
 
 <p align="center"><img src="assets/graph.svg" width="100%" alt="Category map: the twelve best-connected categories drawn in a ring, linked by computed neighbour edges, node size showing skill count"></p>
 
@@ -150,7 +150,7 @@ all 4,927 skills rather than the ones somebody remembered to cross-link.
 | Upstream | Skills | Licence |
 | --- | --- | --- |
 | [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) | `██████████` 3204 | MIT, Apache-2.0 +6 |
-| [davila7/claude-code-templates](https://github.com/davila7/claude-code-templates) | `███░░░░░░░` 837 | MIT, CC-BY-4.0 +1 |
+| [davila7/claude-code-templates](https://github.com/davila7/claude-code-templates) | `███░░░░░░░` 838 | MIT, CC-BY-4.0 +1 |
 | [nexu-io/open-design](https://github.com/nexu-io/open-design) | `█░░░░░░░░░` 343 | Apache-2.0, MIT |
 | [wshobson/agents](https://github.com/wshobson/agents) | `█░░░░░░░░░` 186 | MIT |
 | [OpenHands/extensions](https://github.com/OpenHands/extensions) | `█░░░░░░░░░` 93 | MIT, Apache-2.0 |
@@ -178,7 +178,7 @@ paid marketplaces or from sites that disallow crawling.
 
 | Category | Skills | What lives here |
 | --- | --- | --- |
-| ⚡ [Productivity](catalog/productivity.md) | `██████████████` 502 | Note-taking, task management, personal knowledge and focus systems. |
+| ⚡ [Productivity](catalog/productivity.md) | `██████████████` 503 | Note-taking, task management, personal knowledge and focus systems. |
 | 🧠 [Agents & Orchestration](catalog/agents-orchestration.md) | `███████████░░░` 393 | Multi-agent systems, delegation, handoffs, subagents, MCP servers and agent runtimes. |
 | ☁️ [DevOps & Cloud](catalog/devops-cloud.md) | `██████████░░░░` 346 | CI/CD, containers, Kubernetes, Terraform, observability and incident response. |
 | 🛡️ [Security](catalog/security.md) | `█████████░░░░░` 318 | AppSec, threat modeling, pentesting, secrets, supply chain and compliance hardening. |

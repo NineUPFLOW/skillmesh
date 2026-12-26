@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/business-marketing/social-content/SKILL.md",
-  "source_commit": "cb08c023d4c199525594e5953866ed242fe9a165",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/cb08c023d4c199525594e5953866ed242fe9a165/cli-tool/components/skills/business-marketing/social-content",
+  "source_commit": "92349f8774110457ef2d4b3fa985d4de4aa73407",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/92349f8774110457ef2d4b3fa985d4de4aa73407/cli-tool/components/skills/business-marketing/social-content",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "social-content",
-  "digest": "7f34ccf3a7e62bdd5edf27383d5c06c63e112372736eddb8eeb63c9278ea62b1",
+  "digest": "65a837db8b54aed6e3630f2fab6fdf4e09a4ec07ad1c538ae592438106c9d54b",
   "support_files": [],
-  "synced_at": "2026-12-26T10:42:33Z"
+  "synced_at": "2026-12-26T20:24:39Z"
 }
