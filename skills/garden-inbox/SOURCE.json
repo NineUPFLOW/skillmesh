@@ -1,0 +1,16 @@
+{
+  "id": "garden-inbox",
+  "origin": "upstream",
+  "source_id": "paperclipai-paperclip",
+  "source": "paperclipai/paperclip",
+  "source_path": ".agents/skills/garden-inbox/SKILL.md",
+  "source_commit": "9753421da28c565dcccf5379596c9da8b94304c8",
+  "source_url": "https://github.com/paperclipai/paperclip/tree/9753421da28c565dcccf5379596c9da8b94304c8/.agents/skills/garden-inbox",
+  "license": "MIT",
+  "attribution": "paperclipai",
+  "tier": "auto",
+  "upstream_name": "garden-inbox",
+  "digest": "5076c021343547c1c2fddc8ad087473f8c794ee8ab2d29576b5f7fb606f3aaa4",
+  "support_files": [],
+  "synced_at": "2026-12-27T20:42:10Z"
+}

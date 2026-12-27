@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/web-development/firecrawl-scraper/SKILL.md",
-  "source_commit": "c6aefc6bf6b91f0d0719ec07fddc8f9443566109",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/c6aefc6bf6b91f0d0719ec07fddc8f9443566109/cli-tool/components/skills/web-development/firecrawl-scraper",
+  "source_commit": "50d0f4d4e49cb0fafac41a5246d27612c6403138",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/50d0f4d4e49cb0fafac41a5246d27612c6403138/cli-tool/components/skills/web-development/firecrawl-scraper",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "firecrawl-scraper",
-  "digest": "47395a81ca5948dd7171f73091f061314b5ab66e864b2f49fff27c0216929060",
+  "digest": "11a70a1594099b934fa9e500dd53bac6f4387556733f7b56bb5a1a4d99f69b0d",
   "support_files": [],
-  "synced_at": "2026-12-27T11:03:17Z"
+  "synced_at": "2026-12-27T20:42:10Z"
 }

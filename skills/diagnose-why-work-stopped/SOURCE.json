@@ -4,13 +4,13 @@
   "source_id": "paperclipai-paperclip",
   "source": "paperclipai/paperclip",
   "source_path": ".agents/skills/diagnose-why-work-stopped/SKILL.md",
-  "source_commit": "9f49a087ceb499522869d86a4f0e81a3a9cbae5e",
-  "source_url": "https://github.com/paperclipai/paperclip/tree/9f49a087ceb499522869d86a4f0e81a3a9cbae5e/.agents/skills/diagnose-why-work-stopped",
+  "source_commit": "9753421da28c565dcccf5379596c9da8b94304c8",
+  "source_url": "https://github.com/paperclipai/paperclip/tree/9753421da28c565dcccf5379596c9da8b94304c8/.agents/skills/diagnose-why-work-stopped",
   "license": "MIT",
   "attribution": "paperclipai",
   "tier": "auto",
   "upstream_name": "diagnose-why-work-stopped",
-  "digest": "b58e60ce68211203762d3891140d6467520bdbdda7b601fa9308e598d45f0726",
+  "digest": "067170e5c27813e34dacf52ed522c1d968783d2d7e2454c75c4f716718980ea8",
   "support_files": [],
-  "synced_at": "2026-12-27T11:03:17Z"
+  "synced_at": "2026-12-27T20:42:10Z"
 }

@@ -4,13 +4,13 @@
   "source_id": "paperclipai-paperclip",
   "source": "paperclipai/paperclip",
   "source_path": "packages/skills-catalog/catalog/bundled/quality/qa-acceptance/SKILL.md",
-  "source_commit": "9f49a087ceb499522869d86a4f0e81a3a9cbae5e",
-  "source_url": "https://github.com/paperclipai/paperclip/tree/9f49a087ceb499522869d86a4f0e81a3a9cbae5e/packages/skills-catalog/catalog/bundled/quality/qa-acceptance",
+  "source_commit": "9753421da28c565dcccf5379596c9da8b94304c8",
+  "source_url": "https://github.com/paperclipai/paperclip/tree/9753421da28c565dcccf5379596c9da8b94304c8/packages/skills-catalog/catalog/bundled/quality/qa-acceptance",
   "license": "MIT",
   "attribution": "paperclipai",
   "tier": "auto",
   "upstream_name": "qa-acceptance",
-  "digest": "427841f7fac78dbdff4fa59dc6e43b724a8d1fd338e3348d7e641798894e52af",
+  "digest": "18e7eac6382f24630485d9e8483ead0fa533d60e7da7afc125844abb93d5e79e",
   "support_files": [],
-  "synced_at": "2026-12-27T11:03:17Z"
+  "synced_at": "2026-12-27T20:42:10Z"
 }

@@ -4,13 +4,13 @@
   "source_id": "thedotmack-claude-mem",
   "source": "thedotmack/claude-mem",
   "source_path": "plugin/skills/timeline-report/SKILL.md",
-  "source_commit": "8bd35c0218f50c2fd15f39e92efcc487d1ee6a94",
-  "source_url": "https://github.com/thedotmack/claude-mem/tree/8bd35c0218f50c2fd15f39e92efcc487d1ee6a94/plugin/skills/timeline-report",
+  "source_commit": "e535afb516e5fdc7303d901acb8799dd66d54e99",
+  "source_url": "https://github.com/thedotmack/claude-mem/tree/e535afb516e5fdc7303d901acb8799dd66d54e99/plugin/skills/timeline-report",
   "license": "Apache-2.0",
   "attribution": "thedotmack",
   "tier": "auto",
   "upstream_name": "timeline-report",
-  "digest": "4365838634cde93b9899b3710aabd30a14eae0778e6ffd9dd4a795ec533c025f",
+  "digest": "4dad8ba18901b2dc98130832e3dcc59a218426a5fc5268e628d1ff4006f75034",
   "support_files": [],
-  "synced_at": "2026-12-27T11:03:18Z"
+  "synced_at": "2026-12-27T20:42:11Z"
 }

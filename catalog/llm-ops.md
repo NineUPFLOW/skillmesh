@@ -2,7 +2,7 @@
 
 > Model serving, fine-tuning, inference cost, evals, observability and guardrails.
 
-[Back to the catalog](../README.md) · 149 skills
+[Back to the catalog](../README.md) · 151 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -50,6 +50,7 @@
 | [`post-training-miles`](../skills/post-training-miles/SKILL.md) | Provides guidance for enterprise-grade RL training using miles, a production-ready fork of slime. Use when training large MoE models with FP8/INT4, needing train-inference alignmen | community | 80 | MIT |
 | [`post-training-openrlhf`](../skills/post-training-openrlhf/SKILL.md) | High-performance RLHF framework with Ray+vLLM acceleration. Use for PPO, GRPO, RLOO, DPO training of large models (7B-70B+). Built on Ray, vLLM, ZeRO-3. 2× faster than DeepSpeedCha | community | 80 | MIT |
 | [`post-training-simpo`](../skills/post-training-simpo/SKILL.md) | Simple Preference Optimization for LLM alignment. Reference-free alternative to DPO with better performance (+6.4 points on AlpacaEval 2.0). No reference model needed, more efficie | community | 80 | MIT |
+| [`post-training-slime`](../skills/post-training-slime/SKILL.md) | Provides guidance for LLM post-training with RL using slime, a Megatron+SGLang framework. Use when training GLM models, implementing custom data generation workflows, or needing ti | community | 80 | MIT |
 | [`post-training-verl`](../skills/post-training-verl/SKILL.md) | Provides guidance for training LLMs with reinforcement learning using verl (Volcano Engine RL). Use when implementing RLHF, GRPO, PPO, or other RL algorithms for LLM post-training | community | 80 | MIT |
 | [`rag-chroma`](../skills/rag-chroma/SKILL.md) | Open-source embedding database for AI applications. Store embeddings and metadata, perform vector and full-text search, filter by metadata. Simple 4-function API. Scales from noteb | community | 80 | MIT |
 | [`rag-faiss`](../skills/rag-faiss/SKILL.md) | Facebook's library for efficient similarity search and clustering of dense vectors. Supports billions of vectors, GPU acceleration, and various index types (Flat, IVF, HNSW). Use f | community | 80 | MIT |
@@ -61,6 +62,7 @@
 | [`senior-data-scientist`](../skills/senior-data-scientist/SKILL.md) | World-class data science skill for statistical modeling, experimentation, causal inference, and advanced analytics. Expertise in Python (NumPy, Pandas, Scikit-learn), R, SQL, stati | community | 76 | MIT |
 | [`senior-ml-engineer`](../skills/senior-ml-engineer/SKILL.md) | World-class ML engineering skill for productionizing ML models, MLOps, and building scalable ML systems. Expertise in PyTorch, TensorFlow, model deployment, feature stores, model m | community | 76 | MIT |
 | [`cocoindex`](../skills/cocoindex/SKILL.md) | Comprehensive toolkit for developing with the CocoIndex library. Use when users need to create data transformation pipelines (flows), write custom functions, or operate flows via C | community | 75 | MIT |
+| [`datadog-cli`](../skills/datadog-cli/SKILL.md) | Datadog CLI for searching logs, querying metrics, tracing requests, and managing dashboards. Use this when debugging production issues or working with Datadog observability. | community | 75 | MIT |
 | [`emerging-techniques-knowledge-distillation`](../skills/emerging-techniques-knowledge-distillation/SKILL.md) | Compress large language models using knowledge distillation from teacher to student models. Use when deploying smaller models with retained performance, transferring GPT-4 capabili | community | 75 | MIT |
 | [`llm-app-patterns`](../skills/llm-app-patterns/SKILL.md) | Production-ready patterns for building LLM applications. Covers RAG pipelines, agent architectures, prompt IDEs, and LLMOps monitoring. Use when designing AI applications, implemen | community | 75 | MIT |
 | [`manifest`](../skills/manifest/SKILL.md) | Install and configure the Manifest observability plugin for your agents. Use when setting up telemetry, configuring API keys or endpoints, troubleshooting plugin connection issues, | community | 75 | MIT |

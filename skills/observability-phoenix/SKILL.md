@@ -8,13 +8,13 @@ metadata:
   origin: upstream
   source: davila7/claude-code-templates
   source_path: cli-tool/components/skills/ai-research/observability-phoenix/SKILL.md
-  source_commit: c6aefc6bf6b91f0d0719ec07fddc8f9443566109
-  source_url: "https://github.com/davila7/claude-code-templates/tree/c6aefc6bf6b91f0d0719ec07fddc8f9443566109/cli-tool/components/skills/ai-research/observability-phoenix"
+  source_commit: 50d0f4d4e49cb0fafac41a5246d27612c6403138
+  source_url: "https://github.com/davila7/claude-code-templates/tree/50d0f4d4e49cb0fafac41a5246d27612c6403138/cli-tool/components/skills/ai-research/observability-phoenix"
   upstream_name: observability-phoenix
   upstream_license: MIT
   attribution: davila7
   tier: community
-  synced_at: "2026-12-27T10:03:55Z"
+  synced_at: "2026-12-27T19:42:10Z"
   upstream_tags: Observability, Phoenix, Arize, Tracing, Evaluation, Monitoring, LLM Ops, OpenTelemetry
 ---
 
@@ -473,8 +473,8 @@ phoenix serve --log-level debug
 
 ## References
 
-- **[Advanced Usage](https://github.com/davila7/claude-code-templates/blob/c6aefc6bf6b91f0d0719ec07fddc8f9443566109/cli-tool/components/skills/ai-research/observability-phoenix/references/advanced-usage.md)** - Custom evaluators, experiments, production setup
-- **[Troubleshooting](https://github.com/davila7/claude-code-templates/blob/c6aefc6bf6b91f0d0719ec07fddc8f9443566109/cli-tool/components/skills/ai-research/observability-phoenix/references/troubleshooting.md)** - Common issues, debugging, performance
+- **[Advanced Usage](https://github.com/davila7/claude-code-templates/blob/50d0f4d4e49cb0fafac41a5246d27612c6403138/cli-tool/components/skills/ai-research/observability-phoenix/references/advanced-usage.md)** - Custom evaluators, experiments, production setup
+- **[Troubleshooting](https://github.com/davila7/claude-code-templates/blob/50d0f4d4e49cb0fafac41a5246d27612c6403138/cli-tool/components/skills/ai-research/observability-phoenix/references/troubleshooting.md)** - Common issues, debugging, performance
 
 ## Resources
 

@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: paperclipai/paperclip
   source_path: skills/paperclip-converting-plans-to-tasks/SKILL.md
-  source_commit: 9f49a087ceb499522869d86a4f0e81a3a9cbae5e
-  source_url: "https://github.com/paperclipai/paperclip/tree/9f49a087ceb499522869d86a4f0e81a3a9cbae5e/skills/paperclip-converting-plans-to-tasks"
+  source_commit: 9753421da28c565dcccf5379596c9da8b94304c8
+  source_url: "https://github.com/paperclipai/paperclip/tree/9753421da28c565dcccf5379596c9da8b94304c8/skills/paperclip-converting-plans-to-tasks"
   upstream_name: paperclip-converting-plans-to-tasks
   upstream_license: MIT
   attribution: paperclipai
   tier: auto
-  synced_at: "2026-12-27T11:02:57Z"
+  synced_at: "2026-12-27T20:42:08Z"
 ---
 
 # Plans to tasks
@@ -24,7 +24,7 @@ Create a separate task only for a useful boundary: another owner or permission,
 independent parallel output, a real prerequisite, independent review, or substantial
 follow-up that needs its own lifecycle. Check the available agents before assigning.
 Give each delegate enough context and a clear deliverable to work independently.
-People read these descriptions: reference other tasks and documents with identifier links (for example `[BRA-2](https://github.com/paperclipai/paperclip/blob/9f49a087ceb499522869d86a4f0e81a3a9cbae5e//BRA/issues/BRA-2#document-plan)`), never raw UUIDs.
+People read these descriptions: reference other tasks and documents with identifier links (for example `[BRA-2](https://github.com/paperclipai/paperclip/blob/9753421da28c565dcccf5379596c9da8b94304c8//BRA/issues/BRA-2#document-plan)`), never raw UUIDs.
 
 Set real dependencies through `blockedByIssueIds` (or the native dependency tool).
 Parent/child nesting and prose do not delay execution. Independent work can start

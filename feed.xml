@@ -66,6 +66,12 @@
       <description>Infer gene regulatory networks (GRNs) from gene expression data using scalable algorithms (GRNBoost2, GENIE3). Use when analyzing transcriptomics data (bulk RNA-seq, single-cell RNA-seq) to identify transcription factor-target gene relationships and regulatory interactions. Supports distributed computation for large-scale datasets.</description>
     </item>
     <item>
+      <title>astropy</title>
+      <link>https://github.com/NineUPFLOW/skillmesh/tree/main/skills/astropy</link>
+      <guid>https://github.com/NineUPFLOW/skillmesh/tree/main/skills/astropy</guid>
+      <description>Comprehensive Python library for astronomy and astrophysics. This skill should be used when working with astronomical data including celestial coordinates, physical units, FITS files, cosmological calculations, time systems, tables, world coordinate systems (WCS), and astronomical data analysis. Use when tasks involve coordinate transformations, unit conversions, FITS file manipulation, cosmological distance calculations, time scale conversions, or astronomical data processing.</description>
+    </item>
+    <item>
       <title>backend-dev-guidelines</title>
       <link>https://github.com/NineUPFLOW/skillmesh/tree/main/skills/backend-dev-guidelines</link>
       <guid>https://github.com/NineUPFLOW/skillmesh/tree/main/skills/backend-dev-guidelines</guid>
@@ -150,10 +156,22 @@
       <description>Distributed training orchestration across clusters. Scales PyTorch/TensorFlow/HuggingFace from laptop to 1000s of nodes. Built-in hyperparameter tuning with Ray Tune, fault tolerance, elastic scaling. Use when training massive models across multiple machines or running distributed hyperparameter sweeps.</description>
     </item>
     <item>
+      <title>email-composer</title>
+      <link>https://github.com/NineUPFLOW/skillmesh/tree/main/skills/email-composer</link>
+      <guid>https://github.com/NineUPFLOW/skillmesh/tree/main/skills/email-composer</guid>
+      <description>Draft professional emails for various contexts including business, technical, and customer communication. Use when the user needs help writing emails or composing professional messages.</description>
+    </item>
+    <item>
       <title>emerging-techniques-long-context</title>
       <link>https://github.com/NineUPFLOW/skillmesh/tree/main/skills/emerging-techniques-long-context</link>
       <guid>https://github.com/NineUPFLOW/skillmesh/tree/main/skills/emerging-techniques-long-context</guid>
       <description>Extend context windows of transformer models using RoPE, YaRN, ALiBi, and position interpolation techniques. Use when processing long documents (32k-128k+ tokens), extending pre-trained models beyond original context limits, or implementing efficient positional encodings. Covers rotary embeddings, attention biases, interpolation methods, and extrapolation strategies for LLMs.</description>
+    </item>
+    <item>
+      <title>emerging-techniques-model-merging</title>
+      <link>https://github.com/NineUPFLOW/skillmesh/tree/main/skills/emerging-techniques-model-merging</link>
+      <guid>https://github.com/NineUPFLOW/skillmesh/tree/main/skills/emerging-techniques-model-merging</guid>
+      <description>Merge multiple fine-tuned models using mergekit to combine capabilities without retraining. Use when creating specialized models by blending domain-specific expertise (math + coding + chat), improving performance beyond single models, or experimenting rapidly with model variants. Covers SLERP, TIES-Merging, DARE, Task Arithmetic, linear merging, and production deployment strategies.</description>
     </item>
     <item>
       <title>emerging-techniques-model-pruning</title>
@@ -166,24 +184,6 @@
       <link>https://github.com/NineUPFLOW/skillmesh/tree/main/skills/emerging-techniques-moe-training</link>
       <guid>https://github.com/NineUPFLOW/skillmesh/tree/main/skills/emerging-techniques-moe-training</guid>
       <description>Train Mixture of Experts (MoE) models using DeepSpeed or HuggingFace. Use when training large-scale models with limited compute (5× cost reduction vs dense models), implementing sparse architectures like Mixtral 8x7B or DeepSeek-V3, or scaling model capacity without proportional compute increase. Covers MoE architectures, routing mechanisms, load balancing, expert parallelism, and inference optimization.</description>
-    </item>
-    <item>
-      <title>emerging-techniques-speculative-decoding</title>
-      <link>https://github.com/NineUPFLOW/skillmesh/tree/main/skills/emerging-techniques-speculative-decoding</link>
-      <guid>https://github.com/NineUPFLOW/skillmesh/tree/main/skills/emerging-techniques-speculative-decoding</guid>
-      <description>Accelerate LLM inference using speculative decoding, Medusa multiple heads, and lookahead decoding techniques. Use when optimizing inference speed (1.5-3.6× speedup), reducing latency for real-time applications, or deploying models with limited compute. Covers draft models, tree-based attention, Jacobi iteration, parallel token generation, and production deployment strategies.</description>
-    </item>
-    <item>
-      <title>error-resolver</title>
-      <link>https://github.com/NineUPFLOW/skillmesh/tree/main/skills/error-resolver</link>
-      <guid>https://github.com/NineUPFLOW/skillmesh/tree/main/skills/error-resolver</guid>
-      <description>Systematic error diagnosis and resolution using first-principle analysis. Use when encountering any error message, stack trace, or unexpected behavior. Supports replay functionality to record and reuse solutions.</description>
-    </item>
-    <item>
-      <title>evaluation-bigcode-evaluation-harness</title>
-      <link>https://github.com/NineUPFLOW/skillmesh/tree/main/skills/evaluation-bigcode-evaluation-harness</link>
-      <guid>https://github.com/NineUPFLOW/skillmesh/tree/main/skills/evaluation-bigcode-evaluation-harness</guid>
-      <description>Evaluates code generation models across HumanEval, MBPP, MultiPL-E, and 15+ benchmarks with pass@k metrics. Use when benchmarking code models, comparing coding abilities, testing multi-language support, or measuring code generation quality. Industry standard from BigCode Project used by HuggingFace leaderboards.</description>
     </item>
   </channel>
 </rss>

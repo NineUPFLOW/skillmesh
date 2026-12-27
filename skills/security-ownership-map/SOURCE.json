@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/security/security-ownership-map/SKILL.md",
-  "source_commit": "c6aefc6bf6b91f0d0719ec07fddc8f9443566109",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/c6aefc6bf6b91f0d0719ec07fddc8f9443566109/cli-tool/components/skills/security/security-ownership-map",
+  "source_commit": "50d0f4d4e49cb0fafac41a5246d27612c6403138",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/50d0f4d4e49cb0fafac41a5246d27612c6403138/cli-tool/components/skills/security/security-ownership-map",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "security-ownership-map",
-  "digest": "7477b9f7de26eed1099eaf8c9d7adc40ff3f10d592377592f0c3131842b74ebc",
+  "digest": "fa7e4c2c60886564e9261a9b4553ded2b66a0b798aa90fa7fc1cc028d97d4cf8",
   "support_files": [],
-  "synced_at": "2026-12-27T11:03:17Z"
+  "synced_at": "2026-12-27T20:42:10Z"
 }

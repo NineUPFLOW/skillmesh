@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: thedotmack/claude-mem
   source_path: plugin/skills/owner-goals/SKILL.md
-  source_commit: 8bd35c0218f50c2fd15f39e92efcc487d1ee6a94
-  source_url: "https://github.com/thedotmack/claude-mem/tree/8bd35c0218f50c2fd15f39e92efcc487d1ee6a94/plugin/skills/owner-goals"
+  source_commit: e535afb516e5fdc7303d901acb8799dd66d54e99
+  source_url: "https://github.com/thedotmack/claude-mem/tree/e535afb516e5fdc7303d901acb8799dd66d54e99/plugin/skills/owner-goals"
   upstream_name: owner-goals
   upstream_license: Apache-2.0
   attribution: thedotmack
   tier: auto
-  synced_at: "2026-12-27T11:02:39Z"
+  synced_at: "2026-12-27T20:42:06Z"
 ---
 
 # Owner Goals

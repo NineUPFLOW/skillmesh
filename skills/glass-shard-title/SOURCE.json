@@ -4,13 +4,13 @@
   "source_id": "heygen-com-hyperframes",
   "source": "heygen-com/hyperframes",
   "source_path": "registry/blocks/glass-shard-title/SKILL.md",
-  "source_commit": "46c84fe3f0de87bafdb73c37c194ce69f7c6f16c",
-  "source_url": "https://github.com/heygen-com/hyperframes/tree/46c84fe3f0de87bafdb73c37c194ce69f7c6f16c/registry/blocks/glass-shard-title",
+  "source_commit": "afa289a529646452fb9b69e71abe132c6bcf5f24",
+  "source_url": "https://github.com/heygen-com/hyperframes/tree/afa289a529646452fb9b69e71abe132c6bcf5f24/registry/blocks/glass-shard-title",
   "license": "Apache-2.0",
   "attribution": "heygen-com",
   "tier": "auto",
   "upstream_name": "glass-shard-title",
-  "digest": "63781215a4667384ff2307d5a39844f22850850435279aea3625289a8bc92d47",
+  "digest": "b0668afc761c77aab357326787d1edb0f0a2393b8abc5d419cc83ace091c845c",
   "support_files": [],
-  "synced_at": "2026-12-27T11:03:17Z"
+  "synced_at": "2026-12-27T20:42:10Z"
 }

@@ -2,7 +2,7 @@
 
 > Literature review, competitive analysis, data analysis and evidence gathering.
 
-[Back to the catalog](../README.md) · 189 skills
+[Back to the catalog](../README.md) · 190 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -52,6 +52,7 @@
 | [`pydeseq2`](../skills/pydeseq2/SKILL.md) | Differential gene expression analysis (Python DESeq2). Identify DE genes from bulk RNA-seq counts, Wald tests, FDR correction, volcano/MA plots, for RNA-seq analysis. | community | 70 | MIT |
 | [`research-lookup`](../skills/research-lookup/SKILL.md) | Look up current research information using Perplexity's Sonar Pro Search or Sonar Reasoning Pro models through OpenRouter. Automatically selects the best model based on query compl | community | 70 | MIT |
 | [`scanpy`](../skills/scanpy/SKILL.md) | Single-cell RNA-seq analysis. Load .h5ad/10X data, QC, normalization, PCA/UMAP/t-SNE, Leiden clustering, marker genes, cell type annotation, trajectory, for scRNA-seq analysis. | community | 70 | MIT |
+| [`scientific-schematics`](../skills/scientific-schematics/SKILL.md) | Create publication-quality scientific diagrams using Nano Banana Pro AI with smart iterative refinement. Uses Gemini 3 Pro for quality review. Only regenerates if quality is below | community | 70 | MIT |
 | [`scientific-visualization`](../skills/scientific-visualization/SKILL.md) | Create publication figures with matplotlib/seaborn/plotly. Multi-panel layouts, error bars, significance markers, colorblind-safe, export PDF/EPS/TIFF, for journal-ready scientific | community | 70 | MIT |
 | [`statistical-analysis`](../skills/statistical-analysis/SKILL.md) | Statistical analysis toolkit. Hypothesis tests (t-test, ANOVA, chi-square), regression, correlation, Bayesian stats, power analysis, assumption checks, APA reporting, for academic | community | 70 | MIT |
 | [`timeline-report`](../skills/timeline-report/SKILL.md) | Generate a "Journey Into [Project]" narrative report analyzing a project's entire development history from claude-mem's timeline. Use when asked for a timeline report, project hist | auto | 70 | Apache-2.0 |

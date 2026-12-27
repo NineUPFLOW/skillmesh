@@ -2,7 +2,7 @@
 
 > Unit, integration and e2e tests, TDD, flaky tests, debugging and profiling.
 
-[Back to the catalog](../README.md) · 168 skills
+[Back to the catalog](../README.md) · 169 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -106,6 +106,7 @@
 | [`os-scripting`](../skills/os-scripting/SKILL.md) | Operating system and shell scripting troubleshooting workflow for Linux, macOS, and Windows. Covers bash scripting, system administration, debugging, and automation. | bulk | 55 | MIT |
 | [`testing-qa`](../skills/testing-qa/SKILL.md) | Comprehensive testing and QA workflow covering unit testing, integration testing, E2E testing, browser automation, and quality assurance. | bulk | 55 | MIT |
 | [`unit-testing-test-generate`](../skills/unit-testing-test-generate/SKILL.md) | Generate comprehensive, maintainable unit tests across languages with strong coverage and edge case focus. | bulk | 55 | MIT |
+| [`debugger`](../skills/debugger/SKILL.md) | Debugging specialist for errors, test failures, and unexpected behavior. Use proactively when encountering any issues. | community | 54 | MIT |
 | [`debugging-toolkit-smart-debug`](../skills/debugging-toolkit-smart-debug/SKILL.md) | Diagnose failures from reproduction steps, traces, logs and code; test hypotheses and verify a scoped fix without inventing production evidence. | bulk | 54 | MIT |
 | [`error-diagnostics-smart-debug`](../skills/error-diagnostics-smart-debug/SKILL.md) | Triage an incident from redacted stack traces, logs and deployment changes. Compare hypotheses and list missing evidence before proposing a fix. | bulk | 54 | MIT |
 | [`gxp-validation-csa`](../skills/gxp-validation-csa/SKILL.md) | Plan risk-based FDA Computer Software Assurance (CSA), GAMP 5 (2nd Ed.), 21 CFR Part 11, and EU GMP Annex 11 validation strategies with traceable testing requirements and audit-rea | bulk | 54 | MIT |

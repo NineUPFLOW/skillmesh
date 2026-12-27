@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: davila7/claude-code-templates
   source_path: cli-tool/components/skills/security/cloud-penetration-testing/SKILL.md
-  source_commit: c6aefc6bf6b91f0d0719ec07fddc8f9443566109
-  source_url: "https://github.com/davila7/claude-code-templates/tree/c6aefc6bf6b91f0d0719ec07fddc8f9443566109/cli-tool/components/skills/security/cloud-penetration-testing"
+  source_commit: 50d0f4d4e49cb0fafac41a5246d27612c6403138
+  source_url: "https://github.com/davila7/claude-code-templates/tree/50d0f4d4e49cb0fafac41a5246d27612c6403138/cli-tool/components/skills/security/cloud-penetration-testing"
   upstream_name: Cloud Penetration Testing
   upstream_license: MIT
   attribution: davila7
   tier: community
-  synced_at: "2026-12-27T10:03:55Z"
+  synced_at: "2026-12-27T19:42:11Z"
 ---
 
 # Cloud Penetration Testing
@@ -507,4 +507,4 @@ gcloud beta compute ssh instance-name --zone us-central1-a --project target-proj
 
 ## References
 
-- [Advanced Cloud Scripts](https://github.com/davila7/claude-code-templates/blob/c6aefc6bf6b91f0d0719ec07fddc8f9443566109/cli-tool/components/skills/security/cloud-penetration-testing/references/advanced-cloud-scripts.md) - Azure Automation runbooks, Function Apps enumeration, AWS data exfiltration, GCP advanced exploitation
+- [Advanced Cloud Scripts](https://github.com/davila7/claude-code-templates/blob/50d0f4d4e49cb0fafac41a5246d27612c6403138/cli-tool/components/skills/security/cloud-penetration-testing/references/advanced-cloud-scripts.md) - Azure Automation runbooks, Function Apps enumeration, AWS data exfiltration, GCP advanced exploitation

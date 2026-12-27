@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/development/saas-multi-tenant/SKILL.md",
-  "source_commit": "c6aefc6bf6b91f0d0719ec07fddc8f9443566109",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/c6aefc6bf6b91f0d0719ec07fddc8f9443566109/cli-tool/components/skills/development/saas-multi-tenant",
+  "source_commit": "50d0f4d4e49cb0fafac41a5246d27612c6403138",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/50d0f4d4e49cb0fafac41a5246d27612c6403138/cli-tool/components/skills/development/saas-multi-tenant",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "saas-multi-tenant",
-  "digest": "1251322fb08fc7270dde7bc908b10512034eb510a89024211e196b399db78e33",
+  "digest": "f71e8a472cade6a91c8938a47a4a45703988a88b89700355fa82ca440c3e6422",
   "support_files": [],
-  "synced_at": "2026-12-27T11:03:17Z"
+  "synced_at": "2026-12-27T20:42:10Z"
 }

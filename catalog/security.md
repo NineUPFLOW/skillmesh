@@ -2,7 +2,7 @@
 
 > AppSec, threat modeling, pentesting, secrets, supply chain and compliance hardening.
 
-[Back to the catalog](../README.md) · 317 skills
+[Back to the catalog](../README.md) · 318 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -44,6 +44,7 @@
 | [`hunt-idor`](../skills/hunt-idor/SKILL.md) | Hunting skill for idor vulnerabilities. Built from 26 public bug bounty reports. Use when hunting idor on any target. | bulk | 70 | MIT |
 | [`hunt-rce`](../skills/hunt-rce/SKILL.md) | Hunting skill for rce vulnerabilities. Built from 67 public bug bounty reports. Use when hunting rce on any target. | bulk | 70 | MIT |
 | [`iso27001-compliance`](../skills/iso27001-compliance/SKILL.md) | Implement ISO 27001 Information Security Management System. Configure ISMS controls and risk management. Use when implementing enterprise security frameworks. | bulk | 70 | MIT |
+| [`pentest-checklist`](../skills/pentest-checklist/SKILL.md) | This skill should be used when the user asks to "plan a penetration test", "create a security assessment checklist", "prepare for penetration testing", "define pentest scope", "fol | community | 70 | MIT |
 | [`pentest-commands`](../skills/pentest-commands/SKILL.md) | This skill should be used when the user asks to "run pentest commands", "scan with nmap", "use metasploit exploits", "crack passwords with hydra or john", "scan web vulnerabilities | community | 70 | MIT |
 | [`policy-as-code`](../skills/policy-as-code/SKILL.md) | Implement policy as code with OPA, Sentinel, and Kyverno. Automate policy enforcement in CI/CD and infrastructure. Use when enforcing compliance through automation. | bulk | 70 | MIT |
 | [`production-code-audit`](../skills/production-code-audit/SKILL.md) | Autonomously deep-scan entire codebase line-by-line, understand architecture and patterns, then systematically transform it to production-grade, corporate-level professional qualit | community | 70 | MIT |

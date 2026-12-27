@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/business-marketing/seoagent/SKILL.md",
-  "source_commit": "c6aefc6bf6b91f0d0719ec07fddc8f9443566109",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/c6aefc6bf6b91f0d0719ec07fddc8f9443566109/cli-tool/components/skills/business-marketing/seoagent",
+  "source_commit": "50d0f4d4e49cb0fafac41a5246d27612c6403138",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/50d0f4d4e49cb0fafac41a5246d27612c6403138/cli-tool/components/skills/business-marketing/seoagent",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "seoagent",
-  "digest": "a6f618baf8b22604c8a52a2a5f3bef3c4e5bd1e0c2b1d83375319ddf27cc1b07",
+  "digest": "7ed907d8977d36515fe5fa8cfd1eb3612b0f0e8fe019b9474a612fadc4a0d680",
   "support_files": [],
-  "synced_at": "2026-12-27T11:03:17Z"
+  "synced_at": "2026-12-27T20:42:11Z"
 }

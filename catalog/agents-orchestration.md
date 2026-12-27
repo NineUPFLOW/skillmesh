@@ -2,7 +2,7 @@
 
 > Multi-agent systems, delegation, handoffs, subagents, MCP servers and agent runtimes.
 
-[Back to the catalog](../README.md) · 392 skills
+[Back to the catalog](../README.md) · 394 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -61,6 +61,7 @@
 | [`crewai`](../skills/crewai/SKILL.md) | Expert in CrewAI - the leading role-based multi-agent framework used by 60% of Fortune 500 companies. Covers agent design with roles and goals, task definition, crew orchestration, | community | 73 | MIT |
 | [`langgraph`](../skills/langgraph/SKILL.md) | Expert in LangGraph - the production-grade framework for building stateful, multi-actor AI applications. Covers graph construction, state management, cycles and branches, persisten | community | 73 | MIT |
 | [`voice-ai-development`](../skills/voice-ai-development/SKILL.md) | Expert in building voice AI applications - from real-time voice agents to voice-enabled apps. Covers OpenAI Realtime API, Vapi for voice agents, Deepgram for transcription, ElevenL | community | 73 | MIT |
+| [`computer-use-agents`](../skills/computer-use-agents/SKILL.md) | Build AI agents that interact with computers like humans do - viewing screens, moving cursors, clicking buttons, and typing text. Covers Anthropic's Computer Use, OpenAI's Operator | community | 72 | MIT |
 | [`context-architecture`](../skills/context-architecture/SKILL.md) | Audit a codebase and bind every claim it makes about itself to a mechanism that fails when the claim stops being true, so it is legible to people and AI agents. Applies Context Arc | community | 71 | CC-BY-4.0 |
 | [`witness`](../skills/witness/SKILL.md) | Proves that a coding task is actually complete instead of only claimed. Use at the start of a coding task to fix acceptance criteria with a human and capture a baseline, and before | community | 71 | MIT |
 | [`agent-harness-fault-injection`](../skills/agent-harness-fault-injection/SKILL.md) | Use when an agent workflow needs deterministic recovery evidence for sandbox, MCP/tool, worker, checkpoint, memory, or orchestration failures. | bulk | 70 | MIT |
@@ -203,6 +204,7 @@
 | [`agent-memory-systems`](../skills/agent-memory-systems/SKILL.md) | Memory is the cornerstone of intelligent agents. Without it, every interaction starts from zero. This skill covers the architecture of agent memory: short-term (context window), lo | community | 57 | MIT |
 | [`agent-tool-builder`](../skills/agent-tool-builder/SKILL.md) | Tools are how AI agents interact with the world. A well-designed tool is the difference between an agent that works and one that hallucinates, fails silently, or costs 10x more tok | community | 57 | MIT |
 | [`agentphone`](../skills/agentphone/SKILL.md) | Build AI phone agents with AgentPhone API. Use when the user wants to make phone calls, send/receive SMS, manage phone numbers, create voice agents, set up webhooks, or check usage | bulk | 57 | MIT |
+| [`autonomous-agents`](../skills/autonomous-agents/SKILL.md) | Autonomous agents are AI systems that can independently decompose goals, plan actions, execute tools, and self-correct without constant human guidance. The challenge isn't making t | community | 57 | MIT |
 | [`paperclip-capsules`](../skills/paperclip-capsules/SKILL.md) | Generate, implement, or review Paperclip capsule visuals. Use for capsule art, agent capsules, heartbeat status capsules, identicons, capsule banks, or brand-usage validation. | auto | 57 | MIT |
 | [`prepare-mcp-integration`](../skills/prepare-mcp-integration/SKILL.md) | Prepare MCP/vendor integrations through cited research, a content PR, exact-revision human approval, and one governed Paperclip connector PR per approved connection. Use for new in | auto | 57 | MIT |
 | [`product-decision-agent`](../skills/product-decision-agent/SKILL.md) | 中文产品决策 Agent。用于中国大陆互联网产品、运营、增长、商业化、数据、项目推进和组织协作场景：产品规划、需求分析、PRD、需求优先级、排期、版本规划、Roadmap、MVP、灰度、上线、迭代、增长停滞、拉新、投放、渠道、裂变、CAC、LTV、ROI、留存、转化、DAU/MAU、GMV、漏斗、社区运营、内容供给、创作者、用户运营、活动运营、私域、会员、定 | community | 57 | MIT |

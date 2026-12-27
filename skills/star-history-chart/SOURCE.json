@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/git/star-history-chart/SKILL.md",
-  "source_commit": "c6aefc6bf6b91f0d0719ec07fddc8f9443566109",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/c6aefc6bf6b91f0d0719ec07fddc8f9443566109/cli-tool/components/skills/git/star-history-chart",
+  "source_commit": "50d0f4d4e49cb0fafac41a5246d27612c6403138",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/50d0f4d4e49cb0fafac41a5246d27612c6403138/cli-tool/components/skills/git/star-history-chart",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "star-history-chart",
-  "digest": "4582a1fb1d50d5b4b1538aa2debbbeee04c3bac9a26fb2c98499ed7174a8e9bb",
+  "digest": "dfaca090a0fd08bdfc20379ebf231c69097420666e05b679bc18ef574a22dbea",
   "support_files": [],
-  "synced_at": "2026-12-27T11:03:17Z"
+  "synced_at": "2026-12-27T20:42:11Z"
 }

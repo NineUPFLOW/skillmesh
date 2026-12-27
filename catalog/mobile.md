@@ -2,7 +2,7 @@
 
 > iOS, Android, React Native, Flutter and mobile release workflows.
 
-[Back to the catalog](../README.md) · 84 skills
+[Back to the catalog](../README.md) · 85 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -34,6 +34,7 @@
 | [`expo-animation`](../skills/expo-animation/SKILL.md) | Implement animation and gesture-driven transitions in Expo and React Native, then check motion on a physical device. | bulk | 60 | MIT |
 | [`expo-module`](../skills/expo-module/SKILL.md) | Guide for creating and writing Expo native modules and views using the Expo Modules API (Swift, Kotlin, TypeScript). Covers module definition DSL, native views, shared objects, con | bulk | 60 | MIT |
 | [`expo-brownfield`](../skills/expo-brownfield/SKILL.md) | Integrate Expo and React Native into an existing native iOS or Android app. Use when the user mentions brownfield, embedding React Native in a native app, AAR/XCFramework, or addin | bulk | 59 | MIT |
+| [`firebase-basics`](../skills/firebase-basics/SKILL.md) | Sets up and develops projects using Firebase products and services, especially for mobile or web apps. Covers Firebase CLI setup, project configuration, and integration with Fireba | community | 59 | MIT |
 | [`ios-clean`](../skills/ios-clean/SKILL.md) | Remove the DebugBridge SPM package and all #if DEBUG wiring from an iOS app. Use for: clean the ios debug bridge, remove debugbridge. (gstack) | auto | 59 | MIT |
 | [`ios-fix`](../skills/ios-fix/SKILL.md) | Autonomous iOS bug fixer. Use for: fix this ios bug, patch the iphone app. (gstack) | auto | 59 | MIT |
 | [`movekit`](../skills/movekit/SKILL.md) | Import MoveKit looping 3D exercise animations, posters, and metadata into web or mobile apps and build exercise pickers and muted video players. | bulk | 58 | MIT |

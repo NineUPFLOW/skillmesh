@@ -2,7 +2,7 @@
 
 > Long-form writing, editing, storytelling, copy and content repurposing.
 
-[Back to the catalog](../README.md) · 118 skills
+[Back to the catalog](../README.md) · 119 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -14,6 +14,7 @@
 | [`avoid-ai-writing`](../skills/avoid-ai-writing/SKILL.md) | Audit and rewrite prose so it stops reading as machine-generated. Use this skill when asked to remove AI-isms, clean up AI writing, edit a draft for AI tells, audit a README, chang | core | 85 | MIT |
 | [`dataset-curation`](../skills/dataset-curation/SKILL.md) | Prepare, format, and validate datasets for supervised fine-tuning and preference training. Use when converting raw data into training format, applying chat templates, configuring s | core | 85 | MIT |
 | [`writing-plans`](../skills/writing-plans/SKILL.md) | Use when you have a spec or requirements for a multi-step task, before touching code | core | 85 | MIT |
+| [`email-composer`](../skills/email-composer/SKILL.md) | Draft professional emails for various contexts including business, technical, and customer communication. Use when the user needs help writing emails or composing professional mess | community | 80 | MIT |
 | [`git-commit-helper`](../skills/git-commit-helper/SKILL.md) | Generate descriptive commit messages by analyzing git diffs. Use when the user asks for help writing commit messages or reviewing staged changes. | community | 80 | MIT |
 | [`ship-learn-next`](../skills/ship-learn-next/SKILL.md) | Transform learning content (like YouTube transcripts, articles, tutorials) into actionable implementation plans using the Ship-Learn-Next framework. Use when user wants to turn adv | community | 80 | MIT |
 | [`discernment-nudge`](../skills/discernment-nudge/SKILL.md) | After you give a substantive answer or draft that the user may act on — advice or recommendations, drafted artifacts such as goals, plans, pitches, proposals, or emails, estimates | core | 76 | Apache-2.0 |

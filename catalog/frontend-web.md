@@ -2,7 +2,7 @@
 
 > React, Vue, Svelte, Next.js, CSS, accessibility and browser performance.
 
-[Back to the catalog](../README.md) · 245 skills
+[Back to the catalog](../README.md) · 246 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -19,6 +19,7 @@
 | [`frontend-dev-guidelines`](../skills/frontend-dev-guidelines/SKILL.md) | Frontend development guidelines for React/TypeScript applications. Modern patterns including Suspense, lazy loading, useSuspenseQuery, file organization with features directory, MU | community | 80 | MIT |
 | [`mui`](../skills/mui/SKILL.md) | Material-UI v7 component library patterns including sx prop styling, theme integration, responsive design, and MUI-specific hooks. Use when working with MUI components, styling wit | community | 80 | MIT |
 | [`plotly`](../skills/plotly/SKILL.md) | Interactive scientific and statistical data visualization library for Python. Use when creating charts, plots, or visualizations including scatter plots, line charts, bar charts, h | community | 80 | MIT |
+| [`senior-fullstack`](../skills/senior-fullstack/SKILL.md) | Comprehensive fullstack development skill for building complete web applications with React, Next.js, Node.js, GraphQL, and PostgreSQL. Includes project scaffolding, code quality a | community | 80 | MIT |
 | [`theme-factory`](../skills/theme-factory/SKILL.md) | Toolkit for styling artifacts with a theme. These artifacts can be slides, docs, reportings, HTML landing pages, etc. There are 10 pre-set themes with colors/fonts that you can app | core | 80 | MIT |
 | [`show-me`](../skills/show-me/SKILL.md) | Help the user understand the current topic visually with concise diagrams, code-shape sketches, and focused HTML artifacts. | core | 77 | Apache-2.0 |
 | [`visual-edit-precision`](../skills/visual-edit-precision/SKILL.md) | Use when making UI/frontend changes guided by visual context, when the user selects elements visually, draws annotations, or provides screenshots alongside change requests. Also us | core | 77 | MIT |

@@ -2,7 +2,7 @@
 
 > Code review, refactoring, linting, static analysis and maintainability.
 
-[Back to the catalog](../README.md) · 163 skills
+[Back to the catalog](../README.md) · 164 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -29,6 +29,7 @@
 | [`kaizen`](../skills/kaizen/SKILL.md) | Guide for continuous improvement, error proofing, and standardization. Use this skill when the user wants to improve code quality, refactor, or discuss process improvements. | community | 75 | MIT |
 | [`resume-formatter`](../skills/resume-formatter/SKILL.md) | Ensure ATS-friendly formatting and create clean, scannable layouts. Use when the user mentions resume format, layout, template, design, or fixing formatting issues. | community | 75 | MIT |
 | [`address-github-comments`](../skills/address-github-comments/SKILL.md) | Use when you need to address review or issue comments on an open GitHub Pull Request using the gh CLI. | community | 73 | MIT |
+| [`behavioral-modes`](../skills/behavioral-modes/SKILL.md) | AI operational modes (brainstorm, implement, debug, review, teach, ship, orchestrate). Use to adapt behavior based on task type. | community | 70 | MIT |
 | [`code-review-checklist`](../skills/code-review-checklist/SKILL.md) | Comprehensive checklist for conducting thorough code reviews covering functionality, security, performance, and maintainability | community | 70 | MIT |
 | [`semgrep-rule-creator`](../skills/semgrep-rule-creator/SKILL.md) | Creates custom Semgrep rules for detecting security vulnerabilities, bug patterns, and code patterns. Use when writing Semgrep rules or building custom static analysis detections. | bulk | 70 | MIT |
 | [`code-reviewer`](../skills/code-reviewer/SKILL.md) | You MUST use this when asked to review code: a pull request, a branch, a commit, staged or uncommitted changes, or "check this before I merge". Scopes the review to the diff, reads | community | 69 | MIT |

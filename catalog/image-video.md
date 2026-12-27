@@ -2,7 +2,7 @@
 
 > Image generation, editing, video production, animation and audio.
 
-[Back to the catalog](../README.md) · 279 skills
+[Back to the catalog](../README.md) · 281 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -20,6 +20,8 @@
 | [`multimodal-stable-diffusion`](../skills/multimodal-stable-diffusion/SKILL.md) | State-of-the-art text-to-image generation with Stable Diffusion models via HuggingFace Diffusers. Use when generating images from text prompts, performing image-to-image translatio | community | 80 | MIT |
 | [`multimodal-whisper`](../skills/multimodal-whisper/SKILL.md) | OpenAI's general-purpose speech recognition model. Supports 99 languages, transcription, translation to English, and language identification. Six model sizes from tiny (39M params) | community | 80 | MIT |
 | [`transformers`](../skills/transformers/SKILL.md) | This skill should be used when working with pre-trained transformer models for natural language processing, computer vision, audio, or multimodal tasks. Use for text generation, cl | community | 80 | MIT |
+| [`sora`](../skills/sora/SKILL.md) | Use when the user asks to generate, remix, poll, list, download, or delete Sora videos via OpenAI’s video API using the bundled CLI (`scripts/sora.py`), including requests like “ge | community | 78 | MIT |
+| [`senior-computer-vision`](../skills/senior-computer-vision/SKILL.md) | World-class computer vision skill for image/video processing, object detection, segmentation, and visual AI systems. Expertise in PyTorch, OpenCV, YOLO, SAM, diffusion models, and | community | 76 | MIT |
 | [`render-deploy`](../skills/render-deploy/SKILL.md) | Deploy applications to Render by analyzing codebases, generating render.yaml Blueprints, and providing Dashboard deeplinks. Use when the user wants to deploy, host, publish, or set | community | 75 | MIT |
 | [`transcribe`](../skills/transcribe/SKILL.md) | Transcribe audio files to text with optional diarization and known-speaker hints. Use when a user asks to transcribe speech from audio/video, extract text from recordings, or label | community | 75 | MIT |
 | [`marp-slide`](../skills/marp-slide/SKILL.md) | Create professional Marp presentation slides with 7 beautiful themes (default, minimal, colorful, dark, gradient, tech, business). Use when users request slide creation, presentati | community | 74 | MIT |
