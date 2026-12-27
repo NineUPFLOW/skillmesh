@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: nextlevelbuilder/ui-ux-pro-max-skill
   source_path: ".claude/skills/ui-styling/SKILL.md"
-  source_commit: 80b938ed4c823726fc5bc43bd69fb4c2e7b5ef14
-  source_url: "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/tree/80b938ed4c823726fc5bc43bd69fb4c2e7b5ef14/.claude/skills/ui-styling"
+  source_commit: 6232af2d96dd32274d7fbbac67c3ae3f3fffc71d
+  source_url: "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/tree/6232af2d96dd32274d7fbbac67c3ae3f3fffc71d/.claude/skills/ui-styling"
   upstream_name: ui-styling
   upstream_license: MIT
   attribution: nextlevelbuilder
   tier: auto
-  synced_at: "2026-12-21T23:17:23Z"
+  synced_at: "2026-12-27T21:42:07Z"
 ---
 
 # UI Styling Skill
@@ -230,9 +230,18 @@ python scripts/shadcn_add.py button card dialog
 ```
 
 ### tailwind_config_gen.py
-Generate tailwind.config.js with custom theme:
+Generate tailwind.config.ts with custom theme:
 ```bash
 python scripts/tailwind_config_gen.py --colors brand:blue --fonts display:Inter
+```
+
+Tailwind CSS v4 does not load this file by itself. In a v4 project, also load
+it below the `@import` lines of the main CSS file, with a path relative to that
+file:
+```css
+/* src/index.css */
+@import "tailwindcss";
+@config "../tailwind.config.ts";
 ```
 
 The generator refuses to create or replace a config when any sibling

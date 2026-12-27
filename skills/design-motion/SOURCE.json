@@ -1,0 +1,16 @@
+{
+  "id": "design-motion",
+  "origin": "upstream",
+  "source_id": "garrytan-gstack",
+  "source": "garrytan/gstack",
+  "source_path": "design-motion/SKILL.md",
+  "source_commit": "0e90804552d315be43138e35eb011e1998c98b02",
+  "source_url": "https://github.com/garrytan/gstack/tree/0e90804552d315be43138e35eb011e1998c98b02/design-motion",
+  "license": "MIT",
+  "attribution": "garrytan",
+  "tier": "auto",
+  "upstream_name": "design-motion",
+  "digest": "3c7b3e3e6784f52d308ca73b8721469a75f56338748aa45d51b2eb158dec50cd",
+  "support_files": [],
+  "synced_at": "2026-12-27T21:42:13Z"
+}

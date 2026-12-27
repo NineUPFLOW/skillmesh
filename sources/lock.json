@@ -3,7 +3,7 @@
     "repo": "addyosmani/agent-skills",
     "commit": "702dac3bb2282d8c88c003acb15070e21331cd08",
     "skills": 1,
-    "synced_at": "2026-12-27T11:02:13Z"
+    "synced_at": "2026-12-27T21:42:08Z"
   },
   "agentic-awesome-skills": {
     "repo": "sickn33/agentic-awesome-skills",
@@ -15,84 +15,84 @@
     "repo": "anthropics/skills",
     "commit": "719bc4d770751e89b8937629f83a2f87bcdef070",
     "skills": 15,
-    "synced_at": "2026-12-27T19:42:04Z"
+    "synced_at": "2026-12-27T21:17:43Z"
   },
   "claude-code-templates": {
     "repo": "davila7/claude-code-templates",
     "commit": "50d0f4d4e49cb0fafac41a5246d27612c6403138",
     "skills": 839,
-    "synced_at": "2026-12-27T19:42:06Z"
+    "synced_at": "2026-12-27T21:17:44Z"
   },
   "dietrichgebert-ponytail": {
     "repo": "DietrichGebert/ponytail",
     "commit": "c01848810e995f356b91dfcf5d1d24fa8c5dda67",
     "skills": 7,
-    "synced_at": "2026-12-19T19:23:05Z"
+    "synced_at": "2026-12-27T21:42:06Z"
   },
   "garrytan-gstack": {
     "repo": "garrytan/gstack",
-    "commit": "e5d29ccd21d36e8a71e18755bb15015ebf4d8794",
-    "skills": 65,
-    "synced_at": "2026-12-27T10:56:08Z"
+    "commit": "0e90804552d315be43138e35eb011e1998c98b02",
+    "skills": 69,
+    "synced_at": "2026-12-27T21:42:07Z"
   },
   "heygen-com-hyperframes": {
     "repo": "heygen-com/hyperframes",
     "commit": "afa289a529646452fb9b69e71abe132c6bcf5f24",
     "skills": 15,
-    "synced_at": "2026-12-27T20:42:09Z"
+    "synced_at": "2026-12-27T21:42:12Z"
   },
   "leonxlnx-taste-skill": {
     "repo": "Leonxlnx/taste-skill",
     "commit": "033b4aa63209158a6a8dd90c8a20bc2e782efbca",
     "skills": 16,
-    "synced_at": "2026-12-27T20:42:09Z"
+    "synced_at": "2026-12-27T21:42:12Z"
   },
   "nextlevelbuilder-ui-ux-pro-max-skill": {
     "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
-    "commit": "80b938ed4c823726fc5bc43bd69fb4c2e7b5ef14",
+    "commit": "6232af2d96dd32274d7fbbac67c3ae3f3fffc71d",
     "skills": 5,
-    "synced_at": "2026-12-21T23:11:58Z"
+    "synced_at": "2026-12-27T21:42:06Z"
   },
   "nexu-io-open-design": {
     "repo": "nexu-io/open-design",
     "commit": "43b970b4769fb848cb8e551e2b03a8d587cf3cfb",
     "skills": 343,
-    "synced_at": "2026-12-27T20:42:08Z"
+    "synced_at": "2026-12-27T21:42:11Z"
   },
   "openhands": {
     "repo": "OpenHands/extensions",
     "commit": "249254e38baf8246f673b7191e6617a3be44ac94",
     "skills": 93,
-    "synced_at": "2026-12-27T19:42:04Z"
+    "synced_at": "2026-12-27T21:17:42Z"
   },
   "paperclipai-paperclip": {
     "repo": "paperclipai/paperclip",
-    "commit": "9753421da28c565dcccf5379596c9da8b94304c8",
+    "commit": "586225ec25b475efd611e55738c4a0015a5a9350",
     "skills": 76,
-    "synced_at": "2026-12-27T20:42:06Z"
+    "synced_at": "2026-12-27T21:42:09Z"
   },
   "pbakaus-impeccable": {
     "repo": "pbakaus/impeccable",
     "commit": "6e7765487e0753ba4ac7fd9cd8af6b6086e7d78a",
     "skills": 1,
-    "synced_at": "2026-12-27T20:39:24Z"
+    "synced_at": "2026-12-27T21:42:08Z"
   },
   "superpowers": {
     "repo": "obra/superpowers",
     "commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
     "skills": 15,
-    "synced_at": "2026-12-27T19:42:05Z"
+    "synced_at": "2026-12-27T21:17:43Z"
   },
   "thedotmack-claude-mem": {
     "repo": "thedotmack/claude-mem",
     "commit": "e535afb516e5fdc7303d901acb8799dd66d54e99",
     "skills": 41,
-    "synced_at": "2026-12-27T20:42:05Z"
+    "synced_at": "2026-12-27T21:42:09Z"
   },
   "wshobson": {
     "repo": "wshobson/agents",
     "commit": "6bd882757248cbe78282d8625b61fec169bf3045",
     "skills": 186,
-    "synced_at": "2026-12-27T19:42:06Z"
+    "synced_at": "2026-12-27T21:17:44Z"
   }
 }

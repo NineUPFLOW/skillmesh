@@ -2,7 +2,7 @@
 
 > Image generation, editing, video production, animation and audio.
 
-[Back to the catalog](../README.md) · 281 skills
+[Back to the catalog](../README.md) · 282 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -31,6 +31,7 @@
 | [`image-ocr`](../skills/image-ocr/SKILL.md) | Read the text in images (screenshots, scans, document photos) with the AssetFeed OCR model. Use when given an image file or URL and asked for its text. Up to 8 images per request. | bulk | 68 | MIT |
 | [`riffkit`](../skills/riffkit/SKILL.md) | Create short videos with Riffkit: Adapt a source formula, Swap approved footage, or generate from an idea. Use for UGC ads and localized video; requires an account and render appro | bulk | 68 | MIT |
 | [`pro-motion`](../skills/pro-motion/SKILL.md) | Make a motion-graphics launch, brand or promo film audio first: plan the music, then render the film in code (canvas to MP4) cut to the track. Use for 发布视频, 宣传片, TVC, BGM, Suno pro | bulk | 66 | MIT |
+| [`design-motion`](../skills/design-motion/SKILL.md) | Design motion: animate UI in code, or loop an approved design as MP4/GIF. Use for: animate this component, animate this design. (gstack) | auto | 65 | MIT |
 | [`directions-lab`](../skills/directions-lab/SKILL.md) | Scaffold a directions lab that shows shipped UI (Today) beside 2-3 design directions, with surface tabs, theme and animation toggles and the V1 MVP hover motion, registered in desi | auto | 65 | MIT |
 | [`gsap-core`](../skills/gsap-core/SKILL.md) | Official GSAP skill for the core API — gsap.to(), from(), fromTo(), easing, duration, stagger, defaults, gsap.matchMedia() (responsive, prefers-reduced-motion). Use when the user a | auto | 65 | MIT |
 | [`gsap-plugins`](../skills/gsap-plugins/SKILL.md) | Official GSAP skill for GSAP plugins — registration, ScrollToPlugin, ScrollSmoother, Flip, Draggable, Inertia, Observer, SplitText, ScrambleText, SVG and physics plugins, CustomEas | auto | 65 | MIT |

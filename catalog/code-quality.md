@@ -2,7 +2,7 @@
 
 > Code review, refactoring, linting, static analysis and maintainability.
 
-[Back to the catalog](../README.md) · 164 skills
+[Back to the catalog](../README.md) · 165 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -100,6 +100,7 @@
 | [`code-refactoring-tech-debt`](../skills/code-refactoring-tech-debt/SKILL.md) | Identify technical debt from actual code and change history, estimate its impact, and prioritize bounded improvements with explicit assumptions. | bulk | 55 | MIT |
 | [`code-review-ai-ai-review`](../skills/code-review-ai-ai-review/SKILL.md) | Review pull requests with source inspection, available static analysis and evidence-backed AI assistance; report actionable bugs, security risks and unverified coverage. | bulk | 55 | MIT |
 | [`codebase-cleanup-tech-debt`](../skills/codebase-cleanup-tech-debt/SKILL.md) | Compatibility alias of code-refactoring-tech-debt. Estimate technical debt from code and change history and prioritize improvements. | bulk | 55 | MIT |
+| [`complexity-killer`](../skills/complexity-killer/SKILL.md) | Rank safe simplifications across CI, hooks, rules, and docs: cost, harm, safe cut, and rollback. Read-only. (gstack) | auto | 55 | MIT |
 | [`doubt-driven-development`](../skills/doubt-driven-development/SKILL.md) | Subjects every non-trivial decision to a fresh-context adversarial review before it stands. | bulk | 55 | MIT |
 | [`kanban-board`](../skills/kanban-board/SKILL.md) | Kanban / task board with columns (To do / In progress / In review / Done), draggable-looking cards, assignee avatars, swimlanes, and a top filter bar. Use when the brief mentions " | auto | 55 | Apache-2.0 |
 | [`lemmaly`](../skills/lemmaly/SKILL.md) | Algorithm-first discipline: state Big-O, data structure, and algorithm family BEFORE writing loops, queries, or recursion. Catches O(n^2), N+1, and brute-force defaults. | bulk | 55 | Apache-2.0 |

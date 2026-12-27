@@ -1,7 +1,7 @@
 {
   "generated_at": "2026-12-27T00:00:00Z",
   "repo": "https://github.com/NineUPFLOW/skillmesh",
-  "count": 4922,
+  "count": 4926,
   "categories": [
     {
       "slug": "agents-orchestration",
@@ -2052,7 +2052,7 @@
       "risk": "unknown",
       "origin": "upstream",
       "source": "paperclipai/paperclip",
-      "source_url": "https://github.com/paperclipai/paperclip/tree/9753421da28c565dcccf5379596c9da8b94304c8/.agents/skills/add-product-e2e-eval",
+      "source_url": "https://github.com/paperclipai/paperclip/tree/586225ec25b475efd611e55738c4a0015a5a9350/.agents/skills/add-product-e2e-eval",
       "path": "skills/add-product-e2e-eval/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/add-product-e2e-eval/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/add-product-e2e-eval",
@@ -2088,7 +2088,7 @@
       "risk": "unknown",
       "origin": "upstream",
       "source": "paperclipai/paperclip",
-      "source_url": "https://github.com/paperclipai/paperclip/tree/9753421da28c565dcccf5379596c9da8b94304c8/.agents/skills/add-runner-eval",
+      "source_url": "https://github.com/paperclipai/paperclip/tree/586225ec25b475efd611e55738c4a0015a5a9350/.agents/skills/add-runner-eval",
       "path": "skills/add-runner-eval/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/add-runner-eval/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/add-runner-eval",
@@ -2592,7 +2592,7 @@
       "risk": "unknown",
       "origin": "upstream",
       "source": "paperclipai/paperclip",
-      "source_url": "https://github.com/paperclipai/paperclip/tree/9753421da28c565dcccf5379596c9da8b94304c8/packages/skills-catalog/catalog/optional/browser/agent-browser",
+      "source_url": "https://github.com/paperclipai/paperclip/tree/586225ec25b475efd611e55738c4a0015a5a9350/packages/skills-catalog/catalog/optional/browser/agent-browser",
       "path": "skills/agent-browser/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/agent-browser/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/agent-browser",
@@ -6921,7 +6921,7 @@
       "risk": "unknown",
       "origin": "upstream",
       "source": "garrytan/gstack",
-      "source_url": "https://github.com/garrytan/gstack/tree/e5d29ccd21d36e8a71e18755bb15015ebf4d8794/test/fixtures/context-bill/tree-a/alpha",
+      "source_url": "https://github.com/garrytan/gstack/tree/0e90804552d315be43138e35eb011e1998c98b02/test/fixtures/context-bill/tree-a/alpha",
       "path": "skills/alpha/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/alpha/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/alpha",
@@ -7676,8 +7676,8 @@
       "updated": "2026-12-18",
       "related": [
         "android-app-link-association-audit",
-        "git-submodule-release-archive-coverage",
-        "android-apk-split-signing-consistency-audit"
+        "android-apk-split-signing-consistency-audit",
+        "git-submodule-release-archive-coverage"
       ]
     },
     {
@@ -7855,8 +7855,8 @@
       "updated": "2026-12-25",
       "related": [
         "angular-state-management",
-        "angular-ui-patterns",
-        "react-modernization"
+        "react-modernization",
+        "angular-ui-patterns"
       ]
     },
     {
@@ -7963,8 +7963,8 @@
       "updated": "2026-12-18",
       "related": [
         "gsap-core",
-        "progressive-web-app",
-        "web-artifacts-builder"
+        "design-motion",
+        "progressive-web-app"
       ]
     },
     {
@@ -12796,7 +12796,7 @@
       "risk": "unknown",
       "origin": "upstream",
       "source": "garrytan/gstack",
-      "source_url": "https://github.com/garrytan/gstack/tree/e5d29ccd21d36e8a71e18755bb15015ebf4d8794/autoplan",
+      "source_url": "https://github.com/garrytan/gstack/tree/0e90804552d315be43138e35eb011e1998c98b02/autoplan",
       "path": "skills/autoplan/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/autoplan/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/autoplan",
@@ -19310,14 +19310,14 @@
       "risk": "unknown",
       "origin": "upstream",
       "source": "nextlevelbuilder/ui-ux-pro-max-skill",
-      "source_url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/tree/80b938ed4c823726fc5bc43bd69fb4c2e7b5ef14/.claude/skills/banner-design",
+      "source_url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/tree/6232af2d96dd32274d7fbbac67c3ae3f3fffc71d/.claude/skills/banner-design",
       "path": "skills/banner-design/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/banner-design/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/banner-design",
       "files": [
         "SKILL.md"
       ],
-      "updated": "2026-12-21",
+      "updated": "2026-12-27",
       "related": [
         "design",
         "social-content",
@@ -20103,7 +20103,7 @@
       "risk": "unknown",
       "origin": "upstream",
       "source": "garrytan/gstack",
-      "source_url": "https://github.com/garrytan/gstack/tree/e5d29ccd21d36e8a71e18755bb15015ebf4d8794/benchmark",
+      "source_url": "https://github.com/garrytan/gstack/tree/0e90804552d315be43138e35eb011e1998c98b02/benchmark",
       "path": "skills/benchmark/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/benchmark/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/benchmark",
@@ -20139,7 +20139,7 @@
       "risk": "unknown",
       "origin": "upstream",
       "source": "garrytan/gstack",
-      "source_url": "https://github.com/garrytan/gstack/tree/e5d29ccd21d36e8a71e18755bb15015ebf4d8794/benchmark-models",
+      "source_url": "https://github.com/garrytan/gstack/tree/0e90804552d315be43138e35eb011e1998c98b02/benchmark-models",
       "path": "skills/benchmark-models/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/benchmark-models/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/benchmark-models",
@@ -26592,14 +26592,14 @@
       "risk": "unknown",
       "origin": "upstream",
       "source": "nextlevelbuilder/ui-ux-pro-max-skill",
-      "source_url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/tree/80b938ed4c823726fc5bc43bd69fb4c2e7b5ef14/.claude/skills/brand",
+      "source_url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/tree/6232af2d96dd32274d7fbbac67c3ae3f3fffc71d/.claude/skills/brand",
       "path": "skills/brand/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/brand/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/brand",
       "files": [
         "SKILL.md"
       ],
-      "updated": "2026-12-21",
+      "updated": "2026-12-27",
       "related": [
         "tone-of-voice-analyzer",
         "twilio-communications",
@@ -27700,7 +27700,7 @@
       "risk": "unknown",
       "origin": "upstream",
       "source": "garrytan/gstack",
-      "source_url": "https://github.com/garrytan/gstack/tree/e5d29ccd21d36e8a71e18755bb15015ebf4d8794/browse",
+      "source_url": "https://github.com/garrytan/gstack/tree/0e90804552d315be43138e35eb011e1998c98b02/browse",
       "path": "skills/browse/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/browse/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/browse",
@@ -28407,7 +28407,7 @@
       "risk": "unknown",
       "origin": "upstream",
       "source": "garrytan/gstack",
-      "source_url": "https://github.com/garrytan/gstack/tree/e5d29ccd21d36e8a71e18755bb15015ebf4d8794/build-check",
+      "source_url": "https://github.com/garrytan/gstack/tree/0e90804552d315be43138e35eb011e1998c98b02/build-check",
       "path": "skills/build-check/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/build-check/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/build-check",
@@ -29547,7 +29547,7 @@
       "risk": "unknown",
       "origin": "upstream",
       "source": "garrytan/gstack",
-      "source_url": "https://github.com/garrytan/gstack/tree/e5d29ccd21d36e8a71e18755bb15015ebf4d8794/canary",
+      "source_url": "https://github.com/garrytan/gstack/tree/0e90804552d315be43138e35eb011e1998c98b02/canary",
       "path": "skills/canary/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/canary/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/canary",
@@ -29945,7 +29945,7 @@
       "risk": "unknown",
       "origin": "upstream",
       "source": "garrytan/gstack",
-      "source_url": "https://github.com/garrytan/gstack/tree/e5d29ccd21d36e8a71e18755bb15015ebf4d8794/captain",
+      "source_url": "https://github.com/garrytan/gstack/tree/0e90804552d315be43138e35eb011e1998c98b02/captain",
       "path": "skills/captain/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/captain/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/captain",
@@ -30299,7 +30299,7 @@
       "risk": "unknown",
       "origin": "upstream",
       "source": "garrytan/gstack",
-      "source_url": "https://github.com/garrytan/gstack/tree/e5d29ccd21d36e8a71e18755bb15015ebf4d8794/careful",
+      "source_url": "https://github.com/garrytan/gstack/tree/0e90804552d315be43138e35eb011e1998c98b02/careful",
       "path": "skills/careful/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/careful/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/careful",
@@ -31092,7 +31092,7 @@
       "related": [
         "release-notes-one-pager",
         "app-store-changelog",
-        "release-notes"
+        "changelog-automation"
       ]
     },
     {
@@ -31153,7 +31153,7 @@
       "risk": "unknown",
       "origin": "upstream",
       "source": "paperclipai/paperclip",
-      "source_url": "https://github.com/paperclipai/paperclip/tree/9753421da28c565dcccf5379596c9da8b94304c8/.agents/skills/channels-queues-and-workflows",
+      "source_url": "https://github.com/paperclipai/paperclip/tree/586225ec25b475efd611e55738c4a0015a5a9350/.agents/skills/channels-queues-and-workflows",
       "path": "skills/channels-queues-and-workflows/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/channels-queues-and-workflows/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/channels-queues-and-workflows",
@@ -31475,7 +31475,7 @@
       "risk": "unknown",
       "origin": "upstream",
       "source": "paperclipai/paperclip",
-      "source_url": "https://github.com/paperclipai/paperclip/tree/9753421da28c565dcccf5379596c9da8b94304c8/.agents/skills/check-pr",
+      "source_url": "https://github.com/paperclipai/paperclip/tree/586225ec25b475efd611e55738c4a0015a5a9350/.agents/skills/check-pr",
       "path": "skills/check-pr/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/check-pr/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/check-pr",
@@ -31869,7 +31869,7 @@
       "risk": "unknown",
       "origin": "upstream",
       "source": "garrytan/gstack",
-      "source_url": "https://github.com/garrytan/gstack/tree/e5d29ccd21d36e8a71e18755bb15015ebf4d8794/ci-audit",
+      "source_url": "https://github.com/garrytan/gstack/tree/0e90804552d315be43138e35eb011e1998c98b02/ci-audit",
       "path": "skills/ci-audit/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/ci-audit/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/ci-audit",
@@ -36988,7 +36988,7 @@
       "risk": "unknown",
       "origin": "upstream",
       "source": "paperclipai/paperclip",
-      "source_url": "https://github.com/paperclipai/paperclip/tree/9753421da28c565dcccf5379596c9da8b94304c8/.agents/skills/company-creator",
+      "source_url": "https://github.com/paperclipai/paperclip/tree/586225ec25b475efd611e55738c4a0015a5a9350/.agents/skills/company-creator",
       "path": "skills/company-creator/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/company-creator/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/company-creator",
@@ -37558,7 +37558,7 @@
       "risk": "unknown",
       "origin": "upstream",
       "source": "paperclipai/paperclip",
-      "source_url": "https://github.com/paperclipai/paperclip/tree/9753421da28c565dcccf5379596c9da8b94304c8/skills/complain",
+      "source_url": "https://github.com/paperclipai/paperclip/tree/586225ec25b475efd611e55738c4a0015a5a9350/skills/complain",
       "path": "skills/complain/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/complain/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/complain",
@@ -37606,6 +37606,42 @@
         "lemmaly",
         "code-simplification",
         "technical-debt-auditor"
+      ]
+    },
+    {
+      "name": "complexity-killer",
+      "description": "Rank safe simplifications across CI, hooks, rules, and docs: cost, harm, safe cut, and rollback. Read-only. (gstack)",
+      "category": "code-quality",
+      "tags": [
+        "complexity killer",
+        "what can we simplify",
+        "prune ci rules and hooks",
+        "audit workflow complexity",
+        "complexity",
+        "ci",
+        "docs",
+        "killer",
+        "rank",
+        "safe"
+      ],
+      "tier": "auto",
+      "quality": 55,
+      "license": "MIT",
+      "risk": "unknown",
+      "origin": "upstream",
+      "source": "garrytan/gstack",
+      "source_url": "https://github.com/garrytan/gstack/tree/0e90804552d315be43138e35eb011e1998c98b02/complexity-killer",
+      "path": "skills/complexity-killer/SKILL.md",
+      "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/complexity-killer/SKILL.md",
+      "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/complexity-killer",
+      "files": [
+        "SKILL.md"
+      ],
+      "updated": "2026-12-27",
+      "related": [
+        "code-simplification",
+        "medchem",
+        "repo-maintainer"
       ]
     },
     {
@@ -38973,8 +39009,8 @@
       "updated": "2026-12-25",
       "related": [
         "spec-driven-development",
-        "game-docs",
-        "docs-architect"
+        "docs-architect",
+        "source-driven-development"
       ]
     },
     {
@@ -39280,7 +39316,7 @@
       "risk": "unknown",
       "origin": "upstream",
       "source": "garrytan/gstack",
-      "source_url": "https://github.com/garrytan/gstack/tree/e5d29ccd21d36e8a71e18755bb15015ebf4d8794/context-restore",
+      "source_url": "https://github.com/garrytan/gstack/tree/0e90804552d315be43138e35eb011e1998c98b02/context-restore",
       "path": "skills/context-restore/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/context-restore/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/context-restore",
@@ -39315,7 +39351,7 @@
       "risk": "unknown",
       "origin": "upstream",
       "source": "garrytan/gstack",
-      "source_url": "https://github.com/garrytan/gstack/tree/e5d29ccd21d36e8a71e18755bb15015ebf4d8794/context-save",
+      "source_url": "https://github.com/garrytan/gstack/tree/0e90804552d315be43138e35eb011e1998c98b02/context-save",
       "path": "skills/context-save/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/context-save/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/context-save",
@@ -40401,7 +40437,7 @@
       "risk": "unknown",
       "origin": "upstream",
       "source": "paperclipai/paperclip",
-      "source_url": "https://github.com/paperclipai/paperclip/tree/9753421da28c565dcccf5379596c9da8b94304c8/.agents/skills/create-agent-adapter",
+      "source_url": "https://github.com/paperclipai/paperclip/tree/586225ec25b475efd611e55738c4a0015a5a9350/.agents/skills/create-agent-adapter",
       "path": "skills/create-agent-adapter/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/create-agent-adapter/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/create-agent-adapter",
@@ -40509,7 +40545,7 @@
       "risk": "unknown",
       "origin": "upstream",
       "source": "paperclipai/paperclip",
-      "source_url": "https://github.com/paperclipai/paperclip/tree/9753421da28c565dcccf5379596c9da8b94304c8/.agents/skills/create-connector",
+      "source_url": "https://github.com/paperclipai/paperclip/tree/586225ec25b475efd611e55738c4a0015a5a9350/.agents/skills/create-connector",
       "path": "skills/create-connector/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/create-connector/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/create-connector",
@@ -40581,7 +40617,7 @@
       "risk": "unknown",
       "origin": "upstream",
       "source": "paperclipai/paperclip",
-      "source_url": "https://github.com/paperclipai/paperclip/tree/9753421da28c565dcccf5379596c9da8b94304c8/.agents/skills/create-external-bot-integration",
+      "source_url": "https://github.com/paperclipai/paperclip/tree/586225ec25b475efd611e55738c4a0015a5a9350/.agents/skills/create-external-bot-integration",
       "path": "skills/create-external-bot-integration/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/create-external-bot-integration/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/create-external-bot-integration",
@@ -40761,7 +40797,7 @@
       "risk": "unknown",
       "origin": "upstream",
       "source": "paperclipai/paperclip",
-      "source_url": "https://github.com/paperclipai/paperclip/tree/9753421da28c565dcccf5379596c9da8b94304c8/.agents/skills/create-issue-interaction-ui",
+      "source_url": "https://github.com/paperclipai/paperclip/tree/586225ec25b475efd611e55738c4a0015a5a9350/.agents/skills/create-issue-interaction-ui",
       "path": "skills/create-issue-interaction-ui/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/create-issue-interaction-ui/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/create-issue-interaction-ui",
@@ -40833,7 +40869,7 @@
       "risk": "unknown",
       "origin": "upstream",
       "source": "paperclipai/paperclip",
-      "source_url": "https://github.com/paperclipai/paperclip/tree/9753421da28c565dcccf5379596c9da8b94304c8/.agents/skills/create-paperclip-bundled-skill",
+      "source_url": "https://github.com/paperclipai/paperclip/tree/586225ec25b475efd611e55738c4a0015a5a9350/.agents/skills/create-paperclip-bundled-skill",
       "path": "skills/create-paperclip-bundled-skill/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/create-paperclip-bundled-skill/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/create-paperclip-bundled-skill",
@@ -40843,8 +40879,8 @@
       "updated": "2026-12-27",
       "related": [
         "hermes-tweet",
-        "turn-this-into-a-thread",
-        "maintain-storybook"
+        "maintain-storybook",
+        "turn-this-into-a-thread"
       ]
     },
     {
@@ -40975,7 +41011,7 @@
       "risk": "unknown",
       "origin": "upstream",
       "source": "paperclipai/paperclip",
-      "source_url": "https://github.com/paperclipai/paperclip/tree/9753421da28c565dcccf5379596c9da8b94304c8/.agents/skills/create-runner-adapter",
+      "source_url": "https://github.com/paperclipai/paperclip/tree/586225ec25b475efd611e55738c4a0015a5a9350/.agents/skills/create-runner-adapter",
       "path": "skills/create-runner-adapter/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/create-runner-adapter/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/create-runner-adapter",
@@ -41047,7 +41083,7 @@
       "risk": "unknown",
       "origin": "upstream",
       "source": "paperclipai/paperclip",
-      "source_url": "https://github.com/paperclipai/paperclip/tree/9753421da28c565dcccf5379596c9da8b94304c8/.agents/skills/create-verification-skill",
+      "source_url": "https://github.com/paperclipai/paperclip/tree/586225ec25b475efd611e55738c4a0015a5a9350/.agents/skills/create-verification-skill",
       "path": "skills/create-verification-skill/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/create-verification-skill/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/create-verification-skill",
@@ -45468,7 +45504,7 @@
       "risk": "unknown",
       "origin": "upstream",
       "source": "paperclipai/paperclip",
-      "source_url": "https://github.com/paperclipai/paperclip/tree/9753421da28c565dcccf5379596c9da8b94304c8/.agents/skills/deal-with-security-advisory",
+      "source_url": "https://github.com/paperclipai/paperclip/tree/586225ec25b475efd611e55738c4a0015a5a9350/.agents/skills/deal-with-security-advisory",
       "path": "skills/deal-with-security-advisory/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/deal-with-security-advisory/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/deal-with-security-advisory",
@@ -46612,7 +46648,7 @@
       "risk": "unknown",
       "origin": "upstream",
       "source": "paperclipai/paperclip",
-      "source_url": "https://github.com/paperclipai/paperclip/tree/9753421da28c565dcccf5379596c9da8b94304c8/integrations/assistant-plugins/claude/paperclip/skills/delegate-work",
+      "source_url": "https://github.com/paperclipai/paperclip/tree/586225ec25b475efd611e55738c4a0015a5a9350/integrations/assistant-plugins/claude/paperclip/skills/delegate-work",
       "path": "skills/delegate-work/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/delegate-work/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/delegate-work",
@@ -47301,14 +47337,14 @@
       "risk": "unknown",
       "origin": "upstream",
       "source": "nextlevelbuilder/ui-ux-pro-max-skill",
-      "source_url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/tree/80b938ed4c823726fc5bc43bd69fb4c2e7b5ef14/.claude/skills/design",
+      "source_url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/tree/6232af2d96dd32274d7fbbac67c3ae3f3fffc71d/.claude/skills/design",
       "path": "skills/design/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/design/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/design",
       "files": [
         "SKILL.md"
       ],
-      "updated": "2026-12-21",
+      "updated": "2026-12-27",
       "related": [
         "banner-design",
         "social-content",
@@ -47373,7 +47409,7 @@
       "risk": "unknown",
       "origin": "upstream",
       "source": "garrytan/gstack",
-      "source_url": "https://github.com/garrytan/gstack/tree/e5d29ccd21d36e8a71e18755bb15015ebf4d8794/design-consultation",
+      "source_url": "https://github.com/garrytan/gstack/tree/0e90804552d315be43138e35eb011e1998c98b02/design-consultation",
       "path": "skills/design-consultation/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/design-consultation/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/design-consultation",
@@ -47409,7 +47445,7 @@
       "risk": "unknown",
       "origin": "upstream",
       "source": "paperclipai/paperclip",
-      "source_url": "https://github.com/paperclipai/paperclip/tree/9753421da28c565dcccf5379596c9da8b94304c8/packages/skills-catalog/catalog/optional/product/design-critique",
+      "source_url": "https://github.com/paperclipai/paperclip/tree/586225ec25b475efd611e55738c4a0015a5a9350/packages/skills-catalog/catalog/optional/product/design-critique",
       "path": "skills/design-critique/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/design-critique/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/design-critique",
@@ -47481,7 +47517,7 @@
       "risk": "unknown",
       "origin": "upstream",
       "source": "paperclipai/paperclip",
-      "source_url": "https://github.com/paperclipai/paperclip/tree/9753421da28c565dcccf5379596c9da8b94304c8/.claude/skills/design-guide",
+      "source_url": "https://github.com/paperclipai/paperclip/tree/586225ec25b475efd611e55738c4a0015a5a9350/.claude/skills/design-guide",
       "path": "skills/design-guide/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/design-guide/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/design-guide",
@@ -47708,7 +47744,7 @@
       "related": [
         "audiogram",
         "photo-slideshow",
-        "video-template-frame-product-promo"
+        "presentation-video"
       ]
     },
     {
@@ -47841,7 +47877,7 @@
       "risk": "unknown",
       "origin": "upstream",
       "source": "garrytan/gstack",
-      "source_url": "https://github.com/garrytan/gstack/tree/e5d29ccd21d36e8a71e18755bb15015ebf4d8794/design-html",
+      "source_url": "https://github.com/garrytan/gstack/tree/0e90804552d315be43138e35eb011e1998c98b02/design-html",
       "path": "skills/design-html/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/design-html/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/design-html",
@@ -47998,6 +48034,42 @@
       ]
     },
     {
+      "name": "design-motion",
+      "description": "Design motion: animate UI in code, or loop an approved design as MP4/GIF. Use for: animate this component, animate this design. (gstack)",
+      "category": "image-video",
+      "tags": [
+        "animate this component",
+        "animate this design",
+        "make a showcase loop",
+        "turn the design into a video",
+        "component",
+        "ui",
+        "motion",
+        "design",
+        "animate",
+        "loop"
+      ],
+      "tier": "auto",
+      "quality": 65,
+      "license": "MIT",
+      "risk": "unknown",
+      "origin": "upstream",
+      "source": "garrytan/gstack",
+      "source_url": "https://github.com/garrytan/gstack/tree/0e90804552d315be43138e35eb011e1998c98b02/design-motion",
+      "path": "skills/design-motion/SKILL.md",
+      "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/design-motion/SKILL.md",
+      "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/design-motion",
+      "files": [
+        "SKILL.md"
+      ],
+      "updated": "2026-12-27",
+      "related": [
+        "core-components",
+        "tailwind-design-system",
+        "design-system-starter"
+      ]
+    },
+    {
       "name": "design-orchestration",
       "description": "Orchestrates design workflows by routing work through brainstorming, multi-agent review, and execution readiness in the correct order.",
       "category": "agents-orchestration",
@@ -48127,7 +48199,7 @@
       "risk": "unknown",
       "origin": "upstream",
       "source": "garrytan/gstack",
-      "source_url": "https://github.com/garrytan/gstack/tree/e5d29ccd21d36e8a71e18755bb15015ebf4d8794/design-shotgun",
+      "source_url": "https://github.com/garrytan/gstack/tree/0e90804552d315be43138e35eb011e1998c98b02/design-shotgun",
       "path": "skills/design-shotgun/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/design-shotgun/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/design-shotgun",
@@ -48340,7 +48412,7 @@
       "risk": "unknown",
       "origin": "upstream",
       "source": "garrytan/gstack",
-      "source_url": "https://github.com/garrytan/gstack/tree/e5d29ccd21d36e8a71e18755bb15015ebf4d8794/design-taste",
+      "source_url": "https://github.com/garrytan/gstack/tree/0e90804552d315be43138e35eb011e1998c98b02/design-taste",
       "path": "skills/design-taste/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/design-taste/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/design-taste",
@@ -48700,7 +48772,7 @@
       "risk": "unknown",
       "origin": "upstream",
       "source": "garrytan/gstack",
-      "source_url": "https://github.com/garrytan/gstack/tree/e5d29ccd21d36e8a71e18755bb15015ebf4d8794/deslop-shared-libs",
+      "source_url": "https://github.com/garrytan/gstack/tree/0e90804552d315be43138e35eb011e1998c98b02/deslop-shared-libs",
       "path": "skills/deslop-shared-libs/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/deslop-shared-libs/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/deslop-shared-libs",
@@ -49384,7 +49456,7 @@
       "risk": "unknown",
       "origin": "upstream",
       "source": "garrytan/gstack",
-      "source_url": "https://github.com/garrytan/gstack/tree/e5d29ccd21d36e8a71e18755bb15015ebf4d8794/devex-review",
+      "source_url": "https://github.com/garrytan/gstack/tree/0e90804552d315be43138e35eb011e1998c98b02/devex-review",
       "path": "skills/devex-review/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/devex-review/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/devex-review",
@@ -49743,7 +49815,7 @@
       "risk": "unknown",
       "origin": "upstream",
       "source": "paperclipai/paperclip",
-      "source_url": "https://github.com/paperclipai/paperclip/tree/9753421da28c565dcccf5379596c9da8b94304c8/.agents/skills/diagnose-why-work-stopped",
+      "source_url": "https://github.com/paperclipai/paperclip/tree/586225ec25b475efd611e55738c4a0015a5a9350/.agents/skills/diagnose-why-work-stopped",
       "path": "skills/diagnose-why-work-stopped/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/diagnose-why-work-stopped/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/diagnose-why-work-stopped",
@@ -49870,7 +49942,7 @@
       "risk": "unknown",
       "origin": "upstream",
       "source": "garrytan/gstack",
-      "source_url": "https://github.com/garrytan/gstack/tree/e5d29ccd21d36e8a71e18755bb15015ebf4d8794/diagram",
+      "source_url": "https://github.com/garrytan/gstack/tree/0e90804552d315be43138e35eb011e1998c98b02/diagram",
       "path": "skills/diagram/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/diagram/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/diagram",
@@ -50401,7 +50473,7 @@
       "risk": "unknown",
       "origin": "upstream",
       "source": "garrytan/gstack",
-      "source_url": "https://github.com/garrytan/gstack/tree/e5d29ccd21d36e8a71e18755bb15015ebf4d8794/digital-twin",
+      "source_url": "https://github.com/garrytan/gstack/tree/0e90804552d315be43138e35eb011e1998c98b02/digital-twin",
       "path": "skills/digital-twin/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/digital-twin/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/digital-twin",
@@ -50509,7 +50581,7 @@
       "risk": "unknown",
       "origin": "upstream",
       "source": "paperclipai/paperclip",
-      "source_url": "https://github.com/paperclipai/paperclip/tree/9753421da28c565dcccf5379596c9da8b94304c8/.agents/skills/directions-lab",
+      "source_url": "https://github.com/paperclipai/paperclip/tree/586225ec25b475efd611e55738c4a0015a5a9350/.agents/skills/directions-lab",
       "path": "skills/directions-lab/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/directions-lab/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/directions-lab",
@@ -50519,8 +50591,8 @@
       "updated": "2026-12-27",
       "related": [
         "accessible-animation",
-        "fixing-motion-performance",
-        "vercel-react-view-transitions"
+        "design-motion",
+        "fixing-motion-performance"
       ]
     },
     {
@@ -51617,7 +51689,7 @@
       "risk": "unknown",
       "origin": "upstream",
       "source": "paperclipai/paperclip",
-      "source_url": "https://github.com/paperclipai/paperclip/tree/9753421da28c565dcccf5379596c9da8b94304c8/.agents/skills/doc-maintenance",
+      "source_url": "https://github.com/paperclipai/paperclip/tree/586225ec25b475efd611e55738c4a0015a5a9350/.agents/skills/doc-maintenance",
       "path": "skills/doc-maintenance/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/doc-maintenance/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/doc-maintenance",
@@ -52053,7 +52125,7 @@
       "related": [
         "derive-tests",
         "document-generate",
-        "trtc-docs"
+        "document-release"
       ]
     },
     {
@@ -52078,7 +52150,7 @@
       "risk": "unknown",
       "origin": "upstream",
       "source": "garrytan/gstack",
-      "source_url": "https://github.com/garrytan/gstack/tree/e5d29ccd21d36e8a71e18755bb15015ebf4d8794/document-generate",
+      "source_url": "https://github.com/garrytan/gstack/tree/0e90804552d315be43138e35eb011e1998c98b02/document-generate",
       "path": "skills/document-generate/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/document-generate/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/document-generate",
@@ -52087,9 +52159,9 @@
       ],
       "updated": "2026-12-27",
       "related": [
+        "document-release",
         "document-app",
-        "documentation-templates",
-        "railway-docs"
+        "documentation-templates"
       ]
     },
     {
@@ -52126,6 +52198,42 @@
         "contract-document-renewal",
         "board-governance",
         "audit-log"
+      ]
+    },
+    {
+      "name": "document-release",
+      "description": "Release documentation audit. Use for: update docs after ship, document what changed. (gstack)",
+      "category": "technical-docs",
+      "tags": [
+        "update docs after ship",
+        "document what changed",
+        "post-ship docs",
+        "audit",
+        "documentation",
+        "docs",
+        "document",
+        "release",
+        "update",
+        "ship"
+      ],
+      "tier": "auto",
+      "quality": 65,
+      "license": "MIT",
+      "risk": "unknown",
+      "origin": "upstream",
+      "source": "garrytan/gstack",
+      "source_url": "https://github.com/garrytan/gstack/tree/0e90804552d315be43138e35eb011e1998c98b02/document-release",
+      "path": "skills/document-release/SKILL.md",
+      "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/document-release/SKILL.md",
+      "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/document-release",
+      "files": [
+        "SKILL.md"
+      ],
+      "updated": "2026-12-27",
+      "related": [
+        "document-generate",
+        "effect-smol-ai-docs",
+        "document-app"
       ]
     },
     {
@@ -54438,9 +54546,9 @@
       ],
       "updated": "2026-12-18",
       "related": [
+        "document-release",
         "effect-smol-migration-guidance",
-        "effect-smol-vendored-assets",
-        "effect-smol-ci-maintenance"
+        "effect-smol-vendored-assets"
       ]
     },
     {
@@ -57373,7 +57481,7 @@
       "risk": "unknown",
       "origin": "upstream",
       "source": "garrytan/gstack",
-      "source_url": "https://github.com/garrytan/gstack/tree/e5d29ccd21d36e8a71e18755bb15015ebf4d8794/eval-plan",
+      "source_url": "https://github.com/garrytan/gstack/tree/0e90804552d315be43138e35eb011e1998c98b02/eval-plan",
       "path": "skills/eval-plan/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/eval-plan/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/eval-plan",
@@ -60634,7 +60742,7 @@
       "related": [
         "project-memory-log",
         "architecture-decision-records",
-        "game-docs"
+        "openapi-spec-generation"
       ]
     },
     {
@@ -62489,7 +62597,7 @@
       "risk": "unknown",
       "origin": "upstream",
       "source": "paperclipai/paperclip",
-      "source_url": "https://github.com/paperclipai/paperclip/tree/9753421da28c565dcccf5379596c9da8b94304c8/server/src/onboarding-assets/first-task/skills/first-task",
+      "source_url": "https://github.com/paperclipai/paperclip/tree/586225ec25b475efd611e55738c4a0015a5a9350/server/src/onboarding-assets/first-task/skills/first-task",
       "path": "skills/first-task/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/first-task/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/first-task",
@@ -62621,7 +62729,7 @@
       "risk": "unknown",
       "origin": "upstream",
       "source": "paperclipai/paperclip",
-      "source_url": "https://github.com/paperclipai/paperclip/tree/9753421da28c565dcccf5379596c9da8b94304c8/.agents/skills/fix-failed-paperclip-run",
+      "source_url": "https://github.com/paperclipai/paperclip/tree/586225ec25b475efd611e55738c4a0015a5a9350/.agents/skills/fix-failed-paperclip-run",
       "path": "skills/fix-failed-paperclip-run/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/fix-failed-paperclip-run/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/fix-failed-paperclip-run",
@@ -62691,7 +62799,7 @@
       "risk": "unknown",
       "origin": "upstream",
       "source": "paperclipai/paperclip",
-      "source_url": "https://github.com/paperclipai/paperclip/tree/9753421da28c565dcccf5379596c9da8b94304c8/.agents/skills/fix-slow-queries",
+      "source_url": "https://github.com/paperclipai/paperclip/tree/586225ec25b475efd611e55738c4a0015a5a9350/.agents/skills/fix-slow-queries",
       "path": "skills/fix-slow-queries/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/fix-slow-queries/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/fix-slow-queries",
@@ -63301,7 +63409,7 @@
       "risk": "unknown",
       "origin": "upstream",
       "source": "paperclipai/paperclip",
-      "source_url": "https://github.com/paperclipai/paperclip/tree/9753421da28c565dcccf5379596c9da8b94304c8/integrations/assistant-plugins/claude/paperclip/skills/follow-up-results",
+      "source_url": "https://github.com/paperclipai/paperclip/tree/586225ec25b475efd611e55738c4a0015a5a9350/integrations/assistant-plugins/claude/paperclip/skills/follow-up-results",
       "path": "skills/follow-up-results/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/follow-up-results/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/follow-up-results",
@@ -64804,7 +64912,7 @@
       "risk": "unknown",
       "origin": "upstream",
       "source": "garrytan/gstack",
-      "source_url": "https://github.com/garrytan/gstack/tree/e5d29ccd21d36e8a71e18755bb15015ebf4d8794/freeze",
+      "source_url": "https://github.com/garrytan/gstack/tree/0e90804552d315be43138e35eb011e1998c98b02/freeze",
       "path": "skills/freeze/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/freeze/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/freeze",
@@ -66462,7 +66570,7 @@
       "risk": "unknown",
       "origin": "upstream",
       "source": "paperclipai/paperclip",
-      "source_url": "https://github.com/paperclipai/paperclip/tree/9753421da28c565dcccf5379596c9da8b94304c8/.agents/skills/garden-inbox",
+      "source_url": "https://github.com/paperclipai/paperclip/tree/586225ec25b475efd611e55738c4a0015a5a9350/.agents/skills/garden-inbox",
       "path": "skills/garden-inbox/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/garden-inbox/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/garden-inbox",
@@ -67551,8 +67659,8 @@
       "updated": "2026-12-18",
       "related": [
         "workflow-yylo",
-        "animate",
-        "logo-animation"
+        "design-motion",
+        "animate"
       ]
     },
     {
@@ -70637,7 +70745,7 @@
       "risk": "unknown",
       "origin": "upstream",
       "source": "paperclipai/paperclip",
-      "source_url": "https://github.com/paperclipai/paperclip/tree/9753421da28c565dcccf5379596c9da8b94304c8/packages/skills-catalog/catalog/bundled/software-development/github-pr-workflow",
+      "source_url": "https://github.com/paperclipai/paperclip/tree/586225ec25b475efd611e55738c4a0015a5a9350/packages/skills-catalog/catalog/bundled/software-development/github-pr-workflow",
       "path": "skills/github-pr-workflow/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/github-pr-workflow/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/github-pr-workflow",
@@ -74544,7 +74652,7 @@
       "risk": "unknown",
       "origin": "upstream",
       "source": "garrytan/gstack",
-      "source_url": "https://github.com/garrytan/gstack/tree/e5d29ccd21d36e8a71e18755bb15015ebf4d8794/capy/skill/gstack",
+      "source_url": "https://github.com/garrytan/gstack/tree/0e90804552d315be43138e35eb011e1998c98b02/capy/skill/gstack",
       "path": "skills/gstack/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/gstack/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/gstack",
@@ -74580,7 +74688,7 @@
       "risk": "unknown",
       "origin": "upstream",
       "source": "garrytan/gstack",
-      "source_url": "https://github.com/garrytan/gstack/tree/e5d29ccd21d36e8a71e18755bb15015ebf4d8794/openclaw/skills/gstack-openclaw-ceo-review",
+      "source_url": "https://github.com/garrytan/gstack/tree/0e90804552d315be43138e35eb011e1998c98b02/openclaw/skills/gstack-openclaw-ceo-review",
       "path": "skills/gstack-openclaw-ceo-review/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/gstack-openclaw-ceo-review/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/gstack-openclaw-ceo-review",
@@ -74590,8 +74698,44 @@
       "updated": "2026-12-27",
       "related": [
         "plan-ceo-review",
-        "autoplan",
-        "gstack-openclaw-retro"
+        "gstack-openclaw-office-hours",
+        "autoplan"
+      ]
+    },
+    {
+      "name": "gstack-openclaw-office-hours",
+      "description": "Use when asked to brainstorm, evaluate whether an idea is worth building, run office hours, or think through a new product idea or design direction before any code is written.",
+      "category": "productivity",
+      "tags": [
+        "gstack",
+        "openclaw",
+        "office",
+        "hours",
+        "asked",
+        "brainstorm",
+        "evaluate",
+        "whether",
+        "idea",
+        "worth"
+      ],
+      "tier": "auto",
+      "quality": 57,
+      "license": "MIT",
+      "risk": "unknown",
+      "origin": "upstream",
+      "source": "garrytan/gstack",
+      "source_url": "https://github.com/garrytan/gstack/tree/0e90804552d315be43138e35eb011e1998c98b02/openclaw/skills/gstack-openclaw-office-hours",
+      "path": "skills/gstack-openclaw-office-hours/SKILL.md",
+      "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/gstack-openclaw-office-hours/SKILL.md",
+      "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/gstack-openclaw-office-hours",
+      "files": [
+        "SKILL.md"
+      ],
+      "updated": "2026-12-27",
+      "related": [
+        "gstack-openclaw-ceo-review",
+        "office-hours",
+        "product-engineering-propose"
       ]
     },
     {
@@ -74616,7 +74760,7 @@
       "risk": "unknown",
       "origin": "upstream",
       "source": "garrytan/gstack",
-      "source_url": "https://github.com/garrytan/gstack/tree/e5d29ccd21d36e8a71e18755bb15015ebf4d8794/openclaw/skills/gstack-openclaw-retro",
+      "source_url": "https://github.com/garrytan/gstack/tree/0e90804552d315be43138e35eb011e1998c98b02/openclaw/skills/gstack-openclaw-retro",
       "path": "skills/gstack-openclaw-retro/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/gstack-openclaw-retro/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/gstack-openclaw-retro",
@@ -74652,7 +74796,7 @@
       "risk": "unknown",
       "origin": "upstream",
       "source": "garrytan/gstack",
-      "source_url": "https://github.com/garrytan/gstack/tree/e5d29ccd21d36e8a71e18755bb15015ebf4d8794/qm/sandbox/skills/gstack-plan",
+      "source_url": "https://github.com/garrytan/gstack/tree/0e90804552d315be43138e35eb011e1998c98b02/qm/sandbox/skills/gstack-plan",
       "path": "skills/gstack-plan/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/gstack-plan/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/gstack-plan",
@@ -74688,7 +74832,7 @@
       "risk": "unknown",
       "origin": "upstream",
       "source": "garrytan/gstack",
-      "source_url": "https://github.com/garrytan/gstack/tree/e5d29ccd21d36e8a71e18755bb15015ebf4d8794/qm/sandbox/skills/gstack-review",
+      "source_url": "https://github.com/garrytan/gstack/tree/0e90804552d315be43138e35eb011e1998c98b02/qm/sandbox/skills/gstack-review",
       "path": "skills/gstack-review/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/gstack-review/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/gstack-review",
@@ -74724,7 +74868,7 @@
       "risk": "unknown",
       "origin": "upstream",
       "source": "garrytan/gstack",
-      "source_url": "https://github.com/garrytan/gstack/tree/e5d29ccd21d36e8a71e18755bb15015ebf4d8794/ship",
+      "source_url": "https://github.com/garrytan/gstack/tree/0e90804552d315be43138e35eb011e1998c98b02/ship",
       "path": "skills/gstack-ship/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/gstack-ship/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/gstack-ship",
@@ -74758,7 +74902,7 @@
       "risk": "unknown",
       "origin": "upstream",
       "source": "garrytan/gstack",
-      "source_url": "https://github.com/garrytan/gstack/tree/e5d29ccd21d36e8a71e18755bb15015ebf4d8794/gstack-upgrade",
+      "source_url": "https://github.com/garrytan/gstack/tree/0e90804552d315be43138e35eb011e1998c98b02/gstack-upgrade",
       "path": "skills/gstack-upgrade/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/gstack-upgrade/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/gstack-upgrade",
@@ -74830,7 +74974,7 @@
       "risk": "unknown",
       "origin": "upstream",
       "source": "garrytan/gstack",
-      "source_url": "https://github.com/garrytan/gstack/tree/e5d29ccd21d36e8a71e18755bb15015ebf4d8794/guard",
+      "source_url": "https://github.com/garrytan/gstack/tree/0e90804552d315be43138e35eb011e1998c98b02/guard",
       "path": "skills/guard/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/guard/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/guard",
@@ -75046,7 +75190,7 @@
       "risk": "unknown",
       "origin": "upstream",
       "source": "garrytan/gstack",
-      "source_url": "https://github.com/garrytan/gstack/tree/e5d29ccd21d36e8a71e18755bb15015ebf4d8794/browser-skills/hackernews-frontpage",
+      "source_url": "https://github.com/garrytan/gstack/tree/0e90804552d315be43138e35eb011e1998c98b02/browser-skills/hackernews-frontpage",
       "path": "skills/hackernews-frontpage/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/hackernews-frontpage/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/hackernews-frontpage",
@@ -75599,7 +75743,7 @@
       "risk": "unknown",
       "origin": "upstream",
       "source": "garrytan/gstack",
-      "source_url": "https://github.com/garrytan/gstack/tree/e5d29ccd21d36e8a71e18755bb15015ebf4d8794/health",
+      "source_url": "https://github.com/garrytan/gstack/tree/0e90804552d315be43138e35eb011e1998c98b02/health",
       "path": "skills/health/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/health/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/health",
@@ -76951,7 +77095,7 @@
       "risk": "unknown",
       "origin": "upstream",
       "source": "paperclipai/paperclip",
-      "source_url": "https://github.com/paperclipai/paperclip/tree/9753421da28c565dcccf5379596c9da8b94304c8/.agents/skills/honeycomb-tracing",
+      "source_url": "https://github.com/paperclipai/paperclip/tree/586225ec25b475efd611e55738c4a0015a5a9350/.agents/skills/honeycomb-tracing",
       "path": "skills/honeycomb-tracing/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/honeycomb-tracing/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/honeycomb-tracing",
@@ -85048,7 +85192,7 @@
       "risk": "unknown",
       "origin": "upstream",
       "source": "paperclipai/paperclip",
-      "source_url": "https://github.com/paperclipai/paperclip/tree/9753421da28c565dcccf5379596c9da8b94304c8/packages/plugins/plugin-llm-wiki/skills/index-refresh",
+      "source_url": "https://github.com/paperclipai/paperclip/tree/586225ec25b475efd611e55738c4a0015a5a9350/packages/plugins/plugin-llm-wiki/skills/index-refresh",
       "path": "skills/index-refresh/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/index-refresh/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/index-refresh",
@@ -86784,7 +86928,7 @@
       "risk": "unknown",
       "origin": "upstream",
       "source": "garrytan/gstack",
-      "source_url": "https://github.com/garrytan/gstack/tree/e5d29ccd21d36e8a71e18755bb15015ebf4d8794/ios-clean",
+      "source_url": "https://github.com/garrytan/gstack/tree/0e90804552d315be43138e35eb011e1998c98b02/ios-clean",
       "path": "skills/ios-clean/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/ios-clean/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/ios-clean",
@@ -86854,7 +86998,7 @@
       "risk": "unknown",
       "origin": "upstream",
       "source": "garrytan/gstack",
-      "source_url": "https://github.com/garrytan/gstack/tree/e5d29ccd21d36e8a71e18755bb15015ebf4d8794/ios-design-review",
+      "source_url": "https://github.com/garrytan/gstack/tree/0e90804552d315be43138e35eb011e1998c98b02/ios-design-review",
       "path": "skills/ios-design-review/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/ios-design-review/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/ios-design-review",
@@ -86926,7 +87070,7 @@
       "risk": "unknown",
       "origin": "upstream",
       "source": "garrytan/gstack",
-      "source_url": "https://github.com/garrytan/gstack/tree/e5d29ccd21d36e8a71e18755bb15015ebf4d8794/ios-fix",
+      "source_url": "https://github.com/garrytan/gstack/tree/0e90804552d315be43138e35eb011e1998c98b02/ios-fix",
       "path": "skills/ios-fix/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/ios-fix/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/ios-fix",
@@ -86998,7 +87142,7 @@
       "risk": "unknown",
       "origin": "upstream",
       "source": "garrytan/gstack",
-      "source_url": "https://github.com/garrytan/gstack/tree/e5d29ccd21d36e8a71e18755bb15015ebf4d8794/ios-qa",
+      "source_url": "https://github.com/garrytan/gstack/tree/0e90804552d315be43138e35eb011e1998c98b02/ios-qa",
       "path": "skills/ios-qa/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/ios-qa/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/ios-qa",
@@ -87137,7 +87281,7 @@
       "risk": "unknown",
       "origin": "upstream",
       "source": "garrytan/gstack",
-      "source_url": "https://github.com/garrytan/gstack/tree/e5d29ccd21d36e8a71e18755bb15015ebf4d8794/ios-sync",
+      "source_url": "https://github.com/garrytan/gstack/tree/0e90804552d315be43138e35eb011e1998c98b02/ios-sync",
       "path": "skills/ios-sync/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/ios-sync/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/ios-sync",
@@ -87347,7 +87491,7 @@
       "risk": "unknown",
       "origin": "upstream",
       "source": "paperclipai/paperclip",
-      "source_url": "https://github.com/paperclipai/paperclip/tree/9753421da28c565dcccf5379596c9da8b94304c8/packages/skills-catalog/catalog/bundled/paperclip-operations/issue-triage",
+      "source_url": "https://github.com/paperclipai/paperclip/tree/586225ec25b475efd611e55738c4a0015a5a9350/packages/skills-catalog/catalog/bundled/paperclip-operations/issue-triage",
       "path": "skills/issue-triage/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/issue-triage/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/issue-triage",
@@ -90524,7 +90668,7 @@
       "risk": "unknown",
       "origin": "upstream",
       "source": "garrytan/gstack",
-      "source_url": "https://github.com/garrytan/gstack/tree/e5d29ccd21d36e8a71e18755bb15015ebf4d8794/land-and-deploy",
+      "source_url": "https://github.com/garrytan/gstack/tree/0e90804552d315be43138e35eb011e1998c98b02/land-and-deploy",
       "path": "skills/land-and-deploy/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/land-and-deploy/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/land-and-deploy",
@@ -90668,7 +90812,7 @@
       "risk": "unknown",
       "origin": "upstream",
       "source": "garrytan/gstack",
-      "source_url": "https://github.com/garrytan/gstack/tree/e5d29ccd21d36e8a71e18755bb15015ebf4d8794/landing-report",
+      "source_url": "https://github.com/garrytan/gstack/tree/0e90804552d315be43138e35eb011e1998c98b02/landing-report",
       "path": "skills/landing-report/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/landing-report/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/landing-report",
@@ -93904,7 +94048,7 @@
       "risk": "unknown",
       "origin": "upstream",
       "source": "paperclipai/paperclip",
-      "source_url": "https://github.com/paperclipai/paperclip/tree/9753421da28c565dcccf5379596c9da8b94304c8/packages/plugins/plugin-llm-wiki/skills/wiki-maintainer",
+      "source_url": "https://github.com/paperclipai/paperclip/tree/586225ec25b475efd611e55738c4a0015a5a9350/packages/plugins/plugin-llm-wiki/skills/wiki-maintainer",
       "path": "skills/llm-wiki-maintainer/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/llm-wiki-maintainer/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/llm-wiki-maintainer",
@@ -96157,9 +96301,9 @@
       ],
       "updated": "2026-12-18",
       "related": [
-        "pronounce-word",
         "macos-reverse",
-        "safari-extension-expert"
+        "safari-extension-expert",
+        "screenpipe"
       ]
     },
     {
@@ -96722,7 +96866,7 @@
       "risk": "unknown",
       "origin": "upstream",
       "source": "paperclipai/paperclip",
-      "source_url": "https://github.com/paperclipai/paperclip/tree/9753421da28c565dcccf5379596c9da8b94304c8/.agents/skills/maintain-storybook",
+      "source_url": "https://github.com/paperclipai/paperclip/tree/586225ec25b475efd611e55738c4a0015a5a9350/.agents/skills/maintain-storybook",
       "path": "skills/maintain-storybook/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/maintain-storybook/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/maintain-storybook",
@@ -96758,7 +96902,7 @@
       "risk": "unknown",
       "origin": "upstream",
       "source": "paperclipai/paperclip",
-      "source_url": "https://github.com/paperclipai/paperclip/tree/9753421da28c565dcccf5379596c9da8b94304c8/.agents/skills/maintain-verification-skill",
+      "source_url": "https://github.com/paperclipai/paperclip/tree/586225ec25b475efd611e55738c4a0015a5a9350/.agents/skills/maintain-verification-skill",
       "path": "skills/maintain-verification-skill/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/maintain-verification-skill/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/maintain-verification-skill",
@@ -96830,7 +96974,7 @@
       "risk": "unknown",
       "origin": "upstream",
       "source": "garrytan/gstack",
-      "source_url": "https://github.com/garrytan/gstack/tree/e5d29ccd21d36e8a71e18755bb15015ebf4d8794/make-pdf",
+      "source_url": "https://github.com/garrytan/gstack/tree/0e90804552d315be43138e35eb011e1998c98b02/make-pdf",
       "path": "skills/make-pdf/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/make-pdf/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/make-pdf",
@@ -100405,7 +100549,7 @@
       "risk": "unknown",
       "origin": "upstream",
       "source": "garrytan/gstack",
-      "source_url": "https://github.com/garrytan/gstack/tree/e5d29ccd21d36e8a71e18755bb15015ebf4d8794/merge-queue",
+      "source_url": "https://github.com/garrytan/gstack/tree/0e90804552d315be43138e35eb011e1998c98b02/merge-queue",
       "path": "skills/merge-queue/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/merge-queue/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/merge-queue",
@@ -101016,7 +101160,7 @@
       "risk": "unknown",
       "origin": "upstream",
       "source": "paperclipai/paperclip",
-      "source_url": "https://github.com/paperclipai/paperclip/tree/9753421da28c565dcccf5379596c9da8b94304c8/skills/microsoft-teams",
+      "source_url": "https://github.com/paperclipai/paperclip/tree/586225ec25b475efd611e55738c4a0015a5a9350/skills/microsoft-teams",
       "path": "skills/microsoft-teams/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/microsoft-teams/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/microsoft-teams",
@@ -102966,7 +103110,7 @@
       "risk": "unknown",
       "origin": "upstream",
       "source": "garrytan/gstack",
-      "source_url": "https://github.com/garrytan/gstack/tree/e5d29ccd21d36e8a71e18755bb15015ebf4d8794/modernize",
+      "source_url": "https://github.com/garrytan/gstack/tree/0e90804552d315be43138e35eb011e1998c98b02/modernize",
       "path": "skills/modernize/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/modernize/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/modernize",
@@ -104264,8 +104408,8 @@
       "updated": "2026-12-25",
       "related": [
         "color-motion",
-        "interaction-design",
-        "directions-lab"
+        "design-motion",
+        "interaction-design"
       ]
     },
     {
@@ -110915,7 +111059,7 @@
       "risk": "unknown",
       "origin": "upstream",
       "source": "garrytan/gstack",
-      "source_url": "https://github.com/garrytan/gstack/tree/e5d29ccd21d36e8a71e18755bb15015ebf4d8794/office-hours",
+      "source_url": "https://github.com/garrytan/gstack/tree/0e90804552d315be43138e35eb011e1998c98b02/office-hours",
       "path": "skills/office-hours/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/office-hours/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/office-hours",
@@ -110924,9 +111068,9 @@
       ],
       "updated": "2026-12-27",
       "related": [
+        "gstack-openclaw-office-hours",
         "postgresql",
-        "drizzle-orm-expert",
-        "apify-generate-output-schema"
+        "drizzle-orm-expert"
       ]
     },
     {
@@ -111950,7 +112094,7 @@
       "risk": "unknown",
       "origin": "upstream",
       "source": "garrytan/gstack",
-      "source_url": "https://github.com/garrytan/gstack/tree/e5d29ccd21d36e8a71e18755bb15015ebf4d8794/open-gstack-browser",
+      "source_url": "https://github.com/garrytan/gstack/tree/0e90804552d315be43138e35eb011e1998c98b02/open-gstack-browser",
       "path": "skills/open-gstack-browser/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/open-gstack-browser/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/open-gstack-browser",
@@ -113588,7 +113732,7 @@
       "related": [
         "dev-session",
         "frost-sequence-camera-orbit",
-        "blender-rendering"
+        "design-motion"
       ]
     },
     {
@@ -114869,7 +115013,7 @@
       "risk": "unknown",
       "origin": "upstream",
       "source": "garrytan/gstack",
-      "source_url": "https://github.com/garrytan/gstack/tree/e5d29ccd21d36e8a71e18755bb15015ebf4d8794/pair-agent",
+      "source_url": "https://github.com/garrytan/gstack/tree/0e90804552d315be43138e35eb011e1998c98b02/pair-agent",
       "path": "skills/pair-agent/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/pair-agent/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/pair-agent",
@@ -115013,7 +115157,7 @@
       "risk": "unknown",
       "origin": "upstream",
       "source": "paperclipai/paperclip",
-      "source_url": "https://github.com/paperclipai/paperclip/tree/9753421da28c565dcccf5379596c9da8b94304c8/skills-releases/paperclip/v0",
+      "source_url": "https://github.com/paperclipai/paperclip/tree/586225ec25b475efd611e55738c4a0015a5a9350/skills-releases/paperclip/v0",
       "path": "skills/paperclip/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/paperclip/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/paperclip",
@@ -115049,7 +115193,7 @@
       "risk": "unknown",
       "origin": "upstream",
       "source": "paperclipai/paperclip",
-      "source_url": "https://github.com/paperclipai/paperclip/tree/9753421da28c565dcccf5379596c9da8b94304c8/skills/paperclip-board",
+      "source_url": "https://github.com/paperclipai/paperclip/tree/586225ec25b475efd611e55738c4a0015a5a9350/skills/paperclip-board",
       "path": "skills/paperclip-board/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/paperclip-board/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/paperclip-board",
@@ -115085,7 +115229,7 @@
       "risk": "unknown",
       "origin": "upstream",
       "source": "paperclipai/paperclip",
-      "source_url": "https://github.com/paperclipai/paperclip/tree/9753421da28c565dcccf5379596c9da8b94304c8/.agents/skills/paperclip-build-responsibility-interview",
+      "source_url": "https://github.com/paperclipai/paperclip/tree/586225ec25b475efd611e55738c4a0015a5a9350/.agents/skills/paperclip-build-responsibility-interview",
       "path": "skills/paperclip-build-responsibility-interview/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/paperclip-build-responsibility-interview/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/paperclip-build-responsibility-interview",
@@ -115121,7 +115265,7 @@
       "risk": "unknown",
       "origin": "upstream",
       "source": "paperclipai/paperclip",
-      "source_url": "https://github.com/paperclipai/paperclip/tree/9753421da28c565dcccf5379596c9da8b94304c8/packages/skills-catalog/catalog/bundled/product/paperclip-capsules",
+      "source_url": "https://github.com/paperclipai/paperclip/tree/586225ec25b475efd611e55738c4a0015a5a9350/packages/skills-catalog/catalog/bundled/product/paperclip-capsules",
       "path": "skills/paperclip-capsules/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/paperclip-capsules/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/paperclip-capsules",
@@ -115157,7 +115301,7 @@
       "risk": "unknown",
       "origin": "upstream",
       "source": "paperclipai/paperclip",
-      "source_url": "https://github.com/paperclipai/paperclip/tree/9753421da28c565dcccf5379596c9da8b94304c8/skills/paperclip-converting-plans-to-tasks",
+      "source_url": "https://github.com/paperclipai/paperclip/tree/586225ec25b475efd611e55738c4a0015a5a9350/skills/paperclip-converting-plans-to-tasks",
       "path": "skills/paperclip-converting-plans-to-tasks/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/paperclip-converting-plans-to-tasks/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/paperclip-converting-plans-to-tasks",
@@ -115193,7 +115337,7 @@
       "risk": "unknown",
       "origin": "upstream",
       "source": "paperclipai/paperclip",
-      "source_url": "https://github.com/paperclipai/paperclip/tree/9753421da28c565dcccf5379596c9da8b94304c8/skills/paperclip-create-agent",
+      "source_url": "https://github.com/paperclipai/paperclip/tree/586225ec25b475efd611e55738c4a0015a5a9350/skills/paperclip-create-agent",
       "path": "skills/paperclip-create-agent/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/paperclip-create-agent/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/paperclip-create-agent",
@@ -115229,7 +115373,7 @@
       "risk": "unknown",
       "origin": "upstream",
       "source": "paperclipai/paperclip",
-      "source_url": "https://github.com/paperclipai/paperclip/tree/9753421da28c565dcccf5379596c9da8b94304c8/.agents/skills/paperclip-create-plugin",
+      "source_url": "https://github.com/paperclipai/paperclip/tree/586225ec25b475efd611e55738c4a0015a5a9350/.agents/skills/paperclip-create-plugin",
       "path": "skills/paperclip-create-plugin/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/paperclip-create-plugin/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/paperclip-create-plugin",
@@ -115265,7 +115409,7 @@
       "risk": "unknown",
       "origin": "upstream",
       "source": "paperclipai/paperclip",
-      "source_url": "https://github.com/paperclipai/paperclip/tree/9753421da28c565dcccf5379596c9da8b94304c8/.agents/skills/paperclip-dev-workspace-run-verify-fix",
+      "source_url": "https://github.com/paperclipai/paperclip/tree/586225ec25b475efd611e55738c4a0015a5a9350/.agents/skills/paperclip-dev-workspace-run-verify-fix",
       "path": "skills/paperclip-dev-workspace-run-verify-fix/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/paperclip-dev-workspace-run-verify-fix/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/paperclip-dev-workspace-run-verify-fix",
@@ -115301,7 +115445,7 @@
       "risk": "unknown",
       "origin": "upstream",
       "source": "paperclipai/paperclip",
-      "source_url": "https://github.com/paperclipai/paperclip/tree/9753421da28c565dcccf5379596c9da8b94304c8/packages/plugins/plugin-llm-wiki/skills/paperclip-distill",
+      "source_url": "https://github.com/paperclipai/paperclip/tree/586225ec25b475efd611e55738c4a0015a5a9350/packages/plugins/plugin-llm-wiki/skills/paperclip-distill",
       "path": "skills/paperclip-distill/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/paperclip-distill/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/paperclip-distill",
@@ -115337,7 +115481,7 @@
       "risk": "unknown",
       "origin": "upstream",
       "source": "paperclipai/paperclip",
-      "source_url": "https://github.com/paperclipai/paperclip/tree/9753421da28c565dcccf5379596c9da8b94304c8/.agents/skills/paperclip-evals",
+      "source_url": "https://github.com/paperclipai/paperclip/tree/586225ec25b475efd611e55738c4a0015a5a9350/.agents/skills/paperclip-evals",
       "path": "skills/paperclip-evals/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/paperclip-evals/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/paperclip-evals",
@@ -115373,7 +115517,7 @@
       "risk": "unknown",
       "origin": "upstream",
       "source": "paperclipai/paperclip",
-      "source_url": "https://github.com/paperclipai/paperclip/tree/9753421da28c565dcccf5379596c9da8b94304c8/skills/paperclip-lite",
+      "source_url": "https://github.com/paperclipai/paperclip/tree/586225ec25b475efd611e55738c4a0015a5a9350/skills/paperclip-lite",
       "path": "skills/paperclip-lite/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/paperclip-lite/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/paperclip-lite",
@@ -115409,7 +115553,7 @@
       "risk": "unknown",
       "origin": "upstream",
       "source": "paperclipai/paperclip",
-      "source_url": "https://github.com/paperclipai/paperclip/tree/9753421da28c565dcccf5379596c9da8b94304c8/.agents/skills/paperclip-model-records-interview",
+      "source_url": "https://github.com/paperclipai/paperclip/tree/586225ec25b475efd611e55738c4a0015a5a9350/.agents/skills/paperclip-model-records-interview",
       "path": "skills/paperclip-model-records-interview/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/paperclip-model-records-interview/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/paperclip-model-records-interview",
@@ -115445,7 +115589,7 @@
       "risk": "unknown",
       "origin": "upstream",
       "source": "paperclipai/paperclip",
-      "source_url": "https://github.com/paperclipai/paperclip/tree/9753421da28c565dcccf5379596c9da8b94304c8/.agents/skills/paperclip-page",
+      "source_url": "https://github.com/paperclipai/paperclip/tree/586225ec25b475efd611e55738c4a0015a5a9350/.agents/skills/paperclip-page",
       "path": "skills/paperclip-page/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/paperclip-page/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/paperclip-page",
@@ -115481,7 +115625,7 @@
       "risk": "unknown",
       "origin": "upstream",
       "source": "paperclipai/paperclip",
-      "source_url": "https://github.com/paperclipai/paperclip/tree/9753421da28c565dcccf5379596c9da8b94304c8/skills/paperclip-proactive-automation",
+      "source_url": "https://github.com/paperclipai/paperclip/tree/586225ec25b475efd611e55738c4a0015a5a9350/skills/paperclip-proactive-automation",
       "path": "skills/paperclip-proactive-automation/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/paperclip-proactive-automation/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/paperclip-proactive-automation",
@@ -115517,7 +115661,7 @@
       "risk": "unknown",
       "origin": "upstream",
       "source": "paperclipai/paperclip",
-      "source_url": "https://github.com/paperclipai/paperclip/tree/9753421da28c565dcccf5379596c9da8b94304c8/.agents/skills/paperclip-records",
+      "source_url": "https://github.com/paperclipai/paperclip/tree/586225ec25b475efd611e55738c4a0015a5a9350/.agents/skills/paperclip-records",
       "path": "skills/paperclip-records/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/paperclip-records/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/paperclip-records",
@@ -115553,7 +115697,7 @@
       "risk": "unknown",
       "origin": "upstream",
       "source": "paperclipai/paperclip",
-      "source_url": "https://github.com/paperclipai/paperclip/tree/9753421da28c565dcccf5379596c9da8b94304c8/packages/adapters/hermes/skills/paperclip-task-bridge",
+      "source_url": "https://github.com/paperclipai/paperclip/tree/586225ec25b475efd611e55738c4a0015a5a9350/packages/adapters/hermes/skills/paperclip-task-bridge",
       "path": "skills/paperclip-task-bridge/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/paperclip-task-bridge/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/paperclip-task-bridge",
@@ -115589,7 +115733,7 @@
       "risk": "unknown",
       "origin": "upstream",
       "source": "paperclipai/paperclip",
-      "source_url": "https://github.com/paperclipai/paperclip/tree/9753421da28c565dcccf5379596c9da8b94304c8/.agents/skills/paperclip-workflow-coordination",
+      "source_url": "https://github.com/paperclipai/paperclip/tree/586225ec25b475efd611e55738c4a0015a5a9350/.agents/skills/paperclip-workflow-coordination",
       "path": "skills/paperclip-workflow-coordination/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/paperclip-workflow-coordination/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/paperclip-workflow-coordination",
@@ -115661,7 +115805,7 @@
       "risk": "unknown",
       "origin": "upstream",
       "source": "paperclipai/paperclip",
-      "source_url": "https://github.com/paperclipai/paperclip/tree/9753421da28c565dcccf5379596c9da8b94304c8/skills/para-memory-files",
+      "source_url": "https://github.com/paperclipai/paperclip/tree/586225ec25b475efd611e55738c4a0015a5a9350/skills/para-memory-files",
       "path": "skills/para-memory-files/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/para-memory-files/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/para-memory-files",
@@ -118831,7 +118975,7 @@
       "risk": "unknown",
       "origin": "upstream",
       "source": "garrytan/gstack",
-      "source_url": "https://github.com/garrytan/gstack/tree/e5d29ccd21d36e8a71e18755bb15015ebf4d8794/plan-ceo-review",
+      "source_url": "https://github.com/garrytan/gstack/tree/0e90804552d315be43138e35eb011e1998c98b02/plan-ceo-review",
       "path": "skills/plan-ceo-review/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/plan-ceo-review/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/plan-ceo-review",
@@ -118867,7 +119011,7 @@
       "risk": "unknown",
       "origin": "upstream",
       "source": "garrytan/gstack",
-      "source_url": "https://github.com/garrytan/gstack/tree/e5d29ccd21d36e8a71e18755bb15015ebf4d8794/plan-design-review",
+      "source_url": "https://github.com/garrytan/gstack/tree/0e90804552d315be43138e35eb011e1998c98b02/plan-design-review",
       "path": "skills/plan-design-review/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/plan-design-review/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/plan-design-review",
@@ -118903,7 +119047,7 @@
       "risk": "unknown",
       "origin": "upstream",
       "source": "garrytan/gstack",
-      "source_url": "https://github.com/garrytan/gstack/tree/e5d29ccd21d36e8a71e18755bb15015ebf4d8794/plan-devex-review",
+      "source_url": "https://github.com/garrytan/gstack/tree/0e90804552d315be43138e35eb011e1998c98b02/plan-devex-review",
       "path": "skills/plan-devex-review/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/plan-devex-review/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/plan-devex-review",
@@ -118939,7 +119083,7 @@
       "risk": "unknown",
       "origin": "upstream",
       "source": "garrytan/gstack",
-      "source_url": "https://github.com/garrytan/gstack/tree/e5d29ccd21d36e8a71e18755bb15015ebf4d8794/plan-eng-review",
+      "source_url": "https://github.com/garrytan/gstack/tree/0e90804552d315be43138e35eb011e1998c98b02/plan-eng-review",
       "path": "skills/plan-eng-review/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/plan-eng-review/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/plan-eng-review",
@@ -119047,7 +119191,7 @@
       "risk": "unknown",
       "origin": "upstream",
       "source": "garrytan/gstack",
-      "source_url": "https://github.com/garrytan/gstack/tree/e5d29ccd21d36e8a71e18755bb15015ebf4d8794/plan-tune",
+      "source_url": "https://github.com/garrytan/gstack/tree/0e90804552d315be43138e35eb011e1998c98b02/plan-tune",
       "path": "skills/plan-tune/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/plan-tune/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/plan-tune",
@@ -119126,7 +119270,7 @@
       "related": [
         "database-migrations-sql-migrations",
         "mysql",
-        "deployment-procedures"
+        "git-workflow"
       ]
     },
     {
@@ -120473,7 +120617,7 @@
       "risk": "unknown",
       "origin": "upstream",
       "source": "garrytan/gstack",
-      "source_url": "https://github.com/garrytan/gstack/tree/e5d29ccd21d36e8a71e18755bb15015ebf4d8794/port",
+      "source_url": "https://github.com/garrytan/gstack/tree/0e90804552d315be43138e35eb011e1998c98b02/port",
       "path": "skills/port/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/port/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/port",
@@ -122359,7 +122503,7 @@
       "risk": "unknown",
       "origin": "upstream",
       "source": "paperclipai/paperclip",
-      "source_url": "https://github.com/paperclipai/paperclip/tree/9753421da28c565dcccf5379596c9da8b94304c8/.agents/skills/pr-gardening",
+      "source_url": "https://github.com/paperclipai/paperclip/tree/586225ec25b475efd611e55738c4a0015a5a9350/.agents/skills/pr-gardening",
       "path": "skills/pr-gardening/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/pr-gardening/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/pr-gardening",
@@ -122431,7 +122575,7 @@
       "risk": "unknown",
       "origin": "upstream",
       "source": "paperclipai/paperclip",
-      "source_url": "https://github.com/paperclipai/paperclip/tree/9753421da28c565dcccf5379596c9da8b94304c8/.agents/skills/pr-report",
+      "source_url": "https://github.com/paperclipai/paperclip/tree/586225ec25b475efd611e55738c4a0015a5a9350/.agents/skills/pr-report",
       "path": "skills/pr-report/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/pr-report/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/pr-report",
@@ -122501,7 +122645,7 @@
       "risk": "unknown",
       "origin": "upstream",
       "source": "paperclipai/paperclip",
-      "source_url": "https://github.com/paperclipai/paperclip/tree/9753421da28c565dcccf5379596c9da8b94304c8/.agents/skills/prcheckloop",
+      "source_url": "https://github.com/paperclipai/paperclip/tree/586225ec25b475efd611e55738c4a0015a5a9350/.agents/skills/prcheckloop",
       "path": "skills/prcheckloop/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/prcheckloop/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/prcheckloop",
@@ -122829,7 +122973,7 @@
       "risk": "unknown",
       "origin": "upstream",
       "source": "paperclipai/paperclip",
-      "source_url": "https://github.com/paperclipai/paperclip/tree/9753421da28c565dcccf5379596c9da8b94304c8/packages/skills-catalog/catalog/optional/software-development/prepare-mcp-integration",
+      "source_url": "https://github.com/paperclipai/paperclip/tree/586225ec25b475efd611e55738c4a0015a5a9350/packages/skills-catalog/catalog/optional/software-development/prepare-mcp-integration",
       "path": "skills/prepare-mcp-integration/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/prepare-mcp-integration/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/prepare-mcp-integration",
@@ -122862,7 +123006,7 @@
       "risk": "unknown",
       "origin": "upstream",
       "source": "paperclipai/paperclip",
-      "source_url": "https://github.com/paperclipai/paperclip/tree/9753421da28c565dcccf5379596c9da8b94304c8/.agents/skills/prepare-paperclip-pr",
+      "source_url": "https://github.com/paperclipai/paperclip/tree/586225ec25b475efd611e55738c4a0015a5a9350/.agents/skills/prepare-paperclip-pr",
       "path": "skills/prepare-paperclip-pr/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/prepare-paperclip-pr/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/prepare-paperclip-pr",
@@ -123688,8 +123832,8 @@
       "updated": "2026-12-18",
       "related": [
         "product-engineering-start-here",
-        "product-engineering-competitor-analysis",
-        "product-manager-toolkit"
+        "gstack-openclaw-office-hours",
+        "product-engineering-competitor-analysis"
       ]
     },
     {
@@ -127669,7 +127813,7 @@
       "risk": "unknown",
       "origin": "upstream",
       "source": "paperclipai/paperclip",
-      "source_url": "https://github.com/paperclipai/paperclip/tree/9753421da28c565dcccf5379596c9da8b94304c8/packages/skills-catalog/catalog/bundled/quality/qa-acceptance",
+      "source_url": "https://github.com/paperclipai/paperclip/tree/586225ec25b475efd611e55738c4a0015a5a9350/packages/skills-catalog/catalog/bundled/quality/qa-acceptance",
       "path": "skills/qa-acceptance/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/qa-acceptance/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/qa-acceptance",
@@ -129293,7 +129437,7 @@
       "risk": "unknown",
       "origin": "upstream",
       "source": "paperclipai/paperclip",
-      "source_url": "https://github.com/paperclipai/paperclip/tree/9753421da28c565dcccf5379596c9da8b94304c8/packages/skills-catalog/catalog/optional/finance/ramp",
+      "source_url": "https://github.com/paperclipai/paperclip/tree/586225ec25b475efd611e55738c4a0015a5a9350/packages/skills-catalog/catalog/optional/finance/ramp",
       "path": "skills/ramp/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/ramp/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/ramp",
@@ -132049,7 +132193,7 @@
       "risk": "unknown",
       "origin": "upstream",
       "source": "paperclipai/paperclip",
-      "source_url": "https://github.com/paperclipai/paperclip/tree/9753421da28c565dcccf5379596c9da8b94304c8/packages/skills-catalog/catalog/bundled/paperclip-operations/reflection-coach",
+      "source_url": "https://github.com/paperclipai/paperclip/tree/586225ec25b475efd611e55738c4a0015a5a9350/packages/skills-catalog/catalog/bundled/paperclip-operations/reflection-coach",
       "path": "skills/reflection-coach/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/reflection-coach/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/reflection-coach",
@@ -132212,7 +132356,7 @@
       "risk": "unknown",
       "origin": "upstream",
       "source": "paperclipai/paperclip",
-      "source_url": "https://github.com/paperclipai/paperclip/tree/9753421da28c565dcccf5379596c9da8b94304c8/packages/skills-catalog/catalog/optional/content/release-announcement",
+      "source_url": "https://github.com/paperclipai/paperclip/tree/586225ec25b475efd611e55738c4a0015a5a9350/packages/skills-catalog/catalog/optional/content/release-announcement",
       "path": "skills/release-announcement/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/release-announcement/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/release-announcement",
@@ -132248,7 +132392,7 @@
       "risk": "unknown",
       "origin": "upstream",
       "source": "paperclipai/paperclip",
-      "source_url": "https://github.com/paperclipai/paperclip/tree/9753421da28c565dcccf5379596c9da8b94304c8/.agents/skills/release-changelog",
+      "source_url": "https://github.com/paperclipai/paperclip/tree/586225ec25b475efd611e55738c4a0015a5a9350/.agents/skills/release-changelog",
       "path": "skills/release-changelog/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/release-changelog/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/release-changelog",
@@ -132284,7 +132428,7 @@
       "risk": "unknown",
       "origin": "upstream",
       "source": "paperclipai/paperclip",
-      "source_url": "https://github.com/paperclipai/paperclip/tree/9753421da28c565dcccf5379596c9da8b94304c8/.agents/skills/release-changelog-discord-message",
+      "source_url": "https://github.com/paperclipai/paperclip/tree/586225ec25b475efd611e55738c4a0015a5a9350/.agents/skills/release-changelog-discord-message",
       "path": "skills/release-changelog-discord-message/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/release-changelog-discord-message/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/release-changelog-discord-message",
@@ -134476,7 +134620,7 @@
       "risk": "unknown",
       "origin": "upstream",
       "source": "garrytan/gstack",
-      "source_url": "https://github.com/garrytan/gstack/tree/e5d29ccd21d36e8a71e18755bb15015ebf4d8794/retro",
+      "source_url": "https://github.com/garrytan/gstack/tree/0e90804552d315be43138e35eb011e1998c98b02/retro",
       "path": "skills/retro/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/retro/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/retro",
@@ -134797,7 +134941,7 @@
       "risk": "unknown",
       "origin": "upstream",
       "source": "garrytan/gstack",
-      "source_url": "https://github.com/garrytan/gstack/tree/e5d29ccd21d36e8a71e18755bb15015ebf4d8794/review",
+      "source_url": "https://github.com/garrytan/gstack/tree/0e90804552d315be43138e35eb011e1998c98b02/review",
       "path": "skills/review/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/review/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/review",
@@ -134977,7 +135121,7 @@
       "risk": "unknown",
       "origin": "upstream",
       "source": "paperclipai/paperclip",
-      "source_url": "https://github.com/paperclipai/paperclip/tree/9753421da28c565dcccf5379596c9da8b94304c8/integrations/assistant-plugins/claude/paperclip/skills/review-my-team",
+      "source_url": "https://github.com/paperclipai/paperclip/tree/586225ec25b475efd611e55738c4a0015a5a9350/integrations/assistant-plugins/claude/paperclip/skills/review-my-team",
       "path": "skills/review-my-team/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/review-my-team/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/review-my-team",
@@ -135048,7 +135192,7 @@
       "risk": "unknown",
       "origin": "upstream",
       "source": "paperclipai/paperclip",
-      "source_url": "https://github.com/paperclipai/paperclip/tree/9753421da28c565dcccf5379596c9da8b94304c8/.agents/skills/review-storybook",
+      "source_url": "https://github.com/paperclipai/paperclip/tree/586225ec25b475efd611e55738c4a0015a5a9350/.agents/skills/review-storybook",
       "path": "skills/review-storybook/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/review-storybook/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/review-storybook",
@@ -136413,7 +136557,7 @@
       "risk": "unknown",
       "origin": "upstream",
       "source": "garrytan/gstack",
-      "source_url": "https://github.com/garrytan/gstack/tree/e5d29ccd21d36e8a71e18755bb15015ebf4d8794/runaway-stopper",
+      "source_url": "https://github.com/garrytan/gstack/tree/0e90804552d315be43138e35eb011e1998c98b02/runaway-stopper",
       "path": "skills/runaway-stopper/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/runaway-stopper/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/runaway-stopper",
@@ -144582,7 +144726,7 @@
       "related": [
         "create-branch",
         "ponytail",
-        "gstack-openclaw-ceo-review"
+        "gstack-openclaw-office-hours"
       ]
     },
     {
@@ -144680,7 +144824,7 @@
       "risk": "unknown",
       "origin": "upstream",
       "source": "garrytan/gstack",
-      "source_url": "https://github.com/garrytan/gstack/tree/e5d29ccd21d36e8a71e18755bb15015ebf4d8794/setup-browser-cookies",
+      "source_url": "https://github.com/garrytan/gstack/tree/0e90804552d315be43138e35eb011e1998c98b02/setup-browser-cookies",
       "path": "skills/setup-browser-cookies/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/setup-browser-cookies/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/setup-browser-cookies",
@@ -144716,7 +144860,7 @@
       "risk": "unknown",
       "origin": "upstream",
       "source": "paperclipai/paperclip",
-      "source_url": "https://github.com/paperclipai/paperclip/tree/9753421da28c565dcccf5379596c9da8b94304c8/.agents/skills/setup-code-maintenance-bot",
+      "source_url": "https://github.com/paperclipai/paperclip/tree/586225ec25b475efd611e55738c4a0015a5a9350/.agents/skills/setup-code-maintenance-bot",
       "path": "skills/setup-code-maintenance-bot/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/setup-code-maintenance-bot/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/setup-code-maintenance-bot",
@@ -144752,7 +144896,7 @@
       "risk": "unknown",
       "origin": "upstream",
       "source": "garrytan/gstack",
-      "source_url": "https://github.com/garrytan/gstack/tree/e5d29ccd21d36e8a71e18755bb15015ebf4d8794/setup-deploy",
+      "source_url": "https://github.com/garrytan/gstack/tree/0e90804552d315be43138e35eb011e1998c98b02/setup-deploy",
       "path": "skills/setup-deploy/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/setup-deploy/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/setup-deploy",
@@ -144788,7 +144932,7 @@
       "risk": "unknown",
       "origin": "upstream",
       "source": "garrytan/gstack",
-      "source_url": "https://github.com/garrytan/gstack/tree/e5d29ccd21d36e8a71e18755bb15015ebf4d8794/setup-gbrain",
+      "source_url": "https://github.com/garrytan/gstack/tree/0e90804552d315be43138e35eb011e1998c98b02/setup-gbrain",
       "path": "skills/setup-gbrain/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/setup-gbrain/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/setup-gbrain",
@@ -146409,7 +146553,7 @@
       "risk": "unknown",
       "origin": "upstream",
       "source": "paperclipai/paperclip",
-      "source_url": "https://github.com/paperclipai/paperclip/tree/9753421da28c565dcccf5379596c9da8b94304c8/packages/skills-catalog/catalog/optional/content/simplified-english",
+      "source_url": "https://github.com/paperclipai/paperclip/tree/586225ec25b475efd611e55738c4a0015a5a9350/packages/skills-catalog/catalog/optional/content/simplified-english",
       "path": "skills/simplified-english/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/simplified-english/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/simplified-english",
@@ -147566,7 +147710,7 @@
       "risk": "unknown",
       "origin": "upstream",
       "source": "garrytan/gstack",
-      "source_url": "https://github.com/garrytan/gstack/tree/e5d29ccd21d36e8a71e18755bb15015ebf4d8794/skillify",
+      "source_url": "https://github.com/garrytan/gstack/tree/0e90804552d315be43138e35eb011e1998c98b02/skillify",
       "path": "skills/skillify/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/skillify/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/skillify",
@@ -147662,7 +147806,7 @@
       "risk": "unknown",
       "origin": "upstream",
       "source": "paperclipai/paperclip",
-      "source_url": "https://github.com/paperclipai/paperclip/tree/9753421da28c565dcccf5379596c9da8b94304c8/skills/slack",
+      "source_url": "https://github.com/paperclipai/paperclip/tree/586225ec25b475efd611e55738c4a0015a5a9350/skills/slack",
       "path": "skills/slack/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/slack/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/slack",
@@ -147990,14 +148134,14 @@
       "risk": "unknown",
       "origin": "upstream",
       "source": "nextlevelbuilder/ui-ux-pro-max-skill",
-      "source_url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/tree/80b938ed4c823726fc5bc43bd69fb4c2e7b5ef14/.claude/skills/slides",
+      "source_url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/tree/6232af2d96dd32274d7fbbac67c3ae3f3fffc71d/.claude/skills/slides",
       "path": "skills/slides/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/slides/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/slides",
       "files": [
         "SKILL.md"
       ],
-      "updated": "2026-12-21",
+      "updated": "2026-12-27",
       "related": [
         "frontend-slides-frontend-slides",
         "frontend-design",
@@ -149687,7 +149831,7 @@
       "risk": "unknown",
       "origin": "upstream",
       "source": "garrytan/gstack",
-      "source_url": "https://github.com/garrytan/gstack/tree/e5d29ccd21d36e8a71e18755bb15015ebf4d8794/spec",
+      "source_url": "https://github.com/garrytan/gstack/tree/0e90804552d315be43138e35eb011e1998c98b02/spec",
       "path": "skills/spec/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/spec/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/spec",
@@ -152174,7 +152318,7 @@
       "risk": "unknown",
       "origin": "upstream",
       "source": "paperclipai/paperclip",
-      "source_url": "https://github.com/paperclipai/paperclip/tree/9753421da28c565dcccf5379596c9da8b94304c8/skills/suggestion-box",
+      "source_url": "https://github.com/paperclipai/paperclip/tree/586225ec25b475efd611e55738c4a0015a5a9350/skills/suggestion-box",
       "path": "skills/suggestion-box/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/suggestion-box/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/suggestion-box",
@@ -153631,7 +153775,7 @@
       "risk": "unknown",
       "origin": "upstream",
       "source": "garrytan/gstack",
-      "source_url": "https://github.com/garrytan/gstack/tree/e5d29ccd21d36e8a71e18755bb15015ebf4d8794/sync-gbrain",
+      "source_url": "https://github.com/garrytan/gstack/tree/0e90804552d315be43138e35eb011e1998c98b02/sync-gbrain",
       "path": "skills/sync-gbrain/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/sync-gbrain/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/sync-gbrain",
@@ -154467,7 +154611,7 @@
       "risk": "unknown",
       "origin": "upstream",
       "source": "paperclipai/paperclip",
-      "source_url": "https://github.com/paperclipai/paperclip/tree/9753421da28c565dcccf5379596c9da8b94304c8/packages/skills-catalog/catalog/bundled/paperclip-operations/task-planning",
+      "source_url": "https://github.com/paperclipai/paperclip/tree/586225ec25b475efd611e55738c4a0015a5a9350/packages/skills-catalog/catalog/bundled/paperclip-operations/task-planning",
       "path": "skills/task-planning/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/task-planning/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/task-planning",
@@ -156519,7 +156663,7 @@
       "risk": "unknown",
       "origin": "upstream",
       "source": "paperclipai/paperclip",
-      "source_url": "https://github.com/paperclipai/paperclip/tree/9753421da28c565dcccf5379596c9da8b94304c8/.agents/skills/terminal-bench-loop",
+      "source_url": "https://github.com/paperclipai/paperclip/tree/586225ec25b475efd611e55738c4a0015a5a9350/.agents/skills/terminal-bench-loop",
       "path": "skills/terminal-bench-loop/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/terminal-bench-loop/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/terminal-bench-loop",
@@ -156876,7 +157020,7 @@
       "risk": "unknown",
       "origin": "upstream",
       "source": "garrytan/gstack",
-      "source_url": "https://github.com/garrytan/gstack/tree/e5d29ccd21d36e8a71e18755bb15015ebf4d8794/test-audit",
+      "source_url": "https://github.com/garrytan/gstack/tree/0e90804552d315be43138e35eb011e1998c98b02/test-audit",
       "path": "skills/test-audit/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/test-audit/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/test-audit",
@@ -161644,7 +161788,7 @@
       "risk": "unknown",
       "origin": "upstream",
       "source": "garrytan/gstack",
-      "source_url": "https://github.com/garrytan/gstack/tree/e5d29ccd21d36e8a71e18755bb15015ebf4d8794/ubicloud",
+      "source_url": "https://github.com/garrytan/gstack/tree/0e90804552d315be43138e35eb011e1998c98b02/ubicloud",
       "path": "skills/ubicloud/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/ubicloud/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/ubicloud",
@@ -161936,9 +162080,9 @@
       ],
       "updated": "2026-12-18",
       "related": [
+        "design-motion",
         "directions-lab",
-        "ui-component",
-        "video-template-frame-data-rollup"
+        "ui-component"
       ]
     },
     {
@@ -162244,14 +162388,14 @@
       "risk": "unknown",
       "origin": "upstream",
       "source": "nextlevelbuilder/ui-ux-pro-max-skill",
-      "source_url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/tree/80b938ed4c823726fc5bc43bd69fb4c2e7b5ef14/.claude/skills/ui-styling",
+      "source_url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/tree/6232af2d96dd32274d7fbbac67c3ae3f3fffc71d/.claude/skills/ui-styling",
       "path": "skills/ui-styling/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/ui-styling/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/ui-styling",
       "files": [
         "SKILL.md"
       ],
-      "updated": "2026-12-21",
+      "updated": "2026-12-27",
       "related": [
         "tailwind-design-system",
         "expo-tailwind-setup",
@@ -162673,7 +162817,7 @@
       "risk": "unknown",
       "origin": "upstream",
       "source": "garrytan/gstack",
-      "source_url": "https://github.com/garrytan/gstack/tree/e5d29ccd21d36e8a71e18755bb15015ebf4d8794/unfreeze",
+      "source_url": "https://github.com/garrytan/gstack/tree/0e90804552d315be43138e35eb011e1998c98b02/unfreeze",
       "path": "skills/unfreeze/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/unfreeze/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/unfreeze",
@@ -163978,7 +164122,7 @@
       "related": [
         "swiftui-liquid-glass",
         "hig-project-context",
-        "javascript-pro"
+        "document-release"
       ]
     },
     {
@@ -165848,8 +165992,8 @@
       "updated": "2026-12-25",
       "related": [
         "speech",
-        "pronounce-word",
-        "voiceover-narration-studio"
+        "voiceover-narration-studio",
+        "pronounce-word"
       ]
     },
     {
@@ -166486,7 +166630,7 @@
       "risk": "unknown",
       "origin": "upstream",
       "source": "paperclipai/paperclip",
-      "source_url": "https://github.com/paperclipai/paperclip/tree/9753421da28c565dcccf5379596c9da8b94304c8/.agents/skills/verify-paperclip",
+      "source_url": "https://github.com/paperclipai/paperclip/tree/586225ec25b475efd611e55738c4a0015a5a9350/.agents/skills/verify-paperclip",
       "path": "skills/verify-paperclip/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/verify-paperclip/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/verify-paperclip",
@@ -167575,8 +167719,8 @@
       "updated": "2026-12-25",
       "related": [
         "video-template-frame-vignelli",
-        "video-template-frame-product-promo",
-        "video-template-frame-play-mode"
+        "video-template-frame-play-mode",
+        "video-template-frame-decision-tree"
       ]
     },
     {
@@ -167792,7 +167936,7 @@
       "related": [
         "video-template-frame-kinetic-type",
         "video-template-frame-decision-tree",
-        "video-template-frame-product-promo"
+        "video-template-frame-nyt-graph"
       ]
     },
     {
@@ -168908,7 +169052,7 @@
       "related": [
         "ai-audiobook-narration",
         "podcast-splitscreen-916-reframe",
-        "pronounce-word"
+        "astra-video-rough-cut-budget-guard"
       ]
     },
     {
@@ -172117,7 +172261,7 @@
       "risk": "unknown",
       "origin": "upstream",
       "source": "paperclipai/paperclip",
-      "source_url": "https://github.com/paperclipai/paperclip/tree/9753421da28c565dcccf5379596c9da8b94304c8/packages/plugins/plugin-llm-wiki/skills/wiki-ingest",
+      "source_url": "https://github.com/paperclipai/paperclip/tree/586225ec25b475efd611e55738c4a0015a5a9350/packages/plugins/plugin-llm-wiki/skills/wiki-ingest",
       "path": "skills/wiki-ingest/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/wiki-ingest/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/wiki-ingest",
@@ -172153,7 +172297,7 @@
       "risk": "unknown",
       "origin": "upstream",
       "source": "paperclipai/paperclip",
-      "source_url": "https://github.com/paperclipai/paperclip/tree/9753421da28c565dcccf5379596c9da8b94304c8/packages/plugins/plugin-llm-wiki/skills/wiki-lint",
+      "source_url": "https://github.com/paperclipai/paperclip/tree/586225ec25b475efd611e55738c4a0015a5a9350/packages/plugins/plugin-llm-wiki/skills/wiki-lint",
       "path": "skills/wiki-lint/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/wiki-lint/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/wiki-lint",
@@ -172297,7 +172441,7 @@
       "risk": "unknown",
       "origin": "upstream",
       "source": "paperclipai/paperclip",
-      "source_url": "https://github.com/paperclipai/paperclip/tree/9753421da28c565dcccf5379596c9da8b94304c8/packages/plugins/plugin-llm-wiki/skills/wiki-query",
+      "source_url": "https://github.com/paperclipai/paperclip/tree/586225ec25b475efd611e55738c4a0015a5a9350/packages/plugins/plugin-llm-wiki/skills/wiki-query",
       "path": "skills/wiki-query/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/wiki-query/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/wiki-query",
@@ -172693,7 +172837,7 @@
       "risk": "unknown",
       "origin": "upstream",
       "source": "paperclipai/paperclip",
-      "source_url": "https://github.com/paperclipai/paperclip/tree/9753421da28c565dcccf5379596c9da8b94304c8/packages/skills-catalog/catalog/bundled/product/wireframe",
+      "source_url": "https://github.com/paperclipai/paperclip/tree/586225ec25b475efd611e55738c4a0015a5a9350/packages/skills-catalog/catalog/bundled/product/wireframe",
       "path": "skills/wireframe/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/wireframe/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/wireframe",
@@ -174060,7 +174204,7 @@
       "risk": "unknown",
       "origin": "upstream",
       "source": "garrytan/gstack",
-      "source_url": "https://github.com/garrytan/gstack/tree/e5d29ccd21d36e8a71e18755bb15015ebf4d8794/write-skill",
+      "source_url": "https://github.com/garrytan/gstack/tree/0e90804552d315be43138e35eb011e1998c98b02/write-skill",
       "path": "skills/write-skill/SKILL.md",
       "raw_url": "https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/write-skill/SKILL.md",
       "repo_url": "https://github.com/NineUPFLOW/skillmesh/tree/main/skills/write-skill",

@@ -1,0 +1,16 @@
+{
+  "id": "gstack-openclaw-office-hours",
+  "origin": "upstream",
+  "source_id": "garrytan-gstack",
+  "source": "garrytan/gstack",
+  "source_path": "openclaw/skills/gstack-openclaw-office-hours/SKILL.md",
+  "source_commit": "0e90804552d315be43138e35eb011e1998c98b02",
+  "source_url": "https://github.com/garrytan/gstack/tree/0e90804552d315be43138e35eb011e1998c98b02/openclaw/skills/gstack-openclaw-office-hours",
+  "license": "MIT",
+  "attribution": "garrytan",
+  "tier": "auto",
+  "upstream_name": "gstack-openclaw-office-hours",
+  "digest": "337d841ae45383cd8ec78736d07fe10615dd1e45e1fb0de378a058a748687a4c",
+  "support_files": [],
+  "synced_at": "2026-12-27T21:42:13Z"
+}

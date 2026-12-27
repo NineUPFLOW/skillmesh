@@ -2,7 +2,7 @@
 
 > READMEs, API references, architecture decision records and docs sites.
 
-[Back to the catalog](../README.md) · 76 skills
+[Back to the catalog](../README.md) · 77 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -32,6 +32,7 @@
 | [`architecture`](../skills/architecture/SKILL.md) | Architectural decision-making framework. Requirements analysis, trade-off evaluation, ADR documentation. Use when making architecture decisions or analyzing system design. | community | 65 | MIT |
 | [`changelog-video`](../skills/changelog-video/SKILL.md) | Turn a weekly changelog .md into a finished branded changelog video (square 1080, ~45-60s, Annie VO, animated brand background, mock-UI visualizations, lowkey captions). Use when t | auto | 65 | Apache-2.0 |
 | [`doc-maintenance`](../skills/doc-maintenance/SKILL.md) | Audit README and PRODUCT docs against recent git history for drift and make minimal PR-ready edits. Use when asked to review docs for accuracy, after major feature merges, or on a | auto | 65 | MIT |
+| [`document-release`](../skills/document-release/SKILL.md) | Release documentation audit. Use for: update docs after ship, document what changed. (gstack) | auto | 65 | MIT |
 | [`makepad-basics`](../skills/makepad-basics/SKILL.md) | CRITICAL: Use for Makepad getting started and app structure. Triggers on: makepad, makepad getting started, makepad tutorial, live_design!, app_main!, makepad project setup, makepa | bulk | 65 | MIT |
 | [`openapi-to-typescript`](../skills/openapi-to-typescript/SKILL.md) | Converts OpenAPI 3.0 JSON/YAML to TypeScript interfaces and type guards. This skill should be used when the user asks to generate types from OpenAPI, convert schema to TS, create A | community | 65 | MIT |
 | [`paperclip-create-plugin`](../skills/paperclip-create-plugin/SKILL.md) | Create and develop external Paperclip plugins with the CLI-first workflow. Use when scaffolding a plugin, iterating on a local plugin, installing it into Paperclip, or updating plu | auto | 65 | MIT |
