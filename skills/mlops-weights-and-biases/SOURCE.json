@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/ai-research/mlops-weights-and-biases/SKILL.md",
-  "source_commit": "92349f8774110457ef2d4b3fa985d4de4aa73407",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/92349f8774110457ef2d4b3fa985d4de4aa73407/cli-tool/components/skills/ai-research/mlops-weights-and-biases",
+  "source_commit": "c6aefc6bf6b91f0d0719ec07fddc8f9443566109",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/c6aefc6bf6b91f0d0719ec07fddc8f9443566109/cli-tool/components/skills/ai-research/mlops-weights-and-biases",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "mlops-weights-and-biases",
-  "digest": "22988caa17b5acdb8576bea16d0373421773a5a0f077e2a781b8a90c120ae625",
+  "digest": "af36eb30fc6a84cd9a312d8d4a610b5e94e0e3e1633ae67380a64184484d1648",
   "support_files": [],
-  "synced_at": "2026-12-26T20:24:39Z"
+  "synced_at": "2026-12-27T11:03:17Z"
 }

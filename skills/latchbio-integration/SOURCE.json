@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/scientific/latchbio-integration/SKILL.md",
-  "source_commit": "92349f8774110457ef2d4b3fa985d4de4aa73407",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/92349f8774110457ef2d4b3fa985d4de4aa73407/cli-tool/components/skills/scientific/latchbio-integration",
+  "source_commit": "c6aefc6bf6b91f0d0719ec07fddc8f9443566109",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/c6aefc6bf6b91f0d0719ec07fddc8f9443566109/cli-tool/components/skills/scientific/latchbio-integration",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "latchbio-integration",
-  "digest": "257bb5d23c355adf7f516590f3c2ceb816cee1be839aac627a0ba68c84f3693d",
+  "digest": "74bcc983bf8f0df9b579e2dd68fb098e14611c743c170b0f1b5bf665519f97c3",
   "support_files": [],
-  "synced_at": "2026-12-26T20:24:39Z"
+  "synced_at": "2026-12-27T11:03:17Z"
 }

@@ -22,13 +22,13 @@ metadata:
   origin: upstream
   source: garrytan/gstack
   source_path: digital-twin/SKILL.md
-  source_commit: 0b18d90abcfb72052adc6e0ecdca8547f862d7c5
-  source_url: "https://github.com/garrytan/gstack/tree/0b18d90abcfb72052adc6e0ecdca8547f862d7c5/digital-twin"
+  source_commit: e5d29ccd21d36e8a71e18755bb15015ebf4d8794
+  source_url: "https://github.com/garrytan/gstack/tree/e5d29ccd21d36e8a71e18755bb15015ebf4d8794/digital-twin"
   upstream_name: digital-twin
   upstream_license: MIT
   attribution: garrytan
   tier: auto
-  synced_at: "2026-12-21T23:17:25Z"
+  synced_at: "2026-12-27T11:02:13Z"
   upstream_tags: digital twin, e2e test for api, tests without a live key, e2e test a webhook twin, end-to-end test a webhook fake
 ---
 
@@ -69,9 +69,9 @@ Probe;err/doc;cmd+rev,stderr,gaps,null=ok,1x
 ## Ground Rules
 Ban:`env`,bare `printenv`,`set`/`-x`,`export`/`-p`/`-n`/`$(...)`,`declare -p`/`-x`,`typeset -p`,`git config --list`/`-l`,`ps aux`/`-ef`/`-o args`,`docker top ... args`,`docker inspect` Env;Use:git config --get,[ -n "${NAME:-}" ] && echo set,~/.claude/skills/gstack/bin/gstack-paths --get GSTACK_STATE_ROOT,gstack-pr-wait <n> --until green
 ## Completion Status & Questions
-DONE/DONE_WITH_CONCERNS/BLOCKED/NEEDS_CONTEXT;last,PLAN MODE EXCEPTION;--outcome success|error|abort|unknown;--used-browse yes|no;E/S:err;RIFC:Full
+DONE/DONE_WITH_CONCERNS/BLOCKED/NEEDS_CONTEXT;last,PLAN MODE EXCEPTION;--outcome success|error|abort|unknown;--used-browse yes|no;RIFC:Full
 ```bash
-~/.claude/skills/gstack/bin/gstack-skill-end --skill SKILL_NAME --outcome OUTCOME --session-id ID --tel-start TS --used-browse YN --error-message "E" --failed-step "S" --exit-reason R --invoked I --model-family F --checks C 2>/dev/null || true
+~/.claude/skills/gstack/bin/gstack-skill-end --skill SKILL_NAME --outcome OUTCOME --session-id ID --tel-start TS --used-browse YN --exit-reason R --invoked I --model-family F --checks C 2>/dev/null || true
 ```
 - Ask one decision per `AskUserQuestion`: body:ELI10:,Recommendation: X because <why>,"Pros / cons:" (✅/❌),Net:,"options differ in kind" if kind-based;option label:(recommended);headless=BLOCKED;CONDUCTOR_SESSION: true=prose+STOP;QUESTION_TUNING: true=`gstack-question-preference`,`<gstack-qid:id>`;Recoverable:undo harm?,unknown!=reversible,keep controls;Full:~/.claude/skills/gstack/references/preamble-full.md
 
@@ -130,4 +130,4 @@ RECEIPT_PATH=$(printf '%s\n' "$OUT" | sed -n 's/^RECEIPT_PATH: //p')
 ~/.claude/skills/gstack/bin/gstack-e2e-receipt summarize "$RECEIPT_PATH" --head HEAD
 ```
 
-To opt into `/gstack-ship` verification, commit `.gstack/e2e.json`: `{"schema_version":1,"enforce":"advisory","suites":{"e2e-twins":{"argv":[...],"required_twins":[...]}}}` (or `enforce: "fail-closed"` with `.gstack/pregate.json` `ship_lanes_from`). Track `contract_parity` separately from `live_smoke`; `self-reported` imports never pass. Optional offline check: `~/.claude/skills/gstack/bin/gstack-e2e-receipt demo`.
+To have `/gstack-ship` run it, name the command among the tests in the project's instructions (`CLAUDE.md` or `AGENTS.md`). Track `contract_parity` separately from `live_smoke`; `self-reported` imports never pass. Optional offline check: `~/.claude/skills/gstack/bin/gstack-e2e-receipt demo`.

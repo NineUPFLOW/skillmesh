@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/design-to-code/SKILL.md",
-  "source_commit": "92349f8774110457ef2d4b3fa985d4de4aa73407",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/92349f8774110457ef2d4b3fa985d4de4aa73407/cli-tool/components/skills/design-to-code",
+  "source_commit": "c6aefc6bf6b91f0d0719ec07fddc8f9443566109",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/c6aefc6bf6b91f0d0719ec07fddc8f9443566109/cli-tool/components/skills/design-to-code",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "design-to-code",
-  "digest": "8199d9a33961bf6279ced116bfd38729e766eb08704065b221b8c1d6e61e35c7",
+  "digest": "be4799c351618df4d3aa257d8dd2c668cd2fd4ceaef0109db1a04f6988380bf3",
   "support_files": [],
-  "synced_at": "2026-12-26T20:24:39Z"
+  "synced_at": "2026-12-27T11:03:17Z"
 }

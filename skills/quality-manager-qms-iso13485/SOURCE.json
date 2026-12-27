@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/enterprise-communication/quality-manager-qms-iso13485/SKILL.md",
-  "source_commit": "92349f8774110457ef2d4b3fa985d4de4aa73407",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/92349f8774110457ef2d4b3fa985d4de4aa73407/cli-tool/components/skills/enterprise-communication/quality-manager-qms-iso13485",
+  "source_commit": "c6aefc6bf6b91f0d0719ec07fddc8f9443566109",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/c6aefc6bf6b91f0d0719ec07fddc8f9443566109/cli-tool/components/skills/enterprise-communication/quality-manager-qms-iso13485",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "quality-manager-qms-iso13485",
-  "digest": "35d01e065dc98d7a36893b1edf42a37fbd338bf0836b084dc89fae050d54cf98",
+  "digest": "d0ff5f5230fbc0c1823fcf936c9b15d48cb52102488b4a415f41d3d688b33767",
   "support_files": [],
-  "synced_at": "2026-12-26T20:24:39Z"
+  "synced_at": "2026-12-27T11:03:17Z"
 }

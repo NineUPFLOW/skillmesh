@@ -17,13 +17,13 @@ metadata:
   origin: upstream
   source: garrytan/gstack
   source_path: health/SKILL.md
-  source_commit: 0b18d90abcfb72052adc6e0ecdca8547f862d7c5
-  source_url: "https://github.com/garrytan/gstack/tree/0b18d90abcfb72052adc6e0ecdca8547f862d7c5/health"
+  source_commit: e5d29ccd21d36e8a71e18755bb15015ebf4d8794
+  source_url: "https://github.com/garrytan/gstack/tree/e5d29ccd21d36e8a71e18755bb15015ebf4d8794/health"
   upstream_name: health
   upstream_license: MIT
   attribution: garrytan
   tier: auto
-  synced_at: "2026-12-21T23:17:25Z"
+  synced_at: "2026-12-27T11:02:13Z"
   upstream_tags: code health check, quality dashboard, how healthy is codebase
 ---
 
@@ -32,7 +32,7 @@ metadata:
 
 ## Shared preamble (load first)
 
-This skill follows gstack shared preamble `45dd687aefbf` (Claims Need Evidence, ground rules, state root, completion status and AskUserQuestion pointer). A section or subsection here with a shared heading replaces the shared one. Unless the next line loaded that file: if your Read of that file, headed by this id, is still in context, do not read it again; otherwise Read `~/.claude/skills/gstack/health/sections/preamble.md` in full before the command below.
+This skill follows gstack shared preamble `06283b2a5fac` (Claims Need Evidence, ground rules, state root, completion status and AskUserQuestion pointer). A section or subsection here with a shared heading replaces the shared one. Unless the next line loaded that file: if your Read of that file, headed by this id, is still in context, do not read it again; otherwise Read `~/.claude/skills/gstack/health/sections/preamble.md` in full before the command below.
 
 !`~/.claude/skills/gstack/bin/gstack-skill-load preamble ~/.claude/skills/gstack/health/sections/preamble.md`
 
@@ -214,7 +214,7 @@ gbrain is not installed); skipped weight is redistributed proportionally among
 the scored categories:
 
 ```bash
-bun --no-env-file --config=/dev/null -e '
+bun --no-env-file --config=/dev/null --tsconfig-override=/dev/null -e '
 const w = { typecheck: 0.22, lint: 0.18, test: 0.28, deadcode: 0.13, shell: 0.09, gbrain: 0.10 };
 const s = { typecheck: <N|null>, lint: <N|null>, test: <N|null>, deadcode: <N|null>, shell: <N|null>, gbrain: <N|null> };
 const scored = Object.keys(w).filter(k => s[k] !== null);
@@ -243,7 +243,7 @@ Pass `null` for both queue and pushHours when `artifacts_sync_mode` is `off`;
 the doctor component then carries the whole score:
 
 ```bash
-bun --no-env-file --config=/dev/null -e '
+bun --no-env-file --config=/dev/null --tsconfig-override=/dev/null -e '
 const doctor = <N|null>;
 const queue = <N|null>;
 const pushHours = <N|null>;

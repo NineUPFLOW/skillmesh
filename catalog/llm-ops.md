@@ -2,7 +2,7 @@
 
 > Model serving, fine-tuning, inference cost, evals, observability and guardrails.
 
-[Back to the catalog](../README.md) · 151 skills
+[Back to the catalog](../README.md) · 149 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -50,7 +50,6 @@
 | [`post-training-miles`](../skills/post-training-miles/SKILL.md) | Provides guidance for enterprise-grade RL training using miles, a production-ready fork of slime. Use when training large MoE models with FP8/INT4, needing train-inference alignmen | community | 80 | MIT |
 | [`post-training-openrlhf`](../skills/post-training-openrlhf/SKILL.md) | High-performance RLHF framework with Ray+vLLM acceleration. Use for PPO, GRPO, RLOO, DPO training of large models (7B-70B+). Built on Ray, vLLM, ZeRO-3. 2× faster than DeepSpeedCha | community | 80 | MIT |
 | [`post-training-simpo`](../skills/post-training-simpo/SKILL.md) | Simple Preference Optimization for LLM alignment. Reference-free alternative to DPO with better performance (+6.4 points on AlpacaEval 2.0). No reference model needed, more efficie | community | 80 | MIT |
-| [`post-training-slime`](../skills/post-training-slime/SKILL.md) | Provides guidance for LLM post-training with RL using slime, a Megatron+SGLang framework. Use when training GLM models, implementing custom data generation workflows, or needing ti | community | 80 | MIT |
 | [`post-training-verl`](../skills/post-training-verl/SKILL.md) | Provides guidance for training LLMs with reinforcement learning using verl (Volcano Engine RL). Use when implementing RLHF, GRPO, PPO, or other RL algorithms for LLM post-training | community | 80 | MIT |
 | [`rag-chroma`](../skills/rag-chroma/SKILL.md) | Open-source embedding database for AI applications. Store embeddings and metadata, perform vector and full-text search, filter by metadata. Simple 4-function API. Scales from noteb | community | 80 | MIT |
 | [`rag-faiss`](../skills/rag-faiss/SKILL.md) | Facebook's library for efficient similarity search and clustering of dense vectors. Supports billions of vectors, GPU acceleration, and various index types (Flat, IVF, HNSW). Use f | community | 80 | MIT |
@@ -62,7 +61,6 @@
 | [`senior-data-scientist`](../skills/senior-data-scientist/SKILL.md) | World-class data science skill for statistical modeling, experimentation, causal inference, and advanced analytics. Expertise in Python (NumPy, Pandas, Scikit-learn), R, SQL, stati | community | 76 | MIT |
 | [`senior-ml-engineer`](../skills/senior-ml-engineer/SKILL.md) | World-class ML engineering skill for productionizing ML models, MLOps, and building scalable ML systems. Expertise in PyTorch, TensorFlow, model deployment, feature stores, model m | community | 76 | MIT |
 | [`cocoindex`](../skills/cocoindex/SKILL.md) | Comprehensive toolkit for developing with the CocoIndex library. Use when users need to create data transformation pipelines (flows), write custom functions, or operate flows via C | community | 75 | MIT |
-| [`datadog-cli`](../skills/datadog-cli/SKILL.md) | Datadog CLI for searching logs, querying metrics, tracing requests, and managing dashboards. Use this when debugging production issues or working with Datadog observability. | community | 75 | MIT |
 | [`emerging-techniques-knowledge-distillation`](../skills/emerging-techniques-knowledge-distillation/SKILL.md) | Compress large language models using knowledge distillation from teacher to student models. Use when deploying smaller models with retained performance, transferring GPT-4 capabili | community | 75 | MIT |
 | [`llm-app-patterns`](../skills/llm-app-patterns/SKILL.md) | Production-ready patterns for building LLM applications. Covers RAG pipelines, agent architectures, prompt IDEs, and LLMOps monitoring. Use when designing AI applications, implemen | community | 75 | MIT |
 | [`manifest`](../skills/manifest/SKILL.md) | Install and configure the Manifest observability plugin for your agents. Use when setting up telemetry, configuring API keys or endpoints, troubleshooting plugin connection issues, | community | 75 | MIT |
@@ -88,6 +86,7 @@
 | [`evaluation`](../skills/evaluation/SKILL.md) | Build evaluation frameworks for agent systems. Use when testing agent performance systematically, validating context engineering choices, or measuring improvements over time. | bulk | 66 | MIT |
 | [`scholar-evaluation`](../skills/scholar-evaluation/SKILL.md) | Apply the ScholarEval framework to systematically evaluate scholarly and research work. This skill provides structured evaluation methodology based on peer-reviewed research assess | community | 66 | MIT |
 | [`azure-ai-openai-dotnet`](../skills/azure-ai-openai-dotnet/SKILL.md) | Azure OpenAI SDK for .NET. Client library for Azure OpenAI and OpenAI services. Use for chat completions, embeddings, image generation, audio transcription, and assistants. | bulk | 65 | MIT |
+| [`eval-plan`](../skills/eval-plan/SKILL.md) | Run a private experiment within its approved budget, or check an eval before publishing numbers. Use for: plan an eval, preregister an eval. (gstack) | auto | 65 | MIT |
 | [`llm-prompt-optimizer`](../skills/llm-prompt-optimizer/SKILL.md) | Use when improving prompts for any LLM. Applies proven prompt engineering techniques to boost output quality, reduce hallucinations, and cut token usage. | bulk | 65 | MIT |
 | [`makepad-splash`](../skills/makepad-splash/SKILL.md) | CRITICAL: Use for Makepad Splash scripting language. Triggers on: splash language, makepad script, makepad scripting, script!, cx.eval, makepad dynamic, makepad AI, splash 语言, make | bulk | 65 | MIT |
 | [`molykit`](../skills/molykit/SKILL.md) | CRITICAL: Use for MolyKit AI chat toolkit. Triggers on: BotClient, OpenAI, SSE streaming, AI chat, molykit, PlatformSend, spawn(), ThreadToken, cross-platform async, Chat widget, M | bulk | 65 | MIT |
@@ -119,7 +118,6 @@
 | [`wiki-ingest`](../skills/wiki-ingest/SKILL.md) | Use when an operation issue asks to ingest a captured `raw/` source into the LLM Wiki, or the user says "ingest <slug>". Create durable source, entity, concept, synthesis, index, a | auto | 56 | MIT |
 | [`ai-ml`](../skills/ai-ml/SKILL.md) | AI and machine learning workflow covering LLM application development, RAG implementation, agent architecture, ML pipelines, and AI-powered features. | bulk | 55 | MIT |
 | [`code-showcase-core-components`](../skills/code-showcase-core-components/SKILL.md) | Apply the ChrisWiles code-showcase component and token conventions when the target project actually uses that API; examples require local adaptation. | bulk | 55 | MIT |
-| [`eval-plan`](../skills/eval-plan/SKILL.md) | Preregister a paid eval (bars, arms, decoys, stop rules), dry-run it at zero cost, then run a three-item priced pilot whose spend table gates approval. (gstack) | auto | 55 | MIT |
 | [`llm-security`](../skills/llm-security/SKILL.md) | Authorized security assessment of LLM applications and AI agents: prompt injection, tool abuse, RAG exposure, memory poisoning, system-prompt extraction, and agent-compliance engin | bulk | 55 | MIT |
 | [`ot-ics`](../skills/ot-ics/SKILL.md) | Authorized OT/ICS security assessment: Purdue-model zoning review, PLC/SCADA exposure, industrial protocol discovery, and passive-first evaluation discipline. | bulk | 55 | MIT |
 | [`smart-explore`](../skills/smart-explore/SKILL.md) | Token-optimized structural code search using tree-sitter AST parsing. Use instead of reading full files when you need to understand code structure, find functions, or explore a cod | auto | 55 | Apache-2.0 |

@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: paperclipai/paperclip
   source_path: skills/suggestion-box/SKILL.md
-  source_commit: fa3cf3fabfbfd6d1839f3141333100e71a9fcbd5
-  source_url: "https://github.com/paperclipai/paperclip/tree/fa3cf3fabfbfd6d1839f3141333100e71a9fcbd5/skills/suggestion-box"
+  source_commit: 9f49a087ceb499522869d86a4f0e81a3a9cbae5e
+  source_url: "https://github.com/paperclipai/paperclip/tree/9f49a087ceb499522869d86a4f0e81a3a9cbae5e/skills/suggestion-box"
   upstream_name: suggestion-box
   upstream_license: MIT
   attribution: paperclipai
   tier: auto
-  synced_at: "2026-12-26T22:24:40Z"
+  synced_at: "2026-12-27T11:02:57Z"
 ---
 
 # Suggestion Box

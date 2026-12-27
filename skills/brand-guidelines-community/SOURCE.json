@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/business-marketing/brand-guidelines-community/SKILL.md",
-  "source_commit": "92349f8774110457ef2d4b3fa985d4de4aa73407",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/92349f8774110457ef2d4b3fa985d4de4aa73407/cli-tool/components/skills/business-marketing/brand-guidelines-community",
+  "source_commit": "c6aefc6bf6b91f0d0719ec07fddc8f9443566109",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/c6aefc6bf6b91f0d0719ec07fddc8f9443566109/cli-tool/components/skills/business-marketing/brand-guidelines-community",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "brand-guidelines-community",
-  "digest": "2a7cc924e8208f82957435f5d63fc94ab7fb3724559b013c3f6fbd444c271368",
+  "digest": "f1319e547e824d181b75b1d13fdf196c2a9cf3f069d974d089e0e03aa9bef8e2",
   "support_files": [],
-  "synced_at": "2026-12-26T20:24:39Z"
+  "synced_at": "2026-12-27T11:03:17Z"
 }

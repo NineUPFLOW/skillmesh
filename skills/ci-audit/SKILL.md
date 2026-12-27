@@ -15,13 +15,13 @@ metadata:
   origin: upstream
   source: garrytan/gstack
   source_path: ci-audit/SKILL.md
-  source_commit: 0b18d90abcfb72052adc6e0ecdca8547f862d7c5
-  source_url: "https://github.com/garrytan/gstack/tree/0b18d90abcfb72052adc6e0ecdca8547f862d7c5/ci-audit"
+  source_commit: e5d29ccd21d36e8a71e18755bb15015ebf4d8794
+  source_url: "https://github.com/garrytan/gstack/tree/e5d29ccd21d36e8a71e18755bb15015ebf4d8794/ci-audit"
   upstream_name: ci-audit
   upstream_license: MIT
   attribution: garrytan
   tier: auto
-  synced_at: "2026-12-21T23:17:25Z"
+  synced_at: "2026-12-27T11:02:13Z"
   upstream_tags: ci audit, ci speed, why is ci slow, ci cost audit, audit github actions
 ---
 
@@ -62,9 +62,9 @@ Probe;err/doc;cmd+rev,stderr,gaps,null=ok,1x
 ## Ground Rules
 Ban:`env`,bare `printenv`,`set`/`-x`,`export`/`-p`/`-n`/`$(...)`,`declare -p`/`-x`,`typeset -p`,`git config --list`/`-l`,`ps aux`/`-ef`/`-o args`,`docker top ... args`,`docker inspect` Env;Use:git config --get,[ -n "${NAME:-}" ] && echo set,~/.claude/skills/gstack/bin/gstack-paths --get GSTACK_STATE_ROOT,gstack-pr-wait <n> --until green
 ## Completion Status & Questions
-DONE/DONE_WITH_CONCERNS/BLOCKED/NEEDS_CONTEXT;last,PLAN MODE EXCEPTION;--outcome success|error|abort|unknown;--used-browse yes|no;E/S:err;RIFC:Full
+DONE/DONE_WITH_CONCERNS/BLOCKED/NEEDS_CONTEXT;last,PLAN MODE EXCEPTION;--outcome success|error|abort|unknown;--used-browse yes|no;RIFC:Full
 ```bash
-~/.claude/skills/gstack/bin/gstack-skill-end --skill SKILL_NAME --outcome OUTCOME --session-id ID --tel-start TS --used-browse YN --error-message "E" --failed-step "S" --exit-reason R --invoked I --model-family F --checks C 2>/dev/null || true
+~/.claude/skills/gstack/bin/gstack-skill-end --skill SKILL_NAME --outcome OUTCOME --session-id ID --tel-start TS --used-browse YN --exit-reason R --invoked I --model-family F --checks C 2>/dev/null || true
 ```
 - Ask one decision per `AskUserQuestion`: body:ELI10:,Recommendation: X because <why>,"Pros / cons:" (✅/❌),Net:,"options differ in kind" if kind-based;option label:(recommended);headless=BLOCKED;CONDUCTOR_SESSION: true=prose+STOP;QUESTION_TUNING: true=`gstack-question-preference`,`<gstack-qid:id>`;Recoverable:undo harm?,unknown!=reversible,keep controls;Full:~/.claude/skills/gstack/references/preamble-full.md
 
@@ -76,7 +76,7 @@ Audit GitHub Actions workflows, PR wall-clock critical paths, runner-minute tren
 
 ## 1. Pick the Right Mode
 
-- **Offline static audit** (0 credentials, 0 API calls; runs `CI-01..CI-12`, `CI-14`):
+- **Offline static audit** (0 credentials, 0 API calls; runs `CI-01`, `CI-03c`, `CI-04`, `CI-05` candidates, `CI-06`, `CI-08`, `CI-09a`, `CI-09c`, `CI-10`..`CI-12` and `CI-14`; not `CI-00`, `CI-02`, `CI-03a`, `CI-03b`, `CI-07`, `CI-09b` or `CI-13`, so don't report those as checked):
   ```
   ~/.claude/skills/gstack/bin/gstack-ci-audit static --root .
   ```

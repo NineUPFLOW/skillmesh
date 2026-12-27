@@ -2,13 +2,12 @@
 
 > Curriculum design, explanations, quizzes, tutoring and study systems.
 
-[Back to the catalog](../README.md) · 28 skills
+[Back to the catalog](../README.md) · 27 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
 | [`grpo-rlvr-training`](../skills/grpo-rlvr-training/SKILL.md) | Train reasoning and verifiable-task behavior with GRPO and reinforcement learning from verifiable rewards (RLVR). Use when task success is algorithmically checkable (math, code, to | core | 87 | MIT |
 | [`pennylane`](../skills/pennylane/SKILL.md) | Cross-platform Python library for quantum computing, quantum machine learning, and quantum chemistry. Enables building and training quantum circuits with automatic differentiation, | community | 80 | MIT |
-| [`qiskit`](../skills/qiskit/SKILL.md) | Comprehensive quantum computing toolkit for building, optimizing, and executing quantum circuits. Use when working with quantum algorithms, simulations, or quantum hardware includi | community | 80 | MIT |
 | [`safety-alignment-constitutional-ai`](../skills/safety-alignment-constitutional-ai/SKILL.md) | Anthropic's method for training harmless AI through self-improvement. Two-phase approach - supervised learning with self-critique/revision, then RLAIF (RL from AI Feedback). Use fo | community | 80 | MIT |
 | [`scikit-learn`](../skills/scikit-learn/SKILL.md) | Machine learning in Python with scikit-learn. Use when working with supervised learning (classification, regression), unsupervised learning (clustering, dimensionality reduction), | community | 80 | MIT |
 | [`shap`](../skills/shap/SKILL.md) | Model interpretability and explainability using SHAP (SHapley Additive exPlanations). Use this skill when explaining machine learning model predictions, computing feature importanc | community | 80 | MIT |

@@ -6,18 +6,20 @@ metadata:
   origin: upstream
   source: thedotmack/claude-mem
   source_path: cowork/skills/top-of-mind/SKILL.md
-  source_commit: e9e96c8465aa92e8ba18f5b467e0f3b2be53ace4
-  source_url: "https://github.com/thedotmack/claude-mem/tree/e9e96c8465aa92e8ba18f5b467e0f3b2be53ace4/cowork/skills/top-of-mind"
+  source_commit: 8bd35c0218f50c2fd15f39e92efcc487d1ee6a94
+  source_url: "https://github.com/thedotmack/claude-mem/tree/8bd35c0218f50c2fd15f39e92efcc487d1ee6a94/cowork/skills/top-of-mind"
   upstream_name: top-of-mind
   upstream_license: Apache-2.0
   attribution: thedotmack
   tier: auto
-  synced_at: "2026-12-26T22:24:38Z"
+  synced_at: "2026-12-27T11:02:39Z"
 ---
 
 # Top of mind
 
 Top of mind is a short list of the user's rules and tools, kept in their Claude-Mem memory on cmem.ai. Each one is a mark on the observation where they said it, so the evidence stays in memory and the mark only points at it. Before each prompt, this plugin asks cmem.ai which items fit that prompt and hands the agent those lines, and nothing when none fit.
+
+A how-to graph, the steps of the jobs they keep asking for, is imported on their computer with `npx claude-mem top-of-mind import <path>`; its steps reach this list once cmem.ai reads them.
 
 Items move on their own. When they say a rule again, or an agent opens the marked observation with `get_observations`, the item moves up. When they correct a reach for it, it moves down, and one correction can take it off the list until they repeat it or an agent opens it. Time moves everything down, so something that never comes back fades out of the list. It stays searchable in memory.
 

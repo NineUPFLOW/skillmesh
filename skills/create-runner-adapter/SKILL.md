@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: paperclipai/paperclip
   source_path: ".agents/skills/create-runner-adapter/SKILL.md"
-  source_commit: fa3cf3fabfbfd6d1839f3141333100e71a9fcbd5
-  source_url: "https://github.com/paperclipai/paperclip/tree/fa3cf3fabfbfd6d1839f3141333100e71a9fcbd5/.agents/skills/create-runner-adapter"
+  source_commit: 9f49a087ceb499522869d86a4f0e81a3a9cbae5e
+  source_url: "https://github.com/paperclipai/paperclip/tree/9f49a087ceb499522869d86a4f0e81a3a9cbae5e/.agents/skills/create-runner-adapter"
   upstream_name: create-runner-adapter
   upstream_license: MIT
   attribution: paperclipai
   tier: auto
-  synced_at: "2026-12-26T22:24:40Z"
+  synced_at: "2026-12-27T11:02:57Z"
 ---
 
 # Add a native Runner adapter
@@ -23,8 +23,8 @@ behind a Runner harness driver. Preserve existing direct adapters and historical
 records as compatibility constraints; do not route this work through their
 package-authoring recipe or migrate agents as a side effect.
 
-The complete procedure is the [Runner integration playbook](https://github.com/paperclipai/paperclip/blob/fa3cf3fabfbfd6d1839f3141333100e71a9fcbd5/doc/RUNNER-INTEGRATION-PLAYBOOK.md).
-Use its [working templates](https://github.com/paperclipai/paperclip/blob/fa3cf3fabfbfd6d1839f3141333100e71a9fcbd5/doc/runner-integration-templates.md) for the
+The complete procedure is the [Runner integration playbook](https://github.com/paperclipai/paperclip/blob/9f49a087ceb499522869d86a4f0e81a3a9cbae5e/doc/RUNNER-INTEGRATION-PLAYBOOK.md).
+Use its [working templates](https://github.com/paperclipai/paperclip/blob/9f49a087ceb499522869d86a4f0e81a3a9cbae5e/doc/runner-integration-templates.md) for the
 release contract, capability inventory, acceptance ledger, and failure record.
 These repository files contain the decision rules and test criteria themselves.
 No private chat, task, prior campaign, or separate private repository is required.

@@ -2,7 +2,7 @@
 
 > Writing prompts, designing skills, evaluation of instructions, context engineering.
 
-[Back to the catalog](../README.md) · 165 skills
+[Back to the catalog](../README.md) · 160 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -26,7 +26,6 @@
 | [`add-skill`](../skills/add-skill/SKILL.md) | Import an existing skill from a GitHub repository URL into the current workspace. Use only when the user provides or references a GitHub URL/repo to fetch from (e.g., `/add-skill h | core | 80 | MIT |
 | [`ai-wrapper-product`](../skills/ai-wrapper-product/SKILL.md) | Expert in building products that wrap AI APIs (OpenAI, Anthropic, etc.) into focused tools people will pay for. Not just 'ChatGPT but different' - products that solve specific prob | community | 80 | MIT |
 | [`anndata`](../skills/anndata/SKILL.md) | This skill should be used when working with annotated data matrices in Python, particularly for single-cell genomics analysis, managing experimental measurements with metadata, or | community | 80 | MIT |
-| [`astropy`](../skills/astropy/SKILL.md) | Comprehensive Python library for astronomy and astrophysics. This skill should be used when working with astronomical data including celestial coordinates, physical units, FITS fil | community | 80 | MIT |
 | [`cirq`](../skills/cirq/SKILL.md) | Quantum computing framework for building, simulating, optimizing, and executing quantum circuits. Use this skill when working with quantum algorithms, quantum circuit design, quant | community | 80 | MIT |
 | [`get-available-resources`](../skills/get-available-resources/SKILL.md) | This skill should be used at the start of any computationally intensive scientific task to detect and report available system resources (CPU cores, GPUs, memory, disk space). It cr | community | 80 | MIT |
 | [`post-training-trl-fine-tuning`](../skills/post-training-trl-fine-tuning/SKILL.md) | Fine-tune LLMs using reinforcement learning with TRL - SFT for instruction tuning, DPO for preference alignment, PPO/GRPO for reward optimization, and reward model training. Use wh | community | 80 | MIT |
@@ -48,7 +47,6 @@
 | [`pydicom`](../skills/pydicom/SKILL.md) | Python library for working with DICOM (Digital Imaging and Communications in Medicine) files. Use this skill when reading, writing, or modifying medical imaging data in DICOM forma | community | 75 | MIT |
 | [`railway-environment`](../skills/railway-environment/SKILL.md) | Query, stage, and apply configuration changes for Railway environments. Use for ANY variable or env var operations, service configuration (source, build settings, deploy settings), | community | 75 | MIT |
 | [`referral-program`](../skills/referral-program/SKILL.md) | When the user wants to create, optimize, or analyze a referral program, affiliate program, or word-of-mouth strategy. Also use when the user mentions 'referral,' 'affiliate,' 'amba | community | 75 | MIT |
-| [`rote`](../skills/rote/SKILL.md) | Compile a proven agent skill (a SKILL.md plus references) into a deterministic pipeline that runs without an LLM in the loop, then serve it back to Claude as an MCP tool. Use when: | community | 75 | Apache-2.0 |
 | [`scvi-tools`](../skills/scvi-tools/SKILL.md) | This skill should be used when working with single-cell omics data analysis using scvi-tools, including scRNA-seq, scATAC-seq, CITE-seq, spatial transcriptomics, and other single-c | community | 75 | MIT |
 | [`skill-judge`](../skills/skill-judge/SKILL.md) | Evaluate Agent Skill design quality against official specifications and best practices. Use when reviewing, auditing, or improving SKILL.md files and skill packages. Provides multi | community | 75 | MIT |
 | [`think-tank`](../skills/think-tank/SKILL.md) | Run a Virtual Think Tank — a structured multi-persona debate — before planning or making architectural/design/strategic decisions. Use this skill whenever the user is about to plan | community | 74 | MIT |
@@ -82,15 +80,12 @@
 | [`goal-instruction-writer`](../skills/goal-instruction-writer/SKILL.md) | Preview, draft, refine, or audit durable agent Goals with acceptance evidence, drift controls, proportional verification, and bounded waiting. Use for multi-stage work, not one-sho | bulk | 66 | MIT |
 | [`skill-skill`](../skills/skill-skill/SKILL.md) | Write, upgrade or audit a Claude skill so it changes what gets generated: forcing functions, triggerable descriptions, and a static audit script with a 0-100 health score. Use for | bulk | 66 | MIT |
 | [`cc-skill-clickhouse-io`](../skills/cc-skill-clickhouse-io/SKILL.md) | ClickHouse database patterns, query optimization, analytics, and data engineering best practices for high-performance analytical workloads. | community | 65 | MIT |
-| [`cc-skill-coding-standards`](../skills/cc-skill-coding-standards/SKILL.md) | Universal coding standards, best practices, and patterns for TypeScript, JavaScript, React, and Node.js development. | community | 65 | MIT |
 | [`cc-skill-project-guidelines-example`](../skills/cc-skill-project-guidelines-example/SKILL.md) | Project Guidelines Skill (Example) | community | 65 | MIT |
-| [`command-development`](../skills/command-development/SKILL.md) | This skill should be used when the user asks to "create a slash command", "add a command", "write a custom command", "define command arguments", "use command frontmatter", "organiz | community | 65 | MIT |
 | [`context-engineering`](../skills/context-engineering/SKILL.md) | Optimizes agent context setup. Use when starting a new session, when agent output quality degrades, when switching between tasks, or when you need to configure rules files and cont | bulk | 65 | MIT |
 | [`create-paperclip-bundled-skill`](../skills/create-paperclip-bundled-skill/SKILL.md) | Turn an idea, tweet, or task into a skill in the Paperclip skills catalog (packages/skills-catalog). Use when asked to FIND or MAKE a skill and publish it as a bundled/optional cat | auto | 65 | MIT |
 | [`discord-bot-architect`](../skills/discord-bot-architect/SKILL.md) | Specialized skill for building production-ready Discord bots. Covers Discord.js (JavaScript) and Pycord (Python), gateway intents, slash commands, interactive components, rate limi | community | 65 | MIT |
 | [`hatch-pet`](../skills/hatch-pet/SKILL.md) | Create, repair, validate, preview, and package Codex-compatible animated pet spritesheets from character art, screenshots, generated images, or visual references. Use when a user w | auto | 65 | Apache-2.0 |
 | [`junit-5-skill`](../skills/junit-5-skill/SKILL.md) | Generates production-grade JUnit 5 unit and integration tests in Java. Covers assertions, parameterized tests, lifecycle hooks, mocking with Mockito, and nested tests. Use when use | bulk | 65 | MIT |
-| [`linux-production-shell-scripts`](../skills/linux-production-shell-scripts/SKILL.md) | This skill should be used when the user asks to "create bash scripts", "automate Linux tasks", "monitor system resources", "backup files", "manage users", or "write production shel | community | 65 | MIT |
 | [`od-contribute`](../skills/od-contribute/SKILL.md) | One-click contribution flow for OpenDesign (nexu-io/open-design) — even for non-coders. Pick one of four cards (ship a Skill or Design System you made with OD; translate docs; fix | auto | 65 | Apache-2.0 |
 | [`robot-framework-skill`](../skills/robot-framework-skill/SKILL.md) | Generates Robot Framework tests in keyword-driven syntax with Python. Supports SeleniumLibrary, RequestsLibrary, and custom keywords. Use when user mentions "Robot Framework", "*** | bulk | 65 | MIT |
 | [`skill-installer`](../skills/skill-installer/SKILL.md) | Install Codex skills into $CODEX_HOME/skills from a curated list or a GitHub repo path. Use when a user asks to list installable skills, install a curated skill, or install a skill | community | 65 | MIT |

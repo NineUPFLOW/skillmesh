@@ -2,7 +2,7 @@
 
 > React, Vue, Svelte, Next.js, CSS, accessibility and browser performance.
 
-[Back to the catalog](../README.md) · 246 skills
+[Back to the catalog](../README.md) · 245 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -19,7 +19,6 @@
 | [`frontend-dev-guidelines`](../skills/frontend-dev-guidelines/SKILL.md) | Frontend development guidelines for React/TypeScript applications. Modern patterns including Suspense, lazy loading, useSuspenseQuery, file organization with features directory, MU | community | 80 | MIT |
 | [`mui`](../skills/mui/SKILL.md) | Material-UI v7 component library patterns including sx prop styling, theme integration, responsive design, and MUI-specific hooks. Use when working with MUI components, styling wit | community | 80 | MIT |
 | [`plotly`](../skills/plotly/SKILL.md) | Interactive scientific and statistical data visualization library for Python. Use when creating charts, plots, or visualizations including scatter plots, line charts, bar charts, h | community | 80 | MIT |
-| [`senior-fullstack`](../skills/senior-fullstack/SKILL.md) | Comprehensive fullstack development skill for building complete web applications with React, Next.js, Node.js, GraphQL, and PostgreSQL. Includes project scaffolding, code quality a | community | 80 | MIT |
 | [`theme-factory`](../skills/theme-factory/SKILL.md) | Toolkit for styling artifacts with a theme. These artifacts can be slides, docs, reportings, HTML landing pages, etc. There are 10 pre-set themes with colors/fonts that you can app | core | 80 | MIT |
 | [`show-me`](../skills/show-me/SKILL.md) | Help the user understand the current topic visually with concise diagrams, code-shape sketches, and focused HTML artifacts. | core | 77 | Apache-2.0 |
 | [`visual-edit-precision`](../skills/visual-edit-precision/SKILL.md) | Use when making UI/frontend changes guided by visual context, when the user selects elements visually, draws annotations, or provides screenshots alongside change requests. Also us | core | 77 | MIT |
@@ -42,7 +41,6 @@
 | [`code-showcase-react-ui-patterns`](../skills/code-showcase-react-ui-patterns/SKILL.md) | Use when a React list flashes a loading spinner on refresh, error handling hides a retry, or a form accepts duplicate submissions. Includes a standalone React web example. | bulk | 65 | MIT |
 | [`cross-site-scripting-and-html-injection-testing`](../skills/cross-site-scripting-and-html-injection-testing/SKILL.md) | This skill should be used when the user asks to "test for XSS vulnerabilities", "perform cross-site scripting attacks", "identify HTML injection flaws", "exploit client-side inject | community | 65 | MIT |
 | [`design-guide`](../skills/design-guide/SKILL.md) | Paperclip UI design system guide for building consistent, reusable frontend components. Use when creating new UI components, modifying existing ones, adding pages or features to th | auto | 65 | MIT |
-| [`design-html`](../skills/design-html/SKILL.md) | Design finalization: generates production-quality Pretext-native HTML/CSS. Use for: build the design, code the mockup, make design real. (gstack) | auto | 65 | MIT |
 | [`design-to-code`](../skills/design-to-code/SKILL.md) | Pixel-perfect Figma to React conversion using coderio. Generates production-ready code (TypeScript, Vite, TailwindCSS V4) with high visual fidelity. Features robust error handling, | community | 65 | MIT |
 | [`frontend-ui-engineering`](../skills/frontend-ui-engineering/SKILL.md) | Builds production-quality UIs. Use when building or modifying user-facing interfaces. Use when creating components, implementing layouts, managing state, or when the output needs t | bulk | 65 | MIT |
 | [`gsap-frameworks`](../skills/gsap-frameworks/SKILL.md) | Official GSAP skill for Vue, Svelte, and other non-React frameworks — lifecycle, scoping selectors, cleanup on unmount. Use when the user wants animation in Vue, Nuxt, Svelte, Svel | auto | 65 | MIT |
@@ -157,6 +155,7 @@
 | [`web-review`](../skills/web-review/SKILL.md) | Review a website or landing page and list what to fix, most important first: message, generic AI look, consistency, copy, mobile, accessibility, speed and missing states. | bulk | 54 | MIT |
 | [`animate-expo`](../skills/animate-expo/SKILL.md) | Build React Native and Expo motion with gestures, Reanimated, haptics, accessible fallbacks, and device verification. | bulk | 53 | MIT |
 | [`browser-extension-reverse`](../skills/browser-extension-reverse/SKILL.md) | Authorized reverse engineering of Chrome/Firefox extensions: manifest analysis, background workers, content scripts, and extension-based credential or data-exposure research. | bulk | 53 | MIT |
+| [`design-html`](../skills/design-html/SKILL.md) | Build a finished HTML page from a mockup, a plan or a description. Use for: build the design, code the mockup, make design real. (gstack) | auto | 53 | MIT |
 | [`ghost-record`](../skills/ghost-record/SKILL.md) | Record a React component interaction as a replayable Ghost Cursor demo. Use only when the user explicitly invokes ghost-record. | bulk | 53 | MIT |
 | [`refine-critique-loop`](../skills/refine-critique-loop/SKILL.md) | Use this plugin when the user has an existing OpenDesign artifact and wants targeted critique, patching, brand tightening, responsive fixes, or quality improvement without starting | auto | 53 | MIT |
 | [`remotion-best-practices`](../skills/remotion-best-practices/SKILL.md) | Best practices for Remotion - Video creation in React | community | 53 | MIT |

@@ -2,7 +2,7 @@
 
 > SQL, schema design, migrations, analytics engineering and data pipelines.
 
-[Back to the catalog](../README.md) · 209 skills
+[Back to the catalog](../README.md) · 206 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -22,7 +22,6 @@
 | [`to-java-migration`](../skills/to-java-migration/SKILL.md) | Migrate COBOL code to idiomatic Java, preserving business logic while following Java best practices. Use for COBOL modernization projects. | core | 85 | MIT |
 | [`spark-version-upgrade`](../skills/spark-version-upgrade/SKILL.md) | Upgrade Apache Spark applications between major versions (2.x→3.x, 3.x→4.x). Covers build files, deprecated APIs, configuration changes, SQL/DataFrame updates, and test validation. | core | 83 | MIT |
 | [`kegg-database`](../skills/kegg-database/SKILL.md) | Direct REST API access to KEGG (academic use only). Pathway analysis, gene-pathway mapping, metabolic pathways, drug interactions, ID conversion. For Python workflows with multiple | community | 80 | MIT |
-| [`mermaid-diagrams`](../skills/mermaid-diagrams/SKILL.md) | Comprehensive guide for creating software diagrams using Mermaid syntax. Use when users need to create, visualize, or document software through diagrams including class diagrams (d | community | 80 | MIT |
 | [`migration-scoring`](../skills/migration-scoring/SKILL.md) | Evaluate code migration quality with coverage, correctness, and style scoring. Generates executive reports with actionable recommendations. | core | 80 | MIT |
 | [`railway-database`](../skills/railway-database/SKILL.md) | Add official Railway database services (Postgres, Redis, MySQL, MongoDB). Use when user wants to add a database, says "add postgres", "add redis", "add database", "connect to datab | community | 80 | MIT |
 | [`railway-metrics`](../skills/railway-metrics/SKILL.md) | Query resource usage metrics for Railway services. Use when user asks about resource usage, CPU, memory, network, disk, or service performance like "how much memory is my service u | community | 80 | MIT |
@@ -59,7 +58,6 @@
 | [`gridpin-offline-geocoding`](../skills/gridpin-offline-geocoding/SKILL.md) | Geocode or reverse-geocode addresses locally with the gridpin CLI: no API key, addresses stay on the machine. Use for one address or a CSV in a covered country. | bulk | 68 | Apache-2.0 |
 | [`marches-du-maroc`](../skills/marches-du-maroc/SKILL.md) | Search Moroccan public procurement over MCP: open tenders, purchase orders, buyers, winning companies and price benchmarks. Use when asked about tenders, public buyers or public bi | bulk | 68 | MIT |
 | [`pinnfeed-pinnacle-odds`](../skills/pinnfeed-pinnacle-odds/SKILL.md) | Read Pinnacle prematch and live odds, no-vig fair prices, price drops and closing lines through the PinnFeed REST API or hosted MCP server. Use when the user chooses PinnFeed. | bulk | 68 | MIT |
-| [`postgres-schema-design`](../skills/postgres-schema-design/SKILL.md) | Comprehensive PostgreSQL-specific table design reference covering data types, indexing, constraints, performance patterns, and advanced features | community | 68 | MIT |
 | [`postgresql`](../skills/postgresql/SKILL.md) | Design a PostgreSQL-specific schema. Covers best-practices, data types, indexing, constraints, performance patterns, and advanced features | community | 68 | MIT |
 | [`saas-multi-tenant`](../skills/saas-multi-tenant/SKILL.md) | Design and implement multi-tenant SaaS architectures with row-level security, tenant-scoped queries, shared-schema isolation, and safe cross-tenant admin patterns in PostgreSQL and | community | 68 | MIT |
 | [`postgres-best-practices`](../skills/postgres-best-practices/SKILL.md) | Postgres performance optimization and best practices from Supabase. Use this skill when writing, reviewing, or optimizing Postgres queries, schema designs, or database configuratio | community | 67 | MIT |
@@ -136,7 +134,6 @@
 | [`nosql-expert`](../skills/nosql-expert/SKILL.md) | Expert guidance for distributed NoSQL databases (Cassandra, DynamoDB). Focuses on mental models, query-first modeling, single-table design, and avoiding hot partitions in high-scal | community | 57 | MIT |
 | [`scala-pro`](../skills/scala-pro/SKILL.md) | Master enterprise-grade Scala development with functional programming, distributed systems, and big data processing. Expert in Apache Pekko, Akka, Spark, ZIO/Cats Effect, and react | community | 57 | MIT |
 | [`datawebot`](../skills/datawebot/SKILL.md) | Find products for sale across online shops, list returned sellers' prices with direct links, and run Amazon and Shopify extraction Jobs through the hosted datawebot MCP server. | bulk | 56 | MIT |
-| [`wiki-query`](../skills/wiki-query/SKILL.md) | Use when an LLM Wiki operation issue asks a question. Answer from wiki pages and raw sources with citations, name gaps plainly, and offer to file durable synthesis when the answer | auto | 56 | MIT |
 | [`azure-postgres-ts`](../skills/azure-postgres-ts/SKILL.md) | Connect to Azure Database for PostgreSQL Flexible Server from Node.js/TypeScript using the pg (node-postgres) package. | bulk | 55 | MIT |
 | [`azure-resource-manager-mysql-dotnet`](../skills/azure-resource-manager-mysql-dotnet/SKILL.md) | Azure MySQL Flexible Server SDK for .NET. Database management for MySQL Flexible Server deployments. | bulk | 55 | MIT |
 | [`azure-resource-manager-postgresql-dotnet`](../skills/azure-resource-manager-postgresql-dotnet/SKILL.md) | Azure PostgreSQL Flexible Server SDK for .NET. Database management for PostgreSQL Flexible Server deployments. | bulk | 55 | MIT |

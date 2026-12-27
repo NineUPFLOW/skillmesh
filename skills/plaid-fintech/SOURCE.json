@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/development/plaid-fintech/SKILL.md",
-  "source_commit": "92349f8774110457ef2d4b3fa985d4de4aa73407",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/92349f8774110457ef2d4b3fa985d4de4aa73407/cli-tool/components/skills/development/plaid-fintech",
+  "source_commit": "c6aefc6bf6b91f0d0719ec07fddc8f9443566109",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/c6aefc6bf6b91f0d0719ec07fddc8f9443566109/cli-tool/components/skills/development/plaid-fintech",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "plaid-fintech",
-  "digest": "863c2aae1874609b7563f4b9ecccbe3111f3ff742ba9a33e2f9cc4f4a0317dc9",
+  "digest": "148222d919b6545c7e7eaebe94a08deed0f8c6e4c5ea0f41ab3ab8108dde0663",
   "support_files": [],
-  "synced_at": "2026-12-26T20:24:39Z"
+  "synced_at": "2026-12-27T11:03:17Z"
 }

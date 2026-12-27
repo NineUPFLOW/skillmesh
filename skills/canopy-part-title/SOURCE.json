@@ -4,13 +4,13 @@
   "source_id": "heygen-com-hyperframes",
   "source": "heygen-com/hyperframes",
   "source_path": "registry/blocks/canopy-part-title/SKILL.md",
-  "source_commit": "54cb98a6620d7590801b3b65c673bd43253172e5",
-  "source_url": "https://github.com/heygen-com/hyperframes/tree/54cb98a6620d7590801b3b65c673bd43253172e5/registry/blocks/canopy-part-title",
+  "source_commit": "46c84fe3f0de87bafdb73c37c194ce69f7c6f16c",
+  "source_url": "https://github.com/heygen-com/hyperframes/tree/46c84fe3f0de87bafdb73c37c194ce69f7c6f16c/registry/blocks/canopy-part-title",
   "license": "Apache-2.0",
   "attribution": "heygen-com",
   "tier": "auto",
   "upstream_name": "canopy-part-title",
-  "digest": "cf9709cec65e6ee92f5d9523eb46108f75436cd67577fc2af984bdccffaaa756",
+  "digest": "538e33f343b791efd3674a1b040e02b72c297b9844a3797c01ac71cfcd4d8f36",
   "support_files": [],
-  "synced_at": "2026-12-26T22:24:43Z"
+  "synced_at": "2026-12-27T11:03:17Z"
 }

@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/scientific/polars/SKILL.md",
-  "source_commit": "92349f8774110457ef2d4b3fa985d4de4aa73407",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/92349f8774110457ef2d4b3fa985d4de4aa73407/cli-tool/components/skills/scientific/polars",
+  "source_commit": "c6aefc6bf6b91f0d0719ec07fddc8f9443566109",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/c6aefc6bf6b91f0d0719ec07fddc8f9443566109/cli-tool/components/skills/scientific/polars",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "polars",
-  "digest": "ed39d19c325795b9b3f7108a0ebc4246b9e6c375d60a1123e5b96d75a0a5943b",
+  "digest": "edeedcd9e47ac6cd1aacf3e7c4c04c4221c961287023f680eceb93d8d83495b4",
   "support_files": [],
-  "synced_at": "2026-12-26T20:24:39Z"
+  "synced_at": "2026-12-27T11:03:17Z"
 }

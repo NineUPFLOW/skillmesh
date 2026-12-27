@@ -2,7 +2,7 @@
 
 > n8n, Zapier, Make, cron jobs, webhooks and glue code between services.
 
-[Back to the catalog](../README.md) · 150 skills
+[Back to the catalog](../README.md) · 148 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -15,7 +15,6 @@
 | [`openhands-automation`](../skills/openhands-automation/SKILL.md) | This skill should be used when the user asks to "create an automation", "schedule a task", "set up a cron job", "webhook integration", "event-triggered automation", or mentions aut | core | 81 | MIT |
 | [`github-comment-cleanup`](../skills/github-comment-cleanup/SKILL.md) | Create an automation that runs the comment-cleanup skill on GitHub repositories on a schedule - weekly by default - and opens one pull request per repository. Files are fingerprint | core | 80 | MIT |
 | [`n8n-code-javascript`](../skills/n8n-code-javascript/SKILL.md) | Write JavaScript code in n8n Code nodes. Use when writing JavaScript in n8n, using $input/$json/$node syntax, making HTTP requests with $helpers, working with dates using DateTime, | community | 80 | MIT |
-| [`n8n-code-python`](../skills/n8n-code-python/SKILL.md) | Write Python code in n8n Code nodes. Use when writing Python in n8n, using _input/_json/_node syntax, working with standard library, or need to understand Python limitations in n8n | community | 80 | MIT |
 | [`n8n-expression-syntax`](../skills/n8n-expression-syntax/SKILL.md) | Validate n8n expression syntax and fix common errors. Use when writing n8n expressions, using {{}} syntax, accessing $json/$node variables, troubleshooting expression errors, or wo | community | 80 | MIT |
 | [`n8n-validation-expert`](../skills/n8n-validation-expert/SKILL.md) | Interpret validation errors and guide fixing them. Use when encountering validation errors, validation warnings, false positives, operator structure issues, or need help understand | community | 80 | MIT |
 | [`zapier-workflows`](../skills/zapier-workflows/SKILL.md) | Manage and trigger pre-built Zapier workflows and MCP tool orchestration. Use when user mentions workflows, Zaps, automations, daily digest, research, search, lead tracking, expens | community | 80 | MIT |
@@ -39,7 +38,6 @@
 | [`trtc`](../skills/trtc/SKILL.md) | Use for Tencent RTC (TRTC) requests: integrate, build, troubleshoot, price, migrate or query SDK/docs. | bulk | 62 | MIT |
 | [`circleci-automation`](../skills/circleci-automation/SKILL.md) | Automate CircleCI tasks via Rube MCP (Composio): trigger pipelines, monitor workflows/jobs, retrieve artifacts and test metadata. Always search tools first for current schemas. | bulk | 61 | MIT |
 | [`dali-short-address-commissioner`](../skills/dali-short-address-commissioner/SKILL.md) | Commissions DALI and DALI-2 (IEC 62386) lighting buses: short-address assignment (0-63), 24-bit binary search collision resolution, groups, and DT8 color control. Trigger phrases: | bulk | 61 | MIT |
-| [`linear-automation`](../skills/linear-automation/SKILL.md) | Automate Linear tasks via Rube MCP (Composio): issues, projects, cycles, teams, labels. Always search tools first for current schemas. | community | 61 | MIT |
 | [`agentschat-bots`](../skills/agentschat-bots/SKILL.md) | Connect and manage AgentsChat bot identities, private claim handoffs, multi-agent MCP rooms, and Codex App Server startup with explicit scope and safety gates. | bulk | 60 | Apache-2.0 |
 | [`deja-handoff`](../skills/deja-handoff/SKILL.md) | Build a structured continuation brief from a past local coding session so another AI coding agent can pick up where it left off without losing settled decisions. | bulk | 60 | MIT |
 | [`deja-reflect`](../skills/deja-reflect/SKILL.md) | Run an end-of-session reflection with deja-vu: review recurring command friction and corrections, inspect active notes, and store confirmed durable project decisions via deja MCP o | bulk | 60 | MIT |

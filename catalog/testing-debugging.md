@@ -2,7 +2,7 @@
 
 > Unit, integration and e2e tests, TDD, flaky tests, debugging and profiling.
 
-[Back to the catalog](../README.md) · 170 skills
+[Back to the catalog](../README.md) · 168 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -106,14 +106,12 @@
 | [`os-scripting`](../skills/os-scripting/SKILL.md) | Operating system and shell scripting troubleshooting workflow for Linux, macOS, and Windows. Covers bash scripting, system administration, debugging, and automation. | bulk | 55 | MIT |
 | [`testing-qa`](../skills/testing-qa/SKILL.md) | Comprehensive testing and QA workflow covering unit testing, integration testing, E2E testing, browser automation, and quality assurance. | bulk | 55 | MIT |
 | [`unit-testing-test-generate`](../skills/unit-testing-test-generate/SKILL.md) | Generate comprehensive, maintainable unit tests across languages with strong coverage and edge case focus. | bulk | 55 | MIT |
-| [`debugger`](../skills/debugger/SKILL.md) | Debugging specialist for errors, test failures, and unexpected behavior. Use proactively when encountering any issues. | community | 54 | MIT |
 | [`debugging-toolkit-smart-debug`](../skills/debugging-toolkit-smart-debug/SKILL.md) | Diagnose failures from reproduction steps, traces, logs and code; test hypotheses and verify a scoped fix without inventing production evidence. | bulk | 54 | MIT |
 | [`error-diagnostics-smart-debug`](../skills/error-diagnostics-smart-debug/SKILL.md) | Triage an incident from redacted stack traces, logs and deployment changes. Compare hypotheses and list missing evidence before proposing a fix. | bulk | 54 | MIT |
 | [`gxp-validation-csa`](../skills/gxp-validation-csa/SKILL.md) | Plan risk-based FDA Computer Software Assurance (CSA), GAMP 5 (2nd Ed.), 21 CFR Part 11, and EU GMP Annex 11 validation strategies with traceable testing requirements and audit-rea | bulk | 54 | MIT |
 | [`http-range-response-testing`](../skills/http-range-response-testing/SKILL.md) | Verify HTTP byte-range server behavior on deterministic loopback routes across 206 Partial Content, Content-Range, 416, If-Range validators, suffix/open ranges, and multi-range. | bulk | 54 | MIT |
 | [`monte-carlo-analyze-root-cause`](../skills/monte-carlo-analyze-root-cause/SKILL.md) | Trace a Monte Carlo data incident through upstream dependencies and recent changes to test possible causes. | bulk | 54 | Apache-2.0 |
 | [`monte-carlo-asset-health`](../skills/monte-carlo-asset-health/SKILL.md) | Assess a Monte Carlo data asset’s freshness, alerts, monitoring coverage and upstream health. | bulk | 54 | Apache-2.0 |
-| [`qa`](../skills/qa/SKILL.md) | Use when you test the site, API, CLI, background jobs, workers, or webhooks and fix bugs (for report-only without edits, use /qa-only). (gstack) | auto | 54 | MIT |
 | [`sse-reconnect-replay-testing`](../skills/sse-reconnect-replay-testing/SKILL.md) | Test Server-Sent Events (SSE) reconnect, Last-Event-ID replay, duplicate/gap/order defects, cursor expiry, HTTP 204 termination, and frame edge cases locally. | bulk | 54 | MIT |
 | [`tdd-workflows-tdd-red`](../skills/tdd-workflows-tdd-red/SKILL.md) | Generate failing tests for the TDD red phase to define expected behavior and edge cases. | bulk | 54 | MIT |
 | [`derive-tests`](../skills/derive-tests/SKILL.md) | What should we test' or a coverage map: derive the coverage map and missing tests from docs and code; check mode reports staleness. | bulk | 53 | MIT |

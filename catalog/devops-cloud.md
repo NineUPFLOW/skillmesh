@@ -2,7 +2,7 @@
 
 > CI/CD, containers, Kubernetes, Terraform, observability and incident response.
 
-[Back to the catalog](../README.md) · 346 skills
+[Back to the catalog](../README.md) · 344 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -26,7 +26,6 @@
 | [`bash-defensive-patterns`](../skills/bash-defensive-patterns/SKILL.md) | Master defensive Bash programming techniques for production-grade scripts. Use when writing robust shell scripts, CI/CD pipelines, or system utilities requiring fault tolerance and | core | 82 | MIT |
 | [`github-actions`](../skills/github-actions/SKILL.md) | Create, debug, and test GitHub Actions workflows and custom actions. Use when building CI/CD pipelines, automating workflows, or troubleshooting GitHub Actions. | core | 82 | MIT |
 | [`c4-architecture`](../skills/c4-architecture/SKILL.md) | Generate architecture documentation using C4 model Mermaid diagrams. Use when asked to create architecture diagrams, document system architecture, visualize software structure, cre | community | 80 | MIT |
-| [`emerging-techniques-model-merging`](../skills/emerging-techniques-model-merging/SKILL.md) | Merge multiple fine-tuned models using mergekit to combine capabilities without retraining. Use when creating specialized models by blending domain-specific expertise (math + codin | community | 80 | MIT |
 | [`infrastructure-modal`](../skills/infrastructure-modal/SKILL.md) | Serverless GPU cloud platform for running ML workloads. Use when you need on-demand GPU access without infrastructure management, deploying ML models as APIs, or running batch jobs | community | 80 | MIT |
 | [`netlify-deploy`](../skills/netlify-deploy/SKILL.md) | Deploy web projects to Netlify using the Netlify CLI (`npx netlify`). Use when the user asks to deploy, host, publish, or link a site/repo on Netlify, including preview and product | community | 80 | MIT |
 | [`railway-new`](../skills/railway-new/SKILL.md) | Create Railway projects, services, and databases with proper configuration. Use when user says "setup", "deploy to railway", "initialize", "create project", "create service", or wa | community | 80 | MIT |
@@ -233,7 +232,6 @@
 | [`floo`](../skills/floo/SKILL.md) | Deploy and manage production web apps on Floo through its remote MCP server: hosting, Postgres, auth, scheduled jobs, storage, secrets, and logs. | bulk | 58 | MIT |
 | [`odoo-docker-deployment`](../skills/odoo-docker-deployment/SKILL.md) | Production-ready Docker and docker-compose setup for Odoo with PostgreSQL, persistent volumes, environment-based configuration, and Nginx reverse proxy. | bulk | 58 | MIT |
 | [`production-runtime-certification`](../skills/production-runtime-certification/SKILL.md) | Certify a deployed service with fresh evidence across source, CI, migrations, runtime health, readiness, and critical routes; use before declaring a release production-ready. | bulk | 58 | MIT |
-| [`bash-pro`](../skills/bash-pro/SKILL.md) | Master of defensive Bash scripting for production automation, CI/CD pipelines, and system utilities. Expert in safe, portable, and testable shell scripts. | community | 57 | MIT |
 | [`devops-iac-engineer`](../skills/devops-iac-engineer/SKILL.md) | Implements infrastructure as code using Terraform, Kubernetes, and cloud platforms. Designs scalable architectures, CI/CD pipelines, and observability solutions. Provides security- | community | 57 | MIT |
 | [`incident-responder`](../skills/incident-responder/SKILL.md) | Expert SRE incident responder specializing in rapid problem resolution, modern observability, and comprehensive incident management. | community | 57 | MIT |
 | [`azure-ai-projects-py`](../skills/azure-ai-projects-py/SKILL.md) | Build AI applications on Microsoft Foundry using the azure-ai-projects SDK. | bulk | 56 | MIT |

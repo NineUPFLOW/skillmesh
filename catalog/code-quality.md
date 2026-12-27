@@ -2,7 +2,7 @@
 
 > Code review, refactoring, linting, static analysis and maintainability.
 
-[Back to the catalog](../README.md) · 167 skills
+[Back to the catalog](../README.md) · 163 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -29,7 +29,6 @@
 | [`kaizen`](../skills/kaizen/SKILL.md) | Guide for continuous improvement, error proofing, and standardization. Use this skill when the user wants to improve code quality, refactor, or discuss process improvements. | community | 75 | MIT |
 | [`resume-formatter`](../skills/resume-formatter/SKILL.md) | Ensure ATS-friendly formatting and create clean, scannable layouts. Use when the user mentions resume format, layout, template, design, or fixing formatting issues. | community | 75 | MIT |
 | [`address-github-comments`](../skills/address-github-comments/SKILL.md) | Use when you need to address review or issue comments on an open GitHub Pull Request using the gh CLI. | community | 73 | MIT |
-| [`behavioral-modes`](../skills/behavioral-modes/SKILL.md) | AI operational modes (brainstorm, implement, debug, review, teach, ship, orchestrate). Use to adapt behavior based on task type. | community | 70 | MIT |
 | [`code-review-checklist`](../skills/code-review-checklist/SKILL.md) | Comprehensive checklist for conducting thorough code reviews covering functionality, security, performance, and maintainability | community | 70 | MIT |
 | [`semgrep-rule-creator`](../skills/semgrep-rule-creator/SKILL.md) | Creates custom Semgrep rules for detecting security vulnerabilities, bug patterns, and code patterns. Use when writing Semgrep rules or building custom static analysis detections. | bulk | 70 | MIT |
 | [`code-reviewer`](../skills/code-reviewer/SKILL.md) | You MUST use this when asked to review code: a pull request, a branch, a commit, staged or uncommitted changes, or "check this before I merge". Scopes the review to the diff, reads | community | 69 | MIT |
@@ -41,6 +40,7 @@
 | [`andrej-karpathy`](../skills/andrej-karpathy/SKILL.md) | Behavioral guidelines to reduce common LLM coding mistakes. Use when writing, reviewing, or refactoring code to avoid overcomplication, make surgical changes, surface assumptions, | bulk | 68 | MIT |
 | [`uncle-bob-craft`](../skills/uncle-bob-craft/SKILL.md) | Use when performing code review, writing or refactoring code, or discussing architecture; complements clean-code and does not replace project linter/formatter. | bulk | 68 | MIT |
 | [`find-bugs`](../skills/find-bugs/SKILL.md) | Find bugs, security vulnerabilities, and code quality issues in local branch changes. Use when asked to review changes, find bugs, security review, or audit code on the current bra | community | 67 | MIT |
+| [`autoplan`](../skills/autoplan/SKILL.md) | One plan, one approval, before coding a feature: CEO, design, eng and DX in one pass, then one read by another model. Use for: autoplan, review plan. (gstack) | auto | 65 | MIT |
 | [`babysit-pr`](../skills/babysit-pr/SKILL.md) | Babysit a pull request through its bot review rounds: verify, fix, reply, resolve. Use for any babysit or watch-the-PR ask. | bulk | 65 | MIT |
 | [`check-pr`](../skills/check-pr/SKILL.md) | Check a GitHub, GitLab, or Perforce PR/MR/CL for review comments, failing checks, and PR-body gaps. Use when asked to inspect, fix, or prepare a change for submission. | auto | 65 | MIT |
 | [`code-review-and-quality`](../skills/code-review-and-quality/SKILL.md) | Conducts multi-axis code review. Use before merging any change. Use when reviewing code written by yourself, another agent, or a human. Use when you need to assess code quality acr | bulk | 65 | MIT |
@@ -73,8 +73,6 @@
 | [`ponder`](../skills/ponder/SKILL.md) | Run coverage-gated multi-pass code, architecture, security, UI, or product reviews where every file must be graded and 4 perspectives deliberate to convergence. | bulk | 60 | MIT |
 | [`qurl-private-review`](../skills/qurl-private-review/SKILL.md) | Share one local web app with an approved browser reviewer through qURL, check the app loads, and delete the share when the review ends. | bulk | 60 | MIT |
 | [`squirrel`](../skills/squirrel/SKILL.md) | Full-cycle AI coding skill: plans, builds, tests, lints, fixes bugs, and writes production-grade docs. Auto-detects project state and adapts its 8-phase pipeline. | bulk | 60 | Apache-2.0 |
-| [`autoplan`](../skills/autoplan/SKILL.md) | Auto-review pipeline for feature plans/RFCs before coding: CEO, design, eng, DX (for PR code diffs, use /review). Use for: autoplan, review plan. (gstack) | auto | 59 | MIT |
-| [`gstack-ship`](../skills/gstack-ship/SKILL.md) | Ship it: merge the base, run tests, review the diff, bump VERSION and CHANGELOG, push and create a PR. Use for: ship it, create a pr, push to main. (gstack) | auto | 59 | MIT |
 | [`plan-ceo-review`](../skills/plan-ceo-review/SKILL.md) | CEO/founder-mode plan review. Use for: think bigger, expand scope, strategy review. (gstack) | auto | 59 | MIT |
 | [`review`](../skills/review/SKILL.md) | Use when you review a diff before it lands: local changes, a branch or a PR. Use for: review my changes, look over my diff, review this pr. (gstack) | auto | 59 | MIT |
 | [`screen-adverse-media`](../skills/screen-adverse-media/SKILL.md) | Screen a person or organisation for adverse media coverage, PEP status, and sanctions exposure — corroboration-gated, returns "review" never "guilty". Use when the user asks to scr | bulk | 59 | Apache-2.0 |
@@ -86,7 +84,7 @@
 | [`gh-review-requests`](../skills/gh-review-requests/SKILL.md) | Fetch unread GitHub notifications for open PRs where review is requested from a specified team or opened by a team member. Use when asked to "find PRs I need to review", "show my r | bulk | 58 | MIT |
 | [`html-ppt-retro-quarterly-review`](../skills/html-ppt-retro-quarterly-review/SKILL.md) | Retro Quarterly Review presentation template in a bold blue + orange editorial language. Use when users ask for a high-impact quarterly review / roadmap deck with heavyweight slab | auto | 58 | Apache-2.0 |
 | [`openclaw-github-repo-commander`](../skills/openclaw-github-repo-commander/SKILL.md) | 7-stage super workflow for GitHub repo audit, cleanup, PR review, and competitor analysis | bulk | 58 | MIT |
-| [`plan-design-review`](../skills/plan-design-review/SKILL.md) | Designer's eye plan review (interactive; for live-UI visual fixes, use /design-review). Use for: design plan review, review ux plan. (gstack) | auto | 58 | MIT |
+| [`plan-design-review`](../skills/plan-design-review/SKILL.md) | Designer's eye plan review (interactive). Use for: design plan review, review ux plan. (gstack) | auto | 58 | MIT |
 | [`plan-devex-review`](../skills/plan-devex-review/SKILL.md) | Interactive developer experience plan review. Use for: developer experience review, dx plan review. (gstack) | auto | 58 | MIT |
 | [`request-progress`](../skills/request-progress/SKILL.md) | Group recent conversations into overall requests, review each one's progress from memory, sort each into one of the owner's focus areas and group each area's requests into sub focu | auto | 58 | Apache-2.0 |
 | [`vibers-code-review`](../skills/vibers-code-review/SKILL.md) | Human review workflow for AI-generated GitHub projects with spec-based feedback, security review, and follow-up PRs from the Vibers service. | bulk | 58 | MIT |
@@ -101,7 +99,6 @@
 | [`code-refactoring-tech-debt`](../skills/code-refactoring-tech-debt/SKILL.md) | Identify technical debt from actual code and change history, estimate its impact, and prioritize bounded improvements with explicit assumptions. | bulk | 55 | MIT |
 | [`code-review-ai-ai-review`](../skills/code-review-ai-ai-review/SKILL.md) | Review pull requests with source inspection, available static analysis and evidence-backed AI assistance; report actionable bugs, security risks and unverified coverage. | bulk | 55 | MIT |
 | [`codebase-cleanup-tech-debt`](../skills/codebase-cleanup-tech-debt/SKILL.md) | Compatibility alias of code-refactoring-tech-debt. Estimate technical debt from code and change history and prioritize improvements. | bulk | 55 | MIT |
-| [`complexity-killer`](../skills/complexity-killer/SKILL.md) | Rank safe simplifications across CI, hooks, rules, and docs: cost, harm, safe cut, and rollback. Read-only. (gstack) | auto | 55 | MIT |
 | [`doubt-driven-development`](../skills/doubt-driven-development/SKILL.md) | Subjects every non-trivial decision to a fresh-context adversarial review before it stands. | bulk | 55 | MIT |
 | [`kanban-board`](../skills/kanban-board/SKILL.md) | Kanban / task board with columns (To do / In progress / In review / Done), draggable-looking cards, assignee avatars, swimlanes, and a top filter bar. Use when the brief mentions " | auto | 55 | Apache-2.0 |
 | [`lemmaly`](../skills/lemmaly/SKILL.md) | Algorithm-first discipline: state Big-O, data structure, and algorithm family BEFORE writing loops, queries, or recursion. Catches O(n^2), N+1, and brute-force defaults. | bulk | 55 | Apache-2.0 |
@@ -135,7 +132,6 @@
 | [`what-could-break`](../skills/what-could-break/SKILL.md) | Find what a change breaks outside its own diff, then prove the one fact that makes it safe by running real code. Use before any multi-file edit or an edit to a shared path. | bulk | 52 | MIT |
 | [`blender-qa-review`](../skills/blender-qa-review/SKILL.md) | Production QA gate for Blender assets using viewport screenshots, validation checklists, naming audits, and ship/no-ship verdicts via MCP. | bulk | 51 | MIT |
 | [`brooks-review`](../skills/brooks-review/SKILL.md) | PR code review that surfaces decay risks, design smells, and maintainability issues with concrete Symptom → Source → Consequence → Remedy findings, drawing on twelve classic engine | bulk | 51 | MIT |
-| [`gstack-review`](../skills/gstack-review/SKILL.md) | ALWAYS read first for any branch, diff, or PR review — read-only, git diff, or custom output format included: find real bugs, skip false alarms. (gstack) | auto | 51 | MIT |
 | [`logistics-exception-management`](../skills/logistics-exception-management/SKILL.md) | Triage freight delays, damage, shortages, loss and carrier disputes; prepare evidence, recovery options and communications with jurisdiction-specific review. | bulk | 51 | MIT |
 | [`aas-review-stack`](../skills/aas-review-stack/SKILL.md) | Review AAS stack manifests, preview plans and selection evidence in Workbench without applying changes. | bulk | 50 | MIT |
 | [`lightning-architecture-review`](../skills/lightning-architecture-review/SKILL.md) | Review Bitcoin Lightning Network protocol designs, compare channel factory approaches, and analyze Layer 2 scaling tradeoffs. Covers trust models, on-chain footprint, consensus req | bulk | 50 | MIT |
@@ -150,8 +146,8 @@
 | [`ponytail-task-to-pr`](../skills/ponytail-task-to-pr/SKILL.md) | A task in, a reviewed GitHub PR out: code, PR, then review rounds that fix every comment until nothing is left. Runs only when called. | auto | 49 | MIT |
 | [`styleseed-design-review`](../skills/styleseed-design-review/SKILL.md) | Reviews UI/frontend code and tells you exactly why it "looks AI-generated" — then how to fix it. | bulk | 49 | MIT |
 | [`webmcp-lint`](../skills/webmcp-lint/SKILL.md) | Lint WebMCP registration evidence before deploying a page. | bulk | 49 | MIT |
-| [`design-review`](../skills/design-review/SKILL.md) | Designer's eye QA: fixes live visual/spacing issues; --build checks UI while you build it (for plans, use /plan-design-review; not 1-line tweaks). (gstack) | auto | 48 | MIT |
 | [`diff-review`](../skills/diff-review/SKILL.md) | Render the patch-edit run's accumulated changes as a reviewable diff, surface it through a GenUI choice surface, and persist the user's accept / reject decision into the artifact m | auto | 48 | Apache-2.0 |
+| [`gstack-review`](../skills/gstack-review/SKILL.md) | ALWAYS read first for any branch, diff, or PR review — read-only, git diff, or custom output format included: find real bugs, skip false alarms. (gstack) | auto | 48 | MIT |
 | [`rewrite-plan`](../skills/rewrite-plan/SKILL.md) | Author a long-running multi-file rewrite plan that subsequent patch-edit + diff-review + build-test stages will execute, with explicit ownership boundaries and patch-safety guarant | auto | 48 | Apache-2.0 |
 | [`analyze-project`](../skills/analyze-project/SKILL.md) | Forensic root cause analyzer for Antigravity sessions. Classifies scope deltas, rework patterns, root causes, hotspots, and recommends prompt and workflow improvements. | bulk | 47 | MIT |
 | [`code-refactoring-refactor-clean`](../skills/code-refactoring-refactor-clean/SKILL.md) | You are a code refactoring expert specializing in clean code principles, SOLID design patterns, and modern software engineering best practices. Analyze and refactor the provided co | bulk | 47 | MIT |

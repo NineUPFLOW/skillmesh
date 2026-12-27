@@ -2,7 +2,7 @@
 
 > Note-taking, task management, personal knowledge and focus systems.
 
-[Back to the catalog](../README.md) · 503 skills
+[Back to the catalog](../README.md) · 497 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -43,7 +43,6 @@
 | [`fine-tuning-peft`](../skills/fine-tuning-peft/SKILL.md) | Parameter-efficient fine-tuning for LLMs using LoRA, QLoRA, and 25+ methods. Use when fine-tuning large models (7B-70B) with limited GPU memory, when you need to train <1% of param | community | 80 | MIT |
 | [`memory-search`](../skills/memory-search/SKILL.md) | Search conversation history and semantic memory to recall previous discussions, decisions, and context. Use when the user asks to "search memory", "what did we discuss", "remember | community | 80 | MIT |
 | [`model-architecture-litgpt`](../skills/model-architecture-litgpt/SKILL.md) | Implements and trains LLMs using Lightning AI's LitGPT with 20+ pretrained architectures (Llama, Gemma, Phi, Qwen, Mistral). Use when need clean model implementations, educational | community | 80 | MIT |
-| [`pdf-processing-pro`](../skills/pdf-processing-pro/SKILL.md) | Production-ready PDF processing with forms, tables, OCR, validation, and batch operations. Use when working with complex PDF workflows in production environments, processing large | community | 80 | MIT |
 | [`post-training-torchforge`](../skills/post-training-torchforge/SKILL.md) | Provides guidance for PyTorch-native agentic RL using torchforge, Meta's library separating infra from algorithms. Use when you want clean RL abstractions, easy algorithm experimen | community | 80 | MIT |
 | [`railway-projects`](../skills/railway-projects/SKILL.md) | List, switch, and configure Railway projects. Use when user wants to list all projects, switch projects, rename a project, enable/disable PR deploys, make a project public/private, | community | 80 | MIT |
 | [`spreadsheet`](../skills/spreadsheet/SKILL.md) | Use when tasks involve creating, editing, analyzing, or formatting spreadsheets (`.xlsx`, `.csv`, `.tsv`) using Python (`openpyxl`, `pandas`), especially when formulas, references, | community | 80 | MIT |
@@ -74,7 +73,6 @@
 | [`screenshot`](../skills/screenshot/SKILL.md) | Use when the user explicitly asks for a desktop or system screenshot (full screen, specific app or window, or a pixel region), or when tool-specific capture capabilities are unavai | community | 75 | MIT |
 | [`task-execution-engine`](../skills/task-execution-engine/SKILL.md) | Execute implementation tasks from design documents using markdown checkboxes. Use when (1) implementing features from feature-design-assistant output, (2) resuming interrupted work | community | 75 | MIT |
 | [`notion-knowledge-capture`](../skills/notion-knowledge-capture/SKILL.md) | Capture conversations and decisions into structured Notion pages; use when turning chats/notes into wiki entries, how-tos, decisions, or FAQs with proper linking. | community | 72 | MIT |
-| [`notion-meeting-intelligence`](../skills/notion-meeting-intelligence/SKILL.md) | Prepare meeting materials with Notion context and Codex research; use when gathering context, drafting agendas/pre-reads, and tailoring materials to attendees. | community | 72 | MIT |
 | [`notion-research-documentation`](../skills/notion-research-documentation/SKILL.md) | Research across Notion and synthesize into structured documentation; use when gathering info from multiple Notion sources to produce briefs, comparisons, or reports with citations. | community | 72 | MIT |
 | [`notion-spec-to-implementation`](../skills/notion-spec-to-implementation/SKILL.md) | Turn Notion specs into implementation plans, tasks, and progress tracking; use when implementing PRDs/feature specs and creating Notion plans + tasks from them. | community | 72 | MIT |
 | [`use-jev`](../skills/use-jev/SKILL.md) | Use Jev, a general classifier, for typed choices, scores, and yes/no probabilities in software. | core | 72 | MIT |
@@ -97,7 +95,6 @@
 | [`raffle-winner-picker`](../skills/raffle-winner-picker/SKILL.md) | Picks random winners from lists, spreadsheets, or Google Sheets for giveaways, raffles, and contests. Ensures fair, unbiased selection with transparency. | community | 70 | MIT |
 | [`threejs-lighting`](../skills/threejs-lighting/SKILL.md) | Three.js lighting - light types, shadows, environment lighting. Use when adding lights, configuring shadows, setting up IBL, or optimizing lighting performance. | bulk | 70 | MIT |
 | [`web-performance-optimization`](../skills/web-performance-optimization/SKILL.md) | Optimize website and web application performance including loading speed, Core Web Vitals, bundle size, caching strategies, and runtime performance | community | 70 | MIT |
-| [`zustand-store-ts`](../skills/zustand-store-ts/SKILL.md) | Create Zustand stores following established patterns with proper TypeScript types and middleware. | community | 70 | MIT |
 | [`concise-planning`](../skills/concise-planning/SKILL.md) | Use when a user asks for a plan for a coding task, to generate a clear, actionable, and atomic checklist. | community | 69 | MIT |
 | [`create-plan`](../skills/create-plan/SKILL.md) | Create a concise plan. Use when a user explicitly asks for a plan related to a coding task. | community | 69 | MIT |
 | [`feedback-mastery`](../skills/feedback-mastery/SKILL.md) | Navigate difficult conversations and deliver constructive feedback using structured frameworks. Covers the Preparation-Delivery-Follow-up model and Situation-Behavior-Impact (SBI) | community | 69 | MIT |
@@ -124,7 +121,6 @@
 | [`fp-either-ref`](../skills/fp-either-ref/SKILL.md) | Quick reference for Either type. Use when user needs error handling, validation, or operations that can fail with typed errors. | bulk | 65 | MIT |
 | [`fp-option-ref`](../skills/fp-option-ref/SKILL.md) | Quick reference for Option type. Use when user needs to handle nullable values, optional data, or wants to avoid null checks. | bulk | 65 | MIT |
 | [`fp-pipe-ref`](../skills/fp-pipe-ref/SKILL.md) | Quick reference for pipe and flow. Use when user needs to chain functions, compose operations, or build data pipelines in fp-ts. | bulk | 65 | MIT |
-| [`garden-inbox`](../skills/garden-inbox/SKILL.md) | Scan a Paperclip user's Mine inbox, classify reversible archive candidates, request checkbox confirmation, and archive only accepted selections. Use when asked to garden, clean up, | auto | 65 | MIT |
 | [`git-workflow-and-versioning`](../skills/git-workflow-and-versioning/SKILL.md) | Structures git workflow practices. Use when making any code change. Use when committing, branching, resolving conflicts, or when you need to organize work across multiple parallel | bulk | 65 | MIT |
 | [`gstack-upgrade`](../skills/gstack-upgrade/SKILL.md) | Upgrade gstack to the latest version. Use for: upgrade gstack, update gstack version. (gstack) | auto | 65 | MIT |
 | [`incremental-implementation`](../skills/incremental-implementation/SKILL.md) | Delivers changes incrementally. Use when implementing any feature or change that touches more than one file. Use when you're about to write a large amount of code at once, or when | bulk | 65 | MIT |
@@ -141,7 +137,6 @@
 | [`python-patterns`](../skills/python-patterns/SKILL.md) | Python development principles and decision-making. Framework selection, async patterns, type hints, project structure. Teaches thinking, not copying. | community | 65 | MIT |
 | [`rclone-cli`](../skills/rclone-cli/SKILL.md) | Use when working with rclone to compare storage backends, interpret flags or plan a transfer. Verify endpoints, direction and deletion risks before running a command. | bulk | 65 | Apache-2.0 |
 | [`rdkit`](../skills/rdkit/SKILL.md) | Cheminformatics toolkit for fine-grained molecular control. SMILES/SDF parsing, descriptors (MW, LogP, TPSA), fingerprints, substructure search, 2D/3D generation, similarity, react | community | 65 | MIT |
-| [`recommerce-collect`](../skills/recommerce-collect/SKILL.md) | Assess whether a new or pre-owned item can realistically be collected and moved from the seller's pickup location to the buyer's destination. Use for dimensions, access, transport, | community | 65 | MIT |
 | [`recommerce-inspect`](../skills/recommerce-inspect/SKILL.md) | Assess a supplied new or pre-owned listing against the buyer's needs and prepare a concise inspection card before purchase or collection. Use for listing-specific suitability, miss | community | 65 | MIT |
 | [`recommerce-keep`](../skills/recommerce-keep/SKILL.md) | Compare keeping, repairing, or upgrading an owned item with a new or pre-owned replacement. Use when deciding whether an existing item still meets the owner's needs or whether a re | community | 65 | MIT |
 | [`robius-event-action`](../skills/robius-event-action/SKILL.md) | CRITICAL: Use for Robius event and action patterns. Triggers on: custom action, MatchEvent, post_action, cx.widget_action, handle_actions, DefaultNone, widget action, event handlin | bulk | 65 | MIT |
@@ -234,7 +229,6 @@
 | [`cpp-pro`](../skills/cpp-pro/SKILL.md) | Write idiomatic C++ code with modern features, RAII, smart pointers, and STL algorithms. Handles templates, move semantics, and performance optimization. | community | 57 | MIT |
 | [`fine-tuning-unsloth`](../skills/fine-tuning-unsloth/SKILL.md) | Expert guidance for fast fine-tuning with Unsloth - 2-5x faster training, 50-80% less memory, LoRA/QLoRA optimization | community | 57 | MIT |
 | [`geo-fundamentals`](../skills/geo-fundamentals/SKILL.md) | Generative Engine Optimization for AI search engines (ChatGPT, Claude, Perplexity). | community | 57 | MIT |
-| [`gstack-openclaw-office-hours`](../skills/gstack-openclaw-office-hours/SKILL.md) | Use when asked to brainstorm, evaluate whether an idea is worth building, run office hours, or think through a new product idea or design direction before any code is written. | auto | 57 | MIT |
 | [`haskell-pro`](../skills/haskell-pro/SKILL.md) | Expert Haskell engineer specializing in advanced type systems, pure | community | 57 | MIT |
 | [`monorepo-architect`](../skills/monorepo-architect/SKILL.md) | Expert in monorepo architecture, build systems, and dependency management at scale. Masters Nx, Turborepo, Bazel, and Lerna for efficient multi-project development. Use PROACTIVELY | community | 57 | MIT |
 | [`paperclip-distill`](../skills/paperclip-distill/SKILL.md) | Use when an operation issue is a Paperclip cursor-window, distill, or backfill. Turn source-bundled Paperclip activity into wiki-insightful project standups, durable project pages, | auto | 57 | MIT |

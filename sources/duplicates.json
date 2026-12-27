@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T22:24:43Z",
+  "generated_at": "2026-12-27T11:03:18Z",
   "duplicates": [
     {
       "slug": "2026",
@@ -206,12 +206,6 @@
       "same_content": false
     },
     {
-      "slug": "changelog-video",
-      "kept": "heygen-com/hyperframes:.agents/skills/changelog-video/SKILL.md",
-      "dropped": "heygen-com/hyperframes:.claude/skills/changelog-video/SKILL.md",
-      "same_content": false
-    },
-    {
       "slug": "claude-api",
       "kept": "anthropic:claude-api",
       "dropped": "davila7/claude-code-templates:cli-tool/components/skills/development/claude-api/SKILL.md",
@@ -248,6 +242,12 @@
       "same_content": false
     },
     {
+      "slug": "codex",
+      "kept": "claude-code-templates:codex",
+      "dropped": "garrytan/gstack:codex/SKILL.md",
+      "same_content": false
+    },
+    {
       "slug": "competitive-ads-extractor",
       "kept": "claude-code-templates:competitive-ads-extractor",
       "dropped": "nexu-io/open-design:skills/competitive-ads-extractor/SKILL.md",
@@ -263,12 +263,6 @@
       "slug": "critique",
       "kept": "nexu-io/open-design:design-templates/critique/SKILL.md",
       "dropped": "nexu-io/open-design:plugins/_official/examples/critique/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "cut-the-curve",
-      "kept": "heygen-com/hyperframes:.agents/skills/cut-the-curve/SKILL.md",
-      "dropped": "heygen-com/hyperframes:.claude/skills/cut-the-curve/SKILL.md",
       "same_content": false
     },
     {
@@ -1180,12 +1174,6 @@
     {
       "slug": "mem-search",
       "kept": "thedotmack/claude-mem:claude-mem-cursor/skills/mem-search/SKILL.md",
-      "dropped": "thedotmack/claude-mem:cowork/skills/mem-search/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "mem-search",
-      "kept": "thedotmack/claude-mem:claude-mem-cursor/skills/mem-search/SKILL.md",
       "dropped": "thedotmack/claude-mem:plugin/skills/mem-search/SKILL.md",
       "same_content": false
     },
@@ -1448,12 +1436,6 @@
       "same_content": false
     },
     {
-      "slug": "requesting-code-review",
-      "kept": "superpowers:requesting-code-review",
-      "dropped": "davila7/claude-code-templates:cli-tool/components/skills/development/requesting-code-review/SKILL.md",
-      "same_content": false
-    },
-    {
       "slug": "resume-modern",
       "kept": "nexu-io/open-design:plugins/_official/examples/resume-modern/SKILL.md",
       "dropped": "nexu-io/open-design:skills/resume-modern/SKILL.md",
@@ -1502,6 +1484,12 @@
       "same_content": false
     },
     {
+      "slug": "scrape",
+      "kept": "claude-code-templates:scrape",
+      "dropped": "garrytan/gstack:scrape/SKILL.md",
+      "same_content": false
+    },
+    {
       "slug": "screenshot",
       "kept": "claude-code-templates:screenshot",
       "dropped": "nexu-io/open-design:skills/screenshot/SKILL.md",
@@ -1529,12 +1517,6 @@
       "slug": "skill-creator",
       "kept": "openhands:skill-creator",
       "dropped": "davila7/claude-code-templates:cli-tool/components/skills/development/skill-creator/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "skill-creator",
-      "kept": "openhands:skill-creator",
-      "dropped": "davila7/claude-code-templates:cli-tool/components/skills/productivity/skill-creator/SKILL.md",
       "same_content": false
     },
     {
@@ -1637,12 +1619,6 @@
       "slug": "stripe-integration",
       "kept": "wshobson:stripe-integration",
       "dropped": "davila7/claude-code-templates:cli-tool/components/skills/development/stripe-integration/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "subagent-driven-development",
-      "kept": "superpowers:subagent-driven-development",
-      "dropped": "davila7/claude-code-templates:cli-tool/components/skills/ai-research/subagent-driven-development/SKILL.md",
       "same_content": false
     },
     {
@@ -1792,12 +1768,6 @@
     {
       "slug": "web-artifacts-builder",
       "kept": "anthropic:web-artifacts-builder",
-      "dropped": "davila7/claude-code-templates:cli-tool/components/skills/utilities/web-artifacts-builder/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "web-artifacts-builder",
-      "kept": "anthropic:web-artifacts-builder",
       "dropped": "nexu-io/open-design:skills/web-artifacts-builder/SKILL.md",
       "same_content": false
     },
@@ -1829,12 +1799,6 @@
       "slug": "web-prototype-taste-soft",
       "kept": "nexu-io/open-design:design-templates/web-prototype-taste-soft/SKILL.md",
       "dropped": "nexu-io/open-design:plugins/_official/examples/web-prototype-taste-soft/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "webapp-testing",
-      "kept": "anthropic:webapp-testing",
-      "dropped": "davila7/claude-code-templates:cli-tool/components/skills/development/webapp-testing/SKILL.md",
       "same_content": false
     },
     {
@@ -1907,12 +1871,6 @@
       "slug": "writing-skills",
       "kept": "superpowers:writing-skills",
       "dropped": "davila7/claude-code-templates:cli-tool/components/skills/development/writing-skills/SKILL.md",
-      "same_content": false
-    },
-    {
-      "slug": "writing-skills",
-      "kept": "superpowers:writing-skills",
-      "dropped": "davila7/claude-code-templates:cli-tool/components/skills/productivity/writing-skills/SKILL.md",
       "same_content": false
     },
     {

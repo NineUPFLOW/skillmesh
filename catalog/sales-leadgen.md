@@ -2,7 +2,7 @@
 
 > Outbound, prospecting, CRM hygiene, discovery calls and sales collateral.
 
-[Back to the catalog](../README.md) · 33 skills
+[Back to the catalog](../README.md) · 32 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -12,7 +12,6 @@
 | [`curviate-premium`](../skills/curviate-premium/SKILL.md) | Drive LinkedIn Sales Navigator and Recruiter through the Curviate CLI. Covers `sales-nav` (search, profile, message, lead and account lists, save-lead, save-account) and `recruiter | community | 69 | MIT |
 | [`lead-research-assistant`](../skills/lead-research-assistant/SKILL.md) | Identifies high-quality leads for your product or service by analyzing your business, searching for target companies, and providing actionable contact strategies. Perfect for sales | community | 68 | MIT |
 | [`hubspot-integration`](../skills/hubspot-integration/SKILL.md) | Expert patterns for HubSpot CRM integration including OAuth authentication, CRM objects, associations, batch operations, webhooks, and custom objects. Covers Node.js and Python SDK | community | 67 | MIT |
-| [`salesforce-development`](../skills/salesforce-development/SKILL.md) | Expert patterns for Salesforce platform development including Lightning Web Components (LWC), Apex triggers and classes, REST/Bulk APIs, Connected Apps, and Salesforce DX with scra | community | 67 | MIT |
 | [`cold-email`](../skills/cold-email/SKILL.md) | Write B2B cold emails and follow-up sequences that earn replies. Use when creating outbound prospecting emails, SDR outreach, personalized opening lines, subject lines, CTAs, and m | bulk | 62 | MIT |
 | [`lead-magnets`](../skills/lead-magnets/SKILL.md) | Plan and optimize lead magnets for email capture and lead generation. Use when designing gated content, checklists, templates, downloadable resources, or other offers that convert | bulk | 62 | MIT |
 | [`agy-powerline`](../skills/agy-powerline/SKILL.md) | Install, check and restyle the agy-powerline statusline for Antigravity CLI (agy): quotas, model, context window and git on agy's status bar. | bulk | 60 | MIT |

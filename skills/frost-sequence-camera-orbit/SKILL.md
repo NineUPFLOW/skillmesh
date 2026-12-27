@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: heygen-com/hyperframes
   source_path: registry/blocks/frost-sequence-camera-orbit/SKILL.md
-  source_commit: 54cb98a6620d7590801b3b65c673bd43253172e5
-  source_url: "https://github.com/heygen-com/hyperframes/tree/54cb98a6620d7590801b3b65c673bd43253172e5/registry/blocks/frost-sequence-camera-orbit"
+  source_commit: 46c84fe3f0de87bafdb73c37c194ce69f7c6f16c
+  source_url: "https://github.com/heygen-com/hyperframes/tree/46c84fe3f0de87bafdb73c37c194ce69f7c6f16c/registry/blocks/frost-sequence-camera-orbit"
   upstream_name: frost-sequence-camera-orbit
   upstream_license: Apache-2.0
   attribution: heygen-com
   tier: auto
-  synced_at: "2026-12-26T22:24:43Z"
+  synced_at: "2026-12-27T11:03:17Z"
 ---
 
 # Frost Sequence Camera Orbit

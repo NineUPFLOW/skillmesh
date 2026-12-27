@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: garrytan/gstack
   source_path: openclaw/skills/gstack-openclaw-ceo-review/SKILL.md
-  source_commit: 0b18d90abcfb72052adc6e0ecdca8547f862d7c5
-  source_url: "https://github.com/garrytan/gstack/tree/0b18d90abcfb72052adc6e0ecdca8547f862d7c5/openclaw/skills/gstack-openclaw-ceo-review"
+  source_commit: e5d29ccd21d36e8a71e18755bb15015ebf4d8794
+  source_url: "https://github.com/garrytan/gstack/tree/e5d29ccd21d36e8a71e18755bb15015ebf4d8794/openclaw/skills/gstack-openclaw-ceo-review"
   upstream_name: gstack-openclaw-ceo-review
   upstream_license: MIT
   attribution: garrytan
   tier: auto
-  synced_at: "2026-12-21T23:17:25Z"
+  synced_at: "2026-12-27T11:02:13Z"
 ---
 
 # CEO Plan Review
@@ -193,10 +193,6 @@ Save the summary to `memory/` for future reference.
 
 ## Important Rules
 
-- **No code changes.** This skill reviews plans, it doesn't implement them.
-- **One issue at a time.** Never batch multiple questions.
-- **Every section gets evaluated.** "Doesn't apply" without examination is never valid.
-- **The user is always in control.** Every scope change is an explicit opt-in.
 - **Completion status:**
   - DONE ... review complete, all sections evaluated, summary produced
   - DONE_WITH_CONCERNS ... reviewed but with unresolved issues
