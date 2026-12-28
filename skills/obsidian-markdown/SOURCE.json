@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/document-processing/obsidian-markdown/SKILL.md",
-  "source_commit": "50d0f4d4e49cb0fafac41a5246d27612c6403138",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/50d0f4d4e49cb0fafac41a5246d27612c6403138/cli-tool/components/skills/document-processing/obsidian-markdown",
+  "source_commit": "2f747ab552bd4e5e3f8ff1c9759b7d70c7c1d130",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/2f747ab552bd4e5e3f8ff1c9759b7d70c7c1d130/cli-tool/components/skills/document-processing/obsidian-markdown",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "obsidian-markdown",
-  "digest": "b0e71e312e14dabb9d1fccc4aac6cfbd83fc4fa99621e177a24a051046aa1193",
+  "digest": "a767f8e7b904fce69c336e69a1a229c0b27552e6a70e16a985a83389e91a43d5",
   "support_files": [],
-  "synced_at": "2026-12-27T20:42:10Z"
+  "synced_at": "2026-12-28T12:09:56Z"
 }

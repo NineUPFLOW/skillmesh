@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/development/haskell-pro/SKILL.md",
-  "source_commit": "50d0f4d4e49cb0fafac41a5246d27612c6403138",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/50d0f4d4e49cb0fafac41a5246d27612c6403138/cli-tool/components/skills/development/haskell-pro",
+  "source_commit": "2f747ab552bd4e5e3f8ff1c9759b7d70c7c1d130",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/2f747ab552bd4e5e3f8ff1c9759b7d70c7c1d130/cli-tool/components/skills/development/haskell-pro",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "haskell-pro",
-  "digest": "d1fa12ca442aa09b5dac21ff040bb5a40bfdda319c1285022967acfbd9de968f",
+  "digest": "7d837c321030bbcdcf503f014f12772beb7ca2ead722e7906e67acbf877a4038",
   "support_files": [],
-  "synced_at": "2026-12-27T20:42:10Z"
+  "synced_at": "2026-12-28T12:09:55Z"
 }

@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/development/nextjs-supabase-auth/SKILL.md",
-  "source_commit": "50d0f4d4e49cb0fafac41a5246d27612c6403138",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/50d0f4d4e49cb0fafac41a5246d27612c6403138/cli-tool/components/skills/development/nextjs-supabase-auth",
+  "source_commit": "2f747ab552bd4e5e3f8ff1c9759b7d70c7c1d130",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/2f747ab552bd4e5e3f8ff1c9759b7d70c7c1d130/cli-tool/components/skills/development/nextjs-supabase-auth",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "nextjs-supabase-auth",
-  "digest": "7b741b210c80696ede85ac62b8d66e6f521ae198c7dc0e618a3b64a93e36b39d",
+  "digest": "c013a65ae81b03d8dfbc904ff00b730819bd82328dbb0292d88b831347f61d4c",
   "support_files": [],
-  "synced_at": "2026-12-27T20:42:10Z"
+  "synced_at": "2026-12-28T12:09:56Z"
 }

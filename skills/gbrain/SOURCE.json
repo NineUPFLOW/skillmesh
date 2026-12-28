@@ -4,13 +4,13 @@
   "source_id": "thedotmack-claude-mem",
   "source": "thedotmack/claude-mem",
   "source_path": "plugin/skills/gbrain/SKILL.md",
-  "source_commit": "e535afb516e5fdc7303d901acb8799dd66d54e99",
-  "source_url": "https://github.com/thedotmack/claude-mem/tree/e535afb516e5fdc7303d901acb8799dd66d54e99/plugin/skills/gbrain",
+  "source_commit": "b997cf7f3b64baa51048b0a3183f8be502b8a97f",
+  "source_url": "https://github.com/thedotmack/claude-mem/tree/b997cf7f3b64baa51048b0a3183f8be502b8a97f/plugin/skills/gbrain",
   "license": "Apache-2.0",
   "attribution": "thedotmack",
   "tier": "auto",
   "upstream_name": "gbrain",
-  "digest": "129255e755bf0d4f79227b94fb01c6ab6923192d647e9b208ee857664ebd8957",
+  "digest": "df3658260c1959ed6f05ef055b038407a3a4dc804a4fd14057deb754f9cf47fe",
   "support_files": [],
-  "synced_at": "2026-12-27T20:42:10Z"
+  "synced_at": "2026-12-28T12:09:55Z"
 }

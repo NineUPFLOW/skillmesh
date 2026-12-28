@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/scientific/stable-baselines3/SKILL.md",
-  "source_commit": "50d0f4d4e49cb0fafac41a5246d27612c6403138",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/50d0f4d4e49cb0fafac41a5246d27612c6403138/cli-tool/components/skills/scientific/stable-baselines3",
+  "source_commit": "2f747ab552bd4e5e3f8ff1c9759b7d70c7c1d130",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/2f747ab552bd4e5e3f8ff1c9759b7d70c7c1d130/cli-tool/components/skills/scientific/stable-baselines3",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "stable-baselines3",
-  "digest": "ad6e5dfea79607806d1c5af75f5a81d6fbc98bfa366335f4d42ec9315af23efb",
+  "digest": "a1422f20ca371476c4b1e350141a7f7d759d7ab31b847f71c9089593bf85c47b",
   "support_files": [],
-  "synced_at": "2026-12-27T20:42:11Z"
+  "synced_at": "2026-12-28T12:09:56Z"
 }

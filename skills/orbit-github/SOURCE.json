@@ -4,13 +4,13 @@
   "source_id": "nexu-io-open-design",
   "source": "nexu-io/open-design",
   "source_path": "design-templates/orbit-github/SKILL.md",
-  "source_commit": "43b970b4769fb848cb8e551e2b03a8d587cf3cfb",
-  "source_url": "https://github.com/nexu-io/open-design/tree/43b970b4769fb848cb8e551e2b03a8d587cf3cfb/design-templates/orbit-github",
+  "source_commit": "84b2d940fc30b01360c2adf65c799c6c674f4d32",
+  "source_url": "https://github.com/nexu-io/open-design/tree/84b2d940fc30b01360c2adf65c799c6c674f4d32/design-templates/orbit-github",
   "license": "Apache-2.0",
   "attribution": "nexu-io",
   "tier": "auto",
   "upstream_name": "orbit-github",
-  "digest": "e61f8b6564a234dce5c8cceb6069f425f4b20f861177d31e73d5cdd6b6b11943",
+  "digest": "2ca04f1b36bf58edcdc0c48cc3f704a14695ee40c7527ba179d7127e6a713c01",
   "support_files": [],
-  "synced_at": "2026-12-25T11:13:09Z"
+  "synced_at": "2026-12-28T12:09:56Z"
 }

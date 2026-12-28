@@ -15,13 +15,13 @@ metadata:
   origin: upstream
   source: nexu-io/open-design
   source_path: design-templates/social-carousel/SKILL.md
-  source_commit: 43b970b4769fb848cb8e551e2b03a8d587cf3cfb
-  source_url: "https://github.com/nexu-io/open-design/tree/43b970b4769fb848cb8e551e2b03a8d587cf3cfb/design-templates/social-carousel"
+  source_commit: 84b2d940fc30b01360c2adf65c799c6c674f4d32
+  source_url: "https://github.com/nexu-io/open-design/tree/84b2d940fc30b01360c2adf65c799c6c674f4d32/design-templates/social-carousel"
   upstream_name: social-carousel
   upstream_license: Apache-2.0
   attribution: nexu-io
   tier: auto
-  synced_at: "2026-12-25T11:13:07Z"
+  synced_at: "2026-12-28T12:09:53Z"
   upstream_tags: "social carousel, carousel post, instagram carousel, linkedin carousel, x thread cards, social series, 三连发, 轮播图"
 ---
 

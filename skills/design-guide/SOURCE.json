@@ -4,13 +4,13 @@
   "source_id": "paperclipai-paperclip",
   "source": "paperclipai/paperclip",
   "source_path": ".claude/skills/design-guide/SKILL.md",
-  "source_commit": "586225ec25b475efd611e55738c4a0015a5a9350",
-  "source_url": "https://github.com/paperclipai/paperclip/tree/586225ec25b475efd611e55738c4a0015a5a9350/.claude/skills/design-guide",
+  "source_commit": "dd63b26a103f323fad8ad8321acf018e416f1048",
+  "source_url": "https://github.com/paperclipai/paperclip/tree/dd63b26a103f323fad8ad8321acf018e416f1048/.claude/skills/design-guide",
   "license": "MIT",
   "attribution": "paperclipai",
   "tier": "auto",
   "upstream_name": "design-guide",
-  "digest": "ff715eec4f27e2b38ff6acbeafba48bd5e85d2dab26f64f69832809c402bb862",
+  "digest": "d88c4ba168693f4a85eac4a236d74467585a4c2b18fcadd8d679f29d0c347b04",
   "support_files": [],
-  "synced_at": "2026-12-27T21:42:13Z"
+  "synced_at": "2026-12-28T12:09:55Z"
 }

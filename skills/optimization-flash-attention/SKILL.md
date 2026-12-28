@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: davila7/claude-code-templates
   source_path: cli-tool/components/skills/ai-research/optimization-flash-attention/SKILL.md
-  source_commit: 50d0f4d4e49cb0fafac41a5246d27612c6403138
-  source_url: "https://github.com/davila7/claude-code-templates/tree/50d0f4d4e49cb0fafac41a5246d27612c6403138/cli-tool/components/skills/ai-research/optimization-flash-attention"
+  source_commit: 2f747ab552bd4e5e3f8ff1c9759b7d70c7c1d130
+  source_url: "https://github.com/davila7/claude-code-templates/tree/2f747ab552bd4e5e3f8ff1c9759b7d70c7c1d130/cli-tool/components/skills/ai-research/optimization-flash-attention"
   upstream_name: optimization-flash-attention
   upstream_license: MIT
   attribution: davila7
   tier: community
-  synced_at: "2026-12-27T19:42:10Z"
+  synced_at: "2026-12-28T11:10:11Z"
 ---
 
 # Flash Attention - Fast Memory-Efficient Attention
@@ -345,13 +345,13 @@ Flash Attention uses float16/bfloat16 for speed. Float32 not supported.
 
 ## Advanced topics
 
-**Integration with HuggingFace Transformers**: See [references/transformers-integration.md](https://github.com/davila7/claude-code-templates/blob/50d0f4d4e49cb0fafac41a5246d27612c6403138/cli-tool/components/skills/ai-research/optimization-flash-attention/references/transformers-integration.md) for enabling Flash Attention in BERT, GPT, Llama models.
+**Integration with HuggingFace Transformers**: See [references/transformers-integration.md](https://github.com/davila7/claude-code-templates/blob/2f747ab552bd4e5e3f8ff1c9759b7d70c7c1d130/cli-tool/components/skills/ai-research/optimization-flash-attention/references/transformers-integration.md) for enabling Flash Attention in BERT, GPT, Llama models.
 
-**Performance benchmarks**: See [references/benchmarks.md](https://github.com/davila7/claude-code-templates/blob/50d0f4d4e49cb0fafac41a5246d27612c6403138/cli-tool/components/skills/ai-research/optimization-flash-attention/references/benchmarks.md) for detailed speed and memory comparisons across GPUs and sequence lengths.
+**Performance benchmarks**: See [references/benchmarks.md](https://github.com/davila7/claude-code-templates/blob/2f747ab552bd4e5e3f8ff1c9759b7d70c7c1d130/cli-tool/components/skills/ai-research/optimization-flash-attention/references/benchmarks.md) for detailed speed and memory comparisons across GPUs and sequence lengths.
 
-**Algorithm details**: See [references/algorithm.md](https://github.com/davila7/claude-code-templates/blob/50d0f4d4e49cb0fafac41a5246d27612c6403138/cli-tool/components/skills/ai-research/optimization-flash-attention/references/algorithm.md) for tiling strategy, recomputation, and IO complexity analysis.
+**Algorithm details**: See [references/algorithm.md](https://github.com/davila7/claude-code-templates/blob/2f747ab552bd4e5e3f8ff1c9759b7d70c7c1d130/cli-tool/components/skills/ai-research/optimization-flash-attention/references/algorithm.md) for tiling strategy, recomputation, and IO complexity analysis.
 
-**Advanced features**: See [references/advanced-features.md](https://github.com/davila7/claude-code-templates/blob/50d0f4d4e49cb0fafac41a5246d27612c6403138/cli-tool/components/skills/ai-research/optimization-flash-attention/references/advanced-features.md) for rotary embeddings, ALiBi, paged KV cache, and custom attention masks.
+**Advanced features**: See [references/advanced-features.md](https://github.com/davila7/claude-code-templates/blob/2f747ab552bd4e5e3f8ff1c9759b7d70c7c1d130/cli-tool/components/skills/ai-research/optimization-flash-attention/references/advanced-features.md) for rotary embeddings, ALiBi, paged KV cache, and custom attention masks.
 
 ## Hardware requirements
 

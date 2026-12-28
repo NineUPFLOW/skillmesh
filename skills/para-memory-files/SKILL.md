@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: paperclipai/paperclip
   source_path: skills/para-memory-files/SKILL.md
-  source_commit: 586225ec25b475efd611e55738c4a0015a5a9350
-  source_url: "https://github.com/paperclipai/paperclip/tree/586225ec25b475efd611e55738c4a0015a5a9350/skills/para-memory-files"
+  source_commit: dd63b26a103f323fad8ad8321acf018e416f1048
+  source_url: "https://github.com/paperclipai/paperclip/tree/dd63b26a103f323fad8ad8321acf018e416f1048/skills/para-memory-files"
   upstream_name: para-memory-files
   upstream_license: MIT
   attribution: paperclipai
   tier: auto
-  synced_at: "2026-12-27T21:42:11Z"
+  synced_at: "2026-12-28T12:09:49Z"
 ---
 
 # PARA Memory Files
@@ -64,7 +64,7 @@ $AGENT_HOME/life/
 - Significant project or company in the user's life.
 - Otherwise, note it in daily notes.
 
-For the atomic fact YAML schema and memory decay rules, see [references/schemas.md](https://github.com/paperclipai/paperclip/blob/586225ec25b475efd611e55738c4a0015a5a9350/skills/para-memory-files/references/schemas.md).
+For the atomic fact YAML schema and memory decay rules, see [references/schemas.md](https://github.com/paperclipai/paperclip/blob/dd63b26a103f323fad8ad8321acf018e416f1048/skills/para-memory-files/references/schemas.md).
 
 ### Layer 2: Daily Notes (`$AGENT_HOME/memory/YYYY-MM-DD.md`)
 

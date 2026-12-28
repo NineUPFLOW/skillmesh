@@ -4,13 +4,13 @@
   "source_id": "paperclipai-paperclip",
   "source": "paperclipai/paperclip",
   "source_path": "packages/skills-catalog/catalog/optional/content/release-announcement/SKILL.md",
-  "source_commit": "586225ec25b475efd611e55738c4a0015a5a9350",
-  "source_url": "https://github.com/paperclipai/paperclip/tree/586225ec25b475efd611e55738c4a0015a5a9350/packages/skills-catalog/catalog/optional/content/release-announcement",
+  "source_commit": "dd63b26a103f323fad8ad8321acf018e416f1048",
+  "source_url": "https://github.com/paperclipai/paperclip/tree/dd63b26a103f323fad8ad8321acf018e416f1048/packages/skills-catalog/catalog/optional/content/release-announcement",
   "license": "MIT",
   "attribution": "paperclipai",
   "tier": "auto",
   "upstream_name": "release-announcement",
-  "digest": "4f1512560d57dc8013e2172e78f23ea3977a57b49d9085268c129b349d691f8f",
+  "digest": "bf6e278564024148911972288dfe71a4a4961a7a44ebc04a4f20b72a97a75379",
   "support_files": [],
-  "synced_at": "2026-12-27T21:42:13Z"
+  "synced_at": "2026-12-28T12:09:56Z"
 }

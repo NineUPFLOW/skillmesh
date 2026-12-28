@@ -4,13 +4,13 @@
   "source_id": "nexu-io-open-design",
   "source": "nexu-io/open-design",
   "source_path": "plugins/_official/examples/frame-light-leak-cinema/SKILL.md",
-  "source_commit": "43b970b4769fb848cb8e551e2b03a8d587cf3cfb",
-  "source_url": "https://github.com/nexu-io/open-design/tree/43b970b4769fb848cb8e551e2b03a8d587cf3cfb/plugins/_official/examples/frame-light-leak-cinema",
+  "source_commit": "84b2d940fc30b01360c2adf65c799c6c674f4d32",
+  "source_url": "https://github.com/nexu-io/open-design/tree/84b2d940fc30b01360c2adf65c799c6c674f4d32/plugins/_official/examples/frame-light-leak-cinema",
   "license": "Apache-2.0",
   "attribution": "nexu-io",
   "tier": "auto",
   "upstream_name": "frame-light-leak-cinema",
-  "digest": "1f89d15499c880cea9817916b2a52938bcde19e345dc0d6bd7c604a8e167f386",
+  "digest": "bad3012e3c8baefc14590884af2931fc5c8dfc133821ef4df8628f6679e59591",
   "support_files": [],
-  "synced_at": "2026-12-25T11:13:09Z"
+  "synced_at": "2026-12-28T12:09:55Z"
 }

@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: davila7/claude-code-templates
   source_path: cli-tool/components/skills/business-marketing/seo-optimizer/SKILL.md
-  source_commit: 50d0f4d4e49cb0fafac41a5246d27612c6403138
-  source_url: "https://github.com/davila7/claude-code-templates/tree/50d0f4d4e49cb0fafac41a5246d27612c6403138/cli-tool/components/skills/business-marketing/seo-optimizer"
+  source_commit: 2f747ab552bd4e5e3f8ff1c9759b7d70c7c1d130
+  source_url: "https://github.com/davila7/claude-code-templates/tree/2f747ab552bd4e5e3f8ff1c9759b7d70c7c1d130/cli-tool/components/skills/business-marketing/seo-optimizer"
   upstream_name: seo-optimizer
   upstream_license: MIT
   attribution: davila7
   tier: community
-  synced_at: "2026-12-27T19:42:11Z"
+  synced_at: "2026-12-28T11:10:11Z"
 ---
 
 # SEO Optimizer
@@ -307,8 +307,8 @@ Sitemap: https://example.com/sitemap.xml
 
 **Example:**
 ```markdown
-Learn more about [advanced React patterns](https://github.com/davila7/claude-code-templates/blob/50d0f4d4e49cb0fafac41a5246d27612c6403138//guides/react-patterns)
-or check out our [useState hook tutorial](https://github.com/davila7/claude-code-templates/blob/50d0f4d4e49cb0fafac41a5246d27612c6403138//tutorials/usestate-guide).
+Learn more about [advanced React patterns](https://github.com/davila7/claude-code-templates/blob/2f747ab552bd4e5e3f8ff1c9759b7d70c7c1d130//guides/react-patterns)
+or check out our [useState hook tutorial](https://github.com/davila7/claude-code-templates/blob/2f747ab552bd4e5e3f8ff1c9759b7d70c7c1d130//tutorials/usestate-guide).
 ```
 
 ## SEO Content Checklist

@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: davila7/claude-code-templates
   source_path: cli-tool/components/skills/ai-research/optimization-bitsandbytes/SKILL.md
-  source_commit: 50d0f4d4e49cb0fafac41a5246d27612c6403138
-  source_url: "https://github.com/davila7/claude-code-templates/tree/50d0f4d4e49cb0fafac41a5246d27612c6403138/cli-tool/components/skills/ai-research/optimization-bitsandbytes"
+  source_commit: 2f747ab552bd4e5e3f8ff1c9759b7d70c7c1d130
+  source_url: "https://github.com/davila7/claude-code-templates/tree/2f747ab552bd4e5e3f8ff1c9759b7d70c7c1d130/cli-tool/components/skills/ai-research/optimization-bitsandbytes"
   upstream_name: optimization-bitsandbytes
   upstream_license: MIT
   attribution: davila7
   tier: community
-  synced_at: "2026-12-27T19:42:10Z"
+  synced_at: "2026-12-28T11:10:11Z"
 ---
 
 # bitsandbytes - LLM Quantization
@@ -389,11 +389,11 @@ model = AutoModelForCausalLM.from_pretrained(
 
 ## Advanced topics
 
-**QLoRA training guide**: See [references/qlora-training.md](https://github.com/davila7/claude-code-templates/blob/50d0f4d4e49cb0fafac41a5246d27612c6403138/cli-tool/components/skills/ai-research/optimization-bitsandbytes/references/qlora-training.md) for complete fine-tuning workflows, hyperparameter tuning, and multi-GPU training.
+**QLoRA training guide**: See [references/qlora-training.md](https://github.com/davila7/claude-code-templates/blob/2f747ab552bd4e5e3f8ff1c9759b7d70c7c1d130/cli-tool/components/skills/ai-research/optimization-bitsandbytes/references/qlora-training.md) for complete fine-tuning workflows, hyperparameter tuning, and multi-GPU training.
 
-**Quantization formats**: See [references/quantization-formats.md](https://github.com/davila7/claude-code-templates/blob/50d0f4d4e49cb0fafac41a5246d27612c6403138/cli-tool/components/skills/ai-research/optimization-bitsandbytes/references/quantization-formats.md) for INT8, NF4, FP4 comparison, double quantization, and custom quantization configs.
+**Quantization formats**: See [references/quantization-formats.md](https://github.com/davila7/claude-code-templates/blob/2f747ab552bd4e5e3f8ff1c9759b7d70c7c1d130/cli-tool/components/skills/ai-research/optimization-bitsandbytes/references/quantization-formats.md) for INT8, NF4, FP4 comparison, double quantization, and custom quantization configs.
 
-**Memory optimization**: See [references/memory-optimization.md](https://github.com/davila7/claude-code-templates/blob/50d0f4d4e49cb0fafac41a5246d27612c6403138/cli-tool/components/skills/ai-research/optimization-bitsandbytes/references/memory-optimization.md) for CPU offloading strategies, gradient checkpointing, and memory profiling.
+**Memory optimization**: See [references/memory-optimization.md](https://github.com/davila7/claude-code-templates/blob/2f747ab552bd4e5e3f8ff1c9759b7d70c7c1d130/cli-tool/components/skills/ai-research/optimization-bitsandbytes/references/memory-optimization.md) for CPU offloading strategies, gradient checkpointing, and memory profiling.
 
 ## Hardware requirements
 

@@ -4,13 +4,13 @@
   "source_id": "paperclipai-paperclip",
   "source": "paperclipai/paperclip",
   "source_path": "packages/plugins/plugin-llm-wiki/skills/paperclip-distill/SKILL.md",
-  "source_commit": "586225ec25b475efd611e55738c4a0015a5a9350",
-  "source_url": "https://github.com/paperclipai/paperclip/tree/586225ec25b475efd611e55738c4a0015a5a9350/packages/plugins/plugin-llm-wiki/skills/paperclip-distill",
+  "source_commit": "dd63b26a103f323fad8ad8321acf018e416f1048",
+  "source_url": "https://github.com/paperclipai/paperclip/tree/dd63b26a103f323fad8ad8321acf018e416f1048/packages/plugins/plugin-llm-wiki/skills/paperclip-distill",
   "license": "MIT",
   "attribution": "paperclipai",
   "tier": "auto",
   "upstream_name": "paperclip-distill",
-  "digest": "bfdab199e2d7992a79108da30bc3bffd34278eafd2c457ec90d4b0acba785e12",
+  "digest": "3022561392247fe73c57e0dc380abde85f6597d3c8aba208bf9baf9d75598a09",
   "support_files": [],
-  "synced_at": "2026-12-27T21:42:13Z"
+  "synced_at": "2026-12-28T12:09:56Z"
 }

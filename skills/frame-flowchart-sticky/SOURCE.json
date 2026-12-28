@@ -4,13 +4,13 @@
   "source_id": "nexu-io-open-design",
   "source": "nexu-io/open-design",
   "source_path": "plugins/_official/examples/frame-flowchart-sticky/SKILL.md",
-  "source_commit": "43b970b4769fb848cb8e551e2b03a8d587cf3cfb",
-  "source_url": "https://github.com/nexu-io/open-design/tree/43b970b4769fb848cb8e551e2b03a8d587cf3cfb/plugins/_official/examples/frame-flowchart-sticky",
+  "source_commit": "84b2d940fc30b01360c2adf65c799c6c674f4d32",
+  "source_url": "https://github.com/nexu-io/open-design/tree/84b2d940fc30b01360c2adf65c799c6c674f4d32/plugins/_official/examples/frame-flowchart-sticky",
   "license": "Apache-2.0",
   "attribution": "nexu-io",
   "tier": "auto",
   "upstream_name": "frame-flowchart-sticky",
-  "digest": "84aa87a1a53d7f8a09939b2929d70a7bed1c80b06fdaaa2762ffa442ca1e0953",
+  "digest": "0a2943ea6b6a9403a7547e0db21755057b25929413531534cfaa1394f32bd31d",
   "support_files": [],
-  "synced_at": "2026-12-25T11:13:09Z"
+  "synced_at": "2026-12-28T12:09:55Z"
 }

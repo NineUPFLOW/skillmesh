@@ -2,7 +2,7 @@
 
 > Posts, threads, scheduling, community management and platform playbooks.
 
-[Back to the catalog](../README.md) · 48 skills
+[Back to the catalog](../README.md) · 49 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -31,6 +31,7 @@
 | [`curviate`](../skills/curviate/SKILL.md) | Entry point for driving LinkedIn work through the Curviate CLI: which skill answers which task, how to resolve the `curviate` binary, the retrieval-mode concept and the flags only | community | 58 | MIT |
 | [`youtube-intro-outro`](../skills/youtube-intro-outro/SKILL.md) | Use for youtube intro outro requests such as “make a YouTube intro”, “create a channel intro”. | bulk | 58 | MIT |
 | [`linkedin-cli`](../skills/linkedin-cli/SKILL.md) | Use when automating LinkedIn via CLI: fetch profiles, search people/companies, send messages, manage connections, create posts, and Sales Navigator. | bulk | 57 | MIT |
+| [`me`](../skills/me/SKILL.md) | Build and use the owner's long-term memory of what they like, how they like things done, and the life it came from. Use when they type /me, ask to follow a thread through old email | auto | 56 | Apache-2.0 |
 | [`apify-audience-analysis`](../skills/apify-audience-analysis/SKILL.md) | Understand audience demographics, preferences, behavior patterns, and engagement quality across Facebook, Instagram, YouTube, and TikTok. | bulk | 55 | MIT |
 | [`apify-competitor-intelligence`](../skills/apify-competitor-intelligence/SKILL.md) | Analyze competitor strategies, content, pricing, ads, and market positioning across Google Maps, Booking.com, Facebook, Instagram, YouTube, and TikTok. | bulk | 55 | MIT |
 | [`apify-influencer-discovery`](../skills/apify-influencer-discovery/SKILL.md) | Find and evaluate influencers for brand partnerships, assess public authenticity signals, and track collaboration performance across Instagram, Facebook, YouTube, and TikTok. | bulk | 55 | MIT |

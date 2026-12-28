@@ -6,20 +6,20 @@ metadata:
   origin: upstream
   source: paperclipai/paperclip
   source_path: ".agents/skills/add-runner-eval/SKILL.md"
-  source_commit: 586225ec25b475efd611e55738c4a0015a5a9350
-  source_url: "https://github.com/paperclipai/paperclip/tree/586225ec25b475efd611e55738c4a0015a5a9350/.agents/skills/add-runner-eval"
+  source_commit: dd63b26a103f323fad8ad8321acf018e416f1048
+  source_url: "https://github.com/paperclipai/paperclip/tree/dd63b26a103f323fad8ad8321acf018e416f1048/.agents/skills/add-runner-eval"
   upstream_name: add-runner-eval
   upstream_license: MIT
   attribution: paperclipai
   tier: auto
-  synced_at: "2026-12-27T21:42:11Z"
+  synced_at: "2026-12-28T12:09:49Z"
 ---
 
 # Add a Runner Eval
 
 Use this skill for the **Runner Evals** family: a real Runner/provider session
 against a seeded mock control plane. Product browser/server/database/Daytona
-coverage belongs in [add-product-e2e-eval](https://github.com/paperclipai/paperclip/blob/586225ec25b475efd611e55738c4a0015a5a9350/.agents/skills/add-product-e2e-eval/SKILL.md).
+coverage belongs in [add-product-e2e-eval](https://github.com/paperclipai/paperclip/blob/dd63b26a103f323fad8ad8321acf018e416f1048/.agents/skills/add-product-e2e-eval/SKILL.md).
 
 Locate the Paperclip checkout using `PAPERCLIP_ROOT` when supplied, or
 `git rev-parse --show-toplevel` from a checkout. From outside Git, inspect the

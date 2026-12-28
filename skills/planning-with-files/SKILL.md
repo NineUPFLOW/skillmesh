@@ -7,13 +7,13 @@ metadata:
   origin: upstream
   source: davila7/claude-code-templates
   source_path: cli-tool/components/skills/productivity/planning-with-files/SKILL.md
-  source_commit: 50d0f4d4e49cb0fafac41a5246d27612c6403138
-  source_url: "https://github.com/davila7/claude-code-templates/tree/50d0f4d4e49cb0fafac41a5246d27612c6403138/cli-tool/components/skills/productivity/planning-with-files"
+  source_commit: 2f747ab552bd4e5e3f8ff1c9759b7d70c7c1d130
+  source_url: "https://github.com/davila7/claude-code-templates/tree/2f747ab552bd4e5e3f8ff1c9759b7d70c7c1d130/cli-tool/components/skills/productivity/planning-with-files"
   upstream_name: planning-with-files
   upstream_license: MIT
   attribution: davila7
   tier: community
-  synced_at: "2026-12-27T19:42:11Z"
+  synced_at: "2026-12-28T11:10:11Z"
 ---
 
 # Planning with Files
@@ -38,9 +38,9 @@ This ensures your planning files live alongside your code, not buried in the ski
 
 Before ANY complex task:
 
-1. **Create `task_plan.md`** in your project — Use [templates/task_plan.md](https://github.com/davila7/claude-code-templates/blob/50d0f4d4e49cb0fafac41a5246d27612c6403138/cli-tool/components/skills/productivity/planning-with-files/templates/task_plan.md) as reference
-2. **Create `findings.md`** in your project — Use [templates/findings.md](https://github.com/davila7/claude-code-templates/blob/50d0f4d4e49cb0fafac41a5246d27612c6403138/cli-tool/components/skills/productivity/planning-with-files/templates/findings.md) as reference
-3. **Create `progress.md`** in your project — Use [templates/progress.md](https://github.com/davila7/claude-code-templates/blob/50d0f4d4e49cb0fafac41a5246d27612c6403138/cli-tool/components/skills/productivity/planning-with-files/templates/progress.md) as reference
+1. **Create `task_plan.md`** in your project — Use [templates/task_plan.md](https://github.com/davila7/claude-code-templates/blob/2f747ab552bd4e5e3f8ff1c9759b7d70c7c1d130/cli-tool/components/skills/productivity/planning-with-files/templates/task_plan.md) as reference
+2. **Create `findings.md`** in your project — Use [templates/findings.md](https://github.com/davila7/claude-code-templates/blob/2f747ab552bd4e5e3f8ff1c9759b7d70c7c1d130/cli-tool/components/skills/productivity/planning-with-files/templates/findings.md) as reference
+3. **Create `progress.md`** in your project — Use [templates/progress.md](https://github.com/davila7/claude-code-templates/blob/2f747ab552bd4e5e3f8ff1c9759b7d70c7c1d130/cli-tool/components/skills/productivity/planning-with-files/templates/progress.md) as reference
 4. **Re-read plan before decisions** — Refreshes goals in attention window
 5. **Update after each phase** — Mark complete, log errors
 
@@ -165,9 +165,9 @@ If you can answer these, your context management is solid:
 
 Copy these templates to start:
 
-- [templates/task_plan.md](https://github.com/davila7/claude-code-templates/blob/50d0f4d4e49cb0fafac41a5246d27612c6403138/cli-tool/components/skills/productivity/planning-with-files/templates/task_plan.md) — Phase tracking
-- [templates/findings.md](https://github.com/davila7/claude-code-templates/blob/50d0f4d4e49cb0fafac41a5246d27612c6403138/cli-tool/components/skills/productivity/planning-with-files/templates/findings.md) — Research storage
-- [templates/progress.md](https://github.com/davila7/claude-code-templates/blob/50d0f4d4e49cb0fafac41a5246d27612c6403138/cli-tool/components/skills/productivity/planning-with-files/templates/progress.md) — Session logging
+- [templates/task_plan.md](https://github.com/davila7/claude-code-templates/blob/2f747ab552bd4e5e3f8ff1c9759b7d70c7c1d130/cli-tool/components/skills/productivity/planning-with-files/templates/task_plan.md) — Phase tracking
+- [templates/findings.md](https://github.com/davila7/claude-code-templates/blob/2f747ab552bd4e5e3f8ff1c9759b7d70c7c1d130/cli-tool/components/skills/productivity/planning-with-files/templates/findings.md) — Research storage
+- [templates/progress.md](https://github.com/davila7/claude-code-templates/blob/2f747ab552bd4e5e3f8ff1c9759b7d70c7c1d130/cli-tool/components/skills/productivity/planning-with-files/templates/progress.md) — Session logging
 
 ## Scripts
 

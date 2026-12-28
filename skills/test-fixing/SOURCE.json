@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/development/test-fixing/SKILL.md",
-  "source_commit": "50d0f4d4e49cb0fafac41a5246d27612c6403138",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/50d0f4d4e49cb0fafac41a5246d27612c6403138/cli-tool/components/skills/development/test-fixing",
+  "source_commit": "2f747ab552bd4e5e3f8ff1c9759b7d70c7c1d130",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/2f747ab552bd4e5e3f8ff1c9759b7d70c7c1d130/cli-tool/components/skills/development/test-fixing",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "test-fixing",
-  "digest": "5ad73d303631188d081e05cae974664d29d723ca07e765e8a05c0d59c74c7736",
+  "digest": "e58af669c433e51756bb98a9ae123fdb677446622f9808f2d56d80be9ead4bb5",
   "support_files": [],
-  "synced_at": "2026-12-27T20:42:11Z"
+  "synced_at": "2026-12-28T12:09:56Z"
 }

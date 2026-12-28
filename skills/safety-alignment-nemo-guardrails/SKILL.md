@@ -8,13 +8,13 @@ metadata:
   origin: upstream
   source: davila7/claude-code-templates
   source_path: cli-tool/components/skills/ai-research/safety-alignment-nemo-guardrails/SKILL.md
-  source_commit: 50d0f4d4e49cb0fafac41a5246d27612c6403138
-  source_url: "https://github.com/davila7/claude-code-templates/tree/50d0f4d4e49cb0fafac41a5246d27612c6403138/cli-tool/components/skills/ai-research/safety-alignment-nemo-guardrails"
+  source_commit: 2f747ab552bd4e5e3f8ff1c9759b7d70c7c1d130
+  source_url: "https://github.com/davila7/claude-code-templates/tree/2f747ab552bd4e5e3f8ff1c9759b7d70c7c1d130/cli-tool/components/skills/ai-research/safety-alignment-nemo-guardrails"
   upstream_name: safety-alignment-nemo-guardrails
   upstream_license: MIT
   attribution: davila7
   tier: community
-  synced_at: "2026-12-27T19:42:10Z"
+  synced_at: "2026-12-28T11:10:11Z"
   upstream_tags: Safety Alignment, NeMo Guardrails, NVIDIA, Jailbreak Detection, Guardrails, Colang, Runtime Safety, Hallucination Detection, PII Filtering, Production
 ---
 
@@ -275,11 +275,11 @@ async def strict_fact_check(context):
 
 ## Advanced topics
 
-**Colang 2.0 DSL**: See [references/colang-guide.md](https://github.com/davila7/claude-code-templates/blob/50d0f4d4e49cb0fafac41a5246d27612c6403138/cli-tool/components/skills/ai-research/safety-alignment-nemo-guardrails/references/colang-guide.md) for flow syntax, actions, variables, and advanced patterns.
+**Colang 2.0 DSL**: See [references/colang-guide.md](https://github.com/davila7/claude-code-templates/blob/2f747ab552bd4e5e3f8ff1c9759b7d70c7c1d130/cli-tool/components/skills/ai-research/safety-alignment-nemo-guardrails/references/colang-guide.md) for flow syntax, actions, variables, and advanced patterns.
 
-**Integration guide**: See [references/integrations.md](https://github.com/davila7/claude-code-templates/blob/50d0f4d4e49cb0fafac41a5246d27612c6403138/cli-tool/components/skills/ai-research/safety-alignment-nemo-guardrails/references/integrations.md) for LlamaGuard, Presidio, ActiveFence, and custom models.
+**Integration guide**: See [references/integrations.md](https://github.com/davila7/claude-code-templates/blob/2f747ab552bd4e5e3f8ff1c9759b7d70c7c1d130/cli-tool/components/skills/ai-research/safety-alignment-nemo-guardrails/references/integrations.md) for LlamaGuard, Presidio, ActiveFence, and custom models.
 
-**Performance optimization**: See [references/performance.md](https://github.com/davila7/claude-code-templates/blob/50d0f4d4e49cb0fafac41a5246d27612c6403138/cli-tool/components/skills/ai-research/safety-alignment-nemo-guardrails/references/performance.md) for latency reduction, caching, and batching strategies.
+**Performance optimization**: See [references/performance.md](https://github.com/davila7/claude-code-templates/blob/2f747ab552bd4e5e3f8ff1c9759b7d70c7c1d130/cli-tool/components/skills/ai-research/safety-alignment-nemo-guardrails/references/performance.md) for latency reduction, caching, and batching strategies.
 
 ## Hardware requirements
 

@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: davila7/claude-code-templates
   source_path: cli-tool/components/skills/ai-research/mechanistic-interpretability-transformer-lens/SKILL.md
-  source_commit: 50d0f4d4e49cb0fafac41a5246d27612c6403138
-  source_url: "https://github.com/davila7/claude-code-templates/tree/50d0f4d4e49cb0fafac41a5246d27612c6403138/cli-tool/components/skills/ai-research/mechanistic-interpretability-transformer-lens"
+  source_commit: 2f747ab552bd4e5e3f8ff1c9759b7d70c7c1d130
+  source_url: "https://github.com/davila7/claude-code-templates/tree/2f747ab552bd4e5e3f8ff1c9759b7d70c7c1d130/cli-tool/components/skills/ai-research/mechanistic-interpretability-transformer-lens"
   upstream_name: mechanistic-interpretability-transformer-lens
   upstream_license: MIT
   attribution: davila7
   tier: community
-  synced_at: "2026-12-27T19:42:10Z"
+  synced_at: "2026-12-28T11:10:11Z"
 ---
 
 # TransformerLens: Mechanistic Interpretability for Transformers
@@ -326,9 +326,9 @@ For detailed API documentation, tutorials, and advanced usage, see the `referenc
 
 | File | Contents |
 |------|----------|
-| [references/README.md](https://github.com/davila7/claude-code-templates/blob/50d0f4d4e49cb0fafac41a5246d27612c6403138/cli-tool/components/skills/ai-research/mechanistic-interpretability-transformer-lens/references/README.md) | Overview and quick start guide |
-| [references/api.md](https://github.com/davila7/claude-code-templates/blob/50d0f4d4e49cb0fafac41a5246d27612c6403138/cli-tool/components/skills/ai-research/mechanistic-interpretability-transformer-lens/references/api.md) | Complete API reference for HookedTransformer, ActivationCache, HookPoints |
-| [references/tutorials.md](https://github.com/davila7/claude-code-templates/blob/50d0f4d4e49cb0fafac41a5246d27612c6403138/cli-tool/components/skills/ai-research/mechanistic-interpretability-transformer-lens/references/tutorials.md) | Step-by-step tutorials for activation patching, circuit analysis, logit lens |
+| [references/README.md](https://github.com/davila7/claude-code-templates/blob/2f747ab552bd4e5e3f8ff1c9759b7d70c7c1d130/cli-tool/components/skills/ai-research/mechanistic-interpretability-transformer-lens/references/README.md) | Overview and quick start guide |
+| [references/api.md](https://github.com/davila7/claude-code-templates/blob/2f747ab552bd4e5e3f8ff1c9759b7d70c7c1d130/cli-tool/components/skills/ai-research/mechanistic-interpretability-transformer-lens/references/api.md) | Complete API reference for HookedTransformer, ActivationCache, HookPoints |
+| [references/tutorials.md](https://github.com/davila7/claude-code-templates/blob/2f747ab552bd4e5e3f8ff1c9759b7d70c7c1d130/cli-tool/components/skills/ai-research/mechanistic-interpretability-transformer-lens/references/tutorials.md) | Step-by-step tutorials for activation patching, circuit analysis, logit lens |
 
 ## External Resources
 

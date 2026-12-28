@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/productivity/raffle-winner-picker/SKILL.md",
-  "source_commit": "50d0f4d4e49cb0fafac41a5246d27612c6403138",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/50d0f4d4e49cb0fafac41a5246d27612c6403138/cli-tool/components/skills/productivity/raffle-winner-picker",
+  "source_commit": "2f747ab552bd4e5e3f8ff1c9759b7d70c7c1d130",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/2f747ab552bd4e5e3f8ff1c9759b7d70c7c1d130/cli-tool/components/skills/productivity/raffle-winner-picker",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "raffle-winner-picker",
-  "digest": "c71727aaa5a895a18be96d64ef5623d12258091cd16b42a6545f1a592a2afa48",
+  "digest": "75047868be03deddd77d98bbb6f7b21f1b64c2b47b5792f7bf4c5b53d9738afb",
   "support_files": [],
-  "synced_at": "2026-12-27T20:42:10Z"
+  "synced_at": "2026-12-28T12:09:56Z"
 }

@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: paperclipai/paperclip
   source_path: packages/plugins/plugin-llm-wiki/skills/index-refresh/SKILL.md
-  source_commit: 586225ec25b475efd611e55738c4a0015a5a9350
-  source_url: "https://github.com/paperclipai/paperclip/tree/586225ec25b475efd611e55738c4a0015a5a9350/packages/plugins/plugin-llm-wiki/skills/index-refresh"
+  source_commit: dd63b26a103f323fad8ad8321acf018e416f1048
+  source_url: "https://github.com/paperclipai/paperclip/tree/dd63b26a103f323fad8ad8321acf018e416f1048/packages/plugins/plugin-llm-wiki/skills/index-refresh"
   upstream_name: index-refresh
   upstream_license: MIT
   attribution: paperclipai
   tier: auto
-  synced_at: "2026-12-27T21:42:11Z"
+  synced_at: "2026-12-28T12:09:49Z"
 ---
 
 # Index Refresh

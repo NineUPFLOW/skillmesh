@@ -2,7 +2,7 @@
 
 > Code review, refactoring, linting, static analysis and maintainability.
 
-[Back to the catalog](../README.md) · 165 skills
+[Back to the catalog](../README.md) · 166 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -161,6 +161,7 @@
 | [`huashu-slides`](../skills/huashu-slides/SKILL.md) | A career-pivot story from consultant to product leader — the arc, the proof, and why the next role is the right bet. Built as a decision-grade career deck for hiring manager, mento | auto | 47 | Apache-2.0 |
 | [`orchestrate-batch-refactor`](../skills/orchestrate-batch-refactor/SKILL.md) | Plan and execute large refactors with dependency-aware work packets and parallel analysis. | bulk | 47 | MIT |
 | [`brooks-debt`](../skills/brooks-debt/SKILL.md) | Tech debt assessment that identifies, classifies, and prioritizes maintainability problems — helping teams build a refactoring roadmap — drawing on twelve classic engineering books | bulk | 46 | MIT |
+| [`design-review`](../skills/design-review/SKILL.md) | Designer Who Codes: visual audit then fixes with atomic commits and before/after screenshots. Useful for tightening shipped UI before launch. | auto | 46 | Apache-2.0 |
 | [`ponytail-review`](../skills/ponytail-review/SKILL.md) | Quality review of a diff: bugs, security, real load, missing tests, speed, and what to delete. Each finding says what goes wrong and how to fix it. | auto | 45 | MIT |
 | [`critique-theater`](../skills/critique-theater/SKILL.md) | Five-dimension design quality review — score the artifact against craft, brand, accessibility, and copy, then fix what falls short before handing it over. | auto | 44 | Apache-2.0 |
 | [`fp-refactor`](../skills/fp-refactor/SKILL.md) | Comprehensive guide for refactoring imperative TypeScript code to fp-ts functional patterns | bulk | 44 | MIT |

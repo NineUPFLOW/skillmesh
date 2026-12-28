@@ -17,13 +17,13 @@ metadata:
   origin: upstream
   source: nexu-io/open-design
   source_path: skills/gsap-utils/SKILL.md
-  source_commit: 43b970b4769fb848cb8e551e2b03a8d587cf3cfb
-  source_url: "https://github.com/nexu-io/open-design/tree/43b970b4769fb848cb8e551e2b03a8d587cf3cfb/skills/gsap-utils"
+  source_commit: 84b2d940fc30b01360c2adf65c799c6c674f4d32
+  source_url: "https://github.com/nexu-io/open-design/tree/84b2d940fc30b01360c2adf65c799c6c674f4d32/skills/gsap-utils"
   upstream_name: gsap-utils
   upstream_license: MIT
   attribution: nexu-io
   tier: auto
-  synced_at: "2026-12-25T11:13:07Z"
+  synced_at: "2026-12-28T12:09:53Z"
   upstream_tags: "动效, 动画, motion, 动画工具, 插值, gsap utils, clamp animation value, maprange, snap animation, gsap random"
 ---
 
