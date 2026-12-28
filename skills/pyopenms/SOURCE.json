@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/scientific/pyopenms/SKILL.md",
-  "source_commit": "2f747ab552bd4e5e3f8ff1c9759b7d70c7c1d130",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/2f747ab552bd4e5e3f8ff1c9759b7d70c7c1d130/cli-tool/components/skills/scientific/pyopenms",
+  "source_commit": "4d16ba48d38751a158ae3ea0f36384903a1d59f5",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/4d16ba48d38751a158ae3ea0f36384903a1d59f5/cli-tool/components/skills/scientific/pyopenms",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "pyopenms",
-  "digest": "fe49bf83c2a835b7c2a1926de179706a242b8ae49c81b66a60935f9dd81a55dd",
+  "digest": "b8df52f70f926e79f538cb146f546c5c82931d47fa8b0f2edce1dbf39dbcd987",
   "support_files": [],
-  "synced_at": "2026-12-28T12:09:56Z"
+  "synced_at": "2026-12-28T22:18:16Z"
 }

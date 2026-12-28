@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/productivity/notion-template-business/SKILL.md",
-  "source_commit": "2f747ab552bd4e5e3f8ff1c9759b7d70c7c1d130",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/2f747ab552bd4e5e3f8ff1c9759b7d70c7c1d130/cli-tool/components/skills/productivity/notion-template-business",
+  "source_commit": "4d16ba48d38751a158ae3ea0f36384903a1d59f5",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/4d16ba48d38751a158ae3ea0f36384903a1d59f5/cli-tool/components/skills/productivity/notion-template-business",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "notion-template-business",
-  "digest": "6e98dafe049ea9ae8f173fd7b93582fdeb11e605f06b6195c6fd0e1b81fdc9c5",
+  "digest": "9b63716568d8c533895b387e8f16486014d25f6497f4a11f4c7aa6f1efc862f9",
   "support_files": [],
-  "synced_at": "2026-12-28T12:09:56Z"
+  "synced_at": "2026-12-28T22:18:16Z"
 }

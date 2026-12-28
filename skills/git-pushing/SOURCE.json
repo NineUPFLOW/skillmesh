@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/development/git-pushing/SKILL.md",
-  "source_commit": "2f747ab552bd4e5e3f8ff1c9759b7d70c7c1d130",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/2f747ab552bd4e5e3f8ff1c9759b7d70c7c1d130/cli-tool/components/skills/development/git-pushing",
+  "source_commit": "4d16ba48d38751a158ae3ea0f36384903a1d59f5",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/4d16ba48d38751a158ae3ea0f36384903a1d59f5/cli-tool/components/skills/development/git-pushing",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "git-pushing",
-  "digest": "279ae8ce46b6d98bf6df6ee0f6eba90fe2985c9a89b55dc7d18eca4ddb209533",
+  "digest": "976d67c25ee583bb81b663922c8622b430a0935a351a826f3eb52e2a1a09ef66",
   "support_files": [],
-  "synced_at": "2026-12-28T12:09:55Z"
+  "synced_at": "2026-12-28T22:18:16Z"
 }

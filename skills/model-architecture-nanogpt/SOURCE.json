@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/ai-research/model-architecture-nanogpt/SKILL.md",
-  "source_commit": "2f747ab552bd4e5e3f8ff1c9759b7d70c7c1d130",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/2f747ab552bd4e5e3f8ff1c9759b7d70c7c1d130/cli-tool/components/skills/ai-research/model-architecture-nanogpt",
+  "source_commit": "4d16ba48d38751a158ae3ea0f36384903a1d59f5",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/4d16ba48d38751a158ae3ea0f36384903a1d59f5/cli-tool/components/skills/ai-research/model-architecture-nanogpt",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "model-architecture-nanogpt",
-  "digest": "dac3f703f9234808e6fe963659f0e3836be08d878bdf7383be60f9e047b8984f",
+  "digest": "28ea2007137aa4cd780695058996a5586289060f96728db4c546783988b4cdb4",
   "support_files": [],
-  "synced_at": "2026-12-28T12:09:56Z"
+  "synced_at": "2026-12-28T22:18:16Z"
 }

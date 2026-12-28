@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/business-marketing/product-decision-agent/SKILL.md",
-  "source_commit": "2f747ab552bd4e5e3f8ff1c9759b7d70c7c1d130",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/2f747ab552bd4e5e3f8ff1c9759b7d70c7c1d130/cli-tool/components/skills/business-marketing/product-decision-agent",
+  "source_commit": "4d16ba48d38751a158ae3ea0f36384903a1d59f5",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/4d16ba48d38751a158ae3ea0f36384903a1d59f5/cli-tool/components/skills/business-marketing/product-decision-agent",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "product-decision-agent",
-  "digest": "8843f2a8e02a80d9a6310a0ad2c3f61946aa84bc492b3317039a38fa2dc327d1",
+  "digest": "d8fdac1390f2891a11f1ba481081731c18cb0f5badd4133ce1346171d2ff4b99",
   "support_files": [],
-  "synced_at": "2026-12-28T12:09:56Z"
+  "synced_at": "2026-12-28T22:18:16Z"
 }

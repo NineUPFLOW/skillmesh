@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/development/move-my-stack-to-cloudflare/SKILL.md",
-  "source_commit": "2f747ab552bd4e5e3f8ff1c9759b7d70c7c1d130",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/2f747ab552bd4e5e3f8ff1c9759b7d70c7c1d130/cli-tool/components/skills/development/move-my-stack-to-cloudflare",
+  "source_commit": "4d16ba48d38751a158ae3ea0f36384903a1d59f5",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/4d16ba48d38751a158ae3ea0f36384903a1d59f5/cli-tool/components/skills/development/move-my-stack-to-cloudflare",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "move-my-stack-to-cloudflare",
-  "digest": "fc3b478a02d78c8aebea8e5719c5305ff195f7074b8df32a75ac12960fe1b68f",
+  "digest": "c83d90ecdff598e0c852f2271f14e37de6a160275ef42ba3a179592b94302715",
   "support_files": [],
-  "synced_at": "2026-12-28T12:09:56Z"
+  "synced_at": "2026-12-28T22:18:16Z"
 }

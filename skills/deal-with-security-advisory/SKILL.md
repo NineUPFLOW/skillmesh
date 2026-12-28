@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: paperclipai/paperclip
   source_path: ".agents/skills/deal-with-security-advisory/SKILL.md"
-  source_commit: dd63b26a103f323fad8ad8321acf018e416f1048
-  source_url: "https://github.com/paperclipai/paperclip/tree/dd63b26a103f323fad8ad8321acf018e416f1048/.agents/skills/deal-with-security-advisory"
+  source_commit: d66ec986eb27793053d750e3fea375b2110bbbed
+  source_url: "https://github.com/paperclipai/paperclip/tree/d66ec986eb27793053d750e3fea375b2110bbbed/.agents/skills/deal-with-security-advisory"
   upstream_name: deal-with-security-advisory
   upstream_license: MIT
   attribution: paperclipai
   tier: auto
-  synced_at: "2026-12-28T12:09:49Z"
+  synced_at: "2026-12-28T22:18:12Z"
 ---
 
 # Security Vulnerability Response Instructions

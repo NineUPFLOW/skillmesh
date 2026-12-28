@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/development/salesforce-development/SKILL.md",
-  "source_commit": "2f747ab552bd4e5e3f8ff1c9759b7d70c7c1d130",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/2f747ab552bd4e5e3f8ff1c9759b7d70c7c1d130/cli-tool/components/skills/development/salesforce-development",
+  "source_commit": "4d16ba48d38751a158ae3ea0f36384903a1d59f5",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/4d16ba48d38751a158ae3ea0f36384903a1d59f5/cli-tool/components/skills/development/salesforce-development",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "salesforce-development",
-  "digest": "fb3a3b75420a05fdfe819e96ee6020de7bd57a89d79e032641b4aa5f7a86ebff",
+  "digest": "c1d9a5022552c85c9350e77485497bb9871cefc298a2f87de55fb34cac5c3fa1",
   "support_files": [],
-  "synced_at": "2026-12-28T12:09:56Z"
+  "synced_at": "2026-12-28T22:18:16Z"
 }

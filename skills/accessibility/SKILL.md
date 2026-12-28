@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: davila7/claude-code-templates
   source_path: cli-tool/components/skills/development/accessibility/SKILL.md
-  source_commit: 2f747ab552bd4e5e3f8ff1c9759b7d70c7c1d130
-  source_url: "https://github.com/davila7/claude-code-templates/tree/2f747ab552bd4e5e3f8ff1c9759b7d70c7c1d130/cli-tool/components/skills/development/accessibility"
+  source_commit: 4d16ba48d38751a158ae3ea0f36384903a1d59f5
+  source_url: "https://github.com/davila7/claude-code-templates/tree/4d16ba48d38751a158ae3ea0f36384903a1d59f5/cli-tool/components/skills/development/accessibility"
   upstream_name: accessibility
   upstream_license: MIT
   attribution: davila7
   tier: community
-  synced_at: "2026-12-28T11:10:11Z"
+  synced_at: "2026-12-28T21:17:56Z"
 ---
 
 # Accessibility (a11y)
@@ -527,4 +527,4 @@ axe https://example.com
 - [WCAG 2.1 Quick Reference](https://www.w3.org/WAI/WCAG21/quickref/)
 - [WAI-ARIA Authoring Practices](https://www.w3.org/WAI/ARIA/apg/)
 - [Deque axe Rules](https://dequeuniversity.com/rules/axe/)
-- [Web Quality Audit](https://github.com/davila7/claude-code-templates/blob/2f747ab552bd4e5e3f8ff1c9759b7d70c7c1d130/cli-tool/components/skills/development/web-quality-audit/SKILL.md)
+- [Web Quality Audit](https://github.com/davila7/claude-code-templates/blob/4d16ba48d38751a158ae3ea0f36384903a1d59f5/cli-tool/components/skills/development/web-quality-audit/SKILL.md)

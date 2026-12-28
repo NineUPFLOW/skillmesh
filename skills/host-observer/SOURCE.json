@@ -4,13 +4,13 @@
   "source_id": "thedotmack-claude-mem",
   "source": "thedotmack/claude-mem",
   "source_path": "claude-mem-grok-bot/skills/host-observer/SKILL.md",
-  "source_commit": "b997cf7f3b64baa51048b0a3183f8be502b8a97f",
-  "source_url": "https://github.com/thedotmack/claude-mem/tree/b997cf7f3b64baa51048b0a3183f8be502b8a97f/claude-mem-grok-bot/skills/host-observer",
+  "source_commit": "6d053c24ed2867f7fb5d9449e3a53e7557e0b24a",
+  "source_url": "https://github.com/thedotmack/claude-mem/tree/6d053c24ed2867f7fb5d9449e3a53e7557e0b24a/claude-mem-grok-bot/skills/host-observer",
   "license": "Apache-2.0",
   "attribution": "thedotmack",
   "tier": "auto",
   "upstream_name": "host-observer",
-  "digest": "ed41c0dbbd94ff84c9aa9f381a2f53f72c24a1ff0e4454965f0d84a6b1a50752",
+  "digest": "5be743f446d820180fc1a375299a081d300432c7884c2f938e0c6dd77d909da4",
   "support_files": [],
-  "synced_at": "2026-12-28T12:09:55Z"
+  "synced_at": "2026-12-28T22:18:16Z"
 }

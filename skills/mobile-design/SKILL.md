@@ -7,13 +7,13 @@ metadata:
   origin: upstream
   source: davila7/claude-code-templates
   source_path: cli-tool/components/skills/creative-design/mobile-design/SKILL.md
-  source_commit: 2f747ab552bd4e5e3f8ff1c9759b7d70c7c1d130
-  source_url: "https://github.com/davila7/claude-code-templates/tree/2f747ab552bd4e5e3f8ff1c9759b7d70c7c1d130/cli-tool/components/skills/creative-design/mobile-design"
+  source_commit: 4d16ba48d38751a158ae3ea0f36384903a1d59f5
+  source_url: "https://github.com/davila7/claude-code-templates/tree/4d16ba48d38751a158ae3ea0f36384903a1d59f5/cli-tool/components/skills/creative-design/mobile-design"
   upstream_name: mobile-design
   upstream_license: MIT
   attribution: davila7
   tier: community
-  synced_at: "2026-12-28T11:10:11Z"
+  synced_at: "2026-12-28T21:17:56Z"
 ---
 
 # Mobile Design System

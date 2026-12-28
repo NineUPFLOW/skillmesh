@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: thedotmack/claude-mem
   source_path: cowork/skills/top-of-mind/SKILL.md
-  source_commit: b997cf7f3b64baa51048b0a3183f8be502b8a97f
-  source_url: "https://github.com/thedotmack/claude-mem/tree/b997cf7f3b64baa51048b0a3183f8be502b8a97f/cowork/skills/top-of-mind"
+  source_commit: 6d053c24ed2867f7fb5d9449e3a53e7557e0b24a
+  source_url: "https://github.com/thedotmack/claude-mem/tree/6d053c24ed2867f7fb5d9449e3a53e7557e0b24a/cowork/skills/top-of-mind"
   upstream_name: top-of-mind
   upstream_license: Apache-2.0
   attribution: thedotmack
   tier: auto
-  synced_at: "2026-12-28T12:09:47Z"
+  synced_at: "2026-12-28T22:18:10Z"
 ---
 
 # Top of mind
@@ -52,3 +52,5 @@ Both come from the cmem.ai memory connector (the plugin's Connectors tab).
 - Without a prompt, it lists everything in top of mind, highest first, with each item's score and ids.
 
 Marks made here reach their computers through Cloud Sync, and marks made there show up here.
+
+On their computer, a prompt that asked for a job the graph does not cover can teach Claude-Mem the steps from past work: it saves a how node labelled "learned from past work, not confirmed". Confirming it (marking it again) or turning it off (`status: "off"`) is done on their computer, where `top_of_mind_mark` takes how nodes.
