@@ -4,13 +4,13 @@
   "source_id": "paperclipai-paperclip",
   "source": "paperclipai/paperclip",
   "source_path": ".agents/skills/create-issue-interaction-ui/SKILL.md",
-  "source_commit": "d66ec986eb27793053d750e3fea375b2110bbbed",
-  "source_url": "https://github.com/paperclipai/paperclip/tree/d66ec986eb27793053d750e3fea375b2110bbbed/.agents/skills/create-issue-interaction-ui",
+  "source_commit": "bbcbc1bd103fcd7a5a8ac95498fb330e57b1f8ef",
+  "source_url": "https://github.com/paperclipai/paperclip/tree/bbcbc1bd103fcd7a5a8ac95498fb330e57b1f8ef/.agents/skills/create-issue-interaction-ui",
   "license": "MIT",
   "attribution": "paperclipai",
   "tier": "auto",
   "upstream_name": "create-issue-interaction-ui",
-  "digest": "417fd699850218134bbfbdb8d23d8cf32fd393ca1a06ee7939014436b299d422",
+  "digest": "03462e765f998ef5ba49c21fcddb9f3c41e1ad445b3f75bd2816c01d1590206a",
   "support_files": [],
-  "synced_at": "2026-12-28T22:18:16Z"
+  "synced_at": "2026-12-29T01:17:34Z"
 }

@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: thedotmack/claude-mem
   source_path: cowork/skills/top-of-mind/SKILL.md
-  source_commit: 6d053c24ed2867f7fb5d9449e3a53e7557e0b24a
-  source_url: "https://github.com/thedotmack/claude-mem/tree/6d053c24ed2867f7fb5d9449e3a53e7557e0b24a/cowork/skills/top-of-mind"
+  source_commit: 7160f726928d504562edf00f2debef4520504c4c
+  source_url: "https://github.com/thedotmack/claude-mem/tree/7160f726928d504562edf00f2debef4520504c4c/cowork/skills/top-of-mind"
   upstream_name: top-of-mind
   upstream_license: Apache-2.0
   attribution: thedotmack
   tier: auto
-  synced_at: "2026-12-28T22:18:10Z"
+  synced_at: "2026-12-29T01:17:29Z"
 ---
 
 # Top of mind

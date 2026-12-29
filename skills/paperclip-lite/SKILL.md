@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: paperclipai/paperclip
   source_path: skills/paperclip-lite/SKILL.md
-  source_commit: d66ec986eb27793053d750e3fea375b2110bbbed
-  source_url: "https://github.com/paperclipai/paperclip/tree/d66ec986eb27793053d750e3fea375b2110bbbed/skills/paperclip-lite"
+  source_commit: bbcbc1bd103fcd7a5a8ac95498fb330e57b1f8ef
+  source_url: "https://github.com/paperclipai/paperclip/tree/bbcbc1bd103fcd7a5a8ac95498fb330e57b1f8ef/skills/paperclip-lite"
   upstream_name: paperclip-lite
   upstream_license: MIT
   attribution: paperclipai
   tier: auto
-  synced_at: "2026-12-28T22:18:12Z"
+  synced_at: "2026-12-29T01:17:31Z"
 ---
 
 # Paperclip Lite (`pc`)
@@ -91,7 +91,7 @@ pc wait <id> --event comment.posted,interaction.resolved,task.completed --after 
 
 ## 6. Structured Company State (`pc records`)
 
-Tasks are verbs (work to execute); **Record Databases** (`pc records`) store persistent company nouns (competitors, search queries, blog posts, candidates, leads) with typed columns, two-way relations, file/media attachments, and Markdown page bodies. `pc records` works even when the `enableRecords` experimental Web UI toggle is off.
+Tasks are verbs (work to execute); **Record Databases** (`pc records`) store persistent company nouns (competitors, search queries, blog posts, candidates, leads) with typed columns, two-way relations, file/media attachments, and Markdown page bodies.
 
 ```sh
 # Discover or create databases inside lazy slash-path folders (never `pc db-*`, which is Postgres backup)

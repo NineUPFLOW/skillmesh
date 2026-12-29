@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: thedotmack/claude-mem
   source_path: plugin/skills/pathfinder/SKILL.md
-  source_commit: 6d053c24ed2867f7fb5d9449e3a53e7557e0b24a
-  source_url: "https://github.com/thedotmack/claude-mem/tree/6d053c24ed2867f7fb5d9449e3a53e7557e0b24a/plugin/skills/pathfinder"
+  source_commit: 7160f726928d504562edf00f2debef4520504c4c
+  source_url: "https://github.com/thedotmack/claude-mem/tree/7160f726928d504562edf00f2debef4520504c4c/plugin/skills/pathfinder"
   upstream_name: pathfinder
   upstream_license: Apache-2.0
   attribution: thedotmack
   tier: auto
-  synced_at: "2026-12-28T22:18:10Z"
+  synced_at: "2026-12-29T01:17:29Z"
 ---
 
 # Pathfinder
@@ -103,7 +103,8 @@ For each unified system in the proposal, write a ready-to-run `/make-plan` promp
 1. State the target unified component and its single entry point
 2. List the exact call sites to rewrite (from Phase 2 evidence)
 3. Cite the relevant flowchart file from `01-flowcharts/`
-4. Include anti-pattern guards specific to this system
+4. Open with what the user asked for, quoted word for word with dates, leaving out any password or key. `/make-plan` counts only quoted words as the user's
+5. Give the source of every limit it sets: the user's words, quoted; the line in their instructions that says it, with the file; or what fails without it
 
 Format each as a fenced code block the user can copy directly into `/make-plan`.
 

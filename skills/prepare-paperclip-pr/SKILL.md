@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: paperclipai/paperclip
   source_path: ".agents/skills/prepare-paperclip-pr/SKILL.md"
-  source_commit: d66ec986eb27793053d750e3fea375b2110bbbed
-  source_url: "https://github.com/paperclipai/paperclip/tree/d66ec986eb27793053d750e3fea375b2110bbbed/.agents/skills/prepare-paperclip-pr"
+  source_commit: bbcbc1bd103fcd7a5a8ac95498fb330e57b1f8ef
+  source_url: "https://github.com/paperclipai/paperclip/tree/bbcbc1bd103fcd7a5a8ac95498fb330e57b1f8ef/.agents/skills/prepare-paperclip-pr"
   upstream_name: prepare-paperclip-pr
   upstream_license: MIT
   attribution: paperclipai
   tier: auto
-  synced_at: "2026-12-28T22:18:12Z"
+  synced_at: "2026-12-29T01:17:31Z"
 ---
 
 # Prepare Paperclip PR
@@ -73,6 +73,10 @@ each one).
 
 ## 5. Review loops
 
+* Before the first push, and before each later push, run `pnpm verify` and the
+  typecheck of each package you changed.
+* Each push restarts CI and the Greptile review. Wait until both finish on the
+  current head, fix all their findings together, and push once.
 * Run the **/greploop** company skill: trigger Greptile review, address its
   comments, push, and repeat until Greptile gives **5/5 with zero unresolved
   comments** (max 20 turns). Do not stop early while turns remain.

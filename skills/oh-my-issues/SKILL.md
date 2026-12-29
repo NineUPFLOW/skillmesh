@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: thedotmack/claude-mem
   source_path: plugin/skills/oh-my-issues/SKILL.md
-  source_commit: 6d053c24ed2867f7fb5d9449e3a53e7557e0b24a
-  source_url: "https://github.com/thedotmack/claude-mem/tree/6d053c24ed2867f7fb5d9449e3a53e7557e0b24a/plugin/skills/oh-my-issues"
+  source_commit: 7160f726928d504562edf00f2debef4520504c4c
+  source_url: "https://github.com/thedotmack/claude-mem/tree/7160f726928d504562edf00f2debef4520504c4c/plugin/skills/oh-my-issues"
   upstream_name: oh-my-issues
   upstream_license: Apache-2.0
   attribution: thedotmack
   tier: auto
-  synced_at: "2026-12-28T22:18:10Z"
+  synced_at: "2026-12-29T01:17:29Z"
 ---
 
 # oh-my-issues

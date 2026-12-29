@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: thedotmack/claude-mem
   source_path: plugin/skills/design-is/SKILL.md
-  source_commit: 6d053c24ed2867f7fb5d9449e3a53e7557e0b24a
-  source_url: "https://github.com/thedotmack/claude-mem/tree/6d053c24ed2867f7fb5d9449e3a53e7557e0b24a/plugin/skills/design-is"
+  source_commit: 7160f726928d504562edf00f2debef4520504c4c
+  source_url: "https://github.com/thedotmack/claude-mem/tree/7160f726928d504562edf00f2debef4520504c4c/plugin/skills/design-is"
   upstream_name: design-is
   upstream_license: Apache-2.0
   attribution: thedotmack
   tier: auto
-  synced_at: "2026-12-28T22:18:10Z"
+  synced_at: "2026-12-29T01:17:29Z"
 ---
 
 # Design Is
@@ -191,21 +191,22 @@ Write `04-handoff-prompt.md` containing exactly ONE fenced `/make-plan` prompt m
 
 Use the matching template below. Fill every `<bracket>`. Include the top 3–5 moves from Phase 3 verbatim, each with its evidence anchor.
 
-**Quote-in step (mandatory, applies to all three templates below):** Before emitting the handoff, replace EVERY `<bracket>` placeholder with concrete content from the audit. Inline the verdict paragraph from `03-verdict.md` and the top 3–5 moves verbatim into the template. Do NOT leave bare references like "see DESIGN-IS-.../03-verdict.md" — the next session won't have file access to the audit. The emitted handoff must be readable and actionable with zero external lookups.
+**Quote-in step (mandatory, applies to all three templates below):** Before emitting the handoff, replace EVERY `<bracket>` placeholder with concrete content from the audit. The user's words are the one exception: copy them from their own messages, never from the audit's summary or from scope you inferred, and leave that section out if you have none. Inline the verdict paragraph from `03-verdict.md` and the top 3–5 moves verbatim into the template. Do NOT leave bare references like "see DESIGN-IS-.../03-verdict.md" — the next session won't have file access to the audit. The emitted handoff must be readable and actionable with zero external lookups.
 
 #### Template: NEW DESIGN
 
 ````
 /make-plan Design <product/screen/component name> from scratch.
 
+What the user asked for (word for word, with dates; leave out any password or key):
+> <the user's words, limits and follow-ups included>
+
 Primary user: <who>
 Primary task: <one sentence>
-Constraints: <brand, stack, deadline, accessibility floor>
+Constraints: <brand, stack, deadline, accessibility floor, each with its source: the user's words, their instructions, or what fails without it>
 
-Non-goals (do not design these now):
-- <explicit out-of-scope item 1>
-- <explicit out-of-scope item 2>
-- <explicit out-of-scope item 3>
+Non-goals (what the user ruled out, in their words; leave this section out if they ruled out nothing):
+- <"the user's words": what that leaves out>
 
 Reference principles to optimize for, in order:
 1. Useful (#2) — <what useful looks like here>
@@ -231,6 +232,9 @@ Anti-patterns to guard against (specific to NEW):
 ````
 /make-plan Refine <product/screen/component name> based on a Dieter Rams audit (total <X>/30).
 
+What the user asked for (word for word, with dates; leave out any password or key):
+> <the user's words, limits and follow-ups included>
+
 Verdict paragraph (quoted from 03-verdict.md):
 > <paste the one-sentence verdict here>
 
@@ -245,7 +249,7 @@ Fix in priority order (top 3–5 moves from the audit, verbatim):
 4. <optional 4th>
 5. <optional 5th>
 
-Out of scope for this refine pass: <explicit list — what NOT to touch>
+Out of scope for this refine pass: <the Keep items above, and anything the user ruled out, in their words>
 
 Deliverables for the plan:
 - Per-fix: target files, exact change, verification step
@@ -263,6 +267,9 @@ Anti-patterns to guard against (specific to REFINE):
 
 ````
 /make-plan Redesign <product/screen/component name>. Current design failed audit at <X>/30 with critical gaps in principles <comma-separated list of 0-scored or 1-scored load-bearing principles>.
+
+What the user asked for (word for word, with dates; leave out any password or key):
+> <the user's words, limits and follow-ups included>
 
 Verdict paragraph (quoted from 03-verdict.md):
 > <paste the one-sentence verdict here>
