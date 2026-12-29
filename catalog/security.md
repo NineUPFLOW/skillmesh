@@ -2,7 +2,7 @@
 
 > AppSec, threat modeling, pentesting, secrets, supply chain and compliance hardening.
 
-[Back to the catalog](../README.md) · 318 skills
+[Back to the catalog](../README.md) · 317 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -170,7 +170,6 @@
 | [`linux-hardening`](../skills/linux-hardening/SKILL.md) | Apply CIS benchmarks and secure Linux servers. | bulk | 60 | MIT |
 | [`llm-app-security`](../skills/llm-app-security/SKILL.md) | Secure LLM-powered applications with input validation, output controls, tenant isolation, and abuse prevention. | bulk | 60 | MIT |
 | [`m365-entra-attack`](../skills/m365-entra-attack/SKILL.md) | Microsoft 365 / Entra ID red-team attack chain | bulk | 60 | MIT |
-| [`mcp-config-guard`](../skills/mcp-config-guard/SKILL.md) | Statically audit MCP client configs and AI agent rule files for hardcoded secrets, unpinned packages, insecure HTTP endpoints, missing timeouts, and prompt injection. | bulk | 60 | MIT |
 | [`mcp-dependency-drift-audit`](../skills/mcp-dependency-drift-audit/SKILL.md) | Statically audit MCP configs for mutable npm/npx package references before approval or CI, without executing discovered MCP servers. | bulk | 60 | MIT |
 | [`mcp-server-security`](../skills/mcp-server-security/SKILL.md) | Secure Model Context Protocol (MCP) servers with transport encryption, tool authorization, input validation, and audit logging for safe AI agent integrations. | bulk | 60 | MIT |
 | [`meme-coin-audit`](../skills/meme-coin-audit/SKILL.md) | Meme coin and token security audit | bulk | 60 | MIT |

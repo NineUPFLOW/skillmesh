@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/business-marketing/popup-cro/SKILL.md",
-  "source_commit": "4d16ba48d38751a158ae3ea0f36384903a1d59f5",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/4d16ba48d38751a158ae3ea0f36384903a1d59f5/cli-tool/components/skills/business-marketing/popup-cro",
+  "source_commit": "343c3cfbc3fa563d72765388dfc94c24dae64ba8",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/343c3cfbc3fa563d72765388dfc94c24dae64ba8/cli-tool/components/skills/business-marketing/popup-cro",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "popup-cro",
-  "digest": "c1c4219589fb0675b8f7017c82330232f6e850f36871329e128ae6839f42e5c7",
+  "digest": "be0074704f1d0f2b2ee287f338b87afba9cf274b0dbb2e81f02833603dd97584",
   "support_files": [],
-  "synced_at": "2026-12-28T22:18:16Z"
+  "synced_at": "2026-12-29T11:44:04Z"
 }

@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/development/developer-growth-analysis/SKILL.md",
-  "source_commit": "4d16ba48d38751a158ae3ea0f36384903a1d59f5",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/4d16ba48d38751a158ae3ea0f36384903a1d59f5/cli-tool/components/skills/development/developer-growth-analysis",
+  "source_commit": "343c3cfbc3fa563d72765388dfc94c24dae64ba8",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/343c3cfbc3fa563d72765388dfc94c24dae64ba8/cli-tool/components/skills/development/developer-growth-analysis",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "developer-growth-analysis",
-  "digest": "2bce2675b29499753a992d4af5b0d74309cda00c9928af8465ed54d8e795dfea",
+  "digest": "6c77de426c1cf807026a69c8409a67d875b261750db833f24ad19d9fafc3a690",
   "support_files": [],
-  "synced_at": "2026-12-28T22:18:16Z"
+  "synced_at": "2026-12-29T11:44:03Z"
 }

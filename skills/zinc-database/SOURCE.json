@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/scientific/zinc-database/SKILL.md",
-  "source_commit": "4d16ba48d38751a158ae3ea0f36384903a1d59f5",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/4d16ba48d38751a158ae3ea0f36384903a1d59f5/cli-tool/components/skills/scientific/zinc-database",
+  "source_commit": "343c3cfbc3fa563d72765388dfc94c24dae64ba8",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/343c3cfbc3fa563d72765388dfc94c24dae64ba8/cli-tool/components/skills/scientific/zinc-database",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "zinc-database",
-  "digest": "ac6557c189b2736bc1cfae10517ab3067ba80793fb0fccc86f6f6bb378ccbc28",
+  "digest": "51fd6fd858ff7e1ff42aa15e5f2262667156ba4dfe8e12f7847ba49f7408fa6c",
   "support_files": [],
-  "synced_at": "2026-12-28T22:18:16Z"
+  "synced_at": "2026-12-29T11:44:04Z"
 }

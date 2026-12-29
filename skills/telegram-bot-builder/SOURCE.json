@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/development/telegram-bot-builder/SKILL.md",
-  "source_commit": "4d16ba48d38751a158ae3ea0f36384903a1d59f5",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/4d16ba48d38751a158ae3ea0f36384903a1d59f5/cli-tool/components/skills/development/telegram-bot-builder",
+  "source_commit": "343c3cfbc3fa563d72765388dfc94c24dae64ba8",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/343c3cfbc3fa563d72765388dfc94c24dae64ba8/cli-tool/components/skills/development/telegram-bot-builder",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "Telegram Bot Builder",
-  "digest": "ddd9e984580c4e8de6e60ef04ebe8bc219b09063259cbebc84b74ab8d27b42c0",
+  "digest": "b44439bf4ae46f3babeb3ee0c4942f4d24a8a730ea716b594b8fe50cb3bf5d4d",
   "support_files": [],
-  "synced_at": "2026-12-28T22:18:16Z"
+  "synced_at": "2026-12-29T11:44:04Z"
 }

@@ -4,13 +4,13 @@
   "source_id": "nexu-io-open-design",
   "source": "nexu-io/open-design",
   "source_path": "design-templates/clinical-case-report/SKILL.md",
-  "source_commit": "84b2d940fc30b01360c2adf65c799c6c674f4d32",
-  "source_url": "https://github.com/nexu-io/open-design/tree/84b2d940fc30b01360c2adf65c799c6c674f4d32/design-templates/clinical-case-report",
+  "source_commit": "5b92c17209ab9723ea0b76f2b1813debf5473c87",
+  "source_url": "https://github.com/nexu-io/open-design/tree/5b92c17209ab9723ea0b76f2b1813debf5473c87/design-templates/clinical-case-report",
   "license": "Apache-2.0",
   "attribution": "nexu-io",
   "tier": "auto",
   "upstream_name": "clinical-case-report",
-  "digest": "6b9926b453e2f9ee3eb0a2eba69f54f000af2921c1dc21d01815e1af1c9e98dd",
+  "digest": "0328537a47cb465c323ce48540b41a3c997df4898218eac13f2d5e5092051762",
   "support_files": [],
-  "synced_at": "2026-12-28T12:09:55Z"
+  "synced_at": "2026-12-29T11:44:03Z"
 }

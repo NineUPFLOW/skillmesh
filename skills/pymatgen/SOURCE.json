@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/scientific/pymatgen/SKILL.md",
-  "source_commit": "4d16ba48d38751a158ae3ea0f36384903a1d59f5",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/4d16ba48d38751a158ae3ea0f36384903a1d59f5/cli-tool/components/skills/scientific/pymatgen",
+  "source_commit": "343c3cfbc3fa563d72765388dfc94c24dae64ba8",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/343c3cfbc3fa563d72765388dfc94c24dae64ba8/cli-tool/components/skills/scientific/pymatgen",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "pymatgen",
-  "digest": "a729cd20d89d3dda19e9b0310d6899409c371213c82b43d06c8d1349fdd32dbe",
+  "digest": "b98edbfc83ecfdc7c7d7663b50f12421e07314499ce44ee998feb33da808f357",
   "support_files": [],
-  "synced_at": "2026-12-28T22:18:16Z"
+  "synced_at": "2026-12-29T11:44:04Z"
 }

@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/scientific/market-research-reports/SKILL.md",
-  "source_commit": "4d16ba48d38751a158ae3ea0f36384903a1d59f5",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/4d16ba48d38751a158ae3ea0f36384903a1d59f5/cli-tool/components/skills/scientific/market-research-reports",
+  "source_commit": "343c3cfbc3fa563d72765388dfc94c24dae64ba8",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/343c3cfbc3fa563d72765388dfc94c24dae64ba8/cli-tool/components/skills/scientific/market-research-reports",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "market-research-reports",
-  "digest": "918ae63bbe386c6bb262fe598c5779cbdee8db58bb5af5e5f33068fe4a2c6a7d",
+  "digest": "f2f36eac9db8f312744a7f065a66374fdc2b58cd67c19b2df02617f494ad833a",
   "support_files": [],
-  "synced_at": "2026-12-28T22:18:16Z"
+  "synced_at": "2026-12-29T11:44:04Z"
 }

@@ -4,13 +4,13 @@
   "source_id": "nexu-io-open-design",
   "source": "nexu-io/open-design",
   "source_path": "design-templates/kami-deck/SKILL.md",
-  "source_commit": "84b2d940fc30b01360c2adf65c799c6c674f4d32",
-  "source_url": "https://github.com/nexu-io/open-design/tree/84b2d940fc30b01360c2adf65c799c6c674f4d32/design-templates/kami-deck",
+  "source_commit": "5b92c17209ab9723ea0b76f2b1813debf5473c87",
+  "source_url": "https://github.com/nexu-io/open-design/tree/5b92c17209ab9723ea0b76f2b1813debf5473c87/design-templates/kami-deck",
   "license": "Apache-2.0",
   "attribution": "nexu-io",
   "tier": "auto",
   "upstream_name": "kami-deck",
-  "digest": "a5e42f4dc98d07a34b552438a8b6daff9d14d458f05b5e27da27c3a2ca6d6748",
+  "digest": "4b56705b97a91aad43d559fe833717eceafb880104e8052f9629adf9df3c0e1a",
   "support_files": [],
-  "synced_at": "2026-12-28T12:09:55Z"
+  "synced_at": "2026-12-29T11:44:04Z"
 }

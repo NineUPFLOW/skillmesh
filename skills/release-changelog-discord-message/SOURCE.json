@@ -4,13 +4,13 @@
   "source_id": "paperclipai-paperclip",
   "source": "paperclipai/paperclip",
   "source_path": ".agents/skills/release-changelog-discord-message/SKILL.md",
-  "source_commit": "bbcbc1bd103fcd7a5a8ac95498fb330e57b1f8ef",
-  "source_url": "https://github.com/paperclipai/paperclip/tree/bbcbc1bd103fcd7a5a8ac95498fb330e57b1f8ef/.agents/skills/release-changelog-discord-message",
+  "source_commit": "1a742553a09c074b286831bc515b7351b3cba876",
+  "source_url": "https://github.com/paperclipai/paperclip/tree/1a742553a09c074b286831bc515b7351b3cba876/.agents/skills/release-changelog-discord-message",
   "license": "MIT",
   "attribution": "paperclipai",
   "tier": "auto",
   "upstream_name": "release-changelog-discord-message",
-  "digest": "501050658a9f39ea4e2c3f6cb6f2e0159d2455815b41d88208565b2686a441f1",
+  "digest": "099f2bb6a8e71a3937cf84da2483b51185493bf3180e72d04167869bb5860837",
   "support_files": [],
-  "synced_at": "2026-12-29T01:17:34Z"
+  "synced_at": "2026-12-29T11:44:04Z"
 }

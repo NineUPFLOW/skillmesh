@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/productivity/deadline-prep/SKILL.md",
-  "source_commit": "4d16ba48d38751a158ae3ea0f36384903a1d59f5",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/4d16ba48d38751a158ae3ea0f36384903a1d59f5/cli-tool/components/skills/productivity/deadline-prep",
+  "source_commit": "343c3cfbc3fa563d72765388dfc94c24dae64ba8",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/343c3cfbc3fa563d72765388dfc94c24dae64ba8/cli-tool/components/skills/productivity/deadline-prep",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "deadline-prep",
-  "digest": "b27462f6d3b9122e171913571ffb87d654bc735a02a0d5d01ac16d511df1200c",
+  "digest": "151a7d31a765ebb20c20938ecf58d58cbbc0281740c467b241fb8e4d68558144",
   "support_files": [],
-  "synced_at": "2026-12-28T22:18:16Z"
+  "synced_at": "2026-12-29T11:44:03Z"
 }

@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: davila7/claude-code-templates
   source_path: cli-tool/components/skills/ai-research/mechanistic-interpretability-pyvene/SKILL.md
-  source_commit: 4d16ba48d38751a158ae3ea0f36384903a1d59f5
-  source_url: "https://github.com/davila7/claude-code-templates/tree/4d16ba48d38751a158ae3ea0f36384903a1d59f5/cli-tool/components/skills/ai-research/mechanistic-interpretability-pyvene"
+  source_commit: 343c3cfbc3fa563d72765388dfc94c24dae64ba8
+  source_url: "https://github.com/davila7/claude-code-templates/tree/343c3cfbc3fa563d72765388dfc94c24dae64ba8/cli-tool/components/skills/ai-research/mechanistic-interpretability-pyvene"
   upstream_name: mechanistic-interpretability-pyvene
   upstream_license: MIT
   attribution: davila7
   tier: community
-  synced_at: "2026-12-28T21:17:56Z"
+  synced_at: "2026-12-29T10:44:21Z"
 ---
 
 # pyvene: Causal Interventions for Neural Networks
@@ -448,9 +448,9 @@ For detailed API documentation, tutorials, and advanced usage, see the `referenc
 
 | File | Contents |
 |------|----------|
-| [references/README.md](https://github.com/davila7/claude-code-templates/blob/4d16ba48d38751a158ae3ea0f36384903a1d59f5/cli-tool/components/skills/ai-research/mechanistic-interpretability-pyvene/references/README.md) | Overview and quick start guide |
-| [references/api.md](https://github.com/davila7/claude-code-templates/blob/4d16ba48d38751a158ae3ea0f36384903a1d59f5/cli-tool/components/skills/ai-research/mechanistic-interpretability-pyvene/references/api.md) | Complete API reference for IntervenableModel, intervention types, configurations |
-| [references/tutorials.md](https://github.com/davila7/claude-code-templates/blob/4d16ba48d38751a158ae3ea0f36384903a1d59f5/cli-tool/components/skills/ai-research/mechanistic-interpretability-pyvene/references/tutorials.md) | Step-by-step tutorials for causal tracing, activation patching, DAS |
+| [references/README.md](https://github.com/davila7/claude-code-templates/blob/343c3cfbc3fa563d72765388dfc94c24dae64ba8/cli-tool/components/skills/ai-research/mechanistic-interpretability-pyvene/references/README.md) | Overview and quick start guide |
+| [references/api.md](https://github.com/davila7/claude-code-templates/blob/343c3cfbc3fa563d72765388dfc94c24dae64ba8/cli-tool/components/skills/ai-research/mechanistic-interpretability-pyvene/references/api.md) | Complete API reference for IntervenableModel, intervention types, configurations |
+| [references/tutorials.md](https://github.com/davila7/claude-code-templates/blob/343c3cfbc3fa563d72765388dfc94c24dae64ba8/cli-tool/components/skills/ai-research/mechanistic-interpretability-pyvene/references/tutorials.md) | Step-by-step tutorials for causal tracing, activation patching, DAS |
 
 ## External Resources
 

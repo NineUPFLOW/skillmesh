@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/enterprise-communication/twilio-communications/SKILL.md",
-  "source_commit": "4d16ba48d38751a158ae3ea0f36384903a1d59f5",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/4d16ba48d38751a158ae3ea0f36384903a1d59f5/cli-tool/components/skills/enterprise-communication/twilio-communications",
+  "source_commit": "343c3cfbc3fa563d72765388dfc94c24dae64ba8",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/343c3cfbc3fa563d72765388dfc94c24dae64ba8/cli-tool/components/skills/enterprise-communication/twilio-communications",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "twilio-communications",
-  "digest": "e67d40739c2935fe32b7b13f89614bd1753ab99efc3fadfc69698836b675a680",
+  "digest": "7243307c8f2ee2427c3a4167c429a825a829e14ffc1dcf65a66b9b6a93b1e094",
   "support_files": [],
-  "synced_at": "2026-12-28T22:18:16Z"
+  "synced_at": "2026-12-29T11:44:04Z"
 }

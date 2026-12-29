@@ -148,8 +148,8 @@ Codex и другие агенты, которые читают `plugin.json`, �
 
 | Источник | Навыков | Лицензия |
 | --- | --- | --- |
-| [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) | `██████████` 3204 | MIT, Apache-2.0 +6 |
-| [davila7/claude-code-templates](https://github.com/davila7/claude-code-templates) | `███░░░░░░░` 839 | MIT, CC-BY-4.0 +1 |
+| [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) | `██████████` 3203 | MIT, Apache-2.0 +6 |
+| [davila7/claude-code-templates](https://github.com/davila7/claude-code-templates) | `███░░░░░░░` 840 | MIT, CC-BY-4.0 +1 |
 | [nexu-io/open-design](https://github.com/nexu-io/open-design) | `█░░░░░░░░░` 344 | Apache-2.0, MIT |
 | [wshobson/agents](https://github.com/wshobson/agents) | `█░░░░░░░░░` 186 | MIT |
 | [OpenHands/extensions](https://github.com/OpenHands/extensions) | `█░░░░░░░░░` 93 | MIT, Apache-2.0 |
@@ -178,9 +178,9 @@ Apache-2.0, BSD, ISC, CC0 или CC-BY. Копилефт, source-available, пр
 | Категория | Навыков | Что здесь лежит |
 | --- | --- | --- |
 | ⚡ [Продуктивность](catalog/productivity.md) | `██████████████` 503 | Заметки, задачи, личная база знаний и системы фокуса. |
-| 🧠 [Агенты и оркестрация](catalog/agents-orchestration.md) | `███████████░░░` 394 | Мультиагентные системы, делегирование, передача задач, сабагенты, MCP-серверы и рантаймы. |
+| 🧠 [Агенты и оркестрация](catalog/agents-orchestration.md) | `███████████░░░` 395 | Мультиагентные системы, делегирование, передача задач, сабагенты, MCP-серверы и рантаймы. |
 | ☁️ [DevOps и облака](catalog/devops-cloud.md) | `██████████░░░░` 347 | CI/CD, контейнеры, Kubernetes, Terraform, наблюдаемость и инциденты. |
-| 🛡️ [Безопасность](catalog/security.md) | `█████████░░░░░` 318 | AppSec, модели угроз, пентест, секреты, цепочка поставок и комплаенс. |
+| 🛡️ [Безопасность](catalog/security.md) | `█████████░░░░░` 317 | AppSec, модели угроз, пентест, секреты, цепочка поставок и комплаенс. |
 | 📈 [Маркетинг и SEO](catalog/marketing-seo.md) | `█████████░░░░░` 314 | SEO-аудит, контент-стратегия, кампании, аналитика и рост. |
 | 🎬 [Изображения и видео](catalog/image-video.md) | `████████░░░░░░` 282 | Генерация и обработка изображений, видео, анимация и звук. |
 | 🔌 [API и бэкенд](catalog/apis-backend.md) | `████████░░░░░░` 277 | REST, GraphQL, gRPC, авторизация, очереди, микросервисы и серверная архитектура. |

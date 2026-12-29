@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/development/c-pro/SKILL.md",
-  "source_commit": "4d16ba48d38751a158ae3ea0f36384903a1d59f5",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/4d16ba48d38751a158ae3ea0f36384903a1d59f5/cli-tool/components/skills/development/c-pro",
+  "source_commit": "343c3cfbc3fa563d72765388dfc94c24dae64ba8",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/343c3cfbc3fa563d72765388dfc94c24dae64ba8/cli-tool/components/skills/development/c-pro",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "c-pro",
-  "digest": "d6dae75a1cf25d3f8c4ed6f1c56830910eb07f5942e516a27c0142a3ba604a5b",
+  "digest": "2195a50fc0da0873255fe2010910ac28750e823c6ba512743059fe7119929e83",
   "support_files": [],
-  "synced_at": "2026-12-28T22:18:15Z"
+  "synced_at": "2026-12-29T11:44:03Z"
 }

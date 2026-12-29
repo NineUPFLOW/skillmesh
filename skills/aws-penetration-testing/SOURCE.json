@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/security/aws-penetration-testing/SKILL.md",
-  "source_commit": "4d16ba48d38751a158ae3ea0f36384903a1d59f5",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/4d16ba48d38751a158ae3ea0f36384903a1d59f5/cli-tool/components/skills/security/aws-penetration-testing",
+  "source_commit": "343c3cfbc3fa563d72765388dfc94c24dae64ba8",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/343c3cfbc3fa563d72765388dfc94c24dae64ba8/cli-tool/components/skills/security/aws-penetration-testing",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "AWS Penetration Testing",
-  "digest": "c9562d6256fa7c6314f8414b720b64054f86bff248f38f3dad75dbe725570677",
+  "digest": "8ad24cc85c4965e3d9cf158ff46201bd0d9a2d7eb4e457a3318d0afa8d4a9d02",
   "support_files": [],
-  "synced_at": "2026-12-28T22:18:15Z"
+  "synced_at": "2026-12-29T11:44:03Z"
 }

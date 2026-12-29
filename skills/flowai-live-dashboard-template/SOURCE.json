@@ -4,13 +4,13 @@
   "source_id": "nexu-io-open-design",
   "source": "nexu-io/open-design",
   "source_path": "design-templates/flowai-live-dashboard-template/SKILL.md",
-  "source_commit": "84b2d940fc30b01360c2adf65c799c6c674f4d32",
-  "source_url": "https://github.com/nexu-io/open-design/tree/84b2d940fc30b01360c2adf65c799c6c674f4d32/design-templates/flowai-live-dashboard-template",
+  "source_commit": "5b92c17209ab9723ea0b76f2b1813debf5473c87",
+  "source_url": "https://github.com/nexu-io/open-design/tree/5b92c17209ab9723ea0b76f2b1813debf5473c87/design-templates/flowai-live-dashboard-template",
   "license": "Apache-2.0",
   "attribution": "nexu-io",
   "tier": "auto",
   "upstream_name": "flowai-live-dashboard-template",
-  "digest": "61c7e5ad4f5565c6cb974f915a7f0f5713958fadbb195d2d0981e4ac3b2aff93",
+  "digest": "84b8cd3fddc2b9c59d230c9ec8f16893dff64a0aa3c0bd334647e687e73c1b25",
   "support_files": [],
-  "synced_at": "2026-12-28T12:09:55Z"
+  "synced_at": "2026-12-29T11:44:03Z"
 }

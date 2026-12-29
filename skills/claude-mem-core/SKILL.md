@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: thedotmack/claude-mem
   source_path: ".claude/skills/claude-mem-core/SKILL.md"
-  source_commit: 7160f726928d504562edf00f2debef4520504c4c
-  source_url: "https://github.com/thedotmack/claude-mem/tree/7160f726928d504562edf00f2debef4520504c4c/.claude/skills/claude-mem-core"
+  source_commit: f59358e15ac9df8e87424adde26195a3d1d37b24
+  source_url: "https://github.com/thedotmack/claude-mem/tree/f59358e15ac9df8e87424adde26195a3d1d37b24/.claude/skills/claude-mem-core"
   upstream_name: claude-mem-core
   upstream_license: Apache-2.0
   attribution: thedotmack
   tier: auto
-  synced_at: "2026-12-29T01:17:29Z"
+  synced_at: "2026-12-29T11:43:55Z"
 ---
 
 # Claude-Mem core — dev guide for agents

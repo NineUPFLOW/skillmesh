@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/web-development/chrome-extension-developer/SKILL.md",
-  "source_commit": "4d16ba48d38751a158ae3ea0f36384903a1d59f5",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/4d16ba48d38751a158ae3ea0f36384903a1d59f5/cli-tool/components/skills/web-development/chrome-extension-developer",
+  "source_commit": "343c3cfbc3fa563d72765388dfc94c24dae64ba8",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/343c3cfbc3fa563d72765388dfc94c24dae64ba8/cli-tool/components/skills/web-development/chrome-extension-developer",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "chrome-extension-developer",
-  "digest": "aba0d04c4dc703abc5b6c7fbfe52626023fd1c4a6c00ac14306cf1f260af3742",
+  "digest": "0a945a9bb325b65eb956abc7478070ae3b8ac399fffb3b5898bfc48d7fcc54f9",
   "support_files": [],
-  "synced_at": "2026-12-28T22:18:15Z"
+  "synced_at": "2026-12-29T11:44:03Z"
 }

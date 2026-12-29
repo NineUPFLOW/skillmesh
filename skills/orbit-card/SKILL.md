@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: heygen-com/hyperframes
   source_path: registry/blocks/orbit-card/SKILL.md
-  source_commit: 41622fbc241384e547c81f9386d8616115a32138
-  source_url: "https://github.com/heygen-com/hyperframes/tree/41622fbc241384e547c81f9386d8616115a32138/registry/blocks/orbit-card"
+  source_commit: 805304e79d619f880949bf9d41e0eb5991dd93bf
+  source_url: "https://github.com/heygen-com/hyperframes/tree/805304e79d619f880949bf9d41e0eb5991dd93bf/registry/blocks/orbit-card"
   upstream_name: orbit-card
   upstream_license: Apache-2.0
   attribution: heygen-com
   tier: auto
-  synced_at: "2026-12-28T22:18:15Z"
+  synced_at: "2026-12-29T11:44:03Z"
 ---
 
 # Orbit Card

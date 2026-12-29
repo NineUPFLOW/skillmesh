@@ -1,16 +1,16 @@
 {
   "id": "mcp-config-guard",
   "origin": "upstream",
-  "source_id": "agentic-awesome-skills",
-  "source": "sickn33/agentic-awesome-skills",
-  "source_path": "skills/mcp-config-guard/SKILL.md",
-  "source_commit": "b1facf792d8ac7b663a0a70d8590b505e6d9d1f1",
-  "source_url": "https://github.com/sickn33/agentic-awesome-skills/tree/b1facf792d8ac7b663a0a70d8590b505e6d9d1f1/skills/mcp-config-guard",
+  "source_id": "claude-code-templates",
+  "source": "davila7/claude-code-templates",
+  "source_path": "cli-tool/components/skills/security/mcp-config-guard/SKILL.md",
+  "source_commit": "343c3cfbc3fa563d72765388dfc94c24dae64ba8",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/343c3cfbc3fa563d72765388dfc94c24dae64ba8/cli-tool/components/skills/security/mcp-config-guard",
   "license": "MIT",
-  "attribution": "sickn33 / AAS contributors",
-  "tier": "bulk",
+  "attribution": "davila7",
+  "tier": "community",
   "upstream_name": "mcp-config-guard",
-  "digest": "94177b5bf73cf1f12bf1993cc3dfa0689659f67f8b260b763624892429b1b7d1",
+  "digest": "908c690a37cda235fb901bc9e01a4f0fe5c09d492f4506b1736f8861aa0e121a",
   "support_files": [],
-  "synced_at": "2026-12-18T21:52:51Z"
+  "synced_at": "2026-12-29T11:44:04Z"
 }

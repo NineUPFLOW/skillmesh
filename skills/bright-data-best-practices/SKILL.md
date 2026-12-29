@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: davila7/claude-code-templates
   source_path: cli-tool/components/skills/web-data/bright-data-best-practices/SKILL.md
-  source_commit: 4d16ba48d38751a158ae3ea0f36384903a1d59f5
-  source_url: "https://github.com/davila7/claude-code-templates/tree/4d16ba48d38751a158ae3ea0f36384903a1d59f5/cli-tool/components/skills/web-data/bright-data-best-practices"
+  source_commit: 343c3cfbc3fa563d72765388dfc94c24dae64ba8
+  source_url: "https://github.com/davila7/claude-code-templates/tree/343c3cfbc3fa563d72765388dfc94c24dae64ba8/cli-tool/components/skills/web-data/bright-data-best-practices"
   upstream_name: bright-data-best-practices
   upstream_license: MIT
   attribution: davila7
   tier: community
-  synced_at: "2026-12-28T21:17:56Z"
+  synced_at: "2026-12-29T10:44:21Z"
 ---
 
 # Bright Data APIs
@@ -102,7 +102,7 @@ json={"zone": ZONE, "url": url, "format": "raw", "async": True}
 
 **Critical rule:** Never use Web Unlocker with Puppeteer, Playwright, Selenium, or anti-detect browsers. Use Browser API instead.
 
-See **[references/web-unlocker.md](https://github.com/davila7/claude-code-templates/blob/4d16ba48d38751a158ae3ea0f36384903a1d59f5/cli-tool/components/skills/web-data/bright-data-best-practices/references/web-unlocker.md)** for complete reference including proxy interface, special headers, async flow, features, and billing.
+See **[references/web-unlocker.md](https://github.com/davila7/claude-code-templates/blob/343c3cfbc3fa563d72765388dfc94c24dae64ba8/cli-tool/components/skills/web-data/bright-data-best-practices/references/web-unlocker.md)** for complete reference including proxy interface, special headers, async flow, features, and billing.
 
 ---
 
@@ -190,7 +190,7 @@ result = requests.get(
 
 **Billing:** Pay per 1,000 successful requests only. Async retrieve calls are not billed.
 
-See **[references/serp-api.md](https://github.com/davila7/claude-code-templates/blob/4d16ba48d38751a158ae3ea0f36384903a1d59f5/cli-tool/components/skills/web-data/bright-data-best-practices/references/serp-api.md)** for complete reference including Maps, Trends, Reviews, Lens, Hotels, Flights parameters.
+See **[references/serp-api.md](https://github.com/davila7/claude-code-templates/blob/343c3cfbc3fa563d72765388dfc94c24dae64ba8/cli-tool/components/skills/web-data/bright-data-best-practices/references/serp-api.md)** for complete reference including Maps, Trends, Reviews, Lens, Hotels, Flights parameters.
 
 ---
 
@@ -272,7 +272,7 @@ data = requests.get(
 **Data retention:** 30 days.
 **Billing:** Per delivered record. Invalid input URLs that fail are still billable.
 
-See **[references/web-scraper-api.md](https://github.com/davila7/claude-code-templates/blob/4d16ba48d38751a158ae3ea0f36384903a1d59f5/cli-tool/components/skills/web-data/bright-data-best-practices/references/web-scraper-api.md)** for complete reference including scraper types, output formats, delivery options, and billing details.
+See **[references/web-scraper-api.md](https://github.com/davila7/claude-code-templates/blob/343c3cfbc3fa563d72765388dfc94c24dae64ba8/cli-tool/components/skills/web-data/bright-data-best-practices/references/web-scraper-api.md)** for complete reference including scraper types, output formats, delivery options, and billing details.
 
 ---
 
@@ -367,13 +367,13 @@ await client.send("Emulation.setDevice", { deviceName: "iPhone 14" });
 
 **Billing:** Traffic-based only. Block images/CSS/fonts to reduce costs.
 
-See **[references/browser-api.md](https://github.com/davila7/claude-code-templates/blob/4d16ba48d38751a158ae3ea0f36384903a1d59f5/cli-tool/components/skills/web-data/bright-data-best-practices/references/browser-api.md)** for complete reference including all CDP functions, bandwidth optimization, CAPTCHA patterns, and debugging.
+See **[references/browser-api.md](https://github.com/davila7/claude-code-templates/blob/343c3cfbc3fa563d72765388dfc94c24dae64ba8/cli-tool/components/skills/web-data/bright-data-best-practices/references/browser-api.md)** for complete reference including all CDP functions, bandwidth optimization, CAPTCHA patterns, and debugging.
 
 ---
 
 ## Detailed References
 
-- **[references/web-unlocker.md](https://github.com/davila7/claude-code-templates/blob/4d16ba48d38751a158ae3ea0f36384903a1d59f5/cli-tool/components/skills/web-data/bright-data-best-practices/references/web-unlocker.md)** — Web Unlocker: full parameter list, proxy interface, special headers, async flow, features, billing, anti-patterns
-- **[references/serp-api.md](https://github.com/davila7/claude-code-templates/blob/4d16ba48d38751a158ae3ea0f36384903a1d59f5/cli-tool/components/skills/web-data/bright-data-best-practices/references/serp-api.md)** — SERP API: all Google params (Maps, Trends, Reviews, Lens, Hotels, Flights), Bing params, parsed JSON structure, async, billing
-- **[references/web-scraper-api.md](https://github.com/davila7/claude-code-templates/blob/4d16ba48d38751a158ae3ea0f36384903a1d59f5/cli-tool/components/skills/web-data/bright-data-best-practices/references/web-scraper-api.md)** — Web Scraper API: sync vs async, all parameters, polling, scraper types, output formats, billing
-- **[references/browser-api.md](https://github.com/davila7/claude-code-templates/blob/4d16ba48d38751a158ae3ea0f36384903a1d59f5/cli-tool/components/skills/web-data/bright-data-best-practices/references/browser-api.md)** — Browser API: connection strings, session rules, all CDP functions, geo-targeting, bandwidth optimization, CAPTCHA, debugging, error codes
+- **[references/web-unlocker.md](https://github.com/davila7/claude-code-templates/blob/343c3cfbc3fa563d72765388dfc94c24dae64ba8/cli-tool/components/skills/web-data/bright-data-best-practices/references/web-unlocker.md)** — Web Unlocker: full parameter list, proxy interface, special headers, async flow, features, billing, anti-patterns
+- **[references/serp-api.md](https://github.com/davila7/claude-code-templates/blob/343c3cfbc3fa563d72765388dfc94c24dae64ba8/cli-tool/components/skills/web-data/bright-data-best-practices/references/serp-api.md)** — SERP API: all Google params (Maps, Trends, Reviews, Lens, Hotels, Flights), Bing params, parsed JSON structure, async, billing
+- **[references/web-scraper-api.md](https://github.com/davila7/claude-code-templates/blob/343c3cfbc3fa563d72765388dfc94c24dae64ba8/cli-tool/components/skills/web-data/bright-data-best-practices/references/web-scraper-api.md)** — Web Scraper API: sync vs async, all parameters, polling, scraper types, output formats, billing
+- **[references/browser-api.md](https://github.com/davila7/claude-code-templates/blob/343c3cfbc3fa563d72765388dfc94c24dae64ba8/cli-tool/components/skills/web-data/bright-data-best-practices/references/browser-api.md)** — Browser API: connection strings, session rules, all CDP functions, geo-targeting, bandwidth optimization, CAPTCHA, debugging, error codes

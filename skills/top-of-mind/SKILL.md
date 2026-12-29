@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: thedotmack/claude-mem
   source_path: cowork/skills/top-of-mind/SKILL.md
-  source_commit: 7160f726928d504562edf00f2debef4520504c4c
-  source_url: "https://github.com/thedotmack/claude-mem/tree/7160f726928d504562edf00f2debef4520504c4c/cowork/skills/top-of-mind"
+  source_commit: f59358e15ac9df8e87424adde26195a3d1d37b24
+  source_url: "https://github.com/thedotmack/claude-mem/tree/f59358e15ac9df8e87424adde26195a3d1d37b24/cowork/skills/top-of-mind"
   upstream_name: top-of-mind
   upstream_license: Apache-2.0
   attribution: thedotmack
   tier: auto
-  synced_at: "2026-12-29T01:17:29Z"
+  synced_at: "2026-12-29T11:43:55Z"
 ---
 
 # Top of mind
@@ -35,7 +35,7 @@ One strong reaction is not a repeat. When they were angry once about something u
 
 ## The tools
 
-Both come from the cmem.ai memory connector (the plugin's Connectors tab).
+Both come from the claude-mem MCP (the plugin's Connectors tab).
 
 `top_of_mind_mark` writes a mark:
 
@@ -53,4 +53,4 @@ Both come from the cmem.ai memory connector (the plugin's Connectors tab).
 
 Marks made here reach their computers through Cloud Sync, and marks made there show up here.
 
-On their computer, a prompt that asked for a job the graph does not cover can teach Claude-Mem the steps from past work: it saves a how node labelled "learned from past work, not confirmed". Confirming it (marking it again) or turning it off (`status: "off"`) is done on their computer, where `top_of_mind_mark` takes how nodes.
+On their computer, a prompt that asked for a job the graph does not cover is re-observed by Claude-Mem's memory observer after the turn, and the observation it writes is saved as a how node. Turning a wrong one off (`status: "off"`) is done on their computer, where `top_of_mind_mark` takes how nodes.

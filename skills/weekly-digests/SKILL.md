@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: thedotmack/claude-mem
   source_path: plugin/skills/weekly-digests/SKILL.md
-  source_commit: 7160f726928d504562edf00f2debef4520504c4c
-  source_url: "https://github.com/thedotmack/claude-mem/tree/7160f726928d504562edf00f2debef4520504c4c/plugin/skills/weekly-digests"
+  source_commit: f59358e15ac9df8e87424adde26195a3d1d37b24
+  source_url: "https://github.com/thedotmack/claude-mem/tree/f59358e15ac9df8e87424adde26195a3d1d37b24/plugin/skills/weekly-digests"
   upstream_name: weekly-digests
   upstream_license: Apache-2.0
   attribution: thedotmack
   tier: auto
-  synced_at: "2026-12-29T01:17:29Z"
+  synced_at: "2026-12-29T11:43:55Z"
 ---
 
 # Weekly Digests
@@ -80,12 +80,15 @@ WORKER_PORT="${CLAUDE_MEM_WORKER_PORT:-$(node -e '
 Same worktree-detection pattern as `timeline-report`. In a worktree, the data source is the **parent project**:
 
 ```bash
-git_dir=$(git rev-parse --git-dir 2>/dev/null)
-git_common_dir=$(git rev-parse --git-common-dir 2>/dev/null)
+# Compare at the repository root: from a subdirectory git prints one path absolute and the other relative.
+repo_root=$(git rev-parse --show-toplevel 2>/dev/null)
+repo_root=${repo_root:-$PWD}
+git_dir=$(git -C "$repo_root" rev-parse --git-dir 2>/dev/null)
+git_common_dir=$(git -C "$repo_root" rev-parse --git-common-dir 2>/dev/null)
 if [ "$git_dir" != "$git_common_dir" ]; then
   parent_project=$(basename "$(dirname "$git_common_dir")")
 else
-  parent_project=$(basename "$PWD")
+  parent_project=$(basename "$repo_root")
 fi
 echo "$parent_project"
 ```

@@ -4,16 +4,16 @@
   "categories": 34,
   "sources": 16,
   "by_tier": {
-    "bulk": 3204,
-    "community": 839,
+    "bulk": 3203,
+    "community": 840,
     "auto": 576,
     "core": 309
   },
   "by_category": {
     "productivity": 503,
-    "agents-orchestration": 394,
+    "agents-orchestration": 395,
     "devops-cloud": 347,
-    "security": 318,
+    "security": 317,
     "marketing-seo": 314,
     "image-video": 282,
     "apis-backend": 277,
@@ -56,8 +56,8 @@
     "Apache-2.0 OR MIT": 1
   },
   "by_source": {
-    "sickn33/agentic-awesome-skills": 3204,
-    "davila7/claude-code-templates": 839,
+    "sickn33/agentic-awesome-skills": 3203,
+    "davila7/claude-code-templates": 840,
     "nexu-io/open-design": 344,
     "wshobson/agents": 186,
     "OpenHands/extensions": 93,
@@ -73,7 +73,7 @@
     "addyosmani/agent-skills": 1,
     "pbakaus/impeccable": 1
   },
-  "total_skill_bytes": 39749459,
+  "total_skill_bytes": 39748150,
   "github": {
     "repo": "NineUPFLOW/skillmesh",
     "stars": 0,

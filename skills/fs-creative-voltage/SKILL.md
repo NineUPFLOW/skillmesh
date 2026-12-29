@@ -16,13 +16,13 @@ metadata:
   origin: upstream
   source: nexu-io/open-design
   source_path: plugins/_official/examples/fs-creative-voltage/SKILL.md
-  source_commit: 84b2d940fc30b01360c2adf65c799c6c674f4d32
-  source_url: "https://github.com/nexu-io/open-design/tree/84b2d940fc30b01360c2adf65c799c6c674f4d32/plugins/_official/examples/fs-creative-voltage"
+  source_commit: 5b92c17209ab9723ea0b76f2b1813debf5473c87
+  source_url: "https://github.com/nexu-io/open-design/tree/5b92c17209ab9723ea0b76f2b1813debf5473c87/plugins/_official/examples/fs-creative-voltage"
   upstream_name: fs-creative-voltage
   upstream_license: Apache-2.0
   attribution: nexu-io
   tier: auto
-  synced_at: "2026-12-28T12:09:53Z"
+  synced_at: "2026-12-29T11:44:01Z"
   upstream_tags: fundraising-pitch, series-a-pitch-deck, finance, pitch-deck, fundraising, investor-deck, decision-deck, commercial-slide-agent, fs-creative-voltage
 ---
 

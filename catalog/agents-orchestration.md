@@ -2,7 +2,7 @@
 
 > Multi-agent systems, delegation, handoffs, subagents, MCP servers and agent runtimes.
 
-[Back to the catalog](../README.md) · 394 skills
+[Back to the catalog](../README.md) · 395 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -56,6 +56,7 @@
 | [`parallel-agents`](../skills/parallel-agents/SKILL.md) | Multi-agent orchestration patterns. Use when multiple independent tasks can run with different domain expertise or when comprehensive analysis requires multiple perspectives. | community | 75 | MIT |
 | [`plugin-forge`](../skills/plugin-forge/SKILL.md) | Create and manage Claude Code plugins with proper structure, manifests, and marketplace integration. Use when creating plugins for a marketplace, adding plugin components (commands | community | 75 | MIT |
 | [`stable-baselines3`](../skills/stable-baselines3/SKILL.md) | Use this skill for reinforcement learning tasks including training RL agents (PPO, SAC, DQN, TD3, DDPG, A2C, etc.), creating custom Gym environments, implementing callbacks for mon | community | 75 | MIT |
+| [`mcp-config-guard`](../skills/mcp-config-guard/SKILL.md) | Audit repository MCP client configurations (Cursor, VS Code, Claude Code, Claude Desktop, and YAML MCP manifests) and AI agent instruction files for hardcoded secrets, unpinned pac | community | 74 | MIT |
 | [`ai-agents-architect`](../skills/ai-agents-architect/SKILL.md) | Expert in designing and building autonomous AI agents. Masters tool use, memory systems, planning strategies, and multi-agent orchestration. Use when: build agent, AI agent, autono | community | 73 | MIT |
 | [`cma-orphaned-resources`](../skills/cma-orphaned-resources/SKILL.md) | Find orphaned resources in a Claude Managed Agents (CMA) account: audit it for orphaned and unused agents, environments, sessions, files, vaults and skills, and write a Markdown re | community | 73 | MIT |
 | [`crewai`](../skills/crewai/SKILL.md) | Expert in CrewAI - the leading role-based multi-agent framework used by 60% of Fortune 500 companies. Covers agent design with roles and goals, task definition, crew orchestration, | community | 73 | MIT |

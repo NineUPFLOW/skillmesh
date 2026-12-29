@@ -14,20 +14,20 @@ metadata:
   origin: upstream
   source: nexu-io/open-design
   source_path: design-templates/open-design-landing/SKILL.md
-  source_commit: 84b2d940fc30b01360c2adf65c799c6c674f4d32
-  source_url: "https://github.com/nexu-io/open-design/tree/84b2d940fc30b01360c2adf65c799c6c674f4d32/design-templates/open-design-landing"
+  source_commit: 5b92c17209ab9723ea0b76f2b1813debf5473c87
+  source_url: "https://github.com/nexu-io/open-design/tree/5b92c17209ab9723ea0b76f2b1813debf5473c87/design-templates/open-design-landing"
   upstream_name: open-design-landing
   upstream_license: Apache-2.0
   attribution: nexu-io
   tier: auto
-  synced_at: "2026-12-28T12:09:53Z"
+  synced_at: "2026-12-29T11:44:01Z"
   upstream_tags: "landing page, 落地页, editorial site, magazine layout, hero collage, atelier zero, open design landing"
 ---
 
 # open-design-landing
 
 Build a single-page editorial landing site (or a slide deck — see the
-sibling [`open-design-landing-deck`](https://github.com/nexu-io/open-design/blob/84b2d940fc30b01360c2adf65c799c6c674f4d32/design-templates/open-design-landing-deck) skill)
+sibling [`open-design-landing-deck`](https://github.com/nexu-io/open-design/blob/5b92c17209ab9723ea0b76f2b1813debf5473c87/design-templates/open-design-landing-deck) skill)
 in the **Atelier Zero** design system: warm-paper background, Inter
 Tight + Playfair Display, italic serif emphasis spans, dotted hairline
 rules, coral terminating dots, scroll-reveal motion, and 16 surreal
@@ -212,5 +212,5 @@ design-templates/open-design-landing/
 
 ## See also
 
-- [`design-systems/atelier-zero/DESIGN.md`](https://github.com/nexu-io/open-design/blob/84b2d940fc30b01360c2adf65c799c6c674f4d32/design-systems/atelier-zero/DESIGN.md) — token spec.
-- [`design-templates/open-design-landing-deck/`](https://github.com/nexu-io/open-design/blob/84b2d940fc30b01360c2adf65c799c6c674f4d32/design-templates/open-design-landing-deck) — sibling slides skill that reuses this design system.
+- [`design-systems/atelier-zero/DESIGN.md`](https://github.com/nexu-io/open-design/blob/5b92c17209ab9723ea0b76f2b1813debf5473c87/design-systems/atelier-zero/DESIGN.md) — token spec.
+- [`design-templates/open-design-landing-deck/`](https://github.com/nexu-io/open-design/blob/5b92c17209ab9723ea0b76f2b1813debf5473c87/design-templates/open-design-landing-deck) — sibling slides skill that reuses this design system.
