@@ -4,13 +4,13 @@
   "source_id": "nexu-io-open-design",
   "source": "nexu-io/open-design",
   "source_path": "plugins/_official/examples/frame-data-chart-nyt/SKILL.md",
-  "source_commit": "5b92c17209ab9723ea0b76f2b1813debf5473c87",
-  "source_url": "https://github.com/nexu-io/open-design/tree/5b92c17209ab9723ea0b76f2b1813debf5473c87/plugins/_official/examples/frame-data-chart-nyt",
+  "source_commit": "aab2390249f4ec90277dee0da01fb5d39ab9d695",
+  "source_url": "https://github.com/nexu-io/open-design/tree/aab2390249f4ec90277dee0da01fb5d39ab9d695/plugins/_official/examples/frame-data-chart-nyt",
   "license": "Apache-2.0",
   "attribution": "nexu-io",
   "tier": "auto",
   "upstream_name": "frame-data-chart-nyt",
-  "digest": "cfc78b736c6a075dda503f7d7237eb16b2fbb28fd30d4ba50c2c0aba3184a125",
+  "digest": "30a1d41d7e9e04bd34f80bb133026e15d268a54350ffe19fd3062c41a445a0a3",
   "support_files": [],
-  "synced_at": "2026-12-29T11:44:03Z"
+  "synced_at": "2026-12-29T22:17:48Z"
 }

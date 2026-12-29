@@ -4,13 +4,13 @@
   "source_id": "nexu-io-open-design",
   "source": "nexu-io/open-design",
   "source_path": "plugins/_official/examples/mockup-device-3d/SKILL.md",
-  "source_commit": "5b92c17209ab9723ea0b76f2b1813debf5473c87",
-  "source_url": "https://github.com/nexu-io/open-design/tree/5b92c17209ab9723ea0b76f2b1813debf5473c87/plugins/_official/examples/mockup-device-3d",
+  "source_commit": "aab2390249f4ec90277dee0da01fb5d39ab9d695",
+  "source_url": "https://github.com/nexu-io/open-design/tree/aab2390249f4ec90277dee0da01fb5d39ab9d695/plugins/_official/examples/mockup-device-3d",
   "license": "Apache-2.0",
   "attribution": "nexu-io",
   "tier": "auto",
   "upstream_name": "mockup-device-3d",
-  "digest": "45c796e69a657243dbfa52537717e5c19b57aa2ef41f1b12ffa4780e43e2ba6b",
+  "digest": "d2d19915e85fa9710167841cf4ec54fefbac799371842bbcea57fa8de2e6af33",
   "support_files": [],
-  "synced_at": "2026-12-29T11:44:04Z"
+  "synced_at": "2026-12-29T22:17:48Z"
 }

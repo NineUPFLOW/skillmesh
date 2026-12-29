@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/scientific/benchling-integration/SKILL.md",
-  "source_commit": "343c3cfbc3fa563d72765388dfc94c24dae64ba8",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/343c3cfbc3fa563d72765388dfc94c24dae64ba8/cli-tool/components/skills/scientific/benchling-integration",
+  "source_commit": "1637b5e84c41b3ff0b6e91c7c3c55519ddf01bb8",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/1637b5e84c41b3ff0b6e91c7c3c55519ddf01bb8/cli-tool/components/skills/scientific/benchling-integration",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "benchling-integration",
-  "digest": "db09347eb70a2530918bd0e55f3579ae6ea4b0b0f257cae55005d8cfb4d04619",
+  "digest": "aa81e43edeef35281a3e9f61040f74faf4c1e46c4d53715121dd54e141cdd2b2",
   "support_files": [],
-  "synced_at": "2026-12-29T11:44:03Z"
+  "synced_at": "2026-12-29T22:17:47Z"
 }

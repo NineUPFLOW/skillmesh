@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/development/docker-expert/SKILL.md",
-  "source_commit": "343c3cfbc3fa563d72765388dfc94c24dae64ba8",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/343c3cfbc3fa563d72765388dfc94c24dae64ba8/cli-tool/components/skills/development/docker-expert",
+  "source_commit": "1637b5e84c41b3ff0b6e91c7c3c55519ddf01bb8",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/1637b5e84c41b3ff0b6e91c7c3c55519ddf01bb8/cli-tool/components/skills/development/docker-expert",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "docker-expert",
-  "digest": "aa9f77cfbe56c87a08286adb543129188d513ae718222115ee4e16101ff991f8",
+  "digest": "83253fd97340d9529b609e6aa33ae18cd1efa5a0f63b67fece9a3c9747248688",
   "support_files": [],
-  "synced_at": "2026-12-29T11:44:03Z"
+  "synced_at": "2026-12-29T22:17:48Z"
 }

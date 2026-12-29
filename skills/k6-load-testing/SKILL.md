@@ -10,13 +10,13 @@ metadata:
   origin: upstream
   source: davila7/claude-code-templates
   source_path: cli-tool/components/skills/development/k6-load-testing/SKILL.md
-  source_commit: 343c3cfbc3fa563d72765388dfc94c24dae64ba8
-  source_url: "https://github.com/davila7/claude-code-templates/tree/343c3cfbc3fa563d72765388dfc94c24dae64ba8/cli-tool/components/skills/development/k6-load-testing"
+  source_commit: 1637b5e84c41b3ff0b6e91c7c3c55519ddf01bb8
+  source_url: "https://github.com/davila7/claude-code-templates/tree/1637b5e84c41b3ff0b6e91c7c3c55519ddf01bb8/cli-tool/components/skills/development/k6-load-testing"
   upstream_name: k6-load-testing
   upstream_license: MIT
   attribution: davila7
   tier: community
-  synced_at: "2026-12-29T10:44:21Z"
+  synced_at: "2026-12-29T21:17:53Z"
   upstream_category: testing
   upstream_tags: k6, load-testing, performance, api-testing, ci-cd
 ---

@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: davila7/claude-code-templates
   source_path: cli-tool/components/skills/ai-research/agents-crewai/SKILL.md
-  source_commit: 343c3cfbc3fa563d72765388dfc94c24dae64ba8
-  source_url: "https://github.com/davila7/claude-code-templates/tree/343c3cfbc3fa563d72765388dfc94c24dae64ba8/cli-tool/components/skills/ai-research/agents-crewai"
+  source_commit: 1637b5e84c41b3ff0b6e91c7c3c55519ddf01bb8
+  source_url: "https://github.com/davila7/claude-code-templates/tree/1637b5e84c41b3ff0b6e91c7c3c55519ddf01bb8/cli-tool/components/skills/ai-research/agents-crewai"
   upstream_name: agents-crewai
   upstream_license: MIT
   attribution: davila7
   tier: community
-  synced_at: "2026-12-29T10:44:21Z"
+  synced_at: "2026-12-29T21:17:53Z"
 ---
 
 # CrewAI - Multi-Agent Orchestration Framework
@@ -412,7 +412,7 @@ flow = MyFlow()
 result = flow.kickoff()
 ```
 
-See [Flows Guide](https://github.com/davila7/claude-code-templates/blob/343c3cfbc3fa563d72765388dfc94c24dae64ba8/cli-tool/components/skills/ai-research/agents-crewai/references/flows.md) for complete documentation.
+See [Flows Guide](https://github.com/davila7/claude-code-templates/blob/1637b5e84c41b3ff0b6e91c7c3c55519ddf01bb8/cli-tool/components/skills/ai-research/agents-crewai/references/flows.md) for complete documentation.
 
 ## Memory system
 
@@ -491,9 +491,9 @@ os.environ["CREWAI_STORAGE_DIR"] = "./my_storage"
 
 ## References
 
-- **[Flows Guide](https://github.com/davila7/claude-code-templates/blob/343c3cfbc3fa563d72765388dfc94c24dae64ba8/cli-tool/components/skills/ai-research/agents-crewai/references/flows.md)** - Event-driven workflows, state management
-- **[Tools Guide](https://github.com/davila7/claude-code-templates/blob/343c3cfbc3fa563d72765388dfc94c24dae64ba8/cli-tool/components/skills/ai-research/agents-crewai/references/tools.md)** - Built-in tools, custom tools, MCP
-- **[Troubleshooting](https://github.com/davila7/claude-code-templates/blob/343c3cfbc3fa563d72765388dfc94c24dae64ba8/cli-tool/components/skills/ai-research/agents-crewai/references/troubleshooting.md)** - Common issues, debugging
+- **[Flows Guide](https://github.com/davila7/claude-code-templates/blob/1637b5e84c41b3ff0b6e91c7c3c55519ddf01bb8/cli-tool/components/skills/ai-research/agents-crewai/references/flows.md)** - Event-driven workflows, state management
+- **[Tools Guide](https://github.com/davila7/claude-code-templates/blob/1637b5e84c41b3ff0b6e91c7c3c55519ddf01bb8/cli-tool/components/skills/ai-research/agents-crewai/references/tools.md)** - Built-in tools, custom tools, MCP
+- **[Troubleshooting](https://github.com/davila7/claude-code-templates/blob/1637b5e84c41b3ff0b6e91c7c3c55519ddf01bb8/cli-tool/components/skills/ai-research/agents-crewai/references/troubleshooting.md)** - Common issues, debugging
 
 ## Resources
 

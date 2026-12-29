@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/enterprise-communication/writing-clearly-and-concisely/SKILL.md",
-  "source_commit": "343c3cfbc3fa563d72765388dfc94c24dae64ba8",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/343c3cfbc3fa563d72765388dfc94c24dae64ba8/cli-tool/components/skills/enterprise-communication/writing-clearly-and-concisely",
+  "source_commit": "1637b5e84c41b3ff0b6e91c7c3c55519ddf01bb8",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/1637b5e84c41b3ff0b6e91c7c3c55519ddf01bb8/cli-tool/components/skills/enterprise-communication/writing-clearly-and-concisely",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "writing-clearly-and-concisely",
-  "digest": "4d6d04d4043f7afaab8fe0414236937cf364ba50e3f63b13ba53a1af63f36b1a",
+  "digest": "114f8b3eb7dc5458ffc0fd3d3dc3d464dbef90e6a929cbabb010eb6b736449fa",
   "support_files": [],
-  "synced_at": "2026-12-29T11:44:04Z"
+  "synced_at": "2026-12-29T22:17:48Z"
 }

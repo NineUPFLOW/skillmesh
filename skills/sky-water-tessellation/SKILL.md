@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: nexu-io/open-design
   source_path: plugins/_official/examples/motion-sky-water-tessellation/SKILL.md
-  source_commit: 5b92c17209ab9723ea0b76f2b1813debf5473c87
-  source_url: "https://github.com/nexu-io/open-design/tree/5b92c17209ab9723ea0b76f2b1813debf5473c87/plugins/_official/examples/motion-sky-water-tessellation"
+  source_commit: aab2390249f4ec90277dee0da01fb5d39ab9d695
+  source_url: "https://github.com/nexu-io/open-design/tree/aab2390249f4ec90277dee0da01fb5d39ab9d695/plugins/_official/examples/motion-sky-water-tessellation"
   upstream_name: sky-water-tessellation
   upstream_license: Apache-2.0
   attribution: nexu-io
   tier: auto
-  synced_at: "2026-12-29T11:44:01Z"
+  synced_at: "2026-12-29T22:17:42Z"
 ---
 
 从 `example.html` 开始制作影片，保留本地资源的相对路径。

@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/creative-design/accessibility-auditor/SKILL.md",
-  "source_commit": "343c3cfbc3fa563d72765388dfc94c24dae64ba8",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/343c3cfbc3fa563d72765388dfc94c24dae64ba8/cli-tool/components/skills/creative-design/accessibility-auditor",
+  "source_commit": "1637b5e84c41b3ff0b6e91c7c3c55519ddf01bb8",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/1637b5e84c41b3ff0b6e91c7c3c55519ddf01bb8/cli-tool/components/skills/creative-design/accessibility-auditor",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "accessibility-auditor",
-  "digest": "e71e5694868f2e4f37130107ca0aa3bbe863db53c3bc2bd5cf792989bd8130c8",
+  "digest": "3e8c9aa7ba47a01ee591f3bcdd14585c2e52760e4fd93987b8cca5ed0fc2a095",
   "support_files": [],
-  "synced_at": "2026-12-29T11:44:03Z"
+  "synced_at": "2026-12-29T22:17:47Z"
 }

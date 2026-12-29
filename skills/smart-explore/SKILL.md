@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: thedotmack/claude-mem
   source_path: plugin/skills/smart-explore/SKILL.md
-  source_commit: f59358e15ac9df8e87424adde26195a3d1d37b24
-  source_url: "https://github.com/thedotmack/claude-mem/tree/f59358e15ac9df8e87424adde26195a3d1d37b24/plugin/skills/smart-explore"
+  source_commit: 7e90422aebb846770f6f9fbd04becb4dd9557d85
+  source_url: "https://github.com/thedotmack/claude-mem/tree/7e90422aebb846770f6f9fbd04becb4dd9557d85/plugin/skills/smart-explore"
   upstream_name: smart-explore
   upstream_license: Apache-2.0
   attribution: thedotmack
   tier: auto
-  synced_at: "2026-12-29T11:43:55Z"
+  synced_at: "2026-12-29T22:17:30Z"
 ---
 
 # Smart Explore
@@ -174,7 +174,7 @@ contents outside its language support, use a text-search tool such as `rg`.
 | Ruby | `.rb` |
 | Java | `.java` |
 | C | `.c`, `.h` |
-| C++ | `.cpp`, `.cc`, `.cxx`, `.hpp`, `.hh`, `.hxx` |
+| C++ | `.cpp`, `.cc`, `.cxx`, `.C`, `.hpp`, `.hh`, `.hxx`, `.H` |
 | Delphi / Pascal | `.pas`, `.dpr`, `.dpk`, `.lpr`, `.pp` |
 
 Files with unrecognized extensions do not produce structured symbols for

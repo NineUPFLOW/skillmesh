@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/creative-design/game-development/SKILL.md",
-  "source_commit": "343c3cfbc3fa563d72765388dfc94c24dae64ba8",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/343c3cfbc3fa563d72765388dfc94c24dae64ba8/cli-tool/components/skills/creative-design/game-development",
+  "source_commit": "1637b5e84c41b3ff0b6e91c7c3c55519ddf01bb8",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/1637b5e84c41b3ff0b6e91c7c3c55519ddf01bb8/cli-tool/components/skills/creative-design/game-development",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "game-development",
-  "digest": "a5ed2323b7f417f37a4cdf3f0bdea58dffe361189618065fe45f86a6c5a3a471",
+  "digest": "19c6780d436eac3733bb9ce0c52c95c1d8d5d89ba565391369b684c20c5e1784",
   "support_files": [],
-  "synced_at": "2026-12-29T11:44:03Z"
+  "synced_at": "2026-12-29T22:17:48Z"
 }

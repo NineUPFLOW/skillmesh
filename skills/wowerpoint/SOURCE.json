@@ -4,13 +4,13 @@
   "source_id": "thedotmack-claude-mem",
   "source": "thedotmack/claude-mem",
   "source_path": "plugin/skills/wowerpoint/SKILL.md",
-  "source_commit": "f59358e15ac9df8e87424adde26195a3d1d37b24",
-  "source_url": "https://github.com/thedotmack/claude-mem/tree/f59358e15ac9df8e87424adde26195a3d1d37b24/plugin/skills/wowerpoint",
+  "source_commit": "7e90422aebb846770f6f9fbd04becb4dd9557d85",
+  "source_url": "https://github.com/thedotmack/claude-mem/tree/7e90422aebb846770f6f9fbd04becb4dd9557d85/plugin/skills/wowerpoint",
   "license": "Apache-2.0",
   "attribution": "thedotmack",
   "tier": "auto",
   "upstream_name": "wowerpoint",
-  "digest": "f3836211a9a5a7684494f61016fcccb5dfb7bb40c45a4dada9d5b91f601354ff",
+  "digest": "18c1659f01889b18b89beb9461bab8e0c30fcb2e9e2a33169624b2e41baa2bc8",
   "support_files": [],
-  "synced_at": "2026-12-29T11:44:04Z"
+  "synced_at": "2026-12-29T22:17:48Z"
 }

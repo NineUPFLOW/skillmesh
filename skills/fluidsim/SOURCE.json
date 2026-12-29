@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/scientific/fluidsim/SKILL.md",
-  "source_commit": "343c3cfbc3fa563d72765388dfc94c24dae64ba8",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/343c3cfbc3fa563d72765388dfc94c24dae64ba8/cli-tool/components/skills/scientific/fluidsim",
+  "source_commit": "1637b5e84c41b3ff0b6e91c7c3c55519ddf01bb8",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/1637b5e84c41b3ff0b6e91c7c3c55519ddf01bb8/cli-tool/components/skills/scientific/fluidsim",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "fluidsim",
-  "digest": "ae312cbd7a7931be2bf462156d6577afebf07bdf59dca10b2903a26f5c57e9e6",
+  "digest": "f9320da59af6dc216a24e6a61f09aa24c7eb286be4e0ba5dbcf904720c38416e",
   "support_files": [],
-  "synced_at": "2026-12-29T11:44:03Z"
+  "synced_at": "2026-12-29T22:17:48Z"
 }

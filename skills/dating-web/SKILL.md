@@ -15,13 +15,13 @@ metadata:
   origin: upstream
   source: nexu-io/open-design
   source_path: design-templates/dating-web/SKILL.md
-  source_commit: 5b92c17209ab9723ea0b76f2b1813debf5473c87
-  source_url: "https://github.com/nexu-io/open-design/tree/5b92c17209ab9723ea0b76f2b1813debf5473c87/design-templates/dating-web"
+  source_commit: aab2390249f4ec90277dee0da01fb5d39ab9d695
+  source_url: "https://github.com/nexu-io/open-design/tree/aab2390249f4ec90277dee0da01fb5d39ab9d695/design-templates/dating-web"
   upstream_name: dating-web
   upstream_license: Apache-2.0
   attribution: nexu-io
   tier: auto
-  synced_at: "2026-12-29T11:44:01Z"
+  synced_at: "2026-12-29T22:17:42Z"
   upstream_tags: "dating app, dating site, matchmaking, social dashboard, community dashboard, consumer dashboard, 约会应用, 婚恋"
 ---
 

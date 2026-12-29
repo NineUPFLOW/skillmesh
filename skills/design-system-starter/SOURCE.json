@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/development/design-system-starter/SKILL.md",
-  "source_commit": "343c3cfbc3fa563d72765388dfc94c24dae64ba8",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/343c3cfbc3fa563d72765388dfc94c24dae64ba8/cli-tool/components/skills/development/design-system-starter",
+  "source_commit": "1637b5e84c41b3ff0b6e91c7c3c55519ddf01bb8",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/1637b5e84c41b3ff0b6e91c7c3c55519ddf01bb8/cli-tool/components/skills/development/design-system-starter",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "design-system-starter",
-  "digest": "af7d69df7600489abd883cbc745057139f918f0cc0ee9b7dfe23b5bd17c7cda9",
+  "digest": "67d633aabe261d88ba9914d059672ba9f5feabf6454d5fb404708fcd4e3a378a",
   "support_files": [],
-  "synced_at": "2026-12-29T11:44:03Z"
+  "synced_at": "2026-12-29T22:17:48Z"
 }

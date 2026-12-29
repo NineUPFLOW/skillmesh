@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: davila7/claude-code-templates
   source_path: cli-tool/components/skills/ai-research/agents-langchain/SKILL.md
-  source_commit: 343c3cfbc3fa563d72765388dfc94c24dae64ba8
-  source_url: "https://github.com/davila7/claude-code-templates/tree/343c3cfbc3fa563d72765388dfc94c24dae64ba8/cli-tool/components/skills/ai-research/agents-langchain"
+  source_commit: 1637b5e84c41b3ff0b6e91c7c3c55519ddf01bb8
+  source_url: "https://github.com/davila7/claude-code-templates/tree/1637b5e84c41b3ff0b6e91c7c3c55519ddf01bb8/cli-tool/components/skills/ai-research/agents-langchain"
   upstream_name: agents-langchain
   upstream_license: MIT
   attribution: davila7
   tier: community
-  synced_at: "2026-12-29T10:44:21Z"
+  synced_at: "2026-12-29T21:17:53Z"
 ---
 
 # LangChain - Build LLM Applications with Agents & RAG
@@ -471,9 +471,9 @@ splitter = SemanticChunker(OpenAIEmbeddings())
 
 ## References
 
-- **[Agents Guide](https://github.com/davila7/claude-code-templates/blob/343c3cfbc3fa563d72765388dfc94c24dae64ba8/cli-tool/components/skills/ai-research/agents-langchain/references/agents.md)** - ReAct, tool calling, streaming
-- **[RAG Guide](https://github.com/davila7/claude-code-templates/blob/343c3cfbc3fa563d72765388dfc94c24dae64ba8/cli-tool/components/skills/ai-research/agents-langchain/references/rag.md)** - Document loaders, retrievers, QA chains
-- **[Integration Guide](https://github.com/davila7/claude-code-templates/blob/343c3cfbc3fa563d72765388dfc94c24dae64ba8/cli-tool/components/skills/ai-research/agents-langchain/references/integration.md)** - Vector stores, LangSmith, deployment
+- **[Agents Guide](https://github.com/davila7/claude-code-templates/blob/1637b5e84c41b3ff0b6e91c7c3c55519ddf01bb8/cli-tool/components/skills/ai-research/agents-langchain/references/agents.md)** - ReAct, tool calling, streaming
+- **[RAG Guide](https://github.com/davila7/claude-code-templates/blob/1637b5e84c41b3ff0b6e91c7c3c55519ddf01bb8/cli-tool/components/skills/ai-research/agents-langchain/references/rag.md)** - Document loaders, retrievers, QA chains
+- **[Integration Guide](https://github.com/davila7/claude-code-templates/blob/1637b5e84c41b3ff0b6e91c7c3c55519ddf01bb8/cli-tool/components/skills/ai-research/agents-langchain/references/integration.md)** - Vector stores, LangSmith, deployment
 
 ## Resources
 

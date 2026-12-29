@@ -1,35 +1,42 @@
 ---
 name: create-external-bot-integration
-description: Build and qualify external bots such as Dot in Paperclip. Use for two-way work, invitation, identity, wakeup, Runner lifecycle, native tools, recovery, and Cloud delivery. CLI adapters and app-only connectors use their existing skills.
+description: Design, build and qualify personal agents such as Dot, Grok Bot and Muse in Paperclip. Use for direct MCP or native task access, two-way chat, pairing, wakeup, managed Runner work, recovery and Cloud delivery.
 license: MIT
 metadata:
   origin: upstream
   source: paperclipai/paperclip
   source_path: ".agents/skills/create-external-bot-integration/SKILL.md"
-  source_commit: 753a5ce6fd71f9dd7f3780e78d37db4655e1788b
-  source_url: "https://github.com/paperclipai/paperclip/tree/753a5ce6fd71f9dd7f3780e78d37db4655e1788b/.agents/skills/create-external-bot-integration"
+  source_commit: 6f4623a9b50d918743a03844deceedb2feabad7c
+  source_url: "https://github.com/paperclipai/paperclip/tree/6f4623a9b50d918743a03844deceedb2feabad7c/.agents/skills/create-external-bot-integration"
   upstream_name: create-external-bot-integration
   upstream_license: MIT
   attribution: paperclipai
   tier: auto
-  synced_at: "2026-12-29T13:44:03Z"
+  synced_at: "2026-12-29T22:17:34Z"
 ---
 
 # Create an External Bot Integration
 
-Make an existing external agent a useful Paperclip participant: Paperclip can
-assign work to it, and it can initiate governed work from its own conversation.
-It uses its relevant native capabilities, returns inspectable results to
-Paperclip, and participates in normal admission, authority, and finalization.
+Start with the [personal agent playbook](https://github.com/paperclipai/paperclip/blob/6f4623a9b50d918743a03844deceedb2feabad7c/doc/PERSONAL-AGENT-PLAYBOOK.md).
+For a standalone installation, open `doc/PERSONAL-AGENT-PLAYBOOK.md` in the
+target Paperclip checkout. Verify the connected provider's actual catalog and
+current documentation. The Dot case study is historical evidence.
 
-This workflow incorporates the September 30–October 9, 2026 Dot integration.
-Provider facts and code paths in the references are dated evidence, not a claim
-that every future bot supports the same APIs. Verify the current implementation
-and official provider documentation before choosing a transport or changing code.
+Classify a request from the bot's own conversation before selecting a tool.
+
+| User intent | Expected effect |
+| --- | --- |
+| Ask about company work | Read directly under the paired agent's permissions. Create no task, run or workspace. |
+| Create, comment, assign or edit | Use the supported direct operation with a stable request ID. Verify one intended change and no extra intake. Ordinary scheduling can still wake the recipient. |
+| Have the agent perform work | Reuse an eligible assignment or admit one new task through Runner. Verify the saved result and finalization. |
+
+Keep Paperclip-initiated chat and assignments on the provider's verified wake
+path. Preserve the bot's native tools. Report missing capabilities and reconcile
+uncertain changes without starting a replacement turn.
 
 ## 1. Establish the release contract before narrowing the implementation
 
-Read [release-contract.md](https://github.com/paperclipai/paperclip/blob/753a5ce6fd71f9dd7f3780e78d37db4655e1788b/.agents/skills/create-external-bot-integration/references/release-contract.md). Infer already-stated
+Read [release-contract.md](https://github.com/paperclipai/paperclip/blob/6f4623a9b50d918743a03844deceedb2feabad7c/.agents/skills/create-external-bot-integration/references/release-contract.md). Infer already-stated
 requirements and authorization from the conversation. Ask only about consequential
 unknowns; do not ask the user to repeat “two way,” Cloud, or use of Runner.
 
@@ -54,18 +61,20 @@ in settings is callable in the agent's current conversation.
 Use a synthetic company and stable public HTTPS endpoint. Start with a scripted
 client for deterministic protocol tests, then the actual provider account:
 
-1. Fresh connection → callable read tool → verified event round trip.
-2. Paperclip assignment → autonomous acceptance → persisted result → finalization.
-3. Idle bot request → one governed intake → useful action → finalization.
+1. Pair from a fresh invitation and verify a real background wake and reply.
+2. Ask about a recently changed task, then request one direct change. Check
+   the answer and attribution, then compare task and run counts.
+3. Assign from Paperclip and verify autonomous acceptance, result and cleanup.
+4. Delegate new work from the bot's chat. Verify one intake and finalization.
+   Repeat with an existing assigned task and verify reuse.
 
-If idle autonomy is in scope, the third journey is a first milestone, not an
-optional expansion. Do not make the user create a placeholder task for the bot.
+Exercise both directions early. Do not require a placeholder task.
 Label every nudge, operator repair, simulated dependency, and manual tool call.
 A successful assisted run does not prove prompt-only first-time setup.
 
 ## 3. Reuse Runner while keeping placement and capability separate
 
-Read [runner-architecture.md](https://github.com/paperclipai/paperclip/blob/753a5ce6fd71f9dd7f3780e78d37db4655e1788b/.agents/skills/create-external-bot-integration/references/runner-architecture.md) before changing
+Read [runner-architecture.md](https://github.com/paperclipai/paperclip/blob/6f4623a9b50d918743a03844deceedb2feabad7c/.agents/skills/create-external-bot-integration/references/runner-architecture.md) before changing
 execution or authority. For Paperclip, prefer the existing Runner infrastructure:
 shared lifecycle, receipts, recovery, and a future sandbox boundary for workspace
 tools. The bot's model and native tools can remain entirely at its provider.
@@ -82,7 +91,7 @@ benefit, not as a reaction to the latest question about overhead.
 
 ## 4. Build onboarding as a watched, resumable workflow
 
-Read [onboarding-and-prompts.md](https://github.com/paperclipai/paperclip/blob/753a5ce6fd71f9dd7f3780e78d37db4655e1788b/.agents/skills/create-external-bot-integration/references/onboarding-and-prompts.md). Start at
+Read [onboarding-and-prompts.md](https://github.com/paperclipai/paperclip/blob/6f4623a9b50d918743a03844deceedb2feabad7c/.agents/skills/create-external-bot-integration/references/onboarding-and-prompts.md). Start at
 the natural UI entry: invite an external agent, select the provider, copy a setup
 prompt, give it to the bot, and watch real connection checks. Reuse the product's
 copy-prompt component and provider-independent invitation flow.
@@ -100,7 +109,7 @@ destination. Never turn “use this test connection” into “use no other tool
 
 ## 5. Qualify both correctness and the ordinary user experience
 
-Read [conformance-tests.md](https://github.com/paperclipai/paperclip/blob/753a5ce6fd71f9dd7f3780e78d37db4655e1788b/.agents/skills/create-external-bot-integration/references/conformance-tests.md) and select the rows
+Read [conformance-tests.md](https://github.com/paperclipai/paperclip/blob/6f4623a9b50d918743a03844deceedb2feabad7c/.agents/skills/create-external-bot-integration/references/conformance-tests.md) and select the rows
 required by the release contract. Reuse existing Runner and Product E2E fixtures;
 add regression cases for uncovered contracts instead of building a parallel test
 system. Keep simulated protocol, actual provider, and actual deployment evidence
@@ -112,13 +121,19 @@ assignment, session, process identity, and lease. A restart test in which the
 controller never restarted is invalid. Unknown mutation outcomes require
 reconciliation, not a new request ID and a second execution.
 
+Race direct writes against admission in both orders. Test an independent read
+while busy and a late correction after acceptance. Count history reads, status
+polls, extra runs and duplicate replies after recovery. Time transport, first
+authenticated contact, acceptance and saved reply separately. Record provider
+approval waits in the end-to-end sample and mark assisted runs explicitly.
+
 If setup needs a reboot, app reattachment, or manual inbox nudge, record the
 functional success and the remaining onboarding defect separately. Do not quietly
 teach the tester to navigate around a product defect and then call it self-serve.
 
 ## 6. Deliver one identifiable candidate and verify the deployed path
 
-Read [troubleshooting-and-deployment.md](https://github.com/paperclipai/paperclip/blob/753a5ce6fd71f9dd7f3780e78d37db4655e1788b/.agents/skills/create-external-bot-integration/references/troubleshooting-and-deployment.md)
+Read [troubleshooting-and-deployment.md](https://github.com/paperclipai/paperclip/blob/6f4623a9b50d918743a03844deceedb2feabad7c/.agents/skills/create-external-bot-integration/references/troubleshooting-and-deployment.md)
 when setting up a test drive, diagnosing a failure, or deploying. Preserve one
 environment manifest: checkout/revision, origin, local port, data directory,
 tenant, image/Runner artifact, active task, and owned resources. Keep secrets out.
@@ -145,17 +160,17 @@ publish, or deploy. Apply the current user's authorization and host policies.
 
 ## References
 
-- [Release contract](https://github.com/paperclipai/paperclip/blob/753a5ce6fd71f9dd7f3780e78d37db4655e1788b/.agents/skills/create-external-bot-integration/references/release-contract.md): scope, capability matrix,
+- [Release contract](https://github.com/paperclipai/paperclip/blob/6f4623a9b50d918743a03844deceedb2feabad7c/.agents/skills/create-external-bot-integration/references/release-contract.md): scope, capability matrix,
   provider research, architecture decision, and finish-line template.
-- [Runner architecture](https://github.com/paperclipai/paperclip/blob/753a5ce6fd71f9dd7f3780e78d37db4655e1788b/.agents/skills/create-external-bot-integration/references/runner-architecture.md): identity, state,
+- [Runner architecture](https://github.com/paperclipai/paperclip/blob/6f4623a9b50d918743a03844deceedb2feabad7c/.agents/skills/create-external-bot-integration/references/runner-architecture.md): identity, state,
   admission, receipts, follow-ups, recovery, files, and concrete Paperclip anchors.
-- [Onboarding and prompts](https://github.com/paperclipai/paperclip/blob/753a5ce6fd71f9dd7f3780e78d37db4655e1788b/.agents/skills/create-external-bot-integration/references/onboarding-and-prompts.md): UI states,
+- [Onboarding and prompts](https://github.com/paperclipai/paperclip/blob/6f4623a9b50d918743a03844deceedb2feabad7c/.agents/skills/create-external-bot-integration/references/onboarding-and-prompts.md): UI states,
   consent, lifetime, tool loading, native capabilities, and reusable prompt text.
-- [Conformance tests](https://github.com/paperclipai/paperclip/blob/753a5ce6fd71f9dd7f3780e78d37db4655e1788b/.agents/skills/create-external-bot-integration/references/conformance-tests.md): runnable journey recipes,
+- [Conformance tests](https://github.com/paperclipai/paperclip/blob/6f4623a9b50d918743a03844deceedb2feabad7c/.agents/skills/create-external-bot-integration/references/conformance-tests.md): runnable journey recipes,
   failure matrix, evidence schema, and release gates.
-- [Troubleshooting and deployment](https://github.com/paperclipai/paperclip/blob/753a5ce6fd71f9dd7f3780e78d37db4655e1788b/.agents/skills/create-external-bot-integration/references/troubleshooting-and-deployment.md):
+- [Troubleshooting and deployment](https://github.com/paperclipai/paperclip/blob/6f4623a9b50d918743a03844deceedb2feabad7c/.agents/skills/create-external-bot-integration/references/troubleshooting-and-deployment.md):
   network planes, specific symptom-to-action diagnostics, stable environments,
   managed execution, and release provenance.
-- [Dot case study](https://github.com/paperclipai/paperclip/blob/753a5ce6fd71f9dd7f3780e78d37db4655e1788b/.agents/skills/create-external-bot-integration/references/dot-case-study.md): dated incidents, exact historical
+- [Dot case study](https://github.com/paperclipai/paperclip/blob/6f4623a9b50d918743a03844deceedb2feabad7c/.agents/skills/create-external-bot-integration/references/dot-case-study.md): dated incidents, exact historical
   protocol/tool names, observed limitations, and source trail. Read when comparing
   a new provider to Dot or checking why a rule exists.
