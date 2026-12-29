@@ -4,13 +4,13 @@
   "source_id": "paperclipai-paperclip",
   "source": "paperclipai/paperclip",
   "source_path": "skills/para-memory-files/SKILL.md",
-  "source_commit": "1a742553a09c074b286831bc515b7351b3cba876",
-  "source_url": "https://github.com/paperclipai/paperclip/tree/1a742553a09c074b286831bc515b7351b3cba876/skills/para-memory-files",
+  "source_commit": "753a5ce6fd71f9dd7f3780e78d37db4655e1788b",
+  "source_url": "https://github.com/paperclipai/paperclip/tree/753a5ce6fd71f9dd7f3780e78d37db4655e1788b/skills/para-memory-files",
   "license": "MIT",
   "attribution": "paperclipai",
   "tier": "auto",
   "upstream_name": "para-memory-files",
-  "digest": "d9e79001f883b1c97a5ae6cc3abd28dcee44eb65b673409ac9aa825456293bd1",
+  "digest": "fe4625af8868a932bb6f210dfcb4134e7ad563aebcddc91fb912afd57e7ee364",
   "support_files": [],
-  "synced_at": "2026-12-29T11:44:04Z"
+  "synced_at": "2026-12-29T13:44:10Z"
 }

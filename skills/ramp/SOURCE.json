@@ -4,13 +4,13 @@
   "source_id": "paperclipai-paperclip",
   "source": "paperclipai/paperclip",
   "source_path": "packages/skills-catalog/catalog/optional/finance/ramp/SKILL.md",
-  "source_commit": "1a742553a09c074b286831bc515b7351b3cba876",
-  "source_url": "https://github.com/paperclipai/paperclip/tree/1a742553a09c074b286831bc515b7351b3cba876/packages/skills-catalog/catalog/optional/finance/ramp",
+  "source_commit": "753a5ce6fd71f9dd7f3780e78d37db4655e1788b",
+  "source_url": "https://github.com/paperclipai/paperclip/tree/753a5ce6fd71f9dd7f3780e78d37db4655e1788b/packages/skills-catalog/catalog/optional/finance/ramp",
   "license": "MIT",
   "attribution": "paperclipai",
   "tier": "auto",
   "upstream_name": "ramp",
-  "digest": "0772112d9e501437d45878b0bba707e9ebce50e16d307a167faf9ecf0b977300",
+  "digest": "9ae4af293a8465d98986829bfdb4b0ace5a9924669467134f5ee5deb4b60ba86",
   "support_files": [],
-  "synced_at": "2026-12-29T11:44:04Z"
+  "synced_at": "2026-12-29T13:44:10Z"
 }

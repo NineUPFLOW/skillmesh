@@ -13,13 +13,13 @@ metadata:
   origin: upstream
   source: garrytan/gstack
   source_path: browse/SKILL.md
-  source_commit: 0e90804552d315be43138e35eb011e1998c98b02
-  source_url: "https://github.com/garrytan/gstack/tree/0e90804552d315be43138e35eb011e1998c98b02/browse"
+  source_commit: 2c4f157d933b7d326d70178d2a6bc11ab982b504
+  source_url: "https://github.com/garrytan/gstack/tree/2c4f157d933b7d326d70178d2a6bc11ab982b504/browse"
   upstream_name: browse
   upstream_license: MIT
   attribution: garrytan
   tier: auto
-  synced_at: "2026-12-27T21:42:08Z"
+  synced_at: "2026-12-29T13:43:57Z"
   upstream_tags: browse a page, open this url, take page screenshot
 ---
 
@@ -129,11 +129,11 @@ Applies to any non-READY BROWSER SETUP result (absent, stopped, timed-out, unava
 ```bash
 _ROOT=$(git rev-parse --show-toplevel 2>/dev/null)
 B="$HOME/.claude/skills/gstack/browse/dist/browse"
-[ ! -x "$B" ] && [ -n "$_ROOT" ] && [ -x "$_ROOT/.claude/skills/gstack/browse/dist/browse" ] && B="$_ROOT/.claude/skills/gstack/browse/dist/browse"
+[ ! -d "$HOME/.claude/skills/gstack" ] && [ -n "$_ROOT" ] && [ -x "$_ROOT/.claude/skills/gstack/browse/dist/browse" ] && B="$_ROOT/.claude/skills/gstack/browse/dist/browse"
 [ -x "$B" ] && "${B%/browse/*}/bin/gstack-browser-ensure" && echo "READY: $B" || echo "NEEDS_SETUP"
 ```
 
-If `NEEDS_SETUP`: tell the user "gstack's own browser needs a one-time build (~10 seconds). OK to proceed?", STOP for the answer, then run `cd <SKILL_DIR> && ./setup` (it installs bun when missing). If neither Aside nor `$B` is available after that, stop and say so — never substitute unit tests or curl for the browser step.
+If Chromium is missing, this check downloads it once (~115 MiB): tell the user when it does. If `NEEDS_SETUP`: tell the user "gstack's own browser needs a one-time build (~10 seconds). OK to proceed?", STOP for the answer, then run `cd <SKILL_DIR> && ./setup` (it installs bun when missing). If neither Aside nor `$B` is available after that, stop and say so — never substitute unit tests or curl for the browser step.
 
 ### Translate the Aside scripts step by step
 

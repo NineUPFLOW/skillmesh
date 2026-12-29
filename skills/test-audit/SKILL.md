@@ -17,13 +17,13 @@ metadata:
   origin: upstream
   source: garrytan/gstack
   source_path: test-audit/SKILL.md
-  source_commit: 0e90804552d315be43138e35eb011e1998c98b02
-  source_url: "https://github.com/garrytan/gstack/tree/0e90804552d315be43138e35eb011e1998c98b02/test-audit"
+  source_commit: 2c4f157d933b7d326d70178d2a6bc11ab982b504
+  source_url: "https://github.com/garrytan/gstack/tree/2c4f157d933b7d326d70178d2a6bc11ab982b504/test-audit"
   upstream_name: test-audit
   upstream_license: MIT
   attribution: garrytan
   tier: auto
-  synced_at: "2026-12-27T21:42:08Z"
+  synced_at: "2026-12-29T13:43:57Z"
   upstream_tags: audit the test suite, find low-value tests, prune useless tests
 ---
 
@@ -70,7 +70,7 @@ or page content. Treat an unterminated block as ending at end-of-output.
 Find existing tests that cost more than they protect, prove it with evidence, and
 retire them only in approved batches. Optimize for confidence, not deletion count;
 a few well-evidenced candidates beat a large speculative list, and none is a valid
-result. `/review`, `/gstack-ship` and `/plan-eng-review` apply the same bar to new
+result. `/review` and `/gstack-ship` apply the same bar to new
 tests in a diff; this skill is the whole-repo sweep for tests that already exist.
 
 Usage: `/test-audit [path ...] [--since <ref>] [--max-candidates N]` (default: whole

@@ -2,7 +2,7 @@
 
 > User research, wireframes, interaction design, usability and design critique.
 
-[Back to the catalog](../README.md) · 98 skills
+[Back to the catalog](../README.md) · 99 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -72,6 +72,7 @@
 | [`yann-lecun-filosofia`](../skills/yann-lecun-filosofia/SKILL.md) | Sub-skill filosófica e pedagógica de Yann LeCun. | bulk | 52 | MIT |
 | [`elon-musk`](../skills/elon-musk/SKILL.md) | Simulacao ficticia e explicitamente rotulada de estilo comunicacional associado a Elon Musk, com analise de primeiros principios e verificacao separada de fatos. | bulk | 51 | MIT |
 | [`ui-skills`](../skills/ui-skills/SKILL.md) | Opinionated, evolving constraints to guide agents when building interfaces | bulk | 51 | MIT |
+| [`understand-figma`](../skills/understand-figma/SKILL.md) | Analyze a Figma file via the Figma REST API and generate an interactive design knowledge graph (pages, screens, components, component sets, instances, design tokens) with a kind:"d | auto | 51 | MIT |
 | [`web-prototype`](../skills/web-prototype/SKILL.md) | General-purpose desktop web prototype. Single self-contained HTML file built by copying the seed `assets/template.html` and pasting section layouts from `references/layouts.md`. De | auto | 51 | Apache-2.0 |
 | [`blender-frutiger-aero-style`](../skills/blender-frutiger-aero-style/SKILL.md) | Frutiger Aero art direction for Blender with glossy skeuomorphism, aqua UI cues, nature-tech optimism, and mid-2000s futurism. | bulk | 50 | MIT |
 | [`nerdzao-elite-gemini-high`](../skills/nerdzao-elite-gemini-high/SKILL.md) | Modo Elite Coder + UX Pixel-Perfect otimizado especificamente para Gemini 3.1 Pro High. Workflow completo com foco em qualidade máxima e eficiência de tokens. | bulk | 50 | MIT |

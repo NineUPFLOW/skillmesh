@@ -2,7 +2,7 @@
 
 > Hiring pipelines, interviews, onboarding, performance and people ops.
 
-[Back to the catalog](../README.md) · 20 skills
+[Back to the catalog](../README.md) · 21 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -22,6 +22,7 @@
 | [`odoo-edi-connector`](../skills/odoo-edi-connector/SKILL.md) | Guide for implementing EDI (Electronic Data Interchange) with Odoo: X12, EDIFACT document mapping, partner onboarding, and automated order processing. | bulk | 54 | MIT |
 | [`shapers-x402`](../skills/shapers-x402/SKILL.md) | Discover and verify engineers and scientists from public work (GitHub PRs, ORCID papers, patents, SBIR) over stateless Base USDC x402 endpoints. | bulk | 54 | MIT |
 | [`hr-pro`](../skills/hr-pro/SKILL.md) | Professional, ethical HR partner for hiring, onboarding/offboarding, PTO and leave, performance, compliant policies, and employee relations. | bulk | 52 | MIT |
+| [`understand-onboard`](../skills/understand-onboard/SKILL.md) | Use when you need to generate an onboarding guide for new team members joining a project | auto | 51 | MIT |
 | [`lightning-factory-explainer`](../skills/lightning-factory-explainer/SKILL.md) | Explain Bitcoin Lightning channel factories and the SuperScalar protocol — scalable Lightning onboarding using shared UTXOs, Decker-Wattenhofer trees, timeout-signature trees, MuSi | bulk | 50 | MIT |
 | [`onboarding`](../skills/onboarding/SKILL.md) | When the user wants to optimize post-signup onboarding, user activation, first-run experience, or time-to-value. | bulk | 49 | MIT |
 | [`developer-onboarding`](../skills/developer-onboarding/SKILL.md) | Get developers to "Hello World" fast with optimized quickstarts, tutorials, and sample apps. | bulk | 47 | MIT |

@@ -2,7 +2,7 @@
 
 > Note-taking, task management, personal knowledge and focus systems.
 
-[Back to the catalog](../README.md) · 503 skills
+[Back to the catalog](../README.md) · 509 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -113,7 +113,6 @@
 | [`manim`](../skills/manim/SKILL.md) | Comprehensive guide for Manim Community - Python framework for creating mathematical animations and educational videos with programmatic control | community | 66 | MIT |
 | [`pdf-fill-studio`](../skills/pdf-fill-studio/SKILL.md) | Fill any PDF locally and place each value precisely in a visual editor. Use when the user wants to fill out a PDF form, enter data into a PDF, complete a tax/insurance/bank form, o | community | 66 | MIT |
 | [`project-memory-log`](../skills/project-memory-log/SKILL.md) | Maintain one operation log and one deduplicated document catalog for long-running projects. Use when resuming project work or tracing durable document changes across sessions. | bulk | 66 | MIT |
-| [`build-check`](../skills/build-check/SKILL.md) | Use when coding: run the checks and tests /gstack-ship picks until green. Use for: run the checks, make the tests pass, make it green. (gstack) | auto | 65 | MIT |
 | [`churn-prevention`](../skills/churn-prevention/SKILL.md) | Reduce voluntary and involuntary churn with cancel flows, save offers, dunning, win-back tactics, and retention strategy. Use when users are cancelling, failed payments are rising, | bulk | 65 | MIT |
 | [`datamol`](../skills/datamol/SKILL.md) | Pythonic wrapper around RDKit with simplified interface and sensible defaults. Preferred for standard drug discovery: SMILES parsing, standardization, descriptors, fingerprints, cl | community | 65 | MIT |
 | [`diagram`](../skills/diagram/SKILL.md) | Turn English or mermaid into a diagram triplet: source, editable .excalidraw file, and rendered SVG + PNG. Use for: make a diagram, draw a diagram. (gstack) | auto | 65 | MIT |
@@ -204,6 +203,7 @@
 | [`workflow-yylo`](../skills/workflow-yylo/SKILL.md) | Create and maintain validated YYLO Ledger workflow Records while keeping storage, execution, and run evidence as separate explicit boundaries. | bulk | 60 | MIT |
 | [`avalonia-viewmodels-zafiro`](../skills/avalonia-viewmodels-zafiro/SKILL.md) | Optimal ViewModel and Wizard creation patterns for Avalonia using Zafiro and ReactiveUI. | community | 59 | MIT |
 | [`blender-horror-style`](../skills/blender-horror-style/SKILL.md) | Psychological horror art direction for Blender assets inspired by Silent Hill, Resident Evil, Chilla's Art, Fear to Fathom, and Iron Lung. Use for sparse industrial environments, a | bulk | 59 | MIT |
+| [`careful`](../skills/careful/SKILL.md) | Safety guardrails for destructive commands (not for general coding cautions). Use for: careful mode, warn before destructive, safety mode. (gstack) | auto | 59 | MIT |
 | [`composition-patterns`](../skills/composition-patterns/SKILL.md) | Use when working with composition-patterns tasks or workflows | bulk | 59 | MIT |
 | [`grilling`](../skills/grilling/SKILL.md) | Interview the user relentlessly about a plan or design. Use when the user wants to stress-test a plan before building, or uses any 'grill' trigger phrases. | bulk | 59 | MIT |
 | [`red-team-tactics`](../skills/red-team-tactics/SKILL.md) | Red team tactics principles based on MITRE ATT&CK. Attack phases, detection evasion, reporting. | community | 59 | MIT |
@@ -230,11 +230,11 @@
 | [`rich-elicitation`](../skills/rich-elicitation/SKILL.md) | Asks clarifying questions in multiple rounds before starting ambiguous tasks. Fires when 2+ task dimensions each have 3+ viable answers. | bulk | 58 | MIT |
 | [`screenpipe`](../skills/screenpipe/SKILL.md) | Search screen and audio history recorded by Screenpipe and optionally save selected context into claude-mem. Use when the user asks to recall desktop activity, a meeting, or someth | auto | 58 | Apache-2.0 |
 | [`c-pro`](../skills/c-pro/SKILL.md) | Write efficient C code with proper memory management, pointer | community | 57 | MIT |
-| [`careful`](../skills/careful/SKILL.md) | Safety guardrails for destructive commands (not for general coding cautions). Use for: careful mode, warn before destructive, safety mode. (gstack) | auto | 57 | MIT |
 | [`cpp-pro`](../skills/cpp-pro/SKILL.md) | Write idiomatic C++ code with modern features, RAII, smart pointers, and STL algorithms. Handles templates, move semantics, and performance optimization. | community | 57 | MIT |
 | [`fine-tuning-unsloth`](../skills/fine-tuning-unsloth/SKILL.md) | Expert guidance for fast fine-tuning with Unsloth - 2-5x faster training, 50-80% less memory, LoRA/QLoRA optimization | community | 57 | MIT |
 | [`geo-fundamentals`](../skills/geo-fundamentals/SKILL.md) | Generative Engine Optimization for AI search engines (ChatGPT, Claude, Perplexity). | community | 57 | MIT |
 | [`gstack-openclaw-office-hours`](../skills/gstack-openclaw-office-hours/SKILL.md) | Use when asked to brainstorm, evaluate whether an idea is worth building, run office hours, or think through a new product idea or design direction before any code is written. | auto | 57 | MIT |
+| [`guard`](../skills/guard/SKILL.md) | Full safety mode: destructive command warnings + directory-scoped edits. Use for: full safety mode, guard against mistakes. (gstack) | auto | 57 | MIT |
 | [`haskell-pro`](../skills/haskell-pro/SKILL.md) | Expert Haskell engineer specializing in advanced type systems, pure | community | 57 | MIT |
 | [`monorepo-architect`](../skills/monorepo-architect/SKILL.md) | Expert in monorepo architecture, build systems, and dependency management at scale. Masters Nx, Turborepo, Bazel, and Lerna for efficient multi-project development. Use PROACTIVELY | community | 57 | MIT |
 | [`paperclip-distill`](../skills/paperclip-distill/SKILL.md) | Use when an operation issue is a Paperclip cursor-window, distill, or backfill. Turn source-bundled Paperclip activity into wiki-insightful project standups, durable project pages, | auto | 57 | MIT |
@@ -265,7 +265,6 @@
 | [`fitness-analyzer`](../skills/fitness-analyzer/SKILL.md) | 分析运动数据、识别运动模式、评估健身进展，并提供个性化训练建议。支持与慢性病数据的关联分析。 | bulk | 55 | MIT |
 | [`fp-pragmatic`](../skills/fp-pragmatic/SKILL.md) | A practical, jargon-free guide to functional programming - the 80/20 approach that gets results without the academic overhead | bulk | 55 | MIT |
 | [`fp-ts-errors`](../skills/fp-ts-errors/SKILL.md) | Handle errors as values using fp-ts Either and TaskEither for cleaner, more predictable TypeScript code. Use when implementing error handling patterns with fp-ts. | bulk | 55 | MIT |
-| [`guard`](../skills/guard/SKILL.md) | Full safety mode: destructive command warnings + directory-scoped edits. Use for: full safety mode, guard against mistakes. (gstack) | auto | 55 | MIT |
 | [`hugging-face-dataset-viewer`](../skills/hugging-face-dataset-viewer/SKILL.md) | Hugging Face Dataset Viewer | bulk | 55 | Apache-2.0 |
 | [`issues`](../skills/issues/SKILL.md) | Interact with GitHub issues - create, list, and view issues. | bulk | 55 | MIT |
 | [`linux-troubleshooting`](../skills/linux-troubleshooting/SKILL.md) | Linux system troubleshooting workflow for diagnosing and resolving system issues, performance problems, and service failures. | bulk | 55 | MIT |
@@ -315,6 +314,7 @@
 | [`family-health-analyzer`](../skills/family-health-analyzer/SKILL.md) | 整理家族病史和已知健康记录，识别需要医生或遗传咨询师评估的线索，不计算未经验证的个体发病概率 | bulk | 53 | MIT |
 | [`infinity`](../skills/infinity/SKILL.md) | Enforces a strict input boundary protocol (detect, classify, filter, verify) to ensure untrusted data never reaches business logic raw. | bulk | 53 | MIT |
 | [`share-github-pr`](../skills/share-github-pr/SKILL.md) | Use this plugin when the user wants to package an accepted plugin or artifact as a GitHub pull request for OpenDesign or another target repository. | auto | 53 | MIT |
+| [`understand-domain`](../skills/understand-domain/SKILL.md) | Extract business domain knowledge from a codebase and generate an interactive domain flow graph. Works standalone (lightweight scan) or derives from an existing /understand knowled | auto | 53 | MIT |
 | [`00-andruia-consultant`](../skills/00-andruia-consultant/SKILL.md) | Usar al iniciar o mejorar un proyecto de IA: diagnostica código y restricciones, propone skills existentes y redacta tareas y un plan de implementación en español. | bulk | 52 | MIT |
 | [`accept-session`](../skills/accept-session/SKILL.md) | Independently verify one increment against its agreed scope and Definition of Done. | bulk | 52 | MIT |
 | [`ask-matt`](../skills/ask-matt/SKILL.md) | Ask which skill or flow fits your situation. A router over the user-invoked skills in this repo. | bulk | 52 | MIT |
@@ -369,6 +369,7 @@
 | [`social-proof-architect`](../skills/social-proof-architect/SKILL.md) | Select and place genuine testimonials, case studies, and other proof when an audience needs evidence at specific trust barriers. | bulk | 52 | MIT |
 | [`trust-calibrator`](../skills/trust-calibrator/SKILL.md) | Diagnose audience trust barriers and calibrate proof, certainty, and credibility signals when messaging overclaims or fails to reassure. | bulk | 52 | MIT |
 | [`typescript-isolated-declaration-exports`](../skills/typescript-isolated-declaration-exports/SKILL.md) | Fix TypeScript exports that block isolated declaration emission. Verify emitted declarations and a downstream type check. | bulk | 52 | MIT |
+| [`understand-chat`](../skills/understand-chat/SKILL.md) | Use when you need to ask questions about a codebase or understand code using a knowledge graph | auto | 52 | MIT |
 | [`vizcom`](../skills/vizcom/SKILL.md) | AI-powered product design tool for transforming sketches into full-fidelity 3D renders. | bulk | 52 | MIT |
 | [`blender-analog-found-footage-horror`](../skills/blender-analog-found-footage-horror/SKILL.md) | Analog, VHS, CRT, and found-footage horror aesthetics for Blender shots including camera imperfections and documentary framing. | bulk | 51 | MIT |
 | [`blender-apocalypse-worlds`](../skills/blender-apocalypse-worlds/SKILL.md) | Apocalyptic and dystopian world art direction for Blender including post-apocalyptic, zombie, alien invasion, post-human, dystopian, and utopian contrast sets. | bulk | 51 | MIT |
@@ -391,6 +392,7 @@
 | [`exploded-view`](../skills/exploded-view/SKILL.md) | Builds interactive 3D explainers of how a machine or product works, in three.js, with a staged exploded view driven by a slider or scroll, x-ray shells, a section cut through the c | bulk | 51 | MIT |
 | [`fal-generate`](../skills/fal-generate/SKILL.md) | Generate images and videos using fal.ai AI models | bulk | 51 | MIT |
 | [`fal-platform`](../skills/fal-platform/SKILL.md) | Platform APIs for model management, pricing, and usage tracking | bulk | 51 | MIT |
+| [`gstack-ship`](../skills/gstack-ship/SKILL.md) | Ship it: open or update the pull request and, when you asked for that, merge it, get it live and look at the live site again ten minutes later. (gstack) | auto | 51 | MIT |
 | [`hackernews-frontpage`](../skills/hackernews-frontpage/SKILL.md) | Scrape the Hacker News front page (titles, points, comment counts). | auto | 51 | MIT |
 | [`hasdata`](../skills/hasdata/SKILL.md) | Use HasData APIs for web scraping and structured web data extraction. | bulk | 51 | MIT |
 | [`host-observer`](../skills/host-observer/SKILL.md) | Use this when fulfilling claude-mem observer jobs on Grok Bot: reply only skip_summary or one full observation XML, never prose. | auto | 51 | Apache-2.0 |
@@ -406,6 +408,7 @@
 | [`threejs-gltf-loading`](../skills/threejs-gltf-loading/SKILL.md) | Loads glTF/GLB models into three.js r187 and plays their animations: GLTFLoader, DRACO, Meshopt and KTX2 decoders, AnimationMixer cross-fades and SkeletonUtils clones. | bulk | 51 | Apache-2.0 |
 | [`threejs-materials-lighting`](../skills/threejs-materials-lighting/SKILL.md) | Lights and shades three.js r187 scenes: standard, physical and unlit materials, lights, shadows, HDR environment lighting and tone mapping. | bulk | 51 | Apache-2.0 |
 | [`time-machine-recovery`](../skills/time-machine-recovery/SKILL.md) | Diagnose failed or stalled macOS Time Machine backups and recover space on local APFS destinations that remain full after backup deletion. | bulk | 51 | MIT |
+| [`understand-diff`](../skills/understand-diff/SKILL.md) | Use when you need to analyze git diffs or pull requests to understand what changed, affected components, and risks | auto | 51 | MIT |
 | [`accint-solve`](../skills/accint-solve/SKILL.md) | Route a goal through acc's scored-memory loop via acc_act(runtime="solve"); deliberate any returned brain_frame and submit via continue. | bulk | 50 | Apache-2.0 |
 | [`blender-biome-worlds`](../skills/blender-biome-worlds/SKILL.md) | Biome and setting art direction for Blender covering underwater, desert, arctic, jungle, underground, and floating-island environments. | bulk | 50 | MIT |
 | [`blender-brutalist-mood`](../skills/blender-brutalist-mood/SKILL.md) | Brutalist and concrete-monument mood direction for Blender architecture and scenes with raw concrete, monumental scale, and austere composition. | bulk | 50 | MIT |
@@ -437,6 +440,7 @@
 | [`faf-context`](../skills/faf-context/SKILL.md) | Get your project to 100% ✪ AI-readiness, fast — the AI auto-detects your stack and only asks for what it can't know (your goal and the human "why"). Least typing, maximum context. | bulk | 49 | MIT |
 | [`grill-me`](../skills/grill-me/SKILL.md) | A relentless interview to sharpen a plan or design. | bulk | 49 | MIT |
 | [`grill-with-docs`](../skills/grill-with-docs/SKILL.md) | A relentless interview to sharpen a plan or design, which also creates docs (ADR's and glossary) as we go. | bulk | 49 | MIT |
+| [`gstack-plan`](../skills/gstack-plan/SKILL.md) | Use before building a feature: check the plan against the code, find what it forgot, and put the fixes in. (gstack) | auto | 49 | MIT |
 | [`handoff`](../skills/handoff/SKILL.md) | Compact the current conversation into a handoff document for another agent to pick up. | bulk | 49 | MIT |
 | [`hig-project-context`](../skills/hig-project-context/SKILL.md) | Create or update a shared Apple design context document that other HIG skills use to tailor guidance. | bulk | 49 | MIT |
 | [`interview-style-doc-building`](../skills/interview-style-doc-building/SKILL.md) | Build structured strategy documents by asking one question at a time and patching the file. | bulk | 49 | MIT |
@@ -451,6 +455,7 @@
 | [`x402-bazaar-check`](../skills/x402-bazaar-check/SKILL.md) | Check x402 Bazaar discovery metadata before expecting a resource listing. | bulk | 49 | MIT |
 | [`love2d-core`](../skills/love2d-core/SKILL.md) | Builds and debugs LÖVE (Love2D) 11.x games in Lua: main.lua callbacks, conf.lua, fixed steps, crisp pixel-art scaling, love.filesystem saves and a scripted run. | bulk | 48 | Apache-2.0 |
 | [`threejs-scene`](../skills/threejs-scene/SKILL.md) | Builds real-time 3D websites in three.js from code alone, with no model files. | bulk | 48 | MIT |
+| [`understand`](../skills/understand/SKILL.md) | Analyze a codebase to produce an interactive knowledge graph for understanding architecture, components, and relationships | auto | 48 | MIT |
 | [`app-lifecycle`](../skills/app-lifecycle/SKILL.md) | Planning a SaaS stage, 'what's next', 'where are we', calling a stage done: the detailed path from an idea to production, each stage with its done-when. | bulk | 47 | MIT |
 | [`carrier-relationship-management`](../skills/carrier-relationship-management/SKILL.md) | Codified expertise for managing carrier portfolios, negotiating freight rates, tracking carrier performance, allocating freight, and maintaining strategic carrier relationships. | bulk | 47 | MIT |
 | [`conductor-manage`](../skills/conductor-manage/SKILL.md) | Manage track lifecycle: archive, restore, delete, rename, and cleanup | bulk | 47 | MIT |
@@ -503,6 +508,7 @@
 | [`memory`](../skills/memory/SKILL.md) | Search and save Claude-Mem observations from a goose session. | auto | 43 | Apache-2.0 |
 | [`od-plugin-contribute-open-design`](../skills/od-plugin-contribute-open-design/SKILL.md) | Open a pull request adding a local OpenDesign plugin to the OpenDesign community catalog using gh CLI. | auto | 42 | Apache-2.0 |
 | [`od-plugin-publish-github`](../skills/od-plugin-publish-github/SKILL.md) | Publish a local OpenDesign plugin to a new public GitHub repository using gh CLI. | auto | 42 | Apache-2.0 |
+| [`understand-publish`](../skills/understand-publish/SKILL.md) | Publish the project's knowledge graph to Understand Anything Cloud to share it with a team or publicly | auto | 42 | MIT |
 | [`follow-up-results`](../skills/follow-up-results/SKILL.md) | Find progress or deliverables from earlier Paperclip work and add user-requested feedback with human attribution. | auto | 41 | MIT |
 | [`od-next-strategy`](../skills/od-next-strategy/SKILL.md) | Bundled OD Next V2 strategy entrypoint for request-led planning and Build execution. | auto | 41 | Apache-2.0 |
 | [`todo-write`](../skills/todo-write/SKILL.md) | TodoWrite-driven plan that the agent commits to before generation. | auto | 41 | Apache-2.0 |

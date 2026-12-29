@@ -1,0 +1,16 @@
+{
+  "id": "understand-dashboard",
+  "origin": "upstream",
+  "source_id": "knowifylab-understand-anything",
+  "source": "KnowifyLab/Understand-Anything",
+  "source_path": "understand-anything-plugin/skills/understand-dashboard/SKILL.md",
+  "source_commit": "c52a8315e7e6df3c56cac6313a3d3dd9cbd7900a",
+  "source_url": "https://github.com/KnowifyLab/Understand-Anything/tree/c52a8315e7e6df3c56cac6313a3d3dd9cbd7900a/understand-anything-plugin/skills/understand-dashboard",
+  "license": "MIT",
+  "attribution": "KnowifyLab",
+  "tier": "auto",
+  "upstream_name": "understand-dashboard",
+  "digest": "a41773aef811c083fcca31ad17e6baeb025542e418b1f2ae133111a69ab39605",
+  "support_files": [],
+  "synced_at": "2026-12-29T13:44:10Z"
+}

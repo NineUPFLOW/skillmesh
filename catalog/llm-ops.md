@@ -2,7 +2,7 @@
 
 > Model serving, fine-tuning, inference cost, evals, observability and guardrails.
 
-[Back to the catalog](../README.md) · 151 skills
+[Back to the catalog](../README.md) · 152 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -148,6 +148,7 @@
 | [`llm-application-dev-ai-assistant`](../skills/llm-application-dev-ai-assistant/SKILL.md) | Design and implement conversational AI assistants with context management, integration boundaries, and validation. | bulk | 47 | MIT |
 | [`llm-application-dev-prompt-optimize`](../skills/llm-application-dev-prompt-optimize/SKILL.md) | Improve LLM prompts using task-specific evaluation, structured instructions, and regression checks. | bulk | 47 | MIT |
 | [`observability-monitoring-monitor-setup`](../skills/observability-monitoring-monitor-setup/SKILL.md) | Set up metrics, distributed tracing, log aggregation, and dashboards for application and infrastructure monitoring. | bulk | 47 | MIT |
+| [`understand-knowledge`](../skills/understand-knowledge/SKILL.md) | Analyze a Karpathy-pattern LLM wiki knowledge base and generate an interactive knowledge graph with entity extraction, implicit relationships, and topic clustering. | auto | 47 | MIT |
 | [`weaviate-cookbooks`](../skills/weaviate-cookbooks/SKILL.md) | Build Weaviate AI apps from official cookbook blueprints for RAG, agentic RAG, data exploration, multimodal PDF search, async clients, and frontends. | bulk | 47 | BSD-3-Clause |
 | [`clarity-gate`](../skills/clarity-gate/SKILL.md) | Pre-ingestion verification for epistemic quality in RAG systems. Ensures documents are properly qualified before entering knowledge bases. Produces CGD (Clarity-Gated Documents) an | bulk | 46 | CC-BY-4.0 |
 | [`ilya-sutskever`](../skills/ilya-sutskever/SKILL.md) | Agente que simula Ilya Sutskever — co-fundador da OpenAI, ex-Chief Scientist, fundador da SSI. Use quando quiser perspectivas sobre: AGI safety-first, consciência de IA, scaling la | bulk | 46 | MIT |

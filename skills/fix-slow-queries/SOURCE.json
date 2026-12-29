@@ -4,13 +4,13 @@
   "source_id": "paperclipai-paperclip",
   "source": "paperclipai/paperclip",
   "source_path": ".agents/skills/fix-slow-queries/SKILL.md",
-  "source_commit": "1a742553a09c074b286831bc515b7351b3cba876",
-  "source_url": "https://github.com/paperclipai/paperclip/tree/1a742553a09c074b286831bc515b7351b3cba876/.agents/skills/fix-slow-queries",
+  "source_commit": "753a5ce6fd71f9dd7f3780e78d37db4655e1788b",
+  "source_url": "https://github.com/paperclipai/paperclip/tree/753a5ce6fd71f9dd7f3780e78d37db4655e1788b/.agents/skills/fix-slow-queries",
   "license": "MIT",
   "attribution": "paperclipai",
   "tier": "auto",
   "upstream_name": "fix-slow-queries",
-  "digest": "0c993ff4de47121e0ecbe302ce057407652d76be6e04ffe3e01ebfabe669e5be",
+  "digest": "2e8c265aa43f551b906dbb4bc82f2e33a20c351569f58395d66f83e78fccc0a9",
   "support_files": [],
-  "synced_at": "2026-12-29T11:44:03Z"
+  "synced_at": "2026-12-29T13:44:10Z"
 }

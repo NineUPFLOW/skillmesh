@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: paperclipai/paperclip
   source_path: ".agents/skills/paperclip-evals/SKILL.md"
-  source_commit: 1a742553a09c074b286831bc515b7351b3cba876
-  source_url: "https://github.com/paperclipai/paperclip/tree/1a742553a09c074b286831bc515b7351b3cba876/.agents/skills/paperclip-evals"
+  source_commit: 753a5ce6fd71f9dd7f3780e78d37db4655e1788b
+  source_url: "https://github.com/paperclipai/paperclip/tree/753a5ce6fd71f9dd7f3780e78d37db4655e1788b/.agents/skills/paperclip-evals"
   upstream_name: paperclip-evals
   upstream_license: MIT
   attribution: paperclipai
   tier: auto
-  synced_at: "2026-12-29T11:43:56Z"
+  synced_at: "2026-12-29T13:44:03Z"
 ---
 
 # Paperclip evals
@@ -72,5 +72,5 @@ reasoning. A refresh from retained evidence has zero provider calls and remains
 the original measurement with a new presentation. Link the public histories
 and hub from `doc/evals.md` when reporting results.
 
-For adding a case or fixture, use the narrower [add-runner-eval](https://github.com/paperclipai/paperclip/blob/1a742553a09c074b286831bc515b7351b3cba876/.agents/skills/add-runner-eval/SKILL.md)
-or [add-product-e2e-eval](https://github.com/paperclipai/paperclip/blob/1a742553a09c074b286831bc515b7351b3cba876/.agents/skills/add-product-e2e-eval/SKILL.md) skill.
+For adding a case or fixture, use the narrower [add-runner-eval](https://github.com/paperclipai/paperclip/blob/753a5ce6fd71f9dd7f3780e78d37db4655e1788b/.agents/skills/add-runner-eval/SKILL.md)
+or [add-product-e2e-eval](https://github.com/paperclipai/paperclip/blob/753a5ce6fd71f9dd7f3780e78d37db4655e1788b/.agents/skills/add-product-e2e-eval/SKILL.md) skill.

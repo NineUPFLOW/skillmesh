@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T11:44:04Z",
+  "generated_at": "2026-12-29T13:44:10Z",
   "duplicates": [
     {
       "slug": "2026",
@@ -140,6 +140,12 @@
       "same_content": false
     },
     {
+      "slug": "banner-design",
+      "kept": "nextlevelbuilder/ui-ux-pro-max-skill:.claude/skills/banner-design/SKILL.md",
+      "dropped": "nextlevelbuilder/ui-ux-pro-max-skill:cli/assets/skills/banner-design/SKILL.md",
+      "same_content": false
+    },
+    {
       "slug": "blog-post",
       "kept": "nexu-io/open-design:design-templates/blog-post/SKILL.md",
       "dropped": "nexu-io/open-design:plugins/_official/examples/blog-post/SKILL.md",
@@ -155,6 +161,12 @@
       "slug": "brainstorming",
       "kept": "superpowers:brainstorming",
       "dropped": "nexu-io/open-design:skills/brainstorming/SKILL.md",
+      "same_content": false
+    },
+    {
+      "slug": "brand",
+      "kept": "nextlevelbuilder/ui-ux-pro-max-skill:.claude/skills/brand/SKILL.md",
+      "dropped": "nextlevelbuilder/ui-ux-pro-max-skill:cli/assets/skills/brand/SKILL.md",
       "same_content": false
     },
     {
@@ -206,6 +218,36 @@
       "same_content": false
     },
     {
+      "slug": "career-ops",
+      "kept": "agentic-awesome-skills:career-ops",
+      "dropped": "career-ops-hq/career-ops:.agents/skills/career-ops/SKILL.md",
+      "same_content": false
+    },
+    {
+      "slug": "career-ops",
+      "kept": "agentic-awesome-skills:career-ops",
+      "dropped": "career-ops-hq/career-ops:antigravity-directory/skills/career-ops/SKILL.md",
+      "same_content": false
+    },
+    {
+      "slug": "career-ops",
+      "kept": "agentic-awesome-skills:career-ops",
+      "dropped": "career-ops-hq/career-ops:claude-directory/skills/career-ops/SKILL.md",
+      "same_content": false
+    },
+    {
+      "slug": "career-ops",
+      "kept": "agentic-awesome-skills:career-ops",
+      "dropped": "career-ops-hq/career-ops:cursor-directory/skills/career-ops/SKILL.md",
+      "same_content": false
+    },
+    {
+      "slug": "career-ops",
+      "kept": "agentic-awesome-skills:career-ops",
+      "dropped": "career-ops-hq/career-ops:openai-directory/skills/career-ops/SKILL.md",
+      "same_content": false
+    },
+    {
       "slug": "changelog-video",
       "kept": "heygen-com/hyperframes:.agents/skills/changelog-video/SKILL.md",
       "dropped": "heygen-com/hyperframes:.claude/skills/changelog-video/SKILL.md",
@@ -245,6 +287,12 @@
       "slug": "code-simplifier",
       "kept": "openhands:code-simplifier",
       "dropped": "davila7/claude-code-templates:cli-tool/components/skills/productivity/code-simplifier/SKILL.md",
+      "same_content": false
+    },
+    {
+      "slug": "codex",
+      "kept": "claude-code-templates:codex",
+      "dropped": "garrytan/gstack:codex/SKILL.md",
       "same_content": false
     },
     {
@@ -338,6 +386,12 @@
       "same_content": false
     },
     {
+      "slug": "design",
+      "kept": "nextlevelbuilder/ui-ux-pro-max-skill:.claude/skills/design/SKILL.md",
+      "dropped": "nextlevelbuilder/ui-ux-pro-max-skill:cli/assets/skills/design/SKILL.md",
+      "same_content": false
+    },
+    {
       "slug": "design-brief",
       "kept": "nexu-io/open-design:plugins/_official/examples/design-brief/SKILL.md",
       "dropped": "nexu-io/open-design:skills/design-brief/SKILL.md",
@@ -353,6 +407,18 @@
       "slug": "design-md",
       "kept": "agentic-awesome-skills:design-md",
       "dropped": "nexu-io/open-design:skills/design-md/SKILL.md",
+      "same_content": false
+    },
+    {
+      "slug": "design-system",
+      "kept": "agentic-awesome-skills:design-system",
+      "dropped": "nextlevelbuilder/ui-ux-pro-max-skill:.claude/skills/design-system/SKILL.md",
+      "same_content": false
+    },
+    {
+      "slug": "design-system",
+      "kept": "agentic-awesome-skills:design-system",
+      "dropped": "nextlevelbuilder/ui-ux-pro-max-skill:cli/assets/skills/design-system/SKILL.md",
       "same_content": false
     },
     {
@@ -1100,6 +1166,12 @@
       "same_content": false
     },
     {
+      "slug": "learn",
+      "kept": "agentic-awesome-skills:learn",
+      "dropped": "garrytan/gstack:learn/SKILL.md",
+      "same_content": false
+    },
+    {
       "slug": "linear",
       "kept": "openhands:linear",
       "dropped": "davila7/claude-code-templates:cli-tool/components/skills/productivity/linear/SKILL.md",
@@ -1496,6 +1568,12 @@
       "same_content": false
     },
     {
+      "slug": "scrape",
+      "kept": "claude-code-templates:scrape",
+      "dropped": "garrytan/gstack:scrape/SKILL.md",
+      "same_content": false
+    },
+    {
       "slug": "screenshot",
       "kept": "claude-code-templates:screenshot",
       "dropped": "nexu-io/open-design:skills/screenshot/SKILL.md",
@@ -1547,6 +1625,12 @@
       "slug": "slack-gif-creator",
       "kept": "anthropic:slack-gif-creator",
       "dropped": "nexu-io/open-design:skills/slack-gif-creator/SKILL.md",
+      "same_content": false
+    },
+    {
+      "slug": "slides",
+      "kept": "nextlevelbuilder/ui-ux-pro-max-skill:.claude/skills/slides/SKILL.md",
+      "dropped": "nextlevelbuilder/ui-ux-pro-max-skill:cli/assets/skills/slides/SKILL.md",
       "same_content": false
     },
     {
@@ -1715,6 +1799,18 @@
       "slug": "ui-skills",
       "kept": "agentic-awesome-skills:ui-skills",
       "dropped": "nexu-io/open-design:skills/ui-skills/SKILL.md",
+      "same_content": false
+    },
+    {
+      "slug": "ui-styling",
+      "kept": "nextlevelbuilder/ui-ux-pro-max-skill:.claude/skills/ui-styling/SKILL.md",
+      "dropped": "nextlevelbuilder/ui-ux-pro-max-skill:cli/assets/skills/ui-styling/SKILL.md",
+      "same_content": false
+    },
+    {
+      "slug": "ui-ux-pro-max",
+      "kept": "claude-code-templates:ui-ux-pro-max",
+      "dropped": "nextlevelbuilder/ui-ux-pro-max-skill:.claude/skills/ui-ux-pro-max/SKILL.md",
       "same_content": false
     },
     {

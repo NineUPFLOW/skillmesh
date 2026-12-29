@@ -23,13 +23,13 @@ metadata:
   origin: upstream
   source: garrytan/gstack
   source_path: ios-qa/SKILL.md
-  source_commit: 0e90804552d315be43138e35eb011e1998c98b02
-  source_url: "https://github.com/garrytan/gstack/tree/0e90804552d315be43138e35eb011e1998c98b02/ios-qa"
+  source_commit: 2c4f157d933b7d326d70178d2a6bc11ab982b504
+  source_url: "https://github.com/garrytan/gstack/tree/2c4f157d933b7d326d70178d2a6bc11ab982b504/ios-qa"
   upstream_name: ios-qa
   upstream_license: MIT
   attribution: garrytan
   tier: auto
-  synced_at: "2026-12-27T21:42:08Z"
+  synced_at: "2026-12-29T13:43:57Z"
   upstream_tags: ios qa, test the iphone app, test the ipad app, test my ios app, find bugs on the device, qa the ios app
 ---
 

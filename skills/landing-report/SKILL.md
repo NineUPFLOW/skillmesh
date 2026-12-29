@@ -12,13 +12,13 @@ metadata:
   origin: upstream
   source: garrytan/gstack
   source_path: landing-report/SKILL.md
-  source_commit: 0e90804552d315be43138e35eb011e1998c98b02
-  source_url: "https://github.com/garrytan/gstack/tree/0e90804552d315be43138e35eb011e1998c98b02/landing-report"
+  source_commit: 2c4f157d933b7d326d70178d2a6bc11ab982b504
+  source_url: "https://github.com/garrytan/gstack/tree/2c4f157d933b7d326d70178d2a6bc11ab982b504/landing-report"
   upstream_name: landing-report
   upstream_license: MIT
   attribution: garrytan
   tier: auto
-  synced_at: "2026-12-27T21:42:08Z"
+  synced_at: "2026-12-29T13:43:57Z"
   upstream_tags: landing report, version queue, ship queue, what version comes next, show open PR versions
 ---
 
@@ -135,7 +135,10 @@ Use `patch.json` as canonical for queue + siblings (only `.version` differs).
 Use `jq` to extract:
 - `.host` — github | gitlab | unknown
 - `.offline` — did the query fail?
-- `.claimed` — array of {pr, branch, version, url}
+- `.claimed` — array of {pr, branch, version, url}, plus `stacked_on` when the PR stands on another PR's branch
+- `.fork_claims` — the same for PRs from forks; the pick avoids their numbers but doesn't queue behind them
+- `.tags_read` — `local`: origin's tags could not be read, so say that a published number may be missed
+- `.warnings` — name every PR it says could not be read
 - `.siblings` — all sibling worktrees found
 - `.active_siblings` — subset that's likely about to ship
 
@@ -155,6 +158,8 @@ Open PRs claiming versions on <base>:
   #1152  alpha-branch         → v1.7.0.0
   #1153  beta-branch          → v1.7.0.0  ⚠ collision with #1152
   #1151  gamma-branch         → v1.6.5.0
+  #1156  alpha-part-two       → v1.7.0.1  (stacked on #1152)
+  #1149  contributor:fix      → v1.6.4.0  (fork)
 
 Sibling Conductor worktrees (<workspace_root>):
   path                        branch                 VERSION      last commit   PR

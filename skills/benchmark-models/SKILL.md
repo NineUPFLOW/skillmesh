@@ -17,13 +17,13 @@ metadata:
   origin: upstream
   source: garrytan/gstack
   source_path: benchmark-models/SKILL.md
-  source_commit: 0e90804552d315be43138e35eb011e1998c98b02
-  source_url: "https://github.com/garrytan/gstack/tree/0e90804552d315be43138e35eb011e1998c98b02/benchmark-models"
+  source_commit: 2c4f157d933b7d326d70178d2a6bc11ab982b504
+  source_url: "https://github.com/garrytan/gstack/tree/2c4f157d933b7d326d70178d2a6bc11ab982b504/benchmark-models"
   upstream_name: benchmark-models
   upstream_license: MIT
   attribution: garrytan
   tier: auto
-  synced_at: "2026-12-27T21:42:08Z"
+  synced_at: "2026-12-29T13:43:57Z"
   upstream_tags: cross model benchmark, compare claude gpt gemini, benchmark skill across models, which model should I use
 ---
 
@@ -82,7 +82,7 @@ Different from `/benchmark` — that skill measures web page performance (Core W
 
 ```bash
 BIN="$HOME/.claude/skills/gstack/bin/gstack-model-benchmark"
-[ -x "$BIN" ] || BIN=".claude/skills/gstack/bin/gstack-model-benchmark"
+[ -d "$HOME/.claude/skills/gstack" ] || BIN=".claude/skills/gstack/bin/gstack-model-benchmark"
 [ -x "$BIN" ] || { echo "ERROR: gstack-model-benchmark not found. Run ./setup in the gstack install dir." >&2; exit 1; }
 echo "BIN: $BIN"
 ```

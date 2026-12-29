@@ -380,6 +380,7 @@
 | [`x402-wire-watch`](../skills/x402-wire-watch/SKILL.md) | Check x402, MCP or A2A header budgets and status drift against a baseline. | bulk | 49 | MIT |
 | [`zcode-delegate`](../skills/zcode-delegate/SKILL.md) | Delegate coding tasks to the Z.AI ZCode CLI only when the user explicitly requests it, while the orchestrator retains review and landing responsibility. | bulk | 49 | MIT |
 | [`code-import`](../skills/code-import/SKILL.md) | Read an existing repository's structure into the project cwd as a normalised snapshot the agent can analyse without re-walking the tree on every turn. | auto | 48 | Apache-2.0 |
+| [`captain`](../skills/captain/SKILL.md) | Run a crew of coding agents (/crew): one Captain starts workers under a daily spending limit, and each worker lands its own change. (gstack) | auto | 47 | MIT |
 | [`complain`](../skills/complain/SKILL.md) | Autonomously yeet a brief, unstructured complaint about agent tooling or doing agent work. Preserve the raw voice. Submit proactively without permission, preview, or announcement, | auto | 47 | MIT |
 | [`delegation`](../skills/delegation/SKILL.md) | Before spawning a subagent or dispatching a build, review or research, and before trusting its report: the brief, the delegate, parallel runs, the handoff. | bulk | 47 | MIT |
 | [`embedded-agents-agent-sdk`](../skills/embedded-agents-agent-sdk/SKILL.md) | Only when the Agent SDK is asked for, an agent needs Claude Code's own tools, or the app already runs it: embed Claude agents in a Next.js app with the Agent SDK. | bulk | 47 | MIT |
@@ -393,7 +394,6 @@
 | [`d3-visualization`](../skills/d3-visualization/SKILL.md) | Teaches the agent to produce D3 charts and interactive data visualizations. A comprehensive D3.js skill with examples across chart types and techniques giving the agent expert-leve | auto | 46 | Apache-2.0 |
 | [`llm-council`](../skills/llm-council/SKILL.md) | Run Fireworks-hosted open-weight model councils that compare responses and synthesize a final answer. | bulk | 46 | MIT |
 | [`polis-protocol-a-self-optimizing-city-of-agents`](../skills/polis-protocol-a-self-optimizing-city-of-agents/SKILL.md) | Polis Protocol: A Self-Optimizing City of Agents | bulk | 46 | MIT |
-| [`captain`](../skills/captain/SKILL.md) | Run a crew of coding agents (/crew): one Captain starts workers under a daily spending limit, and each worker lands its own change. (gstack) | auto | 45 | MIT |
 | [`ecl-harness-engineer`](../skills/ecl-harness-engineer/SKILL.md) | Create or audit ECL Agent Harness infrastructure: AGENTS.md, change tracking, repository guidance, lint checks, CI gates, and agent handoff docs. | bulk | 45 | MIT |
 | [`repo-index-trace`](../skills/repo-index-trace/SKILL.md) | Locate code, check blast radius (dependents and dependencies), read line-numbered snippets, and see current reviewed checkout decisions in one call using the opt-in `repo_index_tra | auto | 44 | Apache-2.0 |
 | [`alpha`](../skills/alpha/SKILL.md) | Fixture dispatcher with a mode table and forced-read references. | auto | 43 | MIT |

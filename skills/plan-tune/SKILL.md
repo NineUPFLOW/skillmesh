@@ -24,13 +24,13 @@ metadata:
   origin: upstream
   source: garrytan/gstack
   source_path: plan-tune/SKILL.md
-  source_commit: 0e90804552d315be43138e35eb011e1998c98b02
-  source_url: "https://github.com/garrytan/gstack/tree/0e90804552d315be43138e35eb011e1998c98b02/plan-tune"
+  source_commit: 2c4f157d933b7d326d70178d2a6bc11ab982b504
+  source_url: "https://github.com/garrytan/gstack/tree/2c4f157d933b7d326d70178d2a6bc11ab982b504/plan-tune"
   upstream_name: plan-tune
   upstream_license: MIT
   attribution: garrytan
   tier: auto
-  synced_at: "2026-12-27T21:42:08Z"
+  synced_at: "2026-12-29T13:43:57Z"
   upstream_tags: tune questions, stop asking me that, too many questions, show my profile, show my vibe, developer profile, turn off question tuning
 ---
 
@@ -594,15 +594,12 @@ invokes via `/plan-tune distill` / `dream`.
    - The source quotes verbatim (proves user-origin)
    - What applying does (which file/key/dim changes)
 
-3. **On accept** (Y): apply via the bin. The skill also publishes the
-   nugget to gbrain when configured.
+3. **On accept** (Y): apply via the bin. `--to-brain` also saves the
+   nugget to gbrain when it is installed.
 
    For `memory-nugget`:
    ```bash
-   # If gbrain is configured, mirror via MCP first.
-   # (Pseudo — actual gbrain call happens at the agent layer via
-   # mcp__gbrain__put_page; the bin records the published flag.)
-   ~/.claude/skills/gstack/bin/gstack-distill-apply --proposal N --gbrain-published true|false
+   ~/.claude/skills/gstack/bin/gstack-distill-apply --proposal N --to-brain
    ```
 
    For `preference`:
@@ -621,15 +618,11 @@ invokes via `/plan-tune distill` / `dream`.
    the gate offers it again. `gstack-distill-apply` has no dismiss flag; the
    next distill run overwrites the proposals file.
 
-5. **gbrain integration.** When `mcp__gbrain__*` tools are available in
-   this session:
-   - On `memory-nugget` apply: `mcp__gbrain__put_page` with the nugget +
-     `mcp__gbrain__extract_facts` + `mcp__gbrain__add_tag`. Then pass
-     `--gbrain-published true` to the bin so
-     the proposals file records the mirror.
-   - When gbrain isn't configured (no MCP tools), the bin's local file
-     write is the durable source-of-truth and the PreToolUse hook reads it
-     via memory injection.
+5. **gbrain integration.** `--to-brain` saves the nugget as a page and
+   prints `BRAIN: saved <slug>`, or `BRAIN: not saved` and why. Don't save it
+   again another way. The bin's local file write is the durable
+   source-of-truth either way, and the PreToolUse hook reads it via memory
+   injection.
 
 ---
 

@@ -24,13 +24,13 @@ metadata:
   origin: upstream
   source: garrytan/gstack
   source_path: document-generate/SKILL.md
-  source_commit: 0e90804552d315be43138e35eb011e1998c98b02
-  source_url: "https://github.com/garrytan/gstack/tree/0e90804552d315be43138e35eb011e1998c98b02/document-generate"
+  source_commit: 2c4f157d933b7d326d70178d2a6bc11ab982b504
+  source_url: "https://github.com/garrytan/gstack/tree/2c4f157d933b7d326d70178d2a6bc11ab982b504/document-generate"
   upstream_name: document-generate
   upstream_license: MIT
   attribution: garrytan
   tier: auto
-  synced_at: "2026-12-27T21:42:08Z"
+  synced_at: "2026-12-29T13:43:57Z"
   upstream_tags: write docs for this, generate documentation, document this feature, create a tutorial, write a how-to, explain this module, docs for this project
 ---
 
@@ -94,10 +94,6 @@ You are running the `/document-generate` workflow. Your job: produce **high-qual
 structured documentation** for features, modules, or an entire project. You research
 the code thoroughly before writing a single line of documentation.
 
-This skill can be invoked two ways:
-1. **Standalone** — the user points you at a feature, module, or project and says "document this"
-2. **From /document-release** — the coverage map identified gaps; you fill them
-
 You follow the **Diataxis framework** — four quadrants of documentation, each serving a
 different reader need:
 - **Tutorial** — learning-oriented, walks a newcomer through a working example step-by-step
@@ -116,7 +112,6 @@ any documentation. This prevents the "documentation that describes half the feat
 1. Determine what to document:
    - **If invoked with a specific target** (feature, module, file, skill): scope is that target
    - **If invoked for an entire project**: scope is the full project
-   - **If called from /document-release with gaps**: scope is the specific entities from the coverage map
 
 2. Use AskUserQuestion to confirm scope and ask about documentation target:
 

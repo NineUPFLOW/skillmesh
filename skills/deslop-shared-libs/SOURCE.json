@@ -4,13 +4,13 @@
   "source_id": "garrytan-gstack",
   "source": "garrytan/gstack",
   "source_path": "deslop-shared-libs/SKILL.md",
-  "source_commit": "0e90804552d315be43138e35eb011e1998c98b02",
-  "source_url": "https://github.com/garrytan/gstack/tree/0e90804552d315be43138e35eb011e1998c98b02/deslop-shared-libs",
+  "source_commit": "2c4f157d933b7d326d70178d2a6bc11ab982b504",
+  "source_url": "https://github.com/garrytan/gstack/tree/2c4f157d933b7d326d70178d2a6bc11ab982b504/deslop-shared-libs",
   "license": "MIT",
   "attribution": "garrytan",
   "tier": "auto",
   "upstream_name": "deslop-shared-libs",
-  "digest": "1da09cee838c4a0122d61a1ace6dede10730b1f5178283e66e615f4e17671fd9",
+  "digest": "959c0969c42165933d15390cb557538dbb61ca32b3acc357b0f395009264e7fd",
   "support_files": [],
-  "synced_at": "2026-12-27T21:42:13Z"
+  "synced_at": "2026-12-29T13:44:09Z"
 }

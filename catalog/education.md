@@ -2,7 +2,7 @@
 
 > Curriculum design, explanations, quizzes, tutoring and study systems.
 
-[Back to the catalog](../README.md) · 28 skills
+[Back to the catalog](../README.md) · 29 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -30,6 +30,7 @@
 | [`logic-explain`](../skills/logic-explain/SKILL.md) | Explain what a specific piece of code actually does for a given input by producing a step-by-step execution trace (interprocedural, with name resolution and type transitions). | bulk | 52 | MIT |
 | [`show-the-change`](../skills/show-the-change/SKILL.md) | Explain a specific project change to non-programmers, with evidence and practical checks. | bulk | 52 | MIT |
 | [`teach`](../skills/teach/SKILL.md) | Teach the user a new skill or concept, within this workspace. | bulk | 52 | MIT |
+| [`understand-explain`](../skills/understand-explain/SKILL.md) | Use when you need a deep-dive explanation of a file, function, module, business flow, knowledge article, or design component | auto | 51 | MIT |
 | [`lesson-generator`](../skills/lesson-generator/SKILL.md) | Build compact, standalone multi-lesson course artifacts with lesson navigation, objectives, flashcards, quizzes, and source links. | bulk | 49 | MIT |
 | [`puzzle-activity-planner`](../skills/puzzle-activity-planner/SKILL.md) | Plan puzzle-based activities for classrooms, parties, and events with pre-configured generator links | bulk | 49 | MIT |
 | [`code-documentation-code-explain`](../skills/code-documentation-code-explain/SKILL.md) | You are a code education expert specializing in explaining complex code through clear narratives, visual diagrams, and step-by-step breakdowns. Transform difficult concepts into un | bulk | 47 | MIT |

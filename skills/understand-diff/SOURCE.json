@@ -1,0 +1,16 @@
+{
+  "id": "understand-diff",
+  "origin": "upstream",
+  "source_id": "knowifylab-understand-anything",
+  "source": "KnowifyLab/Understand-Anything",
+  "source_path": "understand-anything-plugin/skills/understand-diff/SKILL.md",
+  "source_commit": "c52a8315e7e6df3c56cac6313a3d3dd9cbd7900a",
+  "source_url": "https://github.com/KnowifyLab/Understand-Anything/tree/c52a8315e7e6df3c56cac6313a3d3dd9cbd7900a/understand-anything-plugin/skills/understand-diff",
+  "license": "MIT",
+  "attribution": "KnowifyLab",
+  "tier": "auto",
+  "upstream_name": "understand-diff",
+  "digest": "c85f1dc57674f0818b60ff845e680d5b0d697d6933000a3d97e8ae0f450de3a2",
+  "support_files": [],
+  "synced_at": "2026-12-29T13:44:10Z"
+}

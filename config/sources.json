@@ -196,6 +196,28 @@
       "homepage": "https://github.com/heygen-com/hyperframes",
       "include": "^(?:.*/)?[^/]+/SKILL\\.md$",
       "discovered_at": "2026-12-22"
+    },
+    {
+      "id": "knowifylab-understand-anything",
+      "repo": "KnowifyLab/Understand-Anything",
+      "ref": "main",
+      "tier": "auto",
+      "license": "MIT",
+      "attribution": "KnowifyLab",
+      "homepage": "https://github.com/KnowifyLab/Understand-Anything",
+      "include": "^(?:.*/)?[^/]+/SKILL\\.md$",
+      "discovered_at": "2026-12-29"
+    },
+    {
+      "id": "career-ops-hq-career-ops",
+      "repo": "career-ops-hq/career-ops",
+      "ref": "main",
+      "tier": "auto",
+      "license": "MIT",
+      "attribution": "career-ops-hq",
+      "homepage": "https://github.com/career-ops-hq/career-ops",
+      "include": "^(?:.*/)?[^/]+/SKILL\\.md$",
+      "discovered_at": "2026-12-29"
     }
   ]
 }

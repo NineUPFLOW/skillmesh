@@ -12,13 +12,13 @@ metadata:
   origin: upstream
   source: garrytan/gstack
   source_path: runaway-stopper/SKILL.md
-  source_commit: 0e90804552d315be43138e35eb011e1998c98b02
-  source_url: "https://github.com/garrytan/gstack/tree/0e90804552d315be43138e35eb011e1998c98b02/runaway-stopper"
+  source_commit: 2c4f157d933b7d326d70178d2a6bc11ab982b504
+  source_url: "https://github.com/garrytan/gstack/tree/2c4f157d933b7d326d70178d2a6bc11ab982b504/runaway-stopper"
   upstream_name: runaway-stopper
   upstream_license: MIT
   attribution: garrytan
   tier: auto
-  synced_at: "2026-12-27T21:42:08Z"
+  synced_at: "2026-12-29T13:43:57Z"
   upstream_tags: are we burning money, find runaway threads, stop runaway jobs, why is the crew so expensive
 ---
 
@@ -69,7 +69,7 @@ DONE/DONE_WITH_CONCERNS/BLOCKED/NEEDS_CONTEXT;last,PLAN MODE EXCEPTION;--outcome
 
 Needs Capy's thread tools; without them, say so and stop. The check is `runaway-stopper/check.js`, one program with no
 model calls. `/captain` runs it before every worker start. The first start also creates "Hourly money check", a small
-thread on a cheap model that runs it once an hour, so there is nothing to set up. Once no thread has done anything for a day, it looks once a day.
+thread on a cheap model that runs it once an hour, so there is nothing to set up. Once no thread has done anything for a day, it looks once a day, just before the day starts.
 
 ## What it looks at
 

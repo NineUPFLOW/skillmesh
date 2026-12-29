@@ -18,6 +18,7 @@ catalog tooling, the site and the skills marked `origin: skillmesh` are MIT lice
 | [anthropics/skills](https://github.com/anthropics/skills) | 15 | Apache-2.0 | Anthropic |
 | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | 15 | Apache-2.0 | heygen-com |
 | [obra/superpowers](https://github.com/obra/superpowers) | 15 | MIT | Jesse Vincent (obra) |
+| [KnowifyLab/Understand-Anything](https://github.com/KnowifyLab/Understand-Anything) | 10 | MIT | KnowifyLab |
 | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | 7 | MIT | DietrichGebert |
 | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | 5 | MIT | nextlevelbuilder |
 | [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) | 1 | MIT | addyosmani |

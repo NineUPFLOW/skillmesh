@@ -14,13 +14,13 @@ metadata:
   origin: upstream
   source: garrytan/gstack
   source_path: skillify/SKILL.md
-  source_commit: 0e90804552d315be43138e35eb011e1998c98b02
-  source_url: "https://github.com/garrytan/gstack/tree/0e90804552d315be43138e35eb011e1998c98b02/skillify"
+  source_commit: 2c4f157d933b7d326d70178d2a6bc11ab982b504
+  source_url: "https://github.com/garrytan/gstack/tree/2c4f157d933b7d326d70178d2a6bc11ab982b504/skillify"
   upstream_name: skillify
   upstream_license: MIT
   attribution: garrytan
   tier: auto
-  synced_at: "2026-12-27T21:42:08Z"
+  synced_at: "2026-12-29T13:43:57Z"
   upstream_tags: skillify, codify this scrape, save this scrape, make this permanent
 ---
 
@@ -298,8 +298,10 @@ fully self-contained and cannot drift from the SDK version it was tested with.
 
 ## Step 7 — Stage the skill (D3 atomic write)
 
-Use the helper at `browse/src/browser-skill-write.ts`. Construct an inline
-TypeScript snippet (or shell out to a small Bun one-liner) that calls:
+Use the helper at `browse/src/browser-skill-write.ts`. Write a small
+TypeScript file in a fresh `mktemp -d` folder and start this one and the later
+snippets from the project with
+`bun --no-env-file --config=/dev/null --tsconfig-override=/dev/null <file>`:
 
 ```ts
 import { stageSkill } from '<gstack-install>/browse/src/browser-skill-write';
@@ -417,6 +419,10 @@ const dest = commitSkill({
 });
 console.log(`Committed: ${dest}`);
 ```
+
+At project tier this also records the user's yes for these exact files on this
+machine. After an edit, and for everyone else who opens the project, the skill
+has to be allowed once with `$B skill allow <name>`.
 
 If `commitSkill` throws "already exists" (tier-shadowing collision the
 user dismissed in step 2), report and ask whether to:

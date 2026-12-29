@@ -2,7 +2,7 @@
 
 > Code review, refactoring, linting, static analysis and maintainability.
 
-[Back to the catalog](../README.md) · 166 skills
+[Back to the catalog](../README.md) · 165 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -63,7 +63,6 @@
 | [`critique`](../skills/critique/SKILL.md) | Run a 5-dimension expert design review on any HTML artifact in the project — Philosophy / Visual hierarchy / Detail / Functionality / Innovation, each scored 0–10. Outputs a single | auto | 61 | Apache-2.0 |
 | [`five-axis-code-review`](../skills/five-axis-code-review/SKILL.md) | Five-axis code review checklist (correctness, security, readability, performance, test coverage) producing actionable comments instead of style nitpicks. Use when the user asks to | bulk | 61 | MIT |
 | [`logic-review`](../skills/logic-review/SKILL.md) | Find logic bugs in a single file or function via semi-formal execution tracing (Premises → Trace → Divergence → Trigger → Remedy). | bulk | 61 | MIT |
-| [`plan-eng-review`](../skills/plan-eng-review/SKILL.md) | Use when planning a feature or reviewing a plan: locks in architecture, data flow, edge cases, tests. Use for: plan a feature, review architecture. (gstack) | auto | 61 | MIT |
 | [`apify-actor-development`](../skills/apify-actor-development/SKILL.md) | Create, modify and validate Apify Actors with scoped inputs, storage schemas, runtime logic and deployment review. | bulk | 60 | MIT |
 | [`break-ai-fix-loops`](../skills/break-ai-fix-loops/SKILL.md) | Stop ineffective AI coding repair loops with stable failure fingerprints, a three-attempt budget, real-path proof, negative controls, and tested rollback. | bulk | 60 | MIT |
 | [`brooks-lint`](../skills/brooks-lint/SKILL.md) | AI code reviewer grounded in classic software engineering books for catching design smells, coupling issues, and architectural risks. | bulk | 60 | MIT |
@@ -135,6 +134,7 @@
 | [`blender-qa-review`](../skills/blender-qa-review/SKILL.md) | Production QA gate for Blender assets using viewport screenshots, validation checklists, naming audits, and ship/no-ship verdicts via MCP. | bulk | 51 | MIT |
 | [`brooks-review`](../skills/brooks-review/SKILL.md) | PR code review that surfaces decay risks, design smells, and maintainability issues with concrete Symptom → Source → Consequence → Remedy findings, drawing on twelve classic engine | bulk | 51 | MIT |
 | [`logistics-exception-management`](../skills/logistics-exception-management/SKILL.md) | Triage freight delays, damage, shortages, loss and carrier disputes; prepare evidence, recovery options and communications with jurisdiction-specific review. | bulk | 51 | MIT |
+| [`plan-eng-review`](../skills/plan-eng-review/SKILL.md) | Makes a plan ready to build: checks it against the code, finds what it forgot (existing data, parallel runs, half-failed steps) and fixes the plan. (gstack) | auto | 51 | MIT |
 | [`aas-review-stack`](../skills/aas-review-stack/SKILL.md) | Review AAS stack manifests, preview plans and selection evidence in Workbench without applying changes. | bulk | 50 | MIT |
 | [`lightning-architecture-review`](../skills/lightning-architecture-review/SKILL.md) | Review Bitcoin Lightning Network protocol designs, compare channel factory approaches, and analyze Layer 2 scaling tradeoffs. Covers trust models, on-chain footprint, consensus req | bulk | 50 | MIT |
 | [`nerdzao-elite`](../skills/nerdzao-elite/SKILL.md) | Software engineering and product design workflow and Senior Product Designer. Full workflow with planning, architecture, TDD, clean code, and pixel-perfect UX validation. | bulk | 50 | MIT |
@@ -143,7 +143,6 @@
 | [`agent-storefront-lint`](../skills/agent-storefront-lint/SKILL.md) | Lint storefront discovery documents and advertised free routes before release. | bulk | 49 | MIT |
 | [`gha-security-review`](../skills/gha-security-review/SKILL.md) | Review GitHub Actions workflows for exploitable vulnerabilities with concrete attack paths and harmless proof-of-concept sketches. Require explicit authorization for active testing | bulk | 49 | MIT |
 | [`github-pr-workflow`](../skills/github-pr-workflow/SKILL.md) | Prepare a GitHub pull request from a feature branch — branch hygiene, commit shape, title/body, verification notes, screenshots for UI work, and replies to review comments. | auto | 49 | MIT |
-| [`gstack-plan`](../skills/gstack-plan/SKILL.md) | Use before building a feature: challenge the scope, then review architecture, code quality, tests and performance, and end with a plan to build. (gstack) | auto | 49 | MIT |
 | [`permission-manager`](../skills/permission-manager/SKILL.md) | Manage opencode permissions: review always-allow lists, suggest safe read-only commands, configure permission patterns | bulk | 49 | MIT |
 | [`ponytail-task-to-pr`](../skills/ponytail-task-to-pr/SKILL.md) | A task in, a reviewed GitHub PR out: code, PR, then review rounds that fix every comment until nothing is left. Runs only when called. | auto | 49 | MIT |
 | [`styleseed-design-review`](../skills/styleseed-design-review/SKILL.md) | Reviews UI/frontend code and tells you exactly why it "looks AI-generated" — then how to fix it. | bulk | 49 | MIT |

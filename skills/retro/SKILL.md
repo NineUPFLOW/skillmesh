@@ -15,13 +15,13 @@ metadata:
   origin: upstream
   source: garrytan/gstack
   source_path: retro/SKILL.md
-  source_commit: 0e90804552d315be43138e35eb011e1998c98b02
-  source_url: "https://github.com/garrytan/gstack/tree/0e90804552d315be43138e35eb011e1998c98b02/retro"
+  source_commit: 2c4f157d933b7d326d70178d2a6bc11ab982b504
+  source_url: "https://github.com/garrytan/gstack/tree/2c4f157d933b7d326d70178d2a6bc11ab982b504/retro"
   upstream_name: retro
   upstream_license: MIT
   attribution: garrytan
   tier: auto
-  synced_at: "2026-12-27T21:42:08Z"
+  synced_at: "2026-12-29T13:43:57Z"
   upstream_tags: weekly retro, what did we ship, engineering retrospective
 ---
 
@@ -181,7 +181,7 @@ Run `gstack-retro-metrics` with the detected base branch and computed start (whe
 
 ```bash
 _RM="$HOME/.claude/skills/gstack/bin/gstack-retro-metrics"
-[ -x "$_RM" ] || _RM=".claude/skills/gstack/bin/gstack-retro-metrics"
+[ -d "$HOME/.claude/skills/gstack" ] || _RM=".claude/skills/gstack/bin/gstack-retro-metrics"
 "$_RM" --base "<default>" --since "<since>" --today "<today>" \
   || echo "RETRO_METRICS: unavailable — stale install (read the helper source for manual computation)"
 ```
@@ -203,8 +203,10 @@ Also check `RETRO_REF`: if it is not `origin/<default>` (local-only repo, missin
 | Line | Meaning |
 |------|---------|
 | `COMMIT: hash\|author\|datetime\|+ins/-del\|subject` | One per commit, newest first (capped at 300) — the raw material for narrative anchoring |
-| `COMMITS` / `MERGE_COMMITS` / `CONTRIBUTORS` | Window totals on the analyzed ref |
-| `INSERTIONS` / `DELETIONS` / `NET_LOC` | Raw LOC |
+| `COMMITS` / `MERGE_COMMITS` / `BOT_COMMITS` / `CONTRIBUTORS` | Window totals on the analyzed ref. `COMMITS` leaves merges out and includes bots; `CONTRIBUTORS` leaves bots out |
+| `SAME_PERSON` / `MAYBE_SAME_PERSON` | Names joined because they share an address / names that look alike but don't. For the second, tell the reader that `CONTRIBUTORS` may count one person twice and that a `.mailmap` line settles it; never merge them silently |
+| `MERGE_COMMIT: hash\|author\|datetime\|subject` / `BOT: name\|commits\|...` | Merges and bots, listed apart from `COMMIT:` and `AUTHOR:` |
+| `INSERTIONS` / `DELETIONS` / `NET_LOC` | Raw LOC, without build output and lock files (`LOCKFILE_LINES` says how much was left out) |
 | `LOGICAL_SLOC_ADDED` | Non-blank, non-comment added lines — the primary code-volume metric |
 | `TEST_INSERTIONS` / `TEST_RATIO` | Test LOC (test/spec paths + .test./.spec. suffixes) and its share of insertions |
 | `WEIGHTED_COMMITS` | Commits × files-touched, capped at 20 per commit |
@@ -436,7 +438,7 @@ Load history, shared across worktrees (`<today>`: session-reminder date):
 
 ```bash
 _RM="$HOME/.claude/skills/gstack/bin/gstack-retro-metrics"
-[ -x "$_RM" ] || _RM=".claude/skills/gstack/bin/gstack-retro-metrics"
+[ -d "$HOME/.claude/skills/gstack" ] || _RM=".claude/skills/gstack/bin/gstack-retro-metrics"
 today="<today>"
 "$_RM" --history --next "$today"
 ```
@@ -570,11 +572,12 @@ Same midnight-aligned logic as the regular retro. Default 7d. The second argumen
 Locate and run the discovery script using this fallback chain:
 
 ```bash
+_G="$HOME/.claude/skills/gstack"
+[ -d "$_G" ] || _G=.claude/skills/gstack
 DISCOVER_BIN=""
-[ -x ~/.claude/skills/gstack/bin/gstack-global-discover ] && DISCOVER_BIN=~/.claude/skills/gstack/bin/gstack-global-discover
-[ -z "$DISCOVER_BIN" ] && [ -x .claude/skills/gstack/bin/gstack-global-discover ] && DISCOVER_BIN=.claude/skills/gstack/bin/gstack-global-discover
+[ -x "$_G/bin/gstack-global-discover" ] && DISCOVER_BIN=$_G/bin/gstack-global-discover
 [ -z "$DISCOVER_BIN" ] && which gstack-global-discover >/dev/null 2>&1 && DISCOVER_BIN=$(which gstack-global-discover)
-[ -z "$DISCOVER_BIN" ] && [ -f bin/gstack-global-discover.ts ] && DISCOVER_BIN="bun --no-env-file --config=/dev/null --tsconfig-override=/dev/null run bin/gstack-global-discover.ts"
+[ -z "$DISCOVER_BIN" ] && [ -f "$_G/bin/gstack-global-discover.ts" ] && DISCOVER_BIN="bun --no-env-file --config=/dev/null --tsconfig-override=/dev/null run $_G/bin/gstack-global-discover.ts"
 echo "DISCOVER_BIN: $DISCOVER_BIN"
 ```
 

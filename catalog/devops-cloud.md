@@ -2,7 +2,7 @@
 
 > CI/CD, containers, Kubernetes, Terraform, observability and incident response.
 
-[Back to the catalog](../README.md) · 347 skills
+[Back to the catalog](../README.md) · 348 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -139,7 +139,6 @@
 | [`gcp-gke`](../skills/gcp-gke/SKILL.md) | Deploy and manage Google Kubernetes Engine clusters. Configure node pools, networking, and workload identity. Use when running Kubernetes on GCP. | bulk | 65 | MIT |
 | [`gcp-networking`](../skills/gcp-networking/SKILL.md) | Configure VPCs, firewall rules, and Cloud NAT. Implement shared VPC and private service connect. Use when designing GCP network infrastructure. | bulk | 65 | MIT |
 | [`it-operations`](../skills/it-operations/SKILL.md) | Manages IT infrastructure, monitoring, incident response, and service reliability. Provides frameworks for ITIL service management, observability strategies, automation, backup/rec | community | 65 | MIT |
-| [`land-and-deploy`](../skills/land-and-deploy/SKILL.md) | Land and deploy workflow. Use for: merge and deploy, land the pr, ship to production. (gstack) | auto | 65 | MIT |
 | [`linux-administration`](../skills/linux-administration/SKILL.md) | System administration for Linux servers. Manage packages, services, and system configuration. Use when administering Linux systems. | bulk | 65 | MIT |
 | [`load-balancing`](../skills/load-balancing/SKILL.md) | Configure load balancers and traffic distribution. Implement health checks and SSL termination. Use when distributing traffic across servers. | bulk | 65 | MIT |
 | [`mac-mini-llm-lab`](../skills/mac-mini-llm-lab/SKILL.md) | Configure a Mac mini as a reliable local LLM server with remote access, observability, and power-safe operation. Use when building an always-on private AI inference server on Apple | bulk | 65 | MIT |
@@ -206,6 +205,7 @@
 | [`jenkins`](../skills/jenkins/SKILL.md) | Create and manage Jenkins CI/CD pipelines, configure agents, manage plugins, and automate builds. | bulk | 60 | MIT |
 | [`kubernetes-ops`](../skills/kubernetes-ops/SKILL.md) | Deploy, scale, and manage Kubernetes workloads. | bulk | 60 | MIT |
 | [`kustomize`](../skills/kustomize/SKILL.md) | Customize Kubernetes manifests without templating using Kustomize. | bulk | 60 | MIT |
+| [`land-and-deploy`](../skills/land-and-deploy/SKILL.md) | Merge a pull request once its checks pass, release it, and use what changed on the live site, now and ten minutes later. Use for: merge and deploy. (gstack) | auto | 60 | MIT |
 | [`llm-caching`](../skills/llm-caching/SKILL.md) | Implement multi-layer LLM caching with exact match, semantic similarity, and provider-side prompt caching. | bulk | 60 | MIT |
 | [`llm-cost-optimization`](../skills/llm-cost-optimization/SKILL.md) | Reduce LLM API and infrastructure costs through model selection, prompt caching, batching, caching, quantization, and self-hosting strategies. | bulk | 60 | MIT |
 | [`llm-fine-tuning`](../skills/llm-fine-tuning/SKILL.md) | Set up infrastructure for fine-tuning LLMs with QLoRA, LoRA, and full fine-tuning using Hugging Face TRL, Axolotl, and distributed training with DeepSpeed or FSDP. | bulk | 60 | MIT |
@@ -307,6 +307,7 @@
 | [`aglit`](../skills/aglit/SKILL.md) | Set up remote control of Mac and Windows computers with the Aglit CLI, then control one or many of them from a web Console or phone app. | bulk | 54 | MIT |
 | [`azure-maps-search-dotnet`](../skills/azure-maps-search-dotnet/SKILL.md) | Azure Maps SDK for .NET. Location-based services including geocoding, routing, rendering, geolocation, and weather. Use for address search, directions, map tiles, IP geolocation, a | bulk | 54 | MIT |
 | [`azure-search-documents-py`](../skills/azure-search-documents-py/SKILL.md) | Azure AI Search SDK for Python. Use for vector search, hybrid search, semantic ranking, indexing, and skillsets. | bulk | 54 | MIT |
+| [`build-check`](../skills/build-check/SKILL.md) | Use when coding: run every check CI runs on a pull request, here, until green. Use for: run the checks, make the tests pass, make it green. (gstack) | auto | 54 | MIT |
 | [`fedora-hyprland-installer`](../skills/fedora-hyprland-installer/SKILL.md) | Install, configure, verify, repair, update, and uninstall Hyprland on Fedora Linux with GPU-aware detection (NVIDIA/AMD/Intel). | bulk | 54 | MIT |
 | [`kubernetes-crd-storage-version-audit`](../skills/kubernetes-crd-storage-version-audit/SKILL.md) | Audit Kubernetes CustomResourceDefinition storage version changes read-only against saved status.storedVersions, served flags, conversion webhooks, and safe migration steps. | bulk | 54 | MIT |
 | [`oci-image-platform-audit`](../skills/oci-image-platform-audit/SKILL.md) | Audit local OCI Image Layout v1.1.1 directories offline for index/manifest media types, blob digests and sizes, platform vs. config OS/arch/variant alignment, and non-image artifac | bulk | 54 | MIT |

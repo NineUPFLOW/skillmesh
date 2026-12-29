@@ -1,0 +1,16 @@
+{
+  "id": "understand-explain",
+  "origin": "upstream",
+  "source_id": "knowifylab-understand-anything",
+  "source": "KnowifyLab/Understand-Anything",
+  "source_path": "understand-anything-plugin/skills/understand-explain/SKILL.md",
+  "source_commit": "c52a8315e7e6df3c56cac6313a3d3dd9cbd7900a",
+  "source_url": "https://github.com/KnowifyLab/Understand-Anything/tree/c52a8315e7e6df3c56cac6313a3d3dd9cbd7900a/understand-anything-plugin/skills/understand-explain",
+  "license": "MIT",
+  "attribution": "KnowifyLab",
+  "tier": "auto",
+  "upstream_name": "understand-explain",
+  "digest": "16caa3543b19c60df0853ebddbd2b4e3d60b5482ffb24097c41a5363926fa8b1",
+  "support_files": [],
+  "synced_at": "2026-12-29T13:44:10Z"
+}

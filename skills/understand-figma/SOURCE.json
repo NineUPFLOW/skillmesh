@@ -1,0 +1,16 @@
+{
+  "id": "understand-figma",
+  "origin": "upstream",
+  "source_id": "knowifylab-understand-anything",
+  "source": "KnowifyLab/Understand-Anything",
+  "source_path": "understand-anything-plugin/skills/understand-figma/SKILL.md",
+  "source_commit": "c52a8315e7e6df3c56cac6313a3d3dd9cbd7900a",
+  "source_url": "https://github.com/KnowifyLab/Understand-Anything/tree/c52a8315e7e6df3c56cac6313a3d3dd9cbd7900a/understand-anything-plugin/skills/understand-figma",
+  "license": "MIT",
+  "attribution": "KnowifyLab",
+  "tier": "auto",
+  "upstream_name": "understand-figma",
+  "digest": "33fb2abb279b25c3123c92d67a9d40a4d383068768251cbfd2b47f18b30ad296",
+  "support_files": [],
+  "synced_at": "2026-12-29T13:44:10Z"
+}
