@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/workflow-automation/trigger-dev/SKILL.md",
-  "source_commit": "1637b5e84c41b3ff0b6e91c7c3c55519ddf01bb8",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/1637b5e84c41b3ff0b6e91c7c3c55519ddf01bb8/cli-tool/components/skills/workflow-automation/trigger-dev",
+  "source_commit": "eddb3e287e83e2bf26e9675e9cc7d918b1475003",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/eddb3e287e83e2bf26e9675e9cc7d918b1475003/cli-tool/components/skills/workflow-automation/trigger-dev",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "trigger-dev",
-  "digest": "f0537be04a95c038c3348e2d19088b381d9b1042d3f089d6790ba990ac8a665f",
+  "digest": "218a4b2b2f801e01ae7d47dcbe2339979aa9cc5fdffc2aecc8bbcb79afaf8152",
   "support_files": [],
-  "synced_at": "2026-12-29T22:17:48Z"
+  "synced_at": "2026-12-30T11:31:10Z"
 }

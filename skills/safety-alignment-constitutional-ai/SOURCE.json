@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/ai-research/safety-alignment-constitutional-ai/SKILL.md",
-  "source_commit": "1637b5e84c41b3ff0b6e91c7c3c55519ddf01bb8",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/1637b5e84c41b3ff0b6e91c7c3c55519ddf01bb8/cli-tool/components/skills/ai-research/safety-alignment-constitutional-ai",
+  "source_commit": "eddb3e287e83e2bf26e9675e9cc7d918b1475003",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/eddb3e287e83e2bf26e9675e9cc7d918b1475003/cli-tool/components/skills/ai-research/safety-alignment-constitutional-ai",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "safety-alignment-constitutional-ai",
-  "digest": "b2d4716d32146ae35dca7ee7fbbc7475a4a3964ab44a26ac57d58a4b558cdaa5",
+  "digest": "aff1cb74067e90a054100f8cb5e87ab4e19898f8cb36c2e8a69164e14b6faaa5",
   "support_files": [],
-  "synced_at": "2026-12-29T22:17:48Z"
+  "synced_at": "2026-12-30T11:31:10Z"
 }

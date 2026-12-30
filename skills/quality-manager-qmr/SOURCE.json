@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/enterprise-communication/quality-manager-qmr/SKILL.md",
-  "source_commit": "1637b5e84c41b3ff0b6e91c7c3c55519ddf01bb8",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/1637b5e84c41b3ff0b6e91c7c3c55519ddf01bb8/cli-tool/components/skills/enterprise-communication/quality-manager-qmr",
+  "source_commit": "eddb3e287e83e2bf26e9675e9cc7d918b1475003",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/eddb3e287e83e2bf26e9675e9cc7d918b1475003/cli-tool/components/skills/enterprise-communication/quality-manager-qmr",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "quality-manager-qmr",
-  "digest": "c5433cfa0fc81a5e4a408d56c44729dd6af396beba7a35f18fb106cbcc058cf3",
+  "digest": "6ed4ea467f82f209020db533268f164e2a3fc796ff48f8a6913e9ac826f8a976",
   "support_files": [],
-  "synced_at": "2026-12-29T22:17:48Z"
+  "synced_at": "2026-12-30T11:31:10Z"
 }

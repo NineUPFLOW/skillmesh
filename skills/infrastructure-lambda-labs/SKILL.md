@@ -8,13 +8,13 @@ metadata:
   origin: upstream
   source: davila7/claude-code-templates
   source_path: cli-tool/components/skills/ai-research/infrastructure-lambda-labs/SKILL.md
-  source_commit: 1637b5e84c41b3ff0b6e91c7c3c55519ddf01bb8
-  source_url: "https://github.com/davila7/claude-code-templates/tree/1637b5e84c41b3ff0b6e91c7c3c55519ddf01bb8/cli-tool/components/skills/ai-research/infrastructure-lambda-labs"
+  source_commit: eddb3e287e83e2bf26e9675e9cc7d918b1475003
+  source_url: "https://github.com/davila7/claude-code-templates/tree/eddb3e287e83e2bf26e9675e9cc7d918b1475003/cli-tool/components/skills/ai-research/infrastructure-lambda-labs"
   upstream_name: infrastructure-lambda-labs
   upstream_license: MIT
   attribution: davila7
   tier: community
-  synced_at: "2026-12-29T21:17:53Z"
+  synced_at: "2026-12-30T10:31:45Z"
   upstream_tags: Infrastructure, GPU Cloud, Training, Inference, Lambda Labs
 ---
 
@@ -543,8 +543,8 @@ python inference.py \
 
 ## References
 
-- **[Advanced Usage](https://github.com/davila7/claude-code-templates/blob/1637b5e84c41b3ff0b6e91c7c3c55519ddf01bb8/cli-tool/components/skills/ai-research/infrastructure-lambda-labs/references/advanced-usage.md)** - Multi-node training, API automation
-- **[Troubleshooting](https://github.com/davila7/claude-code-templates/blob/1637b5e84c41b3ff0b6e91c7c3c55519ddf01bb8/cli-tool/components/skills/ai-research/infrastructure-lambda-labs/references/troubleshooting.md)** - Common issues and solutions
+- **[Advanced Usage](https://github.com/davila7/claude-code-templates/blob/eddb3e287e83e2bf26e9675e9cc7d918b1475003/cli-tool/components/skills/ai-research/infrastructure-lambda-labs/references/advanced-usage.md)** - Multi-node training, API automation
+- **[Troubleshooting](https://github.com/davila7/claude-code-templates/blob/eddb3e287e83e2bf26e9675e9cc7d918b1475003/cli-tool/components/skills/ai-research/infrastructure-lambda-labs/references/troubleshooting.md)** - Common issues and solutions
 
 ## Resources
 

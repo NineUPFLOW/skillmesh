@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: davila7/claude-code-templates
   source_path: cli-tool/components/skills/ai-research/post-training-miles/SKILL.md
-  source_commit: 1637b5e84c41b3ff0b6e91c7c3c55519ddf01bb8
-  source_url: "https://github.com/davila7/claude-code-templates/tree/1637b5e84c41b3ff0b6e91c7c3c55519ddf01bb8/cli-tool/components/skills/ai-research/post-training-miles"
+  source_commit: eddb3e287e83e2bf26e9675e9cc7d918b1475003
+  source_url: "https://github.com/davila7/claude-code-templates/tree/eddb3e287e83e2bf26e9675e9cc7d918b1475003/cli-tool/components/skills/ai-research/post-training-miles"
   upstream_name: post-training-miles
   upstream_license: MIT
   attribution: davila7
   tier: community
-  synced_at: "2026-12-29T21:17:53Z"
+  synced_at: "2026-12-30T10:31:45Z"
 ---
 
 # miles: Enterprise-Grade RL for Large-Scale Model Training
@@ -166,7 +166,7 @@ For online SFT of draft model during training:
 
 ## Configuration Reference
 
-miles inherits all slime arguments. See [slime API Reference](https://github.com/davila7/claude-code-templates/blob/1637b5e84c41b3ff0b6e91c7c3c55519ddf01bb8/cli-tool/components/skills/ai-research/slime/references/api-reference.md) for the complete list.
+miles inherits all slime arguments. See [slime API Reference](https://github.com/davila7/claude-code-templates/blob/eddb3e287e83e2bf26e9675e9cc7d918b1475003/cli-tool/components/skills/ai-research/slime/references/api-reference.md) for the complete list.
 
 ### Cluster Resources (from slime)
 
@@ -265,7 +265,7 @@ class Sample:
     rollout_routed_experts: list[list[int]]  # MoE routing for R3
 ```
 
-See [slime API Reference](https://github.com/davila7/claude-code-templates/blob/1637b5e84c41b3ff0b6e91c7c3c55519ddf01bb8/cli-tool/components/skills/ai-research/slime/references/api-reference.md) for the complete Sample definition.
+See [slime API Reference](https://github.com/davila7/claude-code-templates/blob/eddb3e287e83e2bf26e9675e9cc7d918b1475003/cli-tool/components/skills/ai-research/slime/references/api-reference.md) for the complete Sample definition.
 
 ---
 

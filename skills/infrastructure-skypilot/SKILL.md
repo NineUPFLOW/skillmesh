@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: davila7/claude-code-templates
   source_path: cli-tool/components/skills/ai-research/infrastructure-skypilot/SKILL.md
-  source_commit: 1637b5e84c41b3ff0b6e91c7c3c55519ddf01bb8
-  source_url: "https://github.com/davila7/claude-code-templates/tree/1637b5e84c41b3ff0b6e91c7c3c55519ddf01bb8/cli-tool/components/skills/ai-research/infrastructure-skypilot"
+  source_commit: eddb3e287e83e2bf26e9675e9cc7d918b1475003
+  source_url: "https://github.com/davila7/claude-code-templates/tree/eddb3e287e83e2bf26e9675e9cc7d918b1475003/cli-tool/components/skills/ai-research/infrastructure-skypilot"
   upstream_name: infrastructure-skypilot
   upstream_license: MIT
   attribution: davila7
   tier: community
-  synced_at: "2026-12-29T21:17:53Z"
+  synced_at: "2026-12-30T10:31:45Z"
 ---
 
 # SkyPilot Multi-Cloud Orchestration
@@ -505,8 +505,8 @@ sky jobs logs my-job
 
 ## References
 
-- **[Advanced Usage](https://github.com/davila7/claude-code-templates/blob/1637b5e84c41b3ff0b6e91c7c3c55519ddf01bb8/cli-tool/components/skills/ai-research/infrastructure-skypilot/references/advanced-usage.md)** - Multi-cloud, optimization, production patterns
-- **[Troubleshooting](https://github.com/davila7/claude-code-templates/blob/1637b5e84c41b3ff0b6e91c7c3c55519ddf01bb8/cli-tool/components/skills/ai-research/infrastructure-skypilot/references/troubleshooting.md)** - Common issues and solutions
+- **[Advanced Usage](https://github.com/davila7/claude-code-templates/blob/eddb3e287e83e2bf26e9675e9cc7d918b1475003/cli-tool/components/skills/ai-research/infrastructure-skypilot/references/advanced-usage.md)** - Multi-cloud, optimization, production patterns
+- **[Troubleshooting](https://github.com/davila7/claude-code-templates/blob/eddb3e287e83e2bf26e9675e9cc7d918b1475003/cli-tool/components/skills/ai-research/infrastructure-skypilot/references/troubleshooting.md)** - Common issues and solutions
 
 ## Resources
 

@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/development/dependency-updater/SKILL.md",
-  "source_commit": "1637b5e84c41b3ff0b6e91c7c3c55519ddf01bb8",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/1637b5e84c41b3ff0b6e91c7c3c55519ddf01bb8/cli-tool/components/skills/development/dependency-updater",
+  "source_commit": "eddb3e287e83e2bf26e9675e9cc7d918b1475003",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/eddb3e287e83e2bf26e9675e9cc7d918b1475003/cli-tool/components/skills/development/dependency-updater",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "dependency-updater",
-  "digest": "9d21d3952154de6215c2cd04f8299ec7521622ab898c0ee53a18cea8d47e0edb",
+  "digest": "493670451ff70a6f49017295e5f2b40449096ba50d7409f7d68f8d396efebb67",
   "support_files": [],
-  "synced_at": "2026-12-29T22:17:48Z"
+  "synced_at": "2026-12-30T11:31:10Z"
 }

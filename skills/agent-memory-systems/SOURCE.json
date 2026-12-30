@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/ai-research/agent-memory-systems/SKILL.md",
-  "source_commit": "1637b5e84c41b3ff0b6e91c7c3c55519ddf01bb8",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/1637b5e84c41b3ff0b6e91c7c3c55519ddf01bb8/cli-tool/components/skills/ai-research/agent-memory-systems",
+  "source_commit": "eddb3e287e83e2bf26e9675e9cc7d918b1475003",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/eddb3e287e83e2bf26e9675e9cc7d918b1475003/cli-tool/components/skills/ai-research/agent-memory-systems",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "agent-memory-systems",
-  "digest": "7c4f515db2a461609c3af4eca706f1b0b1454c20082ab73851b803f0d3233cf4",
+  "digest": "f4506141934947c7acc744f57fd2911f06c5e1da7fd64a66ae128927978ec105",
   "support_files": [],
-  "synced_at": "2026-12-29T22:17:47Z"
+  "synced_at": "2026-12-30T11:31:10Z"
 }

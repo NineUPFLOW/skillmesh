@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/scientific/matplotlib/SKILL.md",
-  "source_commit": "1637b5e84c41b3ff0b6e91c7c3c55519ddf01bb8",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/1637b5e84c41b3ff0b6e91c7c3c55519ddf01bb8/cli-tool/components/skills/scientific/matplotlib",
+  "source_commit": "eddb3e287e83e2bf26e9675e9cc7d918b1475003",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/eddb3e287e83e2bf26e9675e9cc7d918b1475003/cli-tool/components/skills/scientific/matplotlib",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "matplotlib",
-  "digest": "f53926c523be83b60c4dedc7b4980af6577298e83ad9210e3162e89e67a88e9a",
+  "digest": "dec9ca01f3d9f44f7503c300dbbd5b628d1c04ed32000a9d05db9fb1e5384f05",
   "support_files": [],
-  "synced_at": "2026-12-29T22:17:48Z"
+  "synced_at": "2026-12-30T11:31:10Z"
 }

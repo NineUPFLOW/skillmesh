@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/scientific/geopandas/SKILL.md",
-  "source_commit": "1637b5e84c41b3ff0b6e91c7c3c55519ddf01bb8",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/1637b5e84c41b3ff0b6e91c7c3c55519ddf01bb8/cli-tool/components/skills/scientific/geopandas",
+  "source_commit": "eddb3e287e83e2bf26e9675e9cc7d918b1475003",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/eddb3e287e83e2bf26e9675e9cc7d918b1475003/cli-tool/components/skills/scientific/geopandas",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "geopandas",
-  "digest": "92c75692c0ae8930f479235b2acb6a874ac247a6ea7eed7ff6ee026583d2cf7f",
+  "digest": "d72194fb8d4e4942c77f45c3628959f83b5f98b4bf72f82297a5c4c0d98dee75",
   "support_files": [],
-  "synced_at": "2026-12-29T22:17:48Z"
+  "synced_at": "2026-12-30T11:31:10Z"
 }

@@ -6,19 +6,19 @@ metadata:
   origin: upstream
   source: paperclipai/paperclip
   source_path: ".agents/skills/create-runner-adapter/SKILL.md"
-  source_commit: 6f4623a9b50d918743a03844deceedb2feabad7c
-  source_url: "https://github.com/paperclipai/paperclip/tree/6f4623a9b50d918743a03844deceedb2feabad7c/.agents/skills/create-runner-adapter"
+  source_commit: 7e881431cf41ba9d34e0cc923941c92a5bafaac0
+  source_url: "https://github.com/paperclipai/paperclip/tree/7e881431cf41ba9d34e0cc923941c92a5bafaac0/.agents/skills/create-runner-adapter"
   upstream_name: create-runner-adapter
   upstream_license: MIT
   attribution: paperclipai
   tier: auto
-  synced_at: "2026-12-29T22:17:34Z"
+  synced_at: "2026-12-30T11:31:05Z"
 ---
 
 # Add a native Runner adapter
 
 For a personal agent such as Dot, Grok Bot or Muse, first use
-[create-external-bot-integration](https://github.com/paperclipai/paperclip/blob/6f4623a9b50d918743a03844deceedb2feabad7c/.agents/skills/create-external-bot-integration/SKILL.md)
+[create-external-bot-integration](https://github.com/paperclipai/paperclip/blob/7e881431cf41ba9d34e0cc923941c92a5bafaac0/.agents/skills/create-external-bot-integration/SKILL.md)
 to define direct access and two-way delivery. Use this skill for any new
 native harness support its managed assignments require.
 
@@ -28,8 +28,8 @@ behind a Runner harness driver. Preserve existing direct adapters and historical
 records as compatibility constraints; do not route this work through their
 package-authoring recipe or migrate agents as a side effect.
 
-The complete procedure is the [Runner integration playbook](https://github.com/paperclipai/paperclip/blob/6f4623a9b50d918743a03844deceedb2feabad7c/doc/RUNNER-INTEGRATION-PLAYBOOK.md).
-Use its [working templates](https://github.com/paperclipai/paperclip/blob/6f4623a9b50d918743a03844deceedb2feabad7c/doc/runner-integration-templates.md) for the
+The complete procedure is the [Runner integration playbook](https://github.com/paperclipai/paperclip/blob/7e881431cf41ba9d34e0cc923941c92a5bafaac0/doc/RUNNER-INTEGRATION-PLAYBOOK.md).
+Use its [working templates](https://github.com/paperclipai/paperclip/blob/7e881431cf41ba9d34e0cc923941c92a5bafaac0/doc/runner-integration-templates.md) for the
 release contract, capability inventory, acceptance ledger, and failure record.
 These repository files contain the decision rules and test criteria themselves.
 No private chat, task, prior campaign, or separate private repository is required.
