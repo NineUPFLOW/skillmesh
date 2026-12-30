@@ -4,13 +4,13 @@
   "source_id": "paperclipai-paperclip",
   "source": "paperclipai/paperclip",
   "source_path": "server/src/onboarding-assets/first-task/skills/first-task/SKILL.md",
-  "source_commit": "7e881431cf41ba9d34e0cc923941c92a5bafaac0",
-  "source_url": "https://github.com/paperclipai/paperclip/tree/7e881431cf41ba9d34e0cc923941c92a5bafaac0/server/src/onboarding-assets/first-task/skills/first-task",
+  "source_commit": "79731abb0ccf2b11a93a9f8821c4c66b1b957ee3",
+  "source_url": "https://github.com/paperclipai/paperclip/tree/79731abb0ccf2b11a93a9f8821c4c66b1b957ee3/server/src/onboarding-assets/first-task/skills/first-task",
   "license": "MIT",
   "attribution": "paperclipai",
   "tier": "auto",
   "upstream_name": "first-task",
-  "digest": "d2e1c1ff6ad72c1cbbedf03bd264a7a7e63f375af6e8c8641484a0e9586e6833",
+  "digest": "af3f2243cc207c446c00a6b3c457a9d3d80e6218b973e252738c299d2ff91a74",
   "support_files": [],
-  "synced_at": "2026-12-30T11:31:10Z"
+  "synced_at": "2026-12-30T22:17:44Z"
 }

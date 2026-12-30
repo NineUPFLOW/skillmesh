@@ -4,13 +4,13 @@
   "source_id": "thedotmack-claude-mem",
   "source": "thedotmack/claude-mem",
   "source_path": "plugin/skills/how-it-works/SKILL.md",
-  "source_commit": "14d5e9ca0a5082411104d6ad4c6ea953056739c2",
-  "source_url": "https://github.com/thedotmack/claude-mem/tree/14d5e9ca0a5082411104d6ad4c6ea953056739c2/plugin/skills/how-it-works",
+  "source_commit": "e341a6aceb29e5119e6f13b8662c6a1388dd1722",
+  "source_url": "https://github.com/thedotmack/claude-mem/tree/e341a6aceb29e5119e6f13b8662c6a1388dd1722/plugin/skills/how-it-works",
   "license": "Apache-2.0",
   "attribution": "thedotmack",
   "tier": "auto",
   "upstream_name": "how-it-works",
-  "digest": "d03fd7fff6cd4ec55f7abdb510b5d28d1cd4f30472844ba63a913ccc8bd4bca6",
+  "digest": "906dda6ba80fdf5ff9d638cde1c8ba635628439acab086fa09269805d58b00ee",
   "support_files": [],
-  "synced_at": "2026-12-30T11:31:10Z"
+  "synced_at": "2026-12-30T22:17:44Z"
 }

@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/security/sql-injection-testing/SKILL.md",
-  "source_commit": "eddb3e287e83e2bf26e9675e9cc7d918b1475003",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/eddb3e287e83e2bf26e9675e9cc7d918b1475003/cli-tool/components/skills/security/sql-injection-testing",
+  "source_commit": "b104e8613c7c83b972bfe633c0d3ec016e68d379",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/b104e8613c7c83b972bfe633c0d3ec016e68d379/cli-tool/components/skills/security/sql-injection-testing",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "sql-injection-testing",
-  "digest": "6462de3176a630a727906e3244fc15c1575ede904a1babd8251288024ff08676",
+  "digest": "5095a82ce220766a8cf1aba3048d99a5738ec8a16b2622177d0144c7c7b14016",
   "support_files": [],
-  "synced_at": "2026-12-30T11:31:10Z"
+  "synced_at": "2026-12-30T22:17:45Z"
 }

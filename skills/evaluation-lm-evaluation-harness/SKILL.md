@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: davila7/claude-code-templates
   source_path: cli-tool/components/skills/ai-research/evaluation-lm-evaluation-harness/SKILL.md
-  source_commit: eddb3e287e83e2bf26e9675e9cc7d918b1475003
-  source_url: "https://github.com/davila7/claude-code-templates/tree/eddb3e287e83e2bf26e9675e9cc7d918b1475003/cli-tool/components/skills/ai-research/evaluation-lm-evaluation-harness"
+  source_commit: b104e8613c7c83b972bfe633c0d3ec016e68d379
+  source_url: "https://github.com/davila7/claude-code-templates/tree/b104e8613c7c83b972bfe633c0d3ec016e68d379/cli-tool/components/skills/ai-research/evaluation-lm-evaluation-harness"
   upstream_name: evaluation-lm-evaluation-harness
   upstream_license: MIT
   attribution: davila7
   tier: community
-  synced_at: "2026-12-30T10:31:45Z"
+  synced_at: "2026-12-30T21:18:03Z"
 ---
 
 # lm-evaluation-harness - LLM Benchmarking
@@ -465,13 +465,13 @@ lm_eval --model hf \
 
 ## Advanced topics
 
-**Benchmark descriptions**: See [references/benchmark-guide.md](https://github.com/davila7/claude-code-templates/blob/eddb3e287e83e2bf26e9675e9cc7d918b1475003/cli-tool/components/skills/ai-research/evaluation-lm-evaluation-harness/references/benchmark-guide.md) for detailed description of all 60+ tasks, what they measure, and interpretation.
+**Benchmark descriptions**: See [references/benchmark-guide.md](https://github.com/davila7/claude-code-templates/blob/b104e8613c7c83b972bfe633c0d3ec016e68d379/cli-tool/components/skills/ai-research/evaluation-lm-evaluation-harness/references/benchmark-guide.md) for detailed description of all 60+ tasks, what they measure, and interpretation.
 
-**Custom tasks**: See [references/custom-tasks.md](https://github.com/davila7/claude-code-templates/blob/eddb3e287e83e2bf26e9675e9cc7d918b1475003/cli-tool/components/skills/ai-research/evaluation-lm-evaluation-harness/references/custom-tasks.md) for creating domain-specific evaluation tasks.
+**Custom tasks**: See [references/custom-tasks.md](https://github.com/davila7/claude-code-templates/blob/b104e8613c7c83b972bfe633c0d3ec016e68d379/cli-tool/components/skills/ai-research/evaluation-lm-evaluation-harness/references/custom-tasks.md) for creating domain-specific evaluation tasks.
 
-**API evaluation**: See [references/api-evaluation.md](https://github.com/davila7/claude-code-templates/blob/eddb3e287e83e2bf26e9675e9cc7d918b1475003/cli-tool/components/skills/ai-research/evaluation-lm-evaluation-harness/references/api-evaluation.md) for evaluating OpenAI, Anthropic, and other API models.
+**API evaluation**: See [references/api-evaluation.md](https://github.com/davila7/claude-code-templates/blob/b104e8613c7c83b972bfe633c0d3ec016e68d379/cli-tool/components/skills/ai-research/evaluation-lm-evaluation-harness/references/api-evaluation.md) for evaluating OpenAI, Anthropic, and other API models.
 
-**Multi-GPU strategies**: See [references/distributed-eval.md](https://github.com/davila7/claude-code-templates/blob/eddb3e287e83e2bf26e9675e9cc7d918b1475003/cli-tool/components/skills/ai-research/evaluation-lm-evaluation-harness/references/distributed-eval.md) for data parallel and tensor parallel evaluation.
+**Multi-GPU strategies**: See [references/distributed-eval.md](https://github.com/davila7/claude-code-templates/blob/b104e8613c7c83b972bfe633c0d3ec016e68d379/cli-tool/components/skills/ai-research/evaluation-lm-evaluation-harness/references/distributed-eval.md) for data parallel and tensor parallel evaluation.
 
 ## Hardware requirements
 

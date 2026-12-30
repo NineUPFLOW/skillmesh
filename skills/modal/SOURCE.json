@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/scientific/modal/SKILL.md",
-  "source_commit": "eddb3e287e83e2bf26e9675e9cc7d918b1475003",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/eddb3e287e83e2bf26e9675e9cc7d918b1475003/cli-tool/components/skills/scientific/modal",
+  "source_commit": "b104e8613c7c83b972bfe633c0d3ec016e68d379",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/b104e8613c7c83b972bfe633c0d3ec016e68d379/cli-tool/components/skills/scientific/modal",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "modal",
-  "digest": "debe50e73bd1246026ca2ed180097dcc570d55de6d95f8d2dd9efbe16e8d17a5",
+  "digest": "0ebfac1b74aee0524b934e2a1a0bbf1f3dba19bc9fec1d0eb7e0812523d043b3",
   "support_files": [],
-  "synced_at": "2026-12-30T11:31:10Z"
+  "synced_at": "2026-12-30T22:17:44Z"
 }

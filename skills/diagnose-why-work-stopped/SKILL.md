@@ -6,18 +6,18 @@ metadata:
   origin: upstream
   source: paperclipai/paperclip
   source_path: ".agents/skills/diagnose-why-work-stopped/SKILL.md"
-  source_commit: 7e881431cf41ba9d34e0cc923941c92a5bafaac0
-  source_url: "https://github.com/paperclipai/paperclip/tree/7e881431cf41ba9d34e0cc923941c92a5bafaac0/.agents/skills/diagnose-why-work-stopped"
+  source_commit: 79731abb0ccf2b11a93a9f8821c4c66b1b957ee3
+  source_url: "https://github.com/paperclipai/paperclip/tree/79731abb0ccf2b11a93a9f8821c4c66b1b957ee3/.agents/skills/diagnose-why-work-stopped"
   upstream_name: diagnose-why-work-stopped
   upstream_license: MIT
   attribution: paperclipai
   tier: auto
-  synced_at: "2026-12-30T11:31:05Z"
+  synced_at: "2026-12-30T22:17:37Z"
 ---
 
 # Diagnose Why Work Stopped
 
-Use [Fix Failed Paperclip Run](https://github.com/paperclipai/paperclip/blob/7e881431cf41ba9d34e0cc923941c92a5bafaac0/.agents/skills/fix-failed-paperclip-run/SKILL.md). It owns the current
+Use [Fix Failed Paperclip Run](https://github.com/paperclipai/paperclip/blob/79731abb0ccf2b11a93a9f8821c4c66b1b957ee3/.agents/skills/fix-failed-paperclip-run/SKILL.md). It owns the current
 workflow: find the first causal failure, reproduce it red, repair the shared
 contract, test second-order effects, verify the real workflow, and deliver a PR
 with passing checks. A normal request to fix stopped work continues through that

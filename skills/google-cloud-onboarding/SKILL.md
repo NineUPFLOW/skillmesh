@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: davila7/claude-code-templates
   source_path: cli-tool/components/skills/development/google-cloud-onboarding/SKILL.md
-  source_commit: eddb3e287e83e2bf26e9675e9cc7d918b1475003
-  source_url: "https://github.com/davila7/claude-code-templates/tree/eddb3e287e83e2bf26e9675e9cc7d918b1475003/cli-tool/components/skills/development/google-cloud-onboarding"
+  source_commit: b104e8613c7c83b972bfe633c0d3ec016e68d379
+  source_url: "https://github.com/davila7/claude-code-templates/tree/b104e8613c7c83b972bfe633c0d3ec016e68d379/cli-tool/components/skills/development/google-cloud-onboarding"
   upstream_name: google-cloud-onboarding
   upstream_license: MIT
   attribution: davila7
   tier: community
-  synced_at: "2026-12-30T10:31:45Z"
+  synced_at: "2026-12-30T21:18:03Z"
 ---
 
 # Onboarding to Google Cloud
@@ -139,7 +139,7 @@ Congrats - you just deployed your first Google Cloud resource!
 
 ## Reference Directory
 
--   [Google Cloud Setup Guide](https://github.com/davila7/claude-code-templates/blob/eddb3e287e83e2bf26e9675e9cc7d918b1475003/cli-tool/components/skills/development/google-cloud-onboarding/reference/google-cloud-setup.md): Detailed
+-   [Google Cloud Setup Guide](https://github.com/davila7/claude-code-templates/blob/b104e8613c7c83b972bfe633c0d3ec016e68d379/cli-tool/components/skills/development/google-cloud-onboarding/reference/google-cloud-setup.md): Detailed
     setup instructions and reference for Google Cloud onboarding.
 
 ## Validation Logic

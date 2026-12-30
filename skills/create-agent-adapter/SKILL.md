@@ -6,19 +6,19 @@ metadata:
   origin: upstream
   source: paperclipai/paperclip
   source_path: ".agents/skills/create-agent-adapter/SKILL.md"
-  source_commit: 7e881431cf41ba9d34e0cc923941c92a5bafaac0
-  source_url: "https://github.com/paperclipai/paperclip/tree/7e881431cf41ba9d34e0cc923941c92a5bafaac0/.agents/skills/create-agent-adapter"
+  source_commit: 79731abb0ccf2b11a93a9f8821c4c66b1b957ee3
+  source_url: "https://github.com/paperclipai/paperclip/tree/79731abb0ccf2b11a93a9f8821c4c66b1b957ee3/.agents/skills/create-agent-adapter"
   upstream_name: create-agent-adapter
   upstream_license: MIT
   attribution: paperclipai
   tier: auto
-  synced_at: "2026-12-30T11:31:05Z"
+  synced_at: "2026-12-30T22:17:37Z"
 ---
 
 # Creating a Paperclip Agent Adapter
 
 For an existing personal agent that can also initiate requests from its own
-conversation, start with [create-external-bot-integration](https://github.com/paperclipai/paperclip/blob/7e881431cf41ba9d34e0cc923941c92a5bafaac0/.agents/skills/create-external-bot-integration/SKILL.md).
+conversation, start with [create-external-bot-integration](https://github.com/paperclipai/paperclip/blob/79731abb0ccf2b11a93a9f8821c4c66b1b957ee3/.agents/skills/create-external-bot-integration/SKILL.md).
 
 An adapter bridges Paperclip's orchestration layer to a specific AI agent runtime (Claude Code, Codex CLI, a custom process, an HTTP endpoint, etc.). Each adapter is a self-contained package that provides implementations for **three consumers**: the server, the UI, and the CLI.
 

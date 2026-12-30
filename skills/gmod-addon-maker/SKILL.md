@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: davila7/claude-code-templates
   source_path: cli-tool/components/skills/gmod-addon-maker/SKILL.md
-  source_commit: eddb3e287e83e2bf26e9675e9cc7d918b1475003
-  source_url: "https://github.com/davila7/claude-code-templates/tree/eddb3e287e83e2bf26e9675e9cc7d918b1475003/cli-tool/components/skills/gmod-addon-maker"
+  source_commit: b104e8613c7c83b972bfe633c0d3ec016e68d379
+  source_url: "https://github.com/davila7/claude-code-templates/tree/b104e8613c7c83b972bfe633c0d3ec016e68d379/cli-tool/components/skills/gmod-addon-maker"
   upstream_name: gmod-addon-maker
   upstream_license: MIT
   attribution: davila7
   tier: community
-  synced_at: "2026-12-30T10:31:45Z"
+  synced_at: "2026-12-30T21:18:03Z"
 ---
 
 # GMod Addon Maker
@@ -32,8 +32,8 @@ When creating a GMod addon, follow these steps:
    - Define the addon’s purpose and features.
    - Identify target audience and use cases.
 2. **Lua Scripting**
-    - **Structure**: Follow the file organization patterns defined in [addon-structure](https://github.com/davila7/claude-code-templates/blob/eddb3e287e83e2bf26e9675e9cc7d918b1475003/cli-tool/components/skills/gmod-addon-maker/references/addon-structure.md).
-    - **Core Concepts**: Use [gmod-lua-states](https://github.com/davila7/claude-code-templates/blob/eddb3e287e83e2bf26e9675e9cc7d918b1475003/cli-tool/components/skills/gmod-addon-maker/references/state-exp.md) to understand strictly defined Server/Client/Shared realms.
+    - **Structure**: Follow the file organization patterns defined in [addon-structure](https://github.com/davila7/claude-code-templates/blob/b104e8613c7c83b972bfe633c0d3ec016e68d379/cli-tool/components/skills/gmod-addon-maker/references/addon-structure.md).
+    - **Core Concepts**: Use [gmod-lua-states](https://github.com/davila7/claude-code-templates/blob/b104e8613c7c83b972bfe633c0d3ec016e68d379/cli-tool/components/skills/gmod-addon-maker/references/state-exp.md) to understand strictly defined Server/Client/Shared realms.
     - **Specific API Lookup Rule**:
         - **STRICT PROHIBITION**: You are **FORBIDDEN** from constructing URLs by guessing (e.g., Do NOT try `wiki.facepunch.com/gmod/hook`). Most guessed URLs are 404 errors.
         - **Action Sequence**:
@@ -46,5 +46,5 @@ When creating a GMod addon, follow these steps:
     - Ensure content is optimized for performance and compatibility.
 4. **Testing and Debugging**
     - Tell user to test the addon in-game to identify and fix bugs or issues.
-    - See the [common-issues](https://github.com/davila7/claude-code-templates/blob/eddb3e287e83e2bf26e9675e9cc7d918b1475003/cli-tool/components/skills/gmod-addon-maker/references/common-error.md) reference for common problems and solutions during addon development.
+    - See the [common-issues](https://github.com/davila7/claude-code-templates/blob/b104e8613c7c83b972bfe633c0d3ec016e68d379/cli-tool/components/skills/gmod-addon-maker/references/common-error.md) reference for common problems and solutions during addon development.
     

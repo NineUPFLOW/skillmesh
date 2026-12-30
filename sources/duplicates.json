@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T11:31:10Z",
+  "generated_at": "2026-12-30T22:17:45Z",
   "duplicates": [
     {
       "slug": "2026",
@@ -461,6 +461,12 @@
       "slug": "discernment-nudge",
       "kept": "anthropic:discernment-nudge",
       "dropped": "davila7/claude-code-templates:cli-tool/components/skills/productivity/discernment-nudge/SKILL.md",
+      "same_content": false
+    },
+    {
+      "slug": "discord",
+      "kept": "openhands:discord",
+      "dropped": "paperclipai/paperclip:skills/discord/SKILL.md",
       "same_content": false
     },
     {
@@ -1829,6 +1835,12 @@
       "slug": "team-okrs",
       "kept": "nexu-io/open-design:design-templates/team-okrs/SKILL.md",
       "dropped": "nexu-io/open-design:plugins/_official/examples/team-okrs/SKILL.md",
+      "same_content": false
+    },
+    {
+      "slug": "telegram",
+      "kept": "agentic-awesome-skills:telegram",
+      "dropped": "paperclipai/paperclip:skills/telegram/SKILL.md",
       "same_content": false
     },
     {
