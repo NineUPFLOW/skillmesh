@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: thedotmack/claude-mem
   source_path: plugin/skills/ccs-align/SKILL.md
-  source_commit: 1a803757f77a8467bbd8ccddb2d13065392ec2a9
-  source_url: "https://github.com/thedotmack/claude-mem/tree/1a803757f77a8467bbd8ccddb2d13065392ec2a9/plugin/skills/ccs-align"
+  source_commit: dc9065afb3777aa35d4bf7e2f59b8929ee1472b6
+  source_url: "https://github.com/thedotmack/claude-mem/tree/dc9065afb3777aa35d4bf7e2f59b8929ee1472b6/plugin/skills/ccs-align"
   upstream_name: ccs-align
   upstream_license: Apache-2.0
   attribution: thedotmack
   tier: auto
-  synced_at: "2026-12-31T11:32:50Z"
+  synced_at: "2026-12-31T22:17:23Z"
 ---
 
 # CCS Align — Worker Watch seat (Phases 0–2 shipped; Phase 3 = verify / sign-off)
@@ -119,7 +119,7 @@ Use the `$WORKER_PORT` snippet above.
 
 ### Step 2 — Prove worker health (prefer `/api/health`)
 
-Prefer `GET /api/health`; also accept the viewer alias `GET /health`. The public worker docs still show `GET /health` and a `port` field — both are stale. Health does **not** return a port; use `GET /api/stats` (`worker.port`) if you need it.
+Prefer `GET /api/health`; also accept the viewer alias `GET /health`. Health does **not** return a port; use `GET /api/stats` (`worker.port`) if you need it.
 
 ```bash
 curl -sS "http://127.0.0.1:${WORKER_PORT}/api/health" || curl -sS "http://127.0.0.1:${WORKER_PORT}/health"

@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/scientific/pylabrobot/SKILL.md",
-  "source_commit": "7f8e0814e365b64a069e79fd6000921231fc6a50",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/7f8e0814e365b64a069e79fd6000921231fc6a50/cli-tool/components/skills/scientific/pylabrobot",
+  "source_commit": "6d10e1b4e0bc8d0e169913ec69b012109be788eb",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/6d10e1b4e0bc8d0e169913ec69b012109be788eb/cli-tool/components/skills/scientific/pylabrobot",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "pylabrobot",
-  "digest": "4f339ecf032afafd61858fac9d188253a5d6001e9ec1f77fb1a68be45ae12183",
+  "digest": "5ef7a0121a606a6e890067ff0332a14be14801a61be9b846ec88eec5bb457733",
   "support_files": [],
-  "synced_at": "2026-12-31T11:33:01Z"
+  "synced_at": "2026-12-31T22:17:40Z"
 }

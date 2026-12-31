@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/security/wireshark-analysis/SKILL.md",
-  "source_commit": "7f8e0814e365b64a069e79fd6000921231fc6a50",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/7f8e0814e365b64a069e79fd6000921231fc6a50/cli-tool/components/skills/security/wireshark-analysis",
+  "source_commit": "6d10e1b4e0bc8d0e169913ec69b012109be788eb",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/6d10e1b4e0bc8d0e169913ec69b012109be788eb/cli-tool/components/skills/security/wireshark-analysis",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "wireshark-analysis",
-  "digest": "12c1bf60f4d59860438425a0bb670c51a0f01ea30b6837c826852c743b41d0dc",
+  "digest": "f72a62f8d06a908943d2d2595f8619d5d5cec70fdc84886f87f2213712f14a0a",
   "support_files": [],
-  "synced_at": "2026-12-31T11:33:01Z"
+  "synced_at": "2026-12-31T22:17:44Z"
 }

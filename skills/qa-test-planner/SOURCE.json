@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/ai-research/qa-test-planner/SKILL.md",
-  "source_commit": "7f8e0814e365b64a069e79fd6000921231fc6a50",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/7f8e0814e365b64a069e79fd6000921231fc6a50/cli-tool/components/skills/ai-research/qa-test-planner",
+  "source_commit": "6d10e1b4e0bc8d0e169913ec69b012109be788eb",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/6d10e1b4e0bc8d0e169913ec69b012109be788eb/cli-tool/components/skills/ai-research/qa-test-planner",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "qa-test-planner",
-  "digest": "e48f9f7cb285e949ad7aaf78c848d13ed96bf8f78d89575d3084c32454f21747",
+  "digest": "082e1209c1d90c48873036f5c6089f75a7d34d9c54fff116f008b4fdc1f3c798",
   "support_files": [],
-  "synced_at": "2026-12-31T11:33:01Z"
+  "synced_at": "2026-12-31T22:17:40Z"
 }

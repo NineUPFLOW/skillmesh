@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/ai-research/safety-alignment-nemo-guardrails/SKILL.md",
-  "source_commit": "7f8e0814e365b64a069e79fd6000921231fc6a50",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/7f8e0814e365b64a069e79fd6000921231fc6a50/cli-tool/components/skills/ai-research/safety-alignment-nemo-guardrails",
+  "source_commit": "6d10e1b4e0bc8d0e169913ec69b012109be788eb",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/6d10e1b4e0bc8d0e169913ec69b012109be788eb/cli-tool/components/skills/ai-research/safety-alignment-nemo-guardrails",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "safety-alignment-nemo-guardrails",
-  "digest": "b1a46ab4b83fac6091fd51a07d6ded8e619827b8da07d5ff49c27eda8cc9dd45",
+  "digest": "ae536f673c0ec42cca286dfa42776f92b8fcc6e023cdb26b93e9c43304aef273",
   "support_files": [],
-  "synced_at": "2026-12-31T11:33:01Z"
+  "synced_at": "2026-12-31T22:17:41Z"
 }

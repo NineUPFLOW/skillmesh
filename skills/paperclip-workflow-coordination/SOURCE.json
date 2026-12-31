@@ -4,13 +4,13 @@
   "source_id": "paperclipai-paperclip",
   "source": "paperclipai/paperclip",
   "source_path": ".agents/skills/paperclip-workflow-coordination/SKILL.md",
-  "source_commit": "e9db44547ea0b67d8cf5fbd21078a7dd75ea61b9",
-  "source_url": "https://github.com/paperclipai/paperclip/tree/e9db44547ea0b67d8cf5fbd21078a7dd75ea61b9/.agents/skills/paperclip-workflow-coordination",
+  "source_commit": "8dd4805e899e900f535c1d544ad9097966772c1e",
+  "source_url": "https://github.com/paperclipai/paperclip/tree/8dd4805e899e900f535c1d544ad9097966772c1e/.agents/skills/paperclip-workflow-coordination",
   "license": "MIT",
   "attribution": "paperclipai",
   "tier": "auto",
   "upstream_name": "paperclip-workflow-coordination",
-  "digest": "77a3f343e5a15208e5332dcfd9e7df9622a31d0ec11c8b5fbc05065198f6395e",
+  "digest": "bf60e37a0e033261fea383cdc303b2bd84ffa5b7d9e5c9c9b51e90be58729a6e",
   "support_files": [],
-  "synced_at": "2026-12-31T11:33:01Z"
+  "synced_at": "2026-12-31T22:17:40Z"
 }

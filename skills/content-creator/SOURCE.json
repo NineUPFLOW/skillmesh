@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/business-marketing/content-creator/SKILL.md",
-  "source_commit": "7f8e0814e365b64a069e79fd6000921231fc6a50",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/7f8e0814e365b64a069e79fd6000921231fc6a50/cli-tool/components/skills/business-marketing/content-creator",
+  "source_commit": "6d10e1b4e0bc8d0e169913ec69b012109be788eb",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/6d10e1b4e0bc8d0e169913ec69b012109be788eb/cli-tool/components/skills/business-marketing/content-creator",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "content-creator",
-  "digest": "995ccbc6eb5ffcff513d739090e29f602e7e0202f1485c5eb1404548dd435223",
+  "digest": "69d5b4e93395a15f3e3bf78a030316c55fff220cd688e0cb4931e7a4d70a7320",
   "support_files": [],
-  "synced_at": "2026-12-31T11:33:00Z"
+  "synced_at": "2026-12-31T22:17:32Z"
 }

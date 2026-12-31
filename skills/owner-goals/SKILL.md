@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: thedotmack/claude-mem
   source_path: plugin/skills/owner-goals/SKILL.md
-  source_commit: 1a803757f77a8467bbd8ccddb2d13065392ec2a9
-  source_url: "https://github.com/thedotmack/claude-mem/tree/1a803757f77a8467bbd8ccddb2d13065392ec2a9/plugin/skills/owner-goals"
+  source_commit: dc9065afb3777aa35d4bf7e2f59b8929ee1472b6
+  source_url: "https://github.com/thedotmack/claude-mem/tree/dc9065afb3777aa35d4bf7e2f59b8929ee1472b6/plugin/skills/owner-goals"
   upstream_name: owner-goals
   upstream_license: Apache-2.0
   attribution: thedotmack
   tier: auto
-  synced_at: "2026-12-31T11:32:50Z"
+  synced_at: "2026-12-31T22:17:23Z"
 ---
 
 # Owner Goals
@@ -41,7 +41,7 @@ python3 "${CLAUDE_SKILL_DIR}/scripts/export_owner_prompts.py" --out "<folder>" -
 
 Use `--days` when the user asks for a different window. For a specific period, such as a past month, pass `--start YYYY-MM-DD --end YYYY-MM-DD` instead of `--days` (from midnight on the start day up to, not including, the end day) and use a folder named for the start day. The script:
 
-- reads Claude Code transcripts (`~/.claude/projects`) and interactive Codex sessions (`~/.codex/sessions`), keeping prompts the transcripts label as typed by a person;
+- reads Claude Code transcripts (`~/.claude/projects`) and interactive Codex sessions (`~/.codex/sessions` and `~/.codex/archived_sessions`), keeping prompts the transcripts label as typed by a person;
 - removes prompts an agent wrote first: ones whose opening already appears in earlier agent-written text (assistant messages, tool inputs, Codex function calls), and long prompts that open by assigning a role ("You are the…", "Task: ", "Branch: ");
 - writes `owner-prompts.md` (oldest first, each headed `## YYYY-MM-DD HH:MM · tool · project`) and `excluded-agent-written-prompts.md` for audit;
 - adds the folder to the checkout's local git exclude file when git would otherwise track it.

@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/web-data/pricewin-travel-search/SKILL.md",
-  "source_commit": "7f8e0814e365b64a069e79fd6000921231fc6a50",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/7f8e0814e365b64a069e79fd6000921231fc6a50/cli-tool/components/skills/web-data/pricewin-travel-search",
+  "source_commit": "6d10e1b4e0bc8d0e169913ec69b012109be788eb",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/6d10e1b4e0bc8d0e169913ec69b012109be788eb/cli-tool/components/skills/web-data/pricewin-travel-search",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "pricewin-travel-search",
-  "digest": "58b66a5cfa0296215b4962043cfb9fe375b1f48182f7f53ebbe274d332f8e1a1",
+  "digest": "a9c931ef3e6402596d9858fd86271ad622ef17b90b96059f5f78cd0c84a941f5",
   "support_files": [],
-  "synced_at": "2026-12-31T11:33:01Z"
+  "synced_at": "2026-12-31T22:17:40Z"
 }

@@ -7,13 +7,13 @@ metadata:
   origin: upstream
   source: davila7/claude-code-templates
   source_path: cli-tool/components/skills/ai-research/gemini-api-agent-platform/SKILL.md
-  source_commit: 7f8e0814e365b64a069e79fd6000921231fc6a50
-  source_url: "https://github.com/davila7/claude-code-templates/tree/7f8e0814e365b64a069e79fd6000921231fc6a50/cli-tool/components/skills/ai-research/gemini-api-agent-platform"
+  source_commit: 6d10e1b4e0bc8d0e169913ec69b012109be788eb
+  source_url: "https://github.com/davila7/claude-code-templates/tree/6d10e1b4e0bc8d0e169913ec69b012109be788eb/cli-tool/components/skills/ai-research/gemini-api-agent-platform"
   upstream_name: gemini-api-agent-platform
   upstream_license: MIT
   attribution: davila7
   tier: community
-  synced_at: "2026-12-31T10:33:12Z"
+  synced_at: "2026-12-31T21:18:05Z"
 ---
 
 IMPORTANT: Agent Platform (full name Gemini Enterprise Agent Platform) was previously named "Vertex AI" and many web resources use the legacy branding.
@@ -231,12 +231,12 @@ Reference the [Python Docs Samples repository](https://github.com/GoogleCloudPla
 
 Depending on the specific user request, refer to the following reference files for detailed code samples and usage patterns (Python examples):
 
-- **Text & Multimodal**: Chat, Multimodal inputs (Image, Video, Audio), and Streaming. See [references/text_and_multimodal.md](https://github.com/davila7/claude-code-templates/blob/7f8e0814e365b64a069e79fd6000921231fc6a50/cli-tool/components/skills/ai-research/gemini-api-agent-platform/references/text_and_multimodal.md)
-- **Embeddings**: Generate text embeddings for semantic search. See [references/embeddings.md](https://github.com/davila7/claude-code-templates/blob/7f8e0814e365b64a069e79fd6000921231fc6a50/cli-tool/components/skills/ai-research/gemini-api-agent-platform/references/embeddings.md)
-- **Structured Output & Tools**: JSON generation, Function Calling, Search Grounding, and Code Execution. See [references/structured_and_tools.md](https://github.com/davila7/claude-code-templates/blob/7f8e0814e365b64a069e79fd6000921231fc6a50/cli-tool/components/skills/ai-research/gemini-api-agent-platform/references/structured_and_tools.md)
-- **Media Generation**: Image generation, Image editing, and Video generation. See [references/media_generation.md](https://github.com/davila7/claude-code-templates/blob/7f8e0814e365b64a069e79fd6000921231fc6a50/cli-tool/components/skills/ai-research/gemini-api-agent-platform/references/media_generation.md)
-- **Bounding Box Detection**: Object detection and localization within images and video. See [references/bounding_box.md](https://github.com/davila7/claude-code-templates/blob/7f8e0814e365b64a069e79fd6000921231fc6a50/cli-tool/components/skills/ai-research/gemini-api-agent-platform/references/bounding_box.md)
-- **Live API**: Real-time bidirectional streaming for voice, vision, and text. See [references/live_api.md](https://github.com/davila7/claude-code-templates/blob/7f8e0814e365b64a069e79fd6000921231fc6a50/cli-tool/components/skills/ai-research/gemini-api-agent-platform/references/live_api.md)
-- **Advanced Features**: Content Caching, Batch Prediction, and Thinking/Reasoning. See [references/advanced_features.md](https://github.com/davila7/claude-code-templates/blob/7f8e0814e365b64a069e79fd6000921231fc6a50/cli-tool/components/skills/ai-research/gemini-api-agent-platform/references/advanced_features.md)
-- **Safety**: Adjusting Responsible AI filters and thresholds. See [references/safety.md](https://github.com/davila7/claude-code-templates/blob/7f8e0814e365b64a069e79fd6000921231fc6a50/cli-tool/components/skills/ai-research/gemini-api-agent-platform/references/safety.md)
-- **Model Tuning**: Supervised Fine-Tuning and Preference Tuning. See [references/model_tuning.md](https://github.com/davila7/claude-code-templates/blob/7f8e0814e365b64a069e79fd6000921231fc6a50/cli-tool/components/skills/ai-research/gemini-api-agent-platform/references/model_tuning.md)
+- **Text & Multimodal**: Chat, Multimodal inputs (Image, Video, Audio), and Streaming. See [references/text_and_multimodal.md](https://github.com/davila7/claude-code-templates/blob/6d10e1b4e0bc8d0e169913ec69b012109be788eb/cli-tool/components/skills/ai-research/gemini-api-agent-platform/references/text_and_multimodal.md)
+- **Embeddings**: Generate text embeddings for semantic search. See [references/embeddings.md](https://github.com/davila7/claude-code-templates/blob/6d10e1b4e0bc8d0e169913ec69b012109be788eb/cli-tool/components/skills/ai-research/gemini-api-agent-platform/references/embeddings.md)
+- **Structured Output & Tools**: JSON generation, Function Calling, Search Grounding, and Code Execution. See [references/structured_and_tools.md](https://github.com/davila7/claude-code-templates/blob/6d10e1b4e0bc8d0e169913ec69b012109be788eb/cli-tool/components/skills/ai-research/gemini-api-agent-platform/references/structured_and_tools.md)
+- **Media Generation**: Image generation, Image editing, and Video generation. See [references/media_generation.md](https://github.com/davila7/claude-code-templates/blob/6d10e1b4e0bc8d0e169913ec69b012109be788eb/cli-tool/components/skills/ai-research/gemini-api-agent-platform/references/media_generation.md)
+- **Bounding Box Detection**: Object detection and localization within images and video. See [references/bounding_box.md](https://github.com/davila7/claude-code-templates/blob/6d10e1b4e0bc8d0e169913ec69b012109be788eb/cli-tool/components/skills/ai-research/gemini-api-agent-platform/references/bounding_box.md)
+- **Live API**: Real-time bidirectional streaming for voice, vision, and text. See [references/live_api.md](https://github.com/davila7/claude-code-templates/blob/6d10e1b4e0bc8d0e169913ec69b012109be788eb/cli-tool/components/skills/ai-research/gemini-api-agent-platform/references/live_api.md)
+- **Advanced Features**: Content Caching, Batch Prediction, and Thinking/Reasoning. See [references/advanced_features.md](https://github.com/davila7/claude-code-templates/blob/6d10e1b4e0bc8d0e169913ec69b012109be788eb/cli-tool/components/skills/ai-research/gemini-api-agent-platform/references/advanced_features.md)
+- **Safety**: Adjusting Responsible AI filters and thresholds. See [references/safety.md](https://github.com/davila7/claude-code-templates/blob/6d10e1b4e0bc8d0e169913ec69b012109be788eb/cli-tool/components/skills/ai-research/gemini-api-agent-platform/references/safety.md)
+- **Model Tuning**: Supervised Fine-Tuning and Preference Tuning. See [references/model_tuning.md](https://github.com/davila7/claude-code-templates/blob/6d10e1b4e0bc8d0e169913ec69b012109be788eb/cli-tool/components/skills/ai-research/gemini-api-agent-platform/references/model_tuning.md)

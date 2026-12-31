@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: thedotmack/claude-mem
   source_path: plugin/skills/smart-explore/SKILL.md
-  source_commit: 1a803757f77a8467bbd8ccddb2d13065392ec2a9
-  source_url: "https://github.com/thedotmack/claude-mem/tree/1a803757f77a8467bbd8ccddb2d13065392ec2a9/plugin/skills/smart-explore"
+  source_commit: dc9065afb3777aa35d4bf7e2f59b8929ee1472b6
+  source_url: "https://github.com/thedotmack/claude-mem/tree/dc9065afb3777aa35d4bf7e2f59b8929ee1472b6/plugin/skills/smart-explore"
   upstream_name: smart-explore
   upstream_license: Apache-2.0
   attribution: thedotmack
   tier: auto
-  synced_at: "2026-12-31T11:32:50Z"
+  synced_at: "2026-12-31T22:17:23Z"
 ---
 
 # Smart Explore
@@ -59,9 +59,9 @@ This is your discovery tool. It finds relevant files AND shows their structure. 
 **Parameters:**
 
 - `query` (string, required) -- What to search for (function name, concept, class name)
-- `path` (string) -- Root directory to search (defaults to cwd)
+- `path` (string) -- Directory, or a single file, to search (defaults to cwd)
 - `max_results` (number) -- Max matching symbols, default 20, max 50
-- `file_pattern` (string, optional) -- Filter to specific files/paths. It is matched against paths below `path`, relative to the searched directory, so with `path="./src"` use `file_pattern="services"`, not the reported `src/services`.
+- `file_pattern` (string, optional) -- Filter to specific files/paths: part of a path, or a glob such as `*.test.ts`. It is matched against paths below `path`, relative to the searched directory, so with `path="./src"` use `file_pattern="services"`, not the reported `src/services`.
 
 ### Step 2: Outline -- Get File Structure
 

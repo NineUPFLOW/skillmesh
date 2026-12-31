@@ -4,17 +4,17 @@
   "source_id": "openhands",
   "source": "OpenHands/extensions",
   "source_path": "skills/incident-retrospective/SKILL.md",
-  "source_commit": "249254e38baf8246f673b7191e6617a3be44ac94",
-  "source_url": "https://github.com/OpenHands/extensions/tree/249254e38baf8246f673b7191e6617a3be44ac94/skills/incident-retrospective",
+  "source_commit": "af0696026f404f2efab37e05605d3940fd89eaed",
+  "source_url": "https://github.com/OpenHands/extensions/tree/af0696026f404f2efab37e05605d3940fd89eaed/skills/incident-retrospective",
   "license": "MIT",
   "attribution": "OpenHands",
   "tier": "core",
   "upstream_name": "incident-retrospective",
-  "digest": "59d8a353342005d696ccae59c6ee196cdb8c6889d99d89c229037c236ee9d12a",
+  "digest": "7eb774bdc4a80b6b37016159a953d56cb124dd74f1fdde6d7401722134d47a03",
   "support_files": [
     ".plugin/plugin.json",
     "README.md",
     "commands/incident-retro-setup.md"
   ],
-  "synced_at": "2026-12-22T13:00:22Z"
+  "synced_at": "2026-12-31T22:17:37Z"
 }

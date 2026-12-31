@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: davila7/claude-code-templates
   source_path: cli-tool/components/skills/ai-research/model-architecture-litgpt/SKILL.md
-  source_commit: 7f8e0814e365b64a069e79fd6000921231fc6a50
-  source_url: "https://github.com/davila7/claude-code-templates/tree/7f8e0814e365b64a069e79fd6000921231fc6a50/cli-tool/components/skills/ai-research/model-architecture-litgpt"
+  source_commit: 6d10e1b4e0bc8d0e169913ec69b012109be788eb
+  source_url: "https://github.com/davila7/claude-code-templates/tree/6d10e1b4e0bc8d0e169913ec69b012109be788eb/cli-tool/components/skills/ai-research/model-architecture-litgpt"
   upstream_name: model-architecture-litgpt
   upstream_license: MIT
   attribution: davila7
   tier: community
-  synced_at: "2026-12-31T10:33:12Z"
+  synced_at: "2026-12-31T21:18:05Z"
 ---
 
 # LitGPT - Clean LLM Implementations
@@ -448,13 +448,13 @@ Apply LoRA to fewer layers:
 
 ## Advanced topics
 
-**Supported architectures**: See [references/supported-models.md](https://github.com/davila7/claude-code-templates/blob/7f8e0814e365b64a069e79fd6000921231fc6a50/cli-tool/components/skills/ai-research/model-architecture-litgpt/references/supported-models.md) for complete list of 20+ model families with sizes and capabilities.
+**Supported architectures**: See [references/supported-models.md](https://github.com/davila7/claude-code-templates/blob/6d10e1b4e0bc8d0e169913ec69b012109be788eb/cli-tool/components/skills/ai-research/model-architecture-litgpt/references/supported-models.md) for complete list of 20+ model families with sizes and capabilities.
 
-**Training recipes**: See [references/training-recipes.md](https://github.com/davila7/claude-code-templates/blob/7f8e0814e365b64a069e79fd6000921231fc6a50/cli-tool/components/skills/ai-research/model-architecture-litgpt/references/training-recipes.md) for proven hyperparameter configurations for pretraining and fine-tuning.
+**Training recipes**: See [references/training-recipes.md](https://github.com/davila7/claude-code-templates/blob/6d10e1b4e0bc8d0e169913ec69b012109be788eb/cli-tool/components/skills/ai-research/model-architecture-litgpt/references/training-recipes.md) for proven hyperparameter configurations for pretraining and fine-tuning.
 
-**FSDP configuration**: See [references/distributed-training.md](https://github.com/davila7/claude-code-templates/blob/7f8e0814e365b64a069e79fd6000921231fc6a50/cli-tool/components/skills/ai-research/model-architecture-litgpt/references/distributed-training.md) for multi-GPU training with Fully Sharded Data Parallel.
+**FSDP configuration**: See [references/distributed-training.md](https://github.com/davila7/claude-code-templates/blob/6d10e1b4e0bc8d0e169913ec69b012109be788eb/cli-tool/components/skills/ai-research/model-architecture-litgpt/references/distributed-training.md) for multi-GPU training with Fully Sharded Data Parallel.
 
-**Custom architectures**: See [references/custom-models.md](https://github.com/davila7/claude-code-templates/blob/7f8e0814e365b64a069e79fd6000921231fc6a50/cli-tool/components/skills/ai-research/model-architecture-litgpt/references/custom-models.md) for implementing new model architectures in LitGPT style.
+**Custom architectures**: See [references/custom-models.md](https://github.com/davila7/claude-code-templates/blob/6d10e1b4e0bc8d0e169913ec69b012109be788eb/cli-tool/components/skills/ai-research/model-architecture-litgpt/references/custom-models.md) for implementing new model architectures in LitGPT style.
 
 ## Hardware requirements
 

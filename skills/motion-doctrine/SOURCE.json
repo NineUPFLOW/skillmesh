@@ -4,13 +4,13 @@
   "source_id": "heygen-com-hyperframes",
   "source": "heygen-com/hyperframes",
   "source_path": ".agents/skills/motion-doctrine/SKILL.md",
-  "source_commit": "b091a57706427a78f4cd726f586db7e374536c82",
-  "source_url": "https://github.com/heygen-com/hyperframes/tree/b091a57706427a78f4cd726f586db7e374536c82/.agents/skills/motion-doctrine",
+  "source_commit": "999e128b2f5bfad661abbc31109bba43262f1fc9",
+  "source_url": "https://github.com/heygen-com/hyperframes/tree/999e128b2f5bfad661abbc31109bba43262f1fc9/.agents/skills/motion-doctrine",
   "license": "Apache-2.0",
   "attribution": "heygen-com",
   "tier": "auto",
   "upstream_name": "motion-doctrine",
-  "digest": "798ac760e7642492a44926ed9fec4d289cf007e87d0dc31fbc4e95ce62a49655",
+  "digest": "418f03ceee4238ebabba9c901200cb5da6e9d7e8a3b4d9e459e18fcb81b4acc5",
   "support_files": [],
-  "synced_at": "2026-12-31T11:33:00Z"
+  "synced_at": "2026-12-31T22:17:38Z"
 }

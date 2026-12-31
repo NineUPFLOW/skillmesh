@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/enterprise-communication/backend-to-frontend-handoff-docs/SKILL.md",
-  "source_commit": "7f8e0814e365b64a069e79fd6000921231fc6a50",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/7f8e0814e365b64a069e79fd6000921231fc6a50/cli-tool/components/skills/enterprise-communication/backend-to-frontend-handoff-docs",
+  "source_commit": "6d10e1b4e0bc8d0e169913ec69b012109be788eb",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/6d10e1b4e0bc8d0e169913ec69b012109be788eb/cli-tool/components/skills/enterprise-communication/backend-to-frontend-handoff-docs",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "backend-to-frontend-handoff-docs",
-  "digest": "ae9fbaec7f24bf0b59e4fe141af5c6dfa9c532213544abf9acd95184fa29bddf",
+  "digest": "faad78375ab9bed1dadaa601ab0072349f746cf32255eac1d2fcbfa1461888b7",
   "support_files": [],
-  "synced_at": "2026-12-31T11:33:00Z"
+  "synced_at": "2026-12-31T22:17:31Z"
 }

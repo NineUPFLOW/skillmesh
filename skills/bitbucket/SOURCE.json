@@ -4,16 +4,16 @@
   "source_id": "openhands",
   "source": "OpenHands/extensions",
   "source_path": "skills/bitbucket/SKILL.md",
-  "source_commit": "249254e38baf8246f673b7191e6617a3be44ac94",
-  "source_url": "https://github.com/OpenHands/extensions/tree/249254e38baf8246f673b7191e6617a3be44ac94/skills/bitbucket",
+  "source_commit": "af0696026f404f2efab37e05605d3940fd89eaed",
+  "source_url": "https://github.com/OpenHands/extensions/tree/af0696026f404f2efab37e05605d3940fd89eaed/skills/bitbucket",
   "license": "MIT",
   "attribution": "OpenHands",
   "tier": "core",
   "upstream_name": "bitbucket",
-  "digest": "7ce28fde9f4112386f73678d46af9cd7b9b301966bfadb68434f2e7f770341f9",
+  "digest": "0ebf6fd78293e4dcbfc9a2bb4a9fc72fd005bbf9731fe055a095dc9365de7b2c",
   "support_files": [
     ".plugin/plugin.json",
     "README.md"
   ],
-  "synced_at": "2026-12-22T13:00:16Z"
+  "synced_at": "2026-12-31T22:17:31Z"
 }

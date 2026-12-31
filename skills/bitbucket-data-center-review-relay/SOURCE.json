@@ -1,0 +1,21 @@
+{
+  "id": "bitbucket-data-center-review-relay",
+  "origin": "upstream",
+  "source_id": "openhands",
+  "source": "OpenHands/extensions",
+  "source_path": "skills/bitbucket-data-center-review-relay/SKILL.md",
+  "source_commit": "af0696026f404f2efab37e05605d3940fd89eaed",
+  "source_url": "https://github.com/OpenHands/extensions/tree/af0696026f404f2efab37e05605d3940fd89eaed/skills/bitbucket-data-center-review-relay",
+  "license": "MIT",
+  "attribution": "OpenHands",
+  "tier": "core",
+  "upstream_name": "bitbucket-data-center-review-relay",
+  "digest": "9b1e911a4cf3056fd7443c4d96c26dcc6937e8ec2dbd92487a4289a3eaa76161",
+  "support_files": [
+    ".plugin/plugin.json",
+    "README.md",
+    "commands/bitbucket-data-center-review-relay-setup.md",
+    "scripts/main.py"
+  ],
+  "synced_at": "2026-12-31T22:17:32Z"
+}

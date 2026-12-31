@@ -2,7 +2,7 @@
 
 > Code review, refactoring, linting, static analysis and maintainability.
 
-[Back to the catalog](../README.md) · 165 skills
+[Back to the catalog](../README.md) · 166 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -32,6 +32,7 @@
 | [`behavioral-modes`](../skills/behavioral-modes/SKILL.md) | AI operational modes (brainstorm, implement, debug, review, teach, ship, orchestrate). Use to adapt behavior based on task type. | community | 70 | MIT |
 | [`code-review-checklist`](../skills/code-review-checklist/SKILL.md) | Comprehensive checklist for conducting thorough code reviews covering functionality, security, performance, and maintainability | community | 70 | MIT |
 | [`semgrep-rule-creator`](../skills/semgrep-rule-creator/SKILL.md) | Creates custom Semgrep rules for detecting security vulnerabilities, bug patterns, and code patterns. Use when writing Semgrep rules or building custom static analysis detections. | bulk | 70 | MIT |
+| [`bitbucket-data-center-review-relay`](../skills/bitbucket-data-center-review-relay/SKILL.md) | This skill should be used when the user asks to "send Bitbucket Data Center review comments back to the conversation that opened the pull request" or "let the agent answer review f | core | 69 | MIT |
 | [`code-reviewer`](../skills/code-reviewer/SKILL.md) | You MUST use this when asked to review code: a pull request, a branch, a commit, staged or uncommitted changes, or "check this before I merge". Scopes the review to the diff, reads | community | 69 | MIT |
 | [`github-delivery-watchdog`](../skills/github-delivery-watchdog/SKILL.md) | Periodically check pull requests and merge only current heads with independent review, tests, and passing CI. | core | 69 | MIT |
 | [`gitlab-mr-reviewer`](../skills/gitlab-mr-reviewer/SKILL.md) | This skill should be used when the user asks to "review GitLab merge requests automatically" or "set up GitLab MR code review". | core | 69 | MIT |

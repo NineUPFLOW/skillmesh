@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: paperclipai/paperclip
   source_path: ".agents/skills/pr-report/SKILL.md"
-  source_commit: e9db44547ea0b67d8cf5fbd21078a7dd75ea61b9
-  source_url: "https://github.com/paperclipai/paperclip/tree/e9db44547ea0b67d8cf5fbd21078a7dd75ea61b9/.agents/skills/pr-report"
+  source_commit: 8dd4805e899e900f535c1d544ad9097966772c1e
+  source_url: "https://github.com/paperclipai/paperclip/tree/8dd4805e899e900f535c1d544ad9097966772c1e/.agents/skills/pr-report"
   upstream_name: pr-report
   upstream_license: MIT
   attribution: paperclipai
   tier: auto
-  synced_at: "2026-12-31T11:32:52Z"
+  synced_at: "2026-12-31T22:17:25Z"
 ---
 
 # PR Report Skill

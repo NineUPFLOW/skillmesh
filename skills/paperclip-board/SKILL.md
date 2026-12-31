@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: paperclipai/paperclip
   source_path: skills/paperclip-board/SKILL.md
-  source_commit: e9db44547ea0b67d8cf5fbd21078a7dd75ea61b9
-  source_url: "https://github.com/paperclipai/paperclip/tree/e9db44547ea0b67d8cf5fbd21078a7dd75ea61b9/skills/paperclip-board"
+  source_commit: 8dd4805e899e900f535c1d544ad9097966772c1e
+  source_url: "https://github.com/paperclipai/paperclip/tree/8dd4805e899e900f535c1d544ad9097966772c1e/skills/paperclip-board"
   upstream_name: paperclip-board
   upstream_license: MIT
   attribution: paperclipai
   tier: auto
-  synced_at: "2026-12-31T11:32:52Z"
+  synced_at: "2026-12-31T22:17:25Z"
 ---
 
 # Paperclip Skill
@@ -571,7 +571,7 @@ curl -sS -X PUT "$PAPERCLIP_API_URL/api/issues/{boardIssueId}/documents/decision
 Use **Record Databases** whenever the user or agents need durable, structured tables of company nouns (competitors, leads, content pipelines, hiring candidates, search queries) with typed columns, two-way relations, file/media attachments, linked tasks, and Markdown notes.
 
 - **Always available via API & CLI:** Record Databases endpoints (`/api/companies/$PAPERCLIP_COMPANY_ID/record-databases` and `/api/companies/$PAPERCLIP_COMPANY_ID/records`) work even when the experimental Web UI toggle is off.
-- **Browser UI:** Web UI pages (`/{prefix}/records` and `/{prefix}/records/item/{recordId}`) are always available under **Databases** for visual Table, Board, and Record pages.
+- **Browser UI:** Web UI pages (`/{prefix}/databases` and `/{prefix}/databases/item/{recordId}`) are always available under **Databases** for visual Table, Board, and Record pages.
 
 ```bash
 # List databases (optionally filter to a lazy slash-path folder like ?prefix=aeo/)
@@ -618,7 +618,7 @@ All web UI links must include the company prefix:
 - Approvals: `/{prefix}/approvals/{approval-id}`
 - Projects: `/{prefix}/projects/{project-url-key}`
 - Documents: `/{prefix}/issues/{identifier}#document-{key}`
-- Record databases: `/{prefix}/records/{database-path}` and `/{prefix}/records/item/{record-id}`
+- Record databases: `/{prefix}/databases/{database-path}` and `/{prefix}/databases/item/{record-id}`
 
 ## Key Endpoints Reference
 

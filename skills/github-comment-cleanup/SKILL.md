@@ -8,13 +8,13 @@ metadata:
   origin: upstream
   source: OpenHands/extensions
   source_path: skills/github-comment-cleanup/SKILL.md
-  source_commit: 249254e38baf8246f673b7191e6617a3be44ac94
-  source_url: "https://github.com/OpenHands/extensions/tree/249254e38baf8246f673b7191e6617a3be44ac94/skills/github-comment-cleanup"
+  source_commit: af0696026f404f2efab37e05605d3940fd89eaed
+  source_url: "https://github.com/OpenHands/extensions/tree/af0696026f404f2efab37e05605d3940fd89eaed/skills/github-comment-cleanup"
   upstream_name: github-comment-cleanup
   upstream_license: MIT
   attribution: OpenHands
   tier: core
-  synced_at: "2026-12-22T12:05:02Z"
+  synced_at: "2026-12-31T21:17:57Z"
   upstream_tags: "{'/comment-cleanup': 'setup'}"
 ---
 
@@ -95,4 +95,4 @@ The authoritative config schema is in `plugins/github-comment-cleanup/.plugin/pl
 - Entrypoint: `python3 plugin_runner.py main.py` in `scripts`.
 - Agent profile: `default`.
 - Secondary plugins: `[]`. The cleanup conversation loads `skills/comment-cleanup` from the same source and resolved commit as this plugin, so the skill always matches the script.
-- State: see [references/state-schema.md](https://github.com/OpenHands/extensions/blob/249254e38baf8246f673b7191e6617a3be44ac94/skills/github-comment-cleanup/references/state-schema.md). Delete a repository's key to force a full re-examination.
+- State: see [references/state-schema.md](https://github.com/OpenHands/extensions/blob/af0696026f404f2efab37e05605d3940fd89eaed/skills/github-comment-cleanup/references/state-schema.md). Delete a repository's key to force a full re-examination.

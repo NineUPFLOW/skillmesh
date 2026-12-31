@@ -4,15 +4,15 @@
   "source_id": "openhands",
   "source": "OpenHands/extensions",
   "source_path": "plugins/onboarding/skills/setup-openhands/SKILL.md",
-  "source_commit": "249254e38baf8246f673b7191e6617a3be44ac94",
-  "source_url": "https://github.com/OpenHands/extensions/tree/249254e38baf8246f673b7191e6617a3be44ac94/plugins/onboarding/skills/setup-openhands",
+  "source_commit": "af0696026f404f2efab37e05605d3940fd89eaed",
+  "source_url": "https://github.com/OpenHands/extensions/tree/af0696026f404f2efab37e05605d3940fd89eaed/plugins/onboarding/skills/setup-openhands",
   "license": "MIT",
   "attribution": "OpenHands",
   "tier": "core",
   "upstream_name": "setup-openhands",
-  "digest": "38ac25376a00b0d3abb055aac41d021c157a64425de815b0107582caaef6a5b4",
+  "digest": "faec9d9db286cb4abf94207ce35fe07e3d969e942ef4a4b1754595ceee7d8714",
   "support_files": [
     "README.md"
   ],
-  "synced_at": "2026-12-22T13:00:25Z"
+  "synced_at": "2026-12-31T22:17:41Z"
 }

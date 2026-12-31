@@ -4,15 +4,15 @@
   "source_id": "openhands",
   "source": "OpenHands/extensions",
   "source_path": "plugins/onboarding/skills/setup-pr-review/SKILL.md",
-  "source_commit": "249254e38baf8246f673b7191e6617a3be44ac94",
-  "source_url": "https://github.com/OpenHands/extensions/tree/249254e38baf8246f673b7191e6617a3be44ac94/plugins/onboarding/skills/setup-pr-review",
+  "source_commit": "af0696026f404f2efab37e05605d3940fd89eaed",
+  "source_url": "https://github.com/OpenHands/extensions/tree/af0696026f404f2efab37e05605d3940fd89eaed/plugins/onboarding/skills/setup-pr-review",
   "license": "MIT",
   "attribution": "OpenHands",
   "tier": "core",
   "upstream_name": "setup-pr-review",
-  "digest": "85fc99bd69e02035fb115dac9945f45b0cffad6ac98fcee85c3e2e1be60bf20a",
+  "digest": "87e828107a643dadc2e92a1fa9d76ed13748fddbcd848877b3a2214e1e7122a4",
   "support_files": [
     "README.md"
   ],
-  "synced_at": "2026-12-22T13:00:26Z"
+  "synced_at": "2026-12-31T22:17:41Z"
 }

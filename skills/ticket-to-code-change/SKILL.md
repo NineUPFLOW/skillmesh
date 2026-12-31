@@ -8,13 +8,13 @@ metadata:
   origin: upstream
   source: OpenHands/extensions
   source_path: skills/ticket-to-code-change/SKILL.md
-  source_commit: 249254e38baf8246f673b7191e6617a3be44ac94
-  source_url: "https://github.com/OpenHands/extensions/tree/249254e38baf8246f673b7191e6617a3be44ac94/skills/ticket-to-code-change"
+  source_commit: af0696026f404f2efab37e05605d3940fd89eaed
+  source_url: "https://github.com/OpenHands/extensions/tree/af0696026f404f2efab37e05605d3940fd89eaed/skills/ticket-to-code-change"
   upstream_name: ticket-to-code-change
   upstream_license: MIT
   attribution: OpenHands
   tier: core
-  synced_at: "2026-12-22T12:05:02Z"
+  synced_at: "2026-12-31T21:17:57Z"
   upstream_tags: "{'/ticket-to-code-change': 'setup'}"
 ---
 

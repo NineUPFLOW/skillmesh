@@ -14,13 +14,13 @@ metadata:
   origin: upstream
   source: thedotmack/claude-mem
   source_path: claude-mem-cursor/skills/agent-cost-report/SKILL.md
-  source_commit: 1a803757f77a8467bbd8ccddb2d13065392ec2a9
-  source_url: "https://github.com/thedotmack/claude-mem/tree/1a803757f77a8467bbd8ccddb2d13065392ec2a9/claude-mem-cursor/skills/agent-cost-report"
+  source_commit: dc9065afb3777aa35d4bf7e2f59b8929ee1472b6
+  source_url: "https://github.com/thedotmack/claude-mem/tree/dc9065afb3777aa35d4bf7e2f59b8929ee1472b6/claude-mem-cursor/skills/agent-cost-report"
   upstream_name: agent-cost-report
   upstream_license: Apache-2.0
   attribution: thedotmack
   tier: auto
-  synced_at: "2026-12-31T11:32:50Z"
+  synced_at: "2026-12-31T22:17:23Z"
 ---
 
 # Agent Cost Report
@@ -124,7 +124,8 @@ extrapolated_unmeasured    = observer tokens of sessions with no transcript here
 observer_note_taker_est    = note-taker (observer) tokens, deduped per reply, × its input list price
                            # priced separately, never agent cost, never in the headline
 mistakes_estimated_usd     = Σ agent_cost_i over the same-session union of wasted turns, each turn once   # low figure
-cost_per_completed_outcome = Σ attributed $ for status ∈ {shipped, completed} / count(those work items)
+cost_per_completed_outcome = Σ attributed $ for status ∈ {shipped, completed} / count(those work items), over the items whose cost is known
+                           # an unpriced or unmeasured item is left out, never averaged in as $0
 waste_rate                 = Σ wasted_cost / Σ attributed $     recovery_share = Σ recovery_cost / Σ attributed $
 ```
 
@@ -192,7 +193,7 @@ Each row in `line-items.csv` / `report.json.line_items`:
 
 ### Manager-facing HTML sections (required order)
 
-1. **Hero** — dollars with its tag (ESTIMATE / MEASURED), the basis sentence, "N things finished, about $X each", the extrapolated line, "Measured provider spend: unavailable" when it is, and the story sentence (computed, never hand-written)
+1. **Hero** — dollars with its tag (ESTIMATE / MEASURED), the basis sentence, "N things finished, about $X each" (with "K of N with a known cost" when some have none, or "cost unmeasured" when none has one), the extrapolated line, "Measured provider spend: unavailable" when it is, and the story sentence (computed, never hand-written)
 2. **Wins vs mistakes** — the cost-of-mistakes line (low figure), wins shipped (merged PRs, published versions, praise; cost "unmeasured" until sessions are linked to PRs), and two timelines on one PT-day axis
 3. **Cost ribbon** — every piece of work as a block sized by cost, waste hatched, in-progress striped
 4. **Where the money went** (donut by kind of work) · **Day by day** (stacked bars, empty days say "no agent work") · **How much was useful** (the ring, the behavior strip with at most four tiles)

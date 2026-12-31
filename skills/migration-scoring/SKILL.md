@@ -8,13 +8,13 @@ metadata:
   origin: upstream
   source: OpenHands/extensions
   source_path: plugins/migration-scoring/skills/migration-scoring/SKILL.md
-  source_commit: 249254e38baf8246f673b7191e6617a3be44ac94
-  source_url: "https://github.com/OpenHands/extensions/tree/249254e38baf8246f673b7191e6617a3be44ac94/plugins/migration-scoring/skills/migration-scoring"
+  source_commit: af0696026f404f2efab37e05605d3940fd89eaed
+  source_url: "https://github.com/OpenHands/extensions/tree/af0696026f404f2efab37e05605d3940fd89eaed/plugins/migration-scoring/skills/migration-scoring"
   upstream_name: migration-scoring
   upstream_license: MIT
   attribution: OpenHands
   tier: core
-  synced_at: "2026-12-22T12:05:02Z"
+  synced_at: "2026-12-31T21:17:57Z"
   upstream_tags: migration scoring, migration quality, migration evaluation, score migration
 ---
 
@@ -62,7 +62,7 @@ uv run python -m lc_sdk_examples.migration_scoring `
 
 ### Phase 1: Migration Mapping
 
-See [../migration-mapping/SKILL.md](https://github.com/OpenHands/extensions/blob/249254e38baf8246f673b7191e6617a3be44ac94/plugins/migration-scoring/skills/migration-mapping/SKILL.md)
+See [../migration-mapping/SKILL.md](https://github.com/OpenHands/extensions/blob/af0696026f404f2efab37e05605d3940fd89eaed/plugins/migration-scoring/skills/migration-mapping/SKILL.md)
 
 Creates a source→target file mapping:
 - Identifies which target files implement each source file
@@ -80,7 +80,7 @@ Creates a source→target file mapping:
 
 ### Phase 2: Quality Scoring
 
-See [../score-quality/SKILL.md](https://github.com/OpenHands/extensions/blob/249254e38baf8246f673b7191e6617a3be44ac94/plugins/migration-scoring/skills/score-quality/SKILL.md)
+See [../score-quality/SKILL.md](https://github.com/OpenHands/extensions/blob/af0696026f404f2efab37e05605d3940fd89eaed/plugins/migration-scoring/skills/score-quality/SKILL.md)
 
 Scores each source file on:
 - **Coverage (1-5)**: How much functionality was migrated
@@ -100,7 +100,7 @@ Scores each source file on:
 
 ### Phase 3: Style Scoring
 
-See [../score-style/SKILL.md](https://github.com/OpenHands/extensions/blob/249254e38baf8246f673b7191e6617a3be44ac94/plugins/migration-scoring/skills/score-style/SKILL.md)
+See [../score-style/SKILL.md](https://github.com/OpenHands/extensions/blob/af0696026f404f2efab37e05605d3940fd89eaed/plugins/migration-scoring/skills/score-style/SKILL.md)
 
 Evaluates target code against style guidelines:
 - Naming conventions
@@ -113,7 +113,7 @@ Evaluates target code against style guidelines:
 
 ### Phase 4: Executive Report
 
-See [../migration-report/SKILL.md](https://github.com/OpenHands/extensions/blob/249254e38baf8246f673b7191e6617a3be44ac94/plugins/migration-scoring/skills/migration-report/SKILL.md)
+See [../migration-report/SKILL.md](https://github.com/OpenHands/extensions/blob/af0696026f404f2efab37e05605d3940fd89eaed/plugins/migration-scoring/skills/migration-report/SKILL.md)
 
 Generates a comprehensive report:
 - Overall health assessment
@@ -136,7 +136,7 @@ your-project/
 
 ## Scoring Criteria
 
-See [../score-quality/references/scoring-criteria.md](https://github.com/OpenHands/extensions/blob/249254e38baf8246f673b7191e6617a3be44ac94/plugins/migration-scoring/skills/score-quality/references/scoring-criteria.md) for the 1-5 scoring scales.
+See [../score-quality/references/scoring-criteria.md](https://github.com/OpenHands/extensions/blob/af0696026f404f2efab37e05605d3940fd89eaed/plugins/migration-scoring/skills/score-quality/references/scoring-criteria.md) for the 1-5 scoring scales.
 
 ### Risk Categories
 

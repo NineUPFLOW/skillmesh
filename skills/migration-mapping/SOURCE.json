@@ -4,13 +4,13 @@
   "source_id": "openhands",
   "source": "OpenHands/extensions",
   "source_path": "plugins/migration-scoring/skills/migration-mapping/SKILL.md",
-  "source_commit": "249254e38baf8246f673b7191e6617a3be44ac94",
-  "source_url": "https://github.com/OpenHands/extensions/tree/249254e38baf8246f673b7191e6617a3be44ac94/plugins/migration-scoring/skills/migration-mapping",
+  "source_commit": "af0696026f404f2efab37e05605d3940fd89eaed",
+  "source_url": "https://github.com/OpenHands/extensions/tree/af0696026f404f2efab37e05605d3940fd89eaed/plugins/migration-scoring/skills/migration-mapping",
   "license": "MIT",
   "attribution": "OpenHands",
   "tier": "core",
   "upstream_name": "migration-mapping",
-  "digest": "ba90a4ce2545241759347db0f9adcc2b4d3e06ea00a4a8fb8251bfbcc866b4bf",
+  "digest": "9ac8f5b23212810b518ab9d36dc7e84d4d7fe1fa99bf738a3363a5ca3f870326",
   "support_files": [],
-  "synced_at": "2026-12-22T13:00:23Z"
+  "synced_at": "2026-12-31T22:17:38Z"
 }

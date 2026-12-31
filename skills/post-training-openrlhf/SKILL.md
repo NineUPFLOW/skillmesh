@@ -8,13 +8,13 @@ metadata:
   origin: upstream
   source: davila7/claude-code-templates
   source_path: cli-tool/components/skills/ai-research/post-training-openrlhf/SKILL.md
-  source_commit: 7f8e0814e365b64a069e79fd6000921231fc6a50
-  source_url: "https://github.com/davila7/claude-code-templates/tree/7f8e0814e365b64a069e79fd6000921231fc6a50/cli-tool/components/skills/ai-research/post-training-openrlhf"
+  source_commit: 6d10e1b4e0bc8d0e169913ec69b012109be788eb
+  source_url: "https://github.com/davila7/claude-code-templates/tree/6d10e1b4e0bc8d0e169913ec69b012109be788eb/cli-tool/components/skills/ai-research/post-training-openrlhf"
   upstream_name: post-training-openrlhf
   upstream_license: MIT
   attribution: davila7
   tier: community
-  synced_at: "2026-12-31T10:33:12Z"
+  synced_at: "2026-12-31T21:18:05Z"
   upstream_tags: Post-Training, OpenRLHF, RLHF, PPO, GRPO, RLOO, DPO, Ray, vLLM, Distributed Training, Large Models, ZeRO-3
 ---
 
@@ -226,13 +226,13 @@ Enable vLLM acceleration:
 
 ## Advanced topics
 
-**Hybrid Engine GPU sharing**: See [references/hybrid-engine.md](https://github.com/davila7/claude-code-templates/blob/7f8e0814e365b64a069e79fd6000921231fc6a50/cli-tool/components/skills/ai-research/post-training-openrlhf/references/hybrid-engine.md) for vLLM sleep mode, DeepSpeed sleep mode, and optimal node allocation.
+**Hybrid Engine GPU sharing**: See [references/hybrid-engine.md](https://github.com/davila7/claude-code-templates/blob/6d10e1b4e0bc8d0e169913ec69b012109be788eb/cli-tool/components/skills/ai-research/post-training-openrlhf/references/hybrid-engine.md) for vLLM sleep mode, DeepSpeed sleep mode, and optimal node allocation.
 
-**Algorithm comparison**: See [references/algorithm-comparison.md](https://github.com/davila7/claude-code-templates/blob/7f8e0814e365b64a069e79fd6000921231fc6a50/cli-tool/components/skills/ai-research/post-training-openrlhf/references/algorithm-comparison.md) for PPO vs GRPO vs RLOO vs REINFORCE++ benchmarks and hyperparameters.
+**Algorithm comparison**: See [references/algorithm-comparison.md](https://github.com/davila7/claude-code-templates/blob/6d10e1b4e0bc8d0e169913ec69b012109be788eb/cli-tool/components/skills/ai-research/post-training-openrlhf/references/algorithm-comparison.md) for PPO vs GRPO vs RLOO vs REINFORCE++ benchmarks and hyperparameters.
 
-**Multi-node setup**: See [references/multi-node-training.md](https://github.com/davila7/claude-code-templates/blob/7f8e0814e365b64a069e79fd6000921231fc6a50/cli-tool/components/skills/ai-research/post-training-openrlhf/references/multi-node-training.md) for Ray cluster configuration and fault tolerance.
+**Multi-node setup**: See [references/multi-node-training.md](https://github.com/davila7/claude-code-templates/blob/6d10e1b4e0bc8d0e169913ec69b012109be788eb/cli-tool/components/skills/ai-research/post-training-openrlhf/references/multi-node-training.md) for Ray cluster configuration and fault tolerance.
 
-**Custom reward functions**: See [references/custom-rewards.md](https://github.com/davila7/claude-code-templates/blob/7f8e0814e365b64a069e79fd6000921231fc6a50/cli-tool/components/skills/ai-research/post-training-openrlhf/references/custom-rewards.md) for reinforced fine-tuning and agent RLHF.
+**Custom reward functions**: See [references/custom-rewards.md](https://github.com/davila7/claude-code-templates/blob/6d10e1b4e0bc8d0e169913ec69b012109be788eb/cli-tool/components/skills/ai-research/post-training-openrlhf/references/custom-rewards.md) for reinforced fine-tuning and agent RLHF.
 
 ## Hardware requirements
 

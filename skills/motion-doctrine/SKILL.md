@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: heygen-com/hyperframes
   source_path: ".agents/skills/motion-doctrine/SKILL.md"
-  source_commit: b091a57706427a78f4cd726f586db7e374536c82
-  source_url: "https://github.com/heygen-com/hyperframes/tree/b091a57706427a78f4cd726f586db7e374536c82/.agents/skills/motion-doctrine"
+  source_commit: 999e128b2f5bfad661abbc31109bba43262f1fc9
+  source_url: "https://github.com/heygen-com/hyperframes/tree/999e128b2f5bfad661abbc31109bba43262f1fc9/.agents/skills/motion-doctrine"
   upstream_name: motion-doctrine
   upstream_license: Apache-2.0
   attribution: heygen-com
   tier: auto
-  synced_at: "2026-12-31T11:32:58Z"
+  synced_at: "2026-12-31T22:17:28Z"
 ---
 
 # Motion Doctrine (Gateway)
