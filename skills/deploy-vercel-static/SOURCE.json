@@ -4,13 +4,13 @@
   "source_id": "nexu-io-open-design",
   "source": "nexu-io/open-design",
   "source_path": "plugins/spec/examples/deploy-vercel-static/SKILL.md",
-  "source_commit": "aab2390249f4ec90277dee0da01fb5d39ab9d695",
-  "source_url": "https://github.com/nexu-io/open-design/tree/aab2390249f4ec90277dee0da01fb5d39ab9d695/plugins/spec/examples/deploy-vercel-static",
+  "source_commit": "f7894f75dc31e4600f70f4becfbf7a6ce4147381",
+  "source_url": "https://github.com/nexu-io/open-design/tree/f7894f75dc31e4600f70f4becfbf7a6ce4147381/plugins/spec/examples/deploy-vercel-static",
   "license": "MIT",
   "attribution": "nexu-io",
   "tier": "auto",
   "upstream_name": "deploy-vercel-static",
-  "digest": "8c58bb39ee279c2991cc339870f4cbdd48abb3be176b36fd8a2253274e288223",
+  "digest": "672263ab0bcf2b2dce1dc0b1ea4ca7c87b7ab2f019b98533792882a58588cdce",
   "support_files": [],
-  "synced_at": "2026-12-29T22:17:48Z"
+  "synced_at": "2026-12-31T11:33:00Z"
 }

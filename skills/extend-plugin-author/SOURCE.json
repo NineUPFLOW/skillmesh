@@ -4,13 +4,13 @@
   "source_id": "nexu-io-open-design",
   "source": "nexu-io/open-design",
   "source_path": "plugins/spec/examples/extend-plugin-author/SKILL.md",
-  "source_commit": "aab2390249f4ec90277dee0da01fb5d39ab9d695",
-  "source_url": "https://github.com/nexu-io/open-design/tree/aab2390249f4ec90277dee0da01fb5d39ab9d695/plugins/spec/examples/extend-plugin-author",
+  "source_commit": "f7894f75dc31e4600f70f4becfbf7a6ce4147381",
+  "source_url": "https://github.com/nexu-io/open-design/tree/f7894f75dc31e4600f70f4becfbf7a6ce4147381/plugins/spec/examples/extend-plugin-author",
   "license": "MIT",
   "attribution": "nexu-io",
   "tier": "auto",
   "upstream_name": "extend-plugin-author",
-  "digest": "7a797be2fd91331e35f3c26aff7f3b52ab519c0909816012b459a30efd482805",
+  "digest": "416a66affee3e5d4188df6a0df3559abec337341927d44715200063625423868",
   "support_files": [],
-  "synced_at": "2026-12-29T22:17:48Z"
+  "synced_at": "2026-12-31T11:33:00Z"
 }

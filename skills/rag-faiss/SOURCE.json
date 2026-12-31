@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/ai-research/rag-faiss/SKILL.md",
-  "source_commit": "b104e8613c7c83b972bfe633c0d3ec016e68d379",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/b104e8613c7c83b972bfe633c0d3ec016e68d379/cli-tool/components/skills/ai-research/rag-faiss",
+  "source_commit": "7f8e0814e365b64a069e79fd6000921231fc6a50",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/7f8e0814e365b64a069e79fd6000921231fc6a50/cli-tool/components/skills/ai-research/rag-faiss",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "rag-faiss",
-  "digest": "1683d0392820cfc70e3ee9a4b12bb790bbc6cfcb7a5fb1dcb98ec2eb77517d5d",
+  "digest": "f32c1a8ef01ab9b37e7f4b18b89d2f00cb7cfc513ca38d55d949ae7c5151430e",
   "support_files": [],
-  "synced_at": "2026-12-30T22:17:45Z"
+  "synced_at": "2026-12-31T11:33:01Z"
 }

@@ -4,13 +4,13 @@
   "source_id": "paperclipai-paperclip",
   "source": "paperclipai/paperclip",
   "source_path": ".agents/skills/pr-gardening/SKILL.md",
-  "source_commit": "79731abb0ccf2b11a93a9f8821c4c66b1b957ee3",
-  "source_url": "https://github.com/paperclipai/paperclip/tree/79731abb0ccf2b11a93a9f8821c4c66b1b957ee3/.agents/skills/pr-gardening",
+  "source_commit": "e9db44547ea0b67d8cf5fbd21078a7dd75ea61b9",
+  "source_url": "https://github.com/paperclipai/paperclip/tree/e9db44547ea0b67d8cf5fbd21078a7dd75ea61b9/.agents/skills/pr-gardening",
   "license": "MIT",
   "attribution": "paperclipai",
   "tier": "auto",
   "upstream_name": "pr-gardening",
-  "digest": "1c04e8cefef0d3643247cab67fb89c22469ca2516e26d91618116f4d85bdb5e1",
+  "digest": "0af9326df8b27f4c3df87431bf134acc2dda410ec16ae0e9f71b1e9d0a9fc320",
   "support_files": [],
-  "synced_at": "2026-12-30T22:17:45Z"
+  "synced_at": "2026-12-31T11:33:01Z"
 }

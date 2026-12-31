@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/security/mcp-config-guard/SKILL.md",
-  "source_commit": "b104e8613c7c83b972bfe633c0d3ec016e68d379",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/b104e8613c7c83b972bfe633c0d3ec016e68d379/cli-tool/components/skills/security/mcp-config-guard",
+  "source_commit": "7f8e0814e365b64a069e79fd6000921231fc6a50",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/7f8e0814e365b64a069e79fd6000921231fc6a50/cli-tool/components/skills/security/mcp-config-guard",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "mcp-config-guard",
-  "digest": "c4147e17c0c42a2edc6e1c639c49e0664c5627baf64480e381a194c5a656c832",
+  "digest": "673257c26f29967452a1157a4009f9e894b0f05e2732f9a218b5bfe560945c3f",
   "support_files": [],
-  "synced_at": "2026-12-30T22:17:44Z"
+  "synced_at": "2026-12-31T11:33:00Z"
 }

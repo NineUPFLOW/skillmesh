@@ -4,13 +4,13 @@
   "source_id": "nexu-io-open-design",
   "source": "nexu-io/open-design",
   "source_path": "plugins/_official/examples/article-magazine/SKILL.md",
-  "source_commit": "aab2390249f4ec90277dee0da01fb5d39ab9d695",
-  "source_url": "https://github.com/nexu-io/open-design/tree/aab2390249f4ec90277dee0da01fb5d39ab9d695/plugins/_official/examples/article-magazine",
+  "source_commit": "f7894f75dc31e4600f70f4becfbf7a6ce4147381",
+  "source_url": "https://github.com/nexu-io/open-design/tree/f7894f75dc31e4600f70f4becfbf7a6ce4147381/plugins/_official/examples/article-magazine",
   "license": "Apache-2.0",
   "attribution": "nexu-io",
   "tier": "auto",
   "upstream_name": "article-magazine",
-  "digest": "9e76332ab2dd66d21031c319fd91e87bb5ae75dcecd620215246b0582a42dcc9",
+  "digest": "f6e2f44c0ef151c9128edf9bf22d246bd44a37ba29b4589b1f0a1e8c4b55d9a1",
   "support_files": [],
-  "synced_at": "2026-12-29T22:17:47Z"
+  "synced_at": "2026-12-31T11:33:00Z"
 }

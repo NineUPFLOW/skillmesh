@@ -4,13 +4,13 @@
   "source_id": "nexu-io-open-design",
   "source": "nexu-io/open-design",
   "source_path": "design-templates/kanban-board/SKILL.md",
-  "source_commit": "aab2390249f4ec90277dee0da01fb5d39ab9d695",
-  "source_url": "https://github.com/nexu-io/open-design/tree/aab2390249f4ec90277dee0da01fb5d39ab9d695/design-templates/kanban-board",
+  "source_commit": "f7894f75dc31e4600f70f4becfbf7a6ce4147381",
+  "source_url": "https://github.com/nexu-io/open-design/tree/f7894f75dc31e4600f70f4becfbf7a6ce4147381/design-templates/kanban-board",
   "license": "Apache-2.0",
   "attribution": "nexu-io",
   "tier": "auto",
   "upstream_name": "kanban-board",
-  "digest": "7ed40608937edbd726722486a3bb393a95746567dd6f47389a48c31b810ccc90",
+  "digest": "b7faf1edea6f95467ffdb7dd2a9a2352db48be5a0a2a59983cb4431b594140ff",
   "support_files": [],
-  "synced_at": "2026-12-29T22:17:48Z"
+  "synced_at": "2026-12-31T11:33:00Z"
 }

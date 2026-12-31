@@ -7,13 +7,13 @@ metadata:
   origin: upstream
   source: nexu-io/open-design
   source_path: skills/huashu-art-motion/SKILL.md
-  source_commit: aab2390249f4ec90277dee0da01fb5d39ab9d695
-  source_url: "https://github.com/nexu-io/open-design/tree/aab2390249f4ec90277dee0da01fb5d39ab9d695/skills/huashu-art-motion"
+  source_commit: f7894f75dc31e4600f70f4becfbf7a6ce4147381
+  source_url: "https://github.com/nexu-io/open-design/tree/f7894f75dc31e4600f70f4becfbf7a6ce4147381/skills/huashu-art-motion"
   upstream_name: huashu-art-motion
   upstream_license: MIT
   attribution: nexu-io
   tier: auto
-  synced_at: "2026-12-29T22:17:42Z"
+  synced_at: "2026-12-31T11:32:56Z"
   upstream_tags: "huashu-art-motion, 动效, 动画, motion, huashu, 花叔, 艺术动画, 解说, canvas, art motion"
 ---
 

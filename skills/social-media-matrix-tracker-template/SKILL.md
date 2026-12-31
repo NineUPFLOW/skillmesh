@@ -25,13 +25,13 @@ metadata:
   origin: upstream
   source: nexu-io/open-design
   source_path: design-templates/social-media-matrix-tracker-template/SKILL.md
-  source_commit: aab2390249f4ec90277dee0da01fb5d39ab9d695
-  source_url: "https://github.com/nexu-io/open-design/tree/aab2390249f4ec90277dee0da01fb5d39ab9d695/design-templates/social-media-matrix-tracker-template"
+  source_commit: f7894f75dc31e4600f70f4becfbf7a6ce4147381
+  source_url: "https://github.com/nexu-io/open-design/tree/f7894f75dc31e4600f70f4becfbf7a6ce4147381/design-templates/social-media-matrix-tracker-template"
   upstream_name: social-media-matrix-tracker-template
   upstream_license: Apache-2.0
   attribution: nexu-io
   tier: auto
-  synced_at: "2026-12-29T22:17:42Z"
+  synced_at: "2026-12-31T11:32:56Z"
   upstream_tags: "social media matrix tracker, social media dashboard template, creator analytics template, live social dashboard, social analytics, content performance, TikTok analytics dashboard, Instagram analytics dashboard, YouTube analytics dashboard, multi-platform creator dashboard, 社媒矩阵数据追踪面板, 社媒矩阵看板模板"
 ---
 

@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/ai-research/pydantic-ai/SKILL.md",
-  "source_commit": "b104e8613c7c83b972bfe633c0d3ec016e68d379",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/b104e8613c7c83b972bfe633c0d3ec016e68d379/cli-tool/components/skills/ai-research/pydantic-ai",
+  "source_commit": "7f8e0814e365b64a069e79fd6000921231fc6a50",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/7f8e0814e365b64a069e79fd6000921231fc6a50/cli-tool/components/skills/ai-research/pydantic-ai",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "pydantic-ai",
-  "digest": "3e7bb442a7d273e08b6bd18ecfca34757236a215955148c9bdf7a9c47dadbfbb",
+  "digest": "34fec8ac2d3441376bf9bfa7025db935164d4fe7411a46f93d53bc38b6036960",
   "support_files": [],
-  "synced_at": "2026-12-30T22:17:45Z"
+  "synced_at": "2026-12-31T11:33:01Z"
 }

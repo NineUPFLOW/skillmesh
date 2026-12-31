@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: thedotmack/claude-mem
   source_path: plugin/skills/set-mode/SKILL.md
-  source_commit: e341a6aceb29e5119e6f13b8662c6a1388dd1722
-  source_url: "https://github.com/thedotmack/claude-mem/tree/e341a6aceb29e5119e6f13b8662c6a1388dd1722/plugin/skills/set-mode"
+  source_commit: 1a803757f77a8467bbd8ccddb2d13065392ec2a9
+  source_url: "https://github.com/thedotmack/claude-mem/tree/1a803757f77a8467bbd8ccddb2d13065392ec2a9/plugin/skills/set-mode"
   upstream_name: set-mode
   upstream_license: Apache-2.0
   attribution: thedotmack
   tier: auto
-  synced_at: "2026-12-30T22:17:34Z"
+  synced_at: "2026-12-31T11:32:50Z"
 ---
 
 # Set Mode

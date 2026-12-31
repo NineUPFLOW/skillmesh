@@ -16,13 +16,13 @@ metadata:
   origin: upstream
   source: nexu-io/open-design
   source_path: design-templates/wireframe-sketch/SKILL.md
-  source_commit: aab2390249f4ec90277dee0da01fb5d39ab9d695
-  source_url: "https://github.com/nexu-io/open-design/tree/aab2390249f4ec90277dee0da01fb5d39ab9d695/design-templates/wireframe-sketch"
+  source_commit: f7894f75dc31e4600f70f4becfbf7a6ce4147381
+  source_url: "https://github.com/nexu-io/open-design/tree/f7894f75dc31e4600f70f4becfbf7a6ce4147381/design-templates/wireframe-sketch"
   upstream_name: wireframe-sketch
   upstream_license: Apache-2.0
   attribution: nexu-io
   tier: auto
-  synced_at: "2026-12-29T22:17:42Z"
+  synced_at: "2026-12-31T11:32:56Z"
   upstream_tags: "wireframe, sketch wireframe, lo-fi mockup, hand drawn, whiteboard sketch, low fidelity, 手绘原型, 草图, 线框图"
 ---
 

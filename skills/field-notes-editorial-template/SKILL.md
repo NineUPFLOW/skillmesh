@@ -13,13 +13,13 @@ metadata:
   origin: upstream
   source: nexu-io/open-design
   source_path: skills/field-notes-editorial-template/SKILL.md
-  source_commit: aab2390249f4ec90277dee0da01fb5d39ab9d695
-  source_url: "https://github.com/nexu-io/open-design/tree/aab2390249f4ec90277dee0da01fb5d39ab9d695/skills/field-notes-editorial-template"
+  source_commit: f7894f75dc31e4600f70f4becfbf7a6ce4147381
+  source_url: "https://github.com/nexu-io/open-design/tree/f7894f75dc31e4600f70f4becfbf7a6ce4147381/skills/field-notes-editorial-template"
   upstream_name: field-notes-editorial-template
   upstream_license: Apache-2.0
   attribution: nexu-io
   tier: auto
-  synced_at: "2026-12-29T22:17:42Z"
+  synced_at: "2026-12-31T11:32:56Z"
   upstream_tags: "field notes editorial template, editorial report template, magazine style business report, pastel insight dashboard, 高级编辑风报告模板, 奶油底粉彩卡片数据报告"
 ---
 

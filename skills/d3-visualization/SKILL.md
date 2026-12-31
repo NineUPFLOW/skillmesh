@@ -23,13 +23,13 @@ metadata:
   origin: upstream
   source: nexu-io/open-design
   source_path: skills/d3-visualization/SKILL.md
-  source_commit: aab2390249f4ec90277dee0da01fb5d39ab9d695
-  source_url: "https://github.com/nexu-io/open-design/tree/aab2390249f4ec90277dee0da01fb5d39ab9d695/skills/d3-visualization"
+  source_commit: f7894f75dc31e4600f70f4becfbf7a6ce4147381
+  source_url: "https://github.com/nexu-io/open-design/tree/f7894f75dc31e4600f70f4becfbf7a6ce4147381/skills/d3-visualization"
   upstream_name: d3-visualization
   upstream_license: Apache-2.0
   attribution: nexu-io
   tier: auto
-  synced_at: "2026-12-29T22:17:42Z"
+  synced_at: "2026-12-31T11:32:56Z"
   upstream_tags: d3, d3.js, interactive chart, data visualization, editorial chart, d3 bar chart, d3 line chart, d3 map, d3 force graph, d3 sankey, d3 treemap, d3 sunburst
 ---
 

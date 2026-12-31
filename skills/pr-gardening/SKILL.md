@@ -8,13 +8,13 @@ metadata:
   origin: upstream
   source: paperclipai/paperclip
   source_path: ".agents/skills/pr-gardening/SKILL.md"
-  source_commit: 79731abb0ccf2b11a93a9f8821c4c66b1b957ee3
-  source_url: "https://github.com/paperclipai/paperclip/tree/79731abb0ccf2b11a93a9f8821c4c66b1b957ee3/.agents/skills/pr-gardening"
+  source_commit: e9db44547ea0b67d8cf5fbd21078a7dd75ea61b9
+  source_url: "https://github.com/paperclipai/paperclip/tree/e9db44547ea0b67d8cf5fbd21078a7dd75ea61b9/.agents/skills/pr-gardening"
   upstream_name: pr-gardening
   upstream_license: MIT
   attribution: paperclipai
   tier: auto
-  synced_at: "2026-12-30T22:17:37Z"
+  synced_at: "2026-12-31T11:32:52Z"
 ---
 
 # PR Gardening
@@ -117,7 +117,7 @@ Suggested body:
 
 ```markdown
 <!-- pr-gardening:paperclipai/paperclip#1234 -->
-Gardening: ran `/prepare-paperclip-pr` for https://github.com/paperclipai/paperclip/pull/1234 on [this task](https://github.com/paperclipai/paperclip/blob/79731abb0ccf2b11a93a9f8821c4c66b1b957ee3//PAP/issues/PAP-XXXX).
+Gardening: ran `/prepare-paperclip-pr` for https://github.com/paperclipai/paperclip/pull/1234 on [this task](https://github.com/paperclipai/paperclip/blob/e9db44547ea0b67d8cf5fbd21078a7dd75ea61b9//PAP/issues/PAP-XXXX).
 
 Current-head verification at `abc123` found:
 - failing check: test
@@ -142,7 +142,7 @@ After a successful archive, leave a standard gardening marker comment on the ori
 
 ```markdown
 <!-- pr-gardening:paperclipai/paperclip#1234 -->
-Inbox tidy-up: archived [PAP-310](https://github.com/paperclipai/paperclip/blob/79731abb0ccf2b11a93a9f8821c4c66b1b957ee3//PAP/issues/PAP-310) from the responsible user's inbox after confirming https://github.com/paperclipai/paperclip/pull/1234 merged at current head `abc123`.
+Inbox tidy-up: archived [PAP-310](https://github.com/paperclipai/paperclip/blob/e9db44547ea0b67d8cf5fbd21078a7dd75ea61b9//PAP/issues/PAP-310) from the responsible user's inbox after confirming https://github.com/paperclipai/paperclip/pull/1234 merged at current head `abc123`.
 
 This archive is audited and reversible; later issue activity may resurface the item.
 ```

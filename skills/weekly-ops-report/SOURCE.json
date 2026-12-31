@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/operations/weekly-ops-report/SKILL.md",
-  "source_commit": "b104e8613c7c83b972bfe633c0d3ec016e68d379",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/b104e8613c7c83b972bfe633c0d3ec016e68d379/cli-tool/components/skills/operations/weekly-ops-report",
+  "source_commit": "7f8e0814e365b64a069e79fd6000921231fc6a50",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/7f8e0814e365b64a069e79fd6000921231fc6a50/cli-tool/components/skills/operations/weekly-ops-report",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "weekly-ops-report",
-  "digest": "0638ea57b03f1d8db5cbd5c570d3bc830ccb491d98e125b5766528f4f4656c28",
+  "digest": "8894c4858947c6a8afce95b5d90942c4c6f63f2f2f9cf5063f13ddfadefaed23",
   "support_files": [],
-  "synced_at": "2026-12-30T22:17:45Z"
+  "synced_at": "2026-12-31T11:33:01Z"
 }

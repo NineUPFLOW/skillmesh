@@ -8,13 +8,13 @@ metadata:
   origin: upstream
   source: davila7/claude-code-templates
   source_path: cli-tool/components/skills/ai-research/multimodal-stable-diffusion/SKILL.md
-  source_commit: b104e8613c7c83b972bfe633c0d3ec016e68d379
-  source_url: "https://github.com/davila7/claude-code-templates/tree/b104e8613c7c83b972bfe633c0d3ec016e68d379/cli-tool/components/skills/ai-research/multimodal-stable-diffusion"
+  source_commit: 7f8e0814e365b64a069e79fd6000921231fc6a50
+  source_url: "https://github.com/davila7/claude-code-templates/tree/7f8e0814e365b64a069e79fd6000921231fc6a50/cli-tool/components/skills/ai-research/multimodal-stable-diffusion"
   upstream_name: multimodal-stable-diffusion
   upstream_license: MIT
   attribution: davila7
   tier: community
-  synced_at: "2026-12-30T21:18:03Z"
+  synced_at: "2026-12-31T10:33:12Z"
   upstream_tags: Image Generation, Stable Diffusion, Diffusers, Text-to-Image, Multimodal, Computer Vision
 ---
 
@@ -518,8 +518,8 @@ image = pipe(prompt, num_inference_steps=20).images[0]
 
 ## References
 
-- **[Advanced Usage](https://github.com/davila7/claude-code-templates/blob/b104e8613c7c83b972bfe633c0d3ec016e68d379/cli-tool/components/skills/ai-research/multimodal-stable-diffusion/references/advanced-usage.md)** - Custom pipelines, fine-tuning, deployment
-- **[Troubleshooting](https://github.com/davila7/claude-code-templates/blob/b104e8613c7c83b972bfe633c0d3ec016e68d379/cli-tool/components/skills/ai-research/multimodal-stable-diffusion/references/troubleshooting.md)** - Common issues and solutions
+- **[Advanced Usage](https://github.com/davila7/claude-code-templates/blob/7f8e0814e365b64a069e79fd6000921231fc6a50/cli-tool/components/skills/ai-research/multimodal-stable-diffusion/references/advanced-usage.md)** - Custom pipelines, fine-tuning, deployment
+- **[Troubleshooting](https://github.com/davila7/claude-code-templates/blob/7f8e0814e365b64a069e79fd6000921231fc6a50/cli-tool/components/skills/ai-research/multimodal-stable-diffusion/references/troubleshooting.md)** - Common issues and solutions
 
 ## Resources
 

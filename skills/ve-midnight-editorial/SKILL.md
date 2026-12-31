@@ -16,13 +16,13 @@ metadata:
   origin: upstream
   source: nexu-io/open-design
   source_path: plugins/_official/examples/ve-midnight-editorial/SKILL.md
-  source_commit: aab2390249f4ec90277dee0da01fb5d39ab9d695
-  source_url: "https://github.com/nexu-io/open-design/tree/aab2390249f4ec90277dee0da01fb5d39ab9d695/plugins/_official/examples/ve-midnight-editorial"
+  source_commit: f7894f75dc31e4600f70f4becfbf7a6ce4147381
+  source_url: "https://github.com/nexu-io/open-design/tree/f7894f75dc31e4600f70f4becfbf7a6ce4147381/plugins/_official/examples/ve-midnight-editorial"
   upstream_name: ve-midnight-editorial
   upstream_license: Apache-2.0
   attribution: nexu-io
   tier: auto
-  synced_at: "2026-12-29T22:17:42Z"
+  synced_at: "2026-12-31T11:32:56Z"
   upstream_tags: data-finance, product-analytics-deck, finance, kpi, metrics, decision-deck, commercial-slide-agent, ve-midnight-editorial
 ---
 

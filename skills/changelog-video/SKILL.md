@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: heygen-com/hyperframes
   source_path: ".agents/skills/changelog-video/SKILL.md"
-  source_commit: 9f653559d0bc327d5f33e9bdb93ea06bb1ac2d4a
-  source_url: "https://github.com/heygen-com/hyperframes/tree/9f653559d0bc327d5f33e9bdb93ea06bb1ac2d4a/.agents/skills/changelog-video"
+  source_commit: b091a57706427a78f4cd726f586db7e374536c82
+  source_url: "https://github.com/heygen-com/hyperframes/tree/b091a57706427a78f4cd726f586db7e374536c82/.agents/skills/changelog-video"
   upstream_name: changelog-video
   upstream_license: Apache-2.0
   attribution: heygen-com
   tier: auto
-  synced_at: "2026-12-30T22:17:41Z"
+  synced_at: "2026-12-31T11:32:58Z"
 ---
 
 # Changelog → Branded Video

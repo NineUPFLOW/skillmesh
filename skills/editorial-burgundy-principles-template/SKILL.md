@@ -12,13 +12,13 @@ metadata:
   origin: upstream
   source: nexu-io/open-design
   source_path: skills/editorial-burgundy-principles-template/SKILL.md
-  source_commit: aab2390249f4ec90277dee0da01fb5d39ab9d695
-  source_url: "https://github.com/nexu-io/open-design/tree/aab2390249f4ec90277dee0da01fb5d39ab9d695/skills/editorial-burgundy-principles-template"
+  source_commit: f7894f75dc31e4600f70f4becfbf7a6ce4147381
+  source_url: "https://github.com/nexu-io/open-design/tree/f7894f75dc31e4600f70f4becfbf7a6ce4147381/skills/editorial-burgundy-principles-template"
   upstream_name: editorial-burgundy-principles-template
   upstream_license: Apache-2.0
   attribution: nexu-io
   tier: auto
-  synced_at: "2026-12-29T22:17:42Z"
+  synced_at: "2026-12-31T11:32:56Z"
   upstream_tags: "editorial burgundy template, studio salon deck, principles manifesto slides, pink burgundy premium presentation, 酒红粉金编辑风模板"
 ---
 

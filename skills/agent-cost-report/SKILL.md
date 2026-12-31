@@ -14,13 +14,13 @@ metadata:
   origin: upstream
   source: thedotmack/claude-mem
   source_path: claude-mem-cursor/skills/agent-cost-report/SKILL.md
-  source_commit: e341a6aceb29e5119e6f13b8662c6a1388dd1722
-  source_url: "https://github.com/thedotmack/claude-mem/tree/e341a6aceb29e5119e6f13b8662c6a1388dd1722/claude-mem-cursor/skills/agent-cost-report"
+  source_commit: 1a803757f77a8467bbd8ccddb2d13065392ec2a9
+  source_url: "https://github.com/thedotmack/claude-mem/tree/1a803757f77a8467bbd8ccddb2d13065392ec2a9/claude-mem-cursor/skills/agent-cost-report"
   upstream_name: agent-cost-report
   upstream_license: Apache-2.0
   attribution: thedotmack
   tier: auto
-  synced_at: "2026-12-30T22:17:34Z"
+  synced_at: "2026-12-31T11:32:50Z"
 ---
 
 # Agent Cost Report
@@ -107,13 +107,16 @@ A line item can have a work category **and** a failure_type (e.g. Maintenance + 
 
 ## Cost model
 
-Measured tokens come from Claude Code transcripts (`~/.claude/projects/**/*.jsonl`, assistant replies deduped on `(message.id, requestId)`); Codex transcripts are read the same way. Prices are OpenRouter public list prices per million tokens, fetched at run time and saved with the report.
+Measured tokens come from Claude Code transcripts (`~/.claude/projects/**/*.jsonl`, assistant replies deduped on `(message.id, requestId)`); Codex transcripts are read the same way, archived sessions included. Codex can compress a transcript to `.jsonl.zst`; the collector can't read those, so it prints how many it left out: tell the report owner. Prices are OpenRouter public list prices per million tokens, fetched at run time and saved with the report.
 
 ```
 agent_cost_i (per reply, micro-dollars) =
       input × price.input + output × price.output
     + cache_write_5m × price.cache_write + cache_write_1h × price.cache_write_1h
     + cache_read × price.cache_read                    # cache_write_1h = listed rate, else 2 × input
+                                                       # a reply whose prompt (input + cache) is over a listed threshold,
+                                                       # such as Haiku 5.5 over 100,000 tokens, uses that higher price list;
+                                                       # Codex rows can span several requests and use the base prices
 
 agent_estimated_usd        = Σ agent_cost_i over every reply in the window (matched or not)   # ESTIMATED, the headline
 extrapolated_unmeasured    = observer tokens of sessions with no transcript here × (measured $ per observer token)

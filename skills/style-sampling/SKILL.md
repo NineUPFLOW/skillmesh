@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: heygen-com/hyperframes
   source_path: skills/style-sampling/SKILL.md
-  source_commit: 9f653559d0bc327d5f33e9bdb93ea06bb1ac2d4a
-  source_url: "https://github.com/heygen-com/hyperframes/tree/9f653559d0bc327d5f33e9bdb93ea06bb1ac2d4a/skills/style-sampling"
+  source_commit: b091a57706427a78f4cd726f586db7e374536c82
+  source_url: "https://github.com/heygen-com/hyperframes/tree/b091a57706427a78f4cd726f586db7e374536c82/skills/style-sampling"
   upstream_name: style-sampling
   upstream_license: Apache-2.0
   attribution: heygen-com
   tier: auto
-  synced_at: "2026-12-30T22:17:41Z"
+  synced_at: "2026-12-31T11:32:58Z"
 ---
 
 **Running the CLI:** every `npx hyperframes <command>` here, the beacon included, means `node <SKILLS>/hyperframes/scripts/plugin-cli.mjs <command>` run in the project, where `<SKILLS>` holds this skill's folder (rules: `<SKILLS>/hyperframes/references/plugin-installation.md`).

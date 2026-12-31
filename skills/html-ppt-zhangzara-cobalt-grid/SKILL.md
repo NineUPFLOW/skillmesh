@@ -16,13 +16,13 @@ metadata:
   origin: upstream
   source: nexu-io/open-design
   source_path: design-templates/html-ppt-zhangzara-cobalt-grid/SKILL.md
-  source_commit: aab2390249f4ec90277dee0da01fb5d39ab9d695
-  source_url: "https://github.com/nexu-io/open-design/tree/aab2390249f4ec90277dee0da01fb5d39ab9d695/design-templates/html-ppt-zhangzara-cobalt-grid"
+  source_commit: f7894f75dc31e4600f70f4becfbf7a6ce4147381
+  source_url: "https://github.com/nexu-io/open-design/tree/f7894f75dc31e4600f70f4becfbf7a6ce4147381/design-templates/html-ppt-zhangzara-cobalt-grid"
   upstream_name: html-ppt-zhangzara-cobalt-grid
   upstream_license: Apache-2.0
   attribution: nexu-io
   tier: auto
-  synced_at: "2026-12-29T22:17:42Z"
+  synced_at: "2026-12-31T11:32:56Z"
   upstream_tags: b2b-sales, b2b-saas-sales-proposal, sales, renewal, customer, decision-deck, commercial-slide-agent, html-ppt-zhangzara-cobalt-grid
 ---
 

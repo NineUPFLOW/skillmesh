@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: paperclipai/paperclip
   source_path: packages/skills-catalog/catalog/optional/browser/agent-browser/SKILL.md
-  source_commit: 79731abb0ccf2b11a93a9f8821c4c66b1b957ee3
-  source_url: "https://github.com/paperclipai/paperclip/tree/79731abb0ccf2b11a93a9f8821c4c66b1b957ee3/packages/skills-catalog/catalog/optional/browser/agent-browser"
+  source_commit: e9db44547ea0b67d8cf5fbd21078a7dd75ea61b9
+  source_url: "https://github.com/paperclipai/paperclip/tree/e9db44547ea0b67d8cf5fbd21078a7dd75ea61b9/packages/skills-catalog/catalog/optional/browser/agent-browser"
   upstream_name: agent-browser
   upstream_license: MIT
   attribution: paperclipai
   tier: auto
-  synced_at: "2026-12-30T22:17:37Z"
+  synced_at: "2026-12-31T11:32:52Z"
   upstream_tags: browser, puppeteer, playwright, verification
 ---
 
