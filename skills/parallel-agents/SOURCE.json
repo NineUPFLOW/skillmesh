@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/ai-research/parallel-agents/SKILL.md",
-  "source_commit": "6d10e1b4e0bc8d0e169913ec69b012109be788eb",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/6d10e1b4e0bc8d0e169913ec69b012109be788eb/cli-tool/components/skills/ai-research/parallel-agents",
+  "source_commit": "76a04bcc436142459417fab9fe91fb121df967eb",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/76a04bcc436142459417fab9fe91fb121df967eb/cli-tool/components/skills/ai-research/parallel-agents",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "parallel-agents",
-  "digest": "cfb2610d2a94d90f5ccb38953cbb23d331e64fa66a281607c4e9873897fca211",
+  "digest": "b275a5e8ea5e331cec24cc3dc558396977ec5364e4552b1a9d98fea9dead11ba",
   "support_files": [],
-  "synced_at": "2026-12-31T22:17:40Z"
+  "synced_at": "2027-01-01T11:54:12Z"
 }

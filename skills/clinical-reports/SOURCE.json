@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/scientific/clinical-reports/SKILL.md",
-  "source_commit": "6d10e1b4e0bc8d0e169913ec69b012109be788eb",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/6d10e1b4e0bc8d0e169913ec69b012109be788eb/cli-tool/components/skills/scientific/clinical-reports",
+  "source_commit": "76a04bcc436142459417fab9fe91fb121df967eb",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/76a04bcc436142459417fab9fe91fb121df967eb/cli-tool/components/skills/scientific/clinical-reports",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "clinical-reports",
-  "digest": "c8f91f08cd18df6b5d9617319b2b04ec70a0ec53409e3283590b78ac346cb13f",
+  "digest": "953faafb7622d82d5963e86e6f94a67182c2229f45b7024726962785e169de32",
   "support_files": [],
-  "synced_at": "2026-12-31T22:17:32Z"
+  "synced_at": "2027-01-01T11:54:11Z"
 }

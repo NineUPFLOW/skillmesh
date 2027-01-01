@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/development/elixir-pro/SKILL.md",
-  "source_commit": "6d10e1b4e0bc8d0e169913ec69b012109be788eb",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/6d10e1b4e0bc8d0e169913ec69b012109be788eb/cli-tool/components/skills/development/elixir-pro",
+  "source_commit": "76a04bcc436142459417fab9fe91fb121df967eb",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/76a04bcc436142459417fab9fe91fb121df967eb/cli-tool/components/skills/development/elixir-pro",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "elixir-pro",
-  "digest": "1d3bb292c32fa3dcd31cc496cf69a6ee511e7b7d5f5b4e7cda3454d5267855ec",
+  "digest": "fba066b05eb7236ada7a0f50c3ac355148992d670169c6cd9d451673308ebbec",
   "support_files": [],
-  "synced_at": "2026-12-31T22:17:34Z"
+  "synced_at": "2027-01-01T11:54:12Z"
 }

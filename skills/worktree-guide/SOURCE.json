@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/development/worktree-guide/SKILL.md",
-  "source_commit": "6d10e1b4e0bc8d0e169913ec69b012109be788eb",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/6d10e1b4e0bc8d0e169913ec69b012109be788eb/cli-tool/components/skills/development/worktree-guide",
+  "source_commit": "76a04bcc436142459417fab9fe91fb121df967eb",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/76a04bcc436142459417fab9fe91fb121df967eb/cli-tool/components/skills/development/worktree-guide",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "worktree-guide",
-  "digest": "7589f17d931ffa086cf2b4ce09ea90a838e725d232ba10d7dac2cf21889903ea",
+  "digest": "a53e694f803a0a74583ecaf050569275c192aa4d6a0329cdacb2f18a36f4c196",
   "support_files": [],
-  "synced_at": "2026-12-31T22:17:44Z"
+  "synced_at": "2027-01-01T11:54:12Z"
 }

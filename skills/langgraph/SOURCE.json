@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/ai-research/langgraph/SKILL.md",
-  "source_commit": "6d10e1b4e0bc8d0e169913ec69b012109be788eb",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/6d10e1b4e0bc8d0e169913ec69b012109be788eb/cli-tool/components/skills/ai-research/langgraph",
+  "source_commit": "76a04bcc436142459417fab9fe91fb121df967eb",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/76a04bcc436142459417fab9fe91fb121df967eb/cli-tool/components/skills/ai-research/langgraph",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "langgraph",
-  "digest": "5878c032d05ed4b7240f71706d226667e3cfa43b34a91cfca2efb0d769f49341",
+  "digest": "1d161cbee524c0151aba31b4580ed8414fcd1a2a1c3535ee2b7a558942b7c664",
   "support_files": [],
-  "synced_at": "2026-12-31T22:17:38Z"
+  "synced_at": "2027-01-01T11:54:12Z"
 }

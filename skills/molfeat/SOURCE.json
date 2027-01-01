@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/scientific/molfeat/SKILL.md",
-  "source_commit": "6d10e1b4e0bc8d0e169913ec69b012109be788eb",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/6d10e1b4e0bc8d0e169913ec69b012109be788eb/cli-tool/components/skills/scientific/molfeat",
+  "source_commit": "76a04bcc436142459417fab9fe91fb121df967eb",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/76a04bcc436142459417fab9fe91fb121df967eb/cli-tool/components/skills/scientific/molfeat",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "molfeat",
-  "digest": "92bd8b185e321d2cb1f47753b1786a8655879c23ec5addf6834239a90749be0a",
+  "digest": "d421f0fc08ca1ff422ccac7c15d228a79111b01aca3df43e51eb487092e4f02a",
   "support_files": [],
-  "synced_at": "2026-12-31T22:17:38Z"
+  "synced_at": "2027-01-01T11:54:12Z"
 }

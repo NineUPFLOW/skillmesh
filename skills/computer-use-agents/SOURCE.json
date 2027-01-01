@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/ai-research/computer-use-agents/SKILL.md",
-  "source_commit": "6d10e1b4e0bc8d0e169913ec69b012109be788eb",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/6d10e1b4e0bc8d0e169913ec69b012109be788eb/cli-tool/components/skills/ai-research/computer-use-agents",
+  "source_commit": "76a04bcc436142459417fab9fe91fb121df967eb",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/76a04bcc436142459417fab9fe91fb121df967eb/cli-tool/components/skills/ai-research/computer-use-agents",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "computer-use-agents",
-  "digest": "eeff22abc50e557f7e5769a8392addc77317fdfa1bc1657d201b344b83f6b26f",
+  "digest": "4cd0a4236c3cda5aeff5dd93efbf64020282aa0ea7fd8daaefb097fd8f085e35",
   "support_files": [],
-  "synced_at": "2026-12-31T22:17:32Z"
+  "synced_at": "2027-01-01T11:54:12Z"
 }

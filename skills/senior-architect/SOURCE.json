@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/development/senior-architect/SKILL.md",
-  "source_commit": "6d10e1b4e0bc8d0e169913ec69b012109be788eb",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/6d10e1b4e0bc8d0e169913ec69b012109be788eb/cli-tool/components/skills/development/senior-architect",
+  "source_commit": "76a04bcc436142459417fab9fe91fb121df967eb",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/76a04bcc436142459417fab9fe91fb121df967eb/cli-tool/components/skills/development/senior-architect",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "senior-architect",
-  "digest": "e52e80589ba4c7ab2615eedd7bf7e225c664f201478906f786b4a5120617884f",
+  "digest": "65b9c62996dc7fbf970789d4221411f9264e8e45067348b41cc2a699db35703c",
   "support_files": [],
-  "synced_at": "2026-12-31T22:17:41Z"
+  "synced_at": "2027-01-01T11:54:12Z"
 }

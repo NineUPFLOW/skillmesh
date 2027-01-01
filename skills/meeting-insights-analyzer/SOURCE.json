@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/productivity/meeting-insights-analyzer/SKILL.md",
-  "source_commit": "6d10e1b4e0bc8d0e169913ec69b012109be788eb",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/6d10e1b4e0bc8d0e169913ec69b012109be788eb/cli-tool/components/skills/productivity/meeting-insights-analyzer",
+  "source_commit": "76a04bcc436142459417fab9fe91fb121df967eb",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/76a04bcc436142459417fab9fe91fb121df967eb/cli-tool/components/skills/productivity/meeting-insights-analyzer",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "meeting-insights-analyzer",
-  "digest": "010c1ff54a500e104a83b29e643fec8a9e44dee096f79e99dc109fe9ec9c68ee",
+  "digest": "ef60b5879fda0a339c27ff35d334083a3d8d8b6adb333ebd5a03637a3e1a4588",
   "support_files": [],
-  "synced_at": "2026-12-31T22:17:38Z"
+  "synced_at": "2027-01-01T11:54:12Z"
 }

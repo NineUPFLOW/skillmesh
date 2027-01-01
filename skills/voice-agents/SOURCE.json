@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/ai-research/voice-agents/SKILL.md",
-  "source_commit": "6d10e1b4e0bc8d0e169913ec69b012109be788eb",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/6d10e1b4e0bc8d0e169913ec69b012109be788eb/cli-tool/components/skills/ai-research/voice-agents",
+  "source_commit": "76a04bcc436142459417fab9fe91fb121df967eb",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/76a04bcc436142459417fab9fe91fb121df967eb/cli-tool/components/skills/ai-research/voice-agents",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "voice-agents",
-  "digest": "7a00e24a7f2f4621d35c5ecaf892219134c063bbdd150994c00fede93eb58992",
+  "digest": "2254c47b5820e05fc0022f36a85c67f078f4dc2a2a257e06508d2aacd24671ab",
   "support_files": [],
-  "synced_at": "2026-12-31T22:17:44Z"
+  "synced_at": "2027-01-01T11:54:12Z"
 }

@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/creative-design/figma/SKILL.md",
-  "source_commit": "6d10e1b4e0bc8d0e169913ec69b012109be788eb",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/6d10e1b4e0bc8d0e169913ec69b012109be788eb/cli-tool/components/skills/creative-design/figma",
+  "source_commit": "76a04bcc436142459417fab9fe91fb121df967eb",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/76a04bcc436142459417fab9fe91fb121df967eb/cli-tool/components/skills/creative-design/figma",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "figma",
-  "digest": "3d429dc4b0d1ff19e8429b15ea06538cc00f6e718f9ee049bada5e64e82a2ad9",
+  "digest": "b69d4e58c4b5656e547520dbf7c30581369d99cf682798e5482be894da2187e7",
   "support_files": [],
-  "synced_at": "2026-12-31T22:17:34Z"
+  "synced_at": "2027-01-01T11:54:12Z"
 }

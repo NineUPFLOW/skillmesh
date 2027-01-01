@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: davila7/claude-code-templates
   source_path: cli-tool/components/skills/development/core-web-vitals/SKILL.md
-  source_commit: 6d10e1b4e0bc8d0e169913ec69b012109be788eb
-  source_url: "https://github.com/davila7/claude-code-templates/tree/6d10e1b4e0bc8d0e169913ec69b012109be788eb/cli-tool/components/skills/development/core-web-vitals"
+  source_commit: 76a04bcc436142459417fab9fe91fb121df967eb
+  source_url: "https://github.com/davila7/claude-code-templates/tree/76a04bcc436142459417fab9fe91fb121df967eb/cli-tool/components/skills/development/core-web-vitals"
   upstream_name: core-web-vitals
   upstream_license: MIT
   attribution: davila7
   tier: community
-  synced_at: "2026-12-31T21:18:05Z"
+  synced_at: "2027-01-01T10:54:28Z"
 ---
 
 # Core Web Vitals optimization
@@ -446,4 +446,4 @@ startTransition(() => setExpensiveState(newValue));
 - [web.dev LCP](https://web.dev/articles/lcp)
 - [web.dev INP](https://web.dev/articles/inp)
 - [web.dev CLS](https://web.dev/articles/cls)
-- [Performance skill](https://github.com/davila7/claude-code-templates/blob/6d10e1b4e0bc8d0e169913ec69b012109be788eb/cli-tool/components/skills/development/performance/SKILL.md)
+- [Performance skill](https://github.com/davila7/claude-code-templates/blob/76a04bcc436142459417fab9fe91fb121df967eb/cli-tool/components/skills/development/performance/SKILL.md)

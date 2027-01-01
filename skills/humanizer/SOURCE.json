@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/productivity/humanizer/SKILL.md",
-  "source_commit": "6d10e1b4e0bc8d0e169913ec69b012109be788eb",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/6d10e1b4e0bc8d0e169913ec69b012109be788eb/cli-tool/components/skills/productivity/humanizer",
+  "source_commit": "76a04bcc436142459417fab9fe91fb121df967eb",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/76a04bcc436142459417fab9fe91fb121df967eb/cli-tool/components/skills/productivity/humanizer",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "humanizer",
-  "digest": "b832919dd86a993733091b8f4bf7b438faed4b7e5fb856a91d8ee5aa3534f0af",
+  "digest": "6a32ec3cffe886859fcb2adf1b2f08cdce31da9e179e4d2eab2c845b98661313",
   "support_files": [],
-  "synced_at": "2026-12-31T22:17:37Z"
+  "synced_at": "2027-01-01T11:54:12Z"
 }

@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/development/web-quality-audit/SKILL.md",
-  "source_commit": "6d10e1b4e0bc8d0e169913ec69b012109be788eb",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/6d10e1b4e0bc8d0e169913ec69b012109be788eb/cli-tool/components/skills/development/web-quality-audit",
+  "source_commit": "76a04bcc436142459417fab9fe91fb121df967eb",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/76a04bcc436142459417fab9fe91fb121df967eb/cli-tool/components/skills/development/web-quality-audit",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "web-quality-audit",
-  "digest": "3350dba1e5e1fad08c18b48d49182778fb7b4e3b28796f62e9cb302c5e586416",
+  "digest": "ddfe9c83361c68a2585ade3204cf5a53b2ad6bed17358db5ce20b8377472561a",
   "support_files": [],
-  "synced_at": "2026-12-31T22:17:44Z"
+  "synced_at": "2027-01-01T11:54:12Z"
 }

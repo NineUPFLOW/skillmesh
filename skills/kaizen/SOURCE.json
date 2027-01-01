@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/productivity/kaizen/SKILL.md",
-  "source_commit": "6d10e1b4e0bc8d0e169913ec69b012109be788eb",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/6d10e1b4e0bc8d0e169913ec69b012109be788eb/cli-tool/components/skills/productivity/kaizen",
+  "source_commit": "76a04bcc436142459417fab9fe91fb121df967eb",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/76a04bcc436142459417fab9fe91fb121df967eb/cli-tool/components/skills/productivity/kaizen",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "kaizen",
-  "digest": "c9896fbcab0de6ba4062cab79cebd8c45d2d607fd75ddd4c566e7de14899acaa",
+  "digest": "6a0d88fe23cab479b114f554197ef6d33589fe3f8d8f4d48a4eb65cc651ff974",
   "support_files": [],
-  "synced_at": "2026-12-31T22:17:38Z"
+  "synced_at": "2027-01-01T11:54:12Z"
 }

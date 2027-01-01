@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/productivity/dream-queue/SKILL.md",
-  "source_commit": "6d10e1b4e0bc8d0e169913ec69b012109be788eb",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/6d10e1b4e0bc8d0e169913ec69b012109be788eb/cli-tool/components/skills/productivity/dream-queue",
+  "source_commit": "76a04bcc436142459417fab9fe91fb121df967eb",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/76a04bcc436142459417fab9fe91fb121df967eb/cli-tool/components/skills/productivity/dream-queue",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "dream-queue",
-  "digest": "d628bac4c6758c1f4a4572b7b58d9379b306f72fc3effc2d9811968960b687f2",
+  "digest": "5ec53bab9d10a125790b95c10c54bf8aef906832c3498c563d02f4e9729f80ad",
   "support_files": [],
-  "synced_at": "2026-12-31T22:17:34Z"
+  "synced_at": "2027-01-01T11:54:12Z"
 }

@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/workflow-automation/inngest/SKILL.md",
-  "source_commit": "6d10e1b4e0bc8d0e169913ec69b012109be788eb",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/6d10e1b4e0bc8d0e169913ec69b012109be788eb/cli-tool/components/skills/workflow-automation/inngest",
+  "source_commit": "76a04bcc436142459417fab9fe91fb121df967eb",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/76a04bcc436142459417fab9fe91fb121df967eb/cli-tool/components/skills/workflow-automation/inngest",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "inngest",
-  "digest": "7217c86d4960506d89f603e7b4459e31b706fde3c1e9f201f2bc355015f48517",
+  "digest": "2e0e31d43b6a09c60f7b01507ba28299abaf93b74ad19191d4900fd3f05d86c0",
   "support_files": [],
-  "synced_at": "2026-12-31T22:17:37Z"
+  "synced_at": "2027-01-01T11:54:12Z"
 }

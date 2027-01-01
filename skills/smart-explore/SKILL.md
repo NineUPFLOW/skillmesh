@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: thedotmack/claude-mem
   source_path: plugin/skills/smart-explore/SKILL.md
-  source_commit: dc9065afb3777aa35d4bf7e2f59b8929ee1472b6
-  source_url: "https://github.com/thedotmack/claude-mem/tree/dc9065afb3777aa35d4bf7e2f59b8929ee1472b6/plugin/skills/smart-explore"
+  source_commit: 790093ff8449a213253d6579cb4063cf0d5ddfbf
+  source_url: "https://github.com/thedotmack/claude-mem/tree/790093ff8449a213253d6579cb4063cf0d5ddfbf/plugin/skills/smart-explore"
   upstream_name: smart-explore
   upstream_license: Apache-2.0
   attribution: thedotmack
   tier: auto
-  synced_at: "2026-12-31T22:17:23Z"
+  synced_at: "2027-01-01T11:54:05Z"
 ---
 
 # Smart Explore
@@ -171,10 +171,10 @@ contents outside its language support, use a text-search tool such as `rg`.
 | Python | `.py`, `.pyw`, `.pyi` |
 | Go | `.go` |
 | Rust | `.rs` |
-| Ruby | `.rb` |
+| Ruby | `.rb`, `.rake`, `.gemspec`, `.podspec` |
 | Java | `.java` |
 | C | `.c`, `.h` |
-| C++ | `.cpp`, `.cc`, `.cxx`, `.C`, `.hpp`, `.hh`, `.hxx`, `.H` |
+| C++ | `.cpp`, `.cc`, `.cxx`, `.C`, `.hpp`, `.hh`, `.hxx`, `.H`, `.inl`, `.ipp`, `.tpp`, `.ino` |
 | Delphi / Pascal | `.pas`, `.dpr`, `.dpk`, `.lpr`, `.pp` |
 
 Files with unrecognized extensions do not produce structured symbols for
@@ -193,7 +193,7 @@ can use it.
 
 ### Markdown Special Support
 
-Markdown files (`.md`, `.mdx`) receive special handling beyond the generic plain-text fallback:
+Markdown files (`.md`, `.markdown`, `.mdx`) receive special handling beyond the generic plain-text fallback:
 
 - **`smart_outline`** — extracts headings (`#`, `##`, `###`) as the symbol tree. Use it to navigate long documents without reading the full file.
 - **`smart_search`** — searches within code fences as well as prose, so queries for function names inside ` ```ts ``` ` blocks work as expected.

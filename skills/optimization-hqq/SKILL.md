@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: davila7/claude-code-templates
   source_path: cli-tool/components/skills/ai-research/optimization-hqq/SKILL.md
-  source_commit: 6d10e1b4e0bc8d0e169913ec69b012109be788eb
-  source_url: "https://github.com/davila7/claude-code-templates/tree/6d10e1b4e0bc8d0e169913ec69b012109be788eb/cli-tool/components/skills/ai-research/optimization-hqq"
+  source_commit: 76a04bcc436142459417fab9fe91fb121df967eb
+  source_url: "https://github.com/davila7/claude-code-templates/tree/76a04bcc436142459417fab9fe91fb121df967eb/cli-tool/components/skills/ai-research/optimization-hqq"
   upstream_name: optimization-hqq
   upstream_license: MIT
   attribution: davila7
   tier: community
-  synced_at: "2026-12-31T21:18:05Z"
+  synced_at: "2027-01-01T10:54:28Z"
 ---
 
 # HQQ - Half-Quadratic Quantization
@@ -440,8 +440,8 @@ config = BaseQuantizeConfig(
 
 ## References
 
-- **[Advanced Usage](https://github.com/davila7/claude-code-templates/blob/6d10e1b4e0bc8d0e169913ec69b012109be788eb/cli-tool/components/skills/ai-research/optimization-hqq/references/advanced-usage.md)** - Custom backends, mixed precision, optimization
-- **[Troubleshooting](https://github.com/davila7/claude-code-templates/blob/6d10e1b4e0bc8d0e169913ec69b012109be788eb/cli-tool/components/skills/ai-research/optimization-hqq/references/troubleshooting.md)** - Common issues, debugging, benchmarks
+- **[Advanced Usage](https://github.com/davila7/claude-code-templates/blob/76a04bcc436142459417fab9fe91fb121df967eb/cli-tool/components/skills/ai-research/optimization-hqq/references/advanced-usage.md)** - Custom backends, mixed precision, optimization
+- **[Troubleshooting](https://github.com/davila7/claude-code-templates/blob/76a04bcc436142459417fab9fe91fb121df967eb/cli-tool/components/skills/ai-research/optimization-hqq/references/troubleshooting.md)** - Common issues, debugging, benchmarks
 
 ## Resources
 

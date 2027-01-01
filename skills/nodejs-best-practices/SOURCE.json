@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/development/nodejs-best-practices/SKILL.md",
-  "source_commit": "6d10e1b4e0bc8d0e169913ec69b012109be788eb",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/6d10e1b4e0bc8d0e169913ec69b012109be788eb/cli-tool/components/skills/development/nodejs-best-practices",
+  "source_commit": "76a04bcc436142459417fab9fe91fb121df967eb",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/76a04bcc436142459417fab9fe91fb121df967eb/cli-tool/components/skills/development/nodejs-best-practices",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "nodejs-best-practices",
-  "digest": "7c62c34bb765d9a420b359c9c65037950e896c98ffcf685c4d733cb9485aa5bd",
+  "digest": "2d6e90a8cecf0803e07659fa28a508a308244c3f537193cf6149adff441e9017",
   "support_files": [],
-  "synced_at": "2026-12-31T22:17:39Z"
+  "synced_at": "2027-01-01T11:54:12Z"
 }

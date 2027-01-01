@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: paperclipai/paperclip
   source_path: skills/microsoft-teams/SKILL.md
-  source_commit: 8dd4805e899e900f535c1d544ad9097966772c1e
-  source_url: "https://github.com/paperclipai/paperclip/tree/8dd4805e899e900f535c1d544ad9097966772c1e/skills/microsoft-teams"
+  source_commit: 547bcc25c5aebad4a4d128058be81b04bdfc5ecc
+  source_url: "https://github.com/paperclipai/paperclip/tree/547bcc25c5aebad4a4d128058be81b04bdfc5ecc/skills/microsoft-teams"
   upstream_name: microsoft-teams
   upstream_license: MIT
   attribution: paperclipai
   tier: auto
-  synced_at: "2026-12-31T22:17:25Z"
+  synced_at: "2027-01-01T11:54:07Z"
 ---
 
 # Microsoft Teams task tools
