@@ -4,13 +4,13 @@
   "source_id": "paperclipai-paperclip",
   "source": "paperclipai/paperclip",
   "source_path": ".agents/skills/create-agent-adapter/SKILL.md",
-  "source_commit": "547bcc25c5aebad4a4d128058be81b04bdfc5ecc",
-  "source_url": "https://github.com/paperclipai/paperclip/tree/547bcc25c5aebad4a4d128058be81b04bdfc5ecc/.agents/skills/create-agent-adapter",
+  "source_commit": "39eeb255c9be9cc5740379402ea3017241834bc0",
+  "source_url": "https://github.com/paperclipai/paperclip/tree/39eeb255c9be9cc5740379402ea3017241834bc0/.agents/skills/create-agent-adapter",
   "license": "MIT",
   "attribution": "paperclipai",
   "tier": "auto",
   "upstream_name": "create-agent-adapter",
-  "digest": "8fa148d8b55abbe6611e5d6d345b2315604570aa80998e28cea1aa7b3d56b6e2",
+  "digest": "04038094382b2b8b9bd841502c4f1f920480f8ef5827e77688334fcb48353571",
   "support_files": [],
-  "synced_at": "2027-01-01T11:54:12Z"
+  "synced_at": "2027-01-01T22:17:27Z"
 }

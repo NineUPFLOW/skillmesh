@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: davila7/claude-code-templates
   source_path: cli-tool/components/skills/ai-research/tokenization-huggingface-tokenizers/SKILL.md
-  source_commit: 76a04bcc436142459417fab9fe91fb121df967eb
-  source_url: "https://github.com/davila7/claude-code-templates/tree/76a04bcc436142459417fab9fe91fb121df967eb/cli-tool/components/skills/ai-research/tokenization-huggingface-tokenizers"
+  source_commit: 5f9af00cc8687559e405dcab2e6062e3f738b0fb
+  source_url: "https://github.com/davila7/claude-code-templates/tree/5f9af00cc8687559e405dcab2e6062e3f738b0fb/cli-tool/components/skills/ai-research/tokenization-huggingface-tokenizers"
   upstream_name: tokenization-huggingface-tokenizers
   upstream_license: MIT
   attribution: davila7
   tier: community
-  synced_at: "2027-01-01T10:54:28Z"
+  synced_at: "2027-01-01T21:17:45Z"
 ---
 
 # HuggingFace Tokenizers - Fast Tokenization for NLP
@@ -507,10 +507,10 @@ Browse all: https://huggingface.co/models?library=tokenizers
 
 ## References
 
-- **[Training Guide](https://github.com/davila7/claude-code-templates/blob/76a04bcc436142459417fab9fe91fb121df967eb/cli-tool/components/skills/ai-research/tokenization-huggingface-tokenizers/references/training.md)** - Train custom tokenizers, configure trainers, handle large datasets
-- **[Algorithms Deep Dive](https://github.com/davila7/claude-code-templates/blob/76a04bcc436142459417fab9fe91fb121df967eb/cli-tool/components/skills/ai-research/tokenization-huggingface-tokenizers/references/algorithms.md)** - BPE, WordPiece, Unigram explained in detail
-- **[Pipeline Components](https://github.com/davila7/claude-code-templates/blob/76a04bcc436142459417fab9fe91fb121df967eb/cli-tool/components/skills/ai-research/tokenization-huggingface-tokenizers/references/pipeline.md)** - Normalizers, pre-tokenizers, post-processors, decoders
-- **[Transformers Integration](https://github.com/davila7/claude-code-templates/blob/76a04bcc436142459417fab9fe91fb121df967eb/cli-tool/components/skills/ai-research/tokenization-huggingface-tokenizers/references/integration.md)** - AutoTokenizer, PreTrainedTokenizerFast, special tokens
+- **[Training Guide](https://github.com/davila7/claude-code-templates/blob/5f9af00cc8687559e405dcab2e6062e3f738b0fb/cli-tool/components/skills/ai-research/tokenization-huggingface-tokenizers/references/training.md)** - Train custom tokenizers, configure trainers, handle large datasets
+- **[Algorithms Deep Dive](https://github.com/davila7/claude-code-templates/blob/5f9af00cc8687559e405dcab2e6062e3f738b0fb/cli-tool/components/skills/ai-research/tokenization-huggingface-tokenizers/references/algorithms.md)** - BPE, WordPiece, Unigram explained in detail
+- **[Pipeline Components](https://github.com/davila7/claude-code-templates/blob/5f9af00cc8687559e405dcab2e6062e3f738b0fb/cli-tool/components/skills/ai-research/tokenization-huggingface-tokenizers/references/pipeline.md)** - Normalizers, pre-tokenizers, post-processors, decoders
+- **[Transformers Integration](https://github.com/davila7/claude-code-templates/blob/5f9af00cc8687559e405dcab2e6062e3f738b0fb/cli-tool/components/skills/ai-research/tokenization-huggingface-tokenizers/references/integration.md)** - AutoTokenizer, PreTrainedTokenizerFast, special tokens
 
 ## Resources
 

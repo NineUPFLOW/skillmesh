@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/productivity/debugger/SKILL.md",
-  "source_commit": "76a04bcc436142459417fab9fe91fb121df967eb",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/76a04bcc436142459417fab9fe91fb121df967eb/cli-tool/components/skills/productivity/debugger",
+  "source_commit": "5f9af00cc8687559e405dcab2e6062e3f738b0fb",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/5f9af00cc8687559e405dcab2e6062e3f738b0fb/cli-tool/components/skills/productivity/debugger",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "debugger",
-  "digest": "3966f26927723619263cb65de024f5bd0e7d25c4204b16c34b56e9aa7021b062",
+  "digest": "cbaa991d96c48ecc1c92e32b1e162a31ab38135b6dc6219bcb7c19170af4f345",
   "support_files": [],
-  "synced_at": "2027-01-01T11:54:12Z"
+  "synced_at": "2027-01-01T22:17:27Z"
 }

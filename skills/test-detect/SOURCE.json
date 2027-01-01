@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/development/test-detect/SKILL.md",
-  "source_commit": "76a04bcc436142459417fab9fe91fb121df967eb",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/76a04bcc436142459417fab9fe91fb121df967eb/cli-tool/components/skills/development/test-detect",
+  "source_commit": "5f9af00cc8687559e405dcab2e6062e3f738b0fb",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/5f9af00cc8687559e405dcab2e6062e3f738b0fb/cli-tool/components/skills/development/test-detect",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "test-detect",
-  "digest": "f167fdb6790631953a23c85c322a889f24bc626d8c2f76ee8ff5e29df1e2fe59",
+  "digest": "1a0a3b261be4ba0caf51d37bc34a9f545b5af8dc21c919e77a3bd272ae47e1bb",
   "support_files": [],
-  "synced_at": "2027-01-01T11:54:12Z"
+  "synced_at": "2027-01-01T22:17:28Z"
 }

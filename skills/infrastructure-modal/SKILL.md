@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: davila7/claude-code-templates
   source_path: cli-tool/components/skills/ai-research/infrastructure-modal/SKILL.md
-  source_commit: 76a04bcc436142459417fab9fe91fb121df967eb
-  source_url: "https://github.com/davila7/claude-code-templates/tree/76a04bcc436142459417fab9fe91fb121df967eb/cli-tool/components/skills/ai-research/infrastructure-modal"
+  source_commit: 5f9af00cc8687559e405dcab2e6062e3f738b0fb
+  source_url: "https://github.com/davila7/claude-code-templates/tree/5f9af00cc8687559e405dcab2e6062e3f738b0fb/cli-tool/components/skills/ai-research/infrastructure-modal"
   upstream_name: infrastructure-modal
   upstream_license: MIT
   attribution: davila7
   tier: community
-  synced_at: "2027-01-01T10:54:28Z"
+  synced_at: "2027-01-01T21:17:45Z"
 ---
 
 # Modal Serverless GPU
@@ -337,8 +337,8 @@ if __name__ == "__main__":
 
 ## References
 
-- **[Advanced Usage](https://github.com/davila7/claude-code-templates/blob/76a04bcc436142459417fab9fe91fb121df967eb/cli-tool/components/skills/ai-research/infrastructure-modal/references/advanced-usage.md)** - Multi-GPU, distributed training, cost optimization
-- **[Troubleshooting](https://github.com/davila7/claude-code-templates/blob/76a04bcc436142459417fab9fe91fb121df967eb/cli-tool/components/skills/ai-research/infrastructure-modal/references/troubleshooting.md)** - Common issues and solutions
+- **[Advanced Usage](https://github.com/davila7/claude-code-templates/blob/5f9af00cc8687559e405dcab2e6062e3f738b0fb/cli-tool/components/skills/ai-research/infrastructure-modal/references/advanced-usage.md)** - Multi-GPU, distributed training, cost optimization
+- **[Troubleshooting](https://github.com/davila7/claude-code-templates/blob/5f9af00cc8687559e405dcab2e6062e3f738b0fb/cli-tool/components/skills/ai-research/infrastructure-modal/references/troubleshooting.md)** - Common issues and solutions
 
 ## Resources
 

@@ -4,13 +4,13 @@
   "source_id": "paperclipai-paperclip",
   "source": "paperclipai/paperclip",
   "source_path": "skills/complain/SKILL.md",
-  "source_commit": "547bcc25c5aebad4a4d128058be81b04bdfc5ecc",
-  "source_url": "https://github.com/paperclipai/paperclip/tree/547bcc25c5aebad4a4d128058be81b04bdfc5ecc/skills/complain",
+  "source_commit": "39eeb255c9be9cc5740379402ea3017241834bc0",
+  "source_url": "https://github.com/paperclipai/paperclip/tree/39eeb255c9be9cc5740379402ea3017241834bc0/skills/complain",
   "license": "MIT",
   "attribution": "paperclipai",
   "tier": "auto",
   "upstream_name": "complain",
-  "digest": "3e6141f1dfc67da859923e86f947c79a0151ae1abb87e68761c6e8dfba242023",
+  "digest": "b7f1e71008bc650994143f09080a9d6b40aee4fa92e97a6bf3290a0a4b0972e7",
   "support_files": [],
-  "synced_at": "2027-01-01T11:54:12Z"
+  "synced_at": "2027-01-01T22:17:27Z"
 }

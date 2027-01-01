@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: davila7/claude-code-templates
   source_path: cli-tool/components/skills/ai-research/post-training-trl-fine-tuning/SKILL.md
-  source_commit: 76a04bcc436142459417fab9fe91fb121df967eb
-  source_url: "https://github.com/davila7/claude-code-templates/tree/76a04bcc436142459417fab9fe91fb121df967eb/cli-tool/components/skills/ai-research/post-training-trl-fine-tuning"
+  source_commit: 5f9af00cc8687559e405dcab2e6062e3f738b0fb
+  source_url: "https://github.com/davila7/claude-code-templates/tree/5f9af00cc8687559e405dcab2e6062e3f738b0fb/cli-tool/components/skills/ai-research/post-training-trl-fine-tuning"
   upstream_name: post-training-trl-fine-tuning
   upstream_license: MIT
   attribution: davila7
   tier: community
-  synced_at: "2027-01-01T10:54:28Z"
+  synced_at: "2027-01-01T21:17:45Z"
 ---
 
 # TRL - Transformer Reinforcement Learning
@@ -424,13 +424,13 @@ config = PPOConfig(
 
 ## Advanced topics
 
-**SFT training guide**: See [references/sft-training.md](https://github.com/davila7/claude-code-templates/blob/76a04bcc436142459417fab9fe91fb121df967eb/cli-tool/components/skills/ai-research/post-training-trl-fine-tuning/references/sft-training.md) for dataset formats, chat templates, packing strategies, and multi-GPU training.
+**SFT training guide**: See [references/sft-training.md](https://github.com/davila7/claude-code-templates/blob/5f9af00cc8687559e405dcab2e6062e3f738b0fb/cli-tool/components/skills/ai-research/post-training-trl-fine-tuning/references/sft-training.md) for dataset formats, chat templates, packing strategies, and multi-GPU training.
 
-**DPO variants**: See [references/dpo-variants.md](https://github.com/davila7/claude-code-templates/blob/76a04bcc436142459417fab9fe91fb121df967eb/cli-tool/components/skills/ai-research/post-training-trl-fine-tuning/references/dpo-variants.md) for IPO, cDPO, RPO, and other DPO loss functions with recommended hyperparameters.
+**DPO variants**: See [references/dpo-variants.md](https://github.com/davila7/claude-code-templates/blob/5f9af00cc8687559e405dcab2e6062e3f738b0fb/cli-tool/components/skills/ai-research/post-training-trl-fine-tuning/references/dpo-variants.md) for IPO, cDPO, RPO, and other DPO loss functions with recommended hyperparameters.
 
-**Reward modeling**: See [references/reward-modeling.md](https://github.com/davila7/claude-code-templates/blob/76a04bcc436142459417fab9fe91fb121df967eb/cli-tool/components/skills/ai-research/post-training-trl-fine-tuning/references/reward-modeling.md) for outcome vs process rewards, Bradley-Terry loss, and reward model evaluation.
+**Reward modeling**: See [references/reward-modeling.md](https://github.com/davila7/claude-code-templates/blob/5f9af00cc8687559e405dcab2e6062e3f738b0fb/cli-tool/components/skills/ai-research/post-training-trl-fine-tuning/references/reward-modeling.md) for outcome vs process rewards, Bradley-Terry loss, and reward model evaluation.
 
-**Online RL methods**: See [references/online-rl.md](https://github.com/davila7/claude-code-templates/blob/76a04bcc436142459417fab9fe91fb121df967eb/cli-tool/components/skills/ai-research/post-training-trl-fine-tuning/references/online-rl.md) for PPO, GRPO, RLOO, and OnlineDPO with detailed configurations.
+**Online RL methods**: See [references/online-rl.md](https://github.com/davila7/claude-code-templates/blob/5f9af00cc8687559e405dcab2e6062e3f738b0fb/cli-tool/components/skills/ai-research/post-training-trl-fine-tuning/references/online-rl.md) for PPO, GRPO, RLOO, and OnlineDPO with detailed configurations.
 
 ## Hardware requirements
 

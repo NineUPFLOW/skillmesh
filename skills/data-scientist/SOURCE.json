@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/ai-research/data-scientist/SKILL.md",
-  "source_commit": "76a04bcc436142459417fab9fe91fb121df967eb",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/76a04bcc436142459417fab9fe91fb121df967eb/cli-tool/components/skills/ai-research/data-scientist",
+  "source_commit": "5f9af00cc8687559e405dcab2e6062e3f738b0fb",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/5f9af00cc8687559e405dcab2e6062e3f738b0fb/cli-tool/components/skills/ai-research/data-scientist",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "data-scientist",
-  "digest": "5ed1d656cabf1f6c3128f1f2535762e36bc2e2176b1e5d2f2b4af54319b7514e",
+  "digest": "d5671b0ac55cfc901cb9bb36a4a5a3aed8c74d7a5b13276ea7c797370b79a3ab",
   "support_files": [],
-  "synced_at": "2027-01-01T11:54:12Z"
+  "synced_at": "2027-01-01T22:17:27Z"
 }

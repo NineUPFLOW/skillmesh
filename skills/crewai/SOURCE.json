@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/ai-research/crewai/SKILL.md",
-  "source_commit": "76a04bcc436142459417fab9fe91fb121df967eb",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/76a04bcc436142459417fab9fe91fb121df967eb/cli-tool/components/skills/ai-research/crewai",
+  "source_commit": "5f9af00cc8687559e405dcab2e6062e3f738b0fb",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/5f9af00cc8687559e405dcab2e6062e3f738b0fb/cli-tool/components/skills/ai-research/crewai",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "crewai",
-  "digest": "67b8423fe9025aade11a9a96ff4d7068cb325f3d6925bc69ec1e5ac75aa88a4f",
+  "digest": "aabf00fc65f79781dcec024e6f2793a8e8cfe59914fc73e458900ec526b23721",
   "support_files": [],
-  "synced_at": "2027-01-01T11:54:12Z"
+  "synced_at": "2027-01-01T22:17:27Z"
 }

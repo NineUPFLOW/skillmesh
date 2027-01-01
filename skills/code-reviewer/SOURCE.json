@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/development/code-reviewer/SKILL.md",
-  "source_commit": "76a04bcc436142459417fab9fe91fb121df967eb",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/76a04bcc436142459417fab9fe91fb121df967eb/cli-tool/components/skills/development/code-reviewer",
+  "source_commit": "5f9af00cc8687559e405dcab2e6062e3f738b0fb",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/5f9af00cc8687559e405dcab2e6062e3f738b0fb/cli-tool/components/skills/development/code-reviewer",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "code-reviewer",
-  "digest": "93002aa457944f72fc0e42e93ac221970d97f0c52927579e63581926330c270d",
+  "digest": "0e2f5d7c4958c7d29099a6166e1fb97d84b0187fce00e01964338e0ffd0251ce",
   "support_files": [],
-  "synced_at": "2027-01-01T11:54:12Z"
+  "synced_at": "2027-01-01T22:17:27Z"
 }

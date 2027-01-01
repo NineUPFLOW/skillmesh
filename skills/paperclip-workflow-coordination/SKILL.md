@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: paperclipai/paperclip
   source_path: ".agents/skills/paperclip-workflow-coordination/SKILL.md"
-  source_commit: 547bcc25c5aebad4a4d128058be81b04bdfc5ecc
-  source_url: "https://github.com/paperclipai/paperclip/tree/547bcc25c5aebad4a4d128058be81b04bdfc5ecc/.agents/skills/paperclip-workflow-coordination"
+  source_commit: 39eeb255c9be9cc5740379402ea3017241834bc0
+  source_url: "https://github.com/paperclipai/paperclip/tree/39eeb255c9be9cc5740379402ea3017241834bc0/.agents/skills/paperclip-workflow-coordination"
   upstream_name: paperclip-workflow-coordination
   upstream_license: MIT
   attribution: paperclipai
   tier: auto
-  synced_at: "2027-01-01T11:54:07Z"
+  synced_at: "2027-01-01T22:17:23Z"
 ---
 
 # Coordinate Workflows Over Paperclip Record Databases

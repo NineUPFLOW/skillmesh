@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/business-marketing/ab-test-setup/SKILL.md",
-  "source_commit": "76a04bcc436142459417fab9fe91fb121df967eb",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/76a04bcc436142459417fab9fe91fb121df967eb/cli-tool/components/skills/business-marketing/ab-test-setup",
+  "source_commit": "5f9af00cc8687559e405dcab2e6062e3f738b0fb",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/5f9af00cc8687559e405dcab2e6062e3f738b0fb/cli-tool/components/skills/business-marketing/ab-test-setup",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "ab-test-setup",
-  "digest": "df40cc3d740076664ec1f0f03ad64c4a3a7ea311887d832bca9a83b2125a70c4",
+  "digest": "40ac1654fde0b7b346114a60022f7fa2a6d35e4dff15ff16278fb9571403bce5",
   "support_files": [],
-  "synced_at": "2027-01-01T11:54:11Z"
+  "synced_at": "2027-01-01T22:17:27Z"
 }

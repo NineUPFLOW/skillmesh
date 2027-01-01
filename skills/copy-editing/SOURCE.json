@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/business-marketing/copy-editing/SKILL.md",
-  "source_commit": "76a04bcc436142459417fab9fe91fb121df967eb",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/76a04bcc436142459417fab9fe91fb121df967eb/cli-tool/components/skills/business-marketing/copy-editing",
+  "source_commit": "5f9af00cc8687559e405dcab2e6062e3f738b0fb",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/5f9af00cc8687559e405dcab2e6062e3f738b0fb/cli-tool/components/skills/business-marketing/copy-editing",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "copy-editing",
-  "digest": "2a0f6d50b7c21a35061e506fca9106f3e5de997b5ff43caed2eb11d089c49198",
+  "digest": "d4c08580ff409c79a234ac37d28845aa8e6aad84709b1285fd0e42c75f8fadfb",
   "support_files": [],
-  "synced_at": "2027-01-01T11:54:12Z"
+  "synced_at": "2027-01-01T22:17:27Z"
 }

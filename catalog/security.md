@@ -2,7 +2,7 @@
 
 > AppSec, threat modeling, pentesting, secrets, supply chain and compliance hardening.
 
-[Back to the catalog](../README.md) · 317 skills
+[Back to the catalog](../README.md) · 318 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -26,6 +26,7 @@
 | [`performance`](../skills/performance/SKILL.md) | Optimize web performance for faster loading and better user experience. Use when asked to "speed up my site", "optimize performance", "reduce load time", "fix slow loading", "impro | community | 75 | MIT |
 | [`isms-audit-expert`](../skills/isms-audit-expert/SKILL.md) | Senior ISMS Audit Expert for internal and external information security management system auditing. Provides ISO 27001 audit expertise, security audit program management, security | community | 73 | MIT |
 | [`security-threat-model`](../skills/security-threat-model/SKILL.md) | Repository-grounded threat modeling that enumerates trust boundaries, assets, attacker capabilities, abuse paths, and mitigations, and writes a concise Markdown threat model. Trigg | community | 72 | MIT |
+| [`audit-supabase-security`](../skills/audit-supabase-security/SKILL.md) | Read-only security audit of a Supabase project through its Supabase MCP connection. Reads the logs for credential attacks, table probing and writes made with the public key, checks | community | 71 | MIT |
 | [`information-security-manager-iso27001`](../skills/information-security-manager-iso27001/SKILL.md) | Senior Information Security Manager specializing in ISO 27001 and ISO 27002 implementation for HealthTech and MedTech companies. Provides ISMS implementation, cybersecurity risk as | community | 71 | MIT |
 | [`qms-audit-expert`](../skills/qms-audit-expert/SKILL.md) | Senior QMS Audit Expert for internal and external quality management system auditing. Provides ISO 13485 audit expertise, audit program management, nonconformity identification, an | community | 71 | MIT |
 | [`access-review`](../skills/access-review/SKILL.md) | Use for quarterly access audits and permission recertification in AWS IAM, GitHub and Okta. Review possible dormant accounts, record owner decisions and prepare evidence from appro | bulk | 70 | MIT |

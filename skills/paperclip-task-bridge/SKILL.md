@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: paperclipai/paperclip
   source_path: packages/adapters/hermes/skills/paperclip-task-bridge/SKILL.md
-  source_commit: 547bcc25c5aebad4a4d128058be81b04bdfc5ecc
-  source_url: "https://github.com/paperclipai/paperclip/tree/547bcc25c5aebad4a4d128058be81b04bdfc5ecc/packages/adapters/hermes/skills/paperclip-task-bridge"
+  source_commit: 39eeb255c9be9cc5740379402ea3017241834bc0
+  source_url: "https://github.com/paperclipai/paperclip/tree/39eeb255c9be9cc5740379402ea3017241834bc0/packages/adapters/hermes/skills/paperclip-task-bridge"
   upstream_name: paperclip-task-bridge
   upstream_license: MIT
   attribution: paperclipai
   tier: auto
-  synced_at: "2027-01-01T11:54:07Z"
+  synced_at: "2027-01-01T22:17:23Z"
 ---
 
 # Paperclip Task Bridge

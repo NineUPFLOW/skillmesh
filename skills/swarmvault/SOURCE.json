@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/development/swarmvault/SKILL.md",
-  "source_commit": "76a04bcc436142459417fab9fe91fb121df967eb",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/76a04bcc436142459417fab9fe91fb121df967eb/cli-tool/components/skills/development/swarmvault",
+  "source_commit": "5f9af00cc8687559e405dcab2e6062e3f738b0fb",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/5f9af00cc8687559e405dcab2e6062e3f738b0fb/cli-tool/components/skills/development/swarmvault",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "swarmvault",
-  "digest": "687ac18c77d09e06a60b12828768f48aaff044df6aa3fa045e9482c47134bd9e",
+  "digest": "bfb72e57b77a1069d84400348d8789a34e942bac4b8346be14e29d028ea80e6e",
   "support_files": [],
-  "synced_at": "2027-01-01T11:54:12Z"
+  "synced_at": "2027-01-01T22:17:28Z"
 }
