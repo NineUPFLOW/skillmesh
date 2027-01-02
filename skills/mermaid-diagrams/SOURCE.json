@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/creative-design/mermaid-diagrams/SKILL.md",
-  "source_commit": "5f9af00cc8687559e405dcab2e6062e3f738b0fb",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/5f9af00cc8687559e405dcab2e6062e3f738b0fb/cli-tool/components/skills/creative-design/mermaid-diagrams",
+  "source_commit": "9b9b93cbbb188f046af18aa828929ad7bcb34d46",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/9b9b93cbbb188f046af18aa828929ad7bcb34d46/cli-tool/components/skills/creative-design/mermaid-diagrams",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "mermaid-diagrams",
-  "digest": "00b3d1f426f23ca3ca600078fa3019af9da946701b39ff58c0367716b866b885",
+  "digest": "604f2152ae6ac671d7e0c412e9cb9506fe8b14bc591cccb1153686e7728970ae",
   "support_files": [],
-  "synced_at": "2027-01-01T22:17:28Z"
+  "synced_at": "2027-01-02T11:09:12Z"
 }

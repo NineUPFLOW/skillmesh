@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/career/resume-section-builder/SKILL.md",
-  "source_commit": "5f9af00cc8687559e405dcab2e6062e3f738b0fb",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/5f9af00cc8687559e405dcab2e6062e3f738b0fb/cli-tool/components/skills/career/resume-section-builder",
+  "source_commit": "9b9b93cbbb188f046af18aa828929ad7bcb34d46",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/9b9b93cbbb188f046af18aa828929ad7bcb34d46/cli-tool/components/skills/career/resume-section-builder",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "resume-section-builder",
-  "digest": "d90f65493f1925994c24cf4104f7aa0521ac3896f6ee71b0cbb120c639e2a7a7",
+  "digest": "9abad3363a39f8fcd9918c00491e3f21e349afcd24742ab7f4362751ff35b013",
   "support_files": [],
-  "synced_at": "2027-01-01T22:17:28Z"
+  "synced_at": "2027-01-02T11:09:12Z"
 }

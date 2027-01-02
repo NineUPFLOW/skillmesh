@@ -4,13 +4,13 @@
   "source_id": "paperclipai-paperclip",
   "source": "paperclipai/paperclip",
   "source_path": "integrations/assistant-plugins/claude/paperclip/skills/review-my-team/SKILL.md",
-  "source_commit": "39eeb255c9be9cc5740379402ea3017241834bc0",
-  "source_url": "https://github.com/paperclipai/paperclip/tree/39eeb255c9be9cc5740379402ea3017241834bc0/integrations/assistant-plugins/claude/paperclip/skills/review-my-team",
+  "source_commit": "89c0cba2f71ca0ef7b6a23864bbd25926e4ac303",
+  "source_url": "https://github.com/paperclipai/paperclip/tree/89c0cba2f71ca0ef7b6a23864bbd25926e4ac303/integrations/assistant-plugins/claude/paperclip/skills/review-my-team",
   "license": "MIT",
   "attribution": "paperclipai",
   "tier": "auto",
   "upstream_name": "review-my-team",
-  "digest": "b386b73894452379b0c9765e3789c36d7a3ee6d14ac908cc0c372b96bc58e47f",
+  "digest": "e6fef9a7ac8f4b8f9fda2c493a966a8ed0c210b9271421fcb933cf79a968378d",
   "support_files": [],
-  "synced_at": "2027-01-01T22:17:28Z"
+  "synced_at": "2027-01-02T11:09:12Z"
 }

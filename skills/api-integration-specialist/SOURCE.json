@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/development/api-integration-specialist/SKILL.md",
-  "source_commit": "5f9af00cc8687559e405dcab2e6062e3f738b0fb",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/5f9af00cc8687559e405dcab2e6062e3f738b0fb/cli-tool/components/skills/development/api-integration-specialist",
+  "source_commit": "9b9b93cbbb188f046af18aa828929ad7bcb34d46",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/9b9b93cbbb188f046af18aa828929ad7bcb34d46/cli-tool/components/skills/development/api-integration-specialist",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "api-integration-specialist",
-  "digest": "d68f23e28a0a13922132eeee4416b3844b655676b12a82bc343cbb1c5b00b49b",
+  "digest": "8c7b5a3dc1fed20d5fb16e5272d682e393bd78f90e6de45c85d5ac74bd3ff3ae",
   "support_files": [],
-  "synced_at": "2027-01-01T22:17:27Z"
+  "synced_at": "2027-01-02T11:09:12Z"
 }

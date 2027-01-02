@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: davila7/claude-code-templates
   source_path: cli-tool/components/skills/development/mui/SKILL.md
-  source_commit: 5f9af00cc8687559e405dcab2e6062e3f738b0fb
-  source_url: "https://github.com/davila7/claude-code-templates/tree/5f9af00cc8687559e405dcab2e6062e3f738b0fb/cli-tool/components/skills/development/mui"
+  source_commit: 9b9b93cbbb188f046af18aa828929ad7bcb34d46
+  source_url: "https://github.com/davila7/claude-code-templates/tree/9b9b93cbbb188f046af18aa828929ad7bcb34d46/cli-tool/components/skills/development/mui"
   upstream_name: mui
   upstream_license: MIT
   attribution: davila7
   tier: community
-  synced_at: "2027-01-01T21:17:45Z"
+  synced_at: "2027-01-02T10:09:41Z"
 ---
 
 # MUI v7 Patterns
@@ -511,6 +511,6 @@ const styles = {
 ## Additional Resources
 
 For more detailed patterns, see:
-- [styling-guide.md](https://github.com/davila7/claude-code-templates/blob/5f9af00cc8687559e405dcab2e6062e3f738b0fb/cli-tool/components/skills/development/mui/resources/styling-guide.md) - Advanced styling patterns
-- [component-library.md](https://github.com/davila7/claude-code-templates/blob/5f9af00cc8687559e405dcab2e6062e3f738b0fb/cli-tool/components/skills/development/mui/resources/component-library.md) - Component examples
-- [theme-customization.md](https://github.com/davila7/claude-code-templates/blob/5f9af00cc8687559e405dcab2e6062e3f738b0fb/cli-tool/components/skills/development/mui/resources/theme-customization.md) - Theme setup
+- [styling-guide.md](https://github.com/davila7/claude-code-templates/blob/9b9b93cbbb188f046af18aa828929ad7bcb34d46/cli-tool/components/skills/development/mui/resources/styling-guide.md) - Advanced styling patterns
+- [component-library.md](https://github.com/davila7/claude-code-templates/blob/9b9b93cbbb188f046af18aa828929ad7bcb34d46/cli-tool/components/skills/development/mui/resources/component-library.md) - Component examples
+- [theme-customization.md](https://github.com/davila7/claude-code-templates/blob/9b9b93cbbb188f046af18aa828929ad7bcb34d46/cli-tool/components/skills/development/mui/resources/theme-customization.md) - Theme setup

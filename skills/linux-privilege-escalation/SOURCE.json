@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/security/linux-privilege-escalation/SKILL.md",
-  "source_commit": "5f9af00cc8687559e405dcab2e6062e3f738b0fb",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/5f9af00cc8687559e405dcab2e6062e3f738b0fb/cli-tool/components/skills/security/linux-privilege-escalation",
+  "source_commit": "9b9b93cbbb188f046af18aa828929ad7bcb34d46",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/9b9b93cbbb188f046af18aa828929ad7bcb34d46/cli-tool/components/skills/security/linux-privilege-escalation",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "Linux Privilege Escalation",
-  "digest": "f40c6f6b6708450631c8d9f93511bc8f253005648846f1a48e443aec84272767",
+  "digest": "fd12c485393668f6c429c415b8b8963d91d8b69e6beaebd66d29978cc6f4aa34",
   "support_files": [],
-  "synced_at": "2027-01-01T22:17:28Z"
+  "synced_at": "2027-01-02T11:09:12Z"
 }

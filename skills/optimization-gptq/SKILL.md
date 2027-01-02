@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: davila7/claude-code-templates
   source_path: cli-tool/components/skills/ai-research/optimization-gptq/SKILL.md
-  source_commit: 5f9af00cc8687559e405dcab2e6062e3f738b0fb
-  source_url: "https://github.com/davila7/claude-code-templates/tree/5f9af00cc8687559e405dcab2e6062e3f738b0fb/cli-tool/components/skills/ai-research/optimization-gptq"
+  source_commit: 9b9b93cbbb188f046af18aa828929ad7bcb34d46
+  source_url: "https://github.com/davila7/claude-code-templates/tree/9b9b93cbbb188f046af18aa828929ad7bcb34d46/cli-tool/components/skills/ai-research/optimization-gptq"
   upstream_name: optimization-gptq
   upstream_license: MIT
   attribution: davila7
   tier: community
-  synced_at: "2027-01-01T21:17:45Z"
+  synced_at: "2027-01-02T10:09:41Z"
 ---
 
 # GPTQ (Generative Pre-trained Transformer Quantization)
@@ -443,9 +443,9 @@ model = AutoGPTQForCausalLM.from_quantized(
 
 ## References
 
-- **[Calibration Guide](https://github.com/davila7/claude-code-templates/blob/5f9af00cc8687559e405dcab2e6062e3f738b0fb/cli-tool/components/skills/ai-research/optimization-gptq/references/calibration.md)** - Dataset selection, quantization process, quality optimization
-- **[Integration Guide](https://github.com/davila7/claude-code-templates/blob/5f9af00cc8687559e405dcab2e6062e3f738b0fb/cli-tool/components/skills/ai-research/optimization-gptq/references/integration.md)** - Transformers, PEFT, vLLM, TensorRT-LLM
-- **[Troubleshooting](https://github.com/davila7/claude-code-templates/blob/5f9af00cc8687559e405dcab2e6062e3f738b0fb/cli-tool/components/skills/ai-research/optimization-gptq/references/troubleshooting.md)** - Common issues, performance optimization
+- **[Calibration Guide](https://github.com/davila7/claude-code-templates/blob/9b9b93cbbb188f046af18aa828929ad7bcb34d46/cli-tool/components/skills/ai-research/optimization-gptq/references/calibration.md)** - Dataset selection, quantization process, quality optimization
+- **[Integration Guide](https://github.com/davila7/claude-code-templates/blob/9b9b93cbbb188f046af18aa828929ad7bcb34d46/cli-tool/components/skills/ai-research/optimization-gptq/references/integration.md)** - Transformers, PEFT, vLLM, TensorRT-LLM
+- **[Troubleshooting](https://github.com/davila7/claude-code-templates/blob/9b9b93cbbb188f046af18aa828929ad7bcb34d46/cli-tool/components/skills/ai-research/optimization-gptq/references/troubleshooting.md)** - Common issues, performance optimization
 
 ## Resources
 

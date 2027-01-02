@@ -14,7 +14,7 @@ catalog tooling, the site and the skills marked `origin: skillmesh` are MIT lice
 | [paperclipai/paperclip](https://github.com/paperclipai/paperclip) | 76 | MIT | paperclipai |
 | [garrytan/gstack](https://github.com/garrytan/gstack) | 69 | MIT | garrytan |
 | [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem) | 42 | Apache-2.0 | thedotmack |
-| [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | 16 | Apache-2.0 | heygen-com |
+| [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | 23 | Apache-2.0 | heygen-com |
 | [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) | 16 | MIT | Leonxlnx |
 | [anthropics/skills](https://github.com/anthropics/skills) | 15 | Apache-2.0 | Anthropic |
 | [obra/superpowers](https://github.com/obra/superpowers) | 15 | MIT | Jesse Vincent (obra) |

@@ -7,13 +7,13 @@ metadata:
   origin: upstream
   source: davila7/claude-code-templates
   source_path: cli-tool/components/skills/railway/environment/SKILL.md
-  source_commit: 5f9af00cc8687559e405dcab2e6062e3f738b0fb
-  source_url: "https://github.com/davila7/claude-code-templates/tree/5f9af00cc8687559e405dcab2e6062e3f738b0fb/cli-tool/components/skills/railway/environment"
+  source_commit: 9b9b93cbbb188f046af18aa828929ad7bcb34d46
+  source_url: "https://github.com/davila7/claude-code-templates/tree/9b9b93cbbb188f046af18aa828929ad7bcb34d46/cli-tool/components/skills/railway/environment"
   upstream_name: railway-environment
   upstream_license: MIT
   attribution: davila7
   tier: community
-  synced_at: "2027-01-01T21:17:45Z"
+  synced_at: "2027-01-02T10:09:41Z"
 ---
 
 # Environment Configuration
@@ -177,9 +177,9 @@ The `config` field contains current configuration:
 
 The `patch` field in `environmentStagedChanges` contains pending changes. The effective configuration is the base `config` merged with the staged `patch`.
 
-For complete field reference, see [reference/environment-config.md](https://github.com/davila7/claude-code-templates/blob/5f9af00cc8687559e405dcab2e6062e3f738b0fb/cli-tool/components/skills/railway/reference/environment-config.md).
+For complete field reference, see [reference/environment-config.md](https://github.com/davila7/claude-code-templates/blob/9b9b93cbbb188f046af18aa828929ad7bcb34d46/cli-tool/components/skills/railway/reference/environment-config.md).
 
-For variable syntax and service wiring patterns, see [reference/variables.md](https://github.com/davila7/claude-code-templates/blob/5f9af00cc8687559e405dcab2e6062e3f738b0fb/cli-tool/components/skills/railway/reference/variables.md).
+For variable syntax and service wiring patterns, see [reference/variables.md](https://github.com/davila7/claude-code-templates/blob/9b9b93cbbb188f046af18aa828929ad7bcb34d46/cli-tool/components/skills/railway/reference/variables.md).
 
 ## Get Rendered Variables
 

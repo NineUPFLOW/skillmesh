@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/scientific/venue-templates/SKILL.md",
-  "source_commit": "5f9af00cc8687559e405dcab2e6062e3f738b0fb",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/5f9af00cc8687559e405dcab2e6062e3f738b0fb/cli-tool/components/skills/scientific/venue-templates",
+  "source_commit": "9b9b93cbbb188f046af18aa828929ad7bcb34d46",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/9b9b93cbbb188f046af18aa828929ad7bcb34d46/cli-tool/components/skills/scientific/venue-templates",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "venue-templates",
-  "digest": "e3443efca7ebf7a3ea8cbdbc9a089543b45984e1715862e76acfd5c9e1cad488",
+  "digest": "c5cba51f88c2662b9aa19ea1d03d171b6bc6159a1b9fd7899de2cf5c418fb407",
   "support_files": [],
-  "synced_at": "2027-01-01T22:17:28Z"
+  "synced_at": "2027-01-02T11:09:12Z"
 }

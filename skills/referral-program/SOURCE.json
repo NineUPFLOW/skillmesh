@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/business-marketing/referral-program/SKILL.md",
-  "source_commit": "5f9af00cc8687559e405dcab2e6062e3f738b0fb",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/5f9af00cc8687559e405dcab2e6062e3f738b0fb/cli-tool/components/skills/business-marketing/referral-program",
+  "source_commit": "9b9b93cbbb188f046af18aa828929ad7bcb34d46",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/9b9b93cbbb188f046af18aa828929ad7bcb34d46/cli-tool/components/skills/business-marketing/referral-program",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "referral-program",
-  "digest": "08a82acb44ae6d5829ff9eb86804e74c95d71d20655dbd3899c8729c5efa48ea",
+  "digest": "809f87c7845eb181a50b90b62b4c1ce650e9c427b670bd163b88049a4812697b",
   "support_files": [],
-  "synced_at": "2027-01-01T22:17:28Z"
+  "synced_at": "2027-01-02T11:09:12Z"
 }

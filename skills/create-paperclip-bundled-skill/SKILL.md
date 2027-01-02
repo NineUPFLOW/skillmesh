@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: paperclipai/paperclip
   source_path: ".agents/skills/create-paperclip-bundled-skill/SKILL.md"
-  source_commit: 39eeb255c9be9cc5740379402ea3017241834bc0
-  source_url: "https://github.com/paperclipai/paperclip/tree/39eeb255c9be9cc5740379402ea3017241834bc0/.agents/skills/create-paperclip-bundled-skill"
+  source_commit: 89c0cba2f71ca0ef7b6a23864bbd25926e4ac303
+  source_url: "https://github.com/paperclipai/paperclip/tree/89c0cba2f71ca0ef7b6a23864bbd25926e4ac303/.agents/skills/create-paperclip-bundled-skill"
   upstream_name: create-paperclip-bundled-skill
   upstream_license: MIT
   attribution: paperclipai
   tier: auto
-  synced_at: "2027-01-01T22:17:23Z"
+  synced_at: "2027-01-02T11:09:07Z"
 ---
 
 # Create a Paperclip Bundled Skill

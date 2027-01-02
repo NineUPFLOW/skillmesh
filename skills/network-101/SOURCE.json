@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/utilities/network-101/SKILL.md",
-  "source_commit": "5f9af00cc8687559e405dcab2e6062e3f738b0fb",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/5f9af00cc8687559e405dcab2e6062e3f738b0fb/cli-tool/components/skills/utilities/network-101",
+  "source_commit": "9b9b93cbbb188f046af18aa828929ad7bcb34d46",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/9b9b93cbbb188f046af18aa828929ad7bcb34d46/cli-tool/components/skills/utilities/network-101",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "Network 101",
-  "digest": "133ecafe3e32bce8c386e3bc8d46c8ae98e532d52dac5865ed8bb860ce28c3a6",
+  "digest": "74da045925adaf2d26a09ef38aa0107ad8b41b725d28347a6da0562c0ff11142",
   "support_files": [],
-  "synced_at": "2027-01-01T22:17:28Z"
+  "synced_at": "2027-01-02T11:09:12Z"
 }

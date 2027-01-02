@@ -2,7 +2,7 @@
 
 > Image generation, editing, video production, animation and audio.
 
-[Back to the catalog](../README.md) · 282 skills
+[Back to the catalog](../README.md) · 287 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -285,6 +285,11 @@
 | [`frame-light-leak-cinema`](../skills/frame-light-leak-cinema/SKILL.md) | Film light leaks, grain, 16:9 letterbox, and large serif type for cinematic openings or chapter cards. | auto | 41 | Apache-2.0 |
 | [`frame-logo-outro`](../skills/frame-logo-outro/SKILL.md) | Segmented logo assembly, glow bloom, and tagline reveal for video outros or brand closing frames. | auto | 41 | Apache-2.0 |
 | [`frame-macos-notification`](../skills/frame-macos-notification/SKILL.md) | Realistic macOS notification banner with app icon, title, and body, suited to video overlays or product teasers. | auto | 41 | Apache-2.0 |
+| [`general-video`](../skills/general-video/SKILL.md) | Make or edit any video with HyperFrames. Hands over to the hyperframes skill. | auto | 41 | Apache-2.0 |
+| [`hyperframes-animation`](../skills/hyperframes-animation/SKILL.md) | Animate a HyperFrames video. Hands over to the hyperframes skill. | auto | 41 | Apache-2.0 |
+| [`motion-graphics`](../skills/motion-graphics/SKILL.md) | Make motion graphics video with HyperFrames. Hands over to the hyperframes skill. | auto | 41 | Apache-2.0 |
+| [`music-to-video`](../skills/music-to-video/SKILL.md) | Turn a song into a beat-synced video with HyperFrames. Hands over to the hyperframes skill. | auto | 41 | Apache-2.0 |
+| [`pr-to-video`](../skills/pr-to-video/SKILL.md) | Turn a GitHub pull request into a video with HyperFrames. Hands over to the hyperframes skill. | auto | 41 | Apache-2.0 |
 | [`social-spotify-card`](../skills/social-spotify-card/SKILL.md) | Spotify Now Playing-style card with album art, progress bar, and playback controls, suited to video overlays or personal homepages. | auto | 41 | Apache-2.0 |
 | [`vfx-text-cursor`](../skills/vfx-text-cursor/SKILL.md) | Cursor light trail, chromatic rays, and directional flares for word-by-word quote reveals in video intros. | auto | 41 | Apache-2.0 |
 | [`video-hyperframes`](../skills/video-hyperframes/SKILL.md) | Hyperframes / Remotion-compatible continuous frame animation with autoplay support. | auto | 41 | Apache-2.0 |

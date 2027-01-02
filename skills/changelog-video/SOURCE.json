@@ -4,13 +4,13 @@
   "source_id": "heygen-com-hyperframes",
   "source": "heygen-com/hyperframes",
   "source_path": ".agents/skills/changelog-video/SKILL.md",
-  "source_commit": "1aa633375accecdaf5a428b9bf76516e8a0a1622",
-  "source_url": "https://github.com/heygen-com/hyperframes/tree/1aa633375accecdaf5a428b9bf76516e8a0a1622/.agents/skills/changelog-video",
+  "source_commit": "c93d50bbcba0b21bb9a6cb312cf6744b014996e3",
+  "source_url": "https://github.com/heygen-com/hyperframes/tree/c93d50bbcba0b21bb9a6cb312cf6744b014996e3/.agents/skills/changelog-video",
   "license": "Apache-2.0",
   "attribution": "heygen-com",
   "tier": "auto",
   "upstream_name": "changelog-video",
-  "digest": "e9e81535f957fc7cfdc36e0756b66a031c487296135eda7858de1b5aa511ac7c",
+  "digest": "a069cc08b657ede54d47902b878893c1c38b10b9b4cc7ef129b175b32b8acc78",
   "support_files": [],
-  "synced_at": "2027-01-01T22:17:27Z"
+  "synced_at": "2027-01-02T11:09:12Z"
 }

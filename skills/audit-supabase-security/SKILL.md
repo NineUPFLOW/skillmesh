@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: davila7/claude-code-templates
   source_path: cli-tool/components/skills/security/audit-supabase-security/SKILL.md
-  source_commit: 5f9af00cc8687559e405dcab2e6062e3f738b0fb
-  source_url: "https://github.com/davila7/claude-code-templates/tree/5f9af00cc8687559e405dcab2e6062e3f738b0fb/cli-tool/components/skills/security/audit-supabase-security"
+  source_commit: 9b9b93cbbb188f046af18aa828929ad7bcb34d46
+  source_url: "https://github.com/davila7/claude-code-templates/tree/9b9b93cbbb188f046af18aa828929ad7bcb34d46/cli-tool/components/skills/security/audit-supabase-security"
   upstream_name: audit-supabase-security
   upstream_license: MIT
   attribution: davila7
   tier: community
-  synced_at: "2027-01-01T21:17:45Z"
+  synced_at: "2027-01-02T10:09:41Z"
 ---
 
 # Audit Supabase security
@@ -88,7 +88,7 @@ Before judging a setting, learn who uses it:
 
 ## 3. Read the logs
 
-Run the queries in [references/log-queries.md](https://github.com/davila7/claude-code-templates/blob/5f9af00cc8687559e405dcab2e6062e3f738b0fb/cli-tool/components/skills/security/audit-supabase-security/references/log-queries.md): L1
+Run the queries in [references/log-queries.md](https://github.com/davila7/claude-code-templates/blob/9b9b93cbbb188f046af18aa828929ad7bcb34d46/cli-tool/components/skills/security/audit-supabase-security/references/log-queries.md): L1
 for coverage, then L2 to L8. Each call covers 24 hours at most; repeat per day
 within the plan's retention.
 
@@ -108,7 +108,7 @@ Traps when reading them:
 ## 4. Check what is reachable
 
 1. `get_advisors` with type `security`. Keep each finding's remediation link.
-2. The queries in [references/database-checks.md](https://github.com/davila7/claude-code-templates/blob/5f9af00cc8687559e405dcab2e6062e3f738b0fb/cli-tool/components/skills/security/audit-supabase-security/references/database-checks.md),
+2. The queries in [references/database-checks.md](https://github.com/davila7/claude-code-templates/blob/9b9b93cbbb188f046af18aa828929ad7bcb34d46/cli-tool/components/skills/security/audit-supabase-security/references/database-checks.md),
    which cover what the advisor does not: effective grants, policies that let
    users change their own plan or role, default privileges for future objects,
    and places where an intruder would leave a way back in.
@@ -171,7 +171,7 @@ during an attack. **Medium** = a missing layer. **Low** = hygiene.
 ## 7. Fix and verify
 
 Only after the report, and only what the user approves. Follow
-[references/fix-and-verify.md](https://github.com/davila7/claude-code-templates/blob/5f9af00cc8687559e405dcab2e6062e3f738b0fb/cli-tool/components/skills/security/audit-supabase-security/references/fix-and-verify.md): the order that
+[references/fix-and-verify.md](https://github.com/davila7/claude-code-templates/blob/9b9b93cbbb188f046af18aa828929ad7bcb34d46/cli-tool/components/skills/security/audit-supabase-security/references/fix-and-verify.md): the order that
 contains an attack without deleting evidence, the SQL, what each step breaks,
 and how to prove from outside that it worked.
 

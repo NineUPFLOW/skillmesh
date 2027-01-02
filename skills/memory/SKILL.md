@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: thedotmack/claude-mem
   source_path: integrations/goose-plugin/skills/memory/SKILL.md
-  source_commit: 790093ff8449a213253d6579cb4063cf0d5ddfbf
-  source_url: "https://github.com/thedotmack/claude-mem/tree/790093ff8449a213253d6579cb4063cf0d5ddfbf/integrations/goose-plugin/skills/memory"
+  source_commit: e5e81e356bc9fba99fa844c8318ecba01bd3e79e
+  source_url: "https://github.com/thedotmack/claude-mem/tree/e5e81e356bc9fba99fa844c8318ecba01bd3e79e/integrations/goose-plugin/skills/memory"
   upstream_name: memory
   upstream_license: Apache-2.0
   attribution: thedotmack
   tier: auto
-  synced_at: "2027-01-01T11:54:05Z"
+  synced_at: "2027-01-02T11:09:05Z"
 ---
 
 # Claude-Mem memory in goose

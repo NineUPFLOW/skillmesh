@@ -2,7 +2,7 @@
 
 > Info products, templates, licensing, launches and productized services.
 
-[Back to the catalog](../README.md) · 27 skills
+[Back to the catalog](../README.md) · 28 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -33,6 +33,7 @@
 | [`html-ppt-course-module`](../skills/html-ppt-course-module/SKILL.md) | A first-30-days onboarding module for new hospitality hires — the behaviors, the practice, the checks, and the manager follow-up. Built as a decision-grade professional training de | auto | 44 | Apache-2.0 |
 | [`seam-craft`](../skills/seam-craft/SKILL.md) | Render-correctness doctrine for scene-to-scene seams in HyperFrames launch videos — the prerequisites that make transitions composite correctly on the master timeline. Load when as | auto | 44 | Apache-2.0 |
 | [`understand-dashboard`](../skills/understand-dashboard/SKILL.md) | Launch the interactive web dashboard to visualize a codebase's knowledge graph | auto | 43 | MIT |
+| [`product-launch-video`](../skills/product-launch-video/SKILL.md) | Make a product launch or promo video with HyperFrames. Hands over to the hyperframes skill. | auto | 41 | Apache-2.0 |
 
 ```bash
 curl -sL https://raw.githubusercontent.com/NineUPFLOW/skillmesh/main/skills/<name>/SKILL.md

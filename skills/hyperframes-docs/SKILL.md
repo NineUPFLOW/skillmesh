@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: heygen-com/hyperframes
   source_path: docs/.mintlify/skills/hyperframes-docs/SKILL.md
-  source_commit: 1aa633375accecdaf5a428b9bf76516e8a0a1622
-  source_url: "https://github.com/heygen-com/hyperframes/tree/1aa633375accecdaf5a428b9bf76516e8a0a1622/docs/.mintlify/skills/hyperframes-docs"
+  source_commit: c93d50bbcba0b21bb9a6cb312cf6744b014996e3
+  source_url: "https://github.com/heygen-com/hyperframes/tree/c93d50bbcba0b21bb9a6cb312cf6744b014996e3/docs/.mintlify/skills/hyperframes-docs"
   upstream_name: hyperframes-docs
   upstream_license: Apache-2.0
   attribution: heygen-com
   tier: auto
-  synced_at: "2027-01-01T22:17:26Z"
+  synced_at: "2027-01-02T11:09:10Z"
 ---
 
 # HyperFrames documentation

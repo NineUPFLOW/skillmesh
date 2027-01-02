@@ -1,0 +1,16 @@
+{
+  "id": "music-to-video",
+  "origin": "upstream",
+  "source_id": "heygen-com-hyperframes",
+  "source": "heygen-com/hyperframes",
+  "source_path": "skills/handover/music-to-video/SKILL.md",
+  "source_commit": "c93d50bbcba0b21bb9a6cb312cf6744b014996e3",
+  "source_url": "https://github.com/heygen-com/hyperframes/tree/c93d50bbcba0b21bb9a6cb312cf6744b014996e3/skills/handover/music-to-video",
+  "license": "Apache-2.0",
+  "attribution": "heygen-com",
+  "tier": "auto",
+  "upstream_name": "music-to-video",
+  "digest": "de8bd12dc2917a11b42c5de8343363532e59e12637023501fab7c08e3e8275f8",
+  "support_files": [],
+  "synced_at": "2027-01-02T11:09:12Z"
+}

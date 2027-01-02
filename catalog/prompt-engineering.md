@@ -2,7 +2,7 @@
 
 > Writing prompts, designing skills, evaluation of instructions, context engineering.
 
-[Back to the catalog](../README.md) · 165 skills
+[Back to the catalog](../README.md) · 166 skills
 
 | Skill | What it does | Tier | Quality | License |
 | --- | --- | --- | --- | --- |
@@ -162,6 +162,7 @@
 | [`linear-claude-skill`](../skills/linear-claude-skill/SKILL.md) | Manage Linear issues, projects, and teams | bulk | 44 | MIT |
 | [`sdk-dx`](../skills/sdk-dx/SKILL.md) | Design SDKs that developers love to use—APIs that feel native, error messages that guide, and experiences that reduce friction. This skill covers creating SDKs that drive adoption | bulk | 44 | MIT |
 | [`sample-plugin`](../skills/sample-plugin/SKILL.md) | Phase 1 sample plugin synthesizing a SKILL.md frontmatter for backwards-compat tests. | auto | 42 | Apache-2.0 |
+| [`embedded-captions`](../skills/embedded-captions/SKILL.md) | Add captions or subtitles to a video with HyperFrames. Hands over to the hyperframes skill. | auto | 41 | Apache-2.0 |
 | [`taste-style-character`](../skills/taste-style-character/SKILL.md) | Use with character directions in Taste Skill for original figures that teach an interaction or react to state. | auto | 41 | MIT |
 | [`taste-style-index`](../skills/taste-style-index/SKILL.md) | Use with index directions in Taste Skill for a portfolio, catalogue, publication or schedule. | auto | 41 | MIT |
 | [`taste-style-objects`](../skills/taste-style-objects/SKILL.md) | Use with object directions in Taste Skill for a product, material sample or still life. | auto | 41 | MIT |
