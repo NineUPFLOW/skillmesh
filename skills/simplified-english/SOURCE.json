@@ -4,13 +4,13 @@
   "source_id": "paperclipai-paperclip",
   "source": "paperclipai/paperclip",
   "source_path": "packages/skills-catalog/catalog/optional/content/simplified-english/SKILL.md",
-  "source_commit": "89c0cba2f71ca0ef7b6a23864bbd25926e4ac303",
-  "source_url": "https://github.com/paperclipai/paperclip/tree/89c0cba2f71ca0ef7b6a23864bbd25926e4ac303/packages/skills-catalog/catalog/optional/content/simplified-english",
+  "source_commit": "72ab209cbe4fa586a5fcf574669403a22545f493",
+  "source_url": "https://github.com/paperclipai/paperclip/tree/72ab209cbe4fa586a5fcf574669403a22545f493/packages/skills-catalog/catalog/optional/content/simplified-english",
   "license": "MIT",
   "attribution": "paperclipai",
   "tier": "auto",
   "upstream_name": "simplified-english",
-  "digest": "a83b9eb99493c297453d43b95f9f12aafaed8fcefb33f73595a577fcbbe89b9a",
+  "digest": "0e8940fd0bc238727831d1ab051a36d5ba962fef9905d6ab0c8f03822d605da3",
   "support_files": [],
-  "synced_at": "2027-01-02T11:09:12Z"
+  "synced_at": "2027-01-02T20:58:38Z"
 }

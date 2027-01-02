@@ -4,15 +4,15 @@
   "source_id": "wshobson",
   "source": "wshobson/agents",
   "source_path": "plugins/shell-scripting/skills/bash-defensive-patterns/SKILL.md",
-  "source_commit": "6bd882757248cbe78282d8625b61fec169bf3045",
-  "source_url": "https://github.com/wshobson/agents/tree/6bd882757248cbe78282d8625b61fec169bf3045/plugins/shell-scripting/skills/bash-defensive-patterns",
+  "source_commit": "51d6540ebae03436dafe2191a94050801999daa9",
+  "source_url": "https://github.com/wshobson/agents/tree/51d6540ebae03436dafe2191a94050801999daa9/plugins/shell-scripting/skills/bash-defensive-patterns",
   "license": "MIT",
   "attribution": "wshobson",
   "tier": "core",
   "upstream_name": "bash-defensive-patterns",
-  "digest": "337309b41a4bd7da655fc0329344204b814eaec655037fee0032504dcfd43014",
+  "digest": "62546c7a7843203cc8a445ffba62b038b93f55a2297d63b42b3034898b1f33cb",
   "support_files": [
     "references/details.md"
   ],
-  "synced_at": "2026-12-25T21:32:15Z"
+  "synced_at": "2027-01-02T20:58:30Z"
 }

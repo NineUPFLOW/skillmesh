@@ -4,13 +4,13 @@
   "source_id": "paperclipai-paperclip",
   "source": "paperclipai/paperclip",
   "source_path": ".agents/skills/create-connector/SKILL.md",
-  "source_commit": "89c0cba2f71ca0ef7b6a23864bbd25926e4ac303",
-  "source_url": "https://github.com/paperclipai/paperclip/tree/89c0cba2f71ca0ef7b6a23864bbd25926e4ac303/.agents/skills/create-connector",
+  "source_commit": "72ab209cbe4fa586a5fcf574669403a22545f493",
+  "source_url": "https://github.com/paperclipai/paperclip/tree/72ab209cbe4fa586a5fcf574669403a22545f493/.agents/skills/create-connector",
   "license": "MIT",
   "attribution": "paperclipai",
   "tier": "auto",
   "upstream_name": "create-connector",
-  "digest": "951cb091c97e41337d66bb05c3447c8d7242e7aa1141c248f71e0e8a4a805e8c",
+  "digest": "e135ac888b79ed7398660b017136fe1267062371e67c72637e8b76e1ffdad1cf",
   "support_files": [],
-  "synced_at": "2027-01-02T11:09:12Z"
+  "synced_at": "2027-01-02T20:58:31Z"
 }

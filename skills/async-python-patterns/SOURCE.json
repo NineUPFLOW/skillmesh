@@ -4,15 +4,15 @@
   "source_id": "wshobson",
   "source": "wshobson/agents",
   "source_path": "plugins/python-development/skills/async-python-patterns/SKILL.md",
-  "source_commit": "6bd882757248cbe78282d8625b61fec169bf3045",
-  "source_url": "https://github.com/wshobson/agents/tree/6bd882757248cbe78282d8625b61fec169bf3045/plugins/python-development/skills/async-python-patterns",
+  "source_commit": "51d6540ebae03436dafe2191a94050801999daa9",
+  "source_url": "https://github.com/wshobson/agents/tree/51d6540ebae03436dafe2191a94050801999daa9/plugins/python-development/skills/async-python-patterns",
   "license": "MIT",
   "attribution": "wshobson",
   "tier": "core",
   "upstream_name": "async-python-patterns",
-  "digest": "aca7cc1ba9e1f01018c62356669f8426efc5ce4ac758fa710a5992f3fb11d611",
+  "digest": "2c9e5c17a0e584628897d64052dbef1061a41c95a7e640042c469b21ba32643d",
   "support_files": [
     "references/details.md"
   ],
-  "synced_at": "2026-12-25T21:32:15Z"
+  "synced_at": "2027-01-02T20:58:30Z"
 }

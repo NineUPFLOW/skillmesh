@@ -6,18 +6,18 @@ metadata:
   origin: upstream
   source: paperclipai/paperclip
   source_path: ".agents/skills/create-external-bot-integration/SKILL.md"
-  source_commit: 89c0cba2f71ca0ef7b6a23864bbd25926e4ac303
-  source_url: "https://github.com/paperclipai/paperclip/tree/89c0cba2f71ca0ef7b6a23864bbd25926e4ac303/.agents/skills/create-external-bot-integration"
+  source_commit: 72ab209cbe4fa586a5fcf574669403a22545f493
+  source_url: "https://github.com/paperclipai/paperclip/tree/72ab209cbe4fa586a5fcf574669403a22545f493/.agents/skills/create-external-bot-integration"
   upstream_name: create-external-bot-integration
   upstream_license: MIT
   attribution: paperclipai
   tier: auto
-  synced_at: "2027-01-02T11:09:07Z"
+  synced_at: "2027-01-02T20:58:26Z"
 ---
 
 # Create an External Bot Integration
 
-Start with the [personal agent playbook](https://github.com/paperclipai/paperclip/blob/89c0cba2f71ca0ef7b6a23864bbd25926e4ac303/doc/PERSONAL-AGENT-PLAYBOOK.md).
+Start with the [personal agent playbook](https://github.com/paperclipai/paperclip/blob/72ab209cbe4fa586a5fcf574669403a22545f493/doc/PERSONAL-AGENT-PLAYBOOK.md).
 For a standalone installation, open `doc/PERSONAL-AGENT-PLAYBOOK.md` in the
 target Paperclip checkout. Verify the connected provider's actual catalog and
 current documentation. The Dot case study is historical evidence.
@@ -36,7 +36,7 @@ uncertain changes without starting a replacement turn.
 
 ## 1. Establish the release contract before narrowing the implementation
 
-Read [release-contract.md](https://github.com/paperclipai/paperclip/blob/89c0cba2f71ca0ef7b6a23864bbd25926e4ac303/.agents/skills/create-external-bot-integration/references/release-contract.md). Infer already-stated
+Read [release-contract.md](https://github.com/paperclipai/paperclip/blob/72ab209cbe4fa586a5fcf574669403a22545f493/.agents/skills/create-external-bot-integration/references/release-contract.md). Infer already-stated
 requirements and authorization from the conversation. Ask only about consequential
 unknowns; do not ask the user to repeat “two way,” Cloud, or use of Runner.
 
@@ -74,7 +74,7 @@ A successful assisted run does not prove prompt-only first-time setup.
 
 ## 3. Reuse Runner while keeping placement and capability separate
 
-Read [runner-architecture.md](https://github.com/paperclipai/paperclip/blob/89c0cba2f71ca0ef7b6a23864bbd25926e4ac303/.agents/skills/create-external-bot-integration/references/runner-architecture.md) before changing
+Read [runner-architecture.md](https://github.com/paperclipai/paperclip/blob/72ab209cbe4fa586a5fcf574669403a22545f493/.agents/skills/create-external-bot-integration/references/runner-architecture.md) before changing
 execution or authority. For Paperclip, prefer the existing Runner infrastructure:
 shared lifecycle, receipts, recovery, and a future sandbox boundary for workspace
 tools. The bot's model and native tools can remain entirely at its provider.
@@ -91,7 +91,7 @@ benefit, not as a reaction to the latest question about overhead.
 
 ## 4. Build onboarding as a watched, resumable workflow
 
-Read [onboarding-and-prompts.md](https://github.com/paperclipai/paperclip/blob/89c0cba2f71ca0ef7b6a23864bbd25926e4ac303/.agents/skills/create-external-bot-integration/references/onboarding-and-prompts.md). Start at
+Read [onboarding-and-prompts.md](https://github.com/paperclipai/paperclip/blob/72ab209cbe4fa586a5fcf574669403a22545f493/.agents/skills/create-external-bot-integration/references/onboarding-and-prompts.md). Start at
 the natural UI entry: invite an external agent, select the provider, copy a setup
 prompt, give it to the bot, and watch real connection checks. Reuse the product's
 copy-prompt component and provider-independent invitation flow.
@@ -109,7 +109,7 @@ destination. Never turn “use this test connection” into “use no other tool
 
 ## 5. Qualify both correctness and the ordinary user experience
 
-Read [conformance-tests.md](https://github.com/paperclipai/paperclip/blob/89c0cba2f71ca0ef7b6a23864bbd25926e4ac303/.agents/skills/create-external-bot-integration/references/conformance-tests.md) and select the rows
+Read [conformance-tests.md](https://github.com/paperclipai/paperclip/blob/72ab209cbe4fa586a5fcf574669403a22545f493/.agents/skills/create-external-bot-integration/references/conformance-tests.md) and select the rows
 required by the release contract. Reuse existing Runner and Product E2E fixtures;
 add regression cases for uncovered contracts instead of building a parallel test
 system. Keep simulated protocol, actual provider, and actual deployment evidence
@@ -133,7 +133,7 @@ teach the tester to navigate around a product defect and then call it self-serve
 
 ## 6. Deliver one identifiable candidate and verify the deployed path
 
-Read [troubleshooting-and-deployment.md](https://github.com/paperclipai/paperclip/blob/89c0cba2f71ca0ef7b6a23864bbd25926e4ac303/.agents/skills/create-external-bot-integration/references/troubleshooting-and-deployment.md)
+Read [troubleshooting-and-deployment.md](https://github.com/paperclipai/paperclip/blob/72ab209cbe4fa586a5fcf574669403a22545f493/.agents/skills/create-external-bot-integration/references/troubleshooting-and-deployment.md)
 when setting up a test drive, diagnosing a failure, or deploying. Preserve one
 environment manifest: checkout/revision, origin, local port, data directory,
 tenant, image/Runner artifact, active task, and owned resources. Keep secrets out.
@@ -160,17 +160,17 @@ publish, or deploy. Apply the current user's authorization and host policies.
 
 ## References
 
-- [Release contract](https://github.com/paperclipai/paperclip/blob/89c0cba2f71ca0ef7b6a23864bbd25926e4ac303/.agents/skills/create-external-bot-integration/references/release-contract.md): scope, capability matrix,
+- [Release contract](https://github.com/paperclipai/paperclip/blob/72ab209cbe4fa586a5fcf574669403a22545f493/.agents/skills/create-external-bot-integration/references/release-contract.md): scope, capability matrix,
   provider research, architecture decision, and finish-line template.
-- [Runner architecture](https://github.com/paperclipai/paperclip/blob/89c0cba2f71ca0ef7b6a23864bbd25926e4ac303/.agents/skills/create-external-bot-integration/references/runner-architecture.md): identity, state,
+- [Runner architecture](https://github.com/paperclipai/paperclip/blob/72ab209cbe4fa586a5fcf574669403a22545f493/.agents/skills/create-external-bot-integration/references/runner-architecture.md): identity, state,
   admission, receipts, follow-ups, recovery, files, and concrete Paperclip anchors.
-- [Onboarding and prompts](https://github.com/paperclipai/paperclip/blob/89c0cba2f71ca0ef7b6a23864bbd25926e4ac303/.agents/skills/create-external-bot-integration/references/onboarding-and-prompts.md): UI states,
+- [Onboarding and prompts](https://github.com/paperclipai/paperclip/blob/72ab209cbe4fa586a5fcf574669403a22545f493/.agents/skills/create-external-bot-integration/references/onboarding-and-prompts.md): UI states,
   consent, lifetime, tool loading, native capabilities, and reusable prompt text.
-- [Conformance tests](https://github.com/paperclipai/paperclip/blob/89c0cba2f71ca0ef7b6a23864bbd25926e4ac303/.agents/skills/create-external-bot-integration/references/conformance-tests.md): runnable journey recipes,
+- [Conformance tests](https://github.com/paperclipai/paperclip/blob/72ab209cbe4fa586a5fcf574669403a22545f493/.agents/skills/create-external-bot-integration/references/conformance-tests.md): runnable journey recipes,
   failure matrix, evidence schema, and release gates.
-- [Troubleshooting and deployment](https://github.com/paperclipai/paperclip/blob/89c0cba2f71ca0ef7b6a23864bbd25926e4ac303/.agents/skills/create-external-bot-integration/references/troubleshooting-and-deployment.md):
+- [Troubleshooting and deployment](https://github.com/paperclipai/paperclip/blob/72ab209cbe4fa586a5fcf574669403a22545f493/.agents/skills/create-external-bot-integration/references/troubleshooting-and-deployment.md):
   network planes, specific symptom-to-action diagnostics, stable environments,
   managed execution, and release provenance.
-- [Dot case study](https://github.com/paperclipai/paperclip/blob/89c0cba2f71ca0ef7b6a23864bbd25926e4ac303/.agents/skills/create-external-bot-integration/references/dot-case-study.md): dated incidents, exact historical
+- [Dot case study](https://github.com/paperclipai/paperclip/blob/72ab209cbe4fa586a5fcf574669403a22545f493/.agents/skills/create-external-bot-integration/references/dot-case-study.md): dated incidents, exact historical
   protocol/tool names, observed limitations, and source trail. Read when comparing
   a new provider to Dot or checking why a rule exists.

@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: wshobson/agents
   source_path: plugins/protect-mcp/skills/protect-mcp-setup/SKILL.md
-  source_commit: 6bd882757248cbe78282d8625b61fec169bf3045
-  source_url: "https://github.com/wshobson/agents/tree/6bd882757248cbe78282d8625b61fec169bf3045/plugins/protect-mcp/skills/protect-mcp-setup"
+  source_commit: 51d6540ebae03436dafe2191a94050801999daa9
+  source_url: "https://github.com/wshobson/agents/tree/51d6540ebae03436dafe2191a94050801999daa9/plugins/protect-mcp/skills/protect-mcp-setup"
   upstream_name: protect-mcp-setup
   upstream_license: MIT
   attribution: wshobson
   tier: core
-  synced_at: "2026-12-25T20:32:10Z"
+  synced_at: "2027-01-02T19:58:25Z"
 ---
 
 # protect-mcp — Policy Enforcement + Signed Receipts
@@ -228,7 +228,7 @@ takes one receipt in its own file, e.g., from
 ## Receipt Format
 
 Each receipt is one line of `./receipts/receipts.jsonl`. See
-[`references/receipt-format.md`](https://github.com/wshobson/agents/blob/6bd882757248cbe78282d8625b61fec169bf3045/plugins/protect-mcp/skills/protect-mcp-setup/references/receipt-format.md) for a sample.
+[`references/receipt-format.md`](https://github.com/wshobson/agents/blob/51d6540ebae03436dafe2191a94050801999daa9/plugins/protect-mcp/skills/protect-mcp-setup/references/receipt-format.md) for a sample.
 
 - **Ed25519** signatures (RFC 8032) over the canonical `payload`
 - **JCS canonicalization** (RFC 8785) before signing

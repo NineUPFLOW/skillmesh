@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: davila7/claude-code-templates
   source_path: cli-tool/components/skills/productivity/pre-mortem/SKILL.md
-  source_commit: 9b9b93cbbb188f046af18aa828929ad7bcb34d46
-  source_url: "https://github.com/davila7/claude-code-templates/tree/9b9b93cbbb188f046af18aa828929ad7bcb34d46/cli-tool/components/skills/productivity/pre-mortem"
+  source_commit: 9a8878faf31d93aa87b64a50d3f8bdf4b4694b8d
+  source_url: "https://github.com/davila7/claude-code-templates/tree/9a8878faf31d93aa87b64a50d3f8bdf4b4694b8d/cli-tool/components/skills/productivity/pre-mortem"
   upstream_name: pre-mortem
   upstream_license: MIT
   attribution: davila7
   tier: community
-  synced_at: "2027-01-02T10:09:41Z"
+  synced_at: "2027-01-02T19:58:29Z"
 ---
 
 # Pre-mortem
@@ -69,7 +69,7 @@ Add an **owner** (or "to be assigned").
 - Using it on something already failed. That is a postmortem; use a root-cause method.
 - Treating the output as a promise that nothing else will go wrong. Revisit at each tripwire.
 
-Worked example: [references/example.md](https://github.com/davila7/claude-code-templates/blob/9b9b93cbbb188f046af18aa828929ad7bcb34d46/cli-tool/components/skills/productivity/pre-mortem/references/example.md).
+Worked example: [references/example.md](https://github.com/davila7/claude-code-templates/blob/9a8878faf31d93aa87b64a50d3f8bdf4b4694b8d/cli-tool/components/skills/productivity/pre-mortem/references/example.md).
 
 ## Checklist
 

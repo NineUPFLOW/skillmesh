@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/development/google-cloud-onboarding/SKILL.md",
-  "source_commit": "9b9b93cbbb188f046af18aa828929ad7bcb34d46",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/9b9b93cbbb188f046af18aa828929ad7bcb34d46/cli-tool/components/skills/development/google-cloud-onboarding",
+  "source_commit": "9a8878faf31d93aa87b64a50d3f8bdf4b4694b8d",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/9a8878faf31d93aa87b64a50d3f8bdf4b4694b8d/cli-tool/components/skills/development/google-cloud-onboarding",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "google-cloud-onboarding",
-  "digest": "cfc3d06b658562d64c5b865efdf0bfd98bbe1d4bf26682fb81bb4b315293d5c2",
+  "digest": "01b9c6be72bd8aba04b6a930768351f06c1a1169bf0afd1189bf35486ed5c614",
   "support_files": [],
-  "synced_at": "2027-01-02T11:09:12Z"
+  "synced_at": "2027-01-02T20:58:33Z"
 }

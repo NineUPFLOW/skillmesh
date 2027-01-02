@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/development/cc-skill-backend-patterns/SKILL.md",
-  "source_commit": "9b9b93cbbb188f046af18aa828929ad7bcb34d46",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/9b9b93cbbb188f046af18aa828929ad7bcb34d46/cli-tool/components/skills/development/cc-skill-backend-patterns",
+  "source_commit": "9a8878faf31d93aa87b64a50d3f8bdf4b4694b8d",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/9a8878faf31d93aa87b64a50d3f8bdf4b4694b8d/cli-tool/components/skills/development/cc-skill-backend-patterns",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "cc-skill-backend-patterns",
-  "digest": "0d3fc8ec90bb72fd41051a2e0e34530e54b72383f8b8eb60358f4fe274a46f02",
+  "digest": "91edeef0685e42c5074c54448cc2f0a2292211c7a2afcb0bba35754faed83941",
   "support_files": [],
-  "synced_at": "2027-01-02T11:09:12Z"
+  "synced_at": "2027-01-02T20:58:31Z"
 }

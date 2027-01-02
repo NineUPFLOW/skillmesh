@@ -4,13 +4,13 @@
   "source_id": "paperclipai-paperclip",
   "source": "paperclipai/paperclip",
   "source_path": "packages/skills-catalog/catalog/optional/software-development/prepare-mcp-integration/SKILL.md",
-  "source_commit": "89c0cba2f71ca0ef7b6a23864bbd25926e4ac303",
-  "source_url": "https://github.com/paperclipai/paperclip/tree/89c0cba2f71ca0ef7b6a23864bbd25926e4ac303/packages/skills-catalog/catalog/optional/software-development/prepare-mcp-integration",
+  "source_commit": "72ab209cbe4fa586a5fcf574669403a22545f493",
+  "source_url": "https://github.com/paperclipai/paperclip/tree/72ab209cbe4fa586a5fcf574669403a22545f493/packages/skills-catalog/catalog/optional/software-development/prepare-mcp-integration",
   "license": "MIT",
   "attribution": "paperclipai",
   "tier": "auto",
   "upstream_name": "prepare-mcp-integration",
-  "digest": "1e537dc73af592ea6fef820dac6c3ce5938dd6878c6defded58b85cb4ebdf43b",
+  "digest": "972edbe0ba10eac0ece7859900eb452543818489d22eb1693a8b768b3a42e044",
   "support_files": [],
-  "synced_at": "2027-01-02T11:09:12Z"
+  "synced_at": "2027-01-02T20:58:36Z"
 }

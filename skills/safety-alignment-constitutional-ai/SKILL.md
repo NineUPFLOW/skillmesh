@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: davila7/claude-code-templates
   source_path: cli-tool/components/skills/ai-research/safety-alignment-constitutional-ai/SKILL.md
-  source_commit: 9b9b93cbbb188f046af18aa828929ad7bcb34d46
-  source_url: "https://github.com/davila7/claude-code-templates/tree/9b9b93cbbb188f046af18aa828929ad7bcb34d46/cli-tool/components/skills/ai-research/safety-alignment-constitutional-ai"
+  source_commit: 9a8878faf31d93aa87b64a50d3f8bdf4b4694b8d
+  source_url: "https://github.com/davila7/claude-code-templates/tree/9a8878faf31d93aa87b64a50d3f8bdf4b4694b8d/cli-tool/components/skills/ai-research/safety-alignment-constitutional-ai"
   upstream_name: safety-alignment-constitutional-ai
   upstream_license: MIT
   attribution: davila7
   tier: community
-  synced_at: "2027-01-02T10:09:41Z"
+  synced_at: "2027-01-02T19:58:29Z"
 ---
 
 # Constitutional AI - Harmlessness from AI Feedback
@@ -266,11 +266,11 @@ final_preference = majority_vote(prefs_1, prefs_2, prefs_3)
 
 ## Advanced topics
 
-**Constitution design**: See [references/constitution-design.md](https://github.com/davila7/claude-code-templates/blob/9b9b93cbbb188f046af18aa828929ad7bcb34d46/cli-tool/components/skills/ai-research/safety-alignment-constitutional-ai/references/constitution-design.md) for principle selection, trade-offs between helpfulness and harmlessness, and domain-specific constitutions.
+**Constitution design**: See [references/constitution-design.md](https://github.com/davila7/claude-code-templates/blob/9a8878faf31d93aa87b64a50d3f8bdf4b4694b8d/cli-tool/components/skills/ai-research/safety-alignment-constitutional-ai/references/constitution-design.md) for principle selection, trade-offs between helpfulness and harmlessness, and domain-specific constitutions.
 
-**RLAIF vs RLHF**: See [references/rlaif-comparison.md](https://github.com/davila7/claude-code-templates/blob/9b9b93cbbb188f046af18aa828929ad7bcb34d46/cli-tool/components/skills/ai-research/safety-alignment-constitutional-ai/references/rlaif-comparison.md) for performance comparison, cost analysis, and when to use AI feedback vs human feedback.
+**RLAIF vs RLHF**: See [references/rlaif-comparison.md](https://github.com/davila7/claude-code-templates/blob/9a8878faf31d93aa87b64a50d3f8bdf4b4694b8d/cli-tool/components/skills/ai-research/safety-alignment-constitutional-ai/references/rlaif-comparison.md) for performance comparison, cost analysis, and when to use AI feedback vs human feedback.
 
-**Chain-of-thought reasoning**: See [references/cot-critique.md](https://github.com/davila7/claude-code-templates/blob/9b9b93cbbb188f046af18aa828929ad7bcb34d46/cli-tool/components/skills/ai-research/safety-alignment-constitutional-ai/references/cot-critique.md) for prompt engineering for critiques, multi-step reasoning, and transparency improvements.
+**Chain-of-thought reasoning**: See [references/cot-critique.md](https://github.com/davila7/claude-code-templates/blob/9a8878faf31d93aa87b64a50d3f8bdf4b4694b8d/cli-tool/components/skills/ai-research/safety-alignment-constitutional-ai/references/cot-critique.md) for prompt engineering for critiques, multi-step reasoning, and transparency improvements.
 
 ## Hardware requirements
 

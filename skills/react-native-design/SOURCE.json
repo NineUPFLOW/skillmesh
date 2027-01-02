@@ -4,18 +4,18 @@
   "source_id": "wshobson",
   "source": "wshobson/agents",
   "source_path": "plugins/ui-design/skills/react-native-design/SKILL.md",
-  "source_commit": "6bd882757248cbe78282d8625b61fec169bf3045",
-  "source_url": "https://github.com/wshobson/agents/tree/6bd882757248cbe78282d8625b61fec169bf3045/plugins/ui-design/skills/react-native-design",
+  "source_commit": "51d6540ebae03436dafe2191a94050801999daa9",
+  "source_url": "https://github.com/wshobson/agents/tree/51d6540ebae03436dafe2191a94050801999daa9/plugins/ui-design/skills/react-native-design",
   "license": "MIT",
   "attribution": "wshobson",
   "tier": "core",
   "upstream_name": "react-native-design",
-  "digest": "655ba3562cf486027c0c3b409be14e31ae14ea1e0cbd6e5d35de0c0e7fb74fb5",
+  "digest": "5aa80204b7bfa6f9f57b7fd757a3953f29855d665ac4b2ee2c0bd270b52280c2",
   "support_files": [
     "references/details.md",
     "references/navigation-patterns.md",
     "references/reanimated-patterns.md",
     "references/styling-patterns.md"
   ],
-  "synced_at": "2026-12-25T21:32:24Z"
+  "synced_at": "2027-01-02T20:58:37Z"
 }

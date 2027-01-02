@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/development/technical-debt-auditor/SKILL.md",
-  "source_commit": "9b9b93cbbb188f046af18aa828929ad7bcb34d46",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/9b9b93cbbb188f046af18aa828929ad7bcb34d46/cli-tool/components/skills/development/technical-debt-auditor",
+  "source_commit": "9a8878faf31d93aa87b64a50d3f8bdf4b4694b8d",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/9a8878faf31d93aa87b64a50d3f8bdf4b4694b8d/cli-tool/components/skills/development/technical-debt-auditor",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "technical-debt-auditor",
-  "digest": "026aaa67e8c8741c31247691bde1a5d3436dadf8e77e1cc3bfcaebea84b62986",
+  "digest": "69c4f2f1d99c0c04b0bdedccc9fddb413d827f96bdea8007c6a2f90616620a0e",
   "support_files": [],
-  "synced_at": "2027-01-02T11:09:12Z"
+  "synced_at": "2027-01-02T20:58:39Z"
 }

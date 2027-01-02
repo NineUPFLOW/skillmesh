@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: davila7/claude-code-templates
   source_path: cli-tool/components/skills/development/screenshot-feature-extractor/SKILL.md
-  source_commit: 9b9b93cbbb188f046af18aa828929ad7bcb34d46
-  source_url: "https://github.com/davila7/claude-code-templates/tree/9b9b93cbbb188f046af18aa828929ad7bcb34d46/cli-tool/components/skills/development/screenshot-feature-extractor"
+  source_commit: 9a8878faf31d93aa87b64a50d3f8bdf4b4694b8d
+  source_url: "https://github.com/davila7/claude-code-templates/tree/9a8878faf31d93aa87b64a50d3f8bdf4b4694b8d/cli-tool/components/skills/development/screenshot-feature-extractor"
   upstream_name: screenshot-feature-extractor
   upstream_license: MIT
   attribution: davila7
   tier: community
-  synced_at: "2027-01-02T10:09:41Z"
+  synced_at: "2027-01-02T19:58:29Z"
 ---
 
 # Screenshot Analyzer (Multi-Agent)
@@ -128,7 +128,7 @@ If issues found, provide corrections.
 ### Phase 5: Output
 
 1. Write final task list to `docs/plans/YYYY-MM-DD-<product>-features.md`
-2. Use format from [references/output-format.md](https://github.com/davila7/claude-code-templates/blob/9b9b93cbbb188f046af18aa828929ad7bcb34d46/cli-tool/components/skills/development/screenshot-feature-extractor/references/output-format.md)
+2. Use format from [references/output-format.md](https://github.com/davila7/claude-code-templates/blob/9a8878faf31d93aa87b64a50d3f8bdf4b4694b8d/cli-tool/components/skills/development/screenshot-feature-extractor/references/output-format.md)
 3. Present summary to user
 
 ## Key Guidelines

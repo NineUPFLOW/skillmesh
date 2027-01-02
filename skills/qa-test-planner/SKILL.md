@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: davila7/claude-code-templates
   source_path: cli-tool/components/skills/ai-research/qa-test-planner/SKILL.md
-  source_commit: 9b9b93cbbb188f046af18aa828929ad7bcb34d46
-  source_url: "https://github.com/davila7/claude-code-templates/tree/9b9b93cbbb188f046af18aa828929ad7bcb34d46/cli-tool/components/skills/ai-research/qa-test-planner"
+  source_commit: 9a8878faf31d93aa87b64a50d3f8bdf4b4694b8d
+  source_url: "https://github.com/davila7/claude-code-templates/tree/9a8878faf31d93aa87b64a50d3f8bdf4b4694b8d/cli-tool/components/skills/ai-research/qa-test-planner"
   upstream_name: qa-test-planner
   upstream_license: MIT
   attribution: davila7
   tier: community
-  synced_at: "2027-01-02T10:09:41Z"
+  synced_at: "2027-01-02T19:58:29Z"
 ---
 
 # QA Test Planner
@@ -187,10 +187,10 @@ QA Deliverable Ready
 
 ## References
 
-- [Test Case Templates](https://github.com/davila7/claude-code-templates/blob/9b9b93cbbb188f046af18aa828929ad7bcb34d46/cli-tool/components/skills/ai-research/qa-test-planner/references/test_case_templates.md) - Standard formats for all test types
-- [Bug Report Templates](https://github.com/davila7/claude-code-templates/blob/9b9b93cbbb188f046af18aa828929ad7bcb34d46/cli-tool/components/skills/ai-research/qa-test-planner/references/bug_report_templates.md) - Documentation templates
-- [Regression Testing Guide](https://github.com/davila7/claude-code-templates/blob/9b9b93cbbb188f046af18aa828929ad7bcb34d46/cli-tool/components/skills/ai-research/qa-test-planner/references/regression_testing.md) - Suite building and execution
-- [Figma Validation Guide](https://github.com/davila7/claude-code-templates/blob/9b9b93cbbb188f046af18aa828929ad7bcb34d46/cli-tool/components/skills/ai-research/qa-test-planner/references/figma_validation.md) - Design-implementation validation
+- [Test Case Templates](https://github.com/davila7/claude-code-templates/blob/9a8878faf31d93aa87b64a50d3f8bdf4b4694b8d/cli-tool/components/skills/ai-research/qa-test-planner/references/test_case_templates.md) - Standard formats for all test types
+- [Bug Report Templates](https://github.com/davila7/claude-code-templates/blob/9a8878faf31d93aa87b64a50d3f8bdf4b4694b8d/cli-tool/components/skills/ai-research/qa-test-planner/references/bug_report_templates.md) - Documentation templates
+- [Regression Testing Guide](https://github.com/davila7/claude-code-templates/blob/9a8878faf31d93aa87b64a50d3f8bdf4b4694b8d/cli-tool/components/skills/ai-research/qa-test-planner/references/regression_testing.md) - Suite building and execution
+- [Figma Validation Guide](https://github.com/davila7/claude-code-templates/blob/9a8878faf31d93aa87b64a50d3f8bdf4b4694b8d/cli-tool/components/skills/ai-research/qa-test-planner/references/figma_validation.md) - Design-implementation validation
 
 ---
 

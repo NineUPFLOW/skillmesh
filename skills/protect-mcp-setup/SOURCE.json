@@ -4,15 +4,15 @@
   "source_id": "wshobson",
   "source": "wshobson/agents",
   "source_path": "plugins/protect-mcp/skills/protect-mcp-setup/SKILL.md",
-  "source_commit": "6bd882757248cbe78282d8625b61fec169bf3045",
-  "source_url": "https://github.com/wshobson/agents/tree/6bd882757248cbe78282d8625b61fec169bf3045/plugins/protect-mcp/skills/protect-mcp-setup",
+  "source_commit": "51d6540ebae03436dafe2191a94050801999daa9",
+  "source_url": "https://github.com/wshobson/agents/tree/51d6540ebae03436dafe2191a94050801999daa9/plugins/protect-mcp/skills/protect-mcp-setup",
   "license": "MIT",
   "attribution": "wshobson",
   "tier": "core",
   "upstream_name": "protect-mcp-setup",
-  "digest": "1c81f99d56e70f4206189547560c3dc7378e03be6874249b23ccd1ec4aca04ee",
+  "digest": "2d9a0829a3a02d8f49200918b15e169988430b91b05ac5d54c831b95a5b2a899",
   "support_files": [
     "references/receipt-format.md"
   ],
-  "synced_at": "2026-12-25T21:32:22Z"
+  "synced_at": "2027-01-02T20:58:36Z"
 }

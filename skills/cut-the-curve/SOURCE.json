@@ -4,13 +4,13 @@
   "source_id": "heygen-com-hyperframes",
   "source": "heygen-com/hyperframes",
   "source_path": ".agents/skills/cut-the-curve/SKILL.md",
-  "source_commit": "c93d50bbcba0b21bb9a6cb312cf6744b014996e3",
-  "source_url": "https://github.com/heygen-com/hyperframes/tree/c93d50bbcba0b21bb9a6cb312cf6744b014996e3/.agents/skills/cut-the-curve",
+  "source_commit": "894f792849d98f39347f8b021cfffbae3fd84e51",
+  "source_url": "https://github.com/heygen-com/hyperframes/tree/894f792849d98f39347f8b021cfffbae3fd84e51/.agents/skills/cut-the-curve",
   "license": "Apache-2.0",
   "attribution": "heygen-com",
   "tier": "auto",
   "upstream_name": "cut-the-curve",
-  "digest": "a6f78608ef10b8466e5fffecd2bccba09035292fa1a2f10bb262dbfc90522323",
+  "digest": "4e78b68ac81233ba845802ac503ecbd80ba270f14304883cf802dd68e1292ad4",
   "support_files": [],
-  "synced_at": "2027-01-02T11:09:12Z"
+  "synced_at": "2027-01-02T20:58:31Z"
 }

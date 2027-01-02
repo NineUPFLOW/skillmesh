@@ -4,13 +4,13 @@
   "source_id": "wshobson",
   "source": "wshobson/agents",
   "source_path": "plugins/cicd-automation/skills/secrets-management/SKILL.md",
-  "source_commit": "6bd882757248cbe78282d8625b61fec169bf3045",
-  "source_url": "https://github.com/wshobson/agents/tree/6bd882757248cbe78282d8625b61fec169bf3045/plugins/cicd-automation/skills/secrets-management",
+  "source_commit": "51d6540ebae03436dafe2191a94050801999daa9",
+  "source_url": "https://github.com/wshobson/agents/tree/51d6540ebae03436dafe2191a94050801999daa9/plugins/cicd-automation/skills/secrets-management",
   "license": "MIT",
   "attribution": "wshobson",
   "tier": "core",
   "upstream_name": "secrets-management",
-  "digest": "577cd2c5f1519f47d28ad3bd13c1e560a95aab0b8463cb8adb3449da04c6f601",
+  "digest": "098647170993ace55441ece2cb7d0fea9806203e496759fcf533efbfd46af744",
   "support_files": [],
-  "synced_at": "2026-12-25T21:32:25Z"
+  "synced_at": "2027-01-02T20:58:38Z"
 }

@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: wshobson/agents
   source_path: plugins/python-development/skills/uv-package-manager/SKILL.md
-  source_commit: 6bd882757248cbe78282d8625b61fec169bf3045
-  source_url: "https://github.com/wshobson/agents/tree/6bd882757248cbe78282d8625b61fec169bf3045/plugins/python-development/skills/uv-package-manager"
+  source_commit: 51d6540ebae03436dafe2191a94050801999daa9
+  source_url: "https://github.com/wshobson/agents/tree/51d6540ebae03436dafe2191a94050801999daa9/plugins/python-development/skills/uv-package-manager"
   upstream_name: uv-package-manager
   upstream_license: MIT
   attribution: wshobson
   tier: core
-  synced_at: "2026-12-25T20:32:10Z"
+  synced_at: "2027-01-02T19:58:25Z"
 ---
 
 # UV Package Manager
@@ -354,4 +354,4 @@ uv pip freeze > requirements.txt
 uv pip freeze --require-hashes > requirements.txt
 ```
 
-For advanced workflows including Docker integration, lockfile management, performance optimization, tool comparison, common workflows, tool integration, troubleshooting, best practices, migration guides, and command reference, see [references/advanced-patterns.md](https://github.com/wshobson/agents/blob/6bd882757248cbe78282d8625b61fec169bf3045/plugins/python-development/skills/uv-package-manager/references/advanced-patterns.md)
+For advanced workflows including Docker integration, lockfile management, performance optimization, tool comparison, common workflows, tool integration, troubleshooting, best practices, migration guides, and command reference, see [references/advanced-patterns.md](https://github.com/wshobson/agents/blob/51d6540ebae03436dafe2191a94050801999daa9/plugins/python-development/skills/uv-package-manager/references/advanced-patterns.md)

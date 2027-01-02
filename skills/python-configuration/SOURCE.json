@@ -4,15 +4,15 @@
   "source_id": "wshobson",
   "source": "wshobson/agents",
   "source_path": "plugins/python-development/skills/python-configuration/SKILL.md",
-  "source_commit": "6bd882757248cbe78282d8625b61fec169bf3045",
-  "source_url": "https://github.com/wshobson/agents/tree/6bd882757248cbe78282d8625b61fec169bf3045/plugins/python-development/skills/python-configuration",
+  "source_commit": "51d6540ebae03436dafe2191a94050801999daa9",
+  "source_url": "https://github.com/wshobson/agents/tree/51d6540ebae03436dafe2191a94050801999daa9/plugins/python-development/skills/python-configuration",
   "license": "MIT",
   "attribution": "wshobson",
   "tier": "core",
   "upstream_name": "python-configuration",
-  "digest": "d3efd0a5ced361225084eb5708f9bfb6ea10d9c6d53bceaa97f8681f25d7ec58",
+  "digest": "b5a41dbfca685ef62eef077ceaa4ef3676c124b9e3ae6108180d0f5a2cc34896",
   "support_files": [
     "references/details.md"
   ],
-  "synced_at": "2026-12-25T21:32:23Z"
+  "synced_at": "2027-01-02T20:58:37Z"
 }

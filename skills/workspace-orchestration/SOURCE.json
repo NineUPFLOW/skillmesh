@@ -4,13 +4,13 @@
   "source_id": "claude-code-templates",
   "source": "davila7/claude-code-templates",
   "source_path": "cli-tool/components/skills/development/workspace-orchestration/SKILL.md",
-  "source_commit": "9b9b93cbbb188f046af18aa828929ad7bcb34d46",
-  "source_url": "https://github.com/davila7/claude-code-templates/tree/9b9b93cbbb188f046af18aa828929ad7bcb34d46/cli-tool/components/skills/development/workspace-orchestration",
+  "source_commit": "9a8878faf31d93aa87b64a50d3f8bdf4b4694b8d",
+  "source_url": "https://github.com/davila7/claude-code-templates/tree/9a8878faf31d93aa87b64a50d3f8bdf4b4694b8d/cli-tool/components/skills/development/workspace-orchestration",
   "license": "MIT",
   "attribution": "davila7",
   "tier": "community",
   "upstream_name": "workspace-orchestration",
-  "digest": "fea5abb6fc51d8fdd76a24268def2bc46a1bd7afafbf8e8321a2d1752b70fe1b",
+  "digest": "f7d162ea06c995b6e21bb6788732a818c4d3b253032fbfea41d66e2fab7bcf60",
   "support_files": [],
-  "synced_at": "2027-01-02T11:09:12Z"
+  "synced_at": "2027-01-02T20:58:41Z"
 }

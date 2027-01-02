@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: davila7/claude-code-templates
   source_path: cli-tool/components/skills/enterprise-communication/session-handoff/SKILL.md
-  source_commit: 9b9b93cbbb188f046af18aa828929ad7bcb34d46
-  source_url: "https://github.com/davila7/claude-code-templates/tree/9b9b93cbbb188f046af18aa828929ad7bcb34d46/cli-tool/components/skills/enterprise-communication/session-handoff"
+  source_commit: 9a8878faf31d93aa87b64a50d3f8bdf4b4694b8d
+  source_url: "https://github.com/davila7/claude-code-templates/tree/9a8878faf31d93aa87b64a50d3f8bdf4b4694b8d/cli-tool/components/skills/enterprise-communication/session-handoff"
   upstream_name: session-handoff
   upstream_license: MIT
   attribution: davila7
   tier: community
-  synced_at: "2027-01-02T10:09:41Z"
+  synced_at: "2027-01-02T19:58:29Z"
 ---
 
 # Handoff
@@ -65,7 +65,7 @@ Open the generated file and fill in all `[TODO: ...]` sections. Prioritize these
 3. **Immediate Next Steps** - Clear, actionable first steps
 4. **Decisions Made** - Choices with rationale (not just outcomes)
 
-Use the template structure in [references/handoff-template.md](https://github.com/davila7/claude-code-templates/blob/9b9b93cbbb188f046af18aa828929ad7bcb34d46/cli-tool/components/skills/enterprise-communication/session-handoff/references/handoff-template.md) for guidance.
+Use the template structure in [references/handoff-template.md](https://github.com/davila7/claude-code-templates/blob/9a8878faf31d93aa87b64a50d3f8bdf4b4694b8d/cli-tool/components/skills/enterprise-communication/session-handoff/references/handoff-template.md) for guidance.
 
 ### Step 3: Validate the Handoff
 
@@ -133,7 +133,7 @@ If handoff is part of a chain (has "Continues from" link), also read the linked 
 
 ### Step 4: Verify Context
 
-Follow the checklist in [references/resume-checklist.md](https://github.com/davila7/claude-code-templates/blob/9b9b93cbbb188f046af18aa828929ad7bcb34d46/cli-tool/components/skills/enterprise-communication/session-handoff/references/resume-checklist.md):
+Follow the checklist in [references/resume-checklist.md](https://github.com/davila7/claude-code-templates/blob/9a8878faf31d93aa87b64a50d3f8bdf4b4694b8d/cli-tool/components/skills/enterprise-communication/session-handoff/references/resume-checklist.md):
 
 1. Verify project directory and git branch match
 2. Check if blockers have been resolved
@@ -197,5 +197,5 @@ Example: `2024-01-15-143022-implementing-auth.md`
 
 ### references/
 
-- [handoff-template.md](https://github.com/davila7/claude-code-templates/blob/9b9b93cbbb188f046af18aa828929ad7bcb34d46/cli-tool/components/skills/enterprise-communication/session-handoff/references/handoff-template.md) - Complete template structure with guidance
-- [resume-checklist.md](https://github.com/davila7/claude-code-templates/blob/9b9b93cbbb188f046af18aa828929ad7bcb34d46/cli-tool/components/skills/enterprise-communication/session-handoff/references/resume-checklist.md) - Verification checklist for resuming agents
+- [handoff-template.md](https://github.com/davila7/claude-code-templates/blob/9a8878faf31d93aa87b64a50d3f8bdf4b4694b8d/cli-tool/components/skills/enterprise-communication/session-handoff/references/handoff-template.md) - Complete template structure with guidance
+- [resume-checklist.md](https://github.com/davila7/claude-code-templates/blob/9a8878faf31d93aa87b64a50d3f8bdf4b4694b8d/cli-tool/components/skills/enterprise-communication/session-handoff/references/resume-checklist.md) - Verification checklist for resuming agents

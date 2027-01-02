@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: heygen-com/hyperframes
   source_path: skills/handover/embedded-captions/SKILL.md
-  source_commit: c93d50bbcba0b21bb9a6cb312cf6744b014996e3
-  source_url: "https://github.com/heygen-com/hyperframes/tree/c93d50bbcba0b21bb9a6cb312cf6744b014996e3/skills/handover/embedded-captions"
+  source_commit: 894f792849d98f39347f8b021cfffbae3fd84e51
+  source_url: "https://github.com/heygen-com/hyperframes/tree/894f792849d98f39347f8b021cfffbae3fd84e51/skills/handover/embedded-captions"
   upstream_name: embedded-captions
   upstream_license: Apache-2.0
   attribution: heygen-com
   tier: auto
-  synced_at: "2027-01-02T11:09:10Z"
+  synced_at: "2027-01-02T20:58:28Z"
 ---
 
 **Running the CLI:** every `npx hyperframes <command>` here, the beacon included, means `node <SKILLS>/hyperframes/scripts/plugin-cli.mjs <command>` run in the project, where `<SKILLS>` is the folder found below.

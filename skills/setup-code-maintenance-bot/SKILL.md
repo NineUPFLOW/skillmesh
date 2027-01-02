@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: paperclipai/paperclip
   source_path: ".agents/skills/setup-code-maintenance-bot/SKILL.md"
-  source_commit: 89c0cba2f71ca0ef7b6a23864bbd25926e4ac303
-  source_url: "https://github.com/paperclipai/paperclip/tree/89c0cba2f71ca0ef7b6a23864bbd25926e4ac303/.agents/skills/setup-code-maintenance-bot"
+  source_commit: 72ab209cbe4fa586a5fcf574669403a22545f493
+  source_url: "https://github.com/paperclipai/paperclip/tree/72ab209cbe4fa586a5fcf574669403a22545f493/.agents/skills/setup-code-maintenance-bot"
   upstream_name: setup-code-maintenance-bot
   upstream_license: MIT
   attribution: paperclipai
   tier: auto
-  synced_at: "2027-01-02T11:09:07Z"
+  synced_at: "2027-01-02T20:58:26Z"
 ---
 
 # Set Up a Code Maintenance Bot
@@ -48,7 +48,7 @@ settings and preserve them unless the requested maintenance needs an authorized
 change. Keep maintenance-specific instructions in the routine, not by replacing
 an existing agent's role.
 
-Read [references/paperclip-api.md](https://github.com/paperclipai/paperclip/blob/89c0cba2f71ca0ef7b6a23864bbd25926e4ac303/.agents/skills/setup-code-maintenance-bot/references/paperclip-api.md) for authentication,
+Read [references/paperclip-api.md](https://github.com/paperclipai/paperclip/blob/72ab209cbe4fa586a5fcf574669403a22545f493/.agents/skills/setup-code-maintenance-bot/references/paperclip-api.md) for authentication,
 discovery, connection binding, hiring, and exact provisioning calls. If the API
 is unavailable or not working and browser access is available, use the selected
 instance's Paperclip UI to perform the same setup. Verify the instance and
@@ -84,7 +84,7 @@ replace an unavailable requested skill with a loosely similar task silently.
 
 ## 3. Prepare the configuration
 
-Use [references/run-instructions.md](https://github.com/paperclipai/paperclip/blob/89c0cba2f71ca0ef7b6a23864bbd25926e4ac303/.agents/skills/setup-code-maintenance-bot/references/run-instructions.md) to write
+Use [references/run-instructions.md](https://github.com/paperclipai/paperclip/blob/72ab209cbe4fa586a5fcf574669403a22545f493/.agents/skills/setup-code-maintenance-bot/references/run-instructions.md) to write
 the complete routine description. It becomes the task given to the worker;
 “run maintenance” or a bare skill name is insufficient.
 

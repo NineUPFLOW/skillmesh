@@ -4,13 +4,13 @@
   "source_id": "wshobson",
   "source": "wshobson/agents",
   "source_path": "plugins/backend-development/skills/api-design-principles/SKILL.md",
-  "source_commit": "6bd882757248cbe78282d8625b61fec169bf3045",
-  "source_url": "https://github.com/wshobson/agents/tree/6bd882757248cbe78282d8625b61fec169bf3045/plugins/backend-development/skills/api-design-principles",
+  "source_commit": "51d6540ebae03436dafe2191a94050801999daa9",
+  "source_url": "https://github.com/wshobson/agents/tree/51d6540ebae03436dafe2191a94050801999daa9/plugins/backend-development/skills/api-design-principles",
   "license": "MIT",
   "attribution": "wshobson",
   "tier": "core",
   "upstream_name": "api-design-principles",
-  "digest": "0c11877688ba2f8b2111ef84c7b8c5cb6b9d408d65c1ca2f12e4c4b7d3dc38b4",
+  "digest": "d5a2dd7538f2054ef8162b6b0079706f8f5b80069f1ded25c721e2e1cba09c65",
   "support_files": [
     "assets/api-design-checklist.md",
     "assets/rest-api-template.py",
@@ -18,5 +18,5 @@
     "references/graphql-schema-design.md",
     "references/rest-best-practices.md"
   ],
-  "synced_at": "2026-12-25T21:32:15Z"
+  "synced_at": "2027-01-02T20:58:30Z"
 }

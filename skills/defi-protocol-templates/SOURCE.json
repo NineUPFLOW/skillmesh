@@ -4,15 +4,15 @@
   "source_id": "wshobson",
   "source": "wshobson/agents",
   "source_path": "plugins/blockchain-web3/skills/defi-protocol-templates/SKILL.md",
-  "source_commit": "6bd882757248cbe78282d8625b61fec169bf3045",
-  "source_url": "https://github.com/wshobson/agents/tree/6bd882757248cbe78282d8625b61fec169bf3045/plugins/blockchain-web3/skills/defi-protocol-templates",
+  "source_commit": "51d6540ebae03436dafe2191a94050801999daa9",
+  "source_url": "https://github.com/wshobson/agents/tree/51d6540ebae03436dafe2191a94050801999daa9/plugins/blockchain-web3/skills/defi-protocol-templates",
   "license": "MIT",
   "attribution": "wshobson",
   "tier": "core",
   "upstream_name": "defi-protocol-templates",
-  "digest": "bd040b4e0ce8d1a01f92733faff8dcc832f279492f98860a008f333d3961d3f1",
+  "digest": "f474c08c8fedbb193f3e112a65f390b3c84890317aaae13a16df148f79c0931a",
   "support_files": [
     "references/details.md"
   ],
-  "synced_at": "2026-12-25T21:32:17Z"
+  "synced_at": "2027-01-02T20:58:32Z"
 }

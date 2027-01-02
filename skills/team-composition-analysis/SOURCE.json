@@ -4,15 +4,15 @@
   "source_id": "wshobson",
   "source": "wshobson/agents",
   "source_path": "plugins/startup-business-analyst/skills/team-composition-analysis/SKILL.md",
-  "source_commit": "6bd882757248cbe78282d8625b61fec169bf3045",
-  "source_url": "https://github.com/wshobson/agents/tree/6bd882757248cbe78282d8625b61fec169bf3045/plugins/startup-business-analyst/skills/team-composition-analysis",
+  "source_commit": "51d6540ebae03436dafe2191a94050801999daa9",
+  "source_url": "https://github.com/wshobson/agents/tree/51d6540ebae03436dafe2191a94050801999daa9/plugins/startup-business-analyst/skills/team-composition-analysis",
   "license": "MIT",
   "attribution": "wshobson",
   "tier": "core",
   "upstream_name": "team-composition-analysis",
-  "digest": "1f745f68f08517ad3304963f18037d431b056c0b9fa22d422d8b5fc20721b480",
+  "digest": "d6a9838d25906e43fa9726c10229289e0925adacb2af2fc3440b6b4bb49d0b68",
   "support_files": [
     "references/details.md"
   ],
-  "synced_at": "2026-12-25T21:32:27Z"
+  "synced_at": "2027-01-02T20:58:39Z"
 }

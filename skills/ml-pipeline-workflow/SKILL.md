@@ -6,13 +6,13 @@ metadata:
   origin: upstream
   source: wshobson/agents
   source_path: plugins/machine-learning-ops/skills/ml-pipeline-workflow/SKILL.md
-  source_commit: 6bd882757248cbe78282d8625b61fec169bf3045
-  source_url: "https://github.com/wshobson/agents/tree/6bd882757248cbe78282d8625b61fec169bf3045/plugins/machine-learning-ops/skills/ml-pipeline-workflow"
+  source_commit: 51d6540ebae03436dafe2191a94050801999daa9
+  source_url: "https://github.com/wshobson/agents/tree/51d6540ebae03436dafe2191a94050801999daa9/plugins/machine-learning-ops/skills/ml-pipeline-workflow"
   upstream_name: ml-pipeline-workflow
   upstream_license: MIT
   attribution: wshobson
   tier: core
-  synced_at: "2026-12-25T20:32:10Z"
+  synced_at: "2027-01-02T19:58:25Z"
 ---
 
 # ML Pipeline Workflow
@@ -66,23 +66,6 @@ This skill provides comprehensive guidance for building production ML pipelines 
    - Blue-green deployment strategies
    - Rollback mechanisms
 
-### Reference Documentation
-
-See the `references/` directory for detailed guides:
-
-- **data-preparation.md** - Data cleaning, validation, and feature engineering
-- **model-training.md** - Training workflows and best practices
-- **model-validation.md** - Validation strategies and metrics
-- **model-deployment.md** - Deployment patterns and serving architectures
-
-### Assets and Templates
-
-The `assets/` directory contains:
-
-- **pipeline-dag.yaml.template** - DAG template for workflow orchestration
-- **training-config.yaml** - Training configuration template
-- **validation-checklist.md** - Pre-deployment validation checklist
-
 ## Usage Patterns
 
 ### Basic Pipeline Setup
@@ -99,7 +82,6 @@ stages = [
 ]
 
 # 2. Configure dependencies
-# See assets/pipeline-dag.yaml.template for full example
 ```
 
 ### Production Workflow
@@ -199,7 +181,6 @@ Start with the basics and gradually add complexity:
 ### Batch Training Pipeline
 
 ```yaml
-# See assets/pipeline-dag.yaml.template
 stages:
   - name: data_preparation
     dependencies: []
@@ -216,7 +197,6 @@ stages:
 ```python
 # Stream processing for real-time features
 # Combined with batch training
-# See references/data-preparation.md
 ```
 
 ### Continuous Training
@@ -224,7 +204,6 @@ stages:
 ```python
 # Automated retraining on schedule
 # Triggered by data drift detection
-# See references/model-training.md
 ```
 
 ## Troubleshooting

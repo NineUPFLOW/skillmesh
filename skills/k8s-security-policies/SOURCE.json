@@ -4,16 +4,16 @@
   "source_id": "wshobson",
   "source": "wshobson/agents",
   "source_path": "plugins/kubernetes-operations/skills/k8s-security-policies/SKILL.md",
-  "source_commit": "6bd882757248cbe78282d8625b61fec169bf3045",
-  "source_url": "https://github.com/wshobson/agents/tree/6bd882757248cbe78282d8625b61fec169bf3045/plugins/kubernetes-operations/skills/k8s-security-policies",
+  "source_commit": "51d6540ebae03436dafe2191a94050801999daa9",
+  "source_url": "https://github.com/wshobson/agents/tree/51d6540ebae03436dafe2191a94050801999daa9/plugins/kubernetes-operations/skills/k8s-security-policies",
   "license": "MIT",
   "attribution": "wshobson",
   "tier": "core",
   "upstream_name": "k8s-security-policies",
-  "digest": "9a0e365d18332a73d9f752ff0e58f3541469495604dc638608b82cf885b5bce8",
+  "digest": "c214ad66a3df6c0bb8024e5d4a1db022da3ce9cd448c4436e291dd867a426131",
   "support_files": [
     "assets/network-policy-template.yaml",
     "references/rbac-patterns.md"
   ],
-  "synced_at": "2026-12-25T21:32:19Z"
+  "synced_at": "2027-01-02T20:58:34Z"
 }

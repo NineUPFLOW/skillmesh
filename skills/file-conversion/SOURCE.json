@@ -4,13 +4,13 @@
   "source_id": "wshobson",
   "source": "wshobson/agents",
   "source_path": "plugins/file-conversion/skills/file-conversion/SKILL.md",
-  "source_commit": "6bd882757248cbe78282d8625b61fec169bf3045",
-  "source_url": "https://github.com/wshobson/agents/tree/6bd882757248cbe78282d8625b61fec169bf3045/plugins/file-conversion/skills/file-conversion",
+  "source_commit": "51d6540ebae03436dafe2191a94050801999daa9",
+  "source_url": "https://github.com/wshobson/agents/tree/51d6540ebae03436dafe2191a94050801999daa9/plugins/file-conversion/skills/file-conversion",
   "license": "MIT",
   "attribution": "wshobson",
   "tier": "core",
   "upstream_name": "file-conversion",
-  "digest": "4aeefd3d07ed46ce287395ec894443dbbe1c7315e0e720144a1df70d38d9ec58",
+  "digest": "6e157b6f59c0883b436e1469f7f606fc5e15ab79ecd048876ffee65a835a9b33",
   "support_files": [],
-  "synced_at": "2026-12-25T21:32:18Z"
+  "synced_at": "2027-01-02T20:58:33Z"
 }
